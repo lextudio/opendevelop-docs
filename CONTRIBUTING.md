@@ -3,7 +3,7 @@
 Thanks for helping to improve the OpenDevelop documentation.
 
 - **Wrong, unclear or missing documentation:** open an issue or a pull request here.
-- **Bugs in OpenDevelop or its API, or features they lack:** report them in
+- **Questions, ideas and bugs about OpenDevelop or its API:** open an issue in
   [lextudio/OpenDevelop](https://github.com/lextudio/OpenDevelop/issues/new/choose), where the code is.
 - **Your own extension:** this repository is not the place to publish it. See
   [Packaging and publishing](extensibility/publishing.md).
@@ -26,7 +26,18 @@ first-project and debugging pages:
 python3 tests/check-manual.py
 ```
 
-Add a screenshot only where words are not enough: it has to be replaced whenever the window changes.
+Add a screenshot only where words are not enough: it has to be replaced whenever the window changes. Take it with the script
+below, so that it can be repeated for a new version.
+
+## UI framework
+
+The pages are in `ui-framework/`. They explain how to start; details that change often belong in the repositories of LibreWPF,
+LibreWinForms, ProGPU and OpenAvalon. This script follows the steps of the pages in OpenDevelop with the programs in
+`ui-framework/samples/`, and replaces the pictures in `ui-framework/images/`:
+
+```bash
+python3 tests/take-screenshots.py
+```
 
 ## History
 

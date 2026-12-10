@@ -28,6 +28,9 @@ class Ide:
 
     def __enter__(self):
         try:
+            # A request during startup can deadlock the IDE (https://github.com/lextudio/OpenDevelop/issues/46).
+            self.until(lambda: "startup/main-window-rendered" in (self.work / "ide.log").read_text(errors="replace"), 180)
+            time.sleep(5)
             self.until(lambda: self.invoke("od.active-view") is not None, 180)
         except BaseException:
             self.close()
@@ -49,6 +52,11 @@ class Ide:
                                          json.dumps({"args": args}).encode(), {"Content-Type": "application/json"})
         with urllib.request.urlopen(request, timeout=timeout) as response:
             return json.loads(json.load(response)["returnValue"])
+
+    def screenshot(self, path):
+        """Writes a PNG of the main window."""
+        with urllib.request.urlopen(f"http://localhost:{self.port}/api/v1/ui/screenshot", timeout=60) as response:
+            pathlib.Path(path).write_bytes(response.read())
 
     def until(self, check, seconds=30):
         deadline, last = time.time() + seconds, None

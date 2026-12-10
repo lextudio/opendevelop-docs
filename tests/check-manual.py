@@ -4,7 +4,7 @@
   tests/check-manual.py [menus|first-project|debugging ...]
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location. "menus" looks up every
-menu command the manual names (**Build > Build Solution**); the others follow the steps of a page.
+menu command the manual and the UI framework pages name (**Build > Build Solution**); the others follow the steps of a page.
 """
 import pathlib, re, sys
 
@@ -55,7 +55,7 @@ def menus():
             answer = ide.invoke("od.menu.describe-path", ROOT + node)
             known.update(menu_names(answer["items"] if isinstance(answer, dict) else answer, (label.lower(),)))
         missing = []
-        for page in sorted(MANUAL.glob("*.md")):
+        for page in sorted([*MANUAL.glob("*.md"), *(MANUAL.parent / "ui-framework").glob("*.md")]):
             for path in re.findall(r"\*\*([^*]+ > [^*]+)\*\*", " ".join(page.read_text().split())):
                 parts = tuple(name(p) for p in path.split(" > "))
                 if parts[0].capitalize() not in MENUS:

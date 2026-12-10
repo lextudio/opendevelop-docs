@@ -23,6 +23,12 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 Unit testing, the visual designers, Git, the terminal and the AddIn Manager have no page yet. If you want to write one, see
 [CONTRIBUTING.md](../CONTRIBUTING.md).
 
+## Getting help
+
+Questions, ideas and bug reports are all welcome as
+[GitHub issues](https://github.com/lextudio/OpenDevelop/issues). Say which version you use, from **Help > About**, and which
+operating system.
+
 ## Conventions
 
 **Build > Build Solution** means: open the **Build** menu and choose **Build Solution**. **Tools > Options** opens the

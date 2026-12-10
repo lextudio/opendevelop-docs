@@ -24,6 +24,9 @@ features:
   - title: Extensibility
     details: Guides, samples and the API reference for writing add-ins.
     link: /extensibility/
+  - title: UI framework
+    details: Bring WPF and Windows Forms programs to macOS and Linux.
+    link: /ui-framework/
   - title: History
     details: From SharpDevelop in 2000 to OpenDevelop today.
     link: /history/

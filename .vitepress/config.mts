@@ -59,7 +59,7 @@ export default defineConfig({
     const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
     return [['link', { rel: 'canonical', href: `${site}/${path}` }]]
   },
-  srcExclude: [...excluded, 'artifacts/**', 'tmp/**', 'extensibility/samples/**', 'tools/**'],
+  srcExclude: [...excluded, 'artifacts/**', 'tmp/**', 'extensibility/samples/**', 'ui-framework/samples/**', 'tools/**'],
   rewrites: id => id.replace(/README\.md$/, 'index.md'),
   markdown: {
     // The same anchors as on GitHub, so that links between the pages work in both places.
@@ -78,6 +78,7 @@ export default defineConfig({
       { text: 'Manual', link: '/manual/', activeMatch: '^/manual/' },
       { text: 'Extensibility', link: '/extensibility/', activeMatch: '^/extensibility/(?!reference)' },
       { text: 'API reference', link: '/extensibility/reference/', activeMatch: '^/extensibility/reference/' },
+      { text: 'UI framework', link: '/ui-framework/', activeMatch: '^/ui-framework/' },
       { text: 'History', link: '/history/', activeMatch: '^/history/' },
       { text: 'Download', link: 'https://github.com/lextudio/OpenDevelop/releases' }
     ],
@@ -94,6 +95,12 @@ export default defineConfig({
             'publishing', 'from-addin-tree', 'from-visual-studio')
         },
         { text: 'API reference', link: '/extensibility/reference/', collapsed: true, items: reference() }
+      ],
+      '/ui-framework/': [
+        {
+          text: 'UI framework', link: '/ui-framework/',
+          items: pages('ui-framework', 'first-program', 'migrating', 'openavalon')
+        }
       ],
       '/history/': [
         { text: 'History', link: '/history/', items: pages('history', 'sharpdevelop', 'opendevelop') }

@@ -12,7 +12,7 @@ The version numbers continue as well: the first release of OpenDevelop was 5.2, 
 
 SharpDevelop was a Windows program, because WPF runs only there. OpenDevelop runs on macOS and Linux with
 [LibreWPF](https://github.com/wieslawsoltes/LibreWPF) and [LibreWinForms](https://github.com/wieslawsoltes/LibreWinForms),
-which bring WPF and Windows Forms to those systems.
+which bring WPF and Windows Forms to those systems; see [UI framework](../ui-framework/README.md).
 
 Other parts were replaced by the tools that the .NET world uses today:
 
