@@ -64,6 +64,30 @@ A sample may be based on code from another project if its license permits that, 
 [microsoft/VSExtensibility](https://github.com/microsoft/VSExtensibility). Keep the copyright notice and the license text
 with the sample, and say so in the pull request.
 
+## Website
+
+The same files make the documentation website, with [VitePress](https://vitepress.dev). Node.js 22.12 or newer is enough to
+see it on your own machine, and it updates while you write:
+
+```bash
+npm install
+npm run dev
+```
+
+Write links between pages the way GitHub needs them, such as `../manual/README.md`. `.vitepress/config.mts` adapts them for
+the website; it also holds the sidebar, so add a new page there. `npm run build` reports links to pages that do not exist. To
+check all pages and anchors as Cloudflare serves them:
+
+```bash
+npm run build
+npx wrangler dev
+python3 tests/check-site.py
+```
+
+`wrangler dev` keeps running, so use a second terminal for the last command. Cloudflare Workers publishes the site from
+`master`: the build command is `npm run build`, the deploy command is `npx wrangler deploy`, and `wrangler.jsonc` has the
+settings.
+
 ## License
 
 By submitting a pull request, you confirm that you have the right to contribute its content and agree to license it under the

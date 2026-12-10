@@ -6,3 +6,7 @@ tmp/
 .vs/
 .DS_Store
 *.user
+node_modules/
+.vitepress/cache/
+.vitepress/dist/
+.wrangler/

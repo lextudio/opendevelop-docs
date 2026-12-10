@@ -403,7 +403,7 @@ The editor area: snapshots of text views and batches of edits. A batch is applie
 | `Task<IDisposable> SubscribeToOptionChangesAsync<T>(TextDocumentSnapshot document, TextDocumentOption<T?> option, CancellationToken cancellationToken, Func<T?, Task> changeHandler)` | Calls `changeHandler` with the new value each time `option` of the text editor open on `document`'s file changes, as VisualStudio.Extensibility's `EditorExtensibility.SubscribeToOptionChangesAsync`. Calls are made one at a time; a value that cannot be read (the file closed) is not reported. Dispose the result to stop. |
 | `Task<IDisposable> SubscribeToOptionChangesAsync<T>(TextViewSnapshot textView, TextViewOption<T?> option, CancellationToken cancellationToken, Func<T?, Task> changeHandler)` | As the `TextDocumentSnapshot` overload, for an option of the view's text editor. |
 
-## EditorOption<T>
+## EditorOption\<T>
 
 ```csharp
 public abstract class EditorOption<T> : IEditorOption<T>
@@ -417,7 +417,7 @@ An editor option of type `T`, after VisualStudio.Extensibility's `EditorOption<T
 | `string Name { get; }` |  |
 | `EditorOptionValue<T?> GetValue(IReadOnlyDictionary<string, string> values)` |  |
 
-## EditorOptionValue<T>
+## EditorOptionValue\<T>
 
 ```csharp
 public sealed class EditorOptionValue<T> : IEditorOptionValue
@@ -447,7 +447,7 @@ Gives code elements CodeLenses, as VisualStudio.Extensibility's `ICodeLensProvid
 | `CodeLensProviderConfiguration CodeLensProviderConfiguration { get; }` | Read at build time from an uninitialized instance: return a new object, using no fields. |
 | `Task<CodeLens?> TryCreateCodeLensAsync(CodeElement codeElement, CodeElementContext codeElementContext, CancellationToken cancellationToken)` | A lens for `codeElement`, or null for none. |
 
-## IEditorOption<T>
+## IEditorOption\<T>
 
 ```csharp
 public interface IEditorOption<T>
@@ -656,7 +656,7 @@ The dash pattern of a text marker's border, as VisualStudio.Extensibility's `Pen
 | `string Name { get; init; }` |  |
 | `static PenDashStyle Solid { get; }` |  |
 
-## TextDocumentOption<T>
+## TextDocumentOption\<T>
 
 ```csharp
 public sealed class TextDocumentOption<T> : EditorOption<T>
@@ -864,14 +864,18 @@ A range of a document: `TextRange.Start` offset and `TextRange.Length` in UTF-16
 | `bool Contains(int position)` | True when `position` is a character of the range: `TextRange.Start` to before `TextRange.End`. |
 | `bool Contains(TextRange range)` | True when `range` lies within this range (an empty range at `TextRange.End` does). |
 | `string CopyToString()` | The range's text (VS's CopyToString); needs `TextRange.Document`. |
+| `bool EndsWith(string value, bool ignoreCase = false)` | Whether the range's text ends with `value`, as `TextRange.StartsWith`. |
 | `IEnumerable<char> GetCharacters()` | The range's characters, in order (VS's TextRange enumeration); needs `TextRange.Document`. |
 | `IEnumerable<char> GetCharacters(TextDocumentSnapshot document)` | The range's characters in `document`, in order (VS's TextRange enumeration). |
 | `string GetText(TextDocumentSnapshot document)` | The range's text in `document`. |
+| `int IndexOf(string value, bool ignoreCase = false)` | The first place of `value` in the range, counted from its start, or -1; as `TextRange.StartsWith`. |
 | `TextRange? Intersection(TextRange range)` | The part both ranges cover, possibly empty when they touch; null when they do not intersect. |
 | `bool IntersectsWith(TextRange range)` | True when the ranges share a character or touch (one ends where the other starts). |
+| `int LastIndexOf(string value, bool ignoreCase = false)` | The last place of `value` in the range, counted from its start, or -1; as `TextRange.StartsWith`. |
 | `TextRange? Overlap(TextRange range)` | The characters both ranges cover; null when they share none. |
 | `bool OverlapsWith(TextRange range)` | True when the ranges share at least one character. |
 | `TextRange Slice(int start, int length)` | The part of this range `start` characters in, `length` long. |
+| `bool StartsWith(string value, bool ignoreCase = false)` | Whether the range's text begins with `value` (VS's TextExtensions.StartsWith), compared ordinally; needs `TextRange.Document`. |
 | `TextRange TranslateTo(TextDocumentSnapshot source, TextDocumentSnapshot target, TextRangeTrackingMode trackingMode)` | This range of `source` in the later (or earlier) snapshot `target` (VS's `TextRange.TranslateTo`, with the range's document given since OpenDevelop's ranges are plain offsets). |
 | `TextRange TranslateTo(TextDocumentSnapshot target, TextRangeTrackingMode trackingMode)` | This range in the later (or earlier) snapshot `target` of its `TextRange.Document` (VS's TranslateTo). |
 
@@ -1038,7 +1042,7 @@ The editor a margin is created for.
 | `TextViewMarginTarget(string filePath)` |  |
 | `string FilePath { get; }` | The full path of the document the editor shows. |
 
-## TextViewOption<T>
+## TextViewOption\<T>
 
 ```csharp
 public sealed class TextViewOption<T> : EditorOption<T>

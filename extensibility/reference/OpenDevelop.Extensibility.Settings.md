@@ -51,6 +51,7 @@
 | [`ExternalSettingsHost`](#externalsettingshost) | Reads and writes a provider's external settings for the options page (the extension side of the page). |
 | [`ExternalSettingsProvider`](#externalsettingsprovider) | An options page whose settings an extension keeps itself ([Contribution], VS's ExternalSettingsProvider): the IDE shows the settings of `ExternalSettingsProvider.ExternalSettingsProviderConfiguration` and reads and writes their values through their delegates, in process or in the extension's add-in host. |
 | [`ExternalSettingsProviderConfiguration`](#externalsettingsproviderconfiguration) | Describes an `ExternalSettingsProvider` (VS's ExternalSettingsProviderConfiguration). |
+| [`FeatureFlag`](#featureflag) | A preview feature the user can switch on ([Contribution] static property). Tools > Options > Preview Features lists the flags of every installed extension; each is off until the user switches it on. VisualStudio.Extensibility only names Visual Studio's own flags; here an extension declares its flags itself, and the rest takes them by name as VS does: `ActivationConstraint.FeatureFlag`, `SettingRule.FeatureFlag`, `SettingAlternateDefault` and `SettingsExtensibility.IsFeatureFlagEnabledAsync`. |
 | [`IArraySettingItemConvertible`](#iarraysettingitemconvertible) | An extension's own object that converts to and from an object array item (VS's IArraySettingItemConvertible), for `SettingsWriteBatch.WriteSetting`. |
 | [`ISettingPreviewFactory`](#isettingpreviewfactory) | Creates a category's preview control (VS's ISettingPreviewFactory). VS passes a SettingIdentifier and its VisualStudioExtensibility as objects and returns an object; OpenDevelop passes the category's full id and the extension's `OpenDevelopExtensibility`, and returns a `RemoteUserControl`. |
 | [`OptionsPage`](#optionspage) | A page of Tools > Options with the extension's own content ([Contribution]), for options a list of `Setting`s cannot express. The IDE creates its content each time the dialog shows it; the `RemoteUserControl`'s data context must be an `OptionsPageModel`, which is told when the user accepts the dialog. |
@@ -61,6 +62,7 @@
 | [`SettingAction`](#settingaction) | A button the options page shows under a setting, as VisualStudio.Extensibility's SettingAction: clicking it runs `SettingAction.Execute` in the extension, in process or in its add-in host. |
 | [`SettingAction.ExecuteDelegate`](#settingactionexecutedelegate) | Runs the action: `settingId` is the full id of the setting it belongs to (VS passes a SettingIdentifier), and `clientContext` carries the IDE's active document and selection. |
 | [`SettingActionHost`](#settingactionhost) | Finds and runs a `SettingAction` of a `[Contribution]` setting for the IDE. |
+| [`SettingAlternateDefault<T>`](#settingalternatedefaultt) | Another default for a setting while the feature flag `SettingAlternateDefault.FlagName` is on, as VS's `SettingAlternateDefault<T>`; see `Setting.AlternateDefault`. |
 | [`SettingCategory`](#settingcategory) | A group of settings, as VisualStudio.Extensibility's `SettingCategory`: an id, a display name and an optional parent. OpenDevelop keeps it as declaration data (settings are stored by their own id). |
 | [`SettingCategoryObserver<T>`](#settingcategoryobservert) | Keeps a snapshot of a category's settings up to date (VS's SettingCategoryObserver&lt;T>). VS generates the subclass; in OpenDevelop the extension writes it, naming the settings it observes and building the snapshot in `SettingCategoryObserver.HandleUpdate`. The first snapshot is built from the values read when the observer starts, then again after every change of one of the settings, in order and on the thread pool, until the observer is disposed. |
 | [`SettingChangeResult`](#settingchangeresult) | The outcome of one setting's write in a batch (VS's SettingChangeResult). |
@@ -72,7 +74,7 @@
 | [`SettingPreview`](#settingpreview) | A category's preview (VS's SettingPreview): the control its `SettingPreview.Factory` creates is shown under the heading. |
 | [`SettingPreviewFactory`](#settingpreviewfactory) | An `ISettingPreviewFactory` over a delegate (VS's SettingPreviewFactory.Create). |
 | [`SettingPreviewHost`](#settingpreviewhost) | Finds and creates the preview of a `[Contribution]` setting's category for the IDE. |
-| [`SettingRule`](#settingrule) | When a setting is shown or can be changed on the options page (VS's SettingRule, for `Setting.VisibleWhen` and `Setting.EnabledWhen`). The page evaluates it against the values on the page as the user edits them, and against the stored values of settings it does not show. OpenDevelop has no feature flags or UI contexts: `SettingRule.FeatureFlag` and `SettingRule.UIContext` rules see them as off. |
+| [`SettingRule`](#settingrule) | When a setting is shown or can be changed on the options page (VS's SettingRule, for `Setting.VisibleWhen` and `Setting.EnabledWhen`). The page evaluates it against the values on the page as the user edits them, and against the stored values of settings it does not show. OpenDevelop has no UI contexts: `SettingRule.UIContext` rules see them as off. |
 | [`SettingStringFormat`](#settingstringformat) | The format of a `Setting.FormattedString` (VS's SettingStringFormat). Its `SettingStringFormat.Name` is what the options page receives; `SettingStringFormat.Accepts` is the check both the setting and the page apply. An empty string is accepted by every format (no value). |
 | [`SettingTag`](#settingtag) | A well-known tag of a setting or options page (VS's SettingTag); it converts to its text. |
 | [`SettingUniquenessConstraint`](#settinguniquenessconstraint) | How an item property's values must differ across a list's items (VS's SettingUniquenessConstraint). |
@@ -210,7 +212,7 @@ public sealed class ArraySettingItemProperty.String : ArraySettingItemProperty<s
 | `int MinStringLength { get; set; }` |  |
 | `override string Type { get; }` |  |
 
-## ArraySettingItemProperty<T>
+## ArraySettingItemProperty\<T>
 
 ```csharp
 public abstract class ArraySettingItemProperty<T> : ArraySettingItemProperty
@@ -293,7 +295,7 @@ A button under an external list setting that acts on the selected item (VS's Ext
 | `abstract Type ItemType { get; }` | The list's item type. |
 | `string Title { get; }` | The button's text; "%Key%" is localized as other display names are. |
 
-## ExternalArrayItemAction<T>
+## ExternalArrayItemAction\<T>
 
 ```csharp
 public sealed class ExternalArrayItemAction<T> : ExternalArrayItemAction
@@ -306,7 +308,7 @@ public sealed class ExternalArrayItemAction<T> : ExternalArrayItemAction
 | `IsEnabledDelegate<T>? IsEnabled { get; init; }` |  |
 | `override Type ItemType { get; }` |  |
 
-## ExternalArrayItemAction<T>.ExecuteDelegate
+## ExternalArrayItemAction\<T>.ExecuteDelegate
 
 ```csharp
 public delegate Task ExternalArrayItemAction<T>.ExecuteDelegate(T? item, string settingId, IClientContext clientContext, CancellationToken cancellationToken);
@@ -314,7 +316,7 @@ public delegate Task ExternalArrayItemAction<T>.ExecuteDelegate(T? item, string 
 
 Runs the action on `item` of the list `settingId` (VS passes a SettingIdentifier).
 
-## ExternalArrayItemAction<T>.IsEnabledDelegate
+## ExternalArrayItemAction\<T>.IsEnabledDelegate
 
 ```csharp
 public delegate Task<bool> ExternalArrayItemAction<T>.IsEnabledDelegate(T? item, string settingId, CancellationToken cancellationToken);
@@ -322,7 +324,7 @@ public delegate Task<bool> ExternalArrayItemAction<T>.IsEnabledDelegate(T? item,
 
 Whether the action may run on `item`; checked when it is clicked.
 
-## ExternalArraySetting<T>
+## ExternalArraySetting\<T>
 
 ```csharp
 public abstract class ExternalArraySetting<T> : Setting<T[]>
@@ -343,7 +345,7 @@ A list external setting (VS's ExternalArraySetting&lt;T>): the options page chec
 | `int MinArrayLength { get; set; }` |  |
 | `ValidateItemDelegate<T>? ValidateItem { get; set; }` | Checks each item before the list is stored; null accepts every valid item. |
 
-## ExternalArraySetting<T>.ValidateItemDelegate
+## ExternalArraySetting\<T>.ValidateItemDelegate
 
 ```csharp
 public delegate Task<IReadOnlyList<SettingMessage>> ExternalArraySetting<T>.ValidateItemDelegate(T? item, int index, T?[] items, string settingId, CancellationToken cancellationToken);
@@ -522,7 +524,7 @@ A list of items with typed properties (VS's ObjectArray, whose properties are Ex
 | `IReadOnlyList<ArraySettingItemProperty> ItemProperties { get; }` |  |
 | `override string Type { get; }` |  |
 
-## ExternalSetting.Setting<T>
+## ExternalSetting.Setting\<T>
 
 ```csharp
 public abstract class ExternalSetting.Setting<T> : ExternalSetting
@@ -536,19 +538,19 @@ A setting whose value is a `T`, read and written through delegates (VS's Externa
 | `SetValueDelegate<T>? SetValue { get; set; }` | Stores a value; null makes the setting read-only. |
 | `ValidateValueDelegate<T>? ValidateValue { get; set; }` | Checks a value before it is stored; error messages refuse it. Null accepts every valid value. |
 
-## ExternalSetting.Setting<T>.GetValueDelegate
+## ExternalSetting.Setting\<T>.GetValueDelegate
 
 ```csharp
 public delegate Task<ExternalSettingOperationResult<T?>> ExternalSetting.Setting<T>.GetValueDelegate(string settingId, CancellationToken cancellationToken);
 ```
 
-## ExternalSetting.Setting<T>.SetValueDelegate
+## ExternalSetting.Setting\<T>.SetValueDelegate
 
 ```csharp
 public delegate Task<ExternalSettingOperationResult> ExternalSetting.Setting<T>.SetValueDelegate(T? value, string settingId, CancellationToken cancellationToken);
 ```
 
-## ExternalSetting.Setting<T>.ValidateValueDelegate
+## ExternalSetting.Setting\<T>.ValidateValueDelegate
 
 ```csharp
 public delegate Task<IReadOnlyList<SettingMessage>> ExternalSetting.Setting<T>.ValidateValueDelegate(T? value, string settingId, CancellationToken cancellationToken);
@@ -617,7 +619,7 @@ The outcome of writing an external setting (VS's ExternalSettingOperationResult)
 | `static ExternalSettingOperationResult Failure(string errorMessage, ExternalSettingsErrorScope scope = ExternalSettingsErrorScope.Setting, bool isTransient = false)` |  |
 | `static ExternalSettingOperationResult Success()` |  |
 
-## ExternalSettingOperationResult<T>
+## ExternalSettingOperationResult\<T>
 
 ```csharp
 public struct ExternalSettingOperationResult<T>
@@ -753,6 +755,23 @@ Describes an `ExternalSettingsProvider` (VS's ExternalSettingsProviderConfigurat
 | `SettingTag[] Tags { get; set; }` | Tags such as `SettingTag.Performance` (VS's Tags); kept with the setting, not shown yet. |
 | `SettingRule? VisibleWhen { get; set; }` | When the page shows the provider's settings; null for always. Its rules name settings of the provider by id. |
 
+## FeatureFlag
+
+```csharp
+public sealed class FeatureFlag
+```
+
+A preview feature the user can switch on ([Contribution] static property). Tools > Options > Preview Features lists the flags of every installed extension; each is off until the user switches it on. VisualStudio.Extensibility only names Visual Studio's own flags; here an extension declares its flags itself, and the rest takes them by name as VS does: `ActivationConstraint.FeatureFlag`, `SettingRule.FeatureFlag`, `SettingAlternateDefault` and `SettingsExtensibility.IsFeatureFlagEnabledAsync`.
+
+| Member | Summary |
+|---|---|
+| `FeatureFlag(string name, string displayName)` |  |
+| `string? Description { get; init; }` | What the feature does, shown under the check box. |
+| `string DisplayName { get; }` |  |
+| `string Name { get; }` | The flag's name. |
+| `bool RequiresRestart { get; init; }` | True when a change takes effect only after a restart; the options page says so. |
+| `Setting<bool> Setting { get; }` | The flag's state as a setting, for example to subscribe to its changes. |
+
 ## IArraySettingItemConvertible
 
 ```csharp
@@ -867,7 +886,7 @@ A setting of an extension, declared once (typically as a static property) with `
 | `static Setting<string> String(string id, string displayName, string defaultValue)` |  |
 | `static Setting<string[]> StringArray(string id, string displayName, string[] defaultValue, int minStringLength = 0, int? maxStringLength = null, bool uniqueItems = false)` | A list of strings (VS's Setting.StringArray), stored as a JSON array. Every item must be `minStringLength` to `maxStringLength` characters long and, with `uniqueItems`, distinct (ordinal); writing a list that breaks a rule throws, and a stored list that breaks one (or is no JSON string array) reads as the default. |
 
-## Setting<T>
+## Setting\<T>
 
 ```csharp
 public sealed class Setting<T> : Setting
@@ -877,6 +896,7 @@ A setting whose value is a `T`.
 
 | Member | Summary |
 |---|---|
+| `SettingAlternateDefault<T?>? AlternateDefault { get; set; }` | The default to use instead of `Setting.DefaultValue` while a feature flag is on (VS's AlternateDefault); null for none. A value the user stored, and `Setting.EnvironmentVariableDefault`, still win over it. |
 | `decimal? DecimalMaximum { get; }` | A `Setting.Decimal` setting's highest value, or null. |
 | `decimal? DecimalMinimum { get; }` | A `Setting.Decimal` setting's lowest value, or null. |
 | `T? DefaultValue { get; }` |  |
@@ -927,6 +947,20 @@ Finds and runs a `SettingAction` of a `[Contribution]` setting for the IDE.
 |---|---|
 | `static Task InvokeAsync(Type declaringType, string propertyName, string? categoryId, int index, IClientContext clientContext, CancellationToken cancellationToken)` | Runs action `index` of the setting held by the static property `propertyName` of `declaringType`, or with `categoryId` (a full id) of that setting's category. |
 
+## SettingAlternateDefault\<T>
+
+```csharp
+public sealed class SettingAlternateDefault<T>
+```
+
+Another default for a setting while the feature flag `SettingAlternateDefault.FlagName` is on, as VS's `SettingAlternateDefault<T>`; see `Setting.AlternateDefault`.
+
+| Member | Summary |
+|---|---|
+| `SettingAlternateDefault(string flagName, T? default)` |  |
+| `T? Default { get; }` |  |
+| `string FlagName { get; }` | The name of the `FeatureFlag`. |
+
 ## SettingCategory
 
 ```csharp
@@ -952,7 +986,7 @@ A group of settings, as VisualStudio.Extensibility's `SettingCategory`: an id, a
 | `string[] SearchKeywords { get; set; }` |  |
 | `string[] Tags { get; set; }` |  |
 
-## SettingCategoryObserver<T>
+## SettingCategoryObserver\<T>
 
 ```csharp
 public abstract class SettingCategoryObserver<T> : IDisposable
@@ -1105,7 +1139,7 @@ Finds and creates the preview of a `[Contribution]` setting's category for the I
 public sealed class SettingRule
 ```
 
-When a setting is shown or can be changed on the options page (VS's SettingRule, for `Setting.VisibleWhen` and `Setting.EnabledWhen`). The page evaluates it against the values on the page as the user edits them, and against the stored values of settings it does not show. OpenDevelop has no feature flags or UI contexts: `SettingRule.FeatureFlag` and `SettingRule.UIContext` rules see them as off.
+When a setting is shown or can be changed on the options page (VS's SettingRule, for `Setting.VisibleWhen` and `Setting.EnabledWhen`). The page evaluates it against the values on the page as the user edits them, and against the stored values of settings it does not show. OpenDevelop has no UI contexts: `SettingRule.UIContext` rules see them as off.
 
 | Member | Summary |
 |---|---|
@@ -1116,7 +1150,7 @@ When a setting is shown or can be changed on the options page (VS's SettingRule,
 | `static SettingRule Equal(string settingFullId, object value)` | True while the setting `settingFullId` has `value`. |
 | `static SettingRule Equal<T>(Setting<T?> setting, T? value)` |  |
 | `bool Evaluate(Func<string, string?> settingValue, Func<string, string?> environmentVariable)` | Whether the rule holds, given each setting's current value as stored text (`settingValue`, null for an unknown setting) and the environment (`environmentVariable`). Values compare as numbers when both are numbers, as booleans ignoring case, and otherwise exactly. An unknown rule holds. |
-| `static SettingRule FeatureFlag(string name, bool expectedValue)` | True when the feature flag's state is `expectedValue`; OpenDevelop has none, so every flag is off. |
+| `static SettingRule FeatureFlag(string name, bool expectedValue)` | True when the state of the feature flag `name` (a `FeatureFlag`) is `expectedValue`; a flag nobody declares is off. |
 | `static SettingRule FromJson(string json)` | A rule from `SettingRule.ToJson`; throws on text that is not one. |
 | `static SettingRule Matches(string settingFullId, string pattern)` | True while the setting's text matches the regular expression `pattern`. |
 | `static SettingRule Matches(Setting<string> setting, string pattern)` |  |
@@ -1176,7 +1210,7 @@ How an item property's values must differ across a list's items (VS's SettingUni
 | `static SettingUniquenessConstraint CaseSensitive { get; }` | Values must differ, comparing text exactly. |
 | `string Name { get; }` | The constraint's manifest name. |
 
-## SettingValue<T>
+## SettingValue\<T>
 
 ```csharp
 public sealed class SettingValue<T>
@@ -1203,6 +1237,7 @@ The settings area: reads and writes `Setting` values.
 | Member | Summary |
 |---|---|
 | `static string DefaultItemId(string settingId)` | The stored id of a list setting's user-selected default item, beside the list itself. |
+| `Task<bool> IsFeatureFlagEnabledAsync(string flagName, CancellationToken cancellationToken)` | Whether the feature flag `flagName` is on: the user switched it on under Tools > Options > Preview Features (see `FeatureFlag`). A flag nobody declares is off. |
 | `Task<int?> ReadDefaultItemIndexAsync<T>(Setting<T?> setting, CancellationToken cancellationToken)` | The index, in the list's effective value, of the item the user picked as its default on the options page (VS's `ArraySettingContent.DefaultItemIndex`); null when the setting does not offer one (`Setting.HasUserSelectableDefaultItem`), none was picked, or the picked item is no longer in the list. |
 | `Task<T?> ReadEffectiveValueAsync<T>(Setting<T?> setting, CancellationToken cancellationToken)` | The setting's stored value, or its default when none is stored. |
 | `Task<IReadOnlyDictionary<string, object?>> ReadEffectiveValuesAsync(IReadOnlyCollection<Setting> settings, CancellationToken cancellationToken)` | The effective values of several settings at once, as VisualStudio.Extensibility's ReadEffectiveValuesAsync: each setting's id maps to its stored value, or its default when none is stored. |

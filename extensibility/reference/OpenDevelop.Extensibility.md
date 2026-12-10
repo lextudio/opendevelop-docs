@@ -21,7 +21,7 @@
 | [`DocumentsExtensibilityExtensions`](#documentsextensibilityextensions) |  |
 | [`EditorExtensibilityExtensions`](#editorextensibilityextensions) |  |
 | [`ExtensibilityContract`](#extensibilitycontract) | The version of this API, as opposed to the product version the assembly carries. An extension runs on an IDE whose contract has the same major version and at least the minor version it was built against: a minor version only adds, a major version may remove or change. The IDE declares it as the add-in identity `ExtensibilityContract.AddInIdentity`, and every generated manifest depends on it, so the add-in manager disables an extension that needs a newer contract and says why, before any of its code is loaded. |
-| [`Extension`](#extension) | The entry point of an extension. Each extension assembly has exactly one class deriving from it. |
+| [`Extension`](#extension) | The entry point of an extension. Each extension assembly has exactly one class deriving from it. The host creates it when the extension is first used and, as VisualStudio.Extensibility does, disposes it when it shuts the extension down. |
 | [`ExtensionConfiguration`](#extensionconfiguration) | Configuration of an `Extension`. |
 | [`ExtensionMetadata`](#extensionmetadata) | Identity and description of an extension. |
 | [`ExtensionPart`](#extensionpart) | Base class of the parts an extension contributes. The host sets `ExtensionPart.Extensibility` before it calls `ExtensionPart.InitializeAsync`. |
@@ -35,6 +35,7 @@
 | [`OpenDevelopExtensibility`](#opendevelopextensibility) | The entry point to the IDE's API. Areas are reached through extension methods (`Shell()`, ...), so new areas can be added without changing this type. Every member of every area is asynchronous, takes a `CancellationToken` last, and never hands out a live IDE object. |
 | [`OperatingSystems`](#operatingsystems) | The operating systems of `ExtensionMetadata.InstallationTargetOperatingSystems`. |
 | [`OptionsCategory`](#optionscategory) | The top-level nodes of Tools > Options a `HostContribution.OptionsPanel` is listed under. |
+| [`ProcessorArchitectures`](#processorarchitectures) | The processor architectures of `ExtensionMetadata.InstallationTargetArchitecture`. |
 | [`ProjectCapability`](#projectcapability) | The project capabilities the IDE reports (`Project.Capabilities`), named as Visual Studio names them, for `ActivationConstraint.ActiveProjectCapability`. |
 | [`SettingsExtensibilityExtensions`](#settingsextensibilityextensions) |  |
 | [`ShellExtensibilityExtensions`](#shellextensibilityextensions) |  |
@@ -61,6 +62,7 @@ A condition on the IDE's state that decides whether a contribution is enabled or
 | `static ActivationConstraint And(params ActivationConstraint[] constraints)` |  |
 | `static ActivationConstraint ClientContext(string key, string pattern)` | True when the value of `key` matches `pattern` (case-insensitive). |
 | `static ActivationConstraint EditorContentType(string contentType)` | True when the active text editor's content type (`Shell.ActiveEditorContentType`, its language id) is `contentType`, ignoring case. OpenDevelop's content types have no base types. |
+| `static ActivationConstraint FeatureFlag(string flagName)` | True while the feature flag `flagName` is on, as VisualStudio.Extensibility's `FeatureFlag` constraint. An extension declares its flags as `FeatureFlag`; a flag nobody declares is off. |
 | `static ActivationConstraint Not(ActivationConstraint constraint)` |  |
 | `static ActivationConstraint Or(params ActivationConstraint[] constraints)` |  |
 | `static ActivationConstraint ProjectAddedItem(string pattern)` | True when the project (as `Project` keys pick it) has an item whose full path matches `pattern` (case-insensitive), such as `\.xaml$`. |
@@ -268,15 +270,21 @@ The version of this API, as opposed to the product version the assembly carries.
 ## Extension
 
 ```csharp
-public abstract class Extension
+public abstract class Extension : IDisposable
 ```
 
-The entry point of an extension. Each extension assembly has exactly one class deriving from it.
+The entry point of an extension. Each extension assembly has exactly one class deriving from it. The host creates it when the extension is first used and, as VisualStudio.Extensibility does, disposes it when it shuts the extension down.
 
 | Member | Summary |
 |---|---|
+| `protected Version ExtensionAssemblyVersion { get; }` | The version of the extension's assembly. |
 | `virtual ExtensionConfiguration? ExtensionConfiguration { get; }` | Describes the extension. |
+| `protected IServiceProvider ServiceProvider { get; }` | The extension's services, as its contributions receive them; available from `Extension.OnInitializedAsync` on. |
+| `protected CancellationToken ShutdownToken { get; }` | Cancelled when the host shuts the extension down, before its parts and the extension itself are disposed: at the IDE's exit, and for an extension in its own process also when the IDE ends that process. |
+| `void Dispose()` | Cancels `Extension.ShutdownToken` if that has not happened yet, and releases the extension once; later calls do nothing. |
+| `protected virtual void Dispose(bool isDisposing)` | Releases the extension's resources; `isDisposing` is true when called from `Extension.Dispose`. |
 | `protected virtual void InitializeServices(IServiceCollection serviceCollection)` | Registers the extension's own services. Contribution classes (commands and so on) receive them through constructor injection. The host has already registered `OpenDevelopExtensibility`. |
+| `protected virtual Task OnInitializedAsync(OpenDevelopExtensibility extensibility, CancellationToken cancellationToken)` | Called once, on a background thread, after the extension's services have been built (VS's `ExtensionCore.OnInitializedAsync`). Contributions do not wait for it, and a failure is reported without stopping them, so anything a contribution cannot do without belongs in its own `InitializeAsync`. |
 
 ## ExtensionConfiguration
 
@@ -306,9 +314,18 @@ Identity and description of an extension.
 | `ExtensionMetadata(string id, Version version, string publisherName, string displayName, string? description = null)` |  |
 | `string? Description { get; }` |  |
 | `string DisplayName { get; }` |  |
+| `string? Icon { get; init; }` | The relative path of the icon (PNG, JPEG, GIF, BMP or ICO) the AddIn manager lists the extension with. |
 | `string Id { get; }` |  |
+| `ProcessorArchitectures? InstallationTargetArchitecture { get; init; }` | The processor architectures the extension can be installed on, as VS's `InstallationTargetArchitecture`; null (the default) means every one the IDE runs on. Compared with the architecture of the IDE's process and enforced like `ExtensionMetadata.InstallationTargetOperatingSystems`; both must hold. |
 | `OperatingSystems? InstallationTargetOperatingSystems { get; init; }` | The operating systems the extension can be installed on; null (the default) means every one the IDE runs on. The IDE refuses to install the package anywhere else and, should the files get there another way, does not load it. The counterpart of VisualStudio.Extensibility's `InstallationTargetArchitecture`, for an IDE that runs on more than one operating system. |
+| `string? InstallationTargetVersion { get; init; }` | The OpenDevelop versions the extension can be installed on, as VS's `InstallationTargetVersion`: a lowest version such as `6.1`, or a range such as `[6.1,7.0)`, `[6.1,)` or `[6.1,6.4]` (a bracket includes the version, a parenthesis after the upper one excludes it). Null (the default) means every version with the API the extension was built against, which is checked in any case. |
+| `string? License { get; init; }` | The extension's license, which the AddIn manager links to: an `http` or `https` address, or the relative path of a document in the package (`.txt`, `.md`, `.rtf`, `.html` or `.pdf`). |
+| `string? MoreInfo { get; init; }` | The `http` or `https` address of the extension's page, which the AddIn manager links to. |
+| `bool Preview { get; init; }` | True for a preview of the extension; the AddIn manager says so beside its name. |
+| `string? PreviewImage { get; init; }` | The relative path of a picture (as `ExtensionMetadata.Icon`) the AddIn manager shows with the extension's details. |
 | `string PublisherName { get; }` |  |
+| `string? ReleaseNotes { get; init; }` | What changed in this version, which the AddIn manager links to: an address or a document, as `ExtensionMetadata.License`. |
+| `string[] Tags { get; init; }` | Words the AddIn manager shows with the extension and finds it by. |
 | `Version Version { get; }` |  |
 
 ## ExtensionPart
@@ -528,6 +545,20 @@ The top-level nodes of Tools > Options a `HostContribution.OptionsPanel` is list
 | `Coding` | Coding: code generation and the standard header. |
 | `TextEditor` | Text Editor. |
 | `Tools` | Tools: external tools and the like. |
+
+## ProcessorArchitectures
+
+```csharp
+public enum ProcessorArchitectures
+```
+
+The processor architectures of `ExtensionMetadata.InstallationTargetArchitecture`.
+
+| Member | Summary |
+|---|---|
+| `None` |  |
+| `X64` |  |
+| `Arm64` |  |
 
 ## ProjectCapability
 

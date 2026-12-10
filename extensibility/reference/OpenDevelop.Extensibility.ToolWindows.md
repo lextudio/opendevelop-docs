@@ -50,7 +50,7 @@ A data context base class with `INotifyPropertyChanged`.
 | `protected void RaiseNotifyPropertyChangedEvent(string? propertyName = null)` |  |
 | `protected bool SetProperty<T>(T? field, T? value, string? propertyName = null)` |  |
 
-## ObservableList<T>
+## ObservableList\<T>
 
 ```csharp
 public class ObservableList<T> : ObservableCollection<T>

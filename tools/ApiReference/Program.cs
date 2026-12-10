@@ -44,7 +44,8 @@ return 0;
 
 void WriteType(StringBuilder page, Type type)
 {
-	page.Append($"\n## {TypeName(type)}\n\n```csharp\n{TypeDeclaration(type)}\n```\n");
+	// Outside code, Markdown takes <T> for an HTML tag.
+	page.Append($"\n## {TypeName(type).Replace("<", "\\<")}\n\n```csharp\n{TypeDeclaration(type)}\n```\n");
 	AppendParagraphs(page, TypeId(type));
 	const BindingFlags Declared = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static | BindingFlags.DeclaredOnly;
 	if (typeof(Delegate).IsAssignableFrom(type))

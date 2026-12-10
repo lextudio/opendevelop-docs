@@ -43,7 +43,7 @@ A choice of a prompt: its text. A string converts to one, as in VisualStudio.Ext
 | `string Text { get; }` |  |
 | `static ChoiceDescription FromString(string text)` |  |
 
-## ChoiceResultCollection<TResult>
+## ChoiceResultCollection\<TResult>
 
 ```csharp
 public sealed class ChoiceResultCollection<TResult> : IReadOnlyList<KeyValuePair<ChoiceDescription, TResult>>
@@ -308,7 +308,7 @@ What a prompt shows, as VisualStudio.Extensibility's PromptOptions: `PromptOptio
 | `string? Title { get; init; }` | The prompt window's title; the IDE's name when null. |
 | `static PromptOptions<bool> WarningConfirm { get; }` | An OK choice with the warning icon; `true` when chosen, `false` when dismissed. |
 
-## PromptOptions<TResult>
+## PromptOptions\<TResult>
 
 ```csharp
 public class PromptOptions<TResult> : PromptOptions

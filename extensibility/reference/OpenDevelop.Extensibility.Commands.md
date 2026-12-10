@@ -45,7 +45,9 @@ The context a command runs in, captured when it was invoked, as VisualStudio.Ext
 
 | Member | Summary |
 |---|---|
+| `ClientContext(string? activeDocumentPath, string? selectedPath, OpenDevelopExtensibility? extensibility)` | A context with the IDE's API areas too, as the host creates it. |
 | `ClientContext(string? activeDocumentPath, string? selectedPath)` | A context with the given active document and selected item (null when there is none). |
+| `OpenDevelopExtensibility Extensibility { get; }` |  |
 | `Task<string?> GetActiveDocumentPathAsync(CancellationToken cancellationToken)` |  |
 | `Task<string?> GetSelectedPathAsync(CancellationToken cancellationToken)` |  |
 
@@ -376,6 +378,7 @@ The context a command was invoked in.
 
 | Member | Summary |
 |---|---|
+| `OpenDevelopExtensibility Extensibility { get; }` | The entry point to the IDE's API areas (VS's `ClientContext.Extensibility`), for code that gets only the context. The contexts the IDE passes have it; one created without it throws. |
 | `object? this[string key] { get; }` | The value of `key`, as VisualStudio.Extensibility's `IClientContext` indexer. |
 | `IReadOnlyDictionary<string, object?> AsDictionary()` | Every `Shell` value the context carries, by key (VS's ClientContext.AsDictionary); empty when the context would have to wait for its values. |
 | `Task<string?> GetActiveDocumentPathAsync(CancellationToken cancellationToken)` | The full path of the active document, or `null` when no document is active. |
