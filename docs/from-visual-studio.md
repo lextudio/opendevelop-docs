@@ -27,8 +27,6 @@ Extensions based on the older VSSDK (`AsyncPackage`, `.vsct` files, MEF editor c
 | `LanguageServerProvider` | The same |
 | `DebuggerVisualizerProvider` | The same |
 
-[vs-extensibility-apigap](https://github.com/lextudio/vs-extensibility-apigap) compares the two APIs entry by entry.
-
 ## Differences
 
 - **Editing:** a batch takes the snapshot directly: `batch.Replace(view.Document, range, text)`. There is no
