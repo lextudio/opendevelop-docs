@@ -1,0 +1,44 @@
+# Moving from the AddIn-tree API
+
+Until version 5.9.8, OpenDevelop add-ins used the API inherited from SharpDevelop: a hand-written `.addin` file that places
+classes such as `AbstractMenuCommand` in the AddIn tree. OpenDevelop 6.0.0 replaces it with `OpenDevelop.Extensibility` and
+deprecates it.
+
+Deprecated means that the classes still exist in 6.0.0, and that the compiler reports warning `OD0001` where you use them. Do
+not start a new add-in with them, and plan to move existing ones.
+
+## What replaces what
+
+| AddIn-tree API | OpenDevelop.Extensibility |
+|---|---|
+| A hand-written `.addin` file | `[Contribution]` classes; the build creates the file |
+| `AbstractCommand`, `AbstractMenuCommand` | [`Command`](commands.md) |
+| `AbstractCheckableMenuCommand`, `ICheckableMenuCommand` | `ToggleCommand` |
+| `IMenuItemBuilder` | `DynamicCommandAnchor` |
+| `IConditionEvaluator` and `<Condition>` | [`ActivationConstraint`](concepts.md#5-constraints-are-data) with `ClientContextKey` |
+| `IDoozer` | No direct counterpart. `HostContribution` covers some extension points of the IDE, in-process only. |
+| A command that starts with the IDE | `RunAtStartup` in the `CommandConfiguration` |
+| A pad | [`ToolWindow`](tool-windows.md) |
+| An options panel | [Settings](settings.md), or `OptionsPage` for a page of your own |
+
+## Move in two steps
+
+You do not have to rewrite everything at once.
+
+1. **Change the contributions first.** Replace the `.addin` file and the command classes, and set
+   `RequiresInProcessHosting = true` in your `ExtensionConfiguration`. The extension then still runs in the IDE process, where
+   your existing code can use the services of the IDE.
+2. **Then leave the IDE process.** Replace the calls to IDE services with `Extensibility`, and remove
+   `RequiresInProcessHosting`. Skip this step if you need something that only works in-process.
+
+## What to watch for
+
+- **Threads:** `ExecuteCommandAsync` runs on a background thread. Old commands ran on the UI thread. In-process commands that
+  work on the IDE's own objects can derive from `MainThreadCommand`.
+- **User shortcuts:** a shortcut that a user has changed belongs to the full class name of the command. Keep that name to keep
+  the shortcut.
+- **Item ids:** if other add-ins place their items next to yours, keep the old id with `ItemId`.
+- **Identity:** keep the identity of the old manifest as the first argument of `ExtensionMetadata`, so that users get an update
+  and not a second add-in.
+- **Older versions of the IDE:** the ported add-in does not run on 5.9.8 or earlier. Leave your last old release available for
+  those users.

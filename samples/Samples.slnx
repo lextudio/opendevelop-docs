@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HelloCommand/HelloCommand.csproj" />
+  <Project Path="InsertGuid/InsertGuid.csproj" />
+  <Project Path="WordCount/WordCount.csproj" />
+</Solution>
