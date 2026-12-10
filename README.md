@@ -1,7 +1,7 @@
 # OpenDevelop documentation
 
 Documentation for [OpenDevelop](https://github.com/lextudio/OpenDevelop), an open-source IDE for C# and .NET on Windows,
-macOS and Linux.
+macOS and Linux. Read it at [opendevelop.net](https://opendevelop.net), or here.
 
 | Part | For |
 |---|---|

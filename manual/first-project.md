@@ -19,7 +19,7 @@ A template may have its own options, such as the framework to target. They are i
 ## Build and run
 
 1. Choose **Build > Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the
-   code, the **Errors** pad lists them; double-click one to go to it.
+   code, the **Error List** pad lists them; double-click one to go to it.
 2. Choose **Debug > Run without debugger**, or press Ctrl+F5. The program starts.
 3. Press F5 to run it in the debugger instead. [Debugging](debugging.md) shows what you can do there.
 

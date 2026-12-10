@@ -22,8 +22,8 @@ choose **Build > Edit configurations/platforms**.
 
 ## Errors and output
 
-The **Errors** pad lists errors, warnings and messages. Double-click an entry to go to the code. The **Output** pad has the
-full text of the build; choose the **Build** category if it shows something else. If a pad is not visible, open it with
+The **Error List** pad lists errors, warnings and messages. Double-click an entry to go to the code. The **Output** pad has
+the full text of the build; choose the **Build** category if it shows something else. If a pad is not visible, open it with
 **View > Errors** or **View > Output**.
 
 ## Packages
