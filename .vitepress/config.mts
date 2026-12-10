@@ -6,6 +6,7 @@ import { defineConfig, type DefaultTheme } from 'vitepress'
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const repository = 'https://github.com/lextudio/opendevelop-docs'
 const site = 'https://opendevelop.net'
+const tagManager = 'GTM-PLJKKWDF'
 
 // Pages that GitHub shows but the site does not. README.md is the entry page on GitHub; index.md is the one of the site.
 const excluded = ['README.md', 'CONTRIBUTING.md']
@@ -51,7 +52,17 @@ export default defineConfig({
   description: 'Documentation for OpenDevelop, an open-source IDE for C# and .NET',
   lang: 'en-US',
   cleanUrls: true,
-  head: [['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }]],
+  head: [
+    ['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }],
+    // Google Tag Manager. The condition keeps local and preview copies of the site out of the statistics.
+    ['script', {}, `if (/(^|\\.)opendevelop\\.net$/.test(location.hostname))
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;
+j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','${tagManager}');`]
+  ],
+  // The part of Google Tag Manager for browsers without JavaScript. It belongs at the start of the body.
+  transformHtml: html => html.replace(/<body[^>]*>/, body => `${body}<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${tagManager}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`),
   sitemap: { hostname: site },
   // www.opendevelop.net serves the same pages; this names the address that search engines should show.
   transformHead({ pageData }) {
