@@ -406,20 +406,19 @@ A class of the IDE's own extension model contributed by an in-process extension 
 | `string? FileNamePattern { get; }` | For a `HostContributionKind.DisplayBinding` and a `HostContributionKind.Parser`: the file names it serves. |
 | `bool Hidden { get; }` | For a `HostContributionKind.Pad`: whether it starts hidden. |
 | `ImageMoniker? Icon { get; }` | For a `HostContributionKind.Pad`: its icon, if any. |
-| `string? Id { get; }` | For a `HostContributionKind.DisplayBinding`: its id when not its class's full name. |
-| `string? InsertAfter { get; }` | For a `HostContributionKind.ToolBarControl`: the item it comes after, if any. |
-| `string? InsertBefore { get; }` | For a `HostContributionKind.ToolBarControl`: the item it comes before, if any. |
+| `string? Id { get; }` | Its id when not its class's full name (`HostContribution.WithId`). |
+| `string? InsertAfter { get; }` | The id of the item it comes after, if any (`HostContribution.WithInsertPosition`). |
+| `string? InsertBefore { get; }` | The id of the item it comes before, if any (`HostContribution.WithInsertPosition`). |
 | `HostContributionKind Kind { get; }` |  |
 | `CommandPlacement? Menu { get; }` | For a `HostContributionKind.RoutedCommand` or `HostContributionKind.HostCommand`: the menu its items go in. |
 | `OptionsCategory OptionsCategory { get; }` | For a `HostContributionKind.OptionsPanel`: the node it is listed under. |
 | `string? OptionsGroup { get; }` | For a `HostContributionKind.OptionsPanel`: the top-level node of its own it is listed under, if any. |
-| `int Order { get; }` | For a `HostContributionKind.ToolBarControl`: its order among the extension's toolbar items. |
+| `int Order { get; }` | Its place among the extension's own items there (`HostContribution.WithOrder`). |
 | `ToolWindowPlacement Placement { get; }` | For a `HostContributionKind.Pad`: where it first docks. |
 | `HostService ProvidedService { get; }` | For a `HostContributionKind.ServiceProvider`: the service it implements. |
 | `bool Secondary { get; }` | For a `HostContributionKind.DisplayBinding`: whether it is a secondary binding. |
 | `bool SeparatorBefore { get; }` | For a `HostContributionKind.ToolBarControl`: whether a separator precedes it. |
-| `CommandShortcut? Shortcut { get; }` | For a `HostContributionKind.RoutedCommand`: its default keyboard shortcut. |
-| `string? TaskName { get; }` | For a `HostContributionKind.MSBuildLoggerFilter`: the MSBuild task it is bound to. |
+| `CommandShortcut? Shortcut { get; }` | For a `HostContributionKind.RoutedCommand` and a `HostContributionKind.Pad`: its default keyboard shortcut. |
 | `string? TemplateCommandPath { get; }` | For a `HostContributionKind.ProjectTemplateCommand`: the path templates run it by. |
 | `string? TemplatesResourceNamespace { get; }` | For `HostContributionKind.EmbeddedTemplates`: the prefix of their resource names. |
 | `CommandPlacement? ToolBar { get; }` | For a `HostContributionKind.ToolBarControl`: its toolbar. |
@@ -437,7 +436,6 @@ A class of the IDE's own extension model contributed by an in-process extension 
 | `static HostContribution HotReloadAdapter(Type type)` |  |
 | `static HostContribution LanguageBinding(Type type, params string[] extensions)` |  |
 | `static HostContribution LaunchTargetDeviceSource(Type type)` |  |
-| `static HostContribution MSBuildLoggerFilter(Type type, string taskName)` |  |
 | `static HostContribution OptionsPanel(Type type, string displayName, OptionsCategory category)` |  |
 | `static HostContribution OptionsPanel(Type type, string displayName, string group)` |  |
 | `static HostContribution Pad(Type type, string title, ToolWindowPlacement placement, ImageMoniker? icon = null, string category = "Main", bool hidden = false, Type? toolPane = null)` |  |
@@ -453,6 +451,10 @@ A class of the IDE's own extension model contributed by an in-process extension 
 | `static HostContribution ToolBarControl(Type type, CommandPlacement toolBar, string? insertBefore = null, string? insertAfter = null, bool separatorBefore = false, int order = 0)` |  |
 | `static HostContribution TreeNodeFactory(Type type)` |  |
 | `static HostContribution UrlDisplayBinding(Type type, string urlPattern, string? title = null)` | A display binding for documents named by a URL rather than a file, such as `ilspy://` ones. |
+| `HostContribution WithId(string id)` | This contribution with an id of its own instead of its class's full name. A pad's id is the key of the shortcut the user gave it, and the id is what other items name to be placed before or after this one. Not for a service or a contract implementation, which are found by their interface, nor for `HostContribution.EmbeddedTemplates`. |
+| `HostContribution WithInsertPosition(string? insertBefore = null, string? insertAfter = null)` | This contribution with its place among the items others list there: before the item with id `insertBefore`, after the one with id `insertAfter`, or between the two. |
+| `HostContribution WithOrder(int order)` | This contribution with its place among the extension's own items of the same list or toolbar: lower first, then by the name of the property that declares it. |
+| `HostContribution WithShortcut(CommandShortcut shortcut)` | This pad with the default shortcut that shows it. |
 
 ## HostContributionKind
 
@@ -473,7 +475,6 @@ Where a `HostContribution` plugs into the IDE.
 | `DisplayBinding` | A class implementing the IDE's `ICSharpCode.SharpDevelop.Workbench.IDisplayBinding` or, when `HostContribution.Secondary`, `ISecondaryDisplayBinding`, for the files whose names match `HostContribution.FileNamePattern`: a view the IDE's own controls draw, such as a visual designer. |
 | `CodeCompletionBinding` | A class implementing the IDE's `ICSharpCode.SharpDevelop.Editor.CodeCompletion.ICodeCompletionBinding`, for the files with `HostContribution.Extensions`: completion from the extension's own code rather than a language server. |
 | `HotReloadAdapter` | A class implementing the IDE's `ICSharpCode.SharpDevelop.HotReload.IApplicationHotReloadAdapter`: Hot Reload for the applications of one UI framework while they run under the debugger. |
-| `MSBuildLoggerFilter` | A class implementing the IDE's `ICSharpCode.SharpDevelop.Project.IMSBuildLoggerFilter`, which sees a build's events while the MSBuild task `HostContribution.TaskName` runs (to fix up a compiler's output, say). |
 | `ServiceProvider` | A class implementing the interface of one of the IDE's services that add-ins provide (`HostContribution.Service`), such as navigating to a decompiled entity. |
 | `Parser` | A class implementing the IDE's `ICSharpCode.SharpDevelop.Parser.IParser`, for the files whose names match `HostContribution.FileNamePattern`. |
 | `TextEditorExtension` | A class implementing the IDE's `ICSharpCode.SharpDevelop.Editor.ITextEditorExtension`, attached to each text editor of a file with `HostContribution.Extensions` (code actions, adorners, and the like). |
