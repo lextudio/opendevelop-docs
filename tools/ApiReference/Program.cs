@@ -19,7 +19,7 @@ var nullability = new NullabilityInfoContext();
 int documented = 0, undocumented = 0;
 
 // Only these are the surface for extension authors; the hosting namespace is the IDE's side of it.
-var types = assembly.GetExportedTypes().Where(t => t.Namespace != "OpenDevelop.Extensibility.Hosting").ToArray();
+var types = assembly.GetExportedTypes().Where(t => !Experimental(t) && t.Namespace != "OpenDevelop.Extensibility.Hosting").ToArray();
 Directory.CreateDirectory(output);
 foreach (string old in Directory.GetFiles(output, "*.md"))
 	File.Delete(old);
@@ -62,9 +62,9 @@ void WriteType(StringBuilder page, Type type)
 		}
 		foreach (ConstructorInfo constructor in type.GetConstructors(Declared).Where(c => Visible(c) && !(c.IsFamily && c.GetParameters().Length == 0)))
 			rows.Add((Protected(constructor) + SimpleName(type) + Parameters(constructor), Member("M:" + DocName(type) + ".#ctor" + ParameterIds(constructor))));
-		foreach (FieldInfo field in type.GetFields(Declared).Where(f => f.IsPublic && !f.IsSpecialName))
+		foreach (FieldInfo field in type.GetFields(Declared).Where(f => !Experimental(f) && f.IsPublic && !f.IsSpecialName))
 			rows.Add(((field.IsLiteral ? "const " : field.IsStatic ? "static " : "") + Name(field.FieldType, nullability.Create(field)) + " " + field.Name, Member("F:" + DocName(type) + "." + field.Name)));
-		foreach (PropertyInfo property in type.GetProperties(Declared).Where(p => p.GetMethod is { } g && Visible(g)).OrderBy(p => p.Name, StringComparer.Ordinal)) {
+		foreach (PropertyInfo property in type.GetProperties(Declared).Where(p => !Experimental(p) && p.GetMethod is { } g && Visible(g)).OrderBy(p => p.Name, StringComparer.Ordinal)) {
 			MethodInfo get = property.GetMethod!;
 			string name = property.GetIndexParameters().Length > 0 ? "this[" + Parameters(get)[1..^1] + "]" : property.Name;
 			string set = property.SetMethod is { } s && Visible(s)
@@ -75,7 +75,7 @@ void WriteType(StringBuilder page, Type type)
 		}
 		foreach (EventInfo e in type.GetEvents(Declared).Where(e => Visible(e.AddMethod!)))
 			rows.Add(("event " + Name(e.EventHandlerType!) + " " + e.Name, Member("E:" + DocName(type) + "." + e.Name)));
-		foreach (MethodInfo method in type.GetMethods(Declared).Where(m => Visible(m) && !m.IsSpecialName && !IsPlumbing(type, m)).OrderBy(m => m.Name, StringComparer.Ordinal))
+		foreach (MethodInfo method in type.GetMethods(Declared).Where(m => !Experimental(m) && Visible(m) && !m.IsSpecialName && !IsPlumbing(type, m)).OrderBy(m => m.Name, StringComparer.Ordinal))
 			rows.Add((Protected(method) + Modifiers(method) + Name(method.ReturnType, nullability.Create(method.ReturnParameter)) + " " + method.Name + Generic(method) + Parameters(method), Member(MethodId(type, method))));
 	}
 	if (rows.Count == 0)
@@ -91,6 +91,8 @@ static bool IsPlumbing(Type type, MethodInfo method) =>
 	|| method.Name is "Equals" or "GetHashCode" or "ToString" or "GetEnumerator" or "Deconstruct" or "<Clone>$" or "PrintMembers"
 	|| method.Name.Contains('.');
 
+// API that carries no compatibility promise (concepts.md, "Experimental API") is not documented.
+static bool Experimental(MemberInfo member) => member.IsDefined(typeof(System.Diagnostics.CodeAnalysis.ExperimentalAttribute), false);
 static bool Visible(MethodBase method) => method.IsPublic || method.IsFamily || method.IsFamilyOrAssembly;
 static string Protected(MethodBase method) => method.IsPublic ? "" : "protected ";
 static string Modifiers(MethodInfo method) =>

@@ -113,7 +113,7 @@ The documents area: open documents and read their text. Documents are named by t
 | `Task<string> GetDocumentTextAsync(string path, CancellationToken cancellationToken)` | A snapshot of the document's text: the editor's current text when the file is open (including unsaved changes), otherwise the file on disk. |
 | `Task<TextDocumentSnapshot?> GetOpenDocumentAsync(string path, CancellationToken cancellationToken)` | A snapshot of the open document at `path` (its text as the editor holds it, unsaved changes included), or null when the file is not open. Mirrors VisualStudio.Extensibility's GetOpenDocumentAsync. |
 | `Task<TextDocumentSnapshot?> GetOpenDocumentAsync(Uri documentUri, CancellationToken cancellationToken)` | The open document a `file:` URI names, or null; see `DocumentsExtensibility.GetOpenDocumentAsync`. |
-| `Task<IReadOnlyList<string>> GetOpenDocumentsAsync(CancellationToken cancellationToken)` | The full paths of the files open in the IDE, untitled documents excluded. |
+| `Task<IReadOnlyList<string>> GetOpenDocumentPathsAsync(CancellationToken cancellationToken)` | The full paths of the files open in the IDE, untitled documents excluded. |
 | `Task OpenDocumentAsync(string path, CancellationToken cancellationToken)` | Opens the file in its default editor and makes it the active document. |
 | `Task OpenDocumentAsync(string path, OpenDocumentOptions options, CancellationToken cancellationToken)` | Opens the file in its default editor as `options` says: a text selection, a range scrolled into view, and whether the document becomes active. |
 | `Task ReloadDocumentAsync(string path, CancellationToken cancellationToken)` | Reloads the file from disk if it is open in the IDE, dropping its unsaved changes (VS's `ITextDocumentEditor.Reload`); a file that is not open is left alone. |
@@ -138,7 +138,7 @@ A kind of file the extension teaches the IDE about, declared as a `[Contribution
 | `string? CompletionTriggerCharacters { get; init; }` | With `FileType.UsesLanguageServer`: the characters, besides letters and `_`, whose typing asks the language service for completion. Null: the language-server defaults (`< . : =`). |
 | `string DisplayName { get; }` |  |
 | `IReadOnlyList<string> Extensions { get; }` |  |
-| `string? Icon { get; init; }` | The name of an IDE image resource shown for these files in the project browser, such as `Icons.16x16.TextFileIcon`. |
+| `ImageMoniker? Icon { get; init; }` | The name of an IDE image resource shown for these files in the project browser, such as `Icons.16x16.TextFileIcon`. |
 | `string Id { get; }` |  |
 | `bool InFileDialogs { get; init; }` | Whether the file dialogs offer a filter for these files; false for a file type that only gives an icon. |
 | `string? MimeType { get; init; }` | The MIME type the file dialogs report, if any. |

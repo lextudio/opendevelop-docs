@@ -6,15 +6,14 @@ Contract version 1.0. This reference is generated from the comments in the OpenD
 
 | Namespace | Types |
 |---|---|
-| [OpenDevelop.Extensibility](OpenDevelop.Extensibility.md) | 36 |
+| [OpenDevelop.Extensibility](OpenDevelop.Extensibility.md) | 38 |
 | [OpenDevelop.Extensibility.Commands](OpenDevelop.Extensibility.Commands.md) | 28 |
 | [OpenDevelop.Extensibility.DebuggerVisualizers](OpenDevelop.Extensibility.DebuggerVisualizers.md) | 8 |
-| [OpenDevelop.Extensibility.Designers](OpenDevelop.Extensibility.Designers.md) | 6 |
 | [OpenDevelop.Extensibility.Documents](OpenDevelop.Extensibility.Documents.md) | 13 |
-| [OpenDevelop.Extensibility.Editor](OpenDevelop.Extensibility.Editor.md) | 70 |
+| [OpenDevelop.Extensibility.Editor](OpenDevelop.Extensibility.Editor.md) | 76 |
 | [OpenDevelop.Extensibility.Languages](OpenDevelop.Extensibility.Languages.md) | 10 |
 | [OpenDevelop.Extensibility.Projects](OpenDevelop.Extensibility.Projects.md) | 3 |
-| [OpenDevelop.Extensibility.Settings](OpenDevelop.Extensibility.Settings.md) | 80 |
+| [OpenDevelop.Extensibility.Settings](OpenDevelop.Extensibility.Settings.md) | 75 |
 | [OpenDevelop.Extensibility.Shell](OpenDevelop.Extensibility.Shell.md) | 22 |
 | [OpenDevelop.Extensibility.ToolWindows](OpenDevelop.Extensibility.ToolWindows.md) | 13 |
 | [OpenDevelop.Extensibility.Views](OpenDevelop.Extensibility.Views.md) | 3 |

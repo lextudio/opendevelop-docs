@@ -17,7 +17,7 @@ cat > "$work/OpenDevelop.Extensibility.csproj" <<'XML'
     <TargetFramework>net11.0</TargetFramework>
     <Nullable>enable</Nullable>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
-    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <NoWarn>$(NoWarn);CS1591;ODEXT001;ODEXT002</NoWarn>
     <OutputPath>out/</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
   </PropertyGroup>

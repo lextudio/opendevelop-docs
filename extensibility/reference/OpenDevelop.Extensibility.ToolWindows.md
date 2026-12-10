@@ -134,11 +134,11 @@ Describes a `ToolWindow`; read at build time from an uninitialized instance.
 | `ToolWindowConfiguration()` | A configuration whose `ToolWindowConfiguration.Title` is set as a property, as in VisualStudio.Extensibility. |
 | `ToolWindowConfiguration(string title)` |  |
 | `bool AllowAutoCreation { get; init; }` | False keeps the tool window closed until something shows it (a command, the View menu); true, the default, lets the IDE open it in the default layout. |
-| `ToolWindowDockDirection? DockDirection { get; init; }` | The side the tool window docks to; when set it overrides the side `ToolWindowConfiguration.Placement` names (a `ToolWindowPlacement.Floating` window returns to it when docked again). Ignored for `ToolWindowPlacement.Document`. |
+| `ToolWindowDockDirection? DockDirection { get; init; }` | The side the tool window docks to; when set it overrides the side `ToolWindowConfiguration.Placement` names (a `ToolWindowPlacement.Floating` window returns to it when docked again). Ignored for `ToolWindowPlacement.DocumentWell`. |
 | `ToolWindowPlacement Placement { get; init; }` |  |
 | `string Title { get; init; }` | The tool window's caption; required. May be a `${res:...}` resource reference. |
 | `ToolWindowToolbar? Toolbar { get; init; }` | A toolbar shown above the tool window's content, as in VisualStudio.Extensibility. Its commands run with the tool window as their caller and keep their `EnabledWhen`/`VisibleWhen`. |
-| `ActivationConstraint? VisibleWhen { get; init; }` | When set, the tool window is shown only while the constraint holds: the IDE re-evaluates it when the active document, project or solution changes, hides the window when it stops holding and brings back a window it hid. Ignored for `ToolWindowPlacement.Document`. |
+| `ActivationConstraint? VisibleWhen { get; init; }` | When set, the tool window is shown only while the constraint holds: the IDE re-evaluates it when the active document, project or solution changes, hides the window when it stops holding and brings back a window it hid. Ignored for `ToolWindowPlacement.DocumentWell`. |
 
 ## ToolWindowDockDirection
 
@@ -167,8 +167,7 @@ Where a tool window first docks.
 |---|---|
 | `static ToolWindowPlacement Bottom { get; }` |  |
 | `Guid? DockedToWindow { get; }` | The tool window a `ToolWindowPlacement.DockedTo` placement docks beside; null for the other placements. |
-| `static ToolWindowPlacement Document { get; }` | In the document area, as a tab beside the open files (a start page, a report). |
-| `static ToolWindowPlacement DocumentWell { get; }` | VS's name for `ToolWindowPlacement.Document`. |
+| `static ToolWindowPlacement DocumentWell { get; }` | In the document area, as a tab beside the open files (a start page, a report). |
 | `static ToolWindowPlacement Floating { get; }` | In its own floating window; docking it again puts it on the right. |
 | `static ToolWindowPlacement Left { get; }` |  |
 | `static ToolWindowPlacement Right { get; }` |  |

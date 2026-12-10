@@ -337,7 +337,7 @@ The shell area: prompts and other IDE-wide UI.
 
 | Member | Summary |
 |---|---|
-| `Task CloseToolWindowAsync(string toolWindowType, CancellationToken cancellationToken)` | Closes the extension tool window whose type has this full name, as VS's CloseToolWindowAsync: one in the document area (`ToolWindowPlacement.Document`) is closed, a docked one (a pad) is hidden. |
+| `Task CloseToolWindowAsync(string toolWindowType, CancellationToken cancellationToken)` | Closes the extension tool window whose type has this full name, as VS's CloseToolWindowAsync: one in the document area (`ToolWindowPlacement.DocumentWell`) is closed, a docked one (a pad) is hidden. |
 | `Task ExecuteCommandAsync(IdeCommand command, CancellationToken cancellationToken)` | Runs an IDE command as its menu item does; completes when the command (and any dialog it shows) is done. |
 | `Task<ProductInfo> GetProductInfoAsync(CancellationToken cancellationToken)` | The IDE's name, version and copyright notice, for an extension that shows them (a start page, an About box). |
 | `T? GetToolWindow<T>()` | The instance of the tool window `T` this extension created (the IDE creates one when the window is first shown), or null when none exists yet or it was closed. Mirrors VisualStudio.Extensibility's GetToolWindow&lt;T>. |
@@ -345,7 +345,6 @@ The shell area: prompts and other IDE-wide UI.
 | `Task OpenTerminalAsync(TerminalRequest request, CancellationToken cancellationToken)` | Shows the Terminal pad and starts `request`'s program in it. `InvalidOperationException` when the IDE has no integrated terminal. |
 | `Task SetClipboardTextAsync(string text, CancellationToken cancellationToken)` | Puts `text` on the system clipboard. |
 | `Task<DialogResult> ShowDialogAsync(RemoteUserControl content, string title, DialogOption options, CancellationToken cancellationToken)` | Shows a modal dialog owned by the IDE whose body is `content` (rendered and bound like a tool window's, in or out of process) and returns how the user closed it. The caller keeps ownership of the content. Cancelling the token closes the dialog. |
-| `Task<string?> ShowFolderPickerAsync(string title, string? initialDirectory, CancellationToken cancellationToken)` | Asks the user for a folder; null when they cancel. `initialDirectory` is optional. |
 | `Task<string?> ShowOpenFileDialogAsync(FileDialogOptions options, CancellationToken cancellationToken)` | Asks the user for an existing file; null when they cancel. Mirrors VisualStudio.Extensibility's ShowOpenFileDialogAsync. |
 | `Task<string?> ShowOpenFolderDialogAsync(FolderDialogOptions options, CancellationToken cancellationToken)` | Asks the user for a folder; null when they cancel. Mirrors VisualStudio.Extensibility's ShowOpenFolderDialogAsync. |
 | `Task<IReadOnlyList<string>?> ShowOpenMultipleFilesDialogAsync(FileDialogOptions options, CancellationToken cancellationToken)` | Asks the user for one or more existing files; null when they cancel. |

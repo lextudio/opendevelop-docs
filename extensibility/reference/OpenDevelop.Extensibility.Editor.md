@@ -6,6 +6,9 @@
 
 | Type | Summary |
 |---|---|
+| [`AggregateTextViewChangedCallback`](#aggregatetextviewchangedcallback) | Handles changes joined by a `TextViewChangesAggregator`; false keeps them, to be joined with the next ones. |
+| [`AggregateTextViewChangedNoEditsCallback`](#aggregatetextviewchangednoeditscallback) | Handles changes joined by a `TextViewChangesAggregator`, given the view before and after them. |
+| [`AggregateTextViewChangedSimpleCallback`](#aggregatetextviewchangedsimplecallback) | Handles changes joined by a `TextViewChangesAggregator`. |
 | [`ClassificationColors`](#classificationcolors) | The colors of a classification in one theme, as VisualStudio.Extensibility's `ClassificationColors`. |
 | [`ClassificationStyle`](#classificationstyle) | How text of an extension's classification type is drawn, as VisualStudio.Extensibility's `ClassificationStyle`. OpenDevelop draws `ClassificationStyle.ThemedColors` for the light and dark themes with their opacities, `ClassificationStyle.TextStyle`, `ClassificationStyle.FontFamily` and `ClassificationStyle.FontSize`; a user-visible style is listed on Text Editor > Fonts and Colors. |
 | [`ClassificationTag`](#classificationtag) | A range of text and what it is, as VisualStudio.Extensibility's `ClassificationTag`. A tagger returns it as a `TextMarkerTag` (it converts implicitly), and the editor colors the text. |
@@ -42,6 +45,7 @@
 | [`KnownViewOptions`](#knownviewoptions) | The view options of VisualStudio.Extensibility's `KnownViewOptions`: whether the editor is read-only, and its line spacing (always 1: OpenDevelop's editor draws lines single-spaced). |
 | [`MarginPlacement`](#marginplacement) | Names another margin to order a margin against (VS's MarginPlacement): an extension margin of the same container, or one of the editor's own margins (`KnownValues`). OpenDevelop's code editor has `KnownValues.Glyph`, `KnownValues.LineNumber` and `KnownValues.Outlining` in the left container; its scroll bars are inside the editor, so the other containers hold extension margins only. A name that matches no margin of the same container is ignored. |
 | [`MarginPlacement.KnownValues`](#marginplacementknownvalues) | The names of the editor's own margins, as VS's PredefinedMarginNames. |
+| [`NormalizedTextRangeCollection`](#normalizedtextrangecollection) | Ranges of one document in order, none touching another (VS's NormalizedTextRangeCollection): ranges that share characters or touch are joined. |
 | [`PenDashStyle`](#pendashstyle) | The dash pattern of a text marker's border, as VisualStudio.Extensibility's `PenDashStyle`. |
 | [`TextDocumentOption<T>`](#textdocumentoptiont) | An option of a document's editor, as VisualStudio.Extensibility's `TextDocumentOption<T>`. |
 | [`TextDocumentSnapshot`](#textdocumentsnapshot) | An immutable copy of a document's text at one moment. Edits are made against a snapshot. |
@@ -58,6 +62,7 @@
 | [`TextRangeTrackingMode`](#textrangetrackingmode) | How a range's edges follow changes at them (VS's TextRangeTrackingMode). |
 | [`TextStyle`](#textstyle) | How classified text is drawn, as VisualStudio.Extensibility's `TextStyle`. |
 | [`TextViewChangedArgs`](#textviewchangedargs) | A change of a text view's text: the file, and a snapshot taken after the change (null when the file is no longer open in a text editor). A burst of edits (typing, one batch) is reported once; the snapshot may include later edits. |
+| [`TextViewChangesAggregator`](#textviewchangesaggregator) | Joins the changes a slow `ITextViewChangedListener` receives, as VisualStudio.Extensibility's TextViewChangesAggregator: pass each change on to `TextViewChangesAggregator.TextViewChangedAsync`, which returns at once. The callback runs in the background, one call at a time; the changes of a file made while it runs reach the next call as one. |
 | [`TextViewEditResponse`](#textvieweditresponse) | A view's part of an `EditResponse`, as VisualStudio.Extensibility's `TextViewEditResponse`. |
 | [`TextViewExtension`](#textviewextension) | Attached to each text editor the IDE opens (on the documents `TextViewExtension.TextViewExtensionConfiguration` names), and detached when it closes or its file is renamed ([Contribution]). Only for an extension with `ExtensionConfiguration.RequiresInProcessHosting`: the IDE creates one instance per editor with the public parameterless constructor, and hands it the editor as an `IServiceProvider` whose services are the IDE's own editor objects (in OpenDevelop, `ITextEditor` and AvalonEdit's `TextArea`). |
 | [`TextViewExtensionConfiguration`](#textviewextensionconfiguration) | Describes a `TextViewExtension`; read at build time from an uninitialized instance. |
@@ -68,7 +73,8 @@
 | [`TextViewMarginTarget`](#textviewmargintarget) | The editor a margin is created for. |
 | [`TextViewOption<T>`](#textviewoptiont) | An option of a text view, as VisualStudio.Extensibility's `TextViewOption<T>`. |
 | [`TextViewSnapshot`](#textviewsnapshot) | An immutable copy of an editor's state: its document, selection and caret. |
-| [`TextViewTaggerProvider`](#textviewtaggerprovider) | Marks ranges of the documents it applies to ([Contribution]), as VisualStudio.Extensibility's ITextViewTaggerProvider with marker tags. The IDE asks for the tags of an editor when it opens and again shortly after each edit, and replaces the previous ones; tags of a text edited meanwhile are moved to the current text as their `TextMarkerTag.TrackingMode` says, as VS tracks its TrackingTextRange, and ranges outside the text are dropped. It runs in process or in the extension's add-in host. Classification (coloring) tags are not supported. |
+| [`TextViewTagger`](#textviewtagger) | Keeps the tags of one text view up to date, as VisualStudio.Extensibility's TextViewTagger: created when the editor opens (`TextViewTaggerProvider.CreateTaggerAsync`) and disposed when it closes. It is asked for the tags of ranges once and told about every edit after that, and gives the IDE only the tags of the ranges it has looked at again (`TextViewTagger.UpdateTagsAsync`); the other tags stay and follow the text. Only the edits cross the process, not the text. Its `On` methods run on a background thread, one at a time; edits made while one runs arrive together. |
+| [`TextViewTaggerProvider`](#textviewtaggerprovider) | Marks ranges of the documents it applies to ([Contribution]), as VisualStudio.Extensibility's ITextViewTaggerProvider with marker tags. Override one of two methods: `TextViewTaggerProvider.CreateTaggerAsync` for a tagger that lives as long as the editor and looks only at what was edited, as in VS, or the simpler `TextViewTaggerProvider.GetTagsAsync`, which the IDE asks for all tags when the editor opens and again shortly after each edit, replacing the previous ones. Either way, tags of a text edited meanwhile are moved to the current text as their `TextMarkerTag.TrackingMode` says, as VS tracks its TrackingTextRange, and ranges outside the text are dropped. It runs in process or in the extension's add-in host. |
 | [`TextViewTaggerProviderConfiguration`](#textviewtaggerproviderconfiguration) | Describes a `TextViewTaggerProvider`; read at build time from an uninitialized instance. |
 | [`TextViewTaggerTarget`](#textviewtaggertarget) | The editor being tagged: its document's path and current text. |
 | [`Theme`](#theme) | An editor color theme, as VisualStudio.Extensibility's `Theme`. |
@@ -76,6 +82,30 @@
 | [`UIColor`](#uicolor) | A color for an extension's classification style, as VisualStudio.Extensibility's `UIColor`: an RGB value, or a Windows system color, which OpenDevelop does not resolve (the text keeps the editor's color). |
 | [`UIColor.SysColors`](#uicolorsyscolors) | Windows system colors, by their `GetSysColor` index. |
 | [`VisualCodeLens`](#visualcodelens) | A CodeLens that shows UI when the user clicks it, as VisualStudio.Extensibility's `VisualCodeLens`: the IDE shows the control in a dialog titled with the lens's label, and disposes it when the dialog closes. |
+
+## AggregateTextViewChangedCallback
+
+```csharp
+public delegate Task<bool> AggregateTextViewChangedCallback(TextViewChangedArgs e, CancellationToken cancellationToken);
+```
+
+Handles changes joined by a `TextViewChangesAggregator`; false keeps them, to be joined with the next ones.
+
+## AggregateTextViewChangedNoEditsCallback
+
+```csharp
+public delegate Task AggregateTextViewChangedNoEditsCallback(TextViewSnapshot before, TextViewSnapshot after, CancellationToken cancellationToken);
+```
+
+Handles changes joined by a `TextViewChangesAggregator`, given the view before and after them.
+
+## AggregateTextViewChangedSimpleCallback
+
+```csharp
+public delegate Task AggregateTextViewChangedSimpleCallback(TextViewChangedArgs e, CancellationToken cancellationToken);
+```
+
+Handles changes joined by a `TextViewChangesAggregator`.
 
 ## ClassificationColors
 
@@ -110,7 +140,6 @@ How text of an extension's classification type is drawn, as VisualStudio.Extensi
 | `bool IsUserVisible { get; init; }` |  |
 | `TextStyle TextStyle { get; init; }` |  |
 | `Dictionary<Theme, ClassificationColors> ThemedColors { get; init; }` | The colors per theme; the light colors serve a dark theme that has none, and the reverse. |
-| `ClassificationColors? ColorsFor(bool dark)` | The colors for a light or dark editor, falling back to the other theme's. |
 
 ## ClassificationTag
 
@@ -179,8 +208,6 @@ An extension's own classification type with its style, as VisualStudio.Extensibi
 | `string Name { get; }` |  |
 | `ClassificationType[] ParentClassifications { get; init; }` |  |
 | `ClassificationStyle? Style { get; init; }` |  |
-| `static ClassificationTypeConfiguration? Find(string name)` | The contributed configuration named `name`, or null. |
-| `static void RegisterContributions(Assembly assembly)` | Registers the [Contribution] static `ClassificationTypeConfiguration` properties of `assembly`; the host calls it when it initializes the assembly's extension. The first registration of a name wins, as one classification type has one style in the editor. |
 
 ## CodeElement
 
@@ -638,6 +665,24 @@ The names of the editor's own margins, as VS's PredefinedMarginNames.
 | `static MarginPlacement VerticalScrollBar { get; }` | VS's VerticalScrollBar margin; OpenDevelop's code editor has none. |
 | `static MarginPlacement ZoomControl { get; }` | VS's ZoomControl margin; OpenDevelop's code editor has none. |
 
+## NormalizedTextRangeCollection
+
+```csharp
+public sealed class NormalizedTextRangeCollection : IReadOnlyList<TextRange>
+```
+
+Ranges of one document in order, none touching another (VS's NormalizedTextRangeCollection): ranges that share characters or touch are joined.
+
+| Member | Summary |
+|---|---|
+| `NormalizedTextRangeCollection(TextDocumentSnapshot document, IEnumerable<TextRange> ranges)` |  |
+| `int Count { get; }` |  |
+| `TextRange this[int index] { get; }` |  |
+| `TextDocumentSnapshot TextDocumentSnapshot { get; }` | The document the ranges are in. |
+| `NormalizedTextRangeCollection Intersect(IEnumerable<TextRange> other)` | The text both these ranges and `other` cover, which is of the same document. An empty range (an edit that only deleted, say) is kept where these ranges contain or touch its position. |
+| `NormalizedTextRangeCollection Intersect(NormalizedTextRangeCollection other)` |  |
+| `NormalizedTextRangeCollection TranslateTo(TextDocumentSnapshot document, TextRangeTrackingMode trackingMode)` | These ranges in the later (or earlier) snapshot `document`. |
+
 ## PenDashStyle
 
 ```csharp
@@ -736,7 +781,7 @@ A replacement of text, as VisualStudio.Extensibility's `TextEdit`: `TextEdit.Ran
 |---|---|
 | `TextEdit(TextRange Range, string Text)` | A replacement of text, as VisualStudio.Extensibility's `TextEdit`: `TextEdit.Range` of the text before the edit became `TextEdit.Text`. |
 | `TextRange Range { get; init; }` |  |
-| `TextRange RangeAfterEdit { get; }` | Where `TextEdit.Text` is after the edit. |
+| `TextRange RangeAfterEdit { get; init; }` | Where `TextEdit.Text` is in the text after the edit, and after the other edits of the same change. |
 | `string Text { get; init; }` |  |
 | `static IReadOnlyList<TextEdit> Difference(string before, string after)` | The one edit that turns `before` into `after` (common start and end kept); none when equal. |
 
@@ -784,7 +829,6 @@ How the editor draws a `TextMarkerTag`.
 | `static TextMarkerKind Styled { get; }` | Text drawn in an extension's own `TextMarkerTag.MarkerStyle`. |
 | `static TextMarkerKind Suggestion { get; }` | A gray underline, as for a suggestion (solid: LibreWPF cannot yet hit-test a dotted one). |
 | `static TextMarkerKind Warning { get; }` | A green squiggle. |
-| `static TextMarkerKind Parse(string name)` | The kind named `name` (its `TextMarkerKind.ToString`, case-insensitive). |
 
 ## TextMarkerStyleConfiguration
 
@@ -804,7 +848,6 @@ An extension's own text marker style, as VisualStudio.Extensibility's `TextMarke
 | `string Name { get; }` |  |
 | `Dictionary<Theme, TextMarkerColors> ThemedColors { get; init; }` | The colors per theme; the light colors serve a dark theme that has none, and the reverse. |
 | `int ZIndex { get; init; }` |  |
-| `TextMarkerColors? ColorsFor(bool dark)` | The colors for a light or dark editor, falling back to the other theme's. |
 
 ## TextMarkerTag
 
@@ -921,8 +964,24 @@ A change of a text view's text: the file, and a snapshot taken after the change 
 | `TextViewChangedArgs(string FilePath, TextViewSnapshot? After)` | A change of a text view's text: the file, and a snapshot taken after the change (null when the file is no longer open in a text editor). A burst of edits (typing, one batch) is reported once; the snapshot may include later edits. |
 | `TextViewSnapshot? After { get; init; }` |  |
 | `TextViewSnapshot? Before { get; init; }` | The view as the listener last saw it, as VisualStudio.Extensibility's `BeforeTextView`; null for the first change a subscription sees of a file. |
-| `IReadOnlyList<TextEdit> Edits { get; init; }` | How the text went from `TextViewChangedArgs.Before` to `TextViewChangedArgs.After`, as VisualStudio.Extensibility's `Edits`: one edit replacing the part that differs (a burst of edits is reported once, so their union), ranges in `TextViewChangedArgs.Before`'s text. Empty without both snapshots or when the text is the same. |
+| `IReadOnlyList<TextEdit> Edits { get; init; }` | How the text went from `TextViewChangedArgs.Before` to `TextViewChangedArgs.After`, as VisualStudio.Extensibility's `Edits`: ranges in `TextViewChangedArgs.Before`'s text. A listener gets one edit replacing the part that differs (a burst of edits is reported once, so their union); a `TextViewTagger` gets each place edited, in order. Empty without both snapshots or when the text is the same. |
 | `string FilePath { get; init; }` |  |
+
+## TextViewChangesAggregator
+
+```csharp
+public sealed class TextViewChangesAggregator : IDisposable
+```
+
+Joins the changes a slow `ITextViewChangedListener` receives, as VisualStudio.Extensibility's TextViewChangesAggregator: pass each change on to `TextViewChangesAggregator.TextViewChangedAsync`, which returns at once. The callback runs in the background, one call at a time; the changes of a file made while it runs reach the next call as one.
+
+| Member | Summary |
+|---|---|
+| `TextViewChangesAggregator(AggregateTextViewChangedCallback callback)` |  |
+| `TextViewChangesAggregator(AggregateTextViewChangedSimpleCallback callback)` |  |
+| `TextViewChangesAggregator(AggregateTextViewChangedNoEditsCallback callback)` |  |
+| `void Dispose()` | Changes not handed to the callback yet are dropped, and a running call's token is cancelled. |
+| `Task TextViewChangedAsync(TextViewChangedArgs e, CancellationToken cancellationToken)` | Hands `e` to the callback, joined with the changes it has not been given yet. |
 
 ## TextViewEditResponse
 
@@ -981,7 +1040,6 @@ Where a text view margin sits, as VisualStudio.Extensibility's `ContainerMarginP
 | `static TextViewMarginContainer Left { get; }` | Left of the text, beside the line numbers and the other left margins. |
 | `static TextViewMarginContainer Right { get; }` | Right of the text and its vertical scroll bar. |
 | `static TextViewMarginContainer Top { get; }` | Above the text, across the editor. |
-| `static TextViewMarginContainer Parse(string name)` | The container named `name` (its `TextViewMarginContainer.ToString`, case-insensitive). |
 
 ## TextViewMarginGridUnitType
 
@@ -1072,18 +1130,39 @@ An immutable copy of an editor's state: its document, selection and caret.
 | `IReadOnlyList<TextRange> Selections { get; }` | The view's selections in document order, as VisualStudio.Extensibility's `ITextViewSnapshot.Selections`: one range per line of a rectangular selection, otherwise just `TextViewSnapshot.Selection`. |
 | `Uri Uri { get; }` | The document's location, as VisualStudio.Extensibility's `ITextViewSnapshot.Uri`; see `TextDocumentSnapshot.Uri`. |
 
+## TextViewTagger
+
+```csharp
+public abstract class TextViewTagger : IDisposable
+```
+
+Keeps the tags of one text view up to date, as VisualStudio.Extensibility's TextViewTagger: created when the editor opens (`TextViewTaggerProvider.CreateTaggerAsync`) and disposed when it closes. It is asked for the tags of ranges once and told about every edit after that, and gives the IDE only the tags of the ranges it has looked at again (`TextViewTagger.UpdateTagsAsync`); the other tags stay and follow the text. Only the edits cross the process, not the text. Its `On` methods run on a background thread, one at a time; edits made while one runs arrive together.
+
+| Member | Summary |
+|---|---|
+| `Uri DocumentUri { get; }` | The document's location. |
+| `string FilePath { get; }` | The document's full path. |
+| `protected virtual void Dispose(bool disposing)` | The editor closed. |
+| `void Dispose()` |  |
+| `protected Task<NormalizedTextRangeCollection> GetAllRequestedRangesAsync(TextDocumentSnapshot document, CancellationToken cancellationToken)` | Every range requested so far, in `document`. OpenDevelop requests the whole document when the editor opens, since its scroll bar shows the tags of all of it. |
+| `Task InvalidateTagsCacheAsync(CancellationToken cancellationToken)` | What the tags depend on besides the text changed (a setting, say): `TextViewTagger.OnRequestTagsAsync` is called again for every requested range. Returns at once. |
+| `protected abstract Task OnRequestTagsAsync(NormalizedTextRangeCollection requestedRanges, bool recalculateAll, CancellationToken cancellationToken)` | The IDE wants the tags of `requestedRanges`: look at them and call `TextViewTagger.UpdateTagsAsync`. |
+| `protected virtual Task OnTextViewChangedAsync(TextViewChangedArgs e, CancellationToken cancellationToken)` | The text changed. Override it to look only at the ranges the edits touch (`TextEdit.RangeAfterEdit`) and call `TextViewTagger.UpdateTagsAsync` with them; unless overridden, all requested ranges are requested again. |
+| `protected Task UpdateTagsAsync(IReadOnlyCollection<TextRange> updatedRanges, IEnumerable<TextMarkerTag> tags, CancellationToken cancellationToken)` | Replaces the tags that overlap `updatedRanges` by `tags`. The ranges and tags may be of any snapshot the tagger was given, the latest when they are plain offsets; the IDE moves them to the current text, tags as their `TextMarkerTag.TrackingMode` says. |
+
 ## TextViewTaggerProvider
 
 ```csharp
 public abstract class TextViewTaggerProvider : ExtensionPart
 ```
 
-Marks ranges of the documents it applies to ([Contribution]), as VisualStudio.Extensibility's ITextViewTaggerProvider with marker tags. The IDE asks for the tags of an editor when it opens and again shortly after each edit, and replaces the previous ones; tags of a text edited meanwhile are moved to the current text as their `TextMarkerTag.TrackingMode` says, as VS tracks its TrackingTextRange, and ranges outside the text are dropped. It runs in process or in the extension's add-in host. Classification (coloring) tags are not supported.
+Marks ranges of the documents it applies to ([Contribution]), as VisualStudio.Extensibility's ITextViewTaggerProvider with marker tags. Override one of two methods: `TextViewTaggerProvider.CreateTaggerAsync` for a tagger that lives as long as the editor and looks only at what was edited, as in VS, or the simpler `TextViewTaggerProvider.GetTagsAsync`, which the IDE asks for all tags when the editor opens and again shortly after each edit, replacing the previous ones. Either way, tags of a text edited meanwhile are moved to the current text as their `TextMarkerTag.TrackingMode` says, as VS tracks its TrackingTextRange, and ranges outside the text are dropped. It runs in process or in the extension's add-in host.
 
 | Member | Summary |
 |---|---|
 | `virtual TextViewTaggerProviderConfiguration TextViewTaggerProviderConfiguration { get; }` |  |
-| `abstract Task<IReadOnlyList<TextMarkerTag>> GetTagsAsync(TextViewTaggerTarget textView, CancellationToken cancellationToken)` | The tags of the whole document as `textView` shows it. |
+| `virtual Task<TextViewTagger> CreateTaggerAsync(TextViewSnapshot textView, CancellationToken cancellationToken)` | A new tagger for the editor just opened, which shows `textView`; disposed when the editor closes. |
+| `virtual Task<IReadOnlyList<TextMarkerTag>> GetTagsAsync(TextViewTaggerTarget textView, CancellationToken cancellationToken)` | The tags of the whole document as `textView` shows it; not called when `TextViewTaggerProvider.CreateTaggerAsync` is overridden. |
 
 ## TextViewTaggerProviderConfiguration
 

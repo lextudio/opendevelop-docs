@@ -8,7 +8,9 @@
 |---|---|
 | [`ActivationConstraint`](#activationconstraint) | A condition on the IDE's state that decides whether a contribution is enabled or visible (`CommandConfiguration.EnabledWhen`, `CommandConfiguration.VisibleWhen`). Like VisualStudio.Extensibility's constraints it is data, not code: the build writes it into the extension's manifest and the IDE evaluates it without loading the extension. |
 | [`ActivationConstraintKind`](#activationconstraintkind) |  |
-| [`BrokeredServiceConfiguration`](#brokeredserviceconfiguration) | A service an in-process extension offers ([Contribution] static property), named as VisualStudio.Extensibility's BrokeredServiceConfiguration: a public interface and the class implementing it, created once on first use. Unlike a VS brokered service it is an object in the IDE process, not an RPC proxy: other in-process extensions reference the interface's assembly and get the service from the IDE (`SD.GetRequiredService<T>()`). The manifest is the same as for `HostContribution.ServiceContract`, which keeps working. |
+| [`BrokeredServiceConfiguration`](#brokeredserviceconfiguration) | A service an extension offers to other extensions ([Contribution] static property), as VisualStudio.Extensibility's BrokeredServiceConfiguration: an interface and the class implementing it. There are two kinds: One with a name and a version is shared between processes, as in VS: any extension, in its own process or in the IDE's, gets a proxy for the interface (`BrokeredServices.GetServiceAsync`), and each client an instance of its own.One without is an object in the IDE process, created once on first use: other in-process extensions reference the interface's assembly and get it from the IDE (`SD.GetRequiredService<T>()`). |
+| [`BrokeredServices`](#brokeredservices) | The services extensions share between processes (VS's service broker); see `BrokeredServiceConfiguration`. |
+| [`BrokeredServicesExtensions`](#brokeredservicesextensions) |  |
 | [`ClientContextKey`](#clientcontextkey) | Keys for `ActivationConstraint.ClientContext`. |
 | [`ClientContextKey.Debugger`](#clientcontextkeydebugger) | Keys of the debugger. |
 | [`ClientContextKey.ExtensionSetting`](#clientcontextkeyextensionsetting) | Extension settings (`Setting`), by their full id. |
@@ -91,14 +93,40 @@ public enum ActivationConstraintKind
 public sealed class BrokeredServiceConfiguration
 ```
 
-A service an in-process extension offers ([Contribution] static property), named as VisualStudio.Extensibility's BrokeredServiceConfiguration: a public interface and the class implementing it, created once on first use. Unlike a VS brokered service it is an object in the IDE process, not an RPC proxy: other in-process extensions reference the interface's assembly and get the service from the IDE (`SD.GetRequiredService<T>()`). The manifest is the same as for `HostContribution.ServiceContract`, which keeps working.
+A service an extension offers to other extensions ([Contribution] static property), as VisualStudio.Extensibility's BrokeredServiceConfiguration: an interface and the class implementing it. There are two kinds: One with a name and a version is shared between processes, as in VS: any extension, in its own process or in the IDE's, gets a proxy for the interface (`BrokeredServices.GetServiceAsync`), and each client an instance of its own.One without is an object in the IDE process, created once on first use: other in-process extensions reference the interface's assembly and get it from the IDE (`SD.GetRequiredService<T>()`).
 
 | Member | Summary |
 |---|---|
-| `BrokeredServiceConfiguration(Type contract, Type implementation)` |  |
+| `BrokeredServiceConfiguration(Type contract, Type implementationType)` | An object in the IDE process, offered by an in-process extension to others. |
+| `BrokeredServiceConfiguration(string name, Version version, Type implementationType)` | A service shared between processes whose interface is the one public interface `implementationType` implements. |
+| `BrokeredServiceConfiguration(string name, Version version, Type contract, Type implementationType)` | A service shared between processes. |
 | `Type Contract { get; }` |  |
-| `HostContribution HostContribution { get; }` | The equivalent host contribution, which the manifest generator writes. |
-| `Type Implementation { get; }` |  |
+| `HostContribution? HostContribution { get; }` | For an object in the IDE process, the equivalent host contribution, which the manifest generator writes; otherwise null. |
+| `Type ImplementationType { get; }` |  |
+| `string? Name { get; }` | The name of a service shared between processes; null for an object in the IDE process. |
+| `Version? Version { get; }` | The version of a service shared between processes; null for an object in the IDE process. |
+
+## BrokeredServices
+
+```csharp
+public sealed class BrokeredServices
+```
+
+The services extensions share between processes (VS's service broker); see `BrokeredServiceConfiguration`.
+
+| Member | Summary |
+|---|---|
+| `Task<T?> GetServiceAsync<T>(string name, Version version, CancellationToken cancellationToken)` | A proxy for the service `name`, whose extension is started if necessary; null when no installed extension offers it. Each call gives a connection and an instance of its own: dispose the proxy when done (`(service as IDisposable)?.Dispose()`). Its methods run in the offering extension's process; an exception there comes back as StreamJsonRpc's RemoteInvocationException, and a lost process as its ConnectionLostException. |
+
+## BrokeredServicesExtensions
+
+```csharp
+public static class BrokeredServicesExtensions
+```
+
+| Member | Summary |
+|---|---|
+| `static BrokeredServices Services(this OpenDevelopExtensibility extensibility)` | The services extensions share between processes. |
 
 ## ClientContextKey
 
@@ -205,7 +233,6 @@ State an extension keeps between IDE sessions, as VisualStudio.Extensibility's `
 
 | Member | Summary |
 |---|---|
-| `const string SettingIdPrefix` | The prefix of a persisted state's setting id, so it never meets an options page setting. |
 | `Task<T?> GetPersistedStateAsync<T>(CancellationToken cancellationToken)` | The state stored under `T`'s full name, or default when none is. |
 | `Task<T?> GetPersistedStateAsync<T>(string key, CancellationToken cancellationToken)` | The state stored under `key`, or default when none is (or it no longer reads as `T`). |
 | `Task WritePersistedStateAsync<T>(T? state, CancellationToken cancellationToken)` | Stores `state` under `T`'s full name. |
@@ -378,7 +405,7 @@ A class of the IDE's own extension model contributed by an in-process extension 
 | `IReadOnlyList<string> Extensions { get; }` | For a `HostContributionKind.LanguageBinding`, a `HostContributionKind.CodeCompletionBinding` and a `HostContributionKind.TextEditorExtension`: the file name extensions it serves. |
 | `string? FileNamePattern { get; }` | For a `HostContributionKind.DisplayBinding` and a `HostContributionKind.Parser`: the file names it serves. |
 | `bool Hidden { get; }` | For a `HostContributionKind.Pad`: whether it starts hidden. |
-| `string? Icon { get; }` | For a `HostContributionKind.Pad`: its icon, if any. |
+| `ImageMoniker? Icon { get; }` | For a `HostContributionKind.Pad`: its icon, if any. |
 | `string? Id { get; }` | For a `HostContributionKind.DisplayBinding`: its id when not its class's full name. |
 | `string? InsertAfter { get; }` | For a `HostContributionKind.ToolBarControl`: the item it comes after, if any. |
 | `string? InsertBefore { get; }` | For a `HostContributionKind.ToolBarControl`: the item it comes before, if any. |
@@ -413,12 +440,12 @@ A class of the IDE's own extension model contributed by an in-process extension 
 | `static HostContribution MSBuildLoggerFilter(Type type, string taskName)` |  |
 | `static HostContribution OptionsPanel(Type type, string displayName, OptionsCategory category)` |  |
 | `static HostContribution OptionsPanel(Type type, string displayName, string group)` |  |
-| `static HostContribution Pad(Type type, string title, ToolWindowPlacement placement, string? icon = null, string category = "Main", bool hidden = false, Type? toolPane = null)` |  |
+| `static HostContribution Pad(Type type, string title, ToolWindowPlacement placement, ImageMoniker? icon = null, string category = "Main", bool hidden = false, Type? toolPane = null)` |  |
 | `static HostContribution Parser(Type type, string fileNamePattern)` |  |
 | `static HostContribution ProjectBehavior(Type type, ActivationConstraint? when = null)` |  |
 | `static HostContribution ProjectOptionsPanel(Type type, string displayName, ActivationConstraint? when = null)` |  |
 | `static HostContribution ProjectTemplateCommand(Type type, string addInTreePath)` |  |
-| `static HostContribution RoutedCommandItem(Type owner, string commandName, string displayName, CommandPlacement menu, string? icon = null, bool separatorBefore = false, int order = 0, ActivationConstraint? enabledWhen = null, string? insertBefore = null, string? insertAfter = null, CommandShortcut? shortcut = null)` |  |
+| `static HostContribution RoutedCommandItem(Type owner, string commandName, string displayName, CommandPlacement menu, ImageMoniker? icon = null, bool separatorBefore = false, int order = 0, ActivationConstraint? enabledWhen = null, string? insertBefore = null, string? insertAfter = null, CommandShortcut? shortcut = null)` |  |
 | `static HostContribution Service(Type type, HostService service)` |  |
 | `static HostContribution ServiceContract(Type contract, Type implementation)` |  |
 | `static HostContribution TextEditorExtension(Type type, params string[] extensions)` |  |
@@ -570,58 +597,38 @@ The project capabilities the IDE reports (`Project.Capabilities`), named as Visu
 
 | Member | Summary |
 |---|---|
-| `static ProjectCapability AppDesigner { get; }` | Indicates that the project uses the app designer for managing project properties. OpenDevelop does not report it. |
 | `static ProjectCapability AspNetCore { get; }` | An ASP.NET Core project: it uses the `Microsoft.NET.Sdk.Web` SDK. |
-| `static ProjectCapability AssemblyReferences { get; }` | Indicates that the project supports assembly references. OpenDevelop does not report it. |
-| `static ProjectCapability COMReferences { get; }` | Indicates that the project supports COM references. OpenDevelop does not report it. |
+| `static ProjectCapability AssemblyReferences { get; }` | Indicates that the project supports assembly references. |
+| `static ProjectCapability COMReferences { get; }` | Indicates that the project supports COM references. |
 | `static ProjectCapability CPS { get; }` | An SDK-style project (one that names an MSBuild SDK), which Visual Studio loads with its Common Project System. |
 | `static ProjectCapability CSharp { get; }` | A C# project. |
-| `static ProjectCapability Cordova { get; }` | The project integrates with and depends on Apache Cordova. OpenDevelop does not report it. |
-| `static ProjectCapability DeclaredSourceItems { get; }` | Indicates that the project is a typical MSBuild project (not DNX) in that it declares source items in the project itself (rather than a project.json file that assumes all files in the directory are part of a compilation). OpenDevelop does not report it. |
-| `static ProjectCapability DependenciesTree { get; }` | Indicates that the project supports the dependencies node in Visual Studio. OpenDevelop does not report it. |
-| `static ProjectCapability DeploymentProject { get; }` | Indicates a project that is capable of provisioning Azure resources using Azure Resource Manager that will create an environment for an application. OpenDevelop does not report it. |
-| `static ProjectCapability EditAndContinue { get; }` | Indicates that the project supports the edit and continue debugging feature. OpenDevelop does not report it. |
+| `static ProjectCapability DeclaredSourceItems { get; }` | Indicates that the project is a typical MSBuild project (not DNX) in that it declares source items in the project itself (rather than a project.json file that assumes all files in the directory are part of a compilation). |
+| `static ProjectCapability DependenciesTree { get; }` | Indicates that the project supports the dependencies node in Visual Studio. |
+| `static ProjectCapability EditAndContinue { get; }` | Indicates that the project supports the edit and continue debugging feature. |
 | `static ProjectCapability FSharp { get; }` | An F# project. |
-| `static ProjectCapability FabricApplication { get; }` | Indicates a project that represents a Service Fabric application. OpenDevelop does not report it. |
-| `static ProjectCapability FileSystemBasedCordovaProject { get; }` | Indicates that the Cordova project looks to the file system to determine the project content. This is the defining capability for the project system in Visual Studio Tools for Apache Cordova. OpenDevelop does not report it. |
-| `static ProjectCapability FolderPublish { get; }` | Indicates a project that is capable of publishing the deployment artifacts to a folder. OpenDevelop does not report it. |
-| `static ProjectCapability HandlesOwnReload { get; }` | Indicates that the project can handle a reload by itself (potentially smartly) without the solution doing a full reload of the project when the project file changes on disk. OpenDevelop does not report it. |
-| `static ProjectCapability JavaScript { get; }` | Project contains and handles JavaScript source files. OpenDevelop does not report it. |
-| `static ProjectCapability JavaScriptProject { get; }` | Indicates that the project supports JavaScript development. This capability also means that the project can manage JavaScript related project items. OpenDevelop does not report it. |
-| `static ProjectCapability JavaScriptUAPProject { get; }` | The JavaScript project targets the Universal Windows Platform of Windows 10. OpenDevelop does not report it. |
-| `static ProjectCapability JavaScriptWJProject { get; }` | The JavaScript project targets Windows 8.1 desktop platform. OpenDevelop does not report it. |
-| `static ProjectCapability JavaScriptWindowsAppContainerProject { get; }` | Indicates that the project is both "JavaScript" and "WindowsAppContainer", so all JavaScript projects that emit \*.AppX bundles will declare this capability. OpenDevelop does not report it. |
-| `static ProjectCapability JavaScriptWindowsPhoneProject { get; }` | The JavaScript project targets Windows Phone 8.1 platform. OpenDevelop does not report it. |
-| `static ProjectCapability LSJavaScript_v45 { get; }` | Indicates a project that represents a LightSwitch JavaScript V4.5 project. OpenDevelop does not report it. |
-| `static ProjectCapability LaunchProfiles { get; }` | Indicates that the project supports multiple profiles for debugging. OpenDevelop does not report it. |
+| `static ProjectCapability FolderPublish { get; }` | Indicates a project that is capable of publishing the deployment artifacts to a folder. |
+| `static ProjectCapability JavaScript { get; }` | Project contains and handles JavaScript source files. |
+| `static ProjectCapability LaunchProfiles { get; }` | Indicates that the project supports multiple profiles for debugging. |
 | `static ProjectCapability Managed { get; }` | A .NET project (C#, Visual Basic or F#). |
 | `static ProjectCapability Maui { get; }` | A .NET MAUI project: it sets `UseMaui`. |
-| `static ProjectCapability MultiTarget { get; }` | Indicates that items in this project may be applied to multiple platforms. OpenDevelop does not report it. |
+| `static ProjectCapability MultiTarget { get; }` | Indicates that items in this project may be applied to multiple platforms. |
 | `string Name { get; }` | The capability's name, as the IDE reports it. |
-| `static ProjectCapability NoGeneralDependentFileIcon { get; }` | Indicates that dependent files should have their own corresponding icons instead of generic one. OpenDevelop does not report it. |
-| `static ProjectCapability OpenProjectFile { get; }` | Indicates that the project is capable of handling the project file being edited live in an IDE while the project is already loaded. OpenDevelop does not report it. |
-| `static ProjectCapability PackageReferences { get; }` | Indicates that the project supports package references. For eg: C# projects use PackageReference items for NuGet package references. OpenDevelop does not report it. |
-| `static ProjectCapability PerPlatformCompilation { get; }` | (aka. #ifdef capability) Indicates that items in this project are compiled individually for every target platform. OpenDevelop does not report it. |
-| `static ProjectCapability ProjectReferences { get; }` | Indicates that the project supports project references. OpenDevelop does not report it. |
-| `static ProjectCapability ReferenceManagerAssemblies { get; }` | Indicates that the project will show the Assemblies tab in the Reference manager dialog in Visual Studio. OpenDevelop does not report it. |
-| `static ProjectCapability ReferenceManagerBrowse { get; }` | Indicates that the project will show the Browse button in the Reference manager dialog in Visual Studio. OpenDevelop does not report it. |
-| `static ProjectCapability ReferenceManagerCOM { get; }` | Indicates that the project will show the COM tab in the Reference manager dialog in Visual Studio. OpenDevelop does not report it. |
-| `static ProjectCapability ReferenceManagerProjects { get; }` | Indicates that the project will show the Projects tab in the Reference manager dialog in Visual Studio. OpenDevelop does not report it. |
-| `static ProjectCapability ReferenceManagerSharedProjects { get; }` | Indicates that the project will show the Shared Projects tab in the Reference manager dialog in Visual Studio. OpenDevelop does not report it. |
-| `static ProjectCapability ReferenceManagerWinRT { get; }` | Indicates that the project will show the WinRT tab in the Reference manager dialog in Visual Studio. OpenDevelop does not report it. |
-| `static ProjectCapability SDKReferences { get; }` | Indicates that the project supports SDK references. OpenDevelop does not report it. |
-| `static ProjectCapability SharedProjectReferences { get; }` | Indicates that the project supports references to Shared Projects. OpenDevelop does not report it. |
+| `static ProjectCapability OpenProjectFile { get; }` | Indicates that the project is capable of handling the project file being edited live in an IDE while the project is already loaded. |
+| `static ProjectCapability PackageReferences { get; }` | Indicates that the project supports package references. For eg: C# projects use PackageReference items for NuGet package references. |
+| `static ProjectCapability ProjectReferences { get; }` | Indicates that the project supports project references. |
+| `static ProjectCapability ReferenceManagerBrowse { get; }` | Indicates that the project will show the Browse button in the Reference manager dialog in Visual Studio. |
+| `static ProjectCapability ReferenceManagerProjects { get; }` | Indicates that the project will show the Projects tab in the Reference manager dialog in Visual Studio. |
+| `static ProjectCapability SDKReferences { get; }` | Indicates that the project supports SDK references. |
+| `static ProjectCapability SharedProjectReferences { get; }` | Indicates that the project supports references to Shared Projects. |
 | `static ProjectCapability TestContainer { get; }` | A test project: it references `Microsoft.NET.Test.Sdk` or uses the MSTest SDK. |
-| `static ProjectCapability TypeScript { get; }` | Indicates that the TypeScript build targets are imported into the project and the project is capable of compiling TypeScript source files into JavaScript. OpenDevelop does not report it. |
-| `static ProjectCapability UseFileGlobs { get; }` | Indicates that the project file can include files using MSBuild file globbing patterns. OpenDevelop does not report it. |
-| `static ProjectCapability UserSourceItems { get; }` | Indicates that the user is allowed to add arbitrary files to their project. OpenDevelop does not report it. |
+| `static ProjectCapability TypeScript { get; }` | Indicates that the TypeScript build targets are imported into the project and the project is capable of compiling TypeScript source files into JavaScript. |
+| `static ProjectCapability UseFileGlobs { get; }` | Indicates that the project file can include files using MSBuild file globbing patterns. |
+| `static ProjectCapability UserSourceItems { get; }` | Indicates that the user is allowed to add arbitrary files to their project. |
 | `static ProjectCapability VB { get; }` | A Visual Basic project. |
-| `static ProjectCapability VisualC { get; }` | Project may contain or compile C++ source files. OpenDevelop does not report it. |
+| `static ProjectCapability VisualC { get; }` | Project may contain or compile C++ source files. |
 | `static ProjectCapability WPF { get; }` | A WPF project: it sets `UseWPF`. |
-| `static ProjectCapability WinRTReferences { get; }` | Indicates that the project references WinRT libraries. OpenDevelop does not report it. |
 | `static ProjectCapability WindowsForms { get; }` | A Windows Forms project: it sets `UseWindowsForms`. |
 | `static ProjectCapability Custom(string name)` | A capability by name (VS's Custom), for one the list above does not name. |
-| `static bool Satisfies(string expression, IReadOnlyList<string> capabilities)` | Whether `capabilities` satisfy `expression`, a capability expression as `ActivationConstraint.ActiveProjectCapability` takes (`CSharp & !TestContainer`). |
 
 ## SettingsExtensibilityExtensions
 

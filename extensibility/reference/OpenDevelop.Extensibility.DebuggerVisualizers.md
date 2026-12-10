@@ -46,7 +46,6 @@ Describes a `DebuggerVisualizerProvider`; read at build time from an uninitializ
 | `VisualizerTargetType[] Targets { get; }` | The targets: one per target type, each with the visualizer's display name unless given by the targets constructor. |
 | `string VisualizerDisplayName { get; }` |  |
 | `VisualizerObjectSourceType? VisualizerObjectSourceType { get; init; }` | The object source that runs in the program being debugged and sends the visualizer its data (VS's VisualizerObjectSourceType); null when the visualizer works from the value's text alone. |
-| `static bool Matches(IEnumerable<string> targetTypes, string typeName)` | True when `typeName`, as the debugger reports it, is one of `targetTypes`. |
 
 ## VisualizerObjectSourceClient
 
@@ -147,4 +146,3 @@ A type a visualizer applies to, with the visualizer's display name for it (VS's 
 | `VisualizerTargetType(string visualizerDisplayName, Type targetType)` |  |
 | `string TargetType { get; }` | The type name as the debugger reports it; a generic type is named without its arguments. |
 | `string VisualizerDisplayName { get; }` |  |
-| `static string NameOf(Type type)` | `type`'s name as the debugger reports it: its full name with nested types joined by '.', and a generic type without its arity or arguments (`System.Collections.Generic.List`), which matches every instance. |

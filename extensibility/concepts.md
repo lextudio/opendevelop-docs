@@ -98,4 +98,25 @@ protected override void InitializeServices(IServiceCollection serviceCollection)
 The API has a version of its own, the *contract version*, which is independent of the OpenDevelop version. A new minor
 version only adds to the API. A new major version may remove or change parts of it. An extension runs on every OpenDevelop
 with the same major version and at least the minor version it was built with. Otherwise OpenDevelop disables it and tells
-the user why.
+the user why. So build against the oldest OpenDevelop that you want to support.
+
+This promise does not cover:
+
+- the [experimental API](#experimental-api) below
+- the IDE's own classes, such as the one that a `HostContribution` names. They are for extensions with
+  `RequiresInProcessHosting`, and may change in every OpenDevelop version.
+- names that you write as text: the paths of `CommandPlacement.AtPath`, and image resources such as `Icons.16x16.FindIcon`.
+  Use `CommandPlacement.KnownPlacements` and `ImageMoniker.KnownValues` where you can.
+
+### Experimental API
+
+Some types are public only because the IDE consists of several assemblies. The compiler reports an error when you use them,
+and the [API reference](reference/README.md) leaves them out:
+
+| Error | What it marks |
+|---|---|
+| `ODEXT001` | `OpenDevelop.Extensibility.Designers`, which adds visual designers. Only OpenDevelop's own designers use it, because its shape still changes. |
+| `ODEXT002` | `OpenDevelop.Extensibility.Hosting` and a few other members, which the IDE itself implements and calls. Extensions do not need them. |
+
+They may change or disappear in every version, including minor ones. If you want to ship a designer, please
+[open an issue](https://github.com/lextudio/OpenDevelop/issues) and tell us what you need.

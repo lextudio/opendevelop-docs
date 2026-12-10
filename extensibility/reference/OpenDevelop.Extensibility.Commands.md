@@ -144,9 +144,8 @@ A place in the IDE's menus or toolbars where a command appears.
 
 | Member | Summary |
 |---|---|
-| `const string OwnedContextMenusPath` | Where the IDE keeps the menus of `CommandPlacement.ContextMenu`. |
 | `string AddInTreePath { get; }` | The AddInTree path this placement stands for. |
-| `string? DropDownIcon { get; }` | For a `CommandPlacement.ToolBarDropDown`: the button's icon; null for a `CommandPlacement.Submenu`. |
+| `ImageMoniker? DropDownIcon { get; }` | For a `CommandPlacement.ToolBarDropDown`: the button's icon; null for a `CommandPlacement.Submenu`. |
 | `bool HasInsertPosition { get; }` | Whether `CommandPlacement.WithInsertPosition` gave this placement its own insert position. |
 | `string? InsertAfter { get; }` | Set by `CommandPlacement.WithInsertPosition`: the id of the item an item placed here comes after. |
 | `string? InsertBefore { get; }` | Set by `CommandPlacement.WithInsertPosition`: the id of the item an item placed here comes before. |
@@ -167,7 +166,7 @@ A place in the IDE's menus or toolbars where a command appears.
 | `static CommandPlacement PadToolBar(string padId, ToolbarPlacement placement)` | The toolbar an extension tool window shows on one edge (`ToolWindowToolbar.Placement`): `/SharpDevelop/Pads/{padId}/ToolBar` for the top edge, else `.../LeftToolBar`, `.../RightToolBar` or `.../BottomToolBar`. |
 | `static CommandPlacement Submenu(CommandPlacement parent, string id, string displayName, string? insertBefore = null, string? insertAfter = null, ActivationConstraint? visibleWhen = null, int order = 0, bool separatorBefore = false)` | A submenu of `parent`, created by the first command placed in it: every command placed in a submenu with the same `id` shares it. The submenu is labelled with the `displayName` of its first placement. |
 | `static CommandPlacement ToolBar(string id)` | A toolbar of the main window, created by the first command placed on it when the IDE does not have one with that `id` (such as `Search`); the IDE's own are `KnownPlacements.StandardToolBar` and others. |
-| `static CommandPlacement ToolBarDropDown(CommandPlacement toolBar, string id, string toolTip, string icon, int order = 0, bool separatorBefore = false)` | A drop-down button on `toolBar`, created by the first item placed in it: a menu whose items show when the button is clicked. |
+| `static CommandPlacement ToolBarDropDown(CommandPlacement toolBar, string id, string toolTip, ImageMoniker icon, int order = 0, bool separatorBefore = false)` | A drop-down button on `toolBar`, created by the first item placed in it: a menu whose items show when the button is clicked. |
 | `CommandPlacement WithInsertPosition(string? insertBefore = null, string? insertAfter = null)` | This placement, with where an item placed in it goes among the items already there: before the item with id `insertBefore`, after the item with id `insertAfter`, or between the two. It holds in this placement only, a toolbar as well as a menu, and replaces the command's `CommandConfiguration.InsertBefore` and `CommandConfiguration.InsertAfter` there. The ids are the IDE's item ids, or another extension's command type names (an extension command's id is its full type name). |
 | `CommandPlacement WithPriority(ushort priority)` | This placement, with where an item placed in it comes among the extension's own items there: lower first, as VS's `WithPriority`. It replaces the command's `CommandConfiguration.Order` in this placement only. |
 | `CommandPlacement WithVisibleWhen(ActivationConstraint visibleWhen)` | This placement, shown only while `visibleWhen` holds, beside the command's own `CommandConfiguration.VisibleWhen`: a command can be hidden on a toolbar and only disabled in a menu. |
@@ -241,12 +240,11 @@ A command added at run time to a `DynamicCommandAnchor`, as VS's DynamicCommand:
 | `override CommandConfiguration CommandConfiguration { get; }` |  |
 | `string DisplayName { get; }` |  |
 | `CommandFlags Flags { get; }` |  |
-| `string? IconName { get; }` |  |
+| `string? IconName { get; }` | The name of `DynamicCommandMetadata.Icon` (VS's IconName); null for none. |
 | `string Id { get; }` |  |
 | `bool IsChecked { get; set; }` | Whether the command is checked; shown when its `DynamicCommand.Flags` include `CommandFlags.CanToggle`. |
 | `UInt32 RelativeDisplayOrder { get; }` |  |
 | `string? TooltipText { get; }` |  |
-| `static string DynamicStateKey(string anchorType, string id)` | The key a dynamic command's states are kept under in the IDE: the anchor's type full name, '/', the id. |
 | `override Task ExecuteCommandAsync(IClientContext context, CancellationToken cancellationToken)` |  |
 
 ## DynamicCommandAnchor
@@ -294,7 +292,7 @@ What a `DynamicCommand` shows, as VS's command metadata.
 | `DynamicCommandMetadata(string id, string displayName)` |  |
 | `string DisplayName { get; }` |  |
 | `CommandFlags Flags { get; init; }` | `CommandFlags.CanToggle` shows the command as a check box (see `DynamicCommand.IsChecked`). |
-| `string? IconName { get; init; }` | The name of an IDE image resource, for example `Icons.16x16.Find`. |
+| `ImageMoniker? Icon { get; init; }` | The image: one of `KnownValues`, or an IDE image resource by name, for example `Icons.16x16.Find`. |
 | `string Id { get; }` |  |
 | `UInt32 RelativeDisplayOrder { get; init; }` | Where the command comes among its anchor's commands: lower first, then in the order they were added. |
 | `string? TooltipText { get; init; }` |  |
@@ -312,7 +310,7 @@ An item that runs a callback.
 | `DynamicMenuCommand(string displayName, Func<IClientContext, CancellationToken, Task> callback)` |  |
 | `Func<IClientContext, CancellationToken, Task> Callback { get; }` |  |
 | `string DisplayName { get; }` |  |
-| `string? IconName { get; init; }` | The name of an IDE image resource, for example `Icons.16x16.Find`. |
+| `ImageMoniker? Icon { get; init; }` | The image: one of `KnownValues`, or an IDE image resource by name, for example `Icons.16x16.Find`. |
 | `bool IsChecked { get; init; }` |  |
 | `bool IsEnabled { get; init; }` |  |
 | `string? ShortcutText { get; init; }` | The shortcut shown beside the text, for an item whose key is bound elsewhere; it binds nothing itself. |
@@ -364,7 +362,7 @@ An item that opens a submenu.
 |---|---|
 | `DynamicSubmenu(string displayName, IEnumerable<DynamicMenuItem> items)` |  |
 | `string DisplayName { get; }` |  |
-| `string? IconName { get; init; }` | The name of an IDE image resource, for example `Icons.16x16.Find`. |
+| `ImageMoniker? Icon { get; init; }` | The image: one of `KnownValues`, or an IDE image resource by name, for example `Icons.16x16.Find`. |
 | `IReadOnlyList<DynamicMenuItem> Items { get; }` |  |
 | `string? TooltipText { get; init; }` |  |
 

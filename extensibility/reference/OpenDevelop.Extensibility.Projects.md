@@ -27,7 +27,7 @@ A programming language's projects ([Contribution] on a static property): the pro
 | `string Id { get; }` |  |
 | `IReadOnlyList<ProjectOptionsTab> OptionsTabs { get; init; }` | The tabs of Project Options for the language's projects, in order, before the tabs every managed project has. |
 | `string ProjectFileExtension { get; }` |  |
-| `string? ProjectIcon { get; init; }` | The image resource the Projects pad shows for the language's projects, such as `C#.ProjectIcon`. |
+| `ImageMoniker? ProjectIcon { get; init; }` | The image resource the Projects pad shows for the language's projects, such as `C#.ProjectIcon`. |
 | `Guid ProjectTypeGuid { get; }` |  |
 | `IReadOnlyList<string> SourceExtensions { get; }` |  |
 | `IReadOnlyList<TemplateSubcategory> TemplateSubcategories { get; init; }` | The order of subcategories of the language's category in the New File and New Project dialogs (the `subcategory` templates name); the others follow, by name. |

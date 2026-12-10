@@ -50,7 +50,7 @@ How a `CustomTool` is named in a project item's `Generator` metadata and which f
 |---|---|
 | `CustomToolConfiguration(string name, params string[] extensions)` |  |
 | `bool DefaultForNewFiles { get; init; }` | When set, a file with one of `CustomToolConfiguration.Extensions` that the New File dialog adds to a project gets this tool as its `Generator` (as Visual Studio's item templates set it). Needs `CustomToolConfiguration.Extensions`. |
-| `string[] Extensions { get; }` |  |
+| `IReadOnlyList<string> Extensions { get; }` |  |
 | `string Name { get; }` |  |
 
 ## CustomToolInput
@@ -86,7 +86,6 @@ What a custom tool generated. The IDE writes it beside the input as `input name 
 | `CustomToolOutput(string FileNameSuffix, string Text)` | What a custom tool generated. The IDE writes it beside the input as `input name + FileNameSuffix`, adds it to the project as a dependent, auto-generated item and records it as the item's `LastGenOutput`. |
 | `string FileNameSuffix { get; init; }` | Appended to the input's name without its extension, such as `.Designer.cs`. |
 | `string Text { get; init; }` | The generated text, written as UTF-8. |
-| `void Validate()` | Throws when the output cannot be written beside its input. |
 
 ## IProjectSnapshot
 
@@ -118,6 +117,7 @@ Receives solution events. Implement the members you need; the others do nothing.
 |---|---|
 | `Task ClosedAsync(SolutionEventArgs e, CancellationToken cancellationToken)` |  |
 | `Task OpenedAsync(SolutionEventArgs e, CancellationToken cancellationToken)` |  |
+| `Task OpeningAsync(SolutionEventArgs e, CancellationToken cancellationToken)` | The IDE starts loading a solution, or was loading one when the listener subscribed. `ISolutionEventsListener.OpenedAsync` follows unless the load fails or is cancelled. A solution the IDE opens without a background load, such as the one it makes for a project file, is only reported when it is open. |
 | `Task ProjectAddedAsync(SolutionEventArgs e, CancellationToken cancellationToken)` |  |
 | `Task ProjectRemovedAsync(SolutionEventArgs e, CancellationToken cancellationToken)` |  |
 
@@ -199,16 +199,14 @@ An immutable copy of one project.
 
 | Member | Summary |
 |---|---|
-| `ProjectSnapshot(string name, string filePath, string language, string assemblyName, IReadOnlyList<ProjectFileSnapshot> files)` |  |
+| `ProjectSnapshot(string name, string path, string language, string assemblyName, IReadOnlyList<ProjectFileSnapshot> files)` |  |
 | `string AssemblyName { get; }` |  |
 | `IReadOnlyList<string> Capabilities { get; init; }` | Its capabilities (`ProjectCapability`), as `ActiveProjectCapability` tests them. |
-| `string FilePath { get; }` |  |
 | `IReadOnlyList<ProjectFileSnapshot> Files { get; }` | The project's file items (Compile, None, Content, ...). |
-| `Guid Guid { get; }` | The project's GUID (VS's IProjectSnapshot.Guid). |
+| `Guid Guid { get; init; }` | The project's GUID in the solution; empty when the IDE does not know it. |
 | `string Language { get; }` | The project's language, such as "C#"; empty when unknown. |
 | `string Name { get; }` |  |
-| `string Path { get; }` | The project file's full path (VS's IProjectSnapshot.Path). |
-| `Guid ProjectGuid { get; init; }` | The project's GUID in the solution; empty when the IDE does not know it. |
+| `string Path { get; }` | The project file's full path. |
 | `IReadOnlyList<string> ProjectReferences { get; init; }` | The full paths of the projects it references. |
 | `IReadOnlyList<string> TargetFrameworks { get; init; }` | The target frameworks it builds for, such as `net11.0`; empty when it declares none. |
 
@@ -241,6 +239,7 @@ The kinds of solution event a listener receives.
 | `Closed` |  |
 | `ProjectAdded` |  |
 | `ProjectRemoved` |  |
+| `Opening` | The IDE starts loading a solution in the background; `SolutionEventKind.Opened` follows unless the load fails or is cancelled. |
 
 ## SolutionSnapshot
 
@@ -252,9 +251,8 @@ An immutable copy of the open solution: its file and its projects.
 
 | Member | Summary |
 |---|---|
-| `SolutionSnapshot(string filePath, IReadOnlyList<ProjectSnapshot> projects)` |  |
-| `string FilePath { get; }` |  |
-| `string Path { get; }` | The solution file's full path (VS's ISolutionSnapshot.Path). |
+| `SolutionSnapshot(string path, IReadOnlyList<ProjectSnapshot> projects)` |  |
+| `string Path { get; }` | The solution file's full path. |
 | `IReadOnlyList<ProjectSnapshot> Projects { get; }` |  |
 
 ## WorkspaceCapability
