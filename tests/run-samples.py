@@ -1,82 +1,25 @@
 #!/usr/bin/env python3
-"""Runs each built sample in its own OpenDevelop and checks what it does. Build samples/Samples.slnx first.
+"""Runs each built sample in its own OpenDevelop and checks what it does. Build extensibility/samples/Samples.slnx first.
 
   tests/run-samples.py [HelloCommand|InsertGuid|WordCount ...]
 
-OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location. Each run has its own
-configuration folder, so the user's settings are neither read nor changed.
+OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location.
 """
-import json, os, pathlib, re, shutil, socket, subprocess, sys, tempfile, time, urllib.request
+import pathlib, re, sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-APP = os.environ.get("OPENDEVELOP_APP_PATH", "/Applications/OpenDevelop.app/Contents/MacOS/OpenDevelop")
+import ide as driver
+
+SAMPLES = pathlib.Path(__file__).resolve().parent.parent / "extensibility" / "samples"
 MENU = "/SharpDevelop/Workbench/MainMenu/"
 GUID = re.compile(r"[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}")
 
 
-class Ide:
-    """One OpenDevelop with one sample loaded, driven through its DevFlow agent."""
-
-    def __init__(self, sample):
-        self.work = pathlib.Path(tempfile.mkdtemp(prefix="od-sample-"))
-        addin = self.work / "addin"
-        shutil.copytree(ROOT / "samples" / sample / "bin" / "Debug", addin)
-        (self.work / "config").mkdir()
-        with socket.socket() as s:
-            s.bind(("127.0.0.1", 0))
-            self.port = s.getsockname()[1]
-        self.log = open(self.work / "ide.log", "w+")
-        environment = dict(os.environ, DEVFLOW_AGENT_PORT=str(self.port), OD_TEST_MODE="1", LANG="en_US.UTF-8", LC_ALL="en_US.UTF-8")
-        self.process = subprocess.Popen([APP, f"-configdir:{self.work / 'config'}", f"-addindir:{addin}"],
-                                        env=environment, stdout=self.log, stderr=subprocess.STDOUT, start_new_session=True)
-
-    def __enter__(self):
-        try:
-            self.until(lambda: self.invoke("od.active-view") is not None, 180)
-        except BaseException:
-            self.close()
-            raise
-        return self
-
-    def __exit__(self, *_):
-        self.close()
-
-    def close(self):
-        if self.process.poll() is None:
-            os.killpg(self.process.pid, 9)
-            self.process.wait()
-        self.log.close()
-        shutil.rmtree(self.work, ignore_errors=True)
-
-    def invoke(self, action, *args):
-        request = urllib.request.Request(f"http://localhost:{self.port}/api/v1/invoke/actions/{action}",
-                                         json.dumps({"args": args}).encode(), {"Content-Type": "application/json"})
-        with urllib.request.urlopen(request, timeout=60) as response:
-            return json.loads(json.load(response)["returnValue"])
-
-    def until(self, check, seconds=30):
-        deadline, last = time.time() + seconds, None
-        while time.time() < deadline:
-            if self.process.poll() is not None:
-                raise RuntimeError(f"OpenDevelop exited with code {self.process.returncode}")
-            try:
-                last = check()
-                if last:
-                    return last
-            except (OSError, KeyError, TypeError) as error:
-                last = error
-            time.sleep(0.5)
-        raise TimeoutError(f"not reached in {seconds} s; last: {last}")
-
-    def open_text(self, text):
-        path = self.work / "sample.txt"
-        path.write_text(text)
-        assert self.invoke("od.open-file", str(path))["opened"]
-        return path
+def run(sample):
+    return driver.Ide(SAMPLES / sample / "bin" / "Debug")
 
 
 def hello_command():
-    with Ide("HelloCommand") as ide:
+    with run("HelloCommand") as ide:
         path = ide.open_text("text")
         ide.invoke("od.test.suppressed-dialogs", True)
         ide.invoke("od.menu.invoke-path", MENU + "Tools", "HelloCommand.SayHelloCommand")
@@ -85,7 +28,7 @@ def hello_command():
 
 
 def insert_guid():
-    with Ide("InsertGuid") as ide:
+    with run("InsertGuid") as ide:
         path = ide.open_text("text")
         ide.invoke("od.menu.invoke-path", MENU + "Edit", "InsertGuid.InsertGuidCommand")
         # Saving is repeated because the command may still be running.
@@ -94,7 +37,7 @@ def insert_guid():
 
 
 def word_count():
-    with Ide("WordCount") as ide:
+    with run("WordCount") as ide:
         ide.open_text("one two\nthree")
         window = "WordCount.WordCountToolWindow"
         summary = lambda: ide.invoke("od.extension-tool-window.read", window, "SummaryText")["text"]

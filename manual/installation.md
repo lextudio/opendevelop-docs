@@ -1,0 +1,43 @@
+# Installing OpenDevelop
+
+## What you need
+
+- Windows on x64 or ARM64, macOS on Apple silicon, or Linux on x64 or ARM64. The Linux builds need glibc 2.43 or newer, as in
+  Ubuntu 26.04.
+- The [.NET 11 runtime](https://dotnet.microsoft.com/download/dotnet/11.0), which runs OpenDevelop itself.
+- A .NET SDK, which builds your projects. The SDK installer includes the matching runtime, so the .NET 11 SDK covers both.
+  New projects target .NET 10 unless you choose otherwise; install the .NET 10 SDK as well if you want to work on those.
+
+## Download and start
+
+Download the file for your system from the [releases page](https://github.com/lextudio/OpenDevelop/releases), and read the
+known issues in the release notes.
+
+**Windows.** Extract `OpenDevelop-win.7z`. Windows 11 opens `.7z` files itself; older versions need 7-Zip. Run
+`OpenDevelop.exe`, or `OpenDevelopARM64.exe` on an ARM64 machine.
+
+**macOS.** Open `OpenDevelop-macos.dmg` and copy OpenDevelop to the Applications folder. If macOS refuses to open it, remove
+the quarantine mark and start it again:
+
+```bash
+xattr -d com.apple.quarantine /Applications/OpenDevelop.app
+```
+
+**Linux.** Extract `OpenDevelop-linux-x64.tar.xz` or `OpenDevelop-linux-arm64.tar.xz` and run the `OpenDevelop` file inside.
+If it does not start, see [Launching OpenDevelop on Linux](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md) for
+the libraries it needs.
+
+## Choose the .NET SDK
+
+OpenDevelop compiles, debugs and tests your projects with the SDK selected in **Tools > Options > General > .NET SDK**. The
+default is the SDK that is installed for the whole system.
+
+The page lists the SDKs that OpenDevelop finds, up to .NET SDK 11. To use another one, such as a newer SDK or one that you
+extracted to a folder, choose **Add Custom Path...**.
+
+## Updates
+
+**Help > Check for Updates** looks for a newer release. To update, download the new version and replace the old one. Your
+settings are kept in a folder of your user account, not in the program folder.
+
+Next: [Your first project](first-project.md).

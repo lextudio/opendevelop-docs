@@ -1,0 +1,50 @@
+# Building
+
+## Build commands
+
+| To do this | Command | Shortcut |
+|---|---|---|
+| Compile what changed | **Build > Build Solution** | F8 |
+| Compile everything again | **Build > Rebuild Solution** | Alt+F8 |
+| Delete the build output | **Build > Clean Solution** | |
+| Stop a running build | **Build > Abort build** | |
+
+When a project is selected, the **Build** menu also has commands for that project alone: F9 builds it and Alt+F9 rebuilds it.
+
+The build uses MSBuild from the .NET SDK that is selected in **Tools > Options > General > .NET SDK**. If a project targets a
+version of .NET that this SDK does not support, select another one.
+
+## Configurations
+
+A solution normally has a Debug configuration, which is best for finding mistakes, and a Release configuration, which is
+optimized. Choose one in **Build > Set configuration**, and the platform in **Build > Set platform**. To add or change them,
+choose **Build > Edit configurations/platforms**.
+
+## Errors and output
+
+The **Errors** pad lists errors, warnings and messages. Double-click an entry to go to the code. The **Output** pad has the
+full text of the build; choose the **Build** category if it shows something else. If a pad is not visible, open it with
+**View > Errors** or **View > Output**.
+
+## Packages
+
+**Project > Manage Packages** finds, installs, updates and removes NuGet packages. It also shows which packages are
+deprecated or have known vulnerabilities. **Project > Restore Packages** downloads the packages that the project already
+refers to; a build does this too when it is needed.
+
+Where packages come from is set in **Tools > Options > Package Management > Package Sources**.
+
+## Build options
+
+**Tools > Options > General > Projects and Solutions** sets
+
+- how many projects are built at the same time;
+- how much detail the build writes to the **Output** pad;
+- what is built before a program starts;
+- whether a build stops after the first project that fails.
+
+The options of a single project are in **Project > Project Options**.
+
+## If a build does not start
+
+A solution in Restricted Mode cannot be built. Choose **Tools > Workspace Trust** if you want to trust its folder.

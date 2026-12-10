@@ -3,7 +3,7 @@
 Your extension runs in another process, so it cannot create controls in the IDE. Instead it supplies two things: the XAML and
 a data context. OpenDevelop renders the XAML and keeps the bindings up to date across the processes.
 
-The complete code for this guide is in the [WordCount](../samples/WordCount) sample.
+The complete code for this guide is in the [WordCount](samples/WordCount) sample.
 
 ## The tool window
 

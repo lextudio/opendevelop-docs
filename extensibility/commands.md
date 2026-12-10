@@ -17,7 +17,7 @@ public sealed class InsertGuidCommand : Command
 }
 ```
 
-The complete code is in the [InsertGuid](../samples/InsertGuid) sample.
+The complete code is in the [InsertGuid](samples/InsertGuid) sample.
 
 ## Where a command appears
 
@@ -41,7 +41,7 @@ placements.
 
 A `CommandShortcut` is one key with modifiers, or two in sequence for a chord such as `Ctrl+K, Ctrl+C`. Keys have the names
 of WPF's `Key` enumeration: `G`, `F8`, `D1`, `OemPlus`. Shortcuts are only defaults. Users change them under
-**Tools > Options > Keyboard Shortcuts**.
+**Tools > Options > General > Keyboard**.
 
 ## When it is available
 

@@ -1,23 +1,47 @@
 # Contributing
 
-Thanks for helping to improve the OpenDevelop extensibility documentation and samples.
+Thanks for helping to improve the OpenDevelop documentation.
 
 - **Wrong, unclear or missing documentation:** open an issue or a pull request here.
-- **Bugs in the API, or features it lacks:** report them in
+- **Bugs in OpenDevelop or its API, or features they lack:** report them in
   [lextudio/OpenDevelop](https://github.com/lextudio/OpenDevelop/issues/new/choose), where the code is.
 - **Your own extension:** this repository is not the place to publish it. See
-  [Packaging and publishing](docs/publishing.md).
+  [Packaging and publishing](extensibility/publishing.md).
 
-## Guides
+## Writing
 
-The guides are the Markdown files in `docs/`. Write short sentences in plain English, and explain one task at a time. Take code
-from a sample, or compile it yourself first.
+Write short sentences in plain English, and explain one task at a time.
 
 Write in your own words. Do not copy or adapt text from Microsoft Learn: its terms do not allow that. Links to it are fine.
+The same holds for old SharpDevelop documentation, which describes a different program by now.
+
+## User manual
+
+The manual is in `manual/`. It describes what a user sees and does, not how OpenDevelop works inside. Follow every step in
+the IDE before you describe it, and use the names the IDE shows. Write a menu command in bold, with ` > ` between the levels:
+`**Build > Build Solution**`. The check below finds these and looks them up in a running OpenDevelop. It also follows the
+first-project and debugging pages:
+
+```bash
+python3 tests/check-manual.py
+```
+
+Add a screenshot only where words are not enough: it has to be replaced whenever the window changes.
+
+## History
+
+The history is in `history/`. Give a source for every fact: a commit, a release, or a public page. Write down what happened,
+and leave out guesses about why. If you were part of it, your own account is welcome; say in the pull request that it is
+yours.
+
+## Extensibility guides
+
+The guides are the Markdown files in `extensibility/`. Take code from a sample, or compile it yourself first.
 
 ## API reference
 
-Do not edit `docs/reference/`. It is generated from the comments in the OpenDevelop source code, so a correction belongs in
+Do not edit `extensibility/reference/`. It is generated from the comments in the OpenDevelop source code, so a correction
+belongs in
 [OpenDevelop](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Extensibility/OpenDevelop.Extensibility). To
 generate it again from a checkout beside this one:
 
@@ -27,17 +51,18 @@ tools/generate-reference.sh ../OpenDevelop
 
 ## Samples
 
-A sample shows one thing, is as small as possible, and builds without warnings. Add it to `samples/Samples.slnx`, to the table
-in `README.md`, and to `tests/run-samples.py`. Then build and run the samples:
+A sample shows one thing, is as small as possible, and builds without warnings. Add it to
+`extensibility/samples/Samples.slnx`, to the table in `extensibility/README.md`, and to `tests/run-samples.py`. Then build
+and run the samples:
 
 ```bash
-dotnet build samples/Samples.slnx
+dotnet build extensibility/samples/Samples.slnx
 python3 tests/run-samples.py
 ```
 
 A sample may be based on code from another project if its license permits that, such as the MIT-licensed
-[microsoft/VSExtensibility](https://github.com/microsoft/VSExtensibility). Keep the copyright notice and the license text with
-the sample, and say so in the pull request.
+[microsoft/VSExtensibility](https://github.com/microsoft/VSExtensibility). Keep the copyright notice and the license text
+with the sample, and say so in the pull request.
 
 ## License
 

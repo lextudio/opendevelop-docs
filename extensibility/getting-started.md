@@ -21,8 +21,8 @@ In OpenDevelop, choose **File > New > Solution** and pick the **OpenDevelop Exte
 | `ExtensionEntryPoint.cs` | Names the extension, its version and its publisher |
 | `HelloCommand.cs` | A command in the **Tools** menu |
 
-You can also start from a copy of the [HelloCommand](../samples/HelloCommand) sample. The samples keep their shared project
-settings in [Directory.Build.props](../samples/Directory.Build.props), so copy that file too.
+You can also start from a copy of the [HelloCommand](samples/HelloCommand) sample. The samples keep their shared project
+settings in [Directory.Build.props](samples/Directory.Build.props), so copy that file too.
 
 ## Look at the command
 

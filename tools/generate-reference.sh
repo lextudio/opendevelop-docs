@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Regenerates docs/reference from the API's source code in an OpenDevelop checkout.
+# Regenerates extensibility/reference from the API's source code in an OpenDevelop checkout.
 #   tools/generate-reference.sh [OpenDevelop checkout, default ../OpenDevelop]
 # The sources are copied to artifacts/ and built there, so the checkout and its build output stay untouched.
 set -euo pipefail
@@ -27,4 +27,4 @@ cat > "$work/OpenDevelop.Extensibility.csproj" <<'XML'
 </Project>
 XML
 "$dotnet" build "$work/OpenDevelop.Extensibility.csproj" -v q --nologo
-"$dotnet" run --project "$here/tools/ApiReference" -- "$work/out/OpenDevelop.Extensibility.dll" "$here/docs/reference"
+"$dotnet" run --project "$here/tools/ApiReference" -- "$work/out/OpenDevelop.Extensibility.dll" "$here/extensibility/reference"

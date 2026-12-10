@@ -1,0 +1,32 @@
+# OpenDevelop user manual
+
+This manual is for people who use OpenDevelop to write programs. It describes version 6.0.0 on Windows, macOS and Linux.
+
+## Start here
+
+1. [Installing OpenDevelop](installation.md): download it, start it and choose a .NET SDK.
+2. [Your first project](first-project.md): create, build and run a console app.
+
+## Everyday work
+
+- [Editing code](editor.md): completion, navigation, search, refactoring and formatting.
+- [Building](building.md): build commands, configurations, errors and packages.
+- [Debugging](debugging.md): breakpoints, stepping, variables and launch profiles.
+
+## Setting up the IDE
+
+- [Fonts, colors and themes](appearance.md)
+- [HTML IntelliSense](html-intellisense.md): install the language server for HTML files.
+
+## Not covered yet
+
+Unit testing, the visual designers, Git, the terminal and the AddIn Manager have no page yet. If you want to write one, see
+[CONTRIBUTING.md](../CONTRIBUTING.md).
+
+## Conventions
+
+**Build > Build Solution** means: open the **Build** menu and choose **Build Solution**. **Tools > Options** opens the
+options window; the names after it are the category and the page in that window.
+
+Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS
+keeps some shortcuts for itself. You can change any shortcut in **Tools > Options > General > Keyboard**.
