@@ -5,6 +5,7 @@ import { defineConfig, type DefaultTheme } from 'vitepress'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const repository = 'https://github.com/lextudio/opendevelop-docs'
+const site = 'https://opendevelop.net'
 
 // Pages that GitHub shows but the site does not. README.md is the entry page on GitHub; index.md is the one of the site.
 const excluded = ['README.md', 'CONTRIBUTING.md']
@@ -51,6 +52,13 @@ export default defineConfig({
   lang: 'en-US',
   cleanUrls: true,
   head: [['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }]],
+  sitemap: { hostname: site },
+  // www.opendevelop.net serves the same pages; this names the address that search engines should show.
+  transformHead({ pageData }) {
+    if (pageData.isNotFound) return []
+    const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
+    return [['link', { rel: 'canonical', href: `${site}/${path}` }]]
+  },
   srcExclude: [...excluded, 'artifacts/**', 'tmp/**', 'extensibility/samples/**', 'tools/**'],
   rewrites: id => id.replace(/README\.md$/, 'index.md'),
   markdown: {

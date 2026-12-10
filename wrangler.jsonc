@@ -3,6 +3,11 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "opendevelop-docs",
   "compatibility_date": "2026-12-01",
+  // Deploying creates the DNS records and certificates for these addresses.
+  "routes": [
+    { "pattern": "opendevelop.net", "custom_domain": true },
+    { "pattern": "www.opendevelop.net", "custom_domain": true }
+  ],
   "assets": {
     "directory": ".vitepress/dist",
     "not_found_handling": "404-page"

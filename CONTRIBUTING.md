@@ -66,8 +66,8 @@ with the sample, and say so in the pull request.
 
 ## Website
 
-The same files make the documentation website, with [VitePress](https://vitepress.dev). Node.js 22.12 or newer is enough to
-see it on your own machine, and it updates while you write:
+The same files make the website [opendevelop.net](https://opendevelop.net), with [VitePress](https://vitepress.dev). Node.js
+22.12 or newer is enough to see it on your own machine, and it updates while you write:
 
 ```bash
 npm install
