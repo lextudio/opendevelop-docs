@@ -1,0 +1,18 @@
+import { h } from 'vue'
+import type { Theme } from 'vitepress'
+import DefaultTheme from 'vitepress/theme'
+import CookieNotice from './CookieNotice.vue'
+import CookieSettings from './CookieSettings.vue'
+import PageLinks from './PageLinks.vue'
+
+export default {
+  extends: DefaultTheme,
+  Layout: () => h(DefaultTheme.Layout, null, {
+    'doc-after': () => h(PageLinks),
+    'layout-bottom': () => h(CookieNotice)
+  }),
+  enhanceApp({ app }) {
+    // For privacy.md.
+    app.component('CookieSettings', CookieSettings)
+  }
+} satisfies Theme
