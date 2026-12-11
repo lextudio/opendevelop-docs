@@ -3,22 +3,32 @@
 The **Unit Tests** pad finds the tests in your solution, runs them and shows which passed. It is on the left, next to the
 **Projects** pad. If it is not visible, open it from the **View** menu.
 
-## What the pad can run
+## Use Microsoft.Testing.Platform {#microsoft-testing-platform}
 
 The pad runs tests through [Microsoft.Testing.Platform](https://learn.microsoft.com/dotnet/core/testing/microsoft-testing-platform-intro),
 the test runner that is built into the test project itself. The older VSTest runner is not supported. That has a
 consequence for the project templates: the **xUnit Test Project**, **MSTest Test Project** and **NUnit Test Project**
-templates make VSTest projects, and the pad shows no tests for them.
+templates of the .NET 10 SDK make VSTest projects. The pad lists their tests from the source, but it cannot run them and
+says so, with a link to this section.
 
-Templates of newer .NET SDKs may offer the right runner as an option in the New Project window, such as an xUnit v3 choice or a
-test runner option. The .NET 10 templates have no such option for xUnit and NUnit, so edit the project file:
+### A new project
 
-- **xUnit:** reference `xunit.v3` instead of `xunit`, and set `OutputType` to `Exe` and `UseMicrosoftTestingPlatformRunner`
-  to `true` in the project file. Remove the `Microsoft.NET.Test.Sdk` and `xunit.runner.visualstudio` references.
-- **MSTest:** set `EnableMSTestRunner` to `true` and `OutputType` to `Exe`.
+Templates of newer .NET SDKs may offer the right runner as an option in the New Project window, such as an xUnit v3 choice
+or a test runner option for MSTest and NUnit. Choose it there. The .NET 10 templates have no such option for xUnit and NUnit,
+so change the project file after you create the project.
 
-After you change the project file, close the solution and open it again. The pad does not see the change until then. This is
-a known limitation of the pad.
+### An existing VSTest project
+
+Change the project file, as follows, and set `OutputType` to `Exe` in all three cases:
+
+- **xUnit:** reference `xunit.v3` instead of `xunit`, and set `UseMicrosoftTestingPlatformRunner` to `true`. Remove the
+  `Microsoft.NET.Test.Sdk` and `xunit.runner.visualstudio` references.
+- **MSTest:** set `EnableMSTestRunner` to `true`.
+- **NUnit:** set `EnableNUnitRunner` to `true`.
+
+Then build the solution. The pad picks the project up after the build.
+
+In OpenDevelop 6.0.0 and earlier, the pad does not see the change until you close the solution and open it again.
 
 ## Run tests
 
