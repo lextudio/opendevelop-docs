@@ -21,7 +21,9 @@ int broken = "text";
 
 The editor underlines it in red as you type. After a build the pad showed "2 Errors, 0 Warnings, 0 Messages" and two rows with
 the same text: line 10, "Cannot implicitly convert type 'string' to 'int' (CS0029)". Both rows were for the same line and the
-same column, so one mistake was listed twice in this test. The first try used a project that targets Windows on macOS; there the
+same column, so one mistake was listed twice in 5.9.8. The cause is that `dotnet build` prints every diagnostic again in its closing
+summary and the IDE read both lines. This is fixed in the development version after 5.9.8, where the same test listed the error
+once. The first try used a project that targets Windows on macOS; there the
 build stopped early with a NETSDK1100 warning, and I added `<EnableWindowsTargeting>true</EnableWindowsTargeting>` to the project
 to reach the compiler.
 
