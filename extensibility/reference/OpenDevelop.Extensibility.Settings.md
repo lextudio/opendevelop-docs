@@ -1105,7 +1105,7 @@ The format of a `Setting.FormattedString` (VS's SettingStringFormat). Its `Setti
 | `static SettingStringFormat IntegerPair()` | Two integers, as "x,y". |
 | `static SettingStringFormat Ipv4()` | An IPv4 address in dotted decimal form. |
 | `static SettingStringFormat MultiLine()` | Text of several lines; the options page edits it in a multi-line box. |
-| `static SettingStringFormat Path(SettingPathKind kind)` | A file or folder path; any text is accepted. |
+| `static SettingStringFormat Path(SettingPathKind kind)` | A file or folder path. The format accepts any text; the options page refuses an absolute path, when the user changes it, that does not exist. |
 | `static SettingStringFormat Secret()` | A value the options page masks. It is stored like any other setting, not encrypted. |
 | `static SettingStringFormat Time()` | A time of day, as HH:mm or HH:mm:ss. |
 | `static SettingStringFormat Uri()` | An absolute URI. |

@@ -221,6 +221,7 @@ A keyboard shortcut: one key stroke, or a chord of two (`Ctrl+K, Ctrl+C`).
 |---|---|
 | `CommandShortcut(ModifierKey modifiers, string key)` |  |
 | `CommandShortcut(ModifierKey modifiers, string key, ModifierKey secondModifiers, string secondKey)` | A chord: the first stroke, then the second. |
+| `ActivationConstraint? ActivationConstraint { get; init; }` | When the shortcut runs the command, beside the command's own `EnabledWhen`: null for always. While it does not hold, the key is free for other commands. A shortcut the user sets in the options replaces this one and has no constraint. |
 | `string Key { get; }` |  |
 | `ModifierKey Modifiers { get; }` |  |
 | `string? SecondKey { get; }` | The second stroke's key, or null for a single stroke. |

@@ -33,6 +33,8 @@ and has no `Extensibility` at hand can use the service objects of `SD`, which ar
 | `PropertyService` | A `Setting`, read through `Extensibility.Settings()` | `SD.PropertyService` |
 | `FileService` | `Extensibility.Documents()` | `SD.FileService` |
 | `ProjectService` | `Extensibility.Workspaces()` | `SD.ProjectService` |
+| `BuildProject`, `Build` and the other build commands | `Workspaces().BuildAsync`, `RebuildAsync` or `CleanAsync` | `SD.BuildService` |
+| `Execute`, `ExecuteWithoutDebugger` | `Workspaces().DebugAsync` or `RunAsync` | `SD.Debugger` |
 
 ## Move in two steps
 

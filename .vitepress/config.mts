@@ -92,7 +92,7 @@ export default defineConfig({
       '/extensibility/': [
         {
           text: 'Extensibility', link: '/extensibility/',
-          items: pages('extensibility', 'getting-started', 'concepts', 'commands', 'editor', 'tool-windows', 'settings',
+          items: pages('extensibility', 'getting-started', 'concepts', 'commands', 'projects', 'editor', 'tool-windows', 'settings',
             'publishing', 'from-addin-tree', 'from-visual-studio')
         },
         { text: 'API reference', link: '/extensibility/reference/', collapsed: true, items: reference() }

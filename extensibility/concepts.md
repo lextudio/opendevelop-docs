@@ -77,7 +77,7 @@ Inside a contribution, `Extensibility` leads to these areas:
 | `Shell()` | Prompts, dialogs, file pickers, progress, the clipboard, tool windows |
 | `Documents()` | Opening, saving and closing files, and document events |
 | `Editor()` | The text, selection and options of open editors, and edits |
-| `Workspaces()` | The solution and its projects |
+| `Workspaces()` | [The solution and its projects](projects.md) |
 | `Views()` | Channels of the Output pad |
 | `Languages()` | Diagnostics and language servers |
 | `Settings()` | Reading and writing settings |

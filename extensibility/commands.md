@@ -43,6 +43,9 @@ A `CommandShortcut` is one key with modifiers, or two in sequence for a chord su
 of WPF's `Key` enumeration: `G`, `F8`, `D1`, `OemPlus`. Shortcuts are only defaults. Users change them under
 **Tools > Options > General > Keyboard**.
 
+Set a shortcut's `ActivationConstraint` when the key should run the command only in some places. While the constraint does not
+hold, other commands can use the key. A shortcut that the user chose always works.
+
 ## When it is available
 
 Use `EnabledWhen` and `VisibleWhen` for conditions the IDE can evaluate by itself;
