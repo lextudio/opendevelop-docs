@@ -32,21 +32,52 @@ End Sub
 
 The Windows Forms designer was not tried with a Visual Basic form.
 
-## Building with LibreWPF or LibreWinForms does not work yet
+## Building with LibreWPF or LibreWinForms
 
-A Visual Basic project that uses `LibreWPF.Sdk` or `LibreWinForms.Sdk` does not build. The SDK adds a C# file to the project
-(`ProGPU.Wpf.Sdk.PortableBootstrap.cs` for LibreWPF, `LibreWinForms.ApplicationBootstrap.g.cs` for LibreWinForms), and the Visual
-Basic compiler cannot read it. The build reported 102 errors in the first file, such as BC30626 and BC30037.
+Out of the box, a Visual Basic project that uses `LibreWPF.Sdk` or `LibreWinForms.Sdk` does not build. The SDK adds C# files to
+the project (`ProGPU.Wpf.Sdk.PortableBootstrap.cs` for LibreWPF, `LibreWinForms.ApplicationBootstrap.g.cs` and
+`LibreWinForms.ApplicationConfiguration.g.cs` for LibreWinForms), and the Visual Basic compiler cannot read them. The build
+reported 102 errors, such as BC30626 and BC30037. An F# project stops with FS0226 for the same reason.
 
-An F# project fails in the same way. The compiler stops with FS0226, because the file does not end in `.fs`.
+This is a bug of the SDK and is being fixed. Until it is fixed, switch the C# files off in the project file.
 
-This is a bug of the SDK and is being fixed. Until it is fixed, use C# for the project that uses LibreWPF or LibreWinForms.
-See [Migrating a WPF or Windows Forms program](../ui-framework/migrating.md) to change a project.
+### WPF, Visual Basic or F#
 
-## Workaround: a Visual Basic or F# library
+Add `ProGpuWpfEnablePortableBootstrap` to the first `PropertyGroup`:
 
-Put your Visual Basic or F# code in a class library that does not use the Libre SDK, and refer to it from a C# project that
-does. This was tried with a LibreWPF program on macOS and it built and ran.
+```xml
+<Project Sdk="LibreWPF.Sdk/0.1.0-preview.69">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ProGpuWpfEnablePortableBootstrap>false</ProGpuWpfEnablePortableBootstrap>
+  </PropertyGroup>
+</Project>
+```
+
+With this line a Visual Basic WPF project and an F# WPF project built without errors. The Visual Basic program was started and
+kept running for ten seconds without an error; its window was not looked at. The F# program was built but not started.
+
+### Windows Forms, Visual Basic
+
+Add two properties to the first `PropertyGroup`:
+
+```xml
+<LibreWinFormsGenerateApplicationBootstrap>false</LibreWinFormsGenerateApplicationBootstrap>
+<LibreWinFormsGenerateApplicationConfiguration>false</LibreWinFormsGenerateApplicationConfiguration>
+```
+
+A Visual Basic Windows Forms project built with both lines, and the program kept running for ten seconds without an error. With
+only the first line the build still failed on the configuration file. An F# Windows Forms project was not tried.
+
+The bootstrap files set up LibreWPF and LibreWinForms when the program starts. What the programs lose without them was not
+checked, so test a program before you rely on it.
+
+## Another way: a Visual Basic or F# library
+
+If you would rather keep the Libre project in C#, put your Visual Basic or F# code in a class library that does not use the
+Libre SDK, and refer to it from the C# project. This was tried with a LibreWPF program on macOS and it built and ran.
 
 The library is an ordinary project, here with the SDK `Microsoft.NET.Sdk` and the target `net10.0`:
 
