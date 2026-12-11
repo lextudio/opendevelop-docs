@@ -34,7 +34,7 @@ the full text of the build; choose the **Build** category if it shows something 
 deprecated or have known vulnerabilities. **Project > Restore Packages** downloads the packages that the project already
 refers to; a build does this too when it is needed.
 
-Where packages come from is set in **Tools > Options > Package Management > Package Sources**.
+Where packages come from is set in **Tools > Options > Package Management > Package Sources**. See [NuGet packages](packages.md) for the steps.
 
 ## Build options
 
