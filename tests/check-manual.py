@@ -24,7 +24,7 @@ CONTEXT = {"projects.md": ["Add > New Project", "Add > New Item", "Add > New Fol
                            "Add > Add Existing Folder", "Set as StartUp Project", "Configure Startup Projects", "Edit Project File",
                            "Open Folder in Explorer", "Open Output Folder", "Open in Terminal", "Refresh", "Properties"],
            "git.md": ["Git Commit", "Git Diff", "Git Show Log"],
-           "terminal.md": ["Open in Terminal"]}
+           "terminal.md": ["Open in Terminal"], "web-projects.md": ["Publish to Folder"]}
 
 
 def name(header):
