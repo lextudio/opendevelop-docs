@@ -67,9 +67,19 @@ let main _ =
 The F# WPF program that makes its window in code ran without the call. The SDK authors say that such a program should call it too; that was
 not tested.
 
-**Not working yet:** a Visual Basic project with `LibreWinForms.Sdk` itself (not `LibreWPF.Sdk`) still failed to build with this
-build, with the same BC30626 and BC30037 errors in `LibreWinForms.ApplicationBootstrap.g.cs`. This is a bug of the SDK and is
-being fixed. An F# project with `LibreWinForms.Sdk` was not tried here.
+**`LibreWinForms.Sdk` alone.** In 0.1.0-preview.69.143.1 a Visual Basic project with `LibreWinForms.Sdk` (not `LibreWPF.Sdk`) failed to build
+with the same BC30626 and BC30037 errors in `LibreWinForms.ApplicationBootstrap.g.cs`. The next build, 0.1.0-preview.69.149.1, fixes this. It was
+tried on macOS with .NET SDK 11 and the target `net10.0`, with `LibreWinForms.Sdk` and `<UseWindowsForms>true</UseWindowsForms>`:
 
-Not tried: F# with XAML, Windows, Linux, and Microsoft WPF or Microsoft Windows Forms on Windows. How a reader gets build
-0.1.0-preview.69.143.1 was not checked either.
+| Project | Result |
+|---|---|
+| Visual Basic Windows Forms (`Sub Main`) | Builds, and the program kept running for twelve seconds. |
+| F# Windows Forms | Builds, and the program kept running for twelve seconds, with no call to `ensure ()` in main. |
+
+The F# program that uses `LibreWPF.Sdk` with `UseWindowsForms` still stopped at start with the "No LibreWinForms platform backend" message in
+this build, so it still needs the `ensure ()` call shown above.
+
+Build 149.1 is published to lextudio GitHub Packages. The OpenDevelop source still pins 143.1, so the IDE itself does not use it yet.
+
+Not tried: F# with XAML, Windows, Linux, and Microsoft WPF or Microsoft Windows Forms on Windows. How a reader gets builds
+143.1 and 149.1 was not checked either.
