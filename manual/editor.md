@@ -5,6 +5,8 @@
 In C# and Visual Basic files, and in other languages that have language support, a list of suggestions opens while you type.
 Keep typing to narrow it, use the arrow keys to move, and press Tab or Enter to insert the selected entry.
 
+![The list of suggestions after typing Console.Wri](images/completion.png)
+
 - Ctrl+Space opens the list yourself.
 - Ctrl+Shift+Space shows the parameters of the method you are calling.
 

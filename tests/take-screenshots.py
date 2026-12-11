@@ -1,20 +1,30 @@
 #!/usr/bin/env python3
-"""Takes the screenshots of the UI framework pages in a running OpenDevelop, and checks the steps of the pages on the way.
+"""Takes the screenshots of the manual and the UI framework pages in a running OpenDevelop, and checks steps on the way.
 
-  tests/take-screenshots.py [first-program|migrating-wpf|migrating-winforms ...]
+  tests/take-screenshots.py [manual|first-program|migrating-wpf|migrating-winforms ...]
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable, which needs DevFlow 0.3.2 or newer (OpenDevelop 6.0.0). The pictures
 replace the ones in the images folders. The screen must not be locked. If your NuGet cache has locally built LibreWPF packages,
 set NUGET_PACKAGES to an empty folder: they can have the same version as the ones on nuget.org.
 """
-import pathlib, shutil, sys, time
+import pathlib, re, shutil, sys, time
 
 import ide as driver
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 IMAGES = ROOT / "ui-framework" / "images"
+MANUAL = ROOT / "manual" / "images"
 LIBREWPF = "LibreWPF.Sdk/0.1.0-preview.69"
 LIBREWINFORMS = "LibreWinForms.Sdk/0.1.0-preview.69"
+
+
+def create(ide, template, name, *framework):
+    """Creates a project in the New Project window."""
+    ide.invoke("od.new-solution-dialog")
+    ide.until(lambda: ide.invoke("od.new-template-dialog.status").get("templateCount"), 90)
+    assert ide.invoke("od.new-solution-dialog.create", template, name, str(ide.work), name, *framework)["submitted"]
+    ide.until(lambda: ide.invoke("od.solution.status").get("startupProject") == name, 90)
+    return ide.work / name / name
 
 
 def open_sample(ide, name):
@@ -67,11 +77,51 @@ def hide_pads(ide):
     time.sleep(3)
 
 
-def reopen(ide, folder):
-    """The editor keeps errors from before the change until then: https://github.com/lextudio/OpenDevelop/issues/49"""
-    ide.invoke("od.close-solution")
-    time.sleep(3)
-    assert ide.invoke("od.open-solution", str(next(folder.glob("*.sln*"))), timeout=180)["success"]
+def no_error_marks(ide, file):
+    """After a build the editor must not mark errors that the build does not have."""
+    ide.invoke("od.open-file", str(file))
+    ide.until(lambda: ide.invoke("od.editor.error-tags")["count"] == 0)
+
+
+def manual():
+    with driver.Ide() as ide:
+        file = create(ide, "Console App", "HelloWorld") / "Program.cs"
+        ide.until(file.exists)
+        ide.invoke("od.open-file", str(file))
+        build(ide)
+        no_error_marks(ide, file)
+        ide.invoke("od.show-pad", "Projects")
+        time.sleep(3)
+        ide.screenshot(MANUAL / "first-project.png")
+
+        original = file.read_text()
+        replace(ide, file, ('"Hello, World!"', "greeting"))
+        build(ide)
+        ide.until(lambda: errors(ide))
+        ide.invoke("od.show-pad", "ICSharpCode.SharpDevelop.Gui.ErrorListPad")
+        time.sleep(3)
+        ide.screenshot(MANUAL / "error-list.png")
+        replace(ide, file, ("greeting", '"Hello, World!"'))
+        assert file.read_text() == original
+
+        assert ide.invoke("od.file.set-caret-offset", str(file), len(original.rstrip()))["success"]
+        ide.invoke("od.editor.type-text", "\nConsole.Wri")
+        ide.until(lambda: ide.invoke("od.editor.completion-status")["open"])
+        time.sleep(3)
+        ide.window_screenshot(MANUAL / "completion.png", "SharpDevelopCompletionWindow")
+
+    with driver.Ide() as ide:
+        file = create(ide, "Console App", "HelloWorld") / "Program.cs"
+        ide.until(file.exists)
+        file.write_text(re.search(r"```csharp\n(.*?)```", (ROOT / "manual" / "debugging.md").read_text(), re.S).group(1))
+        build(ide)
+        ide.invoke("od.open-file", str(file))
+        assert ide.invoke("od.debug.set-breakpoint", str(file), 4)["lines"] == [4]
+        assert ide.invoke("od.debug.start", None, True, 60, timeout=120)["stopped"]
+        ide.invoke("od.show-pad", "Local variables")
+        time.sleep(3)
+        ide.screenshot(MANUAL / "debugging.png")
+        ide.invoke("od.debug.stop")
 
 
 def runs(ide):
@@ -83,20 +133,18 @@ def runs(ide):
 
 def first_program():
     with driver.Ide() as ide:
-        ide.invoke("od.new-solution-dialog")
-        ide.until(lambda: ide.invoke("od.new-template-dialog.status").get("templateCount"), 90)
-        assert ide.invoke("od.new-solution-dialog.create", "WPF Application", "HelloWpf", str(ide.work), "HelloWpf",
-                          "net10.0")["submitted"]
-        ide.until(lambda: ide.invoke("od.solution.status").get("startupProject") == "HelloWpf", 90)
-        folder = ide.work / "HelloWpf" / "HelloWpf"
+        folder = create(ide, "WPF Application", "HelloWpf", "net10.0")
         replace(ide, folder / "HelloWpf.csproj", ("Microsoft.NET.Sdk", LIBREWPF))
-        replace(ide, folder / "MainWindow.xaml", ('Height="450" Width="800"', 'Height="200" Width="360" Background="White"'),
+        replace(ide, folder / "MainWindow.xaml", ('Height="450" Width="800"', 'Height="200" Width="360"'),
                 ("<Grid>", '<Grid>\n        <TextBlock Text="Hello from LibreWPF" FontSize="24"\n'
                  '                   HorizontalAlignment="Center" VerticalAlignment="Center" />'))
         build(ide)
         assert list(folder.glob("bin/Debug/*/HelloWpf.dll")), "the build failed"
         design(ide, folder / "MainWindow.xaml", "od.wpf-designer.activate-design")
         wait_for_design(ide, "LibreWPF")
+        hide_pads(ide)
+        ide.screenshot(IMAGES / "first-program.png")
+        no_error_marks(ide, folder / "MainWindow.xaml.cs")
         runs(ide)
 
 
@@ -125,7 +173,7 @@ def migrating_winforms():
         replace(ide, folder / "Notes.csproj", ("Microsoft.NET.Sdk", LIBREWINFORMS), ("net10.0-windows", "net10.0"))
         build(ide)
         assert list(folder.glob("bin/Debug/*/Notes.dll")), "the build failed"
-        reopen(ide, folder)
+        no_error_marks(ide, folder / "MainForm.cs")
         design(ide, folder / "MainForm.cs", "od.forms-designer.activate-design")
         wait_for_design(ide, "LibreWinForms")
         hide_pads(ide)
@@ -133,10 +181,12 @@ def migrating_winforms():
         runs(ide)
 
 
-PAGES = {"first-program": first_program, "migrating-wpf": migrating_wpf,
+PAGES = {"manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
          "migrating-winforms": migrating_winforms}
 
-IMAGES.mkdir(exist_ok=True)
-for page in sys.argv[1:] or PAGES:
-    PAGES[page]()
-    print(f"DONE {page}")
+if __name__ == "__main__":
+    IMAGES.mkdir(exist_ok=True)
+    MANUAL.mkdir(exist_ok=True)
+    for page in sys.argv[1:] or PAGES:
+        PAGES[page]()
+        print(f"DONE {page}")

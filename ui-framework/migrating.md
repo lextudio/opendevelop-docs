@@ -5,6 +5,7 @@ samples. The pictures are from macOS.
 
 ## Before you start
 
+- Use OpenDevelop 6.0.0 or newer.
 - Commit your work, so that you can go back.
 - The project file must be in the SDK style: its first line names an `Sdk`. Convert an old project on Windows first.
 - The project must target .NET 10. If it targets .NET Framework or an older .NET, upgrade it on Windows first, and check that
@@ -85,9 +86,8 @@ to it. Change every project that uses WPF or Windows Forms. Projects that use ne
 
 ## If the editor still shows errors
 
-The editor can keep the errors from before the change although the build succeeds. Restart OpenDevelop to remove them. An
-error for `InitializeComponent` can remain in WPF projects; ignore it. Both are known problems:
-[#49](https://github.com/lextudio/OpenDevelop/issues/49) and [#50](https://github.com/lextudio/OpenDevelop/issues/50).
+Build the solution. The editor marks the types of the new SDK, and `InitializeComponent` in WPF projects, as errors until a
+build has downloaded the packages and created the missing code.
 
 ## What needs more work
 

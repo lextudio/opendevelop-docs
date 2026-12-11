@@ -18,6 +18,8 @@ Console.WriteLine(total);
    breakpoint.
 2. Press F5. The program starts and stops before it runs that line.
 3. Look at the **Local variables** pad: `total` is 0 and `i` is 1.
+   ![The program is stopped at the breakpoint, and the pad shows the variables](images/debugging.png)
+
 4. Press F10 to run the line. `total` becomes 1.
 5. Press F5 to continue until the breakpoint is reached again, or Shift+F5 to end the program.
 
@@ -80,5 +82,3 @@ choose **Debug > Apply Hot Reload Changes**. **Tools > Options > Debugging > Gen
 
 - Build the Debug configuration. Release code is optimized, so a line may no longer exist on its own.
 - Build again if the code changed since the last build.
-- Open the project by its real path. A breakpoint is not hit if the path that you opened goes through a symbolic link, such
-  as `/tmp` or `/var` on macOS, which point into `/private`.

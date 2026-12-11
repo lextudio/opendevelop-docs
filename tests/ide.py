@@ -58,6 +58,15 @@ class Ide:
         with urllib.request.urlopen(f"http://localhost:{self.port}/api/v1/ui/screenshot", timeout=60) as response:
             pathlib.Path(path).write_bytes(response.read())
 
+    def window_screenshot(self, path, type_name):
+        """Writes a PNG of an open window of its own, such as the completion list, which the main window's capture does not contain."""
+        base = f"http://localhost:{self.port}/api/v1/ui"
+        with urllib.request.urlopen(f"{base}/tree", timeout=60) as response:
+            nodes = [node for node in json.load(response) if node.get("type") == type_name and node.get("isVisible")]
+        assert nodes, f"no open {type_name}"
+        with urllib.request.urlopen(f"{base}/screenshot?id={nodes[0]['id']}", timeout=60) as response:
+            pathlib.Path(path).write_bytes(response.read())
+
     def until(self, check, seconds=30):
         deadline, last = time.time() + seconds, None
         while time.time() < deadline:

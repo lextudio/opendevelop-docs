@@ -2,7 +2,7 @@
 
 This page creates a small window and runs it. The steps are the same on Windows, macOS and Linux.
 
-You need OpenDevelop and the .NET 10 SDK; see [Installing OpenDevelop](../manual/installation.md). The packages come from
+You need OpenDevelop 6.0.0 and the .NET 10 SDK; see [Installing OpenDevelop](../manual/installation.md). The packages come from
 nuget.org, so there is nothing else to set up.
 
 ## Create the project
@@ -34,7 +34,7 @@ The number after the slash is the version. [nuget.org](https://www.nuget.org/pac
 Open `MainWindow.xaml` and replace its last lines, from `Title` on, with these:
 
 ```xml
-        Title="MainWindow" Height="200" Width="360" Background="White">
+        Title="MainWindow" Height="200" Width="360">
     <Grid>
         <TextBlock Text="Hello from LibreWPF" FontSize="24"
                    HorizontalAlignment="Center" VerticalAlignment="Center" />
@@ -42,18 +42,17 @@ Open `MainWindow.xaml` and replace its last lines, from `Title` on, with these:
 </Window>
 ```
 
-`Background` is there because the design view currently shows a window without it as
-[almost black](https://github.com/lextudio/OpenDevelop/issues/51).
-
 ## Build and run
 
 1. Choose **Build > Build Solution**. The first build downloads the packages, which can take a few minutes.
-2. Select the **Design** tab of `MainWindow.xaml`. It shows the window. The text can be
-   [missing there](https://github.com/lextudio/OpenDevelop/issues/52), which is a known problem.
+2. Select the **Design** tab of `MainWindow.xaml`. It shows the window:
+
+   ![The design view shows the window with its text](images/first-program.png)
+
 3. Choose **Debug > Run without debugger**. The window opens.
 
-If the editor marks `InitializeComponent` as an error although the build succeeds, ignore it. That is a
-[known problem](https://github.com/lextudio/OpenDevelop/issues/50).
+Until the first build, the editor marks `InitializeComponent` and the WPF types as errors. The build downloads the packages
+and creates the missing code, and then the marks disappear.
 
 ## Next steps
 

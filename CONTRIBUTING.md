@@ -33,7 +33,7 @@ below, so that it can be repeated for a new version.
 
 The pages are in `ui-framework/`. They explain how to start; details that change often belong in the repositories of LibreWPF,
 LibreWinForms, ProGPU and OpenAvalon. This script follows the steps of the pages in OpenDevelop with the programs in
-`ui-framework/samples/`, and replaces the pictures in `ui-framework/images/`:
+`ui-framework/samples/`, and replaces the pictures there and in `manual/images/`:
 
 ```bash
 python3 tests/take-screenshots.py

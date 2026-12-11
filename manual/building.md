@@ -26,6 +26,8 @@ The **Error List** pad lists errors, warnings and messages. Double-click an entr
 the full text of the build; choose the **Build** category if it shows something else. If a pad is not visible, open it with
 **View > Errors** or **View > Output**.
 
+![The Error List pad shows an error in Program.cs](images/error-list.png)
+
 ## Packages
 
 **Project > Manage Packages** finds, installs, updates and removes NuGet packages. It also shows which packages are

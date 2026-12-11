@@ -14,6 +14,8 @@ This page creates a console app, builds it and runs it.
 OpenDevelop creates a solution file, `HelloWorld.slnx`, and a folder for the project, and opens the solution. The
 **Projects** pad shows its contents. Double-click `Program.cs` to open it.
 
+![The new solution in the Projects pad, and Program.cs in the editor](images/first-project.png)
+
 A template may have its own options, such as the framework to target. They are in the same window, below the list.
 
 ## Build and run
