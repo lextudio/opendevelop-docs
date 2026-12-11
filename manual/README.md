@@ -27,6 +27,7 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 - [AddIns](addins.md): install, update and remove AddIns with the AddIn Manager.
 - [Keyboard shortcuts](shortcuts.md): the shortcuts of the menus in one place.
 - [Several projects in one solution](several-projects.md): add a class library, reference it, and run.
+- [Visual Basic and F# with WPF and Windows Forms](vb-fsharp-desktop.md): templates, the designer and a build limit.
 - [NuGet packages](packages.md): add, remove and restore the packages of a project.
 - [Project types and languages](templates.md): the New Project window and how to find the right template.
 - [Web projects](web-projects.md): create and run ASP.NET Core projects: Web API, Razor Pages, MVC, Blazor, gRPC.
