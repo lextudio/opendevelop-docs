@@ -13,8 +13,7 @@ and how to run it. The steps are the same for all of them, so they come first.
    example `Now listening on: http://localhost:5101`. Where that text shows in the IDE was not checked for this page.
 5. Open that address in a browser.
 
-To stop on a breakpoint, start with **Debug > Run** instead. This was not tried for a web project; breakpoints are described in
-[Debugging](debugging.md).
+To stop on a breakpoint, start with **Debug > Run** instead. See [Debug a web app](#debug-a-web-app).
 
 ## Set the ports {#set-the-ports}
 
@@ -48,8 +47,9 @@ way.
 | **Blazor Web App** | `Components/` with `App.razor`, a layout and pages such as `Counter.razor` | `GET /` returns the app's page |
 | **Blazor WebAssembly Standalone App** | `App.razor`, `Layout/`, `Pages/`; runs in the browser | `GET /` returns the page that loads the app |
 | **ASP.NET Core gRPC Service** | `Protos/greet.proto` and `Services/GreeterService.cs` | answers gRPC clients |
+| **Worker Service** | `Program.cs` and `Worker.cs`; no web page | logs a line every second |
 
-Each of them builds and starts from OpenDevelop. A section for each follows.
+Each of them builds and starts from OpenDevelop. A section for each follows, then the features that all of them share.
 
 ### Web API
 
@@ -74,7 +74,29 @@ The service is described in `Protos/greet.proto`, and `Services/GreeterService.c
 browser to the service address gets the answer `400 Bad Request`, because the address speaks gRPC and not ordinary HTTP. Use a
 gRPC client to call it. No client was tried for this page.
 
+### Worker Service
+
+A worker service is a program that runs in the background and has no web page. `Worker.cs` holds a loop that logs the time
+once a second, and `Program.cs` starts it. Run it with **Debug > Run without debugger**; the log lines appear in the console
+output of the program.
+
+The New Project window can list two templates with the name **Worker Service**. One of them comes from the Microsoft
+identity template package, if that package is installed in your .NET SDK, and is an older, different project. Select the entry
+whose short name is `worker`; the window shows the short name below the template's description.
+
+## Debug a web app {#debug-a-web-app}
+
+Put a breakpoint in the code that handles a request, for example on a line in the `/weatherforecast` handler of a Web API
+project, and choose **Debug > Run**. When the app is up, send a request from a browser or from the `.http` file. The debugger
+stops on the line and the **Locals** pad shows the variables of the handler. In a Web API project that was tried, the pad listed
+`index` and `summaries`. Continue with the commands described in [Debugging](debugging.md).
+
+## Editing the files of a web project
+
+The editor colors `.razor` files as Razor, `.razor.css` files as CSS and `.cs` files as C#. Code completion inside `.razor` and `.cshtml` files and Hot Reload of a
+running web app were not tried for this page.
+
 ## Not covered
 
-Other web templates in the New Project window, for example the ones with Microsoft identity, Angular or React, and the Worker
-Service templates, were not run for this page.
+Other web templates in the New Project window, for example the ones with Microsoft identity, Angular or React, were not run for
+this page. Publishing a web app was not looked at either: no publish command was found in the Build, Project or Debug menus.
