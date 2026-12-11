@@ -20,10 +20,13 @@
 | [`PackageReferenceSnapshot`](#packagereferencesnapshot) | A NuGet package a project references directly; the version is null when the project gives none. |
 | [`ProjectChange`](#projectchange) | One change of a batch. `ProjectChange.ItemType` is null for the project's default item type; a path that does not apply to the kind is empty, and so is the project path of a change to the solution itself. |
 | [`ProjectChangeKind`](#projectchangekind) | The kinds of change in a `WorkspaceUpdateBatch`. |
+| [`ProjectConfigurationSnapshot`](#projectconfigurationsnapshot) | A project as one of its configurations evaluates it, active or not. |
+| [`ProjectContextSnapshot`](#projectcontextsnapshot) | Whether and how a solution configuration builds one project (its full path): the project configuration and platform it maps to. |
 | [`ProjectFileSnapshot`](#projectfilesnapshot) | One file item of a project: its full path and MSBuild item type. |
 | [`ProjectPropertyStorage`](#projectpropertystorage) | The file a project property is written to. |
 | [`ProjectQueryExtensions`](#projectqueryextensions) |  |
 | [`ProjectSnapshot`](#projectsnapshot) | An immutable copy of one project. |
+| [`SolutionConfigurationSnapshot`](#solutionconfigurationsnapshot) | A configuration of the solution, such as `Debug\|Any CPU`, and what it means for each project. |
 | [`SolutionEventArgs`](#solutioneventargs) | A solution event: the solution's file and, for a project added, removed or changed, the project's file (else null). |
 | [`SolutionEventKind`](#solutioneventkind) | The kinds of solution event a listener receives. |
 | [`SolutionFolderSnapshot`](#solutionfoldersnapshot) | A solution folder. `SolutionFolderSnapshot.Path` names it from the solution down with slashes (`src/tools`); `SolutionFolderSnapshot.Projects` and `SolutionFolderSnapshot.Files` are the full paths of what is directly in it. |
@@ -45,8 +48,13 @@ An assembly a project references by name; the path is its hint path in full, or 
 | Member | Summary |
 |---|---|
 | `AssemblyReferenceSnapshot(string Name, string? HintPath)` | An assembly a project references by name; the path is its hint path in full, or null. |
+| `string? Aliases { get; init; }` | The `extern alias` names the project gives it, separated by commas; null when it gives none. |
+| `bool? CopyLocal { get; init; }` | Whether the build copies it beside the output; null when the project does not say, so that the build decides. |
+| `string? Culture { get; }` | The culture that `AssemblyReferenceSnapshot.Name` gives, or null. |
 | `string? HintPath { get; init; }` |  |
 | `string Name { get; init; }` |  |
+| `bool? SpecificVersion { get; init; }` | Whether only the version in `AssemblyReferenceSnapshot.Name` will do; null when the project does not say. |
+| `string? Version { get; }` | The version that `AssemblyReferenceSnapshot.Name` gives, or null. |
 
 ## BuildMessage
 
@@ -196,6 +204,7 @@ The open solution as a query sees it, after VS's project query `ISolutionSnapsho
 | `string Path { get; }` |  |
 | `IReadOnlyList<string> Platforms { get; }` |  |
 | `IReadOnlyList<IProjectSnapshot> Projects { get; }` |  |
+| `IReadOnlyList<SolutionConfigurationSnapshot> SolutionConfigurations { get; }` |  |
 | `IReadOnlyList<SolutionFolderSnapshot> SolutionFolders { get; }` |  |
 | `IReadOnlyList<string> StartupProjects { get; }` |  |
 
@@ -305,6 +314,39 @@ The kinds of change in a `WorkspaceUpdateBatch`.
 | `DuplicateLaunchProfile` |  |
 | `SetLaunchProfileProperty` |  |
 
+## ProjectConfigurationSnapshot
+
+```csharp
+public sealed class ProjectConfigurationSnapshot
+```
+
+A project as one of its configurations evaluates it, active or not.
+
+| Member | Summary |
+|---|---|
+| `ProjectConfigurationSnapshot(string Configuration, string Platform, string? TargetFramework)` | A project as one of its configurations evaluates it, active or not. |
+| `string Configuration { get; init; }` |  |
+| `IReadOnlyList<OutputGroupSnapshot> OutputGroups { get; init; }` | What this configuration produces: the groups `Built`, `Symbols` and `Documentation`. |
+| `string Platform { get; init; }` |  |
+| `IReadOnlyDictionary<string, string?> Properties { get; init; }` | The properties that were asked for, evaluated; null for one that is empty or not defined. |
+| `string? TargetFramework { get; init; }` |  |
+
+## ProjectContextSnapshot
+
+```csharp
+public sealed class ProjectContextSnapshot
+```
+
+Whether and how a solution configuration builds one project (its full path): the project configuration and platform it maps to.
+
+| Member | Summary |
+|---|---|
+| `ProjectContextSnapshot(string ProjectPath, string Configuration, string Platform, bool IsBuilt)` | Whether and how a solution configuration builds one project (its full path): the project configuration and platform it maps to. |
+| `string Configuration { get; init; }` |  |
+| `bool IsBuilt { get; init; }` |  |
+| `string Platform { get; init; }` |  |
+| `string ProjectPath { get; init; }` |  |
+
 ## ProjectFileSnapshot
 
 ```csharp
@@ -317,7 +359,10 @@ One file item of a project: its full path and MSBuild item type.
 |---|---|
 | `ProjectFileSnapshot(string FilePath, string ItemType)` | One file item of a project: its full path and MSBuild item type. |
 | `string FilePath { get; init; }` |  |
+| `bool IsHidden { get; }` | Whether the project asks not to show it (`Visible` is false). |
 | `string ItemType { get; init; }` |  |
+| `string? LinkPath { get; }` | Where the project shows a file linked from elsewhere, relative to the project; null when it gives no link path. |
+| `IReadOnlyDictionary<string, string> Metadata { get; init; }` | The item's own metadata, evaluated, such as `CopyToOutputDirectory` or `DependentUpon`. Values that only an item definition gives are not included. |
 
 ## ProjectPropertyStorage
 
@@ -377,6 +422,21 @@ An immutable copy of one project.
 | `string? SolutionFolder { get; init; }` | The path of the solution folder it is in (`SolutionFolderSnapshot.Path`), or null at the top. |
 | `IReadOnlyList<string> TargetFrameworks { get; init; }` | The target frameworks it builds for, such as `net11.0`; empty when it declares none. |
 | `Guid TypeGuid { get; init; }` | The GUID of the project's type in the solution file. |
+
+## SolutionConfigurationSnapshot
+
+```csharp
+public sealed class SolutionConfigurationSnapshot
+```
+
+A configuration of the solution, such as `Debug|Any CPU`, and what it means for each project.
+
+| Member | Summary |
+|---|---|
+| `SolutionConfigurationSnapshot(string Configuration, string Platform, IReadOnlyList<ProjectContextSnapshot> ProjectContexts)` | A configuration of the solution, such as `Debug\|Any CPU`, and what it means for each project. |
+| `string Configuration { get; init; }` |  |
+| `string Platform { get; init; }` |  |
+| `IReadOnlyList<ProjectContextSnapshot> ProjectContexts { get; init; }` |  |
 
 ## SolutionEventArgs
 
@@ -445,6 +505,7 @@ An immutable copy of the open solution: its file and its projects.
 | `string Path { get; }` | The solution file's full path. |
 | `IReadOnlyList<string> Platforms { get; init; }` |  |
 | `IReadOnlyList<ProjectSnapshot> Projects { get; }` |  |
+| `IReadOnlyList<SolutionConfigurationSnapshot> SolutionConfigurations { get; init; }` | Every combination of `SolutionSnapshot.Configurations` and `SolutionSnapshot.Platforms`. |
 | `IReadOnlyList<SolutionFolderSnapshot> SolutionFolders { get; init; }` | Every solution folder, the ones inside another included. |
 | `IReadOnlyList<string> StartupProjects { get; init; }` | The full paths of the projects F5 starts, in the order it starts them. |
 
@@ -546,6 +607,7 @@ The workspaces area: snapshots of the solution and its projects. A snapshot is a
 | `Task<WorkspaceBuildResult> CleanAsync(IReadOnlyList<string>? projectPaths, CancellationToken cancellationToken)` | As `WorkspacesExtensibility.BuildAsync`, deleting the build's output instead. |
 | `Task<bool> DebugAsync(string? projectPath, CancellationToken cancellationToken)` | Builds and starts a project (a full path; null for the startup projects) under the debugger, as F5 does. Completes when the project was started, not when it ends. |
 | `Task<ProjectSnapshot?> GetActiveProjectAsync(IClientContext context, CancellationToken cancellationToken)` | The project of the item a command was invoked on (its selected path, else the active document), or null: the project whose file that is, else the one that lists it as a file, else the one whose folder holds it. Mirrors VisualStudio.Extensibility's `GetActiveProjectAsync(IClientContext)`. |
+| `Task<ProjectConfigurationSnapshot> GetProjectConfigurationAsync(string projectPath, string? configuration, string? platform, string? targetFramework, IReadOnlyList<string> propertyNames, CancellationToken cancellationToken)` | Evaluates a project in one of its configurations, which need not be the active one: its outputs and the values of `propertyNames`. Evaluating takes time, so ask for every property at once. |
 | `Task<IReadOnlyDictionary<string, string?>> GetProjectPropertiesAsync(string projectPath, IReadOnlyList<string> names, CancellationToken cancellationToken)` | The evaluated values of MSBuild properties of a project in its active configuration, by name; a property that is empty or not defined is null. Change one with `WorkspaceUpdateBatch.SetProperty`. |
 | `Task<IReadOnlyList<string>> GetRecentSolutionsAsync(CancellationToken cancellationToken)` | The solutions and projects the user opened recently, most recent first (full paths; a file may be gone). |
 | `Task<SolutionSnapshot?> GetSolutionAsync(CancellationToken cancellationToken)` | A snapshot of the open solution, or null when no solution is open. |

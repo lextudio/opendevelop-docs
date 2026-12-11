@@ -16,6 +16,18 @@ foreach (var project in solution?.Projects ?? [])
 A project has its files, folders, references, packages, launch profiles and output groups. Its configuration and platform are
 the active ones. Read any MSBuild property, evaluated for the active configuration, with `GetProjectPropertiesAsync`.
 
+A file has its item metadata, such as `CopyToOutputDirectory`. The solution's `SolutionConfigurations` say which configuration
+of each project they build.
+
+`GetProjectConfigurationAsync` evaluates a project in another configuration, platform or target framework. Pass `null` for the
+active one:
+
+```csharp
+var release = await Extensibility.Workspaces().GetProjectConfigurationAsync(
+	project.Path, "Release", platform: null, targetFramework: null, ["Optimize"], cancellationToken);
+var assembly = release.OutputGroups.FirstOrDefault(g => g.Name == "Built")?.Outputs[0];
+```
+
 `QueryProjectsAsync` runs a LINQ query over the projects. `TrackProjectsAsync` runs it again when projects, files, references or
 properties change, and tells you when the result is different.
 
