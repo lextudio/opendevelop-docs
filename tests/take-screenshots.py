@@ -228,7 +228,27 @@ def git():
         ide.screenshot(MANUAL / "git.png")
 
 
-PAGES = {"git": git, "unit-tests": unit_tests, "manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
+def designer():
+    with driver.Ide() as ide:
+        folder = open_sample(ide, "TipCalculator")
+        replace(ide, folder / "TipCalculator.csproj", ("Microsoft.NET.Sdk", LIBREWPF))
+        build(ide)
+        design(ide, folder / "MainWindow.xaml", "od.wpf-designer.activate-design")
+        wait_for_design(ide, "LibreWPF")
+        hide_pads(ide)
+        ide.screenshot(MANUAL / "designer.png")
+
+
+def addins():
+    with driver.Ide() as ide:
+        time.sleep(5)
+        ide.invoke("od.menu.start-path", "/SharpDevelop/Workbench/MainMenu/Tools", "ICSharpCode.AddInManager2.ShowAddInManagerCommand")
+        ide.until(lambda: ide.window_screenshot(MANUAL / "addin-manager.png", "AddInManagerView") or True)
+        time.sleep(3)
+        ide.window_screenshot(MANUAL / "addin-manager.png", "AddInManagerView")
+
+
+PAGES = {"designer": designer, "addins": addins, "git": git, "unit-tests": unit_tests, "manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
          "migrating-winforms": migrating_winforms}
 
 if __name__ == "__main__":

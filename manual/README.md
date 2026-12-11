@@ -16,16 +16,17 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 - [Unit testing](unit-testing.md): find, run and debug tests with the Unit Tests pad.
 - [Git](git.md): see changed files, commit, compare and read the history.
 - [The terminal](terminal.md): a command line inside the IDE.
+- [Visual designers](designers.md): the design view of XAML files and forms.
 
 ## Setting up the IDE
 
 - [Fonts, colors and themes](appearance.md)
 - [HTML IntelliSense](html-intellisense.md): install the language server for HTML files.
+- [AddIns](addins.md): install, update and remove AddIns with the AddIn Manager.
 
-## Not covered yet
+## Write a page
 
-The visual designers and the AddIn Manager have no page yet. If you want to write one, see
-[CONTRIBUTING.md](../CONTRIBUTING.md).
+If a page is missing or wrong, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Getting help
 
