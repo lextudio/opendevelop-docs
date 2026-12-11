@@ -86,7 +86,7 @@ export default defineConfig({
     sidebar: {
       '/manual/': [
         { text: 'User manual', link: '/manual/', items: pages('manual', 'installation', 'first-project', 'projects', 'several-projects', 'templates', 'vb-fsharp-desktop', 'packages') },
-        { text: 'Everyday work', items: pages('manual', 'editor', 'bookmarks', 'search', 'building', 'problems', 'debugging', 'assemblies', 'unit-testing', 'web-projects', 'git', 'terminal', 'designers', 'android') },
+        { text: 'Everyday work', items: pages('manual', 'editor', 'bookmarks', 'search', 'building', 'problems', 'debugging', 'assemblies', 'unit-testing', 'web-projects', 'git', 'terminal', 'designers', 'android', 'text-templates') },
         { text: 'Setting up the IDE', items: pages('manual', 'start-page', 'appearance', 'windows', 'html-intellisense', 'addins', 'shortcuts', 'options', 'troubleshooting') }
       ],
       '/extensibility/': [
