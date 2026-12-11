@@ -1,47 +1,80 @@
 # Web projects
 
-This page creates an ASP.NET Core Web API project, runs it and calls it. Other web templates, such as **Blazor Web App**
-and the Razor Pages templates, are created the same way. They were not run for this page.
+OpenDevelop creates, builds and runs the ASP.NET Core project types of the .NET SDK. This page shows what each one gives you
+and how to run it. The steps are the same for all of them, so they come first.
 
-## Create the project
+## Create, run and stop
 
-1. Choose **File > New > Solution**.
-2. Search for `web api` and select **ASP.NET Core Web API**.
-3. Enter a name, check the location, and choose **Create**. See [Project types and languages](templates.md).
+1. Choose **File > New > Solution**, search for the template (see [Project types and languages](templates.md)), enter a name,
+   check the location, and choose **Create**.
+2. Check the ports in `Properties/launchSettings.json`. See [Set the ports](#set-the-ports).
+3. Choose **Build > Build Solution**.
+4. Choose **Debug > Run without debugger**. The app starts with `dotnet`. The server prints the address it listens on, for
+   example `Now listening on: http://localhost:5101`. Where that text shows in the IDE was not checked for this page.
+5. Open that address in a browser.
 
-The project has a `Program.cs` that maps a `/weatherforecast` endpoint, an `.http` file with a sample request, and
-`Properties/launchSettings.json`. In the version used for this page, the template also enables an OpenAPI document at
-`/openapi/v1.json` while the app runs in the Development environment.
+To stop on a breakpoint, start with **Debug > Run** instead. This was not tried for a web project; breakpoints are described in
+[Debugging](debugging.md).
 
-## Set the ports
+## Set the ports {#set-the-ports}
 
-`Properties/launchSettings.json` holds the addresses that the app listens on. In the version used for this page, a project
-created in OpenDevelop gets the port `0` in every address:
+`Properties/launchSettings.json` holds the addresses that the app listens on, one list for each profile (`http` and
+`https`). In the version used for this page, a project created in OpenDevelop can get the port `0` in every address:
 
 ```json
 "applicationUrl": "http://localhost:0"
 ```
 
-The app then stops at start with the message "Dynamic port binding is not supported when binding to localhost". Replace the
-ports with fixed numbers in both profiles, for example:
+The app then stops at start with the message "Dynamic port binding is not supported when binding to localhost". This was seen
+with **ASP.NET Core Web API**. Look at the file in any web project that you create, and replace a `0` with a fixed number, for
+example:
 
 ```json
 "applicationUrl": "http://localhost:5100"
 ```
 
-and, in the `https` profile, `"https://localhost:7100;http://localhost:5100"`. Save the file before you run the project.
+In the `https` profile the value has two addresses, for example `"https://localhost:7100;http://localhost:5100"`. Save the
+file before you run the project. The other projects on this page were run with ports that were set to fixed numbers in this
+way.
 
-## Run and call it
+## The project types
 
-1. Choose **Build > Build Solution**.
-2. Choose **Debug > Run without debugger**. The app starts with `dotnet` and keeps running.
-3. Open `http://localhost:5100/weatherforecast` in a browser, or send the request in the `.http` file. The answer is a JSON
-   list of five forecasts. `http://localhost:5100/openapi/v1.json` returns the OpenAPI document.
+| Template | What you get | Run it, then |
+|---|---|---|
+| **ASP.NET Core Empty** | `Program.cs` that answers every request with a text | `GET /` returns `Hello World!` |
+| **ASP.NET Core Web API** | `Program.cs` with a `/weatherforecast` endpoint, an `.http` file, an OpenAPI document | `GET /weatherforecast` returns JSON |
+| **ASP.NET Core Web App (Razor Pages)** | `Pages/` with `.cshtml` pages and their `.cshtml.cs` classes | `GET /` returns the Home page |
+| **ASP.NET Core Web App (Model-View-Controller)** | `Controllers/`, `Models/` and `Views/` | `GET /` returns the Home page |
+| **Blazor Web App** | `Components/` with `App.razor`, a layout and pages such as `Counter.razor` | `GET /` returns the app's page |
+| **Blazor WebAssembly Standalone App** | `App.razor`, `Layout/`, `Pages/`; runs in the browser | `GET /` returns the page that loads the app |
+| **ASP.NET Core gRPC Service** | `Protos/greet.proto` and `Services/GreeterService.cs` | answers gRPC clients |
 
-To stop on a breakpoint, for example in the `/weatherforecast` handler in `Program.cs`, start with **Debug > Run** instead. This was not tried for this page; breakpoints are described in
-[Debugging](debugging.md).
+Each of them builds and starts from OpenDevelop. A section for each follows.
 
-## Edit and build
+### Web API
 
-The code of a web project is plain C#. The editor, the Error List and the build work as for a console app; see
-[Editing code](editor.md) and [Building](building.md).
+`Program.cs` maps `GET /weatherforecast`, which returns a list of five forecasts as JSON. In the Development environment the
+template also serves an OpenAPI document at `/openapi/v1.json`. The project has a `.http` file with a sample request.
+
+### Razor Pages and MVC
+
+Both produce pages on the server. A Razor Pages project keeps each page as a `.cshtml` file with a `.cshtml.cs` class beside it,
+and a shared layout in `Pages/Shared`. An MVC project has `HomeController` in `Controllers/` and one view for each action in
+`Views/Home`.
+
+### Blazor
+
+A **Blazor Web App** renders its components, such as `Counter.razor`, on the server. A **Blazor WebAssembly Standalone App**
+has no server code of its own: the browser downloads the .NET runtime and runs the components. In both, a component is a
+`.razor` file with markup and a `@code` block. The editor treats `.razor` files as Razor, and `.razor.css` files as CSS.
+
+### gRPC
+
+The service is described in `Protos/greet.proto`, and `Services/GreeterService.cs` implements it. A plain request from a
+browser to the service address gets the answer `400 Bad Request`, because the address speaks gRPC and not ordinary HTTP. Use a
+gRPC client to call it. No client was tried for this page.
+
+## Not covered
+
+Other web templates in the New Project window, for example the ones with Microsoft identity, Angular or React, and the Worker
+Service templates, were not run for this page.
