@@ -44,6 +44,7 @@ its id. On macOS it only shows the windows of the program itself, and a locked s
 
 ## The lease in the IDE
 
-The agent of the IDE build that was used for these pages (5.9.8) accepted changing requests without a lease. Newer agents
-require one; see [The HTTP API](http-api.md#lease). If a script gets the answer "Another DevFlow session is driving this app",
-claim the lease first.
+The IDE requires the lease like any other agent: a changing request without a lease that you hold gets the answer
+"Another DevFlow session is driving this app", even when nobody else holds one. See [The HTTP API](http-api.md#lease). The IDE
+turns the check off only when it starts with `OD_TEST_MODE=1`, which is what the documentation scripts use, so they never
+claim a lease. Without that variable, claim the lease first.

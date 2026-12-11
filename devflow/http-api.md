@@ -44,7 +44,7 @@ documentation: `tap` and `fill` with an `elementId`, and the screenshot of a win
 
 ## Lease {#lease}
 
-An agent of version 0.3.1 refuses any request that changes the application, such as a tap or a call to a custom action, until
+An agent refuses any request that changes the application, such as a tap or a call to a custom action, until
 the caller holds the **lease**. Reading requests need none. Without a lease the answer is status 409 with
 `"reason":"lease"` and the text "Another DevFlow session is driving this app".
 
@@ -62,5 +62,8 @@ curl -X POST -H 'Content-Type: application/json' -H 'X-DevFlow-Lease: my-script'
 The claim answer says `"youHold": true` and `"expiresInMs": 10000`. The lease is released after ten seconds without a
 request, so a long pause needs `{"action":"heartbeat","leaseId":"my-script"}`. Give it back with `{"action":"release",...}`.
 `{"action":"status"}` tells who holds it. A second caller can take the lease from the first only with `"force": true`.
+
+The text of the answer is misleading when nobody holds the lease: it also appears when you have not claimed one. Your own
+application can turn the check off with `AgentOptions.RequireMutationLease = false`.
 
 The lease keeps two callers, for example two scripts, from operating the same application at the same time.

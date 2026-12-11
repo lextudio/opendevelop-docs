@@ -95,6 +95,8 @@ and a similar call for Windows Forms, Uno, MewUI and Jalium. Only LibreWPF was r
 
 ## What did not work
 
-`GET /api/v1/ui/screenshot` did not give a picture from this program on macOS. The agent answered with a
-`DllNotFoundException` for `wpfgfx_cor3.dll`. Requests for the status, the tree and the actions did work. Screenshots of
-OpenDevelop's own windows do work; see [Automate OpenDevelop](opendevelop.md).
+`GET /api/v1/ui/screenshot` did not give a picture from this program on macOS with version 0.3.1. The agent answered with a
+`DllNotFoundException` for `wpfgfx_cor3.dll`. This is a limit of that version: it draws the picture with a Windows-only
+library. Window capture for macOS was added to the source after 0.3.1, and the newest version on nuget.org was still 0.3.1 when
+this page was written. Requests for the status, the tree and the actions did work. Screenshots of OpenDevelop's own windows do
+work; see [Automate OpenDevelop](opendevelop.md).

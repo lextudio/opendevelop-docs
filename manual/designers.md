@@ -49,9 +49,16 @@ delete them in the XAML.
 
 The steps are the same with a form. The Tools pad shows the **Windows Forms** group for a form. A dropped button becomes a
 field `button1` and code that creates it. A changed `Text` becomes a line `button1.Text = "Clear";`, and an event becomes a
-line such as `button1.Click += ClearClicked;`. These lines are in the `.Designer.cs` file of the form.
+line such as `button1.Click += ClearClicked;`. These lines are in the `.Designer.cs` file of the form. The designer adds them at the end of `InitializeComponent`, after
+`PerformLayout()`. Visual Studio orders the code
+differently. From reading the source, the form is expected to build and run the same way, but that was not tried here.
 
 ![A form with a new button selected and its properties](images/designer-properties.png)
+
+In a form, a double-click on a control creates or finds its default event handler and jumps to it, and a double-click on an
+event row in the Properties pad creates a handler. In a WPF window, a double-click on an element with text, such as a button,
+edits the text in place and does not create a `Click` handler. These double-click behaviours come from the source of the
+designers and were not tried with the mouse.
 
 In both designers the drag and the click that selects were done with real pointer input. The property change and the event
 were run through the IDE's automation actions, not with the mouse in the Properties pad.
