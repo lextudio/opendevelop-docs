@@ -30,7 +30,7 @@ solution was tried. The options were tried with a test command that runs the sam
 - With **Use regular expressions**, `a.b` found `a.b`, `a1b` and `a+b`. Without it, only `a.b`. A pattern with a missing
   bracket, `(`, gave the error "Invalid pattern '(' at offset 1. Not enough )'s." and no results.
 - **File types** had no effect in these tests: with the pattern `*.txt` the search of the whole solution still found matches in
-  `.cs` and `.xaml` files. The window offers no folder to search in this version, so I could not find out what the field is for.
+  `.cs` and `.xaml` files. The source of OpenDevelop uses the file types only for a search in a folder, and the window of this version has no folder entry in **Look in**. So the field does nothing in any of its five scopes.
 
 The keys that go to the next match with **Find Next** and F3, and keeping the window open while you work, were not tried.
 

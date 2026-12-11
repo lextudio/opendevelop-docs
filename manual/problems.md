@@ -68,14 +68,18 @@ I tried these comments in a C# file, in a file with the ending `.vb` and in a XA
 | `<!-- TODO: text -->` in XAML | No |
 | `' TODO: text` and `REM TODO: text` in Visual Basic | No |
 
-So the tag must start the comment, in capital letters, after `//`.
+So the tag must start the comment, in capital letters, after the first `//` of the line. The scan does read `.vb` files, but it looks
+for `//`, so it finds no comment in Visual Basic.
 
 ### The list does not follow every edit
 
-When I typed a new `// TODO: text` comment, the entry appeared at once. When I then changed the comment so that it no longer
-started with the tag, and saved, the old entry stayed in the list. It went away only after the files were scanned again, which
-I did with a test command. If an entry is out of date, scan again or reload the solution. This was seen in 5.9.8 and was
-not looked at in a later version.
+In 5.9.8 a file is scanned again when you open it, when you press Enter in it, and in a few other cases, such as closing a file
+that has unsaved changes. It is not scanned again after other edits, and not when you save. In my test, a comment that I typed
+with a final Enter appeared at once. When I then changed it so that it no longer started with the tag, and saved, the old entry
+stayed in the list. It went away only after the files were scanned again, which I did with a test command. Deleting the whole
+line removed the entry. If an entry is out of date, open the file again or press Enter in it.
+
+Only the first `//` of a line counts. A line such as `var u = "http://x"; // TODO: y` is therefore not listed.
 
 ### Scope
 

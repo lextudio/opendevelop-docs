@@ -33,7 +33,8 @@ back to line 10. The status bar showed the line. **Delete bookmark** removed the
 **Delete all bookmarks in all buffers** emptied the list. Ctrl+M on a line that already has a bookmark removed it.
 
 When I added three lines at the top of the file, the icon in the margin moved down with its line, from line 10 to line 13. The
-list in the pad still said `@line 10` and `@line 21`, so the numbers in the pad did not follow the edit in this version.
+list in the pad still said `@line 10` and `@line 21`, so the numbers in the pad did not follow the edit in this version. The bookmark itself moves with its text; the pad is not told
+about the new line. Double-clicking an entry in the pad was not tried after such an edit.
 
 The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All
 Bookmarks**. The menu shows Ctrl+comma and Ctrl+period for the previous and the next bookmark. These two keys were not tried; a
