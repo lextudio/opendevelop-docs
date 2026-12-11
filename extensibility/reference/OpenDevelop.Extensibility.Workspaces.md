@@ -16,7 +16,7 @@
 | [`ISolutionEventsListener`](#isolutioneventslistener) | Receives solution events. Implement the members you need; the others do nothing. Calls arrive on a background thread, one at a time per subscription, in the order the IDE raised the events. |
 | [`ISolutionSnapshot`](#isolutionsnapshot) | The open solution as a query sees it, after VS's project query `ISolutionSnapshot`; implemented by `SolutionSnapshot`. |
 | [`LaunchProfileSnapshot`](#launchprofilesnapshot) | One profile of a project's `launchSettings.json`. |
-| [`LaunchProfileTypeSnapshot`](#launchprofiletypesnapshot) | A profile of a project's `launchSettings.json`. |
+| [`LaunchProfileTypeSnapshot`](#launchprofiletypesnapshot) | A kind of launch profile, by the `commandName` its profiles carry. |
 | [`OutputGroupSnapshot`](#outputgroupsnapshot) | The files of one kind a project produces or ships, after VS's output groups. `OutputGroupSnapshot.Name` is `Built`, `Symbols`, `Documentation`, `SourceFiles` or `ContentFiles`. Files not built yet are listed too. |
 | [`PackageReferenceSnapshot`](#packagereferencesnapshot) | A NuGet package a project references directly; the version is null when the project gives none. |
 | [`ProjectChange`](#projectchange) | One change of a batch. `ProjectChange.ItemType` is null for the project's default item type; a path that does not apply to the kind is empty, and so is the project path of a change to the solution itself. |
@@ -30,11 +30,16 @@
 | [`ProjectQueryExtensions`](#projectqueryextensions) |  |
 | [`ProjectReferenceSnapshot`](#projectreferencesnapshot) | A project's reference to another project of the solution, by the full path of that project's file. |
 | [`ProjectSnapshot`](#projectsnapshot) | An immutable copy of one project. |
+| [`PropertyCategorySnapshot`](#propertycategorysnapshot) | A group of properties on a page, after VS's project query `ICategorySnapshot`. |
+| [`PropertyPageSnapshot`](#propertypagesnapshot) | A page of project properties, after VS's project query `IPropertyPageSnapshot`. It describes the properties; their values are read with `GetProjectConfigurationAsync` or `GetProjectPropertiesAsync` and changed with `SetProperty` or `SetConfigurationProperty`. |
 | [`SolutionConfigurationSnapshot`](#solutionconfigurationsnapshot) | A configuration of the solution, such as `Debug\|Any CPU`, and what it means for each project. |
 | [`SolutionEventArgs`](#solutioneventargs) | A solution event: the solution's file and, for a project added, removed or changed, the project's file (else null). |
 | [`SolutionEventKind`](#solutioneventkind) | The kinds of solution event a listener receives. |
 | [`SolutionFolderSnapshot`](#solutionfoldersnapshot) | A solution folder. `SolutionFolderSnapshot.Path` names it from the solution down with slashes (`src/tools`); `SolutionFolderSnapshot.Projects` and `SolutionFolderSnapshot.Files` are the full paths of what is directly in it. |
 | [`SolutionSnapshot`](#solutionsnapshot) | An immutable copy of the open solution: its file and its projects. |
+| [`SupportedValueSnapshot`](#supportedvaluesnapshot) | One value an enumeration property allows, after VS's project query `ISupportedValueSnapshot`. |
+| [`UIPropertySnapshot`](#uipropertysnapshot) | The description of one property on a page, after VS's project query `IUIPropertySnapshot`. |
+| [`UIPropertyType`](#uipropertytype) | The kind of value a property on a page holds. |
 | [`WorkspaceBuildAction`](#workspacebuildaction) | What a build does. |
 | [`WorkspaceBuildResult`](#workspacebuildresult) | How a build, rebuild or clean ended. |
 | [`WorkspaceCapability`](#workspacecapability) | Things the user's workspace trust decision allows or blocks (Workspace Trust, doc/technotes/workspace-trust.md). |
@@ -174,6 +179,7 @@ A project as a query sees it, after VS's project query `IProjectSnapshot`; imple
 | `IReadOnlyList<string> Platforms { get; }` |  |
 | `IReadOnlyList<ProjectReferenceSnapshot> ProjectReferenceDetails { get; }` |  |
 | `IReadOnlyList<string> ProjectReferences { get; }` |  |
+| `IReadOnlyList<PropertyPageSnapshot> PropertyPages { get; }` |  |
 | `IReadOnlyList<string> SharedProjectReferences { get; }` |  |
 | `string? SolutionFolder { get; }` |  |
 | `IReadOnlyList<string> TargetFrameworks { get; }` |  |
@@ -244,11 +250,11 @@ One profile of a project's `launchSettings.json`.
 public sealed class LaunchProfileTypeSnapshot
 ```
 
-A profile of a project's `launchSettings.json`.
+A kind of launch profile, by the `commandName` its profiles carry.
 
 | Member | Summary |
 |---|---|
-| `LaunchProfileTypeSnapshot(string CommandName, string DisplayName)` | A profile of a project's `launchSettings.json`. |
+| `LaunchProfileTypeSnapshot(string CommandName, string DisplayName)` | A kind of launch profile, by the `commandName` its profiles carry. |
 | `string CommandName { get; init; }` |  |
 | `string DisplayName { get; init; }` |  |
 
@@ -512,10 +518,47 @@ An immutable copy of one project.
 | `IReadOnlyList<string> Platforms { get; init; }` |  |
 | `IReadOnlyList<ProjectReferenceSnapshot> ProjectReferenceDetails { get; init; }` | The same references with what the project says about each. |
 | `IReadOnlyList<string> ProjectReferences { get; init; }` | The full paths of the projects it references. |
+| `IReadOnlyList<PropertyPageSnapshot> PropertyPages { get; init; }` | The pages that describe the project's properties; their values are read and set through the other members. |
 | `IReadOnlyList<string> SharedProjectReferences { get; init; }` | The full paths of the `.projitems` files of the shared projects it references. |
 | `string? SolutionFolder { get; init; }` | The path of the solution folder it is in (`SolutionFolderSnapshot.Path`), or null at the top. |
 | `IReadOnlyList<string> TargetFrameworks { get; init; }` | The target frameworks it builds for, such as `net11.0`; empty when it declares none. |
 | `Guid TypeGuid { get; init; }` | The GUID of the project's type in the solution file. |
+
+## PropertyCategorySnapshot
+
+```csharp
+public sealed class PropertyCategorySnapshot
+```
+
+A group of properties on a page, after VS's project query `ICategorySnapshot`.
+
+| Member | Summary |
+|---|---|
+| `PropertyCategorySnapshot(string Name, string DisplayName)` | A group of properties on a page, after VS's project query `ICategorySnapshot`. |
+| `string? Description { get; init; }` |  |
+| `string DisplayName { get; init; }` |  |
+| `string Name { get; init; }` |  |
+| `int Order { get; init; }` |  |
+
+## PropertyPageSnapshot
+
+```csharp
+public sealed class PropertyPageSnapshot
+```
+
+A page of project properties, after VS's project query `IPropertyPageSnapshot`. It describes the properties; their values are read with `GetProjectConfigurationAsync` or `GetProjectPropertiesAsync` and changed with `SetProperty` or `SetConfigurationProperty`.
+
+| Member | Summary |
+|---|---|
+| `PropertyPageSnapshot(string Name, string DisplayName)` | A page of project properties, after VS's project query `IPropertyPageSnapshot`. It describes the properties; their values are read with `GetProjectConfigurationAsync` or `GetProjectPropertiesAsync` and changed with `SetProperty` or `SetConfigurationProperty`. |
+| `IReadOnlyList<PropertyCategorySnapshot> Categories { get; init; }` |  |
+| `string? Description { get; init; }` |  |
+| `string DisplayName { get; init; }` | The page's title. |
+| `string Kind { get; init; }` | The rule's `PageTemplate`, such as `generic`, `tool` or `debugger`. |
+| `string Name { get; init; }` | The rule's name, such as `Application`. |
+| `int Order { get; init; }` | The position among the pages; lower comes first. |
+| `IReadOnlyList<UIPropertySnapshot> Properties { get; init; }` | The properties in the order the rule gives them. |
+| `string? RuleFile { get; init; }` | The rule file the page comes from: one of the IDE's own, or one that the project names as a `PropertyPageSchema` item. |
 
 ## SolutionConfigurationSnapshot
 
@@ -604,6 +647,62 @@ An immutable copy of the open solution: its file and its projects.
 | `IReadOnlyList<SolutionConfigurationSnapshot> SolutionConfigurations { get; init; }` | Every combination of `SolutionSnapshot.Configurations` and `SolutionSnapshot.Platforms`. |
 | `IReadOnlyList<SolutionFolderSnapshot> SolutionFolders { get; init; }` | Every solution folder, the ones inside another included. |
 | `IReadOnlyList<string> StartupProjects { get; init; }` | The full paths of the projects F5 starts, in the order it starts them. |
+
+## SupportedValueSnapshot
+
+```csharp
+public sealed class SupportedValueSnapshot
+```
+
+One value an enumeration property allows, after VS's project query `ISupportedValueSnapshot`.
+
+| Member | Summary |
+|---|---|
+| `SupportedValueSnapshot(string Value, string DisplayName)` | One value an enumeration property allows, after VS's project query `ISupportedValueSnapshot`. |
+| `string DisplayName { get; init; }` |  |
+| `string Value { get; init; }` |  |
+
+## UIPropertySnapshot
+
+```csharp
+public sealed class UIPropertySnapshot
+```
+
+The description of one property on a page, after VS's project query `IUIPropertySnapshot`.
+
+| Member | Summary |
+|---|---|
+| `UIPropertySnapshot(string Name, string DisplayName)` | The description of one property on a page, after VS's project query `IUIPropertySnapshot`. |
+| `string? Category { get; init; }` | The `PropertyCategorySnapshot.Name` it belongs to, or null. |
+| `bool ConfigurationIndependent { get; init; }` | Whether one value applies to every configuration (the rule's data source has no configuration condition). |
+| `string? Description { get; init; }` |  |
+| `string DisplayName { get; init; }` |  |
+| `string? HelpUrl { get; init; }` |  |
+| `bool IsReadOnly { get; init; }` |  |
+| `bool IsVisible { get; init; }` |  |
+| `string Name { get; init; }` | The MSBuild property's name. |
+| `int Order { get; init; }` | The position on its page. |
+| `string? SearchTerms { get; init; }` | Other words a search for the property should match, as the rule gives them; null when it gives none. |
+| `ProjectPropertyStorage Storage { get; init; }` | Where the value is written: `ProjectPropertyStorage.ProjectFile` or `ProjectPropertyStorage.UserFile`. |
+| `IReadOnlyList<SupportedValueSnapshot> SupportedValues { get; init; }` | The values an `UIPropertyType.Enum` property allows. |
+| `UIPropertyType Type { get; init; }` |  |
+
+## UIPropertyType
+
+```csharp
+public enum UIPropertyType
+```
+
+The kind of value a property on a page holds.
+
+| Member | Summary |
+|---|---|
+| `String` |  |
+| `Bool` |  |
+| `Int` |  |
+| `Enum` |  |
+| `DynamicEnum` | An enumeration whose values only the project system knows; `UIPropertySnapshot.SupportedValues` is empty. |
+| `StringList` | Values separated by semicolons. |
 
 ## WorkspaceBuildAction
 

@@ -23,6 +23,21 @@ of each project they build.
 when the file is found from its hint path or beside the project; a framework assembly, which only the build finds, is not.
 The solution and its folders have their `Guid`.
 
+`PropertyPages` describes the properties a settings page would show: each page has categories and properties, and each
+property has its type, the values an enumeration allows, whether it applies to every configuration, and whether it is kept in
+the project file or the `.user` file. The values themselves come from `GetProjectConfigurationAsync`:
+
+```csharp
+var projects = await Extensibility.Workspaces().QueryProjectsAsync(
+	query => query.Where(p => p.Path == projectPath).Select(p => p.PropertyPages), cancellationToken);
+foreach (var page in projects.Single())
+	foreach (var property in page.Properties.Where(p => p.IsVisible))
+		Console.WriteLine($"{page.DisplayName} / {property.DisplayName}: {property.Type}");
+```
+
+The pages are OpenDevelop's own (Application, Build, Build events, Signing, Debug, Reference paths) and those the project's
+SDK declares, such as the Razor SDK's.
+
 `GetProjectConfigurationAsync` evaluates a project in another configuration, platform or target framework. Pass `null` for the
 active one:
 
