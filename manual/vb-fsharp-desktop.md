@@ -55,7 +55,7 @@ The Windows Forms projects in the table use `LibreWPF.Sdk` together with `<UseWi
 any of the windows, because a screenshot of the screen was not possible in this test, so the table says only that the programs
 built and did not stop.
 
-F# has no way to run code when the program loads. An F# Windows Forms program must start with this call, as the table says:
+F# has no way to run code when the program loads, so in builds 143.1 and 149.1 an F# Windows Forms program that uses `LibreWPF.Sdk` must start with this call:
 
 ```fsharp
 [<EntryPoint; STAThread>]
@@ -64,8 +64,7 @@ let main _ =
     // create the windows here
 ```
 
-The F# WPF program that makes its window in code ran without the call. The SDK authors say that such a program should call it too; that was
-not tested.
+The F# WPF program that makes its window in code ran without the call in 143.1. For Windows Forms, build 0.1.0-preview.69.151.1 (below) removes the need for it.
 
 **`LibreWinForms.Sdk` alone.** In 0.1.0-preview.69.143.1 a Visual Basic project with `LibreWinForms.Sdk` (not `LibreWPF.Sdk`) failed to build
 with the same BC30626 and BC30037 errors in `LibreWinForms.ApplicationBootstrap.g.cs`. The next build, 0.1.0-preview.69.149.1, fixes this. It was
@@ -76,10 +75,12 @@ tried on macOS with .NET SDK 11 and the target `net10.0`, with `LibreWinForms.Sd
 | Visual Basic Windows Forms (`Sub Main`) | Builds, and the program kept running for twelve seconds. |
 | F# Windows Forms | Builds, and the program kept running for twelve seconds, with no call to `ensure ()` in main. |
 
-The F# program that uses `LibreWPF.Sdk` with `UseWindowsForms` still stopped at start with the "No LibreWinForms platform backend" message in
-this build, so it still needs the `ensure ()` call shown above.
+**The call is no longer needed in build 151.1.** In 0.1.0-preview.69.151.1 (ProGPU 0.1.0-preview.70.151.1) an F# Windows Forms program that uses
+`LibreWPF.Sdk` with `UseWindowsForms` started and kept running for twelve seconds without the call to `ensure ()`, and so did an F# WPF
+program that makes its window in code. The OpenDevelop developers report that a program with both WPF and Windows Forms, and the XAML
+source generator case, also work; I did not try those two. Calling `ensure ()` anyway stays harmless, they say.
 
-Build 149.1 is published to lextudio GitHub Packages. The OpenDevelop source still pins 143.1, so the IDE itself does not use it yet.
+Builds 149.1 and 151.1 are published to lextudio GitHub Packages. The OpenDevelop source still pins an older build, so the IDE itself does not use them yet.
 
 Not tried: F# with XAML, Windows, Linux, and Microsoft WPF or Microsoft Windows Forms on Windows. How a reader gets builds
-143.1 and 149.1 was not checked either.
+143.1, 149.1 and 151.1 was not checked either.
