@@ -40,5 +40,34 @@ Basic compiler cannot read it. The build reported 102 errors in the first file, 
 
 An F# project fails in the same way. The compiler stops with FS0226, because the file does not end in `.fs`.
 
-So on macOS and Linux, use C# for programs that use LibreWPF or LibreWinForms. See
-[Migrating a WPF or Windows Forms program](../ui-framework/migrating.md) to change a project.
+This is a bug of the SDK and is being fixed. Until it is fixed, use C# for the project that uses LibreWPF or LibreWinForms.
+See [Migrating a WPF or Windows Forms program](../ui-framework/migrating.md) to change a project.
+
+## Workaround: a Visual Basic or F# library
+
+Put your Visual Basic or F# code in a class library that does not use the Libre SDK, and refer to it from a C# project that
+does. This was tried with a LibreWPF program on macOS and it built and ran.
+
+The library is an ordinary project, here with the SDK `Microsoft.NET.Sdk` and the target `net10.0`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+</Project>
+```
+
+For F#, the project file also has `<Compile Include="Calc.fs" />` in an `ItemGroup`. The C# program refers to the library
+with a project reference, as in [Several projects in one solution](several-projects.md):
+
+```xml
+<ItemGroup>
+  <ProjectReference Include="../VbLib/VbLib.vbproj" />
+  <ProjectReference Include="../FsLib/FsLib.fsproj" />
+</ItemGroup>
+```
+
+A call such as `VbLib.Greeter.Hello("OpenDevelop")` in the C# code returned the text from the Visual Basic module, and an F#
+function `FsLib.Calc.Double(21)` returned 42. The windows, the XAML and the event handlers of the program stay in C#. Only
+code that does not touch the user interface can be in the other language.
