@@ -1,7 +1,8 @@
 # Visual Basic and F# with WPF and Windows Forms
 
 This page says what works when a WPF or Windows Forms project is written in Visual Basic or F#. The tests ran on macOS with
-LibreWPF and LibreWinForms, version 0.1.0-preview.69, and .NET SDK 11. Projects that use Microsoft WPF or Microsoft Windows
+.NET SDK 11. The designer was tried in OpenDevelop 5.9.8, and the builds below with the `dotnet build` command and two builds of
+LibreWPF and LibreWinForms. Projects that use Microsoft WPF or Microsoft Windows
 Forms run only on Windows and were not tried.
 
 ## Templates
@@ -32,73 +33,43 @@ End Sub
 
 The Windows Forms designer was not tried with a Visual Basic form.
 
-## Building with LibreWPF or LibreWinForms
+## Building with LibreWPF and LibreWinForms
 
-Out of the box, a Visual Basic project that uses `LibreWPF.Sdk` or `LibreWinForms.Sdk` does not build. The SDK adds C# files to
-the project (`ProGPU.Wpf.Sdk.PortableBootstrap.cs` for LibreWPF, `LibreWinForms.ApplicationBootstrap.g.cs` and
-`LibreWinForms.ApplicationConfiguration.g.cs` for LibreWinForms), and the Visual Basic compiler cannot read them. The build
-reported 102 errors, such as BC30626 and BC30037. An F# project stops with FS0226 for the same reason.
+Whether a Visual Basic or F# project builds depends on the version of the Libre SDK.
 
-This is a bug of the SDK and is being fixed. Until it is fixed, switch the C# files off in the project file.
+**The older build** is 0.1.0-preview.69, without a number after it. It adds only C# files to the project, such as `ProGPU.Wpf.Sdk.PortableBootstrap.cs`, and the Visual
+Basic and F# compilers cannot read them. A Visual Basic project reported 102 errors such as BC30626 and BC30037, and an F#
+project stopped with FS0226.
 
-### WPF, Visual Basic or F#
+**The newer build** is 0.1.0-preview.69.143.1. It is the build the OpenDevelop source pins at the time of writing. It writes the start-up code in
+the language of the project. It was tried on macOS with .NET SDK 11, with `LibreWPF.Sdk` and the target `net10.0-windows`:
 
-Add `ProGpuWpfEnablePortableBootstrap` to the first `PropertyGroup`:
+| Project | Result |
+|---|---|
+| Visual Basic WPF with XAML | Builds, and the program kept running for twelve seconds. |
+| F# WPF with the window made in code | Builds, and the program kept running for twelve seconds. |
+| Visual Basic Windows Forms | Builds, and the program kept running for twelve seconds. |
+| F# Windows Forms | Builds. It stopped at start with "No LibreWinForms platform backend is registered" until main called `ProGpu.Wpf.Sdk.PortableBootstrap.ensure ()` first. With that call it kept running for twelve seconds. |
 
-```xml
-<Project Sdk="LibreWPF.Sdk/0.1.0-preview.69">
-  <PropertyGroup>
-    <OutputType>WinExe</OutputType>
-    <TargetFramework>net10.0</TargetFramework>
-    <UseWPF>true</UseWPF>
-    <ProGpuWpfEnablePortableBootstrap>false</ProGpuWpfEnablePortableBootstrap>
-  </PropertyGroup>
-</Project>
+The Windows Forms projects in the table use `LibreWPF.Sdk` together with `<UseWindowsForms>true</UseWindowsForms>`. I did not look at
+any of the windows, because a screenshot of the screen was not possible in this test, so the table says only that the programs
+built and did not stop.
+
+F# has no way to run code when the program loads. An F# Windows Forms program must start with this call, as the table says:
+
+```fsharp
+[<EntryPoint; STAThread>]
+let main _ =
+    ProGpu.Wpf.Sdk.PortableBootstrap.ensure ()
+    // create the windows here
 ```
 
-With this line a Visual Basic WPF project and an F# WPF project built without errors. The Visual Basic program was started and
-kept running for ten seconds without an error; its window was not looked at. The F# program was built but not started.
+The F# WPF program that makes its window in code ran without the call. The SDK authors say that such a program should call it too; that was
+not tested.
 
-### Windows Forms, Visual Basic
+**Not working yet:** a Visual Basic project with `LibreWinForms.Sdk` itself (not `LibreWPF.Sdk`) still failed to build with this
+build, with the same BC30626 and BC30037 errors in `LibreWinForms.ApplicationBootstrap.g.cs`. This is a bug of the SDK and is
+being fixed. An F# project with `LibreWinForms.Sdk` was not tried here.
 
-Add two properties to the first `PropertyGroup`:
-
-```xml
-<LibreWinFormsGenerateApplicationBootstrap>false</LibreWinFormsGenerateApplicationBootstrap>
-<LibreWinFormsGenerateApplicationConfiguration>false</LibreWinFormsGenerateApplicationConfiguration>
-```
-
-A Visual Basic Windows Forms project built with both lines, and the program kept running for ten seconds without an error. With
-only the first line the build still failed on the configuration file. An F# Windows Forms project was not tried.
-
-The bootstrap files set up LibreWPF and LibreWinForms when the program starts. What the programs lose without them was not
-checked, so test a program before you rely on it.
-
-## Another way: a Visual Basic or F# library
-
-If you would rather keep the Libre project in C#, put your Visual Basic or F# code in a class library that does not use the
-Libre SDK, and refer to it from the C# project. This was tried with a LibreWPF program on macOS and it built and ran.
-
-The library is an ordinary project, here with the SDK `Microsoft.NET.Sdk` and the target `net10.0`:
-
-```xml
-<Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
-  </PropertyGroup>
-</Project>
-```
-
-For F#, the project file also has `<Compile Include="Calc.fs" />` in an `ItemGroup`. The C# program refers to the library
-with a project reference, as in [Several projects in one solution](several-projects.md):
-
-```xml
-<ItemGroup>
-  <ProjectReference Include="../VbLib/VbLib.vbproj" />
-  <ProjectReference Include="../FsLib/FsLib.fsproj" />
-</ItemGroup>
-```
-
-A call such as `VbLib.Greeter.Hello("OpenDevelop")` in the C# code returned the text from the Visual Basic module, and an F#
-function `FsLib.Calc.Double(21)` returned 42. The windows, the XAML and the event handlers of the program stay in C#. Only
-code that does not touch the user interface can be in the other language.
+Not tried: F# with XAML, Windows, Linux, and Microsoft WPF or Microsoft Windows Forms on Windows. How a reader gets build
+0.1.0-preview.69.143.1 was not checked either.
