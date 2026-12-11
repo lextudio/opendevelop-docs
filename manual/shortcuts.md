@@ -58,7 +58,7 @@ keeps some keys for itself. Change any shortcut in **Tools > Options > General >
 |---|---|---|
 | Build the solution | **Build > Build Solution** | F8 |
 | Rebuild the solution | **Build > Rebuild Solution** | Alt+F8 |
-| Build or rebuild the selected project | **Build > Build** and **Rebuild** with the name of the project | F9, Alt+F9 |
+| Build or rebuild the selected project | The commands for the project in the **Build** menu | F9, Alt+F9 |
 | Stop a running build | **Build > Abort build** | Pause |
 | Run, or continue after a stop | **Debug > Run**, **Continue debugging** | F5 |
 | Run without the debugger | **Debug > Run without debugger** | Ctrl+F5 |
