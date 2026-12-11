@@ -7,7 +7,7 @@ OPENDEVELOP_APP_PATH names the OpenDevelop executable, which needs DevFlow 0.3.2
 replace the ones in the images folders. The screen must not be locked. If your NuGet cache has locally built LibreWPF packages,
 set NUGET_PACKAGES to an empty folder: they can have the same version as the ones on nuget.org.
 """
-import pathlib, re, shutil, subprocess, sys, time
+import json, pathlib, re, shutil, subprocess, sys, time, urllib.request
 
 import ide as driver
 
@@ -248,7 +248,45 @@ def addins():
         ide.window_screenshot(MANUAL / "addin-manager.png", "AddInManagerView")
 
 
-PAGES = {"designer": designer, "addins": addins, "git": git, "unit-tests": unit_tests, "manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
+def new_project():
+    """The New Project window, with a name and a location filled in and the search narrowed to the console templates."""
+    base_url = None
+    with driver.Ide() as ide:
+        base_url = f"http://localhost:{ide.port}/api/v1/ui"
+        ide.invoke("od.new-solution-dialog")
+        ide.until(lambda: ide.invoke("od.new-template-dialog.status").get("templateCount"), 90)
+        time.sleep(3)
+
+        def fill(element, text):
+            request = urllib.request.Request(f"{base_url}/actions/fill", json.dumps({"elementId": element, "text": text}).encode(),
+                                             {"Content-Type": "application/json"})
+            urllib.request.urlopen(request, timeout=60).read()
+
+        fill("SearchBox", "console")
+        time.sleep(2)
+        tree = json.load(urllib.request.urlopen(f"{base_url}/tree"))
+        found = []
+
+        def walk(node):
+            if isinstance(node, dict):
+                if node.get("type") == "ListViewItem":
+                    found.append(node["id"])
+                for child in node.get("children") or []:
+                    walk(child)
+
+        for node in tree:
+            if node.get("type") == "NewProjectWindow":
+                walk(node)
+        request = urllib.request.Request(f"{base_url}/actions/tap", json.dumps({"elementId": found[0]}).encode(),
+                                         {"Content-Type": "application/json"})
+        urllib.request.urlopen(request, timeout=60).read()
+        fill("NameBox", "HelloWorld")
+        fill("LocationBox", "/Users/me/Projects")
+        time.sleep(3)
+        ide.window_screenshot(MANUAL / "new-project.png", "NewProjectWindow")
+
+
+PAGES = {"new-project": new_project, "designer": designer, "addins": addins, "git": git, "unit-tests": unit_tests, "manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
          "migrating-winforms": migrating_winforms}
 
 if __name__ == "__main__":
