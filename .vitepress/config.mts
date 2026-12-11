@@ -85,7 +85,7 @@ export default defineConfig({
     sidebar: {
       '/manual/': [
         { text: 'User manual', link: '/manual/', items: pages('manual', 'installation', 'first-project', 'projects') },
-        { text: 'Everyday work', items: pages('manual', 'editor', 'building', 'debugging', 'unit-testing') },
+        { text: 'Everyday work', items: pages('manual', 'editor', 'building', 'debugging', 'unit-testing', 'git', 'terminal') },
         { text: 'Setting up the IDE', items: pages('manual', 'appearance', 'html-intellisense') }
       ],
       '/extensibility/': [

@@ -14,6 +14,8 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 - [Building](building.md): build commands, configurations, errors and packages.
 - [Debugging](debugging.md): breakpoints, stepping, variables and launch profiles.
 - [Unit testing](unit-testing.md): find, run and debug tests with the Unit Tests pad.
+- [Git](git.md): see changed files, commit, compare and read the history.
+- [The terminal](terminal.md): a command line inside the IDE.
 
 ## Setting up the IDE
 
@@ -22,7 +24,7 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 
 ## Not covered yet
 
-The visual designers, Git, the terminal and the AddIn Manager have no page yet. If you want to write one, see
+The visual designers and the AddIn Manager have no page yet. If you want to write one, see
 [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Getting help

@@ -7,7 +7,7 @@ OPENDEVELOP_APP_PATH names the OpenDevelop executable, which needs DevFlow 0.3.2
 replace the ones in the images folders. The screen must not be locked. If your NuGet cache has locally built LibreWPF packages,
 set NUGET_PACKAGES to an empty folder: they can have the same version as the ones on nuget.org.
 """
-import pathlib, re, shutil, sys, time
+import pathlib, re, shutil, subprocess, sys, time
 
 import ide as driver
 
@@ -211,7 +211,24 @@ def unit_tests():
         ide.screenshot(MANUAL / "unit-tests.png")
 
 
-PAGES = {"unit-tests": unit_tests, "manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
+def git():
+    with driver.Ide() as ide:
+        file = create(ide, "Console App", "HelloWorld") / "Program.cs"
+        ide.until(file.exists)
+        solution = file.parent.parent
+        for command in (["init", "-q"], ["add", "."], ["-c", "user.name=docs", "-c", "user.email=docs@example.com", "commit", "-qm", "First"]):
+            subprocess.run(["git", "-C", str(solution), *command], check=True, capture_output=True)
+        ide.invoke("od.open-file", str(file))
+        build(ide)
+        replace(ide, file, ("Hello, World!", "Hello again!"))
+        ide.invoke("od.show-pad", "OpenDevelop.Terminal.TerminalPad")
+        time.sleep(5)
+        ide.invoke("od.show-pad", "Projects")
+        time.sleep(2)
+        ide.screenshot(MANUAL / "git.png")
+
+
+PAGES = {"git": git, "unit-tests": unit_tests, "manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
          "migrating-winforms": migrating_winforms}
 
 if __name__ == "__main__":
