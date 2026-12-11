@@ -60,13 +60,20 @@ program that calls it.
 
 ## Errors in a template
 
-A template with a syntax error (`<# int x = ; #>`) wrote no output file. The message with the file, the line and the column
-(`Broken.tt(2,10): error: Invalid expression term ';'`) appeared only in the log text that OpenDevelop writes to its console (I read it from the console output of the program; I did not look for a log file). The Error List, the Build output and the Custom Tool
-category of the Output pad stayed empty, and no window opened. If a template does nothing, start OpenDevelop from a terminal and read its output.
+A template with a syntax error (`<# int x = ; #>`) writes no output file. In the newest build I tried, which is newer than the one
+above, the **Error List** comes to the front with one error, "Invalid expression term ';'", at line 2, column 10 of `Broken.tt`. The
+**Custom Tool** category of the Output pad says "Custom tool 'TextTemplatingFileGenerator' failed for" and the path of the template, and
+then the message. Running the command again with the same error left one error in the list, and after I corrected the template and ran
+the command, the list was empty and the output file was written.
+
+The Path column of the error showed a folder under `/var/folders/...`, not the folder of the project: the error names a temporary copy
+of the template. I did not try to open the error with a double-click. In the earlier build the same error appeared only in the log
+text that OpenDevelop writes to its console, and the Error List and the Output pad stayed empty.
 
 ## Not tried
 
 - Windows and Linux.
+- Opening a template error from the Error List.
 - Whether saving a template runs it, and the right-click commands of the Projects pad for a template.
 - Templates in Visual Basic, and the directives `assembly` and `parameter`.
 - A template in a project other than a Console App.
