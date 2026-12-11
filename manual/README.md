@@ -14,6 +14,7 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 - [Bookmarks](bookmarks.md): mark lines and jump between them.
 - [Search](search.md): find text in files and read the Search Results pad.
 - [Errors and tasks](problems.md): the Error List and Task List pads.
+- [Android SDK and emulators](android.md): the Android SDK Manager and the Device Manager.
 - [Building](building.md): build commands, configurations, errors and packages.
 - [Debugging](debugging.md): breakpoints, stepping, variables and launch profiles.
 - [Browse an assembly](assemblies.md): open a .dll or .exe and read its types as C# code.
