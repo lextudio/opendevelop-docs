@@ -18,7 +18,8 @@ Select a template to see its description, its short name (the name you would giv
 
 ## Set it up
 
-1. Enter the project name and the location. The line at the bottom, **Create in**, shows the folder that will be created.
+1. Enter the project name and check the location, especially the first time you open the window. The line at the bottom,
+   **Create in**, shows the folder that will be created.
 2. Leave **Create directory for solution** selected to put the solution file in a folder of its own.
 3. Set the **Template options** if you need to. They are the options of the template itself. A console app, for example,
    offers the framework, the language version, and whether to use top-level statements. The box **Additional template
