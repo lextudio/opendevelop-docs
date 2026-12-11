@@ -22,7 +22,17 @@ These steps were tried on macOS with the TipCalculator sample of [Your first Lib
 (**Search > Find Next**) and keeping the window open while you work were not tried.
 
 The names in **Look in** come from the source of OpenDevelop; the window showed five entries and the search of the whole
-solution was tried. **File types**, **Match case**, **Match whole word** and the regular expressions were not tried.
+solution was tried. The options were tried with a test command that runs the same search, on a copy of the sample with a file
+`Words.cs` whose first line is `// Percent percent PERCENT PercentX xPercent`:
+
+- Without **Match case**, a search for `Percent` found all spellings. With it, only the exact spelling.
+- **Match whole word** left out `PercentX` and `xPercent`. With **Match case** also on, only the exact whole word was found.
+- With **Use regular expressions**, `a.b` found `a.b`, `a1b` and `a+b`. Without it, only `a.b`. A pattern with a missing
+  bracket, `(`, gave the error "Invalid pattern '(' at offset 1. Not enough )'s." and no results.
+- **File types** had no effect in these tests: with the pattern `*.txt` the search of the whole solution still found matches in
+  `.cs` and `.xaml` files. The window offers no folder to search in this version, so I could not find out what the field is for.
+
+The keys that go to the next match with **Find Next** and F3, and keeping the window open while you work, were not tried.
 
 ## The Search Results pad
 
@@ -39,4 +49,12 @@ expand and collapse all the groups. The two buttons with a search icon at the st
 
 ## Replace
 
-**Search > Replace...** (Ctrl+H) is the same window for changing text. It was not tried for this page.
+**Search > Replace...** (Ctrl+H) is the same window for changing text. I tried the replacement with a test command, which does
+the same work on the open editor text and does not save the file:
+
+- A regular expression with a group, `foo\((\d+)\)` replaced by `bar[$1]`, changed `foo(1)` into `bar[1]` and `foo(22)` into
+  `bar[22]`.
+- With **Match case** and **Match whole word**, replacing `Percent` by `Q` changed only the one standalone `Percent`, not `percent`,
+  `PERCENT`, `PercentX` or `xPercent`.
+
+The window itself, with its **Replace** and **Replace All** buttons, was not opened for this page.

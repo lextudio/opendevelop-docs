@@ -50,6 +50,33 @@ There is one button for each tag at the top of the pad: `TODO`, `HACK`, `FIXME`,
 comments of that tag. With `TODO` switched off, the list kept only the `HACK` entry. **Tools > Options** has a **Task list**
 page for the tags themselves; see [Options](options.md). Changing the tags there was not tried.
 
+### Which comments are found
+
+I tried these comments in a C# file, in a file with the ending `.vb` and in a XAML file:
+
+| Comment | Listed |
+|---|---|
+| `// TODO: text` and `//TODO no space` | Yes |
+| `int a; // TODO: text` after code | Yes |
+| `//   TODO: text` with several spaces, or a tab | Yes |
+| `// TODO` with no text | Yes, with the text `TODO` |
+| `// todo: text` in lower case | No |
+| `/* TODO: text */` | No |
+| `/// <summary>TODO: text</summary>` | No |
+| `// not a TODO: text`, with the tag in the middle | No |
+| `"TODO: text"` in a string | No |
+| `<!-- TODO: text -->` in XAML | No |
+| `' TODO: text` and `REM TODO: text` in Visual Basic | No |
+
+So the tag must start the comment, in capital letters, after `//`.
+
+### The list does not follow every edit
+
+When I typed a new `// TODO: text` comment, the entry appeared at once. When I then changed the comment so that it no longer
+started with the tag, and saved, the old entry stayed in the list. It went away only after the files were scanned again, which
+I did with a test command. If an entry is out of date, scan again or reload the solution. This was seen in 5.9.8 and was
+not looked at in a later version.
+
 ### Scope
 
 The box at the left of the buttons says where the pad looks. It showed **Solution**. The pad knows these scopes: solution,
