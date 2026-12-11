@@ -23,6 +23,7 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 - [Fonts, colors and themes](appearance.md)
 - [HTML IntelliSense](html-intellisense.md): install the language server for HTML files.
 - [AddIns](addins.md): install, update and remove AddIns with the AddIn Manager.
+- [Keyboard shortcuts](shortcuts.md): the shortcuts of the menus in one place.
 
 ## Write a page
 
