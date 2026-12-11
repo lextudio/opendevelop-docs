@@ -181,7 +181,37 @@ def migrating_winforms():
         runs(ide)
 
 
-PAGES = {"manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
+def unit_tests():
+    with driver.Ide() as ide:
+        test = create(ide, "xUnit Test Project", "Calculator.Tests") / "UnitTest1.cs"
+        ide.until(test.exists)
+        ide.invoke("od.open-file", str(test))
+        build(ide)
+        ide.invoke("od.show-pad", "ICSharpCode.UnitTesting.UnitTestsPad")
+        project = test.parent / "Calculator.Tests.csproj"
+        text = project.read_text(encoding="utf-8-sig")
+        text = text.replace("<IsPackable>false</IsPackable>",
+                            "<IsPackable>false</IsPackable>\n    <OutputType>Exe</OutputType>\n"
+                            "    <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>")
+        text = re.sub(r'\s*<PackageReference Include="(coverlet|Microsoft.NET.Test.Sdk|xunit)[^>]*/>', "", text)
+        text = text.replace("<ItemGroup>\n\n  <ItemGroup>", "<ItemGroup>")
+        text = text.replace("</Project>", '  <ItemGroup>\n    <PackageReference Include="xunit.v3" Version="3.2.2" />\n  </ItemGroup>\n\n</Project>')
+        print(text)
+        project.write_text(text)
+        solution = next(project.parent.parent.glob("*.sln*"), None) or project
+        print("reopen", solution)
+        assert ide.invoke("od.open-solution", str(solution), timeout=180)["success"]
+        ide.invoke("od.open-file", str(test))
+        build(ide)
+        ide.until(lambda: ide.invoke("od.unit-test.tree")["tests"][0]["nestedTests"], 40)
+        print(ide.invoke("od.unit-test.tree"))
+        result = ide.invoke("od.unit-test.run", timeout=300)
+        print(result)
+        time.sleep(3)
+        ide.screenshot(MANUAL / "unit-tests.png")
+
+
+PAGES = {"unit-tests": unit_tests, "manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
          "migrating-winforms": migrating_winforms}
 
 if __name__ == "__main__":

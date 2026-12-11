@@ -1,0 +1,55 @@
+# Projects and solutions
+
+A **solution** groups the projects that belong together, and a **project** builds one program or library. The **Projects**
+pad shows both as a tree: the solution, its projects, and the files and dependencies of each project. If the pad is not
+visible, open it from the **View** menu.
+
+## Open a solution
+
+Choose **File > Open > Project/Solution** (Ctrl+Shift+O) and select a solution file (`.sln` or `.slnx`) or a project file.
+A project file opens in a solution of its own. To create a new one, see [Your first project](first-project.md).
+
+## Add to a project
+
+The **Project** menu and the right-click menu of the **Projects** pad share the **Add** commands:
+
+| To do this | Command |
+|---|---|
+| Create a project in the solution | **Add > New Project** |
+| Create a file from a template, such as a class | **Add > New Item** |
+| Create an empty file or folder | **Add > New File**, **Add > New Folder** |
+| Use a file or folder that already exists | **Add > Add Existing File**, **Add > Add Existing Folder** |
+
+Some commands appear only where they make sense. **Add > New Project**, for example, is offered on a solution.
+
+If you change files outside OpenDevelop, right-click in the pad and choose **Refresh** to load the tree from disk again.
+
+## References and packages
+
+**Project > Add Reference** adds another project or an assembly to the selected project. **Project > Manage Packages**
+installs NuGet packages; see [Building](building.md#packages).
+
+## The startup project
+
+Run and debug start the **startup project**. Right-click a project and choose **Set as StartUp Project** to change it. When
+a solution has more than one program, right-click the solution and choose **Configure Startup Projects**.
+
+The **Run Project** and **Run Project without Debugger** commands in the same menu start one project, whichever is the startup
+project.
+
+## Edit the project file
+
+Right-click a project and choose **Edit Project File** to change its `.csproj` in the editor. **Project > Project Options**
+has the settings of the project in a window. Choose **Properties** to see the properties of the selected item.
+
+## Find the files on disk
+
+Right-click a project or file for these commands:
+
+- **Open Folder in Explorer** shows the folder in your file manager.
+- **Open Output Folder** shows where the build writes the program.
+- **Open in Terminal** starts a terminal in that folder.
+
+## Rename
+
+Select the solution and press F2 to rename it.

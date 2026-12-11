@@ -6,12 +6,14 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 
 1. [Installing OpenDevelop](installation.md): download it, start it and choose a .NET SDK.
 2. [Your first project](first-project.md): create, build and run a console app.
+3. [Projects and solutions](projects.md): open a solution, add files and references, and choose the startup project.
 
 ## Everyday work
 
 - [Editing code](editor.md): completion, navigation, search, refactoring and formatting.
 - [Building](building.md): build commands, configurations, errors and packages.
 - [Debugging](debugging.md): breakpoints, stepping, variables and launch profiles.
+- [Unit testing](unit-testing.md): find, run and debug tests with the Unit Tests pad.
 
 ## Setting up the IDE
 
@@ -20,7 +22,7 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 
 ## Not covered yet
 
-Unit testing, the visual designers, Git, the terminal and the AddIn Manager have no page yet. If you want to write one, see
+The visual designers, Git, the terminal and the AddIn Manager have no page yet. If you want to write one, see
 [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Getting help
