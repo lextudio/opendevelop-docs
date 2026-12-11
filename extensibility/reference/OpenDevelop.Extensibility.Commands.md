@@ -181,7 +181,6 @@ public static class CommandPlacement.KnownPlacements
 |---|---|
 | `static CommandPlacement AnalysisMenu { get; }` | The Analysis menu. |
 | `static CommandPlacement BreakpointsPadToolBar { get; }` | The toolbar of the Breakpoints pad, where the IDE puts its bookmark navigation. |
-| `static CommandPlacement ClassBrowserToolBar { get; }` | The toolbar of the Assemblies (class browser) pad. |
 | `static CommandPlacement DebugMenu { get; }` |  |
 | `static CommandPlacement DebuggerModuleContextMenu { get; }` | The context menu of a module in the debugger's Loaded Modules pad; the selected path is the module's file. |
 | `static CommandPlacement DocumentTabContextMenu { get; }` | The context menu of a document tab. |
