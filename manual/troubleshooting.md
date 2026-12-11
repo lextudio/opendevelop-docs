@@ -1,0 +1,48 @@
+# Troubleshooting
+
+Find the symptom, then follow the link. Each entry describes something that happens in OpenDevelop as it is today.
+
+## The build does not start, or it fails at once
+
+- **The solution is in Restricted Mode.** A solution that OpenDevelop does not trust can be read and edited, but not built, run,
+  debugged or tested. Choose **Tools > Workspace Trust** to trust its folder. See [Your first project](first-project.md#open-a-project-you-already-have).
+- **The project needs a newer .NET.** The build uses the SDK selected in **Tools > Options > General > .NET SDK**. If the project
+  targets a version of .NET that this SDK does not support, select another SDK, or choose **Add Custom Path** for one in a
+  folder. See [Installing OpenDevelop](installation.md#choose-the-net-sdk) and [Building](building.md).
+
+## The first build takes a long time
+
+The first build of a project downloads its NuGet packages, which can take a few minutes. A project that uses LibreWPF or
+LibreWinForms downloads those too. Later builds are fast. See [Building](building.md#packages).
+
+## The editor marks errors that the build does not have
+
+Before the first build, the editor marks types it cannot find yet, and `InitializeComponent` in WPF projects. The build
+downloads the packages and creates the missing code, and then the marks disappear. Build the solution. See
+[Your first LibreWPF program](../ui-framework/first-program.md).
+
+## The design view is empty or says it cannot draw
+
+- **A program that has never been built has nothing to show.** Build the solution first. See [Visual designers](designers.md).
+- **On macOS and Linux, a program that uses Microsoft WPF cannot be drawn.** The design view says so. Change the project to
+  LibreWPF. See [Migrating a WPF or Windows Forms program](../ui-framework/migrating.md).
+
+## The Unit Tests pad shows no tests, or cannot run them
+
+The pad runs tests only through Microsoft.Testing.Platform. A project made from the .NET 10 xUnit, MSTest or NUnit template
+uses the older VSTest runner. See [Use Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).
+
+## A breakpoint is never hit
+
+Build the Debug configuration, and build again if the code changed since the last build. See
+[Debugging](debugging.md#if-a-breakpoint-is-not-hit).
+
+## No suggestions, or no colors, in a file
+
+The language of a file is recognized by its extension. Check that first. A solution in Restricted Mode has only basic
+coloring. See [Fonts, colors and themes](appearance.md) and [HTML IntelliSense](html-intellisense.md).
+
+## Still stuck
+
+Open an issue on [GitHub](https://github.com/lextudio/OpenDevelop/issues). Say which version you use, from **Help > About**,
+which operating system, and what you did. Questions and ideas are welcome there as well.
