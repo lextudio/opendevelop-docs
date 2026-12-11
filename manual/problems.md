@@ -13,17 +13,20 @@ These steps were tried on macOS in OpenDevelop 5.9.8 with the TipCalculator samp
 The pad has three buttons at the top. Each shows how many entries there are: **Errors**, **Warnings** and **Messages**. The
 table below them has the columns `!` (the kind of entry), **Line**, **Description**, **File** and **Path**.
 
-In the test the pad showed "0 Errors, 1 Warnings, 0 Messages". The warning said that the references of the project could not be
-resolved, because the sample targets Windows (NETSDK1100) and the test ran on macOS. This is the warning text that the project
-gave after a build, not an error in the sample code. A line number of 0 means that the entry is about the whole project and not
-about a line.
+I put a wrong line into `Tip.cs`:
 
-A wrong line in the editor, such as `int broken = "text";`, is underlined in red as you type. A build lists the errors of the
-build in the pad. In the test the build stopped at the missing Windows reference before it reached the code, so the pad did not
-list the wrong line, and I do not show that case here.
+```csharp
+int broken = "text";
+```
 
-Open the pad with **View > Errors**. Double-clicking an entry goes to the code; this is described in
-[Building](building.md#errors-and-output) and was not tried again for this page.
+The editor underlines it in red as you type. After a build the pad showed "2 Errors, 0 Warnings, 0 Messages" and two rows with
+the same text: line 10, "Cannot implicitly convert type 'string' to 'int' (CS0029)". Both rows were for the same line and the
+same column, so one mistake was listed twice in this test. The first try used a project that targets Windows on macOS; there the
+build stopped early with a NETSDK1100 warning, and I added `<EnableWindowsTargeting>true</EnableWindowsTargeting>` to the project
+to reach the compiler.
+
+Open the pad with **View > Errors**. Double-clicking an entry should go to the code, as in [Building](building.md#errors-and-output).
+For the Error List this was not confirmed in the test; in the Task List it worked, as shown below.
 
 ## Task List
 
@@ -37,7 +40,7 @@ The **Task List** pad collects comments that start with a tag. I put these two l
 ```
 
 The pad listed both with their line (7 and 8), the text and the file. The columns are `!`, **Line**, **Description**, **File**
-and **Path**.
+and **Path**. A double-click on the `TODO` row put the caret on line 7, column 5, in the editor.
 
 ### Tags
 
@@ -49,4 +52,5 @@ page for the tags themselves; see [Options](options.md). Changing the tags there
 
 The box at the left of the buttons says where the pad looks. It showed **Solution**. The pad knows these scopes: solution,
 project, all opened files, the current file, the namespace and the current class. Setting the scope to the current file kept
-both entries, since both comments are in the file that was open. Choosing a scope with the mouse was not tried.
+both entries, since both comments are in the file that was open. I set it by a test command. Opening the list with a click and
+choosing an entry did not change the scope in my test, so I cannot say how it behaves with the mouse.
