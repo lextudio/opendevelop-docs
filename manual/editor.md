@@ -35,7 +35,7 @@ the previous one. The **Bookmarks** pad lists them all.
 ## Find and replace
 
 **Search > Find** (Ctrl+Shift+F) and **Search > Replace** (Ctrl+H) search the selection, the current document, all open
-documents, the project, the solution or a folder. They accept plain text, wildcards and regular expressions. **Find all**
+documents, the project or the solution. They accept plain text, wildcards and regular expressions. **Find all**
 lists every match in the **Search Results** pad. F3 goes to the next match.
 
 ## Rename

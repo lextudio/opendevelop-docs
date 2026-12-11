@@ -11,6 +11,7 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 ## Everyday work
 
 - [Editing code](editor.md): completion, navigation, search, refactoring and formatting.
+- [Search](search.md): find text in files and read the Search Results pad.
 - [Building](building.md): build commands, configurations, errors and packages.
 - [Debugging](debugging.md): breakpoints, stepping, variables and launch profiles.
 - [Browse an assembly](assemblies.md): open a .dll or .exe and read its types as C# code.
