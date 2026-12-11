@@ -21,10 +21,12 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 ## Setting up the IDE
 
 - [Fonts, colors and themes](appearance.md)
+- [Windows, pads and layouts](windows.md): show and hide pads, the layout list, and where layouts are stored.
 - [HTML IntelliSense](html-intellisense.md): install the language server for HTML files.
 - [AddIns](addins.md): install, update and remove AddIns with the AddIn Manager.
 - [Keyboard shortcuts](shortcuts.md): the shortcuts of the menus in one place.
 - [Several projects in one solution](several-projects.md): add a class library, reference it, and run.
+- [NuGet packages](packages.md): add, remove and restore the packages of a project.
 - [Project types and languages](templates.md): the New Project window and how to find the right template.
 - [Web projects](web-projects.md): create and run ASP.NET Core projects: Web API, Razor Pages, MVC, Blazor, gRPC.
 - [The Options window](options.md): what each page of Tools > Options is for, with links to the pages that explain them.

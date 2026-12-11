@@ -87,7 +87,7 @@ export default defineConfig({
       '/manual/': [
         { text: 'User manual', link: '/manual/', items: pages('manual', 'installation', 'first-project', 'projects', 'several-projects', 'templates', 'packages') },
         { text: 'Everyday work', items: pages('manual', 'editor', 'building', 'debugging', 'unit-testing', 'web-projects', 'git', 'terminal', 'designers') },
-        { text: 'Setting up the IDE', items: pages('manual', 'appearance', 'html-intellisense', 'addins', 'shortcuts', 'options', 'troubleshooting') }
+        { text: 'Setting up the IDE', items: pages('manual', 'appearance', 'windows', 'html-intellisense', 'addins', 'shortcuts', 'options', 'troubleshooting') }
       ],
       '/extensibility/': [
         {
