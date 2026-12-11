@@ -51,6 +51,7 @@
 | [`FeatureFlag`](#featureflag) | A preview feature the user can switch on ([Contribution] static property). Tools > Options > Preview Features lists the flags of every installed extension; each is off until the user switches it on. VisualStudio.Extensibility only names Visual Studio's own flags; here an extension declares its flags itself, and the rest takes them by name as VS does: `ActivationConstraint.FeatureFlag`, `SettingRule.FeatureFlag`, `SettingAlternateDefault` and `SettingsExtensibility.IsFeatureFlagEnabledAsync`. |
 | [`IArraySettingItemConvertible`](#iarraysettingitemconvertible) | An extension's own object that converts to and from an object array item (VS's IArraySettingItemConvertible), for `SettingsWriteBatch.WriteSetting`. |
 | [`ISettingPreviewFactory`](#isettingpreviewfactory) | Creates a category's preview control (VS's ISettingPreviewFactory). VS passes a SettingIdentifier and its VisualStudioExtensibility as objects and returns an object; OpenDevelop passes the category's full id and the extension's `OpenDevelopExtensibility`, and returns a `RemoteUserControl`. |
+| [`KnownSettingCategories`](#knownsettingcategories) | The IDE's own nodes of Tools > Options, as a page's parent category (`OptionsPageConfiguration.ParentCategory`, `ExternalSettingsProviderConfiguration.ParentCategory`). |
 | [`OptionsPage`](#optionspage) | A page of Tools > Options with the extension's own content ([Contribution]), for options a list of `Setting`s cannot express. The IDE creates its content each time the dialog shows it; the `RemoteUserControl`'s data context must be an `OptionsPageModel`, which is told when the user accepts the dialog. |
 | [`OptionsPageConfiguration`](#optionspageconfiguration) | Describes an `OptionsPage`; read at build time from an uninitialized instance. |
 | [`OptionsPageModel`](#optionspagemodel) | The data context of an `OptionsPage`'s content: load the options when it is created, and store them when `OptionsPageModel.Saved` is raised. The IDE sets `OptionsPageModel.SaveStamp`, to a new value, when the user accepts the Options dialog. Derive from it to add the page's own properties. |
@@ -687,7 +688,8 @@ Describes an `ExternalSettingsProvider` (VS's ExternalSettingsProviderConfigurat
 | `string FullId { get; }` | The id with its categories' ids, dotted. |
 | `Uri? HelpUri { get; set; }` |  |
 | `string Id { get; }` |  |
-| `SettingCategory? ParentCategory { get; }` |  |
+| `int Order { get; set; }` | The page's place among the extension's pages under the same node; a page without one comes first. |
+| `SettingCategory? ParentCategory { get; }` | The node the page is listed under: one of `KnownSettingCategories`, or the extension's own. |
 | `string[] SearchKeywords { get; set; }` |  |
 | `ExternalSetting[] Settings { get; }` |  |
 | `SettingTag[] Tags { get; set; }` | Tags such as `SettingTag.Performance` (VS's Tags); kept with the setting, not shown yet. |
@@ -735,6 +737,21 @@ Creates a category's preview control (VS's ISettingPreviewFactory). VS passes a 
 |---|---|
 | `Task<RemoteUserControl> CreatePreviewControlAsync(string categoryId, OpenDevelopExtensibility extensibility, CancellationToken cancellationToken)` |  |
 
+## KnownSettingCategories
+
+```csharp
+public static class KnownSettingCategories
+```
+
+The IDE's own nodes of Tools > Options, as a page's parent category (`OptionsPageConfiguration.ParentCategory`, `ExternalSettingsProviderConfiguration.ParentCategory`).
+
+| Member | Summary |
+|---|---|
+| `static SettingCategory Coding { get; }` | Coding: code generation and code templates. |
+| `static SettingCategory General { get; }` | "OpenDevelop Options": the IDE's general settings. |
+| `static SettingCategory TextEditor { get; }` | Text Editor. |
+| `static SettingCategory Tools { get; }` | Tools: external tools and the like. |
+
 ## OptionsPage
 
 ```csharp
@@ -760,6 +777,8 @@ Describes an `OptionsPage`; read at build time from an uninitialized instance.
 |---|---|
 | `OptionsPageConfiguration(string title)` |  |
 | `string? Category { get; init; }` | The name of a node the page is listed under, created when absent; pages of one extension with the same category share it. `null` lists the page at the top level. |
+| `int Order { get; init; }` | The page's place among the extension's pages under the same node; a page without one comes first. |
+| `SettingCategory? ParentCategory { get; init; }` | The category the page is listed under, instead of a name in `OptionsPageConfiguration.Category`: one of `KnownSettingCategories` for a node the IDE has, or the extension's own, by its display name. |
 | `string Title { get; }` |  |
 
 ## OptionsPageModel

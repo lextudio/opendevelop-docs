@@ -134,7 +134,9 @@ Describes a `ToolWindow`; read at build time from an uninitialized instance.
 | `ToolWindowConfiguration()` | A configuration whose `ToolWindowConfiguration.Title` is set as a property, as in VisualStudio.Extensibility. |
 | `ToolWindowConfiguration(string title)` |  |
 | `bool AllowAutoCreation { get; init; }` | False keeps the tool window closed until something shows it (a command, the View menu); true, the default, lets the IDE open it in the default layout. |
+| `string Category { get; init; }` | Which menu lists the tool window: `Main` (the default) the View menu, `Tools` its Tools submenu, `Debugger` the Debug menu's list of windows. A name no menu lists leaves showing it to the extension's own commands. OpenDevelop's addition. |
 | `ToolWindowDockDirection? DockDirection { get; init; }` | The side the tool window docks to; when set it overrides the side `ToolWindowConfiguration.Placement` names (a `ToolWindowPlacement.Floating` window returns to it when docked again). Ignored for `ToolWindowPlacement.DocumentWell`. |
+| `ImageMoniker? Icon { get; init; }` | The icon the View menu shows beside the tool window's name. OpenDevelop's addition. |
 | `ToolWindowPlacement Placement { get; init; }` |  |
 | `string Title { get; init; }` | The tool window's caption; required. May be a `${res:...}` resource reference. |
 | `ToolWindowToolbar? Toolbar { get; init; }` | A toolbar shown above the tool window's content, as in VisualStudio.Extensibility. Its commands run with the tool window as their caller and keep their `EnabledWhen`/`VisibleWhen`. |

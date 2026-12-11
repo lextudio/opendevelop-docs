@@ -7,7 +7,7 @@
 | Type | Summary |
 |---|---|
 | [`BinaryDocumentModel`](#binarydocumentmodel) | The data context of a `DocumentEditorConfiguration.Binary` editor: the file's bytes over the base64 `TextDocumentModel.Text`. |
-| [`DocumentEditor`](#documenteditor) | An editor for a kind of text file ([Contribution]): the IDE opens such files in it, in the document area, instead of the text editor (the text editor stays available under Open With), or, for a `DocumentEditorConfiguration.Secondary` editor, beside it as another tab. Like a tool window it returns a `RemoteUserControl`, whose data context must be a `TextDocumentModel`: the IDE reads and writes the file and keeps the model's `TextDocumentModel.Text` in step with it, so the editor only parses that text and writes it back when the user edits. The file is dirty while the text differs from what was last loaded or saved. |
+| [`DocumentEditor`](#documenteditor) | An editor for a kind of text file ([Contribution]): the IDE opens such files in it, in the document area, instead of the text editor (the text editor stays available under Open With), or, for a `DocumentEditorConfiguration.Secondary` editor, beside it as another tab. Like a tool window it returns a `RemoteUserControl`, whose data context must be a `TextDocumentModel`: the IDE reads and writes the file and keeps the model's `TextDocumentModel.Text` in step with it, so the editor only parses that text and writes it back when the user edits. The file is dirty while the text differs from what was last loaded or saved. An in-process editor may show a WPF control of its own instead (`DocumentEditorConfiguration.UsesStreams`). |
 | [`DocumentEditorConfiguration`](#documenteditorconfiguration) | Describes a `DocumentEditor`; read at build time from an uninitialized instance. |
 | [`DocumentEventArgs`](#documenteventargs) | A document event: what happened to which file (full path). |
 | [`DocumentEventKind`](#documenteventkind) | The kinds of document event a listener receives. |
@@ -40,7 +40,7 @@ The data context of a `DocumentEditorConfiguration.Binary` editor: the file's by
 public abstract class DocumentEditor : ToolWindow
 ```
 
-An editor for a kind of text file ([Contribution]): the IDE opens such files in it, in the document area, instead of the text editor (the text editor stays available under Open With), or, for a `DocumentEditorConfiguration.Secondary` editor, beside it as another tab. Like a tool window it returns a `RemoteUserControl`, whose data context must be a `TextDocumentModel`: the IDE reads and writes the file and keeps the model's `TextDocumentModel.Text` in step with it, so the editor only parses that text and writes it back when the user edits. The file is dirty while the text differs from what was last loaded or saved.
+An editor for a kind of text file ([Contribution]): the IDE opens such files in it, in the document area, instead of the text editor (the text editor stays available under Open With), or, for a `DocumentEditorConfiguration.Secondary` editor, beside it as another tab. Like a tool window it returns a `RemoteUserControl`, whose data context must be a `TextDocumentModel`: the IDE reads and writes the file and keeps the model's `TextDocumentModel.Text` in step with it, so the editor only parses that text and writes it back when the user edits. The file is dirty while the text differs from what was last loaded or saved. An in-process editor may show a WPF control of its own instead (`DocumentEditorConfiguration.UsesStreams`).
 
 | Member | Summary |
 |---|---|
@@ -58,12 +58,15 @@ Describes a `DocumentEditor`; read at build time from an uninitialized instance.
 | Member | Summary |
 |---|---|
 | `DocumentEditorConfiguration(string displayName, params string[] extensions)` |  |
+| `const string AnyFile` | In place of an extension: every file, for a secondary editor or one that is not the default (`DocumentEditorConfiguration.IsDefault`). |
 | `bool Binary { get; init; }` | When set, the file is binary (an icon, an image): the model's `TextDocumentModel.Text` carries the file's bytes as base64, and the IDE writes back what the editor puts there decoded. Use `BinaryDocumentModel`. A binary editor cannot be `DocumentEditorConfiguration.Secondary`: the file's own editor shares text, not bytes. |
 | `string DisplayName { get; }` |  |
 | `IReadOnlyList<string> Extensions { get; }` |  |
 | `string? FileNamePattern { get; init; }` | A regular expression the file's name must match, in place of the one built from `DocumentEditorConfiguration.Extensions`, for an editor that wants only some of those files (such as culture resource files, `Form1.fr.resx`). It must match only names that end with one of `DocumentEditorConfiguration.Extensions`, except for an editor that `DocumentEditorConfiguration.ReadsFile` (which may also open, say, a Linux `core` file). |
+| `bool IsDefault { get; init; }` | Whether files open in the editor by default (the initial value). Otherwise it is offered under Open With, where the user may make it the default, and opens by itself only what no other editor can show. Has no meaning for a `DocumentEditorConfiguration.Secondary` editor. |
 | `bool ReadsFile { get; init; }` | When set, the editor reads the file itself, from `TextDocumentModel.FilePath`, and never changes it: the IDE does not load the file (it may be too large for that) and never makes it dirty or saves it, and the model's `TextDocumentModel.Text` stays empty. Such an editor is a viewer (captures, dumps, images) and cannot be `DocumentEditorConfiguration.Secondary` or `DocumentEditorConfiguration.Binary`. |
 | `bool Secondary { get; init; }` | When set, the editor is not the file's editor but an extra view of it: a tab named `DocumentEditorConfiguration.DisplayName` beside the file's own editor (as the designers are), sharing its document. Switching tabs hands the current text to the other view. |
+| `bool UsesStreams { get; init; }` | When set, the editor has no `TextDocumentModel`: its content is a WPF control, in a `WpfControlWrapper`, which implements the IDE's `ICSharpCode.SharpDevelop.Extensibility.IDocumentStreamControl` and so reads and writes the document as a stream, for an editor that keeps the document in its own form. The IDE still owns the file: it gives the control the current content (also when the user switches from another view of the file), tracks whether it is dirty, and saves it. Needs an extension with `RequiresInProcessHosting`. |
 
 ## DocumentEventArgs
 

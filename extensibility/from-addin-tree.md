@@ -19,7 +19,20 @@ not start a new add-in with them, and plan to move existing ones.
 | `IDoozer` | No direct counterpart. `HostContribution` covers some extension points of the IDE, in-process only. |
 | A command that starts with the IDE | `RunAtStartup` in the `CommandConfiguration` |
 | A pad | [`ToolWindow`](tool-windows.md) |
+| `IDisplayBinding`, `IViewContent` | [`DocumentEditor`](reference/OpenDevelop.Extensibility.Documents.md#documenteditor) |
+| `ICodeCompletionBinding` | [`CompletionSource`](reference/OpenDevelop.Extensibility.Editor.md#completionsource) |
+| `ITextAreaToolTipProvider` | [`QuickInfoSource`](reference/OpenDevelop.Extensibility.Editor.md#quickinfosource) |
 | An options panel | [Settings](settings.md), or `OptionsPage` for a page of your own |
+
+The static service classes are deprecated too. `Extensibility` works in both hosting models. Code that runs in the IDE process
+and has no `Extensibility` at hand can use the service objects of `SD`, which are not deprecated.
+
+| Static class | In an extension part | In-process, without `Extensibility` |
+|---|---|---|
+| `MessageService` | `Extensibility.Shell().ShowPromptAsync` | `SD.MessageService` |
+| `PropertyService` | A `Setting`, read through `Extensibility.Settings()` | `SD.PropertyService` |
+| `FileService` | `Extensibility.Documents()` | `SD.FileService` |
+| `ProjectService` | `Extensibility.Workspaces()` | `SD.ProjectService` |
 
 ## Move in two steps
 

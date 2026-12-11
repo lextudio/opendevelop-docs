@@ -23,6 +23,11 @@
 | [`CodeLensLabel`](#codelenslabel) | The text a CodeLens shows, as VisualStudio.Extensibility's `CodeLensLabel`. |
 | [`CodeLensProviderConfiguration`](#codelensproviderconfiguration) | Describes an `ICodeLensProvider`, as VisualStudio.Extensibility's `CodeLensProviderConfiguration`. |
 | [`CodeLensTag`](#codelenstag) | A code element an extension's tagger reports (VS's CodeLensTag), so CodeLens providers show lenses on it as they do on the language service's elements. A tagger returns it inside a `TextMarkerTag` whose range is where the element starts. |
+| [`CompletionItem`](#completionitem) | An entry of a `CompletionList`. |
+| [`CompletionList`](#completionlist) | A `CompletionSource`'s answer. |
+| [`CompletionRequest`](#completionrequest) | What a `CompletionSource` is asked: to complete `CompletionRequest.Document` at `CompletionRequest.Position`. |
+| [`CompletionSource`](#completionsource) | Completes text in the documents it applies to ([Contribution]), beside what their language offers. This is OpenDevelop's own: VisualStudio.Extensibility has only language servers for it (`LanguageServer`, which is the better choice for a language of the extension's own), while Visual Studio's editor has `IAsyncCompletionSource`, after which it is named. The IDE shows the list when the caret has not left the word meanwhile and no other list is open. It runs in process or in the extension's add-in host. |
+| [`CompletionSourceConfiguration`](#completionsourceconfiguration) | Which documents a `CompletionSource` completes, and which typed characters ask it. |
 | [`DocumentChangedException`](#documentchangedexception) | Thrown by the host when a document no longer has the text of the snapshot an edit or selection was made against; `EditorExtensibility.EditAsync` reports it as a failed `EditResponse`. No edit of the batch has been applied; take a new snapshot and try again. |
 | [`DocumentFilter`](#documentfilter) | Which documents a `TextViewExtensionConfiguration` applies to, as VisualStudio.Extensibility's `DocumentFilter`: the documents of a file type, or the files a glob pattern matches. |
 | [`EditBatch`](#editbatch) | Collects the edits of one `EditorExtensibility.EditAsync` call. |
@@ -45,8 +50,11 @@
 | [`KnownViewOptions`](#knownviewoptions) | The view options of VisualStudio.Extensibility's `KnownViewOptions`: whether the editor is read-only, and its line spacing (always 1: OpenDevelop's editor draws lines single-spaced). |
 | [`MarginPlacement`](#marginplacement) | Names another margin to order a margin against (VS's MarginPlacement): an extension margin of the same container, or one of the editor's own margins (`KnownValues`). OpenDevelop's code editor has `KnownValues.Glyph`, `KnownValues.LineNumber` and `KnownValues.Outlining` in the left container; its scroll bars are inside the editor, so the other containers hold extension margins only. A name that matches no margin of the same container is ignored. |
 | [`MarginPlacement.KnownValues`](#marginplacementknownvalues) | The names of the editor's own margins, as VS's PredefinedMarginNames. |
+| [`MenuCodeLens`](#menucodelens) | A CodeLens that opens a menu when the user clicks it (an OpenDevelop addition; VisualStudio.Extensibility has none): the test lens offers Run and Debug this way. |
 | [`NormalizedTextRangeCollection`](#normalizedtextrangecollection) | Ranges of one document in order, none touching another (VS's NormalizedTextRangeCollection): ranges that share characters or touch are joined. |
 | [`PenDashStyle`](#pendashstyle) | The dash pattern of a text marker's border, as VisualStudio.Extensibility's `PenDashStyle`. |
+| [`QuickInfoSource`](#quickinfosource) | Gives the text of the tooltip at the mouse in the documents it applies to ([Contribution]). As `CompletionSource`, it is named after Visual Studio's editor (`IAsyncQuickInfoSource`). It is asked before the document's language, and the first text wins. It runs in process or in the extension's add-in host. |
+| [`QuickInfoSourceConfiguration`](#quickinfosourceconfiguration) | The documents a `QuickInfoSource` describes. |
 | [`TextDocumentOption<T>`](#textdocumentoptiont) | An option of a document's editor, as VisualStudio.Extensibility's `TextDocumentOption<T>`. |
 | [`TextDocumentSnapshot`](#textdocumentsnapshot) | An immutable copy of a document's text at one moment. Edits are made against a snapshot. |
 | [`TextDocumentSnapshotEditResponse`](#textdocumentsnapshoteditresponse) | A document's part of an `EditResponse`, as VisualStudio.Extensibility's `TextDocumentSnapshotEditResponse`. |
@@ -317,6 +325,7 @@ Describes an `ICodeLensProvider`, as VisualStudio.Extensibility's `CodeLensProvi
 | Member | Summary |
 |---|---|
 | `CodeLensProviderConfiguration(string displayName)` |  |
+| `bool CreateWhenVisible { get; init; }` | True to create a lens only when its element scrolls into view, with a placeholder until then (an OpenDevelop addition): for labels that are costly to get, such as those that start a process. By default every element of the document is asked for at once, unless its `CodeLensTag.DisplayBeforeCreatingCodeLenses` says otherwise. |
 | `string DisplayName { get; }` |  |
 | `int Priority { get; init; }` | Orders this provider's lenses among the others on an element: lower first. |
 
@@ -338,6 +347,83 @@ A code element an extension's tagger reports (VS's CodeLensTag), so CodeLens pro
 | `Guid ProjectGuid { get; init; }` | The project of the element, which the CodeLens providers see as `CodeElement.ProjectGuid`; empty for the document's own project. |
 | `Dictionary<string, string> Properties { get; init; }` | Extra values for the CodeLens providers: their `CodeElementContext.Properties`. |
 | `string UniqueIdentifier { get; init; }` | Identifies the element within the document; a tag without one is identified by its position. |
+
+## CompletionItem
+
+```csharp
+public class CompletionItem
+```
+
+An entry of a `CompletionList`.
+
+| Member | Summary |
+|---|---|
+| `CompletionItem(string displayText)` |  |
+| `int? CaretOffset { get; init; }` | Where the caret goes, as an offset in the inserted text; null for its end. |
+| `string? Description { get; init; }` | Shown beside the selected item. |
+| `string DisplayText { get; }` | The text shown, which what the user types is matched against. |
+| `ImageMoniker? Image { get; init; }` |  |
+| `string? InsertText { get; init; }` | The text that replaces the typed one; null for `CompletionItem.DisplayText`. |
+| `bool ResolvesInsertText { get; init; }` | Whether `CompletionSource.GetInsertTextAsync` is asked for the text when the user chooses the item, as for an item that first asks the user something. |
+
+## CompletionList
+
+```csharp
+public sealed class CompletionList
+```
+
+A `CompletionSource`'s answer.
+
+| Member | Summary |
+|---|---|
+| `CompletionList(IReadOnlyList<CompletionItem> items)` |  |
+| `TextRange? ApplicableTo { get; init; }` | The range the chosen item replaces, which holds the request's position; its text before that position is what the user typed so far. Null for an empty range at the position. |
+| `IReadOnlyList<CompletionItem> Items { get; }` |  |
+| `string WordCharacters { get; init; }` | The characters, besides letters, digits and '_', that continue the typed word instead of ending the list. |
+
+## CompletionRequest
+
+```csharp
+public sealed class CompletionRequest
+```
+
+What a `CompletionSource` is asked: to complete `CompletionRequest.Document` at `CompletionRequest.Position`.
+
+| Member | Summary |
+|---|---|
+| `CompletionRequest(TextDocumentSnapshot document, int position, char? typedCharacter = null)` |  |
+| `TextDocumentSnapshot Document { get; }` |  |
+| `int Position { get; }` | The caret's offset, behind `CompletionRequest.TypedCharacter`. |
+| `char? TypedCharacter { get; }` | The character just typed; null when the user asked with Ctrl+Space. |
+
+## CompletionSource
+
+```csharp
+public abstract class CompletionSource : ExtensionPart
+```
+
+Completes text in the documents it applies to ([Contribution]), beside what their language offers. This is OpenDevelop's own: VisualStudio.Extensibility has only language servers for it (`LanguageServer`, which is the better choice for a language of the extension's own), while Visual Studio's editor has `IAsyncCompletionSource`, after which it is named. The IDE shows the list when the caret has not left the word meanwhile and no other list is open. It runs in process or in the extension's add-in host.
+
+| Member | Summary |
+|---|---|
+| `virtual CompletionSourceConfiguration CompletionSourceConfiguration { get; }` |  |
+| `abstract Task<CompletionList?> GetCompletionsAsync(CompletionRequest request, CancellationToken cancellationToken)` | The completions at the request's position; null or an empty list for none. |
+| `virtual Task<string?> GetInsertTextAsync(CompletionItem item, CancellationToken cancellationToken)` | The text to insert for `item`, one that `CompletionItem.ResolvesInsertText` and the user chose; null to insert nothing. |
+
+## CompletionSourceConfiguration
+
+```csharp
+public sealed class CompletionSourceConfiguration
+```
+
+Which documents a `CompletionSource` completes, and which typed characters ask it.
+
+| Member | Summary |
+|---|---|
+| `CompletionSourceConfiguration()` |  |
+| `IReadOnlyList<DocumentFilter> AppliesTo { get; init; }` | The documents it completes, as a text view extension's; none for every document. |
+| `string TriggerCharacters { get; init; }` | The characters that ask for completions when they are typed; the user can ask anywhere with Ctrl+Space. |
+| `bool TriggersOnWords { get; init; }` | Whether the first character of a word (a letter, a digit or '_') asks for completions too. |
 
 ## DocumentChangedException
 
@@ -426,6 +512,7 @@ The editor area: snapshots of text views and batches of edits. A batch is applie
 | `Task<EditResponse> EditAsync(Action<EditBatch> buildBatch, CancellationToken cancellationToken)` | Applies the edits `buildBatch` adds and sets its selections, as VisualStudio.Extensibility's `EditAsync`. Edits of one document must not overlap; offsets refer to the snapshot, so edits need no adjusting for each other. A document that changed after its snapshot is not an error: the response says the batch failed (and none of its edits was applied), as VS reports it. |
 | `Task<TextViewSnapshot?> GetActiveTextViewAsync(IClientContext context, CancellationToken cancellationToken)` | A snapshot of the text editor of the document that was active when the command was invoked, or null when that document is not open in a text editor. |
 | `Task<EditorOptionValue<T?>> GetEditorOptionValueAsync<T>(TextDocumentSnapshot document, IEditorOption<T?> option, CancellationToken cancellationToken)` | Reads an editor option of the text editor open on `document`'s file, as VisualStudio.Extensibility's `ITextDocumentSnapshot.GetEditorOptionValueAsync`, such as `KnownDocumentOptions.TabSizeOption`. The value is the editor's current one, which may be newer than the snapshot. Fails (without throwing) when the file is no longer open in a text editor or OpenDevelop does not report the option. |
+| `void InvalidateCodeLenses<TProvider>()` | Asks the IDE to ask the CodeLens provider `TProvider` for its lenses again, in every editor (an OpenDevelop addition). `CodeLens.Invalidate` refreshes a lens that exists; this also reaches the elements the provider gave none, for example when a test run has finished. |
 | `Task<IDisposable> SubscribeAsync(ITextViewChangedListener listener, string? filterRegex, CancellationToken cancellationToken)` | Subscribes `listener` to text changes of open text views whose full path matches `filterRegex` (case-insensitive; null for every file). Dispose the result to stop. |
 | `Task<IDisposable> SubscribeToOptionChangesAsync<T>(TextDocumentSnapshot document, TextDocumentOption<T?> option, CancellationToken cancellationToken, Func<T?, Task> changeHandler)` | Calls `changeHandler` with the new value each time `option` of the text editor open on `document`'s file changes, as VisualStudio.Extensibility's `EditorExtensibility.SubscribeToOptionChangesAsync`. Calls are made one at a time; a value that cannot be read (the file closed) is not reported. Dispose the result to stop. |
 | `Task<IDisposable> SubscribeToOptionChangesAsync<T>(TextViewSnapshot textView, TextViewOption<T?> option, CancellationToken cancellationToken, Func<T?, Task> changeHandler)` | As the `TextDocumentSnapshot` overload, for an option of the view's text editor. |
@@ -665,6 +752,18 @@ The names of the editor's own margins, as VS's PredefinedMarginNames.
 | `static MarginPlacement VerticalScrollBar { get; }` | VS's VerticalScrollBar margin; OpenDevelop's code editor has none. |
 | `static MarginPlacement ZoomControl { get; }` | VS's ZoomControl margin; OpenDevelop's code editor has none. |
 
+## MenuCodeLens
+
+```csharp
+public abstract class MenuCodeLens : CodeLens
+```
+
+A CodeLens that opens a menu when the user clicks it (an OpenDevelop addition; VisualStudio.Extensibility has none): the test lens offers Run and Debug this way.
+
+| Member | Summary |
+|---|---|
+| `abstract Task<IReadOnlyList<DynamicMenuCommand>> GetMenuItemsAsync(CodeElementContext codeElementContext, CancellationToken cancellationToken)` | The menu's items, asked for with the lens's label. An item that is not enabled is left out. Its callback runs on a background thread when the user picks it, with the lens's document as the active document and the selection. |
+
 ## NormalizedTextRangeCollection
 
 ```csharp
@@ -700,6 +799,32 @@ The dash pattern of a text marker's border, as VisualStudio.Extensibility's `Pen
 | `static PenDashStyle Dot { get; }` |  |
 | `string Name { get; init; }` |  |
 | `static PenDashStyle Solid { get; }` |  |
+
+## QuickInfoSource
+
+```csharp
+public abstract class QuickInfoSource : ExtensionPart
+```
+
+Gives the text of the tooltip at the mouse in the documents it applies to ([Contribution]). As `CompletionSource`, it is named after Visual Studio's editor (`IAsyncQuickInfoSource`). It is asked before the document's language, and the first text wins. It runs in process or in the extension's add-in host.
+
+| Member | Summary |
+|---|---|
+| `virtual QuickInfoSourceConfiguration QuickInfoSourceConfiguration { get; }` |  |
+| `abstract Task<string?> GetQuickInfoAsync(TextDocumentSnapshot document, int position, CancellationToken cancellationToken)` | The tooltip for the text at `position`; null for none. |
+
+## QuickInfoSourceConfiguration
+
+```csharp
+public sealed class QuickInfoSourceConfiguration
+```
+
+The documents a `QuickInfoSource` describes.
+
+| Member | Summary |
+|---|---|
+| `QuickInfoSourceConfiguration()` |  |
+| `IReadOnlyList<DocumentFilter> AppliesTo { get; init; }` | The documents it describes, as a text view extension's; none for every document. |
 
 ## TextDocumentOption\<T>
 
