@@ -25,6 +25,7 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 - [AddIns](addins.md): install, update and remove AddIns with the AddIn Manager.
 - [Keyboard shortcuts](shortcuts.md): the shortcuts of the menus in one place.
 - [Project types and languages](templates.md): the New Project window and how to find the right template.
+- [Web projects](web-projects.md): create, run and call an ASP.NET Core Web API.
 - [The Options window](options.md): what each page of Tools > Options is for, with links to the pages that explain them.
 - [Troubleshooting](troubleshooting.md): what to do when a build, the designer, the tests or the editor do not work.
 

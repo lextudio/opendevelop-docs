@@ -12,7 +12,8 @@ add with `dotnet new install` appear too. On the build used for this page, the w
 - **Project type.** The tree on the left narrows the list to one group, such as **Console**, **Blazor**, **WPF**,
   **WinForms**, **MAUI**, **Test** or **Web API**. **All project types** shows everything.
 - **Language box.** The box next to the search field lists the languages in which the selected template exists. C# is
-  listed first. The box is empty until you select a template.
+  listed first. Console App, for example, also offers F# and VB. The box is empty until you select a template. A project
+  in F# or VB was not created for this page.
 
 Select a template to see its description, its short name (the name you would give to `dotnet new`) and its group.
 
