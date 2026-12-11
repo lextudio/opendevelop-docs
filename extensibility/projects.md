@@ -16,7 +16,7 @@ foreach (var project in solution?.Projects ?? [])
 A project has its files, folders, references, packages, launch profiles and output groups. Its configuration and platform are
 the active ones. Read any MSBuild property, evaluated for the active configuration, with `GetProjectPropertiesAsync`.
 
-A file has its item metadata, such as `CopyToOutputDirectory`. The solution's `SolutionConfigurations` say which configuration
+A file has its item metadata, such as `CopyToOutputDirectory`, and says which shared project it comes from. The solution's `SolutionConfigurations` say which configuration
 of each project they build.
 
 `GetProjectConfigurationAsync` evaluates a project in another configuration, platform or target framework. Pass `null` for the
@@ -27,6 +27,9 @@ var release = await Extensibility.Workspaces().GetProjectConfigurationAsync(
 	project.Path, "Release", platform: null, targetFramework: null, ["Optimize"], cancellationToken);
 var assembly = release.OutputGroups.FirstOrDefault(g => g.Name == "Built")?.Outputs[0];
 ```
+
+`release.PropertyDetails` also says how each property is written and which file sets it: the project file, its `.user` file, or
+an imported one.
 
 `QueryProjectsAsync` runs a LINQ query over the projects. `TrackProjectsAsync` runs it again when projects, files, references or
 properties change, and tells you when the result is different.
@@ -45,10 +48,23 @@ await Extensibility.Workspaces().UpdateAsync(batch => batch
 A batch can also:
 
 - rename and remove files, folders and projects;
-- add and remove project and assembly references;
+- add files from outside the project as links, and set item metadata;
+- add and remove references to projects, shared projects and assemblies, and say whether they are copied to the output;
 - add projects, solution folders and solution configurations;
+- add and remove the configurations and platforms of a project;
 - choose the startup projects;
 - add, rename, copy, change and remove launch profiles.
+
+`SetProperty` applies to every configuration. `SetConfigurationProperty` changes one configuration or platform and leaves the
+others as they are. The value is plain text unless you pass `isExpression: true`, which lets MSBuild expand `$(...)`:
+
+```csharp
+await Extensibility.Workspaces().UpdateAsync(batch => batch
+	.SetConfigurationProperty(project.Path, "DefineConstants", "$(DefineConstants);TRACING", "Release", platform: null, isExpression: true)
+	.SetFileMetadata(project.Path, "/work/App/settings.json", "CopyToOutputDirectory", "PreserveNewest"), cancellationToken);
+```
+
+Each change is checked against the solution as it was before the batch. Use a second batch to change what the first one adds.
 
 The packages are restored after the batch when a package or project reference changed.
 

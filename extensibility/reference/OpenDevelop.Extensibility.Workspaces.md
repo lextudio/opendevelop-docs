@@ -23,8 +23,11 @@
 | [`ProjectConfigurationSnapshot`](#projectconfigurationsnapshot) | A project as one of its configurations evaluates it, active or not. |
 | [`ProjectContextSnapshot`](#projectcontextsnapshot) | Whether and how a solution configuration builds one project (its full path): the project configuration and platform it maps to. |
 | [`ProjectFileSnapshot`](#projectfilesnapshot) | One file item of a project: its full path and MSBuild item type. |
+| [`ProjectPropertySnapshot`](#projectpropertysnapshot) | An MSBuild property of a project: its evaluated value (null when it is empty or not defined), that value as it is written, with `$(...)` not expanded, and where it was set last. `ProjectPropertySnapshot.FilePath` is the file that sets it, or null when no file does. |
+| [`ProjectPropertySource`](#projectpropertysource) | Where the value of an MSBuild property comes from. |
 | [`ProjectPropertyStorage`](#projectpropertystorage) | The file a project property is written to. |
 | [`ProjectQueryExtensions`](#projectqueryextensions) |  |
+| [`ProjectReferenceSnapshot`](#projectreferencesnapshot) | A project's reference to another project of the solution, by the full path of that project's file. |
 | [`ProjectSnapshot`](#projectsnapshot) | An immutable copy of one project. |
 | [`SolutionConfigurationSnapshot`](#solutionconfigurationsnapshot) | A configuration of the solution, such as `Debug\|Any CPU`, and what it means for each project. |
 | [`SolutionEventArgs`](#solutioneventargs) | A solution event: the solution's file and, for a project added, removed or changed, the project's file (else null). |
@@ -164,7 +167,9 @@ A project as a query sees it, after VS's project query `IProjectSnapshot`; imple
 | `IReadOnlyList<PackageReferenceSnapshot> PackageReferences { get; }` |  |
 | `string Path { get; }` |  |
 | `IReadOnlyList<string> Platforms { get; }` |  |
+| `IReadOnlyList<ProjectReferenceSnapshot> ProjectReferenceDetails { get; }` |  |
 | `IReadOnlyList<string> ProjectReferences { get; }` |  |
+| `IReadOnlyList<string> SharedProjectReferences { get; }` |  |
 | `string? SolutionFolder { get; }` |  |
 | `IReadOnlyList<string> TargetFrameworks { get; }` |  |
 | `Guid TypeGuid { get; }` |  |
@@ -266,14 +271,17 @@ One change of a batch. `ProjectChange.ItemType` is null for the project's defaul
 | Member | Summary |
 |---|---|
 | `ProjectChange(ProjectChangeKind Kind, string ProjectPath, string FilePath, string? ItemType)` | One change of a batch. `ProjectChange.ItemType` is null for the project's default item type; a path that does not apply to the kind is empty, and so is the project path of a change to the solution itself. |
+| `string? Configuration { get; init; }` | The project configuration a property is set for; null for every one. |
 | `string FilePath { get; init; }` |  |
+| `bool IsExpression { get; init; }` | Whether the property's value is an MSBuild expression rather than literal text. |
 | `string? ItemType { get; init; }` |  |
 | `ProjectChangeKind Kind { get; init; }` |  |
 | `string? Name { get; init; }` | What the change names: a package, assembly, property, launch profile, solution folder or configuration. |
 | `IReadOnlyList<string>? Paths { get; init; }` | The startup projects. |
+| `string? Platform { get; init; }` | The project platform a property is set for; null for every one. |
 | `string ProjectPath { get; init; }` |  |
 | `string? PropertyName { get; init; }` | The launch profile's property to set. |
-| `string? Value { get; init; }` | The new name, value, version or text. |
+| `string? Value { get; init; }` | The new name, value, version or text; for an added file, the path a link is shown at. |
 
 ## ProjectChangeKind
 
@@ -313,6 +321,15 @@ The kinds of change in a `WorkspaceUpdateBatch`.
 | `RenameLaunchProfile` |  |
 | `DuplicateLaunchProfile` |  |
 | `SetLaunchProfileProperty` |  |
+| `SetFileMetadata` |  |
+| `SetAssemblyReferenceCopyLocal` |  |
+| `SetProjectReferenceCopyLocal` |  |
+| `AddSharedProjectReference` |  |
+| `RemoveSharedProjectReference` |  |
+| `AddProjectConfiguration` |  |
+| `RemoveProjectConfiguration` |  |
+| `AddProjectPlatform` |  |
+| `RemoveProjectPlatform` |  |
 
 ## ProjectConfigurationSnapshot
 
@@ -329,6 +346,7 @@ A project as one of its configurations evaluates it, active or not.
 | `IReadOnlyList<OutputGroupSnapshot> OutputGroups { get; init; }` | What this configuration produces: the groups `Built`, `Symbols` and `Documentation`. |
 | `string Platform { get; init; }` |  |
 | `IReadOnlyDictionary<string, string?> Properties { get; init; }` | The properties that were asked for, evaluated; null for one that is empty or not defined. |
+| `IReadOnlyList<ProjectPropertySnapshot> PropertyDetails { get; init; }` | The same properties with the text they are written as and the file that sets them. |
 | `string? TargetFramework { get; init; }` |  |
 
 ## ProjectContextSnapshot
@@ -363,6 +381,42 @@ One file item of a project: its full path and MSBuild item type.
 | `string ItemType { get; init; }` |  |
 | `string? LinkPath { get; }` | Where the project shows a file linked from elsewhere, relative to the project; null when it gives no link path. |
 | `IReadOnlyDictionary<string, string> Metadata { get; init; }` | The item's own metadata, evaluated, such as `CopyToOutputDirectory` or `DependentUpon`. Values that only an item definition gives are not included. |
+| `string? SharedProjectPath { get; init; }` | The `.projitems` file of the shared project the file belongs to; null for the project's own files. |
+
+## ProjectPropertySnapshot
+
+```csharp
+public sealed class ProjectPropertySnapshot
+```
+
+An MSBuild property of a project: its evaluated value (null when it is empty or not defined), that value as it is written, with `$(...)` not expanded, and where it was set last. `ProjectPropertySnapshot.FilePath` is the file that sets it, or null when no file does.
+
+| Member | Summary |
+|---|---|
+| `ProjectPropertySnapshot(string Name, string? Value, string? UnevaluatedValue, ProjectPropertySource Source, string? FilePath)` | An MSBuild property of a project: its evaluated value (null when it is empty or not defined), that value as it is written, with `$(...)` not expanded, and where it was set last. `ProjectPropertySnapshot.FilePath` is the file that sets it, or null when no file does. |
+| `string? FilePath { get; init; }` |  |
+| `string Name { get; init; }` |  |
+| `ProjectPropertySource Source { get; init; }` |  |
+| `string? UnevaluatedValue { get; init; }` |  |
+| `string? Value { get; init; }` |  |
+
+## ProjectPropertySource
+
+```csharp
+public enum ProjectPropertySource
+```
+
+Where the value of an MSBuild property comes from.
+
+| Member | Summary |
+|---|---|
+| `Undefined` | Nothing defines the property. |
+| `ProjectFile` | The project file. |
+| `UserFile` | The `.user` file beside the project file. |
+| `Imported` | A file the project imports: the SDK, a `Directory.Build.props`, a package. |
+| `Global` | The IDE, which sets it for the whole evaluation, as it does `Configuration`. |
+| `Environment` | An environment variable. |
+| `BuiltIn` | MSBuild itself, such as `MSBuildProjectName`. |
 
 ## ProjectPropertyStorage
 
@@ -387,6 +441,22 @@ public static class ProjectQueryExtensions
 |---|---|
 | `static IEnumerable<TChild?> Get<T, TChild>(this IEnumerable<T?> source, Func<T?, IEnumerable<TChild?>> children)` | The child items of each item (VS's Get), such as `projects.Get(p => p.Files)`. |
 | `static IEnumerable<T?> With<T, TProperty>(this IEnumerable<T?> source, Func<T?, TProperty?> property)` | Asks for a property (VS's With); OpenDevelop's snapshots carry them all, so the query is unchanged. |
+
+## ProjectReferenceSnapshot
+
+```csharp
+public sealed class ProjectReferenceSnapshot
+```
+
+A project's reference to another project of the solution, by the full path of that project's file.
+
+| Member | Summary |
+|---|---|
+| `ProjectReferenceSnapshot(string Path)` | A project's reference to another project of the solution, by the full path of that project's file. |
+| `string? Aliases { get; init; }` | The `extern alias` names the project gives it, separated by commas; null when it gives none. |
+| `bool? CopyLocal { get; init; }` | Whether the build copies its output beside the project's own; null when the project does not say, which means yes. |
+| `string Path { get; init; }` |  |
+| `bool ReferencesOutput { get; init; }` | False when the other project is only built first, and its assembly is not referenced. |
 
 ## ProjectSnapshot
 
@@ -418,7 +488,9 @@ An immutable copy of one project.
 | `IReadOnlyList<PackageReferenceSnapshot> PackageReferences { get; init; }` |  |
 | `string Path { get; }` | The project file's full path. |
 | `IReadOnlyList<string> Platforms { get; init; }` |  |
+| `IReadOnlyList<ProjectReferenceSnapshot> ProjectReferenceDetails { get; init; }` | The same references with what the project says about each. |
 | `IReadOnlyList<string> ProjectReferences { get; init; }` | The full paths of the projects it references. |
+| `IReadOnlyList<string> SharedProjectReferences { get; init; }` | The full paths of the `.projitems` files of the shared projects it references. |
 | `string? SolutionFolder { get; init; }` | The path of the solution folder it is in (`SolutionFolderSnapshot.Path`), or null at the top. |
 | `IReadOnlyList<string> TargetFrameworks { get; init; }` | The target frameworks it builds for, such as `net11.0`; empty when it declares none. |
 | `Guid TypeGuid { get; init; }` | The GUID of the project's type in the solution file. |
@@ -567,8 +639,12 @@ Collects the changes of one `WorkspacesExtensibility.UpdateAsync` call.
 | `WorkspaceUpdateBatch AddAssemblyReference(string projectPath, string assemblyName, string? hintPath)` | Makes the project reference an assembly by name; `hintPath` is where its file is, or null. |
 | `WorkspaceUpdateBatch AddFile(string projectPath, string filePath, string? itemType = null)` | Adds an existing file to the project as an item of `itemType` (null: the project's default for the file). A file the project already contains, explicitly or through a glob, is left as it is. |
 | `WorkspaceUpdateBatch AddLaunchProfile(string projectPath, string profileName, string commandName = "Project")` | Adds a launch profile; `commandName` is its kind, `Project` for one that starts the project. |
+| `WorkspaceUpdateBatch AddLinkedFile(string projectPath, string filePath, string? linkPath = null, string? itemType = null)` | Adds an existing file from outside the project's folder as a link: it stays where it is, and the project shows it at `linkPath`, relative to the project (null: at the top, under its own name). A file the project already contains is left as it is. |
 | `WorkspaceUpdateBatch AddProject(string projectPath, string? solutionFolder)` | Adds an existing project file to the solution, in the solution folder with this path (created when needed) or at the top. |
+| `WorkspaceUpdateBatch AddProjectConfiguration(string projectPath, string name, string? copyFrom)` | Adds a configuration to a project, with what the project says about `copyFrom` (null: with nothing). A solution configuration of the same name maps to it from then on. |
+| `WorkspaceUpdateBatch AddProjectPlatform(string projectPath, string name, string? copyFrom)` | As `WorkspaceUpdateBatch.AddProjectConfiguration`, for a platform such as `x64`. |
 | `WorkspaceUpdateBatch AddProjectReference(string projectPath, string referencedProjectPath)` | Makes the project reference another project of the solution. |
+| `WorkspaceUpdateBatch AddSharedProjectReference(string projectPath, string sharedProjectPath)` | Makes the project compile a shared project's files. `sharedProjectPath` is its `.shproj` or `.projitems` file, which need not be in the solution. A shared project it references already is left as it is. |
 | `WorkspaceUpdateBatch AddSolutionConfiguration(string name, string? copyFrom)` | Adds a configuration to the solution, mapped to the projects as `copyFrom` is (null: as the active one). |
 | `WorkspaceUpdateBatch CreateFile(string projectPath, string filePath, string contents)` | Creates a file with this text (and its folder when needed) and adds it to the project, unless the project includes it through a wildcard already. |
 | `WorkspaceUpdateBatch CreateFolder(string projectPath, string folderPath)` | Creates a folder on disk for the project. |
@@ -579,7 +655,10 @@ Collects the changes of one `WorkspacesExtensibility.UpdateAsync` call.
 | `WorkspaceUpdateBatch RemoveLaunchProfile(string projectPath, string profileName)` |  |
 | `WorkspaceUpdateBatch RemovePackageReference(string projectPath, string packageName)` |  |
 | `WorkspaceUpdateBatch RemoveProject(string projectPath)` | Removes a project from the solution; its files stay on disk. |
+| `WorkspaceUpdateBatch RemoveProjectConfiguration(string projectPath, string name)` | Removes a configuration from a project, and what the project says about it. The last one cannot be removed. |
+| `WorkspaceUpdateBatch RemoveProjectPlatform(string projectPath, string name)` | As `WorkspaceUpdateBatch.RemoveProjectConfiguration`, for a platform. |
 | `WorkspaceUpdateBatch RemoveProjectReference(string projectPath, string referencedProjectPath)` |  |
+| `WorkspaceUpdateBatch RemoveSharedProjectReference(string projectPath, string sharedProjectPath)` |  |
 | `WorkspaceUpdateBatch RemoveSolutionConfiguration(string name)` | Removes a configuration from the solution. The active one and the last one cannot be removed. |
 | `WorkspaceUpdateBatch RenameFile(string projectPath, string filePath, string newName)` | Renames a file of the project on disk and in the project; `newName` is a name, not a path. |
 | `WorkspaceUpdateBatch RenameFolder(string projectPath, string folderPath, string newName)` | Renames a folder of the project on disk, with the files the project has in it. |
@@ -587,9 +666,13 @@ Collects the changes of one `WorkspacesExtensibility.UpdateAsync` call.
 | `WorkspaceUpdateBatch RenameProject(string projectPath, string newName)` | Renames a project's file, in the solution and in the projects that reference it; `newName` has no extension. The project's open documents are closed, so it fails when one of them has unsaved changes. |
 | `WorkspaceUpdateBatch RenameSolutionFolder(string folder, string newName)` |  |
 | `WorkspaceUpdateBatch RunCustomTool(string projectPath, string filePath)` | Runs the custom tool (single-file generator) the file's item names in its `Generator` metadata, as the project browser's "Run custom tool" does; the tool writes its output on its own time. A file that is not in the project, or whose item names no tool, is ignored. |
+| `WorkspaceUpdateBatch SetAssemblyReferenceCopyLocal(string projectPath, string assemblyName, bool? copyLocal)` | Says whether the build copies a referenced assembly beside the output; null leaves it to the build. |
+| `WorkspaceUpdateBatch SetConfigurationProperty(string projectPath, string propertyName, string? value, string? configuration, string? platform, ProjectPropertyStorage storage = ProjectPropertyStorage.ProjectFile, bool isExpression = false)` | Sets an MSBuild property for one configuration, one platform or one combination of them, or removes what the file says about it there (`value` null). What it says for the others, or for all, stays. |
+| `WorkspaceUpdateBatch SetFileMetadata(string projectPath, string filePath, string metadataName, string? value)` | Sets metadata of a file's item, such as `CopyToOutputDirectory`, or removes what the project file says about it (`value` null). For a file that a wildcard includes the project file gets an `Update` item. The value is literal text. |
 | `WorkspaceUpdateBatch SetLaunchProfileProperty(string projectPath, string profileName, string propertyName, string? value)` | Sets a text property of a launch profile by its JSON name, such as `commandLineArgs`, or removes it (null). |
 | `WorkspaceUpdateBatch SetPackageReference(string projectPath, string packageName, string version)` | References a NuGet package in this version, or changes the version of the reference that is there. With central package management the version goes into `Directory.Packages.props`. The IDE restores the project afterwards when the workspace is trusted to build. |
-| `WorkspaceUpdateBatch SetProperty(string projectPath, string propertyName, string? value, ProjectPropertyStorage storage = ProjectPropertyStorage.ProjectFile)` | Sets an MSBuild property for every configuration and platform, or removes it (`value` null). The value is literal text: `$(...)` in it is not expanded. |
+| `WorkspaceUpdateBatch SetProjectReferenceCopyLocal(string projectPath, string referencedProjectPath, bool? copyLocal)` | Says whether the build copies a referenced project's output beside the project's own; null is the default, which is to copy it. |
+| `WorkspaceUpdateBatch SetProperty(string projectPath, string propertyName, string? value, ProjectPropertyStorage storage = ProjectPropertyStorage.ProjectFile, bool isExpression = false)` | Sets an MSBuild property for every configuration and platform, or removes it (`value` null). The value is literal text, unless `isExpression` says that `$(...)` in it is to be expanded. |
 | `WorkspaceUpdateBatch SetStartupProjects(params string[] projectPaths)` | The projects F5 starts: one, or several for multiple startup projects. |
 
 ## WorkspacesExtensibility
