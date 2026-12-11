@@ -21,7 +21,10 @@ of each project they build.
 
 `ExternalFiles` lists the files outside the project's folder, such as linked files. An assembly reference has `ResolvedPath`
 when the file is found from its hint path or beside the project; a framework assembly, which only the build finds, is not.
-The solution and its folders have their `Guid`.
+The solution and its folders have their `Guid`, and the solution's `Properties` hold the entries of its
+`SolutionProperties` and `ExtensibilityGlobals` sections. An assembly reference says its `Type` (an assembly, a COM type
+library or a native manifest), and an output group gives each file's `Details`: whether it is the key output, and its
+path below the output folder.
 
 `PropertyPages` describes the properties a settings page would show: each page has categories and properties, and each
 property has its type, the values an enumeration allows, whether it applies to every configuration, and whether it is kept in
@@ -68,7 +71,8 @@ A batch can also:
 
 - rename and remove files, folders and projects;
 - add files from outside the project as links, and set item metadata;
-- add and remove references to projects, shared projects and assemblies, and say whether they are copied to the output;
+- add and remove references to projects, shared projects, assemblies, COM type libraries and native manifests, and say
+  whether they are copied to the output;
 - add projects, solution folders and solution configurations;
 - add and remove the configurations and platforms of a project;
 - choose the startup projects;

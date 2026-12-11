@@ -6,8 +6,9 @@
 
 | Type | Summary |
 |---|---|
-| [`AssemblyReferenceSnapshot`](#assemblyreferencesnapshot) | An assembly a project references by name; the path is its hint path in full, or null. |
+| [`AssemblyReferenceSnapshot`](#assemblyreferencesnapshot) | An assembly a project references by name, or a COM or native reference (`AssemblyReferenceSnapshot.Type`); the path is its hint path in full, or null. |
 | [`BuildMessage`](#buildmessage) | One error or warning of a build. |
+| [`ComTypeLibrarySnapshot`](#comtypelibrarysnapshot) | The type library a COM reference names. |
 | [`CustomTool`](#customtool) | A single-file generator (Visual Studio's "custom tool"): the IDE runs it when a project item whose `Generator` metadata names it is saved or "Run custom tool" is chosen, and writes what it returns. `CustomTool.GenerateAsync` runs on a background thread, in process or in the add-in host process. |
 | [`CustomToolConfiguration`](#customtoolconfiguration) | How a `CustomTool` is named in a project item's `Generator` metadata and which files it accepts. |
 | [`CustomToolInput`](#customtoolinput) | What the IDE gives a custom tool: the input file as saved, and where its output goes. |
@@ -18,12 +19,14 @@
 | [`LaunchProfileSnapshot`](#launchprofilesnapshot) | One profile of a project's `launchSettings.json`. |
 | [`LaunchProfileTypeSnapshot`](#launchprofiletypesnapshot) | A kind of launch profile, by the `commandName` its profiles carry. |
 | [`OutputGroupSnapshot`](#outputgroupsnapshot) | The files of one kind a project produces or ships, after VS's output groups. `OutputGroupSnapshot.Name` is `Built`, `Symbols`, `Documentation`, `SourceFiles` or `ContentFiles`. Files not built yet are listed too. |
+| [`OutputSnapshot`](#outputsnapshot) | One file of an output group, after VS's project query `IOutputSnapshot`. |
 | [`PackageReferenceSnapshot`](#packagereferencesnapshot) | A NuGet package a project references directly; the version is null when the project gives none. |
 | [`ProjectChange`](#projectchange) | One change of a batch. `ProjectChange.ItemType` is null for the project's default item type; a path that does not apply to the kind is empty, and so is the project path of a change to the solution itself. |
 | [`ProjectChangeKind`](#projectchangekind) | The kinds of change in a `WorkspaceUpdateBatch`. |
 | [`ProjectConfigurationSnapshot`](#projectconfigurationsnapshot) | A project as one of its configurations evaluates it, active or not. |
 | [`ProjectContextSnapshot`](#projectcontextsnapshot) | Whether and how a solution configuration builds one project (its full path): the project configuration and platform it maps to. |
 | [`ProjectFileSnapshot`](#projectfilesnapshot) | One file item of a project: its full path and MSBuild item type. |
+| [`ProjectFolderSnapshot`](#projectfoldersnapshot) | A folder of a project, after VS's project query `IFolderSnapshot`. |
 | [`ProjectPropertySnapshot`](#projectpropertysnapshot) | An MSBuild property of a project: its evaluated value (null when it is empty or not defined), that value as it is written, with `$(...)` not expanded, and where it was set last. `ProjectPropertySnapshot.FilePath` is the file that sets it, or null when no file does. |
 | [`ProjectPropertySource`](#projectpropertysource) | Where the value of an MSBuild property comes from. |
 | [`ProjectPropertyStorage`](#projectpropertystorage) | The file a project property is written to. |
@@ -32,12 +35,16 @@
 | [`ProjectSnapshot`](#projectsnapshot) | An immutable copy of one project. |
 | [`PropertyCategorySnapshot`](#propertycategorysnapshot) | A group of properties on a page, after VS's project query `ICategorySnapshot`. |
 | [`PropertyPageSnapshot`](#propertypagesnapshot) | A page of project properties, after VS's project query `IPropertyPageSnapshot`. It describes the properties; their values are read with `GetProjectConfigurationAsync` or `GetProjectPropertiesAsync` and changed with `SetProperty` or `SetConfigurationProperty`. |
+| [`ReferenceType`](#referencetype) | The kind of a reference, after VS's project query `ReferenceType`. |
+| [`RuleResultItemSnapshot`](#ruleresultitemsnapshot) | One item of a `RuleResultSnapshot`: its evaluated include. |
+| [`RuleResultSnapshot`](#ruleresultsnapshot) | The items a rule reads, after VS's project query `IRuleResultSnapshot`. |
 | [`SolutionConfigurationSnapshot`](#solutionconfigurationsnapshot) | A configuration of the solution, such as `Debug\|Any CPU`, and what it means for each project. |
 | [`SolutionEventArgs`](#solutioneventargs) | A solution event: the solution's file and, for a project added, removed or changed, the project's file (else null). |
 | [`SolutionEventKind`](#solutioneventkind) | The kinds of solution event a listener receives. |
 | [`SolutionFolderSnapshot`](#solutionfoldersnapshot) | A solution folder. `SolutionFolderSnapshot.Path` names it from the solution down with slashes (`src/tools`); `SolutionFolderSnapshot.Projects` and `SolutionFolderSnapshot.Files` are the full paths of what is directly in it. |
 | [`SolutionSnapshot`](#solutionsnapshot) | An immutable copy of the open solution: its file and its projects. |
 | [`SupportedValueSnapshot`](#supportedvaluesnapshot) | One value an enumeration property allows, after VS's project query `ISupportedValueSnapshot`. |
+| [`UIPropertyEditorSnapshot`](#uipropertyeditorsnapshot) | An editor for a property, after VS's project query `IUIPropertyEditorSnapshot`. |
 | [`UIPropertySnapshot`](#uipropertysnapshot) | The description of one property on a page, after VS's project query `IUIPropertySnapshot`. |
 | [`UIPropertyType`](#uipropertytype) | The kind of value a property on a page holds. |
 | [`WorkspaceBuildAction`](#workspacebuildaction) | What a build does. |
@@ -52,19 +59,23 @@
 public sealed class AssemblyReferenceSnapshot
 ```
 
-An assembly a project references by name; the path is its hint path in full, or null.
+An assembly a project references by name, or a COM or native reference (`AssemblyReferenceSnapshot.Type`); the path is its hint path in full, or null.
 
 | Member | Summary |
 |---|---|
-| `AssemblyReferenceSnapshot(string Name, string? HintPath)` | An assembly a project references by name; the path is its hint path in full, or null. |
+| `AssemblyReferenceSnapshot(string Name, string? HintPath)` | An assembly a project references by name, or a COM or native reference (`AssemblyReferenceSnapshot.Type`); the path is its hint path in full, or null. |
 | `string? Aliases { get; init; }` | The `extern alias` names the project gives it, separated by commas; null when it gives none. |
 | `bool? CopyLocal { get; init; }` | Whether the build copies it beside the output; null when the project does not say, so that the build decides. |
 | `string? Culture { get; }` | The culture that `AssemblyReferenceSnapshot.Name` gives, or null. |
+| `string? Description { get; init; }` | The file description of `AssemblyReferenceSnapshot.ResolvedPath`, from its version resource; null when it has none. |
+| `string? FullName { get; init; }` | The assembly's full name, read from `AssemblyReferenceSnapshot.ResolvedPath`; otherwise `AssemblyReferenceSnapshot.Name` when it is a full name (it has a version); otherwise null. |
 | `string? HintPath { get; init; }` |  |
 | `string Name { get; init; }` |  |
 | `bool Resolved { get; }` | Whether `AssemblyReferenceSnapshot.ResolvedPath` names a file that exists. A framework assembly that the build resolves is not found this way. |
 | `string? ResolvedPath { get; init; }` | The file the reference stands for, found from its hint path or beside the project; null when it is not found there. |
 | `bool? SpecificVersion { get; init; }` | Whether only the version in `AssemblyReferenceSnapshot.Name` will do; null when the project does not say. |
+| `ReferenceType Type { get; init; }` |  |
+| `ComTypeLibrarySnapshot? TypeLibrary { get; init; }` | The type library of a `ReferenceType.COMReference`; null for the others. |
 | `string? Version { get; }` | The version that `AssemblyReferenceSnapshot.Name` gives, or null. |
 
 ## BuildMessage
@@ -84,6 +95,23 @@ One error or warning of a build.
 | `bool IsWarning { get; init; }` |  |
 | `int Line { get; init; }` |  |
 | `string Text { get; init; }` |  |
+
+## ComTypeLibrarySnapshot
+
+```csharp
+public sealed class ComTypeLibrarySnapshot
+```
+
+The type library a COM reference names.
+
+| Member | Summary |
+|---|---|
+| `ComTypeLibrarySnapshot(Guid Guid, int VersionMajor, int VersionMinor, string Lcid, string WrapperTool)` | The type library a COM reference names. |
+| `Guid Guid { get; init; }` |  |
+| `string Lcid { get; init; }` |  |
+| `int VersionMajor { get; init; }` |  |
+| `int VersionMinor { get; init; }` |  |
+| `string WrapperTool { get; init; }` |  |
 
 ## CustomTool
 
@@ -165,9 +193,11 @@ A project as a query sees it, after VS's project query `IProjectSnapshot`; imple
 | `string DefaultNamespace { get; }` |  |
 | `IReadOnlyList<string> ExternalFiles { get; }` |  |
 | `IReadOnlyList<ProjectFileSnapshot> Files { get; }` |  |
+| `IReadOnlyList<ProjectFolderSnapshot> FolderDetails { get; }` |  |
 | `IReadOnlyList<string> Folders { get; }` |  |
 | `Guid Guid { get; }` |  |
 | `bool IsLoaded { get; }` |  |
+| `bool IsProjectFileSearchable { get; }` |  |
 | `bool IsRunnable { get; }` |  |
 | `string Language { get; }` |  |
 | `IReadOnlyList<LaunchProfileTypeSnapshot> LaunchProfileTypes { get; }` |  |
@@ -221,6 +251,7 @@ The open solution as a query sees it, after VS's project query `ISolutionSnapsho
 | `string Path { get; }` |  |
 | `IReadOnlyList<string> Platforms { get; }` |  |
 | `IReadOnlyList<IProjectSnapshot> Projects { get; }` |  |
+| `IReadOnlyDictionary<string, string> Properties { get; }` |  |
 | `IReadOnlyList<SolutionConfigurationSnapshot> SolutionConfigurations { get; }` |  |
 | `IReadOnlyList<SolutionFolderSnapshot> SolutionFolders { get; }` |  |
 | `IReadOnlyList<string> StartupProjects { get; }` |  |
@@ -237,11 +268,13 @@ One profile of a project's `launchSettings.json`.
 |---|---|
 | `LaunchProfileSnapshot(string Name, string? CommandName)` | One profile of a project's `launchSettings.json`. |
 | `string? ApplicationUrl { get; init; }` |  |
+| `IReadOnlyList<PropertyCategorySnapshot> Categories { get; init; }` | The groups of `LaunchProfileSnapshot.PropertyDescriptions`. |
 | `string? CommandLineArguments { get; init; }` |  |
 | `string? CommandName { get; init; }` |  |
 | `IReadOnlyDictionary<string, string> EnvironmentVariables { get; init; }` |  |
 | `string Name { get; init; }` |  |
 | `IReadOnlyDictionary<string, string> Properties { get; init; }` | Every property of the profile that is a string, a number or a boolean, by its JSON name. |
+| `IReadOnlyList<UIPropertySnapshot> PropertyDescriptions { get; init; }` | The properties a profile of its `LaunchProfileSnapshot.CommandName` has, described as a page describes them, from the IDE's rule for that kind; empty for a kind the IDE has no rule for. The values are in `LaunchProfileSnapshot.Properties`. |
 | `string? WorkingDirectory { get; init; }` |  |
 
 ## LaunchProfileTypeSnapshot
@@ -269,8 +302,28 @@ The files of one kind a project produces or ships, after VS's output groups. `Ou
 | Member | Summary |
 |---|---|
 | `OutputGroupSnapshot(string Name, IReadOnlyList<string> Outputs)` | The files of one kind a project produces or ships, after VS's output groups. `OutputGroupSnapshot.Name` is `Built`, `Symbols`, `Documentation`, `SourceFiles` or `ContentFiles`. Files not built yet are listed too. |
+| `IReadOnlyList<OutputSnapshot> Details { get; }` | Each output with what VS's project query gives for it. |
+| `string? KeyOutput { get; init; }` | The output the group is about, such as the assembly of `Built`; null for a group of equals. |
 | `string Name { get; init; }` |  |
 | `IReadOnlyList<string> Outputs { get; init; }` |  |
+| `string? RootDirectory { get; init; }` | The folder the outputs are named relative to in `OutputSnapshot.RootRelativeURL`: the output folder, or the project's for source and content files. |
+
+## OutputSnapshot
+
+```csharp
+public sealed class OutputSnapshot
+```
+
+One file of an output group, after VS's project query `IOutputSnapshot`.
+
+| Member | Summary |
+|---|---|
+| `OutputSnapshot(string FinalOutputPath)` | One file of an output group, after VS's project query `IOutputSnapshot`. |
+| `string DeploySourceURL { get; }` | The file as a `file:` URL. |
+| `string FinalOutputPath { get; init; }` |  |
+| `bool IsKeyOutput { get; init; }` |  |
+| `string Name { get; }` |  |
+| `string RootRelativeURL { get; init; }` | The path below the group's `OutputGroupSnapshot.RootDirectory`, with forward slashes. |
 
 ## PackageReferenceSnapshot
 
@@ -356,6 +409,8 @@ The kinds of change in a `WorkspaceUpdateBatch`.
 | `RemoveProjectConfiguration` |  |
 | `AddProjectPlatform` |  |
 | `RemoveProjectPlatform` |  |
+| `AddComReference` |  |
+| `AddNativeReference` |  |
 
 ## ProjectConfigurationSnapshot
 
@@ -369,10 +424,12 @@ A project as one of its configurations evaluates it, active or not.
 |---|---|
 | `ProjectConfigurationSnapshot(string Configuration, string Platform, string? TargetFramework)` | A project as one of its configurations evaluates it, active or not. |
 | `string Configuration { get; init; }` |  |
+| `bool IsDeployable { get; }` | Always false: OpenDevelop has no deploy step. |
 | `IReadOnlyList<OutputGroupSnapshot> OutputGroups { get; init; }` | What this configuration produces: the groups `Built`, `Symbols` and `Documentation`. |
 | `string Platform { get; init; }` |  |
 | `IReadOnlyDictionary<string, string?> Properties { get; init; }` | The properties that were asked for, evaluated; null for one that is empty or not defined. |
 | `IReadOnlyList<ProjectPropertySnapshot> PropertyDetails { get; init; }` | The same properties with the text they are written as and the file that sets them. |
+| `IReadOnlyList<RuleResultSnapshot> RuleResults { get; init; }` | For each rule of the project's `IProjectSnapshot.PropertyPages` that reads items rather than properties (its data source names an item type), the items of that type in this configuration. Items that only a design-time build produces are not included: the project is evaluated, not built. |
 | `string? TargetFramework { get; init; }` |  |
 
 ## ProjectContextSnapshot
@@ -404,10 +461,26 @@ One file item of a project: its full path and MSBuild item type.
 | `ProjectFileSnapshot(string FilePath, string ItemType)` | One file item of a project: its full path and MSBuild item type. |
 | `string FilePath { get; init; }` |  |
 | `bool IsHidden { get; }` | Whether the project asks not to show it (`Visible` is false). |
+| `bool IsSearchable { get; }` | Whether a search of the solution should find it: false when the project hides it (`ProjectFileSnapshot.IsHidden`). |
+| `string? ItemName { get; init; }` | The item's include as the project writes it, such as `Views\Main.xaml` or a wildcard's match. |
 | `string ItemType { get; init; }` |  |
 | `string? LinkPath { get; }` | Where the project shows a file linked from elsewhere, relative to the project; null when it gives no link path. |
 | `IReadOnlyDictionary<string, string> Metadata { get; init; }` | The item's own metadata, evaluated, such as `CopyToOutputDirectory` or `DependentUpon`. Values that only an item definition gives are not included. |
 | `string? SharedProjectPath { get; init; }` | The `.projitems` file of the shared project the file belongs to; null for the project's own files. |
+
+## ProjectFolderSnapshot
+
+```csharp
+public sealed class ProjectFolderSnapshot
+```
+
+A folder of a project, after VS's project query `IFolderSnapshot`.
+
+| Member | Summary |
+|---|---|
+| `ProjectFolderSnapshot(string Path)` | A folder of a project, after VS's project query `IFolderSnapshot`. |
+| `string Path { get; init; }` |  |
+| `string? SharedProjectPath { get; init; }` | The `.projitems` file of the shared project that every file in the folder comes from; null otherwise. |
 
 ## ProjectPropertySnapshot
 
@@ -504,9 +577,11 @@ An immutable copy of one project.
 | `string DefaultNamespace { get; init; }` | The namespace new files of the project get. |
 | `IReadOnlyList<string> ExternalFiles { get; init; }` | The full paths of the project's files that are outside its directory, such as linked files. |
 | `IReadOnlyList<ProjectFileSnapshot> Files { get; }` | The project's file items (Compile, None, Content, ...). |
+| `IReadOnlyList<ProjectFolderSnapshot> FolderDetails { get; init; }` | `ProjectSnapshot.Folders` with the shared project each comes from. |
 | `IReadOnlyList<string> Folders { get; init; }` | The full paths of the folders that hold the project's files, and of the empty ones it lists. |
 | `Guid Guid { get; init; }` | The project's GUID in the solution; empty when the IDE does not know it. |
 | `bool IsLoaded { get; init; }` | False for a project that is unloaded, missing or failed to load: only its name and path are known. |
+| `bool IsProjectFileSearchable { get; }` | Always true: a search of the solution finds the project file, which can be opened. |
 | `bool IsRunnable { get; init; }` | Whether it can be a startup project. |
 | `string Language { get; }` | The project's language, such as "C#"; empty when unknown. |
 | `IReadOnlyList<LaunchProfileTypeSnapshot> LaunchProfileTypes { get; init; }` | The kinds of launch profile the IDE can start for the project: `Project` for a project that runs; none otherwise. |
@@ -554,11 +629,54 @@ A page of project properties, after VS's project query `IPropertyPageSnapshot`. 
 | `IReadOnlyList<PropertyCategorySnapshot> Categories { get; init; }` |  |
 | `string? Description { get; init; }` |  |
 | `string DisplayName { get; init; }` | The page's title. |
+| `string? ItemType { get; init; }` | The item type the rule reads, when its data source names one; such a rule gives `ProjectConfigurationSnapshot.RuleResults`. |
 | `string Kind { get; init; }` | The rule's `PageTemplate`, such as `generic`, `tool` or `debugger`. |
 | `string Name { get; init; }` | The rule's name, such as `Application`. |
 | `int Order { get; init; }` | The position among the pages; lower comes first. |
 | `IReadOnlyList<UIPropertySnapshot> Properties { get; init; }` | The properties in the order the rule gives them. |
 | `string? RuleFile { get; init; }` | The rule file the page comes from: one of the IDE's own, or one that the project names as a `PropertyPageSchema` item. |
+
+## ReferenceType
+
+```csharp
+public enum ReferenceType
+```
+
+The kind of a reference, after VS's project query `ReferenceType`.
+
+| Member | Summary |
+|---|---|
+| `Reference` | An assembly, by name or path (`Reference`). |
+| `ProjectReference` | Another project (`ProjectReference`); these are listed in `IProjectSnapshot.ProjectReferenceDetails`. |
+| `COMReference` | A COM type library (`COMReference`). |
+| `NativeReference` | A native assembly through its manifest (`NativeReference`), for registration-free COM. |
+
+## RuleResultItemSnapshot
+
+```csharp
+public sealed class RuleResultItemSnapshot
+```
+
+One item of a `RuleResultSnapshot`: its evaluated include.
+
+| Member | Summary |
+|---|---|
+| `RuleResultItemSnapshot(string Name)` | One item of a `RuleResultSnapshot`: its evaluated include. |
+| `string Name { get; init; }` |  |
+
+## RuleResultSnapshot
+
+```csharp
+public sealed class RuleResultSnapshot
+```
+
+The items a rule reads, after VS's project query `IRuleResultSnapshot`.
+
+| Member | Summary |
+|---|---|
+| `RuleResultSnapshot(string RuleName, IReadOnlyList<RuleResultItemSnapshot> Items)` | The items a rule reads, after VS's project query `IRuleResultSnapshot`. |
+| `IReadOnlyList<RuleResultItemSnapshot> Items { get; init; }` |  |
+| `string RuleName { get; init; }` |  |
 
 ## SolutionConfigurationSnapshot
 
@@ -621,6 +739,7 @@ A solution folder. `SolutionFolderSnapshot.Path` names it from the solution down
 | `SolutionFolderSnapshot(string Path, IReadOnlyList<string> Projects, IReadOnlyList<string> Files)` | A solution folder. `SolutionFolderSnapshot.Path` names it from the solution down with slashes (`src/tools`); `SolutionFolderSnapshot.Projects` and `SolutionFolderSnapshot.Files` are the full paths of what is directly in it. |
 | `IReadOnlyList<string> Files { get; init; }` |  |
 | `Guid Guid { get; init; }` | The folder's GUID in the solution file. |
+| `bool IsMiscellaneousFilesProject { get; }` | Always false: OpenDevelop keeps loose files in solution folders, not in a Miscellaneous Files project. |
 | `string Name { get; }` | The folder's own name, the last part of `SolutionFolderSnapshot.Path`. |
 | `string Path { get; init; }` |  |
 | `IReadOnlyList<string> Projects { get; init; }` |  |
@@ -644,6 +763,7 @@ An immutable copy of the open solution: its file and its projects.
 | `string Path { get; }` | The solution file's full path. |
 | `IReadOnlyList<string> Platforms { get; init; }` |  |
 | `IReadOnlyList<ProjectSnapshot> Projects { get; }` |  |
+| `IReadOnlyDictionary<string, string> Properties { get; init; }` | The solution's own settings: the entries of its `SolutionProperties` and `ExtensibilityGlobals` sections, such as `HideSolutionNode` and `SolutionGuid`. Look one up by name with the dictionary. |
 | `IReadOnlyList<SolutionConfigurationSnapshot> SolutionConfigurations { get; init; }` | Every combination of `SolutionSnapshot.Configurations` and `SolutionSnapshot.Platforms`. |
 | `IReadOnlyList<SolutionFolderSnapshot> SolutionFolders { get; init; }` | Every solution folder, the ones inside another included. |
 | `IReadOnlyList<string> StartupProjects { get; init; }` | The full paths of the projects F5 starts, in the order it starts them. |
@@ -662,6 +782,20 @@ One value an enumeration property allows, after VS's project query `ISupportedVa
 | `string DisplayName { get; init; }` |  |
 | `string Value { get; init; }` |  |
 
+## UIPropertyEditorSnapshot
+
+```csharp
+public sealed class UIPropertyEditorSnapshot
+```
+
+An editor for a property, after VS's project query `IUIPropertyEditorSnapshot`.
+
+| Member | Summary |
+|---|---|
+| `UIPropertyEditorSnapshot(string Name)` | An editor for a property, after VS's project query `IUIPropertyEditorSnapshot`. |
+| `IReadOnlyDictionary<string, string> Metadata { get; init; }` | The editor's settings (its `NameValuePair` metadata), after VS's `IUIEditorMetadataSnapshot`. |
+| `string Name { get; init; }` | The rule's `EditorType`. |
+
 ## UIPropertySnapshot
 
 ```csharp
@@ -677,6 +811,7 @@ The description of one property on a page, after VS's project query `IUIProperty
 | `bool ConfigurationIndependent { get; init; }` | Whether one value applies to every configuration (the rule's data source has no configuration condition). |
 | `string? Description { get; init; }` |  |
 | `string DisplayName { get; init; }` |  |
+| `IReadOnlyList<UIPropertyEditorSnapshot> Editors { get; init; }` | The editors the rule names for the property (`ValueEditors`), such as a file or folder picker. |
 | `string? HelpUrl { get; init; }` |  |
 | `bool IsReadOnly { get; init; }` |  |
 | `bool IsVisible { get; init; }` |  |
@@ -760,9 +895,11 @@ Collects the changes of one `WorkspacesExtensibility.UpdateAsync` call.
 | Member | Summary |
 |---|---|
 | `WorkspaceUpdateBatch AddAssemblyReference(string projectPath, string assemblyName, string? hintPath)` | Makes the project reference an assembly by name; `hintPath` is where its file is, or null. |
+| `WorkspaceUpdateBatch AddComReference(string projectPath, string name, Guid typeLibrary, int versionMajor, int versionMinor, string lcid = "0", string wrapperTool = "tlbimp")` | References a COM type library, which the build wraps with `wrapperTool` (`tlbimp`, `aximp`, `primary` or `primaryortlbimp`). Building it needs Windows with the library registered. Remove it with `WorkspaceUpdateBatch.RemoveAssemblyReference`. |
 | `WorkspaceUpdateBatch AddFile(string projectPath, string filePath, string? itemType = null)` | Adds an existing file to the project as an item of `itemType` (null: the project's default for the file). A file the project already contains, explicitly or through a glob, is left as it is. |
 | `WorkspaceUpdateBatch AddLaunchProfile(string projectPath, string profileName, string commandName = "Project")` | Adds a launch profile; `commandName` is its kind, `Project` for one that starts the project. |
 | `WorkspaceUpdateBatch AddLinkedFile(string projectPath, string filePath, string? linkPath = null, string? itemType = null)` | Adds an existing file from outside the project's folder as a link: it stays where it is, and the project shows it at `linkPath`, relative to the project (null: at the top, under its own name). A file the project already contains is left as it is. |
+| `WorkspaceUpdateBatch AddNativeReference(string projectPath, string manifestPath)` | References a native assembly through its `.manifest` file, for registration-free COM. The reference is named after the manifest. Remove it with `WorkspaceUpdateBatch.RemoveAssemblyReference`. |
 | `WorkspaceUpdateBatch AddProject(string projectPath, string? solutionFolder)` | Adds an existing project file to the solution, in the solution folder with this path (created when needed) or at the top. |
 | `WorkspaceUpdateBatch AddProjectConfiguration(string projectPath, string name, string? copyFrom)` | Adds a configuration to a project, with what the project says about `copyFrom` (null: with nothing). A solution configuration of the same name maps to it from then on. |
 | `WorkspaceUpdateBatch AddProjectPlatform(string projectPath, string name, string? copyFrom)` | As `WorkspaceUpdateBatch.AddProjectConfiguration`, for a platform such as `x64`. |
@@ -773,7 +910,7 @@ Collects the changes of one `WorkspacesExtensibility.UpdateAsync` call.
 | `WorkspaceUpdateBatch CreateFolder(string projectPath, string folderPath)` | Creates a folder on disk for the project. |
 | `WorkspaceUpdateBatch CreateSolutionFolder(string folder)` | Creates a solution folder and the folders above it: `src/tools`. |
 | `WorkspaceUpdateBatch DuplicateLaunchProfile(string projectPath, string profileName, string newName)` |  |
-| `WorkspaceUpdateBatch RemoveAssemblyReference(string projectPath, string assemblyName)` |  |
+| `WorkspaceUpdateBatch RemoveAssemblyReference(string projectPath, string assemblyName)` | Removes an assembly, COM or native reference by its name. |
 | `WorkspaceUpdateBatch RemoveFile(string projectPath, string filePath)` | Removes a file's item from the project (the file stays on disk). A file not in the project is ignored. |
 | `WorkspaceUpdateBatch RemoveLaunchProfile(string projectPath, string profileName)` |  |
 | `WorkspaceUpdateBatch RemovePackageReference(string projectPath, string packageName)` |  |

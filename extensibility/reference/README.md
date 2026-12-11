@@ -17,4 +17,4 @@ Contract version 1.0. This reference is generated from the comments in the OpenD
 | [OpenDevelop.Extensibility.Shell](OpenDevelop.Extensibility.Shell.md) | 22 |
 | [OpenDevelop.Extensibility.ToolWindows](OpenDevelop.Extensibility.ToolWindows.md) | 13 |
 | [OpenDevelop.Extensibility.Views](OpenDevelop.Extensibility.Views.md) | 3 |
-| [OpenDevelop.Extensibility.Workspaces](OpenDevelop.Extensibility.Workspaces.md) | 39 |
+| [OpenDevelop.Extensibility.Workspaces](OpenDevelop.Extensibility.Workspaces.md) | 46 |
