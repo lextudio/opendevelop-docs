@@ -13,6 +13,7 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 - [Editing code](editor.md): completion, navigation, search, refactoring and formatting.
 - [Building](building.md): build commands, configurations, errors and packages.
 - [Debugging](debugging.md): breakpoints, stepping, variables and launch profiles.
+- [Browse an assembly](assemblies.md): open a .dll or .exe and read its types as C# code.
 - [Unit testing](unit-testing.md): find, run and debug tests with the Unit Tests pad.
 - [Git](git.md): see changed files, commit, compare and read the history.
 - [The terminal](terminal.md): a command line inside the IDE.
