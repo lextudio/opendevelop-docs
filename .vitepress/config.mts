@@ -79,6 +79,7 @@ export default defineConfig({
       { text: 'Extensibility', link: '/extensibility/', activeMatch: '^/extensibility/(?!reference)' },
       { text: 'API reference', link: '/extensibility/reference/', activeMatch: '^/extensibility/reference/' },
       { text: 'UI framework', link: '/ui-framework/', activeMatch: '^/ui-framework/' },
+      { text: 'DevFlow', link: '/devflow/', activeMatch: '^/devflow/' },
       { text: 'History', link: '/history/', activeMatch: '^/history/' },
       { text: 'Download', link: 'https://github.com/lextudio/OpenDevelop/releases' }
     ],
@@ -100,6 +101,12 @@ export default defineConfig({
         {
           text: 'UI framework', link: '/ui-framework/',
           items: pages('ui-framework', 'first-program', 'migrating', 'openavalon')
+        }
+      ],
+      '/devflow/': [
+        {
+          text: 'DevFlow', link: '/devflow/',
+          items: pages('devflow', 'add-to-your-app', 'http-api', 'opendevelop')
         }
       ],
       '/history/': [
