@@ -1,0 +1,58 @@
+# The Options window
+
+**Tools > Options** opens the window with the settings of OpenDevelop. A tree on the left lists the pages, grouped into
+categories, and the page you select is shown on the right. In this manual, **Tools > Options > Text Editor > General** means:
+open the window, select **Text Editor**, then **General**.
+
+Which pages you see depends on your system and on the [AddIns](addins.md) you have. **macOS Window**, for example, is only
+there on macOS.
+
+## General
+
+| Page | What it sets |
+|---|---|
+| **UI Language** | The language of the menus and windows. |
+| **Appearance** | The visual style, the status bar and toolbars, and where the document tabs are. |
+| **IDE theme** | The light, dark or blue theme of the windows. See [Fonts, colors and themes](appearance.md). |
+| **Keyboard** | The shortcuts. See [Keyboard shortcuts](shortcuts.md). |
+| **Projects and Solutions** | How projects are built. See [Building](building.md#build-options). |
+| **.NET SDK** | The SDK that builds, debugs and tests your projects. See [Installing OpenDevelop](installation.md#choose-the-net-sdk). |
+| **Load/Save** | Loading of user data, detecting changes made outside the IDE, and the default file encoding. |
+| **Output Window** | The format, word wrap and font of the **Output** pad. |
+| **Task list** | The comment tags that the **Task List** pad collects. |
+| **Updates** | Checking for newer versions. See [Installing OpenDevelop](installation.md#updates). |
+
+**macOS Window** and **Terminal** are described in [Fonts, colors and themes](appearance.md). The category also has **Preview Features**.
+
+## Coding
+
+**Code Generation**, **Edit Standard Headers** and **Code Templates**. The templates are described in
+[Editing code](editor.md#code-templates).
+
+## Text Editor
+
+**Code Completion**, **General**, **Markers and Rulers** and **Behavior** are described in [Editing code](editor.md#display-options).
+**Syntax Theme** and **Highlighting** are described in [Fonts, colors and themes](appearance.md). The category also has
+**Fonts and Colors**, **XML Options**, **XML Schemas** and **WPF Editor**.
+
+## Tools
+
+**External Tools** lists programs that you start from OpenDevelop. **Service References** sets the path of the tool that
+creates service references. **Unit Tests** has the options of the [Unit Tests pad](unit-testing.md).
+
+## Package Management
+
+**General** and **Package Sources**. See [Building](building.md#packages).
+
+## AddIns
+
+**General** and **Trusted repositories**. See [AddIns](addins.md).
+
+## Debugging
+
+**General** can apply Hot Reload changes each time you save; see [Debugging](debugging.md#change-code-while-it-runs). The category also has **Symbols**.
+
+## Designers and version control
+
+**Windows Forms Designer** has the pages **General**, **Grid Options** and **Localization Model**. **Designer Canvas** has the
+options of the WPF designer, and **Git AddIn** those of the Git commands. See [Visual designers](designers.md) and [Git](git.md).

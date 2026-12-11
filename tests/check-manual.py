@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """Checks the user manual against a running OpenDevelop.
 
-  tests/check-manual.py [menus|context|shortcuts|first-project|debugging ...]
+  tests/check-manual.py [menus|context|shortcuts|options|first-project|debugging ...]
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location. "menus" looks up every
 menu command the manual and the UI framework pages name (**Build > Build Solution**); "context" looks up the right-click
-commands of the Projects pad that some pages name; "shortcuts" compares the table of shortcuts.md with the menus; the others
-follow the steps of a page.
+commands of the Projects pad that some pages name; "shortcuts" compares the table of shortcuts.md with the menus; "options" looks
+up every Tools > Options page the pages name in the .addin files of the OpenDevelop checkout beside this one (it needs no
+running IDE); the others follow the steps of a page.
 """
-import pathlib, re, sys
+import glob, pathlib, re, sys
+import xml.etree.ElementTree as ET
 
 import ide as driver
 
@@ -143,6 +145,60 @@ def shortcuts():
         assert not wrong, "; ".join(wrong)
 
 
+OPENDEVELOP = MANUAL.parent.parent / "OpenDevelop"
+
+
+def option_pages():
+    """The pages of the Options window as paths such as ("text editor", "general"), read from the .addin files."""
+    labels = {}
+    for key, value in re.findall(r'<data name="([^"]+)"[^>]*>\s*<value>(.*?)</value>', RESOURCES.read_text(encoding="utf-8"), re.S):
+        labels[key] = value
+
+    def label(text):
+        found = re.match(r"\$\{res:([^}]*)\}", text or "")
+        return name(labels.get(found.group(1), text) if found else text)
+
+    pages = set()
+
+    def walk(element, prefix):
+        for panel in element.findall("OptionPanel"):
+            path = prefix + (label(panel.get("label")),)
+            pages.add(path)
+            walk(panel, path)
+
+    for file in glob.glob(str(OPENDEVELOP / "AddIns" / "**" / "*.addin"), recursive=True):
+        if "/bin/" in file or "/obj/" in file:
+            continue
+        try:
+            root = ET.parse(file).getroot()
+        except ET.ParseError:
+            continue
+        for path in root.iter("Path"):
+            where = path.get("name", "")
+            if not where.startswith("/SharpDevelop/Dialogs/OptionsDialog"):
+                continue
+            # A category such as General is a folder of the AddIn tree whose pages hang below it.
+            categories = {"/CodingOptions": "coding", "/TextEditorOptions": "text editor", "/ToolsOptions": "tools",
+                          "/UIOptions": "general"}
+            prefix = (categories[where[len("/SharpDevelop/Dialogs/OptionsDialog"):]],) if where[len("/SharpDevelop/Dialogs/OptionsDialog"):] in categories else ()
+            walk(path, prefix)
+    return pages
+
+
+def options():
+    if not RESOURCES.exists():
+        raise RuntimeError("the OpenDevelop checkout is not beside this one")
+    pages = option_pages()
+    assert len(pages) > 30, f"only {len(pages)} option pages were found"
+    missing = []
+    for page in sorted([*MANUAL.glob("*.md"), *(MANUAL.parent / "ui-framework").glob("*.md")]):
+        for path in re.findall(r"\*\*(Tools > Options > [^*]+)\*\*", " ".join(page.read_text().split())):
+            parts = tuple(name(p) for p in path.split(" > ")[2:])
+            if parts not in pages:
+                missing.append(f"{page.name}: {path}")
+    assert not missing, "not in the Options window: " + "; ".join(missing)
+
+
 def first_project():
     with driver.Ide() as ide:
         folder = create_console_app(ide)
@@ -167,7 +223,7 @@ def debugging():
         ide.invoke("od.debug.stop")
 
 
-CHECKS = {"menus": menus, "context": context, "shortcuts": shortcuts, "first-project": first_project, "debugging": debugging}
+CHECKS = {"menus": menus, "context": context, "shortcuts": shortcuts, "options": options, "first-project": first_project, "debugging": debugging}
 
 failed = 0
 for check in sys.argv[1:] or CHECKS:
