@@ -15,7 +15,8 @@
 | [`IProjectSnapshot`](#iprojectsnapshot) | A project as a query sees it, after VS's project query `IProjectSnapshot`; implemented by `ProjectSnapshot`. |
 | [`ISolutionEventsListener`](#isolutioneventslistener) | Receives solution events. Implement the members you need; the others do nothing. Calls arrive on a background thread, one at a time per subscription, in the order the IDE raised the events. |
 | [`ISolutionSnapshot`](#isolutionsnapshot) | The open solution as a query sees it, after VS's project query `ISolutionSnapshot`; implemented by `SolutionSnapshot`. |
-| [`LaunchProfileSnapshot`](#launchprofilesnapshot) | A profile of a project's `launchSettings.json`. |
+| [`LaunchProfileSnapshot`](#launchprofilesnapshot) | One profile of a project's `launchSettings.json`. |
+| [`LaunchProfileTypeSnapshot`](#launchprofiletypesnapshot) | A profile of a project's `launchSettings.json`. |
 | [`OutputGroupSnapshot`](#outputgroupsnapshot) | The files of one kind a project produces or ships, after VS's output groups. `OutputGroupSnapshot.Name` is `Built`, `Symbols`, `Documentation`, `SourceFiles` or `ContentFiles`. Files not built yet are listed too. |
 | [`PackageReferenceSnapshot`](#packagereferencesnapshot) | A NuGet package a project references directly; the version is null when the project gives none. |
 | [`ProjectChange`](#projectchange) | One change of a batch. `ProjectChange.ItemType` is null for the project's default item type; a path that does not apply to the kind is empty, and so is the project path of a change to the solution itself. |
@@ -56,6 +57,8 @@ An assembly a project references by name; the path is its hint path in full, or 
 | `string? Culture { get; }` | The culture that `AssemblyReferenceSnapshot.Name` gives, or null. |
 | `string? HintPath { get; init; }` |  |
 | `string Name { get; init; }` |  |
+| `bool Resolved { get; }` | Whether `AssemblyReferenceSnapshot.ResolvedPath` names a file that exists. A framework assembly that the build resolves is not found this way. |
+| `string? ResolvedPath { get; init; }` | The file the reference stands for, found from its hint path or beside the project; null when it is not found there. |
 | `bool? SpecificVersion { get; init; }` | Whether only the version in `AssemblyReferenceSnapshot.Name` will do; null when the project does not say. |
 | `string? Version { get; }` | The version that `AssemblyReferenceSnapshot.Name` gives, or null. |
 
@@ -155,12 +158,14 @@ A project as a query sees it, after VS's project query `IProjectSnapshot`; imple
 | `IReadOnlyList<string> Capabilities { get; }` |  |
 | `IReadOnlyList<string> Configurations { get; }` |  |
 | `string DefaultNamespace { get; }` |  |
+| `IReadOnlyList<string> ExternalFiles { get; }` |  |
 | `IReadOnlyList<ProjectFileSnapshot> Files { get; }` |  |
 | `IReadOnlyList<string> Folders { get; }` |  |
 | `Guid Guid { get; }` |  |
 | `bool IsLoaded { get; }` |  |
 | `bool IsRunnable { get; }` |  |
 | `string Language { get; }` |  |
+| `IReadOnlyList<LaunchProfileTypeSnapshot> LaunchProfileTypes { get; }` |  |
 | `IReadOnlyList<LaunchProfileSnapshot> LaunchProfiles { get; }` |  |
 | `string Name { get; }` |  |
 | `IReadOnlyList<OutputGroupSnapshot> OutputGroups { get; }` |  |
@@ -205,6 +210,7 @@ The open solution as a query sees it, after VS's project query `ISolutionSnapsho
 | `string ActiveConfiguration { get; }` |  |
 | `string ActivePlatform { get; }` |  |
 | `IReadOnlyList<string> Configurations { get; }` |  |
+| `Guid Guid { get; }` | The `SolutionGuid` of the solution's `ExtensibilityGlobals` section; empty when it has none. |
 | `string Name { get; }` | The solution file's name without its extension. |
 | `string Path { get; }` |  |
 | `IReadOnlyList<string> Platforms { get; }` |  |
@@ -219,11 +225,11 @@ The open solution as a query sees it, after VS's project query `ISolutionSnapsho
 public sealed class LaunchProfileSnapshot
 ```
 
-A profile of a project's `launchSettings.json`.
+One profile of a project's `launchSettings.json`.
 
 | Member | Summary |
 |---|---|
-| `LaunchProfileSnapshot(string Name, string? CommandName)` | A profile of a project's `launchSettings.json`. |
+| `LaunchProfileSnapshot(string Name, string? CommandName)` | One profile of a project's `launchSettings.json`. |
 | `string? ApplicationUrl { get; init; }` |  |
 | `string? CommandLineArguments { get; init; }` |  |
 | `string? CommandName { get; init; }` |  |
@@ -231,6 +237,20 @@ A profile of a project's `launchSettings.json`.
 | `string Name { get; init; }` |  |
 | `IReadOnlyDictionary<string, string> Properties { get; init; }` | Every property of the profile that is a string, a number or a boolean, by its JSON name. |
 | `string? WorkingDirectory { get; init; }` |  |
+
+## LaunchProfileTypeSnapshot
+
+```csharp
+public sealed class LaunchProfileTypeSnapshot
+```
+
+A profile of a project's `launchSettings.json`.
+
+| Member | Summary |
+|---|---|
+| `LaunchProfileTypeSnapshot(string CommandName, string DisplayName)` | A profile of a project's `launchSettings.json`. |
+| `string CommandName { get; init; }` |  |
+| `string DisplayName { get; init; }` |  |
 
 ## OutputGroupSnapshot
 
@@ -476,12 +496,14 @@ An immutable copy of one project.
 | `IReadOnlyList<string> Capabilities { get; init; }` | Its capabilities (`ProjectCapability`), as `ActiveProjectCapability` tests them. |
 | `IReadOnlyList<string> Configurations { get; init; }` |  |
 | `string DefaultNamespace { get; init; }` | The namespace new files of the project get. |
+| `IReadOnlyList<string> ExternalFiles { get; init; }` | The full paths of the project's files that are outside its directory, such as linked files. |
 | `IReadOnlyList<ProjectFileSnapshot> Files { get; }` | The project's file items (Compile, None, Content, ...). |
 | `IReadOnlyList<string> Folders { get; init; }` | The full paths of the folders that hold the project's files, and of the empty ones it lists. |
 | `Guid Guid { get; init; }` | The project's GUID in the solution; empty when the IDE does not know it. |
 | `bool IsLoaded { get; init; }` | False for a project that is unloaded, missing or failed to load: only its name and path are known. |
 | `bool IsRunnable { get; init; }` | Whether it can be a startup project. |
 | `string Language { get; }` | The project's language, such as "C#"; empty when unknown. |
+| `IReadOnlyList<LaunchProfileTypeSnapshot> LaunchProfileTypes { get; init; }` | The kinds of launch profile the IDE can start for the project: `Project` for a project that runs; none otherwise. |
 | `IReadOnlyList<LaunchProfileSnapshot> LaunchProfiles { get; init; }` | The profiles of its `launchSettings.json`, in file order. |
 | `string Name { get; }` |  |
 | `IReadOnlyList<OutputGroupSnapshot> OutputGroups { get; init; }` |  |
@@ -555,6 +577,7 @@ A solution folder. `SolutionFolderSnapshot.Path` names it from the solution down
 |---|---|
 | `SolutionFolderSnapshot(string Path, IReadOnlyList<string> Projects, IReadOnlyList<string> Files)` | A solution folder. `SolutionFolderSnapshot.Path` names it from the solution down with slashes (`src/tools`); `SolutionFolderSnapshot.Projects` and `SolutionFolderSnapshot.Files` are the full paths of what is directly in it. |
 | `IReadOnlyList<string> Files { get; init; }` |  |
+| `Guid Guid { get; init; }` | The folder's GUID in the solution file. |
 | `string Name { get; }` | The folder's own name, the last part of `SolutionFolderSnapshot.Path`. |
 | `string Path { get; init; }` |  |
 | `IReadOnlyList<string> Projects { get; init; }` |  |
@@ -573,6 +596,7 @@ An immutable copy of the open solution: its file and its projects.
 | `string ActiveConfiguration { get; init; }` | The active solution configuration, such as `Debug`. |
 | `string ActivePlatform { get; init; }` | The active solution platform, such as `Any CPU`. |
 | `IReadOnlyList<string> Configurations { get; init; }` |  |
+| `Guid Guid { get; init; }` |  |
 | `string Name { get; }` |  |
 | `string Path { get; }` | The solution file's full path. |
 | `IReadOnlyList<string> Platforms { get; init; }` |  |

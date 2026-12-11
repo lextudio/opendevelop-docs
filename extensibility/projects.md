@@ -19,6 +19,10 @@ the active ones. Read any MSBuild property, evaluated for the active configurati
 A file has its item metadata, such as `CopyToOutputDirectory`, and says which shared project it comes from. The solution's `SolutionConfigurations` say which configuration
 of each project they build.
 
+`ExternalFiles` lists the files outside the project's folder, such as linked files. An assembly reference has `ResolvedPath`
+when the file is found from its hint path or beside the project; a framework assembly, which only the build finds, is not.
+The solution and its folders have their `Guid`.
+
 `GetProjectConfigurationAsync` evaluates a project in another configuration, platform or target framework. Pass `null` for the
 active one:
 
