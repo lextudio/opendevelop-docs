@@ -38,5 +38,6 @@ numbers. In the test the pad listed the later line first, `@line 21` before `@li
 Double-clicking an entry in the pad was not tried after such an edit.
 
 The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All
-Bookmarks**. The menu shows Ctrl+comma and Ctrl+period for the previous and the next bookmark. These two keys were not tried; a
-test that sent them as keystrokes typed the characters into the file instead.
+Bookmarks**. The menu shows Ctrl+comma and Ctrl+period for the previous and the next bookmark. In 6.0 RC1 I sent Ctrl+period twice and Ctrl+comma once as keystrokes from a test tool, with the caret on a line that had a
+bookmark and another bookmark below it. The caret did not move to the other bookmark; the characters `.` and `,` were typed into the file. I
+cannot say whether the keys work on a real keyboard, because the test tool may not send them the way a keyboard does.

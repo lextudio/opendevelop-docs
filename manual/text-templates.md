@@ -50,6 +50,10 @@ Notes from the test:
 - The text `$(ProjectName)` inside the body of the template was written as it is. According to the program code, the project and solution
   placeholders such as `$(ProjectDir)` are replaced in paths of directives; I only tried the text case.
 
+## Saving a template
+
+I opened `Hello.tt`, changed `v1` to `v2` and saved the file. `Hello.txt` then held `v2` without my running the command again.
+
 ## Generate a class that runs at run time
 
 With the generator `TextTemplatingFilePreprocessor` the output is not the text but a C# class. For a template `Pre.tt` it wrote
@@ -66,6 +70,6 @@ output stayed empty, and no window opened. If a template does nothing, start Ope
 ## Not tried
 
 - Windows and Linux.
-- Whether saving a template runs it, and the right-click commands of the Projects pad for a template.
+- The **Add > New File** window for a `.tt` file, and the right-click commands of the Projects pad for a template.
 - Templates in Visual Basic, and the directives `assembly` and `parameter`.
 - A template in a project other than a Console App.

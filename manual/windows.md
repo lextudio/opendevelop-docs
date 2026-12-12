@@ -51,8 +51,19 @@ I did not open **Save Window Layout...**, **Manage Window Layouts...** or the **
 - **Reset Window Layout** put the Projects, Unit Tests and Tools tabs back on the left, the Properties pad on the right and kept the
   Task List at the bottom, as in the Default layout. The open Task List pad stayed open.
 
-What I did not try: whether a saved layout is still there after you restart the IDE; whether the IDE still switches to a debugging
-arrangement when a debug session starts; what **ILSpy layout** looks like.
+More from the same version:
+
+- A layout that I saved was still listed after I closed the IDE and started it again with the same settings folder, and applying it
+  reported success.
+- Switching to the **ILSpy layout** showed the Unit Tests, Assemblies, Projects and Tools tabs on the left, a Search pad with a box
+  "Search for: Types and ..." in the middle, the Properties pad on the right, and the Task List, Analyze, Error List and Output pads at the bottom.
+  The toolbar then showed a language box with `C#`.
+- I debugged a small console program to a breakpoint. During the session the active layout was named Debug, and after I stopped the session
+  it was Default again.
+
+What I did not try: opening **Save Window Layout...** and **Manage Window Layouts...** with the mouse. When I ran those commands from
+the IDE's automation, no window appeared, so I could not see what they look like. The menus themselves are pop-up windows that my
+test tool cannot click.
 
 ## Full screen
 

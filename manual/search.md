@@ -18,8 +18,9 @@ These steps were tried on macOS with the TipCalculator sample of [Your first Lib
 | **Match whole word** | Finds the text only as a whole word. |
 | **Use regular expressions** | Reads the text as a regular expression. |
 
-**Find All** runs the search and lists every match. **Find Next** is not available until you have typed text. Going to the next match with **Find Next**, F3
-(**Search > Find Next**) and keeping the window open while you work were not tried.
+**Find All** runs the search and lists every match. **Find Next** is not available until you have typed text. In 6.0 RC1 I typed `Percent` and pressed **Find Next** three times. Each time the editor selected the next match, without Match case: `percent` on
+line 8, `Percent` on line 18 and `percent` on line 20 of `Tip.cs`. The window stayed open meanwhile. I sent F3 once from a test tool after closing
+the window; the selection did not move, but the tool may not send the key the way a keyboard does, so F3 and **Search > Find Next** are not confirmed.
 
 The names in **Look in** come from the source of OpenDevelop; the window showed five entries and the search of the whole
 solution was tried. The options were tried with a test command that runs the same search on the open files, with a copy of the sample that had a file
@@ -31,9 +32,9 @@ solution was tried. The options were tried with a test command that runs the sam
   bracket, `(`, gave the error "Invalid pattern '(' at offset 1. Not enough )'s." and no results.
 - **File types**: in 5.9.8 this field had no effect in the test. In 6.0 RC1 the same test command, run for the whole solution and for the open files,
   found matches in `.cs` and `.xaml` files with `*.*` and with `*.cs;*.xaml`, only in `.cs` files with `*.cs`, only in `.xaml` files with `*.xaml`,
-  and nothing with `*.txt`. I did not type a pattern into the field of the window itself.
+  and nothing with `*.txt`. I then put the same patterns into the **File types** field of the window itself and pressed **Find All**. The Search Results
+  pad showed 6 matches for `*.cs`, 2 for `*.xaml`, 8 for `*.cs;*.xaml` and none for `*.txt`.
 
-The keys that go to the next match with **Find Next** and F3, and keeping the window open while you work, were not tried.
 
 ## The Search Results pad
 

@@ -25,7 +25,8 @@ in its closing summary and the IDE read both lines; 6.0 RC1 lists it once. The f
 build stopped early with a NETSDK1100 warning, and I added `<EnableWindowsTargeting>true</EnableWindowsTargeting>` to the project
 to reach the compiler.
 
-Open the pad with **View > Errors**. Double-clicking an entry should go to the code, as in [Building](building.md#errors-and-output). I did not confirm this for the Error List; in the Task List it worked, as shown below.
+Open the pad with **View > Errors**. Double-clicking an entry goes to the code, as in [Building](building.md#errors-and-output). In 6.0 RC1 a double-click on the error above opened `Tip.cs` with the caret
+on line 7, column 18; the first click only selected the row. In the Task List it worked too, as shown below.
 
 ## Task List
 
@@ -45,7 +46,9 @@ and **Path**. A double-click on the `TODO` row put the caret on line 7, column 5
 
 There is one button for each tag at the top of the pad: `TODO`, `HACK`, `FIXME`, `UNDONE` and `NOTE`. A pressed button shows the
 comments of that tag. With `TODO` switched off, the list kept only the `HACK` entry. **Tools > Options** has a **Task list**
-page for the tags themselves; see [Options](options.md). Changing the tags there was not tried.
+page for the tags themselves; see [Options](options.md). In 6.0 RC1 that page shows the box **Name** with the buttons **Add**, **Change** and **Remove**, and an empty **Token list**, although the pad has five tags. I put
+`WATCH` into the box and pressed **Add** through the test tool; no entry appeared and the pad still had five tags. I did not try it with a real keyboard and
+mouse, so I cannot say whether adding a tag works.
 
 ### Which comments are found
 
