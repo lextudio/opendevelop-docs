@@ -28,7 +28,7 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 
 - [Start Page and the Help menu](start-page.md): reopen recent solutions, the Web links and the About window.
 - [Fonts, colors and themes](appearance.md)
-- [Windows, pads and layouts](windows.md): show and hide pads, the layout list, and where layouts are stored.
+- [Windows, pads and layouts](windows.md): show and hide pads, save and apply layouts, and where layouts are stored.
 - [HTML IntelliSense](html-intellisense.md): install the language server for HTML files.
 - [AddIns](addins.md): install, update and remove AddIns with the AddIn Manager.
 - [Keyboard shortcuts](shortcuts.md): the shortcuts of the menus in one place.

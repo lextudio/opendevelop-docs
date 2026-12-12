@@ -3,7 +3,7 @@
 **Search > Find...** (Ctrl+Shift+F) opens the **Find in Files** window. It searches text in the files of your solution, and it
 shows the matches in the **Search Results** pad. For renaming a symbol, see [Editing code](editor.md).
 
-These steps were tried on macOS with the TipCalculator sample of [Your first LibreWPF program](../ui-framework/first-program.md).
+These steps were tried on macOS with the TipCalculator sample of [Your first LibreWPF program](../ui-framework/first-program.md). The window and the options were tried again in OpenDevelop 6.0 RC1, as noted below; earlier tests were done in 5.9.8.
 
 ## The Find in Files window
 
@@ -22,15 +22,16 @@ These steps were tried on macOS with the TipCalculator sample of [Your first Lib
 (**Search > Find Next**) and keeping the window open while you work were not tried.
 
 The names in **Look in** come from the source of OpenDevelop; the window showed five entries and the search of the whole
-solution was tried. The options were tried with a test command that runs the same search, on a copy of the sample with a file
+solution was tried. The options were tried with a test command that runs the same search on the open files, with a copy of the sample that had a file
 `Words.cs` whose first line is `// Percent percent PERCENT PercentX xPercent`:
 
-- Without **Match case**, a search for `Percent` found all spellings. With it, only the exact spelling.
+- Without **Match case**, a search for `Percent` found all spellings, including `PercentX` and `xPercent`. With it, only the exact spelling.
 - **Match whole word** left out `PercentX` and `xPercent`. With **Match case** also on, only the exact whole word was found.
 - With **Use regular expressions**, `a.b` found `a.b`, `a1b` and `a+b`. Without it, only `a.b`. A pattern with a missing
   bracket, `(`, gave the error "Invalid pattern '(' at offset 1. Not enough )'s." and no results.
-- **File types** had no effect in these tests: with the pattern `*.txt` the search of the whole solution still found matches in
-  `.cs` and `.xaml` files. The source of OpenDevelop uses the file types only for a search in a folder, and the window of this version has no folder entry in **Look in**. So the field does nothing in any of its five scopes.
+- **File types**: in 5.9.8 this field had no effect in the test. In 6.0 RC1 the same test command, run for the whole solution and for the open files,
+  found matches in `.cs` and `.xaml` files with `*.*` and with `*.cs;*.xaml`, only in `.cs` files with `*.cs`, only in `.xaml` files with `*.xaml`,
+  and nothing with `*.txt`. I did not type a pattern into the field of the window itself.
 
 The keys that go to the next match with **Find Next** and F3, and keeping the window open while you work, were not tried.
 

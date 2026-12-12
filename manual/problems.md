@@ -4,7 +4,7 @@ Two pads list the problems and the open work in your code: **Error List** for wh
 comments such as `TODO`. For the build itself, see [Building](building.md).
 
 These steps were tried on macOS in OpenDevelop 5.9.8 with the TipCalculator sample of
-[Your first LibreWPF program](../ui-framework/first-program.md).
+[Your first LibreWPF program](../ui-framework/first-program.md). Where the text says 6.0 RC1, I tried it again in that version.
 
 ## Error List
 
@@ -19,16 +19,14 @@ I put a wrong line into `Tip.cs`:
 int broken = "text";
 ```
 
-The editor underlines it in red as you type. After a build the pad showed "2 Errors, 0 Warnings, 0 Messages" and two rows with
-the same text: line 10, "Cannot implicitly convert type 'string' to 'int' (CS0029)". Both rows were for the same line and the
-same column, so one mistake was listed twice in 5.9.8. The cause is that `dotnet build` prints every diagnostic again in its closing
-summary and the IDE read both lines. This is fixed in the development version after 5.9.8, where the same test listed the error
-once. The first try used a project that targets Windows on macOS; there the
+The editor underlines it in red as you type. After a build the pad showed in 6.0 RC1 "1 Errors, 0 Warnings, 0 Messages" and one row: "Cannot implicitly convert type 'string' to 'int'
+(CS0029)" with its line and column. In 5.9.8 the same mistake was listed twice, because `dotnet build` prints every diagnostic again
+in its closing summary and the IDE read both lines; 6.0 RC1 lists it once. The first try used a project that targets Windows on macOS; there the
 build stopped early with a NETSDK1100 warning, and I added `<EnableWindowsTargeting>true</EnableWindowsTargeting>` to the project
 to reach the compiler.
 
-Open the pad with **View > Errors**. Double-clicking an entry should go to the code, as in [Building](building.md#errors-and-output).
-For the Error List this was not confirmed in the test; in the Task List it worked, as shown below.
+Open the pad with **View > Errors**. Double-clicking an entry goes to the code, as in [Building](building.md#errors-and-output). I tried it with an error from a T4 template (see
+[Text templates](text-templates.md)) and in the Task List, as shown below, but not with this compiler error.
 
 ## Task List
 
@@ -52,34 +50,36 @@ page for the tags themselves; see [Options](options.md). Changing the tags there
 
 ### Which comments are found
 
-I tried these comments in a C# file, in a file with the ending `.vb` and in a XAML file:
+In 6.0 RC1 I tried these comments in a C# file, in a file with the ending `.vb`, in a file with the ending `.txt` and in a XAML file. The pad was set to the current
+file:
 
 | Comment | Listed |
 |---|---|
 | `// TODO: text` and `//TODO no space` | Yes |
 | `int a; // TODO: text` after code | Yes |
-| `//   TODO: text` with several spaces, or a tab | Yes |
+| `//   TODO: text` with several spaces | Yes |
 | `// TODO` with no text | Yes, with the text `TODO` |
+| `var u = "http://x"; // TODO: y` | Yes |
 | `// todo: text` in lower case | No |
 | `/* TODO: text */` | No |
 | `/// <summary>TODO: text</summary>` | No |
 | `// not a TODO: text`, with the tag in the middle | No |
 | `"TODO: text"` in a string | No |
 | `<!-- TODO: text -->` in XAML | No |
-| `' TODO: text` and `REM TODO: text` in Visual Basic | No |
+| `' TODO: text` and `REM TODO: text` in Visual Basic | Yes |
+| `' HACK: text` in Visual Basic | Yes |
+| `// TODO: text` in a `.txt` file | Yes |
 
-So the tag must start the comment, in capital letters, after the first `//` of the line. The scan does read `.vb` files, but it looks
-for `//`, so it finds no comment in Visual Basic.
+So the tag must start the comment, in capital letters. In 5.9.8 the Visual Basic comments were not found and a line with `//` in
+a string before the comment was not listed; both work in 6.0 RC1. A tab before the tag was not tried again.
 
 ### The list does not follow every edit
 
-In 5.9.8 a file is scanned again when you open it, when you press Enter in it, and in a few other cases, such as closing a file
-that has unsaved changes. It is not scanned again after other edits, and not when you save. In my test, a comment that I typed
-with a final Enter appeared at once. When I then changed it so that it no longer started with the tag, and saved, the old entry
-stayed in the list. It went away only after the files were scanned again, which I did with a test command. Deleting the whole
-line removed the entry. If an entry is out of date, open the file again or press Enter in it.
-
-Only the first `//` of a line counts. A line such as `var u = "http://x"; // TODO: y` is therefore not listed.
+When I typed `// TODO: live` and a final Enter into a file, the entry appeared at once. When I then undid the typing, the entry stayed in
+the list, and its text was wrong: it showed `TODO: liveusing System.ComponentModel;`, which joins the old comment with the line that
+followed it. It went away when the files were scanned again, which I did with a test command. In 5.9.8 a file was scanned again
+when you opened it, pressed Enter in it, and in a few other cases; I did not check which other cases still count in 6.0 RC1. Saving
+the file was not tried this time. If an entry is out of date, open the file again. In 5.9.8, pressing Enter in the file also worked.
 
 ### Scope
 

@@ -4,7 +4,7 @@ A bookmark marks a line that you want to come back to. The **Bookmarks** pad lis
 to the next.
 
 These steps were tried on macOS in OpenDevelop 5.9.8 with the TipCalculator sample of
-[Your first LibreWPF program](../ui-framework/first-program.md).
+[Your first LibreWPF program](../ui-framework/first-program.md). Where the text says 6.0 RC1, I tried it again in that version.
 
 ## Set a bookmark
 
@@ -32,9 +32,10 @@ With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to
 back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other.
 **Delete all bookmarks in all buffers** emptied the list. Ctrl+M on a line that already has a bookmark removed it.
 
-When I added three lines at the top of the file, the icon in the margin moved down with its line, from line 10 to line 13. The
-list in the pad still said `@line 10` and `@line 21`, so the numbers in the pad did not follow the edit in this version. The bookmark itself moves with its text; the pad is not told
-about the new line. Double-clicking an entry in the pad was not tried after such an edit.
+When I added three lines at the top of the file in 6.0 RC1, the icon in the margin moved down with its line. The **Bookmarks** pad followed:
+bookmarks that were on lines 12 and 21 were listed as `@line 15` and `@line 24` after the edit. In 5.9.8 the pad kept the old line
+numbers. In the test the pad listed the later line first, `@line 21` before `@line 12`, and `@line 24` before `@line 15`.
+Double-clicking an entry in the pad was not tried after such an edit.
 
 The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All
 Bookmarks**. The menu shows Ctrl+comma and Ctrl+period for the previous and the next bookmark. These two keys were not tried; a

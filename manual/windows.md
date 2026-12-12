@@ -28,31 +28,31 @@ it off; it was not tried. There is no command that resets a single pad.
 
 ## Layouts
 
-The list in the toolbar, which says **Default layout**, chooses a layout.
+A layout is the arrangement of the pads, saved under a name. The layouts are in the **Window** menu of OpenDevelop 6.0 RC1:
 
-| Layout | What it is |
+| Menu item | What it does |
 |---|---|
-| Default layout | The normal arrangement. |
-| Debug layout | The arrangement for debugging. The IDE switches to it when a debug session starts. |
-| Plain layout | A layout that names no pads. Pads that are already open stay open, so do not expect an empty window. Changes to it are not saved. |
-| Your own layouts | Layouts that you added. |
+| **Save Window Layout...** | Saves the present arrangement under a name that you type. |
+| **Apply Window Layout** | A submenu. It lists **Default layout**, **ILSpy layout** and **Documents only**, and then the layouts that you saved. |
+| **Manage Window Layouts...** | Opens a window for your saved layouts. |
+| **Reset Window Layout** | Goes back to the standard arrangement. |
 
-When a debug session ends, the IDE goes back to the Default layout, not to the layout that you used before.
+The older toolbar list that said **Default layout**, and the **&lt;Edit&gt;** entry with its **Edit layouts** window, are not in this
+version.
 
-The IDE saves the arrangement of each layout, under the name of the layout, when you switch to another layout and when you close
-the IDE. It does not remember which layout you chose: it starts in the Default layout.
+These steps were tried with 6.0 RC1 on macOS through the IDE's automation, which does what the menu items do without their windows.
+I did not open **Save Window Layout...**, **Manage Window Layouts...** or the **Apply Window Layout** submenu with the mouse; the names in the submenu come from the menu list of the automation:
 
-Choosing **&lt;Reset to defaults&gt;** at the end of the list asks first. Then it deletes the saved copies of the built-in layouts
-and loads the Default layout. Layouts that you added are kept.
+- With the Projects, Properties and Task List pads open, I saved the layout as `Mine`. Then I hid every pad. The window showed only
+  the toolbars and the editor area. Applying `Mine` brought back the three pads where they were.
+- **Documents only** hid every pad in the same way.
+- Renaming a layout, and deleting it, worked, and the saved list followed. Applying a name that does not exist reported a failure
+  and changed nothing.
+- **Reset Window Layout** put the Projects, Unit Tests and Tools tabs back on the left, the Properties pad on the right and kept the
+  Task List at the bottom, as in the Default layout. The open Task List pad stayed open.
 
-Switching between the layouts Default, Debug and Plain was tried through the IDE's automation, not with the list.
-
-### Adding a layout
-
-**&lt;Edit&gt;** at the end of the list opens the window **Edit layouts**. Type a name, press **Add layout** and then OK. The new
-layout starts as a copy of the Default layout, not of your present arrangement. It is not chosen; choose it in the list.
-
-**Warning.** The window does not show the layouts that you added before: its list starts empty. When you press OK, layouts that are not in the list are removed. If you add a second layout, the first one is lost. Cancel does not change anything. Deleting a layout in this window does not work reliably. This is a defect of OpenDevelop that has been reported; this page does not cover deleting.
+What I did not try: whether a saved layout is still there after you restart the IDE; whether the IDE still switches to a debugging
+arrangement when a debug session starts; what **ILSpy layout** looks like.
 
 ## Full screen
 
@@ -61,14 +61,14 @@ shortcut. This comes from the source; how it looks on macOS was not checked.
 
 ## Where layouts are stored
 
-The layouts are files in the folder `layouts` of the settings folder:
+The saved layouts are files in the folder `layouts/saved` of the settings folder. One file, `Index.xml`, lists them, and each layout
+is a file with a generated name, such as `27bb7569974c484eadfeae97ace0019a.xml`. The built-in arrangement is `layouts/Default.xml`.
 
-| System | Folder |
+| System | Settings folder |
 |---|---|
-| macOS | `~/Library/Application Support/ICSharpCode/SharpDevelop5/layouts` |
-| Windows | `%APPDATA%\ICSharpCode\SharpDevelop5\layouts` |
-| Linux | `~/.config/ICSharpCode/SharpDevelop5/layouts` |
+| macOS | `~/Library/Application Support/ICSharpCode/SharpDevelop5` |
+| Windows | `%APPDATA%\ICSharpCode\SharpDevelop5` |
+| Linux | `~/.config/ICSharpCode/SharpDevelop5` |
 
-Only the macOS path was checked. `Default.xml` and `Debug.xml` hold the built-in arrangements, and the layouts that you added
-have generated file names that are listed in `LayoutConfig.xml`. The toolbars are in `ToolBarLayout.xml`. The start option
-`-configdir:<folder>` moves the whole settings folder.
+I looked at the files only in the settings folder of a test run on macOS; the Windows and Linux folders come from the source. The start
+option `-configdir:<folder>` moves the whole settings folder.

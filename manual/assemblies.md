@@ -7,8 +7,8 @@ These steps were tried on macOS with the file `Notes.dll` that the build of a Wi
 
 ## Open an assembly
 
-Choose **File > Open > Assembly...** and pick a `.dll` or `.exe` file. The IDE changes to the **ILSpy layout**, which the layout
-list in the toolbar shows. See [Windows, pads and layouts](windows.md) for layouts.
+Choose **File > Open > Assembly...** and pick a `.dll` or `.exe` file. The IDE changes to the **ILSpy layout**. I did not try this in 6.0 RC1; the **Window > Apply Window Layout**
+submenu lists a layout with that name. See [Windows, pads and layouts](windows.md) for layouts.
 
 ![The ILSpy layout with the Assemblies pad, the Search pad and the decompiled code of a form](images/assembly-browser.png)
 
