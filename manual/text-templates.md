@@ -65,12 +65,13 @@ A template with a syntax error (`<# int x = ; #>`) writes no output file. In the
 then the message. Running the command again with the same error left one error in the list, and after I corrected the template and ran
 the command, the list was empty and the output file was written.
 
-In the build before the newest one, the Path column of this error showed a folder under `/var/folders/...`, a temporary copy of the
+In the builds before the newest one, the Path column of this error showed a folder under `/var/folders/...`, a temporary copy of the
 template. In the newest build, which I tried last, the error names the `Broken.tt` of the project, at line 2, column 10. A
 double-click on the entry opened `Broken.tt` in the editor with the caret at line 2, column 10, and the editor underlined the error.
 
-An error in an included file, here `Inc.ttinclude` with `<#+ int bad = ; #>`, was listed as `Inc.ttinclude`, line 1, column 12, but its
-path was again a temporary folder (`/var/folders/.../t4-.../Inc.ttinclude`). I did not double-click that entry.
+An error in an included file works the same way. With `Broken.tt` including `Inc.ttinclude`, which holds `<#+ int bad = ; #>`, the Error
+List named the `Inc.ttinclude` of the project, line 1, column 12, and a double-click opened it with the caret at line 1, column 12.
+The build before that listed the include's error with a path in a temporary folder.
 
 In the first build I tried, the same error appeared only in the log text that OpenDevelop writes to its console, and the Error List and
 the Output pad stayed empty.
@@ -78,7 +79,6 @@ the Output pad stayed empty.
 ## Not tried
 
 - Windows and Linux.
-- Opening an error in an included file from the Error List.
 - Whether saving a template runs it, and the right-click commands of the Projects pad for a template.
 - Templates in Visual Basic, and the directives `assembly` and `parameter`.
 - A template in a project other than a Console App.
