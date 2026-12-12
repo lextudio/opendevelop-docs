@@ -25,8 +25,7 @@ in its closing summary and the IDE read both lines; 6.0 RC1 lists it once. The f
 build stopped early with a NETSDK1100 warning, and I added `<EnableWindowsTargeting>true</EnableWindowsTargeting>` to the project
 to reach the compiler.
 
-Open the pad with **View > Errors**. Double-clicking an entry goes to the code, as in [Building](building.md#errors-and-output). I tried it with an error from a T4 template (see
-[Text templates](text-templates.md)) and in the Task List, as shown below, but not with this compiler error.
+Open the pad with **View > Errors**. Double-clicking an entry should go to the code, as in [Building](building.md#errors-and-output). I did not confirm this for the Error List; in the Task List it worked, as shown below.
 
 ## Task List
 
