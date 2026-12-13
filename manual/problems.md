@@ -50,7 +50,9 @@ page for the tags themselves; see [Options](options.md). In 6.0 RC2 that page li
 the box **Name** and the buttons **Add**, **Change** and **Remove**. I typed `REVIEW` into the box and pressed **Add**: the tag appeared
 in the list, and **Remove** took a selected tag out again. After **OK**, though, a `// REVIEW` comment was not listed in the pad, the pad
 still had its five buttons, and after a restart the page showed only the five tags again. So in 6.0 RC2 a tag that you add is neither
-used nor kept. In 6.0 RC1 the list on that page was empty.
+used nor kept. Start the comment with a built-in tag instead, for example `// TODO REVIEW: check this` (a `// TODO`
+comment was listed; I did not try this exact text); see
+[Troubleshooting](troubleshooting.md#known-problems-in-60-rc2). In 6.0 RC1 the list on that page was empty.
 
 ### Which comments are found
 

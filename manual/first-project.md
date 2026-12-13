@@ -10,7 +10,8 @@ This page creates a console app, builds it and runs it.
    templates that you installed with `dotnet new install` are in the list too.
 3. Enter the project name `HelloWorld` and choose a location. The solution gets the same name unless you change it.
 4. Leave **Create directory for solution** selected, and choose **Create**.
-5. OpenDevelop asks whether you trust the new folder. Choose **Trust Folder**.
+5. OpenDevelop asks whether you trust the new folder. Choose **Trust Folder**, or **Trust Parent Folder** so that the next
+   new project in the same location is not asked about.
 
 OpenDevelop creates a solution file, `HelloWorld.slnx`, and a folder for the project, and opens the solution. The
 **Projects** pad shows its contents. Double-click `Program.cs` to open it.
@@ -36,7 +37,8 @@ analyzer can execute code from that folder, so choose **Trust Folder** only if y
 **Restricted Mode**: you can read and edit the files, with basic coloring, but not build, run, debug or test.
 
 **Tools > Workspace Trust** shows the folders you trust, and lets you trust the open folder or take trust back. In 6.0 RC2
-OpenDevelop asked this question also for a solution that I had just created in it.
+OpenDevelop asked this question also for a solution that I had just created in it. Choose **Trust Parent Folder** for
+the folder where you create your projects, and new solutions in it open without the question.
 
 ## Add to the solution
 

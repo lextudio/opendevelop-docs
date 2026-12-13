@@ -42,6 +42,28 @@ Build the Debug configuration, and build again if the code changed since the las
 The language of a file is recognized by its extension. Check that first. A solution in Restricted Mode has only basic
 coloring. See [Fonts, colors and themes](appearance.md) and [HTML IntelliSense](html-intellisense.md).
 
+## Known problems in 6.0 RC2
+
+I ran into these problems in OpenDevelop 6.0 RC2 on macOS (Apple silicon). Each one has a way around it that I tried in that
+version, unless the entry says otherwise.
+
+- **A new solution asks whether you trust its folder.** File > New > Solution creates the solution and then shows "Do you trust
+  the authors of this folder?" before it opens it. Way around: choose **Trust Parent Folder**. That trusts the folder in which
+  you create your projects, so the next solution that you create there opens without the question. I tried it with two new
+  solutions in one folder. See [Your first project](first-project.md#open-a-project-you-already-have).
+- **A tag that you add in Options is not used.** In **Tools > Options > General > Task list**, **Add** puts a new tag into the
+  list, but the **Task List** pad does not show comments with it, and the tag is gone after a restart. Way around: start the
+  comment with one of the five built-in tags, for example `// TODO REVIEW: check this`. A `// TODO now` comment was listed;
+  I did not try this exact text. To find your own word, use
+  **Search > Find in Files** with the scope set to the whole solution; it found a `// REVIEW:` comment. See
+  [Errors and tasks](problems.md#tags).
+- **Labels with an underscore.** The same Options page labels its parts "_Token list" and "_Name". This is only how the labels
+  look; the page works as described above.
+- **A cut-off option name.** In the second step of the New Project window, Console App shows the option "Do not use top-level
+  staten". The full name is "Do not use top-level statements". It is the option `--use-program-main` of `dotnet new console`,
+  which according to `dotnet new console --help` generates a `Program` class with a `Main` method instead of top-level
+  statements. I did not create a project with it selected.
+
 ## Still stuck
 
 Open an issue on [GitHub](https://github.com/lextudio/OpenDevelop/issues). Say which version you use, from **Help > About**,
