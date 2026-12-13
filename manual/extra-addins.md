@@ -5,7 +5,7 @@ in the OpenDevelop package. Install them from the **AddIn Manager** when you nee
 
 > **Less stable, less support.** These AddIns are less stable than the AddIns that come with OpenDevelop. They also get
 > less support. Expect missing parts, untranslated labels and features that do not work on every platform. Report problems
-> in the [opendevelop-addins issues](https://github.com/lextudio/opendevelop-addins/issues).
+> in the [OpenDevelop issues](https://github.com/lextudio/OpenDevelop/issues).
 
 ## Install them
 

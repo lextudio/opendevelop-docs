@@ -2,7 +2,8 @@
 
 Thanks for helping to improve the OpenDevelop documentation.
 
-- **Wrong, unclear or missing documentation:** open an issue or a pull request here.
+- **Wrong, unclear or missing documentation:** open a pull request here, or an issue in
+  [lextudio/OpenDevelop](https://github.com/lextudio/OpenDevelop/issues/new/choose). This repository does not take issues.
 - **Questions, ideas and bugs about OpenDevelop or its API:** open an issue in
   [lextudio/OpenDevelop](https://github.com/lextudio/OpenDevelop/issues/new/choose), where the code is.
 - **Your own extension:** this repository is not the place to publish it. See

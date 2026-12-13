@@ -39,6 +39,8 @@ their rights, even in a process of its own.
 ## Other ways to publish
 
 Useful extensions under the MIT License can be proposed for
-[opendevelop-addins](https://github.com/lextudio/opendevelop-addins), which is trusted by default. Approval is not guaranteed.
+[opendevelop-addins](https://github.com/lextudio/opendevelop-addins), which is trusted by default. Propose one with a
+"New add-in proposal" issue in [lextudio/OpenDevelop](https://github.com/lextudio/OpenDevelop/issues/new/choose). Approval is
+not guaranteed.
 The [contribution guide of OpenDevelop](https://github.com/lextudio/OpenDevelop/blob/master/CONTRIBUTING.md) compares the
 options.

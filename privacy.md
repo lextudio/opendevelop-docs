@@ -35,5 +35,5 @@ the [privacy policy of Cloudflare](https://www.cloudflare.com/privacypolicy/).
 
 ## Questions
 
-Open an issue in [lextudio/opendevelop-docs](https://github.com/lextudio/opendevelop-docs/issues). Issues are public, so do not
+Open an issue in [lextudio/OpenDevelop](https://github.com/lextudio/OpenDevelop/issues). Issues are public, so do not
 write personal data into them.

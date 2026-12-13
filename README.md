@@ -17,8 +17,8 @@ Design notes, build instructions and release notes are in the
 
 ## Feedback and contributions
 
-Corrections and new pages are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Questions, ideas and
-problems with OpenDevelop itself are welcome as issues in
+Corrections and new pages are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). This repository does not take issues.
+Questions, ideas and problems, with OpenDevelop or with this documentation, are welcome as issues in
 [lextudio/OpenDevelop](https://github.com/lextudio/OpenDevelop/issues).
 
 Everything in this repository is under the [MIT License](LICENSE).
