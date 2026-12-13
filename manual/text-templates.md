@@ -3,7 +3,7 @@
 A T4 template is a file with the extension `.tt` that writes another file: a class, a list of constants, a text file. The
 **Text Templating** AddIn runs such templates in OpenDevelop. Run all templates of the solution with **Tools > Process T4 Templates...**
 
-These steps were tried on macOS (Apple silicon) with a Console App project in OpenDevelop 6.0 RC1. I did not try 5.9.8.
+These steps were tried on macOS (Apple silicon) with a Console App project in OpenDevelop 6.0 RC1. The section about errors was tried again in 6.0 RC2. I did not try 5.9.8.
 
 ## Set up a template
 
@@ -62,10 +62,14 @@ program that calls it.
 
 ## Errors in a template
 
-A template with a syntax error (`<# int x = ; #>`) writes no output file. In 6.0 RC1 the IDE does not tell you. The message with the file,
-the line and the column (`Broken.tt(2,10): error: Invalid expression term ';'`) appeared only in the text that OpenDevelop writes to its
-console, which I read from the program started in a terminal. The Error List, the Custom Tool category of the Output pad and the Build
-output stayed empty, and no window opened. If a template does nothing, start OpenDevelop from a terminal and read its output.
+A template with a syntax error (`<# int x = ; #>` on line 2) writes no output file. In 6.0 RC2, saving the template put an entry into
+the **Error List**: "Invalid expression term ';'", with the file `Broken.tt`, line 2 and column 10. The **Custom Tool** category of the
+**Output** pad had the same message, after the line "Custom tool 'TextTemplatingFileGenerator' failed for" and the path of the template.
+
+When the error was in an included file (`<#@ include file="Common.ttinclude" #>`), the entry named `Common.ttinclude` and the line in that
+file. After I fixed the error and saved the template again, the entry went away and the output file was written.
+
+In 6.0 RC1 the IDE did not show these errors. The message appeared only in the text that OpenDevelop writes to its console.
 
 ## Not tried
 

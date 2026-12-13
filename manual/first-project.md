@@ -6,17 +6,19 @@ This page creates a console app, builds it and runs it.
 
 1. Choose **File > New > Solution**. The New Project window opens. It can take a moment until the list of templates is
    filled.
-2. Type `console` in the search box and select the C# **Console App**. The templates come from the .NET SDK, so templates
-   that you installed with `dotnet new install` are in the list too.
+2. Type `console` in the search box, select **Console App** and choose **Next**. The templates come from the .NET SDK, so
+   templates that you installed with `dotnet new install` are in the list too.
 3. Enter the project name `HelloWorld` and choose a location. The solution gets the same name unless you change it.
 4. Leave **Create directory for solution** selected, and choose **Create**.
+5. OpenDevelop asks whether you trust the new folder. Choose **Trust Folder**.
 
 OpenDevelop creates a solution file, `HelloWorld.slnx`, and a folder for the project, and opens the solution. The
 **Projects** pad shows its contents. Double-click `Program.cs` to open it.
 
 ![The new solution in the Projects pad, and Program.cs in the editor](images/first-project.png)
 
-A template may have its own options, such as the framework to target. They are in the same window, below the list.
+A template may have its own options, such as the framework to target. They are in the second step of the
+window, next to the name. [Project types and languages](templates.md) describes both steps.
 
 ## Build and run
 
@@ -33,8 +35,8 @@ If the folder is new to OpenDevelop, it first asks whether you trust it. Buildin
 analyzer can execute code from that folder, so choose **Trust Folder** only if you know where it came from. Otherwise choose
 **Restricted Mode**: you can read and edit the files, with basic coloring, but not build, run, debug or test.
 
-**Tools > Workspace Trust** shows the folders you trust, and lets you trust the open folder or take trust back. Solutions
-that you create in OpenDevelop are trusted.
+**Tools > Workspace Trust** shows the folders you trust, and lets you trust the open folder or take trust back. In 6.0 RC2
+OpenDevelop asked this question also for a solution that I had just created in it.
 
 ## Add to the solution
 

@@ -3,7 +3,7 @@
 The **Start Page** opens when OpenDevelop starts without a solution or file to open. It lists the solutions you opened before.
 The **Help** menu has the links to the project's web pages, the update check and the About window.
 
-These parts were tried on macOS (Apple silicon) with OpenDevelop 5.9.8 and 6.0 RC1.
+These parts were tried on macOS (Apple silicon) with OpenDevelop 5.9.8 and 6.0 RC1. The version line was checked again in 6.0 RC2.
 
 ## The Start Page
 
@@ -11,7 +11,7 @@ These parts were tried on macOS (Apple silicon) with OpenDevelop 5.9.8 and 6.0 R
 
 The page is a tab in the document area. From top to bottom it shows:
 
-- A banner with the product name and, at the bottom right, the version. In the 6.0 RC1 build that I tried, the line read `OpenDevelop 6.0.0-publish.1+554`. The
+- A banner with the product name and, at the bottom right, the version. In the 6.0 RC2 build that I tried, the line read `OpenDevelop 6.0.0`. The
   screenshot was taken with a test build, so its version line is longer.
 - The **Choose Project** box. It lists your recent solutions with the columns Name, Modified and Location. According to the program code, the list is
   hidden when no recent solution still exists on disk; I did not try this.

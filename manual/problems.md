@@ -4,7 +4,7 @@ Two pads list the problems and the open work in your code: **Error List** for wh
 comments such as `TODO`. For the build itself, see [Building](building.md).
 
 These steps were tried on macOS in OpenDevelop 5.9.8 with the TipCalculator sample of
-[Your first LibreWPF program](../ui-framework/first-program.md). Where the text says 6.0 RC1, I tried it again in that version.
+[Your first LibreWPF program](../ui-framework/first-program.md). Where the text says 6.0 RC1 or 6.0 RC2, I tried it again in that version.
 
 ## Error List
 
@@ -46,9 +46,11 @@ and **Path**. A double-click on the `TODO` row put the caret on line 7, column 5
 
 There is one button for each tag at the top of the pad: `TODO`, `HACK`, `FIXME`, `UNDONE` and `NOTE`. A pressed button shows the
 comments of that tag. With `TODO` switched off, the list kept only the `HACK` entry. **Tools > Options** has a **Task list**
-page for the tags themselves; see [Options](options.md). In 6.0 RC1 that page shows the box **Name** with the buttons **Add**, **Change** and **Remove**, and an empty **Token list**, although the pad has five tags. I put
-`WATCH` into the box and pressed **Add** through the test tool; no entry appeared and the pad still had five tags. I did not try it with a real keyboard and
-mouse, so I cannot say whether adding a tag works.
+page for the tags themselves; see [Options](options.md). In 6.0 RC2 that page lists the five tags in its **Token list**, with
+the box **Name** and the buttons **Add**, **Change** and **Remove**. I typed `REVIEW` into the box and pressed **Add**: the tag appeared
+in the list, and **Remove** took a selected tag out again. After **OK**, though, a `// REVIEW` comment was not listed in the pad, the pad
+still had its five buttons, and after a restart the page showed only the five tags again. So in 6.0 RC2 a tag that you add is neither
+used nor kept. In 6.0 RC1 the list on that page was empty.
 
 ### Which comments are found
 
