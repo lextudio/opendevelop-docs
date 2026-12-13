@@ -17,7 +17,7 @@ OpenDevelop 6.0 trusts `lextudio/opendevelop-addins` out of the box. Its AddIns 
 3. Restart OpenDevelop. The AddIn is loaded after the restart.
 
 The manager offers the newest release of the repository, prereleases included. With OpenDevelop 6.0 RC2 it installed release
-`v6.0.0-rc2.2`. The Hex Editor was tried with that release. The other AddIns that `v6.0.0-rc2.1` changed were tried with
+`v6.0.0-rc2.3`. The Hex Editor was tried with that release. The other AddIns that `v6.0.0-rc2.1` changed were tried with
 `v6.0.0-rc2.1`, and the rest with `v6.0.0-rc2`.
 
 An AddIn that does not support your system is not installed. On macOS, **C++ Binding** shows "Cpp Binding cannot be installed
@@ -34,7 +34,7 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2. W
 | HTTP Client | Sends requests from `.http` files | **Tools > Send HTTP Request** | Works |
 | Resource Editor | Edits `.resx` files | Open a `.resx` file | Works |
 | Regular Expressions Toolkit | Tests regular expressions | **Tools > Regular Expressions Toolkit** | Works |
-| Hex Editor | Shows binary files as hex | Open a binary file | Works, with gaps |
+| Hex Editor | Shows binary files as hex | Open a binary file | Works |
 | Workflow Designer | Designs Windows Workflow Foundation (CoreWF) activities | Open a workflow `.xaml` file | Works |
 | MewUI Designer | Designs Aprillz.MewUI windows | Open a `.mxaml` file | Works |
 | Class Diagram | Draws the types of a project | **Class Diagram** in the project's context menu | Works, with gaps |
@@ -80,10 +80,11 @@ It shows the **Name**, **Type**, **Content** and **Comment** of each resource, w
 It shows the offset, the bytes and the text, 16 bytes a row, with column labels `0` to `F`. When the editor is narrow, a
 horizontal scroll bar moves the bytes and the text, and the offset column stays in place.
 
-Selecting bytes garbles the drawing. The bytes after the selection on the same row are drawn cut off and overlapping, and the
-highlight does not line up with the rows. The box that marks the selection in the text column is out of place too. When the
-view is scrolled to the right, the highlight lands on the wrong columns.
-Reading a file works, but a selection cannot be read reliably. Copying bytes was not tried.
+The text column shows one character for each byte: printable ASCII characters as they are, and a dot for any other byte.
+
+Drag across bytes in either column to select them. The selection is highlighted in that column and outlined in the other one.
+Clicking a byte puts the caret on it, and a dotted box marks the same byte in the other column. Both work when the view is
+scrolled. Copying bytes was not tried.
 
 ### Workflow Designer and MewUI Designer
 
