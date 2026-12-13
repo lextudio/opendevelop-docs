@@ -30,7 +30,9 @@ So, for now, OpenAvalon is the better choice if you need these fixes. The packag
 because they need no GitHub token; [Your first LibreWPF program](first-program.md) uses them.
 
 OpenAvalon is not published to nuget.org. The package names there belong to the main projects, and we do not want to
-compete with them. There are no plans to publish it under other names either, so it stays on GitHub Packages.
+compete with them. There are no plans to publish it under other names for now, so it stays on GitHub Packages. If we find
+that LibreWPF and LibreWinForms are no longer updated for a long time, we will consider publishing OpenAvalon publicly as
+packages of its own.
 
 We test our own work, such as OpenDevelop and the changes we send to libraries like AvalonDock, with OpenAvalon only. We do
 not test it with older packages from nuget.org.
