@@ -81,7 +81,8 @@ It shows the offset, the bytes and the text, 16 bytes a row, with column labels 
 horizontal scroll bar moves the bytes and the text, and the offset column stays in place.
 
 Selecting bytes garbles the drawing. The bytes after the selection on the same row are drawn cut off and overlapping, and the
-highlight does not line up with the rows. When the view is scrolled to the right, the highlight lands on the wrong columns.
+highlight does not line up with the rows. The box that marks the selection in the text column is out of place too. When the
+view is scrolled to the right, the highlight lands on the wrong columns.
 Reading a file works, but a selection cannot be read reliably. Copying bytes was not tried.
 
 ### Workflow Designer and MewUI Designer
