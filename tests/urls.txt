@@ -518,6 +518,7 @@
 /manual/appearance#fonts-colors-and-themes
 /manual/appearance#if-a-file-has-no-colors
 /manual/appearance#theme-of-the-ide
+/manual/appearance#your-own-syntax-themes
 /manual/assemblies
 /manual/assemblies#browse-an-assembly
 /manual/assemblies#open-an-assembly

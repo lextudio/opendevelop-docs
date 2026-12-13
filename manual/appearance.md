@@ -35,8 +35,38 @@ new choice applies at once.
 | Light IDE themes | AtomOneLight, HighContrastLight, Light, LightPlus (the default), QuietLight, SolarizedLight, VisualStudioLight |
 | Dark IDE theme | Abbys, AtomOneDark, Dark, DarkPlus (the default), DimmedMonokai, Dracula, HighContrastDark, KimbieDark, Monokai, OneDark, Red, SolarizedDark, TomorrowNightBlue, VisualStudioDark |
 
-You cannot change the color of one kind of code, such as keywords, and you cannot add a theme of your own, for example
-one from VS Code.
+The theme also colors the names that the language service knows, such as classes, methods, parameters and fields.
+
+### Your own syntax themes
+
+Custom syntax themes came after 6.0.0 RC2. They are on the page **Tools > Options > Text Editor > Custom Syntax Themes**.
+Each theme has a name, and it is kept until you delete it. It appears under **Syntax Theme** as "*name* (custom)", on the
+light or the dark side.
+
+To change some colors of a theme you like:
+
+1. Choose the theme under **Syntax Theme**.
+2. On **Custom Syntax Themes**, choose **Copy current...** and give the copy a name.
+3. Choose **Edit colours...**. Each item, such as Comment, Keyword or class name, has a color (`#RRGGBB`), a **Bold** box
+   and **Reset**. An empty color keeps the color of the theme.
+4. Choose the copy under **Syntax Theme**.
+
+To bring in a theme from another editor, choose **Import...** on **Custom Syntax Themes** and give the theme a name. Every
+import makes a new theme. The import takes:
+
+| File | Notes |
+|---|---|
+| Visual Studio `.vssettings` | The colors of the code. The background of Plain Text decides light or dark. Colors set to automatic come from the Visual Studio Light or Dark theme. |
+| Visual Studio `.vstheme` | Only the Text Editor colors. The format has no bold, so nothing is bold. |
+| VS Code color theme `.json` | Its `type` decides light or dark. A kind of code that the theme leaves without a color gets the color of Light+ or Dark+, not the plain text color. |
+
+A VS Code extension (`.vsix`) is not read. Unpack it and import the `.json` file from its `themes` folder. A `.tmTheme`
+file is not read either.
+
+**Rename** and **Delete** are on the same page; Delete asks first. If you delete the theme that is in use, the editor goes
+back to LightPlus or DarkPlus.
+
+These steps were checked through the IDE's automation, not by hand. The **Edit colours** window itself was not opened.
 
 **Tools > Options > Text Editor > Highlighting** changes the colors around the code: the background and normal text, the
 selection, line numbers, markers and the column ruler. Its import button takes these colors from a Visual Studio

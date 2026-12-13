@@ -22,11 +22,13 @@ grammar's colors are left; see [Why OpenDevelop asks whether you trust a folder]
 
 | Setting | Changes |
 |---|---|
-| **Text Editor > Syntax Theme** | The colors of the grammar layer |
+| **Text Editor > Syntax Theme** | The colors of both layers |
 | **Text Editor > Highlighting** | The colors around the code: background, normal text, selection, line numbers, markers |
+| **Text Editor > Custom Syntax Themes** | Your own themes for both layers, made from a copy or an import |
 
-In OpenDevelop 6.0.0 the colors of the language service layer do not follow the syntax theme. They have one set for the
-light IDE themes and one for the dark theme.
+Both layers take their colors from the syntax theme. For a name such as a class or a parameter, the editor uses the first
+color it finds: the color set in a custom theme for that kind of name, then the theme's color for the matching kind of code,
+then a fixed color. In 6.0.0 RC2 and earlier, the language service layer had fixed colors of its own.
 
 ## Coming from SharpDevelop
 
