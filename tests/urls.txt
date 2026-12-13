@@ -486,6 +486,7 @@
 /manual/#build-run-and-test
 /manual/#conventions
 /manual/#everyday-work
+/manual/#explanation
 /manual/#fix-problems
 /manual/#getting-help
 /manual/#opendevelop-user-manual
@@ -534,6 +535,11 @@
 /manual/building#errors-and-output
 /manual/building#if-a-build-does-not-start
 /manual/building#packages
+/manual/coloring
+/manual/coloring#coming-from-sharpdevelop
+/manual/coloring#how-code-gets-its-colors
+/manual/coloring#two-layers
+/manual/coloring#what-each-setting-changes
 /manual/debugging
 /manual/debugging#breakpoints-that-do-more
 /manual/debugging#change-code-while-it-runs
@@ -552,6 +558,11 @@
 /manual/designers#windows-forms
 /manual/designers#windows-forms-programs
 /manual/designers#wpf-programs
+/manual/dotnet-sdks
+/manual/dotnet-sdks#the-net-runtime-and-the-net-sdk
+/manual/dotnet-sdks#the-runtime-runs-the-ide
+/manual/dotnet-sdks#the-sdk-builds-your-projects
+/manual/dotnet-sdks#why-the-two-are-kept-apart
 /manual/editor
 /manual/editor#code-templates
 /manual/editor#completion
@@ -729,6 +740,10 @@
 /manual/windows#show-and-hide-a-pad
 /manual/windows#where-layouts-are-stored
 /manual/windows#windows-pads-and-layouts
+/manual/workspace-trust
+/manual/workspace-trust#opening-a-project-can-run-its-code
+/manual/workspace-trust#restricted-mode
+/manual/workspace-trust#why-opendevelop-asks-whether-you-trust-a-folder
 /privacy
 /privacy#change-your-choice
 /privacy#cloudflare
@@ -769,3 +784,8 @@
 /ui-framework/openavalon#openavalon
 /ui-framework/openavalon#openavalon-or-the-packages-on-nugetorg
 /ui-framework/openavalon#report-a-problem
+/ui-framework/use-openavalon
+/ui-framework/use-openavalon#add-the-package-source
+/ui-framework/use-openavalon#report-a-problem
+/ui-framework/use-openavalon#turn-on-the-xaml-source-generator
+/ui-framework/use-openavalon#use-the-openavalon-packages

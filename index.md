@@ -27,6 +27,9 @@ features:
   - title: UI framework
     details: Bring WPF and Windows Forms programs to macOS and Linux.
     link: /ui-framework/
+  - title: DevFlow
+    details: Let a script look at a running desktop application and operate it, to test it.
+    link: /devflow/
   - title: History
     details: From SharpDevelop in 2000 to OpenDevelop today.
     link: /history/

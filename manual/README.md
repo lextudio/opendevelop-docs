@@ -64,6 +64,12 @@ pages list facts to look up.
 - [The Options window](options.md): what each page of Tools > Options is for, with links to the pages that explain them.
 - [Start Page and the Help menu](start-page.md): reopen recent solutions, the Web links and the About window.
 
+## Explanation
+
+- [The .NET runtime and the .NET SDK](dotnet-sdks.md): which .NET runs the IDE and which one builds your projects.
+- [Why OpenDevelop asks whether you trust a folder](workspace-trust.md): what Restricted Mode stops, and why.
+- [How code gets its colors](coloring.md): the grammar, the language service and the settings for each.
+
 ## Write a page
 
 If a page is missing or wrong, see [CONTRIBUTING.md](../CONTRIBUTING.md).

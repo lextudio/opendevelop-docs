@@ -99,7 +99,8 @@ export default defineConfig({
             { text: 'Fix problems', collapsed: false, items: pages('manual', 'troubleshooting') }
           ]
         },
-        { text: 'Reference', items: pages('manual', 'templates', 'shortcuts', 'options', 'start-page') }
+        { text: 'Reference', items: pages('manual', 'templates', 'shortcuts', 'options', 'start-page') },
+        { text: 'Explanation', items: pages('manual', 'dotnet-sdks', 'workspace-trust', 'coloring') }
       ],
       '/extensibility/': [
         { text: 'Extensibility', link: '/extensibility/' },
@@ -111,7 +112,7 @@ export default defineConfig({
       '/ui-framework/': [
         { text: 'UI framework', link: '/ui-framework/' },
         { text: 'Tutorials', items: pages('ui-framework', 'first-program') },
-        { text: 'How-to guides', items: pages('ui-framework', 'migrating') },
+        { text: 'How-to guides', items: pages('ui-framework', 'migrating', 'use-openavalon') },
         { text: 'Explanation', items: pages('ui-framework', 'openavalon') }
       ],
       '/devflow/': [

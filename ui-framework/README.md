@@ -10,6 +10,7 @@ All four are preview software. Try them with a copy of your program before you p
 1. [Your first LibreWPF program](first-program.md): create a small program and run it on your system.
 2. [Migrating a WPF or Windows Forms program](migrating.md): change an existing project step by step.
 3. [OpenAvalon](openavalon.md): newer fixes than the packages on nuget.org, and features that are not in the main projects.
+4. [Use the OpenAvalon packages](use-openavalon.md): add the package source and turn on the XAML source generator.
 
 ## The four projects
 
