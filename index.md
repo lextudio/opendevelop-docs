@@ -30,7 +30,4 @@ features:
   - title: DevFlow
     details: Let a script look at a running desktop application and operate it, to test it.
     link: /devflow/
-  - title: History
-    details: From SharpDevelop in 2000 to OpenDevelop today.
-    link: /history/
 ---
