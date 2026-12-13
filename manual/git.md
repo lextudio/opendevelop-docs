@@ -10,6 +10,21 @@ pad.
 
 ![A changed file marked in the Projects pad](images/git.png)
 
+## Changed lines in the editor
+
+In a file that Git tracks, a bar in the margin left of the code marks the lines that differ from the last commit:
+
+| Color | Meaning |
+|---|---|
+| Green | Lines you added |
+| Blue | Lines you changed, and the line above lines you removed |
+| Yellow | Lines you changed since you last saved the file |
+
+An added line next to a changed line is marked blue, as part of the change. The bars also appear for a file that is not in
+the open solution.
+
+Pointing at a bar is meant to show the committed version of those lines in a popup; this was not tried.
+
 ## Commands
 
 Right-click a solution, project, folder or file in the **Projects** pad. These commands are at the end of the menu:

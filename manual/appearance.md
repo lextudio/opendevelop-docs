@@ -26,11 +26,21 @@ Characters that the font does not have, such as Chinese or emoji, are shown in a
 
 ## Colors of the code
 
-**Tools > Options > Text Editor > Syntax Theme** sets the colors for files that are colored by a TextMate grammar, such as
-Razor files. There is one theme for the light IDE themes and one for the dark ones, and the editor changes between them with
-the IDE.
+**Tools > Options > Text Editor > Syntax Theme** chooses the colors of the code in every file that has colors, C# included.
+You choose one theme for the light IDE themes and one for the dark ones. The editor changes between them with the IDE, and a
+new choice applies at once.
 
-**Tools > Options > Text Editor > Highlighting** changes single colors.
+| For | Themes |
+|---|---|
+| Light IDE themes | AtomOneLight, HighContrastLight, Light, LightPlus (the default), QuietLight, SolarizedLight, VisualStudioLight |
+| Dark IDE theme | Abbys, AtomOneDark, Dark, DarkPlus (the default), DimmedMonokai, Dracula, HighContrastDark, KimbieDark, Monokai, OneDark, Red, SolarizedDark, TomorrowNightBlue, VisualStudioDark |
+
+You cannot change the color of one kind of code, such as keywords, and you cannot add a theme of your own, for example
+one from VS Code.
+
+**Tools > Options > Text Editor > Highlighting** changes the colors around the code: the background and normal text, the
+selection, line numbers, markers and the column ruler. Its import button takes these colors from a Visual Studio
+`.vssettings` file and ignores the colors of the code. The import was not tried.
 
 These settings only change colors. Completion, errors and navigation do not depend on them.
 
