@@ -16,10 +16,12 @@ OpenDevelop 6.0 trusts `lextudio/opendevelop-addins` out of the box. Its AddIns 
 2. Select an AddIn in **Available** and choose **Install**. No confirmation dialog appears.
 3. Restart OpenDevelop. The AddIn is loaded after the restart.
 
-The notes below are for release `v6.0.0-rc2` of that repository, tried with OpenDevelop 6.0 RC2.
+The manager offers the newest release of the repository, prereleases included. With OpenDevelop 6.0 RC2 it installed release
+`v6.0.0-rc2.1`. The notes below are for that release. The AddIns that `v6.0.0-rc2.1` did not change were tried with
+`v6.0.0-rc2`.
 
-An AddIn that does not support your system is refused. On macOS, **C++ Binding** shows "Cpp Binding cannot be installed here:
-it supports only windows, and this is macos."
+An AddIn that does not support your system is not installed. On macOS, **C++ Binding** shows "Cpp Binding cannot be installed
+here: it supports only windows, and this is macos." **File Type Registerer** is not installed on macOS either.
 
 All 19 other AddIns together take about 370 MB.
 
@@ -31,6 +33,7 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2. W
 |---|---|---|---|
 | HTTP Client | Sends requests from `.http` files | **Tools > Send HTTP Request** | Works |
 | Resource Editor | Edits `.resx` files | Open a `.resx` file | Works |
+| Regular Expressions Toolkit | Tests regular expressions | **Tools > Regular Expressions Toolkit** | Works |
 | Hex Editor | Shows binary files as hex | Open a binary file | Works |
 | Workflow Designer | Designs Windows Workflow Foundation (CoreWF) activities | Open a workflow `.xaml` file | Works |
 | MewUI Designer | Designs Aprillz.MewUI windows | Open a `.mxaml` file | Works |
@@ -40,12 +43,11 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2. W
 | Container Manager | Lists containers and images | **View > Containers** | Partly |
 | Database Explorer | Browses database connections | **View > Database Explorer** | Pad opens |
 | Chat | Shows local AI coding agent sessions | **View > Chat** | Pad opens |
-| Code Quality | Shows dependency matrices of assemblies | **Analysis > Analyze Code Quality** | Partly |
+| Code Quality | Shows dependency matrices of assemblies | **Analysis > Analyze Code Quality** | Opens |
 | Icon Editor | Edits `.ico` files | Open a `.ico` file | Does not work |
-| AddIn Scout | Browses the loaded AddIn tree | **Tools > AddIn Scout** | Does not work |
-| Regular Expressions Toolkit | Tests regular expressions | **Tools > Regular Expressions Toolkit** | Does not work |
+| AddIn Scout | Browses the loaded AddIn tree | **Tools > AddIn Scout** | Text missing |
 | Source Analysis | Checks code with StyleCop | **Analysis > Check current project with StyleCop** | Does not work |
-| File Type Registerer | Registers OpenDevelop file types | **Tools > Options > General > File Format Associations** | Does not work |
+| File Type Registerer | Registers OpenDevelop file types | **Tools > Options > General > File Format Associations** | Windows only |
 | Reporting | Designs reports | Open a `.srd` file | Not tried |
 | Stride Game Studio | Hosts the Stride asset and scene editors | A Stride project | Not tried |
 | C++ Binding | C++ project support | | Windows only |
@@ -64,22 +66,19 @@ This works well with an ASP.NET Core project. The `webapi` template creates `Api
    `Now listening on: http://localhost:5104`. `@Api_HostAddress` at the top of `Api.http` has the same address.
 2. Put the caret on the `GET` line and send it. The response shows `HTTP/1.1 200 OK` and the JSON forecast.
 
-Problems seen:
+The response document opens unchanged, so **Save All** and builds do not ask you to save it.
 
-- A request that fails, for example when the host name does not resolve, shows no message. Nothing opens.
-- The response document is new and unsaved. A later command that saves open files, such as a build, can open the **Save**
-  dialog for it with the name "Untitled". Choose **Cancel** if you do not want to keep the response. OpenDevelop waits until
-  you close that dialog.
+A request that fails shows an error window with the reason, such as "Request failed: Connection refused (127.0.0.1:18766)".
+Choose **Continue** to close it.
 
 ### Resource Editor
 
-It shows the **Name**, **Type**, **Content** and **Comment** of each resource, with a **Filter** box. The **Type** column can be
-too narrow to read; widen it.
+It shows the **Name**, **Type**, **Content** and **Comment** of each resource, with a **Filter** box.
 
 ### Hex Editor
 
-It shows the offset, the bytes and the text, 16 bytes a row. It has a **Resize to fit current width**
-option. The column header labels only the first bytes.
+It shows the offset, the bytes and the text, 16 bytes a row, with column labels `0` to `F`. When the editor is narrow, the
+text column covers the last bytes of each row. Make the editor wider to see them.
 
 ### Workflow Designer and MewUI Designer
 
@@ -127,21 +126,26 @@ The **Containers** pad found Apple's `container` command line tool and showed it
 
 ### Code Quality
 
-It opens the **Code Quality Analyzer** with a **Dependency Matrix** tab and "Please select an assembly". The button for adding
-an assembly shows an untranslated label, `{core:Localize CodeQuality.MainView.AddAssembly}`. Loading an assembly was not
+It opens the **Code Quality Analyzer** with a **Dependency Matrix** tab, the buttons **Add Assembly** and **Add Current Project
+Assembly**, and "Please select an assembly". Loading an assembly was not tried.
+
+### Regular Expressions Toolkit
+
+It opens as a document tab. Type a pattern in **Regex** and some text in the box below, then choose **Find**. The matches are
+listed with their **Value**, **Index**, **End**, **Length** and **Groups**. Only **Find** was
 tried.
+
+### AddIn Scout
+
+The tab opens with the tree on the left and details on the right, but on macOS the tree items and labels have no text, so it
+cannot be used.
 
 ### AddIns that did not work
 
 - **Icon Editor:** an old 16-colour icon fails with "Value does not fall within the expected range." A 32-bit icon opens and
   lists its size, but the preview is blank.
-- **AddIn Scout:** the tab opens, but it is empty.
-- **Regular Expressions Toolkit:** it opens as a floating window 25 pixels wide, so its content cannot be seen. **Window >
-  Reset Window Layout** does not fix it.
 - **Source Analysis:** the check fails with error MSB4036, "The "StyleCopTask" task was not found." A workaround, not
   tried here: add the `StyleCop.Analyzers` package to the project, so the build reports the same rules.
-- **File Type Registerer:** its Options page says "The tool window failed to load: Object reference not set to an instance of
-  an object." It is meant for Windows.
 
 ## Remove an AddIn
 
