@@ -83,31 +83,41 @@ export default defineConfig({
       { text: 'History', link: '/history/', activeMatch: '^/history/' },
       { text: 'Download', link: 'https://github.com/lextudio/OpenDevelop/releases' }
     ],
+    // Each part is arranged by the Diataxis types (tutorials, how-to guides, reference, explanation); see CONTRIBUTING.md.
+    // Only the sidebar groups pages by type: the files, and so the URLs, stay where they are.
     sidebar: {
       '/manual/': [
-        { text: 'User manual', link: '/manual/', items: pages('manual', 'installation', 'first-project', 'projects', 'several-projects', 'templates', 'vb-fsharp-desktop', 'packages') },
-        { text: 'Everyday work', items: pages('manual', 'editor', 'bookmarks', 'search', 'building', 'problems', 'debugging', 'assemblies', 'unit-testing', 'web-projects', 'git', 'terminal', 'designers', 'android', 'text-templates') },
-        { text: 'Setting up the IDE', items: pages('manual', 'start-page', 'appearance', 'windows', 'html-intellisense', 'addins', 'extra-addins', 'shortcuts', 'options', 'troubleshooting') }
+        { text: 'User manual', link: '/manual/' },
+        { text: 'Tutorials', items: pages('manual', 'first-project', 'several-projects') },
+        {
+          text: 'How-to guides',
+          items: [
+            { text: 'Set up', collapsed: false, items: pages('manual', 'installation', 'appearance', 'windows', 'addins', 'extra-addins', 'html-intellisense') },
+            { text: 'Write code', collapsed: false, items: pages('manual', 'projects', 'editor', 'bookmarks', 'search', 'packages', 'text-templates', 'designers', 'vb-fsharp-desktop') },
+            { text: 'Build, run and test', collapsed: false, items: pages('manual', 'building', 'problems', 'debugging', 'unit-testing', 'web-projects', 'android', 'assemblies') },
+            { text: 'Other tools', collapsed: false, items: pages('manual', 'git', 'terminal') },
+            { text: 'Fix problems', collapsed: false, items: pages('manual', 'troubleshooting') }
+          ]
+        },
+        { text: 'Reference', items: pages('manual', 'templates', 'shortcuts', 'options', 'start-page') }
       ],
       '/extensibility/': [
-        {
-          text: 'Extensibility', link: '/extensibility/',
-          items: pages('extensibility', 'getting-started', 'concepts', 'commands', 'projects', 'editor', 'tool-windows', 'settings',
-            'publishing', 'from-addin-tree', 'from-visual-studio')
-        },
+        { text: 'Extensibility', link: '/extensibility/' },
+        { text: 'Tutorials', items: pages('extensibility', 'getting-started') },
+        { text: 'How-to guides', items: pages('extensibility', 'commands', 'projects', 'editor', 'tool-windows', 'settings', 'publishing', 'from-addin-tree', 'from-visual-studio') },
+        { text: 'Explanation', items: pages('extensibility', 'concepts') },
         { text: 'API reference', link: '/extensibility/reference/', collapsed: true, items: reference() }
       ],
       '/ui-framework/': [
-        {
-          text: 'UI framework', link: '/ui-framework/',
-          items: pages('ui-framework', 'first-program', 'migrating', 'openavalon')
-        }
+        { text: 'UI framework', link: '/ui-framework/' },
+        { text: 'Tutorials', items: pages('ui-framework', 'first-program') },
+        { text: 'How-to guides', items: pages('ui-framework', 'migrating') },
+        { text: 'Explanation', items: pages('ui-framework', 'openavalon') }
       ],
       '/devflow/': [
-        {
-          text: 'DevFlow', link: '/devflow/',
-          items: pages('devflow', 'add-to-your-app', 'http-api', 'opendevelop')
-        }
+        { text: 'DevFlow', link: '/devflow/' },
+        { text: 'How-to guides', items: pages('devflow', 'add-to-your-app', 'opendevelop') },
+        { text: 'Reference', items: pages('devflow', 'http-api') }
       ],
       '/history/': [
         { text: 'History', link: '/history/', items: pages('history', 'sharpdevelop', 'opendevelop') }

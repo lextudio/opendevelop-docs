@@ -13,15 +13,26 @@ The API is available from OpenDevelop 6.0.0. That version also deprecates the Ad
 
 ## Guides
 
-1. [Getting started](getting-started.md): create, run and debug your first extension.
-2. [How extensions work](concepts.md): contributions, processes, snapshots and constraints.
-3. [Commands](commands.md): menus, toolbars, shortcuts and context.
-4. [Editor and documents](editor.md): read and change text.
-5. [Tool windows and dialogs](tool-windows.md): show your own user interface.
-6. [Settings](settings.md): options that OpenDevelop stores and shows for you.
-7. [Packaging and publishing](publishing.md): release an `.odaddin` package.
-8. [Moving from the AddIn-tree API](from-addin-tree.md): port an existing SharpDevelop or OpenDevelop add-in.
-9. [Coming from Visual Studio](from-visual-studio.md): names and differences.
+### Tutorial
+
+- [Getting started](getting-started.md): create, run and debug your first extension.
+
+### How-to guides
+
+- [Commands](commands.md): menus, toolbars, shortcuts and context.
+- [The solution and its projects](projects.md): read and change the solution, build and run.
+- [Editor and documents](editor.md): read and change text.
+- [Tool windows and dialogs](tool-windows.md): show your own user interface.
+- [Settings](settings.md): options that OpenDevelop stores and shows for you.
+- [Packaging and publishing](publishing.md): release an `.odaddin` package.
+- [Moving from the AddIn-tree API](from-addin-tree.md): port an existing SharpDevelop or OpenDevelop add-in.
+- [Coming from Visual Studio](from-visual-studio.md): names and differences.
+
+### Explanation
+
+- [How extensions work](concepts.md): contributions, processes, snapshots and constraints.
+
+### Reference
 
 The [API reference](reference/README.md) lists every public type. It also covers areas that have no guide yet, such as
 language servers, debugger visualizers, editor margins, code lenses, custom editors and project queries.

@@ -16,6 +16,34 @@ Write short sentences in plain English, and explain one task at a time.
 Write in your own words. Do not copy or adapt text from Microsoft Learn: its terms do not allow that. Links to it are fine.
 The same holds for old SharpDevelop documentation, which describes a different program by now.
 
+## Kinds of pages
+
+Every part of the site follows the four kinds of documentation of [Diátaxis](https://diataxis.fr/), the method that Canonical
+also uses. Decide which kind a new page is before you write it, and keep each page to one kind:
+
+| Kind | The reader wants to | Write |
+|---|---|---|
+| Tutorial | learn by doing | one path from start to finish that always works |
+| How-to guide | get one task done | the steps, without background |
+| Reference | look up a fact | complete lists and tables, in a fixed order |
+| Explanation | understand why | background, design and trade-offs |
+
+The top of the site stays arranged by product: the manual, extensibility, the UI framework, DevFlow and history. Inside each
+part, the sidebar groups the pages by kind, and the part's first page lists them the same way. A part does not need all
+four kinds: write a page when there is something to say, not to fill a group.
+
+## Keep URLs stable
+
+Other sites, the IDE and GitHub issues link to these pages, so an address must not change:
+
+- Do not move or rename a page file to change its group. The group is set in the sidebar only.
+- When you split a page, keep the main part at the old address and link to the new page from it.
+- Headings are anchors too. Do not reword a heading that others may link to; if you must, keep the old anchor with
+  `{#old-anchor}` after the new heading.
+- If a page really has to move, add a redirect from the old address in `public/_redirects`.
+- `tests/urls.txt` lists every address and anchor of the site. After `npm run build`, `python3 tests/check-urls.py` fails
+  if one of them is gone. When you add pages or headings on purpose, run it with `--update` and commit the new list.
+
 ## User manual
 
 The manual is in `manual/`. It describes what a user sees and does, not how OpenDevelop works inside. Follow every step in
@@ -87,7 +115,7 @@ npm run dev
 ```
 
 Write links between pages the way GitHub needs them, such as `../manual/README.md`. `.vitepress/config.mts` adapts them for
-the website; it also holds the sidebar, so add a new page there. `npm run build` reports links to pages that do not exist. To
+the website; it also holds the sidebar, so add a new page there, in the group of its kind. `npm run build` reports links to pages that do not exist. To
 check all pages and anchors as Cloudflare serves them:
 
 ```bash

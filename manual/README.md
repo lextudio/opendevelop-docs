@@ -8,37 +8,61 @@ This manual is for people who use OpenDevelop to write programs. It describes ve
 2. [Your first project](first-project.md): create, build and run a console app.
 3. [Projects and solutions](projects.md): open a solution, add files and references, and choose the startup project.
 
-## Everyday work
+The pages below are grouped by what you need: tutorials teach by doing, how-to guides help with a task, and reference
+pages list facts to look up.
 
+## Tutorials
+
+- [Your first project](first-project.md): create, build and run a console app.
+- [Several projects in one solution](several-projects.md): add a class library, reference it, and run.
+
+## How-to guides {#everyday-work}
+
+### Set up {#setting-up-the-ide}
+
+- [Installing OpenDevelop](installation.md): download it, start it and choose a .NET SDK.
+- [Fonts, colors and themes](appearance.md): the IDE theme, the editor font and the colors of the code.
+- [Windows, pads and layouts](windows.md): show and hide pads, save and apply layouts, and where layouts are stored.
+- [AddIns](addins.md): install, update and remove AddIns with the AddIn Manager.
+- [Extra AddIns (preview)](extra-addins.md): the AddIns of the opendevelop-addins repository.
+- [HTML IntelliSense](html-intellisense.md): install the language server for HTML files.
+
+### Write code
+
+- [Projects and solutions](projects.md): open a solution, add files and references, and choose the startup project.
 - [Editing code](editor.md): completion, navigation, search, refactoring and formatting.
 - [Bookmarks](bookmarks.md): mark lines and jump between them.
 - [Search](search.md): find text in files and read the Search Results pad.
-- [Errors and tasks](problems.md): the Error List and Task List pads.
-- [Text templates (T4)](text-templates.md): run `.tt` templates that write code or text.
-- [Android SDK and emulators](android.md): the Android SDK Manager and the Device Manager.
-- [Building](building.md): build commands, configurations, errors and packages.
-- [Debugging](debugging.md): breakpoints, stepping, variables and launch profiles.
-- [Browse an assembly](assemblies.md): open a .dll or .exe and read its types as C# code.
-- [Unit testing](unit-testing.md): find, run and debug tests with the Unit Tests pad.
-- [Git](git.md): see changed files, commit, compare and read the history.
-- [The terminal](terminal.md): a command line inside the IDE.
-- [Visual designers](designers.md): the design view of XAML files and forms.
-
-## Setting up the IDE
-
-- [Start Page and the Help menu](start-page.md): reopen recent solutions, the Web links and the About window.
-- [Fonts, colors and themes](appearance.md)
-- [Windows, pads and layouts](windows.md): show and hide pads, save and apply layouts, and where layouts are stored.
-- [HTML IntelliSense](html-intellisense.md): install the language server for HTML files.
-- [AddIns](addins.md): install, update and remove AddIns with the AddIn Manager.
-- [Keyboard shortcuts](shortcuts.md): the shortcuts of the menus in one place.
-- [Several projects in one solution](several-projects.md): add a class library, reference it, and run.
-- [Visual Basic and F# with WPF and Windows Forms](vb-fsharp-desktop.md): templates, the designer and a build limit.
 - [NuGet packages](packages.md): add, remove and restore the packages of a project.
-- [Project types and languages](templates.md): the New Project window and how to find the right template.
+- [Text templates (T4)](text-templates.md): run `.tt` templates that write code or text.
+- [Visual designers](designers.md): the design view of XAML files and forms.
+- [Visual Basic and F# with WPF and Windows Forms](vb-fsharp-desktop.md): templates, the designer and a build limit.
+
+### Build, run and test
+
+- [Building](building.md): build commands, configurations, errors and packages.
+- [Errors and tasks](problems.md): the Error List and Task List pads.
+- [Debugging](debugging.md): breakpoints, stepping, variables and launch profiles.
+- [Unit testing](unit-testing.md): find, run and debug tests with the Unit Tests pad.
 - [Web projects](web-projects.md): create and run ASP.NET Core projects: Web API, Razor Pages, MVC, Blazor, gRPC.
-- [The Options window](options.md): what each page of Tools > Options is for, with links to the pages that explain them.
+- [Android SDK and emulators](android.md): the Android SDK Manager and the Device Manager.
+- [Browse an assembly](assemblies.md): open a .dll or .exe and read its types as C# code.
+
+### Other tools
+
+- [Git](git.md): see changed files and lines, commit, compare and read the history.
+- [The terminal](terminal.md): a command line inside the IDE.
+
+### Fix problems
+
 - [Troubleshooting](troubleshooting.md): what to do when a build, the designer, the tests or the editor do not work.
+
+## Reference
+
+- [Project types and languages](templates.md): the New Project window and which template fits which job.
+- [Keyboard shortcuts](shortcuts.md): the shortcuts of the menus in one place.
+- [The Options window](options.md): what each page of Tools > Options is for, with links to the pages that explain them.
+- [Start Page and the Help menu](start-page.md): reopen recent solutions, the Web links and the About window.
 
 ## Write a page
 
