@@ -6,6 +6,15 @@ LeXtudio builds. OpenDevelop is built with it, and it is treated as part of Open
 ## OpenAvalon or the packages on nuget.org?
 
 The packages on nuget.org come from the main projects. Their last release is `0.1.0-preview.69`, from October 2026.
+LibreWPF and LibreWinForms have been quiet since then:
+
+- the last changes on the default branches of [LibreWPF](https://github.com/wieslawsoltes/LibreWPF) and
+  [LibreWinForms](https://github.com/wieslawsoltes/LibreWinForms) are from mid-October 2026;
+- our pull requests sent since November have had no review;
+- a [question about the roadmap](https://github.com/wieslawsoltes/LibreWPF/discussions/316) from 27 November has no answer.
+
+Their author now works mostly on ProGPU and on Rust projects, such as [FerroUI](https://github.com/wieslawsoltes/FerroUI).
+That is the author's decision. But it means a new release on nuget.org may take a long time.
 
 OpenAvalon has moved on since then. Among other things, it adds:
 
