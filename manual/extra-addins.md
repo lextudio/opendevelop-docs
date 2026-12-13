@@ -17,8 +17,8 @@ OpenDevelop 6.0 trusts `lextudio/opendevelop-addins` out of the box. Its AddIns 
 3. Restart OpenDevelop. The AddIn is loaded after the restart.
 
 The manager offers the newest release of the repository, prereleases included. With OpenDevelop 6.0 RC2 it installed release
-`v6.0.0-rc2.1`. The notes below are for that release. The AddIns that `v6.0.0-rc2.1` did not change were tried with
-`v6.0.0-rc2`.
+`v6.0.0-rc2.2`. The Hex Editor was tried with that release. The other AddIns that `v6.0.0-rc2.1` changed were tried with
+`v6.0.0-rc2.1`, and the rest with `v6.0.0-rc2`.
 
 An AddIn that does not support your system is not installed. On macOS, **C++ Binding** shows "Cpp Binding cannot be installed
 here: it supports only windows, and this is macos." **File Type Registerer** is not installed on macOS either.
@@ -34,7 +34,7 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2. W
 | HTTP Client | Sends requests from `.http` files | **Tools > Send HTTP Request** | Works |
 | Resource Editor | Edits `.resx` files | Open a `.resx` file | Works |
 | Regular Expressions Toolkit | Tests regular expressions | **Tools > Regular Expressions Toolkit** | Works |
-| Hex Editor | Shows binary files as hex | Open a binary file | Works |
+| Hex Editor | Shows binary files as hex | Open a binary file | Works, with gaps |
 | Workflow Designer | Designs Windows Workflow Foundation (CoreWF) activities | Open a workflow `.xaml` file | Works |
 | MewUI Designer | Designs Aprillz.MewUI windows | Open a `.mxaml` file | Works |
 | Class Diagram | Draws the types of a project | **Class Diagram** in the project's context menu | Works, with gaps |
@@ -77,8 +77,12 @@ It shows the **Name**, **Type**, **Content** and **Comment** of each resource, w
 
 ### Hex Editor
 
-It shows the offset, the bytes and the text, 16 bytes a row, with column labels `0` to `F`. When the editor is narrow, the
-text column covers the last bytes of each row. Make the editor wider to see them.
+It shows the offset, the bytes and the text, 16 bytes a row, with column labels `0` to `F`. When the editor is narrow, a
+horizontal scroll bar moves the bytes and the text, and the offset column stays in place.
+
+Selecting bytes garbles the drawing. The bytes after the selection on the same row are drawn cut off and overlapping, and the
+highlight does not line up with the rows. When the view is scrolled to the right, the highlight lands on the wrong columns.
+Reading a file works, but a selection cannot be read reliably. Copying bytes was not tried.
 
 ### Workflow Designer and MewUI Designer
 
