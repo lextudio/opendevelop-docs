@@ -9,7 +9,7 @@ All four are preview software. Try them with a copy of your program before you p
 
 1. [Your first LibreWPF program](first-program.md): create a small program and run it on your system.
 2. [Migrating a WPF or Windows Forms program](migrating.md): change an existing project step by step.
-3. [OpenAvalon](openavalon.md): try features that are not in the main projects yet.
+3. [OpenAvalon](openavalon.md): newer fixes than the packages on nuget.org, and features that are not in the main projects.
 
 ## The four projects
 
@@ -28,7 +28,7 @@ All four are preview software. Try them with a copy of your program before you p
 | [LibreWPF](https://github.com/wieslawsoltes/LibreWPF) | WPF for Windows, macOS and Linux |
 | [LibreWinForms](https://github.com/wieslawsoltes/LibreWinForms) | Windows Forms for Windows, macOS and Linux |
 | [ProGPU](https://github.com/wieslawsoltes/ProGPU) | The graphics engine below both |
-| [OpenAvalon](https://github.com/lextudio/openavalon) | A testbed that builds the other three together |
+| [OpenAvalon](https://github.com/lextudio/openavalon) | LeXtudio's distribution of the other three, with newer fixes |
 
 LibreWPF, LibreWinForms and ProGPU are led by Wiesław Šoltés, and their packages are on
 [nuget.org](https://www.nuget.org/packages/LibreWPF.Sdk). OpenAvalon is run by LeXtudio, like OpenDevelop. This section calls
@@ -70,4 +70,4 @@ Questions, ideas and bug reports are all welcome as GitHub issues:
 - in [LibreWPF](https://github.com/wieslawsoltes/LibreWPF/issues),
   [LibreWinForms](https://github.com/wieslawsoltes/LibreWinForms/issues) or
   [ProGPU](https://github.com/wieslawsoltes/ProGPU/issues), if it happens with the packages from nuget.org;
-- in [OpenAvalon](https://github.com/lextudio/openavalon/issues), if it happens only with the packages of OpenAvalon.
+- in [OpenDevelop](https://github.com/lextudio/OpenDevelop/issues) as well, if it happens with the packages of OpenAvalon.

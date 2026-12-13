@@ -3,7 +3,7 @@
 This page creates a small window and runs it. The steps are the same on Windows, macOS and Linux.
 
 You need OpenDevelop 6.0.0 and the .NET 10 SDK; see [Installing OpenDevelop](../manual/installation.md). The packages come from
-nuget.org, so there is nothing else to set up.
+nuget.org, so there is nothing else to set up. For newer fixes, see [OpenAvalon](openavalon.md).
 
 ## Create the project
 

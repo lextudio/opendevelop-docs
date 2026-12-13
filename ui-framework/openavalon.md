@@ -1,12 +1,34 @@
 # OpenAvalon
 
-[OpenAvalon](https://github.com/lextudio/openavalon) is the testbed of LeXtudio for LibreWPF, LibreWinForms and ProGPU. New
-ideas are tried there first, and the results are sent back to the main projects regularly. OpenDevelop is built with it.
+[OpenAvalon](https://github.com/lextudio/openavalon) is the distribution of LibreWPF, LibreWinForms and ProGPU that
+LeXtudio builds. OpenDevelop is built with it, and it is treated as part of OpenDevelop.
 
-For your own program, start with the packages from nuget.org, as in [Your first LibreWPF program](first-program.md). Use
-OpenAvalon if you want to try one of the features below, and accept that they can change or break.
+## OpenAvalon or the packages on nuget.org?
 
-## What you can try
+The packages on nuget.org come from the main projects. Their last release is `0.1.0-preview.69`, from October 2026.
+
+OpenAvalon has moved on since then. Among other things, it adds:
+
+- native Wayland windows on Linux;
+- docking windows that can be torn off and moved on X11 and Wayland;
+- drag and drop out of a window on macOS, X11 and Wayland;
+- input methods in text boxes;
+- touch on Wayland.
+
+Fixes are still sent to the main projects as small pull requests, but they arrive there only when they are accepted.
+
+So, for now, OpenAvalon is the better choice if you need these fixes. The packages on nuget.org are the simpler start,
+because they need no GitHub token; [Your first LibreWPF program](first-program.md) uses them.
+
+OpenAvalon is not published to nuget.org. The package names there belong to the main projects, and we do not want to
+compete with them. There are no plans to publish it under other names either, so it stays on GitHub Packages.
+
+We test our own work, such as OpenDevelop and the changes we send to libraries like AvalonDock, with OpenAvalon only. We do
+not test it with older packages from nuget.org.
+
+## Features that are not in the main projects
+
+These go further than fixes. They can still change or break.
 
 | Feature | What it does | State |
 |---|---|---|
@@ -57,5 +79,6 @@ To go back, write the version from nuget.org into the project file again.
 
 ## Report a problem
 
-Try the same program with the packages from nuget.org first. If it fails there too, open the issue in the main project; if
-not, open it in [OpenAvalon](https://github.com/lextudio/openavalon/issues). See [Getting help](README.md#getting-help).
+Open an issue in [OpenDevelop](https://github.com/lextudio/OpenDevelop/issues/new/choose), also when the problem has nothing
+to do with the IDE. The OpenAvalon repository does not take issues. Name the package version, the operating system and its
+architecture, and attach a small program that shows the problem.
