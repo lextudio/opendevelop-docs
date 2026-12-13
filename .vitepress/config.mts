@@ -117,6 +117,6 @@ export default defineConfig({
     search: { provider: 'local' },
     editLink: { pattern: `${repository}/edit/master/:path`, text: 'Edit this page on GitHub' },
     socialLinks: [{ icon: 'github', link: 'https://github.com/lextudio/OpenDevelop' }],
-    footer: { message: 'Released under the MIT License. <a href="/privacy">Privacy</a>', copyright: 'Copyright © 2026 LeXtudio Inc.' }
+    footer: { message: 'OpenDevelop: <a href="https://github.com/lextudio/OpenDevelop/blob/master/LICENSE">License</a> and <a href="https://github.com/lextudio/OpenDevelop/blob/master/THIRD-PARTY-NOTICES.md">third-party notices</a>. <a href="/privacy">Privacy</a>', copyright: 'Copyright © 2026 <a href="https://lextudio.com">LeXtudio Inc.</a>' }
   }
 })
