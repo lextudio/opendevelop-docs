@@ -65,6 +65,16 @@ release. It drives the IDE's automation, so look at the windows yourself for wha
 python3 tests/check-features.py
 ```
 
+After taking screenshots again, compare them with the committed ones and look at those that changed; differences are drawn
+in red under `tmp/screenshot-diff/`:
+
+```bash
+python3 tests/compare-screenshots.py
+```
+
+Put text that differs on every run, such as times and the caret, in `tests/screenshot-masks.json`. Do not mask a control that
+moves or a list that changes its order: that is a fault of the IDE to fix.
+
 ## UI framework
 
 The pages are in `ui-framework/`. They explain how to start; details that change often belong in the repositories of LibreWPF,
