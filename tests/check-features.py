@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Checks what the pages say a release can do, against a running OpenDevelop, with assertions.
 
-  tests/check-features.py [themes|minimap|projects|errors ...]
+  tests/check-features.py [themes|minimap|projects|errors|order|scopes|sdk ...]
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location. It runs through the
-IDE's automation, so it cannot see how a window looks or whether a button is wired to its action.
+IDE's automation, so it cannot see how a window looks or whether a button is wired to its action. The scopes check
+brings the IDE window to the front, so do not type while it runs.
 """
 import json, os, sys, time
 
@@ -132,7 +133,80 @@ def errors(ide):
     assert "CS0029" in listed[0]["description"], listed
 
 
-CHECKS = {"themes": themes, "minimap": minimap, "projects": projects, "errors": errors}
+def order(ide):
+    """The Error List toolbar and the Search menu keep their stated order while the error count changes."""
+    folder, program = console(ide)
+
+    def toolbar(count):
+        def laid_out():
+            state = ide.invoke("od.error-list.toolbar")
+            items = [item for item in state.get("items", []) if item["kind"] != "Separator"]
+            if items and all(item["right"] > item["left"] for item in items):
+                return sorted(items, key=lambda item: item["left"])
+        items = ide.until(laid_out)
+        equal([item["kind"] for item in items], ["Scope", "Errors", "Warnings", "Messages", "Source"], "Error List toolbar")
+        ide.until(lambda: laid_out()[1]["text"].startswith(f"{count} "))
+
+    toolbar(0)
+    program.write_text('class P { static void Main() { int broken = "text"; } }\n')
+    equal(build(ide)["result"], "Error", "the build of a broken program")
+    # The program is open, but its change on disk is not reloaded while the window is inactive: only the build sees it.
+    toolbar(1)
+    menu = ide.invoke("od.menu.describe-path", "/SharpDevelop/Workbench/MainMenu/Search")["items"]
+    headers = [item.get("header") for item in menu]
+    stated = ["_Go To...", "_Goto Definition", "_Find references", "_Rename", "Goto _Matching Brace"]
+    equal([header for header in headers if header in stated], stated, "Search menu")
+
+
+def scopes(ide):
+    """The Error List scopes, for a file opened through a symbolic link, and the reload of a change made on disk."""
+    folder, _ = console(ide)
+    opened = folder / "Opened.cs"
+    opened.write_text('class Opened { static int Number() => "text"; }\n')
+    (folder / "Closed.cs").write_text("class Closed { static string Text() => 42; }\n")
+    path = str(opened)
+    if sys.platform == "darwin" and path.startswith("/private/var/"):
+        # Opened as /var/..., while the build reports /private/var/...
+        path = path[len("/private"):]
+    assert ide.invoke("od.open-file", path)["opened"]
+    equal(build(ide)["result"], "Error", "the build of a broken program")
+
+    def files(scope, source):
+        listed = ide.invoke("od.error-list.filter", scope, source)["listed"]
+        return {os.path.basename(task["file"] or "") for task in listed}
+
+    ide.until(lambda: files("EntireSolution", "BuildOnly") == {"Opened.cs", "Closed.cs"})
+    equal(files("OpenDocuments", "BuildOnly"), {"Opened.cs"}, "errors of open documents")
+    equal(files("CurrentDocument", "BuildAndLiveAnalysis"), {"Opened.cs"}, "errors of the current document")
+    ide.until(lambda: files("EntireSolution", "LiveAnalysisOnly") == {"Opened.cs"}, 120)
+    opened.write_text("class Opened { }\n")
+
+    def reloaded():
+        # The IDE reloads a changed file when its window is activated; the file system can report the change after that.
+        ide.invoke("od.activate")
+        return not files("EntireSolution", "LiveAnalysisOnly")
+
+    ide.until(reloaded, 120)
+
+
+def sdk(ide):
+    """With no SDK selected in Options, the SDK the IDE reports is the one the build ran."""
+    folder, _ = console(ide)
+    project = folder / "Sample.csproj"
+    project.write_text(project.read_text().replace("</Project>", '  <Target Name="RecordSdk" AfterTargets="Build">'
+        '<WriteLinesToFile File="$(MSBuildProjectDirectory)/sdk-used.txt" Lines="$(MSBuildExtensionsPath)" '
+        'Overwrite="true" /></Target>\n</Project>'))
+    ide.invoke("od.close-solution")
+    ide.invoke("od.open-solution", str(next(folder.parent.glob("*.sln*"))), timeout=120)
+    equal(build(ide)["result"], "Success", "the build")
+    listed = ide.invoke("od.sdk.list")
+    assert not listed.get("selectedRootPath"), f"an SDK is selected in Options: {listed}"
+    used = os.path.realpath(os.path.join((folder / "sdk-used.txt").read_text().strip(), "..", ".."))
+    equal(os.path.realpath(listed["effective"]["RootPath"]), used, "SDK root")
+
+
+CHECKS = {"themes": themes, "minimap": minimap, "projects": projects, "errors": errors, "order": order,
+          "scopes": scopes, "sdk": sdk}
 
 
 def main():
