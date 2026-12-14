@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Checks what the pages say a release can do, against a running OpenDevelop, with assertions.
 
-  tests/check-features.py [themes|minimap|projects|errors|order|scopes|sdk ...]
+  tests/check-features.py [themes|minimap|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies ...]
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location. It runs through the
 IDE's automation, so it cannot see how a window looks or whether a button is wired to its action. The scopes check
@@ -205,8 +205,108 @@ def sdk(ide):
     equal(os.path.realpath(listed["effective"]["RootPath"]), used, "SDK root")
 
 
+def tasks(ide):
+    """The Task List: which comments it lists, its tokens and scopes, and a comment typed in the editor."""
+    folder, program = console(ide)
+    program.write_text('// TODO: one\n//HACK two\n/* FIXME: three */\n// not a TODO: in the middle\n'
+                       'class P { static void Main() { var s = "TODO: in a string"; } }\n')
+    (folder / "Other.cs").write_text("// UNDONE: four\nclass Other { }\n")
+
+    def listed(scope):
+        ide.invoke("od.task-list.scope", scope)
+        ide.invoke("od.task-list.reparse")
+        return sorted(task["description"].strip(" */") for task in ide.invoke("od.task-list.entries")["tasks"])
+
+    ide.invoke("od.open-file", str(program))
+    ide.invoke("od.activate")
+    ide.invoke("od.show-pad", "Task List")
+    solution, current = 0, 3
+    # A /* */ comment, a tag in the middle of a comment and one in a string are not listed.
+    in_program = ["HACK two", "TODO: one"]
+    ide.until(lambda: listed(current) == in_program)
+    ide.until(lambda: listed(solution) == sorted(in_program + ["UNDONE: four"]))
+    ide.invoke("od.task-list.tokens", json.dumps({"HACK": False}))
+    ide.until(lambda: "HACK two" not in listed(current))
+    ide.invoke("od.task-list.tokens", json.dumps({"HACK": True}))
+    ide.invoke("od.editor.type-text", "// NOTE: typed\n", 0)
+    # The list follows the editor by itself; od.task-list.reparse reads the files on disk, which do not have the line yet.
+    ide.until(lambda: "NOTE: typed" in json.dumps(ide.invoke("od.task-list.entries")))
+
+
+def search(ide):
+    """Find in files with its options, and Replace."""
+    folder, program = console(ide)
+    words = folder / "Words.cs"
+    words.write_text("// Percent percent PercentX a.b a1b\n")
+    ide.invoke("od.open-file", str(words))
+
+    def count(pattern, case=False, word=False, regex=False):
+        result = ide.invoke("od.search.find", pattern, "current-document", case, word, regex)
+        assert result["success"], result
+        return result["matchCount"]
+
+    equal(count("Percent"), 3, "matches")
+    equal(count("Percent", case=True), 2, "matches with Match case")
+    equal(count("Percent", word=True), 2, "matches of the whole word")
+    equal(count("a.b"), 1, "matches of a.b as text")
+    equal(count("a.b", regex=True), 2, "matches of a.b as a regular expression")
+    replaced = ide.invoke("od.search.replace", "Percent", "Ratio", "current-document", True, True)
+    equal(replaced["replacedCount"], 1, "replaced")
+    ide.invoke("od.file.save-all")
+    ide.until(lambda: words.read_text() == "// Ratio percent PercentX a.b a1b\n")
+
+
+def layouts(ide):
+    """Window layouts: save, apply, rename and delete."""
+    console(ide)
+
+    def layout(*arguments):
+        return ide.invoke("od.layout.saved", *arguments)
+
+    def names():
+        return json.dumps(layout())
+
+    layout("save", "Mine")
+    assert "Mine" in names(), names()
+    layout("apply-documents-only")
+    layout("apply", "Mine")
+    layout("rename", "Mine", "Renamed")
+    assert "Renamed" in names() and '"Mine"' not in names(), names()
+    layout("delete", "Renamed")
+    assert "Renamed" not in names(), names()
+
+
+def debugging(ide):
+    """A breakpoint stops the program, the locals are right, a step moves on and Stop ends the session."""
+    folder, program = console(ide)
+    program.write_text("int total = 0;\nfor (int i = 1; i <= 3; i++)\n{\n    total += i;\n}\n"
+                       "System.Console.WriteLine(total);\n")
+    equal(build(ide)["result"], "Success", "the build")
+    ide.invoke("od.debug.set-breakpoint", str(program), 4)
+    started = ide.invoke("od.debug.start", None, True, 90, timeout=150)
+    location = ide.until(lambda: ide.invoke("od.debug.location").get("currentLine") == 4 and ide.invoke("od.debug.location"), 90)
+    assert location, started
+    assert '"total"' in json.dumps(ide.invoke("od.debug.locals")), ide.invoke("od.debug.locals")
+    equal(ide.invoke("od.debug.evaluate", "i + 10").get("Value"), "11", "i + 10 at the first stop")
+    ide.invoke("od.debug.step-over", timeout=90)
+    equal(ide.invoke("od.debug.evaluate", "total").get("Value"), "1", "total after one step")
+    ide.invoke("od.debug.stop")
+
+
+def assemblies(ide):
+    """The assembly browser opens a built assembly and finds a type in it."""
+    folder, program = console(ide)
+    program.write_text("class Findable { static void Main() { } }\n")
+    equal(build(ide)["result"], "Success", "the build")
+    assembly = next(folder.glob("bin/Debug/*/Sample.dll"))
+    ide.invoke("od.ilspy.open-assembly", str(assembly), timeout=120)
+    ide.until(lambda: "Sample" in json.dumps(ide.invoke("od.ilspy.status")), 90)
+    ide.until(lambda: "Findable" in json.dumps(ide.invoke("od.ilspy.search", "Findable", timeout=120)), 90)
+
+
 CHECKS = {"themes": themes, "minimap": minimap, "projects": projects, "errors": errors, "order": order,
-          "scopes": scopes, "sdk": sdk}
+          "scopes": scopes, "sdk": sdk, "tasks": tasks,
+          "search": search, "layouts": layouts, "debugging": debugging, "assemblies": assemblies}
 
 
 def main():
