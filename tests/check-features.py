@@ -1,0 +1,152 @@
+#!/usr/bin/env python3
+"""Checks what the pages say a release can do, against a running OpenDevelop, with assertions.
+
+  tests/check-features.py [themes|minimap|projects|errors ...]
+
+OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location. It runs through the
+IDE's automation, so it cannot see how a window looks or whether a button is wired to its action.
+"""
+import json, os, sys, time
+
+import ide as driver
+
+# The new-solution check is only meaningful with workspace trust on, which test mode turns off.
+os.environ["OD_WORKSPACE_TRUST"] = "1"
+
+PROGRAM = """// a comment
+class Greeter
+{
+    static void Main() => System.Console.WriteLine(Hello.Text);
+}
+"""
+VSSETTINGS = """<?xml version="1.0"?><UserSettings><Category name="Environment_Group"><Category name="Environment_FontsAndColors">
+<FontsAndColors Version="2.0"><Categories><Category GUID="{A27B4E24-A735-4D1D-B8E7-9716E1E3D8E0}"><Items>
+<Item Name="Plain Text" Foreground="0x00DCDCDC" Background="0x001E1E1E" BoldFont="No"/>
+<Item Name="Comment" Foreground="0x0000FF00" Background="0x02000000" BoldFont="No"/>
+</Items></Category></Categories></FontsAndColors></Category></Category></UserSettings>
+"""
+VSTHEME = """<Themes><Theme Name="VsTheme" GUID="{11111111-1111-1111-1111-111111111111}">
+<Category Name="Text Editor Language Service Items" GUID="{e0187991-b458-4f7e-8ca9-42c9a573b56c}">
+<Color Name="Comment"><Foreground Type="CT_RAW" Source="FF123456"/></Color></Category>
+<Category Name="Text Editor Text Manager Items"><Color Name="Plain Text"><Background Type="CT_RAW" Source="FFFFFFFF"/></Color>
+</Category></Theme></Themes>
+"""
+CODE = {"name": "CodeTheme", "type": "dark", "colors": {"editor.background": "#000000"},
+        "tokenColors": [{"scope": "comment", "settings": {"foreground": "#FF00FF"}}]}
+
+
+def equal(actual, expected, what):
+    assert actual == expected, f"{what}: expected {expected!r}, got {actual!r}"
+
+
+def build(ide):
+    return ide.invoke("od.build-solution", None, "rebuild", timeout=300)
+
+
+def console(ide, code=PROGRAM.replace("Hello.Text", '"hi"')):
+    """A console project created in the IDE, with code as its program, open in the editor."""
+    folder = create(ide)
+    program = folder / "Program.cs"
+    program.write_text(code)
+    assert ide.invoke("od.open-file", str(program))["opened"]
+    return folder, program
+
+
+def create(ide, project="Sample"):
+    ide.invoke("od.new-solution-dialog")
+    ide.until(lambda: ide.invoke("od.new-template-dialog.status").get("templateCount"), 90)
+    assert ide.invoke("od.new-solution-dialog.create", "Console", project, str(ide.work), project, "")["submitted"]
+    ide.until(lambda: ide.invoke("od.solution.status").get("startupProject") == project, 90)
+    folder = ide.work / project / project
+    ide.until(lambda: (folder / "Program.cs").exists())
+    return folder
+
+
+def themes(ide):
+    console(ide)
+    colour = lambda: ide.invoke("od.syntax-theme.color-at", 0)["foreground"]
+    options = lambda: ide.invoke("od.syntax-theme.list")
+    for file, content, expected, theme in (("t.vssettings", VSSETTINGS, "#00FF00", "Dark"),
+                                           ("t.vstheme", VSTHEME, "#123456", "Light"),
+                                           ("t.json", json.dumps(CODE), "#FF00FF", "Dark")):
+        (ide.work / file).write_text(content)
+        assert ide.invoke("od.syntax-theme.import", str(ide.work / file), "", True)["success"], file
+        ide.invoke("od.workbench.set-theme", theme)
+        ide.until(lambda: colour() == expected)
+    ide.invoke("od.workbench.set-theme", "Light")
+    copy = ide.invoke("od.syntax-theme.copy-current", "Copied", True)["id"]
+    base = ide.until(colour)
+    ide.invoke("od.syntax-theme.set-colour", copy, "Comment", "#CC6600", True)
+    ide.until(lambda: colour() == "#CC6600")
+    ide.invoke("od.syntax-theme.set-colour", copy, "Comment", "", False)
+    ide.until(lambda: colour() == base)
+    assert ide.invoke("od.syntax-theme.delete", copy)["deleted"]
+    equal(options()["light"], "LightPlus", "light syntax theme after deleting the one in use")
+    ide.until(lambda: colour() == "#008000")
+
+
+def minimap(ide):
+    console(ide)
+    state = ide.invoke("od.editor.minimap")
+    assert state["option"] and state["visible"], "the minimap is not shown by default"
+    text, map_, bar = (state[key] for key in ("textBounds", "minimapBounds", "verticalScrollBarBounds"))
+    assert text["right"] <= map_["left"] and map_["right"] <= bar["left"], f"order is not text, minimap, scroll bar: {state}"
+
+
+def projects(ide):
+    folder, program = console(ide)
+    # A solution created in the IDE is trusted: a restricted one cannot be built.
+    result = build(ide)
+    equal(result["result"], "Success", result["diagnostics"])
+    shared = folder.parent / "Shared"
+    shared.mkdir()
+    msbuild = 'xmlns="http://schemas.microsoft.com/developer/msbuild/2003"'
+    (shared / "Shared.shproj").write_text(f'<Project {msbuild}>\n  <Import Project="Shared.projitems" Label="Shared" />\n</Project>\n')
+    (shared / "Shared.projitems").write_text(f'<Project {msbuild}>\n  <ItemGroup><Compile Include="$(MSBuildThisFileDirectory)Hello.cs" />'
+                                             '</ItemGroup>\n</Project>\n')
+    (shared / "Hello.cs").write_text('class Hello { public static string Text => "hi"; } // MYTAG: shared\n')
+    program.write_text(PROGRAM)
+    project = folder / "Sample.csproj"
+    project.write_text(project.read_text().replace("</Project>", '  <Import Project="../Shared/Shared.projitems" Label="Shared" />\n</Project>'))
+    solution = next(folder.parent.glob("*.sln*"))
+    solution.write_text(solution.read_text().replace("</Solution>", '  <Project Path="Shared/Shared.shproj" '
+                        'Type="d954291e-2a0b-460d-934e-dc6b0785db48" />\n</Solution>'))
+    ide.invoke("od.close-solution")
+    ide.invoke("od.open-solution", str(solution), timeout=120)
+    names = [p["name"] for p in ide.invoke("od.solution-tree")["projects"]]
+    assert "Shared" in names, names
+    result = build(ide)
+    equal(result["result"], "Success", result["diagnostics"])
+    ide.invoke("od.task-list.options", "MYTAG", "")
+    ide.invoke("od.task-list.reparse")
+    tasks = [task["description"] for task in ide.invoke("od.task-list.entries")["tasks"]]
+    assert "MYTAG: shared" in tasks, tasks
+
+
+def errors(ide):
+    console(ide, 'class P { static void Main() { int broken = "text"; } }\n')
+    result = build(ide)
+    equal(result["result"], "Error", "the build of a broken program")
+    listed = ide.invoke("od.error-list.filter", "EntireSolution", "BuildOnly")["listed"]
+    equal(len(listed), 1, "build errors")
+    assert "CS0029" in listed[0]["description"], listed
+
+
+CHECKS = {"themes": themes, "minimap": minimap, "projects": projects, "errors": errors}
+
+
+def main():
+    failed = []
+    for check in sys.argv[1:] or CHECKS:
+        try:
+            with driver.Ide() as ide:
+                CHECKS[check](ide)
+            print(f"ok    {check}")
+        except Exception as error:
+            print(f"FAIL  {check}: {type(error).__name__}: {str(error)[:400]}")
+            failed.append(check)
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()

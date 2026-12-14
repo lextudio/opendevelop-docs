@@ -58,6 +58,13 @@ python3 tests/check-manual.py
 Add a screenshot only where words are not enough: it has to be replaced whenever the window changes. Take it with the script
 below, so that it can be repeated for a new version.
 
+When a page says what a new version can do, add a check with assertions to `tests/check-features.py` and run it on each
+release. It drives the IDE's automation, so look at the windows yourself for what they show and which button does what:
+
+```bash
+python3 tests/check-features.py
+```
+
 ## UI framework
 
 The pages are in `ui-framework/`. They explain how to start; details that change often belong in the repositories of LibreWPF,
