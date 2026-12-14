@@ -69,16 +69,6 @@ Ctrl+Shift+L for all blocks. **Edit > Folding > Show definitions only** collapse
 A code template is a short word that stands for a piece of code. Type the word and press Tab to insert the code. You can
 change the templates and add your own in **Tools > Options > Coding > Code Templates**.
 
-## Inline completion
-
-From 6.0.0 RC3 the editor can suggest code at the caret as grey text. Press Alt+\ to ask, Tab to accept, and Esc or keep
-typing to drop it. **Tools > Options > Text Editor > General** turns it on or off, and can also ask when you stop typing;
-that is off at first, because each request uses your quota.
-
-The suggestions come from a source that an AddIn provides. A plain installation of 6.0.0 RC3 has none, so it shows no
-suggestions. The IDE names the Chat AddIn, with the Codex command-line tool, as the source, but I did not find a published
-version of the AddIn that includes it, and I have not seen a suggestion.
-
 ## Display options
 
 **Tools > Options > Text Editor** has the pages for the editor:

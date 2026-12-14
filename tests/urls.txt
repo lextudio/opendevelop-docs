@@ -574,7 +574,6 @@
 /manual/editor#find-and-replace
 /manual/editor#folding
 /manual/editor#formatting
-/manual/editor#inline-completion
 /manual/editor#light-bulb
 /manual/editor#moving-around
 /manual/editor#rename
