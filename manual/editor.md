@@ -73,7 +73,8 @@ change the templates and add your own in **Tools > Options > Coding > Code Templ
 
 **Tools > Options > Text Editor** has the pages for the editor:
 
-- **General**: line numbers, the minimap, word wrap, folding, and the reference counts above types and members.
+- **General**: line numbers, the minimap, word wrap, folding, and the reference counts above types and members. From
+  6.0.0 RC3 the minimap is shown by default, between the text and the vertical scroll bar.
 - **Markers and Rulers**: spaces, tabs, the current line and a column ruler.
 - **Behavior**: tabs, indentation and the mouse wheel.
 
