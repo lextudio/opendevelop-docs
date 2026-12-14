@@ -24,6 +24,12 @@ To use another font, install it in the operating system first:
 Restart OpenDevelop if the font is not in the list. Choose a monospaced font, or the columns of the code do not line up.
 Characters that the font does not have, such as Chinese or emoji, are shown in another font.
 
+Note that
+
+- On Windows, OpenDevelop uses ClearType.
+- On macOS, OpenDevelop uses Core Text for small text in the editor, menus and pads.
+- On Linux, OpenDevelop uses FreeType. If the system FreeType library is missing, OpenDevelop uses the built-in renderer.
+
 ## Colors of the code
 
 **Tools > Options > Text Editor > Syntax Theme** chooses the colors of the code in every file that has colors, C# included.

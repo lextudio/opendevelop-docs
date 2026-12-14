@@ -784,6 +784,7 @@
 /ui-framework/openavalon
 /ui-framework/openavalon#features-that-are-not-in-the-main-projects
 /ui-framework/openavalon#get-the-packages
+/ui-framework/openavalon#how-text-is-drawn
 /ui-framework/openavalon#openavalon
 /ui-framework/openavalon#openavalon-or-the-packages-on-nugetorg
 /ui-framework/openavalon#report-a-problem

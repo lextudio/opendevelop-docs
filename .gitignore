@@ -10,3 +10,4 @@ node_modules/
 .vitepress/cache/
 .vitepress/dist/
 .wrangler/
+**/__pycache__/
