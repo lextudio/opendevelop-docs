@@ -13,6 +13,17 @@ These steps were tried on macOS in OpenDevelop 5.9.8 with the TipCalculator samp
 The pad has three buttons at the top. Each shows how many entries there are: **Errors**, **Warnings** and **Messages**. The
 table below them has the columns `!` (the kind of entry), **Line**, **Description**, **File** and **Path**.
 
+From 6.0.0 RC3 two drop-downs narrow the list:
+
+| Drop-down | Choices |
+|---|---|
+| **Scope** | Entire Solution, Open Documents, Current Project, Current Document |
+| **Source** | Build + Live Analysis, Build Only, Live Analysis Only |
+
+Build entries come from the last build. Live analysis entries come from the language service while you type. An error that
+both report is listed once. In 6.0.0 RC3 I checked the filter through the IDE's automation with one build error, not by
+choosing from the drop-downs.
+
 I put a wrong line into `Tip.cs`:
 
 ```csharp

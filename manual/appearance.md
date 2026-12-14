@@ -39,7 +39,7 @@ The theme also colors the names that the language service knows, such as classes
 
 ### Your own syntax themes
 
-Custom syntax themes came after 6.0.0 RC2. They are on the page **Tools > Options > Text Editor > Custom Syntax Themes**.
+Custom syntax themes are new in 6.0.0 RC3. They are on the page **Tools > Options > Text Editor > Custom Syntax Themes**.
 Each theme has a name, and it is kept until you delete it. It appears under **Syntax Theme** as "*name* (custom)", on the
 light or the dark side.
 
@@ -66,7 +66,7 @@ file is not read either.
 **Rename** and **Delete** are on the same page; Delete asks first. If you delete the theme that is in use, the editor goes
 back to LightPlus or DarkPlus.
 
-These steps were checked through the IDE's automation, not by hand. The **Edit colours** window itself was not opened.
+These steps were checked in 6.0.0 RC3 on macOS through the IDE's automation, not by hand. The **Edit colours** window itself was not opened.
 
 **Tools > Options > Text Editor > Highlighting** changes the colors around the code: the background and normal text, the
 selection, line numbers, markers and the column ruler. Its import button takes these colors from a Visual Studio
