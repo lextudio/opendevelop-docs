@@ -65,6 +65,9 @@ used nor kept. Start the comment with a built-in tag instead, for example `// TO
 comment was listed; I did not try this exact text); see
 [Troubleshooting](troubleshooting.md#known-problems-in-60-rc2). In 6.0 RC1 the list on that page was empty.
 
+In 6.0.0 RC3 this is fixed: I added `MYTAG`, and a `// MYTAG: three` comment appeared in the pad. I added it through the IDE's
+automation and did not restart the IDE to see that it stays.
+
 ### Which comments are found
 
 In 6.0 RC1 I tried these comments in a C# file, in a file with the ending `.vb`, in a file with the ending `.txt` and in a XAML file. The pad was set to the current

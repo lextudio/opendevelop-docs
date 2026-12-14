@@ -550,6 +550,7 @@
 /manual/debugging#debugging
 /manual/debugging#if-a-breakpoint-is-not-hit
 /manual/debugging#look-at-the-program
+/manual/debugging#step-into-a-package
 /manual/debugging#stop-at-a-line
 /manual/designers
 /manual/designers#edit-a-window-or-a-form
@@ -573,6 +574,7 @@
 /manual/editor#find-and-replace
 /manual/editor#folding
 /manual/editor#formatting
+/manual/editor#inline-completion
 /manual/editor#light-bulb
 /manual/editor#moving-around
 /manual/editor#rename
@@ -649,6 +651,7 @@
 /manual/projects#projects-and-solutions
 /manual/projects#references-and-packages
 /manual/projects#rename
+/manual/projects#shared-projects
 /manual/projects#the-startup-project
 /manual/search
 /manual/search#replace

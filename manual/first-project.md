@@ -36,9 +36,11 @@ If the folder is new to OpenDevelop, it first asks whether you trust it. Buildin
 analyzer can execute code from that folder, so choose **Trust Folder** only if you know where it came from. Otherwise choose
 **Restricted Mode**: you can read and edit the files, with basic coloring, but not build, run, debug or test.
 
-**Tools > Workspace Trust** shows the folders you trust, and lets you trust the open folder or take trust back. In 6.0 RC2
-OpenDevelop asked this question also for a solution that I had just created in it. Choose **Trust Parent Folder** for
-the folder where you create your projects, and new solutions in it open without the question.
+**Tools > Workspace Trust** shows the folders you trust, and lets you trust the open folder or take trust back.
+
+A solution that you create in OpenDevelop is trusted from 6.0.0 RC3: I created a console project and built it at once. In
+RC2 OpenDevelop asked the question for it too. There, choose **Trust Parent Folder** for the folder where you create your
+projects, and new solutions in it open without the question.
 
 ## Add to the solution
 

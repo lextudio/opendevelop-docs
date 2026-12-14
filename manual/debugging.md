@@ -73,6 +73,11 @@ targets several platforms, it also decides which one runs.
 **Debug > Attach to Process** connects the debugger to a running .NET program. **Debug > Debug executable** starts a program
 that is not part of the solution.
 
+## Step into a package
+
+From 6.0.0 RC3 the debugger can open the source of a NuGet package through SourceLink, when the package records where its
+source is. The source is downloaded when you step into the package or select one of its frames. I have not tried this.
+
 ## Change code while it runs
 
 **Debug > Start Hot Reload** starts the program with Hot Reload, if the kind of project supports it. Edit the code, then

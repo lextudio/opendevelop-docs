@@ -37,6 +37,13 @@ a solution has more than one program, right-click the solution and choose **Conf
 The **Run Project** and **Run Project without Debugger** commands in the same menu start one project, whichever is the startup
 project.
 
+## Shared projects
+
+A shared project (`.shproj`) holds source files that other projects compile as their own. It has no output of its own.
+From 6.0.0 RC3 OpenDevelop loads it: it appears in the **Projects** pad with its files, and a project that imports its
+`.projitems` file builds them. I tried this with a console project on macOS; the files were written by hand, not created in
+the IDE.
+
 ## Edit the project file
 
 Right-click a project and choose **Edit Project File** to change its `.csproj` in the editor. **Project > Project Options**
