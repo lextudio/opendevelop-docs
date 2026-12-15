@@ -571,6 +571,7 @@
 /manual/dockerfile#dockerfile-highlighting-and-completion
 /manual/dockerfile#if-it-is-not-found
 /manual/dockerfile#install-the-language-server
+/manual/dockerfile#what-the-language-server-gives-you
 /manual/dockerfile#what-was-tried
 /manual/dockerfile#where-opendevelop-looks
 /manual/dockerfile#which-files

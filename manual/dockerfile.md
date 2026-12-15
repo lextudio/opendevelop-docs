@@ -17,6 +17,21 @@ The AddIn takes these names, in any letter case:
 
 A file whose extension belongs to another language stays with that language. `Dockerfile.cs` is a C# file.
 
+## What the language server gives you
+
+With the language server, a Dockerfile has these:
+
+- Problems, in the **Error List** and as squiggles. They go away once the text is fixed.
+- Completion, on request and while typing.
+- Hover.
+- Go to Definition. On `COPY --from=build`, it goes to the stage that is named `build`.
+- Formatting, which indents continuation lines.
+- Semantic coloring.
+- The **Outline** pad.
+
+Rename and the quick fixes of the server are not available: OpenDevelop's general language server client does not support what
+they need yet. Find References is not available either, because this server does not offer it.
+
 ## Install the language server
 
 You need two things:
@@ -56,7 +71,10 @@ Dockerfile again.
 
 ## What was tried
 
-Only the following was tried, on macOS with Apple silicon, with a stand-in for the language server: the coloring, the message
-and its link, finding the server without a restart, and completion.
+On macOS with Apple silicon, with `dockerfile-language-server-nodejs` 0.15.0 found on the `PATH`, in the IDE: problems,
+completion, hover, Go to Definition, formatting, semantic coloring and the **Outline** pad worked, also in a file named
+`Dockerfile.dev`. The message for a missing server, its link and finding the server without a restart were tried with a
+stand-in for the server.
 
-Not tried: the real npm package, Windows and Linux. Hover, problems, formatting and the outline were not tried either.
+On Linux, only the tests of the search for the server passed, in a container. The IDE was not tried there. Windows was not
+tried at all.
