@@ -48,5 +48,6 @@ The whole way was followed in OpenDevelop 6.0 on macOS with Core Tools 4.17.0 an
 IDE: **New Project...** made a .NET 10 project with an HTTP function, the project was opened, **New Function...** added a timer
 function, **Use Azurite Storage** kept the setting, and **Run (func start)** started the project in the terminal, where it
 answered `http://localhost:7071/api/Function1` with "Welcome to Azure Functions!". It took about three and a half minutes.
-Azurite was not used in that run, so a timer, queue or blob function that really needs storage was not run in the IDE.
-**Start Azurite** and the other templates were tried only by hand outside the IDE, and Windows and Linux were not tried.
+A second run, with Azurite, made a project with a timer function, started Azurite with **Start Azurite**, and ran the project; the
+host reported that it was running. Without Azurite the same kind of project stops at startup with "Connection refused" on
+port 10000. Other templates were tried only by hand outside the IDE, and Windows and Linux were not tried.
