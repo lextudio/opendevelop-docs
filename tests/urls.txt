@@ -567,6 +567,13 @@
 /manual/designers#windows-forms
 /manual/designers#windows-forms-programs
 /manual/designers#wpf-programs
+/manual/dockerfile
+/manual/dockerfile#dockerfile-highlighting-and-completion
+/manual/dockerfile#if-it-is-not-found
+/manual/dockerfile#install-the-language-server
+/manual/dockerfile#what-was-tried
+/manual/dockerfile#where-opendevelop-looks
+/manual/dockerfile#which-files
 /manual/dotnet-sdks
 /manual/dotnet-sdks#the-net-runtime-and-the-net-sdk
 /manual/dotnet-sdks#the-runtime-runs-the-ide

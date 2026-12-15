@@ -126,6 +126,8 @@ a separate project under test was not tried.
 The **Containers** pad found Apple's `container` command line tool and showed its version and a count, such as
 "1 containers (1 running), 8 images". The list itself stayed empty. **Tools > Container Manager...** was not tried.
 
+The AddIn also colors Dockerfiles. That is not released yet; see [Dockerfile highlighting and completion](dockerfile.md).
+
 ### Database Explorer and Chat
 
 - **Database Explorer:** the pad shows **Add connection...** and a **Databases** node. No connection was tried.

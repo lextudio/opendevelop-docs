@@ -26,6 +26,7 @@ pages list facts to look up.
 - [AddIns](addins.md): install, update and remove AddIns with the AddIn Manager.
 - [Extra AddIns (preview)](extra-addins.md): the AddIns of the opendevelop-addins repository.
 - [HTML IntelliSense](html-intellisense.md): install the language server for HTML files.
+- [Dockerfile highlighting and completion](dockerfile.md): color Dockerfiles and install their language server (not released yet).
 
 ### Write code
 
