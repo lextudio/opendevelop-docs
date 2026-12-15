@@ -28,9 +28,12 @@ With the language server, a Dockerfile has these:
 - Formatting, which indents continuation lines.
 - Semantic coloring.
 - The **Outline** pad.
+- Rename. Put the caret on a stage name and press Ctrl+R, or use the **Search** menu. The declaration and its uses, such as
+  `COPY --from=...`, change together. The new name may contain `-` or `.` only if the old name does.
+- Quick fixes. The light bulb at the caret offers the fixes of the server, for example changing `from` to upper case. This
+  needs a Container Manager package that was built with the new SDK.
 
-Rename and the quick fixes of the server are not available: OpenDevelop's general language server client does not support what
-they need yet. Find References is not available either, because this server does not offer it.
+Find References is not available, because this server does not offer it.
 
 ## Install the language server
 
@@ -73,7 +76,8 @@ Dockerfile again.
 
 On macOS with Apple silicon, with `dockerfile-language-server-nodejs` 0.15.0 found on the `PATH`, in the IDE: problems,
 completion, hover, Go to Definition, formatting, semantic coloring and the **Outline** pad worked, also in a file named
-`Dockerfile.dev`. The message for a missing server, its link and finding the server without a restart were tried with a
+`Dockerfile.dev`. The light bulb applied a fix in the editor. A stage was renamed at its declaration and at its use. That
+rename went through the language service; the rename dialog itself was not tried. The message for a missing server, its link and finding the server without a restart were tried with a
 stand-in for the server.
 
 On Linux, only the tests of the search for the server passed, in a container. The IDE was not tried there. Windows was not
