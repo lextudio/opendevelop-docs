@@ -512,6 +512,12 @@
 /manual/android#new-android-emulator
 /manual/android#open-the-windows
 /manual/android#what-was-not-tried
+/manual/android-apps
+/manual/android-apps#android-apps-build-and-run-in-the-emulator
+/manual/android-apps#create-and-build-the-app
+/manual/android-apps#run-it-from-opendevelop
+/manual/android-apps#what-was-tried
+/manual/android-apps#what-you-need-first
 /manual/appearance
 /manual/appearance#colors-of-the-code
 /manual/appearance#editor-font
@@ -647,6 +653,12 @@
 /manual/installation#installing-opendevelop
 /manual/installation#updates
 /manual/installation#what-you-need
+/manual/ios-apps
+/manual/ios-apps#create-and-build-the-app
+/manual/ios-apps#ios-apps-build-and-run-in-the-simulator
+/manual/ios-apps#run-it-from-opendevelop
+/manual/ios-apps#what-was-tried
+/manual/ios-apps#what-you-need-first
 /manual/options
 /manual/options#addins
 /manual/options#coding

@@ -47,6 +47,8 @@ pages list facts to look up.
 - [Unit testing](unit-testing.md): find, run and debug tests with the Unit Tests pad.
 - [Web projects](web-projects.md): create and run ASP.NET Core projects: Web API, Razor Pages, MVC, Blazor, gRPC.
 - [Android SDK and emulators](android.md): the Android SDK Manager and the Device Manager.
+- [Android apps](android-apps.md): build an Android app and run it in the emulator, from the command line and with Debug.
+- [iOS apps](ios-apps.md): build an iOS app and run it in the Simulator, from the command line and with Debug.
 - [Browse an assembly](assemblies.md): open a .dll or .exe and read its types as C# code.
 
 ### Other tools
