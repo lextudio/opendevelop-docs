@@ -14,15 +14,7 @@ All four are preview software. Try them with a copy of your program before you p
 
 ## The four projects
 
-```text
-         Your program
-    ┌──────────┴──────────┐
- LibreWPF          LibreWinForms
-    └──────────┬──────────┘
-            ProGPU
-               │
- Metal · Vulkan · Direct3D 12
-```
+![A program uses LibreWPF, LibreWinForms or both. Both draw with ProGPU, which uses Metal, Vulkan or Direct3D 12.](diagrams/projects.svg)
 
 | Project | What it is |
 |---|---|

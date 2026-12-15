@@ -106,6 +106,16 @@ generate it again from a checkout beside this one:
 tools/generate-reference.sh ../OpenDevelop
 ```
 
+## Diagrams
+
+Draw diagrams and flow charts with [D2](https://d2lang.com), not with characters in a code block. Keep the source next to
+the page, in a `diagrams` folder, and commit the SVG it makes: the site and GitHub show the SVG, so only the author needs
+`d2`. Give the image a text that says what the diagram shows.
+
+```bash
+d2 --theme 0 --layout elk --pad 20 --scale 0.8 ui-framework/diagrams/projects.d2 ui-framework/diagrams/projects.svg
+```
+
 ## Samples
 
 A sample shows one thing, is as small as possible, and builds without warnings. Add it to
