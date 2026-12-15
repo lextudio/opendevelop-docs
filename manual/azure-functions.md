@@ -24,10 +24,11 @@ does not exist, the Azure Functions window says so.
 ## Create a project
 
 1. Choose **Tools > Azure Functions...**. The status line shows which of `func`, the .NET SDK and Azurite were found.
-2. Choose **New Project...**, pick the folder to create the project in, and answer the questions: the project name, the target
-   framework and the trigger template of the first function.
-3. Wait. A real `func init` and `func new` each took about 30 seconds on an Apple silicon Mac.
-4. OpenDevelop then shows its **Open Solution** dialog. Open the new `.csproj`.
+2. Choose **New Project...** and fill in the form: the folder to create the project in (**Browse...** picks it), the project name,
+   the target framework (`net8.0`, `net9.0` or `net10.0`) and the trigger template of the first function. Choose **OK**.
+3. Wait. A real `func init` and `func new` each took about 30 seconds on an Apple silicon Mac. The line at the bottom of the
+   window says "Created" with the project's folder when it is done.
+4. Open the new `.csproj` with **File > Open > Solution**.
 
 **New Function...** adds a function to the project of the open solution that has a `host.json`.
 
@@ -43,7 +44,9 @@ project made by `func init` already has that value, so this is for projects that
 
 ## What was tried
 
-The window, the status line and the Options page were tried in OpenDevelop 6.0 on macOS with a stand-in for `func`. The same
-commands the AddIn runs were tried by hand with Core Tools 4.17.0 and Azurite: a project for .NET 10 was created, with an HTTP,
-a timer, a queue and a blob function, and `func start` with Azurite answered an HTTP request. **New Project...**,
-**New Function...** and **Run** were not tried in the IDE with a real `func`. Windows and Linux were not tried.
+The whole way was followed in OpenDevelop 6.0 on macOS with Core Tools 4.17.0 and the .NET 11 SDK, by a test that drives the
+IDE: **New Project...** made a .NET 10 project with an HTTP function, the project was opened, **New Function...** added a timer
+function, **Use Azurite Storage** kept the setting, and **Run (func start)** started the project in the terminal, where it
+answered `http://localhost:7071/api/Function1` with "Welcome to Azure Functions!". It took about three and a half minutes.
+Azurite was not used in that run, so a timer, queue or blob function that really needs storage was not run in the IDE.
+**Start Azurite** and the other templates were tried only by hand outside the IDE, and Windows and Linux were not tried.
