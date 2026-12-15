@@ -524,6 +524,13 @@
 /manual/assemblies#open-an-assembly
 /manual/assemblies#other-ways-in
 /manual/assemblies#the-toolbar
+/manual/aws-lambda
+/manual/aws-lambda#aws-lambda
+/manual/aws-lambda#deploy-a-project
+/manual/aws-lambda#look-at-your-functions
+/manual/aws-lambda#tell-opendevelop-where-aws-is
+/manual/aws-lambda#what-was-tried
+/manual/aws-lambda#what-you-need-first
 /manual/azure-functions
 /manual/azure-functions#azure-functions
 /manual/azure-functions#create-a-project

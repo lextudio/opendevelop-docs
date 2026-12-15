@@ -42,6 +42,7 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2. W
 | Code Coverage | Shows which code the tests ran | **Analysis > Test > Run all tests with code coverage** | Works, with gaps |
 | Container Manager | Lists containers and images | **View > Containers** | Partly |
 | [Google Cloud](google-cloud.md) | Shows `gcloud`, Cloud Run services and logs, and deploys to Cloud Run | **Tools > Google Cloud...** | Opens (not released yet) |
+| [AWS Lambda](aws-lambda.md) | Shows `aws`, Lambda functions and logs, and deploys to Lambda | **Tools > AWS Lambda...** | Opens (not released yet) |
 | [Azure Functions](azure-functions.md) | Creates and runs Azure Functions projects locally | **Tools > Azure Functions...** | Opens (not released yet) |
 | Database Explorer | Browses database connections | **View > Database Explorer** | Pad opens |
 | Chat | Shows local AI coding agent sessions | **View > Chat** | Pad opens |
