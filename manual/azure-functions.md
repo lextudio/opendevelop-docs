@@ -49,5 +49,6 @@ IDE: **New Project...** made a .NET 10 project with an HTTP function, the projec
 function, **Use Azurite Storage** kept the setting, and **Run (func start)** started the project in the terminal, where it
 answered `http://localhost:7071/api/Function1` with "Welcome to Azure Functions!". It took about three and a half minutes.
 A second run, with Azurite, made a project with a timer function, started Azurite with **Start Azurite**, and ran the project; the
-host reported that it was running. Without Azurite the same kind of project stops at startup with "Connection refused" on
+host reported that it was running. A third run made a project with a queue function, put a message in its queue, ran the project,
+and the function took the message from the queue. Without Azurite the same kind of project stops at startup with "Connection refused" on
 port 10000. Other templates were tried only by hand outside the IDE, and Windows and Linux were not tried.
