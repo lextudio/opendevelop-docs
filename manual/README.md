@@ -52,6 +52,8 @@ pages list facts to look up.
 
 - [Git](git.md): see changed files and lines, commit, compare and read the history.
 - [The terminal](terminal.md): a command line inside the IDE.
+- [Google Cloud](google-cloud.md): see Cloud Run services and logs, and deploy to Cloud Run with `gcloud` (preview AddIn).
+- [Azure Functions](azure-functions.md): create and run Azure Functions projects locally with Core Tools (preview AddIn).
 
 ### Fix problems
 
