@@ -76,6 +76,10 @@ solution, unlike find and replace, which only compares text.
 The **Edit > Format** menu indents, reformats and comments out code, changes case, sorts lines, and converts between tabs and
 spaces. The context menu of the editor also has commands to comment out, indent and reformat the code.
 
+From 6.0.0 RC5, **Reformat** (Ctrl+Shift+I) also works in project files and other XML files. It formats the selection, or
+the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed
+XML stays as it is, and the Errors pad says why. I have not tried this.
+
 ### EditorConfig
 
 If the folder of a file, or one above it, has an `.editorconfig` file, the editor takes these settings from it:

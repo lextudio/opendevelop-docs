@@ -512,6 +512,7 @@
 /manual/android#new-android-emulator
 /manual/android#open-the-windows
 /manual/android#what-was-not-tried
+/manual/android#which-android-sdk-is-used
 /manual/android-apps
 /manual/android-apps#android-apps-build-and-run-in-the-emulator
 /manual/android-apps#create-and-build-the-app

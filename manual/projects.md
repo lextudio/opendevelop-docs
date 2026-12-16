@@ -34,6 +34,11 @@ installs NuGet packages; see [Building](building.md#packages).
 Run and debug start the **startup project**. Right-click a project and choose **Set as StartUp Project** to change it. When
 a solution has more than one program, right-click the solution and choose **Configure Startup Projects**.
 
+From 6.0.0 RC5, F5 debugs every project that is set to **Start**, not only the first one. **Stop** ends all of them, and
+**Restart** builds and starts them all again. See [Debug several programs](debugging.md#debug-several-programs). Only one web
+page and one Android app are debugged in a run; the other pages open in your normal browser, and another Android app runs
+without the debugger. The Debug output names the page that is not debugged. I have not tried this.
+
 The **Run Project** and **Run Project without Debugger** commands in the same menu start one project, whichever is the startup
 project.
 

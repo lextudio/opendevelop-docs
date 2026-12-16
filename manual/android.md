@@ -11,6 +11,20 @@ OpenDevelop 5.9.8 and 6.0 RC1, as noted below. Windows and Linux were not tried.
 
 Both entries are in the **Tools** menu: **Android SDK Manager...** and **Device Manager...**.
 
+## Which Android SDK is used
+
+From 6.0.0 RC5, builds and debugging in the IDE use the same SDK. The IDE takes the first of these:
+
+1. `AndroidSdkDirectory`, if your project sets it.
+2. An environment variable `AndroidSdkDirectory` that the IDE was started with.
+3. The folder that you chose in the Android SDK Manager.
+4. `ANDROID_HOME`.
+5. `ANDROID_SDK_ROOT`.
+6. The usual folder of your system, for example `~/Library/Android/sdk` on macOS.
+
+For the folders in items 3 to 6, a folder without `platform-tools/adb` or without `platforms` is skipped, and no message
+says so. A build on the command line does not read the choice in the SDK Manager. I have not tried this.
+
 ## Android SDK Manager
 
 ![The Android SDK Manager window](images/android-sdk-manager.png)

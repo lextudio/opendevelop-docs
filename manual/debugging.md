@@ -77,8 +77,8 @@ that is not part of the solution. From 6.0.0 RC5 you can also attach while you a
 
 From 6.0.0 RC5. I have not tried this section yet.
 
-The debugger can debug more than one program at a time, for example the services of an [Aspire](aspire.md) app, or a
-process that you attach to while you debug. When one program stops, the others keep running.
+The debugger can debug more than one program at a time, for example several [startup projects](projects.md#the-startup-project),
+the services of an [Aspire](aspire.md) app, or a process that you attach to while you debug. When one program stops, the others keep running.
 
 The debugger pads, **Continue** and the step commands follow one program. To choose it, use the list of processes on the
 Debug toolbar, or double-click it in the **Processes** window. If another program stops while you look at a stopped one, the
