@@ -44,6 +44,7 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2. W
 | [Google Cloud](google-cloud.md) | Shows `gcloud`, Cloud Run services and logs, and deploys to Cloud Run | **Tools > Google Cloud...** | Opens (not released yet) |
 | [AWS Lambda](aws-lambda.md) | Shows `aws`, Lambda functions and logs, and deploys to Lambda | **Tools > AWS Lambda...** | Opens (not released yet) |
 | [Azure Functions](azure-functions.md) | Creates and runs Azure Functions projects locally | **Tools > Azure Functions...** | Opens (not released yet) |
+| [Aspire](aspire.md) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools > Aspire...** | Works, with gaps (not released yet) |
 | Database Explorer | Browses database connections | **View > Database Explorer** | Pad opens |
 | Chat | Shows local AI coding agent sessions | **View > Chat** | Pad opens |
 | Code Quality | Shows dependency matrices of assemblies | **Analysis > Analyze Code Quality** | Opens |

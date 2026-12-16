@@ -525,6 +525,14 @@
 /manual/appearance#if-a-file-has-no-colors
 /manual/appearance#theme-of-the-ide
 /manual/appearance#your-own-syntax-themes
+/manual/aspire
+/manual/aspire#aspire
+/manual/aspire#secrets
+/manual/aspire#start-with-aspire
+/manual/aspire#the-aspire-window
+/manual/aspire#the-https-development-certificate
+/manual/aspire#what-was-tried
+/manual/aspire#what-you-need
 /manual/assemblies
 /manual/assemblies#browse-an-assembly
 /manual/assemblies#open-an-assembly

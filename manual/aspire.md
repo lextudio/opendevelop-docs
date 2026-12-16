@@ -1,0 +1,73 @@
+# Aspire
+
+[Aspire](https://aspire.dev/) starts a set of services from one C# project, the **AppHost**. The Aspire AddIn creates such
+apps and runs them from OpenDevelop, with your own `aspire` command-line tool.
+
+This is not released yet. The AddIn is in the
+[opendevelop-addins](https://github.com/lextudio/opendevelop-addins) repository and is not listed in the AddIn Manager.
+It needs OpenDevelop 6.0.0 RC4 or newer.
+
+## What you need
+
+- The **Aspire CLI**. See [how to install it](https://aspire.dev/get-started/install-cli/). I used version 17.0.2.
+- The .NET SDK.
+- Docker or Podman only for resources that run in containers, such as a Redis cache.
+
+OpenDevelop looks for `aspire` in the path of **Tools > Options > Tools > Aspire**, then in the variable `OD_ASPIRE`,
+then in `PATH` and the usual install folders. The CLI uses the .NET SDK that you chose in **Tools > Options > .NET SDK**.
+In a folder that you do not trust, **Add Aspire Support**, **Run** and **Add an Integration** do not run.
+
+## Start with Aspire
+
+**A new app.** Choose **File > New Aspire App...**, or the same button in the Aspire window. Give a folder and a name.
+OpenDevelop creates the Aspire starter solution (an AppHost, service defaults, a web front end and an API), opens it and
+makes the AppHost the startup project. The first time also downloads the templates.
+
+**An existing solution.** Choose **Add Aspire Support...** in the context menu of the solution, or of a web project, and
+select the projects that Aspire starts. A new AppHost project is added to the solution and becomes the startup project.
+If the solution has an AppHost already, the projects are added to it. Your service projects are not changed. To connect
+one service to another, use `WithReference` in the AppHost's source yourself.
+
+## The Aspire window
+
+Open it with **Tools > Aspire...**. The line under the tool bar shows the CLI version, the AppHost and whether it runs.
+
+| Button or menu item | What it does |
+|---|---|
+| **Run** | Runs `aspire run` in the Terminal. The list then shows the resources with their state, health and endpoints. |
+| **Stop** | Stops the AppHost and its resources. |
+| **Attach the Debugger** | Attaches to the selected .NET project. Breakpoints work from then on, not from the program's start. |
+| **Follow the Selected Resource's Logs** | Opens a Terminal tab with the logs. |
+| **Add an Integration** | Runs `aspire add` in the Terminal. |
+| **Check Environment** | Runs `aspire doctor` and shows the result in a message. |
+| **Open the Aspire Dashboard** | Opens the dashboard in your browser. |
+
+The context menu of a resource can also open it in the browser and start, stop, restart or rebuild it.
+
+## The HTTPS development certificate
+
+**Run** never changes what your computer trusts. If the Terminal says that the HTTPS development certificate is not
+trusted and you want to trust it, run this yourself. Your system asks for your password.
+
+```bash
+aspire certs trust
+```
+
+## Secrets
+
+The command `aspire describe` prints the whole environment of every resource, secrets included. Read its output before
+you copy it into a bug report.
+
+## What was tried
+
+On macOS with Apple silicon, OpenDevelop 6.0.0 RC4 and Aspire CLI 17.0.2, without a container runtime, through the IDE's
+automation. The checks are in `tests/check-aspire.py`.
+
+- **Add Aspire Support** on a solution with two web projects, **Run**, attaching the debugger and stopping at a
+  breakpoint, and **Stop**.
+- **New Aspire App** with the button in the Aspire window.
+- **Follow Logs** and **Add an Integration** opened their Terminal tabs. I did not read the logs or add an integration.
+
+Not tried: the **File** menu item and the menu of a single project, the dashboard and endpoint buttons, the result of
+**Check Environment**, starting and stopping single resources, the options page, resources in containers, Windows and
+Linux.
