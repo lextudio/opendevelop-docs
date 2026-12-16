@@ -527,6 +527,7 @@
 /manual/appearance#your-own-syntax-themes
 /manual/aspire
 /manual/aspire#aspire
+/manual/aspire#run-with-f5
 /manual/aspire#secrets
 /manual/aspire#start-with-aspire
 /manual/aspire#the-aspire-window
@@ -574,6 +575,7 @@
 /manual/debugging#change-code-while-it-runs
 /manual/debugging#choose-what-f5-starts
 /manual/debugging#commands
+/manual/debugging#debug-several-programs
 /manual/debugging#debug-something-that-already-runs
 /manual/debugging#debugging
 /manual/debugging#if-a-breakpoint-is-not-hit

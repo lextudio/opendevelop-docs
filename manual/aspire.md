@@ -5,7 +5,7 @@ apps and runs them from OpenDevelop, with your own `aspire` command-line tool.
 
 This is not released yet. The AddIn is in the
 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) repository and is not listed in the AddIn Manager.
-It needs OpenDevelop 6.0.0 RC4 or newer.
+It needs OpenDevelop 6.0.0 RC4 or newer. [F5](#run-with-f5) needs 6.0.0 RC5.
 
 ## What you need
 
@@ -27,6 +27,24 @@ makes the AppHost the startup project. The first time also downloads the templat
 select the projects that Aspire starts. A new AppHost project is added to the solution and becomes the startup project.
 If the solution has an AppHost already, the projects are added to it. Your service projects are not changed. To connect
 one service to another, use `WithReference` in the AppHost's source yourself.
+
+## Run with F5
+
+From 6.0.0 RC5. I have not tried this section yet.
+
+With the AppHost as the startup project, **F5** starts the AppHost and its .NET services from the IDE, without the
+`aspire` command. Containers and other programs are still started by Aspire.
+
+- The debugger attaches to every service that has a breakpoint, or uses a library that has one, from the program's start.
+  It debugs the AppHost if the AppHost has a breakpoint. With no breakpoint, nothing is debugged and the Aspire window says
+  so.
+- To debug only one project, right-click it in the Aspire window and choose **Debug This Project on F5**.
+- When more than one program is debugged, see [Debug several programs](debugging.md#debug-several-programs).
+- **Ctrl+F5** runs everything without the debugger. **Shift+F5** stops the AppHost and every service.
+- A service that is outside the solution, or a single C# file, runs but is not debugged.
+- The browser does not open by itself. Use **Open the Aspire Dashboard** in the Aspire window.
+- The AppHost's output is in the Output pad, category **Aspire**. If you debug the AppHost, the Debug output also has it,
+  with the dashboard's login token. Remove the token before you share that output.
 
 ## The Aspire window
 
@@ -68,6 +86,6 @@ automation. The checks are in `tests/check-aspire.py`.
 - **File > New Aspire App**, run as a command and not clicked with the mouse.
 - **Follow Logs** and **Add an Integration** opened their Terminal tabs. I did not read the logs or add an integration.
 
-Not tried: the button for a new app, the menu of a single project, the dashboard and endpoint buttons, the result of
+Not tried: everything in [Run with F5](#run-with-f5), the button for a new app, the menu of a single project, the dashboard and endpoint buttons, the result of
 **Check Environment**, starting and stopping single resources, the options page, resources in containers, Windows and
 Linux.

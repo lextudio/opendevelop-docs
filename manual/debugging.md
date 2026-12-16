@@ -71,7 +71,20 @@ targets several platforms, it also decides which one runs.
 ## Debug something that already runs
 
 **Debug > Attach to Process** connects the debugger to a running .NET program. **Debug > Debug executable** starts a program
-that is not part of the solution.
+that is not part of the solution. From 6.0.0 RC5 you can also attach while you already debug a program.
+
+## Debug several programs
+
+From 6.0.0 RC5. I have not tried this section yet.
+
+The debugger can debug more than one program at a time, for example the services of an [Aspire](aspire.md) app, or a
+process that you attach to while you debug. When one program stops, the others keep running.
+
+The debugger pads, **Continue** and the step commands follow one program. To choose it, use the list of processes on the
+Debug toolbar, or double-click it in the **Processes** window. If another program stops while you look at a stopped one, the
+IDE shows it after you continue.
+
+**Stop** ends all of them.
 
 ## Step into a package
 
