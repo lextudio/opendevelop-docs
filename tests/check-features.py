@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Checks what the pages say a release can do, against a running OpenDevelop, with assertions.
 
-  tests/check-features.py [themes|minimap|language|overloads|visual_basic|html|project_files|multi_target|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies ...]
+  tests/check-features.py [themes|minimap|language|overloads|visual_basic|html|project_files|multi_target|first_open|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies ...]
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location. It runs through the
 IDE's automation, so it cannot see how a window looks or whether a button is wired to its action. The scopes check
@@ -304,6 +304,64 @@ def multi_target(ide):
     equal(ide.invoke("od.editor.error-tags")["tags"], [], "errors in the editor")
 
 
+CSHARP_FIRST = """using System;
+using System.Collections.Generic;
+class Program
+{
+    static void Main()
+    {
+        var names = new List<string> { "a" };
+        Console.WriteLine(names.Count);
+        int wrong = "text";
+    }
+}
+"""
+VB_FIRST = """Imports System
+Imports System.Collections.Generic
+Module Program
+    Sub Main()
+        Dim names As New List(Of String)
+        Console.WriteLine(names.Count)
+        Console.WriteLine(names.Missing)
+    End Sub
+End Module
+"""
+
+
+def only_the_real_error(ide, path, code):
+    """Every error mark in the first 20 seconds after a file opens is the deliberate one, and that one appears."""
+    assert ide.invoke("od.open-file", str(path))["opened"]
+    seen, end = set(), time.time() + 20
+    while time.time() < end:
+        seen |= {tag["toolTip"] for tag in ide.invoke("od.editor.error-tags")["tags"]}
+        time.sleep(0.3)
+    assert seen and all(code in tip for tip in seen), f"{path.name}: expected only {code}, saw {sorted(seen)}"
+
+
+def first_open(ide):
+    """No false errors right after opening: a C# and a Visual Basic project that were never restored, and loose files."""
+    folder = create(ide)
+    solution = next(folder.parent.glob("*.sln*"))
+    for language, project, file, source, code in (("C#", "Sample.csproj", "Program.cs", CSHARP_FIRST, "CS0029"),
+                                                  ("Visual Basic", "Sample.vbproj", "Program.vb", VB_FIRST, "BC30456")):
+        ide.invoke("od.close-solution")
+        for generated in ("bin", "obj"):
+            shutil.rmtree(folder / generated, ignore_errors=True)
+        if language == "Visual Basic":
+            (folder / "Sample.csproj").unlink()
+            (folder / "Program.cs").unlink()
+            (folder / project).write_text('<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType>'
+                                          '<TargetFramework>net10.0</TargetFramework></PropertyGroup></Project>')
+            solution.write_text(solution.read_text().replace("Sample.csproj", project))
+        (folder / file).write_text(source)
+        assert ide.invoke("od.open-solution", str(solution), timeout=120)["success"]
+        only_the_real_error(ide, folder / file, code)
+    ide.invoke("od.close-solution")
+    for name, source, code in (("Loose.cs", CSHARP_FIRST, "CS0029"), ("Loose.vb", VB_FIRST, "BC30456")):
+        (ide.work / name).write_text(source)
+        only_the_real_error(ide, ide.work / name, code)
+
+
 def projects(ide):
     folder, program = console(ide)
     # A solution created in the IDE is trusted: a restricted one cannot be built.
@@ -515,7 +573,7 @@ def assemblies(ide):
 
 
 CHECKS = {"themes": themes, "minimap": minimap, "language": language, "overloads": overloads, "visual_basic": visual_basic,
-          "html": html, "project_files": project_files, "multi_target": multi_target, "projects": projects, "errors": errors, "order": order,
+          "html": html, "project_files": project_files, "multi_target": multi_target, "first_open": first_open, "projects": projects, "errors": errors, "order": order,
           "scopes": scopes, "sdk": sdk, "tasks": tasks,
           "search": search, "layouts": layouts, "debugging": debugging, "assemblies": assemblies}
 
