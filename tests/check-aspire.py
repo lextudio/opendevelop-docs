@@ -157,12 +157,11 @@ def existing_solution(ide, screenshot):
 
 
 def new_app(ide, screenshot):
-    """New Aspire App creates the starter solution and makes the AppHost the startup project."""
+    """File > New Aspire App creates the starter solution and makes the AppHost the startup project."""
     menu(ide, "Tools", "ShowAspireCommand")
     wait_text(ide, "StatusText", lambda t: "Aspire CLI: " in t and "not found" not in t)
-    # The window's button, not File > New Aspire App: od.menu.invoke-path waits for the command on the user interface
-    # thread, and the IDE then stops answering while the new solution is opened.
-    click(ide, "NewAppButton")
+    # start-path does not wait for the command, as a click does not; od.menu.invoke-path would block the IDE here.
+    assert ide.invoke("od.menu.start-path", MENU + "File", "ICSharpCode.Aspire.NewAspireAppCommand")["started"]
     dialog(ide, "New Aspire App", "NameBox", (("FolderBox", str(ide.work)), ("NameBox", "Star")))
     ide.until(lambda: ide.invoke("od.solution.status").get("startupProject") == "Star.AppHost", 240)
     assert (ide.work / "Star" / "Star.AppHost" / "AppHost.cs").exists()

@@ -65,9 +65,9 @@ automation. The checks are in `tests/check-aspire.py`.
 
 - **Add Aspire Support** on a solution with two web projects, **Run**, attaching the debugger and stopping at a
   breakpoint, and **Stop**.
-- **New Aspire App** with the button in the Aspire window.
+- **File > New Aspire App**, run as a command and not clicked with the mouse.
 - **Follow Logs** and **Add an Integration** opened their Terminal tabs. I did not read the logs or add an integration.
 
-Not tried: the **File** menu item and the menu of a single project, the dashboard and endpoint buttons, the result of
+Not tried: the button for a new app, the menu of a single project, the dashboard and endpoint buttons, the result of
 **Check Environment**, starting and stopping single resources, the options page, resources in containers, Windows and
 Linux.
