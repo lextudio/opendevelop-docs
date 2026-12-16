@@ -45,6 +45,7 @@ keeps some keys for itself. Change any shortcut in **Tools > Options > General >
 | Go to a line, type or file | **Search > Go To** | Ctrl+G |
 | Go to the definition | **Search > Goto Definition** | Ctrl+Enter |
 | Find all uses | **Search > Find references** | F12 |
+| Go to the implementation | **Search > Go to Implementation** | Ctrl+F12 |
 | Find derived symbols | **Search > Find derived symbols** | F6 |
 | Find base symbols | **Search > Find base symbols** | Ctrl+F6 |
 | Go to the matching brace | **Search > Goto Matching Brace** | Ctrl+B |

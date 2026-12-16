@@ -12,6 +12,26 @@ Keep typing to narrow it, use the arrow keys to move, and press Tab or Enter to 
 
 **Tools > Options > Text Editor > Code Completion** decides when the list opens and which keys insert an entry.
 
+## Hints while you read
+
+From 6.0.0 RC4 the editor shows more of what the language knows. This works in C# and in any language whose language server
+offers it.
+
+![C# code with inlay hints, a highlighted symbol and fold markers in the gutter](images/editor-language.png)
+
+- **Inlay hints** are small gray texts in the line. They name the parameter that a value goes to (`scale:`, `label:`) and the
+  type that `var` stands for (`: double`). They are in the picture above.
+- **Highlighted occurrences**: put the caret on a symbol and its other uses in the file get a background.
+- **Parameter help** opens when you type a comma in a call, and the parameter you are on is bold. The release notes say that
+  it opens on `(` and with Ctrl+Shift+Space too, and that it lists the overloads of a method.
+
+  ![Parameter help for Square.Area, with the second parameter in bold](images/parameter-help.png)
+
+- **Folding** follows the structure of the code, see [Folding](#folding).
+
+Inlay hints can be turned off in **Tools > Options > Text Editor > Markers and Rulers**, with **Show inline parameter and type
+hints**. **Highlight symbols** on the same page turns the occurrences off.
+
 ## Light bulb
 
 When OpenDevelop can fix or improve the code at the caret, it shows a light bulb. Click it to see the suggestions. They come
@@ -23,11 +43,19 @@ from Roslyn and from the analyzers of your project.
 |---|---|---|
 | A line, a type or a file | **Search > Go To** | Ctrl+G |
 | The definition of a symbol | **Search > Goto Definition** | Ctrl+Enter, or Ctrl+click |
+| The implementation of an interface member | **Search > Go to Implementation** | Ctrl+F12 |
+| The type of a variable or member | **Search > Go to Type Definition** | |
 | All uses of a symbol | **Search > Find References** | F12 |
+| The places that call a method | **Search > Find Callers** | |
+| The methods that a method calls | **Search > Find Called Functions** | |
 | Derived types and overrides | **Search > Find derived symbols** | F6 |
 | Base types and members | **Search > Find base symbols** | Ctrl+F6 |
 | The matching brace | **Search > Goto Matching Brace** | Ctrl+B |
 | The next tab | **Window > Next Window** | Ctrl+Tab |
+
+**Search > Go To** (Ctrl+G) also lists the symbols of the solution, such as types and methods, a moment after you type. The
+callers and the called methods are shown in the **Search Results** pad. Go to Implementation and Go to Type Definition jump
+to the place. What they do when there are several places was not tried.
 
 A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and
 the previous one. The **Bookmarks** pad lists them all.
@@ -73,9 +101,22 @@ change the templates and add your own in **Tools > Options > Coding > Code Templ
 
 **Tools > Options > Text Editor** has the pages for the editor:
 
-- **General**: line numbers, the minimap, word wrap, folding, and the reference counts above types and members. From
-  6.0.0 RC3 the minimap is shown by default, between the text and the vertical scroll bar.
-- **Markers and Rulers**: spaces, tabs, the current line and a column ruler.
+- **General**: line numbers, the minimap, word wrap, folding, and the reference counts above types and members. The minimap
+  shows the whole file at the right edge, between the text and the vertical scroll bar. It was on by default in 6.0.0 RC3 and
+  is off by default from RC4.
+- **Markers and Rulers**: spaces, tabs, the current line, a column ruler, highlighted symbols and inlay hints.
 - **Behavior**: tabs, indentation and the mouse wheel.
 
 For fonts and colors, see [Fonts, colors and themes](appearance.md).
+
+## What was tried
+
+In 6.0.0 RC4 on macOS with Apple silicon, through the IDE's automation, in a C# console project: the three inlay hints in the
+picture above, the highlighted uses of `area`, the folding of the classes and of `Main`, the parameter help after typing a
+comma (it showed `double Square.Area(int scale, string label)` with `string label` as the active parameter), the symbol
+`Square` in **Go To**, **Go to Implementation** from `IShape.Area` to `Square.Area`, **Go to Type Definition** from a variable
+to its class, and **Find Callers** (one place found). The minimap was off at the start and showed after I turned it on.
+
+Not tried: Ctrl+Shift+Space and typing `(`, several overloads, turning the hints and the highlights off, **Find Called
+Functions**, Visual Basic, other language servers, Windows and Linux. The light bulb is larger and has no frame in RC4; I did not
+compare it with RC3.

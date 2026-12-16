@@ -286,7 +286,48 @@ def new_project():
         ide.window_screenshot(MANUAL / "new-project.png", "NewProjectWindow")
 
 
-PAGES = {"new-project": new_project, "designer": designer, "addins": addins, "git": git, "unit-tests": unit_tests, "manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
+LANGUAGE = """using System;
+
+interface IShape { double Area(int scale, string label); }
+
+class Square : IShape
+{
+    public double Area(int scale, string label) => scale * 2.0;
+}
+
+class Program
+{
+    static void Main()
+    {
+        var s = new Square();
+        var area = s.Area(3, "x");
+        Console.WriteLine(area);
+        area = area + 1;
+    }
+}
+"""
+
+
+def language():
+    """The editor features of 6.0.0 RC4: inlay hints, highlighted occurrences, folding and parameter help."""
+    with driver.Ide() as ide:
+        file = create(ide, "Console App", "Shapes") / "Program.cs"
+        ide.until(file.exists)
+        file.write_text(LANGUAGE)
+        ide.invoke("od.open-file", str(file))
+        hide_pads(ide)  # the call for the parameter help is typed below, so the first picture has no unfinished line
+        ide.until(lambda: ide.invoke("od.editor.language-server")["hints"], 90)
+        ide.invoke("od.editor.type-text", "", LANGUAGE.index("var area") + 4)
+        ide.until(lambda: ide.invoke("od.editor.language-server")["highlights"])
+        time.sleep(3)
+        ide.screenshot(MANUAL / "editor-language.png")
+        ide.invoke("od.editor.type-text", "\n        s.Area(3, ", LANGUAGE.index("area + 1;") + len("area + 1;"))
+        ide.until(lambda: ide.invoke("od.editor.language-server")["signatures"])
+        time.sleep(3)
+        ide.window_screenshot(MANUAL / "parameter-help.png", "SharpDevelopInsightWindow")
+
+
+PAGES = {"language": language, "new-project": new_project, "designer": designer, "addins": addins, "git": git, "unit-tests": unit_tests, "manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
          "migrating-winforms": migrating_winforms}
 
 if __name__ == "__main__":

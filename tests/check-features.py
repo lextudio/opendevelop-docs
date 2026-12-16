@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Checks what the pages say a release can do, against a running OpenDevelop, with assertions.
 
-  tests/check-features.py [themes|minimap|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies ...]
+  tests/check-features.py [themes|minimap|language|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies ...]
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location. It runs through the
 IDE's automation, so it cannot see how a window looks or whether a button is wired to its action. The scopes check
@@ -89,9 +89,70 @@ def themes(ide):
 def minimap(ide):
     console(ide)
     state = ide.invoke("od.editor.minimap")
-    assert state["option"] and state["visible"], "the minimap is not shown by default"
+    # Off by default from 6.0.0 RC4 (RC3 showed it); the option turns it on.
+    assert not state["option"], "the minimap is shown by default"
+    state = ide.until(lambda: (lambda s: s if s["visible"] else None)(ide.invoke("od.editor.minimap", True)), 30)
+    assert state["option"], state
     text, map_, bar = (state[key] for key in ("textBounds", "minimapBounds", "verticalScrollBarBounds"))
     assert text["right"] <= map_["left"] and map_["right"] <= bar["left"], f"order is not text, minimap, scroll bar: {state}"
+
+
+LANGUAGE = """using System;
+interface IShape { double Area(int scale, string label); }
+class Square : IShape
+{
+    public double Area(int scale, string label) => scale * 2.0;
+}
+class Program
+{
+    static void Main()
+    {
+        var s = new Square();
+        var area = s.Area(3, "x");
+        Console.WriteLine(area);
+        area = area + 1;
+        s.Area(
+    }
+}
+"""
+
+
+def language(ide):
+    """The editor features of 6.0.0 RC4 in C#: inlay hints, highlighted occurrences, folding, parameter help, Go To symbols."""
+    folder, program = console(ide, LANGUAGE)
+    state = lambda: ide.invoke("od.editor.language-server")
+    first = lambda text: LANGUAGE.index(text)
+    hints = ide.until(lambda: state()["hints"], 90)
+    for hint in (": double", "scale:", "label:"):
+        assert hint in hints, f"inlay hint {hint!r} missing from {hints}"
+    # The two classes with a body and Main fold, from the lines of their opening.
+    equal(sorted(f["start"] for f in state()["foldings"]), [3, 7, 9], "foldings")
+    ide.invoke("od.editor.type-text", "", first("var area") + 4)
+    highlights = ide.until(lambda: state()["highlights"], 30)
+    assert highlights >= 3, f"occurrences of 'area': {highlights}"
+    call = first("s.Area(\n") + len("s.Area(")
+    ide.invoke("od.editor.type-text", "", call)
+    ide.invoke("od.editor.type-text", "3, ", call)
+    help_ = ide.until(lambda: state()["signatures"] and state(), 30)
+    equal(help_["signatures"], ["double Square.Area(int scale, string label)"], "parameter help")
+    equal(help_["activeParameter"], "string label", "the bold parameter")
+    # The Search menu commands, run through their classes: the editor's caret decides what they ask about.
+    commands = "ICSharpCode.SharpDevelop.Editor.Commands."
+    caret = lambda: (lambda view: (view["caretLine"], view["caretColumn"]))(ide.invoke("od.active-view"))
+    ide.invoke("od.editor.type-text", "", first("Area(int") + 1)
+    ide.invoke("od.menu.invoke", commands + "GoToImplementationCommand")
+    ide.until(lambda: caret()[0] == 5, 30)  # IShape.Area to Square.Area
+    ide.invoke("od.editor.type-text", "", first("var s = new") + 5)
+    ide.invoke("od.menu.invoke", commands + "GoToTypeDefinitionCommand")
+    ide.until(lambda: caret()[0] == 3, 30)  # the variable s to class Square
+    ide.invoke("od.editor.type-text", "", first("public double Area") + len("public double ") + 1)
+    ide.invoke("od.menu.invoke", commands + "FindCallersCommand")
+    callers = ide.until(lambda: (lambda r: r if r.get("found") and r["count"] else None)(ide.invoke("od.search.last-results")), 30)
+    assert "Find Callers" in callers["text"] and callers["matches"][0]["line"] == 12, callers
+    # The server's symbols join the dialog a moment after it opens.
+    entries = ide.until(lambda: ide.invoke("od.goto-dialog", "Squar")["entries"], 30)
+    ide.invoke("od.goto-dialog", "", True)
+    assert any(entry.startswith("Square") for entry in entries), entries
 
 
 def projects(ide):
@@ -304,7 +365,7 @@ def assemblies(ide):
     ide.until(lambda: "Findable" in json.dumps(ide.invoke("od.ilspy.search", "Findable", timeout=120)), 90)
 
 
-CHECKS = {"themes": themes, "minimap": minimap, "projects": projects, "errors": errors, "order": order,
+CHECKS = {"themes": themes, "minimap": minimap, "language": language, "projects": projects, "errors": errors, "order": order,
           "scopes": scopes, "sdk": sdk, "tasks": tasks,
           "search": search, "layouts": layouts, "debugging": debugging, "assemblies": assemblies}
 

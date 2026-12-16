@@ -602,9 +602,11 @@
 /manual/editor#find-and-replace
 /manual/editor#folding
 /manual/editor#formatting
+/manual/editor#hints-while-you-read
 /manual/editor#light-bulb
 /manual/editor#moving-around
 /manual/editor#rename
+/manual/editor#what-was-tried
 /manual/extra-addins
 /manual/extra-addins#addin-scout
 /manual/extra-addins#addins-that-did-not-work

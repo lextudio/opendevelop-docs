@@ -1,8 +1,8 @@
 # Dockerfile highlighting and completion
 
 This is not released yet. It is part of the Container Manager AddIn in the
-[opendevelop-addins](https://github.com/lextudio/opendevelop-addins) repository, and it needs an OpenDevelop that is newer
-than 6.0.0 RC3. Neither part is published at the time of writing.
+[opendevelop-addins](https://github.com/lextudio/opendevelop-addins) repository, and it needs OpenDevelop 6.0.0 RC4 or newer.
+The AddIn is not published at the time of writing.
 
 OpenDevelop colors Dockerfiles with the AddIn alone. Completion, hover, problems, formatting and the outline need a language
 server, which OpenDevelop does not install. You do not need Docker.
