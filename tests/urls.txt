@@ -687,6 +687,7 @@
 /manual/problems#which-comments-are-found
 /manual/projects
 /manual/projects#add-to-a-project
+/manual/projects#dockerfile-and-containerfile
 /manual/projects#edit-the-project-file
 /manual/projects#find-the-files-on-disk
 /manual/projects#open-a-solution

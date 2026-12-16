@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Checks what the pages say a release can do, against a running OpenDevelop, with assertions.
 
-  tests/check-features.py [themes|minimap|language|overloads|visual_basic|html|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies ...]
+  tests/check-features.py [themes|minimap|language|overloads|visual_basic|html|project_files|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies ...]
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location. It runs through the
 IDE's automation, so it cannot see how a window looks or whether a button is wired to its action. The scopes check
 brings the IDE window to the front, so do not type while it runs.
 """
-import json, os, shutil, sys, time
+import json, os, pathlib, shutil, sys, time
 
 import ide as driver
 
@@ -258,6 +258,23 @@ def html(ide):
     assert ide.until(lambda: ide.invoke("od.editor.completion-status")["open"], 30), "no completion list after <"
 
 
+def project_files(ide):
+    """Dockerfile and Containerfile are files of a project (RC4); other files without an extension are not."""
+    folder, _ = console(ide)
+    solution = next(folder.parent.glob("*.sln*"))
+    for name in ("Dockerfile", "Containerfile", "README", "Makefile"):
+        (folder / name).write_text("FROM alpine\n")
+    names = lambda: [pathlib.Path(f).name for f in ide.invoke("od.solution-tree")["projects"][0]["files"]]
+    # Once as the loaded project lists them, and once after the solution is opened again.
+    for step in ("loaded", "reopened"):
+        files = ide.until(names, 60)
+        assert {"Dockerfile", "Containerfile"} <= set(files), (step, files)
+        assert not {"README", "Makefile"} & set(files), (step, files)
+        if step == "loaded":
+            ide.invoke("od.close-solution")
+            assert ide.invoke("od.open-solution", str(solution), timeout=120)["success"]
+
+
 def projects(ide):
     folder, program = console(ide)
     # A solution created in the IDE is trusted: a restricted one cannot be built.
@@ -469,7 +486,7 @@ def assemblies(ide):
 
 
 CHECKS = {"themes": themes, "minimap": minimap, "language": language, "overloads": overloads, "visual_basic": visual_basic,
-          "html": html, "projects": projects, "errors": errors, "order": order,
+          "html": html, "project_files": project_files, "projects": projects, "errors": errors, "order": order,
           "scopes": scopes, "sdk": sdk, "tasks": tasks,
           "search": search, "layouts": layouts, "debugging": debugging, "assemblies": assemblies}
 
