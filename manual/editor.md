@@ -128,7 +128,10 @@ In a C# console project:
 In a Visual Basic console project: completion after `name.` listed 122 entries, including `Chars`; the hover on `name` said
 `(local variable) name As String`; the light bulb offered 7 actions on a line, such as **Extract method**; and the build error
 `'Len' is not a member of 'String'` was also marked in the editor. The editor marked a second error, that `Console` is not
-declared, which the build did not report. I do not know why. No inlay hints or highlighted uses appeared in Visual Basic.
+declared, which the build did not report. I saw it in RC4. The OpenDevelop developers call it a false positive: the imports,
+the root namespace, the `Option` settings, the language version and the conditional constants of the project did not reach the
+live analysis. Their fix exists only in their source and is in no build that you can get yet. They tested it on macOS with
+Apple silicon only, and I did not try it. No inlay hints or highlighted uses appeared in Visual Basic.
 
 With the HTML language server (`vscode-langservers-extracted`, see [HTML IntelliSense](html-intellisense.md)): the links
 `other.html` and `x.png` were found, folding worked, both tags of an element were highlighted, the hover on `div` described the
