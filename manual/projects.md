@@ -40,11 +40,14 @@ project.
 ## Dockerfile and Containerfile
 
 From 6.0.0 RC4 a file named `Dockerfile` or `Containerfile` is one of the files of a project. Other files without an
-extension, such as `README` and `Makefile`, are not. I wrote the four files into the folder of a project that was already
-loaded, on macOS, and read the list of project files through the IDE's automation. `Dockerfile` and `Containerfile` were in
-the list at once, and again after I closed and opened the solution. `README` and `Makefile` were never in it. I did not look
-at the **Projects** pad itself, so I do not know whether it shows a new file at once or only after **Refresh** in its context
-menu. I did not try that menu item.
+extension, such as `README` and `Makefile`, are not.
+
+The **Projects** pad does not watch the folder of a project. A file that you create there outside the IDE shows after you
+right-click the project and choose **Refresh**.
+
+I wrote the four files into the folder of a project that was already loaded, on macOS with Apple silicon, through the IDE's
+automation. The pad did not show `Dockerfile` until I chose **Refresh**, and then it showed `Dockerfile` and `Containerfile`.
+The list of the project's files had both, also after I closed and opened the solution, and never had `README` or `Makefile`.
 
 ## Shared projects
 

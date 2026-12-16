@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Checks what the pages say a release can do, against a running OpenDevelop, with assertions.
 
-  tests/check-features.py [themes|minimap|language|overloads|visual_basic|html|project_files|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies ...]
+  tests/check-features.py [themes|minimap|language|overloads|visual_basic|html|project_files|multi_target|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies ...]
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location. It runs through the
 IDE's automation, so it cannot see how a window looks or whether a button is wired to its action. The scopes check
 brings the IDE window to the front, so do not type while it runs.
 """
-import json, os, pathlib, shutil, sys, time
+import json, os, pathlib, re, shutil, sys, time
 
 import ide as driver
 
@@ -221,6 +221,10 @@ def visual_basic(ide):
     assert actions["count"] > 0, actions
     tags = ide.until(lambda: ide.invoke("od.editor.error-tags")["tags"], 60)
     assert any("BC30456" in tag["toolTip"] for tag in tags), tags
+    # The first RC4 build also marked Console as not declared (BC30451), which the build never reported.
+    time.sleep(10)
+    tags = ide.invoke("od.editor.error-tags")["tags"]
+    assert not any("BC30451" in tag["toolTip"] for tag in tags), tags
 
 
 HTML = """<!DOCTYPE html>
@@ -262,8 +266,16 @@ def project_files(ide):
     """Dockerfile and Containerfile are files of a project (RC4); other files without an extension are not."""
     folder, _ = console(ide)
     solution = next(folder.parent.glob("*.sln*"))
+    ide.invoke("od.show-pad", "Projects")
+    in_pad = lambda name: ide.invoke("od.project-browser.node", "File", name)["found"]
+    ide.until(lambda: in_pad("Program"), 60)
     for name in ("Dockerfile", "Containerfile", "README", "Makefile"):
         (folder / name).write_text("FROM alpine\n")
+    # The pad does not watch the folder: Refresh in the menu of the project shows the new file.
+    time.sleep(5)
+    assert not in_pad("Dockerfile"), "the pad showed the new file without Refresh"
+    assert ide.invoke("od.project-browser.invoke-context-menu", "Project", "Refresh")["started"]
+    ide.until(lambda: in_pad("Dockerfile") and in_pad("Containerfile"), 60)
     names = lambda: [pathlib.Path(f).name for f in ide.invoke("od.solution-tree")["projects"][0]["files"]]
     # Once as the loaded project lists them, and once after the solution is opened again.
     for step in ("loaded", "reopened"):
@@ -273,6 +285,23 @@ def project_files(ide):
         if step == "loaded":
             ide.invoke("od.close-solution")
             assert ide.invoke("od.open-solution", str(solution), timeout=120)["success"]
+
+
+def multi_target(ide):
+    """A project with several target frameworks has no errors in the editor that the build does not have."""
+    folder, program = console(ide)
+    project = folder / "Sample.csproj"
+    text, count = re.subn(r"<TargetFramework>[^<]*</TargetFramework>", "<TargetFrameworks>net10.0;net11.0</TargetFrameworks>", project.read_text())
+    assert count == 1, project.read_text()
+    solution = next(folder.parent.glob("*.sln*"))
+    ide.invoke("od.close-solution")
+    project.write_text(text)
+    assert ide.invoke("od.open-solution", str(solution), timeout=120)["success"]
+    equal(ide.until(lambda: build(ide), 180)["result"], "Success", "the build of both frameworks")
+    assert ide.invoke("od.open-file", str(program))["opened"]
+    ide.until(lambda: ide.invoke("od.editor.language-server")["foldings"], 90)
+    time.sleep(10)
+    equal(ide.invoke("od.editor.error-tags")["tags"], [], "errors in the editor")
 
 
 def projects(ide):
@@ -486,7 +515,7 @@ def assemblies(ide):
 
 
 CHECKS = {"themes": themes, "minimap": minimap, "language": language, "overloads": overloads, "visual_basic": visual_basic,
-          "html": html, "project_files": project_files, "projects": projects, "errors": errors, "order": order,
+          "html": html, "project_files": project_files, "multi_target": multi_target, "projects": projects, "errors": errors, "order": order,
           "scopes": scopes, "sdk": sdk, "tasks": tasks,
           "search": search, "layouts": layouts, "debugging": debugging, "assemblies": assemblies}
 

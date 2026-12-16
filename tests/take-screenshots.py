@@ -319,6 +319,9 @@ def language():
         ide.until(lambda: ide.invoke("od.editor.language-server")["hints"], 90)
         ide.invoke("od.editor.type-text", "", LANGUAGE.index("var area") + 4)
         ide.until(lambda: ide.invoke("od.editor.language-server")["highlights"])
+        # Right after a file opens, the editor can mark errors for a few seconds that go away by themselves.
+        time.sleep(8)
+        ide.until(lambda: ide.invoke("od.editor.error-tags")["count"] == 0, 60)
         time.sleep(3)
         ide.screenshot(MANUAL / "editor-language.png")
         ide.invoke("od.editor.type-text", "\n        s.Area(3, ", LANGUAGE.index("area + 1;") + len("area + 1;"))
