@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Checks what the pages say a release can do, against a running OpenDevelop, with assertions.
 
-  tests/check-features.py [themes|minimap|language|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies ...]
+  tests/check-features.py [themes|minimap|language|overloads|visual_basic|html|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies ...]
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location. It runs through the
 IDE's automation, so it cannot see how a window looks or whether a button is wired to its action. The scopes check
 brings the IDE window to the front, so do not type while it runs.
 """
-import json, os, sys, time
+import json, os, shutil, sys, time
 
 import ide as driver
 
@@ -153,6 +153,109 @@ def language(ide):
     entries = ide.until(lambda: ide.invoke("od.goto-dialog", "Squar")["entries"], 30)
     ide.invoke("od.goto-dialog", "", True)
     assert any(entry.startswith("Square") for entry in entries), entries
+
+
+OVERLOADS = """using System;
+class Calc
+{
+    public int Add(int a, int b) => a + b;
+    public double Add(double a, double b, double c) => a + b + c;
+}
+class Program
+{
+    static void Main()
+    {
+        var c = new Calc();
+        var r = c.Add(1, 2);
+        Console.WriteLine(r);
+    }
+}
+"""
+
+
+def overloads(ide):
+    """Typing ( opens parameter help with every overload, and Find Called Functions lists what a method calls."""
+    folder, program = console(ide, OVERLOADS)
+    ide.until(lambda: ide.invoke("od.editor.language-server")["hints"], 90)
+    ide.invoke("od.editor.type-text", "c.Add(", OVERLOADS.index("Console.WriteLine"))
+    signatures = ide.until(lambda: ide.invoke("od.editor.language-server")["signatures"], 30)
+    equal(signatures, ["int Calc.Add(int a, int b)", "double Calc.Add(double a, double b, double c)"], "the overloads")
+    ide.invoke("od.editor.type-text", "", OVERLOADS.index("static void Main") + len("static void ") + 1)
+    ide.invoke("od.menu.invoke", "ICSharpCode.SharpDevelop.Editor.Commands.FindCalleesCommand")
+    called = ide.until(lambda: (lambda r: r if r.get("found") and r["count"] else None)(ide.invoke("od.search.last-results")), 30)
+    assert "Find Called Functions" in called["text"] and "Program.Main" in called["text"], called
+
+
+VISUAL_BASIC = """Module Program
+    Sub Main()
+        Dim name As String = "hello"
+        Console.WriteLine(name.Len)
+        Dim x As Integer = "text"
+    End Sub
+End Module
+"""
+
+
+def visual_basic(ide):
+    """Completion, hover, quick fixes and problems in a Visual Basic project (RC4 added the first three)."""
+    folder = create(ide)
+    solution = next(folder.parent.glob("*.sln*"))
+    # A solution that was created in the IDE is trusted, so the same folder is turned into a Visual Basic project.
+    ide.invoke("od.close-solution")
+    (folder / "Sample.csproj").unlink()
+    (folder / "Program.cs").unlink()
+    (folder / "Sample.vbproj").write_text('<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType>'
+                                          '<TargetFramework>net10.0</TargetFramework><RootNamespace>Sample</RootNamespace></PropertyGroup></Project>')
+    (folder / "Program.vb").write_text(VISUAL_BASIC)
+    solution.write_text(solution.read_text().replace("Sample.csproj", "Sample.vbproj"))
+    assert ide.invoke("od.open-solution", str(solution), timeout=120)["success"]
+    result = ide.until(lambda: build(ide), 120)
+    assert any(d["errorCode"] == "BC30456" for d in result["diagnostics"]), result["diagnostics"]
+    path = str(folder / "Program.vb")
+    assert ide.invoke("od.open-file", path)["opened"]
+    column = VISUAL_BASIC.splitlines()[3].index("name.Len") + len("name.Len") + 1
+    completions = ide.until(lambda: ide.invoke("od.completions", path, 4, column).get("items"), 90)
+    assert "Chars" in [item["displayText"] for item in completions], completions[:5]
+    equal(ide.until(lambda: ide.invoke("od.quick-info", path, 3, 13).get("text")), "(local variable) name As String", "the hover text")
+    actions = ide.invoke("od.code-actions", path, 5, 9, 5, 30)
+    assert actions["count"] > 0, actions
+    tags = ide.until(lambda: ide.invoke("od.editor.error-tags")["tags"], 60)
+    assert any("BC30456" in tag["toolTip"] for tag in tags), tags
+
+
+HTML = """<!DOCTYPE html>
+<html>
+<head><title>t</title></head>
+<body>
+<div id="a"><p>Hello</p>
+<a href="other.html">link</a>
+<img src="x.png">
+</div>
+</body>
+</html>
+"""
+HTML_SERVER = os.environ.get("OD_HTML_LSP_BIN") or shutil.which("vscode-html-language-server")
+
+
+def html(ide):
+    """What the HTML language server (npm: vscode-langservers-extracted) gives in the editor. Skipped without the server."""
+    if not HTML_SERVER:
+        print("skip  html: vscode-html-language-server was not found")
+        return
+    folder, _ = console(ide)
+    page = folder / "index.html"
+    page.write_text(HTML)
+    assert ide.invoke("od.open-file", str(page))["opened"]
+    state = ide.until(lambda: (lambda s: s if s["links"] else None)(ide.invoke("od.editor.language-server")), 90)
+    equal(state["links"], ["other.html", "x.png"], "the document links")
+    assert len(state["foldings"]) >= 3, state["foldings"]
+    ide.invoke("od.editor.type-text", "", HTML.index("<div") + 2)
+    assert ide.until(lambda: ide.invoke("od.editor.language-server")["highlights"] == 2, 30), "the two tags of div are not both marked"
+    assert "div element" in ide.until(lambda: ide.invoke("od.quick-info", str(page), 5, 3).get("text"), 30), "hover"
+    edits = ide.invoke("od.format", str(page))["edits"]
+    assert "\t<title>t</title>" in edits[0]["newText"], edits
+    ide.invoke("od.editor.type-text", "<", HTML.index("<a href"))
+    assert ide.until(lambda: ide.invoke("od.editor.completion-status")["open"], 30), "no completion list after <"
 
 
 def projects(ide):
@@ -365,7 +468,8 @@ def assemblies(ide):
     ide.until(lambda: "Findable" in json.dumps(ide.invoke("od.ilspy.search", "Findable", timeout=120)), 90)
 
 
-CHECKS = {"themes": themes, "minimap": minimap, "language": language, "projects": projects, "errors": errors, "order": order,
+CHECKS = {"themes": themes, "minimap": minimap, "language": language, "overloads": overloads, "visual_basic": visual_basic,
+          "html": html, "projects": projects, "errors": errors, "order": order,
           "scopes": scopes, "sdk": sdk, "tasks": tasks,
           "search": search, "layouts": layouts, "debugging": debugging, "assemblies": assemblies}
 

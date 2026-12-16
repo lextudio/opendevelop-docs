@@ -111,12 +111,30 @@ For fonts and colors, see [Fonts, colors and themes](appearance.md).
 
 ## What was tried
 
-In 6.0.0 RC4 on macOS with Apple silicon, through the IDE's automation, in a C# console project: the three inlay hints in the
-picture above, the highlighted uses of `area`, the folding of the classes and of `Main`, the parameter help after typing a
-comma (it showed `double Square.Area(int scale, string label)` with `string label` as the active parameter), the symbol
-`Square` in **Go To**, **Go to Implementation** from `IShape.Area` to `Square.Area`, **Go to Type Definition** from a variable
-to its class, and **Find Callers** (one place found). The minimap was off at the start and showed after I turned it on.
+In 6.0.0 RC4 on macOS with Apple silicon, through the IDE's automation. The checks are in `tests/check-features.py`.
 
-Not tried: Ctrl+Shift+Space and typing `(`, several overloads, turning the hints and the highlights off, **Find Called
-Functions**, Visual Basic, other language servers, Windows and Linux. The light bulb is larger and has no frame in RC4; I did not
-compare it with RC3.
+In a C# console project:
+
+- the three inlay hints in the picture above, the highlighted uses of `area`, and the folding of the two classes and of `Main`;
+- parameter help after typing a comma (`double Square.Area(int scale, string label)`, with `string label` as the active
+  parameter), and after typing `(` in a call of a method with two overloads, which listed both;
+- the symbol `Square` in **Go To**;
+- **Go to Implementation** from `IShape.Area` to `Square.Area`, **Go to Type Definition** from a variable to its class, and
+  **Find Callers** (one place found);
+- **Find Called Functions** on `Main`: two places found, `Calc.Add` and the constructor of `Calc`; `Console.WriteLine` was not
+  listed;
+- the minimap was off at the start and showed after I turned it on.
+
+In a Visual Basic console project: completion after `name.` listed 122 entries, including `Chars`; the hover on `name` said
+`(local variable) name As String`; the light bulb offered 7 actions on a line, such as **Extract method**; and the build error
+`'Len' is not a member of 'String'` was also marked in the editor. The editor marked a second error, that `Console` is not
+declared, which the build did not report. I do not know why. No inlay hints or highlighted uses appeared in Visual Basic.
+
+With the HTML language server (`vscode-langservers-extracted`, see [HTML IntelliSense](html-intellisense.md)): the links
+`other.html` and `x.png` were found, folding worked, both tags of an element were highlighted, the hover on `div` described the
+element, **Format Document** indented with tabs, and the completion list opened after typing `<`. The server offered no quick
+fixes: the IDE answered that it does not handle code actions.
+
+Not tried: Ctrl+Shift+Space, turning the inlay hints and the highlights off, other language servers, Windows and Linux. The
+automation has no way to press that shortcut or to change those options, and I did not click through the windows by hand. The
+light bulb is larger and has no frame in RC4; I did not compare it with RC3.
