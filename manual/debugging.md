@@ -1,3 +1,7 @@
+---
+description: Debug a .NET program in OpenDevelop. Breakpoints, stepping, variables, watches, attaching to a process and launch profiles, with the shortcuts.
+---
+
 # Debugging
 
 This page uses a small program. To follow along, create a console app as in [Your first project](first-project.md), and

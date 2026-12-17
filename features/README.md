@@ -1,0 +1,38 @@
+---
+title: 'OpenDevelop features: a free IDE for C# and .NET'
+description: What the free and open-source OpenDevelop IDE does for C# and .NET developers on Windows, macOS and Linux, and what comes as a separate add-in.
+---
+
+# Features
+
+OpenDevelop is a free, open-source IDE for C# and .NET. It runs on Windows, macOS and Linux. These pages describe version 6.0,
+which is available as a release candidate.
+
+| Feature | What you can do |
+|---|---|
+| [WPF designer](wpf-designer.md) | Design a WPF window by hand, next to its XAML |
+| [Windows Forms designer](windows-forms-designer.md) | Design a form, next to its code |
+| [Debugging](debugging.md) | Find out what a program does, or several at once |
+| [Android and iOS apps](mobile.md) | Build and debug an app in an emulator or simulator |
+| [Coming from SharpDevelop](sharpdevelop.md) | See what stayed and what changed |
+
+## Also in the box
+
+- **Editing:** completion, navigation, quick fixes and refactorings. C# and Visual Basic use Roslyn. See
+  [the editor](../manual/editor.md).
+- **Projects:** SDK-style projects, `.slnx` solutions and [NuGet packages](../manual/packages.md).
+- **Web:** [ASP.NET Core and Blazor projects](../manual/web-projects.md).
+- **Tests:** find, run and debug [unit tests](../manual/unit-testing.md).
+- **Tools:** [Git](../manual/git.md), a [terminal](../manual/terminal.md) and an [assembly browser](../manual/assemblies.md)
+  that decompiles.
+- **Languages:** menus and windows in [English and 20 more languages](../manual/installation.md#language-of-the-ide).
+
+## As separate add-ins
+
+A profiler, code coverage, class diagrams, an HTTP client and more are [extra AddIns](../manual/extra-addins.md). They are
+less stable than the parts in the box; that page says what works.
+
+## What it is not
+
+OpenDevelop is under active development, and it does not replace Visual Studio or Rider for every project. The manual says
+what was tried and what was not. Next: [install OpenDevelop](../manual/installation.md).

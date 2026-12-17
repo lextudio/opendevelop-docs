@@ -1,11 +1,14 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { dirname, posix, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { defineConfig, type DefaultTheme } from 'vitepress'
+import { defineConfig, type DefaultTheme, type HeadConfig } from 'vitepress'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const repository = 'https://github.com/lextudio/opendevelop-docs'
 const site = 'https://opendevelop.net'
+
+// The pages about what the IDE can do, in the order of the sidebar.
+const features = ['wpf-designer', 'windows-forms-designer', 'debugging', 'mobile', 'sharpdevelop']
 
 // Pages that GitHub shows but the site does not. README.md is the entry page on GitHub; index.md is the one of the site.
 const excluded = ['README.md', 'CONTRIBUTING.md']
@@ -46,27 +49,187 @@ function siteLink(href: string, page: string): string {
   return `${repository}/${statSync(file).isDirectory() ? 'tree' : 'blob'}/master/${target}${suffix}`
 }
 
+/** The text of a Markdown line without its markup. */
+function plain(text: string): string {
+  return text.replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*`]/g, '').replace(/\s+/g, ' ').trim()
+}
+
+/** The first paragraph of a page, for search results and link previews. A page can set its own `description` instead. */
+function summary(file: string): string | undefined {
+  const body = readFileSync(file, 'utf8').replace(/^---\n[\s\S]*?\n---\n/, '').replace(/^```[\s\S]*?^```/gm, '')
+  const paragraph = body.split(/\n\s*\n/).map(block => block.trim()).find(block => /^[\p{L}[`*]/u.test(block) && !/^\* /.test(block))
+  if (!paragraph) return undefined
+  const text = plain(paragraph)
+  return text.length <= 160 ? text : `${text.slice(0, 157).replace(/\s+\S*$/, '')}...`
+}
+
+/** The texts of the search box in another language. */
+function searchTexts(search: string, reset: string, noResults: string, [select, navigate, close]: string[], details: string, back: string) {
+  return {
+    translations: {
+      button: { buttonText: search, buttonAriaLabel: search },
+      modal: {
+        displayDetails: details, resetButtonTitle: reset, backButtonTitle: back, noResultsText: noResults,
+        footer: { selectText: select, navigateText: navigate, closeText: close }
+      }
+    }
+  }
+}
+
+/** The address of a page on the site, without the leading slash. */
+function address(page: string): string {
+  return page.replace(/(^|\/)(index|README)\.md$/, '$1').replace(/\.md$/, '')
+}
+
+/**
+ * The languages of the site besides English, which is at the root: the folder, and so the first part of the address, with
+ * its language tag and Open Graph locale. A new language also needs its entry under `locales`.
+ */
+const translations: Record<string, { lang: string; ogLocale: string }> = {
+  'zh-hans': { lang: 'zh-Hans', ogLocale: 'zh_CN' },
+  'zh-hant': { lang: 'zh-Hant', ogLocale: 'zh_TW' }
+}
+
+const software = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'OpenDevelop',
+  description: 'A free, open-source IDE for C# and .NET with visual designers for WPF and Windows Forms',
+  applicationCategory: 'DeveloperApplication',
+  operatingSystem: 'Windows, macOS, Linux',
+  url: `${site}/`,
+  image: `${site}/social.jpg`,
+  downloadUrl: 'https://github.com/lextudio/OpenDevelop/releases',
+  license: 'https://github.com/lextudio/OpenDevelop/blob/master/LICENSE',
+  sameAs: ['https://github.com/lextudio/OpenDevelop'],
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: 'LeXtudio Inc.', url: 'https://lextudio.com' }
+}
+
 export default defineConfig({
   title: 'OpenDevelop',
-  description: 'Documentation for OpenDevelop, an open-source IDE for C# and .NET',
+  description: 'A free, open-source IDE for C# and .NET on Windows, macOS and Linux',
   lang: 'en-US',
   cleanUrls: true,
   head: [['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }]],
   sitemap: { hostname: site },
-  // www.opendevelop.net serves the same pages; this names the address that search engines should show.
-  transformHead({ pageData }) {
+  transformPageData(pageData) {
+    if (pageData.description || !pageData.filePath) return
+    const namespace = /^extensibility\/reference\/(OpenDevelop\..+)\.md$/.exec(pageData.filePath)?.[1]
+    if (namespace) {
+      pageData.description = `API reference of the ${namespace} namespace, for writing OpenDevelop add-ins.`
+      return
+    }
+    const file = resolve(root, pageData.filePath)
+    if (existsSync(file)) pageData.description = summary(file) ?? ''
+  },
+  // www.opendevelop.net serves the same pages; the canonical link names the address that search engines should show.
+  transformHead({ pageData, title, description }) {
     if (pageData.isNotFound) return []
-    const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
-    return [['link', { rel: 'canonical', href: `${site}/${path}` }]]
+    const path = address(pageData.relativePath)
+    const url = `${site}/${path}`
+    const folder = path.split('/')[0]
+    const translation = translations[folder]
+    const english = translation ? path.slice(folder.length + 1) : path
+    // The source file of the page in English, for example features/README.md.
+    const source = translation ? pageData.filePath.slice(folder.length + 1) : pageData.filePath
+    const versions = Object.keys(translations).filter(other => existsSync(resolve(root, other, source)))
+    return [
+      ['link', { rel: 'canonical', href: url }],
+      ...(versions.length > 0
+        ? [['en', english], ...versions.map(other => [translations[other].lang, `${other}/${english}`]), ['x-default', english]]
+            .map(([hreflang, target]): HeadConfig => ['link', { rel: 'alternate', hreflang, href: `${site}/${target}` }])
+        : []),
+      ['meta', { property: 'og:type', content: 'website' }],
+      ['meta', { property: 'og:site_name', content: 'OpenDevelop' }],
+      ['meta', { property: 'og:locale', content: translation?.ogLocale ?? 'en_US' }],
+      ['meta', { property: 'og:url', content: url }],
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:image', content: `${site}/social.jpg` }],
+      ['meta', { property: 'og:image:width', content: '1200' }],
+      ['meta', { property: 'og:image:height', content: '600' }],
+      ['meta', { property: 'og:image:alt', content: 'OpenDevelop, the .NET workbench' }],
+      ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+      ...(english === '' ? [['script', { type: 'application/ld+json' }, JSON.stringify(software)] as HeadConfig] : [])
+    ]
   },
   srcExclude: [...excluded, 'artifacts/**', 'tmp/**', 'extensibility/samples/**', 'ui-framework/samples/**', 'tools/**'],
   rewrites: id => id.replace(/README\.md$/, 'index.md'),
+  locales: {
+    root: { label: 'English', lang: 'en-US' },
+    'zh-hans': {
+      label: '简体中文',
+      lang: translations['zh-hans'].lang,
+      link: '/zh-hans/',
+      description: '免费开源的 C# 和 .NET 集成开发环境，支持 Windows、macOS 和 Linux',
+      themeConfig: {
+        nav: [
+          { text: '功能', link: '/zh-hans/features/', activeMatch: '^/zh-hans/features/' },
+          { text: '安装', link: '/zh-hans/manual/installation' },
+          { text: '用户手册（英文）', link: '/manual/' },
+          { text: '下载', link: 'https://github.com/lextudio/OpenDevelop/releases' }
+        ],
+        sidebar: {
+          '/zh-hans/': [
+            { text: '功能', link: '/zh-hans/features/', items: pages('zh-hans/features', ...features) },
+            { text: '开始使用', items: pages('zh-hans/manual', 'installation') }
+          ]
+        },
+        outline: { level: [2, 3], label: '本页内容' },
+        docFooter: { prev: '上一页', next: '下一页' },
+        editLink: { pattern: `${repository}/edit/master/:path`, text: '在 GitHub 上编辑此页' },
+        darkModeSwitchLabel: '外观',
+        sidebarMenuLabel: '菜单',
+        returnToTopLabel: '回到顶部',
+        footer: {
+          message: 'OpenDevelop：<a href="https://github.com/lextudio/OpenDevelop/blob/master/LICENSE">许可证</a>和<a href="https://github.com/lextudio/OpenDevelop/blob/master/THIRD-PARTY-NOTICES.md">第三方声明（英文）</a>。<a href="/privacy">隐私（英文）</a>',
+          copyright: 'Copyright © 2026 <a href="https://lextudio.com">LeXtudio Inc.</a>'
+        },
+        langMenuLabel: '切换语言'
+      }
+    },
+    'zh-hant': {
+      label: '繁體中文',
+      lang: translations['zh-hant'].lang,
+      link: '/zh-hant/',
+      description: '免費開源的 C# 與 .NET 整合式開發環境，支援 Windows、macOS 和 Linux',
+      themeConfig: {
+        nav: [
+          { text: '功能', link: '/zh-hant/features/', activeMatch: '^/zh-hant/features/' },
+          { text: '安裝', link: '/zh-hant/manual/installation' },
+          { text: '使用手冊（英文）', link: '/manual/' },
+          { text: '下載', link: 'https://github.com/lextudio/OpenDevelop/releases' }
+        ],
+        sidebar: {
+          '/zh-hant/': [
+            { text: '功能', link: '/zh-hant/features/', items: pages('zh-hant/features', ...features) },
+            { text: '開始使用', items: pages('zh-hant/manual', 'installation') }
+          ]
+        },
+        outline: { level: [2, 3], label: '本頁內容' },
+        docFooter: { prev: '上一頁', next: '下一頁' },
+        editLink: { pattern: `${repository}/edit/master/:path`, text: '在 GitHub 上編輯此頁' },
+        darkModeSwitchLabel: '外觀',
+        sidebarMenuLabel: '功能表',
+        returnToTopLabel: '回到頂端',
+        footer: {
+          message: 'OpenDevelop：<a href="https://github.com/lextudio/OpenDevelop/blob/master/LICENSE">授權條款</a>與<a href="https://github.com/lextudio/OpenDevelop/blob/master/THIRD-PARTY-NOTICES.md">第三方聲明（英文）</a>。<a href="/privacy">隱私權（英文）</a>',
+          copyright: 'Copyright © 2026 <a href="https://lextudio.com">LeXtudio Inc.</a>'
+        },
+        langMenuLabel: '切換語言'
+      }
+    }
+  },
   markdown: {
     // The same anchors as on GitHub, so that links between the pages work in both places.
     anchor: { slugify: text => text.trim().toLowerCase().replace(/[^\p{L}\p{N}\p{M}_\- ]/gu, '').replace(/ /g, '-') },
     config(md) {
       md.core.ruler.push('site-links', state => {
-        const page = posix.relative(root, state.env.realPath ?? state.env.path)
+        // VitePress also renders the title of a page, without saying which page it is.
+        const file = state.env.realPath ?? state.env.path
+        if (!file) return
+        const page = posix.relative(root, file)
         for (const token of state.tokens.flatMap(block => block.children ?? []))
           if (token.type === 'link_open') token.attrSet('href', siteLink(token.attrGet('href')!, page))
       })
@@ -74,18 +237,29 @@ export default defineConfig({
   },
   themeConfig: {
     logo: '/logo.png',
+    // Only some pages are translated, so the language menu goes to the first page of a language.
+    i18nRouting: false,
     nav: [
+      { text: 'Features', link: '/features/', activeMatch: '^/features/' },
       { text: 'Manual', link: '/manual/', activeMatch: '^/manual/' },
       { text: 'Extensibility', link: '/extensibility/', activeMatch: '^/extensibility/(?!reference)' },
-      { text: 'API reference', link: '/extensibility/reference/', activeMatch: '^/extensibility/reference/' },
       { text: 'UI framework', link: '/ui-framework/', activeMatch: '^/ui-framework/' },
-      { text: 'DevFlow', link: '/devflow/', activeMatch: '^/devflow/' },
-      { text: 'History', link: '/history/', activeMatch: '^/history/' },
+      {
+        text: 'More',
+        items: [
+          { text: 'API reference', link: '/extensibility/reference/', activeMatch: '^/extensibility/reference/' },
+          { text: 'DevFlow', link: '/devflow/', activeMatch: '^/devflow/' },
+          { text: 'History', link: '/history/', activeMatch: '^/history/' }
+        ]
+      },
       { text: 'Download', link: 'https://github.com/lextudio/OpenDevelop/releases' }
     ],
     // Each part is arranged by the Diataxis types (tutorials, how-to guides, reference, explanation); see CONTRIBUTING.md.
     // Only the sidebar groups pages by type: the files, and so the URLs, stay where they are.
     sidebar: {
+      '/features/': [
+        { text: 'Features', link: '/features/', items: pages('features', ...features) }
+      ],
       '/manual/': [
         { text: 'User manual', link: '/manual/' },
         { text: 'Tutorials', items: pages('manual', 'first-project', 'several-projects') },
@@ -125,7 +299,15 @@ export default defineConfig({
       ]
     },
     outline: { level: [2, 3] },
-    search: { provider: 'local' },
+    search: {
+      provider: 'local',
+      options: {
+        locales: {
+          'zh-hans': searchTexts('搜索', '清除搜索条件', '没有找到相关结果：', ['选择', '切换', '关闭'], '显示详细列表', '返回'),
+          'zh-hant': searchTexts('搜尋', '清除搜尋條件', '找不到相關結果：', ['選取', '切換', '關閉'], '顯示詳細清單', '返回')
+        }
+      }
+    },
     editLink: { pattern: `${repository}/edit/master/:path`, text: 'Edit this page on GitHub' },
     socialLinks: [{ icon: 'github', link: 'https://github.com/lextudio/OpenDevelop' }],
     footer: { message: 'OpenDevelop: <a href="https://github.com/lextudio/OpenDevelop/blob/master/LICENSE">License</a> and <a href="https://github.com/lextudio/OpenDevelop/blob/master/THIRD-PARTY-NOTICES.md">third-party notices</a>. <a href="/privacy">Privacy</a>', copyright: 'Copyright © 2026 <a href="https://lextudio.com">LeXtudio Inc.</a>' }

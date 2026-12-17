@@ -1,0 +1,44 @@
+---
+layout: home
+title: 'OpenDevelop：免费开源的 C# 和 .NET IDE，支持 Windows、macOS 和 Linux'
+titleTemplate: false
+description: 免费开源的 C# 和 .NET 集成开发环境，支持 Windows、macOS 和 Linux，内置 WPF 和 Windows Forms 可视化设计器、调试器、Git、NuGet 和反编译器。
+
+hero:
+  name: OpenDevelop
+  text: 免费的 C# 和 .NET IDE
+  tagline: 可视化设计 WPF 和 Windows Forms 界面，编写、调试和测试代码。开源，支持 Windows、macOS 和 Linux。
+  image:
+    src: /logo.png
+    alt: OpenDevelop
+  actions:
+    - theme: brand
+      text: 下载
+      link: https://github.com/lextudio/OpenDevelop/releases
+    - theme: alt
+      text: 安装说明
+      link: /zh-hans/manual/installation
+    - theme: alt
+      text: 全部功能
+      link: /zh-hans/features/
+
+features:
+  - title: WPF 设计器
+    details: 把控件拖到窗口上，XAML 同步更新，在 macOS 和 Linux 上也能用。
+    link: /zh-hans/features/wpf-designer
+  - title: Windows Forms 设计器
+    details: 绘制窗体，设置属性和事件，代码保存在 Designer.cs 文件里。
+    link: /zh-hans/features/windows-forms-designer
+  - title: 调试器
+    details: 条件断点、日志断点、附加到进程，还能同时调试多个程序。
+    link: /zh-hans/features/debugging
+  - title: Android 和 iOS
+    details: 生成应用，并在模拟器里调试。
+    link: /zh-hans/features/mobile
+  - title: SharpDevelop 的延续
+    details: 熟悉的工作台，用上现在的 .NET，支持三种系统。
+    link: /zh-hans/features/sharpdevelop
+  - title: 插件
+    details: 在插件管理器里安装更多插件，或者自己编写（英文文档）。
+    link: /extensibility/
+---

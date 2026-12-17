@@ -1,0 +1,44 @@
+---
+layout: home
+title: 'OpenDevelop：免費開源的 C# 與 .NET IDE，支援 Windows、macOS 和 Linux'
+titleTemplate: false
+description: 免費開源的 C# 與 .NET 整合式開發環境，支援 Windows、macOS 和 Linux，內建 WPF 與 Windows Forms 視覺化設計工具、偵錯工具、Git、NuGet 和反編譯器。
+
+hero:
+  name: OpenDevelop
+  text: 免費的 C# 與 .NET IDE
+  tagline: 以視覺化方式設計 WPF 與 Windows Forms 介面，撰寫、偵錯並測試程式碼。開放原始碼，支援 Windows、macOS 和 Linux。
+  image:
+    src: /logo.png
+    alt: OpenDevelop
+  actions:
+    - theme: brand
+      text: 下載
+      link: https://github.com/lextudio/OpenDevelop/releases
+    - theme: alt
+      text: 安裝說明
+      link: /zh-hant/manual/installation
+    - theme: alt
+      text: 所有功能
+      link: /zh-hant/features/
+
+features:
+  - title: WPF 設計工具
+    details: 把控制項拖曳到視窗上，XAML 會同步更新，在 macOS 和 Linux 上也能使用。
+    link: /zh-hant/features/wpf-designer
+  - title: Windows Forms 設計工具
+    details: 繪製表單、設定屬性與事件，程式碼就存放在 Designer.cs 檔案裡。
+    link: /zh-hant/features/windows-forms-designer
+  - title: 偵錯工具
+    details: 條件中斷點、記錄訊息、附加至處理序，還能同時偵錯多個程式。
+    link: /zh-hant/features/debugging
+  - title: Android 與 iOS
+    details: 建置應用程式，並在模擬器中偵錯。
+    link: /zh-hant/features/mobile
+  - title: 延續 SharpDevelop
+    details: 熟悉的工作環境，搭配現在的 .NET，支援三種作業系統。
+    link: /zh-hant/features/sharpdevelop
+  - title: 增益集
+    details: 從增益集管理器安裝更多功能，或自行開發（英文文件）。
+    link: /extensibility/
+---

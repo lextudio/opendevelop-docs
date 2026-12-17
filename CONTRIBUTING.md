@@ -75,6 +75,21 @@ python3 tests/compare-screenshots.py
 Put text that differs on every run, such as times and the caret, in `tests/screenshot-masks.json`. Do not mask a control that
 moves or a list that changes its order: that is a fault of the IDE to fix.
 
+## Features and Chinese pages
+
+The pages in `features/` introduce the IDE to people who do not know it yet, often from a search engine. Claim only what the
+manual or a test supports, say where something does not work, and give each page a `title` and a `description` of its own.
+Other pages get the first paragraph as their description.
+
+`zh-hans/` has the Simplified and `zh-hant/` the Traditional Chinese pages, each under the same path as the English one. Change
+them together. Traditional Chinese is written with the terms of Taiwan, not converted. Use the menu names that the IDE shows in
+that language. A link to a page that is only in English says so.
+
+English is at the root. Every other language has a folder named by its language tag in lower case: `de/` would be German. The
+folder is part of the address, so do not rename it once it is published. To add a language, add it to `translations`, `locales`
+and the search box in `.vitepress/config.mts`, and to `.vitepress/theme/texts.ts`; the build then links each page to the
+versions of it that exist.
+
 ## UI framework
 
 The pages are in `ui-framework/`. They explain how to start; details that change often belong in the repositories of LibreWPF,

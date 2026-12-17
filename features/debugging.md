@@ -1,0 +1,34 @@
+---
+title: 'Free, open-source C# and .NET debugger in an IDE'
+description: Debug .NET programs on Windows, macOS and Linux with conditional breakpoints, log messages, attach to process, decompiled source and several programs at once.
+---
+
+# Debug .NET programs
+
+OpenDevelop debugs .NET programs on Windows, macOS and Linux. Its debugger is [SharpDbg](https://github.com/MattParkerDev/sharpdbg), an open-source project by Matt Parker
+written in C#. OpenDevelop uses [a fork](https://github.com/lextudio/sharpdbg) with changes of its own.
+
+![A program stopped at a breakpoint, with its variables](../manual/images/debugging.png)
+
+## What you can do
+
+- Stop on a line, only under a condition, or after a number of hits. A breakpoint can also write a message and not stop.
+- Step, run to the caret, and set the next line to run.
+- Look at variables, watches, the call stack and threads, and evaluate an expression.
+- Attach to a .NET program that already runs.
+- Open decompiled source when a library has no symbols.
+- Start with the profiles of `launchSettings.json`.
+
+## New in 6.0.0 RC5
+
+RC5 is the next release candidate.
+
+- Debug several programs at once, such as [several startup projects](../manual/several-projects.md).
+- Stop in the code of a Blazor WebAssembly page, in a Chromium browser.
+- Debug the services of an [Aspire](../manual/aspire.md) app, with the Aspire AddIn.
+
+[Debugging](../manual/debugging.md) in the manual has the commands and shortcuts.
+
+## Not supported
+
+Programs for .NET Framework.

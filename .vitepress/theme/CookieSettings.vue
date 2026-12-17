@@ -1,9 +1,12 @@
 <script setup lang="ts">
 import { asking } from './consent'
+import { useTexts } from './texts'
+
+const texts = useTexts()
 </script>
 
 <template>
-  <button type="button" class="cookie-settings" @click="asking = true">Cookie settings</button>
+  <button type="button" class="cookie-settings" @click="asking = true">{{ texts.settings }}</button>
 </template>
 
 <style scoped>

@@ -1,19 +1,20 @@
 <script setup lang="ts">
 import { onMounted } from 'vue'
 import { asking, choose, start } from './consent'
+import { useTexts } from './texts'
 
+const texts = useTexts()
 onMounted(start)
 </script>
 
 <template>
   <section v-if="asking" class="cookie-notice" aria-label="Cookies">
     <p>
-      May this site use Google Analytics? It sets cookies and tells us which pages are read. The site works the same
-      without it. <a href="/privacy">Privacy</a>
+      {{ texts.question }} <a href="/privacy">{{ texts.privacy }}</a>
     </p>
     <div class="buttons">
-      <button type="button" @click="choose('rejected')">Reject</button>
-      <button type="button" @click="choose('accepted')">Accept</button>
+      <button type="button" @click="choose('rejected')">{{ texts.reject }}</button>
+      <button type="button" @click="choose('accepted')">{{ texts.accept }}</button>
     </div>
   </section>
 </template>

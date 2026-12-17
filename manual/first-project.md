@@ -1,3 +1,7 @@
+---
+description: Create, build and run your first C# console app in OpenDevelop, and open a project that you already have.
+---
+
 # Your first project
 
 This page creates a console app, builds it and runs it.

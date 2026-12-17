@@ -1,33 +1,52 @@
 ---
 layout: home
+title: 'OpenDevelop: free C# and .NET IDE for Windows, macOS and Linux'
+titleTemplate: false
+description: A free, open-source C# and .NET IDE for Windows, macOS and Linux, with visual designers for WPF and Windows Forms, a debugger, Git, NuGet and a decompiler.
+
 hero:
   name: OpenDevelop
-  text: Documentation
-  tagline: An open-source IDE for C# and .NET on Windows, macOS and Linux
+  text: The free IDE for C# and .NET
+  tagline: Design WPF and Windows Forms windows, write, debug and test your code. Open source, on Windows, macOS and Linux.
   image:
     src: /logo.png
     alt: OpenDevelop
   actions:
     - theme: brand
-      text: Read the manual
-      link: /manual/
-    - theme: alt
-      text: Write an add-in
-      link: /extensibility/getting-started
-    - theme: alt
       text: Download
       link: https://github.com/lextudio/OpenDevelop/releases
+    - theme: alt
+      text: Get started
+      link: /manual/first-project
+    - theme: alt
+      text: All features
+      link: /features/
+
 features:
-  - title: User manual
-    details: Install the IDE, then edit, build and debug your programs.
-    link: /manual/
-  - title: Extensibility
-    details: Guides, samples and the API reference for writing add-ins.
+  - title: WPF designer
+    details: Drag controls onto a window and see the XAML change with it, on macOS and Linux too.
+    link: /features/wpf-designer
+  - title: Windows Forms designer
+    details: Draw a form, set its properties and events, and keep the code in the designer file.
+    link: /features/windows-forms-designer
+  - title: Debugger
+    details: Conditional breakpoints, log messages, attach to a process, and several programs at once.
+    link: /features/debugging
+  - title: Android and iOS
+    details: Build an app and debug it in an emulator or simulator.
+    link: /features/mobile
+  - title: From SharpDevelop
+    details: The same workbench, brought to current .NET and to three systems.
+    link: /features/sharpdevelop
+  - title: Add-ins
+    details: Write your own with a documented API, and install more from the AddIn Manager.
     link: /extensibility/
-  - title: UI framework
-    details: Bring WPF and Windows Forms programs to macOS and Linux.
-    link: /ui-framework/
-  - title: DevFlow
-    details: Let a script look at a running desktop application and operate it, to test it.
-    link: /devflow/
 ---
+
+## Documentation
+
+- [User manual](manual/README.md): install the IDE, then edit, build and debug your programs.
+- [Extensibility](extensibility/README.md): guides, samples and the API reference for writing add-ins.
+- [UI framework](ui-framework/README.md): bring WPF and Windows Forms programs to macOS and Linux.
+- [DevFlow](devflow/README.md): let a script look at a running desktop application and operate it, to test it.
+- [History](history/README.md): SharpDevelop since 2000, and OpenDevelop since 2026.

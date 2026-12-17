@@ -1,10 +1,13 @@
 <script setup lang="ts">
 import CookieSettings from './CookieSettings.vue'
+import { useTexts } from './texts'
+
+const texts = useTexts()
 </script>
 
 <!-- The footer of the default theme is hidden on pages with a sidebar. -->
 <template>
-  <p class="page-links"><a href="/privacy">Privacy</a> · <CookieSettings /></p>
+  <p class="page-links"><a href="/privacy">{{ texts.privacy }}</a> · <CookieSettings /></p>
 </template>
 
 <style scoped>

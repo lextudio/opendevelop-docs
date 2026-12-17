@@ -1,3 +1,7 @@
+---
+description: Download and install OpenDevelop on Windows, macOS or Linux, and choose the .NET runtime and SDK that it needs.
+---
+
 # Installing OpenDevelop
 
 ## What you need
@@ -15,6 +19,12 @@ known issues in the release notes.
 
 **Windows.** Extract `OpenDevelop-win.7z`. Windows 11 opens `.7z` files itself; older versions need 7-Zip. Run
 `OpenDevelop.exe`, or `OpenDevelopARM64.exe` on an ARM64 machine.
+
+From 6.0.0 RC5, the next release candidate, the releases also have `OpenDevelop-setup.exe` for Windows 11. It downloads
+OpenDevelop, asks for a folder and installs it there. It takes the latest stable release; tick the box for pre-releases to get
+a release candidate. A folder in your user profile needs no administrator rights. The setup does not install .NET: it warns
+when the runtime is missing. See
+[Launching OpenDevelop on Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md) if the IDE does not start.
 
 **macOS.** Open `OpenDevelop-macos.dmg` and copy OpenDevelop to the Applications folder. If macOS refuses to open it, remove
 the quarantine mark and start it again:
@@ -39,5 +49,18 @@ extracted to a folder, choose **Add Custom Path...**.
 
 **Help > Check for Updates** looks for a newer release. To update, download the new version and replace the old one. Your
 settings are kept in a folder of your user account, not in the program folder.
+
+If you installed OpenDevelop on Windows with `OpenDevelop-setup.exe`, run it again to update. You can remove OpenDevelop in
+**Settings > Apps** of Windows.
+
+## Language of the IDE
+
+Choose the language of the menus and windows in **Tools > Options > General > UI Language**. Besides English there are 20:
+Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian,
+Polish, Portuguese (Portugal and Brazil), Russian, Spanish (Spain and Mexico), Swedish and Turkish.
+
+In 6.0.0 RC5 all of them are complete; older versions show part of the texts in English. Many texts are AI translations that no
+native speaker has read yet. Tell us what is wrong in the
+[issue of your language](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 
 Next: [Your first project](first-project.md).
