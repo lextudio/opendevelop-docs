@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Checks what the pages say a release can do, against a running OpenDevelop, with assertions.
 
-  tests/check-features.py [themes|minimap|language|overloads|visual_basic|html|project_files|multi_target|first_open|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies ...]
+  tests/check-features.py [themes|minimap|language|overloads|visual_basic|html|project_files|multi_target|first_open|projects|errors|order|scopes|sdk|tasks|search|layouts|debugging|assemblies|startup_projects|xml_format|android_sdk|translator|chat ...]
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable; the default is the macOS install location. It runs through the
 IDE's automation, so it cannot see how a window looks or whether a button is wired to its action. The scopes check
 brings the IDE window to the front, so do not type while it runs.
 """
-import json, os, pathlib, re, shutil, sys, time
+import json, os, pathlib, re, shutil, subprocess, sys, time
 
 import ide as driver
 
@@ -572,10 +572,130 @@ def assemblies(ide):
     ide.until(lambda: "Findable" in json.dumps(ide.invoke("od.ilspy.search", "Findable", timeout=120)), 90)
 
 
+def add_project(ide, folder, name, files):
+    """Writes a second project beside the one the IDE made, adds it to the solution and opens that again."""
+    other = folder.parent / name
+    other.mkdir()
+    for file, text in files.items():
+        (other / file).write_text(text)
+    solution = next(folder.parent.glob("*.sln*"))
+    project = next(file for file in files if file.endswith(".csproj"))
+    solution.write_text(solution.read_text().replace("</Solution>", f'  <Project Path="{name}/{project}" />\n</Solution>'))
+    ide.invoke("od.close-solution")
+    ide.invoke("od.open-solution", str(solution), timeout=120)
+    ide.until(lambda: name in json.dumps(ide.invoke("od.solution-tree")), 90)
+    return other
+
+
+def startup_projects(ide):
+    """F5 debugs every project set to Start, the toolbar list chooses one of them, and Stop ends all (RC5)."""
+    # Each says which process it is and then works until it is ended.
+    service = ('System.IO.File.WriteAllText(System.IO.Path.Combine(System.AppContext.BaseDirectory, "pid"),\n'
+               '    System.Environment.ProcessId.ToString());\n'
+               'while (true)\n{\n    System.Threading.Thread.Sleep(200);\n}\n')
+    folder, program = console(ide, service)
+    project = (folder / "Sample.csproj").read_text()
+    other = add_project(ide, folder, "Second", {"Second.csproj": project, "Program.cs": service})
+    equal(build(ide)["result"], "Success", "the build")
+    assert ide.invoke("od.solution.set-startup-projects", "Sample=Start;Second=Start")["success"]
+    for source in (program, other / "Program.cs"):
+        ide.invoke("od.debug.set-breakpoint", str(source), 5)
+    menu = "/SharpDevelop/Workbench/MainMenu/Debug"
+    started = ide.invoke("od.menu.invoke-path", menu, "Run", timeout=180)
+    assert started["ran"], started
+
+    def stopped():
+        items = ide.invoke("od.debug.pad-snapshot", "ProcessesPad")["items"]
+        return len(items) == 2 and all(item["IsStopped"] for item in items) and items
+    try:
+        items = ide.until(stopped, 120)
+        listed = ide.invoke("od.debug.process-list")
+        assert listed["visible"] and len(listed["items"]) == 2, listed
+        for item in items:
+            chosen = ide.invoke("od.debug.select-process", int(item["ID"]))
+            equal(chosen["current"], int(item["ID"]), "the chosen process")
+    finally:
+        ide.invoke("od.menu.invoke-path", menu, "Stop")
+    ide.until(lambda: not ide.invoke("od.debug.service-info")["isDebugging"], 30)
+
+
+def xml_format(ide):
+    """Reformat works in a project file and leaves a file that is not well-formed alone (RC5)."""
+    folder, program = console(ide)
+    for name, text in (("good.xml", '<a>\n<b x="1">\n<!-- kept -->\n</b>\n</a>\n'), ("bad.xml", "<a>\n<b>\n</a>\n")):
+        path = folder / name
+        path.write_text(text)
+        assert ide.invoke("od.open-file", str(path))["opened"]
+        result = ide.invoke("od.editor.context-menu", str(path), 1, 1, "Reformat")
+        assert result.get("success", True), result
+        save = ("od.menu.invoke-path", "/SharpDevelop/Workbench/MainMenu/File", "Save")
+        if name == "good.xml":
+            ide.until(lambda: ide.invoke("od.active-view")["textPreview"] != text, 20)
+            ide.invoke(*save)
+            lines = ide.until(lambda: path.read_text() != text and path.read_text().splitlines(), 20)
+            assert lines[1].startswith((" ", "\t")) and "<!-- kept -->" in lines[2], lines
+        else:
+            time.sleep(3)
+            equal(ide.invoke("od.active-view")["textPreview"], text, "a file that is not well-formed")
+            ide.invoke(*save)
+            equal(path.read_text(), text, "a file that is not well-formed")
+            listed = ide.invoke("od.error-list.filter", "EntireSolution", "BuildAndLiveAnalysis")
+            print("      reported:", json.dumps(listed["listed"])[:300])
+
+
+def android_sdk(ide):
+    """An Android project builds in the IDE with no SDK setting anywhere (RC5). Needs the Android workload and SDK."""
+    folder, program = console(ide)
+    template = ide.work / "droid"
+    subprocess.run(["/usr/local/share/dotnet/dotnet", "new", "android", "-n", "Droid", "-o", str(template)],
+                   check=True, capture_output=True)
+    other = folder.parent / "Droid"
+    shutil.copytree(template, other)
+    solution = next(folder.parent.glob("*.sln*"))
+    solution.write_text(solution.read_text().replace("</Solution>", '  <Project Path="Droid/Droid.csproj" />\n</Solution>'))
+    ide.invoke("od.close-solution")
+    ide.invoke("od.open-solution", str(solution), timeout=120)
+    ide.until(lambda: "Droid" in json.dumps(ide.invoke("od.solution-tree")), 90)
+    result = ide.invoke("od.build-solution", None, "rebuild", timeout=600)
+    equal(result["result"], "Success", result["diagnostics"])
+    built = [str(p.relative_to(other)) for p in other.glob("bin/**/*") if p.suffix in (".apk", ".dll", ".aab")]
+    assert any(p.endswith("Droid.dll") for p in built), (result, built)
+    print("      built:", [p for p in built if "Droid" in p])
+
+
+def translator(ide):
+    """The Translator opens a culture .resx, reports a lost placeholder and plans a translation without running it (RC5)."""
+    def resx(entries):
+        data = "".join(f'<data name="{name}" xml:space="preserve"><value>{value}</value></data>\n' for name, value in entries)
+        return f'<?xml version="1.0" encoding="utf-8"?>\n<root>\n{data}</root>\n'
+    (ide.work / "Text.resx").write_text(resx((("Hello", "Hello {0}"), ("Bye", "Goodbye"))))
+    french = ide.work / "Text.fr.resx"
+    french.write_text(resx((("Hello", "Bonjour"),)))
+    assert ide.invoke("od.open-file", str(french))["opened"]
+    status = ide.until(lambda: (lambda r: r if r.get("total") == 2 else None)(ide.invoke("od.translator.status")), 60)
+    equal((status["untranslated"], status["problems"]), (1, 1), "untranslated and problems")
+    assert "MissingPlaceholder {0}" in status["rows"][0]["problems"], status["rows"]
+    # Without run=true nothing is sent to an agent.
+    plan = ide.invoke("od.translator.translate")
+    assert plan["available"] and plan["planned"]["entries"] == 1, plan
+
+
+def chat(ide):
+    """Chat and its AI completion source are part of the IDE (RC5). Nothing is sent to an agent."""
+    console(ide)
+    view = ide.invoke("od.menu.describe-path", "/SharpDevelop/Workbench/MainMenu/View")["items"]
+    assert "Chat" in [item["header"] for item in view], view
+    sources = ide.until(lambda: ide.invoke("od.inline-completion.sources").get("sources"), 60)
+    assert [s for s in sources if s["displayName"] == "Chat agent" and s["applies"]], sources
+
+
 CHECKS = {"themes": themes, "minimap": minimap, "language": language, "overloads": overloads, "visual_basic": visual_basic,
           "html": html, "project_files": project_files, "multi_target": multi_target, "first_open": first_open, "projects": projects, "errors": errors, "order": order,
           "scopes": scopes, "sdk": sdk, "tasks": tasks,
-          "search": search, "layouts": layouts, "debugging": debugging, "assemblies": assemblies}
+          "search": search, "layouts": layouts, "debugging": debugging, "assemblies": assemblies,
+          "startup_projects": startup_projects, "xml_format": xml_format,
+          "android_sdk": android_sdk,
+          "translator": translator, "chat": chat}
 
 
 def main():

@@ -78,7 +78,8 @@ spaces. The context menu of the editor also has commands to comment out, indent 
 
 From 6.0.0 RC5, **Reformat** (Ctrl+Shift+I) also works in project files and other XML files. It formats the selection, or
 the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed
-XML stays as it is, and the Errors pad says why. I have not tried this.
+XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `.xml` file, on
+macOS with Apple silicon, but not a selection, a project file or the shortcut.
 
 ### EditorConfig
 

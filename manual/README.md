@@ -33,6 +33,8 @@ pages list facts to look up.
 - [Projects and solutions](projects.md): open a solution, add files and references, and choose the startup project.
 - [Editing code](editor.md): completion, navigation, search, refactoring and formatting.
 - [Bookmarks](bookmarks.md): mark lines and jump between them.
+- [Chat and AI code completion](chat.md): work with a coding agent that you install yourself.
+- [Translate .resx files](translator.md): edit translations and check them.
 - [Search](search.md): find text in files and read the Search Results pad.
 - [NuGet packages](packages.md): add, remove and restore the packages of a project.
 - [Text templates (T4)](text-templates.md): run `.tt` templates that write code or text.

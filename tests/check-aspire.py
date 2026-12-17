@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Checks what manual/aspire.md says, against a running OpenDevelop with the Aspire AddIn and a real Aspire CLI.
 
-  OD_ASPIRE=/path/to/aspire OD_ASPIRE_ADDIN=/path/to/Aspire.odaddin tests/check-aspire.py [--screenshot]
+  OD_ASPIRE=/path/to/aspire OD_ASPIRE_ADDIN=/path/to/Aspire.odaddin tests/check-aspire.py [--screenshot] [existing_solution|f5|new_app ...]
 
 It builds and starts an AppHost on this machine and stops it again. The first run downloads templates and packages.
 No container runtime is needed. It never trusts a certificate, and never prints the output of `aspire describe`.
@@ -63,8 +63,8 @@ def fetch(url):
         return response.read().decode()
 
 
-def existing_solution(ide, screenshot):
-    """Add Aspire Support, run, attach at a breakpoint, follow logs, check the environment, stop."""
+def add_support(ide):
+    """Two web projects in a solution, with Add Aspire Support run on it. Returns their ports and the solution."""
     ports = {"Shop.Api": free_port(), "Shop.Web": free_port()}
     for name, port in ports.items():
         folder = ide.work / name
@@ -94,6 +94,12 @@ def existing_solution(ide, screenshot):
     after = {name: (ide.work / name / f"{name}.csproj").read_text() + (ide.work / name / "Program.cs").read_text() for name in ports}
     assert before == after, "a service project was changed"
 
+    return ports
+
+
+def existing_solution(ide, screenshot):
+    """Add Aspire Support, run, attach at a breakpoint, follow logs, check the environment, stop."""
+    ports = add_support(ide)
     wait_text(ide, "StatusText", lambda t: "AppHost: Shop.AppHost" in t)
     try:
         click(ide, "RunButton")
@@ -156,6 +162,50 @@ def existing_solution(ide, screenshot):
                            capture_output=True, timeout=90)
 
 
+def f5(ide, screenshot):
+    """F5 debugs every service that has a breakpoint, from its start, and Stop ends them (RC5)."""
+    ports = add_support(ide)
+    urls = [f"http://localhost:{port}/" for port in ports.values()]
+    sources = [ide.work / name / "Program.cs" for name in ports]
+    for source in sources:
+        ide.invoke("od.debug.set-breakpoint", str(source), 3)
+
+    def processes():
+        return ide.invoke("od.debug.pad-snapshot", "ProcessesPad")["items"]
+    try:
+        assert ide.invoke("od.menu.start-path", MENU + "Debug", "Run")["started"]
+        ide.until(lambda: len(processes()) == 2, 300)
+        answers = []
+        requests = [threading.Thread(target=lambda u=url: answers.append(ide.until(lambda: fetch(u), 180)), daemon=True) for url in urls]
+        for request in requests:
+            request.start()
+        ide.until(lambda: (lambda items: len(items) == 2 and all(i["IsStopped"] for i in items))(processes()), 240)
+        listed = ide.invoke("od.debug.process-list")
+        assert listed["visible"] and len(listed["items"]) == 2, listed
+        print("  debugged:", listed["items"])
+        ide.invoke("od.debug.clear-breakpoints")
+        for item in processes():
+            ide.invoke("od.debug.select-process", int(item["ID"]))
+            ide.invoke("od.debug.continue")
+        for request in requests:
+            request.join(60)
+        assert answers == ["hello", "hello"], answers
+    finally:
+        ide.invoke("od.debug.stop")
+
+    def silent():
+        for url in urls:
+            try:
+                fetch(url)
+                return False
+            except OSError:
+                pass
+        return True
+    ide.until(lambda: not ide.invoke("od.debug.service-info")["isDebugging"], 60)
+    ide.until(silent, 90)
+    print("  stop: ok")
+
+
 def new_app(ide, screenshot):
     """File > New Aspire App creates the starter solution and makes the AppHost the startup project."""
     menu(ide, "Tools", "ShowAspireCommand")
@@ -173,7 +223,7 @@ def main():
     with tempfile.TemporaryDirectory() as addin:
         zipfile.ZipFile(os.environ["OD_ASPIRE_ADDIN"]).extractall(addin)
         failed = False
-        for check in (existing_solution, new_app):
+        for check in [c for c in (existing_solution, f5, new_app) if c.__name__ in sys.argv or not {"existing_solution", "f5", "new_app"} & set(sys.argv)]:
             try:
                 with driver.Ide(addin) as ide:
                     check(ide, screenshot)

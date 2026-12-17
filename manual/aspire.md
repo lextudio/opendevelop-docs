@@ -30,7 +30,7 @@ one service to another, use `WithReference` in the AppHost's source yourself.
 
 ## Run with F5
 
-From 6.0.0 RC5. I have not tried this section yet.
+From 6.0.0 RC5.
 
 With the AppHost as the startup project, **F5** starts the AppHost and its .NET services from the IDE, without the
 `aspire` command. Containers and other programs are still started by Aspire.
@@ -86,6 +86,9 @@ automation. The checks are in `tests/check-aspire.py`.
 - **File > New Aspire App**, run as a command and not clicked with the mouse.
 - **Follow Logs** and **Add an Integration** opened their Terminal tabs. I did not read the logs or add an integration.
 
-Not tried: everything in [Run with F5](#run-with-f5), the button for a new app, the menu of a single project, the dashboard and endpoint buttons, the result of
+With 6.0.0 RC5, F5 with a breakpoint in each of two services was also tried: both were debugged and stopped at their line,
+and **Stop** ended them. The rest of [Run with F5](#run-with-f5) was not tried.
+
+Not tried: the button for a new app, the menu of a single project, the dashboard and endpoint buttons, the result of
 **Check Environment**, starting and stopping single resources, the options page, resources in containers, Windows and
 Linux.

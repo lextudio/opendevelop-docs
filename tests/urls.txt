@@ -598,6 +598,11 @@
 /manual/building#errors-and-output
 /manual/building#if-a-build-does-not-start
 /manual/building#packages
+/manual/chat
+/manual/chat#ai-code-completion
+/manual/chat#chat
+/manual/chat#chat-and-ai-code-completion
+/manual/chat#what-was-tried
 /manual/coloring
 /manual/coloring#coming-from-sharpdevelop
 /manual/coloring#how-code-gets-its-colors
@@ -786,6 +791,10 @@
 /manual/text-templates#saving-a-template
 /manual/text-templates#set-up-a-template
 /manual/text-templates#text-templates-t4
+/manual/translator
+/manual/translator#translate-resx-files
+/manual/translator#what-it-shows
+/manual/translator#what-was-tried
 /manual/troubleshooting
 /manual/troubleshooting#a-breakpoint-is-never-hit
 /manual/troubleshooting#known-problems-in-60-rc2

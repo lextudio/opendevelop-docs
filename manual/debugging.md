@@ -79,7 +79,7 @@ that is not part of the solution. From 6.0.0 RC5 you can also attach while you a
 
 ## Debug several programs
 
-From 6.0.0 RC5. I have not tried this section yet.
+From 6.0.0 RC5.
 
 The debugger can debug more than one program at a time, for example several [startup projects](projects.md#the-startup-project),
 the services of an [Aspire](aspire.md) app, or a process that you attach to while you debug. When one program stops, the others keep running.
@@ -89,6 +89,10 @@ Debug toolbar, or double-click it in the **Processes** window. If another progra
 IDE shows it after you continue.
 
 **Stop** ends all of them.
+
+I tried two startup projects and two services of an Aspire app on macOS with Apple silicon, through the IDE's automation:
+both programs were listed, each could be chosen, and **Stop** ended them. I did not try attaching a second program or
+another program stopping while you look at one.
 
 ## Step into a package
 

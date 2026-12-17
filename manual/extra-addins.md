@@ -46,7 +46,6 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2. W
 | [Azure Functions](azure-functions.md) | Creates and runs Azure Functions projects locally | **Tools > Azure Functions...** | Opens (not released yet) |
 | [Aspire](aspire.md) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools > Aspire...** | Works, with gaps (not released yet) |
 | Database Explorer | Browses database connections | **View > Database Explorer** | Pad opens |
-| Chat | Shows local AI coding agent sessions | **View > Chat** | Pad opens |
 | Code Quality | Shows dependency matrices of assemblies | **Analysis > Analyze Code Quality** | Opens |
 | Icon Editor | Edits `.ico` files | Open a `.ico` file | Does not work |
 | AddIn Scout | Browses the loaded AddIn tree | **Tools > AddIn Scout** | Text missing |
@@ -130,11 +129,11 @@ The **Containers** pad found Apple's `container` command line tool and showed it
 
 The AddIn also colors Dockerfiles. That is not released yet; see [Dockerfile highlighting and completion](dockerfile.md).
 
-### Database Explorer and Chat
+### Database Explorer {#database-explorer-and-chat}
 
-- **Database Explorer:** the pad shows **Add connection...** and a **Databases** node. No connection was tried.
-- **Chat:** the pad lists sessions of a local agent, such as OpenCode, for the open workspace. With none it says "No local
-  sessions were found for this workspace."
+The pad shows **Add connection...** and a **Databases** node. No connection was tried.
+
+From 6.0.0 RC5 [Chat](chat.md) is part of OpenDevelop and no longer an AddIn that you install.
 
 ### Code Quality
 

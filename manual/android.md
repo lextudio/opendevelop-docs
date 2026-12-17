@@ -23,7 +23,10 @@ From 6.0.0 RC5, builds and debugging in the IDE use the same SDK. The IDE takes 
 6. The usual folder of your system, for example `~/Library/Android/sdk` on macOS.
 
 For the folders in items 3 to 6, a folder without `platform-tools/adb` or without `platforms` is skipped, and no message
-says so. A build on the command line does not read the choice in the SDK Manager. I have not tried this.
+says so. A build on the command line does not read the choice in the SDK Manager.
+
+On macOS with Apple silicon, a new Android app built in the IDE with no SDK setting, while `dotnet build` on the command line
+failed with XA5207 on the same machine. I did not try the order above, or debugging.
 
 ## Android SDK Manager
 
