@@ -81,6 +81,10 @@ the whole file if nothing is selected. It changes only the white space between t
 XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `.xml` file, on
 macOS with Apple silicon, but not a selection, a project file or the shortcut.
 
+From 6.0.0 RC6 the editor can do this when you save. In **Tools > Options > Text Editor > Behavior**, under **Saving**,
+choose **Format the document on Save and Save All**. The option beside it removes and sorts `using` directives on save.
+Both are off at first. I tried formatting with **File > Save** on a C# file; I did not try the `using` option.
+
 ### EditorConfig
 
 If the folder of a file, or one above it, has an `.editorconfig` file, the editor takes these settings from it:
@@ -91,6 +95,13 @@ If the folder of a file, or one above it, has an `.editorconfig` file, the edito
 A setting in the file wins over the same setting in **Tools > Options**. After you change an `.editorconfig` file, choose
 **Edit > Format > EditorConfig: Reload**. **Edit > Format > EditorConfig: Show Effective Settings** shows what applies to the
 open file.
+
+## Large files
+
+From 6.0.0 RC6 a file over 3,000,000 characters opens with a **Large File** notice. According to the notice, syntax
+coloring, search, editing and completion with Ctrl+Space still work, while semantic coloring, live diagnostics, OpenLens,
+inlay hints, folding and completion while you type are off for that file. I checked only that the notice appears and that
+the file has syntax coloring.
 
 ## Folding
 

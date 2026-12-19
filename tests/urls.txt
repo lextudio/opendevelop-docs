@@ -651,6 +651,7 @@
 /manual/editor#folding
 /manual/editor#formatting
 /manual/editor#hints-while-you-read
+/manual/editor#large-files
 /manual/editor#light-bulb
 /manual/editor#moving-around
 /manual/editor#rename
@@ -738,7 +739,10 @@
 /manual/projects#add-to-a-project
 /manual/projects#dockerfile-and-containerfile
 /manual/projects#edit-the-project-file
+/manual/projects#file-based-apps
 /manual/projects#find-the-files-on-disk
+/manual/projects#node-projects
+/manual/projects#open-a-folder
 /manual/projects#open-a-solution
 /manual/projects#projects-and-solutions
 /manual/projects#references-and-packages

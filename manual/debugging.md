@@ -72,6 +72,10 @@ F5 starts the startup project, which you set with **Project > Set as StartUp Pro
 profiles from its `Properties/launchSettings.json`, which set arguments, environment variables and URLs. For a project that
 targets several platforms, it also decides which one runs.
 
+From 6.0.0 RC6 a folder that you [open without a solution](projects.md#open-a-folder) can be debugged through its
+`.vscode/launch.json`. I tried one `node` configuration: the toolbar's **Run** button started the program with its `args`
+and stopped at a breakpoint. This needs Node.js. Other configuration types were not tried.
+
 ## Debug something that already runs
 
 **Debug > Attach to Process** connects the debugger to a running .NET program. **Debug > Debug executable** starts a program

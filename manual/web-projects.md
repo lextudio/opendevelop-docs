@@ -91,9 +91,8 @@ project, and choose **Debug > Run**. When the app is up, send a request from a b
 stops on the line and the **Locals** pad shows the variables of the handler. In a Web API project that was tried, the pad listed
 `index` and `summaries`. Continue with the commands described in [Debugging](debugging.md).
 
-From 6.0.0 RC5: to debug the page's own code on macOS with Arc as the browser, quit Arc first. Arc runs only once, so
-while it is open the start fails at once and says so. To use another Chromium browser, set the variable `CHROME_PATH` to its
-program before you start OpenDevelop. I have not tried this.
+The page's own code is debugged in Chrome, Edge or Chromium. 6.0.0 RC6 removed the support for Arc that RC5 had. To use
+another Chromium browser, set the variable `CHROME_PATH` to its program before you start OpenDevelop. I have not tried this.
 
 ## Editing the files of a web project
 

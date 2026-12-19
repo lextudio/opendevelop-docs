@@ -9,6 +9,29 @@ visible, open it from the **View** menu.
 Choose **File > Open > Project/Solution** (Ctrl+Shift+O) and select a solution file (`.sln` or `.slnx`) or a project file.
 A project file opens in a solution of its own. To create a new one, see [Your first project](first-project.md).
 
+## Open a folder
+
+From 6.0.0 RC6, **File > Open > Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder
+View** of its files, without `node_modules`. The **Switch Views** button of the pad carries the name of the current view and
+moves between the folder and the solutions found in it.
+
+In my test the Folder View did not show a file that another program created afterwards, and kept listing a deleted one.
+
+## C# file-based apps {#file-based-apps}
+
+From 6.0.0 RC6 a single `.cs` file with `#:` directives, which `dotnet run` runs without a project, works in the IDE. Open
+its folder, then the file: the editor analyses it as such a program. **Build > Build File-Based App** builds it, and
+**Build > Convert File-Based App to Project** writes a project in a folder beside the file and keeps the file. Running,
+debugging and launch profiles of such a file are in the release notes; I did not try them.
+
+## Node projects {#node-projects}
+
+RC6 adds Node projects (`.nodeproj`). In a folder with a `package.json`, **Switch Views** offers to create one.
+
+In the macOS build of RC6 that I tried, the new project did not load: the error said that the SDK
+`OpenDevelop.Node.Sdk` could not be found, and the folder for that SDK in the application was empty. I did not check the
+Windows and Linux builds.
+
 ## Add to a project
 
 The **Project** menu and the right-click menu of the **Projects** pad share the **Add** commands:
@@ -22,7 +45,8 @@ The **Project** menu and the right-click menu of the **Projects** pad share the 
 
 Some commands appear only where they make sense. **Add > New Project**, for example, is offered on a solution.
 
-If you change files outside OpenDevelop, right-click in the pad and choose **Refresh** to load the tree from disk again.
+From 6.0.0 RC6 the pad follows files that another program creates or deletes in a project folder. In older versions,
+right-click in the pad and choose **Refresh** to load the tree from disk again.
 
 ## References and packages
 
@@ -50,12 +74,8 @@ project.
 From 6.0.0 RC4 a file named `Dockerfile` or `Containerfile` is one of the files of a project. Other files without an
 extension, such as `README` and `Makefile`, are not.
 
-The **Projects** pad does not watch the folder of a project. A file that you create there outside the IDE shows after you
-right-click the project and choose **Refresh**.
-
-I wrote the four files into the folder of a project that was already loaded, on macOS with Apple silicon, through the IDE's
-automation. The pad did not show `Dockerfile` until I chose **Refresh**, and then it showed `Dockerfile` and `Containerfile`.
-The list of the project's files had both, also after I closed and opened the solution, and never had `README` or `Makefile`.
+Before RC6 the **Projects** pad did not watch the folder of a project: a `Dockerfile` or
+`Containerfile` that you created outside the IDE showed after you right-clicked the project and chose **Refresh**. In RC6 a `Dockerfile` that I wrote into a console project's folder appeared by itself.
 
 ## Shared projects
 
