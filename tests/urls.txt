@@ -698,6 +698,15 @@
 /manual/html-intellisense#html-intellisense
 /manual/html-intellisense#if-it-is-not-found
 /manual/html-intellisense#install
+/manual/ilspy
+/manual/ilspy#find-where-something-is-used
+/manual/ilspy#language
+/manual/ilspy#open-an-assembly
+/manual/ilspy#read-the-code
+/manual/ilspy#search
+/manual/ilspy#see-also
+/manual/ilspy#use-opendevelop-as-an-ilspy-replacement
+/manual/ilspy#what-does-not-work-yet
 /manual/installation
 /manual/installation#choose-the-net-sdk
 /manual/installation#download-and-start

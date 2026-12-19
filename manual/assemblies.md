@@ -5,6 +5,9 @@ ILSpy. Use it to see how a library that you use is written, or to look into the 
 
 These steps were tried on macOS with the file `Notes.dll` that the build of a Windows Forms project made.
 
+If you know ILSpy and want to use OpenDevelop for the same work, see
+[Use OpenDevelop as an ILSpy replacement](ilspy.md).
+
 ## Open an assembly
 
 Choose **File > Open > Assembly...** and pick a `.dll` or `.exe` file. The IDE changes to the **ILSpy layout**. I did not try this in 6.0 RC1; the **Window > Apply Window Layout**
@@ -20,7 +23,8 @@ The layout has these parts:
   place and the assembly. The search box says to use `t:TypeName`, `m:Member` or `c:Constant` to narrow the search.
 - The editor shows the code of what you select, in a tab named after it, such as `[Module]` for a whole assembly or `[MainForm]`
   for a type. The code is read-only.
-- The **Analyze** pad at the bottom lists where a type or member is used. It was not tried.
+- The **Analyze** pad at the bottom lists where a type or member is used. For a type it
+  shows four groups; see [Use OpenDevelop as an ILSpy replacement](ilspy.md). I did not open a group.
 
 For `Notes.dll` the search for `MainForm` found the class, its constructor and several members of the Windows Forms classes
 that use that name. The tab for the class showed `public class MainForm : Form`, the `using` lines and the first field,

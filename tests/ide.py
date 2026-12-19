@@ -1,10 +1,15 @@
 """An installed OpenDevelop that a script drives through its DevFlow agent.
 
 OPENDEVELOP_APP_PATH names the executable; the default is the macOS install location. Each run has its own configuration
-folder, so the user's settings are neither read nor changed.
+folder, so the user's settings are neither read nor changed, except for the assembly browser's ILSpy.xml: the IDE reads and
+writes it in the user's folder, and close() puts it back.
 """
 import json, os, pathlib, shutil, socket, subprocess, tempfile, time, urllib.request
 
+# The assembly browser keeps its settings here, outside the configuration folder of a run.
+ILSPY_SETTINGS = pathlib.Path.home() / "Library/Application Support/ICSharpCode/ILSpy.xml"
+# OD_DOCS_LOCALE picks the language of the IDE, for example zh_CN.UTF-8.
+LOCALE = os.environ.get("OD_DOCS_LOCALE", "en_US.UTF-8")
 APP = os.environ.get("OPENDEVELOP_APP_PATH", "/Applications/OpenDevelop.app/Contents/MacOS/OpenDevelop")
 
 
@@ -12,13 +17,14 @@ class Ide:
     """One OpenDevelop, with the add-in in addin_folder loaded when there is one."""
 
     def __init__(self, addin_folder=None):
+        self.ilspy_settings = ILSPY_SETTINGS.read_bytes() if ILSPY_SETTINGS.exists() else None
         self.work = pathlib.Path(tempfile.mkdtemp(prefix="od-docs-")).resolve()
         (self.work / "config").mkdir()
         with socket.socket() as s:
             s.bind(("127.0.0.1", 0))
             self.port = s.getsockname()[1]
         self.log = open(self.work / "ide.log", "w+")
-        environment = dict(os.environ, DEVFLOW_AGENT_PORT=str(self.port), OD_TEST_MODE="1", LANG="en_US.UTF-8", LC_ALL="en_US.UTF-8")
+        environment = dict(os.environ, DEVFLOW_AGENT_PORT=str(self.port), OD_TEST_MODE="1", LANG=LOCALE, LC_ALL=LOCALE)
         command = [APP, f"-configdir:{self.work / 'config'}"]
         if addin_folder:
             shutil.copytree(addin_folder, self.work / "addin")
@@ -45,6 +51,10 @@ class Ide:
             os.killpg(self.process.pid, 9)
             self.process.wait()
         self.log.close()
+        if self.ilspy_settings is not None:
+            ILSPY_SETTINGS.write_bytes(self.ilspy_settings)
+        elif ILSPY_SETTINGS.exists():
+            ILSPY_SETTINGS.unlink()
         shutil.rmtree(self.work, ignore_errors=True)
 
     def invoke(self, action, *args, timeout=60):
