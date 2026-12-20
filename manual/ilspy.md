@@ -36,16 +36,18 @@ follows your choice; in RC6 it stayed C#.
 ## Find where something is used
 
 With a type selected, **Analyze** shows **Instantiated By**, **Used By**, **Exposed By** and **Extension Methods** in the
-**Analyze** pad. I did not open these groups.
+**Analyze** pad. In my test with RC7 a group that I opened still showed **Loading...** after a minute, so do not rely on
+this pad yet.
 
 ## Choose the interface language {#language}
 
 OpenDevelop takes its language from your system; you can also choose it in **Tools > Options**. With Simplified Chinese,
-the pad titles, the search box and the column headings of the assembly browser are Chinese, as in the picture, and so are
-the menus of OpenDevelop. The group names in the **Analyze** pad stay English.
+the pad titles, the search box, the column headings and the groups of the **Analyze** pad are Chinese, as in the picture,
+and so are the menus of OpenDevelop.
 
-The pads of the assembly browser are translated into Simplified and Traditional Chinese only. In the other interface
-languages of OpenDevelop, expect them in English; I did not check each language.
+The current RC7 build also translates these into German, Japanese, Finnish, Hungarian, Brazilian Portuguese and Mexican
+Spanish, which I checked besides Simplified Chinese. I did not check the other languages. The translations are
+machine-made and no native speaker has reviewed them.
 
 ## Not tried
 

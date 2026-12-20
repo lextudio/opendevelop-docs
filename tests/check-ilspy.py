@@ -32,7 +32,7 @@ def browse(ide):
     assert ide.invoke("od.ilspy.analyze-selected")["success"]
     tree = ide.invoke("od.ilspy.analyze-selected")["rootChildren"][0]["children"]
     print("   analyze:", tree)
-    assert "Used By" in tree and "Instantiated By" in tree
+    assert len(tree) == 4, tree  # Instantiated By, Used By, Exposed By, Extension Methods, in the IDE's language
     members = ide.invoke("od.ilspy.search", "m:AddFirst", timeout=120)
     assert members["count"] and "AddFirst" in members["results"][0]["name"], members
     assert ide.invoke("od.ilspy.navigate-history", "back")["success"]
@@ -45,7 +45,7 @@ def chinese(ide, screenshot):
     print("   panes:", titles)
     assert titles == {"程序集", "搜索", "分析"}
     if screenshot:
-        ide.invoke("od.hide-pad", "Chat")
+        ide.invoke("od.hide-pad", "聊天")  # the pad is found by its shown title
         ide.invoke("od.hide-pad", "ICSharpCode.SharpDevelop.Gui.PropertyPad")
         ide.invoke("od.ilspy.search", "t:LinkedList", timeout=120)
         time.sleep(3)
