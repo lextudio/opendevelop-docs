@@ -10,7 +10,7 @@ OpenDevelop 可以打开已编译的程序或库，并把其类型和成员显�
 
 选择**文件 > 打开 > 程序集...**，选取 `.dll` 或 `.exe` 文件。IDE 切换到 **ILSpy 布局**。我没有在 6.0 RC1 中试过这一步；**窗口 > 应用窗口布局**子菜单列出了同名布局。布局参见[窗口、面板和布局](windows.md)。
 
-![ILSpy 布局：程序集面板、搜索面板和某个窗体的反编译代码](images/assembly-browser.png)
+![ILSpy 布局：程序集、搜索和分析面板，以及一个窗体的反编译代码](images/assembly-browser.png)
 
 该布局包括以下部分：
 

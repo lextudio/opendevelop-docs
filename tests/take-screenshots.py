@@ -468,6 +468,9 @@ def assembly_browser():
         time.sleep(5)
         print(ide.invoke("od.ilspy.search-results"))
         print(ide.invoke("od.ilspy.search-activate", 2))
+        time.sleep(3)
+        # The picture has to show both the Search pad and the Analyze pad.
+        assert ide.invoke("od.ilspy.analyze-selected")["success"]
         time.sleep(8)
         ide.screenshot(MANUAL / "assembly-browser.png")
 

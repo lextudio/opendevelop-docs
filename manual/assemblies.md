@@ -13,7 +13,7 @@ If you know ILSpy and want to use OpenDevelop for the same work, see
 Choose **File > Open > Assembly...** and pick a `.dll` or `.exe` file. The IDE changes to the **ILSpy layout**. I did not try this in 6.0 RC1; the **Window > Apply Window Layout**
 submenu lists a layout with that name. See [Windows, pads and layouts](windows.md) for layouts.
 
-![The ILSpy layout with the Assemblies pad, the Search pad and the decompiled code of a form](images/assembly-browser.png)
+![The ILSpy layout with the Assemblies, Search and Analyze pads and the decompiled code of a form](images/assembly-browser.png)
 
 The layout has these parts:
 
