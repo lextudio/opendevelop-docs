@@ -100,6 +100,9 @@ LibreWinForms, ProGPU and OpenAvalon. This script follows the steps of the pages
 python3 tests/take-screenshots.py
 ```
 
+The Chinese pages have their own pictures. Run the script with `OD_DOCS_LOCALE=zh_CN.UTF-8` or `zh_TW.UTF-8`, and the
+pictures go to `zh-hans/` or `zh-hant/`. Pictures of the running mobile apps have no IDE text and are shared.
+
 ## History
 
 The history is in `history/`. Give a source for every fact: a commit, a release, or a public page. Write down what happened,

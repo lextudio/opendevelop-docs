@@ -6,7 +6,7 @@
 
 ## 「在檔案中尋找」視窗 {#the-find-in-files-window}
 
-![「在檔案中尋找」視窗](../../manual/images/find-in-files.png)
+![「在檔案中尋找」視窗](images/find-in-files.png)
 
 | 欄位 | 作用 |
 |---|---|
@@ -31,7 +31,7 @@
 
 按下**尋找所有**，**搜尋結果**窗格會在視窗底部開啟。
 
-![列出 Percent 比對結果的「搜尋結果」窗格](../../manual/images/search-results.png)
+![列出 Percent 比對結果的「搜尋結果」窗格](images/search-results.png)
 
 最上面一行說明搜尋了什麼，以及在幾個檔案中有幾個結果，例如 "Occurrences of 'Percent' (8 occurrences in 2 files)"。每個比對結果是一行，包含方括號中的行和欄、該行文字（比對部分為粗體）以及檔案。未勾選**大小寫須相符**時，搜尋 `Percent` 也找到了 `percent`。
 

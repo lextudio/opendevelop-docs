@@ -4,7 +4,7 @@
 
 在 C# 和 Visual Basic 檔案，以及其他有語言支援的語言中，輸入時會開啟建議清單。繼續輸入可縮小範圍，用方向鍵移動，按 Tab 或 Enter 插入選取的項目。
 
-![輸入 Console.Wri 之後的建議清單](../../manual/images/completion.png)
+![輸入 Console.Wri 之後的建議清單](images/completion.png)
 
 - Ctrl+Space 手動開啟清單。
 - Ctrl+Shift+Space 顯示你正在呼叫的方法的參數。
@@ -15,13 +15,13 @@
 
 從 6.0.0 RC4 起，編輯器會顯示更多語言所知道的資訊。這適用於 C#，以及語言伺服器提供此功能的任何語言。
 
-![含內嵌提示、醒目提示的符號和行號邊欄中摺疊標記的 C# 程式碼](../../manual/images/editor-language.png)
+![含內嵌提示、醒目提示的符號和行號邊欄中摺疊標記的 C# 程式碼](images/editor-language.png)
 
 - **內嵌提示**是行中的灰色小字。它標出值傳給哪個參數（`scale:`、`label:`），以及 `var` 代表的型別（`: double`）。上圖中就有。
 - **醒目提示出現處**：把游標放在符號上，檔案中它的其他使用處會加上背景色。
 - **參數說明**在你於呼叫中輸入逗號時開啟，目前所在的參數以粗體顯示。版本資訊表示它在輸入 `(` 時以及按 Ctrl+Shift+Space 時也會開啟，並列出方法的多載。
 
-  ![Square.Area 的參數說明，第二個參數為粗體](../../manual/images/parameter-help.png)
+  ![Square.Area 的參數說明，第二個參數為粗體](images/parameter-help.png)
 
 - **摺疊**依照程式碼的結構，見[摺疊](#folding)。
 

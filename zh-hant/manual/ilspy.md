@@ -2,7 +2,7 @@
 
 [ILSpy](https://github.com/icsharpcode/ILSpy) 是開源的 .NET 反編譯器。OpenDevelop 在 IDE 中內建了它的反編譯器和瀏覽器，所以不用另一個程式就能閱讀編譯好的程式庫。本頁說明在 6.0.0 RC7 中這項工作哪些部分可用。
 
-![中文介面的 OpenDevelop：組件樹、搜尋結果、LinkedList 的反編譯程式碼和分析面板](../../manual/images/ilspy-chinese.png)
+![中文介面的 OpenDevelop：組件樹、搜尋結果、LinkedList 的反編譯程式碼和分析面板](images/ilspy-chinese.png)
 
 我在搭載 Apple 晶片的 macOS 上，透過 IDE 自動化、以 .NET 執行階段的 `System.Collections.dll` 試了這些步驟。Windows 和 Linux 沒有試過。
 

@@ -25,7 +25,7 @@ OpenDevelop 有兩個處理 Android 工具的視窗：**Android SDK 管理員**�
 
 ## Android SDK 管理員 {#android-sdk-manager}
 
-![Android SDK 管理員視窗](../../manual/images/android-sdk-manager.png)
+![Android SDK 管理員視窗](images/android-sdk-manager.png)
 
 視窗標題是 **Android SDK 與工具**。由上到下：
 
@@ -47,7 +47,7 @@ OpenDevelop 有兩個處理 Android 工具的視窗：**Android SDK 管理員**�
 
 ## 裝置管理員 {#device-manager}
 
-![裝置管理員視窗](../../manual/images/android-device-manager.png)
+![裝置管理員視窗](images/android-device-manager.png)
 
 視窗標題是**管理裝置**。它用一個清單顯示所有種類的裝置：
 
@@ -63,7 +63,7 @@ OpenDevelop 有兩個處理 Android 工具的視窗：**Android SDK 管理員**�
 
 ### 新增 Android 模擬器 {#new-android-emulator}
 
-![Create Android Virtual Device 視窗](../../manual/images/android-new-emulator.png)
+![Create Android Virtual Device 視窗](images/android-new-emulator.png)
 
 **新增 Android 模擬器...** 會開啟 **Create Android Virtual Device** 視窗：
 

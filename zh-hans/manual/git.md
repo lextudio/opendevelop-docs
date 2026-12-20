@@ -6,7 +6,7 @@ OpenDevelop 会显示文件的 Git 状态，并提供提交、比较和查看历
 
 当解决方案所在的文件夹是 Git 仓库时，你改过的文件在**项目**面板里的图标上会带一个小标记。
 
-![“项目”面板里带标记的已修改文件](../../manual/images/git.png)
+![“项目”面板里带标记的已修改文件](images/git.png)
 
 ## 编辑器里改动的行 {#changed-lines-in-the-editor}
 

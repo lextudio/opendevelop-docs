@@ -8,7 +8,7 @@
 
 把插入符放在某一行并按 Ctrl+M，或选择**查找 > 设置/取消书签**。行号左侧的边栏出现书签图标。在同一行再按一次 Ctrl+M 即可移除。
 
-![Tip.cs 中的两个书签和“书签”面板](../../manual/images/bookmarks.png)
+![Tip.cs 中的两个书签和“书签”面板](images/bookmarks.png)
 
 测试时，用 Ctrl+M 在 `Tip.cs` 的第 10 行和第 21 行设置了书签。第 10 行显示图标，**书签**面板列出 `Tip.cs @line 10` 和 `Tip.cs @line 21`。
 

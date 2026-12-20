@@ -7,7 +7,7 @@ description: 在 Windows、macOS 和 Linux 上调试 .NET 程序：条件断点�
 
 OpenDevelop 可以在 Windows、macOS 和 Linux 上调试 .NET 程序。它的调试器是 [SharpDbg](https://github.com/MattParkerDev/sharpdbg)，这是 Matt Parker 用 C# 编写的开源项目。OpenDevelop 使用的是加入了自己改动的[分支](https://github.com/lextudio/sharpdbg)。
 
-![程序停在断点处，并显示变量](../../manual/images/debugging.png)
+![程序停在断点处，并显示变量](../manual/images/debugging.png)
 
 ## 可以做什么
 

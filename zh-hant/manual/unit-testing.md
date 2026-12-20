@@ -24,7 +24,7 @@
 
 ## 執行測試 {#run-tests}
 
-![成功執行後的單元測試面板](../../manual/images/unit-tests.png)
+![成功執行後的單元測試面板](images/unit-tests.png)
 
 請先建置方案，因為面板列出的是上次建置的測試。然後使用**測試**功能表：
 

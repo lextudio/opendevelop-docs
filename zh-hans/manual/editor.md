@@ -4,7 +4,7 @@
 
 在 C# 和 Visual Basic 文件，以及其他有语言支持的语言中，键入时会弹出建议列表。继续键入可缩小范围，用方向键移动，按 Tab 或 Enter 插入所选项。
 
-![键入 Console.Wri 后的建议列表](../../manual/images/completion.png)
+![键入 Console.Wri 后的建议列表](images/completion.png)
 
 - Ctrl+Space 手动打开列表。
 - Ctrl+Shift+Space 显示你正在调用的方法的参数。
@@ -15,13 +15,13 @@
 
 从 6.0.0 RC4 起，编辑器会显示更多语言所知道的信息。这适用于 C#，以及语言服务器提供此功能的任何语言。
 
-![带内联提示、高亮符号和行号栏折叠标记的 C# 代码](../../manual/images/editor-language.png)
+![带内联提示、高亮符号和行号栏折叠标记的 C# 代码](images/editor-language.png)
 
 - **内联提示**是行内的灰色小字。它们标明值传给哪个参数（`scale:`、`label:`），以及 `var` 代表的类型（`: double`）。见上图。
 - **高亮出现处**：把插入符放在某个符号上，它在文件中的其他使用处会加上背景色。
 - **参数帮助**在调用中键入逗号时打开，当前所在的参数以粗体显示。发布说明称它在键入 `(` 和按 Ctrl+Shift+Space 时也会打开，并且会列出方法的重载。
 
-  ![Square.Area 的参数帮助，第二个参数为粗体](../../manual/images/parameter-help.png)
+  ![Square.Area 的参数帮助，第二个参数为粗体](images/parameter-help.png)
 
 - **折叠**依照代码结构，见[折叠](#folding)。
 

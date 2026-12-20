@@ -6,7 +6,7 @@
 
 打开 `.xaml` 文件或窗体的主文件时，编辑器分为两部分：上面是设计图，下面是代码。设计图下方的选项卡用来在两个视图之间切换。选项卡上方有一行说明是哪个设计器绘制了画面，例如“由 LibreWPF 设计宿主渲染”。
 
-![一个窗口的设计视图，下方是它的 XAML](../../manual/images/designer.png)
+![一个窗口的设计视图，下方是它的 XAML](images/designer.png)
 
 设计图上方的工具栏可以缩放画面。在**查看**菜单中选择**属性**可以查看所选元素的属性。**查看 > 大纲**以树形显示各个元素。
 
@@ -28,7 +28,7 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 4. 按属性面板中的闪电按钮列出元素的事件。选择 `Click`，设计器会在 XAML 中添加 `Click="Button_Click"`，并在 `MainWindow.xaml.cs` 中添加一个空的 `Button_Click` 方法。
 5. 保存文件。修改都在源文件里，可以在 **XAML** 选项卡中查看。
 
-![LibreWPF 窗口旁边的工具箱面板](../../manual/images/designer-tools.png)
+![LibreWPF 窗口旁边的工具箱面板](images/designer-tools.png)
 
 拖到窗口中的按钮会得到 75 的宽度和高度，写在 XAML 中。可以在属性面板中修改，或者在 XAML 中删除。
 
@@ -36,7 +36,7 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 
 窗体的步骤相同。对于窗体，工具箱面板显示 **Windows Forms** 组。拖放的按钮会变成字段 `button1` 和创建它的代码。修改 `Text` 会变成一行 `button1.Text = "Clear";`，事件则变成 `button1.Click += ClearClicked;` 这样的一行。这些行在窗体的 `.Designer.cs` 文件中。设计器把它们加在 `InitializeComponent` 末尾、`PerformLayout()` 之后。Visual Studio 的代码顺序与此不同。从源代码看，窗体应该能同样地生成和运行，但这里没有试过。
 
-![选中了新按钮及其属性的窗体](../../manual/images/designer-properties.png)
+![选中了新按钮及其属性的窗体](images/designer-properties.png)
 
 在窗体中，双击控件会创建或找到它的默认事件处理程序并跳转过去，双击属性面板中的事件行会创建处理程序。在 WPF 窗口中，双击带文本的元素（例如按钮）会就地编辑文本，不会创建 `Click` 处理程序。这些双击行为来自设计器的源代码，没有用鼠标试过。
 

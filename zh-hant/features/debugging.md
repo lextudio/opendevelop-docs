@@ -7,7 +7,7 @@ description: 在 Windows、macOS 和 Linux 上偵錯 .NET 程式：條件中斷�
 
 OpenDevelop 可以在 Windows、macOS 和 Linux 上偵錯 .NET 程式。它的偵錯工具是 [SharpDbg](https://github.com/MattParkerDev/sharpdbg)，這是 Matt Parker 以 C# 撰寫的開源專案。OpenDevelop 使用的是加入自己修改的[分支](https://github.com/lextudio/sharpdbg)。
 
-![程式停在中斷點，並顯示變數](../../manual/images/debugging.png)
+![程式停在中斷點，並顯示變數](../manual/images/debugging.png)
 
 ## 可以做什麼
 

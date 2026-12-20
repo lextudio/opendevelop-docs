@@ -16,7 +16,7 @@ description: 在 OpenDevelop 中创建、生成并运行你的第一个 C# 控�
 
 OpenDevelop 创建解决方案文件 `HelloWorld.slnx` 和项目文件夹，并打开解决方案。**项目**面板显示其内容。双击 `Program.cs` 打开它。
 
-![“项目”面板中的新解决方案，以及编辑器中的 Program.cs](../../manual/images/first-project.png)
+![“项目”面板中的新解决方案，以及编辑器中的 Program.cs](images/first-project.png)
 
 模板可能有自己的选项，例如目标框架。它们在窗口的第二步，位于名称旁边。[项目类型和语言](templates.md)介绍了这两步。
 

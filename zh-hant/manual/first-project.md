@@ -16,7 +16,7 @@ description: 在 OpenDevelop 中建立、建置並執行第一個 C# 主控台�
 
 OpenDevelop 會建立方案檔 `HelloWorld.slnx` 和專案資料夾，並開啟方案。**專案**窗格顯示其內容。按兩下 `Program.cs` 即可開啟。
 
-![「專案」窗格中的新方案，以及編輯器中的 Program.cs](../../manual/images/first-project.png)
+![「專案」窗格中的新方案，以及編輯器中的 Program.cs](images/first-project.png)
 
 範本可能有自己的選項，例如目標框架。它們在視窗第二步、名稱旁邊。[專案類型與語言](templates.md)說明這兩個步驟。
 

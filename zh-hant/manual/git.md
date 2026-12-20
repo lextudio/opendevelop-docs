@@ -6,7 +6,7 @@ OpenDevelop 會顯示檔案的 Git 狀態，並提供提交、比較和查看歷
 
 如果方案所在的資料夾是 Git 存放庫，你變更過的檔案會在**專案**面板中的圖示上出現一個小標記。
 
-![在「專案」面板中標示出的已變更檔案](../../manual/images/git.png)
+![在「專案」面板中標示出的已變更檔案](images/git.png)
 
 ## 編輯器中變更過的行 {#changed-lines-in-the-editor}
 

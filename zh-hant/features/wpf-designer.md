@@ -7,7 +7,7 @@ description: 免費開源的 WPF 視覺化設計工具，在 macOS 和 Linux 上
 
 OpenDevelop 內建 WPF 視窗的視覺化設計工具。設計畫面與 XAML 並排顯示，在設計工具裡的修改會直接寫入 XAML 檔案。
 
-![設計工具中的 WPF 視窗，旁邊是工具箱](../../manual/images/designer-tools.png)
+![設計工具中的 WPF 視窗，旁邊是工具箱](../manual/images/designer-tools.png)
 
 ## 可以做什麼
 
@@ -27,7 +27,7 @@ OpenDevelop 內建 WPF 視窗的視覺化設計工具。設計畫面與 XAML 並
 
 LibreWPF 是 WPF 的開源移植版。許多程式只需要修改專案檔的第一行，XAML 和 C# 檔案都不必更動。[移轉 WPF 程式](../ui-framework/migrating.md)以範例示範做法，並列出需要額外處理的部分。
 
-![改用 LibreWPF 後，在 macOS 上顯示的同一個視窗](../../ui-framework/images/wpf-after.png)
+![改用 LibreWPF 後，在 macOS 上顯示的同一個視窗](../ui-framework/images/wpf-after.png)
 
 ## 常見問題
 

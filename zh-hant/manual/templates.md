@@ -6,7 +6,7 @@
 
 ## 第 1 步：選擇範本 {#step-1-choose-a-template}
 
-![「新增專案」視窗的第一步，搜尋結果已縮小到 Console App](../../manual/images/new-project.png)
+![「新增專案」視窗的第一步，搜尋結果已縮小到 Console App](images/new-project.png)
 
 每個範本會列出圖示、說明，以及一行它的語言和標籤，例如 `C# · F# · VB · Common · Console`。清單下方那一行說明目前顯示多少個範本。
 
@@ -18,7 +18,7 @@
 
 ## 第 2 步：設定專案 {#step-2-set-up-the-project}
 
-![Console App 的「新增專案」視窗第二步](../../manual/images/new-project-configure.png)
+![Console App 的「新增專案」視窗第二步](images/new-project-configure.png)
 
 標題會寫出範本和語言，例如 "Configure your new project: Console App (C#)"。
 

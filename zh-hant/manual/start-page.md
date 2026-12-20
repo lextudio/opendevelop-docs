@@ -6,7 +6,7 @@
 
 ## 起始頁 {#the-start-page}
 
-![列有一個最近方案的起始頁](../../manual/images/start-page.png)
+![列有一個最近方案的起始頁](images/start-page.png)
 
 這個頁面是文件區中的一個索引標籤。由上到下顯示：
 

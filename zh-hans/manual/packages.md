@@ -11,7 +11,7 @@ NuGet 包是可以添加到项目中的库。OpenDevelop 在**管理包**窗口�
 3. 在搜索框中输入名称并按 Enter，或者从列表中选择一个包。右侧窗格显示所选包的详细信息，例如作者、版本、许可证和依赖项。
 4. 在该包所在的行上按**添加**。
 
-![管理包窗口的可用选项卡](../../manual/images/manage-packages.png)
+![管理包窗口的可用选项卡](images/manage-packages.png)
 
 OpenDevelop 会在项目文件中添加一行，例如：
 

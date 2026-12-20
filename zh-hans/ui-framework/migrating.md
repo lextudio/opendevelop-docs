@@ -18,7 +18,7 @@
 
 选择**文件 > 打开 > 项目/解决方案**，选中 `TipCalculator.csproj`。在 macOS 和 Linux 上，`MainWindow.xaml` 的设计视图会提示它无法显示面向微软 WPF 的项目：
 
-![设计视图提示该项目使用仅能在 Windows 上运行的微软 WPF](../../ui-framework/images/wpf-before.png)
+![设计视图提示该项目使用仅能在 Windows 上运行的微软 WPF](images/wpf-before.png)
 
 **生成 > 生成解决方案**在那里同样会失败。**错误列表**面板提示，面向 Windows 的项目无法在此操作系统上生成。在 Windows 上两者都可以。
 
@@ -30,7 +30,7 @@
 <Project Sdk="LibreWPF.Sdk/0.1.0-preview.69">
 ```
 
-![项目文件的新第一行，下方是上次生成的错误](../../ui-framework/images/wpf-project-file.png)
+![项目文件的新第一行，下方是上次生成的错误](images/wpf-project-file.png)
 
 保存文件。OpenDevelop 会重新加载项目。目标框架仍是 `net10.0-windows`，`UseWPF` 也保留。
 
@@ -38,7 +38,7 @@
 
 选择**生成 > 生成解决方案**。第一次生成会下载 LibreWPF。现在 `MainWindow.xaml` 的设计视图显示出窗口，下方一行写明是 LibreWPF：
 
-![设计视图显示小费计算器的窗口](../../ui-framework/images/wpf-after.png)
+![设计视图显示小费计算器的窗口](images/wpf-after.png)
 
 ### 4. 运行 {#4-run-it}
 
@@ -60,7 +60,7 @@
 
 生成之后，设计视图显示窗体：
 
-![设计视图显示笔记程序的窗体](../../ui-framework/images/winforms-after.png)
+![设计视图显示笔记程序的窗体](images/winforms-after.png)
 
 ## 包含多个项目的解决方案 {#solutions-with-several-projects}
 

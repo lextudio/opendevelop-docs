@@ -91,7 +91,7 @@ class Ide:
                 last = check()
                 if last:
                     return last
-            except (OSError, KeyError, TypeError) as error:
+            except (OSError, KeyError, TypeError, AssertionError) as error:
                 last = error
             time.sleep(0.5)
         raise TimeoutError(f"not reached in {seconds} s; last: {last}")

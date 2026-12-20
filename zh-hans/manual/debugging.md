@@ -20,7 +20,7 @@ Console.WriteLine(total);
 1. 单击 `total += i;` 左侧的边距，或者把插入点放在该行上按 F7。红色标记表示断点。
 2. 按 F5。程序启动，并在执行该行之前停下。
 3. 查看**局部变量**面板：`total` 为 0，`i` 为 1。
-   ![程序停在断点处，面板显示变量](../../manual/images/debugging.png)
+   ![程序停在断点处，面板显示变量](images/debugging.png)
 
 4. 按 F10 执行该行。`total` 变为 1。
 5. 按 F5 继续运行直到再次到达断点，或按 Shift+F5 结束程序。

@@ -45,7 +45,7 @@
 1. 選擇**建置 > 建置方案**。第一次建置會下載套件，可能需要幾分鐘。
 2. 選取 `MainWindow.xaml` 的**設計**索引標籤。它會顯示視窗：
 
-   ![設計檢視顯示帶有文字的視窗](../../ui-framework/images/first-program.png)
+   ![設計檢視顯示帶有文字的視窗](images/first-program.png)
 
 3. 選擇**偵錯 > 執行（不偵錯）**。視窗會開啟。
 

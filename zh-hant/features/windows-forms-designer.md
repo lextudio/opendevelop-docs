@@ -7,7 +7,7 @@ description: 免費開源的 Windows Forms 視覺化設計工具，在 macOS 和
 
 OpenDevelop 內建 Windows Forms 視覺化設計工具。它直接讀寫表單的 `.Designer.cs` 檔案，沒有自己的專用格式。
 
-![設計工具中的表單，選取了新按鈕並顯示其屬性](../../manual/images/designer-properties.png)
+![設計工具中的表單，選取了新按鈕並顯示其屬性](../manual/images/designer-properties.png)
 
 ## 可以做什麼
 
@@ -21,7 +21,7 @@ OpenDevelop 內建 Windows Forms 視覺化設計工具。它直接讀寫表單�
 
 微軟的 Windows Forms 只能在 Windows 上執行。在 macOS 和 Linux 上，專案必須使用開源移植版 LibreWinForms。許多程式只需要修改專案檔中的兩行，請見[移轉 Windows Forms 程式](../ui-framework/migrating.md#windows-forms)，該頁也列出了需要額外處理的部分。
 
-![在 macOS 上顯示的範例表單](../../ui-framework/images/winforms-after.png)
+![在 macOS 上顯示的範例表單](../ui-framework/images/winforms-after.png)
 
 ## 注意事項
 

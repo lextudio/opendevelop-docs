@@ -4,7 +4,7 @@
 
 用**工具 > 插件管理器**打开它。
 
-![插件管理器](../../manual/images/addin-manager.png)
+![插件管理器](images/addin-manager.png)
 
 ## 列表 {#the-lists}
 

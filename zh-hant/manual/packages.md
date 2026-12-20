@@ -11,7 +11,7 @@ NuGet 套件是你加入專案的程式庫。OpenDevelop 在**管理套件**視�
 3. 在搜尋方塊中輸入名稱後按 Enter，或從清單中選一個套件。右側窗格顯示所選套件的詳細資料，例如作者、版本、授權和相依性。
 4. 按套件那一列上的**新增**。
 
-![開在「可用」索引標籤上的管理套件視窗](../../manual/images/manage-packages.png)
+![開在「可用」索引標籤上的管理套件視窗](images/manage-packages.png)
 
 OpenDevelop 會在專案檔中加入一行，例如：
 

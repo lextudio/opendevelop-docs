@@ -7,7 +7,7 @@ description: 免费开源的 WPF 可视化设计器，在 macOS 和 Linux 上也
 
 OpenDevelop 自带 WPF 窗口的可视化设计器。设计图和 XAML 并排显示，在设计器里的修改会直接写进 XAML 文件。
 
-![设计器里的 WPF 窗口，旁边是工具箱](../../manual/images/designer-tools.png)
+![设计器里的 WPF 窗口，旁边是工具箱](../manual/images/designer-tools.png)
 
 ## 可以做什么
 
@@ -27,7 +27,7 @@ OpenDevelop 自带 WPF 窗口的可视化设计器。设计图和 XAML 并排显
 
 LibreWPF 是 WPF 的开源移植版。很多程序只需修改项目文件的第一行，XAML 和 C# 文件保持不变。[迁移 WPF 程序](../ui-framework/migrating.md)用示例演示了做法，并列出需要额外处理的部分。
 
-![改用 LibreWPF 后，在 macOS 上显示的同一个窗口](../../ui-framework/images/wpf-after.png)
+![改用 LibreWPF 后，在 macOS 上显示的同一个窗口](../ui-framework/images/wpf-after.png)
 
 ## 常见问题
 

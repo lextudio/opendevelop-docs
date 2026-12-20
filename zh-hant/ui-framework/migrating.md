@@ -18,7 +18,7 @@
 
 選擇**檔案 > 開啟 > 專案/方案**，選取 `TipCalculator.csproj`。在 macOS 和 Linux 上，`MainWindow.xaml` 的設計檢視會表示無法顯示使用微軟 WPF 的專案：
 
-![設計檢視表示專案使用只能在 Windows 上執行的微軟 WPF](../../ui-framework/images/wpf-before.png)
+![設計檢視表示專案使用只能在 Windows 上執行的微軟 WPF](images/wpf-before.png)
 
 在那裡**建置 > 建置方案**也會失敗。**錯誤清單**面板表示，以 Windows 為目標的專案無法在此作業系統上建置。在 Windows 上兩者都能運作。
 
@@ -30,7 +30,7 @@
 <Project Sdk="LibreWPF.Sdk/0.1.0-preview.69">
 ```
 
-![第一行已更新的專案檔，下方是上次建置的錯誤](../../ui-framework/images/wpf-project-file.png)
+![第一行已更新的專案檔，下方是上次建置的錯誤](images/wpf-project-file.png)
 
 儲存檔案。OpenDevelop 會重新載入專案。目標架構保持 `net10.0-windows`，`UseWPF` 也保留。
 
@@ -38,7 +38,7 @@
 
 選擇**建置 > 建置方案**。第一次建置會下載 LibreWPF。`MainWindow.xaml` 的設計檢視現在會顯示視窗，下方的那一行寫著 LibreWPF：
 
-![設計檢視顯示小費計算機的視窗](../../ui-framework/images/wpf-after.png)
+![設計檢視顯示小費計算機的視窗](images/wpf-after.png)
 
 ### 4. 執行 {#4-run-it}
 
@@ -60,7 +60,7 @@
 
 建置之後，設計檢視會顯示表單：
 
-![設計檢視顯示筆記程式的表單](../../ui-framework/images/winforms-after.png)
+![設計檢視顯示筆記程式的表單](images/winforms-after.png)
 
 ## 包含多個專案的方案 {#solutions-with-several-projects}
 

@@ -6,7 +6,7 @@
 
 ## “在文件中查找”窗口 {#the-find-in-files-window}
 
-![“在文件中查找”窗口](../../manual/images/find-in-files.png)
+![“在文件中查找”窗口](images/find-in-files.png)
 
 | 字段 | 作用 |
 |---|---|
@@ -31,7 +31,7 @@
 
 按**查找所有**，**搜索结果**面板在窗口底部打开。
 
-![列出 Percent 匹配项的“搜索结果”面板](../../manual/images/search-results.png)
+![列出 Percent 匹配项的“搜索结果”面板](images/search-results.png)
 
 顶行说明搜索了什么，以及在多少个文件中有多少个匹配项，例如 "Occurrences of 'Percent' (8 occurrences in 2 files)"。每个匹配项占一行，包含方括号中的行号和列号、匹配部分加粗的该行文本，以及文件名。不勾选**区分大小写**时，搜索 `Percent` 也找到了 `percent`。
 

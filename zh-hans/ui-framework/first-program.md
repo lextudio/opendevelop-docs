@@ -45,7 +45,7 @@
 1. 选择**生成 > 生成解决方案**。第一次生成会下载包，可能需要几分钟。
 2. 选择 `MainWindow.xaml` 的**设计**选项卡。它会显示窗口：
 
-   ![设计视图显示带文字的窗口](../../ui-framework/images/first-program.png)
+   ![设计视图显示带文字的窗口](images/first-program.png)
 
 3. 选择**调试 > 运行（不调试）**。窗口打开。
 

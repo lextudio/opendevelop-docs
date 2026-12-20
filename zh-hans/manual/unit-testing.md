@@ -24,7 +24,7 @@
 
 ## 运行测试 {#run-tests}
 
-![一次成功运行后的单元测试面板](../../manual/images/unit-tests.png)
+![一次成功运行后的单元测试面板](images/unit-tests.png)
 
 请先生成解决方案，因为面板列出的是上次生成的测试。然后使用**测试**菜单：
 

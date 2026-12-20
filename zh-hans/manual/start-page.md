@@ -6,7 +6,7 @@ OpenDevelop 启动时如果没有要打开的解决方案或文件，就会打�
 
 ## 起始页 {#the-start-page}
 
-![列出一个最近解决方案的起始页](../../manual/images/start-page.png)
+![列出一个最近解决方案的起始页](images/start-page.png)
 
 该页面是文档区里的一个选项卡。从上到下依次显示：
 

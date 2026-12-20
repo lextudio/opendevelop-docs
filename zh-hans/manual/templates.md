@@ -6,7 +6,7 @@
 
 ## 第 1 步：选择模板 {#step-1-choose-a-template}
 
-![“新建项目”窗口的第一步，搜索结果缩小到 Console App](../../manual/images/new-project.png)
+![“新建项目”窗口的第一步，搜索结果缩小到 Console App](images/new-project.png)
 
 每个模板都列出图标、说明，以及一行语言和标签，例如 `C# · F# · VB · Common · Console`。列表下方的一行显示当前展示了多少个模板。
 
@@ -18,7 +18,7 @@
 
 ## 第 2 步：设置项目 {#step-2-set-up-the-project}
 
-![“新建项目”窗口第二步中的 Console App](../../manual/images/new-project-configure.png)
+![“新建项目”窗口第二步中的 Console App](images/new-project-configure.png)
 
 标题写明模板及其语言，例如 "Configure your new project: Console App (C#)"。
 

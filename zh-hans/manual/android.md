@@ -25,7 +25,7 @@ OpenDevelop 有两个处理 Android 工具的窗口：**Android SDK 管理器**�
 
 ## Android SDK 管理器 {#android-sdk-manager}
 
-![Android SDK 管理器窗口](../../manual/images/android-sdk-manager.png)
+![Android SDK 管理器窗口](images/android-sdk-manager.png)
 
 窗口标题是 **Android SDK 和工具**。从上到下：
 
@@ -47,7 +47,7 @@ OpenDevelop 有两个处理 Android 工具的窗口：**Android SDK 管理器**�
 
 ## 设备管理器 {#device-manager}
 
-![设备管理器窗口](../../manual/images/android-device-manager.png)
+![设备管理器窗口](images/android-device-manager.png)
 
 窗口标题是**管理设备**。它用一个列表列出所有类型的设备：
 
@@ -63,7 +63,7 @@ OpenDevelop 有两个处理 Android 工具的窗口：**Android SDK 管理器**�
 
 ### 新建 Android 模拟器 {#new-android-emulator}
 
-![Create Android Virtual Device 窗口](../../manual/images/android-new-emulator.png)
+![Create Android Virtual Device 窗口](images/android-new-emulator.png)
 
 **新建 Android 模拟器...** 打开 **Create Android Virtual Device** 窗口：
 

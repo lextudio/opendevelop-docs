@@ -4,7 +4,7 @@
 
 用**工具 > 增益集管理器**開啟它。
 
-![增益集管理器](../../manual/images/addin-manager.png)
+![增益集管理器](images/addin-manager.png)
 
 ## 清單 {#the-lists}
 

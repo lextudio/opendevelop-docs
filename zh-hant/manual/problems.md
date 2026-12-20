@@ -6,7 +6,7 @@
 
 ## 錯誤清單 {#error-list}
 
-![帶三個按鈕的錯誤清單面板](../../manual/images/error-list-pad.png)
+![帶三個按鈕的錯誤清單面板](images/error-list-pad.png)
 
 面板頂端有三個按鈕，各自顯示有多少項目：**錯誤**、**警告**和**訊息**。下方表格的欄位是 `!`（項目種類）、**行**、**說明**、**檔案**和**路徑**。
 
@@ -31,7 +31,7 @@ int broken = "text";
 
 ## 工作清單 {#task-list}
 
-![有一個 TODO 和一個 HACK 的工作清單面板](../../manual/images/task-list.png)
+![有一個 TODO 和一個 HACK 的工作清單面板](images/task-list.png)
 
 **工作清單**面板收集以標記開頭的註解。我在 `Tip.cs` 中寫了這兩行：
 

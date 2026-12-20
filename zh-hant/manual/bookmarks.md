@@ -8,7 +8,7 @@
 
 把游標放在某行並按 Ctrl+M，或選擇**尋找 > 設定/取消書籤**。行號左側的邊欄會出現書籤圖示。在同一行再按一次 Ctrl+M 即可移除。
 
-![Tip.cs 中的兩個書籤和「書籤」窗格](../../manual/images/bookmarks.png)
+![Tip.cs 中的兩個書籤和「書籤」窗格](images/bookmarks.png)
 
 在測試中，用 Ctrl+M 在 `Tip.cs` 的第 10 行和第 21 行設定了書籤。第 10 行顯示了圖示，**書籤**窗格列出 `Tip.cs @line 10` 和 `Tip.cs @line 21`。
 

@@ -6,7 +6,7 @@
 
 開啟 `.xaml` 檔案或表單的主要檔案時，編輯器分成兩部分：上面是設計畫面，下面是程式碼。設計畫面下方的索引標籤用來切換兩個檢視。索引標籤上方有一行文字說明圖是哪個設計工具畫出來的，例如「Rendered by LibreWPF design host」。
 
-![視窗的設計檢視，下方是它的 XAML](../../manual/images/designer.png)
+![視窗的設計檢視，下方是它的 XAML](images/designer.png)
 
 設計畫面上方的工具列可以調整圖的縮放比例。在**查看**功能表中選**屬性**可以查看所選元素的屬性。**查看 > 大綱**以樹狀結構顯示元素。
 
@@ -28,7 +28,7 @@ OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都
 4. 按屬性面板中的閃電按鈕列出元素的事件。選擇 `Click`，設計工具會在 XAML 中加入 `Click="Button_Click"`，並在 `MainWindow.xaml.cs` 中加入空的 `Button_Click` 方法。
 5. 儲存檔案。修改都在原始檔中，所以可以在 **XAML** 索引標籤中閱讀。
 
-![LibreWPF 視窗旁邊的工具箱面板](../../manual/images/designer-tools.png)
+![LibreWPF 視窗旁邊的工具箱面板](images/designer-tools.png)
 
 拖放到視窗上的按鈕寬高都是 75，寫在 XAML 中。可以在屬性面板中修改，或在 XAML 中刪除。
 
@@ -36,7 +36,7 @@ OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都
 
 表單的步驟相同。工具箱面板會為表單顯示 **Windows Forms** 群組。拖放的按鈕會變成欄位 `button1` 和建立它的程式碼。修改 `Text` 會變成一行 `button1.Text = "Clear";`，事件則變成類似 `button1.Click += ClearClicked;` 的一行。這些行位於表單的 `.Designer.cs` 檔案中。設計工具把它們加在 `InitializeComponent` 末尾、`PerformLayout()` 之後。Visual Studio 的程式碼順序不同。從原始碼來看，表單應該能以同樣方式建置和執行，但這裡沒有試過。
 
-![選取了新按鈕的表單及其屬性](../../manual/images/designer-properties.png)
+![選取了新按鈕的表單及其屬性](images/designer-properties.png)
 
 在表單中，按兩下控制項會建立或找到它的預設事件處理常式並跳到那裡，在屬性面板中按兩下事件列會建立處理常式。在 WPF 視窗中，按兩下帶文字的元素（例如按鈕）是就地編輯文字，不會建立 `Click` 處理常式。這些按兩下的行為是從設計工具的原始碼得知的，沒有用滑鼠試過。
 

@@ -1,25 +1,35 @@
 #!/usr/bin/env python3
 """Takes the screenshots of the manual and the UI framework pages in a running OpenDevelop, and checks steps on the way.
 
-  tests/take-screenshots.py [manual|first-program|migrating-wpf|migrating-winforms ...]
+  tests/take-screenshots.py [name ...]    the names are the keys of PAGES below; without one, all of them
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable, which needs DevFlow 0.3.2 or newer (OpenDevelop 6.0.0). The pictures
 replace the ones in the images folders. The screen must not be locked. If your NuGet cache has locally built LibreWPF packages,
 set NUGET_PACKAGES to an empty folder: they can have the same version as the ones on nuget.org.
 """
-import json, pathlib, re, shutil, subprocess, sys, time, urllib.request
+import glob, json, pathlib, re, shutil, subprocess, sys, threading, time, urllib.request
 
 import ide as driver
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-IMAGES = ROOT / "ui-framework" / "images"
-MANUAL = ROOT / "manual" / "images"
+# With OD_DOCS_LOCALE=zh_CN.UTF-8 or zh_TW.UTF-8 the pictures go to the folders of the Chinese pages.
+LANGUAGE_FOLDER = {"zh_CN": "zh-hans", "zh_TW": "zh-hant"}.get(driver.LOCALE.split(".")[0], "")
+IMAGES = ROOT / LANGUAGE_FOLDER / "ui-framework" / "images"
+MANUAL = ROOT / LANGUAGE_FOLDER / "manual" / "images"
 LIBREWPF = "LibreWPF.Sdk/0.1.0-preview.69"
 LIBREWINFORMS = "LibreWinForms.Sdk/0.1.0-preview.69"
 
 
+# The .NET SDK translates its template names, and the search finds only the translated ones.
+TEMPLATES = {
+    "zh-hans": {"Console App": "控制台应用", "WPF Application": "WPF 应用程序", "xUnit Test Project": "xUnit 测试项目"},
+    "zh-hant": {"Console App": "主控台應用程式", "WPF Application": "建立 .NET WPF 應用程式", "xUnit Test Project": "xUnit 測試專案"},
+}
+
+
 def create(ide, template, name, *framework):
     """Creates a project in the New Project window."""
+    template = TEMPLATES.get(LANGUAGE_FOLDER, {}).get(template, template)
     ide.invoke("od.new-solution-dialog")
     ide.until(lambda: ide.invoke("od.new-template-dialog.status").get("templateCount"), 90)
     assert ide.invoke("od.new-solution-dialog.create", template, name, str(ide.work), name, *framework)["submitted"]
@@ -67,8 +77,12 @@ def design(ide, file, action):
 
 
 def wait_for_design(ide, backend):
-    ide.until(lambda: f"Rendered by {backend}" in ide.invoke("od.designer-canvas.status")["statusText"], 120)
-    time.sleep(3)
+    # The status line is translated; only the name of the design host is the same in every language.
+    def rendered():
+        status = ide.invoke("od.designer-canvas.status")
+        return not status.get("loading") and not status.get("unavailable") and backend in status["statusText"]
+    ide.until(rendered, 120)
+    time.sleep(30)  # the picture can lag behind the status line
 
 
 def hide_pads(ide):
@@ -118,7 +132,7 @@ def manual():
         ide.invoke("od.open-file", str(file))
         assert ide.invoke("od.debug.set-breakpoint", str(file), 4)["lines"] == [4]
         assert ide.invoke("od.debug.start", None, True, 60, timeout=120)["stopped"]
-        ide.invoke("od.show-pad", "Local variables")
+        print(ide.invoke("od.show-pad", "ICSharpCode.SharpDevelop.Gui.Pads.LocalVarPad"))
         time.sleep(3)
         ide.screenshot(MANUAL / "debugging.png")
         ide.invoke("od.debug.stop")
@@ -243,9 +257,9 @@ def addins():
     with driver.Ide() as ide:
         time.sleep(5)
         ide.invoke("od.menu.start-path", "/SharpDevelop/Workbench/MainMenu/Tools", "ICSharpCode.AddInManager2.ShowAddInManagerCommand")
-        ide.until(lambda: ide.window_screenshot(MANUAL / "addin-manager.png", "AddInManagerView") or True)
+        ide.until(lambda: ide.window_screenshot(MANUAL / "addin-manager.png", "ExtensionDialog") or True)
         time.sleep(3)
-        ide.window_screenshot(MANUAL / "addin-manager.png", "AddInManagerView")
+        ide.window_screenshot(MANUAL / "addin-manager.png", "ExtensionDialog")
 
 
 def new_project():
@@ -330,12 +344,242 @@ def language():
         ide.window_screenshot(MANUAL / "parameter-help.png", "SharpDevelopInsightWindow")
 
 
-PAGES = {"language": language, "new-project": new_project, "designer": designer, "addins": addins, "git": git, "unit-tests": unit_tests, "manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
+def api(ide, path, body=None):
+    request = urllib.request.Request(f"http://localhost:{ide.port}/api/v1/ui/{path}", None if body is None else json.dumps(body).encode(),
+                                     {"Content-Type": "application/json"})
+    return json.load(urllib.request.urlopen(request, timeout=60))
+
+
+def nodes(ide, match):
+    found = []
+
+    def walk(node):
+        if match(node):
+            found.append(node)
+        for child in node.get("children") or []:
+            walk(child)
+
+    for node in api(ide, "tree"):
+        walk(node)
+    return found
+
+
+def windows(ide):
+    return [node.get("type") for node in api(ide, "tree")]
+
+
+def show(ide, pad):
+    assert ide.invoke("od.show-pad", pad).get("found"), pad
+    time.sleep(3)
+
+
+def command(ide, name):
+    print(name, ide.invoke("od.menu.invoke", name))
+    time.sleep(3)
+
+
+def pad_region(ide, path):
+    """The bottom pads only, which the pages show as a strip of the window: rows 1111 to 1456 of 1536."""
+    ide.screenshot(path)
+    subprocess.run(["sips", "--cropOffset", "1111", "0", "-c", "345", "1280", str(path)], check=True, capture_output=True)
+
+
+def tip_calculator(ide):
+    folder = open_sample(ide, "TipCalculator")
+    replace(ide, folder / "TipCalculator.csproj", ("Microsoft.NET.Sdk", LIBREWPF))
+    return folder
+
+
+def bookmarks():
+    with driver.Ide() as ide:
+        file = tip_calculator(ide) / "Tip.cs"
+        ide.invoke("od.open-file", str(file))
+        time.sleep(3)
+        text = file.read_text()
+        for line in (10, 21):
+            assert ide.invoke("od.file.set-caret-offset", str(file), sum(len(l) for l in text.splitlines(True)[:line - 1]))["success"]
+            command(ide, "ICSharpCode.SharpDevelop.Editor.Bookmarks.ToggleBookmark")
+        show(ide, "ICSharpCode.SharpDevelop.Editor.Bookmarks.BookmarkPad")
+        ide.screenshot(MANUAL / "bookmarks.png")
+
+
+def search_results():
+    with driver.Ide() as ide:
+        folder = tip_calculator(ide)
+        build(ide)
+        ide.invoke("od.open-file", str(folder / "MainWindow.xaml.cs"))
+        time.sleep(5)
+        print(ide.invoke("od.search.show-results", "Percent", "solution", False, False, False, "*.cs"))
+        time.sleep(5)
+        ide.screenshot(MANUAL / "search-results.png")
+
+
+def pads():
+    """The Error List with two errors, and the Task List with two comments."""
+    with driver.Ide() as ide:
+        file = tip_calculator(ide) / "Tip.cs"
+        replace(ide, file, ("    double bill = 50;", '    // TODO: let the user pick a rounding mode\n    // HACK: fixed tip for now\n    double bill = 50;'))
+        show(ide, "ICSharpCode.SharpDevelop.Gui.TaskListPad")
+        ide.until(lambda: len(ide.invoke("od.task-list.entries")) > 0)
+        pad_region(ide, MANUAL / "task-list.png")
+        replace(ide, file, ("double percent = 15;", 'double percent = 15;\n    int broken = "text";'))
+        build(ide)
+        ide.until(lambda: errors(ide))
+        show(ide, "ICSharpCode.SharpDevelop.Gui.ErrorListPad")
+        pad_region(ide, MANUAL / "error-list-pad.png")
+
+
+def designer_tools():
+    with driver.Ide() as ide:
+        folder = tip_calculator(ide)
+        build(ide)
+        design(ide, folder / "MainWindow.xaml", "od.wpf-designer.activate-design")
+        wait_for_design(ide, "LibreWPF")
+        show(ide, "ICSharpCode.SharpDevelop.Gui.ToolsPad")
+        ide.screenshot(MANUAL / "designer-tools.png")
+
+
+def designer_properties():
+    with driver.Ide() as ide:
+        folder = open_sample(ide, "Notes")
+        replace(ide, folder / "Notes.csproj", ("Microsoft.NET.Sdk", LIBREWINFORMS), ("net10.0-windows", "net10.0"))
+        build(ide)
+        design(ide, folder / "MainForm.cs", "od.forms-designer.activate-design")
+        wait_for_design(ide, "LibreWinForms")
+        show(ide, "ICSharpCode.SharpDevelop.Gui.ToolsPad")
+        print(ide.invoke("od.forms-designer.add-control", "MainForm", "System.Windows.Forms.Button", "button1", 240, 180))
+        time.sleep(3)
+        print(ide.invoke("od.forms-designer.select", "button1"))
+        print(ide.invoke("od.forms-designer.toolbox.filter", "button"))
+        show(ide, "ICSharpCode.SharpDevelop.Gui.PropertyPad")
+        ide.screenshot(MANUAL / "designer-properties.png")
+
+
+def assembly_browser():
+    with driver.Ide() as ide:
+        folder = open_sample(ide, "Notes")
+        replace(ide, folder / "Notes.csproj", ("Microsoft.NET.Sdk", LIBREWINFORMS), ("net10.0-windows", "net10.0"))
+        build(ide)
+        dll = next(folder.glob("bin/Debug/*/Notes.dll"))
+        print(ide.invoke("od.ilspy.open-assembly", str(dll)))
+        ide.until(lambda: ide.invoke("od.ilspy.is-initialized"), 90)
+        time.sleep(5)
+        print(ide.invoke("od.ilspy.search", "MainForm"))
+        time.sleep(5)
+        print(ide.invoke("od.ilspy.search-results"))
+        print(ide.invoke("od.ilspy.search-activate", 2))
+        time.sleep(8)
+        ide.screenshot(MANUAL / "assembly-browser.png")
+
+
+def manage_packages():
+    with driver.Ide() as ide:
+        create(ide, "Console App", "HelloWorld")
+        print(ide.invoke("od.nuget.open-dialog"))
+        time.sleep(5)
+        ide.invoke("od.nuget.set-search-text", "json")
+        ide.invoke("od.nuget.search")
+        time.sleep(15)
+        print(ide.invoke("od.nuget.select-package", "Newtonsoft.Json"))
+        time.sleep(8)
+        print(windows(ide))
+        ide.window_screenshot(MANUAL / "manage-packages.png", windows(ide)[-1])
+
+
+def new_project_configure():
+    with driver.Ide() as ide:
+        ide.invoke("od.new-solution-dialog")
+        ide.until(lambda: ide.invoke("od.new-template-dialog.status").get("templateCount"), 90)
+        time.sleep(3)
+        fill(ide, "SearchBox", "console")
+        time.sleep(2)
+        first = nodes(ide, lambda node: node.get("type") == "ListViewItem")[0]["id"]
+        api(ide, "actions/tap", {"elementId": first})
+        print(ide.invoke("od.new-solution-dialog.next"))
+        time.sleep(3)
+        fill(ide, "NameBox", "HelloWorld")
+        fill(ide, "LocationBox", "/Users/me/Projects")
+        time.sleep(3)
+        ide.window_screenshot(MANUAL / "new-project-configure.png", "NewProjectWindow")
+
+
+def fill(ide, element, text):
+    api(ide, "actions/fill", {"elementId": element, "text": text})
+
+
+def start_page():
+    with driver.Ide() as ide:
+        tip_calculator(ide)
+        ide.invoke("od.menu.invoke-path", "/SharpDevelop/Workbench/MainMenu/View", "ShowStartPage", None)
+        command(ide, "ICSharpCode.StartPage.ShowStartPageCommand")
+        show(ide, "ICSharpCode.SharpDevelop.Gui.TaskListPad")  # in place of the Output pad with the restore messages
+        time.sleep(5)
+        ide.screenshot(MANUAL / "start-page.png")
+
+
+def find_in_files():
+    with driver.Ide() as ide:
+        tip_calculator(ide)
+        command(ide, "SearchAndReplace.Find")
+        time.sleep(5)
+        print(windows(ide), ide.invoke("od.search.dialog-status"))
+        ide.window_screenshot(MANUAL / "find-in-files.png", "FindInFilesDialog")
+
+
+def ilspy():
+    """The assembly browser in the IDE's own language, like the picture that check-ilspy.py takes in Simplified Chinese."""
+    if not LANGUAGE_FOLDER:
+        return  # the English page shows the Chinese interface; check-ilspy.py --screenshot takes that picture
+    assembly = sorted(glob.glob("/usr/local/share/dotnet/shared/Microsoft.NETCore.App/*/System.Collections.dll"))[-1]
+    with driver.Ide() as ide:
+        assert ide.invoke("od.ilspy.open-assembly", assembly, timeout=120)["opened"]
+        ide.until(lambda: "System.Collections" in ide.invoke("od.ilspy.status")["loadedAssemblies"], 60)
+        time.sleep(3)
+        ide.invoke("od.close-all-document-views")
+        ide.until(lambda: ide.invoke("od.ilspy.search", "t:LinkedList", timeout=120).get("count"), 90)
+        assert ide.invoke("od.ilspy.search-activate", 0)["success"]
+        time.sleep(3)
+        assert ide.invoke("od.ilspy.analyze-selected")["success"]
+        ide.invoke("od.hide-pad", "聊天")  # the pad is found by its shown title
+        ide.invoke("od.hide-pad", "ICSharpCode.SharpDevelop.Gui.PropertyPad")
+        ide.invoke("od.ilspy.search", "t:LinkedList", timeout=120)
+        time.sleep(3)
+        assert ide.invoke("od.ilspy.search-activate", 0)["success"]
+        ide.invoke("od.ilspy.activate-decompiled-document")
+        time.sleep(8)
+        ide.screenshot(MANUAL / "ilspy-chinese.png")
+
+
+def android():
+    """The Android SDK Manager, the Device Manager and the window for a new emulator. Needs an installed Android SDK."""
+    with driver.Ide() as ide:
+        print(ide.invoke("od.androidsdk.open-window"))
+        time.sleep(30)
+        print(windows(ide))
+        ide.window_screenshot(MANUAL / "android-sdk-manager.png", "AndroidSdkManagerWindow")
+        ide.invoke("od.androidsdk.close-window")
+        print(ide.invoke("od.devices.open-window"))
+        time.sleep(30)
+        print(windows(ide))
+        ide.window_screenshot(MANUAL / "android-device-manager.png", windows(ide)[-1])
+        buttons = nodes(ide, lambda node: node.get("type") == "Button" and "Android" in (node.get("text") or ""))
+        print([(node["id"], node.get("text")) for node in buttons])
+        # The new window is modal, so the request that opens it does not return while it is open.
+        threading.Thread(target=lambda: api(ide, "actions/tap", {"elementId": buttons[-1]["id"]}), daemon=True).start()
+        time.sleep(10)
+        print(windows(ide))
+        ide.window_screenshot(MANUAL / "android-new-emulator.png", "AvdEditorWindow")
+
+
+PAGES = {"ilspy": ilspy, "android": android, "bookmarks": bookmarks, "search-results": search_results, "pads": pads, "designer-tools": designer_tools,
+         "designer-properties": designer_properties, "assembly-browser": assembly_browser, "manage-packages": manage_packages,
+         "new-project-configure": new_project_configure, "start-page": start_page, "find-in-files": find_in_files,
+         "language": language, "new-project": new_project, "designer": designer, "addins": addins, "git": git, "unit-tests": unit_tests, "manual": manual, "first-program": first_program, "migrating-wpf": migrating_wpf,
          "migrating-winforms": migrating_winforms}
 
 if __name__ == "__main__":
-    IMAGES.mkdir(exist_ok=True)
-    MANUAL.mkdir(exist_ok=True)
+    IMAGES.mkdir(parents=True, exist_ok=True)
+    MANUAL.mkdir(parents=True, exist_ok=True)
     for page in sys.argv[1:] or PAGES:
         PAGES[page]()
         print(f"DONE {page}")

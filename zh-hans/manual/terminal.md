@@ -2,7 +2,7 @@
 
 **终端**面板是 OpenDevelop 内置的命令行，让你不用离开 IDE 就能运行 `dotnet`、`git` 和其他工具。用**查看 > 终端**（Ctrl 加反引号键）打开。**查看 > 新建终端**（Ctrl+Shift 加反引号键）会再开一个。
 
-![编辑器下方的“终端”面板，从项目文件夹启动](../../manual/images/git.png)
+![编辑器下方的“终端”面板，从项目文件夹启动](images/git.png)
 
 ## 在某个文件夹里启动终端 {#start-a-terminal-in-a-folder}
 
