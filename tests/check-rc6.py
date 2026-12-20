@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Checks what the pages say about the Projects pad, folders, file-based apps, Node launch.json and editor changes of
-6.0.0 RC6. node_project fails on the macOS build of RC6, whose OpenDevelop.Node.Sdk folder is empty; the page says so.
+6.0.0 RC6. node_project fails on the macOS build of RC6, whose OpenDevelop.Node.Sdk folder is empty, and passes on RC7.
 
   tests/check-rc6.py [external_files|open_folder|node_project|file_app|launch_json|format_on_save|large_file ...]
 

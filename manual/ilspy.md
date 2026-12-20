@@ -2,7 +2,7 @@
 
 [ILSpy](https://github.com/icsharpcode/ILSpy) is the open source .NET decompiler. OpenDevelop has its decompiler and its
 browser inside the IDE, so you can read a compiled library without another program. This page says what works for that
-job in 6.0.0 RC6 and what does not yet.
+job in 6.0.0 RC7.
 
 ![OpenDevelop with a Chinese interface: the assembly tree, search results, the decompiled code of LinkedList and the Analyze pad](images/ilspy-chinese.png)
 
@@ -15,6 +15,9 @@ Choose **File > Open > Assembly...** and pick a `.dll` or `.exe` file. The IDE c
 **Assemblies** pad on the left, the **Search** pad above the code, and the **Analyze** pad below it. The assemblies that
 the file refers to are listed too, as they are needed.
 
+From 6.0.0 RC7 the browser also opens a NuGet package (`.nupkg`). The page of the package lists its files, and you can read
+and search the types of the assemblies inside it. The decompiler is that of ILSpy 11.3.
+
 ## Read the code
 
 Open a node of the **Assemblies** pad and select a type. It opens as C# in a tab, with the XML documentation comments
@@ -24,6 +27,11 @@ where the library has them. Besides the namespaces, an assembly node has **Metad
 
 Type in the **Search** pad. `t:` searches types and `m:` searches members, for example `t:LinkedList` or `m:AddFirst`.
 Choose a result to go to it. **Back** in the second toolbar row returns to where you were.
+
+## Read IL
+
+The language list of the second toolbar row offers **C#**, **IL** and **IL with C#**. From 6.0.0 RC7 the page of a type
+follows your choice; in RC6 it stayed C#.
 
 ## Find where something is used
 
@@ -39,12 +47,7 @@ the menus of OpenDevelop. The group names in the **Analyze** pad stay English.
 The pads of the assembly browser are translated into Simplified and Traditional Chinese only. In the other interface
 languages of OpenDevelop, expect them in English; I did not check each language.
 
-## What does not work yet
-
-- **IL.** The language list of the second toolbar row offers **IL** and **IL with C#**, but in my test the page of a type
-  stayed C# after choosing **IL**. Use ILSpy when you need to read IL.
-- **NuGet packages.** Opening a `.nupkg` file adds it to the tree, but the page that opens with it shows a
-  decompiling error.
+## Not tried
 
 I did not try saving the code to files, generating a PDB, managing assembly lists or the decompiler's options, so this page
 says nothing about them.

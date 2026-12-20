@@ -12,10 +12,10 @@ A project file opens in a solution of its own. To create a new one, see [Your fi
 ## Open a folder
 
 From 6.0.0 RC6, **File > Open > Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder
-View** of its files, without `node_modules`. The **Switch Views** button of the pad carries the name of the current view and
-moves between the folder and the solutions found in it.
+View** of its files, without `node_modules`, and the pad's title says so. The **Switch Views** button of the pad moves
+between the folder and the solutions found in it.
 
-In my test the Folder View did not show a file that another program created afterwards, and kept listing a deleted one.
+In my tests of RC6 and RC7 the Folder View did not show a file that another program created afterwards, and kept listing a deleted one.
 
 ## C# file-based apps {#file-based-apps}
 
@@ -28,9 +28,8 @@ debugging and launch profiles of such a file are in the release notes; I did not
 
 RC6 adds Node projects (`.nodeproj`). In a folder with a `package.json`, **Switch Views** offers to create one.
 
-In the macOS build of RC6 that I tried, the new project did not load: the error said that the SDK
-`OpenDevelop.Node.Sdk` could not be found, and the folder for that SDK in the application was empty. I did not check the
-Windows and Linux builds.
+Use RC7 or later: in the macOS build of RC6 the new project did not load, because the files of its SDK,
+`OpenDevelop.Node.Sdk`, were missing from the application. With RC7 it loads on macOS. I did not check Windows and Linux.
 
 ## Add to a project
 

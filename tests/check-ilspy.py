@@ -35,7 +35,6 @@ def browse(ide):
     assert "Used By" in tree and "Instantiated By" in tree
     members = ide.invoke("od.ilspy.search", "m:AddFirst", timeout=120)
     assert members["count"] and "AddFirst" in members["results"][0]["name"], members
-    # Choosing IL in the toolbar's language list does not change this page in RC6, so the page does not promise it.
     assert ide.invoke("od.ilspy.navigate-history", "back")["success"]
     ide.until(lambda: ide.invoke("od.ilspy.status")["selectedNodes"] == ["System.Collections"], 30)  # where it was before the type
 
