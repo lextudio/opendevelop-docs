@@ -15,7 +15,9 @@ From 6.0.0 RC6, **File > Open > Folder** opens a folder that needs no solution. 
 View** of its files, without `node_modules`, and the pad's title says so. The **Switch Views** button of the pad moves
 between the folder and the solutions found in it.
 
-In my tests of RC6 and RC7 the Folder View did not show a file that another program created afterwards, and kept listing a deleted one.
+From 6.0.0 RC7 the Folder View follows files and folders that other programs create, rename or delete, so you do not need
+**Refresh**. In RC6 and in the first RC7 build it did not. I checked this on macOS with Apple silicon, not on Windows or
+Linux.
 
 ## C# file-based apps {#file-based-apps}
 

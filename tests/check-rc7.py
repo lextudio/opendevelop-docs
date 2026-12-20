@@ -19,13 +19,16 @@ def view(ide):
     return ide.invoke("od.active-view")
 
 
+def walk(node):
+    yield node
+    for child in node.get("children") or []:
+        yield from walk(child)
+
+
 def tree(ide):
     with urllib.request.urlopen(f"http://localhost:{ide.port}/api/v1/ui/tree", timeout=60) as response:
-        nodes = json.load(response)
-    while nodes:
-        node = nodes.pop()
-        nodes += node.get("children") or []
-        yield node
+        for root in json.load(response):
+            yield from walk(root)
 
 
 def nupkg(ide):
@@ -64,20 +67,54 @@ def il(ide):
     ide.until(lambda: view(ide)["textLength"] == csharp["textLength"], 60)
 
 
+def tap(ide, element):
+    request = urllib.request.Request(f"http://localhost:{ide.port}/api/v1/ui/actions/tap",
+                                     json.dumps({"elementId": element["id"]}).encode(), {"Content-Type": "application/json"})
+    urllib.request.urlopen(request, timeout=60).close()
+
+
 def folder_files(ide):
+    """Another program creates, renames and deletes files; the rows of the Folder View follow, at the top and in an open folder."""
     folder = ide.work / "plain"
-    folder.mkdir()
+    (folder / "sub").mkdir(parents=True)
     (folder / "first.txt").write_text("")
+    (folder / "sub" / "inner.txt").write_text("")
     assert ide.invoke("od.test.queue-dialog-answer", "folder", json.dumps([str(folder)]))["success"]
     assert ide.invoke("od.main-menu.invoke-id", "Open", "FolderWorkspace")["success"]
-    found = lambda name: ide.invoke("od.project-browser.node", "WorkspaceFile", name)["found"]
-    ide.until(lambda: found("first.txt"))
+    ide.invoke("od.show-pad", "Projects")
+    row = lambda name: ide.invoke("od.project-browser.row-state", name)["found"]
+    ide.until(lambda: row("first.txt"))
     print("   title:", ide.invoke("od.project-browser.toolbar")["title"])
-    time.sleep(5)
+    def sub_item():
+        # The innermost item that shows "sub": the folder's own root item contains it too.
+        items = [n for n in tree(ide) if n.get("type") == "TreeViewItem" and n.get("isVisible")
+                 and any(c.get("text") == "sub" for c in walk(n))]
+        return min(items, key=lambda n: sum(1 for _ in walk(n)), default=None)
+    item = ide.until(sub_item)
+    tap(ide, next(n for n in walk(item) if n.get("type") == "ToggleButton"))
+    ide.until(lambda: row("inner.txt"))
+    assert ide.invoke("od.project-browser.select", "WorkspaceFile", "first.txt")["success"]
+    time.sleep(3)
+
+    def expect(label, shown=(), gone=()):
+        ide.until(lambda: all(row(n) for n in shown) and not any(row(n) for n in gone), 20)
+        print("   ok:", label)
+
     (folder / "later.txt").write_text("")
-    (folder / "first.txt").unlink()
-    time.sleep(10)
-    print("   created file shown:", found("later.txt"), "| deleted file still listed:", found("first.txt"))
+    (folder / "sub" / "deeper.txt").write_text("")
+    expect("created, at the top and in the open folder", shown=("later.txt", "deeper.txt", "inner.txt"))
+    (folder / "later.txt").rename(folder / "renamed.txt")
+    (folder / "sub" / "deeper.txt").rename(folder / "sub" / "moved.txt")
+    expect("renamed", shown=("renamed.txt", "moved.txt"), gone=("later.txt", "deeper.txt"))
+    (folder / "renamed.txt").unlink()
+    (folder / "sub" / "moved.txt").unlink()
+    expect("deleted; the folder stays open", shown=("inner.txt", "first.txt"), gone=("renamed.txt", "moved.txt"))
+    (folder / "newdir").mkdir()
+    expect("folder created", shown=("newdir",))
+    (folder / "newdir").rename(folder / "otherdir")
+    expect("folder renamed", shown=("otherdir",), gone=("newdir",))
+    (folder / "otherdir").rmdir()
+    expect("folder deleted", gone=("otherdir",), shown=("inner.txt",))
 
 
 def selection(ide):
