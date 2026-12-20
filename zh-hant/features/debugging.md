@@ -22,11 +22,11 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上偵錯 .NET 程式。它的�
 
 RC5 是下一個候選版本。
 
-- 同時偵錯多個程式，例如[多個啟始專案（英文）](../../manual/several-projects.md)。
+- 同時偵錯多個程式，例如[多個啟始專案](../manual/several-projects.md)。
 - 在 Chromium 瀏覽器中偵錯 Blazor WebAssembly 網頁的程式碼。
-- 安裝 Aspire 增益集後，偵錯 [Aspire（英文）](../../manual/aspire.md)應用程式的各項服務。
+- 安裝 Aspire 增益集後，偵錯 [Aspire](../manual/aspire.md)應用程式的各項服務。
 
-命令和快速鍵請見手冊的[偵錯（英文）](../../manual/debugging.md)。
+命令和快速鍵請見手冊的[偵錯](../manual/debugging.md)。
 
 ## 不支援
 

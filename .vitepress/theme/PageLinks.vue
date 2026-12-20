@@ -7,7 +7,7 @@ const texts = useTexts()
 
 <!-- The footer of the default theme is hidden on pages with a sidebar. -->
 <template>
-  <p class="page-links"><a href="/privacy">{{ texts.privacy }}</a> · <CookieSettings /></p>
+  <p class="page-links"><a :href="texts.privacyLink">{{ texts.privacy }}</a> · <CookieSettings /></p>
 </template>
 
 <style scoped>

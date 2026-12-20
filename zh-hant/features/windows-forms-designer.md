@@ -15,11 +15,11 @@ OpenDevelop 內建 Windows Forms 視覺化設計工具。它直接讀寫表單�
 - 在**屬性**面板中修改控制項，每次修改都會成為 `InitializeComponent` 裡的程式碼。
 - 從事件清單加入事件處理常式。
 
-操作步驟請見手冊的[視覺化設計工具（英文）](../../manual/designers.md#windows-forms)。
+操作步驟請見手冊的[視覺化設計工具](../manual/designers.md#windows-forms)。
 
 ## 在 macOS 和 Linux 上使用
 
-微軟的 Windows Forms 只能在 Windows 上執行。在 macOS 和 Linux 上，專案必須使用開源移植版 LibreWinForms。許多程式只需要修改專案檔中的兩行，請見[移轉 Windows Forms 程式（英文）](../../ui-framework/migrating.md#windows-forms)，該頁也列出了需要額外處理的部分。
+微軟的 Windows Forms 只能在 Windows 上執行。在 macOS 和 Linux 上，專案必須使用開源移植版 LibreWinForms。許多程式只需要修改專案檔中的兩行，請見[移轉 Windows Forms 程式](../ui-framework/migrating.md#windows-forms)，該頁也列出了需要額外處理的部分。
 
 ![在 macOS 上顯示的範例表單](../../ui-framework/images/winforms-after.png)
 

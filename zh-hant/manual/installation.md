@@ -5,11 +5,15 @@ description: 在 Windows、macOS 和 Linux 上下載並安裝免費開源的 Ope
 
 # 安裝 OpenDevelop
 
+<a id="what-you-need"></a>
+
 ## 需要準備什麼
 
 - Windows（x64 或 ARM64）、搭載 Apple 晶片的 Mac，或 Linux（x64 或 ARM64）。Linux 需要 glibc 2.43 或更新版本，例如 Ubuntu 26.04。
 - [.NET 11 執行階段](https://dotnet.microsoft.com/download/dotnet/11.0)，用來執行 OpenDevelop。
 - .NET SDK，用來建置您的專案。SDK 的安裝程式已包含對應的執行階段，所以安裝 .NET 11 SDK 就夠了。新專案預設以 .NET 10 為目標，要開發這類專案，請再安裝 .NET 10 SDK。
+
+<a id="download-and-start"></a>
 
 ## 下載並啟動
 
@@ -27,11 +31,15 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Linux：** 解壓縮 `OpenDevelop-linux-x64.tar.xz` 或 `OpenDevelop-linux-arm64.tar.xz`，執行其中的 `OpenDevelop`。如果無法啟動，請見[所需的程式庫（英文）](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)。
 
+<a id="choose-the-net-sdk"></a>
+
 ## 選擇 .NET SDK
 
 OpenDevelop 使用**工具 > 選項 > 一般 > .NET SDK** 中選定的 SDK 來建置、偵錯和測試專案，預設是系統中安裝的 SDK。
 
 該頁列出 OpenDevelop 找到的 SDK，最高到 .NET SDK 11。要使用其他 SDK，例如更新的版本或自行解壓縮的版本，請選擇**新增自訂路徑...**。
+
+<a id="updates"></a>
 
 ## 更新
 
@@ -39,10 +47,14 @@ OpenDevelop 使用**工具 > 選項 > 一般 > .NET SDK** 中選定的 SDK 來�
 
 如果是在 Windows 上用 `OpenDevelop-setup.exe` 安裝的，再執行一次就能更新。要解除安裝，請開啟 Windows 的**設定 > 應用程式**。
 
+<a id="language-of-the-ide"></a>
+
 ## 介面語言
 
 在 **Tools > Options > General > UI Language** 中選擇功能表和視窗的語言。介面已經是中文時，這一頁叫做**工具 > 選項 > 一般 > 使用者介面語言(UI)**。除英文外共有 20 種語言，包括繁體中文和簡體中文。
 
+從 6.0.0 RC5 起，所有語言的翻譯都是完整的；較舊的版本有部分文字顯示為英文。
+
 許多翻譯由 AI 產生，還沒有經過母語人士校對。發現翻譯有誤或不通順，請到[繁體中文翻譯意見回饋](https://github.com/lextudio/OpenDevelop/issues/58)留言，可以直接用中文撰寫。
 
-下一步：[第一個專案（英文）](../../manual/first-project.md)。
+下一步：[第一個專案](first-project.md)。

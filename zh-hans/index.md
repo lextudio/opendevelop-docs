@@ -39,6 +39,14 @@ features:
     details: 熟悉的工作台，用上现在的 .NET，支持三种系统。
     link: /zh-hans/features/sharpdevelop
   - title: 插件
-    details: 在插件管理器里安装更多插件，或者自己编写（英文文档）。
-    link: /extensibility/
+    details: 在插件管理器里安装更多插件，或者自己编写。
+    link: /zh-hans/extensibility/
 ---
+
+## 文档
+
+- [用户手册](manual/README.md)：安装 IDE，然后编辑、生成和调试你的程序。
+- [扩展开发](extensibility/README.md)：编写插件的指南、示例和 API 参考（API 参考为英文）。
+- [UI 框架](ui-framework/README.md)：把 WPF 和 Windows Forms 程序带到 macOS 和 Linux。
+- [DevFlow](devflow/README.md)：让脚本查看并操作正在运行的桌面应用程序，用来测试它。
+- [历史](history/README.md)：2000 年起的 SharpDevelop，和 2026 年起的 OpenDevelop。

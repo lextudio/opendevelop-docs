@@ -22,11 +22,11 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上调试 .NET 程序。它的�
 
 RC5 是下一个候选版本。
 
-- 同时调试多个程序，例如[多个启动项目（英文）](../../manual/several-projects.md)。
+- 同时调试多个程序，例如[多个启动项目](../manual/several-projects.md)。
 - 在 Chromium 浏览器里调试 Blazor WebAssembly 页面的代码。
-- 安装 Aspire 插件后，调试 [Aspire（英文）](../../manual/aspire.md)应用的各个服务。
+- 安装 Aspire 插件后，调试 [Aspire](../manual/aspire.md)应用的各个服务。
 
-命令和快捷键见手册的[调试（英文）](../../manual/debugging.md)。
+命令和快捷键见手册的[调试](../manual/debugging.md)。
 
 ## 不支持
 

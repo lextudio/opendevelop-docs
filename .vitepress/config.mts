@@ -166,14 +166,59 @@ export default defineConfig({
       themeConfig: {
         nav: [
           { text: '功能', link: '/zh-hans/features/', activeMatch: '^/zh-hans/features/' },
-          { text: '安装', link: '/zh-hans/manual/installation' },
-          { text: '用户手册（英文）', link: '/manual/' },
+          { text: '用户手册', link: '/zh-hans/manual/', activeMatch: '^/zh-hans/manual/' },
+          { text: '扩展开发', link: '/zh-hans/extensibility/', activeMatch: '^/zh-hans/extensibility/' },
+          { text: 'UI 框架', link: '/zh-hans/ui-framework/', activeMatch: '^/zh-hans/ui-framework/' },
+          {
+            text: '更多',
+            items: [
+              { text: 'API 参考（英文）', link: '/extensibility/reference/' },
+              { text: 'DevFlow', link: '/zh-hans/devflow/' },
+              { text: '历史', link: '/zh-hans/history/' }
+            ]
+          },
           { text: '下载', link: 'https://github.com/lextudio/OpenDevelop/releases' }
         ],
         sidebar: {
-          '/zh-hans/': [
-            { text: '功能', link: '/zh-hans/features/', items: pages('zh-hans/features', ...features) },
-            { text: '开始使用', items: pages('zh-hans/manual', 'installation') }
+          '/zh-hans/features/': [
+            { text: '功能', link: '/zh-hans/features/', items: pages('zh-hans/features', ...features) }
+          ],
+          '/zh-hans/manual/': [
+            { text: '用户手册', link: '/zh-hans/manual/' },
+            { text: '教程', items: pages('zh-hans/manual', 'first-project', 'several-projects') },
+            {
+              text: '操作指南',
+              items: [
+                { text: '安装与设置', collapsed: false, items: pages('zh-hans/manual', 'installation', 'appearance', 'windows', 'addins', 'extra-addins', 'html-intellisense', 'dockerfile') },
+                { text: '编写代码', collapsed: false, items: pages('zh-hans/manual', 'projects', 'editor', 'bookmarks', 'chat', 'translator', 'search', 'packages', 'text-templates', 'designers', 'vb-fsharp-desktop') },
+                { text: '生成、运行和测试', collapsed: false, items: pages('zh-hans/manual', 'building', 'problems', 'debugging', 'unit-testing', 'web-projects', 'android', 'android-apps', 'ios-apps', 'assemblies', 'ilspy') },
+                { text: '其他工具', collapsed: false, items: pages('zh-hans/manual', 'git', 'terminal', 'google-cloud', 'azure-functions', 'aws-lambda', 'aspire') },
+                { text: '解决问题', collapsed: false, items: pages('zh-hans/manual', 'troubleshooting') }
+              ]
+            },
+            { text: '参考', items: pages('zh-hans/manual', 'templates', 'shortcuts', 'options', 'start-page') },
+            { text: '原理说明', items: pages('zh-hans/manual', 'dotnet-sdks', 'workspace-trust', 'coloring') }
+          ],
+          '/zh-hans/extensibility/': [
+            { text: '扩展开发', link: '/zh-hans/extensibility/' },
+            { text: '教程', items: pages('zh-hans/extensibility', 'getting-started') },
+            { text: '操作指南', items: pages('zh-hans/extensibility', 'commands', 'projects', 'editor', 'tool-windows', 'settings', 'publishing', 'from-addin-tree', 'from-visual-studio') },
+            { text: '原理说明', items: pages('zh-hans/extensibility', 'concepts') },
+            { text: 'API 参考（英文）', link: '/extensibility/reference/' }
+          ],
+          '/zh-hans/ui-framework/': [
+            { text: 'UI 框架', link: '/zh-hans/ui-framework/' },
+            { text: '教程', items: pages('zh-hans/ui-framework', 'first-program') },
+            { text: '操作指南', items: pages('zh-hans/ui-framework', 'migrating', 'use-openavalon') },
+            { text: '原理说明', items: pages('zh-hans/ui-framework', 'openavalon') }
+          ],
+          '/zh-hans/devflow/': [
+            { text: 'DevFlow', link: '/zh-hans/devflow/' },
+            { text: '操作指南', items: pages('zh-hans/devflow', 'add-to-your-app', 'opendevelop') },
+            { text: '参考', items: pages('zh-hans/devflow', 'http-api') }
+          ],
+          '/zh-hans/history/': [
+            { text: '历史', link: '/zh-hans/history/', items: pages('zh-hans/history', 'sharpdevelop', 'opendevelop') }
           ]
         },
         outline: { level: [2, 3], label: '本页内容' },
@@ -183,7 +228,7 @@ export default defineConfig({
         sidebarMenuLabel: '菜单',
         returnToTopLabel: '回到顶部',
         footer: {
-          message: 'OpenDevelop：<a href="https://github.com/lextudio/OpenDevelop/blob/master/LICENSE">许可证</a>和<a href="https://github.com/lextudio/OpenDevelop/blob/master/THIRD-PARTY-NOTICES.md">第三方声明（英文）</a>。<a href="/privacy">隐私（英文）</a>',
+          message: 'OpenDevelop：<a href="https://github.com/lextudio/OpenDevelop/blob/master/LICENSE">许可证</a>和<a href="https://github.com/lextudio/OpenDevelop/blob/master/THIRD-PARTY-NOTICES.md">第三方声明（英文）</a>。<a href="/zh-hans/privacy">隐私</a>',
           copyright: 'Copyright © 2026 <a href="https://lextudio.com">LeXtudio Inc.</a>'
         },
         langMenuLabel: '切换语言'
@@ -197,14 +242,59 @@ export default defineConfig({
       themeConfig: {
         nav: [
           { text: '功能', link: '/zh-hant/features/', activeMatch: '^/zh-hant/features/' },
-          { text: '安裝', link: '/zh-hant/manual/installation' },
-          { text: '使用手冊（英文）', link: '/manual/' },
+          { text: '使用手冊', link: '/zh-hant/manual/', activeMatch: '^/zh-hant/manual/' },
+          { text: '擴充開發', link: '/zh-hant/extensibility/', activeMatch: '^/zh-hant/extensibility/' },
+          { text: 'UI 框架', link: '/zh-hant/ui-framework/', activeMatch: '^/zh-hant/ui-framework/' },
+          {
+            text: '更多',
+            items: [
+              { text: 'API 參考（英文）', link: '/extensibility/reference/' },
+              { text: 'DevFlow', link: '/zh-hant/devflow/' },
+              { text: '歷史', link: '/zh-hant/history/' }
+            ]
+          },
           { text: '下載', link: 'https://github.com/lextudio/OpenDevelop/releases' }
         ],
         sidebar: {
-          '/zh-hant/': [
-            { text: '功能', link: '/zh-hant/features/', items: pages('zh-hant/features', ...features) },
-            { text: '開始使用', items: pages('zh-hant/manual', 'installation') }
+          '/zh-hant/features/': [
+            { text: '功能', link: '/zh-hant/features/', items: pages('zh-hant/features', ...features) }
+          ],
+          '/zh-hant/manual/': [
+            { text: '使用手冊', link: '/zh-hant/manual/' },
+            { text: '教學', items: pages('zh-hant/manual', 'first-project', 'several-projects') },
+            {
+              text: '操作指南',
+              items: [
+                { text: '安裝與設定', collapsed: false, items: pages('zh-hant/manual', 'installation', 'appearance', 'windows', 'addins', 'extra-addins', 'html-intellisense', 'dockerfile') },
+                { text: '撰寫程式碼', collapsed: false, items: pages('zh-hant/manual', 'projects', 'editor', 'bookmarks', 'chat', 'translator', 'search', 'packages', 'text-templates', 'designers', 'vb-fsharp-desktop') },
+                { text: '建置、執行與測試', collapsed: false, items: pages('zh-hant/manual', 'building', 'problems', 'debugging', 'unit-testing', 'web-projects', 'android', 'android-apps', 'ios-apps', 'assemblies', 'ilspy') },
+                { text: '其他工具', collapsed: false, items: pages('zh-hant/manual', 'git', 'terminal', 'google-cloud', 'azure-functions', 'aws-lambda', 'aspire') },
+                { text: '解決問題', collapsed: false, items: pages('zh-hant/manual', 'troubleshooting') }
+              ]
+            },
+            { text: '參考', items: pages('zh-hant/manual', 'templates', 'shortcuts', 'options', 'start-page') },
+            { text: '原理說明', items: pages('zh-hant/manual', 'dotnet-sdks', 'workspace-trust', 'coloring') }
+          ],
+          '/zh-hant/extensibility/': [
+            { text: '擴充開發', link: '/zh-hant/extensibility/' },
+            { text: '教學', items: pages('zh-hant/extensibility', 'getting-started') },
+            { text: '操作指南', items: pages('zh-hant/extensibility', 'commands', 'projects', 'editor', 'tool-windows', 'settings', 'publishing', 'from-addin-tree', 'from-visual-studio') },
+            { text: '原理說明', items: pages('zh-hant/extensibility', 'concepts') },
+            { text: 'API 參考（英文）', link: '/extensibility/reference/' }
+          ],
+          '/zh-hant/ui-framework/': [
+            { text: 'UI 框架', link: '/zh-hant/ui-framework/' },
+            { text: '教學', items: pages('zh-hant/ui-framework', 'first-program') },
+            { text: '操作指南', items: pages('zh-hant/ui-framework', 'migrating', 'use-openavalon') },
+            { text: '原理說明', items: pages('zh-hant/ui-framework', 'openavalon') }
+          ],
+          '/zh-hant/devflow/': [
+            { text: 'DevFlow', link: '/zh-hant/devflow/' },
+            { text: '操作指南', items: pages('zh-hant/devflow', 'add-to-your-app', 'opendevelop') },
+            { text: '參考', items: pages('zh-hant/devflow', 'http-api') }
+          ],
+          '/zh-hant/history/': [
+            { text: '歷史', link: '/zh-hant/history/', items: pages('zh-hant/history', 'sharpdevelop', 'opendevelop') }
           ]
         },
         outline: { level: [2, 3], label: '本頁內容' },
@@ -214,7 +304,7 @@ export default defineConfig({
         sidebarMenuLabel: '功能表',
         returnToTopLabel: '回到頂端',
         footer: {
-          message: 'OpenDevelop：<a href="https://github.com/lextudio/OpenDevelop/blob/master/LICENSE">授權條款</a>與<a href="https://github.com/lextudio/OpenDevelop/blob/master/THIRD-PARTY-NOTICES.md">第三方聲明（英文）</a>。<a href="/privacy">隱私權（英文）</a>',
+          message: 'OpenDevelop：<a href="https://github.com/lextudio/OpenDevelop/blob/master/LICENSE">授權條款</a>與<a href="https://github.com/lextudio/OpenDevelop/blob/master/THIRD-PARTY-NOTICES.md">第三方聲明（英文）</a>。<a href="/zh-hant/privacy">隱私權</a>',
           copyright: 'Copyright © 2026 <a href="https://lextudio.com">LeXtudio Inc.</a>'
         },
         langMenuLabel: '切換語言'

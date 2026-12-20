@@ -10,7 +10,7 @@ onMounted(start)
 <template>
   <section v-if="asking" class="cookie-notice" aria-label="Cookies">
     <p>
-      {{ texts.question }} <a href="/privacy">{{ texts.privacy }}</a>
+      {{ texts.question }} <a :href="texts.privacyLink">{{ texts.privacy }}</a>
     </p>
     <div class="buttons">
       <button type="button" @click="choose('rejected')">{{ texts.reject }}</button>

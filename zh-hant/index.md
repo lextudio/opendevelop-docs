@@ -39,6 +39,14 @@ features:
     details: 熟悉的工作環境，搭配現在的 .NET，支援三種作業系統。
     link: /zh-hant/features/sharpdevelop
   - title: 增益集
-    details: 從增益集管理器安裝更多功能，或自行開發（英文文件）。
-    link: /extensibility/
+    details: 從增益集管理器安裝更多功能，或自行開發。
+    link: /zh-hant/extensibility/
 ---
+
+## 文件
+
+- [使用手冊](manual/README.md)：安裝 IDE，然後編輯、建置和偵錯你的程式。
+- [擴充開發](extensibility/README.md)：撰寫增益集的指南、範例和 API 參考（API 參考為英文）。
+- [UI 框架](ui-framework/README.md)：把 WPF 和 Windows Forms 程式帶到 macOS 和 Linux。
+- [DevFlow](devflow/README.md)：讓指令碼查看並操作執行中的桌面應用程式，用來測試它。
+- [歷史](history/README.md)：2000 年起的 SharpDevelop，以及 2026 年起的 OpenDevelop。

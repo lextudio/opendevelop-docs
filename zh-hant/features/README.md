@@ -17,19 +17,19 @@ OpenDevelop 是免費開源的 C# 與 .NET 整合式開發環境，支援 Window
 
 ## 其他內建功能
 
-- **編輯：** 自動完成、導覽、快速修正與重構。C# 和 Visual Basic 使用 Roslyn。
-- **專案：** SDK 樣式的專案、`.slnx` 方案和 NuGet 套件管理。
-- **Web：** ASP.NET Core 與 Blazor 專案。
-- **測試：** 尋找、執行及偵錯單元測試。
-- **工具：** Git、終端機，以及能反編譯的組件瀏覽器。
+- **編輯：** 自動完成、導覽、快速修正與重構。C# 和 Visual Basic 使用 Roslyn。請見[編輯器](../manual/editor.md)。
+- **專案：** SDK 樣式的專案、`.slnx` 方案和 [NuGet 套件](../manual/packages.md)管理。
+- **Web：** [ASP.NET Core 與 Blazor 專案](../manual/web-projects.md)。
+- **測試：** 尋找、執行及偵錯[單元測試](../manual/unit-testing.md)。
+- **工具：** [Git](../manual/git.md)、[終端機](../manual/terminal.md)，以及能反編譯的[組件瀏覽器](../manual/assemblies.md)。
 - **介面語言：** 功能表和視窗提供[繁體中文、簡體中文等 20 種翻譯](../manual/installation.md#介面語言)。
 
 ## 需要另外安裝的增益集
 
-效能分析、程式碼涵蓋範圍、類別圖和 HTTP 用戶端等功能屬於[額外的增益集（英文）](../../manual/extra-addins.md)。它們不如內建功能穩定，該頁說明了各自的可用情況。
+效能分析、程式碼涵蓋範圍、類別圖和 HTTP 用戶端等功能屬於[額外的增益集](../manual/extra-addins.md)。它們不如內建功能穩定，該頁說明了各自的可用情況。
 
 ## 使用前請先了解
 
-OpenDevelop 仍在積極開發中，還無法在所有專案上取代 Visual Studio 或 Rider。詳細說明請見[使用手冊（英文）](../../manual/README.md)。
+OpenDevelop 仍在積極開發中，還無法在所有專案上取代 Visual Studio 或 Rider。詳細說明請見[使用手冊](../manual/README.md)。
 
 下一步：[安裝 OpenDevelop](../manual/installation.md)。

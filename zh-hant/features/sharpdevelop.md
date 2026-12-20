@@ -20,13 +20,13 @@ OpenDevelop 是 SharpDevelop 的分支，建立於 2026 年 7 月，保留了完
 | C# 和 Visual Basic | NRefactory | Roslyn |
 | 偵錯工具 | 自有，適用於 .NET Framework | SharpDbg，適用於 .NET |
 | 設計工具 | 在 IDE 處理序內 | 在獨立的處理序中，發生錯誤也不會拖垮 IDE |
-| 增益集 API | AddIn 樹 | [OpenDevelop.Extensibility（英文）](../../extensibility/README.md)，AddIn 樹已淘汰 |
+| 增益集 API | AddIn 樹 | [OpenDevelop.Extensibility](../extensibility/README.md)，AddIn 樹已淘汰 |
 
 ## 移轉之前
 
 - 先把 .NET Framework 專案改成 SDK 樣式，並升級到現在的 .NET。OpenDevelop 無法偵錯 .NET Framework 程式。
-- SharpDevelop 的增益集需要修改才能使用，請見[增益集移轉說明（英文）](../../extensibility/from-addin-tree.md)。
+- SharpDevelop 的增益集需要修改才能使用，請見[增益集移轉說明](../extensibility/from-addin-tree.md)。
 
-完整經過請見[歷史（英文）](../../history/README.md)。
+完整經過請見[歷史](../history/README.md)。
 
 下一步：[安裝 OpenDevelop](../manual/installation.md)。

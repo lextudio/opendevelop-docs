@@ -1,0 +1,47 @@
+# 可视化设计器
+
+设计器按实际外观显示窗口或窗体，并把它放在代码旁边。OpenDevelop 为 WPF 程序的 XAML 文件提供一个设计器，为 Windows 窗体提供另一个。
+
+## 设计视图 {#the-design-view}
+
+打开 `.xaml` 文件或窗体的主文件时，编辑器分为两部分：上面是设计图，下面是代码。设计图下方的选项卡用来在两个视图之间切换。选项卡上方有一行说明是哪个设计器绘制了画面，例如“由 LibreWPF 设计宿主渲染”。
+
+![一个窗口的设计视图，下方是它的 XAML](../../manual/images/designer.png)
+
+设计图上方的工具栏可以缩放画面。在**查看**菜单中选择**属性**可以查看所选元素的属性。**查看 > 大纲**以树形显示各个元素。
+
+## WPF 程序 {#wpf-programs}
+
+在 Windows 上，使用微软 WPF 的程序由微软自己的设计宿主绘制。macOS 和 Linux 上没有这个宿主，所以设计视图会提示该项目使用微软 WPF，而它只能在 Windows 上运行。使用 LibreWPF 的程序在所有系统上都能绘制。参见[迁移 WPF 或 Windows 窗体程序](../ui-framework/migrating.md)和[第一个 LibreWPF 程序](../ui-framework/first-program.md)。
+
+## Windows 窗体程序 {#windows-forms-programs}
+
+窗体由 LibreWinForms 设计宿主绘制。选项卡是**设计**和**源代码**。为微软 Windows 窗体编写的窗体，请参见[迁移 WPF 或 Windows 窗体程序](../ui-framework/migrating.md#windows-forms)。
+
+## 编辑窗口或窗体 {#edit-a-window-or-a-form}
+
+OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统上都能工作的设计器。下面的步骤用 LibreWPF 窗口试过；Windows 窗体的差异在后面说明。只在 Windows 上存在的微软 WPF 和微软 Windows 窗体设计器没有试过。
+
+1. 显示**工具箱**面板。它列出可以添加的控件：WPF 窗口有 99 项，从 `指针` 和 `Button` 到布局面板，归在 **Windows Presentation Foundation** 组中。滚动列表，或者在顶部的框中输入内容缩小范围。下面的 **Windows Forms** 组列出窗体控件。
+2. 把控件从面板拖到设计图上。设计器会在 XAML 中添加一个元素并选中它。
+3. 在设计图中单击元素将其选中，或者在**查看 > 大纲**中选择它。**属性**面板显示它的属性。修改某个属性，例如按钮的 `Content`，XAML 随之改变。
+4. 按属性面板中的闪电按钮列出元素的事件。选择 `Click`，设计器会在 XAML 中添加 `Click="Button_Click"`，并在 `MainWindow.xaml.cs` 中添加一个空的 `Button_Click` 方法。
+5. 保存文件。修改都在源文件里，可以在 **XAML** 选项卡中查看。
+
+![LibreWPF 窗口旁边的工具箱面板](../../manual/images/designer-tools.png)
+
+拖到窗口中的按钮会得到 75 的宽度和高度，写在 XAML 中。可以在属性面板中修改，或者在 XAML 中删除。
+
+### Windows 窗体 {#windows-forms}
+
+窗体的步骤相同。对于窗体，工具箱面板显示 **Windows Forms** 组。拖放的按钮会变成字段 `button1` 和创建它的代码。修改 `Text` 会变成一行 `button1.Text = "Clear";`，事件则变成 `button1.Click += ClearClicked;` 这样的一行。这些行在窗体的 `.Designer.cs` 文件中。设计器把它们加在 `InitializeComponent` 末尾、`PerformLayout()` 之后。Visual Studio 的代码顺序与此不同。从源代码看，窗体应该能同样地生成和运行，但这里没有试过。
+
+![选中了新按钮及其属性的窗体](../../manual/images/designer-properties.png)
+
+在窗体中，双击控件会创建或找到它的默认事件处理程序并跳转过去，双击属性面板中的事件行会创建处理程序。在 WPF 窗口中，双击带文本的元素（例如按钮）会就地编辑文本，不会创建 `Click` 处理程序。这些双击行为来自设计器的源代码，没有用鼠标试过。
+
+在两个设计器中，拖放和单击选中都是用真实的指针输入完成的。属性修改和事件是通过 IDE 的自动化操作执行的，而不是在属性面板中用鼠标操作。
+
+## 设计视图是空的 {#if-the-design-view-is-empty}
+
+请先生成解决方案。设计器加载生成出来的程序，所以从未生成过的项目没有内容可显示。

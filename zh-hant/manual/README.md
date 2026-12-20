@@ -1,0 +1,93 @@
+# OpenDevelop 使用手冊
+
+這本手冊是寫給用 OpenDevelop 寫程式的人。內容說明 Windows、macOS 和 Linux 上的 6.0.0 版。
+
+## 從這裡開始 {#start-here}
+
+1. [安裝 OpenDevelop](installation.md)：下載、啟動並選擇 .NET SDK。
+2. [第一個專案](first-project.md)：建立、建置並執行一個主控台應用程式。
+3. [專案與方案](projects.md)：開啟方案、新增檔案和參考，並選擇啟動專案。
+
+下面的頁面依需求分類：教學課程讓你動手學習，操作指南幫助你完成某項工作，參考頁面列出可查閱的事實。
+
+## 教學課程 {#tutorials}
+
+- [第一個專案](first-project.md)：建立、建置並執行一個主控台應用程式。
+- [一個方案中的多個專案](several-projects.md)：新增類別庫、參考它，然後執行。
+
+## 操作指南 {#everyday-work}
+
+### 設定環境 {#setting-up-the-ide}
+
+- [安裝 OpenDevelop](installation.md)：下載、啟動並選擇 .NET SDK。
+- [字型、色彩與主題](appearance.md)：IDE 主題、編輯器字型和程式碼的色彩。
+- [視窗、窗格與版面配置](windows.md)：顯示與隱藏窗格、儲存和套用版面配置，以及版面配置存放在哪裡。
+- [增益集](addins.md)：用增益集管理器安裝、更新和移除增益集。
+- [額外的增益集（預覽）](extra-addins.md)：opendevelop-addins 存放庫中的增益集。
+- [HTML IntelliSense](html-intellisense.md)：安裝 HTML 檔案用的語言伺服器。
+- [Dockerfile 醒目提示與程式碼完成](dockerfile.md)：為 Dockerfile 上色並安裝其語言伺服器（尚未發行）。
+
+### 撰寫程式碼 {#write-code}
+
+- [專案與方案](projects.md)：開啟方案、新增檔案和參考，並選擇啟動專案。
+- [編輯程式碼](editor.md)：程式碼完成、導覽、搜尋、重構和格式化。
+- [書籤](bookmarks.md)：標記行並在之間跳轉。
+- [Chat 與 AI 程式碼完成](chat.md)：搭配你自行安裝的程式設計代理程式工作。
+- [翻譯 .resx 檔案](translator.md)：編輯翻譯並檢查。
+- [搜尋](search.md)：在檔案中尋找文字，並閱讀「搜尋結果」窗格。
+- [NuGet 套件](packages.md)：新增、移除和還原專案的套件。
+- [文字範本（T4）](text-templates.md)：執行會寫出程式碼或文字的 `.tt` 範本。
+- [視覺化設計工具](designers.md)：XAML 檔案和表單的設計檢視。
+- [搭配 WPF 和 Windows Forms 的 Visual Basic 與 F#](vb-fsharp-desktop.md)：範本、設計工具和一項建置限制。
+
+### 建置、執行與測試 {#build-run-and-test}
+
+- [建置](building.md)：建置命令、組態、錯誤和套件。
+- [錯誤與工作](problems.md)：「錯誤清單」和「工作清單」窗格。
+- [偵錯](debugging.md)：中斷點、逐步執行、變數和啟動設定檔。
+- [單元測試](unit-testing.md)：用「單元測試」窗格尋找、執行和偵錯測試。
+- [Web 專案](web-projects.md)：建立並執行 ASP.NET Core 專案：Web API、Razor Pages、MVC、Blazor、gRPC。
+- [Android SDK 與模擬器](android.md)：Android SDK 管理員和裝置管理員。
+- [Android 應用程式](android-apps.md)：建置 Android 應用程式，並從命令列和用偵錯在模擬器中執行。
+- [iOS 應用程式](ios-apps.md)：建置 iOS 應用程式，並從命令列和用偵錯在模擬器中執行。
+- [瀏覽組件](assemblies.md)：開啟 .dll 或 .exe，以 C# 程式碼閱讀其中的型別。
+- [把 OpenDevelop 當作 ILSpy 的替代品](ilspy.md)：IDE 內的同一個反組譯工具，介面已翻譯。
+
+### 其他工具 {#other-tools}
+
+- [Git](git.md)：查看變更的檔案和行、提交、比較並閱讀歷程記錄。
+- [終端機](terminal.md)：IDE 內的命令列。
+- [Google Cloud](google-cloud.md)：查看 Cloud Run 服務和記錄，並用 `gcloud` 部署到 Cloud Run（預覽增益集）。
+- [AWS Lambda](aws-lambda.md)：查看 Lambda 函式和記錄，並用 `dotnet lambda` 部署到 Lambda（預覽增益集）。
+- [Azure Functions](azure-functions.md)：用 Core Tools 在本機建立並執行 Azure Functions 專案（預覽增益集）。
+
+### 解決問題 {#fix-problems}
+
+- [疑難排解](troubleshooting.md)：建置、設計工具、測試或編輯器無法運作時該怎麼辦。
+
+## 參考 {#reference}
+
+- [專案類型與語言](templates.md)：「新專案」視窗，以及哪個範本適合哪種工作。
+- [鍵盤快速鍵](shortcuts.md)：功能表的快速鍵集中列表。
+- [「選項」視窗](options.md)：「工具 > 選項」各頁的用途，並附上說明各頁的頁面連結。
+- [起始頁與說明功能表](start-page.md)：重新開啟最近的方案、Web 連結和「關於」視窗。
+
+## 說明 {#explanation}
+
+- [.NET 執行階段與 .NET SDK](dotnet-sdks.md)：哪個 .NET 執行 IDE，哪個 .NET 建置你的專案。
+- [OpenDevelop 為什麼詢問你是否信任資料夾](workspace-trust.md)：受限模式會阻止什麼，以及原因。
+- [程式碼如何上色](coloring.md)：文法、語言服務，以及各自的設定。
+
+## 撰寫頁面 {#write-a-page}
+
+如果缺少某個頁面或內容有誤，請見 [CONTRIBUTING.md（英文）](../../CONTRIBUTING.md)。
+
+## 取得協助 {#getting-help}
+
+歡迎以 [GitHub issues](https://github.com/lextudio/OpenDevelop/issues) 提出問題、想法和錯誤回報。請說明你使用的版本（從**說明 > 關於**查看），以及作業系統。
+
+## 慣例 {#conventions}
+
+**建置 > 建置方案**的意思是：開啟**建置**功能表並選擇**建置方案**。**工具 > 選項**會開啟選項視窗；其後的名稱是該視窗中的類別和頁面。
+
+快速鍵以 Windows 和 Linux 為準。在 macOS 上，Command 可代替 Ctrl，所以 Ctrl+S 也是 Command+S。macOS 保留了一些快速鍵供自己使用。你可以在**工具 > 選項 > 一般 > 鍵盤**中修改任何快速鍵。

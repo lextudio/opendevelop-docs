@@ -5,11 +5,15 @@ description: 在 Windows、macOS 和 Linux 上下载并安装免费开源的 Ope
 
 # 安装 OpenDevelop
 
+<a id="what-you-need"></a>
+
 ## 需要准备什么
 
 - Windows（x64 或 ARM64）、搭载 Apple 芯片的 Mac，或 Linux（x64 或 ARM64）。Linux 需要 glibc 2.43 或更高版本，例如 Ubuntu 26.04。
 - [.NET 11 运行时](https://dotnet.microsoft.com/download/dotnet/11.0)，用来运行 OpenDevelop。
 - .NET SDK，用来生成你的项目。SDK 的安装程序已包含对应的运行时，所以装 .NET 11 SDK 就够了。新项目默认面向 .NET 10，要开发这类项目，请再安装 .NET 10 SDK。
+
+<a id="download-and-start"></a>
 
 ## 下载并启动
 
@@ -27,11 +31,15 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Linux：** 解压 `OpenDevelop-linux-x64.tar.xz` 或 `OpenDevelop-linux-arm64.tar.xz`，运行其中的 `OpenDevelop`。如果无法启动，请查看[所需的库（英文）](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)。
 
+<a id="choose-the-net-sdk"></a>
+
 ## 选择 .NET SDK
 
 OpenDevelop 用**工具 > 选项 > 常规 > .NET SDK** 里选定的 SDK 来生成、调试和测试项目，默认是系统里安装的 SDK。
 
 该页列出 OpenDevelop 找到的 SDK，最高到 .NET SDK 11。要使用其他 SDK，例如更新的版本或自己解压的版本，请选择**添加自定义路径...**。
+
+<a id="updates"></a>
 
 ## 更新
 
@@ -39,10 +47,12 @@ OpenDevelop 用**工具 > 选项 > 常规 > .NET SDK** 里选定的 SDK 来生�
 
 如果是在 Windows 上用 `OpenDevelop-setup.exe` 安装的，再运行一次就能更新。要卸载，请打开 Windows 的**设置 > 应用**。
 
+<a id="language-of-the-ide"></a>
+
 ## 界面语言
 
 在 **Tools > Options > General > UI Language** 里选择菜单和窗口的语言。界面已经是中文时，这一页叫**工具 > 选项 > 常规 > 用户界面语言(UI)**。除英文外共有 20 种语言，包括简体中文和繁体中文。
 
-很多译文由 AI 翻译，还没有经过母语者校对。发现翻译有误或不通顺，请到[简体中文翻译反馈](https://github.com/lextudio/OpenDevelop/issues/57)留言，可以直接写中文。
+从 6.0.0 RC5 起，所有语言的翻译都是完整的；更早的版本有部分文字显示为英文。很多译文由 AI 翻译，还没有经过母语者校对。发现翻译有误或不通顺，请到[简体中文翻译反馈](https://github.com/lextudio/OpenDevelop/issues/57)留言，可以直接写中文。
 
-下一步：[第一个项目（英文）](../../manual/first-project.md)。
+下一步：[第一个项目](first-project.md)。
