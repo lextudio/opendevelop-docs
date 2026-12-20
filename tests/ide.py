@@ -5,6 +5,7 @@ folder, so the user's settings are neither read nor changed, except for the asse
 writes it in the user's folder, and close() puts it back.
 """
 import json, os, pathlib, shutil, socket, subprocess, tempfile, time, urllib.request
+from xml.sax.saxutils import escape, quoteattr
 
 # The assembly browser keeps its settings here, outside the configuration folder of a run.
 ILSPY_SETTINGS = pathlib.Path.home() / "Library/Application Support/ICSharpCode/ILSpy.xml"
@@ -16,10 +17,14 @@ APP = os.environ.get("OPENDEVELOP_APP_PATH", "/Applications/OpenDevelop.app/Cont
 class Ide:
     """One OpenDevelop, with the add-in in addin_folder loaded when there is one."""
 
-    def __init__(self, addin_folder=None):
+    def __init__(self, addin_folder=None, properties=None):
+        """properties: settings the IDE starts with, as a name-to-value dictionary."""
         self.ilspy_settings = ILSPY_SETTINGS.read_bytes() if ILSPY_SETTINGS.exists() else None
         self.work = pathlib.Path(tempfile.mkdtemp(prefix="od-docs-")).resolve()
         (self.work / "config").mkdir()
+        if properties:
+            entries = "".join(f"<Property key={quoteattr(k)}>{escape(v)}</Property>" for k, v in properties.items())
+            (self.work / "config" / "OpenDevelopProperties.xml").write_text(f"<Properties>{entries}</Properties>", "utf-8")
         with socket.socket() as s:
             s.bind(("127.0.0.1", 0))
             self.port = s.getsockname()[1]
