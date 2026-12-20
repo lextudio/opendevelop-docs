@@ -24,7 +24,7 @@ The layout has these parts:
 - The editor shows the code of what you select, in a tab named after it, such as `[Module]` for a whole assembly or `[MainForm]`
   for a type. The code is read-only.
 - The **Analyze** pad at the bottom lists where a type or member is used. For a type it
-  shows four groups. A group that I opened in RC7 stayed at **Loading...**; see [Use OpenDevelop as an ILSpy replacement](ilspy.md).
+  shows four groups. Open a group to run its search; see [Use OpenDevelop as an ILSpy replacement](ilspy.md).
 
 For `Notes.dll` the search for `MainForm` found the class, its constructor and several members of the Windows Forms classes
 that use that name. The tab for the class showed `public class MainForm : Form`, the `using` lines and the first field,

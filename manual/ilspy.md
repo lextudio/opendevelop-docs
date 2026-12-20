@@ -36,8 +36,9 @@ follows your choice; in RC6 it stayed C#.
 ## Find where something is used
 
 With a type selected, **Analyze** shows **Instantiated By**, **Used By**, **Exposed By** and **Extension Methods** in the
-**Analyze** pad. In my test with RC7 a group that I opened still showed **Loading...** after a minute, so do not rely on
-this pad yet.
+**Analyze** pad. A method has **Uses**, **Used By** and **Implements**. Open a group to run the search; when it finds
+something, the group's name shows the number of results and the time, such as **Uses (5 in 23ms)**. In the first RC7
+builds an opened group stayed at **Loading...**. I checked the groups of methods on macOS.
 
 ## Choose the interface language {#language}
 

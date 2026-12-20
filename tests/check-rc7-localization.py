@@ -4,7 +4,8 @@
   tests/check-rc7-localization.py [zh_CN|de_DE|ja_JP|fi_FI|hu_HU|pt_BR|es_MX ...]
 
 For each language: the Fonts and Colors options page, the Restricted Mode badge (workspace trust is off in test mode, so
-it is switched on), the Analyze pad and the pads of the assembly browser. It asserts nothing about the wording. An Analyze group that stays at "Loading..." is reported as "no count and time".
+it is switched on), the Analyze pad and the pads of the assembly browser. It asserts nothing about the wording. For each Analyze group it prints whether it still loads and how many results it has; only a group with results
+shows a count and a time.
 """
 import glob, json, os, sys, threading, time, urllib.request
 
@@ -98,24 +99,18 @@ def assembly_browser(ide):
     ide.invoke("od.ilspy.activate-pane", ide.invoke("od.ilspy.status")["panes"][-1]["title"])
     time.sleep(3)
     print("   search and analyze texts:", texts(of_type(ide, "SearchPane") + of_type(ide, "AnalyzerTreeView"))[:30])
-    for group in groups:  # opening a group runs it, and its label then carries the count and the time
-        item = next((n for n in of_type(ide, "SharpTreeViewItem") if n.get("isVisible") and group in texts([n])), None)
-        if item:
-            toggle = next(n for n in walk(item) if n.get("type") == "ToggleButton")
-            request = urllib.request.Request(f"http://localhost:{ide.port}/api/v1/ui/actions/tap",
-                                             json.dumps({"elementId": toggle["id"]}).encode(),
-                                             {"Content-Type": "application/json"})
-            urllib.request.urlopen(request, timeout=60).close()
-            time.sleep(4)
-
-    def counted():
-        shown = texts(of_type(ide, "AnalyzerTreeView"))
-        return any("ms" in t and "(" in t and t.startswith(g) for g in groups for t in shown)
-    try:
-        ide.until(counted, 120)
-    except TimeoutError:
-        print("   no count and time after 120 s")
-    print("   analyze pad after opening the groups:", texts(of_type(ide, "AnalyzerTreeView"))[:20])
+    for group in groups:  # opening a group runs it; with results its label then carries the count and the time
+        opened = ide.invoke("od.ilspy.analyzer-expand", group, "20", timeout=90)
+        print("    ", opened.get("text"), "| loading:", opened.get("loading"), "| results:", len(opened.get("children", [])))
+    # AddFirst has no callers in this assembly; ValidateNewNode has, so its Used By must list them.
+    ide.until(lambda: ide.invoke("od.ilspy.search", "m:ValidateNewNode", timeout=120).get("count"), 90)
+    assert ide.invoke("od.ilspy.search-activate", 0)["success"]
+    time.sleep(3)
+    ide.invoke("od.ilspy.analyze-selected")
+    time.sleep(3)
+    used_by = ide.invoke("od.ilspy.analyze-selected")["rootChildren"][-1]["children"][1]  # Uses, Used By
+    opened = ide.invoke("od.ilspy.analyzer-expand", used_by, "60", timeout=150)
+    print("   ValidateNewNode:", opened.get("text"), "| results:", len(opened.get("children", [])))
 
 
 CHECKS = [(fonts_and_colors, REMEMBERED), (restricted_mode, None), (assembly_browser, None)]
