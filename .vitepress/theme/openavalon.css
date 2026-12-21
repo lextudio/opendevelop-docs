@@ -1,0 +1,30 @@
+/* OpenAvalon uses the same brand palette in its mark, website and poster. */
+.openavalon-page {
+  --oa-navy: #10243e;
+  --oa-teal: #17a9b2;
+  --oa-blue: #3c6de1;
+}
+.openavalon-page .VPHero { position: relative; overflow: hidden; }
+.openavalon-page .VPHero::before {
+  position: absolute; content: ''; width: 700px; height: 500px; right: -160px; top: -170px;
+  background: radial-gradient(ellipse, rgba(32,190,192,.15), transparent 68%); pointer-events: none;
+}
+.openavalon-page .VPHero .name { background: linear-gradient(110deg, #3470e8, #0a9e9a); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.openavalon-page .VPHero .text { letter-spacing: -.045em; }
+.openavalon-page .VPHero .tagline { max-width: 530px; }
+.openavalon-page .VPHero .image-bg { background: linear-gradient(135deg, #22c9c0, #4a6de9); filter: blur(95px); opacity: .2; }
+.openavalon-page .VPHero .image-src { max-width: 280px; max-height: 280px; filter: drop-shadow(0 24px 38px rgba(16,36,62,.16)); }
+.openavalon-page .VPButton.brand { border-color: transparent; background: #176fae; color: #fff; }
+.openavalon-page .VPButton.brand:hover { background: #10558b; }
+.openavalon-page .VPFeature { border: 1px solid rgba(79,132,157,.16); border-radius: 16px; }
+.openavalon-page .VPFeature .title { letter-spacing: -.015em; }
+.openavalon-page .VPFeatures { padding-bottom: 20px; }
+.openavalon-page .vp-doc h2 { letter-spacing: -.025em; }
+@media (max-width: 640px) { .openavalon-page .VPHero .image-src { max-width: 190px; max-height: 190px; } }
+/* Keep Chinese headlines balanced instead of leaving a single character on a line. */
+:lang(zh-Hans) .openavalon-page .VPHero .text,
+:lang(zh-Hant) .openavalon-page .VPHero .text { text-wrap: balance; letter-spacing: -.025em; }
+@media (min-width: 960px) {
+  :lang(zh-Hans) .openavalon-page .VPHero .text,
+  :lang(zh-Hant) .openavalon-page .VPHero .text { font-size: 42px !important; line-height: 1.2 !important; }
+}

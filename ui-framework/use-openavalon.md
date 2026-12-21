@@ -1,40 +1,45 @@
 # Use the OpenAvalon packages
 
-This page switches a LibreWPF or LibreWinForms project from the packages on nuget.org to those of OpenAvalon. Why you might
-want that is explained in [OpenAvalon](openavalon.md).
+OpenAvalon publishes version-aligned packages to GitHub Packages. Use the same version of `OpenAvalon.Sdk` and any
+`OpenAvalon.*` packages you reference directly. The packages are preview releases.
 
 ## Add the package source
 
-The packages are on GitHub Packages, not on nuget.org. GitHub asks for an account even for public packages, so this takes
-some setup:
-
-1. On GitHub, create a [personal access token (classic)](https://github.com/settings/tokens) with only the `read:packages`
-   scope.
-2. Add the package source to the NuGet settings of your user account:
+1. Create a [GitHub personal access token (classic)](https://github.com/settings/tokens) with the `read:packages` scope.
+2. Add the source to your user-level NuGet configuration:
 
    ```bash
    dotnet nuget add source https://nuget.pkg.github.com/lextudio/index.json --name lextudio_github --username YOUR_GITHUB_NAME --password YOUR_TOKEN --store-password-in-clear-text
    ```
 
-3. Find a version on the [package page](https://github.com/orgs/lextudio/packages/nuget/package/LibreWPF.Sdk). It is longer
-   than the ones on nuget.org, such as `0.1.0-preview.69.136.1`.
-4. Use that version in the first line of the project file.
+3. Choose a release from the [OpenAvalon.Sdk package page](https://github.com/orgs/lextudio/packages/nuget/package/OpenAvalon.Sdk).
+   For example, the following project uses the packages from publication run 188:
+
+   ```xml
+   <Project Sdk="OpenAvalon.Sdk/12.0.0-preview.188">
+     <PropertyGroup>
+       <OutputType>WinExe</OutputType>
+       <TargetFramework>net10.0</TargetFramework>
+       <UseWPF>true</UseWPF>
+     </PropertyGroup>
+   </Project>
+   ```
 
 > [!WARNING]
-> This stores the token as readable text in your user folder. Give it no other scope, and never write it into a
-> `NuGet.config` in your repository.
+> The command stores the token as readable text in your user folder. Give it no other scope, and do not put it in a
+> `NuGet.config` committed to a repository.
 
-Take all packages from the same version of OpenAvalon. Do not mix them with the ones from nuget.org.
-
-To go back, write the version from nuget.org into the project file again.
+For examples targeting desktop, iOS, Android and the browser, see the
+[OpenAvalon samples](https://github.com/lextudio/openavalon/tree/main/samples). Platform workloads and additional tools
+are required for mobile and browser targets.
 
 ## Turn on the XAML source generator
 
-The source generator is one of the features that only OpenAvalon has. Add this to the project file:
+To compile XAML with the OpenAvalon source generator, add:
 
 ```xml
 <PropertyGroup>
-  <UseLibreWpfXamlSourceGenerator>true</UseLibreWpfXamlSourceGenerator>
+  <UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
 </PropertyGroup>
 ```
 

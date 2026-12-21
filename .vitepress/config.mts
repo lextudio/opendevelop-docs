@@ -134,22 +134,24 @@ export default defineConfig({
     // The source file of the page in English, for example features/README.md.
     const source = translation ? pageData.filePath.slice(folder.length + 1) : pageData.filePath
     const versions = Object.keys(translations).filter(other => existsSync(resolve(root, other, source)))
+    const isOpenAvalon = english === 'openavalon' || english.startsWith('openavalon/')
     return [
       ['link', { rel: 'canonical', href: url }],
+      ...(isOpenAvalon ? [['link', { rel: 'icon', type: 'image/svg+xml', href: '/openavalon/mark.svg' }] as HeadConfig] : []),
       ...(versions.length > 0
         ? [['en', english], ...versions.map(other => [translations[other].lang, `${other}/${english}`]), ['x-default', english]]
             .map(([hreflang, target]): HeadConfig => ['link', { rel: 'alternate', hreflang, href: `${site}/${target}` }])
         : []),
       ['meta', { property: 'og:type', content: 'website' }],
-      ['meta', { property: 'og:site_name', content: 'OpenDevelop' }],
+      ['meta', { property: 'og:site_name', content: isOpenAvalon ? 'OpenAvalon' : 'OpenDevelop' }],
       ['meta', { property: 'og:locale', content: translation?.ogLocale ?? 'en_US' }],
       ['meta', { property: 'og:url', content: url }],
       ['meta', { property: 'og:title', content: title }],
       ['meta', { property: 'og:description', content: description }],
-      ['meta', { property: 'og:image', content: `${site}/social.jpg` }],
-      ['meta', { property: 'og:image:width', content: '1200' }],
-      ['meta', { property: 'og:image:height', content: '600' }],
-      ['meta', { property: 'og:image:alt', content: 'OpenDevelop, the .NET workbench' }],
+      ['meta', { property: 'og:image', content: `${site}/${isOpenAvalon ? 'openavalon/poster-preview184.png' : 'social.jpg'}` }],
+      ['meta', { property: 'og:image:width', content: isOpenAvalon ? '2400' : '1200' }],
+      ['meta', { property: 'og:image:height', content: isOpenAvalon ? '1500' : '600' }],
+      ['meta', { property: 'og:image:alt', content: isOpenAvalon ? (folder === 'zh-hans' ? 'OpenAvalon 桌面、移动端和 Web 展示' : folder === 'zh-hant' ? 'OpenAvalon 桌面、行動裝置和 Web 展示' : 'OpenAvalon showcase across desktop, mobile and the web') : 'OpenDevelop, the .NET workbench' }],
       ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
       ...(english === '' ? [['script', { type: 'application/ld+json' }, JSON.stringify(software)] as HeadConfig] : [])
     ]
@@ -168,6 +170,7 @@ export default defineConfig({
           { text: '功能', link: '/zh-hans/features/', activeMatch: '^/zh-hans/features/' },
           { text: '用户手册', link: '/zh-hans/manual/', activeMatch: '^/zh-hans/manual/' },
           { text: '扩展开发', link: '/zh-hans/extensibility/', activeMatch: '^/zh-hans/extensibility/' },
+          { text: 'OpenAvalon', link: '/zh-hans/openavalon/', activeMatch: '^/zh-hans/openavalon/' },
           { text: 'UI 框架', link: '/zh-hans/ui-framework/', activeMatch: '^/zh-hans/ui-framework/' },
           {
             text: '更多',
@@ -244,6 +247,7 @@ export default defineConfig({
           { text: '功能', link: '/zh-hant/features/', activeMatch: '^/zh-hant/features/' },
           { text: '使用手冊', link: '/zh-hant/manual/', activeMatch: '^/zh-hant/manual/' },
           { text: '擴充開發', link: '/zh-hant/extensibility/', activeMatch: '^/zh-hant/extensibility/' },
+          { text: 'OpenAvalon', link: '/zh-hant/openavalon/', activeMatch: '^/zh-hant/openavalon/' },
           { text: 'UI 框架', link: '/zh-hant/ui-framework/', activeMatch: '^/zh-hant/ui-framework/' },
           {
             text: '更多',
@@ -333,6 +337,7 @@ export default defineConfig({
       { text: 'Features', link: '/features/', activeMatch: '^/features/' },
       { text: 'Manual', link: '/manual/', activeMatch: '^/manual/' },
       { text: 'Extensibility', link: '/extensibility/', activeMatch: '^/extensibility/(?!reference)' },
+      { text: 'OpenAvalon', link: '/openavalon/', activeMatch: '^/openavalon/' },
       { text: 'UI framework', link: '/ui-framework/', activeMatch: '^/ui-framework/' },
       {
         text: 'More',

@@ -1,6 +1,7 @@
 import { h } from 'vue'
 import type { Theme } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
+import './openavalon.css'
 import CookieNotice from './CookieNotice.vue'
 import CookieSettings from './CookieSettings.vue'
 import PageLinks from './PageLinks.vue'

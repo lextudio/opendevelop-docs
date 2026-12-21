@@ -1,15 +1,16 @@
 # UI framework
 
-WPF and Windows Forms run only on Windows. Four open-source projects bring programs written for them to macOS and Linux as
-well. OpenDevelop itself is such a program: it is written with WPF and runs on all three systems.
+OpenAvalon brings a familiar WPF programming model to desktop, mobile and browser targets. OpenDevelop itself uses
+OpenAvalon to run its WPF-based IDE on Windows, macOS and Linux. OpenAvalon packages are preview releases; test your
+application on each target before planning a release.
 
-All four are preview software. Try them with a copy of your program before you plan a release with them.
+[Explore OpenAvalon](/openavalon/) or read on for its relationship to LibreWPF, LibreWinForms and ProGPU.
 
 ## Start here
 
 1. [Your first LibreWPF program](first-program.md): create a small program and run it on your system.
 2. [Migrating a WPF or Windows Forms program](migrating.md): change an existing project step by step.
-3. [OpenAvalon](openavalon.md): the work built on LibreWPF, including XAML compilation, mobile hosts and accessibility.
+3. [OpenAvalon](openavalon.md): the independently maintained framework, including XAML compilation, mobile hosts and accessibility.
 4. [Use the OpenAvalon packages](use-openavalon.md): add the package source and turn on the XAML source generator.
 
 ## The four projects
@@ -21,7 +22,7 @@ All four are preview software. Try them with a copy of your program before you p
 | [LibreWPF](https://github.com/wieslawsoltes/LibreWPF) | WPF for Windows, macOS and Linux |
 | [LibreWinForms](https://github.com/wieslawsoltes/LibreWinForms) | Windows Forms for Windows, macOS and Linux |
 | [ProGPU](https://github.com/wieslawsoltes/ProGPU) | The graphics engine below both |
-| [OpenAvalon](https://github.com/lextudio/openavalon) | LeXtudio's distribution of the other three, with further framework development |
+| [OpenAvalon](https://github.com/lextudio/openavalon) | LeXtudio's independently maintained UI framework, built on the work of the other projects |
 
 LibreWPF, LibreWinForms and ProGPU are led by Wiesław Šoltés, and their packages are on
 [nuget.org](https://www.nuget.org/packages/LibreWPF.Sdk). OpenAvalon is run by LeXtudio, like OpenDevelop. This section calls

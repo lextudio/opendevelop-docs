@@ -47,6 +47,7 @@ features:
 
 - [User manual](manual/README.md): install the IDE, then edit, build and debug your programs.
 - [Extensibility](extensibility/README.md): guides, samples and the API reference for writing add-ins.
-- [UI framework](ui-framework/README.md): bring WPF and Windows Forms programs to macOS and Linux.
+- [OpenAvalon](/openavalon/): explore the open-source UI framework behind OpenDevelop.
+- [UI framework](ui-framework/README.md): guides for WPF and Windows Forms programs.
 - [DevFlow](devflow/README.md): let a script look at a running desktop application and operate it, to test it.
 - [History](history/README.md): SharpDevelop since 2000, and OpenDevelop since 2026.

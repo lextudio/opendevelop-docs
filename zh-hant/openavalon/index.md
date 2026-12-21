@@ -1,0 +1,47 @@
+---
+layout: home
+pageClass: openavalon-page
+title: 'OpenAvalon：熟悉的 WPF，更多可能'
+titleTemplate: false
+description: 使用熟悉的 WPF 程式設計模型和 XAML，探索桌面、行動裝置與 Web 上的 .NET 應用程式開發。
+hero:
+  name: OpenAvalon
+  text: 熟悉的 WPF，更多可能。
+  tagline: 一套熟悉的應用程式模型，面向桌面、行動裝置和 Web。由 LeXtudio 開發，開放原始碼。
+  image:
+    src: /openavalon/mark.svg
+    alt: OpenAvalon 山島圖示
+  actions:
+    - theme: brand
+      text: 取得開發套件
+      link: /zh-hant/ui-framework/use-openavalon
+    - theme: alt
+      text: 查看原始碼
+      link: https://github.com/lextudio/openavalon
+    - theme: alt
+      text: 專案介紹
+      link: /zh-hant/openavalon/introducing
+features:
+  - title: 熟悉的 WPF
+    details: 用熟悉的 XAML、控制項、版面配置、樣式和資料繫結建置 .NET 應用程式。
+  - title: 跨越平台
+    details: 使用版本一致的開發套件，探索 Windows、macOS、Linux、iOS、Android 和 WebAssembly。
+  - title: 編譯時 XAML
+    details: XAML 原始碼產生器在建置時產生程式碼，並支援具型別的繫結路徑。
+  - title: NativeAOT
+    details: 對支援的應用程式路徑進行提前編譯，探索原生部署。
+  - title: 實際應用
+    details: OpenDevelop 使用 OpenAvalon，將以 WPF 建構的 IDE 帶到 Windows、macOS 和 Linux。
+  - title: 開放開發
+    details: 基於 WPF 及 LibreWPF、LibreWinForms、ProGPU 的工作，由 LeXtudio 持續維護。
+---
+
+## 開始探索
+
+OpenAvalon 開發套件以預覽版本發行於 GitHub Packages。功能與應用程式相容性因平台而異。閱讀[安裝指南](/zh-hant/ui-framework/use-openavalon)，查看[專案介紹](/zh-hant/openavalon/introducing)與[範例](https://github.com/lextudio/openavalon/tree/main/samples)。
+
+## 一個檢視，更多平台
+
+![OpenAvalon 健康展示程式執行於 macOS、iOS、Android 和 Web](/openavalon/poster-preview184.png)
+
+圖中展示同一個 XAML 健康範例，拍攝於較早的 OpenAvalon 預覽版本；瀏覽器使用 WebGPU。範例資料為虛構，不提供醫療建議。

@@ -1,8 +1,8 @@
 # UI 框架
 
-WPF 和 Windows Forms 只能在 Windows 上运行。有四个开源项目让用它们编写的程序也能在 macOS 和 Linux 上运行。OpenDevelop 本身就是这样的程序：它用 WPF 编写，在这三个系统上都能运行。
+OpenAvalon 将熟悉的 WPF 应用模型带到桌面、移动端和浏览器。OpenDevelop 使用 OpenAvalon，让基于 WPF 的 IDE 在 Windows、macOS 和 Linux 上运行。OpenAvalon 是预览软件，请先在目标平台上测试自己的应用。
 
-这四个项目都还是预览软件。在计划用它们发布程序之前，请先用你程序的副本试一试。
+[探索 OpenAvalon](/zh-hans/openavalon/)，或继续阅读它与 LibreWPF、LibreWinForms 和 ProGPU 的关系。
 
 ## 从这里开始 {#start-here}
 
@@ -20,7 +20,7 @@ WPF 和 Windows Forms 只能在 Windows 上运行。有四个开源项目让用�
 | [LibreWPF](https://github.com/wieslawsoltes/LibreWPF) | 适用于 Windows、macOS 和 Linux 的 WPF |
 | [LibreWinForms](https://github.com/wieslawsoltes/LibreWinForms) | 适用于 Windows、macOS 和 Linux 的 Windows Forms |
 | [ProGPU](https://github.com/wieslawsoltes/ProGPU) | 上述两者底层的图形引擎 |
-| [OpenAvalon](https://github.com/lextudio/openavalon) | LeXtudio 对另外三者的发行版，并做进一步的框架开发 |
+| [OpenAvalon](https://github.com/lextudio/openavalon) | LeXtudio 独立维护的 UI 框架，建立在其他项目的工作之上 |
 
 LibreWPF、LibreWinForms 和 ProGPU 由 Wiesław Šoltés 主导，它们的包发布在 [nuget.org](https://www.nuget.org/packages/LibreWPF.Sdk)（英文）上。OpenAvalon 与 OpenDevelop 一样由 LeXtudio 运营。本部分把前三者称为*主项目*。它们全部使用 MIT 许可证。
 
