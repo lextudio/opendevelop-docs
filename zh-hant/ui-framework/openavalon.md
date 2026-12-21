@@ -4,9 +4,9 @@
 
 OpenAvalon 建立在 Microsoft WPF 以及 LibreWPF、LibreWinForms 和 ProGPU 的工作之上。感謝這些專案的維護者和貢獻者打下的基礎。
 
-## 使用 OpenAvalon 還是 nuget.org 上的套件？ {#openavalon-or-the-packages-on-nugetorg}
+## OpenAvalon 和上游套件 {#openavalon-or-the-packages-on-nugetorg}
 
-OpenAvalon 獨立開發，並以 `OpenAvalon.*` 套件名稱發行於 GitHub Packages。nuget.org 上的 LibreWPF 和 LibreWinForms 是獨立發行的版本。請選擇適合專案的套件，並遵循對應專案的安裝和相容性說明。OpenDevelop 使用 OpenAvalon 套件。
+OpenAvalon 獨立開發，並以 `OpenAvalon.*` 套件名稱發行於 nuget.org。nuget.org 上的 LibreWPF 和 LibreWinForms 是獨立發行的版本。請選擇適合專案的套件，並遵循對應專案的安裝和相容性說明。OpenDevelop 使用 OpenAvalon 套件。
 
 ## 文字如何繪製 {#how-text-is-drawn}
 

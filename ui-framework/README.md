@@ -64,5 +64,5 @@ Questions, ideas and bug reports are all welcome as GitHub issues:
 - in [OpenDevelop](https://github.com/lextudio/OpenDevelop/issues), if it is about the IDE, or if you are not sure;
 - in [LibreWPF](https://github.com/wieslawsoltes/LibreWPF/issues),
   [LibreWinForms](https://github.com/wieslawsoltes/LibreWinForms/issues) or
-  [ProGPU](https://github.com/wieslawsoltes/ProGPU/issues), if it happens with the packages from nuget.org;
+  [ProGPU](https://github.com/wieslawsoltes/ProGPU/issues), if it happens with the upstream LibreWPF, LibreWinForms or ProGPU packages;
 - in [OpenDevelop](https://github.com/lextudio/OpenDevelop/issues) as well, if it happens with the packages of OpenAvalon.

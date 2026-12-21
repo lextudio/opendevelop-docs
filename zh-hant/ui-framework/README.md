@@ -52,5 +52,5 @@ ProGPU 用圖形處理器繪製圖形、文字和影像。它使用 WebGPU，可
 歡迎以 GitHub issue 提出問題、想法和錯誤回報：
 
 - 如果與 IDE 有關，或你不確定，請到 [OpenDevelop](https://github.com/lextudio/OpenDevelop/issues)（英文）；
-- 如果是使用 nuget.org 套件時發生，請到 [LibreWPF](https://github.com/wieslawsoltes/LibreWPF/issues)（英文）、[LibreWinForms](https://github.com/wieslawsoltes/LibreWinForms/issues)（英文）或 [ProGPU](https://github.com/wieslawsoltes/ProGPU/issues)（英文）；
+- 如果是使用上游 LibreWPF、LibreWinForms 或 ProGPU 套件時發生，請到 [LibreWPF](https://github.com/wieslawsoltes/LibreWPF/issues)（英文）、[LibreWinForms](https://github.com/wieslawsoltes/LibreWinForms/issues)（英文）或 [ProGPU](https://github.com/wieslawsoltes/ProGPU/issues)（英文）；
 - 如果是使用 OpenAvalon 套件時發生，同樣請到 [OpenDevelop](https://github.com/lextudio/OpenDevelop/issues)（英文）。

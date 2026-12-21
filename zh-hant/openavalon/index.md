@@ -38,7 +38,7 @@ features:
 
 ## 開始探索
 
-OpenAvalon 開發套件以預覽版本發行於 GitHub Packages。功能與應用程式相容性因平台而異。閱讀[安裝指南](/zh-hant/ui-framework/use-openavalon)，查看[專案介紹](/zh-hant/openavalon/introducing)與[範例](https://github.com/lextudio/openavalon/tree/main/samples)。
+OpenAvalon 開發套件以預覽版本發行於 nuget.org。功能與應用程式相容性因平台而異。閱讀[安裝指南](/zh-hant/ui-framework/use-openavalon)，查看[專案介紹](/zh-hant/openavalon/introducing)與[範例](https://github.com/lextudio/openavalon/tree/main/samples)。
 
 ## 一個檢視，更多平台
 

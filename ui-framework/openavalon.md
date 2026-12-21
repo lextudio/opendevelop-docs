@@ -7,9 +7,9 @@ independently. Packages are preview releases, and compatibility depends on the a
 OpenAvalon builds on Microsoft's WPF and on work in LibreWPF, LibreWinForms and ProGPU. We are grateful to their
 maintainers and contributors for that foundation.
 
-## OpenAvalon or the packages on nuget.org?
+## OpenAvalon and the upstream packages {#openavalon-or-the-packages-on-nugetorg}
 
-OpenAvalon is independently developed and distributed under the `OpenAvalon.*` package names on GitHub Packages.
+OpenAvalon is independently developed and distributed under the `OpenAvalon.*` package names on nuget.org.
 LibreWPF and LibreWinForms packages on nuget.org are separate releases. Choose the package family that matches your
 project, and follow that project's installation and compatibility guidance. OpenDevelop uses OpenAvalon packages.
 

@@ -38,7 +38,7 @@ features:
 
 ## Start exploring
 
-OpenAvalon packages are preview releases on GitHub Packages. Capabilities and application compatibility vary by platform.
+OpenAvalon packages are preview releases on nuget.org. Capabilities and application compatibility vary by platform.
 Start with the [package guide](/ui-framework/use-openavalon), read the [introduction](/openavalon/introducing), browse the [samples](https://github.com/lextudio/openavalon/tree/main/samples), and see [platform details](/ui-framework/openavalon) before choosing a deployment target.
 
 ## One view, many places

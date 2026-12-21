@@ -38,7 +38,7 @@ features:
 
 ## 开始探索
 
-OpenAvalon 开发包以预览版本发布在 GitHub Packages。功能和应用兼容性因平台而异。阅读[安装指南](/zh-hans/ui-framework/use-openavalon)，查看[项目介绍](/zh-hans/openavalon/introducing)和[示例](https://github.com/lextudio/openavalon/tree/main/samples)。
+OpenAvalon 开发包以预览版本发布在 nuget.org。功能和应用兼容性因平台而异。阅读[安装指南](/zh-hans/ui-framework/use-openavalon)，查看[项目介绍](/zh-hans/openavalon/introducing)和[示例](https://github.com/lextudio/openavalon/tree/main/samples)。
 
 ## 一个视图，更多平台
 

@@ -1,33 +1,20 @@
 # Use the OpenAvalon packages
 
-OpenAvalon publishes version-aligned packages to GitHub Packages. Use the same version of `OpenAvalon.Sdk` and any
-`OpenAvalon.*` packages you reference directly. The packages are preview releases.
+OpenAvalon publishes version-aligned preview packages on [nuget.org](https://www.nuget.org/packages/OpenAvalon.Sdk/12.0.0-preview.188). Use the same version of `OpenAvalon.Sdk` and any `OpenAvalon.*` packages you reference directly.
 
-## Add the package source
+## Configure the package source {#add-the-package-source}
 
-1. Create a [GitHub personal access token (classic)](https://github.com/settings/tokens) with the `read:packages` scope.
-2. Add the source to your user-level NuGet configuration:
+Enable nuget.org in your NuGet configuration; it is enabled by default in standard .NET installations. No GitHub token is needed for the public packages. Choose a version from the [OpenAvalon.Sdk package page](https://www.nuget.org/packages/OpenAvalon.Sdk). For example:
 
-   ```bash
-   dotnet nuget add source https://nuget.pkg.github.com/lextudio/index.json --name lextudio_github --username YOUR_GITHUB_NAME --password YOUR_TOKEN --store-password-in-clear-text
-   ```
-
-3. Choose a release from the [OpenAvalon.Sdk package page](https://github.com/orgs/lextudio/packages/nuget/package/OpenAvalon.Sdk).
-   For example, the following project uses the packages from publication run 188:
-
-   ```xml
-   <Project Sdk="OpenAvalon.Sdk/12.0.0-preview.188">
-     <PropertyGroup>
-       <OutputType>WinExe</OutputType>
-       <TargetFramework>net10.0</TargetFramework>
-       <UseWPF>true</UseWPF>
-     </PropertyGroup>
-   </Project>
-   ```
-
-> [!WARNING]
-> The command stores the token as readable text in your user folder. Give it no other scope, and do not put it in a
-> `NuGet.config` committed to a repository.
+```xml
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.188">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+</Project>
+```
 
 For examples targeting desktop, iOS, Android and the browser, see the
 [OpenAvalon samples](https://github.com/lextudio/openavalon/tree/main/samples). Platform workloads and additional tools
