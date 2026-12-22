@@ -21,7 +21,7 @@ description: 在 Windows、macOS 和 Linux 上下载并安装免费开源的 Ope
 
 **Windows：** 解压 `OpenDevelop-win.7z`，运行 `OpenDevelop.exe`；ARM64 电脑请运行 `OpenDevelopARM64.exe`。Windows 11 可以直接打开 `.7z` 文件，旧版本需要 7-Zip。
 
-从下一个候选版本 6.0.0 RC5 起，还会提供适用于 Windows 11 的安装程序 `OpenDevelop-setup.exe`。它会下载 OpenDevelop，询问安装位置并完成安装。默认安装最新的稳定版；要安装候选版本，请勾选预发布版本的选项。装在自己的用户文件夹里不需要管理员权限。安装程序不会安装 .NET，缺少运行时会提醒你。如果 IDE 无法启动，请看[在 Windows 上启动 OpenDevelop（英文）](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md)。
+从 6.0.0 RC5 起，还会提供适用于 Windows 11 的安装程序 `OpenDevelop-setup.exe`。它会下载 OpenDevelop，询问安装位置并完成安装。默认安装最新的稳定版；要安装候选版本，请勾选预发布版本的选项。装在自己的用户文件夹里不需要管理员权限。安装程序不会安装 .NET，缺少运行时会提醒你。如果 IDE 无法启动，请看[在 Windows 上启动 OpenDevelop（英文）](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md)。
 
 **macOS：** 打开 `OpenDevelop-macos.dmg`，把 OpenDevelop 复制到“应用程序”文件夹。如果 macOS 拒绝打开，请移除隔离标记后再启动：
 

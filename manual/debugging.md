@@ -108,6 +108,34 @@ source is. The source is downloaded when you step into the package or select one
 **Debug > Start Hot Reload** starts the program with Hot Reload, if the kind of project supports it. Edit the code, then
 choose **Debug > Apply Hot Reload Changes**. **Tools > Options > Debugging > General** can apply changes each time you save.
 
+## New in 6.0.0 RC8
+
+RC8 is the next release candidate. This part comes from its release notes. I have not tried these yet, so the names and
+steps may differ from what the IDE shows.
+
+**More windows.** **Autos**, **Parallel Stacks**, **Memory**, **Registers** and **Disassembly** are new. **QuickWatch**
+(Shift+F9) evaluates an expression and follows it while you step. In the **Threads** window you can freeze, thaw and switch
+threads.
+
+**Change a value.** In the **Locals** window, give a local or a parameter a new value. You can also change the members and
+array elements of an expanded value in **Locals**, **Watch** and **QuickWatch**, and in the tooltip. **Locals** and **Watch**
+keep what you expanded from one stop to the next.
+
+**Breakpoints and stepping.** A function breakpoint stops in a method by its name. A snapshot point records the stack and
+the variables without stopping the program. **Step Into Specific** and **Run to Click** are new. An option keeps the other
+threads suspended while you step.
+
+**In the editor.** When an exception is thrown, a card under the line shows it, instead of a prompt. PerfTips show how long a
+step took, and a data tip can be pinned to its line. JSON strings and images have visualizers.
+
+**Libraries.** The debugger looks for the original symbols of a library in your symbol folders and, when you turn it on,
+on symbol servers. It shows the original source before it falls back to decompiling. Source that a PDB embeds is shown too.
+
+**Memory dumps.** **Debug > Debug Memory Dump** opens a dump file, so that you can read its threads, stacks and variables.
+The dump must come from the same operating system and architecture as the IDE.
+
+**Just My Code.** The option in **Tools > Options > Debugging** now takes effect. Before, it was ignored and always on.
+
 ## If a breakpoint is not hit
 
 - Build the Debug configuration. Release code is optimized, so a line may no longer exist on its own.

@@ -21,11 +21,20 @@ written in C#. OpenDevelop uses [a fork](https://github.com/lextudio/sharpdbg) w
 
 ## New in 6.0.0 RC5
 
-RC5 is the next release candidate.
-
 - Debug several programs at once, such as [several startup projects](../manual/several-projects.md).
 - Stop in the code of a Blazor WebAssembly page, in a Chromium browser.
 - Debug the services of an [Aspire](../manual/aspire.md) app, with the Aspire AddIn.
+
+## New in 6.0.0 RC8
+
+RC8 is the next release candidate. These come from its release notes, and I have not tried them yet.
+
+- More debugger windows: Autos, Parallel Stacks, Memory, Registers and Disassembly, and QuickWatch.
+- Change a value while you debug, in the variable windows and in the tooltip.
+- Function breakpoints, snapshot points, Step Into Specific and Run to Click.
+- An exception card under the line, PerfTips, pinned data tips, and visualizers for JSON and images.
+- The original symbols and source of a library, before the decompiler.
+- Open a memory dump from **Debug > Debug Memory Dump**.
 
 [Debugging](../manual/debugging.md) in the manual has the commands and shortcuts.
 

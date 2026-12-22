@@ -156,7 +156,7 @@ export default defineConfig({
       ...(english === '' ? [['script', { type: 'application/ld+json' }, JSON.stringify(software)] as HeadConfig] : [])
     ]
   },
-  srcExclude: [...excluded, 'artifacts/**', 'tmp/**', 'extensibility/samples/**', 'ui-framework/samples/**', 'tools/**'],
+  srcExclude: [...excluded, 'artifacts/**', 'tmp/**', 'extensibility/samples/**', 'ui-framework/samples/**', 'scripts/**'],
   rewrites: id => id.replace(/README\.md$/, 'index.md'),
   locales: {
     root: { label: 'English', lang: 'en-US' },

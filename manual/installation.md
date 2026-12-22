@@ -20,7 +20,7 @@ known issues in the release notes.
 **Windows.** Extract `OpenDevelop-win.7z`. Windows 11 opens `.7z` files itself; older versions need 7-Zip. Run
 `OpenDevelop.exe`, or `OpenDevelopARM64.exe` on an ARM64 machine.
 
-From 6.0.0 RC5, the next release candidate, the releases also have `OpenDevelop-setup.exe` for Windows 11. It downloads
+From 6.0.0 RC5, the releases also have `OpenDevelop-setup.exe` for Windows 11. It downloads
 OpenDevelop, asks for a folder and installs it there. It takes the latest stable release; tick the box for pre-releases to get
 a release candidate. A folder in your user profile needs no administrator rights. The setup does not install .NET: it warns
 when the runtime is missing. See

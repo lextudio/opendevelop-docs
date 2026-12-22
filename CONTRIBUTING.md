@@ -121,7 +121,7 @@ belongs in
 generate it again from a checkout beside this one:
 
 ```bash
-tools/generate-reference.sh ../OpenDevelop
+scripts/generate-reference.sh ../OpenDevelop
 ```
 
 ## Diagrams
