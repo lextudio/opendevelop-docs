@@ -9,7 +9,7 @@ This page walks through a small iOS app, from the template to the iOS Simulator,
 
 - A Mac with **Xcode** installed and opened once, so that it has accepted its license and installed the simulators.
 - The .NET **iOS workload**: `dotnet workload install ios`. Check with `dotnet workload list`.
-- OpenDevelop does not need a signing identity or an Apple account for the Simulator. A real device does, and is not covered here.
+- OpenDevelop does not need a signing identity or an Apple account for the Simulator. A real device does: see [Debug on an iPhone or iPad](#debug-on-an-iphone-or-ipad).
 
 ## Create and build the app
 
@@ -47,9 +47,48 @@ step took about five minutes before the app appeared, and the **Debug** output s
 had been booted before, and a second run, were much quicker: the build alone took seven seconds. If the wait worries you, boot the
 simulator once yourself (`xcrun simctl boot ...` and `xcrun simctl bootstatus ... -b`) before the first run.
 
+## Debug on an iPhone or iPad {#debug-on-an-iphone-or-ipad}
+
+::: warning Not in a release yet
+This is in the development version of OpenDevelop, after 6.0.0 RC8. I took the facts from the design note and the commits,
+and I have not tried it on a device myself. The debugger's agent for devices is published, but the version that OpenDevelop
+takes was still empty when I wrote this. Until it is set, a build ships without the agent, and on a device only
+**Start Without Debugging** works.
+:::
+
+The app is not a process of your Mac there, so the debugger cannot attach to it from outside. OpenDevelop puts a small agent
+(`SharpDbg.IosAgent`) into the app. The agent runs inside the app and talks to the IDE over the USB cable.
+
+**What you need.**
+
+- Everything above, and the device paired with the Mac, connected with a USB cable.
+- A working signing setup in the project: a developer identity and a provisioning profile that covers the app's bundle ID. If the
+  device never ran an app of yours, run it once from Xcode, which makes the profile. OpenDevelop handles no certificate.
+
+**Steps.**
+
+1. Under **Debug > iOS Device**, or in the launch-target list on the toolbar, the paired devices that `devicectl` knows are listed
+   beside the simulators. A dot marks a connected one. Choose your device. The choice is stored with the project.
+2. Press F5. OpenDevelop builds the app for `ios-arm64` with the agent inside, so that the iOS SDK signs both. It starts the app
+   with `devicectl` and connects to the agent over USB. The output of the app appears in the **Debug** pad.
+3. Breakpoints, the variable windows and stepping work as for any .NET program. **Stop** ends the app on the device.
+
+**Good to know.**
+
+- **Automatic** always means a simulator. A device that you chose and that is not connected is an error. OpenDevelop never
+  picks another one for you.
+- The app waits up to 15 seconds for the IDE to connect, because iOS ends an app that takes too long to start.
+- A connection over Wi-Fi is not supported. F5 tells you before it builds. Starting without debugging works.
+- Attaching to an app that already runs on the device is not supported.
+
+**What was tried, by the people who wrote it.** On one iPad with iOS 17.7, over USB, F5 from the IDE hit a breakpoint in
+`FinishedLaunching`, showed the locals, and **Stop** ended the app. Evaluating expressions, stepping, pausing and adding a
+breakpoint while the app runs were tried by driving the agent directly. **Not tried:** an iPhone, newer versions of iOS, release
+builds, and the failure paths.
+
 ## What was tried
 
 On macOS (Apple silicon) with Xcode 27.2, the iOS workload 27.2, OpenDevelop 6.0 and the template above: the command-line build, install and
 launch on an iOS 26.5 simulator; and **Debug > Start Debugging** in the IDE, which built, installed on an iOS 27.2 simulator and
-reached "debugging" with the app running. **Not tried:** breakpoints in an iOS app, Hot Reload, real devices, signing and
+reached "debugging" with the app running. **Not tried by me:** breakpoints in an iOS app in the Simulator, Hot Reload, debugging on a device, signing and
 provisioning, release builds and the App Store, an Intel Mac, MAUI iOS apps (see [Designers](designers.md) for the MAUI designer).

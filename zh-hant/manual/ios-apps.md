@@ -8,7 +8,7 @@
 
 - 一台安裝了 **Xcode** 的 Mac，且 Xcode 已開啟過一次，已接受授權並安裝模擬器。
 - .NET **iOS 工作負載**：`dotnet workload install ios`。用 `dotnet workload list` 確認。
-- 在模擬器上，OpenDevelop 不需要簽署身分或 Apple 帳號。實體裝置需要，本頁不涵蓋。
+- 在模擬器上，OpenDevelop 不需要簽署身分或 Apple 帳號。實體裝置需要：見[在 iPhone 或 iPad 上偵錯](#debug-on-an-iphone-or-ipad)。
 
 ## 建立並建置應用程式 {#create-and-build-the-app}
 
@@ -40,6 +40,34 @@ xcrun simctl launch booted com.companyname.IosApp
 
 **第一次要有耐心。** 選**自動**時，OpenDevelop 挑了一個從未開機過的 iOS 27.2 iPhone 17。安裝步驟花了約五分鐘應用程式才出現，期間**偵錯**輸出沒有任何新內容。曾經開機過的模擬器和第二次執行快得多：單是建置只花七秒。如果擔心等太久，第一次執行前自己先把模擬器開機一次（`xcrun simctl boot ...` 和 `xcrun simctl bootstatus ... -b`）。
 
+## 在 iPhone 或 iPad 上偵錯 {#debug-on-an-iphone-or-ipad}
+
+::: warning 還沒有發行
+這在 OpenDevelop 的開發版中，位於 6.0.0 RC8 之後。我的依據是設計說明和提交記錄，我自己沒有在裝置上試過。裝置用的偵錯工具代理已經發行，但我寫這頁時 OpenDevelop 採用的版本仍是空的。在設定之前，建置出的版本不帶代理，在裝置上只有**不偵錯直接執行**可用。
+:::
+
+在裝置上，應用程式不是你 Mac 的處理序，所以偵錯工具無法從外部附加。OpenDevelop 把一個小代理（`SharpDbg.IosAgent`）放進應用程式。代理在應用程式內部執行，透過 USB 線與 IDE 通訊。
+
+**需要什麼。**
+
+- 上面說的一切，以及與 Mac 配對並用 USB 線連接的裝置。
+- 專案裡可用的簽署設定：開發者身分識別，以及涵蓋應用程式 bundle ID 的佈建描述檔。如果裝置從沒執行過你的應用程式，請先在 Xcode 中執行一次，它會產生描述檔。OpenDevelop 不處理任何憑證。
+
+**步驟。**
+
+1. 在**偵錯 > iOS 裝置**或工具列的啟動目標清單中，`devicectl` 所知的已配對裝置會與模擬器並列顯示。圓點表示已連接的裝置。選擇你的裝置。這個選擇與專案一起儲存。
+2. 按 F5。OpenDevelop 為 `ios-arm64` 建置應用程式，並把代理放進去，讓 iOS SDK 為兩者簽署。它用 `devicectl` 啟動應用程式，並透過 USB 連接到代理。應用程式的輸出顯示在**偵錯**面板中。
+3. 中斷點、變數視窗和逐步執行與其他 .NET 程式一樣。**停止**會結束裝置上的應用程式。
+
+**值得知道的。**
+
+- **自動**一律指模擬器。你選擇的裝置如果沒有連接，就是錯誤。OpenDevelop 從不替你選別的裝置。
+- 應用程式最多等 15 秒讓 IDE 連接，因為 iOS 會結束啟動過久的應用程式。
+- 不支援透過 Wi-Fi 連接。F5 會在建置之前告訴你。不偵錯直接執行可以。
+- 不支援附加到裝置上已經在執行的應用程式。
+
+**開發者試過的內容。**在一台 iOS 17.7 的 iPad 上，透過 USB，從 IDE 按 F5 命中了 `FinishedLaunching` 中的中斷點，顯示了區域變數，**停止**結束了應用程式。計算運算式、逐步執行、暫停和在應用程式執行時新增中斷點，是直接驅動代理試的。**沒有試過：**iPhone、更新版本的 iOS、發行組建，以及失敗的情況。
+
 ## 試過的內容 {#what-was-tried}
 
-在 macOS（Apple 晶片）上，使用 Xcode 27.2、iOS 工作負載 27.2、OpenDevelop 6.0 和上述範本：命令列建置，並在 iOS 26.5 模擬器上安裝和啟動；以及在 IDE 中**偵錯 > 執行**，它完成建置、安裝到 iOS 27.2 模擬器，並在應用程式執行中進入「偵錯中」狀態。**沒有試過：** iOS 應用程式中的中斷點、熱重新載入、實體裝置、簽署和佈建、發行組建和 App Store、Intel Mac、MAUI iOS 應用程式（MAUI 設計工具請見[視覺化設計工具](designers.md)）。
+在 macOS（Apple 晶片）上，使用 Xcode 27.2、iOS 工作負載 27.2、OpenDevelop 6.0 和上述範本：命令列建置，並在 iOS 26.5 模擬器上安裝和啟動；以及在 IDE 中**偵錯 > 執行**，它完成建置、安裝到 iOS 27.2 模擬器，並在應用程式執行中進入「偵錯中」狀態。**我沒有試過：**模擬器裡 iOS 應用程式中的中斷點、熱重新載入、在裝置上偵錯、簽署和佈建、發行組建和 App Store、Intel Mac、MAUI iOS 應用程式（MAUI 設計工具請見[視覺化設計工具](designers.md)）。

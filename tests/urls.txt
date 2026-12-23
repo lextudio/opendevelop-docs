@@ -729,6 +729,7 @@
 /manual/installation#what-you-need
 /manual/ios-apps
 /manual/ios-apps#create-and-build-the-app
+/manual/ios-apps#debug-on-an-iphone-or-ipad
 /manual/ios-apps#ios-apps-build-and-run-in-the-simulator
 /manual/ios-apps#run-it-from-opendevelop
 /manual/ios-apps#what-was-tried
@@ -1305,6 +1306,7 @@
 /zh-hans/manual/installation#需要准备什么
 /zh-hans/manual/ios-apps
 /zh-hans/manual/ios-apps#create-and-build-the-app
+/zh-hans/manual/ios-apps#debug-on-an-iphone-or-ipad
 /zh-hans/manual/ios-apps#ios-应用生成并在模拟器中运行
 /zh-hans/manual/ios-apps#run-it-from-opendevelop
 /zh-hans/manual/ios-apps#what-was-tried
@@ -1881,6 +1883,7 @@
 /zh-hant/manual/installation#需要準備什麼
 /zh-hant/manual/ios-apps
 /zh-hant/manual/ios-apps#create-and-build-the-app
+/zh-hant/manual/ios-apps#debug-on-an-iphone-or-ipad
 /zh-hant/manual/ios-apps#ios-應用程式建置並在模擬器中執行
 /zh-hant/manual/ios-apps#run-it-from-opendevelop
 /zh-hant/manual/ios-apps#what-was-tried
