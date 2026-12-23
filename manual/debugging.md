@@ -110,31 +110,38 @@ choose **Debug > Apply Hot Reload Changes**. **Tools > Options > Debugging > Gen
 
 ## New in 6.0.0 RC8
 
-RC8 is the next release candidate. This part comes from its release notes. I have not tried these yet, so the names and
-steps may differ from what the IDE shows.
+RC8 is the next release candidate. I tried this part on a development build on macOS with Apple silicon, with a small console
+app, through the IDE's automation. What I did not try is marked.
 
 **More windows.** **Autos**, **Parallel Stacks**, **Memory**, **Registers** and **Disassembly** are new. **QuickWatch**
-(Shift+F9) evaluates an expression and follows it while you step. In the **Threads** window you can freeze, thaw and switch
+(Shift+F9) evaluates an expression and follows it while you step. In the **Threads** window you can freeze and switch
 threads.
 
-**Change a value.** In the **Locals** window, give a local or a parameter a new value. You can also change the members and
-array elements of an expanded value in **Locals**, **Watch** and **QuickWatch**, and in the tooltip. **Locals** and **Watch**
-keep what you expanded from one stop to the next.
+**Change a value.** In the **Local variables** window, give a local a new value. You can also change the members and array
+elements of an expanded value there. Changing them in **Watch**, **QuickWatch** and the tooltip was not tried.
 
-**Breakpoints and stepping.** A function breakpoint stops in a method by its name. A snapshot point records the stack and
-the variables without stopping the program. **Step Into Specific** and **Run to Click** are new. An option keeps the other
-threads suspended while you step.
+**Breakpoints and stepping.** A function breakpoint stops in a method by its name: **Debug > New Function Breakpoint**. A
+snapshot point records the variables without stopping the program, in the **Snapshots** window. **Debug > Step Into Specific**
+lists the calls on the line, and you choose the one to step into. **Run to Click** shows an arrow beside a line while the
+program is paused, and a click runs to it. The option that keeps the other threads suspended while you step was not tried.
 
-**In the editor.** When an exception is thrown, a card under the line shows it, instead of a prompt. PerfTips show how long a
-step took, and a data tip can be pinned to its line. JSON strings and images have visualizers.
+**In the editor.** PerfTips show how long a step took, and a data tip can be pinned to its line. JSON strings have a visualizer
+that shows them as a tree. The one for images was not tried.
+
+**Exceptions.** When an exception stops the program, a card under the line should show it, instead of a prompt. In the build that I
+tried, the card did not open, and an error dialog of the IDE appeared: "No portable popup host accepted this owner". The debugger
+still stopped at the right line.
 
 **Libraries.** The debugger looks for the original symbols of a library in your symbol folders and, when you turn it on,
 on symbol servers. It shows the original source before it falls back to decompiling. Source that a PDB embeds is shown too.
+Not tried.
 
 **Memory dumps.** **Debug > Debug Memory Dump** opens a dump file, so that you can read its threads, stacks and variables.
-The dump must come from the same operating system and architecture as the IDE.
+The dump must come from the same operating system and architecture as the IDE. A dump that the .NET runtime wrote when a program
+crashed (`DOTNET_DbgEnableMiniDump=1`) opened at the line of the exception. A dump that I saved with **Debug > Save Dump As** did
+not open: "Mach-O thread state exceeds its load command".
 
-**Just My Code.** The option in **Tools > Options > Debugging** now takes effect. Before, it was ignored and always on.
+**Just My Code.** The option in **Tools > Options > Debugging** now takes effect. Before, it was ignored and always on. Not tried.
 
 ## If a breakpoint is not hit
 
