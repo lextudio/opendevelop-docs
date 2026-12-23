@@ -109,8 +109,9 @@ source is. The source is downloaded when you step into the package or select one
 choose **Debug > Apply Hot Reload Changes**. **Tools > Options > Debugging > General** can apply changes each time you save.
 
 From RC8, C# Hot Reload also works after **Debug > Attach to Process** if the program was started with the environment variable
-`DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. If not, the **Debug** output says why. I have not
-tried this. For containers, see [Container Manager](extra-addins.md#container-manager).
+`DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. I tried it
+on macOS with a console app: a change that was not saved was applied. Without the variable, the **Debug** output still says that Hot Reload is
+enabled, but the change is not applied and the **Hot Reload** output shows an error. For containers, see [Container Manager](extra-addins.md#container-manager).
 
 ## New in 6.0.0 RC8
 
@@ -127,7 +128,8 @@ doubles, floats and integers. I saw `V0` to `V31` on macOS with Apple silicon; x
 
 **Console programs in the Terminal.** With **Run console programs in the Terminal window, which takes their input** turned on in
 **Tools > Options > Debugging**, the **Terminal** pad now stays in front while you debug and after the program ends. If the program
-could not be started, the **Debug** output comes to the front instead, with the reason. I have not tried this.
+could not be started, the **Debug** output comes to the front instead, with the reason. I did not try a program
+that cannot be started.
 
 **Change a value.** In the **Local variables** window, give a local a new value. You can also change the members and array
 elements of an expanded value there. Changing them in **Watch**, **QuickWatch** and the tooltip was not tried.
