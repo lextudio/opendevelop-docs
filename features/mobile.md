@@ -24,4 +24,4 @@ OpenDevelop builds .NET apps for Android and iOS, starts them in an emulator or 
 | iOS | A Mac | Xcode and the .NET iOS workload |
 
 Start with the walkthrough for [Android](../manual/android-apps.md) or [iOS](../manual/ios-apps.md). Each page ends with what
-was tried. iOS devices can be debugged over USB in the development version, which is tested on one iPad. Other real devices have had little testing so far.
+was tried. iOS devices can be debugged over USB in the development version, which I tested on one iPad. Other real devices have had little testing so far.

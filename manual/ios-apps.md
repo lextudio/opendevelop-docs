@@ -50,10 +50,10 @@ simulator once yourself (`xcrun simctl boot ...` and `xcrun simctl bootstatus ..
 ## Debug on an iPhone or iPad {#debug-on-an-iphone-or-ipad}
 
 ::: warning Not in a release yet
-This is in the development version of OpenDevelop, after 6.0.0 RC8. I took the facts from the design note and the commits,
-and I have not tried it on a device myself. The debugger's agent for devices is published, but the version that OpenDevelop
-takes was still empty when I wrote this. Until it is set, a build ships without the agent, and on a device only
-**Start Without Debugging** works.
+This is in the development version of OpenDevelop, after 6.0.0 RC8. The debugger's agent for devices is published, but the
+version that OpenDevelop takes was still empty on 22 December 2026. Until it is set, a build ships without the agent, and on a
+device only **Start Without Debugging** works. I tested with that version set on my own copy, as the last paragraph of this
+section says.
 :::
 
 The app is not a process of your Mac there, so the debugger cannot attach to it from outside. OpenDevelop puts a small agent
@@ -81,10 +81,12 @@ The app is not a process of your Mac there, so the debugger cannot attach to it 
 - A connection over Wi-Fi is not supported. F5 tells you before it builds. Starting without debugging works.
 - Attaching to an app that already runs on the device is not supported.
 
-**What was tried, by the people who wrote it.** On one iPad with iOS 17.7, over USB, F5 from the IDE hit a breakpoint in
-`FinishedLaunching`, showed the locals, and **Stop** ended the app. Evaluating expressions, stepping, pausing and adding a
-breakpoint while the app runs were tried by driving the agent directly. **Not tried:** an iPhone, newer versions of iOS, release
-builds, and the failure paths.
+**What was tried.** I ran OpenDevelop's own journey for this on a development build with the agent version set locally, on an iPad
+Pro (10.5-inch) with iOS 17.7 over USB, from a Mac with Apple silicon. The journey started the app without debugging, then
+started it with the debugger over the running app. It stopped at a breakpoint in `AppDelegate.cs`, showed the locals, and **Stop**
+ended the app on the iPad. It took about five minutes the first time, including the build. The people who wrote the agent also
+tried evaluating expressions, stepping, pausing and adding a breakpoint while the app runs, by driving the agent directly. I did
+not try those. **Not tried:** an iPhone, newer versions of iOS, release builds, and the failure paths.
 
 ## What was tried
 
