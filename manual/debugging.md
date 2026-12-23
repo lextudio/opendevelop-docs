@@ -125,12 +125,15 @@ snapshot point records the variables without stopping the program, in the **Snap
 lists the calls on the line, and you choose the one to step into. **Run to Click** shows an arrow beside a line while the
 program is paused, and a click runs to it. The option that keeps the other threads suspended while you step was not tried.
 
-**In the editor.** PerfTips show how long a step took, and a data tip can be pinned to its line. JSON strings have a visualizer
+**In the editor.** While the program is paused, the values of the variables appear in small coloured bubbles after the lines that use
+them: blue-grey for a value, orange for one that changed since the last stop, and light green for the time a step took. A value that
+does not fit into the editor's width is shortened or left out, so a wider editor shows more. To turn the values off, clear **Show the
+variables' values at the end of each line while debugging** in **Tools > Options > Debugging**.
+
+PerfTips show how long a step took, and a data tip can be pinned to its line. JSON strings have a visualizer
 that shows them as a tree. The one for images was not tried.
 
-**Exceptions.** When an exception stops the program, a card under the line should show it, instead of a prompt. In the build that I
-tried, the card did not open, and an error dialog of the IDE appeared: "No portable popup host accepted this owner". The debugger
-still stopped at the right line.
+**Exceptions.** When an exception stops the program, a card under the line shows its type and message, instead of a prompt.
 
 **Libraries.** The debugger looks for the original symbols of a library in your symbol folders and, when you turn it on,
 on symbol servers. It shows the original source before it falls back to decompiling. Source that a PDB embeds is shown too.

@@ -67,7 +67,7 @@ The app is not a process of your Mac there, so the debugger cannot attach to it 
 
 **Steps.**
 
-1. Under **Debug > iOS Device**, or in the launch-target list on the toolbar, the paired devices that `devicectl` knows are listed
+1. Under **Debug > iOS Device**, or in the launch-target list on the toolbar if the project has several target frameworks, the paired devices that `devicectl` knows are listed
    beside the simulators. A dot marks a connected one. Choose your device. The choice is stored with the project.
 2. Press F5. OpenDevelop builds the app for `ios-arm64` with the agent inside, so that the iOS SDK signs both. It starts the app
    with `devicectl` and connects to the agent over USB. The output of the app appears in the **Debug** pad.
@@ -84,6 +84,8 @@ The app is not a process of your Mac there, so the debugger cannot attach to it 
 - A connection over Wi-Fi is not supported. F5 tells you before it builds. Starting without debugging works.
 - Attaching to an app that already runs on the device is not supported.
 - If F5 right after you open the solution fails with `NETSDK1047`, press it again. It happened to me once.
+- **The editor can show errors that are not real,** such as `UIApplication` not found, in a project that builds and runs. It does not
+  see the implicit usings of iOS. An explicit `using UIKit;` or `using Foundation;` in the file removes them.
 
 **What works, and what does not.** I tried this on an iPad Pro (10.5-inch) with iOS 17.7 over USB, from a Mac with Apple silicon and
 Xcode 27.2, on a development build with the agent version set locally.
@@ -95,7 +97,7 @@ Xcode 27.2, on a development build with the agent version set locally.
 | Local variables, the members of an object, Autos, and values in the editor | A new value in the **Local variables** window |
 | Evaluating an expression, also one that calls a method or assigns a value, such as `count = 5` | Setting the next statement |
 | Call stack, threads, parallel stacks and loaded modules | Memory, Registers and Disassembly |
-| Stopping at a handled exception | The type and message of the exception |
+| Stopping at a handled exception | The type and message on the exception card. `$exception` in the **Local variables** window has them |
 | The output of the app, **Run without debugger**, and starting over an app that already runs | |
 
 **Not tried:** an iPhone, newer versions of iOS, the Release configuration, conditions on breakpoints, Wi-Fi, and a device that is not connected.
