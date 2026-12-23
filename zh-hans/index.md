@@ -7,7 +7,7 @@ description: 免费开源的 C# 和 .NET 集成开发环境，支持 Windows、m
 hero:
   name: OpenDevelop
   text: 免费的 C# 和 .NET IDE
-  tagline: 可视化设计 WPF 和 Windows Forms 界面，编写、调试和测试代码。开源，支持 Windows、macOS 和 Linux。
+  tagline: 可视化设计 WPF 和 Windows Forms 界面，编写、调试和测试代码。开源，支持 Windows、macOS 和 Linux，即将推出 Android 平板版和网页版。
   image:
     src: /logo.png
     alt: OpenDevelop
@@ -35,6 +35,12 @@ features:
   - title: Android 和 iOS
     details: 生成应用，并在模拟器里调试。
     link: /zh-hans/features/mobile
+  - title: 即将推出：Android 平板版
+    details: 在平板上使用真正的 IDE，编辑、生成项目，设计 WPF 窗口。
+    link: /zh-hans/features/mobile-and-web#on-an-android-tablet
+  - title: 即将推出：网页版
+    details: 在 Chrome 或 Edge 里编写、生成和调试控制台程序，什么都不用安装。
+    link: /zh-hans/features/mobile-and-web#in-the-browser
   - title: SharpDevelop 的延续
     details: 熟悉的工作台，用上现在的 .NET，支持三种系统。
     link: /zh-hans/features/sharpdevelop

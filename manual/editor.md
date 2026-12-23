@@ -103,6 +103,12 @@ coloring, search, editing and completion with Ctrl+Space still work, while seman
 inlay hints, folding and completion while you type are off for that file. I checked only that the notice appears and that
 the file has syntax coloring.
 
+## Unsaved files
+
+From 6.0.0 RC8, the next release candidate, OpenDevelop asks about every changed file when you close it. Before, a changed file that belonged to no open solution
+was closed without a question, and your changes were lost. In RC7 and older, save such files yourself before you close the IDE. I tried it
+with two text files, through the IDE's automation on macOS: cancelling kept the IDE open, and saving wrote both files.
+
 ## Folding
 
 Click the marker at the left of a block to collapse it. Ctrl+Shift+M does the same for the block at the caret, and

@@ -7,7 +7,7 @@ description: Download and install OpenDevelop on Windows, macOS or Linux, and ch
 ## What you need
 
 - Windows on x64 or ARM64, macOS on Apple silicon, or Linux on x64 or ARM64. The Linux builds need glibc 2.43 or newer, as in
-  Ubuntu 26.04.
+  Ubuntu 26.04. Versions for [Android tablets and the browser](../features/mobile-and-web.md) are coming soon.
 - The [.NET 11 runtime](https://dotnet.microsoft.com/download/dotnet/11.0), which runs OpenDevelop itself.
 - A .NET SDK, which builds your projects. The SDK installer includes the matching runtime, so the .NET 11 SDK covers both.
   New projects target .NET 10 unless you choose otherwise; install the .NET 10 SDK as well if you want to work on those.

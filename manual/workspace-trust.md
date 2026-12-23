@@ -22,6 +22,7 @@ A folder from an unknown source can therefore do anything on your computer as so
 
 If you do not trust the folder, OpenDevelop opens the solution in Restricted Mode. None of the work above runs: you can read
 and edit the files, with the colors of the grammar only, and nothing is built or started.
+From 6.0.0 RC8, the next release candidate, the Terminal says so in the status bar. Before, it could show an error window.
 
 A trust decision covers the folder and everything below it. OpenDevelop does not let you trust a whole drive or your user
 folder, because that would cover far too much.

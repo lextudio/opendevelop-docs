@@ -14,6 +14,7 @@ which is available as a release candidate.
 | [Windows Forms designer](windows-forms-designer.md) | Design a form, next to its code |
 | [Debugging](debugging.md) | Find out what a program does, or several at once |
 | [Android and iOS apps](mobile.md) | Build and debug an app in an emulator or simulator |
+| [On Android tablets and in the browser](mobile-and-web.md) | Coming soon: use the IDE on a tablet or in a web page |
 | [Coming from SharpDevelop](sharpdevelop.md) | See what stayed and what changed |
 
 ## Also in the box

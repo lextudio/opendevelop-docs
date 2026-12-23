@@ -108,6 +108,10 @@ source is. The source is downloaded when you step into the package or select one
 **Debug > Start Hot Reload** starts the program with Hot Reload, if the kind of project supports it. Edit the code, then
 choose **Debug > Apply Hot Reload Changes**. **Tools > Options > Debugging > General** can apply changes each time you save.
 
+From RC8, C# Hot Reload also works after **Debug > Attach to Process** if the program was started with the environment variable
+`DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. If not, the **Debug** output says why. I have not
+tried this. For containers, see [Container Manager](extra-addins.md#container-manager).
+
 ## New in 6.0.0 RC8
 
 RC8 is the next release candidate. I tried this part on a development build on macOS with Apple silicon, with a small console
@@ -119,7 +123,7 @@ threads.
 
 The **Registers** window also has the vector and floating point control registers: `V0` to `V31` on ARM64, and `XMM0` to `XMM15` on
 x64. A 32-bit x86 program has none. They show only while the top frame of the call stack is selected. The tooltip of a vector register reads it as
-doubles, floats and integers. I have not tried these registers.
+doubles, floats and integers. I saw `V0` to `V31` on macOS with Apple silicon; x64 was not tried.
 
 **Console programs in the Terminal.** With **Run console programs in the Terminal window, which takes their input** turned on in
 **Tools > Options > Debugging**, the **Terminal** pad now stays in front while you debug and after the program ends. If the program

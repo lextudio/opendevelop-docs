@@ -45,14 +45,16 @@ which exist only on Windows, were not tried.
 A button that you drop in a window gets a width and a height of 75, set in the XAML. Change them in the Properties pad or
 delete them in the XAML.
 
-**Easier values in the Properties pad.** This comes with 6.0.0 RC8, the next release candidate, for WPF windows. I have not tried it
-yet.
+**Easier values in the Properties pad.** This comes with 6.0.0 RC8, the next release candidate, for WPF windows. I tried it on
+a development build on macOS with Apple silicon, through the IDE's automation.
 
 - `FontWeight`, `FontStyle`, `FontStretch`, `Cursor`, `TextDecorations`, and properties that can also be empty, such as `IsChecked` of a check box, have a
   drop-down with the known values. You can still type a value, such as `450` for a weight. `TextDecorations` could not be edited before.
-- `FontFamily` lists the installed fonts, each written in its own letters.
+- `FontFamily` lists the installed fonts, each written in its own letters. The entries of `TextDecorations` show their lines.
 - `Margin`, `Padding`, `BorderThickness` and `CornerRadius` keep their text box and get a button beside it. It opens one number box for each
   side, or for each corner. The four numbers are written to the XAML together, when you press Enter or leave the boxes.
+
+**Undo and Redo** in the **Edit** menu and on the toolbar also work for the WPF designer from RC8. They stayed disabled before.
 
 ### Windows Forms
 
@@ -61,6 +63,9 @@ field `button1` and code that creates it. A changed `Text` becomes a line `butto
 line such as `button1.Click += ClearClicked;`. These lines are in the `.Designer.cs` file of the form. The designer adds them at the end of `InitializeComponent`, after
 `PerformLayout()`. Visual Studio orders the code
 differently. From reading the source, the form is expected to build and run the same way, but that was not tried here.
+
+From RC8, a `Font` in the Properties pad opens into the list of installed fonts, the size, the styles and a sample text. `Margin` and `Padding` open into
+one number box for each side. You can still type the values. I tried them in the same way.
 
 ![A form with a new button selected and its properties](images/designer-properties.png)
 

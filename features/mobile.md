@@ -6,6 +6,7 @@ description: Build and debug .NET Android and iOS apps in an emulator or the iOS
 # Android and iOS apps
 
 OpenDevelop builds .NET apps for Android and iOS, starts them in an emulator or simulator, and attaches the debugger.
+To use the IDE itself on a tablet, see [On Android tablets and in the browser](mobile-and-web.md).
 
 ![A .NET app in the Android emulator](../manual/images/android-hello.png)
 

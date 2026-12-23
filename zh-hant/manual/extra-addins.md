@@ -110,6 +110,10 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 - 專案快顯功能表中的 **Add Container Launch Profile** 會寫入一個帶有 `"commandName": "Docker"` 的啟動設定檔。使用它時，F5 在一個新的 Linux 容器中偵錯專案，Ctrl+F5 在其中執行專案。程式結束後容器會被移除。
 - 容器清單中的 **Attach Debugger** 把偵錯工具附加到執行中容器裡的 .NET 程式。
+- C# [熱重新載入](debugging.md#change-code-while-it-runs)可以在容器中使用。以 F5 啟動時不需要額外設定。使用 **Attach Debugger** 時，容器啟動時必須帶有 `-e DOTNET_MODIFIABLE_ASSEMBLIES=debug`，而且執行的必須是專案輸出資料夾中的同一次建置。否則**偵錯**輸出中會有一行以 "No Hot Reload:" 開頭的文字說明原因，偵錯本身不受影響。
+- 剛開啟專案時，它的參考還在載入。這時 OpenDevelop 可能會提示你稍後再套用一次修改。
+
+熱重新載入是在 Apple 晶片的 macOS 上，用 Apple 的 `container` 和一個 .NET 10 主控台應用程式測試的。Web 專案、Docker、Podman、Windows 和 Linux 沒有測試過。
 
 ### Database Explorer {#database-explorer-and-chat}
 

@@ -5,7 +5,7 @@ description: 用免费开源的 OpenDevelop 生成 .NET Android 和 iOS 应用�
 
 # Android 和 iOS 应用
 
-OpenDevelop 可以生成 Android 和 iOS 的 .NET 应用，在模拟器里启动，并附加调试器。
+OpenDevelop 可以生成 Android 和 iOS 的 .NET 应用，在模拟器里启动，并附加调试器。如果想在平板上使用 IDE 本身，请看 [Android 平板版和网页版](mobile-and-web.md)。
 
 ![Android 模拟器里的 .NET 应用](../../manual/images/android-hello.png)
 

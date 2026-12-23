@@ -13,6 +13,7 @@ OpenDevelop 是免費開源的 C# 與 .NET 整合式開發環境，支援 Window
 | [Windows Forms 設計工具](windows-forms-designer.md) | 以視覺化方式設計表單，旁邊就是程式碼 |
 | [偵錯](debugging.md) | 了解程式的執行情況，可以同時偵錯多個程式 |
 | [Android 與 iOS 應用程式](mobile.md) | 建置應用程式，並在模擬器中偵錯 |
+| [Android 平板版與網頁版](mobile-and-web.md) | 即將推出：在平板或網頁中使用 IDE |
 | [從 SharpDevelop 移轉](sharpdevelop.md) | 哪些保留下來，哪些改變了 |
 
 ## 其他內建功能

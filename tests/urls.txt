@@ -492,6 +492,13 @@
 /features/mobile#android-and-ios-apps
 /features/mobile#what-you-can-do
 /features/mobile#what-you-need
+/features/mobile-and-web
+/features/mobile-and-web#at-a-glance
+/features/mobile-and-web#in-the-browser
+/features/mobile-and-web#on-an-android-tablet
+/features/mobile-and-web#on-android-tablets-and-in-the-browser
+/features/mobile-and-web#on-the-ipad
+/features/mobile-and-web#what-was-tried
 /features/sharpdevelop
 /features/sharpdevelop#before-you-switch
 /features/sharpdevelop#coming-from-sharpdevelop
@@ -667,6 +674,7 @@
 /manual/editor#light-bulb
 /manual/editor#moving-around
 /manual/editor#rename
+/manual/editor#unsaved-files
 /manual/editor#what-was-tried
 /manual/extra-addins
 /manual/extra-addins#addin-scout
@@ -809,6 +817,7 @@
 /manual/terminal#send-text-to-the-terminal
 /manual/terminal#start-a-terminal-in-a-folder
 /manual/terminal#the-terminal
+/manual/terminal#use-the-mouse-in-a-terminal-program
 /manual/terminal#work-with-several-terminals
 /manual/text-templates
 /manual/text-templates#errors-in-a-template
@@ -1069,6 +1078,13 @@
 /zh-hans/features/mobile#android-和-ios-应用
 /zh-hans/features/mobile#可以做什么
 /zh-hans/features/mobile#需要准备什么
+/zh-hans/features/mobile-and-web
+/zh-hans/features/mobile-and-web#android-平板版和网页版
+/zh-hans/features/mobile-and-web#at-a-glance
+/zh-hans/features/mobile-and-web#in-the-browser
+/zh-hans/features/mobile-and-web#on-an-android-tablet
+/zh-hans/features/mobile-and-web#on-the-ipad
+/zh-hans/features/mobile-and-web#what-was-tried
 /zh-hans/features/sharpdevelop
 /zh-hans/features/sharpdevelop#从-sharpdevelop-迁移
 /zh-hans/features/sharpdevelop#保留的部分
@@ -1243,6 +1259,7 @@
 /zh-hans/manual/editor#light-bulb
 /zh-hans/manual/editor#moving-around
 /zh-hans/manual/editor#rename
+/zh-hans/manual/editor#unsaved-files
 /zh-hans/manual/editor#what-was-tried
 /zh-hans/manual/editor#编辑代码
 /zh-hans/manual/extra-addins
@@ -1385,6 +1402,7 @@
 /zh-hans/manual/terminal
 /zh-hans/manual/terminal#send-text-to-the-terminal
 /zh-hans/manual/terminal#start-a-terminal-in-a-folder
+/zh-hans/manual/terminal#use-the-mouse-in-a-terminal-program
 /zh-hans/manual/terminal#work-with-several-terminals
 /zh-hans/manual/terminal#终端
 /zh-hans/manual/text-templates
@@ -1646,6 +1664,13 @@
 /zh-hant/features/mobile#android-與-ios-應用程式
 /zh-hant/features/mobile#可以做什麼
 /zh-hant/features/mobile#需要準備什麼
+/zh-hant/features/mobile-and-web
+/zh-hant/features/mobile-and-web#android-平板版與網頁版
+/zh-hant/features/mobile-and-web#at-a-glance
+/zh-hant/features/mobile-and-web#in-the-browser
+/zh-hant/features/mobile-and-web#on-an-android-tablet
+/zh-hant/features/mobile-and-web#on-the-ipad
+/zh-hant/features/mobile-and-web#what-was-tried
 /zh-hant/features/sharpdevelop
 /zh-hant/features/sharpdevelop#保留的部分
 /zh-hant/features/sharpdevelop#從-sharpdevelop-移轉
@@ -1820,6 +1845,7 @@
 /zh-hant/manual/editor#light-bulb
 /zh-hant/manual/editor#moving-around
 /zh-hant/manual/editor#rename
+/zh-hant/manual/editor#unsaved-files
 /zh-hant/manual/editor#what-was-tried
 /zh-hant/manual/editor#編輯程式碼
 /zh-hant/manual/extra-addins
@@ -1962,6 +1988,7 @@
 /zh-hant/manual/terminal
 /zh-hant/manual/terminal#send-text-to-the-terminal
 /zh-hant/manual/terminal#start-a-terminal-in-a-folder
+/zh-hant/manual/terminal#use-the-mouse-in-a-terminal-program
 /zh-hant/manual/terminal#work-with-several-terminals
 /zh-hant/manual/terminal#終端機
 /zh-hant/manual/text-templates

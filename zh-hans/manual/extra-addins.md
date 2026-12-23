@@ -110,6 +110,10 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 - 项目右键菜单中的 **Add Container Launch Profile** 会写入一个带 `"commandName": "Docker"` 的启动配置文件。使用它时，F5 在一个新的 Linux 容器中调试项目，Ctrl+F5 在其中运行项目。程序结束后容器会被删除。
 - 容器列表中的 **Attach Debugger** 把调试器附加到正在运行的容器里的 .NET 程序。
+- C# [热重载](debugging.md#change-code-while-it-runs)可以在容器中使用。用 F5 启动时不需要额外设置。使用 **Attach Debugger** 时，容器启动时必须带有 `-e DOTNET_MODIFIABLE_ASSEMBLIES=debug`，并且运行的必须是项目输出文件夹中的同一次生成。否则**调试**输出中会有一行以 "No Hot Reload:" 开头的文字说明原因，调试本身不受影响。
+- 刚打开项目时，它的引用还在加载。这时 OpenDevelop 可能会提示你稍后再应用一次修改。
+
+热重载是在 Apple 芯片的 macOS 上，用 Apple 的 `container` 和一个 .NET 10 控制台应用测试的。Web 项目、Docker、Podman、Windows 和 Linux 没有测试过。
 
 ### 数据库资源管理器 {#database-explorer-and-chat}
 

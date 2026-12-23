@@ -5,7 +5,7 @@ description: 使用免費開源的 OpenDevelop 建置 .NET Android 與 iOS 應�
 
 # Android 與 iOS 應用程式
 
-OpenDevelop 可以建置 Android 與 iOS 的 .NET 應用程式，在模擬器中啟動，並附加偵錯工具。
+OpenDevelop 可以建置 Android 與 iOS 的 .NET 應用程式，在模擬器中啟動，並附加偵錯工具。如果想在平板上使用 IDE 本身，請見 [Android 平板版與網頁版](mobile-and-web.md)。
 
 ![Android 模擬器中的 .NET 應用程式](../../manual/images/android-hello.png)
 

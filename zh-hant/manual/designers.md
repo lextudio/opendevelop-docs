@@ -32,15 +32,19 @@ OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都
 
 拖放到視窗上的按鈕寬高都是 75，寫在 XAML 中。可以在屬性面板中修改，或在 XAML 中刪除。
 
-**屬性面板中更方便的設定方式。**這項功能隨下一個候選版本 6.0.0 RC8 提供，適用於 WPF 視窗。我還沒有試過。
+**屬性面板中更方便的設定方式。**這項功能隨下一個候選版本 6.0.0 RC8 提供，適用於 WPF 視窗。我在 Apple 晶片的 macOS 上，用開發版透過 IDE 的自動化功能試過。
 
 - `FontWeight`、`FontStyle`、`FontStretch`、`Cursor`、`TextDecorations`，以及可以是空值的屬性（例如核取方塊的 `IsChecked`），有一個列出已知值的下拉式清單。你仍然可以直接輸入，例如粗細值 `450`。`TextDecorations` 以前無法編輯。
-- `FontFamily` 列出已安裝的字型，每個名稱都以該字型本身顯示。
+- `FontFamily` 列出已安裝的字型，每個名稱都以該字型本身顯示。`TextDecorations` 的各項會顯示對應的線條。
 - `Margin`、`Padding`、`BorderThickness` 和 `CornerRadius` 保留原來的文字方塊，旁邊多了一個按鈕。按一下後，每一邊或每個角各有一個數字方塊。按 Enter 或離開這些數字方塊時，四個數值會一起寫入 XAML。
+
+從 RC8 起，**編輯**功能表和工具列中的**復原**和**重做**也可用於 WPF 設計工具。以前它們一直是停用的。
 
 ### Windows Forms {#windows-forms}
 
 表單的步驟相同。工具箱面板會為表單顯示 **Windows Forms** 群組。拖放的按鈕會變成欄位 `button1` 和建立它的程式碼。修改 `Text` 會變成一行 `button1.Text = "Clear";`，事件則變成類似 `button1.Click += ClearClicked;` 的一行。這些行位於表單的 `.Designer.cs` 檔案中。設計工具把它們加在 `InitializeComponent` 末尾、`PerformLayout()` 之後。Visual Studio 的程式碼順序不同。從原始碼來看，表單應該能以同樣方式建置和執行，但這裡沒有試過。
+
+從 RC8 起，屬性面板中的 `Font` 可以展開，顯示已安裝字型的清單、大小、樣式和範例文字。`Margin` 和 `Padding` 可以展開為每一邊一個數字方塊。你仍然可以直接輸入這些值。我用同樣的方式試過。
 
 ![選取了新按鈕的表單及其屬性](images/designer-properties.png)
 

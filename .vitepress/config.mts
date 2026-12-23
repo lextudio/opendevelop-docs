@@ -8,7 +8,7 @@ const repository = 'https://github.com/lextudio/opendevelop-docs'
 const site = 'https://opendevelop.net'
 
 // The pages about what the IDE can do, in the order of the sidebar.
-const features = ['wpf-designer', 'windows-forms-designer', 'debugging', 'mobile', 'sharpdevelop']
+const features = ['wpf-designer', 'windows-forms-designer', 'debugging', 'mobile', 'mobile-and-web', 'sharpdevelop']
 
 // Pages that GitHub shows but the site does not. README.md is the entry page on GitHub; index.md is the one of the site.
 const excluded = ['README.md', 'CONTRIBUTING.md']

@@ -5,6 +5,11 @@ This page creates a small window and runs it. The steps are the same on Windows,
 You need OpenDevelop 6.0.0 and the .NET 10 SDK; see [Installing OpenDevelop](../manual/installation.md). The packages come from
 nuget.org, so there is nothing else to set up. For newer fixes, see [OpenAvalon](openavalon.md).
 
+::: tip From 6.0.0 RC8
+RC8 is the next release candidate. **File > New > Solution** then also has the template **WPF Application (OpenAvalon)**. It makes a project for
+Windows, macOS and Linux, so you do not have to change the project file as below. I have not tried it yet.
+:::
+
 ## Create the project
 
 1. Choose **File > New > Solution**.

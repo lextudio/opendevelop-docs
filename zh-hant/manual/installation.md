@@ -9,7 +9,7 @@ description: 在 Windows、macOS 和 Linux 上下載並安裝免費開源的 Ope
 
 ## 需要準備什麼
 
-- Windows（x64 或 ARM64）、搭載 Apple 晶片的 Mac，或 Linux（x64 或 ARM64）。Linux 需要 glibc 2.43 或更新版本，例如 Ubuntu 26.04。
+- Windows（x64 或 ARM64）、搭載 Apple 晶片的 Mac，或 Linux（x64 或 ARM64）。Linux 需要 glibc 2.43 或更新版本，例如 Ubuntu 26.04。[Android 平板版與網頁版](../features/mobile-and-web.md)即將推出。
 - [.NET 11 執行階段](https://dotnet.microsoft.com/download/dotnet/11.0)，用來執行 OpenDevelop。
 - .NET SDK，用來建置您的專案。SDK 的安裝程式已包含對應的執行階段，所以安裝 .NET 11 SDK 就夠了。新專案預設以 .NET 10 為目標，要開發這類專案，請再安裝 .NET 10 SDK。
 

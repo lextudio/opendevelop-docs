@@ -134,6 +134,13 @@ The AddIn also colors Dockerfiles. That is not released yet; see [Dockerfile hig
 - **Add Container Launch Profile** in the context menu of a project writes a launch profile with `"commandName": "Docker"`. With that
   profile, F5 debugs the project in a new Linux container, and Ctrl+F5 runs it there. The container is removed when the program ends.
 - **Attach Debugger** in the list of containers connects the debugger to a .NET program in a running container.
+- C# [Hot Reload](debugging.md#change-code-while-it-runs) works in a container. With F5 it needs nothing extra. With **Attach Debugger**, the container must have been started with
+  `-e DOTNET_MODIFIABLE_ASSEMBLIES=debug`, and it must run the same build that is in the output folder of the project. If not, the
+  **Debug** output has a line that starts with "No Hot Reload:" and gives the reason, and you can debug without it.
+- Right after you open a project, its references are still being loaded. OpenDevelop can then ask you to apply the change again in a moment.
+
+Hot Reload was tested with a .NET 10 console app in Apple's `container` on macOS with Apple silicon. Web projects, Docker, Podman, Windows
+and Linux were not tested.
 
 ### Database Explorer {#database-explorer-and-chat}
 

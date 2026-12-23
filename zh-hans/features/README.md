@@ -13,6 +13,7 @@ OpenDevelop 是免费开源的 C# 和 .NET 集成开发环境，支持 Windows�
 | [Windows Forms 设计器](windows-forms-designer.md) | 可视化设计窗体，旁边就是代码 |
 | [调试](debugging.md) | 了解程序的运行情况，可以同时调试多个 |
 | [Android 和 iOS 应用](mobile.md) | 生成应用，并在模拟器里调试 |
+| [Android 平板版和网页版](mobile-and-web.md) | 即将推出：在平板或网页里使用 IDE |
 | [从 SharpDevelop 迁移](sharpdevelop.md) | 哪些保留了，哪些变了 |
 
 ## 其他自带功能
