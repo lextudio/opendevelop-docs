@@ -45,6 +45,15 @@ which exist only on Windows, were not tried.
 A button that you drop in a window gets a width and a height of 75, set in the XAML. Change them in the Properties pad or
 delete them in the XAML.
 
+**Easier values in the Properties pad.** This comes with 6.0.0 RC8, the next release candidate, for WPF windows. I have not tried it
+yet.
+
+- `FontWeight`, `FontStyle`, `FontStretch`, `Cursor`, `TextDecorations`, and properties that can also be empty, such as `IsChecked` of a check box, have a
+  drop-down with the known values. You can still type a value, such as `450` for a weight. `TextDecorations` could not be edited before.
+- `FontFamily` lists the installed fonts, each written in its own letters.
+- `Margin`, `Padding`, `BorderThickness` and `CornerRadius` keep their text box and get a button beside it. It opens one number box for each
+  side, or for each corner. The four numbers are written to the XAML together, when you press Enter or leave the boxes.
+
 ### Windows Forms
 
 The steps are the same with a form. The Tools pad shows the **Windows Forms** group for a form. A dropped button becomes a

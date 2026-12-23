@@ -23,4 +23,4 @@ OpenDevelop 可以生成 Android 和 iOS 的 .NET 应用，在模拟器里启动
 | Android | 目前只在 macOS 上试过 | .NET Android 工作负载、Android SDK 和 JDK 17 |
 | iOS | Mac | Xcode 和 .NET iOS 工作负载 |
 
-操作步骤见 [Android 教程](../manual/android-apps.md)和 [iOS 教程](../manual/ios-apps.md)，每页末尾说明了试过哪些情况。开发版可以通过 USB 调试 iOS 设备，在一台 iPad 上测试过。其他真机目前测试得很少。
+操作步骤见 [Android 教程](../manual/android-apps.md)和 [iOS 教程](../manual/ios-apps.md)，每页末尾说明了试过哪些情况。开发版可以通过 USB 或 Wi-Fi 调试 iOS 设备，在一台 iPad 上测试过。其他真机目前测试得很少。

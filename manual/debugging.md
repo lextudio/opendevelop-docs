@@ -117,6 +117,14 @@ app, through the IDE's automation. What I did not try is marked.
 (Shift+F9) evaluates an expression and follows it while you step. In the **Threads** window you can freeze and switch
 threads.
 
+The **Registers** window also has the vector and floating point control registers: `V0` to `V31` on ARM64, and `XMM0` to `XMM15` on
+x64. A 32-bit x86 program has none. They show only while the top frame of the call stack is selected. The tooltip of a vector register reads it as
+doubles, floats and integers. I have not tried these registers.
+
+**Console programs in the Terminal.** With **Run console programs in the Terminal window, which takes their input** turned on in
+**Tools > Options > Debugging**, the **Terminal** pad now stays in front while you debug and after the program ends. If the program
+could not be started, the **Debug** output comes to the front instead, with the reason. I have not tried this.
+
 **Change a value.** In the **Local variables** window, give a local a new value. You can also change the members and array
 elements of an expanded value there. Changing them in **Watch**, **QuickWatch** and the tooltip was not tried.
 
@@ -140,9 +148,8 @@ on symbol servers. It shows the original source before it falls back to decompil
 Not tried.
 
 **Memory dumps.** **Debug > Debug Memory Dump** opens a dump file, so that you can read its threads, stacks and variables.
-The dump must come from the same operating system and architecture as the IDE. A dump that the .NET runtime wrote when a program
-crashed (`DOTNET_DbgEnableMiniDump=1`) opened at the line of the exception. A dump that I saved with **Debug > Save Dump As** did
-not open: "Mach-O thread state exceeds its load command".
+The dump must come from the same operating system and architecture as the IDE. I opened a dump that the .NET runtime wrote when a
+program crashed (`DOTNET_DbgEnableMiniDump=1`), and one that I saved at a breakpoint with **Debug > Save Dump As**.
 
 **Just My Code.** The option in **Tools > Options > Debugging** now takes effect. Before, it was ignored and always on. Not tried.
 

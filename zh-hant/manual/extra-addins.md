@@ -106,6 +106,11 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 此增益集也會為 Dockerfile 上色。這尚未發行；請見 [Dockerfile 醒目提示與程式碼完成](dockerfile.md)。
 
+**在容器中偵錯 .NET 專案。**這也尚未發行，我沒有試過。專案的目標必須是 .NET 10 或更新版本。
+
+- 專案快顯功能表中的 **Add Container Launch Profile** 會寫入一個帶有 `"commandName": "Docker"` 的啟動設定檔。使用它時，F5 在一個新的 Linux 容器中偵錯專案，Ctrl+F5 在其中執行專案。程式結束後容器會被移除。
+- 容器清單中的 **Attach Debugger** 把偵錯工具附加到執行中容器裡的 .NET 程式。
+
 ### Database Explorer {#database-explorer-and-chat}
 
 窗格顯示**新增連線...** 和一個**資料庫**節點。沒有試過任何連線。

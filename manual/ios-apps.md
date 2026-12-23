@@ -50,27 +50,24 @@ simulator once yourself (`xcrun simctl boot ...` and `xcrun simctl bootstatus ..
 ## Debug on an iPhone or iPad {#debug-on-an-iphone-or-ipad}
 
 ::: warning Not in a release yet
-This is in the development version of OpenDevelop, after 6.0.0 RC8. The debugger's agent for devices is published, but the
-version that OpenDevelop takes was still empty on 22 December 2026. Until it is set, a build ships without the agent, and on a
-device only **Debug > Run without debugger** works. I tested with that version set on my own copy, as the last paragraph of this
-section says.
+This is in the development version of OpenDevelop. 6.0.0 RC7 lists only simulators.
 :::
 
 The app is not a process of your Mac there, so the debugger cannot attach to it from outside. OpenDevelop puts a small agent
-(`SharpDbg.IosAgent`) into the app. The agent runs inside the app and talks to the IDE over the USB cable.
+(`SharpDbg.IosAgent`) into the app. The agent runs inside the app and talks to the IDE over the USB cable, or over Wi-Fi.
 
 **What you need.**
 
-- Everything above, and the device paired with the Mac, connected with a USB cable.
+- Everything above, and the device paired with the Mac. Connect it with a USB cable, or have it in the same network as the Mac.
 - A working signing setup in the project: a developer identity and a provisioning profile that covers the app's bundle ID. If the
   device never ran an app of yours, run it once from Xcode, which makes the profile. OpenDevelop handles no certificate.
 
 **Steps.**
 
-1. Under **Debug > iOS Device**, or in the launch-target list on the toolbar if the project has several target frameworks, the paired devices that `devicectl` knows are listed
-   beside the simulators. A dot marks a connected one. Choose your device. The choice is stored with the project.
+1. Under **Debug > iOS Device**, or in the drop-down beside **Run** on the toolbar, the paired devices that `devicectl` knows
+   are listed beside the simulators. A dot marks one that can be reached, by cable or over Wi-Fi. Choose your device. The choice is stored with the project.
 2. Press F5. OpenDevelop builds the app for `ios-arm64` with the agent inside, so that the iOS SDK signs both. It starts the app
-   with `devicectl` and connects to the agent over USB. The output of the app appears in the **Debug** pad.
+   with `devicectl` and connects to the agent. With a cable plugged in, it uses the cable. The output of the app appears in the **Debug** pad.
 3. Set breakpoints, step, and look at variables. **Debug > Stop process** ends the app on the device.
 
 **Good to know.**
@@ -81,26 +78,29 @@ The app is not a process of your Mac there, so the debugger cannot attach to it 
 - **Automatic** always means a simulator. A device that you chose and that is not connected is an error. OpenDevelop never
   picks another one for you.
 - The app waits up to 15 seconds for the IDE to connect, because iOS ends an app that takes too long to start.
-- A connection over Wi-Fi is not supported. F5 tells you before it builds. Starting without debugging works.
+- Over Wi-Fi the debugger uses the encrypted tunnel that macOS keeps between the Mac and a paired device. The debug port is not open to
+  others in the network.
 - Attaching to an app that already runs on the device is not supported.
 - If F5 right after you open the solution fails with `NETSDK1047`, press it again. It happened to me once.
-- **The editor can show errors that are not real,** such as `UIApplication` not found, in a project that builds and runs. It does not
-  see the implicit usings of iOS. An explicit `using UIKit;` or `using Foundation;` in the file removes them.
 
 **What works, and what does not.** I tried this on an iPad Pro (10.5-inch) with iOS 17.7 over USB, from a Mac with Apple silicon and
-Xcode 27.2, on a development build with the agent version set locally.
+Xcode 27.2, on a development build.
 
 | Works | Does not work on a device |
 |---|---|
-| Breakpoints, also one that you add while the app runs, and function breakpoints | A log message on a breakpoint: the app stops there instead |
-| Step over, into and out, and **Break** | **Restart** does nothing. Stop, and press F5 |
-| Local variables, the members of an object, Autos, and values in the editor | A new value in the **Local variables** window |
-| Evaluating an expression, also one that calls a method or assigns a value, such as `count = 5` | Setting the next statement |
-| Call stack, threads, parallel stacks and loaded modules | Memory, Registers and Disassembly |
-| Stopping at a handled exception | The type and message on the exception card. `$exception` in the **Local variables** window has them |
+| Breakpoints, also one that you add while the app runs, function breakpoints, and a log message on a breakpoint | A new value in the **Local variables** window |
+| Step over, into and out, and **Break** | Setting the next statement |
+| Local variables, the members of an object, Autos, and values in the editor | Memory, Registers and Disassembly |
+| Evaluating an expression, also one that calls a method or assigns a value, such as `count = 5` | |
+| Call stack, threads, parallel stacks and loaded modules | |
+| Stopping at a handled exception, with its type and message on a card | |
 | The output of the app, **Run without debugger**, and starting over an app that already runs | |
+| **Restart**, which builds the project and starts the app again. It took 100 seconds | |
 
-**Not tried:** an iPhone, newer versions of iOS, the Release configuration, conditions on breakpoints, Wi-Fi, and a device that is not connected.
+**Over Wi-Fi** these were tested on one iPad with iOS 17.7: start, a breakpoint, local variables, a log message on a breakpoint, **Restart** and
+**Stop process**.
+
+**Not tried:** an iPhone, newer versions of iOS, the Release configuration, conditions on breakpoints, and a device that is not connected.
 
 ## What was tried
 

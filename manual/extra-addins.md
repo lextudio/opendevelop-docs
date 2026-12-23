@@ -129,6 +129,12 @@ The **Containers** pad found Apple's `container` command line tool and showed it
 
 The AddIn also colors Dockerfiles. That is not released yet; see [Dockerfile highlighting and completion](dockerfile.md).
 
+**Debug a .NET project in a container.** This is not released yet either, and I have not tried it. The project must target .NET 10 or newer.
+
+- **Add Container Launch Profile** in the context menu of a project writes a launch profile with `"commandName": "Docker"`. With that
+  profile, F5 debugs the project in a new Linux container, and Ctrl+F5 runs it there. The container is removed when the program ends.
+- **Attach Debugger** in the list of containers connects the debugger to a .NET program in a running container.
+
 ### Database Explorer {#database-explorer-and-chat}
 
 The pad shows **Add connection...** and a **Databases** node. No connection was tried.

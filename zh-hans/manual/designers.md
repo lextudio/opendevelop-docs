@@ -32,6 +32,12 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 
 拖到窗口中的按钮会得到 75 的宽度和高度，写在 XAML 中。可以在属性面板中修改，或者在 XAML 中删除。
 
+**属性面板中更方便的取值方式。**这项功能随下一个候选版本 6.0.0 RC8 提供，适用于 WPF 窗口。我还没有试过。
+
+- `FontWeight`、`FontStyle`、`FontStretch`、`Cursor`、`TextDecorations`，以及可以为空的属性（例如复选框的 `IsChecked`），有一个列出已知值的下拉列表。你仍然可以直接输入，例如粗细值 `450`。`TextDecorations` 以前无法编辑。
+- `FontFamily` 列出已安装的字体，每个名称都用该字体本身显示。
+- `Margin`、`Padding`、`BorderThickness` 和 `CornerRadius` 保留原来的文本框，旁边多了一个按钮。点击后，每条边或每个角各有一个数字框。按 Enter 或离开这些数字框时，四个数值会一起写入 XAML。
+
 ### Windows 窗体 {#windows-forms}
 
 窗体的步骤相同。对于窗体，工具箱面板显示 **Windows Forms** 组。拖放的按钮会变成字段 `button1` 和创建它的代码。修改 `Text` 会变成一行 `button1.Text = "Clear";`，事件则变成 `button1.Click += ClearClicked;` 这样的一行。这些行在窗体的 `.Designer.cs` 文件中。设计器把它们加在 `InitializeComponent` 末尾、`PerformLayout()` 之后。Visual Studio 的代码顺序与此不同。从源代码看，窗体应该能同样地生成和运行，但这里没有试过。

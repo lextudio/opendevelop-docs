@@ -106,6 +106,11 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 该插件还为 Dockerfile 着色。这尚未发布；参见[Dockerfile 高亮和补全](dockerfile.md)。
 
+**在容器中调试 .NET 项目。**这也尚未发布，我没有试过。项目必须面向 .NET 10 或更新版本。
+
+- 项目右键菜单中的 **Add Container Launch Profile** 会写入一个带 `"commandName": "Docker"` 的启动配置文件。使用它时，F5 在一个新的 Linux 容器中调试项目，Ctrl+F5 在其中运行项目。程序结束后容器会被删除。
+- 容器列表中的 **Attach Debugger** 把调试器附加到正在运行的容器里的 .NET 程序。
+
 ### 数据库资源管理器 {#database-explorer-and-chat}
 
 面板显示**添加连接...** 和一个**数据库**节点。没有试过任何连接。
