@@ -35,6 +35,6 @@ Some parts came from MonoDevelop, the project that had once started from SharpDe
 | 5.7 | 30 October 2026 | An integrated terminal; Linux packages for x64 and ARM64 |
 | 5.8 | 12 November 2026 | Launch profiles, debugging of Android and iOS apps, Device Manager, a new NuGet window |
 | 5.9 | 15 November 2026 | Runs on .NET 11; later updates added Razor, `.editorconfig` and the OpenMono fonts |
-| 6.0 | Next release | A new [extension API](../extensibility/README.md); the add-in API inherited from SharpDevelop is deprecated |
+| 6.0 | December 2026 (release candidates) | A new [extension API](../extensibility/README.md); the add-in API inherited from SharpDevelop is deprecated |
 
 The [releases page](https://github.com/lextudio/OpenDevelop/releases) has the notes for every release.

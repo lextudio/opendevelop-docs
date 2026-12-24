@@ -28,7 +28,7 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上调试 .NET 程序。它的�
 
 ## 6.0.0 RC8 新增 {#new-in-6-0-0-rc8}
 
-RC8 是下一个候选版本。其中大部分我在 macOS 的开发版上试过。[调试](../manual/debugging.md#new-in-6-0-0-rc8)写明了哪些可用、哪些不可用。在 Linux 上只检查了基本的调试。
+其中大部分我在 macOS 上用 RC8 的开发版试过。[调试](../manual/debugging.md#new-in-6-0-0-rc8)写明了哪些可用、哪些不可用。在 Linux 上只检查了基本的调试。
 
 - 更多调试器窗口：自动窗口、任务、并行堆栈、并行监视、内存、寄存器、反汇编、快速监视和堆栈跟踪资源管理器。
 - 正在运行的 WPF 程序的实时可视化树。

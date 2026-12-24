@@ -32,7 +32,7 @@ OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都
 
 拖放到視窗上的按鈕寬高都是 75，寫在 XAML 中。可以在屬性面板中修改，或在 XAML 中刪除。
 
-**屬性面板中更方便的設定方式。**這項功能隨下一個候選版本 6.0.0 RC8 提供，適用於 WPF 視窗。我在 Apple 晶片的 macOS 上，用開發版透過 IDE 的自動化功能試過。
+**屬性面板中更方便的設定方式。**這項功能隨 6.0.0 RC8 提供，適用於 WPF 視窗。我在 Apple 晶片的 macOS 上，用開發版透過 IDE 的自動化功能試過。
 
 - `FontWeight`、`FontStyle`、`FontStretch`、`Cursor`、`TextDecorations`，以及可以是空值的屬性（例如核取方塊的 `IsChecked`），有一個列出已知值的下拉式清單。你仍然可以直接輸入，例如粗細值 `450`。`TextDecorations` 以前無法編輯。
 - `FontFamily` 列出已安裝的字型，每個名稱都以該字型本身顯示。`TextDecorations` 的各項會顯示對應的線條。

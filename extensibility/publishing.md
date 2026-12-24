@@ -28,7 +28,8 @@ gh release create v1.2.3 bin/odaddin/MyExtension.odaddin
 - The tag and the version in the package must match. Otherwise OpenDevelop does not install it.
 - Keep the file name the same in every release. OpenDevelop uses it to recognize the extension.
 - One release can contain several extensions. They then share its version.
-- Mark test versions as pre-releases. Users do not see those unless they ask for them.
+- Mark test versions as pre-releases. A final release of OpenDevelop shows them only when **Show prereleases** is
+  ticked in the AddIn Manager. In a release candidate of OpenDevelop it is ticked from the start.
 
 ## How users install it
 

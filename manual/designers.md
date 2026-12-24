@@ -45,7 +45,7 @@ which exist only on Windows, were not tried.
 A button that you drop in a window gets a width and a height of 75, set in the XAML. Change them in the Properties pad or
 delete them in the XAML.
 
-**Easier values in the Properties pad.** This comes with 6.0.0 RC8, the next release candidate, for WPF windows. I tried it on
+**Easier values in the Properties pad.** This comes with 6.0.0 RC8, for WPF windows. I tried it on
 a development build on macOS with Apple silicon, through the IDE's automation.
 
 - `FontWeight`, `FontStyle`, `FontStretch`, `Cursor`, `TextDecorations`, and properties that can also be empty, such as `IsChecked` of a check box, have a

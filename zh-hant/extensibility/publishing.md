@@ -27,7 +27,7 @@ gh release create v1.2.3 bin/odaddin/MyExtension.odaddin
 - 標籤與套件中的版本必須一致，否則 OpenDevelop 不會安裝它。
 - 每次發行都要保持相同的檔案名稱。OpenDevelop 靠它辨識擴充功能。
 - 一個發行版本可以包含多個擴充功能，它們共用該版本號。
-- 把測試版本標記為發行前版本。除非使用者要求，否則看不到它們。
+- 把測試版本標記為發行前版本。OpenDevelop 的正式版只有在增益集管理員中勾選**顯示預發行版**後才會列出它們；候選版本預設就已勾選。
 
 ## 使用者如何安裝 {#how-users-install-it}
 

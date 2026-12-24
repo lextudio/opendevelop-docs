@@ -27,7 +27,7 @@ written in C#. OpenDevelop uses [a fork](https://github.com/lextudio/sharpdbg) w
 
 ## New in 6.0.0 RC8
 
-RC8 is the next release candidate. I tried most of these on a development build on macOS.
+I tried most of these on a development build of RC8 on macOS.
 [Debugging](../manual/debugging.md#new-in-6-0-0-rc8) says what worked and what did not. On Linux, only basic debugging is checked.
 
 - More debugger windows: Autos, Tasks, Parallel Stacks, Parallel Watch, Memory, Registers, Disassembly, QuickWatch and Stack Trace Explorer.

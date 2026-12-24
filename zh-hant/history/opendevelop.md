@@ -31,6 +31,6 @@ SharpDevelop 是 Windows 程式，因為 WPF 只能在 Windows 上執行。OpenD
 | 5.7 | 2026 年 10 月 30 日 | 整合終端機；x64 和 ARM64 的 Linux 套件 |
 | 5.8 | 2026 年 11 月 12 日 | 啟動設定檔、Android 和 iOS 應用程式偵錯、Device Manager、新的 NuGet 視窗 |
 | 5.9 | 2026 年 11 月 15 日 | 在 .NET 11 上執行；後續更新加入 Razor、`.editorconfig` 和 OpenMono 字型 |
-| 6.0 | 下一個版本 | 新的[擴充功能 API](../extensibility/README.md)；從 SharpDevelop 沿襲下來的增益集 API 已淘汰 |
+| 6.0 | 2026 年 12 月（候選版本） | 新的[擴充功能 API](../extensibility/README.md)；從 SharpDevelop 沿襲下來的增益集 API 已淘汰 |
 
 [發行頁面](https://github.com/lextudio/OpenDevelop/releases)（英文）有每個版本的版本資訊。

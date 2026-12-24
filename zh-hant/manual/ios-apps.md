@@ -43,7 +43,7 @@ xcrun simctl launch booted com.companyname.IosApp
 ## 在 iPhone 或 iPad 上偵錯 {#debug-on-an-iphone-or-ipad}
 
 ::: tip 從 6.0.0 RC8 起
-RC8 是下一個候選版本。6.0.0 RC7 只列出模擬器。
+6.0.0 RC7 及更早版本只列出模擬器。
 :::
 
 在裝置上，應用程式不是你 Mac 的處理序，所以偵錯工具無法從外部附加。OpenDevelop 把一個小代理（`SharpDbg.IosAgent`）放進應用程式。代理在應用程式內部執行，透過 USB 線或 Wi-Fi 與 IDE 通訊。

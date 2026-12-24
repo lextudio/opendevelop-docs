@@ -21,7 +21,7 @@ description: 在 Windows、macOS 和 Linux 上下载并安装免费开源的 Ope
 
 **Windows：** 解压 `OpenDevelop-win.7z`，运行 `OpenDevelop.exe`；ARM64 电脑请运行 `OpenDevelopARM64.exe`。Windows 11 可以直接打开 `.7z` 文件，旧版本需要 7-Zip。
 
-从 6.0.0 RC5 起，还会提供适用于 Windows 11 的安装程序 `OpenDevelop-setup.exe`。它会下载 OpenDevelop，询问安装位置并完成安装。默认安装最新的稳定版；要安装候选版本，请勾选预发布版本的选项。装在自己的用户文件夹里不需要管理员权限。安装程序不会安装 .NET，缺少运行时会提醒你。如果 IDE 无法启动，请看[在 Windows 上启动 OpenDevelop（英文）](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md)。
+从 6.0.0 RC5 起，还会提供适用于 Windows 11 的安装程序 `OpenDevelop-setup.exe`。它会下载 OpenDevelop，询问安装位置并完成安装。它安装最新发布的版本。从 RC8 起，这可能就是候选版本，因此不需要勾选预发布版本的选项。装在自己的用户文件夹里不需要管理员权限。安装程序不会安装 .NET，缺少运行时会提醒你。如果 IDE 无法启动，请看[在 Windows 上启动 OpenDevelop（英文）](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md)。
 
 **macOS：** 打开 `OpenDevelop-macos.dmg`，把 OpenDevelop 复制到“应用程序”文件夹。如果 macOS 拒绝打开，请移除隔离标记后再启动：
 
@@ -44,6 +44,10 @@ OpenDevelop 用**工具 > 选项 > 常规 > .NET SDK** 里选定的 SDK 来生�
 ## 更新
 
 用**帮助 > 检查更新**查看有没有新版本。更新时，下载新版本并替换旧版本即可。设置保存在你的用户文件夹里，不会丢失。
+
+::: warning 更新检查分不清候选版本
+更新检查只比较 6.0.0 这样的版本号。OpenDevelop 5.9.8 会收到 6.0.0 的更新提示；但 6.0.0 的候选版本会显示已是最新版本，即使已经有更新的候选版本或 6.0.0 正式版。请直接查看[发布页面](https://github.com/lextudio/OpenDevelop/releases)。
+:::
 
 如果是在 Windows 上用 `OpenDevelop-setup.exe` 安装的，再运行一次就能更新。要卸载，请打开 Windows 的**设置 > 应用**。
 

@@ -21,8 +21,8 @@ known issues in the release notes.
 `OpenDevelop.exe`, or `OpenDevelopARM64.exe` on an ARM64 machine.
 
 From 6.0.0 RC5, the releases also have `OpenDevelop-setup.exe` for Windows 11. It downloads
-OpenDevelop, asks for a folder and installs it there. It takes the latest stable release; tick the box for pre-releases to get
-a release candidate. A folder in your user profile needs no administrator rights. The setup does not install .NET: it warns
+OpenDevelop, asks for a folder and installs it there. It takes the latest release. From RC8 this can be a release candidate, so you
+do not need the box for pre-releases. A folder in your user profile needs no administrator rights. The setup does not install .NET: it warns
 when the runtime is missing. See
 [Launching OpenDevelop on Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md) if the IDE does not start.
 
@@ -49,6 +49,11 @@ extracted to a folder, choose **Add Custom Path...**.
 
 **Help > Check for Updates** looks for a newer release. To update, download the new version and replace the old one. Your
 settings are kept in a folder of your user account, not in the program folder.
+
+::: warning The check does not tell release candidates apart
+The check compares only the number, such as 6.0.0. OpenDevelop 5.9.8 is told about 6.0.0, but a 6.0.0 release candidate says that you
+have the latest version, also when a newer candidate or the final 6.0.0 is out. Look at the [releases page](https://github.com/lextudio/OpenDevelop/releases) instead.
+:::
 
 If you installed OpenDevelop on Windows with `OpenDevelop-setup.exe`, run it again to update. You can remove OpenDevelop in
 **Settings > Apps** of Windows.

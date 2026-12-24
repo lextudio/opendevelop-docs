@@ -10,7 +10,7 @@ IDE. Open it with **View > Terminal** (Ctrl and the backtick key). **View > New 
 Right-click a solution, project or file in the **Projects** pad and choose **Open in Terminal**. The terminal starts in that
 folder.
 
-From 6.0.0 RC8, the next release candidate, **Open command prompt here** in the context menu of a file tab opens the Terminal pad too. Before, it worked
+From 6.0.0 RC8, **Open command prompt here** in the context menu of a file tab opens the Terminal pad too. Before, it worked
 only on Windows. I have not tried it.
 
 ## Work with several terminals

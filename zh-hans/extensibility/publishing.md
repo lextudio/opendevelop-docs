@@ -27,7 +27,7 @@ gh release create v1.2.3 bin/odaddin/MyExtension.odaddin
 - 标签和包里的版本必须一致，否则 OpenDevelop 不会安装它。
 - 每次发布都要保持文件名不变。OpenDevelop 靠它识别扩展。
 - 一个发布可以包含多个扩展，它们共用该发布的版本号。
-- 把测试版本标记为预发布。除非用户主动要求，否则看不到它们。
+- 把测试版本标记为预发布。OpenDevelop 的正式版只有在插件管理器中勾选**显示预发行版**后才会列出它们；候选版本默认就已勾选。
 
 ## 用户如何安装 {#how-users-install-it}
 

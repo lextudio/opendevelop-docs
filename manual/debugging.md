@@ -125,7 +125,7 @@ the variable is missing, the **Debug** output has a line that starts with "No Ho
 
 ## New in 6.0.0 RC8
 
-RC8 is the next release candidate. I tried this part on a development build on macOS with Apple silicon, with a small console
+I tried this part on a development build of RC8 on macOS with Apple silicon, with a small console
 app, through the IDE's automation. What I did not try is marked. The project's own tests of these features run on Windows and macOS. On Linux, only basic
 debugging is checked.
 

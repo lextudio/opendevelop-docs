@@ -14,7 +14,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 管理器提供存放庫的最新發行版本，包括發行前版本。在 OpenDevelop 6.0 RC2 中它安裝了發行版本 `v6.0.0-rc2.3`。Hex Editor 是用該版本試過的。`v6.0.0-rc2.1` 變更過的其他增益集用 `v6.0.0-rc2.1` 試過，其餘的用 `v6.0.0-rc2` 試過。
 
-為較早候選版本製作的增益集，可能無法在下一個候選版本 6.0.0 RC8 中使用。新版本會在 RC8 之後發行。
+為較早候選版本製作的增益集，可能無法在 6.0.0 RC8 中使用。新版本隨後發行。
 
 不支援你系統的增益集不會安裝。在 macOS 上，**C++ Binding** 顯示 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."。**File Type Registerer** 在 macOS 上也不會安裝。
 

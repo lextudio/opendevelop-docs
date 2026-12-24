@@ -37,7 +37,7 @@
 | 命令行程序 | **Console App** |
 | 用于共享代码的库 | **Class Library** |
 | Windows 桌面应用 | **WPF Application** 或 **Windows Forms App**；参见 [UI 框架](../ui-framework/README.md) |
-| 面向 Windows、macOS 和 Linux 的 WPF 应用 | **WPF Application (OpenAvalon)**，从下一个候选版本 6.0.0 RC8 起提供。在 macOS 上试过：可以生成、用 F5 启动，也能在设计器中打开 |
+| 面向 Windows、macOS 和 Linux 的 WPF 应用 | **WPF Application (OpenAvalon)**，从 6.0.0 RC8 起提供。在 macOS 上试过：可以生成、用 F5 启动，也能在设计器中打开 |
 | 网站或服务 | **ASP.NET Core** 模板、**Blazor Web App**、**Web API**、**Worker Service** |
 | 测试 | **xUnit**、**MSTest** 或 **NUnit** 测试项目；参见[单元测试](unit-testing.md) |
 | 手机或跨平台应用 | **.NET MAUI**、**Avalonia**、**Uno Platform** |

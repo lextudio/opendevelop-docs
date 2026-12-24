@@ -9,8 +9,8 @@
 | Delete the build output | **Build > Clean Solution** | |
 | Stop a running build | **Build > Abort build** | |
 
-In 6.0.0 RC7 and older, **Abort build** only stops waiting: `dotnet build` goes on in the background. From RC8, the next release
-candidate, it ends `dotnet build` and everything that it started. I have not tried the command for this page.
+In 6.0.0 RC7 and older, **Abort build** only stops waiting: `dotnet build` goes on in the background. From RC8, it
+ends `dotnet build` and everything that it started. I have not tried the command for this page.
 
 When a project is selected, the **Build** menu also has commands for that project alone: F9 builds it and Alt+F9 rebuilds it.
 

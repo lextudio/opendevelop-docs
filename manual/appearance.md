@@ -15,7 +15,7 @@ font does not change menus and pads.
 The default is OpenMono, which comes with OpenDevelop, so it does not have to be installed. The terminal has its own font, in
 **Tools > Options > General > Terminal**.
 
-In 6.0.0 RC7 and older, opening a page with a font list can take several gigabytes of memory on a computer with many fonts. From RC8, the next release candidate, it takes much less.
+In 6.0.0 RC7 and older, opening a page with a font list can take several gigabytes of memory on a computer with many fonts. From RC8, it takes much less.
 
 To use another font, install it in the operating system first:
 

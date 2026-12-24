@@ -5,8 +5,8 @@ description: What the free and open-source OpenDevelop IDE does for C# and .NET 
 
 # Features
 
-OpenDevelop is a free, open-source IDE for C# and .NET. It runs on Windows, macOS and Linux. These pages describe version 6.0,
-which is available as a release candidate.
+OpenDevelop is a free, open-source IDE for C# and .NET. It runs on Windows, macOS and Linux. These pages describe version 6.0.
+Its newest release candidate is the current release, the one that the **Download** link shows first.
 
 | Feature | What you can do |
 |---|---|

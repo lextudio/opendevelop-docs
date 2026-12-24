@@ -105,12 +105,12 @@ the file has syntax coloring.
 
 ## Typing Chinese, Japanese or Korean
 
-From 6.0.0 RC8, the next release candidate, text that you compose with an input method on macOS or Linux is underlined until you accept it. One **Undo** then removes the whole text.
+From 6.0.0 RC8, text that you compose with an input method on macOS or Linux is underlined until you accept it. One **Undo** then removes the whole text.
 Before, **Undo** went back through every letter that you had typed for it. I did not try this.
 
 ## Unsaved files
 
-From 6.0.0 RC8, the next release candidate, OpenDevelop asks about every changed file when you close it. Before, a changed file that belonged to no open solution
+From 6.0.0 RC8, OpenDevelop asks about every changed file when you close it. Before, a changed file that belonged to no open solution
 was closed without a question, and your changes were lost. In RC7 and older, save such files yourself before you close the IDE. I tried it
 with two text files, through the IDE's automation on macOS: cancelling kept the IDE open, and saving wrote both files.
 

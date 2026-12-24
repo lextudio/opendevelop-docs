@@ -20,7 +20,7 @@ The manager offers the newest release of the repository, prereleases included. W
 `v6.0.0-rc2.3`. The Hex Editor was tried with that release. The other AddIns that `v6.0.0-rc2.1` changed were tried with
 `v6.0.0-rc2.1`, and the rest with `v6.0.0-rc2`.
 
-An AddIn that was made for an earlier release candidate may not work with 6.0.0 RC8, the next one. New versions follow after RC8.
+An AddIn that was made for an earlier release candidate may not work with 6.0.0 RC8. New versions follow.
 
 An AddIn that does not support your system is not installed. On macOS, **C++ Binding** shows "Cpp Binding cannot be installed
 here: it supports only windows, and this is macos." **File Type Registerer** is not installed on macOS either.

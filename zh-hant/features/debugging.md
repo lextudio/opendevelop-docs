@@ -28,7 +28,7 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上偵錯 .NET 程式。它的�
 
 ## 6.0.0 RC8 新增功能 {#new-in-6-0-0-rc8}
 
-RC8 是下一個候選版本。其中大部分我在 macOS 的開發版上試過。[偵錯](../manual/debugging.md#new-in-6-0-0-rc8)寫明了哪些可用、哪些不可用。在 Linux 上只檢查了基本的偵錯。
+其中大部分我在 macOS 上用 RC8 的開發版試過。[偵錯](../manual/debugging.md#new-in-6-0-0-rc8)寫明了哪些可用、哪些不可用。在 Linux 上只檢查了基本的偵錯。
 
 - 更多偵錯工具視窗：自動變數、工作、平行堆疊、平行監看式、記憶體、暫存器、反組譯碼、快速監看式和堆疊追蹤總管。
 - 執行中的 WPF 程式的即時視覺化樹狀結構。

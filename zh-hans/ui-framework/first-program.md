@@ -5,7 +5,7 @@
 你需要 OpenDevelop 6.0.0 和 .NET 10 SDK；见[安装 OpenDevelop](../manual/installation.md)。包来自 nuget.org，所以不需要其他设置。想要更新的修复，见 [OpenAvalon](openavalon.md)。
 
 ::: tip 从 6.0.0 RC8 起
-RC8 是下一个候选版本。届时**文件 > 新建 > 解决方案**中还会有模板 **WPF Application (OpenAvalon)**。它创建面向 Windows、macOS 和 Linux 的项目，不需要像下面那样修改项目文件。我在 macOS 上试过：新项目可以生成、用 F5 启动，也能在设计器中打开。
+**文件 > 新建 > 解决方案**中还有模板 **WPF Application (OpenAvalon)**。它创建面向 Windows、macOS 和 Linux 的项目，不需要像下面那样修改项目文件。我在 macOS 上试过：新项目可以生成、用 F5 启动，也能在设计器中打开。
 :::
 
 ## 创建项目 {#create-the-project}

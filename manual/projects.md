@@ -98,7 +98,7 @@ Right-click a project or file for these commands:
 - **Open Output Folder** shows where the build writes the program.
 - **Open in Terminal** starts a terminal in that folder.
 
-In 6.0.0 RC7 and older, the first two commands work only on Windows. From RC8, the next release candidate, they use the file manager of your system.
+In 6.0.0 RC7 and older, the first two commands work only on Windows. From RC8, they use the file manager of your system.
 I have not tried them on macOS and Linux.
 
 ## Rename

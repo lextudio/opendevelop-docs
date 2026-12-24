@@ -5,7 +5,7 @@ description: 免费开源的 OpenDevelop 在 Windows、macOS 和 Linux 上能为
 
 # 功能
 
-OpenDevelop 是免费开源的 C# 和 .NET 集成开发环境，支持 Windows、macOS 和 Linux。这里介绍的是 6.0 版，目前提供候选版本。
+OpenDevelop 是免费开源的 C# 和 .NET 集成开发环境，支持 Windows、macOS 和 Linux。这里介绍的是 6.0 版。它最新的候选版本就是当前的发布版本，点击**下载**后排在最前面。
 
 | 功能 | 用途 |
 |---|---|

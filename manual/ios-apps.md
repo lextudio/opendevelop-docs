@@ -50,7 +50,7 @@ simulator once yourself (`xcrun simctl boot ...` and `xcrun simctl bootstatus ..
 ## Debug on an iPhone or iPad {#debug-on-an-iphone-or-ipad}
 
 ::: tip From 6.0.0 RC8
-RC8 is the next release candidate. 6.0.0 RC7 lists only simulators.
+6.0.0 RC7 and older list only simulators.
 :::
 
 The app is not a process of your Mac there, so the debugger cannot attach to it from outside. OpenDevelop puts a small agent
