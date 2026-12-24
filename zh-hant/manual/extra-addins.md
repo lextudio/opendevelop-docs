@@ -14,11 +14,11 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 管理器提供存放庫的最新發行版本，包括發行前版本。在 OpenDevelop 6.0 RC2 中它安裝了發行版本 `v6.0.0-rc2.3`。Hex Editor 是用該版本試過的。`v6.0.0-rc2.1` 變更過的其他增益集用 `v6.0.0-rc2.1` 試過，其餘的用 `v6.0.0-rc2` 試過。
 
-為較早候選版本製作的增益集，可能無法在 6.0.0 RC8 中使用。新版本隨後發行。
+`v6.0.0-rc9` 版本的增益集是為 OpenDevelop 6.0.0 RC9 製作的。OpenDevelop 的開發者在 RC9 的增益集管理員中安裝了其中支援 macOS 的 18 個增益集。沒有在 Windows 和 Linux 上試過。為更早候選版本製作的增益集可能無法使用。
 
 不支援你系統的增益集不會安裝。在 macOS 上，**C++ Binding** 顯示 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."。**File Type Registerer** 在 macOS 上也不會安裝。
 
-其他 19 個增益集合計約 370 MB。
+其他 18 個增益集的下載大小合計約 216 MB，其中 Stride Game Studio 就占 164 MB。
 
 ## 增益集清單 {#the-addins}
 
@@ -46,8 +46,8 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 | AddIn Scout | 瀏覽已載入的增益集樹狀結構 | **工具 > AddIn Scout** | 缺少文字 |
 | Source Analysis | 用 StyleCop 檢查程式碼 | **分析 > 使用 StyleCop 檢查目前的專案** | 無法運作 |
 | File Type Registerer | 註冊 OpenDevelop 檔案類型 | **工具 > 選項 > 一般 > 檔案格式關聯** | 僅限 Windows |
-| Reporting | 設計報表 | 開啟 `.srd` 檔案 | 未試過 |
-| Stride Game Studio | 裝載 Stride 資產和場景編輯器 | Stride 專案 | 未試過 |
+| Reporting | 設計報表 | 開啟 `.srd` 檔案 | 能開啟和關閉（RC9）。刪除後復原不起作用 |
+| [Stride Game Studio](#stride-game-studio) | 裝載 Stride 資產和場景編輯器 | 開啟 Stride 遊戲的 `.sdpkg` 檔案 | 可用，但有缺漏（RC9） |
 | C++ Binding | C++ 專案支援 | | 僅限 Windows |
 
 ## 各增益集的備註 {#notes-per-addin}
@@ -83,6 +83,19 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 - **Workflow Designer：** 工具箱列出 60 個活動，狀態列回報工作流程中的活動數目。
 - **MewUI Designer：** 預覽會繪製視窗。
+
+### Stride Game Studio {#stride-game-studio}
+
+OpenDevelop 的開發者在 macOS 上用 `v6.0.0-rc9` 版本開啟過場景。同一時間只能開啟一個 Stride 遊戲。
+
+用舊版 Stride 製作的遊戲需要升級，例如從 4.3 升級到 4.4。OpenDevelop 會先詢問，並列出要變更的內容：
+
+- **Skip**（略過）：什麼也不變更，遊戲不會開啟。
+- **Upgrade**（升級）：修改專案並開啟遊戲。原來的專案檔保存在遊戲旁邊名為 `.stride-backup-` 加時間的資料夾中。
+
+升級可能會損壞資產，所以請先提交或複製遊戲。在這個版本中，選擇 **Skip** 之後請重新啟動 OpenDevelop：在此之前任何 Stride 遊戲都無法開啟，儘管提示說可以關閉檔案再重新開啟。
+
+我在搭載 Apple 晶片的 macOS 上，用 OpenDevelop 6.0.0 RC9 和一個沒有資產的小遊戲試過這兩種回答。在 `v6.0.0-rc9` 之前的版本中，升級不會詢問，直接進行。
 
 ### Class Diagram {#class-diagram}
 

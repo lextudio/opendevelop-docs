@@ -20,12 +20,13 @@ The manager offers the newest release of the repository, prereleases included. W
 `v6.0.0-rc2.3`. The Hex Editor was tried with that release. The other AddIns that `v6.0.0-rc2.1` changed were tried with
 `v6.0.0-rc2.1`, and the rest with `v6.0.0-rc2`.
 
-An AddIn that was made for an earlier release candidate may not work with 6.0.0 RC8. New versions follow.
+Release `v6.0.0-rc9` is made for OpenDevelop 6.0.0 RC9. The OpenDevelop developers installed its 18 AddIns for macOS from the AddIn Manager of RC9.
+On Windows and Linux they were not tried. An AddIn that was made for an earlier release candidate may not work.
 
 An AddIn that does not support your system is not installed. On macOS, **C++ Binding** shows "Cpp Binding cannot be installed
 here: it supports only windows, and this is macos." **File Type Registerer** is not installed on macOS either.
 
-All 19 other AddIns together take about 370 MB.
+The other 18 AddIns are together a download of about 216 MB. Stride Game Studio alone is 164 MB of it.
 
 ## The AddIns
 
@@ -53,8 +54,8 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2. W
 | AddIn Scout | Browses the loaded AddIn tree | **Tools > AddIn Scout** | Text missing |
 | Source Analysis | Checks code with StyleCop | **Analysis > Check current project with StyleCop** | Does not work |
 | File Type Registerer | Registers OpenDevelop file types | **Tools > Options > General > File Format Associations** | Windows only |
-| Reporting | Designs reports | Open a `.srd` file | Not tried |
-| Stride Game Studio | Hosts the Stride asset and scene editors | A Stride project | Not tried |
+| Reporting | Designs reports | Open a `.srd` file | Opens and closes (RC9). Undo after Delete does nothing |
+| [Stride Game Studio](#stride-game-studio) | Hosts the Stride asset and scene editors | Open the `.sdpkg` file of a Stride game | Works, with gaps (RC9) |
 | C++ Binding | C++ project support | | Windows only |
 
 ## Notes per AddIn
@@ -98,6 +99,21 @@ Both open with a **Design** and a source view side by side, and a toolbox.
 - **Workflow Designer:** the toolbox lists 60 activities, and the status line reports the number of activities in the
   workflow.
 - **MewUI Designer:** the preview draws the window.
+
+### Stride Game Studio
+
+The OpenDevelop developers opened scenes with release `v6.0.0-rc9` on macOS. Only one Stride game can be open at a time.
+
+A game that was made with an older version of Stride needs an upgrade, for example from 4.3 to 4.4. OpenDevelop asks first and lists what changes:
+
+- **Skip** changes nothing. The game does not open.
+- **Upgrade** changes the project and opens the game. The original project file is kept in a folder `.stride-backup-` with the time, beside the game.
+
+An upgrade can break assets, so commit or copy the game before. In this release, restart OpenDevelop after **Skip**: until then no Stride game opens,
+although the message says that you can close the file and open it again.
+
+I tried both answers with a small game without assets, in OpenDevelop 6.0.0 RC9 on macOS with Apple silicon. In releases before `v6.0.0-rc9`, the
+upgrade ran without a question.
 
 ### Class Diagram
 

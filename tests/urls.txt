@@ -694,6 +694,7 @@
 /manual/extra-addins#regular-expressions-toolkit
 /manual/extra-addins#remove-an-addin
 /manual/extra-addins#resource-editor
+/manual/extra-addins#stride-game-studio
 /manual/extra-addins#the-addins
 /manual/extra-addins#workflow-designer-and-mewui-designer
 /manual/first-project
@@ -1281,6 +1282,7 @@
 /zh-hans/manual/extra-addins#regular-expressions-toolkit
 /zh-hans/manual/extra-addins#remove-an-addin
 /zh-hans/manual/extra-addins#resource-editor
+/zh-hans/manual/extra-addins#stride-game-studio
 /zh-hans/manual/extra-addins#the-addins
 /zh-hans/manual/extra-addins#workflow-designer-and-mewui-designer
 /zh-hans/manual/extra-addins#扩展插件预览
@@ -1869,6 +1871,7 @@
 /zh-hant/manual/extra-addins#regular-expressions-toolkit
 /zh-hant/manual/extra-addins#remove-an-addin
 /zh-hant/manual/extra-addins#resource-editor
+/zh-hant/manual/extra-addins#stride-game-studio
 /zh-hant/manual/extra-addins#the-addins
 /zh-hant/manual/extra-addins#workflow-designer-and-mewui-designer
 /zh-hant/manual/extra-addins#額外的增益集預覽

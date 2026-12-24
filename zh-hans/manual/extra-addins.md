@@ -14,11 +14,11 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 管理器提供仓库的最新发布版本，包括预发布版本。在 OpenDevelop 6.0 RC2 中它安装的是 `v6.0.0-rc2.3` 版本。十六进制编辑器是用该版本试的。`v6.0.0-rc2.1` 改过的其他插件用 `v6.0.0-rc2.1` 试过，其余的用 `v6.0.0-rc2` 试过。
 
-为较早候选版本制作的插件，可能无法在 6.0.0 RC8 中使用。新版本随后发布。
+`v6.0.0-rc9` 版本的插件是为 OpenDevelop 6.0.0 RC9 制作的。OpenDevelop 的开发者在 RC9 的插件管理器中安装了其中支持 macOS 的 18 个插件。没有在 Windows 和 Linux 上试过。为更早候选版本制作的插件可能无法使用。
 
 不支持你所用系统的插件不会被安装。在 macOS 上，**C++ Binding** 显示 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."。**File Type Registerer** 在 macOS 上同样无法安装。
 
-其他 19 个插件全部加起来约 370 MB。
+其他 18 个插件的下载大小合计约 216 MB，其中 Stride Game Studio 就占 164 MB。
 
 ## 插件列表 {#the-addins}
 
@@ -46,8 +46,8 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | AddIn Scout | 浏览已加载的插件树 | **工具 > AddIn Scout** | 文字缺失 |
 | Source Analysis | 用 StyleCop 检查代码 | **分析 > 使用 StyleCop 检查当前项目** | 不可用 |
 | File Type Registerer | 注册 OpenDevelop 文件类型 | **工具 > 选项 > 常规 > 文件格式关联** | 仅限 Windows |
-| Reporting | 设计报表 | 打开 `.srd` 文件 | 未试过 |
-| Stride Game Studio | 承载 Stride 资源和场景编辑器 | Stride 项目 | 未试过 |
+| Reporting | 设计报表 | 打开 `.srd` 文件 | 能打开和关闭（RC9）。删除后撤消不起作用 |
+| [Stride Game Studio](#stride-game-studio) | 承载 Stride 资源和场景编辑器 | 打开 Stride 游戏的 `.sdpkg` 文件 | 可用，有缺漏（RC9） |
 | C++ Binding | C++ 项目支持 | | 仅限 Windows |
 
 ## 各插件说明 {#notes-per-addin}
@@ -83,6 +83,19 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 - **Workflow Designer：** 工具箱列出 60 个活动，状态栏报告工作流中的活动数。
 - **MewUI Designer：** 预览绘制窗口。
+
+### Stride Game Studio {#stride-game-studio}
+
+OpenDevelop 的开发者在 macOS 上用 `v6.0.0-rc9` 版本打开过场景。同一时间只能打开一个 Stride 游戏。
+
+用旧版 Stride 制作的游戏需要升级，例如从 4.3 升级到 4.4。OpenDevelop 会先询问，并列出要改动的内容：
+
+- **Skip**（跳过）：什么也不改，游戏不会打开。
+- **Upgrade**（升级）：修改项目并打开游戏。原来的项目文件保存在游戏旁边名为 `.stride-backup-` 加时间的文件夹中。
+
+升级可能会损坏资源，所以请先提交或复制游戏。在这个版本中，选择 **Skip** 之后请重新启动 OpenDevelop：在此之前任何 Stride 游戏都打不开，尽管提示说可以关闭文件再重新打开。
+
+我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 RC9 和一个没有资源的小游戏试过这两种回答。在 `v6.0.0-rc9` 之前的版本中，升级不会询问，直接进行。
 
 ### 类图 {#class-diagram}
 
