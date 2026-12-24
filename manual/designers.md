@@ -73,6 +73,11 @@ From RC8, a `Font` in the Properties pad opens into the list of installed fonts,
 one number box for each side. You can still type the values. I tried them in the same way. When a form names a font that is not installed on your computer,
 the designer now keeps that name. Before, a change such as **Bold** wrote the name of another font into the form. I did not try this.
 
+From 6.0.0 RC10, you can edit the properties that a `ToolTip` or an `ErrorProvider` gives to the other controls. Select a control, and the Properties
+pad shows them with the name of the component, for example **ToolTip on toolTip1**. An empty text removes the tooltip. I tried it for a button in a C#
+project, in a development build on macOS with Apple silicon, through the IDE's automation. The OpenDevelop developers say that it also works in Visual
+Basic projects.
+
 ![A form with a new button selected and its properties](images/designer-properties.png)
 
 In a form, a double-click on a control creates or finds its default event handler and jumps to it, and a double-click on an
