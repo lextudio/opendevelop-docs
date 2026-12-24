@@ -37,6 +37,7 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 - `FontWeight`、`FontStyle`、`FontStretch`、`Cursor`、`TextDecorations`，以及可以为空的属性（例如复选框的 `IsChecked`），有一个列出已知值的下拉列表。你仍然可以直接输入，例如粗细值 `450`。`TextDecorations` 以前无法编辑。
 - `FontFamily` 列出已安装的字体，每个名称都用该字体本身显示。`TextDecorations` 的各项会显示对应的线条。
 - `Margin`、`Padding`、`BorderThickness` 和 `CornerRadius` 保留原来的文本框，旁边多了一个按钮。点击后，每条边或每个角各有一个数字框。按 Enter 或离开这些数字框时，四个数值会一起写入 XAML。
+- `Grid` 的 `RowDefinitions` 和 `ColumnDefinitions` 把各行或各列的尺寸显示为文本，例如 `40, *, Auto`，可以直接在那里输入。旁边的按钮会为每一行或每一列展开一行编辑框，包括数值、单位和当前尺寸，以及插入和删除按钮。插入或删除行、列时，其他行、列中的控件会留在原来的行、列里。每次**撤消**撤回一处修改。如果尺寸使用了数据绑定，或者所有尺寸写在一个特性里（例如 `RowDefinitions="40,*"`），就只能在 XAML 中修改。这两种情况我没有试过。这个编辑器只在 macOS 上检查过。
 
 从 RC8 起，**编辑**菜单和工具栏中的**撤消**和**重做**也可用于 WPF 设计器。以前它们一直是灰色的。
 
@@ -44,7 +45,7 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 
 窗体的步骤相同。对于窗体，工具箱面板显示 **Windows Forms** 组。拖放的按钮会变成字段 `button1` 和创建它的代码。修改 `Text` 会变成一行 `button1.Text = "Clear";`，事件则变成 `button1.Click += ClearClicked;` 这样的一行。这些行在窗体的 `.Designer.cs` 文件中。设计器把它们加在 `InitializeComponent` 末尾、`PerformLayout()` 之后。Visual Studio 的代码顺序与此不同。从源代码看，窗体应该能同样地生成和运行，但这里没有试过。
 
-从 RC8 起，属性面板中的 `Font` 可以展开，显示已安装字体的列表、字号、样式和示例文字。`Margin` 和 `Padding` 可以展开为每条边一个数字框。你仍然可以直接输入这些值。我用同样的方式试过。
+从 RC8 起，属性面板中的 `Font` 可以展开，显示已安装字体的列表、字号、样式和示例文字。`Margin` 和 `Padding` 可以展开为每条边一个数字框。你仍然可以直接输入这些值。我用同样的方式试过。如果窗体使用的字体没有安装在你的计算机上，设计器现在会保留它的名称。以前，勾选**粗体**之类的修改会把另一种字体的名称写进窗体。这一点我没有试过。
 
 ![选中了新按钮及其属性的窗体](images/designer-properties.png)
 

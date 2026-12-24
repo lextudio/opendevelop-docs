@@ -674,6 +674,7 @@
 /manual/editor#light-bulb
 /manual/editor#moving-around
 /manual/editor#rename
+/manual/editor#typing-chinese-japanese-or-korean
 /manual/editor#unsaved-files
 /manual/editor#what-was-tried
 /manual/extra-addins
@@ -1259,6 +1260,7 @@
 /zh-hans/manual/editor#light-bulb
 /zh-hans/manual/editor#moving-around
 /zh-hans/manual/editor#rename
+/zh-hans/manual/editor#typing-chinese-japanese-or-korean
 /zh-hans/manual/editor#unsaved-files
 /zh-hans/manual/editor#what-was-tried
 /zh-hans/manual/editor#编辑代码
@@ -1845,6 +1847,7 @@
 /zh-hant/manual/editor#light-bulb
 /zh-hant/manual/editor#moving-around
 /zh-hant/manual/editor#rename
+/zh-hant/manual/editor#typing-chinese-japanese-or-korean
 /zh-hant/manual/editor#unsaved-files
 /zh-hant/manual/editor#what-was-tried
 /zh-hant/manual/editor#編輯程式碼

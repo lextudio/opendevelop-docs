@@ -42,8 +42,8 @@ xcrun simctl launch booted com.companyname.IosApp
 
 ## 在 iPhone 或 iPad 上调试 {#debug-on-an-iphone-or-ipad}
 
-::: warning 还没有发布
-这在 OpenDevelop 的开发版中。6.0.0 RC7 只列出模拟器。
+::: tip 从 6.0.0 RC8 起
+RC8 是下一个候选版本。6.0.0 RC7 只列出模拟器。
 :::
 
 在设备上，应用不是你 Mac 的进程，所以调试器无法从外部附加。OpenDevelop 把一个小代理（`SharpDbg.IosAgent`）放进应用。代理在应用内部运行，通过 USB 线或 Wi-Fi 与 IDE 通信。

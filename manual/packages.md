@@ -24,6 +24,10 @@ OpenDevelop adds a line to the project file, for example:
 The package is restored the next time you build. **Project > Restore Packages** downloads the packages that a project refers to
 without building. Until then the **Installed** tab says "Not restored yet" for the package.
 
+From 6.0.0 RC8, the next release candidate, **Restore Packages** uses the SDK that you chose in **Tools > Options > General > .NET SDK**. Before, it used
+the `dotnet` that the system found first. It also no longer runs in [Restricted Mode](workspace-trust.md). I tried both on a development
+build on macOS.
+
 ## Remove or update a package
 
 The **Installed** tab lists the packages of the project. Press **Remove** on a row to take a package out; its line is removed from

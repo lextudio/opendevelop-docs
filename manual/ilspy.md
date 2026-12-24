@@ -46,7 +46,7 @@ OpenDevelop takes its language from your system; you can also choose it in **Too
 the pad titles, the search box, the column headings and the groups of the **Analyze** pad are Chinese, as in the picture,
 and so are the menus of OpenDevelop.
 
-The current RC7 build also translates these into German, Japanese, Finnish, Hungarian, Brazilian Portuguese and Mexican
+From RC7, OpenDevelop also translates these into German, Japanese, Finnish, Hungarian, Brazilian Portuguese and Mexican
 Spanish, which I checked besides Simplified Chinese. I did not check the other languages. The translations are
 machine-made and no native speaker has reviewed them.
 

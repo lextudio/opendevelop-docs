@@ -28,11 +28,13 @@ written in C#. OpenDevelop uses [a fork](https://github.com/lextudio/sharpdbg) w
 ## New in 6.0.0 RC8
 
 RC8 is the next release candidate. I tried most of these on a development build on macOS.
-[Debugging](../manual/debugging.md#new-in-6-0-0-rc8) says what worked and what did not.
+[Debugging](../manual/debugging.md#new-in-6-0-0-rc8) says what worked and what did not. On Linux, only basic debugging is checked.
 
-- More debugger windows: Autos, Parallel Stacks, Memory, Registers and Disassembly, and QuickWatch.
+- More debugger windows: Autos, Tasks, Parallel Stacks, Parallel Watch, Memory, Registers, Disassembly, QuickWatch and Stack Trace Explorer.
+- The Live Visual Tree of a running WPF program.
 - Change a value while you debug, in the variable windows and in the tooltip.
-- Function breakpoints, snapshot points, Step Into Specific and Run to Click.
+- Function, temporary and dependent breakpoints, breakpoint groups, snapshot points, Step Into Specific, Run to Click and Force Run to Cursor.
+- Attach again to the last program with Reattach to Process.
 - An exception card under the line, PerfTips, pinned data tips, and visualizers for JSON and images.
 - The original symbols and source of a library, before the decompiler.
 - Open a memory dump from **Debug > Debug Memory Dump**.

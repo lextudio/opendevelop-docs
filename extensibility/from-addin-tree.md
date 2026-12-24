@@ -4,8 +4,12 @@ Until version 5.9.8, OpenDevelop add-ins used the API inherited from SharpDevelo
 classes such as `AbstractMenuCommand` in the AddIn tree. OpenDevelop 6.0.0 replaces it with `OpenDevelop.Extensibility` and
 deprecates it.
 
-Deprecated means that the classes still exist in 6.0.0, and that the compiler reports warning `OD0001` where you use them. Do
+Deprecated means that these classes still exist in 6.0.0, and that the compiler reports warning `OD0001` where you use them. Do
 not start a new add-in with them, and plan to move existing ones.
+
+Some other old types are gone. 6.0.0 RC8, the next release candidate, removes 49 public types of the `ICSharpCode.SharpDevelop` assembly that neither OpenDevelop nor
+its own add-ins used, such as an unused NuGet engine and parts of the old class model. An add-in that uses one of them no longer
+compiles against RC8. They have no direct replacement; look for the task in the table below.
 
 ## What replaces what
 

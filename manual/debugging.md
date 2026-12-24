@@ -81,12 +81,17 @@ and stopped at a breakpoint. This needs Node.js. Other configuration types were 
 **Debug > Attach to Process** connects the debugger to a running .NET program. **Debug > Debug executable** starts a program
 that is not part of the solution. From 6.0.0 RC5 you can also attach while you already debug a program.
 
+From RC8, **Debug > Reattach to Process** attaches again to the last program, also when it was started again in the meantime. I tried it with a
+console app on macOS.
+
 ## Debug several programs
 
 From 6.0.0 RC5.
 
 The debugger can debug more than one program at a time, for example several [startup projects](projects.md#the-startup-project),
 the services of an [Aspire](aspire.md) app, or a process that you attach to while you debug. When one program stops, the others keep running.
+From RC8 the others are paused as well, and **Continue** runs them all on. To keep the old way, clear
+**Break all programs when one of them stops** in **Tools > Options > Debugging**. I did not try this pause.
 
 The debugger pads, **Continue** and the step commands follow one program. To choose it, use the list of processes on the
 Debug toolbar, or double-click it in the **Processes** window. If another program stops while you look at a stopped one, the
@@ -110,17 +115,27 @@ choose **Debug > Apply Hot Reload Changes**. **Tools > Options > Debugging > Gen
 
 From RC8, C# Hot Reload also works after **Debug > Attach to Process** if the program was started with the environment variable
 `DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. I tried it
-on macOS with a console app: a change that was not saved was applied. Without the variable, the **Debug** output still says that Hot Reload is
-enabled, but the change is not applied and the **Hot Reload** output shows an error. For containers, see [Container Manager](extra-addins.md#container-manager).
+on macOS with a console app: a change that was not saved was applied. It has not run on Linux. When the program cannot take edits, for example because
+the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. I have not tried that line yet. For containers, see [Container Manager](extra-addins.md#container-manager).
 
 ## New in 6.0.0 RC8
 
 RC8 is the next release candidate. I tried this part on a development build on macOS with Apple silicon, with a small console
-app, through the IDE's automation. What I did not try is marked.
+app, through the IDE's automation. What I did not try is marked. The project's own tests of these features run on Windows and macOS. On Linux, only basic
+debugging is checked.
 
 **More windows.** **Autos**, **Parallel Stacks**, **Memory**, **Registers** and **Disassembly** are new. **QuickWatch**
 (Shift+F9) evaluates an expression and follows it while you step. In the **Threads** window you can freeze and switch
-threads.
+threads, and flag the ones that you want to find again; I did not try flags.
+
+- **Tasks** lists the unfinished tasks of the program: the `async` methods that wait at an `await`, and the tasks that a thread runs. The list at the top of
+  **Parallel Stacks** switches between threads and tasks.
+- **Parallel Watch** shows the values of your expressions in every call of the current method, on all threads.
+- **Stack Trace Explorer** takes a stack trace that you paste, for example from a log. Double-click a line to go to its code in the
+  open solution. A path from another computer is matched by the name of the file.
+- **Live Visual Tree** and **Live Property Explorer** show the elements of a running WPF program and their properties. Start the program with
+  Hot Reload. **Select Element** lets you click an element in the program to find it in the tree, and you can change a local value there. While the
+  program is paused, they show nothing new. I did not try these two.
 
 The **Registers** window also has the vector and floating point control registers: `V0` to `V31` on ARM64, and `XMM0` to `XMM15` on
 x64. A 32-bit x86 program has none. They show only while the top frame of the call stack is selected. The tooltip of a vector register reads it as
@@ -134,6 +149,25 @@ that cannot be started.
 **Change a value.** In the **Local variables** window, give a local a new value. You can also change the members and array
 elements of an expanded value there. Changing them in **Watch**, **QuickWatch** and the tooltip was not tried.
 
+**Find a value.** **Local variables**, **Autos** and **Watch** have a search box that looks for a name, a value or a type, also inside expanded values.
+**Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.
+
+**Collections.** The visualizer of a list or an array shows one row for each item and one column for each of its members. You can filter
+and sort the rows and export them to a CSV file. I did not try this.
+
+**Breakpoints that do more.** Right-click a breakpoint to make it **Temporary**, so that it is removed once it stops the program, to limit it to a thread
+or process with **Filter**, or to let it **Wait for** another breakpoint. Give breakpoints **Labels** to group them in the **Breakpoints** window.
+The check box of a group turns all of its breakpoints on or off. **Export Breakpoints** and **Import Breakpoints** save them to a file and
+read them back. I did not try **Filter** and **Wait for**.
+
+**Move through the program.** **Force Run to Cursor** goes to the line of the caret and ignores breakpoints on the way. **Show Next Statement** goes back to the
+statement that runs next, after you looked at other code. The **Debug** toolbar lists the threads and the stack frames while the program is paused. I tried only the first of these three.
+
+**A second instance.** **Debug > Start New Instance** in the context menu of a project starts it again beside the programs that you already debug.
+
+**Source generators.** A generator or analyzer project with a `DebugRoslynComponent` launch profile starts with F5, and
+breakpoints in it are hit. I did not try this.
+
 **Breakpoints and stepping.** A function breakpoint stops in a method by its name: **Debug > New Function Breakpoint**. A
 snapshot point records the variables without stopping the program, in the **Snapshots** window. **Debug > Step Into Specific**
 lists the calls on the line, and you choose the one to step into. **Run to Click** shows an arrow beside a line while the
@@ -145,7 +179,7 @@ does not fit into the editor's width is shortened or left out, so a wider editor
 variables' values at the end of each line while debugging** in **Tools > Options > Debugging**.
 
 PerfTips show how long a step took, and a data tip can be pinned to its line. JSON strings have a visualizer
-that shows them as a tree. The one for images was not tried.
+that shows them as a tree. The ones for HTML and images were not tried.
 
 **Exceptions.** When an exception stops the program, a card under the line shows its type and message, instead of a prompt.
 

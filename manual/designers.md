@@ -53,6 +53,11 @@ a development build on macOS with Apple silicon, through the IDE's automation.
 - `FontFamily` lists the installed fonts, each written in its own letters. The entries of `TextDecorations` show their lines.
 - `Margin`, `Padding`, `BorderThickness` and `CornerRadius` keep their text box and get a button beside it. It opens one number box for each
   side, or for each corner. The four numbers are written to the XAML together, when you press Enter or leave the boxes.
+- `RowDefinitions` and `ColumnDefinitions` of a `Grid` show the sizes as text, such as `40, *, Auto`, and you can type there. The button beside it
+  opens one line for each row or column, with its number, its unit and its size now, and buttons to insert and delete. When you insert or delete a row
+  or column, the controls in the other ones stay where they were. One **Undo** takes back one change. When a size is bound to data, or all sizes are written in one
+  attribute such as `RowDefinitions="40,*"`, you can only change them in the XAML. I did not try
+  these two cases. This editor was checked only on macOS.
 
 **Undo and Redo** in the **Edit** menu and on the toolbar also work for the WPF designer from RC8. They stayed disabled before.
 
@@ -65,7 +70,8 @@ line such as `button1.Click += ClearClicked;`. These lines are in the `.Designer
 differently. From reading the source, the form is expected to build and run the same way, but that was not tried here.
 
 From RC8, a `Font` in the Properties pad opens into the list of installed fonts, the size, the styles and a sample text. `Margin` and `Padding` open into
-one number box for each side. You can still type the values. I tried them in the same way.
+one number box for each side. You can still type the values. I tried them in the same way. When a form names a font that is not installed on your computer,
+the designer now keeps that name. Before, a change such as **Bold** wrote the name of another font into the form. I did not try this.
 
 ![A form with a new button selected and its properties](images/designer-properties.png)
 

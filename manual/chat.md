@@ -9,6 +9,13 @@ it, goes to the service of the tool that you use, under its terms.
 Open it with **View > Chat**. You can pick the model, and its reasoning effort and fast mode where the model has them. While
 the agent works you can send another message: it can steer the reply, wait in a queue, or stop the reply and go at once.
 
+From 6.0.0 RC8, the next release candidate, the agents can read what the IDE knows: the open document with changes that you have not saved, the **Error List**, the
+solution, the call stack and variables of a paused program, and the last test results. They cannot start a build or a test run this way. What
+an agent reads goes to the service of its tool, like your messages.
+
+You can also give the agents your own MCP servers, once for all of them, in **Tools > Options > Tools > MCP Servers**. A `.mcp.json` file in the folder of the
+open solution adds its servers when you [trust the folder](workspace-trust.md). I have not tried this.
+
 ## AI code completion
 
 The agent that you pick in Chat can suggest code at the caret. Press **Alt+\\** to ask for a suggestion, and **Tab** to

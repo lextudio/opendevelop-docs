@@ -22,7 +22,7 @@ there on macOS.
 | **Task list** | The comment tags that the **Task List** pad collects. |
 | **Updates** | Checking for newer versions. See [Installing OpenDevelop](installation.md#updates). |
 
-In the current RC7, a new **UI Language** applies without a restart to the menu bar, the pad titles, the status bar, the
+From 6.0.0 RC7, a new **UI Language** applies without a restart to the menu bar, the pad titles, the status bar, the
 assembly browser and the **Chat** pad. I switched between English, Simplified Chinese and Japanese on macOS. A few texts
 keep the old language until you restart, such as the Restricted Mode message already shown in the status bar and the total in the
 **Unit Tests** pad.
