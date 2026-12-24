@@ -40,6 +40,7 @@ Console.WriteLine(total);
 | Run to the next breakpoint | **Debug > Continue debugging** | F5 |
 | Stop a running program where it is | **Debug > Break** | |
 | End the program | **Debug > Stop process** | Shift+F5 |
+| End debugging and let the program run on | **Debug > Detach** | |
 
 While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.
 
@@ -81,9 +82,18 @@ and stopped at a breakpoint. This needs Node.js. Other configuration types were 
 **Debug > Attach to Process** connects the debugger to a running .NET program. **Debug > Debug executable** starts a program
 that is not part of the solution. From 6.0.0 RC5 you can also attach while you already debug a program.
 
-::: warning Stop ends the program
-**Debug > Stop process** ends the program, also when you only attached to it. There is no command yet that ends debugging and leaves the program
-running. I saw this on macOS with 6.0.0 RC8. A program in a container goes on.
+To end debugging, choose one of these. This is how it works from 6.0.0 RC10:
+
+| Command | A program that you attached to | A program that OpenDevelop started |
+|---|---|---|
+| **Debug > Stop process** | Runs on | Ends |
+| **Debug > Detach** | Runs on | Runs on |
+
+Both act on all programs that you debug. An attached program also runs on when you close OpenDevelop. I tried the two commands on macOS with
+console apps, not on Windows or Linux, and I did not try closing OpenDevelop.
+
+::: warning Before 6.0.0 RC10
+In RC9 and older, **Stop process** ends the program, also when you only attached to it, and **Detach** is not in the menu. A program in a container runs on.
 :::
 
 From RC8, **Debug > Reattach to Process** attaches again to the last program, also when it was started again in the meantime. I tried it with a
@@ -102,11 +112,12 @@ The debugger pads, **Continue** and the step commands follow one program. To cho
 Debug toolbar, or double-click it in the **Processes** window. If another program stops while you look at a stopped one, the
 IDE shows it after you continue.
 
-**Stop** ends all of them.
+**Stop** ends debugging of all of them. From 6.0.0 RC10, those that you attached to run on.
 
 I tried two startup projects and two services of an Aspire app on macOS with Apple silicon, through the IDE's automation:
-both programs were listed, each could be chosen, and **Stop** ended them. I did not try attaching a second program or
-another program stopping while you look at one.
+both programs were listed, each could be chosen, and **Stop** ended them. In a development build before
+RC10 I also attached to a second program: **Stop** ended the started one, and the attached one ran on. I did not try another program stopping while
+you look at one.
 
 ## Step into a package
 
