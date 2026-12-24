@@ -11,7 +11,7 @@ description: 在 Windows、macOS 和 Linux 上下載並安裝免費開源的 Ope
 
 - Windows（x64 或 ARM64）、搭載 Apple 晶片的 Mac，或 Linux（x64 或 ARM64）。Linux 需要 glibc 2.43 或更新版本，例如 Ubuntu 26.04。[Android 平板版與網頁版](../features/mobile-and-web.md)即將推出。
 - [.NET 11 執行階段](https://dotnet.microsoft.com/download/dotnet/11.0)，用來執行 OpenDevelop。
-- .NET SDK，用來建置您的專案。SDK 的安裝程式已包含對應的執行階段，所以安裝 .NET 11 SDK 就夠了。新專案預設以 .NET 10 為目標，要開發這類專案，請再安裝 .NET 10 SDK。
+- .NET SDK，用來建置您的專案。SDK 的安裝程式已包含對應的執行階段，所以安裝 .NET 11 SDK 就夠了。如果也安裝了 .NET 10 執行階段，新專案預設以 .NET 10 為目標，否則以已安裝的最新版本為目標。在 6.0.0 RC8 及更早的版本中，沒有 .NET 10 執行階段，新專案也可能以 .NET 10 為目標，結果無法啟動。
 
 <a id="download-and-start"></a>
 
@@ -45,8 +45,8 @@ OpenDevelop 使用**工具 > 選項 > 一般 > .NET SDK** 中選定的 SDK 來�
 
 用**說明 > 檢查更新**查看有沒有新版本。更新時，下載新版本並取代舊版本即可。設定存放在您的使用者資料夾中，不會遺失。
 
-::: warning 更新檢查分不清候選版本
-更新檢查只比較 6.0.0 這樣的版本號碼。OpenDevelop 5.9.8 會收到 6.0.0 的更新提示；但 6.0.0 的候選版本會顯示已是最新版本，即使已經有更新的候選版本或 6.0.0 正式版。請直接查看[發行頁面](https://github.com/lextudio/OpenDevelop/releases)。
+::: warning RC8 及更早的版本不會提示有 RC9
+在 6.0.0 RC8 及更早的版本中，檢查更新時會忽略版本號碼中的「rc」部分，所以候選版本會說已經是最新版本。請到[發行頁面](https://github.com/lextudio/OpenDevelop/releases)手動下載一次新版本。從 RC9 起，檢查更新能辨識下一個候選版本和正式的 6.0.0。
 :::
 
 如果是在 Windows 上用 `OpenDevelop-setup.exe` 安裝的，再執行一次就能更新。要解除安裝，請開啟 Windows 的**設定 > 應用程式**。

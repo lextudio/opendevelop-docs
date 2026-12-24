@@ -14,7 +14,7 @@
 | **键盘** | 快捷键。参见[键盘快捷键](shortcuts.md)。 |
 | **项目和解决方案** | 项目的生成方式。参见[生成](building.md#build-options)。 |
 | **.NET SDK** | 用来生成、调试和测试项目的 SDK。参见[安装 OpenDevelop](installation.md#choose-the-net-sdk)。 |
-| **读取/保存** | 加载用户数据、检测在 IDE 之外所做的改动，以及默认文件编码。 |
+| **读取/保存** | 加载用户数据、检测在 IDE 之外所做的改动、默认文件编码，以及删除的文件是否放入[回收站](projects.md#delete)。 |
 | **输出窗口** | **输出**面板的格式、自动换行和字体。 |
 | **任务列表** | **任务列表**面板收集的注释标记。 |
 | **更新** | 检查新版本。参见[安装 OpenDevelop](installation.md#updates)。 |

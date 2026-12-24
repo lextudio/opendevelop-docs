@@ -23,6 +23,9 @@ and search the types of the assemblies inside it. The decompiler is that of ILSp
 Open a node of the **Assemblies** pad and select a type. It opens as C# in a tab, with the XML documentation comments
 where the library has them. Besides the namespaces, an assembly node has **Metadata**, **References** and **Resources**.
 
+A whole module can take minutes. From 6.0.0 RC9, its tab shows a moving bar while the decompiler works. **Cancel** stops it. Open the module again to
+start over. I tried this in RC9.
+
 ## Search
 
 Type in the **Search** pad. `t:` searches types and `m:` searches members, for example `t:LinkedList` or `m:AddFirst`.

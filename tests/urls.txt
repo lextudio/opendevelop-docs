@@ -769,6 +769,7 @@
 /manual/problems#which-comments-are-found
 /manual/projects
 /manual/projects#add-to-a-project
+/manual/projects#delete
 /manual/projects#dockerfile-and-containerfile
 /manual/projects#edit-the-project-file
 /manual/projects#file-based-apps
@@ -1356,6 +1357,7 @@
 /zh-hans/manual/problems#错误和任务
 /zh-hans/manual/projects
 /zh-hans/manual/projects#add-to-a-project
+/zh-hans/manual/projects#delete
 /zh-hans/manual/projects#dockerfile-and-containerfile
 /zh-hans/manual/projects#edit-the-project-file
 /zh-hans/manual/projects#file-based-apps
@@ -1943,6 +1945,7 @@
 /zh-hant/manual/problems#錯誤與工作
 /zh-hant/manual/projects
 /zh-hant/manual/projects#add-to-a-project
+/zh-hant/manual/projects#delete
 /zh-hant/manual/projects#dockerfile-and-containerfile
 /zh-hant/manual/projects#edit-the-project-file
 /zh-hant/manual/projects#file-based-apps

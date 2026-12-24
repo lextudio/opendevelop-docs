@@ -21,7 +21,7 @@ public static class Greeter
 }
 ```
 
-類別庫的目標 .NET 版本必須與應用程式相同或更舊。如果它以較新的版本為目標，建置會停止並出現 `NU1201: Project Lib is not compatible with net10.0`。請把類別庫專案檔中的 `TargetFramework` 改成應用程式的版本。主控台應用程式範本提供 .NET 10，而類別庫範本可能提供 .NET 11，所以請檢查一下。
+類別庫的目標 .NET 版本必須與應用程式相同或更舊。如果它以較新的版本為目標，建置會停止並出現 `NU1201: Project Lib is not compatible with net10.0`。請把類別庫專案檔中的 `TargetFramework` 改成應用程式的版本。安裝了 .NET 10 執行階段時，主控台應用程式範本提供 .NET 10，而類別庫範本可能提供 .NET 11，所以請檢查一下。
 
 ## 新增參考 {#add-the-reference}
 

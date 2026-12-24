@@ -14,7 +14,7 @@
 | **鍵盤** | 快速鍵。請見[鍵盤快速鍵](shortcuts.md)。 |
 | **專案和方案** | 專案的建置方式。請見[建置](building.md#build-options)。 |
 | **.NET SDK** | 用來建置、偵錯和測試專案的 SDK。請見[安裝 OpenDevelop](installation.md#choose-the-net-sdk)。 |
-| **讀取/儲存** | 使用者資料的載入、偵測 IDE 外部所做的變更，以及預設的檔案編碼。 |
+| **讀取/儲存** | 使用者資料的載入、偵測 IDE 外部所做的變更、預設的檔案編碼，以及刪除的檔案是否放入[資源回收筒](projects.md#delete)。 |
 | **輸出視窗** | **輸出**面板的格式、自動換行和字型。 |
 | **工作清單** | **工作清單**面板收集的註解標記。 |
 | **更新** | 檢查新版本。請見[安裝 OpenDevelop](installation.md#updates)。 |

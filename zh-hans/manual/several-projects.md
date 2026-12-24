@@ -21,7 +21,7 @@ public static class Greeter
 }
 ```
 
-类库的目标 .NET 版本必须与应用程序相同或更低。如果更高，生成会停止并报 `NU1201: Project Lib is not compatible with net10.0`。请把类库项目文件中的 `TargetFramework` 改为应用程序的版本。控制台应用模板提供的是 .NET 10，而类库模板可能提供 .NET 11，请留意检查。
+类库的目标 .NET 版本必须与应用程序相同或更低。如果更高，生成会停止并报 `NU1201: Project Lib is not compatible with net10.0`。请把类库项目文件中的 `TargetFramework` 改为应用程序的版本。安装了 .NET 10 运行时，控制台应用模板提供的就是 .NET 10，而类库模板可能提供 .NET 11，请留意检查。
 
 ## 添加引用 {#add-the-reference}
 

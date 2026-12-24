@@ -23,8 +23,19 @@ Linux.
 
 From 6.0.0 RC6 a single `.cs` file with `#:` directives, which `dotnet run` runs without a project, works in the IDE. Open
 its folder, then the file: the editor analyses it as such a program. **Build > Build File-Based App** builds it, and
-**Build > Convert File-Based App to Project** writes a project in a folder beside the file and keeps the file. Running,
-debugging and launch profiles of such a file are in the release notes; I did not try them.
+**Build > Convert File-Based App to Project** writes a project in a folder beside the file and keeps the file.
+
+From 6.0.0 RC9 the file needs no directive: a `.cs` file that has top-level statements or a static `Main` method works too, unless its folder or a
+folder above has a C# project (`.csproj` or `.shproj`). The file then belongs to that project.
+
+| To do this | Command |
+|---|---|
+| Debug the file, with breakpoints | F5, or **Debug File-Based App** in the right-click menu of the editor |
+| Run it in the **Terminal** pad | Ctrl+F5, or **Run File-Based App** in the right-click menu of the editor |
+
+The two commands of the right-click menu are new in RC9. They also work without an open folder, or while a solution is open. With a solution open, F5 starts the solution.
+
+I tried this with a small program in RC9 on macOS with Apple silicon: breakpoint, variables and output worked. I did not try Windows and Linux.
 
 ## Node projects {#node-projects}
 
@@ -48,6 +59,21 @@ Some commands appear only where they make sense. **Add > New Project**, for exam
 
 From 6.0.0 RC6 the pad follows files that another program creates or deletes in a project folder. In older versions,
 right-click in the pad and choose **Refresh** to load the tree from disk again.
+
+## Delete files {#delete}
+
+With a solution open, right-click a file or folder in the **Projects** pad and choose **Delete**. The first time, OpenDevelop also asks
+where deleted files go: **Move to Recycle Bin** or **Delete Permanently**. **Cancel** deletes nothing, and the question comes again next time. On macOS and Linux, the recycle bin is the Trash.
+
+OpenDevelop keeps your answer. To change it, use **Use recycle bin when deleting files** in **Tools > Options > General > Load/Save**.
+If the recycle bin does not take a file, the file stays where it is.
+
+In the Folder View, **Delete** is in the menu but does nothing yet: I tried it with a file in 6.0.0 RC9. Delete the file in your file manager instead.
+I tried both on macOS with Apple silicon, not on Windows or Linux.
+
+::: warning Before 6.0.0 RC9
+RC8 and older delete for good and do not ask where files go, whatever the option says.
+:::
 
 ## References and packages
 

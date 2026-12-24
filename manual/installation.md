@@ -10,7 +10,8 @@ description: Download and install OpenDevelop on Windows, macOS or Linux, and ch
   Ubuntu 26.04. Versions for [Android tablets and the browser](../features/mobile-and-web.md) are coming soon.
 - The [.NET 11 runtime](https://dotnet.microsoft.com/download/dotnet/11.0), which runs OpenDevelop itself.
 - A .NET SDK, which builds your projects. The SDK installer includes the matching runtime, so the .NET 11 SDK covers both.
-  New projects target .NET 10 unless you choose otherwise; install the .NET 10 SDK as well if you want to work on those.
+  New projects target .NET 10 if its runtime is installed too, and otherwise the newest version that you have. Up to 6.0.0 RC8, they
+  can target .NET 10 without its runtime, and then do not start.
 
 ## Download and start
 
@@ -50,9 +51,9 @@ extracted to a folder, choose **Add Custom Path...**.
 **Help > Check for Updates** looks for a newer release. To update, download the new version and replace the old one. Your
 settings are kept in a folder of your user account, not in the program folder.
 
-::: warning The check does not tell release candidates apart
-The check compares only the number, such as 6.0.0. OpenDevelop 5.9.8 is told about 6.0.0, but a 6.0.0 release candidate says that you
-have the latest version, also when a newer candidate or the final 6.0.0 is out. Look at the [releases page](https://github.com/lextudio/OpenDevelop/releases) instead.
+::: warning RC8 and older do not tell you about RC9
+Up to 6.0.0 RC8, the check ignores the "rc" part of a version, so a release candidate says that you have the latest version. Download the new version
+from the [releases page](https://github.com/lextudio/OpenDevelop/releases) once. From RC9, the check knows the next release candidate and the final 6.0.0.
 :::
 
 If you installed OpenDevelop on Windows with `OpenDevelop-setup.exe`, run it again to update. You can remove OpenDevelop in

@@ -17,7 +17,7 @@ there on macOS.
 | **Keyboard** | The shortcuts. See [Keyboard shortcuts](shortcuts.md). |
 | **Projects and Solutions** | How projects are built. See [Building](building.md#build-options). |
 | **.NET SDK** | The SDK that builds, debugs and tests your projects. See [Installing OpenDevelop](installation.md#choose-the-net-sdk). |
-| **Load/Save** | Loading of user data, detecting changes made outside the IDE, and the default file encoding. |
+| **Load/Save** | Loading of user data, detecting changes made outside the IDE, the default file encoding, and whether deleted files go to the [recycle bin](projects.md#delete). |
 | **Output Window** | The format, word wrap and font of the **Output** pad. |
 | **Task list** | The comment tags that the **Task List** pad collects. |
 | **Updates** | Checking for newer versions. See [Installing OpenDevelop](installation.md#updates). |

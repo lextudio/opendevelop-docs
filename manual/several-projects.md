@@ -26,7 +26,7 @@ public static class Greeter
 
 The library must target the same .NET version as the app or an older one. If it targets a newer one, the build stops with
 `NU1201: Project Lib is not compatible with net10.0`. Change `TargetFramework` in the library's project file to the version of
-the app. The console app template offers .NET 10, and the Class Library template can offer .NET 11, so check it.
+the app. The console app template offers .NET 10 if its runtime is installed, and the Class Library template can offer .NET 11, so check it.
 
 ## Add the reference
 
