@@ -57,6 +57,7 @@
 
 - [Git](git.md)：查看改动的文件和行，提交、比较并阅读历史记录。
 - [终端](terminal.md)：IDE 内置的命令行。
+- [C# 和 F# 交互窗口](interactive.md)：不需要项目，输入代码就能运行。
 - [Google Cloud](google-cloud.md)：查看 Cloud Run 服务和日志，并用 `gcloud` 部署到 Cloud Run（预览插件）。
 - [AWS Lambda](aws-lambda.md)：查看 Lambda 函数和日志，并用 `dotnet lambda` 部署到 Lambda（预览插件）。
 - [Azure Functions](azure-functions.md)：用 Core Tools 在本地创建并运行 Azure Functions 项目（预览插件）。

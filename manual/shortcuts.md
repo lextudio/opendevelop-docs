@@ -67,6 +67,7 @@ keeps some keys for itself. Change any shortcut in **Tools > Options > General >
 | Stop the program | **Debug > Stop process** | Shift+F5 |
 | Step over, into, out | **Debug > Step over**, **Step into**, **Step out** | F10, F11, Shift+F11 |
 | Set or remove a breakpoint | **Debug > Toggle Breakpoint** | F7 |
+| Send code to [C# or F# Interactive](interactive.md) | **Edit > Send To C# Interactive**, **Send To F# Interactive** | Alt+Enter |
 | Watch an expression | **Debug > Add watch expression** | Ctrl+F7 |
 
 ## Windows and pads

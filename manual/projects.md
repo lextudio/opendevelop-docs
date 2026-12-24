@@ -35,6 +35,9 @@ folder above has a C# project (`.csproj` or `.shproj`). The file then belongs to
 
 The two commands of the right-click menu are new in RC9. They also work without an open folder, or while a solution is open. With a solution open, F5 starts the solution.
 
+In an open folder, F5 and Ctrl+F5 start the file in the active editor. If that file cannot run by itself, they look for another program in the folder,
+such as the only `.cs` file of this kind at its top. If there are several, OpenDevelop asks you to open the one to run.
+
 I tried this with a small program in RC9 on macOS with Apple silicon: breakpoint, variables and output worked. I did not try Windows and Linux.
 
 ## Node projects {#node-projects}
@@ -62,18 +65,25 @@ right-click in the pad and choose **Refresh** to load the tree from disk again.
 
 ## Delete files {#delete}
 
-With a solution open, right-click a file or folder in the **Projects** pad and choose **Delete**. The first time, OpenDevelop also asks
+Right-click a file or folder in the **Projects** pad and choose **Delete**. The first time, OpenDevelop also asks
 where deleted files go: **Move to Recycle Bin** or **Delete Permanently**. **Cancel** deletes nothing, and the question comes again next time. On macOS and Linux, the recycle bin is the Trash.
 
 OpenDevelop keeps your answer. To change it, use **Use recycle bin when deleting files** in **Tools > Options > General > Load/Save**.
 If the recycle bin does not take a file, the file stays where it is.
 
-In the Folder View, **Delete** is in the menu but does nothing yet: I tried it with a file in 6.0.0 RC9. Delete the file in your file manager instead.
-I tried both on macOS with Apple silicon, not on Windows or Linux.
+In the Folder View, **Rename** and **Delete** work for files from 6.0.0 RC10. In RC9 and older, they are in the menu but do nothing. The menu of a folder
+does not have them.
+
+I tried this on macOS with Apple silicon, not on Windows or Linux.
 
 ::: warning Before 6.0.0 RC9
 RC8 and older delete for good and do not ask where files go, whatever the option says.
 :::
+
+## Remove a file that is missing {#missing-files}
+
+A project can name a file that is no longer on the disk. To take it out of the project, right-click it in the **Projects** pad and choose **Remove** or
+**Remove From Project**. This works from 6.0.0 RC10; before, both did nothing. I tried **Remove** on macOS.
 
 ## References and packages
 

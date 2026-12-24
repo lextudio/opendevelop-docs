@@ -8,9 +8,9 @@ Parts of this page come from reading the source of OpenDevelop and were not trie
 ## Show and hide a pad
 
 The **View** menu lists the pads: Tools, Outline, Errors, Task List, Output, Properties (F4), Projects, Package Management
-Console, WPF Designer Thumbnail View and F# Interactive. The **Tools** item under it holds more: Search Results, Bookmarks,
+Console and WPF Designer Thumbnail View. The **Tools** item under it holds more: Search Results, Bookmarks,
 Definition View, Unit Tests and XPath Query. The **Debug** item holds the pads for debugging: Breakpoints, Callstack, Console,
-Loaded modules, Local variables, Threads and Watch. **Terminal** is also in the View menu.
+Loaded modules, Local variables, Threads and Watch. **Terminal**, [C# Interactive and F# Interactive](interactive.md) are also in the View menu.
 
 A pad that is not open does not show in the window. Choose its item in the View menu to show it. The close button in the title
 bar of a pad hides it again. In a fresh window the Outline pad is hidden on the left side and the Search Results, Bookmarks and

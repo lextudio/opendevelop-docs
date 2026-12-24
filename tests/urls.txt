@@ -737,6 +737,13 @@
 /manual/installation#language-of-the-ide
 /manual/installation#updates
 /manual/installation#what-you-need
+/manual/interactive
+/manual/interactive#c-and-f-interactive
+/manual/interactive#commands
+/manual/interactive#enter-code
+/manual/interactive#open
+/manual/interactive#send-code
+/manual/interactive#what-i-tried
 /manual/ios-apps
 /manual/ios-apps#create-and-build-the-app
 /manual/ios-apps#debug-on-an-iphone-or-ipad
@@ -775,6 +782,7 @@
 /manual/projects#edit-the-project-file
 /manual/projects#file-based-apps
 /manual/projects#find-the-files-on-disk
+/manual/projects#missing-files
 /manual/projects#node-projects
 /manual/projects#open-a-folder
 /manual/projects#open-a-solution
@@ -1326,6 +1334,13 @@
 /zh-hans/manual/installation#界面语言
 /zh-hans/manual/installation#选择-net-sdk
 /zh-hans/manual/installation#需要准备什么
+/zh-hans/manual/interactive
+/zh-hans/manual/interactive#c-和-f-交互窗口
+/zh-hans/manual/interactive#commands
+/zh-hans/manual/interactive#enter-code
+/zh-hans/manual/interactive#open
+/zh-hans/manual/interactive#send-code
+/zh-hans/manual/interactive#what-i-tried
 /zh-hans/manual/ios-apps
 /zh-hans/manual/ios-apps#create-and-build-the-app
 /zh-hans/manual/ios-apps#debug-on-an-iphone-or-ipad
@@ -1364,6 +1379,7 @@
 /zh-hans/manual/projects#edit-the-project-file
 /zh-hans/manual/projects#file-based-apps
 /zh-hans/manual/projects#find-the-files-on-disk
+/zh-hans/manual/projects#missing-files
 /zh-hans/manual/projects#node-projects
 /zh-hans/manual/projects#open-a-folder
 /zh-hans/manual/projects#open-a-solution
@@ -1915,6 +1931,13 @@
 /zh-hant/manual/installation#更新
 /zh-hant/manual/installation#選擇-net-sdk
 /zh-hant/manual/installation#需要準備什麼
+/zh-hant/manual/interactive
+/zh-hant/manual/interactive#c-和-f-互動視窗
+/zh-hant/manual/interactive#commands
+/zh-hant/manual/interactive#enter-code
+/zh-hant/manual/interactive#open
+/zh-hant/manual/interactive#send-code
+/zh-hant/manual/interactive#what-i-tried
 /zh-hant/manual/ios-apps
 /zh-hant/manual/ios-apps#create-and-build-the-app
 /zh-hant/manual/ios-apps#debug-on-an-iphone-or-ipad
@@ -1953,6 +1976,7 @@
 /zh-hant/manual/projects#edit-the-project-file
 /zh-hant/manual/projects#file-based-apps
 /zh-hant/manual/projects#find-the-files-on-disk
+/zh-hant/manual/projects#missing-files
 /zh-hant/manual/projects#node-projects
 /zh-hant/manual/projects#open-a-folder
 /zh-hant/manual/projects#open-a-solution

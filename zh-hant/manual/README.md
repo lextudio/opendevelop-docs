@@ -57,6 +57,7 @@
 
 - [Git](git.md)：查看變更的檔案和行、提交、比較並閱讀歷程記錄。
 - [終端機](terminal.md)：IDE 內的命令列。
+- [C# 和 F# 互動視窗](interactive.md)：不需要專案，輸入程式碼就能執行。
 - [Google Cloud](google-cloud.md)：查看 Cloud Run 服務和記錄，並用 `gcloud` 部署到 Cloud Run（預覽增益集）。
 - [AWS Lambda](aws-lambda.md)：查看 Lambda 函式和記錄，並用 `dotnet lambda` 部署到 Lambda（預覽增益集）。
 - [Azure Functions](azure-functions.md)：用 Core Tools 在本機建立並執行 Azure Functions 專案（預覽增益集）。

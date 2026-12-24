@@ -195,7 +195,7 @@ export default defineConfig({
                 { text: '安装与设置', collapsed: false, items: pages('zh-hans/manual', 'installation', 'appearance', 'windows', 'addins', 'extra-addins', 'html-intellisense', 'dockerfile') },
                 { text: '编写代码', collapsed: false, items: pages('zh-hans/manual', 'projects', 'editor', 'bookmarks', 'chat', 'translator', 'search', 'packages', 'text-templates', 'designers', 'vb-fsharp-desktop') },
                 { text: '生成、运行和测试', collapsed: false, items: pages('zh-hans/manual', 'building', 'problems', 'debugging', 'unit-testing', 'web-projects', 'android', 'android-apps', 'ios-apps', 'assemblies', 'ilspy') },
-                { text: '其他工具', collapsed: false, items: pages('zh-hans/manual', 'git', 'terminal', 'google-cloud', 'azure-functions', 'aws-lambda', 'aspire') },
+                { text: '其他工具', collapsed: false, items: pages('zh-hans/manual', 'git', 'terminal', 'interactive', 'google-cloud', 'azure-functions', 'aws-lambda', 'aspire') },
                 { text: '解决问题', collapsed: false, items: pages('zh-hans/manual', 'troubleshooting') }
               ]
             },
@@ -272,7 +272,7 @@ export default defineConfig({
                 { text: '安裝與設定', collapsed: false, items: pages('zh-hant/manual', 'installation', 'appearance', 'windows', 'addins', 'extra-addins', 'html-intellisense', 'dockerfile') },
                 { text: '撰寫程式碼', collapsed: false, items: pages('zh-hant/manual', 'projects', 'editor', 'bookmarks', 'chat', 'translator', 'search', 'packages', 'text-templates', 'designers', 'vb-fsharp-desktop') },
                 { text: '建置、執行與測試', collapsed: false, items: pages('zh-hant/manual', 'building', 'problems', 'debugging', 'unit-testing', 'web-projects', 'android', 'android-apps', 'ios-apps', 'assemblies', 'ilspy') },
-                { text: '其他工具', collapsed: false, items: pages('zh-hant/manual', 'git', 'terminal', 'google-cloud', 'azure-functions', 'aws-lambda', 'aspire') },
+                { text: '其他工具', collapsed: false, items: pages('zh-hant/manual', 'git', 'terminal', 'interactive', 'google-cloud', 'azure-functions', 'aws-lambda', 'aspire') },
                 { text: '解決問題', collapsed: false, items: pages('zh-hant/manual', 'troubleshooting') }
               ]
             },
@@ -364,7 +364,7 @@ export default defineConfig({
             { text: 'Set up', collapsed: false, items: pages('manual', 'installation', 'appearance', 'windows', 'addins', 'extra-addins', 'html-intellisense', 'dockerfile') },
             { text: 'Write code', collapsed: false, items: pages('manual', 'projects', 'editor', 'bookmarks', 'chat', 'translator', 'search', 'packages', 'text-templates', 'designers', 'vb-fsharp-desktop') },
             { text: 'Build, run and test', collapsed: false, items: pages('manual', 'building', 'problems', 'debugging', 'unit-testing', 'web-projects', 'android', 'android-apps', 'ios-apps', 'assemblies', 'ilspy') },
-            { text: 'Other tools', collapsed: false, items: pages('manual', 'git', 'terminal', 'google-cloud', 'azure-functions', 'aws-lambda', 'aspire') },
+            { text: 'Other tools', collapsed: false, items: pages('manual', 'git', 'terminal', 'interactive', 'google-cloud', 'azure-functions', 'aws-lambda', 'aspire') },
             { text: 'Fix problems', collapsed: false, items: pages('manual', 'troubleshooting') }
           ]
         },
