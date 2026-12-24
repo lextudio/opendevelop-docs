@@ -81,6 +81,11 @@ and stopped at a breakpoint. This needs Node.js. Other configuration types were 
 **Debug > Attach to Process** connects the debugger to a running .NET program. **Debug > Debug executable** starts a program
 that is not part of the solution. From 6.0.0 RC5 you can also attach while you already debug a program.
 
+::: warning Stop ends the program
+**Debug > Stop process** ends the program, also when you only attached to it. There is no command yet that ends debugging and leaves the program
+running. I saw this on macOS with 6.0.0 RC8. A program in a container goes on.
+:::
+
 From RC8, **Debug > Reattach to Process** attaches again to the last program, also when it was started again in the meantime. I tried it with a
 console app on macOS.
 
@@ -116,7 +121,7 @@ choose **Debug > Apply Hot Reload Changes**. **Tools > Options > Debugging > Gen
 From RC8, C# Hot Reload also works after **Debug > Attach to Process** if the program was started with the environment variable
 `DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. I tried it
 on macOS with a console app: a change that was not saved was applied. It has not run on Linux. When the program cannot take edits, for example because
-the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. I have not tried that line yet. For containers, see [Container Manager](extra-addins.md#container-manager).
+the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. Before RC8 no such line appeared. For containers, see [Container Manager](extra-addins.md#container-manager).
 
 ## New in 6.0.0 RC8
 
