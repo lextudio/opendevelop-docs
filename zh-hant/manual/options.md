@@ -49,4 +49,4 @@
 
 ## 設計工具與版本控制 {#designers-and-version-control}
 
-**Windows Forms設計工具**包含**一般**、**格線選項**和**本地化模型**頁面。**Designer Canvas** 是 WPF 設計工具的選項，**Git AddIn** 是 Git 命令的選項。請見[視覺化設計工具](designers.md)和 [Git](git.md)。
+**Windows Forms設計工具**包含**一般**、**格線選項**和**當地語系化模型**頁面。**Designer Canvas** 是 WPF 設計工具的選項，**Git AddIn** 是 Git 命令的選項。請見[視覺化設計工具](designers.md)和 [Git](git.md)。

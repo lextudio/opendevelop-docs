@@ -35,12 +35,12 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 | 類別圖 | 繪製專案的型別 | 專案快顯功能表中的**類別圖** | 可用，但有缺漏 |
 | 分析工具 | 記錄 CPU 和配置的分析資料 | **分析 > 分析工具** | 可用，但有缺漏 |
 | 程式碼覆寫率 | 顯示測試執行過哪些程式碼 | **分析 > 測試 > 執行所有程式碼覆寫率測試** | 可用，但有缺漏 |
-| Container Manager | 列出容器和映像 | **查看 > Containers** | 部分可用 |
+| Container Manager | 列出容器和映像 | **檢視 > Containers** | 部分可用 |
 | [Google Cloud](google-cloud.md) | 顯示 `gcloud`、Cloud Run 服務和記錄，並部署到 Cloud Run | **工具 > Google Cloud...** | 可開啟（尚未發行） |
 | [AWS Lambda](aws-lambda.md) | 顯示 `aws`、Lambda 函式和記錄，並部署到 Lambda | **工具 > AWS Lambda...** | 可開啟（尚未發行） |
 | [Azure Functions](azure-functions.md) | 在本機建立並執行 Azure Functions 專案 | **工具 > Azure Functions...** | 可開啟（尚未發行） |
 | [Aspire](aspire.md) | 建立 Aspire 應用程式、執行 AppHost 並附加偵錯工具 | **工具 > Aspire...** | 可用，但有缺漏（尚未發行） |
-| 資料庫總管 | 瀏覽資料庫連線 | **查看 > 資料庫總管** | 窗格可開啟 |
+| 資料庫總管 | 瀏覽資料庫連線 | **檢視 > 資料庫總管** | 窗格可開啟 |
 | Code Quality | 顯示組件的相依性矩陣 | **分析 > 分析程式碼品質** | 可開啟 |
 | 圖示編輯器 | 編輯 `.ico` 檔案 | 開啟 `.ico` 檔案 | 無法運作 |
 | AddIn Scout | 瀏覽已載入的增益集樹狀結構 | **工具 > AddIn Scout** | 缺少文字 |

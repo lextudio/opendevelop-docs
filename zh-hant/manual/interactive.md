@@ -6,7 +6,7 @@
 
 ## 開啟互動視窗 {#open}
 
-選擇**查看 > C# Interactive** 或**查看 > F# Interactive**。它使用在**工具 > 選項 > .NET SDK** 中選定的 .NET SDK，請參閱 [.NET SDK](dotnet-sdks.md)。工作資料夾是已開啟方案所在的資料夾，或已開啟的資料夾。
+選擇**檢視 > C# Interactive** 或**檢視 > F# Interactive**。它使用在**工具 > 選項 > .NET SDK** 中選定的 .NET SDK，請參閱 [.NET SDK](dotnet-sdks.md)。工作資料夾是已開啟方案所在的資料夾，或已開啟的資料夾。
 
 互動視窗會執行程式碼，所以資料夾處於受限模式時不會啟動。請參閱[工作區信任](workspace-trust.md)。
 
