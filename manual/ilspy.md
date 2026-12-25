@@ -15,8 +15,8 @@ Up to RC9, OpenDevelop had ILSpy's own **Assemblies** pad. From 6.0.0 RC10:
 | In ILSpy and up to RC9 | From RC10 |
 |---|---|
 | The tree of assemblies | The **Projects** pad. Each assembly is a read-only project |
-| Namespaces, types and members in the tree | The files of that project |
-| Base types and derived types in the tree | **Find base symbols** and **Find derived symbols** in the editor's menu |
+| Namespaces, types and members in the tree | From RC11, [below the assembly](assemblies.md#find-a-type) in the **Projects** pad. In RC10, only the files of that project |
+| Base types and derived types in the tree | From RC11, below each type. Also **Find base symbols** and **Find derived symbols** in the editor's menu |
 | **Metadata**, **References** and **Resources** | Below the assembly in the **Projects** pad |
 | The menu of an assembly | The menu of the assembly in the **Projects** pad |
 | The **Search** and **Analyze** pads | The same pads |

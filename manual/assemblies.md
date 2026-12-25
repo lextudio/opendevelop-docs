@@ -3,8 +3,7 @@
 OpenDevelop shows a compiled .NET program or library as C# code. Use it to see how a library that you use works, or to look into a
 program that you built. The decompiler is the engine of [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-From 6.0.0 RC10, an assembly opens as a read-only project in the **Projects** pad, with one C# file for each type. The **Assemblies** pad of
-earlier versions is gone. For ILSpy's own functions, such as **Analyze**, metadata tables and comparing, see
+From 6.0.0 RC10, an assembly opens as a read-only project in the **Projects** pad. The **Assemblies** pad of earlier versions is gone. For ILSpy's own functions, such as **Analyze**, metadata tables and comparing, see
 [Use OpenDevelop as an ILSpy replacement](ilspy.md).
 
 ## Open an assembly {#open-an-assembly}
@@ -29,11 +28,25 @@ which one it comes from.
 The assemblies that you opened yourself open again at the next start. Those that OpenDevelop opened for a definition do not. To close
 one, right-click it in the **Projects** pad and choose **Close**.
 
+## Find a type or a member {#find-a-type}
+
+Expand the assembly in the **Projects** pad. From 6.0.0 RC11, its namespaces are there. Expand a namespace to see its types, and a type to
+see its members. A type also has **Base Types** and, if other types can derive from it, **Derived Types**.
+
+- Click a type or member once to see which file has its code. The folder **Source** opens, and a frame marks the file. What you clicked
+  stays selected, and no file opens.
+- Double-click a type or member to open its code at the right line.
+- Right-click it and choose **Show in Source** to go to the file in the pad. The same menu has **Analyze**, **Decompile to new tab** and
+  **Save Code...**.
+
+The folder **Source** has all C# files of the assembly, one for each type, and is closed at first. The file that you have in the editor is
+marked there too. In RC10, the files are directly below the assembly, and the pad shows no namespaces, types or members.
+
 <a id="the-toolbar"></a>
 
 ## Read the code {#read-the-code}
 
-Open a file of the project. Its tab has a lock and **[decompiled]** after the name. You can read and copy the code, but not change it.
+Open a type, or a file in **Source**. Its tab has a lock and **[decompiled]** after the name. You can read and copy the code, but not change it.
 
 The first lines say where the code comes from: the assembly and its version, the file or the package, and the versions of the ILSpy engine
 and of OpenDevelop. When the assembly has a PDB, local variables keep the names from its source.
@@ -70,3 +83,6 @@ Clear **Decompile code without symbols while debugging** if you do not want deco
 
 I tried these steps on macOS and Linux with Newtonsoft.Json, Serilog, the libraries of .NET and programs of my own, mostly through the IDE's
 automation. On Windows the developers tried opening from the GAC and from a running process.
+
+I tried the types and members in the **Projects** pad with Newtonsoft.Json in a development build of RC11 on macOS, through the automation,
+not with a real mouse.

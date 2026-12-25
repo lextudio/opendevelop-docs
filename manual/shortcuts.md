@@ -3,8 +3,8 @@
 These are the shortcuts of the menus, as written for Windows and Linux. On macOS, Command works in place of Ctrl, and macOS
 keeps some keys for itself. Change any shortcut in **Tools > Options > General > Keyboard**.
 
-In RC10, **Find base symbols** has no working key on macOS: macOS uses Ctrl+F6 itself, and Command+F6 finds the derived symbols,
-as F6 does. Choose the command in the menu, or give it another key.
+**Find base symbols** has the key Shift+F6 from 6.0.0 RC11. Before, it was Ctrl+F6, which still works on Windows and Linux. macOS keeps
+Ctrl+F6 for itself, so in RC10 choose the command in the menu there.
 
 ## Files
 
@@ -50,7 +50,7 @@ as F6 does. Choose the command in the menu, or give it another key.
 | Find all uses | **Search > Find references** | F12 |
 | Go to the implementation | **Search > Go to Implementation** | Ctrl+F12 |
 | Find derived symbols | **Search > Find derived symbols** | F6 |
-| Find base symbols | **Search > Find base symbols** | Ctrl+F6 |
+| Find base symbols | **Search > Find base symbols** | Shift+F6 |
 | Go to the matching brace | **Search > Goto Matching Brace** | Ctrl+B |
 | Rename a symbol | **Search > Rename** | Ctrl+R |
 | Set or remove a bookmark | **Search > Toggle Bookmark** | Ctrl+M |

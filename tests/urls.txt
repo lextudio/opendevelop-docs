@@ -588,6 +588,7 @@
 /manual/aspire#what-you-need
 /manual/assemblies
 /manual/assemblies#browse-an-assembly
+/manual/assemblies#find-a-type
 /manual/assemblies#open-an-assembly
 /manual/assemblies#options
 /manual/assemblies#other-ways-in
@@ -1196,6 +1197,7 @@
 /zh-hans/manual/aspire#what-was-tried
 /zh-hans/manual/aspire#what-you-need
 /zh-hans/manual/assemblies
+/zh-hans/manual/assemblies#find-a-type
 /zh-hans/manual/assemblies#open-an-assembly
 /zh-hans/manual/assemblies#options
 /zh-hans/manual/assemblies#other-ways-in
@@ -1810,6 +1812,7 @@
 /zh-hant/manual/aspire#what-was-tried
 /zh-hant/manual/aspire#what-you-need
 /zh-hant/manual/assemblies
+/zh-hant/manual/assemblies#find-a-type
 /zh-hant/manual/assemblies#open-an-assembly
 /zh-hant/manual/assemblies#options
 /zh-hant/manual/assemblies#other-ways-in

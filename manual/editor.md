@@ -49,7 +49,7 @@ from Roslyn and from the analyzers of your project.
 | The places that call a method | **Search > Find Callers** | |
 | The methods that a method calls | **Search > Find Called Functions** | |
 | Derived types and overrides | **Search > Find derived symbols** | F6 |
-| Base types and members | **Search > Find base symbols** | Ctrl+F6 |
+| Base types and members | **Search > Find base symbols** | Shift+F6 |
 | The matching brace | **Search > Goto Matching Brace** | Ctrl+B |
 | The next tab | **Window > Next Window** | Ctrl+Tab |
 
@@ -57,7 +57,7 @@ from Roslyn and from the analyzers of your project.
 callers and the called methods are shown in the **Search Results** pad. Go to Implementation and Go to Type Definition jump
 to the place. What they do when there are several places was not tried.
 
-On macOS, use the menu for **Find base symbols** in RC10: macOS keeps Ctrl+F6 for itself.
+Up to 6.0.0 RC10 the key of **Find base symbols** is Ctrl+F6. It still works on Windows and Linux, but macOS keeps it for itself.
 
 A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and
 the previous one. The **Bookmarks** pad lists them all.
