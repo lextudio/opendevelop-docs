@@ -41,6 +41,43 @@ OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都
 
 從 RC8 起，**編輯**功能表和工具列中的**復原**和**重做**也可用於 WPF 設計工具。以前它們一直是停用的。
 
+### 在 WPF 視窗中顯示範例值 {#design-data}
+
+來自資料繫結的文字在設計畫面中是空的，因為程式並沒有執行。從 6.0.0 RC10 起，設計工具會顯示你用 `d:` 前置詞寫的值，程式執行時會忽略它們。
+
+```xml
+<Window x:Class="Sample.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Sample"
+        mc:Ignorable="d"
+        d:DataContext="{d:DesignInstance Type=local:Person, IsDesignTimeCreatable=True}">
+  <StackPanel>
+    <TextBlock Text="{Binding Name}" />
+    <TextBlock d:Text="A sample text" />
+    <ListBox d:ItemsSource="{d:SampleData ItemCount=5}" />
+  </StackPanel>
+</Window>
+```
+
+- `d:DataContext` 搭配 `d:DesignInstance` 為繫結提供一個物件。寫上 `IsDesignTimeCreatable=True` 時，設計工具會建立一個 `Person` 並顯示它的值；沒有寫時，繫結的文字仍是空的。
+- 在其他屬性前加上 `d:`，例如 `d:Text`，設定的值只用於設計畫面。
+- `d:ItemsSource="{d:SampleData ItemCount=5}"` 會用虛構的資料填滿清單，內容符合項目範本或各欄的繫結。
+- `<d:Button>` 這樣的元素只出現在設計畫面中。
+
+從工具箱面板拖入的 `ListBox`、`ListView` 或 `DataGrid` 會自動帶上範例資料。如果不需要，請在**工具 > 選項 > 文字編輯器 > WPF 編輯器**中取消勾選 **Show sample data in new lists**。
+
+### 在元素旁修改常用屬性 {#suggested-actions}
+
+從 6.0.0 RC10 起，在 WPF 視窗中選取一個元素後，它旁邊會出現一個燈泡。按一下燈泡，或按 Ctrl+.（句點鍵）。
+
+- **Common Properties** 索引標籤列出最常修改的屬性，例如 `Text`、`FontSize` 和 `Margin`。對於清單，`ShowSampleData` 用來開啟或關閉範例資料。
+- **Binding** 索引標籤把屬性繫結到資料。選擇屬性，輸入路徑（例如 `Name`），然後選擇 **Bind**。**移除** 用來取消繫結。
+
+範例值和燈泡是在 LibreWPF 視窗中試的，使用搭載 Apple 晶片的 macOS 上的開發版，透過 IDE 的自動化功能進行，沒有用滑鼠和鍵盤操作。
+
 ### Windows Forms {#windows-forms}
 
 表單的步驟相同。工具箱面板會為表單顯示 **Windows Forms** 群組。拖放的按鈕會變成欄位 `button1` 和建立它的程式碼。修改 `Text` 會變成一行 `button1.Text = "Clear";`，事件則變成類似 `button1.Click += ClearClicked;` 的一行。這些行位於表單的 `.Designer.cs` 檔案中。設計工具把它們加在 `InitializeComponent` 末尾、`PerformLayout()` 之後。Visual Studio 的程式碼順序不同。從原始碼來看，表單應該能以同樣方式建置和執行，但這裡沒有試過。

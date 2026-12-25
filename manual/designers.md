@@ -61,6 +61,48 @@ a development build on macOS with Apple silicon, through the IDE's automation.
 
 **Undo and Redo** in the **Edit** menu and on the toolbar also work for the WPF designer from RC8. They stayed disabled before.
 
+### Show sample values in a WPF window {#design-data}
+
+Text that comes from a data binding is empty in the design, because the program is not running. From 6.0.0 RC10, the designer shows the
+values that you write with the prefix `d:`. The program ignores them.
+
+```xml
+<Window x:Class="Sample.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Sample"
+        mc:Ignorable="d"
+        d:DataContext="{d:DesignInstance Type=local:Person, IsDesignTimeCreatable=True}">
+  <StackPanel>
+    <TextBlock Text="{Binding Name}" />
+    <TextBlock d:Text="A sample text" />
+    <ListBox d:ItemsSource="{d:SampleData ItemCount=5}" />
+  </StackPanel>
+</Window>
+```
+
+- `d:DataContext` with `d:DesignInstance` gives the bindings an object. With `IsDesignTimeCreatable=True` the designer creates a `Person` and
+  shows its values. Without it, the bound texts stay empty.
+- `d:` before another property, such as `d:Text`, sets its value in the design only.
+- `d:ItemsSource="{d:SampleData ItemCount=5}"` fills a list with made-up items. They fit the bindings of the item template or of the columns.
+- An element such as `<d:Button>` is in the design only.
+
+A `ListBox`, `ListView` or `DataGrid` that you drag from the Tools pad gets sample data at once. To turn that off, clear
+**Show sample data in new lists** in **Tools > Options > Text Editor > WPF Editor**.
+
+### Change common properties at the element {#suggested-actions}
+
+From 6.0.0 RC10, a selected element in a WPF window has a light bulb beside it. Click it, or press Ctrl+. (the period key).
+
+- **Common Properties** has the properties that you change most, such as `Text`, `FontSize` and `Margin`. For a list, `ShowSampleData` turns the sample
+  data on and off.
+- **Binding** binds a property to data. Choose the property, type the path, such as `Name`, and choose **Bind**. **Remove** deletes the binding.
+
+I tried the sample values and the light bulb in a LibreWPF window, in a development build on macOS with Apple silicon, through the IDE's automation,
+not with the mouse or the keyboard.
+
 ### Windows Forms
 
 The steps are the same with a form. The Tools pad shows the **Windows Forms** group for a form. A dropped button becomes a

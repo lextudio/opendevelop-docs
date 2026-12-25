@@ -640,8 +640,10 @@
 /manual/debugging#step-into-a-package
 /manual/debugging#stop-at-a-line
 /manual/designers
+/manual/designers#design-data
 /manual/designers#edit-a-window-or-a-form
 /manual/designers#if-the-design-view-is-empty
+/manual/designers#suggested-actions
 /manual/designers#the-design-view
 /manual/designers#visual-designers
 /manual/designers#windows-forms
@@ -1237,8 +1239,10 @@
 /zh-hans/manual/debugging#stop-at-a-line
 /zh-hans/manual/debugging#调试
 /zh-hans/manual/designers
+/zh-hans/manual/designers#design-data
 /zh-hans/manual/designers#edit-a-window-or-a-form
 /zh-hans/manual/designers#if-the-design-view-is-empty
+/zh-hans/manual/designers#suggested-actions
 /zh-hans/manual/designers#the-design-view
 /zh-hans/manual/designers#windows-forms
 /zh-hans/manual/designers#windows-forms-programs
@@ -1834,8 +1838,10 @@
 /zh-hant/manual/debugging#stop-at-a-line
 /zh-hant/manual/debugging#偵錯
 /zh-hant/manual/designers
+/zh-hant/manual/designers#design-data
 /zh-hant/manual/designers#edit-a-window-or-a-form
 /zh-hant/manual/designers#if-the-design-view-is-empty
+/zh-hant/manual/designers#suggested-actions
 /zh-hant/manual/designers#the-design-view
 /zh-hant/manual/designers#windows-forms
 /zh-hant/manual/designers#windows-forms-programs

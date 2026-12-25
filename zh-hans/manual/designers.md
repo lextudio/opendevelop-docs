@@ -41,6 +41,43 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 
 从 RC8 起，**编辑**菜单和工具栏中的**撤消**和**重做**也可用于 WPF 设计器。以前它们一直是灰色的。
 
+### 在 WPF 窗口中显示示例值 {#design-data}
+
+来自数据绑定的文字在设计图中是空的，因为程序并没有运行。从 6.0.0 RC10 起，设计器会显示你用 `d:` 前缀写的值，程序运行时会忽略它们。
+
+```xml
+<Window x:Class="Sample.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Sample"
+        mc:Ignorable="d"
+        d:DataContext="{d:DesignInstance Type=local:Person, IsDesignTimeCreatable=True}">
+  <StackPanel>
+    <TextBlock Text="{Binding Name}" />
+    <TextBlock d:Text="A sample text" />
+    <ListBox d:ItemsSource="{d:SampleData ItemCount=5}" />
+  </StackPanel>
+</Window>
+```
+
+- `d:DataContext` 配合 `d:DesignInstance` 为绑定提供一个对象。写上 `IsDesignTimeCreatable=True` 时，设计器会创建一个 `Person` 并显示它的值；不写时，绑定的文字仍是空的。
+- 在其他属性前加 `d:`，例如 `d:Text`，设置的值只用于设计图。
+- `d:ItemsSource="{d:SampleData ItemCount=5}"` 用虚构的数据填充列表，内容与项模板或各列的绑定相符。
+- `<d:Button>` 这样的元素只出现在设计图中。
+
+从工具箱面板拖入的 `ListBox`、`ListView` 或 `DataGrid` 会自动带上示例数据。如果不需要，请在**工具 > 选项 > 文本编辑器 > WPF 编辑器**中取消勾选 **Show sample data in new lists**。
+
+### 在元素旁修改常用属性 {#suggested-actions}
+
+从 6.0.0 RC10 起，在 WPF 窗口中选中一个元素后，它旁边会出现一个灯泡。单击灯泡，或按 Ctrl+.（句点键）。
+
+- **Common Properties** 选项卡列出最常修改的属性，例如 `Text`、`FontSize` 和 `Margin`。对于列表，`ShowSampleData` 用来打开或关闭示例数据。
+- **Binding** 选项卡把属性绑定到数据。选择属性，输入路径（例如 `Name`），然后选择 **Bind**。**移除** 用来取消绑定。
+
+示例值和灯泡是在 LibreWPF 窗口中试的，使用搭载 Apple 芯片的 macOS 上的开发版，通过 IDE 的自动化功能进行，没有用鼠标和键盘操作。
+
 ### Windows 窗体 {#windows-forms}
 
 窗体的步骤相同。对于窗体，工具箱面板显示 **Windows Forms** 组。拖放的按钮会变成字段 `button1` 和创建它的代码。修改 `Text` 会变成一行 `button1.Text = "Clear";`，事件则变成 `button1.Click += ClearClicked;` 这样的一行。这些行在窗体的 `.Designer.cs` 文件中。设计器把它们加在 `InitializeComponent` 末尾、`PerformLayout()` 之后。Visual Studio 的代码顺序与此不同。从源代码看，窗体应该能同样地生成和运行，但这里没有试过。
