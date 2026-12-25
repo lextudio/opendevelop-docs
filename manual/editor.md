@@ -57,6 +57,8 @@ from Roslyn and from the analyzers of your project.
 callers and the called methods are shown in the **Search Results** pad. Go to Implementation and Go to Type Definition jump
 to the place. What they do when there are several places was not tried.
 
+On macOS, use the menu for **Find base symbols** in RC10: macOS keeps Ctrl+F6 for itself.
+
 A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and
 the previous one. The **Bookmarks** pad lists them all.
 
