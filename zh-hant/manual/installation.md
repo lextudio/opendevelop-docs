@@ -31,6 +31,8 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Linux：** 解壓縮 `OpenDevelop-linux-x64.tar.xz` 或 `OpenDevelop-linux-arm64.tar.xz`，執行其中的 `OpenDevelop`。如果無法啟動，請見[所需的程式庫（英文）](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)。
 
+開啟和儲存檔案、資料夾的對話方塊由 `zenity` 或 `kdialog` 提供。兩個都沒有安裝時，對話方塊不會出現。在 Ubuntu 上可以執行 `sudo apt install zenity` 安裝。
+
 <a id="choose-the-net-sdk"></a>
 
 ## 選擇 .NET SDK

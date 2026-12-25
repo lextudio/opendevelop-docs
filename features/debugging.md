@@ -41,6 +41,10 @@ I tried most of these on a development build of RC8 on macOS.
 
 [Debugging](../manual/debugging.md) in the manual has the commands and shortcuts.
 
+## New in 6.0.0 RC10
+
+- [Debug code that has no source](../manual/debugging.md#decompiled-code): set breakpoints and step in a decompiled library.
+
 ## Not supported
 
 Programs for .NET Framework.

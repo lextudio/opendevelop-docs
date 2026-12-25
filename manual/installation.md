@@ -38,6 +38,9 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 If it does not start, see [Launching OpenDevelop on Linux](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md) for
 the libraries it needs.
 
+The dialogs that open or save files and folders use `zenity` or `kdialog`. If neither is installed, no such dialog appears.
+On Ubuntu, install one with `sudo apt install zenity`.
+
 ## Choose the .NET SDK
 
 OpenDevelop compiles, debugs and tests your projects with the SDK selected in **Tools > Options > General > .NET SDK**. The

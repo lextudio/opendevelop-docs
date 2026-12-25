@@ -55,9 +55,8 @@ More from the same version:
 
 - A layout that I saved was still listed after I closed the IDE and started it again with the same settings folder, and applying it
   reported success.
-- Switching to the **ILSpy layout** showed the Unit Tests, Assemblies, Projects and Tools tabs on the left, a Search pad with a box
-  "Search for: Types and ..." in the middle, the Properties pad on the right, and the Task List, Analyze, Error List and Output pads at the bottom.
-  The toolbar then showed a language box with `C#`.
+- In a development build of RC10, switching to the **ILSpy layout** put the Projects, Tools and Unit Tests tabs on the left, the Search pad
+  above the editor, the Properties and Chat tabs on the right, and the Analyze, Error List, Output and Task List pads at the bottom.
 - I debugged a small console program to a breakpoint. During the session the active layout was named Debug, and after I stopped the session
   it was Default again.
 

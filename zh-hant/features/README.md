@@ -22,7 +22,7 @@ OpenDevelop 是免費開源的 C# 與 .NET 整合式開發環境，支援 Window
 - **專案：** SDK 樣式的專案、`.slnx` 方案和 [NuGet 套件](../manual/packages.md)管理。
 - **Web：** [ASP.NET Core 與 Blazor 專案](../manual/web-projects.md)。
 - **測試：** 尋找、執行及偵錯[單元測試](../manual/unit-testing.md)。
-- **工具：** [Git](../manual/git.md)、[終端機](../manual/terminal.md)，以及能反編譯的[組件瀏覽器](../manual/assemblies.md)。
+- **工具：** [Git](../manual/git.md)、[終端機](../manual/terminal.md)，以及[反編譯器](../manual/assemblies.md)。
 - **介面語言：** 功能表和視窗提供[繁體中文、簡體中文等 20 種翻譯](../manual/installation.md#介面語言)。
 
 ## 需要另外安裝的增益集

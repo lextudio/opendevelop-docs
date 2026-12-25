@@ -39,6 +39,10 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上调试 .NET 程序。它的�
 - 在反编译器之前，先找库的原始符号和源码。
 - 用**调试 > 调试内存转储**打开内存转储。
 
+## 6.0.0 RC10 新增 {#new-in-6-0-0-rc10}
+
+- [调试没有源代码的代码](../manual/debugging.md#decompiled-code)：在反编译的库中设置断点和单步执行。
+
 ## 不支持
 
 不支持调试 .NET Framework 程序。

@@ -23,7 +23,7 @@ def current():
             url = re.sub(r'(^|/)index\.html$', r'\1', url).removesuffix('.html')
             found.add(url)
             with open(path, encoding='utf-8') as page:
-                for anchor in re.findall(r'<h[1-6][^>]* id="([^"]+)"', page.read()):
+                for anchor in re.findall(r'<(?:h[1-6]|a)\b[^>]* id="([^"]+)"', page.read()):
                     found.add(url + '#' + anchor)
     return found
 

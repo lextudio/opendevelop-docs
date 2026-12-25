@@ -12,7 +12,8 @@ nothing is downloadable yet. The icon comes from [Project Roma](https://github.c
 - Use the **File**, **View** and **Window** menus of ILSpy.
 - Choose the language of the interface. It follows the system, as in the IDE, and has the same languages.
 
-The steps are the ones of [Use OpenDevelop as an ILSpy replacement](../manual/ilspy.md), where I tried them inside the IDE.
+It works like ILSpy: the assemblies are a tree in a pad of their own. In the IDE, they are projects instead, but the functions are the same.
+[Use OpenDevelop as an ILSpy replacement](../manual/ilspy.md) describes them.
 
 ## What it does not have
 

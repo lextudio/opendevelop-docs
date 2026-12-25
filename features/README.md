@@ -24,8 +24,8 @@ Its newest release candidate is the current release, the one that the **Download
 - **Projects:** SDK-style projects, `.slnx` solutions and [NuGet packages](../manual/packages.md).
 - **Web:** [ASP.NET Core and Blazor projects](../manual/web-projects.md).
 - **Tests:** find, run and debug [unit tests](../manual/unit-testing.md).
-- **Tools:** [Git](../manual/git.md), a [terminal](../manual/terminal.md) and an [assembly browser](../manual/assemblies.md)
-  that decompiles.
+- **Tools:** [Git](../manual/git.md), a [terminal](../manual/terminal.md) and a
+  [decompiler](../manual/assemblies.md).
 - **Languages:** menus and windows in [English and 20 more languages](../manual/installation.md#language-of-the-ide).
 
 ## As separate add-ins

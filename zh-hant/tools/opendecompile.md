@@ -10,7 +10,7 @@ OpenDecompile 開啟 .NET 組件，並把它們顯示為 C#。它就是 OpenDeve
 - 使用 ILSpy 的**檔案**、**檢視**和**視窗**功能表。
 - 選擇介面語言。它像在 IDE 中一樣跟隨系統，語言也相同。
 
-步驟與[用 OpenDevelop 取代 ILSpy](../manual/ilspy.md) 相同，我在 IDE 裡試過那些步驟。
+它的用法與 ILSpy 相同：組件以樹狀結構列在單獨的面板中。在 IDE 裡，組件則顯示為專案，但功能相同，請見[用 OpenDevelop 取代 ILSpy](../manual/ilspy.md)。
 
 ## 沒有的功能 {#what-it-does-not-have}
 

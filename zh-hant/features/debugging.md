@@ -39,6 +39,10 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上偵錯 .NET 程式。它的�
 - 在反編譯器之前，先找程式庫的原始符號和原始碼。
 - 用**偵錯 > 偵錯記憶體傾印**開啟記憶體傾印。
 
+## 6.0.0 RC10 新增功能 {#new-in-6-0-0-rc10}
+
+- [偵錯沒有原始碼的程式碼](../manual/debugging.md#decompiled-code)：在反編譯的程式庫中設定中斷點和逐步執行。
+
 ## 不支援
 
 不支援偵錯 .NET Framework 程式。

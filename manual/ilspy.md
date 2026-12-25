@@ -1,66 +1,112 @@
 # Use OpenDevelop as an ILSpy replacement
 
-[ILSpy](https://github.com/icsharpcode/ILSpy) is the open source .NET decompiler. OpenDevelop has its decompiler and its
-browser inside the IDE, so you can read a compiled library without another program. This page says what works for that
-job in 6.0.0 RC7.
+[ILSpy](https://github.com/icsharpcode/ILSpy) is the open source .NET decompiler. OpenDevelop has its engine and most of its functions
+inside the IDE, so you can study a compiled library without another program.
 
-![OpenDevelop with a Chinese interface: the assembly tree, search results, the decompiled code of LinkedList and the Analyze pad](images/ilspy-chinese.png)
+Start with [Read an assembly without its source](assemblies.md): it says how to open an assembly, read its code and save it. This page is
+about the functions that you know from ILSpy.
 
-I tried the steps on macOS with Apple silicon, with the .NET runtime's `System.Collections.dll`, through the IDE's
-automation. Windows and Linux were not tried.
+<a id="open-an-assembly"></a><a id="read-the-code"></a>
 
-## Open an assembly
+## What moved in RC10 {#moved}
 
-Choose **File > Open > Assembly...** and pick a `.dll` or `.exe` file. The IDE changes to the **ILSpy layout**: the
-**Assemblies** pad on the left, the **Search** pad above the code, and the **Analyze** pad below it. The assemblies that
-the file refers to are listed too, as they are needed.
+Up to RC9, OpenDevelop had ILSpy's own **Assemblies** pad. From 6.0.0 RC10:
 
-From 6.0.0 RC7 the browser also opens a NuGet package (`.nupkg`). The page of the package lists its files, and you can read
-and search the types of the assemblies inside it. The decompiler is that of ILSpy 11.3.
+| In ILSpy and up to RC9 | From RC10 |
+|---|---|
+| The tree of assemblies | The **Projects** pad. Each assembly is a read-only project |
+| Namespaces, types and members in the tree | The files of that project |
+| Base types and derived types in the tree | **Find base symbols** and **Find derived symbols** in the editor's menu |
+| **Metadata**, **References** and **Resources** | Below the assembly in the **Projects** pad |
+| The menu of an assembly | The menu of the assembly in the **Projects** pad |
+| The **Search** and **Analyze** pads | The same pads |
 
-## Read the code
+The ILSpy toolbar has the search, the assembly lists, the language, the C# version and **Options...**. **Window > Apply Window Layout >
+ILSpy layout** puts the **Search** pad above the code and the **Analyze** pad below it.
 
-Open a node of the **Assemblies** pad and select a type. It opens as C# in a tab, with the XML documentation comments
-where the library has them. Besides the namespaces, an assembly node has **Metadata**, **References** and **Resources**.
+## Search {#search}
 
-A whole module can take minutes. From 6.0.0 RC9, its tab shows a moving bar while the decompiler works. **Cancel** stops it. Open the module again to
-start over. I tried this in RC9.
+Choose the search button of the ILSpy toolbar and type a name. A prefix narrows the search:
 
-## Search
+| Prefix | Finds |
+|---|---|
+| `t:` | types, for example `t:JsonConvert` |
+| `m:` | members |
+| `n:` | namespaces |
+| `a:` | assemblies |
+| `c:` | constants |
+| `/.../` | names that match a regular expression |
+| `inassembly:` and `innamespace:` | only in that assembly or namespace |
 
-Type in the **Search** pad. `t:` searches types and `m:` searches members, for example `t:LinkedList` or `m:AddFirst`.
-Choose a result to go to it. **Back** in the second toolbar row returns to where you were.
+For the last row you need not type: right-click in the code and choose **Scope search to this assembly** or **Scope search to this
+namespace**. A double-click on a result opens the file of the project at the right place.
 
-## Read IL
+The search covers the assemblies that are open. To include the libraries that an assembly uses, right-click the assembly and choose **Load
+Dependencies**.
 
-The language list of the second toolbar row offers **C#**, **IL** and **IL with C#**. From 6.0.0 RC7 the page of a type
-follows your choice; in RC6 it stayed C#.
+## Read IL {#read-il}
 
-## Find where something is used
+Right-click a type or method in the code and choose **Show IL**. For a method, **Show IL with C#** also puts the C# statements between the
+instructions.
 
-With a type selected, **Analyze** shows **Instantiated By**, **Used By**, **Exposed By** and **Extension Methods** in the
-**Analyze** pad. A method has **Uses**, **Used By** and **Implements**. Open a group to run the search; when it finds
-something, the group's name shows the number of results and the time, such as **Uses (5 in 23ms)**. In the first RC7
-builds an opened group stayed at **Loading...**. I checked the groups of methods on macOS.
+The language list of the ILSpy toolbar has **C#**, **IL** and **IL with C#** too. It counts for what ILSpy shows itself; the files of a
+project stay C#.
+
+## Find where something is used {#find-where-something-is-used}
+
+Right-click a type or member in the code and choose **Analyze**. The **Analyze** pad shows groups such as **Used By**, **Uses**,
+**Implements** and **Implemented By**; which ones depends on what you chose. Open a group to run its search. The group then shows the number
+of results and the time, such as **Used By (3 in 57ms)**. A group that finds nothing stays empty and shows no number.
+
+A double-click on a result opens the code. To clear a symbol from the pad, right-click it and choose **Remove**.
+
+## Metadata and resources {#metadata}
+
+Open the assembly in the **Projects** pad. **Metadata** has the headers and tables of the file, and each opens as a grid. **References**
+says from which file each library was loaded. **Resources** has the embedded files.
+
+A compiled XAML resource (`.baml`) opens as XAML, also on macOS and Linux. There the .NET SDK supplies Microsoft's reference assemblies
+for WPF, and it may download them from NuGet the first time. You need the .NET SDK, but no network: without the reference assemblies the
+XAML still opens, only with more words than the original.
+
+To save what one item shows, right-click it and choose **Save Code...**. For several selected references, **Decompile to new tab** shows them
+in one document.
+
+**Save Code...** in the menu of a `.baml` resource saves the compiled file, not the XAML. Save the assembly as a project to get `.xaml`
+files.
+
+## More in the menu of an assembly {#assembly-menu}
+
+| Menu item | What it does |
+|---|---|
+| **Compare With...** | Compares the assembly with another file. For two open assemblies, select both and choose **Compare** |
+| **Create Diagram...** | Writes a diagram of the types as a web page |
+| **Generate portable PDB** | Writes symbols for an assembly that has none |
+| **Select PDB...** | Uses the PDB that you pick, and local variables get its names |
+| **Set Target Framework...** and **Reset Target Framework** | Says for which framework the assembly's references are looked up |
+| **Extract all package entries** | Writes the files inside a single-file program to a folder. **Extract package entry** writes one |
+| **Open containing folder in Explorer** and **Open in Terminal** | Go to the folder of the file |
+| **Reload** | Reads the file again, for example after a build or a change of the options |
+
+## Assembly lists and options {#toolbar}
+
+An assembly list is a named set of open assemblies. Choose one in the ILSpy toolbar, and OpenDevelop closes the assemblies that are not
+in it. **Manage assembly lists** adds and removes lists.
+
+**Options...** opens ILSpy's own options, with more switches than **Tools > Options > Decompiler**.
+<!-- RECHECK in RC10: five switches show raw names such as DecompilerSettings.InlineArrays. -->
 
 ## Choose the interface language {#language}
 
-OpenDevelop takes its language from your system; you can also choose it in **Tools > Options**. With Simplified Chinese,
-the pad titles, the search box, the column headings and the groups of the **Analyze** pad are Chinese, as in the picture,
-and so are the menus of OpenDevelop.
+OpenDevelop takes its language from your system; you can also choose it in **Tools > Options**. ILSpy's functions follow it. The
+translations are machine-made, and no native speaker has reviewed them.
 
-From RC7, OpenDevelop also translates these into German, Japanese, Finnish, Hungarian, Brazilian Portuguese and Mexican
-Spanish, which I checked besides Simplified Chinese. I did not check the other languages. The translations are
-machine-made and no native speaker has reviewed them.
+## Not tried {#not-tried}
 
-## Not tried
-
-I did not try saving the code to files, generating a PDB, managing assembly lists or the decompiler's options, so this page
-says nothing about them.
-
-The browser keeps its own settings, such as the open assemblies, apart from the other settings of OpenDevelop.
+I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the display options in ILSpy's dialog, the
+buttons for assembly lists, and the metadata tables on Windows.
 
 ## See also
 
-- [Browse an assembly](assemblies.md): the parts of the layout and its toolbar.
-- [Debugging](debugging.md#step-into-a-package): stepping into code that you have no source for.
+- [Read an assembly without its source](assemblies.md)
+- [Debug code that has no source](debugging.md#decompiled-code)

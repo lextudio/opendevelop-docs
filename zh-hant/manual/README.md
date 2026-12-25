@@ -50,8 +50,8 @@
 - [Android SDK 與模擬器](android.md)：Android SDK 管理員和裝置管理員。
 - [Android 應用程式](android-apps.md)：建置 Android 應用程式，並從命令列和用偵錯在模擬器中執行。
 - [iOS 應用程式](ios-apps.md)：建置 iOS 應用程式，並從命令列和用偵錯在模擬器中執行。
-- [瀏覽組件](assemblies.md)：開啟 .dll 或 .exe，以 C# 程式碼閱讀其中的型別。
-- [把 OpenDevelop 當作 ILSpy 的替代品](ilspy.md)：IDE 內的同一個反組譯工具，介面已翻譯。
+- [閱讀沒有原始碼的組件](assemblies.md)：把 .dll 或 .exe 當成由 C# 檔案組成的唯讀專案開啟。
+- [用 OpenDevelop 取代 ILSpy](ilspy.md)：搜尋、分析、中繼資料、IL、比較和 PDB 檔案。
 
 ### 其他工具 {#other-tools}
 

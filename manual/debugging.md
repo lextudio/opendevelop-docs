@@ -124,6 +124,35 @@ you look at one.
 From 6.0.0 RC3 the debugger can open the source of a NuGet package through SourceLink, when the package records where its
 source is. The source is downloaded when you step into the package or select one of its frames. I have not tried this.
 
+## Debug code that has no source {#decompiled-code}
+
+From 6.0.0 RC10, you can debug a library without its source code. OpenDevelop decompiles it to C#.
+
+1. Pause the program, for example at a breakpoint.
+2. The **Callstack** window leaves out the frames of libraries. Right-click in it and choose **Show External Code**.
+3. Double-click a frame of the library. The decompiled file opens at the statement that runs.
+4. Set breakpoints in that file, look at the local variables, or step.
+
+The tab has a lock and **[decompiled]** after the name, and the library appears in the **Projects** pad. You can read the code but not
+change it. The breakpoints are also hit when you start the program again. When the debugger finds the original symbols and source of the
+library, it shows those and does not decompile.
+
+You can also right-click a library in the **Loaded modules** window and choose **Open Decompiled Code**. See
+[Read an assembly without its source](assemblies.md).
+
+**Step Into** goes into the code of a library only when **Use 'Just My Code' feature for stepping** is off in **Tools >
+Options > Debugging**. It is on by default, and then **Step Into** stays in your own code. With the option off, the debugger also stops in small helpers of .NET; **Step Out** brings you back.
+
+A large library takes time at the first use: the core library of .NET took 20 to 25 seconds on my computer, and over two minutes in a slow
+virtual machine. The status bar shows the progress, and **Cancel** stops it. The code is then not available until you start debugging again.
+
+If no code opens:
+
+- **Decompile code without symbols while debugging** may be off in **Tools > Options > Decompiler**. The status bar then says so.
+- Some libraries have no debug directory entry, and OpenDevelop cannot make symbols for them. The **Output** pad says so.
+
+I tried this on macOS and Linux, and the developers tried it on Windows, with libraries of .NET and Newtonsoft.Json.
+
 ## Change code while it runs
 
 **Debug > Start Hot Reload** starts the program with Hot Reload, if the kind of project supports it. Edit the code, then
@@ -200,14 +229,15 @@ that shows them as a tree. The ones for HTML and images were not tried.
 **Exceptions.** When an exception stops the program, a card under the line shows its type and message, instead of a prompt.
 
 **Libraries.** The debugger looks for the original symbols of a library in your symbol folders and, when you turn it on,
-on symbol servers. It shows the original source before it falls back to decompiling. Source that a PDB embeds is shown too.
-Not tried.
+on symbol servers. It shows the original source before it falls back to [decompiling](#decompiled-code). I tried this
+with Newtonsoft.Json. Source that a PDB embeds is shown too; that was not tried.
 
 **Memory dumps.** **Debug > Debug Memory Dump** opens a dump file, so that you can read its threads, stacks and variables.
 The dump must come from the same operating system and architecture as the IDE. I opened a dump that the .NET runtime wrote when a
 program crashed (`DOTNET_DbgEnableMiniDump=1`), and one that I saved at a breakpoint with **Debug > Save Dump As**.
 
-**Just My Code.** The option in **Tools > Options > Debugging** now takes effect. Before, it was ignored and always on. Not tried.
+**Just My Code.** The option in **Tools > Options > Debugging** now takes effect. Before, it was ignored and always on. With
+the option off, **Step Into** goes [into libraries](#decompiled-code).
 
 ## If a breakpoint is not hit
 

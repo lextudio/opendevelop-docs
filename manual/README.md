@@ -51,8 +51,8 @@ pages list facts to look up.
 - [Android SDK and emulators](android.md): the Android SDK Manager and the Device Manager.
 - [Android apps](android-apps.md): build an Android app and run it in the emulator, from the command line and with Debug.
 - [iOS apps](ios-apps.md): build an iOS app and run it in the Simulator, from the command line and with Debug.
-- [Browse an assembly](assemblies.md): open a .dll or .exe and read its types as C# code.
-- [Use OpenDevelop as an ILSpy replacement](ilspy.md): the same decompiler inside the IDE, with a translated interface.
+- [Read an assembly without its source](assemblies.md): open a .dll or .exe as a read-only project of C# files.
+- [Use OpenDevelop as an ILSpy replacement](ilspy.md): search, Analyze, metadata, IL, comparing and PDB files.
 
 ### Other tools
 

@@ -10,7 +10,7 @@ OpenDecompile 打开 .NET 程序集，并把它们显示为 C#。它就是 OpenD
 - 使用 ILSpy 的**文件**、**视图**和**窗口**菜单。
 - 选择界面语言。它像在 IDE 中一样跟随系统，语言也相同。
 
-步骤与[用 OpenDevelop 代替 ILSpy](../manual/ilspy.md) 相同，我在 IDE 里试过那些步骤。
+它的用法与 ILSpy 相同：程序集以树的形式列在单独的面板中。在 IDE 里，程序集则显示为项目，但功能相同，参见[用 OpenDevelop 代替 ILSpy](../manual/ilspy.md)。
 
 ## 没有的功能 {#what-it-does-not-have}
 
