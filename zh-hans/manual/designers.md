@@ -67,14 +67,14 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 - `d:ItemsSource="{d:SampleData ItemCount=5}"` 用虚构的数据填充列表，内容与项模板或各列的绑定相符。
 - `<d:Button>` 这样的元素只出现在设计图中。
 
-从工具箱面板拖入的 `ListBox`、`ListView` 或 `DataGrid` 会自动带上示例数据。如果不需要，请在**工具 > 选项 > 文本编辑器 > WPF 编辑器**中取消勾选 **Show sample data in new lists**。
+从工具箱面板拖入的 `ListBox`、`ListView` 或 `DataGrid` 会自动带上示例数据。如果不需要，请在**工具 > 选项 > 文本编辑器 > WPF 编辑器**中取消勾选**在新列表中显示示例数据**。
 
 ### 在元素旁修改常用属性 {#suggested-actions}
 
 从 6.0.0 RC10 起，在 WPF 窗口中选中一个元素后，它旁边会出现一个灯泡。单击灯泡，或按 Ctrl+.（句点键）。
 
-- **Common Properties** 选项卡列出最常修改的属性，例如 `Text`、`FontSize` 和 `Margin`。对于列表，`ShowSampleData` 用来打开或关闭示例数据。
-- **Binding** 选项卡把属性绑定到数据。选择属性，输入路径（例如 `Name`），然后选择 **Bind**。**移除** 用来取消绑定。
+- **常用属性**选项卡列出最常修改的属性，例如 `Text`、`FontSize` 和 `Margin`。对于列表，`ShowSampleData` 用来打开或关闭示例数据。
+- **绑定**选项卡把属性绑定到数据。选择属性，输入路径（例如 `Name`），然后选择**绑定**。**移除**用来取消绑定。
 
 示例值和灯泡是在 LibreWPF 窗口中试的，使用搭载 Apple 芯片的 macOS 上的开发版，通过 IDE 的自动化功能进行，没有用鼠标和键盘操作。
 

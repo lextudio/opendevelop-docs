@@ -67,14 +67,14 @@ OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都
 - `d:ItemsSource="{d:SampleData ItemCount=5}"` 會用虛構的資料填滿清單，內容符合項目範本或各欄的繫結。
 - `<d:Button>` 這樣的元素只出現在設計畫面中。
 
-從工具箱面板拖入的 `ListBox`、`ListView` 或 `DataGrid` 會自動帶上範例資料。如果不需要，請在**工具 > 選項 > 文字編輯器 > WPF 編輯器**中取消勾選 **Show sample data in new lists**。
+從工具箱面板拖入的 `ListBox`、`ListView` 或 `DataGrid` 會自動帶上範例資料。如果不需要，請在**工具 > 選項 > 文字編輯器 > WPF 編輯器**中取消勾選**在新清單中顯示範例資料**。
 
 ### 在元素旁修改常用屬性 {#suggested-actions}
 
 從 6.0.0 RC10 起，在 WPF 視窗中選取一個元素後，它旁邊會出現一個燈泡。按一下燈泡，或按 Ctrl+.（句點鍵）。
 
-- **Common Properties** 索引標籤列出最常修改的屬性，例如 `Text`、`FontSize` 和 `Margin`。對於清單，`ShowSampleData` 用來開啟或關閉範例資料。
-- **Binding** 索引標籤把屬性繫結到資料。選擇屬性，輸入路徑（例如 `Name`），然後選擇 **Bind**。**移除** 用來取消繫結。
+- **常用屬性**索引標籤列出最常修改的屬性，例如 `Text`、`FontSize` 和 `Margin`。對於清單，`ShowSampleData` 用來開啟或關閉範例資料。
+- **繫結**索引標籤把屬性繫結到資料。選擇屬性，輸入路徑（例如 `Name`），然後選擇**繫結**。**移除**用來取消繫結。
 
 範例值和燈泡是在 LibreWPF 視窗中試的，使用搭載 Apple 晶片的 macOS 上的開發版，透過 IDE 的自動化功能進行，沒有用滑鼠和鍵盤操作。
 
