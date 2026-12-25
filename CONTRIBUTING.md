@@ -43,6 +43,7 @@ Other sites, the IDE and GitHub issues link to these pages, so an address must n
 - If a page really has to move, add a redirect from the old address in `public/_redirects`.
 - `tests/urls.txt` lists every address and anchor of the site. After `npm run build`, `python3 tests/check-urls.py` fails
   if one of them is gone. When you add pages or headings on purpose, run it with `--update` and commit the new list.
+- `python3 tests/check-markup.py` fails if a built page shows Markdown marks, such as `**` around text that should be bold.
 
 ## User manual
 

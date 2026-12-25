@@ -13,10 +13,13 @@ const features = ['wpf-designer', 'windows-forms-designer', 'debugging', 'mobile
 // Pages that GitHub shows but the site does not. README.md is the entry page on GitHub; index.md is the one of the site.
 const excluded = ['README.md', 'CONTRIBUTING.md']
 
-/** Sidebar entries for the pages of a folder, in the given order. The text is the heading of the page. */
+/** A Chinese character or full-width punctuation. */
+const chinese = /[\p{Script=Han}\u3000-\u303f\uff00-\uffef]/u
+
+/** Sidebar entries for the pages of a folder, in the given order. The text is the heading of the page, without its anchor. */
 function pages(folder: string, ...names: string[]): DefaultTheme.SidebarItem[] {
   return names.map(name => ({
-    text: /^# (.+)$/m.exec(readFileSync(resolve(root, folder, `${name}.md`), 'utf8'))![1],
+    text: /^# (.+?)(?: \{#[^}]*\})?$/m.exec(readFileSync(resolve(root, folder, `${name}.md`), 'utf8'))![1],
     link: `/${folder}/${name}`
   }))
 }
@@ -319,6 +322,20 @@ export default defineConfig({
     // The same anchors as on GitHub, so that links between the pages work in both places.
     anchor: { slugify: text => text.trim().toLowerCase().replace(/[^\p{L}\p{N}\p{M}_\- ]/gu, '').replace(/ /g, '-') },
     config(md) {
+      // CommonMark takes the ** in "**標題。**文字" for text, because a letter follows the punctuation. Chinese has no space there.
+      const State = md.inline.State.prototype
+      const scanDelims = State.scanDelims
+      State.scanDelims = function (start, canSplitWord) {
+        const run = scanDelims.call(this, start, canSplitWord)
+        if (this.src[start] !== '*') return run
+        const before = this.src[start - 1] ?? ' '
+        const after = this.src[start + run.length] ?? ' '
+        if (chinese.test(before) || chinese.test(after)) {
+          run.can_open ||= /\S/.test(after)
+          run.can_close ||= /\S/.test(before)
+        }
+        return run
+      }
       md.core.ruler.push('site-links', state => {
         // VitePress also renders the title of a page, without saying which page it is.
         const file = state.env.realPath ?? state.env.path
