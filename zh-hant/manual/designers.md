@@ -78,6 +78,34 @@ OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都
 
 範例值和燈泡是在 LibreWPF 視窗中試的，使用搭載 Apple 晶片的 macOS 上的開發版，透過 IDE 的自動化功能進行，沒有用滑鼠和鍵盤操作。
 
+### 把值轉換成資源 {#convert-to-resource}
+
+從 6.0.0 RC11 起，可以把元素的一個值變成頁面的資源，然後也用在其他元素上。
+
+1. 選取元素，例如一個 `Background` 為紅色的按鈕。
+2. 在屬性面板中，對屬性的名稱按右鍵，選擇 **Convert to New Resource...**。
+3. 輸入名稱，例如 `Accent`。
+
+設計工具會把這個值移到視窗的資源中，並參考它：
+
+```xml
+<Window.Resources>
+  <SolidColorBrush x:Key="Accent" Color="Red" />
+</Window.Resources>
+...
+<Button Background="{StaticResource Accent}" />
+```
+
+只有元素自己設定了這個屬性時，才有這個命令；對於繫結或已經是資源的值則沒有。名稱不能與既有的重複。資源寫在你正在編輯的檔案中，不會寫進 `App.xaml`。
+
+### 修改控制項的範本 {#copy-template}
+
+範本決定控制項的外觀。從 6.0.0 RC11 起，可以從控制項現在的範本開始修改：在設計檢視中對控制項按右鍵，選擇 **Edit Template > Edit a Copy**。設計工具會把範本以及它使用的筆刷和樣式寫入視窗的資源，並設定控制項的 `Template`。之後在 XAML 中修改它。
+
+這會增加很多行：一個按鈕會得到九個筆刷和一個範本。名稱帶有數字，例如 `ButtonTemplate1`。來自 `App.xaml`、其他資源檔或控制項程式庫的範本，設計工具會拒絕複製。
+
+這兩個命令都可以用一次**復原**取消。我在搭載 Apple 晶片的 macOS 上，用 RC11 的開發版在 LibreWPF 視窗中透過 IDE 的自動化功能試過這兩個命令。試過的範本來自按鈕、核取方塊、可編輯的下拉式方塊和滑桿，之後程式仍能建置。沒有試過 Microsoft WPF，也沒有試過設計工具拒絕複製範本的情況。
+
 ### Windows Forms {#windows-forms}
 
 表單的步驟相同。工具箱面板會為表單顯示 **Windows Forms** 群組。拖放的按鈕會變成欄位 `button1` 和建立它的程式碼。修改 `Text` 會變成一行 `button1.Text = "Clear";`，事件則變成類似 `button1.Click += ClearClicked;` 的一行。這些行位於表單的 `.Designer.cs` 檔案中。設計工具把它們加在 `InitializeComponent` 末尾、`PerformLayout()` 之後。Visual Studio 的程式碼順序不同。從原始碼來看，表單應該能以同樣方式建置和執行，但這裡沒有試過。
@@ -85,6 +113,8 @@ OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都
 從 RC8 起，屬性面板中的 `Font` 可以展開，顯示已安裝字型的清單、大小、樣式和範例文字。`Margin` 和 `Padding` 可以展開為每一邊一個數字方塊。你仍然可以直接輸入這些值。我用同樣的方式試過。如果表單使用的字型沒有安裝在你的電腦上，設計工具現在會保留它的名稱。以前，勾選**粗體**之類的修改會把另一種字型的名稱寫進表單。這一點我沒有試過。
 
 從 6.0.0 RC10 起，可以編輯 `ToolTip` 或 `ErrorProvider` 為其他控制項提供的屬性。選取一個控制項後，屬性面板會顯示這些屬性，並帶上元件的名稱，例如 **ToolTip on toolTip1**。清空文字即可移除工具提示。我在搭載 Apple 晶片的 macOS 上，用開發版透過 IDE 的自動化功能，對 C# 專案中的一個按鈕試過。OpenDevelop 的開發者說，這在 Visual Basic 專案中同樣可用。
+
+**專案中的圖片和文字。** 從 6.0.0 RC11 起，如果表單使用專案資源或設定中的圖片、文字或設定值，例如 `Properties.Resources.logo`，設計工具會顯示它們，不需要先建置專案。要選擇圖片，請選取 `PictureBox` 之類的控制項，然後在屬性面板中按一下 `Image` 旁邊的 **...**。功能表會列出專案資源中的圖片。**From file...** 把另一張圖片放進表單的資源，**(none)** 移除圖片。如果專案中沒有圖片，這個按鈕會直接開啟檔案對話方塊。我在 macOS 上用 RC11 的開發版，透過 IDE 的自動化功能，在 C# 專案中試過一張圖片和一段文字。沒有試過設定值、**From file...** 和 Visual Basic。
 
 ![選取了新按鈕的表單及其屬性](images/designer-properties.png)
 

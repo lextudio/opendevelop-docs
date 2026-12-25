@@ -130,6 +130,7 @@ From 6.0.0 RC10, you can debug a library without its source code. OpenDevelop de
 
 1. Pause the program, for example at a breakpoint.
 2. The **Callstack** window leaves out the frames of libraries. Right-click in it and choose **Show External Code**.
+   From 6.0.0 RC11, the decompiled frame in which the program stopped is always in the list.
 3. Double-click a frame of the library. The decompiled file opens at the statement that runs.
 4. Set breakpoints in that file, look at the local variables, or step.
 

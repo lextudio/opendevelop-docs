@@ -103,6 +103,40 @@ From 6.0.0 RC10, a selected element in a WPF window has a light bulb beside it. 
 I tried the sample values and the light bulb in a LibreWPF window, in a development build on macOS with Apple silicon, through the IDE's automation,
 not with the mouse or the keyboard.
 
+### Move a value to a resource {#convert-to-resource}
+
+From 6.0.0 RC11, you can turn a value of an element into a resource of the page, and then use it for other elements too.
+
+1. Select the element, for example a button with a red `Background`.
+2. In the Properties pad, right-click the name of the property and choose **Convert to New Resource...**.
+3. Type a name, such as `Accent`.
+
+The designer moves the value to the resources of the window and refers to it:
+
+```xml
+<Window.Resources>
+  <SolidColorBrush x:Key="Accent" Color="Red" />
+</Window.Resources>
+...
+<Button Background="{StaticResource Accent}" />
+```
+
+The command is there only when the element itself sets the property, and not for a binding or a value that is already a resource. The name must
+be new. The resource goes into the file that you edit, not into `App.xaml`.
+
+### Change the template of a control {#copy-template}
+
+A template says how a control is drawn. From 6.0.0 RC11, you can start from the one that the control has now: right-click the control in the
+design and choose **Edit Template > Edit a Copy**. The designer writes the template to the resources of the window, with the brushes and styles
+that it uses, and sets the `Template` of the control. Then change it in the XAML.
+
+This adds many lines: a button gets nine brushes and one template. The names have a number, such as `ButtonTemplate1`. The designer refuses
+templates that come from `App.xaml`, from another resource file or from a control library.
+
+One **Undo** takes back either command. I tried both in a LibreWPF window, with a development build of RC11 on macOS with Apple silicon, through the
+IDE's automation. The templates were those of a button, a check box, an editable combo box and a slider, and the program still built. I did not
+try Microsoft WPF, and not the cases that the designer refuses for a template.
+
 ### Windows Forms
 
 The steps are the same with a form. The Tools pad shows the **Windows Forms** group for a form. A dropped button becomes a
@@ -119,6 +153,13 @@ From 6.0.0 RC10, you can edit the properties that a `ToolTip` or an `ErrorProvid
 pad shows them with the name of the component, for example **ToolTip on toolTip1**. An empty text removes the tooltip. I tried it for a button in a C#
 project, in a development build on macOS with Apple silicon, through the IDE's automation. The OpenDevelop developers say that it also works in Visual
 Basic projects.
+
+**Images and texts of the project.** From 6.0.0 RC11, the designer shows an image, a text or a setting that the form takes from the resources or the
+settings of the project, such as `Properties.Resources.logo`. You need not build the project first. To choose an image, select a control such as a
+`PictureBox` and click **...** beside `Image` in the Properties pad. The menu lists the images of the project's resources. **From file...** puts
+another image into the resources of the form, and **(none)** removes the image. If the project has no images, the button opens the file dialog
+at once. I tried an image and a text in a C# project, in a development build of RC11 on macOS, through the IDE's automation. I did not
+try settings, **From file...** or Visual Basic.
 
 ![A form with a new button selected and its properties](images/designer-properties.png)
 

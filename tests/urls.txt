@@ -647,6 +647,8 @@
 /manual/debugging#step-into-a-package
 /manual/debugging#stop-at-a-line
 /manual/designers
+/manual/designers#convert-to-resource
+/manual/designers#copy-template
 /manual/designers#design-data
 /manual/designers#edit-a-window-or-a-form
 /manual/designers#if-the-design-view-is-empty
@@ -1257,6 +1259,8 @@
 /zh-hans/manual/debugging#stop-at-a-line
 /zh-hans/manual/debugging#调试
 /zh-hans/manual/designers
+/zh-hans/manual/designers#convert-to-resource
+/zh-hans/manual/designers#copy-template
 /zh-hans/manual/designers#design-data
 /zh-hans/manual/designers#edit-a-window-or-a-form
 /zh-hans/manual/designers#if-the-design-view-is-empty
@@ -1872,6 +1876,8 @@
 /zh-hant/manual/debugging#stop-at-a-line
 /zh-hant/manual/debugging#偵錯
 /zh-hant/manual/designers
+/zh-hant/manual/designers#convert-to-resource
+/zh-hant/manual/designers#copy-template
 /zh-hant/manual/designers#design-data
 /zh-hant/manual/designers#edit-a-window-or-a-form
 /zh-hant/manual/designers#if-the-design-view-is-empty

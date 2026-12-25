@@ -78,6 +78,34 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 
 示例值和灯泡是在 LibreWPF 窗口中试的，使用搭载 Apple 芯片的 macOS 上的开发版，通过 IDE 的自动化功能进行，没有用鼠标和键盘操作。
 
+### 把值转换为资源 {#convert-to-resource}
+
+从 6.0.0 RC11 起，可以把元素的一个值变成页面的资源，然后也用在其他元素上。
+
+1. 选中元素，例如一个 `Background` 为红色的按钮。
+2. 在属性面板中，右键单击属性的名称，选择 **Convert to New Resource...**。
+3. 输入名称，例如 `Accent`。
+
+设计器会把这个值移到窗口的资源中，并引用它：
+
+```xml
+<Window.Resources>
+  <SolidColorBrush x:Key="Accent" Color="Red" />
+</Window.Resources>
+...
+<Button Background="{StaticResource Accent}" />
+```
+
+只有元素自己设置了这个属性时，才有这个命令；对于绑定或已经是资源的值则没有。名称不能与已有的重复。资源写在你正在编辑的文件中，不会写进 `App.xaml`。
+
+### 修改控件的模板 {#copy-template}
+
+模板决定控件的外观。从 6.0.0 RC11 起，可以从控件现在的模板开始修改：在设计视图中右键单击控件，选择 **Edit Template > Edit a Copy**。设计器会把模板以及它使用的画刷和样式写入窗口的资源，并设置控件的 `Template`。之后在 XAML 中修改它。
+
+这会增加很多行：一个按钮会得到九个画刷和一个模板。名称带有数字，例如 `ButtonTemplate1`。来自 `App.xaml`、其他资源文件或控件库的模板，设计器会拒绝复制。
+
+这两个命令都可以用一次**撤消**取消。我在搭载 Apple 芯片的 macOS 上，用 RC11 的开发版在 LibreWPF 窗口中通过 IDE 的自动化功能试过这两个命令。试过的模板来自按钮、复选框、可编辑的组合框和滑块，之后程序仍能生成。没有试过 Microsoft WPF，也没有试过设计器拒绝复制模板的情况。
+
 ### Windows 窗体 {#windows-forms}
 
 窗体的步骤相同。对于窗体，工具箱面板显示 **Windows Forms** 组。拖放的按钮会变成字段 `button1` 和创建它的代码。修改 `Text` 会变成一行 `button1.Text = "Clear";`，事件则变成 `button1.Click += ClearClicked;` 这样的一行。这些行在窗体的 `.Designer.cs` 文件中。设计器把它们加在 `InitializeComponent` 末尾、`PerformLayout()` 之后。Visual Studio 的代码顺序与此不同。从源代码看，窗体应该能同样地生成和运行，但这里没有试过。
@@ -85,6 +113,8 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 从 RC8 起，属性面板中的 `Font` 可以展开，显示已安装字体的列表、字号、样式和示例文字。`Margin` 和 `Padding` 可以展开为每条边一个数字框。你仍然可以直接输入这些值。我用同样的方式试过。如果窗体使用的字体没有安装在你的计算机上，设计器现在会保留它的名称。以前，勾选**粗体**之类的修改会把另一种字体的名称写进窗体。这一点我没有试过。
 
 从 6.0.0 RC10 起，可以编辑 `ToolTip` 或 `ErrorProvider` 为其他控件提供的属性。选中一个控件后，属性面板会显示这些属性，并带上组件的名称，例如 **ToolTip on toolTip1**。清空文本即可移除工具提示。我在搭载 Apple 芯片的 macOS 上，用开发版通过 IDE 的自动化功能，对 C# 项目中的一个按钮试过。OpenDevelop 的开发者说，这在 Visual Basic 项目中同样可用。
+
+**项目中的图片和文本。** 从 6.0.0 RC11 起，如果窗体使用项目资源或设置中的图片、文本或设置值，例如 `Properties.Resources.logo`，设计器会显示它们，不需要先生成项目。要选择图片，请选中 `PictureBox` 之类的控件，然后在属性面板中单击 `Image` 旁边的 **...**。菜单会列出项目资源中的图片。**From file...** 把另一张图片放进窗体的资源，**(none)** 移除图片。如果项目中没有图片，这个按钮会直接打开文件对话框。我在 macOS 上用 RC11 的开发版，通过 IDE 的自动化功能，在 C# 项目中试过一张图片和一段文本。没有试过设置值、**From file...** 和 Visual Basic。
 
 ![选中了新按钮及其属性的窗体](images/designer-properties.png)
 
