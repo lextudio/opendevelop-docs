@@ -26,7 +26,7 @@ WPF 和 Windows 窗体程序也可以用 Visual Basic 或 F# 编写。使用 [Op
 | | WPF | Windows 窗体 |
 |---|---|---|
 | Visual Basic | 可用，包括事件 | 可用，包括事件 |
-| F# | 可用，但事件方法要自己写 | 不可用，请用代码编写窗体 |
+| F# | 可用，从 RC11 起包括事件 | 不可用，请用代码编写窗体 |
 
 在 Visual Basic 窗口中，新按钮被写入 XAML；事件步骤在那里写入 `Click="okButton_Click"`，并在 `MainWindow.xaml.vb` 中写入这个方法：
 
@@ -54,7 +54,15 @@ let main _ =
 
 启动程序时要用这个类，而不是 `MainWindow`。每个带 `x:Name` 的元素都是窗口的字段，所以也可以在代码中附加事件：`window.okButton.Click.Add(fun _ -> ...)`。
 
-对 F# 窗口，设计器的事件步骤会在 XAML 中写入 `Click="okButton_Click"`，但不会创建方法，请自己添加。没有这个方法时，程序仍能生成，但启动时会停止，并提示 “Method 'MainWindow.okButton_Click' not found”。
+从 6.0.0 RC11 起，设计器的事件步骤会在继承窗口的类中添加方法，并在 XAML 中写入 `Click="okButton_Click"`。一次**撤消**会同时取消这两处修改。新方法暂时什么都不做：
+
+```fsharp
+    member this.okButton_Click(sender: obj, e: System.Windows.RoutedEventArgs) = ()
+```
+
+项目模板中没有这样的类。这时设计器不会改动 XAML，并会提示要添加哪一行。写好这个类，改用它启动程序，然后重新选择事件。
+
+如果你自己在事件列表中输入方法的名称，则只有 XAML 会改变。RC10 及更早版本的事件步骤也是这样。这时请自己添加方法。没有这个方法时，程序仍能生成，但启动时会停止，并提示 “Method 'MainWindow.okButton_Click' not found”。
 
 ## 用 OpenAvalon 生成 {#building-with-librewpf-and-librewinforms}
 
@@ -67,4 +75,4 @@ let main _ =
 | 改过第一行的 `wpf` | Visual Basic |
 | 改过第一行的 `winforms` | Visual Basic |
 
-设计器是在 OpenDevelop 6.0.0 RC10 中通过 IDE 的自动化功能试的。没有试过 Windows 和 Linux，也没有试过只能在 Windows 上运行的微软 WPF 或微软 Windows 窗体项目。
+设计器是在 OpenDevelop 6.0.0 RC10 中通过 IDE 的自动化功能试的，F# 窗口的事件用的是 RC11 的开发版。没有试过 Windows 和 Linux，也没有试过只能在 Windows 上运行的微软 WPF 或微软 Windows 窗体项目。

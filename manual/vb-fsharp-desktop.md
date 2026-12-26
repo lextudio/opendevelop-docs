@@ -27,7 +27,7 @@ A Visual Basic project from a template of the .NET SDK needs one change, the fir
 | | WPF | Windows Forms |
 |---|---|---|
 | Visual Basic | Works, events included | Works, events included |
-| F# | Works, but write the event methods yourself | Not available. Write the form in code |
+| F# | Works, events included from RC11 | Not available. Write the form in code |
 
 In a Visual Basic window, a new button was added to the XAML, and the event step wrote `Click="okButton_Click"` there and this method in `MainWindow.xaml.vb`:
 
@@ -57,8 +57,18 @@ let main _ =
 Start the program with this class, not with `MainWindow`. Each element with an `x:Name` is a field of the window, so you can also attach an event
 in code: `window.okButton.Click.Add(fun _ -> ...)`.
 
-The event step of the designer writes `Click="okButton_Click"` to the XAML of an F# window, but no method. Add the method yourself. Without it the program still builds, but it
-stops at start with "Method 'MainWindow.okButton_Click' not found".
+From 6.0.0 RC11, the event step of the designer adds the method to the class that inherits from the window, and writes `Click="okButton_Click"` to the XAML. One
+**Undo** takes back both. The new method does nothing yet:
+
+```fsharp
+    member this.okButton_Click(sender: obj, e: System.Windows.RoutedEventArgs) = ()
+```
+
+The project template has no such class. The designer then leaves the XAML as it is, and a message shows the line to add. Write the class, start the program with it, and choose the
+event again.
+
+If you type the name of a method into the list of events yourself, only the XAML changes. This is also what the event step does up to RC10. Add the method then. Without it the
+program still builds, but it stops at start with "Method 'MainWindow.okButton_Click' not found".
 
 ## Building with OpenAvalon {#building-with-librewpf-and-librewinforms}
 
@@ -71,5 +81,5 @@ These projects built, started and kept running for twelve seconds on macOS with 
 | `wpf` with the changed first line | Visual Basic |
 | `winforms` with the changed first line | Visual Basic |
 
-I tried the designer in OpenDevelop 6.0.0 RC10 through the IDE's automation. I did not try Windows, Linux, or projects that use Microsoft WPF or Microsoft Windows
+I tried the designer in OpenDevelop 6.0.0 RC10 through the IDE's automation, and the events of an F# window in a development build of RC11. I did not try Windows, Linux, or projects that use Microsoft WPF or Microsoft Windows
 Forms, which run only on Windows.
