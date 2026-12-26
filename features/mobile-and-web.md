@@ -23,7 +23,7 @@ release.
 | Edit C# with completion and error marks | Yes, Visual Basic too | Yes | Yes |
 | Build and restore NuGet packages | Yes | Yes | Yes |
 | WPF designer | Yes | Yes | No |
-| Run and debug the program you built | Console programs; WPF programs run, but without the debugger | No | Console programs and ASP.NET Core |
+| Run and debug the program you built | Console programs, and WPF programs in C# and Visual Basic | No | Console programs and ASP.NET Core |
 | Terminal | Yes, with a small set of commands | Yes, with the shell of Android | Yes, with a small set of commands |
 
 ## In the browser
@@ -36,9 +36,9 @@ Open [ide.opendevelop.net](https://ide.opendevelop.net/), and the IDE is there. 
   exceptions work.
 - **Open a folder of your computer.** Changes go both ways. Files that you do not keep in such a folder stay in the browser, also after you
   close the page.
-- **Design WPF windows** of projects that use [OpenAvalon](/openavalon/), and run the program in a tab of its own.
+- **Design WPF windows** of projects that use [OpenAvalon](/openavalon/), and run and debug the program in a tab or window of its own.
 
-What it leaves out: the Windows Forms designer, Git, Chat, Hot Reload, debugging WPF programs, and running Windows Forms or ASP.NET Core programs. F# files have colors but no
+What it leaves out: the Windows Forms designer, Git, Chat, Hot Reload, and running Windows Forms or ASP.NET Core programs. F# files have colors but no
 completion. Firefox and Safari are not supported. The first visit is a large download, and the SDK follows when you open a project; the
 browser keeps both for the next visit.
 
@@ -70,4 +70,4 @@ On an iPad, everything has to run in one app. So there are no designers, no Git 
 The development builds for Android ran on an emulator, not yet on a real tablet, and those for the iPad on one iPad with iPadOS 17. These are the results of the developers; I have not
 used the two versions for this page. I tried a development build of the web version in Chrome
 on a Mac with Apple silicon, but not the public site yet. Its developers
-created, built and ran a C# WPF program on the public site, in another browser based on Chromium.
+created, built, ran and debugged a C# WPF program on the public site, in another browser based on Chromium.

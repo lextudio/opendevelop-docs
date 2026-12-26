@@ -34,7 +34,7 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 |---|---|---|---|---|---|
 | **Console App**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 可以，在**終端機**面板中 | 可以 |
 | **Class Library**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 由使用它的程式執行 | 透過使用它的主控台程式偵錯 |
-| **OpenAvalon WPF Application**（C# 或 Visual Basic） | 可以 | 可以 | 可以 | 可以，在[單獨的分頁](#run-a-wpf-program)中 | 不可以 |
+| **OpenAvalon WPF Application**（C# 或 Visual Basic） | 可以 | 可以 | 可以 | 可以，在[單獨的分頁](#run-a-wpf-program)中 | [可以](#debug-a-wpf-program) |
 | F# 的 OpenAvalon WPF 專案 | 可以 | 不可以 | | 不可以 | 不可以 |
 | OpenAvalon Windows Forms 專案 | 可以，以文字形式 | 可以 | 不可以 | 不可以 | 不可以 |
 | 測試專案（xUnit、NUnit、MSTest） | 可以 | 可以 | | 不可以 | 不可以 |
@@ -51,7 +51,7 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 3. 保持**建立方案的目錄**為選取狀態，然後選擇**建立**。直接放在 `/home` 或 `/folders` 中的專案不能建置。
 4. 第一次建立專案時，網頁會下載 .NET SDK，並顯示 **Loading the .NET SDK…**。請等到專案出現在**專案**面板中。
 5. 按 Ctrl+F5。程式建置後會在**終端機**面板中執行，因為這裡沒有主控台視窗。
-6. 先按一下編輯器，再按 F5 偵錯。焦點在終端機中時，F5 和 Ctrl+F5 只會傳給終端機。這個偵錯工具是專為瀏覽器製作的，功能[比桌面版少](#what-does-not-work)。
+6. 按 F5 偵錯。這個偵錯工具是專為瀏覽器製作的，功能[比桌面版少](#what-does-not-work)。
 
 Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。這些命令請用功能表執行。
 
@@ -62,10 +62,14 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 - 如果沒有開啟分頁，表示瀏覽器封鎖了它。這時 IDE 的網頁中會出現一個 **Show** 加程式名稱的連結，按一下即可。
 - 程式的所有視窗都在這一個分頁中。關閉最後一個視窗或關閉分頁，程式就會結束。
 - 程式這樣結束時，它修改過的檔案會回到 IDE。如果從 IDE 中停止程式，這些修改會遺失。
-- 背景的分頁會暫停，所以查看 IDE 時，程式會停在原處。
+- 背景的分頁會暫停，所以查看 IDE 時，沒有在偵錯的程式會停在原處。
 - 視窗由網頁自帶的 OpenAvalon 繪製，而不是專案中指定的版本。
 
-在這裡按 F5 不能偵錯 WPF 程式，它會顯示提示，然後結束。
+### 偵錯 WPF 程式 {#debug-a-wpf-program}
+
+按 F5。程式會在單獨的瀏覽器視窗中開啟，方便你把它放在 IDE 旁邊。中斷點、區域變數和逐步執行的用法與主控台程式相同。程式停下時，它的視窗不接受輸入。按 Shift+F5 會結束程式並關閉它的視窗。
+
+**偵錯 > 中斷**只有在程式的視窗中發生了什麼時才會讓 WPF 程式停下，例如你按了一個按鈕。
 
 ## 開啟電腦上的資料夾 {#open-a-folder-of-your-computer}
 
@@ -94,14 +98,14 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 - 編輯 C# 和 Visual Basic，有自動完成和錯誤提示。F# 只有語法上色。
 - 建置、執行和偵錯 C#、Visual Basic 和 F# 主控台程式，可以使用條件中斷點、逐步執行、呼叫堆疊、變數和例外狀況。
-- 設計 WPF 視窗，適用於使用 [OpenAvalon](../ui-framework/use-openavalon.md) 的專案；用 C# 和 Visual Basic 撰寫的還可以[執行](#run-a-wpf-program)。
+- 設計 WPF 視窗，適用於使用 [OpenAvalon](../ui-framework/use-openavalon.md) 的專案；用 C# 和 Visual Basic 撰寫的還可以[執行和偵錯](#run-a-wpf-program)。
 - 從 nuget.org 還原 NuGet 套件。其他套件來源只有允許網頁讀取（CORS）時才能使用。
 - 用[反編譯器](assemblies.md)查看組件。
 - 使用**終端機**面板中的一小組指令，包括 `dotnet build` 和 `dotnet run`。輸入 `help` 可以查看其他指令。
 
 ## 與桌面版相比缺少什麼 {#what-does-not-work}
 
-- **你的程式：** 不能執行 Windows Forms 和 ASP.NET Core 程式，WPF 程式只能不帶偵錯工具執行；程式不能啟動其他程式，也不能開啟網路通訊端。不能執行沒有專案的 C# 檔案。
+- **你的程式：** 不能執行 Windows Forms 和 ASP.NET Core 程式，也不能執行 F# 的 WPF 程式；程式不能啟動其他程式，也不能開啟網路通訊端。不能執行沒有專案的 C# 檔案。
 - **設計工具：** 沒有 Windows Forms 設計工具，表單會以文字形式開啟。
 - **偵錯工具：** 沒有熱重新載入，不能附加至程式，沒有記憶體傾印，不能設定下一個陳述式，監看運算式中不能使用 lambda，也不能進入沒有符號的程式碼，例如 .NET 本身。
 - **測試：** 「單元測試」面板不能執行測試。
@@ -128,4 +132,4 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 ## 試過什麼 {#what-was-tried}
 
-2026 年 12 月 23 日，我在 macOS 上用 Chrome 試過一個開發版：範例，三種語言的建置、執行和中斷點，電腦上的資料夾，反編譯器，更新套件，重新載入後已儲存的檔案，以及第二個分頁。公開的網站和執行 WPF 程式我還沒有試過。開發者於 2026 年 12 月 26 日在 macOS 上用 Ardia（以 Chromium 為基礎的瀏覽器）在公開的網站上試過：新增 C# 的 WPF 專案，建置，並在單獨的分頁中執行。本頁的其他內容來自網頁版的原始碼及其開發者，他們的自動測試也包括 WPF 設計工具和執行 WPF 程式。沒有試過 Edge、Windows 和 Linux。
+2026 年 12 月 23 日，我在 macOS 上用 Chrome 試過一個開發版：範例，三種語言的建置、執行和中斷點，電腦上的資料夾，反編譯器，更新套件，重新載入後已儲存的檔案，以及第二個分頁。公開的網站和執行 WPF 程式我還沒有試過。開發者於 2026 年 12 月 26 日在 macOS 上用 Ardia（以 Chromium 為基礎的瀏覽器）在公開的網站上試過：新增 C# 的 WPF 專案，建置，在單獨的分頁中執行，並在按鈕的 Click 事件處理常式中設定中斷點偵錯。他們沒有偵錯過 Visual Basic 的 WPF 程式。本頁的其他內容來自網頁版的原始碼及其開發者，他們的自動測試也包括 WPF 設計工具和執行 WPF 程式。沒有試過 Edge、Windows 和 Linux。

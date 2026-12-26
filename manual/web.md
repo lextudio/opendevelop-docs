@@ -37,7 +37,7 @@ The other samples are `FSharp`, `VisualBasic` and `Mouse`.
 |---|---|---|---|---|---|
 | **Console App** in C#, Visual Basic or F# | Yes | Yes | | Yes, in the **Terminal** pad | Yes |
 | **Class Library** in C#, Visual Basic or F# | Yes | Yes | | From a program that uses it | From a console program that uses it |
-| **OpenAvalon WPF Application** in C# or Visual Basic | Yes | Yes | Yes | Yes, in [a tab of its own](#run-a-wpf-program) | No |
+| **OpenAvalon WPF Application** in C# or Visual Basic | Yes | Yes | Yes | Yes, in [a tab of its own](#run-a-wpf-program) | [Yes](#debug-a-wpf-program) |
 | OpenAvalon WPF in F# | Yes | No | | No | No |
 | OpenAvalon Windows Forms | Yes, as text | Yes | No | No | No |
 | Test projects (xUnit, NUnit, MSTest) | Yes | Yes | | No | No |
@@ -55,7 +55,7 @@ These steps differ from [those of the desktop version](first-project.md).
 3. Leave **Create directory for solution** selected, and choose **Create**. A project that lies directly in `/home` or `/folders` does not build.
 4. With the first project, the page downloads the .NET SDK and says **Loading the .NET SDK…**. Wait until the project is in the **Projects** pad.
 5. Press Ctrl+F5. The program is built and runs in the **Terminal** pad, as there is no console window.
-6. Click in the editor, then press F5 to debug the program. The Terminal keeps F5 and Ctrl+F5 for itself while it has the focus. The debugger is one made for the browser, and it [can do less](#what-does-not-work) than the one of the desktop version.
+6. Press F5 to debug it. The debugger is one made for the browser, and it [can do less](#what-does-not-work) than the one of the desktop version.
 
 Chrome and Edge keep some shortcuts for themselves, such as Ctrl+N, Ctrl+T and Ctrl+W. Use the menus for those commands.
 
@@ -66,10 +66,15 @@ Press Ctrl+F5, or choose **Debug > Run without debugger**. The program opens in 
 - If no tab opens, the browser has blocked it. Click the link **Show** with the name of the program, which then appears in the page of the IDE.
 - All windows of the program are in that one tab. The program ends when you close its last window or the tab.
 - Files that the program changed come back to the IDE when it ends that way. If you stop it from the IDE, those changes are lost.
-- A tab in the background stands still, so the program waits while you look at the IDE.
+- A tab in the background stands still, so a program that you do not debug waits while you look at the IDE.
 - The page's own version of OpenAvalon draws the windows, not the version that your project names.
 
-F5 does not debug a WPF program here. It says so and ends.
+### Debug a WPF program {#debug-a-wpf-program}
+
+Press F5. The program opens in a browser window of its own, so that you can place it beside the IDE. Breakpoints, local variables and steps work as in a console
+program, and the program's window takes no input while the program is stopped. Shift+F5 ends the program and closes its window.
+
+**Debug > Break** stops a WPF program only when something happens in its window, for example when you click a button.
 
 ## Open a folder of your computer
 
@@ -100,14 +105,14 @@ Use one tab. A second one says that OpenDevelop is open in another tab, and does
 
 - Edit C# and Visual Basic with completion and error marks. F# has colors only.
 - Build, run and debug console programs in C#, Visual Basic and F#, with conditional breakpoints, steps, the call stack, variables and exceptions.
-- Design WPF windows of projects that use [OpenAvalon](../ui-framework/use-openavalon.md), and [run these programs](#run-a-wpf-program) in C# and Visual Basic.
+- Design WPF windows of projects that use [OpenAvalon](../ui-framework/use-openavalon.md), and [run and debug these programs](#run-a-wpf-program) in C# and Visual Basic.
 - Restore NuGet packages from nuget.org. Another package source works only if it lets web pages read it (CORS).
 - Look into assemblies with the [decompiler](assemblies.md).
 - Use the **Terminal** pad with a small set of commands, `dotnet build` and `dotnet run` among them. Type `help` to see the others.
 
 ## What the desktop version has and this one lacks {#what-does-not-work}
 
-- **Your program:** Windows Forms and ASP.NET Core programs do not run, and WPF programs run without the debugger only. A program cannot start others or open network sockets. C# files without a project do not run.
+- **Your program:** Windows Forms and ASP.NET Core programs do not run, nor WPF programs in F#. A program cannot start others or open network sockets. C# files without a project do not run.
 - **Designers:** no Windows Forms designer. Forms open as text.
 - **Debugger:** no Hot Reload, no attaching, no memory dumps, no **Set Next Statement**, no lambdas in watches, and no stepping into code without symbols, such as .NET itself.
 - **Tests:** the **Unit Tests** pad does not run them.
@@ -138,5 +143,5 @@ See the [licenses](https://ide.opendevelop.net/licenses/) of everything that the
 ## What was tried
 
 On 23 December 2026, I tried a development build in Chrome on macOS: the sample, building, running and breakpoints in the three languages, a folder of the computer, the decompiler,
-a package update, saved files after a reload, and the second tab. I have not tried the public site yet, nor running a WPF program. The developers did both on 26 December 2026, on the public site in Ardia, a browser based on Chromium, on macOS: they created a WPF project in C#, built it and ran it in its own tab. The rest of this page comes from the source of the web version and from its developers, whose automatic
+a package update, saved files after a reload, and the second tab. I have not tried the public site yet, nor running a WPF program. The developers did both on 26 December 2026, on the public site in Ardia, a browser based on Chromium, on macOS: they created a WPF project in C#, built it, ran it in its own tab, and debugged it with a breakpoint in the click handler of a button. They did not debug a WPF program in Visual Basic. The rest of this page comes from the source of the web version and from its developers, whose automatic
 tests also cover the WPF designer and running a WPF program. Edge, Windows and Linux were not tried.

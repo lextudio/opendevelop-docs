@@ -20,7 +20,7 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 | 編輯 C#，附自動完成和錯誤提示 | 可以，也支援 Visual Basic | 可以 | 可以 |
 | 建置專案，還原 NuGet 套件 | 可以 | 可以 | 可以 |
 | WPF 設計工具 | 有 | 有 | 沒有 |
-| 執行和偵錯建置出來的程式 | 主控台程式可以；WPF 程式可以執行，不能偵錯 | 不可以 | 主控台程式和 ASP.NET Core 可以 |
+| 執行和偵錯建置出來的程式 | 主控台程式，以及 C# 和 Visual Basic 的 WPF 程式可以 | 不可以 | 主控台程式和 ASP.NET Core 可以 |
 | 終端機 | 有，提供一小組指令 | 有，使用 Android 內建的 shell | 有，提供一小組指令 |
 
 ## 網頁版 {#in-the-browser}
@@ -30,9 +30,9 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 - **一切都在網頁中完成，不經過伺服器。**編譯器、建置過程和你的程式都在你電腦上的瀏覽器中執行。NuGet 套件直接從 nuget.org 下載。
 - **建置、執行和偵錯主控台程式，**支援 C#、Visual Basic 和 F#。條件中斷點、逐步執行、呼叫堆疊、變數和例外狀況都可以使用。
 - **開啟電腦上的資料夾。**兩邊的修改會互相同步。沒有放在這類資料夾裡的檔案會存放在瀏覽器中，關閉網頁後也還在。
-- **設計 WPF 視窗**，適用於使用 [OpenAvalon](/zh-hant/openavalon/) 的專案，並在單獨的分頁中執行程式。
+- **設計 WPF 視窗**，適用於使用 [OpenAvalon](/zh-hant/openavalon/) 的專案，並在單獨的分頁或視窗中執行和偵錯程式。
 
-暫不提供的功能：Windows Forms 設計工具、Git、Chat、熱重新載入、偵錯 WPF 程式，以及執行 Windows Forms 或 ASP.NET Core 程式。F# 檔案有語法上色，但沒有自動完成。不支援 Firefox 和 Safari。第一次造訪的下載量很大，開啟專案時還會再下載 SDK；瀏覽器會把它們保留下來，供下次使用。
+暫不提供的功能：Windows Forms 設計工具、Git、Chat、熱重新載入，以及執行 Windows Forms 或 ASP.NET Core 程式。F# 檔案有語法上色，但沒有自動完成。不支援 Firefox 和 Safari。第一次造訪的下載量很大，開啟專案時還會再下載 SDK；瀏覽器會把它們保留下來，供下次使用。
 
 如何開始、能執行哪些專案、檔案存放在哪裡，請見手冊中的[網頁版 OpenDevelop](../manual/web.md)。想自行決定何時更換版本，可以[把網頁版放到自己的伺服器上](../manual/web-server.md)。
 
@@ -57,4 +57,4 @@ Android 不允許應用程式啟動其他程式。因此，在平板上不能執
 
 ## 試過的內容 {#what-was-tried}
 
-Android 開發版在模擬器上執行過，還沒有在真正的平板上試過；iPad 開發版在一台 iPadOS 17 的 iPad 上執行過。這些是開發者的測試結果，我沒有為本頁親自使用這兩個版本。網頁版的一個開發版，我在 Apple 晶片的 Mac 上用 Chrome 試過，但還沒有試過公開的網站。開發者用另一個以 Chromium 為基礎的瀏覽器，在公開的網站上新增、建置並執行過一個 C# 的 WPF 程式。
+Android 開發版在模擬器上執行過，還沒有在真正的平板上試過；iPad 開發版在一台 iPadOS 17 的 iPad 上執行過。這些是開發者的測試結果，我沒有為本頁親自使用這兩個版本。網頁版的一個開發版，我在 Apple 晶片的 Mac 上用 Chrome 試過，但還沒有試過公開的網站。開發者用另一個以 Chromium 為基礎的瀏覽器，在公開的網站上新增、建置、執行並偵錯過一個 C# 的 WPF 程式。
