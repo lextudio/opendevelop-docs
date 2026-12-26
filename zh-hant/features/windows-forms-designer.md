@@ -22,7 +22,7 @@ OpenDevelop 內建 Windows Forms 視覺化設計工具。它直接讀寫表單�
 
 ## 在 macOS 和 Linux 上使用
 
-微軟的 Windows Forms 只能在 Windows 上執行。在 macOS 和 Linux 上，專案必須使用開源移植版 LibreWinForms。許多程式只需要修改專案檔中的兩行，請見[移轉 Windows Forms 程式](../ui-framework/migrating.md#windows-forms)，該頁也列出了需要額外處理的部分。
+微軟的 Windows Forms 只能在 Windows 上執行。在 macOS 和 Linux 上，專案必須使用開源架構 OpenAvalon，它能在這些系統上執行 Windows Forms。許多程式只需要修改專案檔中的一行，請見[移轉 Windows Forms 程式](../ui-framework/migrating.md#windows-forms)，該頁也列出了需要額外處理的部分。
 
 ![在 macOS 上顯示的範例表單](../ui-framework/images/winforms-after.png)
 

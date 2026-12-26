@@ -3,7 +3,7 @@
 **Search > Find...** (Ctrl+Shift+F) opens the **Find in Files** window. It searches text in the files of your solution, and it
 shows the matches in the **Search Results** pad. For renaming a symbol, see [Editing code](editor.md).
 
-These steps were tried on macOS with the TipCalculator sample of [Your first LibreWPF program](../ui-framework/first-program.md). The window and the options were tried again in OpenDevelop 6.0 RC1, as noted below; earlier tests were done in 5.9.8.
+These steps were tried on macOS with the TipCalculator sample of [Your first OpenAvalon program](../ui-framework/first-program.md). The window and the options were tried again in OpenDevelop 6.0 RC1, as noted below; earlier tests were done in 5.9.8.
 
 ## The Find in Files window
 

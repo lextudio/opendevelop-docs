@@ -12,15 +12,15 @@
 
 ## WPF 程序 {#wpf-programs}
 
-在 Windows 上，使用微软 WPF 的程序由微软自己的设计宿主绘制。macOS 和 Linux 上没有这个宿主，所以设计视图会提示该项目使用微软 WPF，而它只能在 Windows 上运行。使用 LibreWPF 的程序在所有系统上都能绘制。参见[迁移 WPF 或 Windows 窗体程序](../ui-framework/migrating.md)和[第一个 LibreWPF 程序](../ui-framework/first-program.md)。
+在 Windows 上，使用微软 WPF 的程序由微软自己的设计宿主绘制。macOS 和 Linux 上没有这个宿主，所以设计视图会提示该项目使用微软 WPF，而它只能在 Windows 上运行。使用 OpenAvalon 的程序在所有系统上都能绘制。参见[迁移 WPF 或 Windows 窗体程序](../ui-framework/migrating.md)和[第一个 OpenAvalon 程序](../ui-framework/first-program.md)。
 
 ## Windows 窗体程序 {#windows-forms-programs}
 
-窗体由 LibreWinForms 设计宿主绘制。选项卡是**设计**和**源代码**。为微软 Windows 窗体编写的窗体，请参见[迁移 WPF 或 Windows 窗体程序](../ui-framework/migrating.md#windows-forms)。
+窗体由 OpenAvalon 的设计宿主绘制，状态行仍显示它以前的名称 LibreWinForms。选项卡是**设计**和**源代码**。为微软 Windows 窗体编写的窗体，请参见[迁移 WPF 或 Windows 窗体程序](../ui-framework/migrating.md#windows-forms)。
 
 ## 编辑窗口或窗体 {#edit-a-window-or-a-form}
 
-OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统上都能工作的设计器。下面的步骤用 LibreWPF 窗口试过；Windows 窗体的差异在后面说明。只在 Windows 上存在的微软 WPF 和微软 Windows 窗体设计器没有试过。
+OpenDevelop 本身就是一个 OpenAvalon 程序，而 OpenAvalon 是在所有系统上都能工作的设计器。下面的步骤用 OpenAvalon 窗口试过；Windows 窗体的差异在后面说明。只在 Windows 上存在的微软 WPF 和微软 Windows 窗体设计器没有试过。
 
 1. 显示**工具箱**面板。它列出可以添加的控件：WPF 窗口有 99 项，从 `指针` 和 `Button` 到布局面板，归在 **Windows Presentation Foundation** 组中。滚动列表，或者在顶部的框中输入内容缩小范围。下面的 **Windows Forms** 组列出窗体控件。
 2. 把控件从面板拖到设计图上。设计器会在 XAML 中添加一个元素并选中它。
@@ -28,7 +28,7 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 4. 按属性面板中的闪电按钮列出元素的事件。选择 `Click`，设计器会在 XAML 中添加 `Click="Button_Click"`，并在 `MainWindow.xaml.cs` 中添加一个空的 `Button_Click` 方法。
 5. 保存文件。修改都在源文件里，可以在 **XAML** 选项卡中查看。
 
-![LibreWPF 窗口旁边的工具箱面板](images/designer-tools.png)
+![OpenAvalon 窗口旁边的工具箱面板](images/designer-tools.png)
 
 拖到窗口中的按钮会得到 75 的宽度和高度，写在 XAML 中。可以在属性面板中修改，或者在 XAML 中删除。
 
@@ -51,7 +51,7 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 
 输入的内容不是字号时，什么都不会改变。每次**撤消**撤回一处修改。你仍然可以显示各个单独的属性，例如 `FontWeight`，用来设置按钮没有提供的值。在面板中搜索或按名称排序时，只显示单独的属性。
 
-我在搭载 Apple 芯片的 macOS 上用 RC11 的开发版，通过 IDE 的自动化功能，在 LibreWPF 和 LibreWinForms 项目中用文本块、按钮和标签试过。OpenDevelop 的开发者在 Windows 上试过。我没有试过字体列表，也没有试过同时选中多个元素。
+我在搭载 Apple 芯片的 macOS 上用 RC11 的开发版，通过 IDE 的自动化功能，在 使用 OpenAvalon 的 WPF 和 Windows 窗体项目中用文本块、按钮和标签试过。OpenDevelop 的开发者在 Windows 上试过。我没有试过字体列表，也没有试过同时选中多个元素。
 
 ### 在 WPF 窗口中显示示例值 {#design-data}
 
@@ -88,7 +88,7 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 - **常用属性**选项卡列出最常修改的属性，例如 `Text`、`FontSize` 和 `Margin`。对于列表，`ShowSampleData` 用来打开或关闭示例数据。
 - **绑定**选项卡把属性绑定到数据。选择属性，输入路径（例如 `Name`），然后选择**绑定**。**移除**用来取消绑定。
 
-示例值和灯泡是在 LibreWPF 窗口中试的，使用搭载 Apple 芯片的 macOS 上的开发版，通过 IDE 的自动化功能进行，没有用鼠标和键盘操作。
+示例值和灯泡是在 OpenAvalon 窗口中试的，使用搭载 Apple 芯片的 macOS 上的开发版，通过 IDE 的自动化功能进行，没有用鼠标和键盘操作。
 
 ### 把值转换为资源 {#convert-to-resource}
 
@@ -116,7 +116,7 @@ OpenDevelop 本身就是一个 LibreWPF 程序，而 LibreWPF 是在所有系统
 
 这会增加很多行：一个按钮会得到九个画刷和一个模板。名称带有数字，例如 `ButtonTemplate1`。来自 `App.xaml`、其他资源文件或控件库的模板，设计器会拒绝复制。
 
-这两个命令都可以用一次**撤消**取消。我在搭载 Apple 芯片的 macOS 上，用 RC11 的开发版在 LibreWPF 窗口中通过 IDE 的自动化功能试过这两个命令。试过的模板来自按钮、复选框、可编辑的组合框和滑块，之后程序仍能生成。没有试过 Microsoft WPF，也没有试过设计器拒绝复制模板的情况。
+这两个命令都可以用一次**撤消**取消。我在搭载 Apple 芯片的 macOS 上，用 RC11 的开发版在 OpenAvalon 窗口中通过 IDE 的自动化功能试过这两个命令。试过的模板来自按钮、复选框、可编辑的组合框和滑块，之后程序仍能生成。没有试过 Microsoft WPF，也没有试过设计器拒绝复制模板的情况。
 
 ### Windows 窗体 {#windows-forms}
 

@@ -23,11 +23,11 @@ OpenDevelop 內建 WPF 視窗的視覺化設計工具。設計畫面與 XAML 並
 | 專案使用 | Windows | macOS 和 Linux |
 |---|---|---|
 | 微軟 WPF | 由微軟 WPF 繪製 | 無法顯示，因為微軟 WPF 只能在 Windows 上執行 |
-| [LibreWPF](../ui-framework/README.md) | 支援 | 支援 |
+| [OpenAvalon](../ui-framework/README.md) | 支援 | 支援 |
 
-LibreWPF 是 WPF 的開源移植版。許多程式只需要修改專案檔的第一行，XAML 和 C# 檔案都不必更動。[移轉 WPF 程式](../ui-framework/migrating.md)以範例示範做法，並列出需要額外處理的部分。
+OpenAvalon 是開源架構，能在這三個系統上執行 WPF 程式。許多程式只需要修改專案檔的第一行，XAML 和 C# 檔案都不必更動。[移轉 WPF 程式](../ui-framework/migrating.md)以範例示範做法，並列出需要額外處理的部分。
 
-![改用 LibreWPF 後，在 macOS 上顯示的同一個視窗](../ui-framework/images/wpf-after.png)
+![改用 OpenAvalon 後，在 macOS 上顯示的同一個視窗](../ui-framework/images/wpf-after.png)
 
 ## 常見問題
 
@@ -37,6 +37,6 @@ LibreWPF 是 WPF 的開源移植版。許多程式只需要修改專案檔的第
 
 ### 可以在 Mac 上設計 WPF 視窗嗎？
 
-可以，前提是專案使用 LibreWPF。從零開始的做法請見[第一個 LibreWPF 程式](../ui-framework/first-program.md)。
+可以，前提是專案使用 OpenAvalon。從零開始的做法請見[第一個 OpenAvalon 程式](../ui-framework/first-program.md)。
 
 下一步：[安裝 OpenDevelop](../manual/installation.md)。

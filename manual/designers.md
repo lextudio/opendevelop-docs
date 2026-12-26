@@ -15,19 +15,19 @@ The toolbar above the design has the zoom of the picture. Choose **Properties** 
 ## WPF programs
 
 On Windows, a program that uses Microsoft WPF is drawn by Microsoft's own design host. On macOS and Linux that host does not
-exist, so the design view says that the project uses Microsoft WPF, which runs only on Windows. A program that uses LibreWPF is
+exist, so the design view says that the project uses Microsoft WPF, which runs only on Windows. A program that uses OpenAvalon is
 drawn on every system. See [Migrating a WPF or Windows Forms program](../ui-framework/migrating.md) and
-[Your first LibreWPF program](../ui-framework/first-program.md).
+[Your first OpenAvalon program](../ui-framework/first-program.md).
 
 ## Windows Forms programs
 
-A form is drawn by the LibreWinForms design host. The tabs are **Design** and **Source**. See
+A form is drawn by the design host of OpenAvalon, which the status line still calls LibreWinForms. The tabs are **Design** and **Source**. See
 [Migrating a WPF or Windows Forms program](../ui-framework/migrating.md#windows-forms) for a form that was made for Microsoft's Windows Forms.
 
 ## Edit a window or a form
 
-OpenDevelop is itself a LibreWPF program, and LibreWPF is the designer that works on every system. These steps were tried
-with a LibreWPF window; the Windows Forms differences follow. The designers of Microsoft WPF and Microsoft Windows Forms,
+OpenDevelop is itself an OpenAvalon program, and OpenAvalon is the designer that works on every system. These steps were tried
+with an OpenAvalon window; the Windows Forms differences follow. The designers of Microsoft WPF and Microsoft Windows Forms,
 which exist only on Windows, were not tried.
 
 1. Show the **Tools** pad. It lists the controls that you can add: 99 items for a WPF window, from `Pointer` and `Button`
@@ -40,7 +40,7 @@ which exist only on Windows, were not tried.
    `Click="Button_Click"` to the XAML and an empty `Button_Click` method to `MainWindow.xaml.cs`.
 5. Save the file. The changes are in the source files, so you can read them in the **XAML** tab.
 
-![The Tools pad next to a LibreWPF window](images/designer-tools.png)
+![The Tools pad next to an OpenAvalon window](images/designer-tools.png)
 
 A button that you drop in a window gets a width and a height of 75, set in the XAML. Change them in the Properties pad or
 delete them in the XAML.
@@ -73,7 +73,7 @@ From 6.0.0 RC11, the Properties pad has the family, the size and the styles of t
 A text that is not a size changes nothing. One **Undo** takes back one change. You can still show the single properties, such as `FontWeight`, for
 values that the buttons do not have. You see only the single properties while you search in the pad or sort it by name.
 
-I tried this with a text block, a button and a label, in LibreWPF and LibreWinForms projects, with a development build of RC11 on macOS with Apple silicon, through the IDE's
+I tried this with a text block, a button and a label, in WPF and Windows Forms projects with OpenAvalon, with a development build of RC11 on macOS with Apple silicon, through the IDE's
 automation. The OpenDevelop developers tried it on Windows. I did not try the list of families, or several elements selected together.
 
 ### Show sample values in a WPF window {#design-data}
@@ -115,7 +115,7 @@ From 6.0.0 RC10, a selected element in a WPF window has a light bulb beside it. 
   data on and off.
 - **Binding** binds a property to data. Choose the property, type the path, such as `Name`, and choose **Bind**. **Remove** deletes the binding.
 
-I tried the sample values and the light bulb in a LibreWPF window, in a development build on macOS with Apple silicon, through the IDE's automation,
+I tried the sample values and the light bulb in an OpenAvalon window, in a development build on macOS with Apple silicon, through the IDE's automation,
 not with the mouse or the keyboard.
 
 ### Move a value to a resource {#convert-to-resource}
@@ -148,7 +148,7 @@ that it uses, and sets the `Template` of the control. Then change it in the XAML
 This adds many lines: a button gets nine brushes and one template. The names have a number, such as `ButtonTemplate1`. The designer refuses
 templates that come from `App.xaml`, from another resource file or from a control library.
 
-One **Undo** takes back either command. I tried both in a LibreWPF window, with a development build of RC11 on macOS with Apple silicon, through the
+One **Undo** takes back either command. I tried both in an OpenAvalon window, with a development build of RC11 on macOS with Apple silicon, through the
 IDE's automation. The templates were those of a button, a check box, an editable combo box and a slider, and the program still built. I did not
 try Microsoft WPF, and not the cases that the designer refuses for a template.
 

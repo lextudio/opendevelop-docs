@@ -2,7 +2,7 @@
 
 **尋找 > 尋找...**（Ctrl+Shift+F）開啟**在檔案中尋找**視窗。它在方案的檔案中搜尋文字，並在**搜尋結果**窗格中顯示比對結果。重新命名符號請見[編輯程式碼](editor.md)。
 
-這些步驟是在 macOS 上用[第一個 LibreWPF 程式](../ui-framework/first-program.md)的 TipCalculator 範例試過的。視窗和選項在 OpenDevelop 6.0 RC1 中又試過一次（如下所述）；較早的測試是在 5.9.8 中完成的。
+這些步驟是在 macOS 上用[第一個 OpenAvalon 程式](../ui-framework/first-program.md)的 TipCalculator 範例試過的。視窗和選項在 OpenDevelop 6.0 RC1 中又試過一次（如下所述）；較早的測試是在 5.9.8 中完成的。
 
 ## 「在檔案中尋找」視窗 {#the-find-in-files-window}
 

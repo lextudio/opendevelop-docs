@@ -1,39 +1,29 @@
-# Your first LibreWPF program
+# Your first OpenAvalon program {#your-first-librewpf-program}
 
 This page creates a small window and runs it. The steps are the same on Windows, macOS and Linux.
 
-You need OpenDevelop 6.0.0 and the .NET 10 SDK; see [Installing OpenDevelop](../manual/installation.md). The packages come from
-nuget.org, so there is nothing else to set up. For newer fixes, see [OpenAvalon](openavalon.md).
-
-::: tip From 6.0.0 RC8
-**File > New > Solution** also has the template **WPF Application (OpenAvalon)**. It makes a project for
-Windows, macOS and Linux, so you do not have to change the project file as below. I tried it on macOS: the new project
-builds, starts with F5 and opens in the designer.
-:::
+You need OpenDevelop 6.0.0 RC8 or newer and the .NET 10 SDK or a later one; see [Installing OpenDevelop](../manual/installation.md). The packages come from
+nuget.org, so there is nothing else to set up. [OpenAvalon](openavalon.md) says what the framework is.
 
 ## Create the project
 
 1. Choose **File > New > Solution**.
-2. Type `wpf` in the search box and select the C# **WPF Application**.
+2. Type `openavalon` in the search box and select the C# **WPF Application** of OpenAvalon.
 3. Enter the project name `HelloWpf` and choose a location.
-4. Set the option **Framework** to .NET 10. Version `0.1.0-preview.69` of LibreWPF does not support .NET 11.
+4. Set the option **Framework** to the .NET version that you have.
 5. Choose **Create**.
 
-## Switch to LibreWPF
+## Use a Microsoft WPF project instead {#switch-to-librewpf}
 
-The template makes a project for Microsoft's WPF. One line changes that.
+The other **WPF Application** template makes a project for Microsoft's WPF, which runs only on Windows. One line changes that:
+right-click the project in the **Projects** pad, choose **Edit Project File**, and change the first line from `<Project Sdk="Microsoft.NET.Sdk">` to:
 
-1. Right-click the project in the **Projects** pad and choose **Edit Project File**.
-2. Change the first line from `<Project Sdk="Microsoft.NET.Sdk">` to:
+```xml
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+```
 
-   ```xml
-   <Project Sdk="LibreWPF.Sdk/0.1.0-preview.69">
-   ```
-
-3. Save the file. OpenDevelop loads the project again.
-
-The number after the slash is the version. [nuget.org](https://www.nuget.org/packages/LibreWPF.Sdk) lists newer ones. Keep
-`net10.0-windows` in the project file: it stands for the WPF API here, and the program still runs on every system.
+The number after the slash is the version. [nuget.org](https://www.nuget.org/packages/OpenAvalon.Sdk) lists newer ones.
+[Migrating a program](migrating.md) has more about this.
 
 ## Add some text
 
@@ -42,7 +32,7 @@ Open `MainWindow.xaml` and replace its last lines, from `Title` on, with these:
 ```xml
         Title="MainWindow" Height="200" Width="360">
     <Grid>
-        <TextBlock Text="Hello from LibreWPF" FontSize="24"
+        <TextBlock Text="Hello from OpenAvalon" FontSize="24"
                    HorizontalAlignment="Center" VerticalAlignment="Center" />
     </Grid>
 </Window>
@@ -51,10 +41,7 @@ Open `MainWindow.xaml` and replace its last lines, from `Title` on, with these:
 ## Build and run
 
 1. Choose **Build > Build Solution**. The first build downloads the packages, which can take a few minutes.
-2. Select the **Design** tab of `MainWindow.xaml`. It shows the window:
-
-   ![The design view shows the window with its text](images/first-program.png)
-
+2. Select the **Design** tab of `MainWindow.xaml`. It shows the window with your text.
 3. Choose **Debug > Run without debugger**. The window opens.
 
 Until the first build, the editor marks `InitializeComponent` and the WPF types as errors. The build downloads the packages
@@ -64,3 +51,6 @@ and creates the missing code, and then the marks disappear.
 
 - [Migrate a program you already have](migrating.md).
 - [Editing code](../manual/editor.md) and [Debugging](../manual/debugging.md) work as for every other project.
+
+I tried a project of this template in OpenDevelop 6.0.0 RC10 on macOS with Apple silicon and .NET 11, through the IDE's automation: it opened in the
+designer and started. I made the project on the command line, not in the dialog. I did not try Windows and Linux.

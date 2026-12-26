@@ -2,7 +2,7 @@
 
 書籤標記你想回來的行。**書籤**窗格列出所有書籤，它的按鈕可在書籤之間跳轉。
 
-這些步驟是在 macOS 上的 OpenDevelop 5.9.8 中，用[第一個 LibreWPF 程式](../ui-framework/first-program.md)的 TipCalculator 範例試過的。文中標明 6.0 RC1 的地方，是我在該版本中再試過的。
+這些步驟是在 macOS 上的 OpenDevelop 5.9.8 中，用[第一個 OpenAvalon 程式](../ui-framework/first-program.md)的 TipCalculator 範例試過的。文中標明 6.0 RC1 的地方，是我在該版本中再試過的。
 
 ## 設定書籤 {#set-a-bookmark}
 

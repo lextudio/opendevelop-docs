@@ -2,7 +2,7 @@
 
 **查找 > 查找...**（Ctrl+Shift+F）打开**在文件中查找**窗口。它在解决方案的文件中搜索文本，并在**搜索结果**面板中显示匹配项。要重命名符号，参见[编辑代码](editor.md)。
 
-这些步骤是在 macOS 上用[你的第一个 LibreWPF 程序](../ui-framework/first-program.md)的 TipCalculator 示例试的。窗口和选项在 OpenDevelop 6.0 RC1 中重新试过，见下文；更早的测试在 5.9.8 中进行。
+这些步骤是在 macOS 上用[你的第一个 OpenAvalon 程序](../ui-framework/first-program.md)的 TipCalculator 示例试的。窗口和选项在 OpenDevelop 6.0 RC1 中重新试过，见下文；更早的测试在 5.9.8 中进行。
 
 ## “在文件中查找”窗口 {#the-find-in-files-window}
 

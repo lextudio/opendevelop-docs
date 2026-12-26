@@ -22,7 +22,7 @@ OpenDevelop 自带 Windows Forms 可视化设计器。它直接读写窗体的 `
 
 ## 在 macOS 和 Linux 上使用
 
-微软的 Windows Forms 只能在 Windows 上运行。在 macOS 和 Linux 上，项目需要使用开源移植版 LibreWinForms。很多程序只需修改项目文件里的两行，见[迁移 Windows Forms 程序](../ui-framework/migrating.md#windows-forms)，该页也列出了需要额外处理的部分。
+微软的 Windows Forms 只能在 Windows 上运行。在 macOS 和 Linux 上，项目需要使用开源框架 OpenAvalon，它能在这些系统上运行 Windows Forms。很多程序只需修改项目文件里的一行，见[迁移 Windows Forms 程序](../ui-framework/migrating.md#windows-forms)，该页也列出了需要额外处理的部分。
 
 ![在 macOS 上显示的示例窗体](../ui-framework/images/winforms-after.png)
 

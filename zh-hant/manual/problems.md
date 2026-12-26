@@ -2,7 +2,7 @@
 
 有兩個面板列出程式碼中的問題和待辦事項：**錯誤清單**列出編譯器找到的內容，**工作清單**列出 `TODO` 之類的註解。建置本身請見[建置](building.md)。
 
-以下步驟是在 macOS 上的 OpenDevelop 5.9.8 中，以[第一個 LibreWPF 程式](../ui-framework/first-program.md)的 TipCalculator 範例試過的。文中寫 6.0 RC1 或 6.0 RC2 的地方，是我在該版本中又試了一次。
+以下步驟是在 macOS 上的 OpenDevelop 5.9.8 中，以[第一個 OpenAvalon 程式](../ui-framework/first-program.md)的 TipCalculator 範例試過的。文中寫 6.0 RC1 或 6.0 RC2 的地方，是我在該版本中又試了一次。
 
 ## 錯誤清單 {#error-list}
 

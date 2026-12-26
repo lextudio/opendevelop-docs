@@ -8,7 +8,7 @@ application on each target before planning a release.
 
 ## Start here
 
-1. [Your first LibreWPF program](first-program.md): create a small program and run it on your system.
+1. [Your first OpenAvalon program](first-program.md): create a small program and run it on your system.
 2. [Migrating a WPF or Windows Forms program](migrating.md): change an existing project step by step.
 3. [OpenAvalon](openavalon.md): what it provides, including XAML compilation, mobile and browser hosts, accessibility and printing.
 4. [Use the OpenAvalon packages](use-openavalon.md): add the package source and turn on the XAML source generator.

@@ -4,7 +4,7 @@ A bookmark marks a line that you want to come back to. The **Bookmarks** pad lis
 to the next.
 
 These steps were tried on macOS in OpenDevelop 5.9.8 with the TipCalculator sample of
-[Your first LibreWPF program](../ui-framework/first-program.md). Where the text says 6.0 RC1, I tried it again in that version.
+[Your first OpenAvalon program](../ui-framework/first-program.md). Where the text says 6.0 RC1, I tried it again in that version.
 
 ## Set a bookmark
 

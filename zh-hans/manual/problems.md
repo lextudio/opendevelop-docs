@@ -2,7 +2,7 @@
 
 有两个面板列出代码中的问题和待办事项：**错误列表**列出编译器发现的内容，**任务列表**列出 `TODO` 之类的注释。关于生成本身，参见[生成项目](building.md)。
 
-这些步骤在 macOS 上的 OpenDevelop 5.9.8 中用[第一个 LibreWPF 程序](../ui-framework/first-program.md)的 TipCalculator 示例试过。凡是文中写明 6.0 RC1 或 6.0 RC2 的地方，我在该版本中又试了一次。
+这些步骤在 macOS 上的 OpenDevelop 5.9.8 中用[第一个 OpenAvalon 程序](../ui-framework/first-program.md)的 TipCalculator 示例试过。凡是文中写明 6.0 RC1 或 6.0 RC2 的地方，我在该版本中又试了一次。
 
 ## 错误列表 {#error-list}
 

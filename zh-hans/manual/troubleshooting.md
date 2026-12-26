@@ -9,16 +9,16 @@
 
 ## 第一次生成耗时很长 {#the-first-build-takes-a-long-time}
 
-项目第一次生成时要下载 NuGet 包，可能需要几分钟。使用 LibreWPF 或 LibreWinForms 的项目还要下载它们。以后的生成会很快。参见[生成](building.md#packages)。
+项目第一次生成时要下载 NuGet 包，可能需要几分钟。使用 OpenAvalon 的项目还要下载它的包。以后的生成会很快。参见[生成](building.md#packages)。
 
 ## 编辑器标出了生成时并不存在的错误 {#the-editor-marks-errors-that-the-build-does-not-have}
 
-第一次生成之前，编辑器会标出它暂时找不到的类型，以及 WPF 项目里的 `InitializeComponent`。生成过程会下载包并创建缺少的代码，之后这些标记就会消失。请生成解决方案。参见[第一个 LibreWPF 程序](../ui-framework/first-program.md)。
+第一次生成之前，编辑器会标出它暂时找不到的类型，以及 WPF 项目里的 `InitializeComponent`。生成过程会下载包并创建缺少的代码，之后这些标记就会消失。请生成解决方案。参见[第一个 OpenAvalon 程序](../ui-framework/first-program.md)。
 
 ## 设计视图是空白的，或提示无法绘制 {#the-design-view-is-empty-or-says-it-cannot-draw}
 
 - **从未生成过的程序没有内容可显示。** 请先生成解决方案。参见[可视化设计器](designers.md)。
-- **在 macOS 和 Linux 上，使用 Microsoft WPF 的程序无法绘制。** 设计视图会这样提示。请把项目改为使用 LibreWPF。参见[迁移 WPF 或 Windows 窗体程序](../ui-framework/migrating.md)。
+- **在 macOS 和 Linux 上，使用 Microsoft WPF 的程序无法绘制。** 设计视图会这样提示。请把项目改为使用 OpenAvalon。参见[迁移 WPF 或 Windows 窗体程序](../ui-framework/migrating.md)。
 
 ## “单元测试”面板没有显示测试，或无法运行它们 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 

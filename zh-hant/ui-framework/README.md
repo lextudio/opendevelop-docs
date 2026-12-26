@@ -6,7 +6,7 @@ OpenAvalon 將熟悉的 WPF 應用程式模型帶到桌面、行動裝置和瀏�
 
 ## 從這裡開始 {#start-here}
 
-1. [你的第一個 LibreWPF 程式](first-program.md)：建立一個小程式並在你的系統上執行。
+1. [你的第一個 OpenAvalon 程式](first-program.md)：建立一個小程式並在你的系統上執行。
 2. [移轉 WPF 或 Windows Forms 程式](migrating.md)：一步一步修改現有專案。
 3. [OpenAvalon](openavalon.md)：它提供什麼，包括 XAML 編譯、行動裝置和瀏覽器主機、協助工具和列印。
 4. [使用 OpenAvalon 套件](use-openavalon.md)：加入套件來源並開啟 XAML 原始碼產生器。

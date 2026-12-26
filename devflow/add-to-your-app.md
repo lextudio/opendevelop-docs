@@ -1,7 +1,7 @@
 # Add DevFlow to your application
 
 This page adds the agent to a LibreWPF program and calls it. The program is the TipCalculator sample of
-[Your first LibreWPF program](../ui-framework/first-program.md) after the switch to LibreWPF. The steps for other UI
+[Migrating a program](../ui-framework/migrating.md), with `LibreWPF.Sdk/0.1.0-preview.69` in the first line of its project file. The steps for other UI
 frameworks differ in the package and in one line of code; see the end of this page.
 
 ## Add the package

@@ -1,13 +1,13 @@
 # 使用 OpenAvalon 套件
 
-OpenAvalon 在 [nuget.org](https://www.nuget.org/packages/OpenAvalon.Sdk/12.0.0-preview.199) 發行版本一致的預覽套件。`OpenAvalon.Sdk` 與專案直接參照的 `OpenAvalon.*` 套件應使用同一版本。
+OpenAvalon 在 [nuget.org](https://www.nuget.org/packages/OpenAvalon.Sdk/12.0.0-preview.220) 發行版本一致的預覽套件。`OpenAvalon.Sdk` 與專案直接參照的 `OpenAvalon.*` 套件應使用同一版本。
 
 ## 設定套件來源 {#add-the-package-source}
 
 請在 NuGet 設定中啟用 nuget.org；標準 .NET 安裝通常已預設啟用。使用公開套件不需要 GitHub 權杖。在 [OpenAvalon.Sdk 套件頁面](https://www.nuget.org/packages/OpenAvalon.Sdk)選擇版本，例如：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.199">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net10.0</TargetFramework>

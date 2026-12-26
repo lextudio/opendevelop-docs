@@ -4,7 +4,7 @@ Two pads list the problems and the open work in your code: **Error List** for wh
 comments such as `TODO`. For the build itself, see [Building](building.md).
 
 These steps were tried on macOS in OpenDevelop 5.9.8 with the TipCalculator sample of
-[Your first LibreWPF program](../ui-framework/first-program.md). Where the text says 6.0 RC1 or 6.0 RC2, I tried it again in that version.
+[Your first OpenAvalon program](../ui-framework/first-program.md). Where the text says 6.0 RC1 or 6.0 RC2, I tried it again in that version.
 
 ## Error List
 

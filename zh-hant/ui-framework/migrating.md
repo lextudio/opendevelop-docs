@@ -1,13 +1,13 @@
 # 移轉 WPF 或 Windows Forms 程式
 
-對許多程式來說，移轉只需要改專案檔中的一兩行。本頁用兩個小範例在 OpenDevelop 中示範。圖片是在 macOS 上擷取的。
+對許多程式來說，移轉到 [OpenAvalon](openavalon.md) 只需要改專案檔中的一行。本頁用兩個小範例在 OpenDevelop 中示範。圖片是在 macOS 上擷取的。
 
 ## 開始之前 {#before-you-start}
 
 - 使用 OpenDevelop 6.0.0 或更新版本。
 - 先提交你的工作，以便可以退回。
 - 專案檔必須是 SDK 樣式：第一行指定一個 `Sdk`。舊專案請先在 Windows 上轉換。
-- 專案必須以 .NET 10 為目標。如果目標是 .NET Framework 或更舊的 .NET，請先在 Windows 上升級，並確認它仍能運作。
+- 專案必須以 .NET 10 或 .NET 11 為目標。如果目標是 .NET Framework 或更舊的 .NET，請先在 Windows 上升級，並確認它仍能運作。
 - 查看[需要額外處理的部分](#what-needs-more-work)。
 
 ## WPF {#wpf}
@@ -27,16 +27,14 @@
 在**專案**面板中以滑鼠右鍵按一下專案，選擇**編輯專案檔**。只改第一行，其他都不動：
 
 ```xml
-<Project Sdk="LibreWPF.Sdk/0.1.0-preview.69">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
 ```
 
-![第一行已更新的專案檔，下方是上次建置的錯誤](images/wpf-project-file.png)
-
-儲存檔案。OpenDevelop 會重新載入專案。目標架構保持 `net10.0-windows`，`UseWPF` 也保留。
+儲存檔案。OpenDevelop 會重新載入專案。目標架構保持 `net10.0-windows`，`UseWPF` 也保留。程式仍可在所有系統上執行。
 
 ### 3. 建置並查看視窗 {#3-build-and-look-at-the-window}
 
-選擇**建置 > 建置方案**。第一次建置會下載 LibreWPF。`MainWindow.xaml` 的設計檢視現在會顯示視窗，下方的那一行寫著 LibreWPF：
+選擇**建置 > 建置方案**。第一次建置會下載 OpenAvalon。如果 `MainWindow.xaml` 的設計檢視仍顯示原來的訊息，請切換到另一個文件再切換回來，它就會顯示視窗。下方的那一行寫著 LibreWPF，這是該元件以前的名稱：
 
 ![設計檢視顯示小費計算機的視窗](images/wpf-after.png)
 
@@ -46,19 +44,15 @@
 
 ## Windows Forms {#windows-forms}
 
-範例是 [Notes](../../ui-framework/samples/Notes)，一個有文字方塊、按鈕和清單的表單。步驟相同，但要改兩行：
+範例是 [Notes](../../ui-framework/samples/Notes)，一個有文字方塊、按鈕和清單的表單。步驟相同，改的也是同一行：
 
 ```xml
-<Project Sdk="LibreWinForms.Sdk/0.1.0-preview.69">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
 ```
 
-```xml
-<TargetFramework>net10.0</TargetFramework>
-```
+`UseWindowsForms` 和目標架構保持不變。
 
-目標架構去掉了 `-windows`。如果忘了改，建置會以錯誤 `LWFTFM001` 停止。
-
-建置之後，設計檢視會顯示表單：
+建置之後，設計檢視會顯示表單。這裡顯示的 LibreWinForms 也是以前的名稱：
 
 ![設計檢視顯示筆記程式的表單](images/winforms-after.png)
 
@@ -69,13 +63,12 @@
 ```json
 {
   "msbuild-sdks": {
-    "LibreWPF.Sdk": "0.1.0-preview.69",
-    "LibreWinForms.Sdk": "0.1.0-preview.69"
+    "OpenAvalon.Sdk": "12.0.0-preview.220"
   }
 }
 ```
 
-專案就可以用不帶版本的 `Sdk="LibreWPF.Sdk"`。如果你已經有 `global.json`，把 `msbuild-sdks` 部分加進去即可。修改每個使用 WPF 或 Windows Forms 的專案。兩者都不用的專案保持原樣。
+專案就可以用不帶版本的 `Sdk="OpenAvalon.Sdk"`。如果你已經有 `global.json`，把 `msbuild-sdks` 部分加進去即可。修改每個使用 WPF 或 Windows Forms 的專案。兩者都不用的專案保持原樣。
 
 ## 如果編輯器仍顯示錯誤 {#if-the-editor-still-shows-errors}
 
@@ -89,14 +82,16 @@
 |---|---|
 | 透過 `DllImport` 呼叫的 Windows 函式、視窗控制代碼（`HWND`）或 COM | 在 macOS 和 Linux 上不存在。請替換它們，或只在 Windows 上呼叫。 |
 | `D3DImage`、Direct3D 或視窗內的原生控制項 | 無法移植。請規劃替代方案。 |
-| 列印 | 尚未完成。在 Windows 以外，列印對話方塊不列印就直接返回。 |
-| `RenderTargetBitmap`，例如把視窗儲存成圖片 | 在 `0.1.0-preview.69` 版的 macOS 上會失敗。 |
-| 螢幕助讀程式和其他協助工具 | 尚未完成。 |
+| 列印 | 在 macOS 和 Linux 上使用 CUPS。請用你自己的文件測試。 |
+| `RenderTargetBitmap`，例如把視窗儲存成圖片 | 在 macOS 上用一個小程式試過，可以使用。請在其他系統上測試。 |
+| 螢幕助讀程式和其他協助工具 | Windows 和 macOS 上部分支援，Linux 上還沒有。 |
 | 其他公司的程式庫 | 許多不需修改即可使用。請逐一測試，尤其是它自己會呼叫 Windows 的程式庫。 |
 | 檔案路徑 | 使用 `Path.Combine`。多數 Linux 系統的檔案名稱區分大小寫。 |
 
-LibreWPF 對[列印、協助工具和 NativeAOT 的限制](https://github.com/wieslawsoltes/LibreWPF/blob/progpu-rendering-port/docs/nativeaot-accessibility-printing.md)（英文）有更詳細的說明。
+各部分的狀態請見 [OpenAvalon 提供什麼](openavalon.md#what-openavalon-provides)。
 
-接著在你想支援的每個系統上測試程式。在 Linux 上，LibreWPF 使用 X11，在 Wayland 工作階段中也是如此；它的 [README](https://github.com/wieslawsoltes/LibreWPF#linux-windowing-behavior)（英文）說明原因以及如何變更。
+接著在你想支援的每個系統上測試程式。
 
 如果某項功能在微軟版本中可以運作、在這裡不行，請[開一個 issue](README.md#getting-help)，附上能重現問題的小程式。
+
+我在搭載 Apple 晶片的 macOS 上，用 OpenDevelop 6.0.0 RC10，透過 IDE 的自動化功能試過兩個範例：使用 .NET 11 時，可以建置、在設計工具中開啟並啟動；使用 .NET 10 時，可以建置和啟動。沒有試過 Windows 和 Linux。

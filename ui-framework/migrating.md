@@ -1,6 +1,6 @@
 # Migrating a WPF or Windows Forms program
 
-For many programs the migration is one or two lines in the project file. This page does it in OpenDevelop with two small
+For many programs the migration to [OpenAvalon](openavalon.md) is one line in the project file. This page does it in OpenDevelop with two small
 samples. The pictures are from macOS.
 
 ## Before you start
@@ -8,7 +8,7 @@ samples. The pictures are from macOS.
 - Use OpenDevelop 6.0.0 or newer.
 - Commit your work, so that you can go back.
 - The project file must be in the SDK style: its first line names an `Sdk`. Convert an old project on Windows first.
-- The project must target .NET 10. If it targets .NET Framework or an older .NET, upgrade it on Windows first, and check that
+- The project must target .NET 10 or .NET 11. If it targets .NET Framework or an older .NET, upgrade it on Windows first, and check that
   it still works.
 - Look for the parts in [What needs more work](#what-needs-more-work).
 
@@ -31,17 +31,15 @@ built on this operating system. On Windows, both work.
 Right-click the project in the **Projects** pad and choose **Edit Project File**. Change the first line and nothing else:
 
 ```xml
-<Project Sdk="LibreWPF.Sdk/0.1.0-preview.69">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
 ```
 
-![The project file with the new first line, and the errors of the last build below it](images/wpf-project-file.png)
-
-Save the file. OpenDevelop loads the project again. The target framework stays `net10.0-windows`, and `UseWPF` stays too.
+Save the file. OpenDevelop loads the project again. The target framework stays `net10.0-windows`, and `UseWPF` stays too. The program still runs on every system.
 
 ### 3. Build and look at the window
 
-Choose **Build > Build Solution**. The first build downloads LibreWPF. The design view of `MainWindow.xaml` now shows the
-window, and the line below it names LibreWPF:
+Choose **Build > Build Solution**. The first build downloads OpenAvalon. If the design view of `MainWindow.xaml` still shows the old message, select
+another document and come back. Then it shows the window. The line below it says LibreWPF, an older name of this part:
 
 ![The design view shows the window of the tip calculator](images/wpf-after.png)
 
@@ -51,20 +49,16 @@ Choose **Debug > Run without debugger**. The XAML and the C# files are still the
 
 ## Windows Forms
 
-The sample is [Notes](samples/Notes), a form with a text box, a button and a list. The steps are the same, but two lines
-change:
+The sample is [Notes](samples/Notes), a form with a text box, a button and a list. The steps are the same, and it is the
+same line:
 
 ```xml
-<Project Sdk="LibreWinForms.Sdk/0.1.0-preview.69">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
 ```
 
-```xml
-<TargetFramework>net10.0</TargetFramework>
-```
+`UseWindowsForms` and the target framework stay as they are.
 
-The target framework loses `-windows`. If you forget that, the build stops with the error `LWFTFM001`.
-
-After the build, the design view shows the form:
+After the build, the design view shows the form. Its older name there is LibreWinForms:
 
 ![The design view shows the form of the notes program](images/winforms-after.png)
 
@@ -75,13 +69,12 @@ Write the version once, in a `global.json` file in the folder of the solution:
 ```json
 {
   "msbuild-sdks": {
-    "LibreWPF.Sdk": "0.1.0-preview.69",
-    "LibreWinForms.Sdk": "0.1.0-preview.69"
+    "OpenAvalon.Sdk": "12.0.0-preview.220"
   }
 }
 ```
 
-The projects then use `Sdk="LibreWPF.Sdk"` without a version. If you already have a `global.json`, add the `msbuild-sdks` part
+The projects then use `Sdk="OpenAvalon.Sdk"` without a version. If you already have a `global.json`, add the `msbuild-sdks` part
 to it. Change every project that uses WPF or Windows Forms. Projects that use neither stay as they are.
 
 ## If the editor still shows errors
@@ -97,17 +90,18 @@ A program that builds is not finished. These parts depend on Windows, so look at
 |---|---|
 | Windows functions through `DllImport`, window handles (`HWND`) or COM | They do not exist on macOS and Linux. Replace them, or call them on Windows only. |
 | `D3DImage`, Direct3D or native controls inside a window | Not portable. Plan a replacement. |
-| Printing | Not finished. Outside Windows, the print dialog returns without printing. |
-| `RenderTargetBitmap`, for example to save a window as a picture | Fails on macOS in version `0.1.0-preview.69`. |
-| Screen readers and other accessibility tools | Not finished. |
+| Printing | Uses CUPS on macOS and Linux. Test it with your own documents. |
+| `RenderTargetBitmap`, for example to save a window as a picture | Worked in a small program on macOS. Test it on the other systems. |
+| Screen readers and other accessibility tools | Partial on Windows and macOS, and nothing on Linux yet. |
 | Libraries from other companies | Many work without a change. Test each one, above all if it calls Windows itself. |
 | File paths | Use `Path.Combine`. File names are case-sensitive on most Linux systems. |
 
-LibreWPF describes the [limits of printing, accessibility and NativeAOT](https://github.com/wieslawsoltes/LibreWPF/blob/progpu-rendering-port/docs/nativeaot-accessibility-printing.md)
-in more detail.
+[What OpenAvalon provides](openavalon.md#what-openavalon-provides) has the state of each part.
 
-Then test the program on every system you want to support. On Linux, LibreWPF uses X11, also in a Wayland session; its
-[README](https://github.com/wieslawsoltes/LibreWPF#linux-windowing-behavior) explains why and how to change it.
+Then test the program on every system you want to support.
 
 If something works with Microsoft's version and not here, please [open an issue](README.md#getting-help) with a small
 program that shows it.
+
+I tried both samples in OpenDevelop 6.0.0 RC10 on macOS with Apple silicon, through the IDE's automation: with .NET 11 they built, opened in the designer
+and started. With .NET 10 they built and started. I did not try Windows and Linux.

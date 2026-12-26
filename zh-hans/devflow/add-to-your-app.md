@@ -1,6 +1,6 @@
 # 把 DevFlow 添加到你的应用程序
 
-本页把代理添加到一个 LibreWPF 程序并调用它。所用程序是[第一个 LibreWPF 程序](../ui-framework/first-program.md)里改用 LibreWPF 之后的 TipCalculator 示例。其他 UI 框架的步骤在包和一行代码上有所不同，见本页末尾。
+本页把代理添加到一个 LibreWPF 程序并调用它。所用程序是[迁移程序](../ui-framework/migrating.md)里的 TipCalculator 示例，项目文件第一行使用 `LibreWPF.Sdk/0.1.0-preview.69`。其他 UI 框架的步骤在包和一行代码上有所不同，见本页末尾。
 
 ## 添加包 {#add-the-package}
 

@@ -12,20 +12,20 @@ Find the symptom, then follow the link. Each entry describes something that happ
 
 ## The first build takes a long time
 
-The first build of a project downloads its NuGet packages, which can take a few minutes. A project that uses LibreWPF or
-LibreWinForms downloads those too. Later builds are fast. See [Building](building.md#packages).
+The first build of a project downloads its NuGet packages, which can take a few minutes. A project that uses OpenAvalon
+downloads that too. Later builds are fast. See [Building](building.md#packages).
 
 ## The editor marks errors that the build does not have
 
 Before the first build, the editor marks types it cannot find yet, and `InitializeComponent` in WPF projects. The build
 downloads the packages and creates the missing code, and then the marks disappear. Build the solution. See
-[Your first LibreWPF program](../ui-framework/first-program.md).
+[Your first OpenAvalon program](../ui-framework/first-program.md).
 
 ## The design view is empty or says it cannot draw
 
 - **A program that has never been built has nothing to show.** Build the solution first. See [Visual designers](designers.md).
 - **On macOS and Linux, a program that uses Microsoft WPF cannot be drawn.** The design view says so. Change the project to
-  LibreWPF. See [Migrating a WPF or Windows Forms program](../ui-framework/migrating.md).
+  OpenAvalon. See [Migrating a WPF or Windows Forms program](../ui-framework/migrating.md).
 
 ## The Unit Tests pad shows no tests, or cannot run them
 

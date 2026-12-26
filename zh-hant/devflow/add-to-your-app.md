@@ -1,6 +1,6 @@
 # 在你的應用程式中加入 DevFlow
 
-本頁把代理程式加到一個 LibreWPF 程式中並呼叫它。該程式是[第一個 LibreWPF 程式](../ui-framework/first-program.md)中改用 LibreWPF 後的 TipCalculator 範例。其他 UI 架構的步驟在套件和一行程式碼上有所不同；請見本頁末尾。
+本頁把代理程式加到一個 LibreWPF 程式中並呼叫它。該程式是[移轉程式](../ui-framework/migrating.md)中的 TipCalculator 範例，專案檔第一行使用 `LibreWPF.Sdk/0.1.0-preview.69`。其他 UI 架構的步驟在套件和一行程式碼上有所不同；請見本頁末尾。
 
 ## 加入套件 {#add-the-package}
 

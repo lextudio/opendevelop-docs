@@ -24,9 +24,9 @@ a change in the XAML file.
 | Your project uses | Windows | macOS and Linux |
 |---|---|---|
 | Microsoft WPF | Drawn by Microsoft WPF itself | Not drawn: Microsoft WPF runs only on Windows |
-| [LibreWPF](../ui-framework/README.md) | Yes | Yes |
+| [OpenAvalon](../ui-framework/README.md) | Yes | Yes |
 
-LibreWPF is an open-source port of WPF. For many programs the change is the first line of the project file, and the XAML and
+OpenAvalon is an open-source framework that runs WPF programs on all three systems. For many programs the change is the first line of the project file, and the XAML and
 C# files stay the same. [Migrating a WPF program](../ui-framework/migrating.md) shows it with a sample, and lists what needs
 more work.
 
@@ -40,6 +40,6 @@ Yes. OpenDevelop has the MIT license, also for commercial work.
 
 ### Can I design a WPF window on a Mac?
 
-Yes, if the project uses LibreWPF. [Your first LibreWPF program](../ui-framework/first-program.md) starts from nothing.
+Yes, if the project uses OpenAvalon. [Your first OpenAvalon program](../ui-framework/first-program.md) starts from nothing.
 
 Next: [install OpenDevelop](../manual/installation.md).

@@ -2,7 +2,7 @@
 
 书签标记你想回到的行。**书签**面板列出所有书签，其按钮在书签之间跳转。
 
-这些步骤是在 macOS 上的 OpenDevelop 5.9.8 中用[你的第一个 LibreWPF 程序](../ui-framework/first-program.md)的 TipCalculator 示例试的。文中标明 6.0 RC1 的地方，我在该版本中又试了一次。
+这些步骤是在 macOS 上的 OpenDevelop 5.9.8 中用[你的第一个 OpenAvalon 程序](../ui-framework/first-program.md)的 TipCalculator 示例试的。文中标明 6.0 RC1 的地方，我在该版本中又试了一次。
 
 ## 设置书签 {#set-a-bookmark}
 

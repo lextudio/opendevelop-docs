@@ -12,15 +12,15 @@
 
 ## WPF 程式 {#wpf-programs}
 
-在 Windows 上，使用微軟 WPF 的程式由微軟自己的設計主機繪製。macOS 和 Linux 上沒有這個主機，所以設計檢視會說明此專案使用微軟 WPF，而它只能在 Windows 上執行。使用 LibreWPF 的程式在每個系統上都能繪製。請見[移轉 WPF 或 Windows Forms 程式](../ui-framework/migrating.md)和[第一個 LibreWPF 程式](../ui-framework/first-program.md)。
+在 Windows 上，使用微軟 WPF 的程式由微軟自己的設計主機繪製。macOS 和 Linux 上沒有這個主機，所以設計檢視會說明此專案使用微軟 WPF，而它只能在 Windows 上執行。使用 OpenAvalon 的程式在每個系統上都能繪製。請見[移轉 WPF 或 Windows Forms 程式](../ui-framework/migrating.md)和[第一個 OpenAvalon 程式](../ui-framework/first-program.md)。
 
 ## Windows Forms 程式 {#windows-forms-programs}
 
-表單由 LibreWinForms 設計主機繪製。索引標籤是**設計**和**原始碼**。為微軟 Windows Forms 撰寫的表單，請見[移轉 WPF 或 Windows Forms 程式](../ui-framework/migrating.md#windows-forms)。
+表單由 OpenAvalon 的設計主機繪製，狀態列仍顯示它以前的名稱 LibreWinForms。索引標籤是**設計**和**原始碼**。為微軟 Windows Forms 撰寫的表單，請見[移轉 WPF 或 Windows Forms 程式](../ui-framework/migrating.md#windows-forms)。
 
 ## 編輯視窗或表單 {#edit-a-window-or-a-form}
 
-OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都能使用的設計工具。以下步驟是用 LibreWPF 視窗試過的；Windows Forms 的差異列在後面。只存在於 Windows 上的微軟 WPF 和微軟 Windows Forms 設計工具沒有試過。
+OpenDevelop 本身就是 OpenAvalon 程式，而 OpenAvalon 是在每個系統上都能使用的設計工具。以下步驟是用 OpenAvalon 視窗試過的；Windows Forms 的差異列在後面。只存在於 Windows 上的微軟 WPF 和微軟 Windows Forms 設計工具沒有試過。
 
 1. 顯示**工具箱**面板。它列出可以加入的控制項：WPF 視窗有 99 個項目，從 `Pointer`、`Button` 到版面配置面板，都在 **Windows Presentation Foundation** 群組中。可以捲動清單，或在最上方的方塊中輸入文字來篩選。下面的 **Windows Forms** 群組列出表單用的控制項。
 2. 把面板中的控制項拖曳到設計畫面上。設計工具會在 XAML 中加入一個元素並選取它。
@@ -28,7 +28,7 @@ OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都
 4. 按屬性面板中的閃電按鈕列出元素的事件。選擇 `Click`，設計工具會在 XAML 中加入 `Click="Button_Click"`，並在 `MainWindow.xaml.cs` 中加入空的 `Button_Click` 方法。
 5. 儲存檔案。修改都在原始檔中，所以可以在 **XAML** 索引標籤中閱讀。
 
-![LibreWPF 視窗旁邊的工具箱面板](images/designer-tools.png)
+![OpenAvalon 視窗旁邊的工具箱面板](images/designer-tools.png)
 
 拖放到視窗上的按鈕寬高都是 75，寫在 XAML 中。可以在屬性面板中修改，或在 XAML 中刪除。
 
@@ -51,7 +51,7 @@ OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都
 
 輸入的內容不是大小時，什麼都不會改變。每次**復原**會取消一處修改。你仍然可以顯示各個單獨的屬性，例如 `FontWeight`，用來設定按鈕沒有提供的值。在面板中搜尋或依名稱排序時，只顯示單獨的屬性。
 
-我在搭載 Apple 晶片的 macOS 上用 RC11 的開發版，透過 IDE 的自動化功能，在 LibreWPF 和 LibreWinForms 專案中用文字區塊、按鈕和標籤試過。OpenDevelop 的開發者在 Windows 上試過。我沒有試過字型清單，也沒有試過同時選取多個元素。
+我在搭載 Apple 晶片的 macOS 上用 RC11 的開發版，透過 IDE 的自動化功能，在 使用 OpenAvalon 的 WPF 和 Windows Forms 專案中用文字區塊、按鈕和標籤試過。OpenDevelop 的開發者在 Windows 上試過。我沒有試過字型清單，也沒有試過同時選取多個元素。
 
 ### 在 WPF 視窗中顯示範例值 {#design-data}
 
@@ -88,7 +88,7 @@ OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都
 - **常用屬性**索引標籤列出最常修改的屬性，例如 `Text`、`FontSize` 和 `Margin`。對於清單，`ShowSampleData` 用來開啟或關閉範例資料。
 - **繫結**索引標籤把屬性繫結到資料。選擇屬性，輸入路徑（例如 `Name`），然後選擇**繫結**。**移除**用來取消繫結。
 
-範例值和燈泡是在 LibreWPF 視窗中試的，使用搭載 Apple 晶片的 macOS 上的開發版，透過 IDE 的自動化功能進行，沒有用滑鼠和鍵盤操作。
+範例值和燈泡是在 OpenAvalon 視窗中試的，使用搭載 Apple 晶片的 macOS 上的開發版，透過 IDE 的自動化功能進行，沒有用滑鼠和鍵盤操作。
 
 ### 把值轉換成資源 {#convert-to-resource}
 
@@ -116,7 +116,7 @@ OpenDevelop 本身就是 LibreWPF 程式，而 LibreWPF 是在每個系統上都
 
 這會增加很多行：一個按鈕會得到九個筆刷和一個範本。名稱帶有數字，例如 `ButtonTemplate1`。來自 `App.xaml`、其他資源檔或控制項程式庫的範本，設計工具會拒絕複製。
 
-這兩個命令都可以用一次**復原**取消。我在搭載 Apple 晶片的 macOS 上，用 RC11 的開發版在 LibreWPF 視窗中透過 IDE 的自動化功能試過這兩個命令。試過的範本來自按鈕、核取方塊、可編輯的下拉式方塊和滑桿，之後程式仍能建置。沒有試過 Microsoft WPF，也沒有試過設計工具拒絕複製範本的情況。
+這兩個命令都可以用一次**復原**取消。我在搭載 Apple 晶片的 macOS 上，用 RC11 的開發版在 OpenAvalon 視窗中透過 IDE 的自動化功能試過這兩個命令。試過的範本來自按鈕、核取方塊、可編輯的下拉式方塊和滑桿，之後程式仍能建置。沒有試過 Microsoft WPF，也沒有試過設計工具拒絕複製範本的情況。
 
 ### Windows Forms {#windows-forms}
 

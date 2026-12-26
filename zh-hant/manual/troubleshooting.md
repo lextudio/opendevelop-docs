@@ -9,16 +9,16 @@
 
 ## 第一次建置要花很久 {#the-first-build-takes-a-long-time}
 
-專案的第一次建置會下載它的 NuGet 套件，可能要幾分鐘。使用 LibreWPF 或 LibreWinForms 的專案也會下載這些套件。之後的建置就很快。請見[建置](building.md#packages)。
+專案的第一次建置會下載它的 NuGet 套件，可能要幾分鐘。使用 OpenAvalon 的專案也會下載它的套件。之後的建置就很快。請見[建置](building.md#packages)。
 
 ## 編輯器標出建置時並不存在的錯誤 {#the-editor-marks-errors-that-the-build-does-not-have}
 
-第一次建置之前，編輯器會標出它還找不到的型別，WPF 專案中還有 `InitializeComponent`。建置會下載套件並產生缺少的程式碼，之後這些標記就會消失。請建置方案。請見[第一個 LibreWPF 程式](../ui-framework/first-program.md)。
+第一次建置之前，編輯器會標出它還找不到的型別，WPF 專案中還有 `InitializeComponent`。建置會下載套件並產生缺少的程式碼，之後這些標記就會消失。請建置方案。請見[第一個 OpenAvalon 程式](../ui-framework/first-program.md)。
 
 ## 設計檢視是空白的，或顯示無法繪製 {#the-design-view-is-empty-or-says-it-cannot-draw}
 
 - **從未建置過的程式沒有東西可以顯示。** 請先建置方案。請見[視覺化設計工具](designers.md)。
-- **在 macOS 和 Linux 上，使用微軟 WPF 的程式無法繪製。** 設計檢視會說明這一點。請把專案改用 LibreWPF。請見[移轉 WPF 或 Windows Forms 程式](../ui-framework/migrating.md)。
+- **在 macOS 和 Linux 上，使用微軟 WPF 的程式無法繪製。** 設計檢視會說明這一點。請把專案改用 OpenAvalon。請見[移轉 WPF 或 Windows Forms 程式](../ui-framework/migrating.md)。
 
 ## 「單元測試」面板沒有顯示測試，或無法執行測試 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
