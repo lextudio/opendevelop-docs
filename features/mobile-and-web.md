@@ -22,7 +22,7 @@ before the first release.
 | Needs | An ARM64 tablet with Android 11 or newer | Chrome or Edge on a computer |
 | Edit C# with completion and error marks | Yes | Yes, Visual Basic too |
 | Build and restore NuGet packages | Yes | Yes |
-| WPF designer | Yes | No |
+| WPF designer | Yes | Yes |
 | Run and debug the program you built | No | Console programs |
 | Terminal | Yes, with the shell of Android | Yes, with a small set of commands |
 
@@ -36,8 +36,9 @@ Open a page, and the IDE is there. There is nothing to install, not even .NET: a
   exceptions work.
 - **Open a folder of your computer.** Changes go both ways. Files that you do not keep in such a folder stay in the browser, also after you
   close the page.
+- **Design WPF windows** of projects that use [OpenAvalon](/openavalon/).
 
-What it leaves out: the visual designers, Git, Chat, Hot Reload, and running WPF, Windows Forms or ASP.NET Core programs. F# files have colors but no
+What it leaves out: the Windows Forms designer, Git, Chat, Hot Reload, and running WPF, Windows Forms or ASP.NET Core programs. F# files have colors but no
 completion. Firefox and Safari are not supported at first. The first visit is a large download, because the SDK comes along; the browser keeps it
 for the next visit.
 

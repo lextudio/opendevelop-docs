@@ -19,7 +19,7 @@ OpenDevelop 即將推出兩個新版本：一個用於 **Android 平板**，一�
 | 需要 | ARM64 平板，Android 11 或更新版本 | 電腦上的 Chrome 或 Edge |
 | 編輯 C#，附自動完成和錯誤提示 | 可以 | 可以，也支援 Visual Basic |
 | 建置專案，還原 NuGet 套件 | 可以 | 可以 |
-| WPF 設計工具 | 有 | 沒有 |
+| WPF 設計工具 | 有 | 有 |
 | 執行和偵錯建置出來的程式 | 不可以 | 主控台程式可以 |
 | 終端機 | 有，使用 Android 內建的 shell | 有，提供一小組指令 |
 
@@ -30,8 +30,9 @@ OpenDevelop 即將推出兩個新版本：一個用於 **Android 平板**，一�
 - **一切都在網頁中完成，不經過伺服器。**編譯器、建置過程和你的程式都在你電腦上的瀏覽器中執行。NuGet 套件直接從 nuget.org 下載。
 - **建置、執行和偵錯主控台程式，**支援 C#、Visual Basic 和 F#。條件中斷點、逐步執行、呼叫堆疊、變數和例外狀況都可以使用。
 - **開啟電腦上的資料夾。**兩邊的修改會互相同步。沒有放在這類資料夾裡的檔案會存放在瀏覽器中，關閉網頁後也還在。
+- **設計 WPF 視窗**，適用於使用 [OpenAvalon](/zh-hant/openavalon/) 的專案。
 
-暫不提供的功能：視覺化設計工具、Git、Chat、熱重新載入，以及執行 WPF、Windows Forms 或 ASP.NET Core 程式。F# 檔案有語法上色，但沒有自動完成。初期不支援 Firefox 和 Safari。第一次造訪的下載量很大，因為要帶上 SDK；瀏覽器會把它保留下來，供下次使用。
+暫不提供的功能：Windows Forms 設計工具、Git、Chat、熱重新載入，以及執行 WPF、Windows Forms 或 ASP.NET Core 程式。F# 檔案有語法上色，但沒有自動完成。初期不支援 Firefox 和 Safari。第一次造訪的下載量很大，因為要帶上 SDK；瀏覽器會把它保留下來，供下次使用。
 
 ## Android 平板版 {#on-an-android-tablet}
 

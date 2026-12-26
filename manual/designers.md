@@ -61,6 +61,22 @@ a development build on macOS with Apple silicon, through the IDE's automation.
 
 **Undo and Redo** in the **Edit** menu and on the toolbar also work for the WPF designer from RC8. They stayed disabled before.
 
+### Set the font in one place {#font-area}
+
+From 6.0.0 RC11, the Properties pad shows the font of the selected element in two lines: the family and the size, and below them a button for each
+style. For a WPF element it is in the category **Text**, and for a Windows Forms control in **Appearance**.
+
+- Choose a family from the list, or type its name.
+- Choose or type a size. A number alone is in pixels in WPF. For a Windows Forms control it keeps the unit that the font has, at first points. You can type the unit too, such as `18pt` or `20px`.
+  WPF windows store pixels, so `18pt` becomes `24`.
+- **B**, **I** and **U** turn bold, italic and underline on and off. A Windows Forms control also has **S** for strikeout.
+
+A text that is not a size changes nothing. One **Undo** takes back one change. The button **…** shows the single properties too, such as `FontWeight`, for
+values that the buttons do not have. You see only the single properties while you search in the pad or sort it by name.
+
+I tried this with a text block, a button and a label, in LibreWPF and LibreWinForms projects, with a development build of RC11 on macOS with Apple silicon, through the IDE's
+automation. The OpenDevelop developers tried it on Windows. I did not try the list of families, or several elements selected together.
+
 ### Show sample values in a WPF window {#design-data}
 
 Text that comes from a data binding is empty in the design, because the program is not running. From 6.0.0 RC10, the designer shows the
@@ -145,7 +161,7 @@ line such as `button1.Click += ClearClicked;`. These lines are in the `.Designer
 `PerformLayout()`. Visual Studio orders the code
 differently. From reading the source, the form is expected to build and run the same way, but that was not tried here.
 
-From RC8, a `Font` in the Properties pad opens into the list of installed fonts, the size, the styles and a sample text. `Margin` and `Padding` open into
+From RC8, a `Font` in the Properties pad opens into the list of installed fonts, the size and the styles. From RC11, they are [always visible](#font-area). `Margin` and `Padding` open into
 one number box for each side. You can still type the values. I tried them in the same way. When a form names a font that is not installed on your computer,
 the designer now keeps that name. Before, a change such as **Bold** wrote the name of another font into the form. I did not try this.
 

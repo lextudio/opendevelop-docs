@@ -63,6 +63,21 @@ Some commands appear only where they make sense. **Add > New Project**, for exam
 From 6.0.0 RC6 the pad follows files that another program creates or deletes in a project folder. In older versions,
 right-click in the pad and choose **Refresh** to load the tree from disk again.
 
+## See the types and members of a file {#types-in-a-file}
+
+From 6.0.0 RC11, you can expand a C# file of a project in the **Projects** pad. Below it are its types, and below a type its members.
+
+- Double-click a type or a member to open the file at that line. One click only selects it.
+- Double-click the file itself to open it, as before.
+
+<!-- RECHECK in RC11: the nodes should follow the text in the editor (57093552f7); on 2026-12-25 they did not in my runs. Reported to Docs Support. -->
+
+Code that `#if` leaves out in the project's current configuration is not in the list. A file with only top-level statements has no types to show. Files that belong together, such as `Form1.Designer.cs`,
+stay below their main file, above the types.
+
+I tried this with classes, records, enums and interfaces in a development build of RC11 on macOS with Apple silicon, through the IDE's automation. The OpenDevelop developers
+tried it on Windows. For a compiled assembly, see [Find a type or a member](assemblies.md#find-a-type).
+
 ## Delete files {#delete}
 
 Right-click a file or folder in the **Projects** pad and choose **Delete**. The first time, OpenDevelop also asks

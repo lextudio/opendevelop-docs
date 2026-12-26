@@ -651,6 +651,7 @@
 /manual/designers#copy-template
 /manual/designers#design-data
 /manual/designers#edit-a-window-or-a-form
+/manual/designers#font-area
 /manual/designers#if-the-design-view-is-empty
 /manual/designers#suggested-actions
 /manual/designers#the-design-view
@@ -806,6 +807,7 @@
 /manual/projects#rename
 /manual/projects#shared-projects
 /manual/projects#the-startup-project
+/manual/projects#types-in-a-file
 /manual/search
 /manual/search#replace
 /manual/search#search
@@ -1263,6 +1265,7 @@
 /zh-hans/manual/designers#copy-template
 /zh-hans/manual/designers#design-data
 /zh-hans/manual/designers#edit-a-window-or-a-form
+/zh-hans/manual/designers#font-area
 /zh-hans/manual/designers#if-the-design-view-is-empty
 /zh-hans/manual/designers#suggested-actions
 /zh-hans/manual/designers#the-design-view
@@ -1422,6 +1425,7 @@
 /zh-hans/manual/projects#rename
 /zh-hans/manual/projects#shared-projects
 /zh-hans/manual/projects#the-startup-project
+/zh-hans/manual/projects#types-in-a-file
 /zh-hans/manual/projects#项目和解决方案
 /zh-hans/manual/search
 /zh-hans/manual/search#replace
@@ -1880,6 +1884,7 @@
 /zh-hant/manual/designers#copy-template
 /zh-hant/manual/designers#design-data
 /zh-hant/manual/designers#edit-a-window-or-a-form
+/zh-hant/manual/designers#font-area
 /zh-hant/manual/designers#if-the-design-view-is-empty
 /zh-hant/manual/designers#suggested-actions
 /zh-hant/manual/designers#the-design-view
@@ -2039,6 +2044,7 @@
 /zh-hant/manual/projects#rename
 /zh-hant/manual/projects#shared-projects
 /zh-hant/manual/projects#the-startup-project
+/zh-hant/manual/projects#types-in-a-file
 /zh-hant/manual/projects#專案與方案
 /zh-hant/manual/search
 /zh-hant/manual/search#replace
