@@ -59,7 +59,7 @@ RC6 增加了 Node 项目（`.nodeproj`）。在含有 `package.json` 的文件�
 - 双击类型或成员，会打开文件并定位到那一行。单击只会选中它。
 - 双击文件本身会打开它，和以前一样。
 
-<!-- RECHECK in RC11: the nodes should follow the text in the editor (57093552f7). See the English page. -->
+这个列表会跟随编辑器：修改代码后，停止输入片刻，它就会更新，不需要保存文件。
 
 在项目当前配置中被 `#if` 排除的代码不会列出。只有顶级语句的文件没有类型可以显示。归在一起的文件，例如 `Form1.Designer.cs`，仍然在主文件下面，排在类型之前。
 

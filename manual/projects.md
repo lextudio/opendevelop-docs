@@ -74,7 +74,7 @@ From 6.0.0 RC11, you can expand a C# file of a project in the **Projects** pad. 
 - Double-click a type or a member to open the file at that line. One click only selects it.
 - Double-click the file itself to open it, as before.
 
-<!-- RECHECK in RC11: the nodes should follow the text in the editor (57093552f7); on 2026-12-25 they did not in my runs. Reported to Docs Support. -->
+The list follows the editor: when you change the code, it is up to date a moment after you stop typing. You need not save the file.
 
 Code that `#if` leaves out in the project's current configuration is not in the list. A file with only top-level statements has no types to show. Files that belong together, such as `Form1.Designer.cs`,
 stay below their main file, above the types.

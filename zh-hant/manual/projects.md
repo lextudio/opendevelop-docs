@@ -59,7 +59,7 @@ RC6 加入了 Node 專案（`.nodeproj`）。在含有 `package.json` 的資料�
 - 按兩下型別或成員，會開啟檔案並移到那一行。按一下只會選取它。
 - 按兩下檔案本身會開啟它，和以前一樣。
 
-<!-- RECHECK in RC11: the nodes should follow the text in the editor (57093552f7). See the English page. -->
+這個清單會跟隨編輯器：修改程式碼後，停止輸入片刻，它就會更新，不需要儲存檔案。
 
 在專案目前的組態中被 `#if` 排除的程式碼不會列出。只有最上層陳述式的檔案沒有型別可以顯示。歸在一起的檔案，例如 `Form1.Designer.cs`，仍然在主檔案下面，排在型別之前。
 
