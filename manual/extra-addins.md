@@ -53,7 +53,6 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2. W
 | Code Quality | Shows dependency matrices of assemblies | **Analysis > Analyze Code Quality** | Opens |
 | Icon Editor | Edits `.ico` files | Open a `.ico` file | Does not work |
 | AddIn Scout | Browses the loaded AddIn tree | **Tools > AddIn Scout** | Text missing |
-| Source Analysis | Checks code with StyleCop | **Analysis > Check current project with StyleCop** | Does not work |
 | File Type Registerer | Registers OpenDevelop file types | **Tools > Options > General > File Format Associations** | Windows only |
 | Reporting | Designs reports | Open a `.srd` file | Opens and closes (RC9). Undo after Delete does nothing |
 | [Stride Game Studio](#stride-game-studio) | Hosts the Stride asset and scene editors | Open the `.sdpkg` file of a Stride game | Works, with gaps (RC9) |
@@ -187,8 +186,12 @@ cannot be used.
 
 - **Icon Editor:** an old 16-colour icon fails with "Value does not fall within the expected range." A 32-bit icon opens and
   lists its size, but the preview is blank.
-- **Source Analysis:** the check fails with error MSB4036, "The "StyleCopTask" task was not found." A workaround, not
-  tried here: add the `StyleCop.Analyzers` package to the project, so the build reports the same rules.
+
+### StyleCop rules {#stylecop}
+
+The Source Analysis AddIn, which checked code with StyleCop, is removed after 6.0.0 RC11. It is not needed: [add the NuGet package](packages.md#add-a-package) `StyleCop.Analyzers` to
+your C# project. When you build, the compiler reports the rules as warnings with numbers such as SA1300.
+I tried version 1.2.0-beta.556 of the package with a small console project on macOS and `dotnet build`, not in the IDE.
 
 ## Remove an AddIn
 

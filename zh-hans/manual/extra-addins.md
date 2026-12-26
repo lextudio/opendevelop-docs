@@ -44,7 +44,6 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | Code Quality | 显示程序集的依赖项矩阵 | **分析 > 分析代码质量** | 能打开 |
 | Icon Editor | 编辑 `.ico` 文件 | 打开 `.ico` 文件 | 不可用 |
 | AddIn Scout | 浏览已加载的插件树 | **工具 > AddIn Scout** | 文字缺失 |
-| Source Analysis | 用 StyleCop 检查代码 | **分析 > 使用 StyleCop 检查当前项目** | 不可用 |
 | File Type Registerer | 注册 OpenDevelop 文件类型 | **工具 > 选项 > 常规 > 文件格式关联** | 仅限 Windows |
 | Reporting | 设计报表 | 打开 `.srd` 文件 | 能打开和关闭（RC9）。删除后撤消不起作用 |
 | [Stride Game Studio](#stride-game-studio) | 承载 Stride 资源和场景编辑器 | 打开 Stride 游戏的 `.sdpkg` 文件 | 可用，有缺漏（RC9） |
@@ -151,7 +150,10 @@ OpenDevelop 的开发者在 macOS 上用 `v6.0.0-rc9` 版本打开过场景。�
 ### 不可用的插件 {#addins-that-did-not-work}
 
 - **Icon Editor：** 旧的 16 色图标打开失败，提示 "Value does not fall within the expected range."。32 位图标能打开并列出其尺寸，但预览是空白的。
-- **Source Analysis：** 检查失败，报错 MSB4036，"The "StyleCopTask" task was not found."。一种变通方法（这里没有试过）：给项目添加 `StyleCop.Analyzers` 包，让生成报告同样的规则。
+
+### StyleCop 规则 {#stylecop}
+
+用 StyleCop 检查代码的 Source Analysis 插件在 6.0.0 RC11 之后移除，也不再需要它：给 C# 项目[添加 NuGet 包](packages.md#add-a-package) `StyleCop.Analyzers` 即可。生成时，编译器会以警告的形式报告这些规则，编号类似 SA1300。我在 macOS 上用一个小的控制台项目和 `dotnet build` 试过这个包的 1.2.0-beta.556 版，没有在 IDE 里试过。
 
 ## 移除插件 {#remove-an-addin}
 

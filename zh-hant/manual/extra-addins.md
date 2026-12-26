@@ -44,7 +44,6 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 | Code Quality | 顯示組件的相依性矩陣 | **分析 > 分析程式碼品質** | 可開啟 |
 | 圖示編輯器 | 編輯 `.ico` 檔案 | 開啟 `.ico` 檔案 | 無法運作 |
 | AddIn Scout | 瀏覽已載入的增益集樹狀結構 | **工具 > AddIn Scout** | 缺少文字 |
-| Source Analysis | 用 StyleCop 檢查程式碼 | **分析 > 使用 StyleCop 檢查目前的專案** | 無法運作 |
 | File Type Registerer | 註冊 OpenDevelop 檔案類型 | **工具 > 選項 > 一般 > 檔案格式關聯** | 僅限 Windows |
 | Reporting | 設計報表 | 開啟 `.srd` 檔案 | 能開啟和關閉（RC9）。刪除後復原不起作用 |
 | [Stride Game Studio](#stride-game-studio) | 裝載 Stride 資產和場景編輯器 | 開啟 Stride 遊戲的 `.sdpkg` 檔案 | 可用，但有缺漏（RC9） |
@@ -151,7 +150,10 @@ OpenDevelop 的開發者在 macOS 上用 `v6.0.0-rc9` 版本開啟過場景。�
 ### 無法運作的增益集 {#addins-that-did-not-work}
 
 - **圖示編輯器：** 舊的 16 色圖示會失敗並顯示 "Value does not fall within the expected range."。32 位元圖示可開啟並列出尺寸，但預覽是空白的。
-- **Source Analysis：** 檢查失敗，出現錯誤 MSB4036 "The "StyleCopTask" task was not found."。有一個這裡沒有試過的因應方式：把 `StyleCop.Analyzers` 套件加入專案，讓建置回報相同的規則。
+
+### StyleCop 規則 {#stylecop}
+
+用 StyleCop 檢查程式碼的 Source Analysis 增益集在 6.0.0 RC11 之後移除，也不再需要它：為 C# 專案[加入 NuGet 套件](packages.md#add-a-package) `StyleCop.Analyzers` 即可。建置時，編譯器會以警告的形式回報這些規則，編號類似 SA1300。我在 macOS 上用一個小的主控台專案和 `dotnet build` 試過這個套件的 1.2.0-beta.556 版，沒有在 IDE 中試過。
 
 ## 移除增益集 {#remove-an-addin}
 
