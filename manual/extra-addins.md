@@ -22,6 +22,7 @@ The manager offers the newest release of the repository, prereleases included. W
 
 Release `v6.0.0-rc9` is made for OpenDevelop 6.0.0 RC9. The OpenDevelop developers installed its 18 AddIns for macOS from the AddIn Manager of RC9.
 On Windows and Linux they were not tried. An AddIn that was made for an earlier release candidate may not work.
+New versions for RC11 follow after its release.
 
 An AddIn that does not support your system is not installed. On macOS, **C++ Binding** shows "Cpp Binding cannot be installed
 here: it supports only windows, and this is macos." **File Type Registerer** is not installed on macOS either.

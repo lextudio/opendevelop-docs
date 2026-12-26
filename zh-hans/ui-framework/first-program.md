@@ -17,7 +17,7 @@
 另一个 **WPF Application** 模板创建的是微软 WPF 项目，只能在 Windows 上运行。改一行就能切换：在**项目**面板中右键单击项目，选择**编辑项目文件**，把第一行 `<Project Sdk="Microsoft.NET.Sdk">` 改为：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
 ```
 
 斜杠后面的数字是版本号。[nuget.org](https://www.nuget.org/packages/OpenAvalon.Sdk)（英文）列出了更新的版本。更多说明见[迁移程序](migrating.md)。
@@ -51,4 +51,4 @@
 - [迁移你已有的程序](migrating.md)。
 - [编辑代码](../manual/editor.md)和[调试](../manual/debugging.md)的用法与其他项目相同。
 
-我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 RC10 和 .NET 11，通过 IDE 的自动化功能试过这个模板的项目：可以在设计器中打开，也能启动。项目是用命令行创建的，没有使用对话框。没有试过 Windows 和 Linux。
+我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 RC10 和 .NET 11，通过 IDE 的自动化功能试过这个模板的项目：可以在设计器中打开，也能启动。项目是用命令行创建的，没有使用对话框。使用 OpenAvalon 12.0.0-preview.225 时，我只生成过它。没有试过 Windows 和 Linux。

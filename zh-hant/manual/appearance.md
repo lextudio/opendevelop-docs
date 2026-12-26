@@ -4,6 +4,8 @@
 
 在**工具 > 選項 > 一般 > IDE 主題**中選擇視窗和功能表的主題：Visual Studio Light、Dark 或 Blue。
 
+從 6.0.0 RC11 起，在 Windows 上，視窗和對話方塊的標題列會跟隨主題；在 Windows 10 上只區分淺色和深色。在 Linux 上，如果桌面環境允許程式自己決定，標題列也會跟隨主題。這一點我沒有試過。
+
 在 macOS 上，**工具 > 選項 > 一般 > macOS Window** 決定功能表是否放在 macOS 功能表列，以及視窗是否半透明。
 
 ## 編輯器字型 {#editor-font}

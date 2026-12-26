@@ -93,7 +93,13 @@ If the recycle bin does not take a file, the file stays where it is.
 In the Folder View, **Rename** and **Delete** work for files from 6.0.0 RC10. In RC9 and older, they are in the menu but do nothing. The menu of a folder
 does not have them.
 
-I tried this on macOS with Apple silicon, not on Windows or Linux.
+From 6.0.0 RC11, the Delete key does the same for what you selected, also for several files at once. On a Mac this is the key labelled "delete". A folder stays in
+the pad when its last file is deleted.
+
+**Show All Files** in the toolbar of the pad also shows the files that do not belong to the project. To add one, right-click it and choose **Include In Project**.
+In RC10 the button did nothing. I did not try the key, the folder and this button.
+
+I tried **Delete** in the menu on macOS with Apple silicon, not on Windows or Linux.
 
 ::: warning Before 6.0.0 RC9
 RC8 and older delete for good and do not ask where files go, whatever the option says.
@@ -159,12 +165,12 @@ I have not tried them on macOS and Linux.
 ## Rename
 
 Right-click a file, a folder, a project or a solution folder in the **Projects** pad and choose **Rename**. From 6.0.0 RC11, F2 does the same for the
-selected item. A solution cannot be renamed here.
+selected item, and you can rename the solution too. Its settings file then gets the new name as well.
 
 From RC11, a file that is open in the editor stays open under its new name, with the changes that you have not saved. In RC10 and older, its document
 closes, so save it first. A new name that another file already has changes nothing.
 
 Only the file gets the new name. To rename a class in all files that use it, see [the editor](editor.md#rename).
 
-I tried a file, an open file with unsaved changes and a folder in a development build of RC11 on macOS with Apple silicon, through the IDE's automation. I did not try
+I tried a file, an open file with unsaved changes and a folder, not a solution, in a development build of RC11 on macOS with Apple silicon, through the IDE's automation. I did not try
 Windows and Linux. That older versions close the document is from reading the source.

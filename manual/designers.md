@@ -43,8 +43,8 @@ which exist only on Windows, were not tried.
 
 ![The Tools pad next to an OpenAvalon window](images/designer-tools.png)
 
-A button that you drop in a window gets a width and a height of 75, set in the XAML. Change them in the Properties pad or
-delete them in the XAML.
+From 6.0.0 RC11, a new control has a size that fits its type: a button is 75 wide and 23 high, set in the XAML. A label or a check box has no size there and is
+as large as its text. Up to RC10, every control got a width and a height of 75. I did not try the new sizes; they come from the source and its tests.
 
 **Easier values in the Properties pad.** This comes with 6.0.0 RC8, for WPF windows. I tried it on
 a development build on macOS with Apple silicon, through the IDE's automation.
@@ -67,9 +67,10 @@ From 6.0.0 RC11, a name that you type beside an event in the Properties pad gets
 - Press Enter, and the designer adds the method. You stay in the pad. If the class already has a method with this name, the designer uses that one.
 - A name that a method cannot have, such as `class`, is refused, and the pad shows the old name again.
 - Clear the name to remove the handler from the element. The method stays in your code.
+- The arrow beside the name lists the methods that fit the event. Choose one to use it. This works in C# and Visual Basic, not in F#. F4 opens the list from the keyboard.
 
 In a WPF window, one **Undo** takes back the name and the new method together. I tried this in C#, Visual Basic and [F#](vb-fsharp-desktop.md#events-in-an-f-window) windows and in a
-C# form, but not with a method that already existed.
+C# form, but not with a method that already existed, and not the list.
 
 ### Move and resize on a raster {#raster}
 
@@ -244,9 +245,32 @@ try settings, **From file...** or Visual Basic.
 
 ![A form with a new button selected and its properties](images/designer-properties.png)
 
-In a form, a double-click on a control creates or finds its default event handler and jumps to it. In a WPF window, a double-click on an element with text, such as a button,
-edits the text in place and does not create a `Click` handler. These double-click behaviours come from the source of the
-designers and were not tried with the mouse.
+**Move, copy and paste.** From 6.0.0 RC11:
+
+- Drop a control into any container, such as a cell of a `TableLayoutPanel` or a panel of a `SplitContainer`, or drag it from one container to another. The
+  designer marks the place under the mouse.
+- A pasted control keeps its size, and a copied container keeps what is in it. You can paste into another form too.
+- **Paste** puts the copy into the container that you selected.
+
+**Settings, formats and masks.** From RC11, the row **(ApplicationSettings)** in the Properties pad binds a property to a setting of the project. The rows
+`FormatString` of a list and `Mask` of a `MaskedTextBox` have a button that opens a dialog with the usual choices.
+
+**Code that you changed by hand.** The designer may change or remove code in `InitializeComponent` that no designer writes, such as `#if` or a loop. From RC11,
+its status bar names the first such line. Keep code of your own in the constructor, after the call of `InitializeComponent`, or in another method.
+
+These three parts come from the release notes and the source of RC11. I did not try them.
+
+### Double-click a control {#double-click}
+
+A double-click on a control in the design makes the handler of its default event, or finds it, and opens the code. In a form, this also works for a component
+below the form, such as the `Tick` event of a `Timer`, from 6.0.0 RC11.
+
+In a WPF window, it works from RC11: a button gets `Click`, a list box `SelectionChanged`. The text of a `TextBlock`, a `Label`, a `TextBox` and a menu item is
+edited in place instead. Up to RC10, that was also so for a button. Change the text of a button in the Properties pad now.
+
+This comes from the source of the designers. I did not try it with the mouse.
+
+### What was tried
 
 In both designers the drag and the click that selects were done with real pointer input. The property change and the event
 were run through the IDE's automation actions, not with the mouse in the Properties pad.

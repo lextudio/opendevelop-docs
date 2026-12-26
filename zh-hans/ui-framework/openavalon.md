@@ -27,7 +27,8 @@ macOS 和 Linux 上的原生字形光栅化由程序决定：在程序用 `ProGP
 | WebView2 | 共享：WPF 和 Windows Forms 控件建立在同一个 WebView2 核心上 |
 | macOS 上的辅助功能 | 共享：一个通向原生辅助功能 API 的桥接同时服务两者 |
 | 运行时程序集 | 共享：`System.Private.Windows.Core` 和 Accessibility 只有一份 |
-| 窗口和弹出窗口、显示器、剪贴板、拖放、消息框、颜色和字体对话框 | 尚未共享：每个框架各有自己的 |
+| 剪贴板，以及与其他程序之间的拖放 | 从 12.0.0-preview.225 起共享。在 Windows 上，WPF 保留自己的剪贴板代码 |
+| 窗口和弹出窗口、显示器、消息框、颜色和字体对话框 | 尚未共享：每个框架各有自己的 |
 | `WindowsFormsHost`（WPF 中的 Windows Forms） | 在 macOS 和 Linux 上可用（arm64、Wayland 和 X11）。在 Windows 上，被承载的窗体显示在 WPF 窗口中；其中的输入、焦点和调整大小没有检查 |
 
 这些内容来自仓库的支持矩阵，我没有为本页运行示例。“富文本是共享的”是文字栈的设计，我没有单独检查。
@@ -49,7 +50,8 @@ OpenDevelop 是一个大型 WPF 程序：一个带停靠、代码编辑器、设
 | 浏览器 | 浏览器入口：同一个 WPF 视图，在 WebAssembly 里的 WebGPU 画布上，基于 .NET 11，发布用 Mono AOT。输入、剪贴板、触摸、鼠标光标和输入法（通过 TextCore）从页面转发 | 预览。入口没有辅助功能、Web 视图、打印、文件对话框或 Windows Forms。在 macOS 的 Chromium 和 Safari 以及 iPhone 的 Safari 中试过（使用 Mono AOT 和 Brotli，首帧约 12 秒）。需要 `wasm-tools` 工作负载，以及支持 WebGPU 和 WebAssembly exnref 的浏览器（Chrome 137 或更新）。没有试过：Firefox、真实的 Android 手机，以及带 GPU 的 Linux 桌面。浏览器没有系统字体，所以面向中文、日文或韩文的应用要自带字体 |
 | Web 内容 | `WebBrowser` 控件，使用系统的 Web 视图 | 在 macOS、iOS 和 Android 上可用；Linux 上不可用。它没有 `Document`，它的页面位于窗口中 WPF 所绘制的其他一切之上 |
 | WebView2 | 微软命名空间中的 WebView2 API，名为 `OpenAvalon.Web.WebView2.*`（Core、WPF、Windows Forms），建立在系统的 Web 视图之上。它是微软 API 的子集（核心的 127 个类型中的 37 个），所以只有使用该子集的代码才能原样编译。WPF 和 Windows Forms 的 `WebBrowser` 都运行在它上面 | 从 preview.199 起：macOS、iOS 模拟器、Android 模拟器和 Windows（x64 和 ARM64），支持 cookie、宿主对象、权限、下载和新窗口。在 Windows 上，WPF 示例通过了 42 项检查中的 40 项；没通过的两项都与下载有关，下载功能已包含，但没有完全检查。Windows Forms 控件没有在 Windows 上试过。Linux 和浏览器没有后端 |
-| 打印 | macOS 和 Linux 上用 CUPS，iOS 和 Android 上用系统的打印界面 | 在这些系统上运行过 |
+| 剪贴板和拖放 | WPF 和 Windows Forms 程序可以与其他程序交换文本、HTML、RTF、图片、文件和自定义格式 | 从 12.0.0-preview.225 起，用于 Windows、macOS 和 Linux。在手机和浏览器中，不能与其他程序相互拖放。限制见 [OpenAvalon 的说明](https://github.com/lextudio/openavalon/blob/main/doc/clipboard.md)（英文）。我没有试过 |
+| WPF 的打印 | macOS 和 Linux 上用 CUPS，iOS 和 Android 上用系统的打印界面 | 在这些系统上运行过。Windows Forms 只能在 Windows 上打印 |
 | 辅助功能 | 从 WPF 自动化对等体到原生辅助功能 API 的平台桥接 | 在 Windows、macOS、iOS 和 Android 上是部分支持，Linux 和浏览器中没有。还没有屏幕阅读器验证过它。请用你要支持的辅助技术测试 |
 | `WindowsFormsHost` | 在 WPF 中承载 Windows Forms | 在 macOS 和 Linux（arm64）上可用。在 Windows 上，被承载的窗体会显示；其中的输入、焦点和调整大小没有检查 |
 

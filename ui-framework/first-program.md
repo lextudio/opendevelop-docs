@@ -19,7 +19,7 @@ The other **WPF Application** template makes a project for Microsoft's WPF, whic
 right-click the project in the **Projects** pad, choose **Edit Project File**, and change the first line from `<Project Sdk="Microsoft.NET.Sdk">` to:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
 ```
 
 The number after the slash is the version. [nuget.org](https://www.nuget.org/packages/OpenAvalon.Sdk) lists newer ones.
@@ -56,4 +56,4 @@ and creates the missing code, and then the marks disappear.
 - [Editing code](../manual/editor.md) and [Debugging](../manual/debugging.md) work as for every other project.
 
 I tried a project of this template in OpenDevelop 6.0.0 RC10 on macOS with Apple silicon and .NET 11, through the IDE's automation: it opened in the
-designer and started. I made the project on the command line, not in the dialog. I did not try Windows and Linux.
+designer and started. I made the project on the command line, not in the dialog. With OpenAvalon 12.0.0-preview.225 I only built it. I did not try Windows and Linux.

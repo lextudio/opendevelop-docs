@@ -27,7 +27,7 @@
 在**專案**面板中以滑鼠右鍵按一下專案，選擇**編輯專案檔**。只改第一行，其他都不動：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
 ```
 
 儲存檔案。OpenDevelop 會重新載入專案。
@@ -51,7 +51,7 @@
 範例是 [Notes](../../ui-framework/samples/Notes)，一個有文字方塊、按鈕和清單的表單。步驟相同，改的也是同一行：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
 ```
 
 `UseWindowsForms` 和目標架構保持不變。
@@ -67,7 +67,7 @@
 ```json
 {
   "msbuild-sdks": {
-    "OpenAvalon.Sdk": "12.0.0-preview.220"
+    "OpenAvalon.Sdk": "12.0.0-preview.225"
   }
 }
 ```
@@ -86,7 +86,8 @@
 |---|---|
 | 透過 `DllImport` 呼叫的 Windows 函式、視窗控制代碼（`HWND`）或 COM | 在 macOS 和 Linux 上不存在。請替換它們，或只在 Windows 上呼叫。 |
 | `D3DImage`、Direct3D 或視窗內的原生控制項 | 無法移植。請規劃替代方案。 |
-| 列印 | 在 macOS 和 Linux 上使用 CUPS。請用你自己的文件測試。 |
+| WPF 程式的列印 | 在 macOS 和 Linux 上使用 CUPS。請用你自己的文件測試。 |
+| Windows Forms 程式的列印 | 只能在 Windows 上使用。從 12.0.0-preview.225 起，預覽列印在 macOS 和 Linux 上也能開啟，但其中的**列印**按鈕在那裡會失敗。 |
 | `RenderTargetBitmap`，例如把視窗儲存成圖片 | 在 macOS 上用一個小程式試過，可以使用。請在其他系統上測試。 |
 | 螢幕助讀程式和其他協助工具 | Windows 和 macOS 上部分支援，Linux 上還沒有。 |
 | 其他公司的程式庫 | 許多不需修改即可使用。請逐一測試，尤其是它自己會呼叫 Windows 的程式庫。 |
@@ -98,4 +99,4 @@
 
 如果某項功能在微軟版本中可以運作、在這裡不行，請[開一個 issue](README.md#getting-help)，附上能重現問題的小程式。
 
-我在搭載 Apple 晶片的 macOS 上，用 OpenDevelop 6.0.0 RC10，透過 IDE 的自動化功能試過兩個範例：使用 .NET 11 時，可以建置、在設計工具中開啟並啟動；使用 .NET 10 時，可以建置和啟動。沒有試過 Windows 和 Linux。
+我在搭載 Apple 晶片的 macOS 上，用 OpenDevelop 6.0.0 RC10，透過 IDE 的自動化功能試過兩個範例：使用 .NET 11 時，可以建置、在設計工具中開啟並啟動；使用 .NET 10 時，可以建置和啟動。當時使用的是 12.0.0-preview.220；使用 12.0.0-preview.225 時，我只建置過它們。沒有試過 Windows 和 Linux。

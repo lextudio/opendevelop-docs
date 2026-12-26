@@ -15,7 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 LANGUAGE_FOLDER = {"zh_CN": "zh-hans", "zh_TW": "zh-hant"}.get(driver.LOCALE.split(".")[0], "")
 IMAGES = ROOT / LANGUAGE_FOLDER / "ui-framework" / "images"
 MANUAL = ROOT / LANGUAGE_FOLDER / "manual" / "images"
-OPENAVALON = "OpenAvalon.Sdk/12.0.0-preview.220"
+OPENAVALON = "OpenAvalon.Sdk/12.0.0-preview.225"
 
 
 # The .NET SDK translates its template names, and the search finds only the translated ones.

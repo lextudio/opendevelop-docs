@@ -41,6 +41,12 @@ The window has more tabs: **Recent**, **Dependencies**, **Consolidate** and **Ce
 The drop-down above the search box chooses where the search looks. The list is the one in **Tools > Options > Package
 Management > Package Sources**. Tick **Include Prerelease** to see preview versions; this was not tried.
 
+## The check of signatures {#signatures}
+
+NuGet checks the signature of a package before it installs it. When this check fails on your computer although the package is good, you can turn it off from 6.0.0 RC11, on macOS and Linux:
+tick **Do not check the signatures of NuGet packages** in **Tools > Options > Package Management > General**. Without the check, nobody notices a forged or changed package, so
+leave it on unless you need this. On Windows, NuGet always checks. I did not try this option.
+
 ## The Package Manager Console
 
 **View > Package Management Console** opens a tab of the **Terminal** pad named "Package Manager Console" with the name of

@@ -27,7 +27,8 @@ macOS 和 Linux 上的原生字形點陣化由程式決定：在程式用 `ProGP
 | WebView2 | 共用：WPF 和 Windows Forms 控制項建立在同一個 WebView2 核心上 |
 | macOS 上的協助工具 | 共用：一個通往原生協助工具 API 的橋接同時服務兩者 |
 | 執行階段組件 | 共用：`System.Private.Windows.Core` 和 Accessibility 只有一份 |
-| 視窗和快顯視窗、螢幕、剪貼簿、拖放、訊息方塊、色彩和字型對話方塊 | 尚未共用：每個框架各有自己的 |
+| 剪貼簿，以及與其他程式之間的拖放 | 從 12.0.0-preview.225 起共用。在 Windows 上，WPF 保留自己的剪貼簿程式碼 |
+| 視窗和快顯視窗、螢幕、訊息方塊、色彩和字型對話方塊 | 尚未共用：每個框架各有自己的 |
 | `WindowsFormsHost`（WPF 中的 Windows Forms） | 在 macOS 和 Linux 上可用（arm64、Wayland 和 X11）。在 Windows 上，被裝載的表單顯示在 WPF 視窗中；其中的輸入、焦點和調整大小沒有檢查 |
 
 這些內容來自儲存庫的支援矩陣，我沒有為本頁執行範例。「RTF 是共用的」是文字堆疊的設計，我沒有單獨檢查。
@@ -49,7 +50,8 @@ OpenDevelop 是一個大型 WPF 程式：一個帶停駐、程式碼編輯器、
 | 瀏覽器 | 瀏覽器進入點：同一個 WPF 檢視，在 WebAssembly 裡的 WebGPU 畫布上，基於 .NET 11，發行用 Mono AOT。輸入、剪貼簿、觸控、滑鼠游標和輸入法（透過 TextCore）從網頁轉送 | 預覽。進入點沒有協助工具、Web 檢視、列印、檔案對話方塊或 Windows Forms。在 macOS 的 Chromium 和 Safari 以及 iPhone 的 Safari 中試過（使用 Mono AOT 和 Brotli，首個畫面約 12 秒）。需要 `wasm-tools` 工作負載，以及支援 WebGPU 和 WebAssembly exnref 的瀏覽器（Chrome 137 或更新）。沒有試過：Firefox、真實的 Android 手機，以及帶 GPU 的 Linux 桌面。瀏覽器沒有系統字型，所以面向中文、日文或韓文的應用程式要自帶字型 |
 | Web 內容 | `WebBrowser` 控制項，使用系統的 Web 檢視 | 在 macOS、iOS 和 Android 上可用；Linux 上不可用。它沒有 `Document`，它的網頁位於視窗中 WPF 所繪製的其他一切之上 |
 | WebView2 | Microsoft 命名空間中的 WebView2 API，名為 `OpenAvalon.Web.WebView2.*`（Core、WPF、Windows Forms），建立在系統的 Web 檢視之上。它是 Microsoft API 的子集（核心的 127 個型別中的 37 個），所以只有使用該子集的程式碼才能原樣編譯。WPF 和 Windows Forms 的 `WebBrowser` 都執行在它上面 | 從 preview.199 起：macOS、iOS 模擬器、Android 模擬器和 Windows（x64 和 ARM64），支援 cookie、主機物件、權限、下載和新視窗。在 Windows 上，WPF 範例通過了 42 項檢查中的 40 項；沒通過的兩項都與下載有關，下載功能已包含，但沒有完全檢查。Windows Forms 控制項沒有在 Windows 上試過。Linux 和瀏覽器沒有後端 |
-| 列印 | macOS 和 Linux 上用 CUPS，iOS 和 Android 上用系統的列印畫面 | 在這些系統上執行過 |
+| 剪貼簿和拖放 | WPF 和 Windows Forms 程式可以與其他程式交換文字、HTML、RTF、圖片、檔案和自訂格式 | 從 12.0.0-preview.225 起，用於 Windows、macOS 和 Linux。在手機和瀏覽器中，不能與其他程式互相拖放。限制請見 [OpenAvalon 的說明](https://github.com/lextudio/openavalon/blob/main/doc/clipboard.md)（英文）。我沒有試過 |
+| WPF 的列印 | macOS 和 Linux 上用 CUPS，iOS 和 Android 上用系統的列印畫面 | 在這些系統上執行過。Windows Forms 只能在 Windows 上列印 |
 | 協助工具 | 從 WPF 自動化對等體到原生協助工具 API 的平台橋接 | 在 Windows、macOS、iOS 和 Android 上是部分支援，Linux 和瀏覽器中沒有。還沒有螢幕閱讀器驗證過它。請用你要支援的輔助技術測試 |
 | `WindowsFormsHost` | 在 WPF 中裝載 Windows Forms | 在 macOS 和 Linux（arm64）上可用。在 Windows 上，被裝載的表單會顯示；其中的輸入、焦點和調整大小沒有檢查 |
 

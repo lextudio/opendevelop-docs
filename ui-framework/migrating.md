@@ -31,7 +31,7 @@ built on this operating system. On Windows, both work.
 Right-click the project in the **Projects** pad and choose **Edit Project File**. Change the first line and nothing else:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
 ```
 
 Save the file. OpenDevelop loads the project again.
@@ -57,7 +57,7 @@ The sample is [Notes](samples/Notes), a form with a text box, a button and a lis
 same line:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
 ```
 
 `UseWindowsForms` and the target framework stay as they are.
@@ -73,7 +73,7 @@ Write the version once, in a `global.json` file in the folder of the solution:
 ```json
 {
   "msbuild-sdks": {
-    "OpenAvalon.Sdk": "12.0.0-preview.220"
+    "OpenAvalon.Sdk": "12.0.0-preview.225"
   }
 }
 ```
@@ -94,7 +94,8 @@ A program that builds is not finished. These parts depend on Windows, so look at
 |---|---|
 | Windows functions through `DllImport`, window handles (`HWND`) or COM | They do not exist on macOS and Linux. Replace them, or call them on Windows only. |
 | `D3DImage`, Direct3D or native controls inside a window | Not portable. Plan a replacement. |
-| Printing | Uses CUPS on macOS and Linux. Test it with your own documents. |
+| Printing in a WPF program | Uses CUPS on macOS and Linux. Test it with your own documents. |
+| Printing in a Windows Forms program | Works only on Windows. From 12.0.0-preview.225, the print preview opens on macOS and Linux too, but its **Print** button fails there. |
 | `RenderTargetBitmap`, for example to save a window as a picture | Worked in a small program on macOS. Test it on the other systems. |
 | Screen readers and other accessibility tools | Partial on Windows and macOS, and nothing on Linux yet. |
 | Libraries from other companies | Many work without a change. Test each one, above all if it calls Windows itself. |
@@ -108,4 +109,4 @@ If something works with Microsoft's version and not here, please [open an issue]
 program that shows it.
 
 I tried both samples in OpenDevelop 6.0.0 RC10 on macOS with Apple silicon, through the IDE's automation: with .NET 11 they built, opened in the designer
-and started. With .NET 10 they built and started. I did not try Windows and Linux.
+and started. With .NET 10 they built and started. That was with 12.0.0-preview.220. With 12.0.0-preview.225 I only built them. I did not try Windows and Linux.

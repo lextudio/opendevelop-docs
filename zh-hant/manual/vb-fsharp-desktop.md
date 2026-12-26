@@ -16,7 +16,7 @@ WPF 和 Windows Forms 程式也可以用 Visual Basic 或 F# 撰寫。使用 [Op
 用 .NET SDK 範本建立的 Visual Basic 專案只需要改一處，也就是專案檔的第一行：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
 ```
 
 更多說明請見[移轉程式](../ui-framework/migrating.md)。
@@ -60,13 +60,15 @@ let main _ =
     member this.okButton_Click(sender: obj, e: System.Windows.RoutedEventArgs) = ()
 ```
 
-專案範本中沒有這樣的類別。這時設計工具不會變更 XAML，並會顯示要加入哪一行。寫好這個類別，改用它啟動程式，然後重新選擇事件。
+從 RC11 起，**OpenAvalon WPF Application** 範本帶有這樣的類別，即 `MainWindow.fs` 中的 `MainWindowCode`，`Program.fs` 用它啟動程式。以前建立的專案沒有這樣的類別，這時設計工具不會變更 XAML，並會顯示要加入哪一行。寫好這個類別，改用它啟動程式，然後重新選擇事件。
 
-也可以在事件清單中[自己輸入方法的名稱](designers.md#event-names)，設計工具會用同樣的方式加入這個名稱的方法。在 RC10 及更早版本中，兩種做法都只改變 XAML，需要自己加入方法。沒有這個方法時，程式仍能建置，但啟動時會停止，並顯示「Method 'MainWindow.okButton_Click' not found」。
+也可以在事件清單中[自己輸入方法的名稱](designers.md#event-names)，設計工具會用同樣的方式加入這個名稱的方法。在 RC10 及更早版本中，兩種做法都只改變 XAML，需要自己加入方法。
+
+沒有這個方法時，程式仍能建置，但啟動時會停止，並顯示「Method 'MainWindow.okButton_Click' not found」。從 OpenAvalon 12.0.0-preview.225 起，建置時會出現警告 `LWXSG1004`，指出 XAML 中的行、方法的名稱和需要它的類別。我在用新範本建立的專案中看到了這個警告，加入方法後它就消失了。
 
 ## 使用 OpenAvalon 建置 {#building-with-librewpf-and-librewinforms}
 
-在搭載 Apple 晶片的 macOS 上，使用 .NET 11 和 `OpenAvalon.Sdk` 12.0.0-preview.220，這些專案都能建置、啟動，並持續執行了十二秒：
+在搭載 Apple 晶片的 macOS 上，使用 .NET 11 和 `OpenAvalon.Sdk` 12.0.0-preview.225，這些專案都能建置。使用 12.0.0-preview.220 時，我還啟動過它們，並持續執行了十二秒：
 
 | 專案 | 語言 |
 |---|---|

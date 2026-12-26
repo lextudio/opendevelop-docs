@@ -16,7 +16,7 @@ WPF 和 Windows 窗体程序也可以用 Visual Basic 或 F# 编写。使用 [Op
 用 .NET SDK 模板创建的 Visual Basic 项目只需改一处，即项目文件的第一行：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
 ```
 
 更多说明见[迁移程序](../ui-framework/migrating.md)。
@@ -60,13 +60,15 @@ let main _ =
     member this.okButton_Click(sender: obj, e: System.Windows.RoutedEventArgs) = ()
 ```
 
-项目模板中没有这样的类。这时设计器不会改动 XAML，并会提示要添加哪一行。写好这个类，改用它启动程序，然后重新选择事件。
+从 RC11 起，**OpenAvalon WPF Application** 模板带有这样的类，即 `MainWindow.fs` 中的 `MainWindowCode`，`Program.fs` 用它启动程序。以前创建的项目没有这样的类，这时设计器不会改动 XAML，并会提示要添加哪一行。写好这个类，改用它启动程序，然后重新选择事件。
 
-也可以在事件列表中[自己输入方法的名称](designers.md#event-names)，设计器会用同样的方式添加这个名称的方法。在 RC10 及更早版本中，两种做法都只改变 XAML，需要自己添加方法。没有这个方法时，程序仍能生成，但启动时会停止，并提示 “Method 'MainWindow.okButton_Click' not found”。
+也可以在事件列表中[自己输入方法的名称](designers.md#event-names)，设计器会用同样的方式添加这个名称的方法。在 RC10 及更早版本中，两种做法都只改变 XAML，需要自己添加方法。
+
+没有这个方法时，程序仍能生成，但启动时会停止，并提示 “Method 'MainWindow.okButton_Click' not found”。从 OpenAvalon 12.0.0-preview.225 起，生成时会出现警告 `LWXSG1004`，指出 XAML 中的行、方法的名称和需要它的类。我在用新模板创建的项目中看到了这个警告，添加方法后它就消失了。
 
 ## 用 OpenAvalon 生成 {#building-with-librewpf-and-librewinforms}
 
-在搭载 Apple 芯片的 macOS 上，使用 .NET 11 和 `OpenAvalon.Sdk` 12.0.0-preview.220，这些项目都能生成、启动，并持续运行了十二秒：
+在搭载 Apple 芯片的 macOS 上，使用 .NET 11 和 `OpenAvalon.Sdk` 12.0.0-preview.225，这些项目都能生成。使用 12.0.0-preview.220 时，我还启动过它们，并持续运行了十二秒：
 
 | 项目 | 语言 |
 |---|---|

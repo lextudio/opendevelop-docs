@@ -17,6 +17,7 @@ format of its own.
 - Add event handlers from the list of events.
 - Set the font, its size and its styles in one place, from 6.0.0 RC11.
 - Choose an image from the resources of the project, from RC11. The form shows it without a build.
+- Move and paste controls between containers and forms, from RC11.
 - Set the text that a `ToolTip` or an `ErrorProvider` gives to a control, from RC10.
 
 [Visual designers](../manual/designers.md#windows-forms) in the manual has the steps, and says what was tried on which system.

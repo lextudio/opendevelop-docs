@@ -27,7 +27,7 @@
 在**项目**面板中右键单击项目，选择**编辑项目文件**。只改第一行，其他不动：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
 ```
 
 保存文件。OpenDevelop 会重新加载项目。
@@ -51,7 +51,7 @@
 示例是 [Notes](../../ui-framework/samples/Notes)，一个带文本框、按钮和列表的窗体。步骤相同，改的也是同一行：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
 ```
 
 `UseWindowsForms` 和目标框架保持不变。
@@ -67,7 +67,7 @@
 ```json
 {
   "msbuild-sdks": {
-    "OpenAvalon.Sdk": "12.0.0-preview.220"
+    "OpenAvalon.Sdk": "12.0.0-preview.225"
   }
 }
 ```
@@ -86,7 +86,8 @@
 |---|---|
 | 通过 `DllImport` 调用的 Windows 函数、窗口句柄（`HWND`）或 COM | 它们在 macOS 和 Linux 上不存在。请替换，或仅在 Windows 上调用。 |
 | `D3DImage`、Direct3D 或窗口内的原生控件 | 无法移植。请规划替代方案。 |
-| 打印 | 在 macOS 和 Linux 上使用 CUPS。请用你自己的文档测试。 |
+| WPF 程序的打印 | 在 macOS 和 Linux 上使用 CUPS。请用你自己的文档测试。 |
+| Windows 窗体程序的打印 | 只能在 Windows 上使用。从 12.0.0-preview.225 起，打印预览在 macOS 和 Linux 上也能打开，但其中的**打印**按钮在那里会失败。 |
 | `RenderTargetBitmap`，例如用于把窗口保存为图片 | 在 macOS 上用一个小程序试过，可以使用。请在其他系统上测试。 |
 | 屏幕阅读器和其他辅助工具 | Windows 和 macOS 上部分支持，Linux 上还没有。 |
 | 第三方公司的库 | 很多无需改动即可工作。请逐一测试，尤其是自身会调用 Windows 的库。 |
@@ -98,4 +99,4 @@
 
 如果某功能在微软版本上可用而在这里不行，请附上能复现问题的小程序[提交 issue](README.md#getting-help)。
 
-我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 RC10，通过 IDE 的自动化功能试过两个示例：使用 .NET 11 时，可以生成、在设计器中打开并启动；使用 .NET 10 时，可以生成和启动。没有试过 Windows 和 Linux。
+我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 RC10，通过 IDE 的自动化功能试过两个示例：使用 .NET 11 时，可以生成、在设计器中打开并启动；使用 .NET 10 时，可以生成和启动。当时使用的是 12.0.0-preview.220；使用 12.0.0-preview.225 时，我只生成过它们。没有试过 Windows 和 Linux。

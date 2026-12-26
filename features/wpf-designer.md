@@ -14,7 +14,7 @@ a change in the XAML file.
 
 - Drag controls from the **Tools** pad onto the window.
 - Select an element in the picture or in the **Outline**, and change it in the **Properties** pad.
-- Add an event handler: the designer writes the attribute in the XAML and the empty method in the C# file.
+- Add an event handler: the designer writes the attribute in the XAML and the empty method in the code. This works in C#, Visual Basic and, from 6.0.0 RC11, F#.
 - See a change in a running program with XAML Hot Reload.
 
 [Visual designers](../manual/designers.md) in the manual has the steps.

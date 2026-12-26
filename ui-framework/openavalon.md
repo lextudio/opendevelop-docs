@@ -36,7 +36,8 @@ them and not yet all of it:
 | WebView2 | Shared: the WPF and Windows Forms controls sit on the same WebView2 core |
 | Accessibility on macOS | Shared: one bridge to the native accessibility APIs serves both |
 | Runtime assemblies | Shared: one copy of `System.Private.Windows.Core` and Accessibility |
-| Windows and popups, monitors, clipboard, drag and drop, message, color and font dialogs | Not shared yet: each framework has its own |
+| Clipboard, and drag and drop with other programs | Shared from 12.0.0-preview.225. On Windows, WPF keeps its own clipboard code |
+| Windows and popups, monitors, message, color and font dialogs | Not shared yet: each framework has its own |
 | `WindowsFormsHost` (Windows Forms inside WPF) | Works on macOS and Linux (arm64, Wayland and X11). On Windows the hosted form shows in the WPF window; input, focus and resizing inside it were not checked |
 
 I read this from the repository's support matrix, and I did not run the samples for this page. "Rich text is shared" is the
@@ -63,7 +64,8 @@ Besides running WPF and Windows Forms programs on the desktop, OpenAvalon provid
 | Browser | A browser head: the same WPF view on a WebGPU canvas in WebAssembly, on .NET 11, with Mono AOT for publishing. Input, the clipboard, touch, the mouse cursor and input methods (through TextCore) are forwarded from the page | A preview. The head has no accessibility, web view, printing, file dialogs or Windows Forms. Tried in Chromium and Safari on macOS and in Safari on an iPhone (first frame after about 12 seconds with Mono AOT and Brotli). Needs the `wasm-tools` workload and a browser with WebGPU and WebAssembly exnref (Chrome 137 or later). Not tried: Firefox, a real Android phone, and a Linux desktop with a GPU. A browser has no system fonts, so an application for Chinese, Japanese or Korean serves its own font |
 | Web content | The `WebBrowser` control, with the system's web view | Works on macOS, iOS and Android; not on Linux. It has no `Document`, and its page lies above everything else that WPF draws in the window |
 | WebView2 | The WebView2 API in Microsoft's namespaces, as `OpenAvalon.Web.WebView2.*` (Core, WPF, Windows Forms) over the system's web view. It is a subset of Microsoft's API (37 of 127 types of the core), so code compiles unchanged only when it uses that subset. The WPF and Windows Forms `WebBrowser` run on it | From preview.199 on: macOS, the iOS simulator, the Android emulator and Windows (x64 and ARM64), with cookies, host objects, permissions, downloads and new windows. On Windows the WPF sample passed 40 of 42 checks; the two that failed are about downloads, which are included but not fully checked. The Windows Forms control was not tried on Windows. There is no backend for Linux or the browser |
-| Printing | CUPS on macOS and Linux, the system's print screen on iOS and Android | Run on those systems |
+| Clipboard and drag and drop | Text, HTML, RTF, images, files and formats of your own, exchanged with other programs, for WPF and Windows Forms | From 12.0.0-preview.225, on Windows, macOS and Linux. Drags to and from other programs do not work on phones and in the browser. The [OpenAvalon notes](https://github.com/lextudio/openavalon/blob/main/doc/clipboard.md) list the limits. I did not try it |
+| Printing in WPF | CUPS on macOS and Linux, the system's print screen on iOS and Android | Run on those systems. Windows Forms prints only on Windows |
 | Accessibility | Platform bridges from WPF automation peers to the native accessibility APIs | Partial on Windows, macOS, iOS and Android, and absent on Linux and in the browser. No screen reader has qualified it yet. Test with the assistive technology you support |
 | `WindowsFormsHost` | Hosting Windows Forms inside WPF | Works on macOS and Linux (arm64). On Windows the hosted form shows; input, focus and resizing were not checked |
 

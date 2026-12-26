@@ -671,6 +671,7 @@
 /manual/designers#convert-to-resource
 /manual/designers#copy-template
 /manual/designers#design-data
+/manual/designers#double-click
 /manual/designers#edit-a-window-or-a-form
 /manual/designers#event-names
 /manual/designers#font-area
@@ -680,6 +681,7 @@
 /manual/designers#suggested-actions
 /manual/designers#the-design-view
 /manual/designers#visual-designers
+/manual/designers#what-was-tried
 /manual/designers#windows-forms
 /manual/designers#windows-forms-programs
 /manual/designers#wpf-programs
@@ -806,6 +808,7 @@
 /manual/packages#nuget-packages
 /manual/packages#package-sources
 /manual/packages#remove-or-update-a-package
+/manual/packages#signatures
 /manual/packages#the-package-manager-console
 /manual/problems
 /manual/problems#error-list
@@ -1310,6 +1313,7 @@
 /zh-hans/manual/designers#convert-to-resource
 /zh-hans/manual/designers#copy-template
 /zh-hans/manual/designers#design-data
+/zh-hans/manual/designers#double-click
 /zh-hans/manual/designers#edit-a-window-or-a-form
 /zh-hans/manual/designers#event-names
 /zh-hans/manual/designers#font-area
@@ -1318,6 +1322,7 @@
 /zh-hans/manual/designers#raster
 /zh-hans/manual/designers#suggested-actions
 /zh-hans/manual/designers#the-design-view
+/zh-hans/manual/designers#what-was-tried
 /zh-hans/manual/designers#windows-forms
 /zh-hans/manual/designers#windows-forms-programs
 /zh-hans/manual/designers#wpf-programs
@@ -1450,6 +1455,7 @@
 /zh-hans/manual/packages#nuget-包
 /zh-hans/manual/packages#package-sources
 /zh-hans/manual/packages#remove-or-update-a-package
+/zh-hans/manual/packages#signatures
 /zh-hans/manual/packages#the-package-manager-console
 /zh-hans/manual/problems
 /zh-hans/manual/problems#error-list
@@ -1954,6 +1960,7 @@
 /zh-hant/manual/designers#convert-to-resource
 /zh-hant/manual/designers#copy-template
 /zh-hant/manual/designers#design-data
+/zh-hant/manual/designers#double-click
 /zh-hant/manual/designers#edit-a-window-or-a-form
 /zh-hant/manual/designers#event-names
 /zh-hant/manual/designers#font-area
@@ -1962,6 +1969,7 @@
 /zh-hant/manual/designers#raster
 /zh-hant/manual/designers#suggested-actions
 /zh-hant/manual/designers#the-design-view
+/zh-hant/manual/designers#what-was-tried
 /zh-hant/manual/designers#windows-forms
 /zh-hant/manual/designers#windows-forms-programs
 /zh-hant/manual/designers#wpf-programs
@@ -2094,6 +2102,7 @@
 /zh-hant/manual/packages#nuget-套件
 /zh-hant/manual/packages#package-sources
 /zh-hant/manual/packages#remove-or-update-a-package
+/zh-hant/manual/packages#signatures
 /zh-hant/manual/packages#the-package-manager-console
 /zh-hant/manual/problems
 /zh-hant/manual/problems#error-list

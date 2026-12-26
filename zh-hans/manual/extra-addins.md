@@ -14,7 +14,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 管理器提供仓库的最新发布版本，包括预发布版本。在 OpenDevelop 6.0 RC2 中它安装的是 `v6.0.0-rc2.3` 版本。十六进制编辑器是用该版本试的。`v6.0.0-rc2.1` 改过的其他插件用 `v6.0.0-rc2.1` 试过，其余的用 `v6.0.0-rc2` 试过。
 
-`v6.0.0-rc9` 版本的插件是为 OpenDevelop 6.0.0 RC9 制作的。OpenDevelop 的开发者在 RC9 的插件管理器中安装了其中支持 macOS 的 18 个插件。没有在 Windows 和 Linux 上试过。为更早候选版本制作的插件可能无法使用。
+`v6.0.0-rc9` 版本的插件是为 OpenDevelop 6.0.0 RC9 制作的。OpenDevelop 的开发者在 RC9 的插件管理器中安装了其中支持 macOS 的 18 个插件。没有在 Windows 和 Linux 上试过。为更早候选版本制作的插件可能无法使用。适用于 RC11 的新版本会在 RC11 发布之后提供。
 
 不支持你所用系统的插件不会被安装。在 macOS 上，**C++ Binding** 显示 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."。**File Type Registerer** 在 macOS 上同样无法安装。
 

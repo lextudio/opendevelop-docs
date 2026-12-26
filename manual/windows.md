@@ -13,7 +13,7 @@ Definition View, Unit Tests and XPath Query. The **Debug** item holds the pads f
 Loaded modules, Local variables, Threads and Watch. **Terminal**, [C# Interactive and F# Interactive](interactive.md) are also in the View menu.
 
 A pad that is not open does not show in the window. Choose its item in the View menu to show it. The close button in the title
-bar of a pad hides it again. In a fresh window the Outline pad is hidden on the left side and the Search Results, Bookmarks and
+bar of a pad hides it again. From 6.0.0 RC11, a pad that you hid opens at its own side again, such as the Terminal at the bottom; this comes from the release notes. In a fresh window the Outline pad is hidden on the left side and the Search Results, Bookmarks and
 Definition View pads are hidden at the bottom.
 
 Reading the source, the title bar of a pad has three buttons:

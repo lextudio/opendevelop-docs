@@ -17,7 +17,7 @@ Choose **File > New > Solution** and type `openavalon` in the search box to find
 A Visual Basic project from a template of the .NET SDK needs one change, the first line of the project file:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
 ```
 
 [Migrating a program](../ui-framework/migrating.md) has more about this.
@@ -64,15 +64,19 @@ From 6.0.0 RC11, the event step of the designer adds the method to the class tha
     member this.okButton_Click(sender: obj, e: System.Windows.RoutedEventArgs) = ()
 ```
 
-The project template has no such class. The designer then leaves the XAML as it is, and a message shows the line to add. Write the class, start the program with it, and choose the
+The template **OpenAvalon WPF Application** has this class from RC11 on. It is `MainWindowCode` in `MainWindow.fs`, and `Program.fs` starts the program with it. A project that you
+made earlier has no such class. The designer then leaves the XAML as it is, and a message shows the line to add. Write the class, start the program with it, and choose the
 event again.
 
 You can also [type the name of the method](designers.md#event-names) into the list of events. The designer then adds a method with that name in the same way. Up to RC10, both ways
-change only the XAML. Add the method yourself then. Without it the program still builds, but it stops at start with "Method 'MainWindow.okButton_Click' not found".
+change only the XAML. Add the method yourself then.
+
+Without the method the program still builds, but it stops at start with "Method 'MainWindow.okButton_Click' not found". From OpenAvalon 12.0.0-preview.225, the build warns you. The warning
+`LWXSG1004` names the line in the XAML, the method and the class that needs it. I saw it in a project from the new template, and it went away when I added the method.
 
 ## Building with OpenAvalon {#building-with-librewpf-and-librewinforms}
 
-These projects built, started and kept running for twelve seconds on macOS with Apple silicon, .NET 11 and `OpenAvalon.Sdk` 12.0.0-preview.220:
+These projects build on macOS with Apple silicon, .NET 11 and `OpenAvalon.Sdk` 12.0.0-preview.225. With 12.0.0-preview.220 I also started them, and they kept running for twelve seconds:
 
 | Project | Language |
 |---|---|
