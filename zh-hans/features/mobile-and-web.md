@@ -27,12 +27,14 @@ OpenDevelop 也能直接在**网页**里运行：[ide.opendevelop.net](https://i
 
 打开 [ide.opendevelop.net](https://ide.opendevelop.net/) 就能用 IDE。什么都不用安装，连 .NET 也不用：网页自带 .NET SDK。
 
-- **一切都在网页里完成，不经过服务器。**编译器、生成过程和你的程序都在你电脑上的浏览器中运行。NuGet 包直接从 nuget.org 下载。
+- **完全开源：**和整个 OpenDevelop 一样采用 MIT 许可证，任何人都可以获取[代码](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)、修改它，并运行自己的一份。
+- **一切都在网页里完成，不经过服务器。**IDE、编译器和你的程序都是 WebAssembly，运行在 Chrome 或 Edge 的沙盒里。服务器只发送文件：不需要账号，也[没有接收你代码的隐藏后台](../manual/web.md#open-source)。NuGet 包直接从 nuget.org 下载。
+- **完整的开发过程：**创建、编辑、设计、生成、运行和调试。
 - **生成、运行和调试控制台程序，**支持 C#、Visual Basic 和 F#。条件断点、单步执行、调用堆栈、变量和异常都可以使用。
 - **打开电脑上的文件夹。**两边的修改会互相同步。没有放在这类文件夹里的文件保存在浏览器中，关闭网页后也还在。
 - **设计 WPF 窗口**，适用于使用 [OpenAvalon](/zh-hans/openavalon/) 的项目，并在单独的标签页或窗口里运行和调试程序。
 
-暂不提供的功能：Windows 窗体设计器、Git、聊天、热重载，以及运行 Windows 窗体或 ASP.NET Core 程序。F# 文件有语法着色，但没有补全。不支持 Firefox 和 Safari。第一次访问的下载量很大，打开项目时还会再下载 SDK；浏览器会把它们保存下来，供下次使用。
+暂不提供的功能：Windows 窗体设计器、Git、聊天、热重载、`dotnet publish`，以及运行 Windows 窗体或 ASP.NET Core 程序。F# 文件有语法着色，但没有补全。不支持 Firefox 和 Safari。第一次访问的下载量很大，打开项目时还会再下载 SDK；浏览器会把它们保存下来，供下次使用。
 
 怎样开始、能运行哪些项目、文件保存在哪里，请看手册里的[网页版 OpenDevelop](../manual/web.md)。想自己决定何时更换版本，可以[把网页版放到自己的服务器上](../manual/web-server.md)。
 

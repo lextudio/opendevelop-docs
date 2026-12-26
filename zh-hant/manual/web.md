@@ -10,6 +10,14 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 它是比 OpenDevelop 6.0.0 RC11 更新的開發版，不如桌面版穩定。請把重要的專案放在[電腦的資料夾](#where-your-files-are)中。日常工作請[安裝 OpenDevelop](installation.md)。
 :::
 
+## 完全開放原始碼，沒有隱藏的後台 {#open-source}
+
+- **任何人都可以取得程式碼。** OpenDevelop 以 MIT 授權條款開放原始碼，網頁版也一樣：這裡是[它的原始碼](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)，這裡是[做好的網站](https://github.com/lextudio/opendevelop-web)。你可以閱讀、建置和修改它，也可以[放到自己的伺服器上](web-server.md)。網站有時會比 GitHub 上的原始碼新，要等下一次推送才會一致。
+- **在一個網頁中完成開發。** 建立、編輯、設計、建置、執行和偵錯程式，都在這裡進行。每種專案能做什麼，請見[下面的表格](#project-types)。
+- **一切都在瀏覽器的沙箱中執行。** IDE、編譯器和你的程式都是 WebAssembly，在 Chrome 或 Edge 中執行。伺服器只傳送檔案，不做別的事：不需要帳號，網頁背後也沒有接收你程式碼的服務。
+
+這些你都可以自己檢查：開啟瀏覽器的開發人員工具，查看**網路**索引標籤。除了網站本身，IDE 只在搜尋或還原套件時連線到 nuget.org 和你新增的套件來源。你執行的程式可以自行連線到其他伺服器。請見[隱私權頁面](../privacy.md#opendevelop-in-the-browser)。
+
 ## 需要準備什麼 {#what-you-need}
 
 - 電腦上較新的 Chrome 或 Edge，並啟用圖形加速。Firefox、Safari 和手機都不能使用。
@@ -105,7 +113,7 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 ## 與桌面版相比缺少什麼 {#what-does-not-work}
 
-- **你的程式：** 不能執行 Windows Forms 和 ASP.NET Core 程式，也不能執行 F# 的 WPF 程式；程式不能啟動其他程式，也不能開啟網路通訊端。不能執行沒有專案的 C# 檔案。
+- **你的程式：** 不能執行 Windows Forms 和 ASP.NET Core 程式，也不能執行 F# 的 WPF 程式；程式不能啟動其他程式，也不能開啟網路通訊端。沒有 `dotnet publish`，發佈程式請用桌面版。不能執行沒有專案的 C# 檔案。
 - **設計工具：** 沒有 Windows Forms 設計工具，表單會以文字形式開啟。
 - **偵錯工具：** 沒有熱重新載入，不能附加至程式，沒有記憶體傾印，不能設定下一個陳述式，監看運算式中不能使用 lambda，也不能進入沒有符號的程式碼，例如 .NET 本身。
 - **測試：** 「單元測試」面板不能執行測試。

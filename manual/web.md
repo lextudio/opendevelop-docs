@@ -12,6 +12,20 @@ It is a development build, newer than OpenDevelop 6.0.0 RC11, and not as stable 
 [a folder of your computer](#where-your-files-are). For daily work, [install OpenDevelop](installation.md).
 :::
 
+## Open source, with no hidden server {#open-source}
+
+- **Anyone can get the code.** OpenDevelop is open source under the MIT License, the web version included: here is [its source](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser), and here is
+  [the finished site](https://github.com/lextudio/opendevelop-web). You can read it, build it, change it and [put it on your own server](web-server.md). The site can be newer than
+  the source on GitHub until the next push.
+- **The whole work on a program, in one page.** Create a project, edit it, design its windows, build, run and debug it. [The table below](#project-types) says what works for
+  which project.
+- **Everything runs in the browser's sandbox.** The IDE, the compilers and your programs are WebAssembly in Chrome or Edge. The server sends files and does nothing
+  else: there is no account, and no service behind the page that gets your code.
+
+You need not take our word for it. Open the browser's developer tools and look at the **Network** tab. Apart from the site itself, the IDE contacts nuget.org and
+the package sources that you added, when you search or restore packages. A program that you run can contact other servers itself. See the
+[privacy page](../privacy.md#opendevelop-in-the-browser).
+
 ## What you need
 
 - A current Chrome or Edge on a computer, with graphics acceleration on. Firefox, Safari and phones do not work.
@@ -112,7 +126,7 @@ Use one tab. A second one says that OpenDevelop is open in another tab, and does
 
 ## What the desktop version has and this one lacks {#what-does-not-work}
 
-- **Your program:** Windows Forms and ASP.NET Core programs do not run, nor WPF programs in F#. A program cannot start others or open network sockets. C# files without a project do not run.
+- **Your program:** Windows Forms and ASP.NET Core programs do not run, nor WPF programs in F#. A program cannot start others or open network sockets. There is no `dotnet publish`: to publish a program, use the desktop version. C# files without a project do not run.
 - **Designers:** no Windows Forms designer. Forms open as text.
 - **Debugger:** no Hot Reload, no attaching, no memory dumps, no **Set Next Statement**, no lambdas in watches, and no stepping into code without symbols, such as .NET itself.
 - **Tests:** the **Unit Tests** pad does not run them.

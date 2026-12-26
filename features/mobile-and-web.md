@@ -30,15 +30,18 @@ release.
 
 Open [ide.opendevelop.net](https://ide.opendevelop.net/), and the IDE is there. There is nothing to install, not even .NET: a .NET SDK comes with the page.
 
-- **It works in the page, not on a server.** The compiler, the build and your program run in the browser on your computer. NuGet packages
-  come directly from nuget.org.
+- **It is open source,** like all of OpenDevelop, under the MIT License. Anyone can get [the code](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser), change it, and
+  run a copy.
+- **It works in the page, not on a server.** The IDE, the compilers and your program are WebAssembly in the sandbox of Chrome or Edge. The server only sends files:
+  no account, and [no hidden service that gets your code](../manual/web.md#open-source). NuGet packages come directly from nuget.org.
+- **It is made for the whole work on a program:** create, edit, design, build, run and debug.
 - **Build, run and debug console programs** in C#, Visual Basic and F#. Breakpoints with conditions, steps, the call stack, variables and
   exceptions work.
 - **Open a folder of your computer.** Changes go both ways. Files that you do not keep in such a folder stay in the browser, also after you
   close the page.
 - **Design WPF windows** of projects that use [OpenAvalon](/openavalon/), and run and debug the program in a tab or window of its own.
 
-What it leaves out: the Windows Forms designer, Git, Chat, Hot Reload, and running Windows Forms or ASP.NET Core programs. F# files have colors but no
+What it leaves out: the Windows Forms designer, Git, Chat, Hot Reload, `dotnet publish`, and running Windows Forms or ASP.NET Core programs. F# files have colors but no
 completion. Firefox and Safari are not supported. The first visit is a large download, and the SDK follows when you open a project; the
 browser keeps both for the next visit.
 
