@@ -12,6 +12,7 @@ Its newest release candidate is the current release, the one that the **Download
 |---|---|
 | [WPF designer](wpf-designer.md) | Design a WPF window by hand, next to its XAML |
 | [Windows Forms designer](windows-forms-designer.md) | Design a form, next to its code |
+| [Property editors](properties-pad.md) | Set fonts, colors and margins without typing values by hand |
 | [Debugging](debugging.md) | Find out what a program does, or several at once |
 | [Decompiler](decompiler.md) | Open a DLL as a project, and debug it without its source |
 | [C# files without a project](csharp-scripts.md) | Run and debug one file, or try a few lines |

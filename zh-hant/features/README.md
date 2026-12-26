@@ -11,6 +11,7 @@ OpenDevelop 是免費開源的 C# 與 .NET 整合式開發環境，支援 Window
 |---|---|
 | [WPF 設計工具](wpf-designer.md) | 以視覺化方式設計 WPF 視窗，旁邊就是 XAML |
 | [Windows Forms 設計工具](windows-forms-designer.md) | 以視覺化方式設計表單，旁邊就是程式碼 |
+| [屬性編輯器](properties-pad.md) | 設定字型、色彩和邊界，不必手寫數值 |
 | [偵錯](debugging.md) | 了解程式的執行情況，可以同時偵錯多個程式 |
 | [反編譯器](decompiler.md) | 把 DLL 當作專案開啟，沒有原始碼也能偵錯 |
 | [不用專案的 C# 檔案](csharp-scripts.md) | 執行和偵錯單一檔案，或試幾行程式碼 |

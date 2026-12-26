@@ -515,6 +515,11 @@
 /features/mobile-and-web#on-android-tablets-and-in-the-browser
 /features/mobile-and-web#on-the-ipad
 /features/mobile-and-web#what-was-tried
+/features/properties-pad
+/features/properties-pad#good-to-know
+/features/properties-pad#property-editors-for-wpf-and-windows-forms
+/features/properties-pad#what-becomes-of-your-code
+/features/properties-pad#what-you-can-do
 /features/sharpdevelop
 /features/sharpdevelop#before-you-switch
 /features/sharpdevelop#coming-from-sharpdevelop
@@ -1147,6 +1152,11 @@
 /zh-hans/features/mobile-and-web#on-an-android-tablet
 /zh-hans/features/mobile-and-web#on-the-ipad
 /zh-hans/features/mobile-and-web#what-was-tried
+/zh-hans/features/properties-pad
+/zh-hans/features/properties-pad#wpf-和-windows-forms-属性编辑器
+/zh-hans/features/properties-pad#代码会怎样变化
+/zh-hans/features/properties-pad#可以做什么
+/zh-hans/features/properties-pad#注意
 /zh-hans/features/sharpdevelop
 /zh-hans/features/sharpdevelop#从-sharpdevelop-迁移
 /zh-hans/features/sharpdevelop#保留的部分
@@ -1784,6 +1794,11 @@
 /zh-hant/features/mobile-and-web#on-an-android-tablet
 /zh-hant/features/mobile-and-web#on-the-ipad
 /zh-hant/features/mobile-and-web#what-was-tried
+/zh-hant/features/properties-pad
+/zh-hant/features/properties-pad#wpf-與-windows-forms-屬性編輯器
+/zh-hant/features/properties-pad#可以做什麼
+/zh-hant/features/properties-pad#注意事項
+/zh-hant/features/properties-pad#程式碼會如何變化
 /zh-hant/features/sharpdevelop
 /zh-hant/features/sharpdevelop#保留的部分
 /zh-hant/features/sharpdevelop#從-sharpdevelop-移轉
