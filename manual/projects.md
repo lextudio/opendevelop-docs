@@ -154,4 +154,13 @@ I have not tried them on macOS and Linux.
 
 ## Rename
 
-Select the solution and press F2 to rename it.
+Right-click a file, a folder, a project or a solution folder in the **Projects** pad and choose **Rename**. From 6.0.0 RC11, F2 does the same for the
+selected item. A solution cannot be renamed here.
+
+From RC11, a file that is open in the editor stays open under its new name, with the changes that you have not saved. In RC10 and older, its document
+closes, so save it first. A new name that another file already has changes nothing.
+
+Only the file gets the new name. To rename a class in all files that use it, see [the editor](editor.md#rename).
+
+I tried a file, an open file with unsaved changes and a folder in a development build of RC11 on macOS with Apple silicon, through the IDE's automation. I did not try
+Windows and Linux. That older versions close the document is from reading the source.

@@ -63,15 +63,14 @@ a development build on macOS with Apple silicon, through the IDE's automation.
 
 ### Set the font in one place {#font-area}
 
-From 6.0.0 RC11, the Properties pad shows the font of the selected element in two lines: the family and the size, and below them a button for each
-style. For a WPF element it is in the category **Text**, and for a Windows Forms control in **Appearance**.
+From 6.0.0 RC11, the Properties pad has the family, the size and the styles of the selected element's font together in one place. For a WPF element it is in the category **Text**, and for a Windows Forms control in **Appearance**.
 
 - Choose a family from the list, or type its name.
 - Choose or type a size. A number alone is in pixels in WPF. For a Windows Forms control it keeps the unit that the font has, at first points. You can type the unit too, such as `18pt` or `20px`.
   WPF windows store pixels, so `18pt` becomes `24`.
-- **B**, **I** and **U** turn bold, italic and underline on and off. A Windows Forms control also has **S** for strikeout.
+- Buttons turn bold, italic and underline on and off. A Windows Forms control also has one for strikeout.
 
-A text that is not a size changes nothing. One **Undo** takes back one change. The button **…** shows the single properties too, such as `FontWeight`, for
+A text that is not a size changes nothing. One **Undo** takes back one change. You can still show the single properties, such as `FontWeight`, for
 values that the buttons do not have. You see only the single properties while you search in the pad or sort it by name.
 
 I tried this with a text block, a button and a label, in LibreWPF and LibreWinForms projects, with a development build of RC11 on macOS with Apple silicon, through the IDE's
