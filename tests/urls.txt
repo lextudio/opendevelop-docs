@@ -921,6 +921,7 @@
 /manual/web#open-a-folder-of-your-computer
 /manual/web#opendevelop-in-the-browser
 /manual/web#project-types
+/manual/web#run-a-wpf-program
 /manual/web#try-a-sample
 /manual/web#use-your-own-server
 /manual/web#what-does-not-work
@@ -1592,6 +1593,7 @@
 /zh-hans/manual/web#only-run-code-that-you-trust
 /zh-hans/manual/web#open-a-folder-of-your-computer
 /zh-hans/manual/web#project-types
+/zh-hans/manual/web#run-a-wpf-program
 /zh-hans/manual/web#try-a-sample
 /zh-hans/manual/web#use-your-own-server
 /zh-hans/manual/web#what-does-not-work
@@ -2264,6 +2266,7 @@
 /zh-hant/manual/web#only-run-code-that-you-trust
 /zh-hant/manual/web#open-a-folder-of-your-computer
 /zh-hant/manual/web#project-types
+/zh-hant/manual/web#run-a-wpf-program
 /zh-hant/manual/web#try-a-sample
 /zh-hant/manual/web#use-your-own-server
 /zh-hant/manual/web#what-does-not-work

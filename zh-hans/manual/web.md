@@ -7,7 +7,7 @@ description: 不用安装，直接在 Chrome 或 Edge 里使用免费的 OpenDev
 网页版就是在网页里运行的 IDE：[ide.opendevelop.net](https://ide.opendevelop.net/)。什么都不用安装，连 .NET 也不用。服务器只负责发送文件，编辑器、编译器和你的程序都在你电脑上的浏览器里运行。
 
 ::: warning 这是预览版
-它是 OpenDevelop 6.0.0 RC11 的预览版，不如桌面版稳定。请把重要的项目放在[电脑的文件夹](#where-your-files-are)里。日常工作请[安装 OpenDevelop](installation.md)。
+它是比 OpenDevelop 6.0.0 RC11 更新的开发版，不如桌面版稳定。请把重要的项目放在[电脑的文件夹](#where-your-files-are)里。日常工作请[安装 OpenDevelop](installation.md)。
 :::
 
 ## 需要准备什么 {#what-you-need}
@@ -28,18 +28,19 @@ description: 不用安装，直接在 Chrome 或 Edge 里使用免费的 OpenDev
 
 ## 能使用哪些项目 {#project-types}
 
-**文件 > 新建 > 解决方案**里也会列出一些在这个版本中只能生成、不能运行的项目类型。新建的项目都面向 .NET 11。
+**文件 > 新建 > 解决方案**里提供前三种项目。新建的项目都面向 .NET 11。
 
-| 项目 | 编辑 | 生成 | 设计 | 运行和调试 |
-|---|---|---|---|---|
-| **Console App**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 可以，在**终端**面板里 |
-| **Class Library** | 可以 | 可以 | | 由使用它的控制台程序运行 |
-| 测试项目（xUnit、NUnit、MSTest） | 可以 | 可以 | | 不可以 |
-| **OpenAvalon WPF Application** | 可以 | 可以 | 可以 | 不可以 |
-| **OpenAvalon Windows Forms App** | 可以，以文本形式 | 可以 | 不可以 | 不可以 |
-| ASP.NET Core 和 Node.js | 以文本形式 | 不可以 | | 不可以 |
+| 项目 | 编辑 | 生成 | 设计 | 运行 | 调试 |
+|---|---|---|---|---|---|
+| **Console App**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 可以，在**终端**面板里 | 可以 |
+| **Class Library**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 由使用它的程序运行 | 通过使用它的控制台程序调试 |
+| **OpenAvalon WPF Application**（C# 或 Visual Basic） | 可以 | 可以 | 可以 | 可以，在[单独的标签页](#run-a-wpf-program)里 | 不可以 |
+| F# 的 OpenAvalon WPF 项目 | 可以 | 不可以 | | 不可以 | 不可以 |
+| OpenAvalon Windows 窗体项目 | 可以，以文本形式 | 可以 | 不可以 | 不可以 | 不可以 |
+| 测试项目（xUnit、NUnit、MSTest） | 可以 | 可以 | | 不可以 | 不可以 |
+| ASP.NET Core 和 Node.js | 以文本形式 | 不可以 | | 不可以 | 不可以 |
 
-对于后四行，请用[桌面版](installation.md)运行程序或测试。
+后四种项目可以打开已有的，但要运行它们，请用[桌面版](installation.md)。
 
 ## 创建第一个项目 {#make-a-project}
 
@@ -53,6 +54,18 @@ description: 不用安装，直接在 Chrome 或 Edge 里使用免费的 OpenDev
 6. 按 F5 调试。这个调试器是专为浏览器制作的，功能[比桌面版少](#what-does-not-work)。
 
 Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。这些命令请用菜单执行。
+
+## 运行 WPF 程序 {#run-a-wpf-program}
+
+按 Ctrl+F5，或选择**调试 > 运行（不调试）**。程序会在浏览器的新标签页里打开。
+
+- 如果没有打开标签页，说明浏览器拦截了它。这时 IDE 的网页里会出现一个 **Show** 加程序名称的链接，点击它即可。
+- 程序的所有窗口都在这一个标签页里。关闭最后一个窗口或关闭标签页，程序就会结束。
+- 程序这样结束时，它修改过的文件会回到 IDE。如果从 IDE 里停止程序，这些修改会丢失。
+- 后台的标签页会暂停，所以查看 IDE 时，程序会停在原处。
+- 窗口由网页自带的 OpenAvalon 绘制，而不是项目中指定的版本。
+
+在这里按 F5 不能调试 WPF 程序，它会给出提示，然后结束。
 
 ## 打开电脑上的文件夹 {#open-a-folder-of-your-computer}
 
@@ -81,14 +94,14 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 - 编辑 C# 和 Visual Basic，有补全和错误提示。F# 只有语法着色。
 - 生成、运行和调试 C#、Visual Basic 和 F# 控制台程序，可以使用条件断点、单步执行、调用堆栈、变量和异常。
-- 设计 WPF 窗口，适用于使用 [OpenAvalon](../ui-framework/use-openavalon.md) 的项目。
+- 设计 WPF 窗口，适用于使用 [OpenAvalon](../ui-framework/use-openavalon.md) 的项目；用 C# 和 Visual Basic 编写的还可以[运行](#run-a-wpf-program)。
 - 从 nuget.org 还原 NuGet 包。其他包源只有允许网页读取（CORS）时才能用。
 - 用[反编译器](assemblies.md)查看程序集。
 - 使用**终端**面板里的一小组命令，包括 `dotnet build` 和 `dotnet run`。输入 `help` 可以查看其他命令。
 
 ## 与桌面版相比缺少什么 {#what-does-not-work}
 
-- **你的程序：** 不能运行 WPF、Windows 窗体和 ASP.NET Core 程序；程序不能启动其他程序，也不能打开网络套接字。不能运行没有项目的 C# 文件。
+- **你的程序：** 不能运行 Windows 窗体和 ASP.NET Core 程序，WPF 程序只能不带调试器运行；程序不能启动其他程序，也不能打开网络套接字。不能运行没有项目的 C# 文件。
 - **设计器：** 没有 Windows 窗体设计器，窗体会以文本形式打开。
 - **调试器：** 没有热重载，不能附加到程序，没有内存转储，不能设置下一条语句，监视表达式中不能使用 lambda，也不能进入没有符号的代码，例如 .NET 本身。
 - **测试：** “单元测试”面板不能运行测试。
@@ -115,4 +128,4 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 ## 试过什么 {#what-was-tried}
 
-2026 年 12 月 23 日，我在 macOS 上用 Chrome 试过一个开发版：示例，三种语言的生成、运行和断点，电脑上的文件夹，反编译器，更新包，重新加载后已保存的文件，以及第二个标签页。公开网站上的 RC11 我还没有试过。本页的其他内容来自网页版的源代码及其开发者，他们的自动测试也包括 WPF 设计器。没有试过 Edge、Windows 和 Linux。
+2026 年 12 月 23 日，我在 macOS 上用 Chrome 试过一个开发版：示例，三种语言的生成、运行和断点，电脑上的文件夹，反编译器，更新包，重新加载后已保存的文件，以及第二个标签页。公开的网站和运行 WPF 程序我还没有试过。本页的其他内容来自网页版的源代码及其开发者，他们的自动测试也包括 WPF 设计器和运行 WPF 程序。没有试过 Edge、Windows 和 Linux。

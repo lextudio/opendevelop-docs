@@ -123,12 +123,15 @@ installs NuGet packages; see [Building](building.md#packages).
 Run and debug start the **startup project**. Right-click a project and choose **Set as StartUp Project** to change it. When
 a solution has more than one program, right-click the solution and choose **Configure Startup Projects**.
 
+F5 (debug) and Ctrl+F5 (run without the debugger) always start the startup project, whatever is selected in the **Projects** pad.
+
 From 6.0.0 RC5, F5 debugs every project that is set to **Start**, not only the first one. **Stop** ends all of them, and
 **Restart** builds and starts them all again. See [Debug several programs](debugging.md#debug-several-programs). Only one web
 page and one Android app are debugged in a run; the other pages open in your normal browser, and another Android app runs
 without the debugger. The Debug output names the page that is not debugged.
 
-I tried F5 and **Stop** with two console projects on macOS with Apple silicon. I did not try **Restart**, web pages or
+I tried F5 and **Stop** with two console projects on macOS with Apple silicon, and F5 and Ctrl+F5 with a file or the solution selected on Windows
+with RC11. I did not try **Restart**, web pages or
 Android apps.
 
 The **Run Project** and **Run Project without Debugger** commands in the same menu start one project, whichever is the startup
@@ -170,10 +173,12 @@ I have not tried them on macOS and Linux.
 Right-click a file, a folder, a project or a solution folder in the **Projects** pad and choose **Rename**. From 6.0.0 RC11, F2 does the same for the
 selected item, and you can rename the solution too. Its settings file then gets the new name as well.
 
+A small **Rename** window opens with the current name selected. Type the new name there; you cannot edit it in the tree.
+
 From RC11, a file that is open in the editor stays open under its new name, with the changes that you have not saved. In RC10 and older, its document
 closes, so save it first. A new name that another file already has changes nothing.
 
 Only the file gets the new name. To rename a class in all files that use it, see [the editor](editor.md#rename).
 
-I tried the solution in RC11, and a file, an open file with unsaved changes and a folder in a development build of RC11 on macOS with Apple silicon, through the IDE's automation. I did not try
-Windows and Linux. That older versions close the document is from reading the source.
+I tried the solution in RC11, and a file, an open file with unsaved changes and a folder in a development build of RC11 on macOS with Apple silicon, through the IDE's automation. On Windows,
+F2 opened the window for a solution, a project and a file in RC11. I did not try Linux. That older versions close the document is from reading the source.

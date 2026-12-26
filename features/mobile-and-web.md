@@ -5,7 +5,7 @@ description: Try the free OpenDevelop IDE in Chrome or Edge, with nothing to ins
 
 # In the browser, on Android tablets and iPad {#on-android-tablets-and-in-the-browser}
 
-OpenDevelop also runs **in a web page**: [ide.opendevelop.net](https://ide.opendevelop.net/) has a preview of 6.0.0 RC11. Versions for **Android tablets**
+OpenDevelop also runs **in a web page**: [ide.opendevelop.net](https://ide.opendevelop.net/) has a preview of the next version. Versions for **Android tablets**
 and for the **iPad** are coming soon. All of them are the real IDE and not a smaller copy: the same workbench, editor and C# service as on the desktop, drawn
 by [OpenAvalon](/openavalon/).
 
@@ -23,7 +23,7 @@ release.
 | Edit C# with completion and error marks | Yes, Visual Basic too | Yes | Yes |
 | Build and restore NuGet packages | Yes | Yes | Yes |
 | WPF designer | Yes | Yes | No |
-| Run and debug the program you built | Console programs | No | Console programs and ASP.NET Core |
+| Run and debug the program you built | Console programs; WPF programs run, but without the debugger | No | Console programs and ASP.NET Core |
 | Terminal | Yes, with a small set of commands | Yes, with the shell of Android | Yes, with a small set of commands |
 
 ## In the browser
@@ -36,9 +36,9 @@ Open [ide.opendevelop.net](https://ide.opendevelop.net/), and the IDE is there. 
   exceptions work.
 - **Open a folder of your computer.** Changes go both ways. Files that you do not keep in such a folder stay in the browser, also after you
   close the page.
-- **Design WPF windows** of projects that use [OpenAvalon](/openavalon/).
+- **Design WPF windows** of projects that use [OpenAvalon](/openavalon/), and run the program in a tab of its own.
 
-What it leaves out: the Windows Forms designer, Git, Chat, Hot Reload, and running WPF, Windows Forms or ASP.NET Core programs. F# files have colors but no
+What it leaves out: the Windows Forms designer, Git, Chat, Hot Reload, debugging WPF programs, and running Windows Forms or ASP.NET Core programs. F# files have colors but no
 completion. Firefox and Safari are not supported. The first visit is a large download, and the SDK follows when you open a project; the
 browser keeps both for the next visit.
 

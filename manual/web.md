@@ -8,7 +8,7 @@ The web version is the IDE in a web page: [ide.opendevelop.net](https://ide.open
 server only sends files. The editor, the compiler and your programs run in the browser, on your computer.
 
 ::: warning This is a preview
-It is a preview of OpenDevelop 6.0.0 RC11 and not as stable as the desktop version. Keep projects that matter in
+It is a development build, newer than OpenDevelop 6.0.0 RC11, and not as stable as the desktop version. Keep projects that matter in
 [a folder of your computer](#where-your-files-are). For daily work, [install OpenDevelop](installation.md).
 :::
 
@@ -31,18 +31,19 @@ The other samples are `FSharp`, `VisualBasic` and `Mouse`.
 
 ## Which projects work {#project-types}
 
-**File > New > Solution** also lists project types that this version can build but not run. All new projects are for .NET 11.
+**File > New > Solution** offers the first three types. All new projects are for .NET 11.
 
-| Project | Edit | Build | Design | Run and debug |
-|---|---|---|---|---|
-| **Console App** in C#, Visual Basic or F# | Yes | Yes | | Yes, in the **Terminal** pad |
-| **Class Library** | Yes | Yes | | From a console program that uses it |
-| Test projects (xUnit, NUnit, MSTest) | Yes | Yes | | No |
-| **OpenAvalon WPF Application** | Yes | Yes | Yes | No |
-| **OpenAvalon Windows Forms App** | Yes, as text | Yes | No | No |
-| ASP.NET Core and Node.js | As text | No | | No |
+| Project | Edit | Build | Design | Run | Debug |
+|---|---|---|---|---|---|
+| **Console App** in C#, Visual Basic or F# | Yes | Yes | | Yes, in the **Terminal** pad | Yes |
+| **Class Library** in C#, Visual Basic or F# | Yes | Yes | | From a program that uses it | From a console program that uses it |
+| **OpenAvalon WPF Application** in C# or Visual Basic | Yes | Yes | Yes | Yes, in [a tab of its own](#run-a-wpf-program) | No |
+| OpenAvalon WPF in F# | Yes | No | | No | No |
+| OpenAvalon Windows Forms | Yes, as text | Yes | No | No | No |
+| Test projects (xUnit, NUnit, MSTest) | Yes | Yes | | No | No |
+| ASP.NET Core and Node.js | As text | No | | No | No |
 
-For the last four rows, use the [desktop version](installation.md) to run the program or its tests.
+You can open existing projects of the last four types, but use the [desktop version](installation.md) to run them.
 
 ## Make your first project {#make-a-project}
 
@@ -57,6 +58,18 @@ These steps differ from [those of the desktop version](first-project.md).
 6. Press F5 to debug it. The debugger is one made for the browser, and it [can do less](#what-does-not-work) than the one of the desktop version.
 
 Chrome and Edge keep some shortcuts for themselves, such as Ctrl+N, Ctrl+T and Ctrl+W. Use the menus for those commands.
+
+## Run a WPF program
+
+Press Ctrl+F5, or choose **Debug > Run without debugger**. The program opens in a new tab of the browser.
+
+- If no tab opens, the browser has blocked it. Click the link **Show** with the name of the program, which then appears in the page of the IDE.
+- All windows of the program are in that one tab. The program ends when you close its last window or the tab.
+- Files that the program changed come back to the IDE when it ends that way. If you stop it from the IDE, those changes are lost.
+- A tab in the background stands still, so the program waits while you look at the IDE.
+- The page's own version of OpenAvalon draws the windows, not the version that your project names.
+
+F5 does not debug a WPF program here. It says so and ends.
 
 ## Open a folder of your computer
 
@@ -87,14 +100,14 @@ Use one tab. A second one says that OpenDevelop is open in another tab, and does
 
 - Edit C# and Visual Basic with completion and error marks. F# has colors only.
 - Build, run and debug console programs in C#, Visual Basic and F#, with conditional breakpoints, steps, the call stack, variables and exceptions.
-- Design WPF windows of projects that use [OpenAvalon](../ui-framework/use-openavalon.md).
+- Design WPF windows of projects that use [OpenAvalon](../ui-framework/use-openavalon.md), and [run these programs](#run-a-wpf-program) in C# and Visual Basic.
 - Restore NuGet packages from nuget.org. Another package source works only if it lets web pages read it (CORS).
 - Look into assemblies with the [decompiler](assemblies.md).
 - Use the **Terminal** pad with a small set of commands, `dotnet build` and `dotnet run` among them. Type `help` to see the others.
 
 ## What the desktop version has and this one lacks {#what-does-not-work}
 
-- **Your program:** WPF, Windows Forms and ASP.NET Core programs do not run, and a program cannot start others or open network sockets. C# files without a project do not run.
+- **Your program:** Windows Forms and ASP.NET Core programs do not run, and WPF programs run without the debugger only. A program cannot start others or open network sockets. C# files without a project do not run.
 - **Designers:** no Windows Forms designer. Forms open as text.
 - **Debugger:** no Hot Reload, no attaching, no memory dumps, no **Set Next Statement**, no lambdas in watches, and no stepping into code without symbols, such as .NET itself.
 - **Tests:** the **Unit Tests** pad does not run them.
@@ -125,5 +138,5 @@ See the [licenses](https://ide.opendevelop.net/licenses/) of everything that the
 ## What was tried
 
 On 23 December 2026, I tried a development build in Chrome on macOS: the sample, building, running and breakpoints in the three languages, a folder of the computer, the decompiler,
-a package update, saved files after a reload, and the second tab. I have not tried the public site with RC11 yet. The rest of this page comes from the source of the web version and from its developers, whose automatic
-tests also cover the WPF designer. Edge, Windows and Linux were not tried.
+a package update, saved files after a reload, and the second tab. I have not tried the public site yet, nor running a WPF program. The rest of this page comes from the source of the web version and from its developers, whose automatic
+tests also cover the WPF designer and running a WPF program. Edge, Windows and Linux were not tried.

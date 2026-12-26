@@ -5,7 +5,7 @@ description: 在 Chrome 或 Edge 中試用免費的 OpenDevelop IDE，什麼都�
 
 # 網頁版、Android 平板版與 iPad 版 {#android-平板版與網頁版}
 
-OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://ide.opendevelop.net/) 提供 6.0.0 RC11 的預覽版。**Android 平板**版和 **iPad** 版即將推出。它們都是真正的 IDE，不是精簡版：工作環境、編輯器和 C# 服務與桌面版相同，介面由 [OpenAvalon](/zh-hant/openavalon/) 繪製。
+OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://ide.opendevelop.net/) 提供下一個版本的預覽。**Android 平板**版和 **iPad** 版即將推出。它們都是真正的 IDE，不是精簡版：工作環境、編輯器和 C# 服務與桌面版相同，介面由 [OpenAvalon](/zh-hant/openavalon/) 繪製。
 
 ::: info Android 平板版和 iPad 版尚未提供
 這兩個版本目前還不能下載，也沒有確定發行日期。本頁介紹的是開發版的情況，正式發行前可能會有變化。
@@ -20,7 +20,7 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 | 編輯 C#，附自動完成和錯誤提示 | 可以，也支援 Visual Basic | 可以 | 可以 |
 | 建置專案，還原 NuGet 套件 | 可以 | 可以 | 可以 |
 | WPF 設計工具 | 有 | 有 | 沒有 |
-| 執行和偵錯建置出來的程式 | 主控台程式可以 | 不可以 | 主控台程式和 ASP.NET Core 可以 |
+| 執行和偵錯建置出來的程式 | 主控台程式可以；WPF 程式可以執行，不能偵錯 | 不可以 | 主控台程式和 ASP.NET Core 可以 |
 | 終端機 | 有，提供一小組指令 | 有，使用 Android 內建的 shell | 有，提供一小組指令 |
 
 ## 網頁版 {#in-the-browser}
@@ -30,9 +30,9 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 - **一切都在網頁中完成，不經過伺服器。**編譯器、建置過程和你的程式都在你電腦上的瀏覽器中執行。NuGet 套件直接從 nuget.org 下載。
 - **建置、執行和偵錯主控台程式，**支援 C#、Visual Basic 和 F#。條件中斷點、逐步執行、呼叫堆疊、變數和例外狀況都可以使用。
 - **開啟電腦上的資料夾。**兩邊的修改會互相同步。沒有放在這類資料夾裡的檔案會存放在瀏覽器中，關閉網頁後也還在。
-- **設計 WPF 視窗**，適用於使用 [OpenAvalon](/zh-hant/openavalon/) 的專案。
+- **設計 WPF 視窗**，適用於使用 [OpenAvalon](/zh-hant/openavalon/) 的專案，並在單獨的分頁中執行程式。
 
-暫不提供的功能：Windows Forms 設計工具、Git、Chat、熱重新載入，以及執行 WPF、Windows Forms 或 ASP.NET Core 程式。F# 檔案有語法上色，但沒有自動完成。不支援 Firefox 和 Safari。第一次造訪的下載量很大，開啟專案時還會再下載 SDK；瀏覽器會把它們保留下來，供下次使用。
+暫不提供的功能：Windows Forms 設計工具、Git、Chat、熱重新載入、偵錯 WPF 程式，以及執行 Windows Forms 或 ASP.NET Core 程式。F# 檔案有語法上色，但沒有自動完成。不支援 Firefox 和 Safari。第一次造訪的下載量很大，開啟專案時還會再下載 SDK；瀏覽器會把它們保留下來，供下次使用。
 
 如何開始、能執行哪些專案、檔案存放在哪裡，請見手冊中的[網頁版 OpenDevelop](../manual/web.md)。想自行決定何時更換版本，可以[把網頁版放到自己的伺服器上](../manual/web-server.md)。
 
