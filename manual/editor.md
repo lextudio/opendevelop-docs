@@ -62,6 +62,15 @@ Up to 6.0.0 RC10 the key of **Find base symbols** is Ctrl+F6. It still works on 
 A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and
 the previous one. The **Bookmarks** pad lists them all.
 
+## Drag and drop {#drag-and-drop}
+
+From 6.0.0 RC11, you can use the mouse between OpenDevelop and other programs:
+
+- Drop a file on the editor to open it.
+- Drag selected text to another program, or text from another program into the editor. Escape cancels the drag.
+
+This was tried on Windows, and so was copying text to Notepad and back. I did not try it on macOS and Linux.
+
 ## Find and replace
 
 **Search > Find** (Ctrl+Shift+F) and **Search > Replace** (Ctrl+H) search the selection, the current document, all open

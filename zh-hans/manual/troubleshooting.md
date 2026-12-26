@@ -20,6 +20,8 @@
 - **从未生成过的程序没有内容可显示。** 请先生成解决方案。参见[可视化设计器](designers.md)。
 - **在 macOS 和 Linux 上，使用 Microsoft WPF 的程序无法绘制。** 设计视图会这样提示。请把项目改为使用 OpenAvalon。参见[迁移 WPF 或 Windows 窗体程序](../ui-framework/migrating.md)。
 
+- **Windows 窗体只显示方框，不显示控件。** 在较慢的计算机上，对于使用 OpenAvalon 的项目，启动 IDE 后打开的第一个窗体可能一直显示为线框。选择任意一个控件，窗体就会绘制出来。代码不受影响。这是 6.0.0 RC11 的已知问题。
+
 ## “单元测试”面板没有显示测试，或无法运行它们 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 该面板只通过 Microsoft.Testing.Platform 运行测试。用 .NET 10 的 xUnit、MSTest 或 NUnit 模板创建的项目使用较旧的 VSTest 运行器。参见[使用 Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform)。

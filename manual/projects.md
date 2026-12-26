@@ -64,6 +64,8 @@ The **Project** menu and the right-click menu of the **Projects** pad share the 
 
 Some commands appear only where they make sense. **Add > New Project**, for example, is offered on a solution.
 
+You cannot add files to a project by dropping or pasting them in the **Projects** pad. A file that you drop there only opens in the editor.
+
 From 6.0.0 RC6 the pad follows files that another program creates or deletes in a project folder. In older versions,
 right-click in the pad and choose **Refresh** to load the tree from disk again.
 

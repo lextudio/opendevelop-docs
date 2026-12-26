@@ -702,6 +702,7 @@
 /manual/editor#code-templates
 /manual/editor#completion
 /manual/editor#display-options
+/manual/editor#drag-and-drop
 /manual/editor#editing-code
 /manual/editor#editorconfig
 /manual/editor#find-and-replace
@@ -1344,6 +1345,7 @@
 /zh-hans/manual/editor#code-templates
 /zh-hans/manual/editor#completion
 /zh-hans/manual/editor#display-options
+/zh-hans/manual/editor#drag-and-drop
 /zh-hans/manual/editor#editorconfig
 /zh-hans/manual/editor#find-and-replace
 /zh-hans/manual/editor#folding
@@ -1991,6 +1993,7 @@
 /zh-hant/manual/editor#code-templates
 /zh-hant/manual/editor#completion
 /zh-hant/manual/editor#display-options
+/zh-hant/manual/editor#drag-and-drop
 /zh-hant/manual/editor#editorconfig
 /zh-hant/manual/editor#find-and-replace
 /zh-hant/manual/editor#folding

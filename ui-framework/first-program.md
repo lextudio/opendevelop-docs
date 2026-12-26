@@ -56,4 +56,4 @@ and creates the missing code, and then the marks disappear.
 - [Editing code](../manual/editor.md) and [Debugging](../manual/debugging.md) work as for every other project.
 
 I tried a project of this template in OpenDevelop 6.0.0 RC10 on macOS with Apple silicon and .NET 11, through the IDE's automation: it opened in the
-designer and started. I made the project on the command line, not in the dialog. With OpenAvalon 12.0.0-preview.225 I only built it. I did not try Windows and Linux.
+designer and started. I made the project on the command line, not in the dialog. With OpenAvalon 12.0.0-preview.225 I only built it on macOS; on Windows, a new project was built and started. I did not try Linux.

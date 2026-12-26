@@ -51,4 +51,4 @@
 - [迁移你已有的程序](migrating.md)。
 - [编辑代码](../manual/editor.md)和[调试](../manual/debugging.md)的用法与其他项目相同。
 
-我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 RC10 和 .NET 11，通过 IDE 的自动化功能试过这个模板的项目：可以在设计器中打开，也能启动。项目是用命令行创建的，没有使用对话框。使用 OpenAvalon 12.0.0-preview.225 时，我只生成过它。没有试过 Windows 和 Linux。
+我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 RC10 和 .NET 11，通过 IDE 的自动化功能试过这个模板的项目：可以在设计器中打开，也能启动。项目是用命令行创建的，没有使用对话框。使用 OpenAvalon 12.0.0-preview.225 时，我在 macOS 上只生成过它；在 Windows 上，新建的项目可以生成并启动。没有试过 Linux。

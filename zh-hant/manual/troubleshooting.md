@@ -20,6 +20,8 @@
 - **從未建置過的程式沒有東西可以顯示。** 請先建置方案。請見[視覺化設計工具](designers.md)。
 - **在 macOS 和 Linux 上，使用微軟 WPF 的程式無法繪製。** 設計檢視會說明這一點。請把專案改用 OpenAvalon。請見[移轉 WPF 或 Windows Forms 程式](../ui-framework/migrating.md)。
 
+- **Windows 表單只顯示方框，不顯示控制項。** 在較慢的電腦上，對於使用 OpenAvalon 的專案，啟動 IDE 後開啟的第一個表單可能一直顯示為線框。選擇任何一個控制項，表單就會繪製出來。程式碼不受影響。這是 6.0.0 RC11 的已知問題。
+
 ## 「單元測試」面板沒有顯示測試，或無法執行測試 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 該面板只透過 Microsoft.Testing.Platform 執行測試。用 .NET 10 的 xUnit、MSTest 或 NUnit 範本建立的專案使用較舊的 VSTest 執行器。請見[使用 Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform)。
