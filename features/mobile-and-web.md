@@ -23,7 +23,7 @@ release.
 | Edit C# with completion and error marks | Yes, Visual Basic too | Yes | Yes |
 | Build and restore NuGet packages | Yes | Yes | Yes |
 | WPF designer | Yes | Yes | No |
-| Run and debug the program you built | Console programs, and WPF programs in C# and Visual Basic | No | Console programs and ASP.NET Core |
+| Run and debug the program you built | Console and WPF programs in C#, Visual Basic and F# | No | Console programs and ASP.NET Core |
 | Terminal | Yes, with a small set of commands | Yes, with the shell of Android | Yes, with a small set of commands |
 
 ## In the browser

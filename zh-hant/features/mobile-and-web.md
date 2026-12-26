@@ -20,7 +20,7 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 | 編輯 C#，附自動完成和錯誤提示 | 可以，也支援 Visual Basic | 可以 | 可以 |
 | 建置專案，還原 NuGet 套件 | 可以 | 可以 | 可以 |
 | WPF 設計工具 | 有 | 有 | 沒有 |
-| 執行和偵錯建置出來的程式 | 主控台程式，以及 C# 和 Visual Basic 的 WPF 程式可以 | 不可以 | 主控台程式和 ASP.NET Core 可以 |
+| 執行和偵錯建置出來的程式 | C#、Visual Basic 和 F# 的主控台程式和 WPF 程式可以 | 不可以 | 主控台程式和 ASP.NET Core 可以 |
 | 終端機 | 有，提供一小組指令 | 有，使用 Android 內建的 shell | 有，提供一小組指令 |
 
 ## 網頁版 {#in-the-browser}

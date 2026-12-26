@@ -45,19 +45,19 @@ The other samples are `FSharp`, `VisualBasic` and `Mouse`.
 
 ## Which projects work {#project-types}
 
-**File > New > Solution** offers the first three types. All new projects are for .NET 11.
+**File > New > Solution** offers the first four types. All new projects are for .NET 11.
 
 | Project | Edit | Build | Design | Run | Debug |
 |---|---|---|---|---|---|
 | **Console App** in C#, Visual Basic or F# | Yes | Yes | | Yes, in the **Terminal** pad | Yes |
 | **Class Library** in C#, Visual Basic or F# | Yes | Yes | | From a program that uses it | From a console program that uses it |
 | **OpenAvalon WPF Application** in C# or Visual Basic | Yes | Yes | Yes | Yes, in [a tab of its own](#run-a-wpf-program) | [Yes](#debug-a-wpf-program) |
-| OpenAvalon WPF in F# | Yes | No | | No | No |
+| **OpenAvalon WPF Application** in F# | Yes | Yes | Not tried | Yes, in [a tab of its own](#run-a-wpf-program) | [Yes](#debug-a-wpf-program) |
 | OpenAvalon Windows Forms | Yes, as text | Yes | No | No | No |
 | Test projects (xUnit, NUnit, MSTest) | Yes | Yes | | No | No |
 | ASP.NET Core and Node.js | As text | No | | No | No |
 
-You can open existing projects of the last four types, but use the [desktop version](installation.md) to run them.
+You can open existing projects of the last three types, but use the [desktop version](installation.md) to run them.
 
 ## Make your first project {#make-a-project}
 
@@ -90,6 +90,8 @@ program, and the program's window takes no input while the program is stopped. S
 
 **Debug > Break** stops a WPF program only when something happens in its window, for example when you click a button.
 
+In an F# project, an error in the XAML is only in the output of the build. The **Error List** pad just says that the build failed.
+
 ## Open a folder of your computer
 
 1. Choose **File > Open > Project/Solution**, and then **Open a folder of this computer...**. You can also drop the folder on the page.
@@ -119,14 +121,14 @@ Use one tab. A second one says that OpenDevelop is open in another tab, and does
 
 - Edit C# and Visual Basic with completion and error marks. F# has colors only.
 - Build, run and debug console programs in C#, Visual Basic and F#, with conditional breakpoints, steps, the call stack, variables and exceptions.
-- Design WPF windows of projects that use [OpenAvalon](../ui-framework/use-openavalon.md), and [run and debug these programs](#run-a-wpf-program) in C# and Visual Basic.
+- Design WPF windows of projects that use [OpenAvalon](../ui-framework/use-openavalon.md), and [run and debug these programs](#run-a-wpf-program) in C#, Visual Basic and F#. The designer was not tried with F# projects.
 - Restore NuGet packages from nuget.org. Another package source works only if it lets web pages read it (CORS).
 - Look into assemblies with the [decompiler](assemblies.md).
 - Use the **Terminal** pad with a small set of commands, `dotnet build` and `dotnet run` among them. Type `help` to see the others.
 
 ## What the desktop version has and this one lacks {#what-does-not-work}
 
-- **Your program:** Windows Forms and ASP.NET Core programs do not run, nor WPF programs in F#. A program cannot start others or open network sockets. There is no `dotnet publish`: to publish a program, use the desktop version. C# files without a project do not run.
+- **Your program:** Windows Forms and ASP.NET Core programs do not run. A program cannot start others or open network sockets. There is no `dotnet publish`: to publish a program, use the desktop version. C# files without a project do not run.
 - **Designers:** no Windows Forms designer. Forms open as text.
 - **Debugger:** no Hot Reload, no attaching, no memory dumps, no **Set Next Statement**, no lambdas in watches, and no stepping into code without symbols, such as .NET itself.
 - **Tests:** the **Unit Tests** pad does not run them.
@@ -157,5 +159,5 @@ See the [licenses](https://ide.opendevelop.net/licenses/) of everything that the
 ## What was tried
 
 On 23 December 2026, I tried a development build in Chrome on macOS: the sample, building, running and breakpoints in the three languages, a folder of the computer, the decompiler,
-a package update, saved files after a reload, and the second tab. I have not tried the public site yet, nor running a WPF program. The developers did both on 26 December 2026, on the public site in Ardia, a browser based on Chromium, on macOS: they created a WPF project in C#, built it, ran it in its own tab, and debugged it with a breakpoint in the click handler of a button. They did not debug a WPF program in Visual Basic. The rest of this page comes from the source of the web version and from its developers, whose automatic
+a package update, saved files after a reload, and the second tab. I have not tried the public site yet, nor running a WPF program. The developers did both on 26 December 2026, on the public site in Ardia, a browser based on Chromium, on macOS: they created a WPF project in C#, built it, ran it in its own tab, and debugged it with a breakpoint in the click handler of a button. In F#, they ran and debugged such a program on the finished site before it was published. They did not debug a WPF program in Visual Basic. The rest of this page comes from the source of the web version and from its developers, whose automatic
 tests also cover the WPF designer and running a WPF program. Edge, Windows and Linux were not tried.

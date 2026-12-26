@@ -36,19 +36,19 @@ description: 不用安装，直接在 Chrome 或 Edge 里使用免费的 OpenDev
 
 ## 能使用哪些项目 {#project-types}
 
-**文件 > 新建 > 解决方案**里提供前三种项目。新建的项目都面向 .NET 11。
+**文件 > 新建 > 解决方案**里提供前四种项目。新建的项目都面向 .NET 11。
 
 | 项目 | 编辑 | 生成 | 设计 | 运行 | 调试 |
 |---|---|---|---|---|---|
 | **Console App**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 可以，在**终端**面板里 | 可以 |
 | **Class Library**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 由使用它的程序运行 | 通过使用它的控制台程序调试 |
 | **OpenAvalon WPF Application**（C# 或 Visual Basic） | 可以 | 可以 | 可以 | 可以，在[单独的标签页](#run-a-wpf-program)里 | [可以](#debug-a-wpf-program) |
-| F# 的 OpenAvalon WPF 项目 | 可以 | 不可以 | | 不可以 | 不可以 |
+| **OpenAvalon WPF Application**（F#） | 可以 | 可以 | 没有试过 | 可以，在[单独的标签页](#run-a-wpf-program)里 | [可以](#debug-a-wpf-program) |
 | OpenAvalon Windows 窗体项目 | 可以，以文本形式 | 可以 | 不可以 | 不可以 | 不可以 |
 | 测试项目（xUnit、NUnit、MSTest） | 可以 | 可以 | | 不可以 | 不可以 |
 | ASP.NET Core 和 Node.js | 以文本形式 | 不可以 | | 不可以 | 不可以 |
 
-后四种项目可以打开已有的，但要运行它们，请用[桌面版](installation.md)。
+后三种项目可以打开已有的，但要运行它们，请用[桌面版](installation.md)。
 
 ## 创建第一个项目 {#make-a-project}
 
@@ -79,6 +79,8 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 **调试 > 中断**只有在程序的窗口里发生了什么时才会让 WPF 程序停下，例如你点击了一个按钮。
 
+在 F# 项目里，XAML 的错误只出现在生成的输出里，**错误列表**面板只会说生成失败。
+
 ## 打开电脑上的文件夹 {#open-a-folder-of-your-computer}
 
 1. 选择**文件 > 打开 > 项目/解决方案**，然后选择 **Open a folder of this computer...**。也可以把文件夹拖到网页上。
@@ -106,14 +108,14 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 - 编辑 C# 和 Visual Basic，有补全和错误提示。F# 只有语法着色。
 - 生成、运行和调试 C#、Visual Basic 和 F# 控制台程序，可以使用条件断点、单步执行、调用堆栈、变量和异常。
-- 设计 WPF 窗口，适用于使用 [OpenAvalon](../ui-framework/use-openavalon.md) 的项目；用 C# 和 Visual Basic 编写的还可以[运行和调试](#run-a-wpf-program)。
+- 设计 WPF 窗口，适用于使用 [OpenAvalon](../ui-framework/use-openavalon.md) 的项目；用 C#、Visual Basic 和 F# 编写的程序都可以[运行和调试](#run-a-wpf-program)。没有用 F# 项目试过设计器。
 - 从 nuget.org 还原 NuGet 包。其他包源只有允许网页读取（CORS）时才能用。
 - 用[反编译器](assemblies.md)查看程序集。
 - 使用**终端**面板里的一小组命令，包括 `dotnet build` 和 `dotnet run`。输入 `help` 可以查看其他命令。
 
 ## 与桌面版相比缺少什么 {#what-does-not-work}
 
-- **你的程序：** 不能运行 Windows 窗体和 ASP.NET Core 程序，也不能运行 F# 的 WPF 程序；程序不能启动其他程序，也不能打开网络套接字。没有 `dotnet publish`，发布程序请用桌面版。不能运行没有项目的 C# 文件。
+- **你的程序：** 不能运行 Windows 窗体和 ASP.NET Core 程序；程序不能启动其他程序，也不能打开网络套接字。没有 `dotnet publish`，发布程序请用桌面版。不能运行没有项目的 C# 文件。
 - **设计器：** 没有 Windows 窗体设计器，窗体会以文本形式打开。
 - **调试器：** 没有热重载，不能附加到程序，没有内存转储，不能设置下一条语句，监视表达式中不能使用 lambda，也不能进入没有符号的代码，例如 .NET 本身。
 - **测试：** “单元测试”面板不能运行测试。
@@ -140,4 +142,4 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 ## 试过什么 {#what-was-tried}
 
-2026 年 12 月 23 日，我在 macOS 上用 Chrome 试过一个开发版：示例，三种语言的生成、运行和断点，电脑上的文件夹，反编译器，更新包，重新加载后已保存的文件，以及第二个标签页。公开的网站和运行 WPF 程序我还没有试过。开发者于 2026 年 12 月 26 日在 macOS 上用 Ardia（基于 Chromium 的浏览器）在公开的网站上试过：新建 C# 的 WPF 项目，生成，在单独的标签页里运行，并在按钮的点击事件处理程序里设置断点调试。他们没有调试过 Visual Basic 的 WPF 程序。本页的其他内容来自网页版的源代码及其开发者，他们的自动测试也包括 WPF 设计器和运行 WPF 程序。没有试过 Edge、Windows 和 Linux。
+2026 年 12 月 23 日，我在 macOS 上用 Chrome 试过一个开发版：示例，三种语言的生成、运行和断点，电脑上的文件夹，反编译器，更新包，重新加载后已保存的文件，以及第二个标签页。公开的网站和运行 WPF 程序我还没有试过。开发者于 2026 年 12 月 26 日在 macOS 上用 Ardia（基于 Chromium 的浏览器）在公开的网站上试过：新建 C# 的 WPF 项目，生成，在单独的标签页里运行，并在按钮的点击事件处理程序里设置断点调试。F# 的 WPF 程序，他们是在网站发布之前，用做好的网站运行和调试的。他们没有调试过 Visual Basic 的 WPF 程序。本页的其他内容来自网页版的源代码及其开发者，他们的自动测试也包括 WPF 设计器和运行 WPF 程序。没有试过 Edge、Windows 和 Linux。
