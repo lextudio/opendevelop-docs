@@ -10,7 +10,7 @@ not as stable as the version that you install.
 ## What you need
 
 - Windows on x64 or ARM64, macOS on Apple silicon, or Linux on x64 or ARM64. The Linux builds need glibc 2.43 or newer, as in
-  Ubuntu 26.04. A version for [Android tablets](../features/mobile-and-web.md#on-an-android-tablet) is coming soon.
+  Ubuntu 26.04. Versions for [Android tablets](../features/mobile-and-web.md#on-an-android-tablet) and [iPad](../features/mobile-and-web.md#on-the-ipad) are coming soon.
 - The [.NET 11 runtime](https://dotnet.microsoft.com/download/dotnet/11.0), which runs OpenDevelop itself.
 - A .NET SDK, which builds your projects. The SDK installer includes the matching runtime, so the .NET 11 SDK covers both.
   New projects target .NET 10 if its runtime is installed too, and otherwise the newest version that you have. Up to 6.0.0 RC8, they

@@ -7,7 +7,7 @@ description: 免費開源的 C# 與 .NET 整合式開發環境，支援 Windows�
 hero:
   name: OpenDevelop
   text: 免費的 C# 與 .NET IDE
-  tagline: 以視覺化方式設計 WPF 與 Windows Forms 介面，撰寫、偵錯並測試程式碼。開放原始碼，支援 Windows、macOS 和 Linux，即將推出 Android 平板版和網頁版。
+  tagline: 以視覺化方式設計 WPF 與 Windows Forms 介面，撰寫、偵錯並測試程式碼。開放原始碼，支援 Windows、macOS 和 Linux，也可以在 Chrome 或 Edge 中試用預覽版。Android 平板版和 iPad 版即將推出。
   image:
     src: /logo.png
     alt: OpenDevelop
@@ -18,6 +18,12 @@ hero:
     - theme: alt
       text: 安裝說明
       link: /zh-hant/manual/installation
+    - theme: alt
+      text: 開啟網頁版（預覽）
+      link: https://ide.opendevelop.net/
+    - theme: alt
+      text: 網頁版使用指南
+      link: /zh-hant/manual/web
     - theme: alt
       text: 所有功能
       link: /zh-hant/features/
@@ -38,9 +44,12 @@ features:
   - title: 即將推出：Android 平板版
     details: 在平板上使用真正的 IDE，編輯、建置專案，設計 WPF 視窗。
     link: /zh-hant/features/mobile-and-web#on-an-android-tablet
-  - title: 即將推出：網頁版
+  - title: 即將推出：iPad 版
+    details: 直接在 iPad 上編輯、建置、執行和偵錯 C# 主控台程式。
+    link: /zh-hant/features/mobile-and-web#on-the-ipad
+  - title: 預覽：網頁版
     details: 在 Chrome 或 Edge 中撰寫、建置和偵錯主控台程式，什麼都不用安裝。
-    link: /zh-hant/features/mobile-and-web#in-the-browser
+    link: /zh-hant/manual/web
   - title: 延續 SharpDevelop
     details: 熟悉的工作環境，搭配現在的 .NET，支援三種作業系統。
     link: /zh-hant/features/sharpdevelop

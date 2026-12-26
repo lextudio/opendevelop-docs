@@ -26,9 +26,31 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 
 其他範例是 `FSharp`、`VisualBasic` 和 `Mouse`。
 
-## 新增專案 {#make-a-project}
+## 能使用哪些專案 {#project-types}
 
-選擇**檔案 > 新增 > 方案**，步驟與[第一個專案](first-project.md)相同。可以使用主控台程式、類別庫和測試的範本，支援 C#、Visual Basic 和 F#。測試專案可以建置，但不能在瀏覽器中執行測試。請保持**建立方案的目錄**為選取狀態：直接放在 `/home` 中的專案不能建置。
+**檔案 > 新增 > 方案**中也會列出一些在這個版本中只能建置、不能執行的專案類型。新增的專案都以 .NET 11 為目標。
+
+| 專案 | 編輯 | 建置 | 設計 | 執行和偵錯 |
+|---|---|---|---|---|
+| **Console App**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 可以，在**終端機**面板中 |
+| **Class Library** | 可以 | 可以 | | 由使用它的主控台程式執行 |
+| 測試專案（xUnit、NUnit、MSTest） | 可以 | 可以 | | 不可以 |
+| **OpenAvalon WPF Application** | 可以 | 可以 | 可以 | 不可以 |
+| **OpenAvalon Windows Forms App** | 可以，以文字形式 | 可以 | 不可以 | 不可以 |
+| ASP.NET Core 和 Node.js | 以文字形式 | 不可以 | | 不可以 |
+
+對於後四列，請用[桌面版](installation.md)執行程式或測試。
+
+## 建立第一個專案 {#make-a-project}
+
+這裡的步驟與[桌面版的步驟](first-project.md)不同。
+
+1. 選擇**檔案 > 新增 > 方案**，選取 **Console App**，然後選擇**Next**。
+2. 輸入名稱 `HelloWorld`。位置可以填瀏覽器中的資料夾，例如 `/home/projects`；也可以填 `/folders` 下面你電腦上的資料夾，請見[下一節](#open-a-folder-of-your-computer)。
+3. 保持**建立方案的目錄**為選取狀態，然後選擇**建立**。直接放在 `/home` 或 `/folders` 中的專案不能建置。
+4. 第一次建立專案時，網頁會下載 .NET SDK，並顯示 **Loading the .NET SDK…**。請等到專案出現在**專案**面板中。
+5. 按 Ctrl+F5。程式建置後會在**終端機**面板中執行，因為這裡沒有主控台視窗。
+6. 按 F5 偵錯。這個偵錯工具是專為瀏覽器製作的，功能[比桌面版少](#what-does-not-work)。
 
 Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。這些命令請用功能表執行。
 

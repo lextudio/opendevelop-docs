@@ -1,27 +1,27 @@
 ---
-title: 'OpenDevelop 網頁版與 Android 平板版'
-description: 在 Chrome 或 Edge 中試用免費的 OpenDevelop IDE，什麼都不用安裝。Android 平板版即將推出。這裡介紹兩個版本能做什麼，以及暫不提供哪些功能。
+title: 'OpenDevelop 網頁版、Android 平板版與 iPad 版'
+description: 在 Chrome 或 Edge 中試用免費的 OpenDevelop IDE，什麼都不用安裝。Android 平板版和 iPad 版即將推出。這裡介紹每個版本能做什麼，以及暫不提供哪些功能。
 ---
 
-# Android 平板版與網頁版
+# 網頁版、Android 平板版與 iPad 版 {#android-平板版與網頁版}
 
-OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://ide.opendevelop.net/) 提供 6.0.0 RC11 的預覽版。**Android 平板**版即將推出。兩者都是真正的 IDE，不是精簡版：工作環境、編輯器和 C# 服務與桌面版相同，介面由 [OpenAvalon](/zh-hant/openavalon/) 繪製。**iPad** 版也已進入預研階段。
+OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://ide.opendevelop.net/) 提供 6.0.0 RC11 的預覽版。**Android 平板**版和 **iPad** 版即將推出。它們都是真正的 IDE，不是精簡版：工作環境、編輯器和 C# 服務與桌面版相同，介面由 [OpenAvalon](/zh-hant/openavalon/) 繪製。
 
-::: info 平板版尚未提供
-平板版目前還不能下載，也沒有確定發行日期。本頁介紹的是開發版的情況，正式發行前可能會有變化。
+::: info Android 平板版和 iPad 版尚未提供
+這兩個版本目前還不能下載，也沒有確定發行日期。本頁介紹的是開發版的情況，正式發行前可能會有變化。
 :::
 
 ## 概覽 {#at-a-glance}
 
-| | Android 平板版 | 網頁版 |
-|---|---|---|
-| 狀態 | 即將推出 | 預覽版，不如桌面版穩定 |
-| 需要 | ARM64 平板，Android 11 或更新版本 | 電腦上的 Chrome 或 Edge |
-| 編輯 C#，附自動完成和錯誤提示 | 可以 | 可以，也支援 Visual Basic |
-| 建置專案，還原 NuGet 套件 | 可以 | 可以 |
-| WPF 設計工具 | 有 | 有 |
-| 執行和偵錯建置出來的程式 | 不可以 | 主控台程式可以 |
-| 終端機 | 有，使用 Android 內建的 shell | 有，提供一小組指令 |
+| | 網頁版 | Android 平板版 | iPad 版 |
+|---|---|---|---|
+| 狀態 | 預覽版，不如桌面版穩定 | 即將推出 | 即將推出 |
+| 需要 | 電腦上的 Chrome 或 Edge | ARM64 平板，Android 11 或更新版本 | iPadOS 17 或更新版本 |
+| 編輯 C#，附自動完成和錯誤提示 | 可以，也支援 Visual Basic | 可以 | 可以 |
+| 建置專案，還原 NuGet 套件 | 可以 | 可以 | 可以 |
+| WPF 設計工具 | 有 | 有 | 沒有 |
+| 執行和偵錯建置出來的程式 | 主控台程式可以 | 不可以 | 主控台程式和 ASP.NET Core 可以 |
+| 終端機 | 有，提供一小組指令 | 有，使用 Android 內建的 shell | 有，提供一小組指令 |
 
 ## 網頁版 {#in-the-browser}
 
@@ -34,7 +34,7 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 
 暫不提供的功能：Windows Forms 設計工具、Git、Chat、熱重新載入，以及執行 WPF、Windows Forms 或 ASP.NET Core 程式。F# 檔案有語法上色，但沒有自動完成。不支援 Firefox 和 Safari。第一次造訪的下載量很大，開啟專案時還會再下載 SDK；瀏覽器會把它們保留下來，供下次使用。
 
-需要準備什麼、檔案存放在哪裡，請見手冊中的[網頁版 OpenDevelop](../manual/web.md)。想自行決定何時更換版本，可以[把網頁版放到自己的伺服器上](../manual/web-server.md)。
+如何開始、能執行哪些專案、檔案存放在哪裡，請見手冊中的[網頁版 OpenDevelop](../manual/web.md)。想自行決定何時更換版本，可以[把網頁版放到自己的伺服器上](../manual/web-server.md)。
 
 ## Android 平板版 {#on-an-android-tablet}
 
@@ -48,8 +48,13 @@ Android 不允許應用程式啟動其他程式。因此，在平板上不能執
 
 ## iPad 版 {#on-the-ipad}
 
-這還處於預研階段。我們正在研究如何讓 IDE 以應用程式的形式在 iPad 上執行，在那裡所有工作都必須在同一個處理序中完成。它最終能做什麼、是否會發行，目前還不確定。
+- **編輯、建置和執行：** 直接在 iPad 上處理 C# 主控台程式和 ASP.NET Core 專案。可以使用 NuGet 套件，不需要電腦，也不需要伺服器。
+- **偵錯：** 可以使用中斷點、逐步執行、呼叫堆疊和變數。
+- **開啟「檔案」App 中的資料夾**，並修改其中的檔案。
+- **編輯 XAML**，附自動完成。
+
+在 iPad 上，所有工作都必須在同一個 App 中完成。因此沒有設計工具、Git 和 Chat，「單元測試」面板不能執行測試，WPF 和 Windows Forms 程式也不能啟動。
 
 ## 試過的內容 {#what-was-tried}
 
-平板版的開發版在 Android 模擬器上執行過，還沒有在真正的平板上試過。這是開發者的測試結果，我沒有為本頁親自使用平板版。網頁版的一個開發版，我在 Apple 晶片的 Mac 上用 Chrome 試過，但還沒有試過公開的網站。
+Android 開發版在模擬器上執行過，還沒有在真正的平板上試過；iPad 開發版在一台 iPadOS 17 的 iPad 上執行過。這些是開發者的測試結果，我沒有為本頁親自使用這兩個版本。網頁版的一個開發版，我在 Apple 晶片的 Mac 上用 Chrome 試過，但還沒有試過公開的網站。

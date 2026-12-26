@@ -1,30 +1,30 @@
 ---
-title: 'OpenDevelop in the browser and on Android tablets'
-description: Try the free OpenDevelop IDE in Chrome or Edge, with nothing to install. A version for Android tablets is coming soon. What each can do and what it leaves out.
+title: 'OpenDevelop in the browser, on Android tablets and iPad'
+description: Try the free OpenDevelop IDE in Chrome or Edge, with nothing to install. Versions for Android tablets and iPad are coming soon. What each can do and what it leaves out.
 ---
 
-# On Android tablets and in the browser
+# In the browser, on Android tablets and iPad {#on-android-tablets-and-in-the-browser}
 
-OpenDevelop also runs **in a web page**: [ide.opendevelop.net](https://ide.opendevelop.net/) has a preview of 6.0.0 RC11. A version for **Android
-tablets** is coming soon. Both are the real IDE and not a smaller copy: the same workbench, editor and C# service as on the desktop, drawn by [OpenAvalon](/openavalon/). A version for the
-**iPad** is in an early study.
+OpenDevelop also runs **in a web page**: [ide.opendevelop.net](https://ide.opendevelop.net/) has a preview of 6.0.0 RC11. Versions for **Android tablets**
+and for the **iPad** are coming soon. All of them are the real IDE and not a smaller copy: the same workbench, editor and C# service as on the desktop, drawn
+by [OpenAvalon](/openavalon/).
 
-::: info The tablet version is not available yet
-It cannot be downloaded today, and there is no date yet. This page describes what development builds do. It can change before the first
+::: info The Android and iPad versions are not available yet
+They cannot be downloaded today, and there is no date yet. This page describes what development builds do. It can change before the first
 release.
 :::
 
 ## At a glance
 
-| | Android tablet | Browser |
-|---|---|---|
-| State | Coming soon | Preview; not as stable as the desktop version |
-| Needs | An ARM64 tablet with Android 11 or newer | Chrome or Edge on a computer |
-| Edit C# with completion and error marks | Yes | Yes, Visual Basic too |
-| Build and restore NuGet packages | Yes | Yes |
-| WPF designer | Yes | Yes |
-| Run and debug the program you built | No | Console programs |
-| Terminal | Yes, with the shell of Android | Yes, with a small set of commands |
+| | Browser | Android tablet | iPad |
+|---|---|---|---|
+| State | Preview; not as stable as the desktop version | Coming soon | Coming soon |
+| Needs | Chrome or Edge on a computer | An ARM64 tablet with Android 11 or newer | iPadOS 17 or newer |
+| Edit C# with completion and error marks | Yes, Visual Basic too | Yes | Yes |
+| Build and restore NuGet packages | Yes | Yes | Yes |
+| WPF designer | Yes | Yes | No |
+| Run and debug the program you built | Console programs | No | Console programs and ASP.NET Core |
+| Terminal | Yes, with a small set of commands | Yes, with the shell of Android | Yes, with a small set of commands |
 
 ## In the browser
 
@@ -42,7 +42,7 @@ What it leaves out: the Windows Forms designer, Git, Chat, Hot Reload, and runni
 completion. Firefox and Safari are not supported. The first visit is a large download, and the SDK follows when you open a project; the
 browser keeps both for the next visit.
 
-[OpenDevelop in the browser](../manual/web.md) in the manual says what you need and where your files are. To decide
+[OpenDevelop in the browser](../manual/web.md) in the manual says how to start, which projects it can run and where your files are. To decide
 yourself when it changes, [put the web version on your own server](../manual/web-server.md).
 
 ## On an Android tablet
@@ -58,11 +58,15 @@ This is about the IDE on a tablet. To make apps **for** Android with the desktop
 
 ## On the iPad
 
-This is research. We are finding out how the IDE can run as an app on the iPad, where everything has to happen in one process. We do not
-know yet what it will be able to do, or whether there will be a release.
+- **Edit, build and run** C# console programs and ASP.NET Core projects on the iPad itself. NuGet packages work, and the build needs no computer and no server.
+- **Debug them** with breakpoints, steps, the call stack and variables.
+- **Open folders of the Files app** and change the files there.
+- **Edit XAML** with completion.
+
+On an iPad, everything has to run in one app. So there are no designers, no Git and no Chat, the Unit Tests pad cannot run tests, and WPF and Windows Forms programs do not start.
 
 ## What was tried
 
-The development builds of the tablet version ran on an Android emulator, not yet on a real tablet. This is the result of the developers; I have not
-used that version for this page. I tried a development build of the web version in Chrome
+The development builds for Android ran on an emulator, not yet on a real tablet, and those for the iPad on one iPad with iPadOS 17. These are the results of the developers; I have not
+used the two versions for this page. I tried a development build of the web version in Chrome
 on a Mac with Apple silicon, but not the public site yet.

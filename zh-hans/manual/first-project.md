@@ -4,7 +4,9 @@ description: 在 OpenDevelop 中创建、生成并运行你的第一个 C# 控�
 
 # 你的第一个项目
 
-本页创建一个控制台程序，生成并运行它。不想安装的话，可以在 Chrome 或 Edge 里试用[网页版](web.md)（预览版）。
+本页创建一个控制台程序，生成并运行它。
+
+本页针对安装在电脑上的版本。[网页版](web.md)能运行的项目类型较少，[步骤也不同](web.md#make-a-project)。
 
 ## 创建项目 {#create-the-project}
 

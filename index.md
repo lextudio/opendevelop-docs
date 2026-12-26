@@ -7,7 +7,7 @@ description: A free, open-source C# and .NET IDE for Windows, macOS and Linux, w
 hero:
   name: OpenDevelop
   text: The free IDE for C# and .NET
-  tagline: Design WPF and Windows Forms windows, write, debug and test your code. Open source, on Windows, macOS and Linux. Coming soon to Android tablets and the browser.
+  tagline: Design WPF and Windows Forms windows, write, debug and test your code. Open source, on Windows, macOS and Linux, and as a preview in Chrome and Edge. Coming soon to Android tablets and iPad.
   image:
     src: /logo.png
     alt: OpenDevelop
@@ -21,6 +21,12 @@ hero:
     - theme: alt
       text: All features
       link: /features/
+    - theme: alt
+      text: Open in the browser (preview)
+      link: https://ide.opendevelop.net/
+    - theme: alt
+      text: Browser guide
+      link: /manual/web
 
 features:
   - title: WPF designer
@@ -38,9 +44,12 @@ features:
   - title: 'Coming soon: Android tablets'
     details: Edit, build and design WPF windows on a tablet, with the real IDE.
     link: /features/mobile-and-web#on-an-android-tablet
-  - title: 'Coming soon: the browser'
+  - title: 'Coming soon: iPad'
+    details: Edit, build, run and debug C# console programs on the iPad itself.
+    link: /features/mobile-and-web#on-the-ipad
+  - title: 'Preview: in the browser'
     details: Write, build and debug console programs in Chrome or Edge, with nothing to install.
-    link: /features/mobile-and-web#in-the-browser
+    link: /manual/web
   - title: From SharpDevelop
     details: The same workbench, brought to current .NET and to three systems.
     link: /features/sharpdevelop

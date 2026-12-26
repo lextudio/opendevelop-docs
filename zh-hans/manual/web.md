@@ -26,9 +26,31 @@ description: 不用安装，直接在 Chrome 或 Edge 里使用免费的 OpenDev
 
 其他示例是 `FSharp`、`VisualBasic` 和 `Mouse`。
 
-## 新建项目 {#make-a-project}
+## 能使用哪些项目 {#project-types}
 
-选择**文件 > 新建 > 解决方案**，步骤与[第一个项目](first-project.md)相同。可以使用控制台程序、类库和测试的模板，支持 C#、Visual Basic 和 F#。测试项目可以生成，但不能在浏览器里运行测试。请保持**创建解决方案的目录**选中：直接放在 `/home` 里的项目不能生成。
+**文件 > 新建 > 解决方案**里也会列出一些在这个版本中只能生成、不能运行的项目类型。新建的项目都面向 .NET 11。
+
+| 项目 | 编辑 | 生成 | 设计 | 运行和调试 |
+|---|---|---|---|---|
+| **Console App**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 可以，在**终端**面板里 |
+| **Class Library** | 可以 | 可以 | | 由使用它的控制台程序运行 |
+| 测试项目（xUnit、NUnit、MSTest） | 可以 | 可以 | | 不可以 |
+| **OpenAvalon WPF Application** | 可以 | 可以 | 可以 | 不可以 |
+| **OpenAvalon Windows Forms App** | 可以，以文本形式 | 可以 | 不可以 | 不可以 |
+| ASP.NET Core 和 Node.js | 以文本形式 | 不可以 | | 不可以 |
+
+对于后四行，请用[桌面版](installation.md)运行程序或测试。
+
+## 创建第一个项目 {#make-a-project}
+
+这里的步骤与[桌面版的步骤](first-project.md)不同。
+
+1. 选择**文件 > 新建 > 解决方案**，选中 **Console App**，然后选择**Next**。
+2. 输入名称 `HelloWorld`。位置可以填浏览器里的文件夹，例如 `/home/projects`；也可以填 `/folders` 下面你电脑上的文件夹，参见[下一节](#open-a-folder-of-your-computer)。
+3. 保持**创建解决方案的目录**选中，然后选择**创建**。直接放在 `/home` 或 `/folders` 里的项目不能生成。
+4. 第一次创建项目时，网页会下载 .NET SDK，并显示 **Loading the .NET SDK…**。请等到项目出现在**项目**面板里。
+5. 按 Ctrl+F5。程序生成后会在**终端**面板里运行，因为这里没有控制台窗口。
+6. 按 F5 调试。这个调试器是专为浏览器制作的，功能[比桌面版少](#what-does-not-work)。
 
 Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。这些命令请用菜单执行。
 

@@ -29,11 +29,32 @@ If the browser lacks something, the page says what, before the large download st
 
 The other samples are `FSharp`, `VisualBasic` and `Mouse`.
 
-## Make a project
+## Which projects work {#project-types}
 
-Choose **File > New > Solution**, as in [Your first project](first-project.md). The templates for console programs, class libraries and tests are there, in C#, Visual
-Basic and F#. Tests build, but they do not run in the browser. Leave **Create directory for solution** selected: a project that lies directly in `/home`
-does not build.
+**File > New > Solution** also lists project types that this version can build but not run. All new projects are for .NET 11.
+
+| Project | Edit | Build | Design | Run and debug |
+|---|---|---|---|---|
+| **Console App** in C#, Visual Basic or F# | Yes | Yes | | Yes, in the **Terminal** pad |
+| **Class Library** | Yes | Yes | | From a console program that uses it |
+| Test projects (xUnit, NUnit, MSTest) | Yes | Yes | | No |
+| **OpenAvalon WPF Application** | Yes | Yes | Yes | No |
+| **OpenAvalon Windows Forms App** | Yes, as text | Yes | No | No |
+| ASP.NET Core and Node.js | As text | No | | No |
+
+For the last four rows, use the [desktop version](installation.md) to run the program or its tests.
+
+## Make your first project {#make-a-project}
+
+These steps differ from [those of the desktop version](first-project.md).
+
+1. Choose **File > New > Solution**, select **Console App** and choose **Next**.
+2. Enter the name `HelloWorld`. For the location, enter a folder in the browser, such as `/home/projects`, or one of your computer below `/folders`: see
+   [below](#open-a-folder-of-your-computer).
+3. Leave **Create directory for solution** selected, and choose **Create**. A project that lies directly in `/home` or `/folders` does not build.
+4. With the first project, the page downloads the .NET SDK and says **Loading the .NET SDK…**. Wait until the project is in the **Projects** pad.
+5. Press Ctrl+F5. The program is built and runs in the **Terminal** pad, as there is no console window.
+6. Press F5 to debug it. The debugger is one made for the browser, and it [can do less](#what-does-not-work) than the one of the desktop version.
 
 Chrome and Edge keep some shortcuts for themselves, such as Ctrl+N, Ctrl+T and Ctrl+W. Use the menus for those commands.
 

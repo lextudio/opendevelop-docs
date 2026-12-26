@@ -16,7 +16,7 @@ OpenDevelop 是免費開源的 C# 與 .NET 整合式開發環境，支援 Window
 | [反編譯器](decompiler.md) | 把 DLL 當作專案開啟，沒有原始碼也能偵錯 |
 | [不用專案的 C# 檔案](csharp-scripts.md) | 執行和偵錯單一檔案，或試幾行程式碼 |
 | [Android 與 iOS 應用程式](mobile.md) | 建置應用程式，並在模擬器中偵錯 |
-| [Android 平板版與網頁版](mobile-and-web.md) | 在網頁中試用 IDE 的預覽版，平板版即將推出 |
+| [網頁版、Android 平板版與 iPad 版](mobile-and-web.md) | 在網頁中試用 IDE 的預覽版；Android 平板版和 iPad 版即將推出 |
 | [從 SharpDevelop 移轉](sharpdevelop.md) | 哪些保留下來，哪些改變了 |
 
 ## 其他內建功能

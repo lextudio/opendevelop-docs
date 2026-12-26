@@ -7,7 +7,7 @@ description: 免费开源的 C# 和 .NET 集成开发环境，支持 Windows、m
 hero:
   name: OpenDevelop
   text: 免费的 C# 和 .NET IDE
-  tagline: 可视化设计 WPF 和 Windows Forms 界面，编写、调试和测试代码。开源，支持 Windows、macOS 和 Linux，即将推出 Android 平板版和网页版。
+  tagline: 可视化设计 WPF 和 Windows Forms 界面，编写、调试和测试代码。开源，支持 Windows、macOS 和 Linux，也可以在 Chrome 或 Edge 里试用预览版。Android 平板版和 iPad 版即将推出。
   image:
     src: /logo.png
     alt: OpenDevelop
@@ -18,6 +18,12 @@ hero:
     - theme: alt
       text: 安装说明
       link: /zh-hans/manual/installation
+    - theme: alt
+      text: 打开网页版（预览）
+      link: https://ide.opendevelop.net/
+    - theme: alt
+      text: 网页版使用指南
+      link: /zh-hans/manual/web
     - theme: alt
       text: 全部功能
       link: /zh-hans/features/
@@ -38,9 +44,12 @@ features:
   - title: 即将推出：Android 平板版
     details: 在平板上使用真正的 IDE，编辑、生成项目，设计 WPF 窗口。
     link: /zh-hans/features/mobile-and-web#on-an-android-tablet
-  - title: 即将推出：网页版
+  - title: 即将推出：iPad 版
+    details: 直接在 iPad 上编辑、生成、运行和调试 C# 控制台程序。
+    link: /zh-hans/features/mobile-and-web#on-the-ipad
+  - title: 预览：网页版
     details: 在 Chrome 或 Edge 里编写、生成和调试控制台程序，什么都不用安装。
-    link: /zh-hans/features/mobile-and-web#in-the-browser
+    link: /zh-hans/manual/web
   - title: SharpDevelop 的延续
     details: 熟悉的工作台，用上现在的 .NET，支持三种系统。
     link: /zh-hans/features/sharpdevelop

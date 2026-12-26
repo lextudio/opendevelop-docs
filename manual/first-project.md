@@ -4,8 +4,9 @@ description: Create, build and run your first C# console app in OpenDevelop, and
 
 # Your first project
 
-This page creates a console app, builds it and runs it. To try it without installing anything, use the
-[web version](web.md), a preview for Chrome and Edge.
+This page creates a console app, builds it and runs it.
+
+It is about the version that you install. The [web version](web.md) runs fewer types of projects and has [steps of its own](web.md#make-a-project).
 
 ## Create the project
 
