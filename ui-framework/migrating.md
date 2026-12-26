@@ -42,8 +42,8 @@ The target framework stays `net10.0-windows`, and `UseWPF` stays too. The progra
 
 ### 3. Build and look at the window
 
-Choose **Build > Build Solution**. The first build downloads OpenAvalon. If the design view of `MainWindow.xaml` still shows the old message, select
-another document and come back. Then it shows the window, and the line below it names OpenAvalon:
+Choose **Build > Build Solution**. The first build downloads OpenAvalon. The design view of `MainWindow.xaml` then
+shows the window, and the line below it names OpenAvalon:
 
 ![The design view shows the window of the tip calculator](images/wpf-after.png)
 

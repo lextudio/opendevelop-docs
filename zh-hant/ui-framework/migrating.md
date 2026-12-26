@@ -38,7 +38,7 @@
 
 ### 3. 建置並查看視窗 {#3-build-and-look-at-the-window}
 
-選擇**建置 > 建置方案**。第一次建置會下載 OpenAvalon。如果 `MainWindow.xaml` 的設計檢視仍顯示原來的訊息，請切換到另一個文件再切換回來，它就會顯示視窗，下方的那一行寫著 OpenAvalon：
+選擇**建置 > 建置方案**。第一次建置會下載 OpenAvalon。之後 `MainWindow.xaml` 的設計檢視會顯示視窗，下方的那一行寫著 OpenAvalon：
 
 ![設計檢視顯示小費計算機的視窗](images/wpf-after.png)
 

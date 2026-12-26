@@ -38,7 +38,7 @@
 
 ### 3. 生成并查看窗口 {#3-build-and-look-at-the-window}
 
-选择**生成 > 生成解决方案**。第一次生成会下载 OpenAvalon。如果 `MainWindow.xaml` 的设计视图仍显示原来的提示，请切换到另一个文档再切换回来，它就会显示窗口，下方一行写明是 OpenAvalon：
+选择**生成 > 生成解决方案**。第一次生成会下载 OpenAvalon。之后 `MainWindow.xaml` 的设计视图会显示窗口，下方一行写明是 OpenAvalon：
 
 ![设计视图显示小费计算器的窗口](images/wpf-after.png)
 
