@@ -21,6 +21,8 @@ pages list facts to look up.
 ### Set up {#setting-up-the-ide}
 
 - [Installing OpenDevelop](installation.md): download it, start it and choose a .NET SDK.
+- [OpenDevelop in the browser](web.md): use the IDE in Chrome or Edge without installing it (preview), and where your files are.
+- [Put the web version on your own server](web-server.md): serve it from an address of your own.
 - [Fonts, colors and themes](appearance.md): the IDE theme, the editor font and the colors of the code.
 - [Windows, pads and layouts](windows.md): show and hide pads, save and apply layouts, and where layouts are stored.
 - [AddIns](addins.md): install, update and remove AddIns with the AddIn Manager.

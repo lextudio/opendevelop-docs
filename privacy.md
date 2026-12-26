@@ -1,7 +1,7 @@
 # Privacy
 
 This page is about the website [opendevelop.net](https://opendevelop.net), which LeXtudio Inc. runs. It is not about the
-OpenDevelop program. Last changed on 10 December 2026.
+OpenDevelop program that you install. Last changed on 26 December 2026.
 
 ## Google Analytics, only if you accept
 
@@ -32,6 +32,27 @@ browser, the site asks again.
 
 Cloudflare delivers this site. Like every web server, it receives your IP address and the address of the page you ask for. See
 the [privacy policy of Cloudflare](https://www.cloudflare.com/privacypolicy/).
+
+## OpenDevelop in the browser
+
+The web version runs in your browser at [ide.opendevelop.net](https://ide.opendevelop.net/). There is no server of ours that sees
+your code. This section is about that address only. If you use the web version on [somebody else's server](manual/web-server.md), ask those who
+run it.
+
+- Your files, your settings and the packages that you restore stay in this browser, in the storage that it keeps for that address. If you
+  open a folder of your computer, OpenDevelop reads and changes the files in it, after the browser has asked you.
+- While a document has changes that you have not saved, the browser keeps a copy of its text in the same storage, with the names of the open
+  solution and files and the place of the cursor. The copy goes when you save or close the document. Text that could not be brought back after
+  a crash stays until you delete it.
+- Cloudflare delivers the page, as it does this site.
+- When you restore or search packages, your browser contacts nuget.org and any other package source that you added. They receive
+  your IP address and the names of the packages. See the [privacy statement of Microsoft](https://go.microsoft.com/fwlink/?LinkId=521839)
+  for nuget.org.
+- A program that you run can contact other servers itself.
+- There is no Google Analytics in the web version. If you accepted it on opendevelop.net, your browser also sends its two cookies to
+  ide.opendevelop.net; we do not use them there.
+
+To delete everything, delete the data of ide.opendevelop.net in your browser. Files in folders of your computer stay.
 
 ## Questions
 

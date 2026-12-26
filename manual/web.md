@@ -1,0 +1,108 @@
+---
+description: Use the free OpenDevelop IDE in Chrome or Edge without installing it. What works, what does not, where the browser keeps your files, and how not to lose them.
+---
+
+# OpenDevelop in the browser
+
+The web version is the IDE in a web page: [ide.opendevelop.net](https://ide.opendevelop.net/). There is nothing to install, not even .NET. The
+server only sends files. The editor, the compiler and your programs run in the browser, on your computer.
+
+::: warning This is a preview
+It is a preview of OpenDevelop 6.0.0 RC11 and not as stable as the desktop version. Keep projects that matter in
+[a folder of your computer](#where-your-files-are). For daily work, [install OpenDevelop](installation.md).
+:::
+
+## What you need
+
+- A current Chrome or Edge on a computer, with graphics acceleration on. Firefox, Safari and phones do not work.
+- A good connection for the first visit: about 90 MB before the window shows, and about 130 MB more when you open the first project, for the
+  .NET SDK, the build and the C# service. These numbers are calculated from the files of the site. The browser keeps the files, so later visits start faster.
+
+If the browser lacks something, the page says what, before the large download starts.
+
+## Try a sample
+
+1. Choose **File > Open > Project/Solution**. The window starts in the folder `samples`.
+2. Open `Menu` and select `Menu.csproj`. OpenDevelop asks whether you trust the folder; choose **Trust Folder**.
+3. Press Ctrl+F5. The program is built and runs in the **Terminal** pad, where it asks for your name.
+4. To debug it, set a breakpoint in `Program.cs` and press F5. See [Debugging](debugging.md).
+
+The other samples are `FSharp`, `VisualBasic` and `Mouse`.
+
+## Make a project
+
+Choose **File > New > Solution**, as in [Your first project](first-project.md). The templates for console programs, class libraries and tests are there, in C#, Visual
+Basic and F#. Tests build, but they do not run in the browser. Leave **Create directory for solution** selected: a project that lies directly in `/home`
+does not build.
+
+Chrome and Edge keep some shortcuts for themselves, such as Ctrl+N, Ctrl+T and Ctrl+W. Use the menus for those commands.
+
+## Open a folder of your computer
+
+1. Choose **File > Open > Project/Solution**, and then **Open a folder of this computer...**. You can also drop the folder on the page.
+2. The browser asks whether the page may see and change the files. Allow it.
+3. The folder is now in `/folders`, under its own name. Open your project there.
+
+What you save goes to your disk, and what other programs change there comes to the page. If a file changed on both sides, OpenDevelop asks which one to keep. If you delete
+more than ten files, it asks before it deletes them on the disk.
+
+- `bin`, `obj`, `.git` and `node_modules` are not exchanged.
+- A folder can have up to 20,000 files and 1 GB. Files of more than 100 MB are left out.
+- At the next visit, the browser may ask for the permission again.
+
+## Where your files are
+
+| Files | Where | When they are gone |
+|---|---|---|
+| A folder of your computer that you opened | On your disk | As with any other program |
+| Everything else: new projects, packages, settings | In this browser, on this computer, for this address | When you delete the browser's data for `ide.opendevelop.net`, or close a private window |
+
+Nothing is stored on a server, so nobody can bring lost files back, and another browser or computer does not show them. To move a project from the browser to your disk, open a folder of your
+computer and copy the project in the **Terminal** pad, for example with `cp -r /home/MyProject /folders/Projects`.
+
+Use one tab. A second one says that OpenDevelop is open in another tab, and does not keep your changes.
+
+## What works
+
+- Edit C# and Visual Basic with completion and error marks. F# has colors only.
+- Build, run and debug console programs in C#, Visual Basic and F#, with conditional breakpoints, steps, the call stack, variables and exceptions.
+- Design WPF windows of projects that use [OpenAvalon](../ui-framework/use-openavalon.md).
+- Restore NuGet packages from nuget.org. Another package source works only if it lets web pages read it (CORS).
+- Look into assemblies with the [decompiler](assemblies.md).
+- Use the **Terminal** pad with a small set of commands, `dotnet build` and `dotnet run` among them. Type `help` to see the others.
+
+## What the desktop version has and this one lacks {#what-does-not-work}
+
+- **Your program:** WPF, Windows Forms and ASP.NET Core programs do not run, and a program cannot start others or open network sockets. C# files without a project do not run.
+- **Designers:** no Windows Forms designer. Forms open as text.
+- **Debugger:** no Hot Reload, no attaching, no memory dumps, no **Set Next Statement**, no lambdas in watches, and no stepping into code without symbols, such as .NET itself.
+- **Tests:** the **Unit Tests** pad does not run them.
+- **Tools:** no Git, Chat, C# and F# Interactive, Android and iOS tools, or language servers for other languages. You cannot install AddIns.
+- **SDK:** the page has one .NET 11 SDK. You cannot choose another one.
+
+## Only run code that you trust
+
+A program gets only the files of the open solution. But it runs at the same address as the IDE, and code in it that uses the browser's own functions can read and change everything that the browser keeps
+for that address: your other projects there and the settings. So look at a project from someone else before you run it, as you would on the
+desktop. See [Why OpenDevelop asks whether you trust a folder](workspace-trust.md).
+
+## If it stops
+
+- When OpenDevelop stops because of an error, the page starts again by itself. If that happens twice within three minutes, it offers **Start again** and **Start with nothing open**.
+- Saved files are kept. Text that you had not saved comes back too, also after you closed the tab. Text that could not be brought back is in a
+  folder `/home/unsaved-` with the time in its name.
+- When there is a new version of the site, the page says so. **Load it now** keeps your files.
+
+## Use your own server
+
+You can [put the web version on your own server](web-server.md), for example to decide yourself when it changes.
+
+## Licenses and privacy
+
+See the [licenses](https://ide.opendevelop.net/licenses/) of everything that the page sends, and the [privacy page](../privacy.md#opendevelop-in-the-browser).
+
+## What was tried
+
+On 23 December 2026, I tried a development build in Chrome on macOS: the sample, building, running and breakpoints in the three languages, a folder of the computer, the decompiler,
+a package update, saved files after a reload, and the second tab. I have not tried the public site with RC11 yet. The rest of this page comes from the source of the web version and from its developers, whose automatic
+tests also cover the WPF designer. Edge, Windows and Linux were not tried.

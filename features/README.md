@@ -17,7 +17,7 @@ Its newest release candidate is the current release, the one that the **Download
 | [Decompiler](decompiler.md) | Open a DLL as a project, and debug it without its source |
 | [C# files without a project](csharp-scripts.md) | Run and debug one file, or try a few lines |
 | [Android and iOS apps](mobile.md) | Build and debug an app in an emulator or simulator |
-| [On Android tablets and in the browser](mobile-and-web.md) | Coming soon: use the IDE on a tablet or in a web page |
+| [On Android tablets and in the browser](mobile-and-web.md) | Try the IDE in a web page, as a preview, and soon on a tablet |
 | [Coming from SharpDevelop](sharpdevelop.md) | See what stayed and what changed |
 
 ## Also in the box

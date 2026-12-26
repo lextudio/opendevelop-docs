@@ -4,7 +4,7 @@ description: 在 OpenDevelop 中建立、建置並執行第一個 C# 主控台�
 
 # 第一個專案
 
-本頁建立一個主控台應用程式，建置並執行它。
+本頁建立一個主控台應用程式，建置並執行它。不想安裝的話，可以在 Chrome 或 Edge 中試用[網頁版](web.md)（預覽版）。
 
 ## 建立專案 {#create-the-project}
 

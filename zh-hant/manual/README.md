@@ -20,6 +20,8 @@
 ### 設定環境 {#setting-up-the-ide}
 
 - [安裝 OpenDevelop](installation.md)：下載、啟動並選擇 .NET SDK。
+- [網頁版 OpenDevelop](web.md)：不用安裝，在 Chrome 或 Edge 中使用 IDE（預覽版），以及檔案存放在哪裡。
+- [把網頁版放到自己的伺服器上](web-server.md)：用自己的位址提供網頁版。
 - [字型、色彩與主題](appearance.md)：IDE 主題、編輯器字型和程式碼的色彩。
 - [視窗、窗格與版面配置](windows.md)：顯示與隱藏窗格、儲存和套用版面配置，以及版面配置存放在哪裡。
 - [增益集](addins.md)：用增益集管理器安裝、更新和移除增益集。

@@ -20,6 +20,8 @@
 ### 设置 {#setting-up-the-ide}
 
 - [安装 OpenDevelop](installation.md)：下载、启动并选择 .NET SDK。
+- [网页版 OpenDevelop](web.md)：不用安装，在 Chrome 或 Edge 里使用 IDE（预览版），以及文件保存在哪里。
+- [把网页版放到自己的服务器上](web-server.md)：用自己的地址提供网页版。
 - [字体、颜色和主题](appearance.md)：IDE 主题、编辑器字体和代码颜色。
 - [窗口、面板和布局](windows.md)：显示和隐藏面板，保存和应用布局，以及布局保存在哪里。
 - [插件](addins.md)：用插件管理器安装、更新和移除插件。
