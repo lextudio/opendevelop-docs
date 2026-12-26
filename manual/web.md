@@ -55,7 +55,7 @@ These steps differ from [those of the desktop version](first-project.md).
 3. Leave **Create directory for solution** selected, and choose **Create**. A project that lies directly in `/home` or `/folders` does not build.
 4. With the first project, the page downloads the .NET SDK and says **Loading the .NET SDK…**. Wait until the project is in the **Projects** pad.
 5. Press Ctrl+F5. The program is built and runs in the **Terminal** pad, as there is no console window.
-6. Press F5 to debug it. The debugger is one made for the browser, and it [can do less](#what-does-not-work) than the one of the desktop version.
+6. Click in the editor, then press F5 to debug the program. The Terminal keeps F5 and Ctrl+F5 for itself while it has the focus. The debugger is one made for the browser, and it [can do less](#what-does-not-work) than the one of the desktop version.
 
 Chrome and Edge keep some shortcuts for themselves, such as Ctrl+N, Ctrl+T and Ctrl+W. Use the menus for those commands.
 
@@ -138,5 +138,5 @@ See the [licenses](https://ide.opendevelop.net/licenses/) of everything that the
 ## What was tried
 
 On 23 December 2026, I tried a development build in Chrome on macOS: the sample, building, running and breakpoints in the three languages, a folder of the computer, the decompiler,
-a package update, saved files after a reload, and the second tab. I have not tried the public site yet, nor running a WPF program. The rest of this page comes from the source of the web version and from its developers, whose automatic
+a package update, saved files after a reload, and the second tab. I have not tried the public site yet, nor running a WPF program. The developers did both on 26 December 2026, on the public site in Ardia, a browser based on Chromium, on macOS: they created a WPF project in C#, built it and ran it in its own tab. The rest of this page comes from the source of the web version and from its developers, whose automatic
 tests also cover the WPF designer and running a WPF program. Edge, Windows and Linux were not tried.
