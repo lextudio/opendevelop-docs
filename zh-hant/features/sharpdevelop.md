@@ -24,7 +24,7 @@ OpenDevelop 是 SharpDevelop 的分支，建立於 2026 年 7 月，保留了完
 
 ## 移轉之前
 
-- 先把 .NET Framework 專案改成 SDK 樣式，並升級到現在的 .NET。OpenDevelop 無法偵錯 .NET Framework 程式。
+- 先把 SharpDevelop 的專案改成 SDK 樣式，並升級到現在的 .NET。OpenDevelop 只支援 [SDK 樣式的專案](../manual/projects.md#sdk-style)，也無法偵錯 .NET Framework 程式。
 - SharpDevelop 的增益集需要修改才能使用，請見[增益集移轉說明](../extensibility/from-addin-tree.md)。
 
 完整經過請見[歷史](../history/README.md)。

@@ -6,6 +6,21 @@
 
 选择**文件 > 打开 > 项目/解决方案**（Ctrl+Shift+O），然后选择解决方案文件（`.sln` 或 `.slnx`）或项目文件。项目文件会在它自己的解决方案中打开。要创建新的解决方案，参见[你的第一个项目](first-project.md)。
 
+## 项目必须是 SDK 样式 {#sdk-style}
+
+OpenDevelop 只支持 SDK 样式的项目。这种项目的文件会指定一个 SDK，通常写在第一行：
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+```
+
+旧的项目文件带有 `ToolsVersion`，自己导入 `Microsoft.CSharp.targets` 之类的文件，并逐个列出源文件，旁边常常还有 `packages.config`。即使其中一部分看起来能用，这种项目也不受支持。请先转换：
+
+- **使用工具：** 在 Windows 上的 Visual Studio 里，让 GitHub Copilot 现代化代理把项目转换为 SDK 样式。它也会把 `packages.config` 改为包引用。参见 Microsoft 文档中的 [SDK 样式转换](https://learn.microsoft.com/zh-cn/dotnet/core/porting/github-copilot-upgrade/dotnet-scenarios-and-skills#sdk-style-conversion)。较早的 .NET 升级助手已弃用。
+- **手动转换：** 新建一个同类型的项目，再把源文件、包和引用加进去。Microsoft 文档介绍了[项目文件](https://learn.microsoft.com/zh-cn/dotnet/core/project-sdk/overview#project-files)的写法。
+
+我没有试过这个工具。
+
 ## 打开文件夹 {#open-a-folder}
 
 从 6.0.0 RC6 起，**文件 > 打开 > 目录**打开不需要解决方案的文件夹。**项目**面板随后以**文件夹视图**显示其中的文件（不含 `node_modules`），面板标题会注明。面板的**在解决方案和可用视图之间切换**按钮在文件夹与其中找到的解决方案之间切换。

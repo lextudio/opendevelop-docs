@@ -15,6 +15,7 @@ not as stable as the version that you install.
 - A .NET SDK, which builds your projects. The SDK installer includes the matching runtime, so the .NET 11 SDK covers both.
   New projects target .NET 10 if its runtime is installed too, and otherwise the newest version that you have. Up to 6.0.0 RC8, they
   can target .NET 10 without its runtime, and then do not start.
+- For projects that you already have: they have to be [SDK-style](projects.md#sdk-style). Older project files are not supported.
 
 ## Download and start
 

@@ -26,7 +26,8 @@ add-ins. It is still free and open source.
 
 ## Before you switch
 
-- Move a .NET Framework project to SDK style and to current .NET first. OpenDevelop does not debug .NET Framework programs.
+- Move a project of SharpDevelop to SDK style and to current .NET first. OpenDevelop supports only
+  [SDK-style projects](../manual/projects.md#sdk-style), and it does not debug .NET Framework programs.
 - An add-in for SharpDevelop needs changes. See [Moving from the AddIn-tree API](../extensibility/from-addin-tree.md).
 
 The [history](../history/README.md) tells the whole story. Next: [install OpenDevelop](../manual/installation.md).

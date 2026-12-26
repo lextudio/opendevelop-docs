@@ -6,6 +6,7 @@
 
 - **解决方案处于受限模式。** OpenDevelop 不信任的解决方案可以阅读和编辑，但不能生成、运行、调试或测试。选择**工具 > 工作区信任**信任它的文件夹。参见[第一个项目](first-project.md#open-a-project-you-already-have)。
 - **项目需要更新的 .NET。** 生成使用**工具 > 选项 > 常规 > .NET SDK** 里选定的 SDK。如果项目面向的 .NET 版本不受这个 SDK 支持，请换一个 SDK，或用**添加自定义路径**选择某个文件夹里的 SDK。参见[安装 OpenDevelop](installation.md#choose-the-net-sdk) 和[生成](building.md)。
+- **项目文件是旧格式。** OpenDevelop 只支持 SDK 样式的项目。参见[如何识别和转换旧项目](projects.md#sdk-style)。
 
 ## 第一次生成耗时很长 {#the-first-build-takes-a-long-time}
 

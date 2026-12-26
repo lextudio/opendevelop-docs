@@ -14,6 +14,7 @@ description: 在 Windows、macOS 和 Linux 上下載並安裝免費開源的 Ope
 - Windows（x64 或 ARM64）、搭載 Apple 晶片的 Mac，或 Linux（x64 或 ARM64）。Linux 需要 glibc 2.43 或更新版本，例如 Ubuntu 26.04。[Android 平板版](../features/mobile-and-web.md#on-an-android-tablet)和 [iPad 版](../features/mobile-and-web.md#on-the-ipad)即將推出。
 - [.NET 11 執行階段](https://dotnet.microsoft.com/download/dotnet/11.0)，用來執行 OpenDevelop。
 - .NET SDK，用來建置您的專案。SDK 的安裝程式已包含對應的執行階段，所以安裝 .NET 11 SDK 就夠了。如果也安裝了 .NET 10 執行階段，新專案預設以 .NET 10 為目標，否則以已安裝的最新版本為目標。在 6.0.0 RC8 及更早的版本中，沒有 .NET 10 執行階段，新專案也可能以 .NET 10 為目標，結果無法啟動。
+- 如果要開啟現有的專案，它們必須是 [SDK 樣式](projects.md#sdk-style)。不支援舊的專案檔。
 
 <a id="download-and-start"></a>
 

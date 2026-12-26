@@ -6,7 +6,7 @@
 
 - 使用 OpenDevelop 6.0.0 或更高版本。
 - 提交你的工作，以便可以退回。
-- 项目文件必须是 SDK 风格：第一行指定了一个 `Sdk`。旧项目请先在 Windows 上转换。
+- 项目文件必须是 SDK 样式：第一行指定了一个 `Sdk`。旧项目请先在 Windows 上[转换](../manual/projects.md#sdk-style)。
 - 项目必须面向 .NET 10 或 .NET 11。如果它面向 .NET Framework 或更旧的 .NET，请先在 Windows 上升级，并确认仍能正常工作。
 - 查看[需要更多工作的部分](#what-needs-more-work)里列出的内容。
 

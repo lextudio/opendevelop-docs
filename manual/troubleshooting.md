@@ -9,6 +9,8 @@ Find the symptom, then follow the link. Each entry describes something that happ
 - **The project needs a newer .NET.** The build uses the SDK selected in **Tools > Options > General > .NET SDK**. If the project
   targets a version of .NET that this SDK does not support, select another SDK, or choose **Add Custom Path** for one in a
   folder. See [Installing OpenDevelop](installation.md#choose-the-net-sdk) and [Building](building.md).
+- **The project file is an old one.** OpenDevelop supports only SDK-style projects. See
+  [how to recognize and convert an old project](projects.md#sdk-style).
 
 ## The first build takes a long time
 

@@ -833,6 +833,7 @@
 /manual/projects#projects-and-solutions
 /manual/projects#references-and-packages
 /manual/projects#rename
+/manual/projects#sdk-style
 /manual/projects#shared-projects
 /manual/projects#the-startup-project
 /manual/projects#types-in-a-file
@@ -1505,6 +1506,7 @@
 /zh-hans/manual/projects#open-a-solution
 /zh-hans/manual/projects#references-and-packages
 /zh-hans/manual/projects#rename
+/zh-hans/manual/projects#sdk-style
 /zh-hans/manual/projects#shared-projects
 /zh-hans/manual/projects#the-startup-project
 /zh-hans/manual/projects#types-in-a-file
@@ -2178,6 +2180,7 @@
 /zh-hant/manual/projects#open-a-solution
 /zh-hant/manual/projects#references-and-packages
 /zh-hant/manual/projects#rename
+/zh-hant/manual/projects#sdk-style
 /zh-hant/manual/projects#shared-projects
 /zh-hant/manual/projects#the-startup-project
 /zh-hant/manual/projects#types-in-a-file

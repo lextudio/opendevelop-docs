@@ -37,6 +37,7 @@ window, next to the name. [Project types and languages](templates.md) describes 
 ## Open a project you already have
 
 Choose **File > Open > Project/Solution** and select a solution or a project file.
+The projects have to be [SDK-style](projects.md#sdk-style); convert older ones first.
 
 If the folder is new to OpenDevelop, it first asks whether you trust it. Building a project, opening a designer or running an
 analyzer can execute code from that folder, so choose **Trust Folder** only if you know where it came from. Otherwise choose

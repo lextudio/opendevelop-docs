@@ -7,7 +7,7 @@ samples. The pictures are from macOS.
 
 - Use OpenDevelop 6.0.0 or newer.
 - Commit your work, so that you can go back.
-- The project file must be in the SDK style: its first line names an `Sdk`. Convert an old project on Windows first.
+- The project file must be in the SDK style: its first line names an `Sdk`. [Convert an old project](../manual/projects.md#sdk-style) on Windows first.
 - The project must target .NET 10 or .NET 11. If it targets .NET Framework or an older .NET, upgrade it on Windows first, and check that
   it still works.
 - Look for the parts in [What needs more work](#what-needs-more-work).

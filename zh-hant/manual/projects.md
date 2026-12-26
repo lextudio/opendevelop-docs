@@ -6,6 +6,21 @@
 
 選擇**檔案 > 開啟 > 專案/方案**（Ctrl+Shift+O），選取方案檔（`.sln` 或 `.slnx`）或專案檔。專案檔會以它自己的方案開啟。要建立新的，請見[第一個專案](first-project.md)。
 
+## 專案必須是 SDK 樣式 {#sdk-style}
+
+OpenDevelop 只支援 SDK 樣式的專案。這種專案的檔案會指定一個 SDK，通常寫在第一行：
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+```
+
+舊的專案檔帶有 `ToolsVersion`，自行匯入 `Microsoft.CSharp.targets` 之類的檔案，並逐一列出原始程式檔，旁邊常常還有 `packages.config`。即使其中一部分看起來能用，這種專案也不受支援。請先轉換：
+
+- **使用工具：** 在 Windows 上的 Visual Studio 中，請 GitHub Copilot 現代化代理程式把專案轉換為 SDK 樣式。它也會把 `packages.config` 改為套件參考。請見 Microsoft 文件中的 [SDK 樣式轉換](https://learn.microsoft.com/zh-tw/dotnet/core/porting/github-copilot-upgrade/dotnet-scenarios-and-skills#sdk-style-conversion)。較早的 .NET 升級小幫手已淘汰。
+- **手動轉換：** 新增一個同類型的專案，再把原始程式檔、套件和參考加進去。Microsoft 文件介紹了[專案檔](https://learn.microsoft.com/zh-tw/dotnet/core/project-sdk/overview#project-files)的寫法。
+
+我沒有試過這個工具。
+
 ## 開啟資料夾 {#open-a-folder}
 
 從 6.0.0 RC6 起，**檔案 > 開啟 > 目錄**可開啟不需要方案的資料夾。**專案**窗格接著顯示其檔案的**資料夾檢視**（不含 `node_modules`），窗格標題也會標明。窗格的 **Switch Views** 按鈕在資料夾和其中找到的方案之間切換。

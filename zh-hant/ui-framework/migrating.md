@@ -6,7 +6,7 @@
 
 - 使用 OpenDevelop 6.0.0 或更新版本。
 - 先提交你的工作，以便可以退回。
-- 專案檔必須是 SDK 樣式：第一行指定一個 `Sdk`。舊專案請先在 Windows 上轉換。
+- 專案檔必須是 SDK 樣式：第一行指定一個 `Sdk`。舊專案請先在 Windows 上[轉換](../manual/projects.md#sdk-style)。
 - 專案必須以 .NET 10 或 .NET 11 為目標。如果目標是 .NET Framework 或更舊的 .NET，請先在 Windows 上升級，並確認它仍能運作。
 - 查看[需要額外處理的部分](#what-needs-more-work)。
 

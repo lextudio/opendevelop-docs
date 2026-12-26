@@ -6,6 +6,7 @@
 
 - **方案處於受限模式。** OpenDevelop 不信任的方案可以閱讀和編輯，但不能建置、執行、偵錯或測試。選擇**工具 > 工作區信任**來信任它的資料夾。請見[第一個專案](first-project.md#open-a-project-you-already-have)。
 - **專案需要更新的 .NET。** 建置使用**工具 > 選項 > 一般 > .NET SDK** 中選定的 SDK。如果專案的目標是這個 SDK 不支援的 .NET 版本，請選擇其他 SDK，或選擇**新增自訂路徑**指定某個資料夾中的 SDK。請見[安裝 OpenDevelop](installation.md#choose-the-net-sdk) 和[建置](building.md)。
+- **專案檔是舊格式。** OpenDevelop 只支援 SDK 樣式的專案。請見[如何辨識和轉換舊專案](projects.md#sdk-style)。
 
 ## 第一次建置要花很久 {#the-first-build-takes-a-long-time}
 

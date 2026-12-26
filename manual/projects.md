@@ -9,6 +9,25 @@ visible, open it from the **View** menu.
 Choose **File > Open > Project/Solution** (Ctrl+Shift+O) and select a solution file (`.sln` or `.slnx`) or a project file.
 A project file opens in a solution of its own. To create a new one, see [Your first project](first-project.md).
 
+## Projects have to be SDK-style {#sdk-style}
+
+OpenDevelop supports only SDK-style projects. The file of such a project names an SDK, usually in its first line:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+```
+
+An old project file has a `ToolsVersion`, imports files such as `Microsoft.CSharp.targets` itself and lists every source file. It often has a
+`packages.config` beside it. Such a project is not supported, also when some of it seems to work. Convert it first:
+
+- **With a tool:** in Visual Studio on Windows, ask the GitHub Copilot modernization agent to convert your projects to SDK style. It also moves
+  `packages.config` to package references. See [SDK-style conversion](https://learn.microsoft.com/en-us/dotnet/core/porting/github-copilot-upgrade/dotnet-scenarios-and-skills#sdk-style-conversion) in Microsoft's documentation. The older .NET Upgrade
+  Assistant is deprecated.
+- **By hand:** create a new project of the same type, and add your source files, packages and references to it. Microsoft describes
+  [the project file](https://learn.microsoft.com/en-us/dotnet/core/project-sdk/overview#project-files).
+
+I have not tried the tool.
+
 ## Open a folder
 
 From 6.0.0 RC6, **File > Open > Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder
