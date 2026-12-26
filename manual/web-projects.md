@@ -11,7 +11,8 @@ and how to run it. The steps are the same for all of them, so they come first.
 3. Choose **Build > Build Solution**.
 4. Choose **Debug > Run without debugger**. The app starts with `dotnet`. The server prints the address it listens on, for
    example `Now listening on: http://localhost:5101`. Where that text shows in the IDE was not checked for this page.
-5. Open that address in a browser.
+5. Open that address in a browser. If the launch profile in `launchSettings.json` has `"launchBrowser": true`, the page opens by itself as soon as the server
+   answers. From 6.0.0 RC11, **Debug > Run** does this too. The OpenDevelop developers tested this; I did not try it.
 
 To stop on a breakpoint, start with **Debug > Run** instead. See [Debug a web app](#debug-a-web-app).
 

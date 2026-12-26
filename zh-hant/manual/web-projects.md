@@ -8,7 +8,7 @@ OpenDevelop 可以建立、建置和執行 .NET SDK 的 ASP.NET Core 專案類�
 2. 檢查 `Properties/launchSettings.json` 中的連接埠。請見[設定連接埠](#set-the-ports)。
 3. 選擇**建置 > 建置方案**。
 4. 選擇**偵錯 > 執行**（不偵錯）。應用程式以 `dotnet` 啟動。伺服器會印出它接聽的位址，例如 `Now listening on: http://localhost:5101`。這段文字顯示在 IDE 的哪裡，撰寫本頁時沒有查過。
-5. 在瀏覽器中開啟該位址。
+5. 在瀏覽器中開啟該位址。如果 `launchSettings.json` 中的啟動設定檔有 `"launchBrowser": true`，伺服器一有回應，頁面就會自動開啟。從 6.0.0 RC11 起，**偵錯 > 執行**也是如此。這由 OpenDevelop 的開發者測試過，我沒有試過。
 
 要停在中斷點上，請改用**偵錯 > 執行**。請見[偵錯 Web 應用程式](#debug-a-web-app)。
 

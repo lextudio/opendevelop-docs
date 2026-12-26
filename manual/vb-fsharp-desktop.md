@@ -67,8 +67,8 @@ From 6.0.0 RC11, the event step of the designer adds the method to the class tha
 The project template has no such class. The designer then leaves the XAML as it is, and a message shows the line to add. Write the class, start the program with it, and choose the
 event again.
 
-If you type the name of a method into the list of events yourself, only the XAML changes. This is also what the event step does up to RC10. Add the method then. Without it the
-program still builds, but it stops at start with "Method 'MainWindow.okButton_Click' not found".
+You can also [type the name of the method](designers.md#event-names) into the list of events. The designer then adds a method with that name in the same way. Up to RC10, both ways
+change only the XAML. Add the method yourself then. Without it the program still builds, but it stops at start with "Method 'MainWindow.okButton_Click' not found".
 
 ## Building with OpenAvalon {#building-with-librewpf-and-librewinforms}
 

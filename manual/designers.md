@@ -36,8 +36,9 @@ which exist only on Windows, were not tried.
 2. Drag a control from the pad onto the design. The designer adds an element to the XAML and selects it.
 3. Click an element in the design to select it, or choose it in **View > Outline**. The **Properties** pad shows its
    properties. Change one, such as `Content` of a button, and the XAML changes with it.
-4. Press the lightning button in the Properties pad to list the events of the element. Choose `Click`, and the designer adds
-   `Click="Button_Click"` to the XAML and an empty `Button_Click` method to `MainWindow.xaml.cs`.
+4. Press the lightning button in the Properties pad to list the events of the element. Double-click the name `Click`, and the designer adds
+   `Click="Button_Click"` to the XAML and an empty `Button_Click` method to `MainWindow.xaml.cs`, and opens the method. To choose
+   [the name yourself](#event-names), type it beside the event and press Enter.
 5. Save the file. The changes are in the source files, so you can read them in the **XAML** tab.
 
 ![The Tools pad next to an OpenAvalon window](images/designer-tools.png)
@@ -58,6 +59,30 @@ a development build on macOS with Apple silicon, through the IDE's automation.
   these two cases. This editor was checked only on macOS.
 
 **Undo and Redo** in the **Edit** menu and on the toolbar also work for the WPF designer from RC8. They stayed disabled before.
+
+### Name an event handler yourself {#event-names}
+
+From 6.0.0 RC11, a name that you type beside an event in the Properties pad gets its method too. Up to RC10, the WPF designer wrote only the XAML.
+
+- Press Enter, and the designer adds the method. You stay in the pad. If the class already has a method with this name, the designer uses that one.
+- A name that a method cannot have, such as `class`, is refused, and the pad shows the old name again.
+- Clear the name to remove the handler from the element. The method stays in your code.
+
+In a WPF window, one **Undo** takes back the name and the new method together. I tried this in C#, Visual Basic and [F#](vb-fsharp-desktop.md#events-in-an-f-window) windows and in a
+C# form, but not with a method that already existed.
+
+### Move and resize on a raster {#raster}
+
+From 6.0.0 RC11, an element of a WPF window that you move or resize snaps to a raster of 8, and the raster shows in the design until you let go. Before, this was off at first
+and the raster was 5 wide. If you chose something else before, your choice stays.
+
+The toolbar above the design has a button that turns the snapping off, a list with other widths, and a button that hides the raster while you drag.
+Another button turns the guides to other elements on and off.
+
+A form snaps to lines at the other controls at first, and shows no raster then. To use a raster, choose **Snap to Grid** for **Align Mode** in the grid options under
+**Tools > Options > Windows Forms Designer**. I did not try this setting.
+
+I tried moving and resizing a button in a WPF window, and resizing one in a form with the first settings.
 
 ### Set the font in one place {#font-area}
 
@@ -102,14 +127,17 @@ For a WPF element the editor has these tabs:
 
 - **No brush** removes the brush.
 - **Solid color** has a field to pick from, and boxes for the numbers of the color.
-- **Gradient** has a bar with the colors of the gradient. Click the bar to add one, drag it to move it, and drag it down to remove it. Buttons
-  reverse the gradient or go to the next color.
+- **Gradient** has a bar with the colors of the gradient, and a small pointer below the bar for each color. Click the bar to add a color. Drag its pointer
+  to move it, or drag the pointer down and let go to remove the color. Choose **Linear** or **Radial** above the bar. The buttons beside them
+  reverse the gradient or go to the color before or after.
 - **Image** fills the property with a picture.
 - **Resources** has the brushes of the window's resources and the system colors.
 
 A Windows Forms control has only **Solid color** and **Resources**. The second one lists the colors with a name, such as `Highlight`.
 
-While you search in the pad or sort it by name, the same editor opens in a window of its own, and the lines for layout are single properties again.
+In a box, Esc takes back what you typed, and after Enter you stay in the box.
+
+While you search in the pad, the editor still opens below the row. While you sort the pad by name, it opens in a window of its own. In both cases the lines for layout are single properties again.
 
 One **Undo** takes back one change of either editor. I tried the lines for layout, the four boxes, the solid color and the gradient with a button and a border in WPF, and the
 lines for layout and a color with a button in Windows Forms. This was in projects with OpenAvalon, with a development build of RC11 on macOS with Apple silicon, through the IDE's automation. I did not try the
@@ -216,8 +244,7 @@ try settings, **From file...** or Visual Basic.
 
 ![A form with a new button selected and its properties](images/designer-properties.png)
 
-In a form, a double-click on a control creates or finds its default event handler and jumps to it, and a double-click on an
-event row in the Properties pad creates a handler. In a WPF window, a double-click on an element with text, such as a button,
+In a form, a double-click on a control creates or finds its default event handler and jumps to it. In a WPF window, a double-click on an element with text, such as a button,
 edits the text in place and does not create a `Click` handler. These double-click behaviours come from the source of the
 designers and were not tried with the mouse.
 

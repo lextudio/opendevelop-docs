@@ -15,6 +15,7 @@ fonts, colors and layout have editors of their own there. They look the same for
 - **Gradient:** give a WPF element a brush with several colors, and move them in a bar.
 - **Size and position:** type both numbers [in one line](../manual/designers.md#layout-area). WPF has buttons for the alignment instead of a position.
 - **Margin and padding:** use a box for each side, or type `8,4` in one box to set all four.
+- **Events:** type the name of a handler beside an event, and the designer [writes the method](../manual/designers.md#event-names).
 
 One **Undo** takes back one change.
 

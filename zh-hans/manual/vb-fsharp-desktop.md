@@ -62,7 +62,7 @@ let main _ =
 
 项目模板中没有这样的类。这时设计器不会改动 XAML，并会提示要添加哪一行。写好这个类，改用它启动程序，然后重新选择事件。
 
-如果你自己在事件列表中输入方法的名称，则只有 XAML 会改变。RC10 及更早版本的事件步骤也是这样。这时请自己添加方法。没有这个方法时，程序仍能生成，但启动时会停止，并提示 “Method 'MainWindow.okButton_Click' not found”。
+也可以在事件列表中[自己输入方法的名称](designers.md#event-names)，设计器会用同样的方式添加这个名称的方法。在 RC10 及更早版本中，两种做法都只改变 XAML，需要自己添加方法。没有这个方法时，程序仍能生成，但启动时会停止，并提示 “Method 'MainWindow.okButton_Click' not found”。
 
 ## 用 OpenAvalon 生成 {#building-with-librewpf-and-librewinforms}
 

@@ -8,7 +8,7 @@ OpenDevelop 可以创建、生成和运行 .NET SDK 的 ASP.NET Core 项目类�
 2. 检查 `Properties/launchSettings.json` 中的端口。参见[设置端口](#set-the-ports)。
 3. 选择**生成 > 生成解决方案**。
 4. 选择**调试 > 运行**（不调试）。应用用 `dotnet` 启动。服务器会打印它监听的地址，例如 `Now listening on: http://localhost:5101`。这段文字在 IDE 的什么地方显示，本页没有核实。
-5. 在浏览器中打开该地址。
+5. 在浏览器中打开该地址。如果 `launchSettings.json` 中的启动配置有 `"launchBrowser": true`，服务器一有响应，页面就会自动打开。从 6.0.0 RC11 起，**调试 > 运行**也是这样。这由 OpenDevelop 的开发者测试过，我没有试过。
 
 要在断点处停下，请改用**调试 > 运行**启动。参见[调试 Web 应用](#debug-a-web-app)。
 
