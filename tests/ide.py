@@ -22,6 +22,9 @@ class Ide:
         self.ilspy_settings = ILSPY_SETTINGS.read_bytes() if ILSPY_SETTINGS.exists() else None
         self.work = pathlib.Path(tempfile.mkdtemp(prefix="od-docs-")).resolve()
         (self.work / "config").mkdir()
+        # Without this the IDE asks whether to trust the folder of the samples.
+        trusted = {"path": str(self.work), "trustedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "source": "docs"}
+        (self.work / "config" / "workspace-trust.json").write_text(json.dumps({"version": 1, "trusted": [trusted]}), "utf-8")
         if properties:
             entries = "".join(f"<Property key={quoteattr(k)}>{escape(v)}</Property>" for k, v in properties.items())
             (self.work / "config" / "OpenDevelopProperties.xml").write_text(f"<Properties>{entries}</Properties>", "utf-8")

@@ -45,7 +45,7 @@ OpenDevelop 5.9.8 没有自己的帮助查看器：**帮助主题**打开的是�
 
 ### “访问网站”子菜单 {#the-web-submenu}
 
-这些链接是 GitHub 上的 OpenDevelop、下载、报告问题、参与贡献、第三方声明和赞助 OpenDevelop，之后是 OpenDevelop 所基于的项目：AvalonEdit、AvalonDock、ILSpy、LibreWPF 和 SharpDbg。这些项目及其网址来自菜单定义。我没有打开过它们。
+这些链接是 GitHub 上的 OpenDevelop、文档、下载、报告问题、参与贡献、第三方声明和赞助 OpenDevelop，之后是 OpenDevelop 所基于的项目：AvalonEdit、AvalonDock、ILSpy、LibreWPF 和 SharpDbg。这些项目及其网址来自菜单定义。我没有打开过它们。
 
 ### “关于”窗口 {#the-about-window}
 

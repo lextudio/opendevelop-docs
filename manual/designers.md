@@ -6,7 +6,7 @@ for Windows Forms.
 ## The design view
 
 When you open a `.xaml` file, or the main file of a form, the editor shows two parts: the design above and the code below.
-The tabs under the design switch between the two views. A line above the tabs says which designer drew the picture, such as "Rendered by LibreWPF design host".
+The tabs under the design switch between the two views. A line above the tabs says which designer drew the picture, such as "Rendered by OpenAvalon design host".
 
 ![The design view of a window, with its XAML below](images/designer.png)
 
@@ -21,7 +21,7 @@ drawn on every system. See [Migrating a WPF or Windows Forms program](../ui-fram
 
 ## Windows Forms programs
 
-A form is drawn by the design host of OpenAvalon, which the status line still calls LibreWinForms. The tabs are **Design** and **Source**. See
+A form is drawn by the design host of OpenAvalon. The tabs are **Design** and **Source**. See
 [Migrating a WPF or Windows Forms program](../ui-framework/migrating.md#windows-forms) for a form that was made for Microsoft's Windows Forms.
 
 ## Edit a window or a form
@@ -51,8 +51,6 @@ a development build on macOS with Apple silicon, through the IDE's automation.
 - `FontWeight`, `FontStyle`, `FontStretch`, `Cursor`, `TextDecorations`, and properties that can also be empty, such as `IsChecked` of a check box, have a
   drop-down with the known values. You can still type a value, such as `450` for a weight. `TextDecorations` could not be edited before.
 - `FontFamily` lists the installed fonts, each written in its own letters. The entries of `TextDecorations` show their lines.
-- `Margin`, `Padding`, `BorderThickness` and `CornerRadius` keep their text box and get a button beside it. It opens one number box for each
-  side, or for each corner. The four numbers are written to the XAML together, when you press Enter or leave the boxes.
 - `RowDefinitions` and `ColumnDefinitions` of a `Grid` show the sizes as text, such as `40, *, Auto`, and you can type there. The button beside it
   opens one line for each row or column, with its number, its unit and its size now, and buttons to insert and delete. When you insert or delete a row
   or column, the controls in the other ones stay where they were. One **Undo** takes back one change. When a size is bound to data, or all sizes are written in one
@@ -75,6 +73,47 @@ values that the buttons do not have. You see only the single properties while yo
 
 I tried this with a text block, a button and a label, in WPF and Windows Forms projects with OpenAvalon, with a development build of RC11 on macOS with Apple silicon, through the IDE's
 automation. The OpenDevelop developers tried it on Windows. I did not try the list of families, or several elements selected together.
+
+### Set size, position and margins in one place {#layout-area}
+
+From 6.0.0 RC11, the first lines of the category **Layout** set the layout of the selected element, for WPF elements and for Windows Forms controls.
+
+| Line | WPF | Windows Forms |
+|---|---|---|
+| Size | A box each for the width and the height. An empty box means `Auto` | A box each for the width and the height |
+| Position | | `Location`, with a box each for X and Y |
+| Alignment | Four buttons each for `HorizontalAlignment` and `VerticalAlignment`. Click the active one to go back to the default | |
+| `Margin`, `Padding` | Four boxes: left, top, right, bottom | The same |
+
+- Press Enter or leave the line to set a value. Esc brings back the old one. The numbers of a line are set together.
+- To set all four sides at once, type them in one box, such as `8,4` for left and right, then top and bottom.
+- Windows Forms takes only whole numbers here. What is not a number changes nothing.
+- The mark at the end of a line shows that the element itself sets the value. Click it to go back to the default.
+- The button **...** in the first line shows the single properties too.
+
+`BorderThickness` and `CornerRadius` in a WPF window have four boxes in their own rows. The corners go clockwise from the top left. A value that is not four numbers, such as a binding, is shown as text.
+
+### Choose colors and brushes {#brush-area}
+
+From 6.0.0 RC11, click the color of a property such as `Background` or `BackColor` in the Properties pad. An editor opens below the row, and every
+change shows in the design at once. Click the color again, or the cross, to close it.
+
+For a WPF element the editor has these tabs:
+
+- **No brush** removes the brush.
+- **Solid color** has a field to pick from, and boxes for the numbers of the color.
+- **Gradient** has a bar with the colors of the gradient. Click the bar to add one, drag it to move it, and drag it down to remove it. Buttons
+  reverse the gradient or go to the next color.
+- **Image** fills the property with a picture.
+- **Resources** has the brushes of the window's resources and the system colors.
+
+A Windows Forms control has only **Solid color** and **Resources**. The second one lists the colors with a name, such as `Highlight`.
+
+While you search in the pad or sort it by name, the same editor opens in a window of its own, and the lines for layout are single properties again.
+
+One **Undo** takes back one change of either editor. I tried the lines for layout, the four boxes, the solid color and the gradient with a button and a border in WPF, and the
+lines for layout and a color with a button in Windows Forms. This was in projects with OpenAvalon, with a development build of RC11 on macOS with Apple silicon, through the IDE's automation. I did not try the
+image, dragging in the gradient bar, or several elements selected together.
 
 ### Show sample values in a WPF window {#design-data}
 
@@ -160,8 +199,7 @@ line such as `button1.Click += ClearClicked;`. These lines are in the `.Designer
 `PerformLayout()`. Visual Studio orders the code
 differently. From reading the source, the form is expected to build and run the same way, but that was not tried here.
 
-From RC8, a `Font` in the Properties pad opens into the list of installed fonts, the size and the styles. From RC11, they are [always visible](#font-area). `Margin` and `Padding` open into
-one number box for each side. You can still type the values. I tried them in the same way. When a form names a font that is not installed on your computer,
+From RC8, a `Font` in the Properties pad opens into the list of installed fonts, the size and the styles. From RC11, they are [always visible](#font-area). When a form names a font that is not installed on your computer,
 the designer now keeps that name. Before, a change such as **Bold** wrote the name of another font into the form. I did not try this.
 
 From 6.0.0 RC10, you can edit the properties that a `ToolTip` or an `ErrorProvider` gives to the other controls. Select a control, and the Properties

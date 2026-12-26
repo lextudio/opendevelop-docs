@@ -30,11 +30,15 @@
 <Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
 ```
 
-儲存檔案。OpenDevelop 會重新載入專案。目標架構保持 `net10.0-windows`，`UseWPF` 也保留。程式仍可在所有系統上執行。
+儲存檔案。OpenDevelop 會重新載入專案。
+
+![第一行已更新的專案檔，下方是上次建置的錯誤](images/wpf-project-file.png)
+
+目標架構保持 `net10.0-windows`，`UseWPF` 也保留。程式仍可在所有系統上執行。
 
 ### 3. 建置並查看視窗 {#3-build-and-look-at-the-window}
 
-選擇**建置 > 建置方案**。第一次建置會下載 OpenAvalon。如果 `MainWindow.xaml` 的設計檢視仍顯示原來的訊息，請切換到另一個文件再切換回來，它就會顯示視窗。下方的那一行寫著 LibreWPF，這是該元件以前的名稱：
+選擇**建置 > 建置方案**。第一次建置會下載 OpenAvalon。如果 `MainWindow.xaml` 的設計檢視仍顯示原來的訊息，請切換到另一個文件再切換回來，它就會顯示視窗，下方的那一行寫著 OpenAvalon：
 
 ![設計檢視顯示小費計算機的視窗](images/wpf-after.png)
 
@@ -52,7 +56,7 @@
 
 `UseWindowsForms` 和目標架構保持不變。
 
-建置之後，設計檢視會顯示表單。這裡顯示的 LibreWinForms 也是以前的名稱：
+建置之後，設計檢視會顯示表單：
 
 ![設計檢視顯示筆記程式的表單](images/winforms-after.png)
 

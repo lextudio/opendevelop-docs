@@ -30,11 +30,15 @@
 <Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
 ```
 
-保存文件。OpenDevelop 会重新加载项目。目标框架仍是 `net10.0-windows`，`UseWPF` 也保留。程序仍然可以在所有系统上运行。
+保存文件。OpenDevelop 会重新加载项目。
+
+![项目文件的新第一行，下方是上次生成的错误](images/wpf-project-file.png)
+
+目标框架仍是 `net10.0-windows`，`UseWPF` 也保留。程序仍然可以在所有系统上运行。
 
 ### 3. 生成并查看窗口 {#3-build-and-look-at-the-window}
 
-选择**生成 > 生成解决方案**。第一次生成会下载 OpenAvalon。如果 `MainWindow.xaml` 的设计视图仍显示原来的提示，请切换到另一个文档再切换回来，它就会显示窗口。下方一行写的是 LibreWPF，这是该组件以前的名称：
+选择**生成 > 生成解决方案**。第一次生成会下载 OpenAvalon。如果 `MainWindow.xaml` 的设计视图仍显示原来的提示，请切换到另一个文档再切换回来，它就会显示窗口，下方一行写明是 OpenAvalon：
 
 ![设计视图显示小费计算器的窗口](images/wpf-after.png)
 
@@ -52,7 +56,7 @@
 
 `UseWindowsForms` 和目标框架保持不变。
 
-生成之后，设计视图显示窗体。这里显示的 LibreWinForms 也是以前的名称：
+生成之后，设计视图显示窗体：
 
 ![设计视图显示笔记程序的窗体](images/winforms-after.png)
 

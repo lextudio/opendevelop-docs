@@ -27,8 +27,8 @@ DevFlow 讓程式或指令碼能查看並操作執行中的桌面應用程式：
 |---|---|
 | `LeXtudio.DevFlow.Agent.WPF` | 微軟 WPF |
 | `LeXtudio.DevFlow.Agent.WinForms` | 微軟 Windows Forms |
-| `LeXtudio.DevFlow.Agent.LibreWpf` | LibreWPF |
-| `LeXtudio.DevFlow.Agent.LibreWinForms` | LibreWinForms |
+| `LeXtudio.DevFlow.Agent.Wpf.OpenAvalon` | OpenAvalon（WPF） |
+| `LeXtudio.DevFlow.Agent.WinForms.OpenAvalon` | OpenAvalon（Windows Forms） |
 | `LeXtudio.DevFlow.Agent.Uno` | Uno Platform 和 WinUI 3 |
 | `LeXtudio.DevFlow.Agent.MewUI` | MewUI |
 | `LeXtudio.DevFlow.Agent.Jalium` | Jalium |

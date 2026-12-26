@@ -4,7 +4,7 @@
 
 ## 設計檢視 {#the-design-view}
 
-開啟 `.xaml` 檔案或表單的主要檔案時，編輯器分成兩部分：上面是設計畫面，下面是程式碼。設計畫面下方的索引標籤用來切換兩個檢視。索引標籤上方有一行文字說明圖是哪個設計工具畫出來的，例如「Rendered by LibreWPF design host」。
+開啟 `.xaml` 檔案或表單的主要檔案時，編輯器分成兩部分：上面是設計畫面，下面是程式碼。設計畫面下方的索引標籤用來切換兩個檢視。索引標籤上方有一行文字說明圖是哪個設計工具畫出來的，例如「由 OpenAvalon 設計宿主算繪」。
 
 ![視窗的設計檢視，下方是它的 XAML](images/designer.png)
 
@@ -16,7 +16,7 @@
 
 ## Windows Forms 程式 {#windows-forms-programs}
 
-表單由 OpenAvalon 的設計主機繪製，狀態列仍顯示它以前的名稱 LibreWinForms。索引標籤是**設計**和**原始碼**。為微軟 Windows Forms 撰寫的表單，請見[移轉 WPF 或 Windows Forms 程式](../ui-framework/migrating.md#windows-forms)。
+表單由 OpenAvalon 的設計主機繪製。索引標籤是**設計**和**原始碼**。為微軟 Windows Forms 撰寫的表單，請見[移轉 WPF 或 Windows Forms 程式](../ui-framework/migrating.md#windows-forms)。
 
 ## 編輯視窗或表單 {#edit-a-window-or-a-form}
 
@@ -36,7 +36,6 @@ OpenDevelop 本身就是 OpenAvalon 程式，而 OpenAvalon 是在每個系統�
 
 - `FontWeight`、`FontStyle`、`FontStretch`、`Cursor`、`TextDecorations`，以及可以是空值的屬性（例如核取方塊的 `IsChecked`），有一個列出已知值的下拉式清單。你仍然可以直接輸入，例如粗細值 `450`。`TextDecorations` 以前無法編輯。
 - `FontFamily` 列出已安裝的字型，每個名稱都以該字型本身顯示。`TextDecorations` 的各項會顯示對應的線條。
-- `Margin`、`Padding`、`BorderThickness` 和 `CornerRadius` 保留原來的文字方塊，旁邊多了一個按鈕。按一下後，每一邊或每個角各有一個數字方塊。按 Enter 或離開這些數字方塊時，四個數值會一起寫入 XAML。
 - `Grid` 的 `RowDefinitions` 和 `ColumnDefinitions` 會以文字顯示各列或各欄的尺寸，例如 `40, *, Auto`，可以直接在那裡輸入。旁邊的按鈕會為每一列或每一欄展開一行編輯欄位，包括數值、單位和目前尺寸，以及插入和刪除按鈕。插入或刪除列、欄時，其他列、欄中的控制項會留在原來的列、欄裡。每次**復原**會取消一項修改。如果尺寸使用了資料繫結，或所有尺寸都寫在一個屬性裡（例如 `RowDefinitions="40,*"`），就只能在 XAML 中修改。這兩種情況我沒有試過。這個編輯器只在 macOS 上檢查過。
 
 從 RC8 起，**編輯**功能表和工具列中的**復原**和**重做**也可用於 WPF 設計工具。以前它們一直是停用的。
@@ -51,7 +50,44 @@ OpenDevelop 本身就是 OpenAvalon 程式，而 OpenAvalon 是在每個系統�
 
 輸入的內容不是大小時，什麼都不會改變。每次**復原**會取消一處修改。你仍然可以顯示各個單獨的屬性，例如 `FontWeight`，用來設定按鈕沒有提供的值。在面板中搜尋或依名稱排序時，只顯示單獨的屬性。
 
-我在搭載 Apple 晶片的 macOS 上用 RC11 的開發版，透過 IDE 的自動化功能，在 使用 OpenAvalon 的 WPF 和 Windows Forms 專案中用文字區塊、按鈕和標籤試過。OpenDevelop 的開發者在 Windows 上試過。我沒有試過字型清單，也沒有試過同時選取多個元素。
+我在搭載 Apple 晶片的 macOS 上用 RC11 的開發版，透過 IDE 的自動化功能，在使用 OpenAvalon 的 WPF 和 Windows Forms 專案中用文字區塊、按鈕和標籤試過。OpenDevelop 的開發者在 Windows 上試過。我沒有試過字型清單，也沒有試過同時選取多個元素。
+
+### 在一處設定大小、位置和邊界 {#layout-area}
+
+從 6.0.0 RC11 起，**版面配置**類別的前幾行用來設定所選元素的版面配置，WPF 元素和 Windows Forms 控制項都有。
+
+| 行 | WPF | Windows Forms |
+|---|---|---|
+| 大小 | 寬和高各一個方塊，空白表示 `Auto` | 寬和高各一個方塊 |
+| 位置 | | `Location`，X 和 Y 各一個方塊 |
+| 對齊 | `HorizontalAlignment` 和 `VerticalAlignment` 各有四個按鈕。按一下已選取的按鈕可還原預設值 | |
+| `Margin`、`Padding` | 四個方塊：左、上、右、下 | 相同 |
+
+- 按 Enter 或離開這一行時，數值生效；按 Esc 還原原值。同一行的數字會一起寫入。
+- 要一次設定四邊，可以在一個方塊中輸入，例如 `8,4` 表示左右為 8、上下為 4。
+- Windows Forms 在這裡只接受整數。輸入的內容不是數字時，不會有任何改變。
+- 行尾的標記表示元素自己設定了這個值。按一下標記可還原預設值。
+- 第一行的 **...** 按鈕會同時顯示每個屬性。
+
+在 WPF 視窗中，`BorderThickness` 和 `CornerRadius` 在各自的列中有四個方塊。四個角從左上角起按順時針排列。不是四個數字的值（例如繫結）以文字顯示。
+
+### 選擇色彩和筆刷 {#brush-area}
+
+從 6.0.0 RC11 起，在屬性面板中按一下 `Background` 或 `BackColor` 這類屬性的色彩，該列下方就會開啟編輯器，每次變更都會立即顯示在設計中。再按一下色彩，或按一下叉號，即可關閉。
+
+對 WPF 元素，編輯器有這些索引標籤：
+
+- **無筆刷**：移除筆刷。
+- **純色**：可以在色域中選取，也可以輸入色彩的數值。
+- **漸層**：有一條顯示各個色彩的漸層列。按一下漸層列可加入色彩，拖曳可移動，向下拖出可刪除。另有按鈕用來反轉漸層或移到下一個色彩。
+- **影像**：用圖片填滿。
+- **資源**：列出視窗資源中的筆刷和系統色彩。
+
+Windows Forms 控制項只有**純色**和**資源**。後者列出有名稱的色彩，例如 `Highlight`。
+
+在面板中搜尋或依名稱排序時，同樣的編輯器會在單獨的視窗中開啟，版面配置的各行也恢復為個別屬性。
+
+兩處編輯器的每次變更都可以用一次**復原**取消。我在 WPF 中用按鈕和框線試過版面配置各行、四個方塊、純色和漸層，在 Windows Forms 中用按鈕試過版面配置各行和色彩。測試在使用 OpenAvalon 的專案中進行，用的是搭載 Apple 晶片的 macOS 上的 RC11 開發版，透過 IDE 的自動化功能操作。沒有試過影像、在漸層列中拖曳，以及同時選取多個元素。
 
 ### 在 WPF 視窗中顯示範例值 {#design-data}
 
@@ -122,7 +158,7 @@ OpenDevelop 本身就是 OpenAvalon 程式，而 OpenAvalon 是在每個系統�
 
 表單的步驟相同。工具箱面板會為表單顯示 **Windows Forms** 群組。拖放的按鈕會變成欄位 `button1` 和建立它的程式碼。修改 `Text` 會變成一行 `button1.Text = "Clear";`，事件則變成類似 `button1.Click += ClearClicked;` 的一行。這些行位於表單的 `.Designer.cs` 檔案中。設計工具把它們加在 `InitializeComponent` 末尾、`PerformLayout()` 之後。Visual Studio 的程式碼順序不同。從原始碼來看，表單應該能以同樣方式建置和執行，但這裡沒有試過。
 
-從 RC8 起，屬性面板中的 `Font` 可以展開，顯示已安裝字型的清單、大小和樣式。從 RC11 起，它們[一直顯示](#font-area)。`Margin` 和 `Padding` 可以展開為每一邊一個數字方塊。你仍然可以直接輸入這些值。我用同樣的方式試過。如果表單使用的字型沒有安裝在你的電腦上，設計工具現在會保留它的名稱。以前，勾選**粗體**之類的修改會把另一種字型的名稱寫進表單。這一點我沒有試過。
+從 RC8 起，屬性面板中的 `Font` 可以展開，顯示已安裝字型的清單、大小和樣式。從 RC11 起，它們[一直顯示](#font-area)。如果表單使用的字型沒有安裝在你的電腦上，設計工具現在會保留它的名稱。以前，勾選**粗體**之類的修改會把另一種字型的名稱寫進表單。這一點我沒有試過。
 
 從 6.0.0 RC10 起，可以編輯 `ToolTip` 或 `ErrorProvider` 為其他控制項提供的屬性。選取一個控制項後，屬性面板會顯示這些屬性，並帶上元件的名稱，例如 **ToolTip on toolTip1**。清空文字即可移除工具提示。我在搭載 Apple 晶片的 macOS 上，用開發版透過 IDE 的自動化功能，對 C# 專案中的一個按鈕試過。OpenDevelop 的開發者說，這在 Visual Basic 專案中同樣可用。
 

@@ -1,18 +1,17 @@
 # Add DevFlow to your application
 
-This page adds the agent to a LibreWPF program and calls it. The program is the TipCalculator sample of
-[Migrating a program](../ui-framework/migrating.md), with `LibreWPF.Sdk/0.1.0-preview.69` in the first line of its project file. The steps for other UI
-frameworks differ in the package and in one line of code; see the end of this page.
+This page adds the agent to an [OpenAvalon](../ui-framework/openavalon.md) program and calls it. The program is the TipCalculator sample of
+[Migrating a program](../ui-framework/migrating.md). The steps for other UI frameworks differ in the package and in one line of code; see the end of this page.
 
 ## Add the package
 
 In the folder of the project:
 
 ```bash
-dotnet add package LeXtudio.DevFlow.Agent.LibreWpf
+dotnet add package LeXtudio.DevFlow.Agent.Wpf.OpenAvalon
 ```
 
-For this page the command added version 0.3.1.
+For this page the command added version 0.4.1.
 
 ## Start the agent
 
@@ -85,18 +84,32 @@ public static class TipActions
 ```
 
 `GET /api/v1/invoke/actions` lists the actions, with the type and whether each parameter is required. `POST
-/api/v1/invoke/actions/tip.rename` with the body `{"args":["New title"]}` calls one. A call that changes something needs a
+/api/v1/invoke/actions/tip.rename` with the body `{"args":["New title"]}` calls one. Every call of an action needs a
 lease first; see [The HTTP API](http-api.md#lease).
+
+## Take a picture {#what-did-not-work}
+
+```bash
+curl -o window.png http://localhost:9500/api/v1/ui/screenshot
+```
+
+The answer is a PNG of the main window with its title bar.
 
 ## Other UI frameworks
 
-The package READMEs of the agents give the registration call for each framework: `AddWpfDevFlowAgent` for WPF and LibreWPF,
-and a similar call for Windows Forms, Uno, MewUI and Jalium. Only LibreWPF was run for this page.
+A Windows Forms program with OpenAvalon uses the package `LeXtudio.DevFlow.Agent.WinForms.OpenAvalon`. The agent starts with the application context, in the `Main` method of `Program.cs`:
 
-## What did not work
+```csharp
+using LeXtudio.DevFlow.Agent.WinForms;
+using Microsoft.Maui.DevFlow.Agent.Core;
 
-`GET /api/v1/ui/screenshot` did not give a picture from this program on macOS with version 0.3.1. The agent answered with a
-`DllNotFoundException` for `wpfgfx_cor3.dll`. This is a limit of that version: it draws the picture with a Windows-only
-library. Window capture for macOS was added to the source after 0.3.1, and the newest version on nuget.org was still 0.3.1 when
-this page was written. Requests for the status, the tree and the actions did work. Screenshots of OpenDevelop's own windows do
-work; see [Automate OpenDevelop](opendevelop.md).
+ApplicationConfiguration.Initialize();
+var context = new ApplicationContext(new MainForm());
+context.AddWinFormsDevFlowAgent(new AgentOptions { Port = 9501 });
+Application.Run(context);
+```
+
+The README of each package has the call for its framework; the packages for Uno, MewUI and Jalium have a similar one.
+
+I tried this page with version 0.4.1 on macOS with Apple silicon and .NET 11: every step with the WPF program, and the status, the tree and the picture with the Notes sample for Windows
+Forms. I did not try Windows, Linux and the other frameworks.

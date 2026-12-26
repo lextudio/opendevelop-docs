@@ -34,12 +34,16 @@ Right-click the project in the **Projects** pad and choose **Edit Project File**
 <Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
 ```
 
-Save the file. OpenDevelop loads the project again. The target framework stays `net10.0-windows`, and `UseWPF` stays too. The program still runs on every system.
+Save the file. OpenDevelop loads the project again.
+
+![The project file with the new first line, and the errors of the last build below it](images/wpf-project-file.png)
+
+The target framework stays `net10.0-windows`, and `UseWPF` stays too. The program still runs on every system.
 
 ### 3. Build and look at the window
 
 Choose **Build > Build Solution**. The first build downloads OpenAvalon. If the design view of `MainWindow.xaml` still shows the old message, select
-another document and come back. Then it shows the window. The line below it says LibreWPF, an older name of this part:
+another document and come back. Then it shows the window, and the line below it names OpenAvalon:
 
 ![The design view shows the window of the tip calculator](images/wpf-after.png)
 
@@ -58,7 +62,7 @@ same line:
 
 `UseWindowsForms` and the target framework stay as they are.
 
-After the build, the design view shows the form. Its older name there is LibreWinForms:
+After the build, the design view shows the form:
 
 ![The design view shows the form of the notes program](images/winforms-after.png)
 

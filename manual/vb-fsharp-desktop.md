@@ -1,86 +1,75 @@
 # Visual Basic and F# with WPF and Windows Forms
 
-This page says what works when a WPF or Windows Forms project is written in Visual Basic or F#. The tests ran on macOS with
-.NET SDK 11. The designer was tried in OpenDevelop 5.9.8, and the builds below with the `dotnet build` command and two builds of
-LibreWPF and LibreWinForms. Projects that use Microsoft WPF or Microsoft Windows
-Forms run only on Windows and were not tried.
+A WPF or Windows Forms program can be written in Visual Basic or F# too, and with [OpenAvalon](../ui-framework/openavalon.md) it
+runs on Windows, macOS and Linux. This page says what works in each language.
 
 ## Templates
 
-The .NET SDK has these templates for desktop programs:
-
 | Template | Short name | Languages |
 |---|---|---|
-| WPF Application, WPF Class Library, WPF Custom Control Library, WPF User Control Library | `wpf`, `wpflib`, `wpfcustomcontrollib`, `wpfusercontrollib` | C#, Visual Basic |
-| Windows Forms App, Class Library, Control Library | `winforms`, `winformslib`, `winformscontrollib` | C#, Visual Basic |
+| OpenAvalon WPF Application | `openavalon.wpf` | C#, F#, Visual Basic |
+| OpenAvalon Windows Forms App | `openavalon.winforms` | C#, F#, Visual Basic |
+| WPF Application and the WPF libraries of the .NET SDK, for Microsoft's WPF | `wpf`, `wpflib`, `wpfcustomcontrollib`, `wpfusercontrollib` | C#, Visual Basic |
+| Windows Forms App and the libraries of the .NET SDK, for Microsoft's Windows Forms | `winforms`, `winformslib`, `winformscontrollib` | C#, Visual Basic |
 
-There is no F# template for either. `dotnet new wpf -lang "F#"` did not create a project.
+Choose **File > New > Solution** and type `openavalon` in the search box to find the first two. The .NET SDK itself has no F# template for either.
+
+A Visual Basic project from a template of the .NET SDK needs one change, the first line of the project file:
+
+```xml
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.220">
+```
+
+[Migrating a program](../ui-framework/migrating.md) has more about this.
 
 ## The designer
 
-The WPF designer works with a Visual Basic project. A window from `dotnet new wpf -lang VB` with a `TextBlock` and a `Button`
-was drawn by the LibreWPF design host, even before the first build. The steps in
-[Visual designers](designers.md#edit-a-window-or-a-form) work the same way:
+| | WPF | Windows Forms |
+|---|---|---|
+| Visual Basic | Works, events included | Works, events included |
+| F# | Works, but write the event methods yourself | Not available. Write the form in code |
 
-- A button dragged from the **Tools** pad was added to the XAML.
-- A changed `Content` was written to the XAML.
-- The event step added `Click="Button_Click"` to the XAML and this method to `MainWindow.xaml.vb`:
+In a Visual Basic window, a new button was added to the XAML, and the event step wrote `Click="okButton_Click"` there and this method in `MainWindow.xaml.vb`:
 
 ```vb
-Private Sub Button_Click(sender As Object, e As Global.System.Windows.RoutedEventArgs)
+Private Sub okButton_Click(sender As Object, e As Global.System.Windows.RoutedEventArgs)
 End Sub
 ```
 
-The Windows Forms designer was not tried with a Visual Basic form.
+In a Visual Basic form, the designer wrote the button, its text and its event to `Form1.Designer.vb`, and the empty method to `Form1.vb`.
+[Visual designers](designers.md#edit-a-window-or-a-form) has the steps.
 
-## Building with LibreWPF and LibreWinForms
+## Events in an F# window
 
-Whether a Visual Basic or F# project builds depends on the version of the Libre SDK.
-
-**The older build** is 0.1.0-preview.69, without a number after it. It adds only C# files to the project, such as `ProGPU.Wpf.Sdk.PortableBootstrap.cs`, and the Visual
-Basic and F# compilers cannot read them. A Visual Basic project reported 102 errors such as BC30626 and BC30037, and an F#
-project stopped with FS0226.
-
-**The newer build** is 0.1.0-preview.69.143.1. It is the build the OpenDevelop source pins at the time of writing. It writes the start-up code in
-the language of the project. It was tried on macOS with .NET SDK 11, with `LibreWPF.Sdk` and the target `net10.0-windows`:
-
-| Project | Result |
-|---|---|
-| Visual Basic WPF with XAML | Builds, and the program kept running for twelve seconds. |
-| F# WPF with the window made in code | Builds, and the program kept running for twelve seconds. |
-| Visual Basic Windows Forms | Builds, and the program kept running for twelve seconds. |
-| F# Windows Forms | Builds. It stopped at start with "No LibreWinForms platform backend is registered" until main called `ProGpu.Wpf.Sdk.PortableBootstrap.ensure ()` first. With that call it kept running for twelve seconds. |
-
-The Windows Forms projects in the table use `LibreWPF.Sdk` together with `<UseWindowsForms>true</UseWindowsForms>`. I did not look at
-any of the windows, because a screenshot of the screen was not possible in this test, so the table says only that the programs
-built and did not stop.
-
-F# has no way to run code when the program loads, so in builds 143.1 and 149.1 an F# Windows Forms program that uses `LibreWPF.Sdk` must start with this call:
+F# has no partial classes. The build makes the whole class `MainWindow` from `MainWindow.xaml`, so the event methods go in a class that inherits from it:
 
 ```fsharp
-[<EntryPoint; STAThread>]
+type Main() =
+    inherit MainWindow()
+    member this.okButton_Click(sender: obj, e: RoutedEventArgs) = this.Title <- "Saved"
+
+[<STAThread; EntryPoint>]
 let main _ =
-    ProGpu.Wpf.Sdk.PortableBootstrap.ensure ()
-    // create the windows here
+    let app = Application()
+    app.Run(Main())
 ```
 
-The F# WPF program that makes its window in code ran without the call in 143.1. For Windows Forms, build 0.1.0-preview.69.151.1 (below) removes the need for it.
+Start the program with this class, not with `MainWindow`. Each element with an `x:Name` is a field of the window, so you can also attach an event
+in code: `window.okButton.Click.Add(fun _ -> ...)`.
 
-**`LibreWinForms.Sdk` alone.** In 0.1.0-preview.69.143.1 a Visual Basic project with `LibreWinForms.Sdk` (not `LibreWPF.Sdk`) failed to build
-with the same BC30626 and BC30037 errors in `LibreWinForms.ApplicationBootstrap.g.cs`. The next build, 0.1.0-preview.69.149.1, fixes this. It was
-tried on macOS with .NET SDK 11 and the target `net10.0`, with `LibreWinForms.Sdk` and `<UseWindowsForms>true</UseWindowsForms>`:
+The event step of the designer writes `Click="okButton_Click"` to the XAML of an F# window, but no method. Add the method yourself. Without it the program still builds, but it
+stops at start with "Method 'MainWindow.okButton_Click' not found".
 
-| Project | Result |
+## Building with OpenAvalon {#building-with-librewpf-and-librewinforms}
+
+These projects built, started and kept running for twelve seconds on macOS with Apple silicon, .NET 11 and `OpenAvalon.Sdk` 12.0.0-preview.220:
+
+| Project | Language |
 |---|---|
-| Visual Basic Windows Forms (`Sub Main`) | Builds, and the program kept running for twelve seconds. |
-| F# Windows Forms | Builds, and the program kept running for twelve seconds, with no call to `ensure ()` in main. |
+| `openavalon.wpf` | Visual Basic, F# |
+| `openavalon.winforms` | Visual Basic, F# |
+| `wpf` with the changed first line | Visual Basic |
+| `winforms` with the changed first line | Visual Basic |
 
-**The call is no longer needed in build 151.1.** In 0.1.0-preview.69.151.1 (ProGPU 0.1.0-preview.70.151.1) an F# Windows Forms program that uses
-`LibreWPF.Sdk` with `UseWindowsForms` started and kept running for twelve seconds without the call to `ensure ()`, and so did an F# WPF
-program that makes its window in code. The OpenDevelop developers report that a program with both WPF and Windows Forms, and the XAML
-source generator case, also work; I did not try those two. Calling `ensure ()` anyway stays harmless, they say.
-
-Builds 149.1 and 151.1 are published to lextudio GitHub Packages. The OpenDevelop source still pins an older build, so the IDE itself does not use them yet.
-
-Not tried: F# with XAML, Windows, Linux, and Microsoft WPF or Microsoft Windows Forms on Windows. How a reader gets builds
-143.1, 149.1 and 151.1 was not checked either.
+I tried the designer in OpenDevelop 6.0.0 RC10 through the IDE's automation. I did not try Windows, Linux, or projects that use Microsoft WPF or Microsoft Windows
+Forms, which run only on Windows.

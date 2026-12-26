@@ -33,8 +33,8 @@ There is one agent package for each UI framework. The sources are in the
 |---|---|
 | `LeXtudio.DevFlow.Agent.WPF` | Microsoft WPF |
 | `LeXtudio.DevFlow.Agent.WinForms` | Microsoft Windows Forms |
-| `LeXtudio.DevFlow.Agent.LibreWpf` | LibreWPF |
-| `LeXtudio.DevFlow.Agent.LibreWinForms` | LibreWinForms |
+| `LeXtudio.DevFlow.Agent.Wpf.OpenAvalon` | OpenAvalon (WPF) |
+| `LeXtudio.DevFlow.Agent.WinForms.OpenAvalon` | OpenAvalon (Windows Forms) |
 | `LeXtudio.DevFlow.Agent.Uno` | Uno Platform and WinUI 3 |
 | `LeXtudio.DevFlow.Agent.MewUI` | MewUI |
 | `LeXtudio.DevFlow.Agent.Jalium` | Jalium |

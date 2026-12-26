@@ -45,7 +45,7 @@ OpenDevelop 5.9.8 沒有自己的說明檢視器：**說明主題**項目會開�
 
 ### 「存取網站」子功能表 {#the-web-submenu}
 
-連結有 GitHub 上的 OpenDevelop、下載、回報問題、參與貢獻、第三方聲明和贊助 OpenDevelop，接著是 OpenDevelop 所依據的專案：AvalonEdit、AvalonDock、ILSpy、LibreWPF 和 SharpDbg。這些項目及其網址取自功能表定義。我沒有開啟過它們。
+連結有 GitHub 上的 OpenDevelop、文件、下載、回報問題、參與貢獻、第三方聲明和贊助 OpenDevelop，接著是 OpenDevelop 所依據的專案：AvalonEdit、AvalonDock、ILSpy、LibreWPF 和 SharpDbg。這些項目及其網址取自功能表定義。我沒有開啟過它們。
 
 ### 「關於」視窗 {#the-about-window}
 

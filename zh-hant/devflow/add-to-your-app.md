@@ -1,16 +1,16 @@
 # 在你的應用程式中加入 DevFlow
 
-本頁把代理程式加到一個 LibreWPF 程式中並呼叫它。該程式是[移轉程式](../ui-framework/migrating.md)中的 TipCalculator 範例，專案檔第一行使用 `LibreWPF.Sdk/0.1.0-preview.69`。其他 UI 架構的步驟在套件和一行程式碼上有所不同；請見本頁末尾。
+本頁把代理程式加到一個 [OpenAvalon](../ui-framework/openavalon.md) 程式中並呼叫它。該程式是[移轉程式](../ui-framework/migrating.md)中的 TipCalculator 範例。其他 UI 架構的步驟在套件和一行程式碼上有所不同；請見本頁末尾。
 
 ## 加入套件 {#add-the-package}
 
 在專案資料夾中：
 
 ```bash
-dotnet add package LeXtudio.DevFlow.Agent.LibreWpf
+dotnet add package LeXtudio.DevFlow.Agent.Wpf.OpenAvalon
 ```
 
-撰寫本頁時，該命令加入的是 0.3.1 版。
+撰寫本頁時，該命令加入的是 0.4.1 版。
 
 ## 啟動代理程式 {#start-the-agent}
 
@@ -77,12 +77,30 @@ public static class TipActions
 }
 ```
 
-`GET /api/v1/invoke/actions` 列出動作，包含型別以及各參數是否必填。以內容 `{"args":["New title"]}` 傳送 `POST /api/v1/invoke/actions/tip.rename` 即可呼叫其中一個。會變更東西的呼叫需要先取得租約；請見 [HTTP API](http-api.md#lease)。
+`GET /api/v1/invoke/actions` 列出動作，包含型別以及各參數是否必填。以內容 `{"args":["New title"]}` 傳送 `POST /api/v1/invoke/actions/tip.rename` 即可呼叫其中一個。呼叫任何動作都需要先取得租約；請見 [HTTP API](http-api.md#lease)。
+
+## 擷取圖片 {#what-did-not-work}
+
+```bash
+curl -o window.png http://localhost:9500/api/v1/ui/screenshot
+```
+
+回應是主視窗的 PNG 圖片，包括標題列。
 
 ## 其他 UI 架構 {#other-ui-frameworks}
 
-各代理程式套件的 README 列有每個架構的註冊呼叫：WPF 和 LibreWPF 用 `AddWpfDevFlowAgent`，Windows Forms、Uno、MewUI 和 Jalium 用類似的呼叫。本頁只實際執行了 LibreWPF。
+使用 OpenAvalon 的 Windows Forms 程式用 `LeXtudio.DevFlow.Agent.WinForms.OpenAvalon` 套件。代理程式隨應用程式內容（application context）啟動，寫在 `Program.cs` 的 `Main` 方法中：
 
-## 無法運作的部分 {#what-did-not-work}
+```csharp
+using LeXtudio.DevFlow.Agent.WinForms;
+using Microsoft.Maui.DevFlow.Agent.Core;
 
-以 0.3.1 版在 macOS 上，`GET /api/v1/ui/screenshot` 沒有從這個程式取得圖片。代理程式回應 `wpfgfx_cor3.dll` 的 `DllNotFoundException`。這是該版本的限制：它用僅限 Windows 的程式庫繪製圖片。macOS 的視窗擷取功能是在 0.3.1 之後才加入原始碼的，而撰寫本頁時 nuget.org 上的最新版本仍是 0.3.1。狀態、樹狀結構和動作的要求都能正常運作。OpenDevelop 自己視窗的螢幕擷取可以運作；請見[自動化操作 OpenDevelop](opendevelop.md)。
+ApplicationConfiguration.Initialize();
+var context = new ApplicationContext(new MainForm());
+context.AddWinFormsDevFlowAgent(new AgentOptions { Port = 9501 });
+Application.Run(context);
+```
+
+各套件的 README 列有相應架構的呼叫；Uno、MewUI 和 Jalium 的套件用類似的呼叫。
+
+我在搭載 Apple 晶片的 macOS 上用 0.4.1 版和 .NET 11 試過本頁：WPF 程式試了每一步，Windows Forms 的 Notes 範例試了狀態、樹狀結構和圖片。沒有試過 Windows、Linux 和其他架構。

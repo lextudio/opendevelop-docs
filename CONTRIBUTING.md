@@ -93,8 +93,8 @@ versions of it that exist.
 
 ## UI framework
 
-The pages are in `ui-framework/`. They explain how to start; details that change often belong in the repositories of LibreWPF,
-LibreWinForms, ProGPU and OpenAvalon. This script follows the steps of the pages in OpenDevelop with the programs in
+The pages are in `ui-framework/`. They explain how to start; details that change often belong in the repositories of
+OpenAvalon. This script follows the steps of the pages in OpenDevelop with the programs in
 `ui-framework/samples/`, and replaces the pictures there and in `manual/images/`:
 
 ```bash

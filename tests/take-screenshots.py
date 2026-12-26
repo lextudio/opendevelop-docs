@@ -4,8 +4,7 @@
   tests/take-screenshots.py [name ...]    the names are the keys of PAGES below; without one, all of them
 
 OPENDEVELOP_APP_PATH names the OpenDevelop executable, which needs DevFlow 0.3.2 or newer (OpenDevelop 6.0.0). The pictures
-replace the ones in the images folders. The screen must not be locked. If your NuGet cache has locally built LibreWPF packages,
-set NUGET_PACKAGES to an empty folder: they can have the same version as the ones on nuget.org.
+replace the ones in the images folders. The screen must not be locked.
 """
 import glob, json, pathlib, re, shutil, subprocess, sys, threading, time, urllib.request
 
@@ -16,8 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 LANGUAGE_FOLDER = {"zh_CN": "zh-hans", "zh_TW": "zh-hant"}.get(driver.LOCALE.split(".")[0], "")
 IMAGES = ROOT / LANGUAGE_FOLDER / "ui-framework" / "images"
 MANUAL = ROOT / LANGUAGE_FOLDER / "manual" / "images"
-LIBREWPF = "LibreWPF.Sdk/0.1.0-preview.69"
-LIBREWINFORMS = "LibreWinForms.Sdk/0.1.0-preview.69"
+OPENAVALON = "OpenAvalon.Sdk/12.0.0-preview.220"
 
 
 # The .NET SDK translates its template names, and the search finds only the translated ones.
@@ -138,7 +136,12 @@ def manual():
         ide.invoke("od.debug.stop")
 
 
-def runs(ide):
+def runs(ide, framework="10."):
+    """Starts the program, if this computer has its .NET version."""
+    runtimes = subprocess.run(["dotnet", "--list-runtimes"], capture_output=True, text=True, check=True).stdout
+    if f"Microsoft.NETCore.App {framework}" not in runtimes:
+        print(f"not started: no .NET {framework}x")
+        return
     assert ide.invoke("od.run-project")["success"]
     time.sleep(8)
     assert ide.invoke("od.run-status")["running"], ide.invoke("od.run-output")["text"]
@@ -147,19 +150,18 @@ def runs(ide):
 
 def first_program():
     with driver.Ide() as ide:
-        folder = create(ide, "WPF Application", "HelloWpf", "net10.0")
-        replace(ide, folder / "HelloWpf.csproj", ("Microsoft.NET.Sdk", LIBREWPF))
-        replace(ide, folder / "MainWindow.xaml", ('Height="450" Width="800"', 'Height="200" Width="360"'),
-                ("<Grid>", '<Grid>\n        <TextBlock Text="Hello from LibreWPF" FontSize="24"\n'
+        folder = create(ide, "OpenAvalon WPF Application", "HelloWpf", "net11.0")
+        replace(ide, folder / "MainWindow.xaml", ('Title="HelloWpf" Width="800" Height="450"', 'Title="MainWindow" Height="200" Width="360"'),
+                ("<Grid>", '<Grid>\n        <TextBlock Text="Hello from OpenAvalon" FontSize="24"\n'
                  '                   HorizontalAlignment="Center" VerticalAlignment="Center" />'))
         build(ide)
         assert list(folder.glob("bin/Debug/*/HelloWpf.dll")), "the build failed"
         design(ide, folder / "MainWindow.xaml", "od.wpf-designer.activate-design")
-        wait_for_design(ide, "LibreWPF")
+        wait_for_design(ide, "OpenAvalon")
         hide_pads(ide)
         ide.screenshot(IMAGES / "first-program.png")
         no_error_marks(ide, folder / "MainWindow.xaml.cs")
-        runs(ide)
+        runs(ide, "11.")
 
 
 def migrating_wpf():
@@ -170,12 +172,12 @@ def migrating_wpf():
         build(ide)
         ide.until(lambda: any("EnableWindowsTargeting" in error for error in errors(ide)), 120)
         ide.invoke("od.show-pad", "ICSharpCode.SharpDevelop.Gui.ErrorListPad")
-        replace(ide, folder / "TipCalculator.csproj", ("Microsoft.NET.Sdk", LIBREWPF))
+        replace(ide, folder / "TipCalculator.csproj", ("Microsoft.NET.Sdk", OPENAVALON))
         ide.screenshot(IMAGES / "wpf-project-file.png")
         build(ide)
         assert list(folder.glob("bin/Debug/*/TipCalculator.dll")), "the build failed"
         design(ide, folder / "MainWindow.xaml", "od.wpf-designer.activate-design")
-        wait_for_design(ide, "LibreWPF")
+        wait_for_design(ide, "OpenAvalon")
         hide_pads(ide)
         ide.screenshot(IMAGES / "wpf-after.png")
         runs(ide)
@@ -184,13 +186,13 @@ def migrating_wpf():
 def migrating_winforms():
     with driver.Ide() as ide:
         folder = open_sample(ide, "Notes")
-        replace(ide, folder / "Notes.csproj", ("Microsoft.NET.Sdk", LIBREWINFORMS), ("net10.0-windows", "net10.0"))
+        replace(ide, folder / "Notes.csproj", ("Microsoft.NET.Sdk", OPENAVALON))
         build(ide)
         assert list(folder.glob("bin/Debug/*/Notes.dll")), "the build failed"
         no_error_marks(ide, folder / "MainForm.cs")
+        hide_pads(ide)  # first, because a form that is already drawn turns gray when its view gets wider
         design(ide, folder / "MainForm.cs", "od.forms-designer.activate-design")
-        wait_for_design(ide, "LibreWinForms")
-        hide_pads(ide)
+        wait_for_design(ide, "OpenAvalon")
         ide.screenshot(IMAGES / "winforms-after.png")
         runs(ide)
 
@@ -245,10 +247,10 @@ def git():
 def designer():
     with driver.Ide() as ide:
         folder = open_sample(ide, "TipCalculator")
-        replace(ide, folder / "TipCalculator.csproj", ("Microsoft.NET.Sdk", LIBREWPF))
+        replace(ide, folder / "TipCalculator.csproj", ("Microsoft.NET.Sdk", OPENAVALON))
         build(ide)
         design(ide, folder / "MainWindow.xaml", "od.wpf-designer.activate-design")
-        wait_for_design(ide, "LibreWPF")
+        wait_for_design(ide, "OpenAvalon")
         hide_pads(ide)
         ide.screenshot(MANUAL / "designer.png")
 
@@ -386,7 +388,7 @@ def pad_region(ide, path):
 
 def tip_calculator(ide):
     folder = open_sample(ide, "TipCalculator")
-    replace(ide, folder / "TipCalculator.csproj", ("Microsoft.NET.Sdk", LIBREWPF))
+    replace(ide, folder / "TipCalculator.csproj", ("Microsoft.NET.Sdk", OPENAVALON))
     return folder
 
 
@@ -434,7 +436,7 @@ def designer_tools():
         folder = tip_calculator(ide)
         build(ide)
         design(ide, folder / "MainWindow.xaml", "od.wpf-designer.activate-design")
-        wait_for_design(ide, "LibreWPF")
+        wait_for_design(ide, "OpenAvalon")
         show(ide, "ICSharpCode.SharpDevelop.Gui.ToolsPad")
         ide.screenshot(MANUAL / "designer-tools.png")
 
@@ -442,10 +444,10 @@ def designer_tools():
 def designer_properties():
     with driver.Ide() as ide:
         folder = open_sample(ide, "Notes")
-        replace(ide, folder / "Notes.csproj", ("Microsoft.NET.Sdk", LIBREWINFORMS), ("net10.0-windows", "net10.0"))
+        replace(ide, folder / "Notes.csproj", ("Microsoft.NET.Sdk", OPENAVALON))
         build(ide)
         design(ide, folder / "MainForm.cs", "od.forms-designer.activate-design")
-        wait_for_design(ide, "LibreWinForms")
+        wait_for_design(ide, "OpenAvalon")
         show(ide, "ICSharpCode.SharpDevelop.Gui.ToolsPad")
         print(ide.invoke("od.forms-designer.add-control", "MainForm", "System.Windows.Forms.Button", "button1", 240, 180))
         time.sleep(3)
@@ -458,7 +460,7 @@ def designer_properties():
 def assembly_browser():
     with driver.Ide() as ide:
         folder = open_sample(ide, "Notes")
-        replace(ide, folder / "Notes.csproj", ("Microsoft.NET.Sdk", LIBREWINFORMS), ("net10.0-windows", "net10.0"))
+        replace(ide, folder / "Notes.csproj", ("Microsoft.NET.Sdk", OPENAVALON))
         build(ide)
         dll = next(folder.glob("bin/Debug/*/Notes.dll"))
         print(ide.invoke("od.ilspy.open-assembly", str(dll)))

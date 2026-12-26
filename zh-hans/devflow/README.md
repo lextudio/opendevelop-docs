@@ -27,8 +27,8 @@ DevFlow 让程序或脚本可以查看正在运行的桌面应用程序并操作
 |---|---|
 | `LeXtudio.DevFlow.Agent.WPF` | Microsoft WPF |
 | `LeXtudio.DevFlow.Agent.WinForms` | Microsoft Windows Forms |
-| `LeXtudio.DevFlow.Agent.LibreWpf` | LibreWPF |
-| `LeXtudio.DevFlow.Agent.LibreWinForms` | LibreWinForms |
+| `LeXtudio.DevFlow.Agent.Wpf.OpenAvalon` | OpenAvalon（WPF） |
+| `LeXtudio.DevFlow.Agent.WinForms.OpenAvalon` | OpenAvalon（Windows 窗体） |
 | `LeXtudio.DevFlow.Agent.Uno` | Uno Platform 和 WinUI 3 |
 | `LeXtudio.DevFlow.Agent.MewUI` | MewUI |
 | `LeXtudio.DevFlow.Agent.Jalium` | Jalium |

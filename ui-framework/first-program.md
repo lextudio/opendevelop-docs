@@ -41,7 +41,10 @@ Open `MainWindow.xaml` and replace its last lines, from `Title` on, with these:
 ## Build and run
 
 1. Choose **Build > Build Solution**. The first build downloads the packages, which can take a few minutes.
-2. Select the **Design** tab of `MainWindow.xaml`. It shows the window with your text.
+2. Select the **Design** tab of `MainWindow.xaml`. It shows the window with your text:
+
+   ![The design view shows the window with its text](images/first-program.png)
+
 3. Choose **Debug > Run without debugger**. The window opens.
 
 Until the first build, the editor marks `InitializeComponent` and the WPF types as errors. The build downloads the packages

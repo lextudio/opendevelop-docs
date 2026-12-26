@@ -51,7 +51,7 @@ OpenDevelop 5.9.8 has no help viewer of its own: the **Help Topics** entry opens
 
 ### The Web submenu
 
-The links are OpenDevelop on GitHub, Downloads, Report an Issue, Contributing, Third-Party Notices and Sponsor OpenDevelop, and then
+The links are OpenDevelop on GitHub, Documentation, Downloads, Report an Issue, Contributing, Third-Party Notices and Sponsor OpenDevelop, and then
 the projects that OpenDevelop builds on: AvalonEdit, AvalonDock, ILSpy, LibreWPF and SharpDbg. The entries and their web addresses come
 from the menu definition. I did not open them.
 
