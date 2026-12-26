@@ -44,7 +44,7 @@ which exist only on Windows, were not tried.
 ![The Tools pad next to an OpenAvalon window](images/designer-tools.png)
 
 From 6.0.0 RC11, a new control has a size that fits its type: a button is 75 wide and 23 high, set in the XAML. A label or a check box has no size there and is
-as large as its text. Up to RC10, every control got a width and a height of 75. I did not try the new sizes; they come from the source and its tests.
+as large as its text. Up to RC10, every control got a width and a height of 75. I tried this in RC11 on macOS, also with a text box and a list box, through the IDE's automation.
 
 **Easier values in the Properties pad.** This comes with 6.0.0 RC8, for WPF windows. I tried it on
 a development build on macOS with Apple silicon, through the IDE's automation.
@@ -70,7 +70,7 @@ From 6.0.0 RC11, a name that you type beside an event in the Properties pad gets
 - The arrow beside the name lists the methods that fit the event. Choose one to use it. This works in C# and Visual Basic, not in F#. F4 opens the list from the keyboard.
 
 In a WPF window, one **Undo** takes back the name and the new method together. I tried this in C#, Visual Basic and [F#](vb-fsharp-desktop.md#events-in-an-f-window) windows and in a
-C# form, but not with a method that already existed, and not the list.
+C# form. In C#, I also tried the name of a method that already existed, and the list in a window and in a form.
 
 ### Move and resize on a raster {#raster}
 
@@ -258,7 +258,8 @@ try settings, **From file...** or Visual Basic.
 **Code that you changed by hand.** The designer may change or remove code in `InitializeComponent` that no designer writes, such as `#if` or a loop. From RC11,
 its status bar names the first such line. Keep code of your own in the constructor, after the call of `InitializeComponent`, or in another method.
 
-These three parts come from the release notes and the source of RC11. I did not try them.
+I tried these in RC11 on macOS with a C# form, through the IDE's automation: a button in a `Panel` and a check box in a `FlowLayoutPanel`, a copied panel with its button in another container,
+the two dialogs, and the warning for an `#if`. I did not try dragging with the mouse, the other containers, pasting into another form, or **(ApplicationSettings)**.
 
 ### Double-click a control {#double-click}
 

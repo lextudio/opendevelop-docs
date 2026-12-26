@@ -72,7 +72,8 @@ You can also [type the name of the method](designers.md#event-names) into the li
 change only the XAML. Add the method yourself then.
 
 Without the method the program still builds, but it stops at start with "Method 'MainWindow.okButton_Click' not found". From OpenAvalon 12.0.0-preview.225, the build warns you. The warning
-`LWXSG1004` names the line in the XAML, the method and the class that needs it. I saw it in a project from the new template, and it went away when I added the method.
+`LWXSG1004` names the line in the XAML, the method and the class that needs it. I saw it in a project from the new template, and it went away when I added the method. In RC11 on macOS, the designer also added the method
+to `MainWindowCode`, and the program built and started.
 
 ## Building with OpenAvalon {#building-with-librewpf-and-librewinforms}
 

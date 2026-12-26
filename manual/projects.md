@@ -97,7 +97,8 @@ From 6.0.0 RC11, the Delete key does the same for what you selected, also for se
 the pad when its last file is deleted.
 
 **Show All Files** in the toolbar of the pad also shows the files that do not belong to the project. To add one, right-click it and choose **Include In Project**.
-In RC10 the button did nothing. I did not try the key, the folder and this button.
+In RC10 the button did nothing. I tried the button, and the command of the Delete key with the last file of a folder, in RC11 on macOS through the IDE's automation. I did not try
+the key itself, several files, or **Include In Project**.
 
 I tried **Delete** in the menu on macOS with Apple silicon, not on Windows or Linux.
 
@@ -172,5 +173,5 @@ closes, so save it first. A new name that another file already has changes nothi
 
 Only the file gets the new name. To rename a class in all files that use it, see [the editor](editor.md#rename).
 
-I tried a file, an open file with unsaved changes and a folder, not a solution, in a development build of RC11 on macOS with Apple silicon, through the IDE's automation. I did not try
+I tried the solution in RC11, and a file, an open file with unsaved changes and a folder in a development build of RC11 on macOS with Apple silicon, through the IDE's automation. I did not try
 Windows and Linux. That older versions close the document is from reading the source.

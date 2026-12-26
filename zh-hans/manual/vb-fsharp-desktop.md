@@ -64,7 +64,7 @@ let main _ =
 
 也可以在事件列表中[自己输入方法的名称](designers.md#event-names)，设计器会用同样的方式添加这个名称的方法。在 RC10 及更早版本中，两种做法都只改变 XAML，需要自己添加方法。
 
-没有这个方法时，程序仍能生成，但启动时会停止，并提示 “Method 'MainWindow.okButton_Click' not found”。从 OpenAvalon 12.0.0-preview.225 起，生成时会出现警告 `LWXSG1004`，指出 XAML 中的行、方法的名称和需要它的类。我在用新模板创建的项目中看到了这个警告，添加方法后它就消失了。
+没有这个方法时，程序仍能生成，但启动时会停止，并提示 “Method 'MainWindow.okButton_Click' not found”。从 OpenAvalon 12.0.0-preview.225 起，生成时会出现警告 `LWXSG1004`，指出 XAML 中的行、方法的名称和需要它的类。我在用新模板创建的项目中看到了这个警告，添加方法后它就消失了。在 macOS 上的 RC11 中，设计器也能把方法添加到 `MainWindowCode`，程序可以生成并启动。
 
 ## 用 OpenAvalon 生成 {#building-with-librewpf-and-librewinforms}
 
