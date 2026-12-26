@@ -19,6 +19,21 @@ written in C#. OpenDevelop uses [a fork](https://github.com/lextudio/sharpdbg) w
 - Open decompiled source when a library has no symbols.
 - Start with the profiles of `launchSettings.json`.
 
+## Find the right tool {#jobs}
+
+| You want to | Use |
+|---|---|
+| See the values while you read the code | The program is paused: they appear after the lines that use them, and a changed value has another color |
+| Stop only when it matters | A breakpoint with a condition, a hit count, or one that waits for another breakpoint |
+| Look into a library without its source | [Decompiled code](decompiler.md), with breakpoints |
+| Follow a program that already runs | **Debug > Attach to Process** |
+| Debug a client and its server | [Several startup projects](../manual/several-projects.md) |
+| Find out why a program crashed | **Debug > Debug Memory Dump** |
+| Debug one file | [C# files without a project](csharp-scripts.md) |
+| Debug on a phone | [Android and iOS apps](mobile.md) |
+
+The first two and the memory dump need 6.0.0 RC8 or later, and decompiled code needs RC10.
+
 ## New in 6.0.0 RC5
 
 - Debug several programs at once, such as [several startup projects](../manual/several-projects.md).

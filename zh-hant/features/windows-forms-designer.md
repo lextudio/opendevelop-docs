@@ -14,8 +14,11 @@ OpenDevelop 內建 Windows Forms 視覺化設計工具。它直接讀寫表單�
 - 從**工具箱**把控制項拖曳到表單上。
 - 在**屬性**面板中修改控制項，每次修改都會成為 `InitializeComponent` 裡的程式碼。
 - 從事件清單加入事件處理常式。
+- 從 6.0.0 RC11 起，在一處設定字型、大小和樣式。
+- 從 RC11 起，從專案的資源中選擇圖片，不需要先建置，表單就會顯示它。
+- 從 RC10 起，設定 `ToolTip` 或 `ErrorProvider` 為控制項提供的文字。
 
-操作步驟請見手冊的[視覺化設計工具](../manual/designers.md#windows-forms)。
+操作步驟，以及在哪個系統上試過什麼，請見手冊的[視覺化設計工具](../manual/designers.md#windows-forms)。
 
 ## 在 macOS 和 Linux 上使用
 

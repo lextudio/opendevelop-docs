@@ -15,8 +15,11 @@ format of its own.
 - Drag controls from the **Tools** pad onto a form.
 - Change them in the **Properties** pad; each change becomes a line of code in `InitializeComponent`.
 - Add event handlers from the list of events.
+- Set the font, its size and its styles in one place, from 6.0.0 RC11.
+- Choose an image from the resources of the project, from RC11. The form shows it without a build.
+- Set the text that a `ToolTip` or an `ErrorProvider` gives to a control, from RC10.
 
-[Visual designers](../manual/designers.md#windows-forms) in the manual has the steps.
+[Visual designers](../manual/designers.md#windows-forms) in the manual has the steps, and says what was tried on which system.
 
 ## On macOS and Linux
 

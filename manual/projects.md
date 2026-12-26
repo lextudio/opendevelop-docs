@@ -38,7 +38,11 @@ The two commands of the right-click menu are new in RC9. They also work without 
 In an open folder, F5 and Ctrl+F5 start the file in the active editor. If that file cannot run by itself, they look for another program in the folder,
 such as the only `.cs` file of this kind at its top. If there are several, OpenDevelop asks you to open the one to run.
 
-I tried this with a small program in RC9 on macOS with Apple silicon: breakpoint, variables and output worked. I did not try Windows and Linux.
+To give the program arguments or environment variables, choose **Debug > File-Based App Launch Settings**. It opens a file beside the program, such as
+`hello.run.json` for `hello.cs`. Set `commandLineArgs` there. F5 and Ctrl+F5 use it.
+
+I tried this with a small program in RC9 on macOS with Apple silicon: breakpoint, variables and output worked. I tried the arguments in a development build of
+RC11, through the IDE's automation. I did not try Windows and Linux.
 
 ## Node projects {#node-projects}
 

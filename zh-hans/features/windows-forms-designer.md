@@ -14,8 +14,11 @@ OpenDevelop 自带 Windows Forms 可视化设计器。它直接读写窗体的 `
 - 从**工具箱**把控件拖到窗体上。
 - 在**属性**面板里修改控件，每次修改都会成为 `InitializeComponent` 里的代码。
 - 从事件列表添加事件处理程序。
+- 从 6.0.0 RC11 起，在一处设置字体、字号和样式。
+- 从 RC11 起，从项目的资源中选择图片，不需要先生成，窗体就会显示它。
+- 从 RC10 起，设置 `ToolTip` 或 `ErrorProvider` 为控件提供的文本。
 
-具体步骤见手册的[可视化设计器](../manual/designers.md#windows-forms)。
+具体步骤，以及在哪个系统上试过什么，见手册的[可视化设计器](../manual/designers.md#windows-forms)。
 
 ## 在 macOS 和 Linux 上使用
 

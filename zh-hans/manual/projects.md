@@ -27,7 +27,9 @@
 
 打开文件夹时，F5 和 Ctrl+F5 启动当前编辑器中的文件。如果这个文件不能单独运行，就会在文件夹中找其他程序，例如顶层唯一的这类 `.cs` 文件。如果有好几个，OpenDevelop 会请你打开要运行的那个。
 
-我在搭载 Apple 芯片的 macOS 上，用 RC9 和一个小程序试过：断点、变量和输出都正常。没有在 Windows 和 Linux 上试过。
+要给程序传递参数或环境变量，选择**调试 > 基于文件的应用启动设置**。它会打开程序旁边的一个文件，例如 `hello.cs` 对应 `hello.run.json`。在其中设置 `commandLineArgs`，F5 和 Ctrl+F5 都会使用它。
+
+我在搭载 Apple 芯片的 macOS 上，用 RC9 和一个小程序试过：断点、变量和输出都正常。参数是用 RC11 的开发版，通过 IDE 的自动化功能试的。没有在 Windows 和 Linux 上试过。
 
 ## Node 项目 {#node-projects}
 

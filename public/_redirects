@@ -1,0 +1,25 @@
+# Short addresses for posters and posts. 302, so that browsers ask again if the page moves.
+/decompiler /features/decompiler 302
+/decompiler/ /features/decompiler 302
+/winforms /features/windows-forms-designer 302
+/winforms/ /features/windows-forms-designer 302
+/debugger /features/debugging 302
+/debugger/ /features/debugging 302
+/scripts /features/csharp-scripts 302
+/scripts/ /features/csharp-scripts 302
+/zh-hans/decompiler /zh-hans/features/decompiler 302
+/zh-hans/decompiler/ /zh-hans/features/decompiler 302
+/zh-hans/winforms /zh-hans/features/windows-forms-designer 302
+/zh-hans/winforms/ /zh-hans/features/windows-forms-designer 302
+/zh-hans/debugger /zh-hans/features/debugging 302
+/zh-hans/debugger/ /zh-hans/features/debugging 302
+/zh-hans/scripts /zh-hans/features/csharp-scripts 302
+/zh-hans/scripts/ /zh-hans/features/csharp-scripts 302
+/zh-hant/decompiler /zh-hant/features/decompiler 302
+/zh-hant/decompiler/ /zh-hant/features/decompiler 302
+/zh-hant/winforms /zh-hant/features/windows-forms-designer 302
+/zh-hant/winforms/ /zh-hant/features/windows-forms-designer 302
+/zh-hant/debugger /zh-hant/features/debugging 302
+/zh-hant/debugger/ /zh-hant/features/debugging 302
+/zh-hant/scripts /zh-hant/features/csharp-scripts 302
+/zh-hant/scripts/ /zh-hant/features/csharp-scripts 302
