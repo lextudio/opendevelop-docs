@@ -8,7 +8,7 @@ LeXtudio 於 2026 年 7 月 3 日分支出 SharpDevelop。同一天由 Lex Li �
 
 OpenDevelop 延續的是 SharpDevelop，不是 MonoDevelop。MonoDevelop 這條路線在 dotdevelop 中另外延續；請見 [MonoDevelop：另一條路線](sharpdevelop.md#monodevelop-a-separate-line)。
 
-艱難時期早於 2026 年重新出發。微軟在 2020 年停止更新公開的 MonoDevelop 儲存庫，社群以 dotdevelop 繼續維護；微軟隨後在 2023 年宣布 Visual Studio for Mac 退役，並於 2024 年結束支援（[微軟公告](https://devblogs.microsoft.com/visualstudio/visual-studio-for-mac-retirement-announcement/)，英文）。這些事件發生在不同時間，卻共同讓依賴這個工具家族的開發者面臨越來越窄的道路。Lex Li 曾參與 dotdevelop，之後將目光重新轉回 SharpDevelop 的程式碼庫。dotdevelop 的 [GTK 現代化][gtk3]沒有完成，Mono 依賴也讓 MSBuild 等元件的升級更加困難。偵錯器是另一道門檻：微軟將 vsdbg 授權限定於指定產品，因此他在 2019 年把三星開源的 netcoredbg 接到 MonoDevelop（[作者記錄](https://docs.lextudio.com/blog/samsung-net-core-debugger-and-monodevelop-80a6ea4bcab3)；[授權說明](https://github.com/dotnet/vscode-csharp/wiki/Microsoft-.NET-Core-Debugger-licensing-and-Microsoft-Visual-Studio-Code/92597c4403226d34c6ce92f887e090baf4411991)，英文）。
+艱難時期早於 2026 年重新出發。微軟在 2020 年 1 月停止開發公開的 MonoDevelop 儲存庫，社群以 dotdevelop 繼續維護；微軟隨後在 2023 年宣布 Visual Studio for Mac 退役，並於 2024 年結束支援（[微軟公告](https://devblogs.microsoft.com/visualstudio/visual-studio-for-mac-retirement-announcement/)，英文）。這些事件發生在不同時間，卻共同讓依賴這個工具家族的開發者面臨越來越窄的道路。Lex Li 曾參與 dotdevelop，之後將目光重新轉回 SharpDevelop 的程式碼庫。dotdevelop 的 [GTK 現代化][gtk3]沒有完成，Mono 依賴也讓 MSBuild 等元件的升級更加困難。偵錯器是另一道門檻：微軟將 vsdbg 授權限定於指定產品，因此他在 2019 年把三星開源的 netcoredbg 接到 MonoDevelop（[作者記錄](https://docs.lextudio.com/blog/samsung-net-core-debugger-and-monodevelop-80a6ea4bcab3)；[授權說明](https://github.com/dotnet/vscode-csharp/wiki/Microsoft-.NET-Core-Debugger-licensing-and-Microsoft-Visual-Studio-Code/92597c4403226d34c6ce92f887e090baf4411991)，英文）。
 
 ## UnoDevelop 與 Project Roma {#unodevelop-and-project-roma}
 
@@ -36,7 +36,7 @@ Microsoft 把 Roslyn 開源之後，MonoDevelop 也從 NRefactory 改用 Roslyn�
 
 [SharpDbg][sharpdbg]（英文）是 Matt Parker 開發的開源 .NET 偵錯工具，完全以 C# 撰寫，支援 Windows、macOS 和 Linux。它始於 2025 年 12 月，原本是為他自己的 IDE SharpIDE 準備的，能以 `DebuggerDisplay` 和 `DebuggerTypeProxy` 顯示變數。OpenDevelop 使用的是加入自己修改的 LeXtudio [分支](https://github.com/lextudio/sharpdbg)（英文）。LeXtudio 的第一個修改用來啟動要偵錯的程式，於 2026 年 1 月 25 日合併進 SharpDbg（[#6][sd6]（英文））；之後的幾項修改由 Matt Parker 自己在 main 分支上實作（[一個例子][sd65]（英文））。
 
-SharpIDE 和原版 SharpDbg 仍是獨立專案。據 Lex Li 觀察，SharpIDE 推進較慢，而 LeXtudio 的 SharpDbg 分支持續為 OpenDevelop 加入行動偵錯與受控／原生混合偵錯等功能。不同維護者有自己的工作重點；[上游儲存庫](https://github.com/MattParkerDev/sharpdbg)和[分支](https://github.com/lextudio/sharpdbg)各自保留開發記錄。
+SharpIDE 和原版 SharpDbg 仍是獨立專案。LeXtudio 的 SharpDbg 分支為 OpenDevelop 加入了行動偵錯與受控／原生混合偵錯等功能。不同維護者有自己的工作重點；[上游儲存庫](https://github.com/MattParkerDev/sharpdbg)和[分支](https://github.com/lextudio/sharpdbg)各自保留開發記錄。
 
 反編譯器使用 ILSpy 的引擎，這是 ILSpy 團隊的成果，而這個團隊最初就是 SharpDevelop 團隊的一部分。
 
@@ -48,11 +48,11 @@ SharpIDE 和原版 SharpDbg 仍是獨立專案。據 Lex Li 觀察，SharpIDE �
 
 OpenDevelop 重用了 MonoDevelop 的 T4 等元件，也採用微軟的開源專案：Roslyn、Visual Studio 編輯器 API，以及透過 CPS 墊片接入的 [.NET 專案系統](https://github.com/lextudio/cps-shims)。IDE 使用偵錯配接器通訊協定連接偵錯器。選用的 [HTML 語言伺服器](../manual/html-intellisense.md)來自 VS Code 語言伺服器家族，需要另外安裝。這些是各有作者、版本與授權條款的不同專案，並不表示整個 Visual Studio 都已開源。它們和 SharpDevelop 工作台組合起來，為專案提供比移植舊 IDE 更廣闊的基礎（[第三方聲明][notices]；[編輯器 API 技術說明][editor-gap]，英文）。
 
-工作也走出傳統桌面。截至 2026 年 12 月，[Chromium 瀏覽器預覽](../features/mobile-and-web.md)已經推出，在 iPad 和 Android 平板上執行的 IDE 版本仍在開發。這與使用桌面 IDE 為 iOS、Android **開發與偵錯應用程式**是兩回事（[行動開發](../features/mobile.md)）。開發工作也推進了 C# 與 XAML 熱重載，以及[受控與原生程式碼混合偵錯](../manual/debugging.md#native-code)；後者在文件中限於 Windows x64，使用該模式時會關閉熱重載；開發者測試時使用的是由同一份原始碼建置的偵錯器，尚未使用 RC12 隨附的偵錯器。熱重載支援取決於目標和組態，瀏覽器預覽不支援它。平板與瀏覽器各自的發行狀態和測試範圍見連結頁面。
+工作也走出傳統桌面。截至 2026 年 12 月，[Chromium 瀏覽器預覽](../features/mobile-and-web.md)已經推出，在 iPad 和 Android 平板上執行的 IDE 版本仍在開發。這與使用桌面 IDE 為 iOS、Android **開發與偵錯應用程式**是兩回事（[行動開發](../features/mobile.md)）。開發工作也推進了 C# 與 XAML 熱重載，以及[受控與原生程式碼混合偵錯](../manual/debugging.md#native-code)；後者在文件中限於 Windows x64，使用該模式時會關閉熱重載。熱重載支援取決於目標和組態，瀏覽器預覽不支援它。平板與瀏覽器各自的發行狀態和測試範圍見連結頁面。
 
 Lex Li 也直接主導 OpenAvalon 的演進，維護 LibreWPF 分支，並協調它與 OpenDevelop 的發布；因此 IDE 和介面基礎可以一起調整。對他而言，這也是對開放性的選擇：開發者應能檢視、修改並維護工具所依賴的各層基礎設施。他認為，這讓 OpenDevelop 生態系比依賴 Avalonia 的商業生態系更自由、靈活。Avalonia 框架本身採 MIT 授權，其生態系中也有商業工具，各產品的授權條款不盡相同。OpenDevelop 的回答，是把開放的 IDE、偵錯器和介面基礎結合起來，同時承擔長期維護的責任。
 
-SharpDbg 與 OpenDevelop 的組合，也在填補 .NET 生態系長期存在的空缺。此前並非沒有開源元件：三星的 [netcoredbg](https://github.com/Samsung/netcoredbg) 提供 .NET 偵錯器，MonoDevelop 和 dotdevelop 等專案也一直嘗試延續 IDE 的路線。但要建置並維護一套現代跨平台 .NET IDE，同時擁有可檢視、修改的偵錯器和介面基礎，仍然十分困難；微軟偵錯器的使用也受限於特定產品的授權（[授權說明](https://github.com/dotnet/vscode-csharp/wiki/Microsoft-.NET-Core-Debugger-licensing-and-Microsoft-Visual-Studio-Code/92597c4403226d34c6ce92f887e090baf4411991)，英文）。SharpDbg 和 OpenDevelop 建立在前人的工作之上，共同填補這項空缺：前者提供可獨立演進的偵錯器，後者把它與編輯器、專案系統和設計工具整合進 IDE。
+SharpDbg 與 OpenDevelop 的組合，也在填補 .NET 生態系長期存在的空缺。此前並非沒有開源元件：三星的 [netcoredbg](https://github.com/Samsung/netcoredbg) 提供 .NET 偵錯器，MonoDevelop 和 dotdevelop 等專案也一直嘗試延續 IDE 的路線。但要建置並維護一套現代跨平台 .NET IDE，同時擁有可檢視、修改的偵錯器和介面基礎，仍然十分困難，而微軟的偵錯器如上文所述，只能用於指定產品。SharpDbg 和 OpenDevelop 建立在前人的工作之上，共同填補這項空缺：前者提供可獨立演進的偵錯器，後者把它與編輯器、專案系統和設計工具整合進 IDE。
 
 netcoredbg 的推進速度也逐漸成為問題。依 Lex Li 的觀察，它的發展已經放緩；2026 年末查閱預設分支時，netcoredbg 最新列出的 commit 日期是 6 月 19 日，而 SharpDbg 是 12 月 15 日（[netcoredbg](https://github.com/Samsung/netcoredbg/commits/master/)；[SharpDbg](https://github.com/MattParkerDev/sharpdbg/commits/main/)）。這些日期只說明當時可見的公開提交，不能解釋進度差異，也不表示任一專案已經結束。LeXtudio 的 SharpDbg 分支則繼續獨立推進，以支援 OpenDevelop。
 

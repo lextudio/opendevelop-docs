@@ -34,8 +34,9 @@ Microsoft bought Xamarin, Xamarin Studio became Visual Studio for Mac ([Wikipedi
 installer included Visual Studio for Mac instead of MonoDevelop ([Jb Evain, 2018][evain]). Visual Studio for Mac was
 retired on 31 August 2024 (the note at the top of the same page).
 
-Microsoft's MonoDevelop repository on GitHub had no commits from February 2020 onward ([Lex Li, 2020][mdend]). The community
-project [dotdevelop][dotdevelop] continues MonoDevelop from its last commit of 29 January 2020, with a GTK user interface.
+The development in Microsoft's MonoDevelop repository on GitHub ended with the commit of 29 January 2020 ([Lex Li, 2020][mdend]). Only a few
+maintenance commits followed in 2021, and the repository is archived. The community project [dotdevelop][dotdevelop] continues MonoDevelop
+from that last development commit, with a GTK user interface.
 Its 2023 roadmap planned a move from GTK 2 to GTK 3; that issue was still open in December 2026 ([dotdevelop #109][gtk3]).
 
 So there are two separate lines today: dotdevelop continues MonoDevelop, and [OpenDevelop](opendevelop.md) continues

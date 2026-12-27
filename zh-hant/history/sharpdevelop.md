@@ -18,7 +18,7 @@ Visual Studio .NET 於 2002 年 2 月推出。完整版本價格不低，學術�
 
 從 2008 年起，MonoDevelop 也是 Unity 隨附的 IDE。Xamarin 後來推出 Xamarin Studio，把 MonoDevelop 的核心和 Xamarin 自己不開源的增益集組合在一起，支援 Windows 和 OS X，但不支援 Linux（《.NET 传奇》第一部，第十六章）。Microsoft 收購 Xamarin 之後，Xamarin Studio 改名為 Visual Studio for Mac（[Wikipedia][mdwiki]（英文））。在 Unity 2018.1 中，Mac 安裝程式隨附的是 Visual Studio for Mac，不再是 MonoDevelop（[Jb Evain，2018 年][evain]（英文））。Visual Studio for Mac 已於 2024 年 8 月 31 日停止支援（見同一頁面頂端的說明）。
 
-Microsoft 在 GitHub 上的 MonoDevelop 存放庫，從 2020 年 2 月起就沒有新的 commit（[Lex Li，2020 年][mdend]（英文））。社群專案 [dotdevelop][dotdevelop]（英文）從 MonoDevelop 2020 年 1 月 29 日的最後一個 commit 繼續開發，使用者介面以 GTK 為基礎。它 2023 年的路線圖計畫從 GTK 2 移到 GTK 3；截至 2026 年 12 月，這個 issue 仍未關閉（[dotdevelop #109][gtk3]（英文））。
+Microsoft 在 GitHub 上的 MonoDevelop 存放庫，開發止於 2020 年 1 月 29 日的 commit（[Lex Li，2020 年][mdend]（英文））。2021 年只有幾個維護性的 commit，之後存放庫已封存。社群專案 [dotdevelop][dotdevelop]（英文）從這最後一個開發 commit 繼續開發，使用者介面以 GTK 為基礎。它 2023 年的路線圖計畫從 GTK 2 移到 GTK 3；截至 2026 年 12 月，這個 issue 仍未關閉（[dotdevelop #109][gtk3]（英文））。
 
 所以現在有兩條各自獨立的路線：dotdevelop 延續 MonoDevelop，[OpenDevelop](opendevelop.md) 延續 SharpDevelop。兩者早期的歷史相連，但多年來已經各自演進。
 
