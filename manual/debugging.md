@@ -191,7 +191,7 @@ What it does not do:
 
 C++/CLI libraries, which are built with `/clr`, do not need the option: their managed code is debugged like C#.
 
-The developers tried this on Windows x64. I have not tried it.
+The developers tried this in the IDE on Windows x64 with a debugger that they built from the same source, not yet with the one that comes with RC12. I have not tried it.
 
 ## Change code while it runs
 
