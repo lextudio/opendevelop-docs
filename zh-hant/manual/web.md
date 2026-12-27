@@ -15,7 +15,7 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 - **任何人都可以取得程式碼。** OpenDevelop 以 MIT 授權條款開放原始碼，網頁版也一樣：這裡是[它的原始碼](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)，這裡是[做好的網站](https://github.com/lextudio/opendevelop-web)。你可以閱讀、建置和修改它，也可以[放到自己的伺服器上](web-server.md)。網站儲存庫的提交歷史寫明了每次更新是用 OpenDevelop 的哪個提交建置的。
 - **在一個網頁中完成開發。** 建立或複製專案，編輯、設計、建置、執行和偵錯程式，都在這裡進行。每種專案能做什麼，請見[下面的表格](#project-types)。
 - **一切都在瀏覽器的沙箱中執行。** IDE、編譯器和你的程式都是 WebAssembly，在 Chrome 或 Edge 中執行。不需要在我們這裡註冊帳號。
-- **伺服器只做兩件事。** 一是傳送網站的檔案；二是在你透過 Git 使用 GitHub 時轉送 Git 的要求，因為 GitHub 不回應其他網站的網頁。這時，你複製或推送的內容會經過它，但它什麼都不儲存。[它的程式](https://github.com/lextudio/opendevelop-web/blob/master/server.js)你也可以閱讀。
+- **伺服器只做兩件事。** 一是傳送網站的檔案；二是在你透過 Git 使用 GitHub 時轉送 Git 的要求，因為 GitHub 不回應其他網站的網頁。這時，你複製或推送的內容會經過它，但它沒有儲存這些內容的程式碼。Cloudflare 可能記錄什麼，請見[隱私權頁面](../privacy.md#opendevelop-in-the-browser)。[它的程式](https://github.com/lextudio/opendevelop-web/blob/master/server.js)你也可以閱讀。
 
 這些你都可以自己檢查：開啟瀏覽器的開發人員工具，查看**網路**索引標籤。除了網站本身，IDE 只在搜尋或還原套件時連線到 nuget.org 和你新增的套件來源。Git 的要求傳送給網站本身，位址以 `/github/` 開頭。你執行的程式可以自行連線到其他伺服器。請見[隱私權頁面](../privacy.md#opendevelop-in-the-browser)。
 
@@ -77,6 +77,7 @@ git push
 - 只支援 github.com 上的儲存庫，透過 HTTPS 連線。GitHub 的 SSH 位址會當作 HTTPS 位址使用。
 - [電腦上的資料夾](#open-a-folder-of-your-computer)中不能使用 Git，因為其中的 `.git` 不會進入網頁。在那裡請使用電腦上的 Git。
 - 整個儲存庫必須能放進瀏覽器的記憶體，一次推送最多約 100 MB。
+- 能開啟的儲存庫不一定能建置。有一個 Uno Platform 專案，還原套件時記憶體不足。
 
 ### 登入 GitHub {#github-sign-in}
 
@@ -235,4 +236,4 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 2026 年 12 月 23 日，我在 macOS 上用 Chrome 試過一個開發版：範例，三種語言的建置、執行和中斷點，電腦上的資料夾，反編譯器，更新套件，重新載入後已儲存的檔案，以及第二個分頁。2026 年 12 月 26 日，我在 macOS 上用另一個程式中內嵌的瀏覽器（以 Chromium 為基礎）試過公開的網站：C# 範例的中斷點和逐步執行，新增主控台專案，**終端機**面板中的指令，以及新增 C# 的 WPF 專案。我在 XAML 中修改了它的視窗，在設計工具中看到了變化，執行了程式，並在按鈕的 Click 事件處理常式中設定中斷點偵錯。重新載入後，檔案都還在。這個瀏覽器不能開啟電腦上的資料夾，也沒有自動開啟程式的分頁，所以這兩項我沒有在公開的網站上試過。
 
-開發者也用 Ardia（另一個以 Chromium 為基礎的瀏覽器）在公開的網站上執行並偵錯過 C# 的 WPF 程式。F# 的 WPF 程式，他們是在網站發佈之前，用做好的網站執行和偵錯的。他們沒有偵錯過 Visual Basic 的 WPF 程式。本頁的其他內容來自網頁版的原始碼及其開發者，他們的自動測試也包括 WPF 設計工具和執行 WPF 程式。沒有試過 Edge、Windows 和 Linux。2026 年 12 月 27 日，我用同一個瀏覽器在公開的網站上試了新版本：用網址開啟公開的儲存庫，`git status`、`git log`、`git pull`，沒有登入時 `git push` 的提示，`dotnet build` 和 `dotnet run`，以及新增一個 C# 的 Windows Forms 專案，它可以建置並顯示表單。`git commit`、偵錯 Windows Forms 程式、下載反編譯程式碼和登入 GitHub，我還沒有試過，這些內容根據原始碼寫成。
+開發者也用 Ardia（另一個以 Chromium 為基礎的瀏覽器）在公開的網站上執行並偵錯過 C# 的 WPF 程式。F# 的 WPF 程式，他們是在網站發佈之前，用做好的網站執行和偵錯的。他們沒有偵錯過 Visual Basic 的 WPF 程式。本頁的其他內容來自網頁版的原始碼及其開發者，他們的自動測試也包括 WPF 設計工具和執行 WPF 程式。沒有試過 Edge、Windows 和 Linux。2026 年 12 月 27 日，我用同一個瀏覽器在公開的網站上試了新版本：用網址開啟公開的儲存庫，`git status`、`git log`、`git pull`，沒有登入時 `git push` 的提示，`dotnet build` 和 `dotnet run`，以及新增一個 C# 的 Windows Forms 專案，它可以建置並顯示表單。`git commit`、偵錯 Windows Forms 程式、下載反編譯程式碼和登入 GitHub，我還沒有試過，這些內容根據原始碼寫成。開發者在網站發佈之前，用做好的網站試過除 `git commit` 以外的這些功能，其中登入和推送只用模擬的 GitHub 試過。

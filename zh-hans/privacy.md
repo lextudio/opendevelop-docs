@@ -31,7 +31,7 @@
 - 你的文件、设置和还原的包都留在这个浏览器里，存放在它为该地址保留的存储空间中。如果你打开电脑上的文件夹，OpenDevelop 会在浏览器征得你同意后，读取和修改其中的文件。
 - 文档有未保存的修改时，浏览器会在同一存储空间里保留一份文字副本，以及打开的解决方案和文件的名称、光标的位置。保存或关闭文档后，副本就会删除。崩溃后无法恢复的文字会一直保留，直到你删除它。
 - 网页由 Cloudflare 分发，和本站一样。
-- 克隆、拉取或推送时，你的浏览器把 Git 的请求发给 ide.opendevelop.net，那里有一个在 Cloudflare 上运行的小程序，把请求转发给 GitHub。这是因为 GitHub 不直接响应其他网站的网页。仓库的名称、内容和你的登录信息都会经过这个程序，但它不保存，也不记录。这个程序运行在 Cloudflare 上，Cloudflare 作为服务商可能保留自己的访问记录，参见 [Cloudflare 的隐私政策（英文）](https://www.cloudflare.com/privacypolicy/)。你可以阅读[它的代码](https://github.com/lextudio/opendevelop-web/blob/master/server.js)。
+- 克隆、拉取或推送时，你的浏览器把 Git 的请求发给 ide.opendevelop.net，那里有一个在 Cloudflare 上运行的小程序，把请求转发给 GitHub。这是因为 GitHub 不直接响应其他网站的网页。仓库的名称、内容和你的登录信息都会经过这个程序，程序本身没有保存或记录它们的代码。不过，它运行在 Cloudflare 上，Cloudflare 可能保留请求的日志，其中有你的 IP 地址和仓库的名称，参见 [Cloudflare 的隐私政策（英文）](https://www.cloudflare.com/privacypolicy/)。你可以阅读[它的代码](https://github.com/lextudio/opendevelop-web/blob/master/server.js)。
 - 目前还不能登录 GitHub。可以登录之后，登录会在 GitHub 自己的网页上进行，使用名为 **OpenDevelop Web** 的 GitHub App，所以我们不会得到你的密码。GitHub 会给网页一个最长八小时有效的密钥。它只在网页的内存里，关闭或重新加载网页后就没有了。你随时可以在 GitHub 的设置里撤销授权。参见 [GitHub 的隐私声明（英文）](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)。
 - 不使用 Git 时不需要登录，也不会发生上面这些事。
 - 还原或搜索包时，你的浏览器会访问 nuget.org，以及你添加的其他包源。它们会收到你的 IP 地址和包的名称。关于 nuget.org，参见 [Microsoft 隐私声明](https://go.microsoft.com/fwlink/?LinkId=521839)。

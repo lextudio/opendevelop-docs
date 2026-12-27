@@ -46,7 +46,7 @@ run it.
   a crash stays until you delete it.
 - Cloudflare delivers the page, as it does this site.
 - When you clone, pull or push, your browser sends Git's requests to ide.opendevelop.net, and a small program there, which runs at Cloudflare, passes them on to GitHub. GitHub does not
-  answer pages of other sites directly. The names of the repositories, their content and your sign-in pass through that program. It stores and logs none of it. The program runs at Cloudflare, which as the provider may keep access records of its own: see
+  answer pages of other sites directly. The names of the repositories, their content and your sign-in pass through that program. The program itself has no code that stores or logs them. It runs at Cloudflare, though, which may keep logs of the requests, with your IP address and the names of the repositories: see
   [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/). You can read
   [its code](https://github.com/lextudio/opendevelop-web/blob/master/server.js).
 - The sign-in at GitHub is not available yet. When it is, you sign in on GitHub's own page, with the GitHub App **OpenDevelop Web**, so we never get your password. GitHub gives the page a key for eight hours at most. It is only in the memory of the page, and is gone when you close or

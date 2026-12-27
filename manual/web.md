@@ -21,7 +21,7 @@ It is a development build, newer than OpenDevelop 6.0.0 RC11, and not as stable 
   which project.
 - **Everything runs in the browser's sandbox.** The IDE, the compilers and your programs are WebAssembly in Chrome or Edge. There is no account of ours.
 - **The server does two things.** It sends the files of the site. And when you use Git with GitHub, it passes Git's requests on, because GitHub does not answer pages of other sites.
-  What you clone or push goes through it then, but it stores nothing. You can read [its program](https://github.com/lextudio/opendevelop-web/blob/master/server.js) too.
+  What you clone or push goes through it then, but it has no code that stores it. The [privacy page](../privacy.md#opendevelop-in-the-browser) says what Cloudflare may log. You can read [its program](https://github.com/lextudio/opendevelop-web/blob/master/server.js) too.
 
 You need not take our word for it. Open the browser's developer tools and look at the **Network** tab. Apart from the site itself, the IDE contacts nuget.org and
 the package sources that you added, when you search or restore packages. Git's requests go to the site, at addresses that start with `/github/`. A program that you run can contact other servers itself. See the
@@ -87,6 +87,7 @@ The context menu of the **Projects** pad has **Git Commit**, **Git Diff** and **
 - Only repositories of github.com work, over HTTPS. An SSH address of GitHub is used as one for HTTPS.
 - There is no Git in [a folder of your computer](#open-a-folder-of-your-computer), because its `.git` stays out of the page. Use the Git of your computer there.
 - The whole repository must fit into the browser's memory, and one push can have about 100 MB at most.
+- A repository that opens may still not build. With an Uno Platform project, the restore of the packages ran out of memory.
 
 ### Sign in at GitHub {#github-sign-in}
 
@@ -264,4 +265,5 @@ a package update, saved files after a reload, and the second tab. On 26 December
 
 The developers also ran and debugged a C# WPF program on the public site, in Ardia, another browser based on Chromium. In F#, they ran and debugged such a program on the finished site before it was published. They did not debug a WPF program in Visual Basic. The rest of this page comes from the source of the web version and from its developers, whose automatic
 tests also cover the WPF designer and running a WPF program. Edge, Windows and Linux were not tried. On 27 December 2026, I tried the next version on the public site in the same browser: a public repository opened by its address, `git status`, `git log`, `git pull` and the message of `git push` without a sign-in, `dotnet build` and `dotnet run`, and a new Windows Forms project in C#, which built and
-showed its form. I have not tried `git commit`, debugging a Windows Forms program, the download of decompiled code, or the sign-in at GitHub: those parts follow the source.
+showed its form. I have not tried `git commit`, debugging a Windows Forms program, the download of decompiled code, or the sign-in at GitHub: those parts follow the source. The developers tried all but `git commit` on the finished
+site before it was published, the sign-in and the push only with a simulated GitHub.
