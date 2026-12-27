@@ -135,6 +135,33 @@ Use one tab. A second one says that OpenDevelop is open in another tab, and does
 - **Tools:** no Git, Chat, C# and F# Interactive, Android and iOS tools, or language servers for other languages. You cannot install AddIns.
 - **SDK:** the page has one .NET 11 SDK. You cannot choose another one.
 
+## Project files that ask for the system {#msbuild}
+
+A project can have conditions for the operating system, and steps that start other programs. In the web version, MSBuild sees this:
+
+| Expression | Value |
+|---|---|
+| `$(OS)` | `Unix` |
+| `$([MSBuild]::IsOSPlatform('Browser'))` | `True` |
+| `$([MSBuild]::IsOSPlatform('Windows'))`, also with `'Linux'` or `'OSX'` | `False` |
+| `$([MSBuild]::IsOsUnixLike())` | `False` |
+
+The directory separator is `/`. Do not rely on `$(NETCoreSdkRuntimeIdentifier)` here: its value says nothing about the browser and can change.
+
+So a condition such as `'$(OS)' != 'Windows_NT'` is true, but there is no shell and no system command. An `Exec` task, or another task that starts a program such as Git or npm,
+fails with the error MSB6003, which says that `sh` could not be run. With `ContinueOnError="true"` it is a warning, and the build goes on.
+
+To leave such a step out in the web version only, ask for the browser:
+
+```xml
+<Target Name="AfterBuildStep" AfterTargets="Build" Condition="!$([MSBuild]::IsOSPlatform('Browser'))">
+  <Exec Command="git rev-parse HEAD" />
+</Target>
+```
+
+On the desktop, the step runs as before. The developers of the web version measured the values above in a local copy of the page, with the .NET SDK 11.0.101. I tried such a
+condition on macOS, where the step runs, but not in the browser.
+
 ## Only run code that you trust
 
 A program gets only the files of the open solution. But it runs at the same address as the IDE, and code in it that uses the browser's own functions can read and change everything that the browser keeps

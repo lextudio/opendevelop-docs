@@ -79,7 +79,7 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 **偵錯 > 中斷**只有在程式的視窗中發生了什麼時才會讓 WPF 程式停下，例如你按了一個按鈕。
 
-在 F# 專案中，XAML 的錯誤只出現在建置的輸出中，**錯誤清單**窗格只會說建置失敗。
+在 F# 專案中，XAML 的錯誤只出現在建置的輸出中，**錯誤清單**面板只會說建置失敗。
 
 ## 開啟電腦上的資料夾 {#open-a-folder-of-your-computer}
 
@@ -121,6 +121,31 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 - **測試：** 「單元測試」面板不能執行測試。
 - **工具：** 沒有 Git、Chat、C# 和 F# Interactive、Android 和 iOS 工具，以及其他語言的語言伺服器。不能安裝增益集。
 - **SDK：** 網頁自帶一個 .NET 11 SDK，不能選擇其他 SDK。
+
+## 判斷作業系統的專案檔 {#msbuild}
+
+專案檔中可以有針對作業系統的條件，也可以有啟動其他程式的步驟。在網頁版中，MSBuild 看到的是：
+
+| 運算式 | 值 |
+|---|---|
+| `$(OS)` | `Unix` |
+| `$([MSBuild]::IsOSPlatform('Browser'))` | `True` |
+| `$([MSBuild]::IsOSPlatform('Windows'))`，換成 `'Linux'` 或 `'OSX'` 也一樣 | `False` |
+| `$([MSBuild]::IsOsUnixLike())` | `False` |
+
+目錄分隔符號是 `/`。在這裡請不要依賴 `$(NETCoreSdkRuntimeIdentifier)`：它的值與瀏覽器無關，而且可能會變。
+
+因此，`'$(OS)' != 'Windows_NT'` 這樣的條件會成立，但網頁中沒有 shell，也沒有系統指令。`Exec` 工作，或者其他要啟動 Git、npm 等程式的工作，會失敗並回報錯誤 MSB6003，指出無法執行 `sh`。如果設定了 `ContinueOnError="true"`，它只是一則警告，建置會繼續。
+
+如果只想在網頁版中略過這樣的步驟，可以判斷是否在瀏覽器中：
+
+```xml
+<Target Name="AfterBuildStep" AfterTargets="Build" Condition="!$([MSBuild]::IsOSPlatform('Browser'))">
+  <Exec Command="git rev-parse HEAD" />
+</Target>
+```
+
+在桌面版中，這個步驟照常執行。上面的值是網頁版的開發者用網頁的本機複本和 .NET SDK 11.0.101 測得的。這樣的條件我在 macOS 上試過，步驟會執行；沒有在瀏覽器中試過。
 
 ## 只執行你信任的程式碼 {#only-run-code-that-you-trust}
 

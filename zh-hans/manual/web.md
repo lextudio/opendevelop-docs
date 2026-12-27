@@ -122,6 +122,31 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 - **工具：** 没有 Git、聊天、C# 和 F# Interactive、Android 和 iOS 工具，以及其他语言的语言服务器。不能安装插件。
 - **SDK：** 网页自带一个 .NET 11 SDK，不能选择其他 SDK。
 
+## 判断操作系统的项目文件 {#msbuild}
+
+项目文件里可以有针对操作系统的条件，也可以有启动其他程序的步骤。在网页版里，MSBuild 看到的是：
+
+| 表达式 | 值 |
+|---|---|
+| `$(OS)` | `Unix` |
+| `$([MSBuild]::IsOSPlatform('Browser'))` | `True` |
+| `$([MSBuild]::IsOSPlatform('Windows'))`，换成 `'Linux'` 或 `'OSX'` 也一样 | `False` |
+| `$([MSBuild]::IsOsUnixLike())` | `False` |
+
+目录分隔符是 `/`。在这里请不要依赖 `$(NETCoreSdkRuntimeIdentifier)`：它的值与浏览器无关，而且可能会变。
+
+因此，`'$(OS)' != 'Windows_NT'` 这样的条件会成立，但网页里没有 shell，也没有系统命令。`Exec` 任务，或者其他要启动 Git、npm 等程序的任务，会失败并报错 MSB6003，提示无法运行 `sh`。如果设置了 `ContinueOnError="true"`，它只是一条警告，生成会继续。
+
+如果只想在网页版里跳过这样的步骤，可以判断是否在浏览器里：
+
+```xml
+<Target Name="AfterBuildStep" AfterTargets="Build" Condition="!$([MSBuild]::IsOSPlatform('Browser'))">
+  <Exec Command="git rev-parse HEAD" />
+</Target>
+```
+
+在桌面版里，这个步骤照常运行。上面的值是网页版的开发者用网页的本地副本和 .NET SDK 11.0.101 测得的。这样的条件我在 macOS 上试过，步骤会运行；没有在浏览器里试过。
+
 ## 只运行你信任的代码 {#only-run-code-that-you-trust}
 
 程序只能得到当前打开的解决方案的文件。但它和 IDE 使用同一个地址，其中如果有直接使用浏览器功能的代码，就能读取和修改浏览器为这个地址保存的所有内容，包括你在那里的其他项目和设置。所以运行别人的项目之前，请先看看它的代码，和在桌面版里一样。参见[为什么 OpenDevelop 会询问是否信任文件夹](workspace-trust.md)。

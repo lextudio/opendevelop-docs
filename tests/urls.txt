@@ -920,6 +920,7 @@
 /manual/web#if-it-stops
 /manual/web#licenses-and-privacy
 /manual/web#make-a-project
+/manual/web#msbuild
 /manual/web#only-run-code-that-you-trust
 /manual/web#open-a-folder-of-your-computer
 /manual/web#open-source
@@ -1597,6 +1598,7 @@
 /zh-hans/manual/web#if-it-stops
 /zh-hans/manual/web#licenses-and-privacy
 /zh-hans/manual/web#make-a-project
+/zh-hans/manual/web#msbuild
 /zh-hans/manual/web#only-run-code-that-you-trust
 /zh-hans/manual/web#open-a-folder-of-your-computer
 /zh-hans/manual/web#open-source
@@ -2274,6 +2276,7 @@
 /zh-hant/manual/web#if-it-stops
 /zh-hant/manual/web#licenses-and-privacy
 /zh-hant/manual/web#make-a-project
+/zh-hant/manual/web#msbuild
 /zh-hant/manual/web#only-run-code-that-you-trust
 /zh-hant/manual/web#open-a-folder-of-your-computer
 /zh-hant/manual/web#open-source
