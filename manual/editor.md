@@ -12,6 +12,16 @@ Keep typing to narrow it, use the arrow keys to move, and press Tab or Enter to 
 
 **Tools > Options > Text Editor > Code Completion** decides when the list opens and which keys insert an entry.
 
+From 6.0.0 RC12, the list tells you more. The picture above is older:
+
+- Beside a name you see its parameters, and at the end of the row its type or namespace. The letters that you typed are bold, and an obsolete member is struck out.
+- The buttons below the list show only some kinds of entries, such as methods or types. Point at a button to see its kind.
+- **Not imported** shows or hides the entries whose namespace your file does not use yet. OpenDevelop remembers this choice.
+- A key such as `.` or `(` inserts the entry only where the language allows it. Where you type a new name, such as the parameter of a lambda, only Tab and Enter insert one.
+- In languages with a language server, Tab can replace the whole word at the caret, if the server supports it.
+
+How much you see depends on the language. I have not tried this yet.
+
 ## Hints while you read
 
 From 6.0.0 RC4 the editor shows more of what the language knows. This works in C# and in any language whose language server

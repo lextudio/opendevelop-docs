@@ -97,6 +97,9 @@ stops on the line and the **Locals** pad shows the variables of the handler. In 
 The page's own code is debugged in Chrome, Edge or Chromium. 6.0.0 RC6 removed the support for Arc that RC5 had. To use
 another Chromium browser, set the variable `CHROME_PATH` to its program before you start OpenDevelop. I have not tried this.
 
+The browser starts with a new, empty profile, so you are not signed in to any site there. From 6.0.0 RC12, Edge opens as a guest, because it otherwise signs in with the work account of Windows and synchronizes your data. OpenDevelop deletes the profile when debugging ends.
+I read this in the code and have not tried it.
+
 ## Editing the files of a web project
 
 The editor colors `.razor` files as Razor, `.razor.css` files as CSS and `.cs` files as C#. Code completion inside `.razor` and `.cshtml` files and Hot Reload of a

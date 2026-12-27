@@ -72,7 +72,7 @@ git push
 
 `clone`、`diff`、`pull`、`fetch`、`branch`、`switch`、`merge`、`log`、`blame` 和 `submodule` 也能用。`rebase`、`stash`、`tag`、钩子和 Git LFS 不能用。
 
-**项目**面板的右键菜单里有 **Git Commit**、**Git Diff** 和 **Git Show Log**。**Git Commit** 会请你填写说明，然后提交仓库里所有修改过的文件。它不会推送，推送请在**终端**面板里用 `git push`。
+**项目**面板的右键菜单里有 **Git 提交**、**Git 差异**和 **Git 查看日志**。**Git 提交** 会请你填写说明，然后提交仓库里所有修改过的文件。它不会推送，推送请在**终端**面板里用 `git push`。
 
 - 只支持 github.com 上的仓库，通过 HTTPS 访问。GitHub 的 SSH 地址会当作 HTTPS 地址使用。
 - [电脑上的文件夹](#open-a-folder-of-your-computer)里不能使用 Git，因为其中的 `.git` 不会进入网页。在那里请使用电脑上的 Git。

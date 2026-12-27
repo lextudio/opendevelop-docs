@@ -71,6 +71,8 @@ Worker Service 是在后台运行、没有网页的程序。`Worker.cs` 中有�
 
 页面自身的代码在 Chrome、Edge 或 Chromium 中调试。6.0.0 RC6 移除了 RC5 中对 Arc 的支持。要使用其他 Chromium 浏览器，请在启动 OpenDevelop 之前把变量 `CHROME_PATH` 设为它的程序路径。这一点我没有试过。
 
+浏览器使用全新的空白配置文件启动，所以你在其中没有登录任何网站。从 6.0.0 RC12 起，Edge 以来宾身份打开，因为它原本会用 Windows 的工作账号登录并同步你的数据。调试结束时，OpenDevelop 会删除这个配置文件。这些来自源代码，我还没有试过。
+
 ## 编辑 Web 项目的文件 {#editing-the-files-of-a-web-project}
 
 编辑器把 `.razor` 文件按 Razor 着色，`.razor.css` 文件按 CSS 着色，`.cs` 文件按 C# 着色。本页没有试过 `.razor` 和 `.cshtml` 文件内的代码补全，以及正在运行的 Web 应用的热重载。

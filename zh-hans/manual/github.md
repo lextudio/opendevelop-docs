@@ -58,4 +58,4 @@ OpenDevelop 只能看到你授权这个应用访问的私有仓库：
 
 点击你的名字，选择**退出登录**。这会从你的电脑上删除登录信息。如果还要撤销授权，请在 [GitHub 的设置](https://github.com/settings/apps/authorizations)里移除 **OpenDevelop Web**。
 
-本页根据源代码写成。这些步骤我还没有试过。
+本页根据源代码写成。还没有人在桌面版里用真实账号登录过，其他步骤我也还没有试过。

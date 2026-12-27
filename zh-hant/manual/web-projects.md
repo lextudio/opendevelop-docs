@@ -71,6 +71,8 @@ Worker Service 是在背景執行、沒有網頁的程式。`Worker.cs` 有一�
 
 頁面本身的程式碼在 Chrome、Edge 或 Chromium 中偵錯。6.0.0 RC6 移除了 RC5 中對 Arc 的支援。要使用其他 Chromium 瀏覽器，啟動 OpenDevelop 前把變數 `CHROME_PATH` 設為它的程式。我沒有試過。
 
+瀏覽器使用全新的空白設定檔啟動，所以你在其中沒有登入任何網站。從 6.0.0 RC12 起，Edge 以來賓身分開啟，因為它原本會用 Windows 的公司帳號登入並同步你的資料。偵錯結束時，OpenDevelop 會刪除這個設定檔。這些來自原始碼，我還沒有試過。
+
 ## 編輯 Web 專案的檔案 {#editing-the-files-of-a-web-project}
 
 編輯器以 Razor 為 `.razor` 檔案上色，以 CSS 為 `.razor.css` 檔案上色，以 C# 為 `.cs` 檔案上色。`.razor` 和 `.cshtml` 檔案中的程式碼完成，以及執行中 Web 應用程式的熱重新載入，撰寫本頁時沒有試過。

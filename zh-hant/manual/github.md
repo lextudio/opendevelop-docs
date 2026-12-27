@@ -58,4 +58,4 @@ OpenDevelop 只能看到你授權這個應用程式存取的私人儲存庫：
 
 按一下你的名字，選擇**登出**。這會從你的電腦上刪除登入資訊。如果還要撤銷授權，請在 [GitHub 的設定](https://github.com/settings/apps/authorizations)中移除 **OpenDevelop Web**。
 
-本頁根據原始碼寫成。這些步驟我還沒有試過。
+本頁根據原始碼寫成。還沒有人在桌面版中用真實帳號登入過，其他步驟我也還沒有試過。

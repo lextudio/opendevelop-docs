@@ -7,6 +7,8 @@ Choose the theme of the windows and menus in **Tools > Options > General > IDE t
 From 6.0.0 RC11, the title bars of the window and the dialogs follow the theme on Windows. On Windows 10 they are only light or dark. On Linux they follow it where the desktop
 lets the program choose. I did not try this.
 
+From 6.0.0 RC12, the title bar of a dialog on macOS is light or dark with the theme too. Before, it followed the system.
+
 On macOS, **Tools > Options > General > macOS Window** decides whether the menu is in the macOS menu bar and whether the
 window is translucent.
 

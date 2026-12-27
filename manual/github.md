@@ -58,4 +58,4 @@ OpenDevelop sees only the private repositories to which you have given the app a
 
 Click your name, and choose **Sign Out**. This deletes the sign-in from your computer. To take the permission back as well, remove **OpenDevelop Web** in [your settings at GitHub](https://github.com/settings/apps/authorizations).
 
-This page was written from the source code. I have not tried these steps yet.
+This page was written from the source code. Nobody has signed in with a real account in the desktop version yet, and I have not tried the other steps either.
