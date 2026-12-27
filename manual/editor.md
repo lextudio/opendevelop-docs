@@ -5,14 +5,14 @@
 In C# and Visual Basic files, and in other languages that have language support, a list of suggestions opens while you type.
 Keep typing to narrow it, use the arrow keys to move, and press Tab or Enter to insert the selected entry.
 
-![The list of suggestions after typing Console.Wri](images/completion.png)
+![The list of suggestions after typing plants. in a C# file](images/completion.png)
 
 - Ctrl+Space opens the list yourself.
 - Ctrl+Shift+Space shows the parameters of the method you are calling.
 
 **Tools > Options > Text Editor > Code Completion** decides when the list opens and which keys insert an entry.
 
-From 6.0.0 RC12, the list tells you more. The picture above is older:
+From 6.0.0 RC12, the list tells you more, as in the picture:
 
 - Beside a name you see its parameters, and at the end of the row its type or namespace. The letters that you typed are bold, and an obsolete member is struck out.
 - The buttons below the list show only some kinds of entries, such as methods or types. Point at a button to see its kind.
@@ -20,7 +20,7 @@ From 6.0.0 RC12, the list tells you more. The picture above is older:
 - A key such as `.` or `(` inserts the entry only where the language allows it. Where you type a new name, such as the parameter of a lambda, only Tab and Enter insert one.
 - In languages with a language server, Tab can replace the whole word at the caret, if the server supports it.
 
-How much you see depends on the language. I have not tried this yet.
+How much you see depends on the language. The picture is from Windows. I have not tried the buttons and the keys yet.
 
 ## Hints while you read
 

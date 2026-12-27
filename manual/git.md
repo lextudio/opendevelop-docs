@@ -50,15 +50,17 @@ Open **View > Git Changes**. The pad is at the right.
 
 To correct the last commit, select **Amend** first. If the message is empty, OpenDevelop fills in the one of the last commit.
 
-**Discard Changes** throws away what is not staged, after a question. New files are deleted. You cannot undo this.
+**Discard Changes** throws away what is not staged. OpenDevelop asks you twice. New files are deleted. You cannot undo this.
 
 The buttons at the top fetch, pull, push and stash. A number on **Pull** or **Push** says how many commits wait.
 
-A file that you edit appears in the list when you come back to the pad, or with **Refresh**.
+A file appears in the list when you save it. **Refresh** reads the repository again.
 
 ## Compare a file
 
 Double-click a file in **Git Changes** or in the details of a commit. A tab shows the whole file before and after, side by side. Alt+Down and Alt+Up go to the next and the previous change.
+
+![Git Changes on the right, and the comparison of Program.cs](images/git-changes.png)
 
 For changes that are not committed, you need not take the whole file:
 
@@ -71,6 +73,8 @@ A file that is not UTF-8 text can only be staged as a whole.
 
 Open **View > Git Workbench**. A tab shows the newest 300 commits with their branches, tags and stash entries. **Load More** gets older ones.
 
+![The graph of a small repository in Git Workbench](images/git-workbench.png)
+
 | To do this | How |
 |---|---|
 | See a commit and its files | Select it |
@@ -82,6 +86,8 @@ Open **View > Git Workbench**. A tab shows the newest 300 commits with their bra
 | Apply or drop a stash entry | Right-click it |
 
 Before a command loses work, rewrites commits or changes a remote, OpenDevelop asks you.
+
+If an open file has text that you did not save, a checkout and a hard reset ask you first. **Cancel** keeps the text.
 
 If the repository has submodules, choose one of them in the list of repositories.
 
@@ -101,9 +107,11 @@ When you push a branch, OpenDevelop offers the tags that the remote does not hav
 When a merge, rebase, cherry-pick or revert stops at a conflict, **Git Changes** opens and shows **Continue** and **Abort**.
 
 1. Double-click a file with a conflict. The two sides are at the top, and the result is below.
-2. For each conflict, choose **Left**, **Right** or **Both** beside it, or edit the result. Alt+Down goes to the next conflict.
-3. When none is left, choose **Mark as Resolved**. This saves the file and stages it.
-4. When all files are resolved, choose **Continue**.
+2. For each conflict, choose **Left**, **Right** or **Both** at the left of the result, or edit the result. Alt+Down goes to the next conflict, Alt+Up to the previous one.
+3. When **Conflicts left** is 0, choose **Mark as Resolved**. This saves the file, stages it and closes the tab.
+4. When all files are resolved, choose **Continue** in **Git Changes**. After a merge, this makes the merge commit.
+
+![Three conflicts in Plant.cs, with Left, Right and Both beside each one](images/git-merge.png)
 
 To take one side of a whole file, right-click it in **Git Changes** and choose **Use One Side**. This is also the way for pictures, and for a file that one side deleted.
 
@@ -127,7 +135,7 @@ In **Tools > Options > Git AddIn**:
 - There is no interactive rebase, and you cannot add or edit remotes.
 - **Git Workbench** and **Git Changes** do not work in the [web version](web.md). It has [commands of its own](web.md#git).
 
-The developers tested these views on macOS, except the tab that [resolves conflicts](#resolve-conflicts): nobody has tried that one yet. I have not tried any of them.
+The developers tried these views on Windows and macOS, and the tab that [resolves conflicts](#resolve-conflicts) only on Windows. I have not tried them.
 
 ## Other Git work
 
