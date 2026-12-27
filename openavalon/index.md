@@ -32,9 +32,19 @@ features:
     details: Compile supported application paths ahead of time and explore native deployment.
   - title: Built for real applications
     details: OpenDevelop uses OpenAvalon to bring its WPF-based IDE to Windows, macOS and Linux.
+    link: /openavalon/showcase
+    linkText: See the showcase
   - title: Open development
     details: Built on WPF and the work of LibreWPF, LibreWinForms and ProGPU, and maintained by LeXtudio.
 ---
+
+## Showcase
+
+OpenDevelop brings a whole IDE to three systems with OpenAvalon. Rehosted Workflow Designer, a WPF program from 2014 for the .NET Framework, now runs on Linux. [See the applications](/openavalon/showcase).
+
+[![Rehosted Workflow Designer, stopped at a breakpoint in a flowchart](/openavalon/showcase/rehosted-workflow-designer.png)](/openavalon/showcase#rehosted-workflow-designer)
+
+*Rehosted Workflow Designer. Picture: Andrei Oros.*
 
 ## Start exploring
 
