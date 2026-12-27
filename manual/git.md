@@ -127,7 +127,7 @@ In **Tools > Options > Git AddIn**:
 - There is no interactive rebase, and you cannot add or edit remotes.
 - **Git Workbench** and **Git Changes** do not work in the [web version](web.md). It has [commands of its own](web.md#git).
 
-The developers tested these views on macOS. I have not tried them yet.
+The developers tested these views on macOS, except the tab that [resolves conflicts](#resolve-conflicts): nobody has tried that one yet. I have not tried any of them.
 
 ## Other Git work
 

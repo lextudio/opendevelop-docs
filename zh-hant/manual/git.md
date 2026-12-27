@@ -125,7 +125,7 @@ OpenDevelop 會顯示檔案的 Git 狀態。從 6.0.0 RC12 起，它還為儲存
 - 沒有互動式重定基底，也不能新增或編輯遠端。
 - **Git Workbench** 和 **Git 變更**不能在[網頁版](web.md)中使用。網頁版有[自己的命令](web.md#git)。
 
-開發者在 macOS 上測試過這些檢視。我還沒有試過。
+開發者在 macOS 上測試過這些檢視，但[解決衝突](#resolve-conflicts)的索引標籤還沒有人試過。這些檢視我都還沒有試過。
 
 ## 其他 Git 操作 {#other-git-work}
 

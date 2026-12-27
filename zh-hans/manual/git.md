@@ -125,7 +125,7 @@ OpenDevelop 会显示文件的 Git 状态。从 6.0.0 RC12 起，它还为仓库
 - 没有交互式变基，也不能添加或编辑远程仓库。
 - **Git Workbench** 和 **Git 更改**不能在[网页版](web.md)里使用。网页版有[自己的命令](web.md#git)。
 
-开发者在 macOS 上测试过这些视图。我还没有试过。
+开发者在 macOS 上测试过这些视图，但[解决冲突](#resolve-conflicts)的标签页还没有人试过。这些视图我都还没有试过。
 
 ## 其他 Git 操作 {#other-git-work}
 
