@@ -40,6 +40,16 @@ In December 2026, its author moved it to .NET 10 and OpenAvalon, with [CoreWF](h
 
 ## Show your application
 
-Do you use OpenAvalon? [Open an issue](https://github.com/lextudio/openavalon/issues) with a link, a picture that we may show, and the systems on which you have tried it.
+Do you use OpenAvalon, or are you moving a program to it? Pull requests that add more applications to this page are welcome, also for work that is not finished yet.
+
+Edit [this page](https://github.com/lextudio/opendevelop-docs/blob/master/openavalon/showcase.md) in the [documentation repository](https://github.com/lextudio/opendevelop-docs) and say:
+
+- what the application is, with a link to it
+- what it ran on before, and on which systems you have tried it with OpenAvalon
+- what does not work yet, if you know of something
+
+You can add a picture that we may show, in `public/openavalon/showcase/`. English is enough; we translate the text into Chinese.
+
+If you prefer not to make a pull request, [open an issue](https://github.com/lextudio/openavalon/issues) with the same information.
 
 To bring over a WPF program of your own, start with [Migrating a WPF or Windows Forms program](../ui-framework/migrating.md).

@@ -38,6 +38,16 @@ Andrei Oros 的 [Rehosted Workflow Designer](https://github.com/orosandrei/Rehos
 
 ## 展示你的应用 {#show-your-application}
 
-你也在用 OpenAvalon 吗？请[提交一个 issue](https://github.com/lextudio/openavalon/issues)，附上链接、一张允许我们展示的图片，以及你试过的系统。
+你也在用 OpenAvalon，或者正在把程序迁移过来吗？欢迎提交 PR，为本页提供更多案例，还没有完成的迁移也可以。
+
+请在[文档仓库](https://github.com/lextudio/opendevelop-docs)中编辑[本页的英文版](https://github.com/lextudio/opendevelop-docs/blob/master/openavalon/showcase.md)，写明：
+
+- 这是什么应用，并附上链接
+- 它原来在什么系统上运行，以及你在哪些系统上试过 OpenAvalon 版本
+- 已知还有哪些地方不能正常工作
+
+你也可以在 `public/openavalon/showcase/` 中加入一张允许我们展示的图片。只写英文就够了，中文由我们翻译。
+
+如果不想提交 PR，也可以[提交一个 issue](https://github.com/lextudio/openavalon/issues)，提供同样的信息。
 
 想迁移自己的 WPF 程序，请从[迁移 WPF 或 Windows Forms 程序](../ui-framework/migrating.md)开始。
