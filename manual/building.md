@@ -48,7 +48,16 @@ Where packages come from is set in **Tools > Options > Package Management > Pack
 - what is built before a program starts;
 - whether a build stops after the first project that fails.
 
-The options of a single project are in **Project > Project Options**.
+A solution can contain projects that OpenDevelop could not load. From 6.0.0 RC12, the end of the build output names them, because they were not built.
+
+### Options of a project {#project-options}
+
+The options of a single project are in **Project > Project Options**. From 6.0.0 RC12, two pages are back:
+
+- **Compiling**, for C# and F#: the options of the compiler, such as conditional symbols and optimization. For F#, also tail calls, the language version, nullable reference types and other flags.
+- **Assembly Info**, for C#: the title, the company, the copyright, the versions and the other details of the program file. If the project keeps these values in its source code, the page says so and changes nothing.
+
+From RC12, all pages show the values that the build really uses, also those from `Directory.Build.props`. Saving writes only what you changed. I have not tried these pages yet.
 
 ## If a build does not start
 

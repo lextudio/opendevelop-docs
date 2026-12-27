@@ -10,18 +10,54 @@ uses it does not refer to those projects.
 
 ## How text is drawn
 
-Layout and glyph positions come from OpenAvalon's own graphics engine, so text lays out the same on every system. For the glyph
-pixels it can use the operating system's own rasterizer:
+Layout and glyph positions come from OpenAvalon's own graphics engine, so lines break at the same places in every mode. Only the pixels of the glyphs differ. They can come from
+the system's rasterizer, and then look like the text of other programs there, or from OpenAvalon's own (ProGPU), and then look the same on every system.
 
-| System | Glyph rasterizer |
-|---|---|
-| macOS | Core Text, with font smoothing |
-| Linux | FreeType, on 64-bit systems where the library is present |
-| Windows | Windows' own text engine (DirectWrite), as in Microsoft's WPF. OpenAvalon's own renderer is an opt-in mode there, and it draws grayscale text without ClearType |
+On Windows, this is about windows that OpenAvalon's own renderer draws, which is an opt-in mode. Ordinary WPF windows use WPF's own renderer there.
 
-The native glyph rasterizer on macOS and Linux is the program's choice: it is off until the program turns it on with the
-`ProGPU.Wpf.UseNativeGlyphRasterization` setting. OpenDevelop offers it as an option on macOS. Without it, or where the library is missing, OpenAvalon uses its own
-rasterizer. I did not compare the three on every system for this page. Font availability and input methods vary by platform.
+| System | Mode | Good for | Limits | How to get it |
+|---|---|---|---|---|
+| Windows | **ClearType**, by DirectWrite: red, green and blue are covered separately | The sharpest text on ordinary LCD screens at 100 %, and what WPF programs normally show | Needs an opaque window. Colored edges show when the text is enlarged, also in screenshots | Default if ClearType is on in Windows; `UseClearType` = `true` |
+| Windows | **Grayscale**, by DirectWrite: one coverage for each pixel | No colored edges. Also right on transparent windows and in cached layers. The look of WinUI | A little softer than ClearType at 100 % | Default if ClearType is off in Windows; `UseClearType` = `false` |
+| macOS | **Core Text**, with font smoothing: one coverage for each pixel | Close to native Mac programs, with somewhat heavier stems. No colored edges. Handles variable fonts | Looks different from the same program on other systems | `UseNativeGlyphRasterization` = `true` |
+| Linux, 64-bit | **FreeType**, without hinting, stems slightly strengthened | Close to other Linux programs | Needs `libfreetype.so.6`. Variable fonts are drawn by OpenAvalon | `UseNativeGlyphRasterization` = `true` |
+| All | **OpenAvalon's own** | The same look on every system | Looks different from the other programs of the system | Default on macOS and Linux; on Windows `UseNativeGlyphRasterization` = `false`. The only mode so far on iPad, Android and in the browser |
+
+Which one to choose:
+
+- **Set nothing on Windows** for a normal desktop program. **Choose grayscale** there for transparent windows, or when you make pictures of your program.
+- **Turn the system's rasterizer on** for macOS and Linux when your program should look like the others there. OpenDevelop does so on both; on macOS, **Draw text the macOS way** in its options turns it off.
+- **Choose OpenAvalon's own** when it has to look the same everywhere.
+
+### Set the mode {#set-the-text-mode}
+
+In the project file:
+
+```xml
+<ItemGroup>
+  <RuntimeHostConfigurationOption Include="ProGPU.Wpf.UseClearType" Value="false" />
+</ItemGroup>
+```
+
+Or in code, with the class `System.Windows.Media.ProGPU.ProGpuWpfTextRendering`:
+
+```csharp
+ProGpuWpfTextRendering.UseClearType = false;
+```
+
+`UseNativeGlyphRasterization` is set in the same two ways. A change shows when the window is next drawn.
+
+### When another mode takes over {#when-another-mode-takes-over}
+
+- Where ClearType cannot work, the text is drawn in grayscale. `UseClearType` changes nothing outside Windows, and text that asks for ClearType there is drawn by OpenAvalon itself.
+- OpenAvalon draws the glyphs that the system's rasterizer does not: rotated text on Windows, and on macOS and Linux color glyphs and sizes below 6 or above 48 physical pixels.
+- `TextOptions.TextRenderingMode` on an element wins over the settings.
+- The environment variable `PROGPU_FORCE_BUILTIN_GLYPH_RASTERIZER=1` turns the system's rasterizer off on every system. Use it to compare.
+
+On Windows, the developers compared the modes with DirectWrite, with the font Inter at 12 to 24 pixels, on a scale from 0 to 255: ClearType differs by at most 4, grayscale by at
+most 2, and OpenAvalon's own drawing by 13 to 36 on average.
+
+This section describes OpenAvalon 12.0.0-preview.227. I built a program with both settings on macOS, but did not compare the modes on each system. Font availability and input methods vary by platform.
 See [Fonts, colors and themes](/manual/appearance#editor-font) for OpenDevelop's text settings.
 
 ## WPF and Windows Forms in one program

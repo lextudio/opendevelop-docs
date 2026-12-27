@@ -12,7 +12,7 @@ format of its own.
 
 ## What you can do
 
-- Drag controls from the **Tools** pad onto a form.
+- Drag controls from the **Toolbox** pad onto a form.
 - Change them in the **Properties** pad; each change becomes a line of code in `InitializeComponent`.
 - Add event handlers from the list of events.
 - Set the font, its size and its styles in one place, from 6.0.0 RC11.
@@ -32,7 +32,7 @@ open-source framework that runs Windows Forms there. For many programs that is o
 
 ## Good to know
 
-Visual Studio orders the generated code differently, so the first change in a form can touch more lines than you expect.
+From 6.0.0 RC12, a change touches only its own statements, in the order that Visual Studio writes. In RC11 and older, the order is different, so the first change in a form can touch more lines than you expect.
 Commit your work before you try it on an existing form.
 
 Next: [install OpenDevelop](../manual/installation.md).

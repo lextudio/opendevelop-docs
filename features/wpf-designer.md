@@ -8,11 +8,12 @@ description: A free, open-source visual WPF designer that also runs on macOS and
 OpenDevelop has a visual designer for WPF windows. The picture and the XAML are side by side, and a change in the designer is
 a change in the XAML file.
 
-![A WPF window in the designer, with the Tools pad next to it](../manual/images/designer-tools.png)
+![A WPF window in the designer, with the Toolbox pad next to it](../manual/images/designer-tools.png)
 
 ## What you can do
 
-- Drag controls from the **Tools** pad onto the window.
+- Drag controls from the **Toolbox** pad onto the window.
+- Type XAML, and see the design [follow while you type](../manual/designers.md#live-design), from 6.0.0 RC12.
 - Select an element in the picture or in the **Outline**, and change it in the **Properties** pad.
 - Add an event handler: the designer writes the attribute in the XAML and the empty method in the code. This works in C#, Visual Basic and, from 6.0.0 RC11, F#.
 - See a change in a running program with XAML Hot Reload.

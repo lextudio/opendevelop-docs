@@ -10,6 +10,10 @@
 
 设计图上方的工具栏可以缩放画面。在**查看**菜单中选择**属性**可以查看所选元素的属性。**查看 > 大纲**以树形显示各个元素。
 
+### 在设计图旁边输入 XAML {#live-design}
+
+从 6.0.0 RC12 起，WPF 窗口的设计图会跟随你在下方输入的 XAML，在最后一次按键约半秒后更新。标签还没写完时，会保留上一次正确的画面，状态行会说明哪里有错。设计图中的修改会立即出现在 XAML 中。生成之后，打开着的设计图也会显示修改过的控件。这一点我还没有试过。
+
 ## WPF 程序 {#wpf-programs}
 
 在 Windows 上，使用微软 WPF 的程序由微软自己的设计宿主绘制。macOS 和 Linux 上没有这个宿主，所以设计视图会提示该项目使用微软 WPF，而它只能在 Windows 上运行。使用 OpenAvalon 的程序在所有系统上都能绘制。参见[迁移 WPF 或 Windows 窗体程序](../ui-framework/migrating.md)和[第一个 OpenAvalon 程序](../ui-framework/first-program.md)。
@@ -89,6 +93,8 @@ OpenDevelop 本身就是一个 OpenAvalon 程序，而 OpenAvalon 是在所有�
 - Windows 窗体在这里只接受整数。输入的内容不是数字时，不会有任何改变。
 - 行尾的标记表示元素自己设置了这个值。单击标记可恢复默认值。
 - 第一行的 **...** 按钮会同时显示各个属性。
+
+从 6.0.0 RC12 起，WPF 窗口中宽度、高度和字号的框带有箭头，也可以输入单词或单位，例如 `Auto` 或 `2in`。输入错误的值时，框会立即变红并说明原因。这一点我还没有试过。
 
 在 WPF 窗口中，`BorderThickness` 和 `CornerRadius` 在各自的行里有四个框。四个角从左上角起按顺时针排列。不是四个数字的值（例如绑定）以文本显示。
 
@@ -179,7 +185,7 @@ Windows 窗体控件只有**纯色**和**资源**。后者列出有名称的颜�
 
 ### Windows 窗体 {#windows-forms}
 
-窗体的步骤相同。对于窗体，工具箱面板显示 **Windows Forms** 组。拖放的按钮会变成字段 `button1` 和创建它的代码。修改 `Text` 会变成一行 `button1.Text = "Clear";`，事件则变成 `button1.Click += ClearClicked;` 这样的一行。这些行在窗体的 `.Designer.cs` 文件中。设计器把它们加在 `InitializeComponent` 末尾、`PerformLayout()` 之后。Visual Studio 的代码顺序与此不同。从源代码看，窗体应该能同样地生成和运行，但这里没有试过。
+窗体的步骤相同。对于窗体，工具箱面板显示 **Windows Forms** 组。拖放的按钮会变成字段 `button1` 和创建它的代码。修改 `Text` 会变成一行 `button1.Text = "Clear";`，事件则变成 `button1.Click += ClearClicked;` 这样的一行。这些行在窗体的 `.Designer.cs` 文件中。从 6.0.0 RC12 起，一次修改只会改动 `InitializeComponent` 中与它有关的语句，顺序与 Visual Studio 写出的相同。在 RC11 及更早的版本中，设计器把它们加在末尾、`PerformLayout()` 之后。我没有与 Visual Studio 的结果比较过。
 
 从 RC8 起，属性面板中的 `Font` 可以展开，显示已安装字体的列表、字号和样式。从 RC11 起，它们[一直显示](#font-area)。如果窗体使用的字体没有安装在你的计算机上，设计器现在会保留它的名称。以前，勾选**粗体**之类的修改会把另一种字体的名称写进窗体。这一点我没有试过。
 

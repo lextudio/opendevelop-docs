@@ -13,6 +13,8 @@ and how to run it. The steps are the same for all of them, so they come first.
    example `Now listening on: http://localhost:5101`. Where that text shows in the IDE was not checked for this page.
 5. Open that address in a browser. If the launch profile in `launchSettings.json` has `"launchBrowser": true`, the page opens by itself as soon as the server
    answers. From 6.0.0 RC11, **Debug > Run** does this too. The OpenDevelop developers tested this; I did not try it.
+   From 6.0.0 RC12, the browser also opens when the program writes nothing while it starts. To have the server run the start page first, so that a breakpoint there stops before the browser opens, select
+   **Request the start page before the browser opens** on the **ASP.NET Core Launch** page of the project options. It is off by default.
 
 To stop on a breakpoint, start with **Debug > Run** instead. See [Debug a web app](#debug-a-web-app).
 

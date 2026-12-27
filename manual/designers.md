@@ -12,6 +12,11 @@ The tabs under the design switch between the two views. A line above the tabs sa
 
 The toolbar above the design has the zoom of the picture. Choose **Properties** in the **View** menu to see the properties of the selected element. **View > Outline** shows the elements as a tree.
 
+### Type XAML beside the design {#live-design}
+
+From 6.0.0 RC12, the design of a WPF window follows the XAML that you type below it, about half a second after the last key. While a tag is not finished, the last good picture stays, and the status line says what is
+wrong. A change in the design shows in the XAML at once. An open design also shows changed controls after a build. I have not tried this yet.
+
 ## WPF programs
 
 On Windows, a program that uses Microsoft WPF is drawn by Microsoft's own design host. On macOS and Linux that host does not
@@ -30,7 +35,7 @@ OpenDevelop is itself an OpenAvalon program, and OpenAvalon is the designer that
 with an OpenAvalon window; the Windows Forms differences follow. The designers of Microsoft WPF and Microsoft Windows Forms,
 which exist only on Windows, were not tried.
 
-1. Show the **Tools** pad. It lists the controls that you can add: 99 items for a WPF window, from `Pointer` and `Button`
+1. Show the **Toolbox** pad, which is named **Tools** up to 6.0.0 RC11. It lists the controls that you can add: 99 items for a WPF window, from `Pointer` and `Button`
    to the layout panels, in the group **Windows Presentation Foundation**. Scroll the list, or type in the box at the top to
    narrow it. The group **Windows Forms** below it lists the controls for forms.
 2. Drag a control from the pad onto the design. The designer adds an element to the XAML and selects it.
@@ -41,7 +46,7 @@ which exist only on Windows, were not tried.
    [the name yourself](#event-names), type it beside the event and press Enter.
 5. Save the file. The changes are in the source files, so you can read them in the **XAML** tab.
 
-![The Tools pad next to an OpenAvalon window](images/designer-tools.png)
+![The Toolbox pad next to an OpenAvalon window](images/designer-tools.png)
 
 From 6.0.0 RC11, a new control has a size that fits its type: a button is 75 wide and 23 high, set in the XAML. A label or a check box has no size there and is
 as large as its text. Up to RC10, every control got a width and a height of 75. I tried this in RC11 on macOS, also with a text box and a list box, through the IDE's automation.
@@ -117,6 +122,8 @@ From 6.0.0 RC11, the first lines of the category **Layout** set the layout of th
 - The mark at the end of a line shows that the element itself sets the value. Click it to go back to the default.
 - The button **...** in the first line shows the single properties too.
 
+From 6.0.0 RC12, the boxes for a width, a height or a font size in a WPF window have arrows and take a word or a unit, such as `Auto` or `2in`. A wrong value gets a red frame with the reason while you type. I have not tried this yet.
+
 `BorderThickness` and `CornerRadius` in a WPF window have four boxes in their own rows. The corners go clockwise from the top left. A value that is not four numbers, such as a binding, is shown as text.
 
 ### Choose colors and brushes {#brush-area}
@@ -172,7 +179,7 @@ values that you write with the prefix `d:`. The program ignores them.
 - `d:ItemsSource="{d:SampleData ItemCount=5}"` fills a list with made-up items. They fit the bindings of the item template or of the columns.
 - An element such as `<d:Button>` is in the design only.
 
-A `ListBox`, `ListView` or `DataGrid` that you drag from the Tools pad gets sample data at once. To turn that off, clear
+A `ListBox`, `ListView` or `DataGrid` that you drag from the Toolbox pad gets sample data at once. To turn that off, clear
 **Show sample data in new lists** in **Tools > Options > Text Editor > WPF Editor**.
 
 ### Change common properties at the element {#suggested-actions}
@@ -222,11 +229,10 @@ try Microsoft WPF, and not the cases that the designer refuses for a template.
 
 ### Windows Forms
 
-The steps are the same with a form. The Tools pad shows the **Windows Forms** group for a form. A dropped button becomes a
+The steps are the same with a form. The Toolbox pad shows the **Windows Forms** group for a form. A dropped button becomes a
 field `button1` and code that creates it. A changed `Text` becomes a line `button1.Text = "Clear";`, and an event becomes a
-line such as `button1.Click += ClearClicked;`. These lines are in the `.Designer.cs` file of the form. The designer adds them at the end of `InitializeComponent`, after
-`PerformLayout()`. Visual Studio orders the code
-differently. From reading the source, the form is expected to build and run the same way, but that was not tried here.
+line such as `button1.Click += ClearClicked;`. These lines are in the `.Designer.cs` file of the form. From 6.0.0 RC12, a change touches only its own
+statements in `InitializeComponent`, and they are in the order that Visual Studio writes. In RC11 and older, the designer adds them at the end, after `PerformLayout()`. I have not compared the result with Visual Studio.
 
 From RC8, a `Font` in the Properties pad opens into the list of installed fonts, the size and the styles. From RC11, they are [always visible](#font-area). When a form names a font that is not installed on your computer,
 the designer now keeps that name. Before, a change such as **Bold** wrote the name of another font into the form. I did not try this.

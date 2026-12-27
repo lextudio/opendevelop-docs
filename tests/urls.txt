@@ -595,6 +595,7 @@
 /manual/appearance#editor-font
 /manual/appearance#fonts-colors-and-themes
 /manual/appearance#if-a-file-has-no-colors
+/manual/appearance#message-boxes
 /manual/appearance#theme-of-the-ide
 /manual/appearance#your-own-syntax-themes
 /manual/aspire
@@ -642,6 +643,7 @@
 /manual/building#errors-and-output
 /manual/building#if-a-build-does-not-start
 /manual/building#packages
+/manual/building#project-options
 /manual/chat
 /manual/chat#ai-code-completion
 /manual/chat#chat
@@ -663,6 +665,7 @@
 /manual/debugging#decompiled-code
 /manual/debugging#if-a-breakpoint-is-not-hit
 /manual/debugging#look-at-the-program
+/manual/debugging#native-code
 /manual/debugging#new-in-600-rc8
 /manual/debugging#step-into-a-package
 /manual/debugging#stop-at-a-line
@@ -677,6 +680,7 @@
 /manual/designers#font-area
 /manual/designers#if-the-design-view-is-empty
 /manual/designers#layout-area
+/manual/designers#live-design
 /manual/designers#raster
 /manual/designers#suggested-actions
 /manual/designers#the-design-view
@@ -824,6 +828,7 @@
 /manual/projects#add-to-a-project
 /manual/projects#delete
 /manual/projects#dockerfile-and-containerfile
+/manual/projects#drop-and-paste
 /manual/projects#edit-the-project-file
 /manual/projects#file-based-apps
 /manual/projects#find-the-files-on-disk
@@ -1043,8 +1048,10 @@
 /ui-framework/openavalon#how-text-is-drawn
 /ui-framework/openavalon#openavalon
 /ui-framework/openavalon#report-a-problem
+/ui-framework/openavalon#set-the-text-mode
 /ui-framework/openavalon#used-every-day-by-a-large-program
 /ui-framework/openavalon#what-openavalon-provides
+/ui-framework/openavalon#when-another-mode-takes-over
 /ui-framework/openavalon#wpf-and-windows-forms-in-one-program
 /ui-framework/use-openavalon
 /ui-framework/use-openavalon#add-the-package-source
@@ -1277,6 +1284,7 @@
 /zh-hans/manual/appearance#colors-of-the-code
 /zh-hans/manual/appearance#editor-font
 /zh-hans/manual/appearance#if-a-file-has-no-colors
+/zh-hans/manual/appearance#message-boxes
 /zh-hans/manual/appearance#theme-of-the-ide
 /zh-hans/manual/appearance#your-own-syntax-themes
 /zh-hans/manual/appearance#字体颜色和主题
@@ -1324,6 +1332,7 @@
 /zh-hans/manual/building#errors-and-output
 /zh-hans/manual/building#if-a-build-does-not-start
 /zh-hans/manual/building#packages
+/zh-hans/manual/building#project-options
 /zh-hans/manual/building#生成项目
 /zh-hans/manual/chat
 /zh-hans/manual/chat#ai-code-completion
@@ -1345,6 +1354,7 @@
 /zh-hans/manual/debugging#decompiled-code
 /zh-hans/manual/debugging#if-a-breakpoint-is-not-hit
 /zh-hans/manual/debugging#look-at-the-program
+/zh-hans/manual/debugging#native-code
 /zh-hans/manual/debugging#new-in-6-0-0-rc8
 /zh-hans/manual/debugging#step-into-a-package
 /zh-hans/manual/debugging#stop-at-a-line
@@ -1360,6 +1370,7 @@
 /zh-hans/manual/designers#font-area
 /zh-hans/manual/designers#if-the-design-view-is-empty
 /zh-hans/manual/designers#layout-area
+/zh-hans/manual/designers#live-design
 /zh-hans/manual/designers#raster
 /zh-hans/manual/designers#suggested-actions
 /zh-hans/manual/designers#the-design-view
@@ -1512,6 +1523,7 @@
 /zh-hans/manual/projects#add-to-a-project
 /zh-hans/manual/projects#delete
 /zh-hans/manual/projects#dockerfile-and-containerfile
+/zh-hans/manual/projects#drop-and-paste
 /zh-hans/manual/projects#edit-the-project-file
 /zh-hans/manual/projects#file-based-apps
 /zh-hans/manual/projects#find-the-files-on-disk
@@ -1731,8 +1743,10 @@
 /zh-hans/ui-framework/openavalon#how-text-is-drawn
 /zh-hans/ui-framework/openavalon#openavalon
 /zh-hans/ui-framework/openavalon#report-a-problem
+/zh-hans/ui-framework/openavalon#set-the-text-mode
 /zh-hans/ui-framework/openavalon#used-every-day-by-a-large-program
 /zh-hans/ui-framework/openavalon#what-openavalon-provides
+/zh-hans/ui-framework/openavalon#when-another-mode-takes-over
 /zh-hans/ui-framework/openavalon#wpf-and-windows-forms-in-one-program
 /zh-hans/ui-framework/use-openavalon
 /zh-hans/ui-framework/use-openavalon#add-the-package-source
@@ -1965,6 +1979,7 @@
 /zh-hant/manual/appearance#colors-of-the-code
 /zh-hant/manual/appearance#editor-font
 /zh-hant/manual/appearance#if-a-file-has-no-colors
+/zh-hant/manual/appearance#message-boxes
 /zh-hant/manual/appearance#theme-of-the-ide
 /zh-hant/manual/appearance#your-own-syntax-themes
 /zh-hant/manual/appearance#字型色彩與主題
@@ -2012,6 +2027,7 @@
 /zh-hant/manual/building#errors-and-output
 /zh-hant/manual/building#if-a-build-does-not-start
 /zh-hant/manual/building#packages
+/zh-hant/manual/building#project-options
 /zh-hant/manual/building#建置
 /zh-hant/manual/chat
 /zh-hant/manual/chat#ai-code-completion
@@ -2033,6 +2049,7 @@
 /zh-hant/manual/debugging#decompiled-code
 /zh-hant/manual/debugging#if-a-breakpoint-is-not-hit
 /zh-hant/manual/debugging#look-at-the-program
+/zh-hant/manual/debugging#native-code
 /zh-hant/manual/debugging#new-in-6-0-0-rc8
 /zh-hant/manual/debugging#step-into-a-package
 /zh-hant/manual/debugging#stop-at-a-line
@@ -2048,6 +2065,7 @@
 /zh-hant/manual/designers#font-area
 /zh-hant/manual/designers#if-the-design-view-is-empty
 /zh-hant/manual/designers#layout-area
+/zh-hant/manual/designers#live-design
 /zh-hant/manual/designers#raster
 /zh-hant/manual/designers#suggested-actions
 /zh-hant/manual/designers#the-design-view
@@ -2200,6 +2218,7 @@
 /zh-hant/manual/projects#add-to-a-project
 /zh-hant/manual/projects#delete
 /zh-hant/manual/projects#dockerfile-and-containerfile
+/zh-hant/manual/projects#drop-and-paste
 /zh-hant/manual/projects#edit-the-project-file
 /zh-hant/manual/projects#file-based-apps
 /zh-hant/manual/projects#find-the-files-on-disk
@@ -2419,8 +2438,10 @@
 /zh-hant/ui-framework/openavalon#how-text-is-drawn
 /zh-hant/ui-framework/openavalon#openavalon
 /zh-hant/ui-framework/openavalon#report-a-problem
+/zh-hant/ui-framework/openavalon#set-the-text-mode
 /zh-hant/ui-framework/openavalon#used-every-day-by-a-large-program
 /zh-hant/ui-framework/openavalon#what-openavalon-provides
+/zh-hant/ui-framework/openavalon#when-another-mode-takes-over
 /zh-hant/ui-framework/openavalon#wpf-and-windows-forms-in-one-program
 /zh-hant/ui-framework/use-openavalon
 /zh-hant/ui-framework/use-openavalon#add-the-package-source

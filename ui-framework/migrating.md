@@ -31,7 +31,7 @@ built on this operating system. On Windows, both work.
 Right-click the project in the **Projects** pad and choose **Edit Project File**. Change the first line and nothing else:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.227">
 ```
 
 Save the file. OpenDevelop loads the project again.
@@ -57,7 +57,7 @@ The sample is [Notes](samples/Notes), a form with a text box, a button and a lis
 same line:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.227">
 ```
 
 `UseWindowsForms` and the target framework stay as they are.
@@ -73,7 +73,7 @@ Write the version once, in a `global.json` file in the folder of the solution:
 ```json
 {
   "msbuild-sdks": {
-    "OpenAvalon.Sdk": "12.0.0-preview.225"
+    "OpenAvalon.Sdk": "12.0.0-preview.227"
   }
 }
 ```
@@ -109,4 +109,4 @@ If something works with Microsoft's version and not here, please [open an issue]
 program that shows it.
 
 I tried both samples in OpenDevelop 6.0.0 RC10 on macOS with Apple silicon, through the IDE's automation: with .NET 11 they built, opened in the designer
-and started. With .NET 10 they built and started. That was with 12.0.0-preview.220. With 12.0.0-preview.225 I only built them. I did not try Windows and Linux.
+and started. With .NET 10 they built and started. That was with 12.0.0-preview.220. With 12.0.0-preview.227 I only built them. I did not try Windows and Linux.

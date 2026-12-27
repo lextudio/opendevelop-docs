@@ -22,7 +22,7 @@ The manager offers the newest release of the repository, prereleases included. W
 
 Release `v6.0.0-rc9` is made for OpenDevelop 6.0.0 RC9. The OpenDevelop developers installed its 18 AddIns for macOS from the AddIn Manager of RC9.
 On Windows and Linux they were not tried. An AddIn that was made for an earlier release candidate may not work.
-New versions for RC11 follow after its release.
+New versions follow after the release of RC12, with C++ projects for Windows among them.
 
 An AddIn that does not support your system is not installed. On macOS, **C++ Binding** shows "Cpp Binding cannot be installed
 here: it supports only windows, and this is macos." **File Type Registerer** is not installed on macOS either.
@@ -189,7 +189,7 @@ cannot be used.
 
 ### StyleCop rules {#stylecop}
 
-The Source Analysis AddIn, which checked code with StyleCop, is removed after 6.0.0 RC11. It is not needed: [add the NuGet package](packages.md#add-a-package) `StyleCop.Analyzers` to
+The Source Analysis AddIn, which checked code with StyleCop, is removed in 6.0.0 RC12. It is not needed: [add the NuGet package](packages.md#add-a-package) `StyleCop.Analyzers` to
 your C# project. When you build, the compiler reports the rules as warnings with numbers such as SA1300.
 I tried version 1.2.0-beta.556 of the package with a small console project on macOS and `dotnet build`, not in the IDE.
 

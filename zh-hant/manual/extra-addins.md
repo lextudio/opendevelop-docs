@@ -14,7 +14,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 管理器提供存放庫的最新發行版本，包括發行前版本。在 OpenDevelop 6.0 RC2 中它安裝了發行版本 `v6.0.0-rc2.3`。Hex Editor 是用該版本試過的。`v6.0.0-rc2.1` 變更過的其他增益集用 `v6.0.0-rc2.1` 試過，其餘的用 `v6.0.0-rc2` 試過。
 
-`v6.0.0-rc9` 版本的增益集是為 OpenDevelop 6.0.0 RC9 製作的。OpenDevelop 的開發者在 RC9 的增益集管理員中安裝了其中支援 macOS 的 18 個增益集。沒有在 Windows 和 Linux 上試過。為更早候選版本製作的增益集可能無法使用。適用於 RC11 的新版本會在 RC11 發行之後提供。
+`v6.0.0-rc9` 版本的增益集是為 OpenDevelop 6.0.0 RC9 製作的。OpenDevelop 的開發者在 RC9 的增益集管理員中安裝了其中支援 macOS 的 18 個增益集。沒有在 Windows 和 Linux 上試過。為更早候選版本製作的增益集可能無法使用。新版本會在 RC12 發行之後提供，其中包括 Windows 上的 C++ 專案。
 
 不支援你系統的增益集不會安裝。在 macOS 上，**C++ Binding** 顯示 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."。**File Type Registerer** 在 macOS 上也不會安裝。
 
@@ -153,7 +153,7 @@ OpenDevelop 的開發者在 macOS 上用 `v6.0.0-rc9` 版本開啟過場景。�
 
 ### StyleCop 規則 {#stylecop}
 
-用 StyleCop 檢查程式碼的 Source Analysis 增益集在 6.0.0 RC11 之後移除，也不再需要它：為 C# 專案[加入 NuGet 套件](packages.md#add-a-package) `StyleCop.Analyzers` 即可。建置時，編譯器會以警告的形式回報這些規則，編號類似 SA1300。我在 macOS 上用一個小的主控台專案和 `dotnet build` 試過這個套件的 1.2.0-beta.556 版，沒有在 IDE 中試過。
+用 StyleCop 檢查程式碼的 Source Analysis 增益集在 6.0.0 RC12 中移除，也不再需要它：為 C# 專案[加入 NuGet 套件](packages.md#add-a-package) `StyleCop.Analyzers` 即可。建置時，編譯器會以警告的形式回報這些規則，編號類似 SA1300。我在 macOS 上用一個小的主控台專案和 `dotnet build` 試過這個套件的 1.2.0-beta.556 版，沒有在 IDE 中試過。
 
 ## 移除增益集 {#remove-an-addin}
 

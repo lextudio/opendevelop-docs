@@ -10,6 +10,11 @@ lets the program choose. I did not try this.
 On macOS, **Tools > Options > General > macOS Window** decides whether the menu is in the macOS menu bar and whether the
 window is translucent.
 
+## Questions and warnings {#message-boxes}
+
+From 6.0.0 RC12, the boxes with questions and warnings follow the theme. Press Y or N to answer a yes-or-no question, and Ctrl+C to copy the text, for example for a bug report. Escape cancels, but a question that has only **Yes** and **No**
+stays open. I have not tried this yet.
+
 ## Editor font
 
 Choose the font and its size in **Tools > Options > Text Editor > General**. The same page turns ligatures on. The editor

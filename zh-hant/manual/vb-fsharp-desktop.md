@@ -16,7 +16,7 @@ WPF 和 Windows Forms 程式也可以用 Visual Basic 或 F# 撰寫。使用 [Op
 用 .NET SDK 範本建立的 Visual Basic 專案只需要改一處，也就是專案檔的第一行：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.225">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.227">
 ```
 
 更多說明請見[移轉程式](../ui-framework/migrating.md)。
@@ -68,7 +68,7 @@ let main _ =
 
 ## 使用 OpenAvalon 建置 {#building-with-librewpf-and-librewinforms}
 
-在搭載 Apple 晶片的 macOS 上，使用 .NET 11 和 `OpenAvalon.Sdk` 12.0.0-preview.225，這些專案都能建置。使用 12.0.0-preview.220 時，我還啟動過它們，並持續執行了十二秒：
+在搭載 Apple 晶片的 macOS 上，使用 .NET 11 和 `OpenAvalon.Sdk` 12.0.0-preview.227，這些專案都能建置。使用 12.0.0-preview.220 時，我還啟動過它們，並持續執行了十二秒：
 
 | 專案 | 語言 |
 |---|---|

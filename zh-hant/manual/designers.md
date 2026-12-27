@@ -10,6 +10,10 @@
 
 設計畫面上方的工具列可以調整圖的縮放比例。在**檢視**功能表中選**屬性**可以查看所選元素的屬性。**檢視 > 大綱**以樹狀結構顯示元素。
 
+### 在設計畫面旁邊輸入 XAML {#live-design}
+
+從 6.0.0 RC12 起，WPF 視窗的設計畫面會跟隨你在下方輸入的 XAML，在最後一次按鍵約半秒後更新。標籤還沒寫完時，會保留上一次正確的畫面，狀態列會說明哪裡有錯。設計畫面中的修改會立即出現在 XAML 中。建置之後，開啟中的設計畫面也會顯示修改過的控制項。這一點我還沒有試過。
+
 ## WPF 程式 {#wpf-programs}
 
 在 Windows 上，使用微軟 WPF 的程式由微軟自己的設計主機繪製。macOS 和 Linux 上沒有這個主機，所以設計檢視會說明此專案使用微軟 WPF，而它只能在 Windows 上執行。使用 OpenAvalon 的程式在每個系統上都能繪製。請見[移轉 WPF 或 Windows Forms 程式](../ui-framework/migrating.md)和[第一個 OpenAvalon 程式](../ui-framework/first-program.md)。
@@ -89,6 +93,8 @@ OpenDevelop 本身就是 OpenAvalon 程式，而 OpenAvalon 是在每個系統�
 - Windows Forms 在這裡只接受整數。輸入的內容不是數字時，不會有任何改變。
 - 行尾的標記表示元素自己設定了這個值。按一下標記可還原預設值。
 - 第一行的 **...** 按鈕會同時顯示每個屬性。
+
+從 6.0.0 RC12 起，WPF 視窗中寬度、高度和字型大小的方塊帶有箭頭，也可以輸入單字或單位，例如 `Auto` 或 `2in`。輸入錯誤的值時，方塊會立即變紅並說明原因。這一點我還沒有試過。
 
 在 WPF 視窗中，`BorderThickness` 和 `CornerRadius` 在各自的列中有四個方塊。四個角從左上角起按順時針排列。不是四個數字的值（例如繫結）以文字顯示。
 
@@ -179,7 +185,7 @@ Windows Forms 控制項只有**純色**和**資源**。後者列出有名稱的�
 
 ### Windows Forms {#windows-forms}
 
-表單的步驟相同。工具箱面板會為表單顯示 **Windows Forms** 群組。拖放的按鈕會變成欄位 `button1` 和建立它的程式碼。修改 `Text` 會變成一行 `button1.Text = "Clear";`，事件則變成類似 `button1.Click += ClearClicked;` 的一行。這些行位於表單的 `.Designer.cs` 檔案中。設計工具把它們加在 `InitializeComponent` 末尾、`PerformLayout()` 之後。Visual Studio 的程式碼順序不同。從原始碼來看，表單應該能以同樣方式建置和執行，但這裡沒有試過。
+表單的步驟相同。工具箱面板會為表單顯示 **Windows Forms** 群組。拖放的按鈕會變成欄位 `button1` 和建立它的程式碼。修改 `Text` 會變成一行 `button1.Text = "Clear";`，事件則變成類似 `button1.Click += ClearClicked;` 的一行。這些行位於表單的 `.Designer.cs` 檔案中。從 6.0.0 RC12 起，一次修改只會變動 `InitializeComponent` 中與它有關的陳述式，順序與 Visual Studio 寫出的相同。在 RC11 及更早的版本中，設計工具把它們加在末尾、`PerformLayout()` 之後。我沒有與 Visual Studio 的結果比較過。
 
 從 RC8 起，屬性面板中的 `Font` 可以展開，顯示已安裝字型的清單、大小和樣式。從 RC11 起，它們[一直顯示](#font-area)。如果表單使用的字型沒有安裝在你的電腦上，設計工具現在會保留它的名稱。以前，勾選**粗體**之類的修改會把另一種字型的名稱寫進表單。這一點我沒有試過。
 

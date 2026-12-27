@@ -6,15 +6,52 @@ OpenAvalon 建立在 Wiesław Šoltés 的三个实验项目的代码之上，�
 
 ## 文字如何绘制 {#how-text-is-drawn}
 
-布局和字形位置来自 OpenAvalon 自己的图形引擎，所以文字在每个系统上的排版相同。字形的像素可以使用操作系统自己的光栅化器：
+布局和字形位置来自 OpenAvalon 自己的图形引擎，所以在每种方式下，换行的位置都相同，不同的只是字形的像素。这些像素可以来自系统的光栅化器，看起来与系统中其他程序的文字一样；也可以来自 OpenAvalon 自己的光栅化器（ProGPU），在每个系统上看起来都相同。
 
-| 系统 | 字形光栅化器 |
-|---|---|
-| macOS | Core Text，带字体平滑 |
-| Linux | FreeType，用于库存在的 64 位系统 |
-| Windows | Windows 自己的文字引擎（DirectWrite），与微软的 WPF 相同。OpenAvalon 自己的渲染器在那里是可选模式，绘制灰度文字，没有 ClearType |
+在 Windows 上，这里说的是由 OpenAvalon 自己的渲染器绘制的窗口，这是一种可选模式。普通的 WPF 窗口在那里使用 WPF 自己的渲染器。
 
-macOS 和 Linux 上的原生字形光栅化由程序决定：在程序用 `ProGPU.Wpf.UseNativeGlyphRasterization` 设置打开之前，它是关闭的。OpenDevelop 在 macOS 上把它作为一个选项提供。没有它，或者库缺失时，OpenAvalon 使用自己的光栅化器。我没有为本页在每个系统上比较这三者。字体和输入法的可用性因平台而异。OpenDevelop 的文字设置见[字体、颜色和主题](/zh-hans/manual/appearance#editor-font)。
+| 系统 | 方式 | 适合 | 限制 | 如何使用 |
+|---|---|---|---|---|
+| Windows | **ClearType**，由 DirectWrite 提供：红、绿、蓝分别计算覆盖 | 在普通液晶屏上以 100% 显示时文字最清晰，也是 WPF 程序通常的样子 | 需要不透明的窗口。放大后能看到彩色边缘，截图中也一样 | Windows 中打开了 ClearType 时默认使用；`UseClearType` = `true` |
+| Windows | **灰度**，由 DirectWrite 提供：每个像素只有一个覆盖值 | 没有彩色边缘。在透明窗口和缓存的图层中也正确。与 WinUI 的样子相同 | 以 100% 显示时比 ClearType 稍软 | Windows 中关闭了 ClearType 时默认使用；`UseClearType` = `false` |
+| macOS | **Core Text**，带字体平滑：每个像素只有一个覆盖值 | 接近原生 Mac 程序，笔画稍粗。没有彩色边缘。支持可变字体 | 与同一程序在其他系统上的样子不同 | `UseNativeGlyphRasterization` = `true` |
+| Linux，64 位 | **FreeType**，不使用字体微调，笔画略微加粗 | 接近其他 Linux 程序 | 需要 `libfreetype.so.6`。可变字体由 OpenAvalon 绘制 | `UseNativeGlyphRasterization` = `true` |
+| 全部 | **OpenAvalon 自己的方式** | 在每个系统上样子相同 | 与系统中的其他程序不同 | macOS 和 Linux 上的默认方式；在 Windows 上设置 `UseNativeGlyphRasterization` = `false`。在 iPad、Android 和浏览器中，目前只有这一种方式 |
+
+如何选择：
+
+- 普通的桌面程序，**在 Windows 上什么都不用设置**。窗口透明，或者要为程序制作图片时，在那里**选择灰度**。
+- 如果希望程序在 macOS 和 Linux 上与其他程序的样子一致，请**打开系统的光栅化器**。OpenDevelop 在这两个系统上都是这样做的；在 macOS 上，可以用选项中的**用 macOS 的方式绘制文字**关闭它。
+- 如果程序在各处的样子必须相同，请**选择 OpenAvalon 自己的方式**。
+
+### 设置绘制方式 {#set-the-text-mode}
+
+在项目文件中：
+
+```xml
+<ItemGroup>
+  <RuntimeHostConfigurationOption Include="ProGPU.Wpf.UseClearType" Value="false" />
+</ItemGroup>
+```
+
+或者在代码中，使用类 `System.Windows.Media.ProGPU.ProGpuWpfTextRendering`：
+
+```csharp
+ProGpuWpfTextRendering.UseClearType = false;
+```
+
+`UseNativeGlyphRasterization` 也可以用这两种方法设置。窗口下一次绘制时，更改就会显示出来。
+
+### 什么时候会改用其他方式 {#when-another-mode-takes-over}
+
+- 在 ClearType 无法使用的地方，文字以灰度绘制。`UseClearType` 在 Windows 以外不起作用；在那里要求 ClearType 的文字由 OpenAvalon 自己绘制。
+- 系统的光栅化器不处理的字形由 OpenAvalon 绘制：在 Windows 上是旋转的文字；在 macOS 和 Linux 上是彩色字形，以及小于 6 或大于 48 个物理像素的字号。
+- 元素上的 `TextOptions.TextRenderingMode` 优先于这些设置。
+- 环境变量 `PROGPU_FORCE_BUILTIN_GLYPH_RASTERIZER=1` 会在每个系统上关闭系统的光栅化器，可以用来比较。
+
+在 Windows 上，开发者用 Inter 字体、12 到 24 像素，把各种方式与 DirectWrite 做了比较。按 0 到 255 计算，ClearType 最多相差 4，灰度最多相差 2，OpenAvalon 自己的方式平均相差 13 到 36。
+
+本节介绍的是 OpenAvalon 12.0.0-preview.227。我在 macOS 上生成过使用这两个设置的程序，但没有在每个系统上比较各种方式。字体和输入法的可用性因平台而异。OpenDevelop 的文字设置见[字体、颜色和主题](/zh-hans/manual/appearance#editor-font)。
 
 ## 在一个程序里同时用 WPF 和 Windows Forms {#wpf-and-windows-forms-in-one-program}
 

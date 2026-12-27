@@ -154,10 +154,50 @@ If no code opens:
 
 I tried this on macOS and Linux, and the developers tried it on Windows, with libraries of .NET and Newtonsoft.Json.
 
+## Debug C# and C++ together {#native-code}
+
+From 6.0.0 RC12, on Windows x64, one debugging session can cover a C# program and the C++ libraries that it calls.
+
+1. Build the C++ library with debug information, and keep its `.pdb` file.
+2. Open the options of the C# project with **Project > Project Options**. On the **Debug** page, select **Debug native code too (C++, on Windows x64)**.
+   It is off by default.
+3. Set breakpoints in the `.cs` and `.cpp` files, and press F5.
+
+The **Callstack** window then shows the calls of both languages in one list. The local variables and parameters of C++ functions are shown with their structures, and **Step into**,
+**Step over** and **Step out** go from C# into C++ and back.
+
+The option is the property `EnableUnmanagedDebugging` of the project. To switch it on for one launch profile only, write this in `Properties/launchSettings.json`:
+
+```json
+{
+  "profiles": {
+    "With native code": {
+      "commandName": "Project",
+      "nativeDebugging": true
+    }
+  }
+}
+```
+
+What it does not do:
+
+- It works on Windows x64 only. On other systems, only the C# code is debugged.
+- It is for programs that you start with F5, not for **Attach to Process**.
+- You can look at the values of C++ variables, but not change them. A watch can only name variables, members and elements, such as `a.b->c[1]`.
+- A breakpoint in C++ code cannot have a condition.
+- Hot Reload is off. The **Debug** output says so.
+- The program ends when you stop debugging. You cannot detach from it.
+- C++ code without symbols has no source to stop in.
+
+C++/CLI libraries, which are built with `/clr`, do not need the option: their managed code is debugged like C#.
+
+The developers tried this on Windows x64. I have not tried it.
+
 ## Change code while it runs
 
 **Debug > Start Hot Reload** starts the program with Hot Reload, if the kind of project supports it. Edit the code, then
 choose **Debug > Apply Hot Reload Changes**. **Tools > Options > Debugging > General** can apply changes each time you save.
+Hot Reload is off while you [debug C++ code too](#native-code).
 
 From RC8, C# Hot Reload also works after **Debug > Attach to Process** if the program was started with the environment variable
 `DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. I tried it
@@ -195,7 +235,8 @@ that cannot be started.
 **Change a value.** In the **Local variables** window, give a local a new value. You can also change the members and array
 elements of an expanded value there. Changing them in **Watch**, **QuickWatch** and the tooltip was not tried.
 
-**Find a value.** **Local variables**, **Autos** and **Watch** have a search box that looks for a name, a value or a type, also inside expanded values.
+**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values.
+From 6.0.0 RC12, it is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again.
 **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.
 
 **Collections.** The visualizer of a list or an array shows one row for each item and one column for each of its members. You can filter

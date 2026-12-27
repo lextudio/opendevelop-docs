@@ -83,7 +83,26 @@ The **Project** menu and the right-click menu of the **Projects** pad share the 
 
 Some commands appear only where they make sense. **Add > New Project**, for example, is offered on a solution.
 
-You cannot add files to a project by dropping or pasting them in the **Projects** pad. A file that you drop there only opens in the editor.
+From 6.0.0 RC12, a new folder appears in the pad at once, and you type its name in its row, as when you [rename](#rename) something.
+
+### Drop, copy and move files {#drop-and-paste}
+
+From 6.0.0 RC12, you can bring files into a project with the mouse or the clipboard:
+
+- **From Explorer or Finder:** drop files or folders on a project, a folder or a file in the **Projects** pad, or copy them there and paste them in the pad. OpenDevelop copies them into the project.
+- **Within the pad:** drag a file to another folder to move it. Hold Ctrl to copy it. A file that you drag to another project is copied.
+- **With the keyboard:** Ctrl+X, Ctrl+C and Ctrl+V work in the pad.
+
+When you drop a file on another file of the project, OpenDevelop asks where it goes. **Below That File** makes it belong to that file, as `Form1.Designer.cs` belongs to `Form1.cs`. **Into Its Folder** puts it beside the file.
+
+A file with the same name is replaced only after a question. When you move, rename, copy, exclude, include or delete a form or a window, its designer and resource files go along.
+
+In RC11 and older, a file that you drop on the pad only opens in the editor.
+
+The pad also shows every file of a project from RC12, such as Razor pages, style sheets and images. Before, some were missing.
+
+This section is from the source and the release notes. I have not tried it.
+
 
 From 6.0.0 RC6 the pad follows files that another program creates or deletes in a project folder. In older versions,
 right-click in the pad and choose **Refresh** to load the tree from disk again.
@@ -174,7 +193,7 @@ the IDE.
 ## Edit the project file
 
 Right-click a project and choose **Edit Project File** to change its `.csproj` in the editor. **Project > Project Options**
-has the settings of the project in a window. Choose **Properties** to see the properties of the selected item.
+has the settings of the project in a window; see [Options of a project](building.md#project-options). Choose **Properties** to see the properties of the selected item.
 
 ## Find the files on disk
 
@@ -192,7 +211,13 @@ I have not tried them on macOS and Linux.
 Right-click a file, a folder, a project or a solution folder in the **Projects** pad and choose **Rename**. From 6.0.0 RC11, F2 does the same for the
 selected item, and you can rename the solution too. Its settings file then gets the new name as well.
 
-A small **Rename** window opens with the current name selected. Type the new name there; you cannot edit it in the tree.
+From 6.0.0 RC12, you type the new name in the row of the tree:
+
+- The current name is selected, for a file only the part before the first dot.
+- Enter takes the new name, and so does a click elsewhere. Escape keeps the old one.
+- A name that is not possible is marked while you type, with the reason below it. Enter does nothing then. If you leave the row, the old name stays, and the status bar says why.
+
+In RC11 and older, a small **Rename** window opens instead. I have not tried the new way yet.
 
 From RC11, a file that is open in the editor stays open under its new name, with the changes that you have not saved. In RC10 and older, its document
 closes, so save it first. A new name that another file already has changes nothing.

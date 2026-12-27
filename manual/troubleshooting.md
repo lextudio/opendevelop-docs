@@ -31,7 +31,7 @@ downloads the packages and creates the missing code, and then the marks disappea
 
 - **A Windows form shows boxes instead of its controls.** On a slow computer, the first form that you open after the start of
   the IDE can stay a wire frame, in a project that uses OpenAvalon. Select any control, and the form is drawn. Your code is not
-  affected. This is a known problem in 6.0.0 RC11.
+  affected. This is a known problem in 6.0.0 RC11. From RC12, the design draws the form by itself when its picture is ready.
 
 ## The Unit Tests pad shows no tests, or cannot run them
 
