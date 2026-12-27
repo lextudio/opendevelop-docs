@@ -28,6 +28,8 @@ An old project file has a `ToolsVersion`, imports files such as `Microsoft.CShar
 
 I have not tried the tool.
 
+C++ projects (`.vcxproj`) are the exception. They need an AddIn and work on Windows only: see [C++ projects](cpp-projects.md).
+
 ## Open a folder
 
 From 6.0.0 RC6, **File > Open > Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder

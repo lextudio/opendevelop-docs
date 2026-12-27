@@ -191,7 +191,9 @@ What it does not do:
 
 C++/CLI libraries, which are built with `/clr`, do not need the option: their managed code is debugged like C#.
 
-The developers tried this in the IDE on Windows x64 with a debugger that they built from the same source, not yet with the one that comes with RC12. I have not tried it.
+The developers tried this in the IDE on Windows x64, with a build from just before RC12 and the debugger that comes with it. I have not tried it.
+
+To open and build the C++ library in OpenDevelop too, see [C++ projects](cpp-projects.md).
 
 ## Change code while it runs
 

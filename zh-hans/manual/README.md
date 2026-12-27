@@ -27,7 +27,7 @@
 - [插件](addins.md)：用插件管理器安装、更新和移除插件。
 - [扩展插件（预览）](extra-addins.md)：opendevelop-addins 仓库里的插件。
 - [HTML IntelliSense](html-intellisense.md)：为 HTML 文件安装语言服务器。
-- [Dockerfile 高亮和补全](dockerfile.md)：为 Dockerfile 着色并安装其语言服务器（尚未发布）。
+- [Dockerfile 高亮和补全](dockerfile.md)：为 Dockerfile 着色并安装其语言服务器。
 
 ### 编写代码 {#write-code}
 
@@ -41,6 +41,7 @@
 - [文本模板（T4）](text-templates.md)：运行生成代码或文本的 `.tt` 模板。
 - [可视化设计器](designers.md)：XAML 文件和窗体的设计视图。
 - [在 WPF 和 Windows Forms 中使用 Visual Basic 和 F#](vb-fsharp-desktop.md)：模板、设计器和一项生成限制。
+- [C++ 项目](cpp-projects.md)：在 Windows 上需要安装什么，以及错误信息的含义。
 
 ### 生成、运行和测试 {#build-run-and-test}
 

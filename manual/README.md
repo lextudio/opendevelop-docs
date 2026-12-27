@@ -28,7 +28,7 @@ pages list facts to look up.
 - [AddIns](addins.md): install, update and remove AddIns with the AddIn Manager.
 - [Extra AddIns (preview)](extra-addins.md): the AddIns of the opendevelop-addins repository.
 - [HTML IntelliSense](html-intellisense.md): install the language server for HTML files.
-- [Dockerfile highlighting and completion](dockerfile.md): color Dockerfiles and install their language server (not released yet).
+- [Dockerfile highlighting and completion](dockerfile.md): color Dockerfiles and install their language server.
 
 ### Write code
 
@@ -42,6 +42,7 @@ pages list facts to look up.
 - [Text templates (T4)](text-templates.md): run `.tt` templates that write code or text.
 - [Visual designers](designers.md): the design view of XAML files and forms.
 - [Visual Basic and F# with WPF and Windows Forms](vb-fsharp-desktop.md): templates, the designer and a build limit.
+- [C++ projects](cpp-projects.md): what to install on Windows, and what the error messages mean.
 
 ### Build, run and test
 

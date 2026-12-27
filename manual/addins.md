@@ -38,7 +38,7 @@ An AddIn that does not support your system is refused when you install it, with 
 ## AddIns from the opendevelop-addins repository
 
 The repository `lextudio/opendevelop-addins` publishes the AddIns that do not ship in the OpenDevelop package, such as an HTTP
-client, a profiler, code coverage and the Workflow Designer. They are less stable and get less support than the AddIns that
+client, a profiler, code coverage, C++ projects and the Workflow Designer. They are less stable and get less support than the AddIns that
 come with OpenDevelop. [Extra AddIns (preview)](extra-addins.md) lists them and what was seen when they were tried.
 
 ## Write your own

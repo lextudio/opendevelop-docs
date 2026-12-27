@@ -16,31 +16,30 @@ OpenDevelop 6.0 trusts `lextudio/opendevelop-addins` out of the box. Its AddIns 
 2. Select an AddIn in **Available** and choose **Install**. No confirmation dialog appears.
 3. Restart OpenDevelop. The AddIn is loaded after the restart.
 
-The manager offers the newest release of the repository, prereleases included. With OpenDevelop 6.0 RC2 it installed release
-`v6.0.0-rc2.3`. The Hex Editor was tried with that release. The other AddIns that `v6.0.0-rc2.1` changed were tried with
-`v6.0.0-rc2.1`, and the rest with `v6.0.0-rc2`.
+The manager offers the newest release of the repository, prereleases included.
 
-Release `v6.0.0-rc9` is made for OpenDevelop 6.0.0 RC9. The OpenDevelop developers installed its 18 AddIns for macOS from the AddIn Manager of RC9.
-On Windows and Linux they were not tried. An AddIn that was made for an earlier release candidate may not work.
-New versions follow after the release of RC12, with C++ projects for Windows among them.
+**Install OpenDevelop 6.0.0 RC12 before the AddIns of release `v6.0.0-rc12`.** The AddIn Manager cannot tell the release candidates of 6.0.0 apart, so it offers
+these AddIns to an older one too, where they may not work.
 
 An AddIn that does not support your system is not installed. On macOS, **C++ Binding** shows "Cpp Binding cannot be installed
 here: it supports only windows, and this is macos." **File Type Registerer** is not installed on macOS either.
 
-The other 18 AddIns are together a download of about 216 MB. Stride Game Studio alone is 164 MB of it.
+The 19 AddIns of `v6.0.0-rc12` are together a download of about 123 MB. Stride Game Studio alone is 70 MB of it.
 
 ## The AddIns
 
-The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2. Windows and Linux were not tried.
+The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2, if they name nothing else. On Windows, the developers installed the AddIns of a build from just before RC12 in RC11, and all of them
+loaded. I have not installed release `v6.0.0-rc12` myself, and nobody has tried Linux.
 
-| AddIn | What it does | Where to find it | Seen on macOS |
+| AddIn | What it does | Where to find it | What was seen |
 |---|---|---|---|
-| HTTP Client | Sends requests from `.http` files | **Tools > Send HTTP Request** | Works |
+| HTTP Client | Sends requests from `.http` files | **Tools > HTTP Client** | Works |
 | Resource Editor | Edits `.resx` files | Open a `.resx` file | Works |
 | Regular Expressions Toolkit | Tests regular expressions | **Tools > Regular Expressions Toolkit** | Works |
 | Hex Editor | Shows binary files as hex | Open a binary file | Works |
-| Workflow Designer | Designs Windows Workflow Foundation (CoreWF) activities | Open a workflow `.xaml` file | Works |
+| [Workflow Designer](#workflow-designer-and-mewui-designer) | Designs Windows Workflow Foundation (CoreWF) activities | Open a workflow `.xaml` file | Works |
 | MewUI Designer | Designs Aprillz.MewUI windows | Open a `.mxaml` file | Works |
+| [GTK Designer](#gtk-designer) | Designs windows for GTK 4 | Open a `.ui` file for GTK 4 | Works on Windows (RC11) |
 | Class Diagram | Draws the types of a project | **Class Diagram** in the project's context menu | Works, with gaps |
 | Profiler | Records CPU and allocation profiles | **Analysis > Profiler** | Works, with gaps |
 | Code Coverage | Shows which code the tests ran | **Analysis > Test > Run all tests with code coverage** | Works, with gaps |
@@ -51,19 +50,21 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2. W
 | [Aspire](aspire.md) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools > Aspire...** | Works, with gaps (not released yet) |
 | Database Explorer | Browses database connections | **View > Database Explorer** | Pad opens |
 | Code Quality | Shows dependency matrices of assemblies | **Analysis > Analyze Code Quality** | Opens |
-| Icon Editor | Edits `.ico` files | Open a `.ico` file | Does not work |
+| Icon Editor | Edits `.ico` files | Open a `.ico` file | Works on Windows (RC12) |
 | AddIn Scout | Browses the loaded AddIn tree | **Tools > AddIn Scout** | Text missing |
 | File Type Registerer | Registers OpenDevelop file types | **Tools > Options > General > File Format Associations** | Windows only |
-| Reporting | Designs reports | Open a `.srd` file | Opens and closes (RC9). Undo after Delete does nothing |
+| [Reporting](#report-designer) | Designs reports | Open a `.srd` file | Works on Windows, with gaps (RC12) |
 | [Stride Game Studio](#stride-game-studio) | Hosts the Stride asset and scene editors | Open the `.sdpkg` file of a Stride game | Works, with gaps (RC9) |
-| C++ Binding | C++ project support | | Windows only |
+| [C++ Binding](cpp-projects.md) | Opens and builds C++ projects | Open a `.vcxproj` file | Works on Windows, with gaps (RC12). Windows only |
 
 ## Notes per AddIn
 
 ### HTTP Client
 
-`.http` files get syntax colouring. Put the caret on a request and choose **Tools > Send HTTP Request**. The response opens
-in a new document with the status line, the headers and the body.
+`.http` files get syntax colouring. Put the caret on a request and choose **Tools > HTTP Client > Send HTTP Request**, or
+the same command in the right-click menu. The response opens in a new document with the status line, the headers and the body.
+
+From release `v6.0.0-rc12`, all commands of this AddIn are in **Tools > HTTP Client**. Before, they were directly in the **Tools** menu.
 
 This works well with an ASP.NET Core project. The `webapi` template creates `Api.http` with a
 `GET {{Api_HostAddress}}/weatherforecast/` request:
@@ -100,6 +101,46 @@ Both open with a **Design** and a source view side by side, and a toolbox.
   workflow.
 - **MewUI Designer:** the preview draws the window.
 
+**Find a fault in a workflow.** Select an activity and choose the button **Breakpoint** above the design (Ctrl+E, B), then **Run**. The buttons beside it go on:
+
+| Button | What it does | Keys |
+|---|---|---|
+| **Continue** | Runs on to the next breakpoint | Ctrl+E, D |
+| **Step** | Goes to the next activity, also an inner one | Ctrl+E, S |
+| **Step Over** | Goes to the next activity on the same level and runs the inner ones without a stop | |
+| **Step Out** | Runs until the activity around this one is left | |
+
+From release `v6.0.0-rc12`, a breakpoint stops before its activity runs, and it stays with the activity when you change the workflow. Steps of a flowchart that are not connected are shown too. This is from the notes of the release and the source of the AddIn;
+I have not tried it. The engine that runs the workflow comes from [Rehosted Workflow Designer](/openavalon/showcase#rehosted-workflow-designer) by Andrei Oros.
+
+### GTK Designer {#gtk-designer}
+
+It adds a **Design** tab to `.ui` files that are made for GTK 4. Files for GTK 3 open in the text editor only. GTK 4 has to be installed on your computer.
+
+From release `v6.0.0-rc12`, an object that you rename in the designer gets the new name in the code too, and **Undo** takes both back. The developers opened a window with the designer on Windows. I have not tried it.
+
+### Report designer {#report-designer}
+
+The AddIn **Reporting** designs reports, which are `.srd` files. Choose **File > New > File** and search for `report` to create an empty one. A report has three tabs: the design, its XML in **XmlView**, and a preview in **WpfPreview**.
+
+From release `v6.0.0-rc12`, you work with the mouse again:
+
+- **Add an item:** drag it from the **Toolbox** pad onto a section, or select it there and draw it. There are `Label`, `DataField`, `Line`, `Rectangle`, `Circle`, `GroupHeader`, `DataRow` and `Image`.
+- **Change it:** move it, also into another section, or drag its handles. Draw a frame around several items to select them. The **Properties** pad shows what they have in common.
+- **More commands:** right-click an item for **Cut**, **Copy**, **Paste**, **Delete** and **View Code**. On an empty place of a section, only **Paste** is there. The sections themselves cannot be deleted.
+
+A report from SharpDevelop 4 keeps what this designer does not know when you save it.
+
+What does not work yet:
+
+- The IDE cannot export a report to PDF. This is planned for the next release of the AddIns.
+- You cannot choose a file for a picture. This is planned too. In a report that has one, the file stays in the report.
+- If a font of the report is not on your computer, saving writes another font into the file.
+- An item with a text of more than 200 characters may fail to be deleted.
+- **File > Open** by its keys, Ctrl+O, does nothing while the design has the focus. Click another pad first.
+
+The developers tried this on Windows with builds of RC12 and of the AddIn. I have not tried it.
+
 ### Stride Game Studio
 
 The OpenDevelop developers opened scenes with release `v6.0.0-rc9` on macOS. Only one Stride game can be open at a time.
@@ -109,7 +150,7 @@ A game that was made with an older version of Stride needs an upgrade, for examp
 - **Skip** changes nothing. The game does not open.
 - **Upgrade** changes the project and opens the game. The original project file is kept in a folder `.stride-backup-` with the time, beside the game.
 
-An upgrade can break assets, so commit or copy the game before. In this release, restart OpenDevelop after **Skip**: until then no Stride game opens,
+An upgrade can break assets, so commit or copy the game before. In `v6.0.0-rc9`, restart OpenDevelop after **Skip**: until then no Stride game opens,
 although the message says that you can close the file and open it again.
 
 I tried both answers with a small game without assets, in OpenDevelop 6.0.0 RC9 on macOS with Apple silicon. In releases before `v6.0.0-rc9`, the
@@ -145,9 +186,9 @@ a separate project under test was not tried.
 The **Containers** pad found Apple's `container` command line tool and showed its version and a count, such as
 "1 containers (1 running), 8 images". The list itself stayed empty. **Tools > Container Manager...** was not tried.
 
-The AddIn also colors Dockerfiles. That is not released yet; see [Dockerfile highlighting and completion](dockerfile.md).
+The AddIn also colors Dockerfiles. See [Dockerfile highlighting and completion](dockerfile.md).
 
-**Debug a .NET project in a container.** This is not released yet either, and I have not tried it. The project must target .NET 10 or newer.
+**Debug a .NET project in a container.** I have not tried this. The project must target .NET 10 or newer.
 
 - **Add Container Launch Profile** in the context menu of a project writes a launch profile with `"commandName": "Docker"`. With that
   profile, F5 debugs the project in a new Linux container, and Ctrl+F5 runs it there. The container is removed when the program ends.
@@ -182,14 +223,13 @@ tried.
 The tab opens with the tree on the left and details on the right, but on macOS the tree items and labels have no text, so it
 cannot be used.
 
-### AddIns that did not work
+### Icon Editor {#addins-that-did-not-work}
 
-- **Icon Editor:** an old 16-colour icon fails with "Value does not fall within the expected range." A 32-bit icon opens and
-  lists its size, but the preview is blank.
+From release `v6.0.0-rc12`, it shows the pictures of an icon in all color depths. In older releases, some pictures stayed blank and an old 16-color icon did not open. The developers tried it on Windows.
 
 ### StyleCop rules {#stylecop}
 
-The Source Analysis AddIn, which checked code with StyleCop, is removed in 6.0.0 RC12. It is not needed: [add the NuGet package](packages.md#add-a-package) `StyleCop.Analyzers` to
+The Source Analysis AddIn, which checked code with StyleCop, is not in release `v6.0.0-rc12` any more. If you have it, remove it in the **AddIn Manager**. It is not needed: [add the NuGet package](packages.md#add-a-package) `StyleCop.Analyzers` to
 your C# project. When you build, the compiler reports the rules as warnings with numbers such as SA1300.
 I tried version 1.2.0-beta.556 of the package with a small console project on macOS and `dotnet build`, not in the IDE.
 

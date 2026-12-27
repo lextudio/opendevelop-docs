@@ -1,8 +1,6 @@
 # Dockerfile highlighting and completion
 
-This is not released yet. It is part of the Container Manager AddIn in the
-[opendevelop-addins](https://github.com/lextudio/opendevelop-addins) repository, and it needs OpenDevelop 6.0.0 RC4 or newer.
-The AddIn is not published at the time of writing.
+This is part of the Container Manager AddIn, one of the [extra AddIns](extra-addins.md), and it needs OpenDevelop 6.0.0 RC4 or newer.
 
 OpenDevelop colors Dockerfiles with the AddIn alone. Completion, hover, problems, formatting and the outline need a language
 server, which OpenDevelop does not install. You do not need Docker.
@@ -30,8 +28,7 @@ With the language server, a Dockerfile has these:
 - The **Outline** pad.
 - Rename. Put the caret on a stage name and press Ctrl+R, or use the **Search** menu. The declaration and its uses, such as
   `COPY --from=...`, change together. The new name may contain `-` or `.` only if the old name does.
-- Quick fixes. The light bulb at the caret offers the fixes of the server, for example changing `from` to upper case. This
-  needs a Container Manager package that was built with the new SDK.
+- Quick fixes. The light bulb at the caret offers the fixes of the server, for example changing `from` to upper case.
 
 Find References is not available, because this server does not offer it.
 
@@ -80,5 +77,5 @@ completion, hover, Go to Definition, formatting, semantic coloring and the **Out
 rename went through the language service; the rename dialog itself was not tried. The message for a missing server, its link and finding the server without a restart were tried with a
 stand-in for the server.
 
-On Linux, only the tests of the search for the server passed, in a container. The IDE was not tried there. Windows was not
-tried at all.
+On Linux, only the tests of the search for the server passed, in a container. The IDE was not tried there. On Windows, the
+developers saw the colors, but nobody has tried the language server.

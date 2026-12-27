@@ -27,7 +27,7 @@
 - [增益集](addins.md)：用增益集管理器安裝、更新和移除增益集。
 - [額外的增益集（預覽）](extra-addins.md)：opendevelop-addins 存放庫中的增益集。
 - [HTML IntelliSense](html-intellisense.md)：安裝 HTML 檔案用的語言伺服器。
-- [Dockerfile 醒目提示與程式碼完成](dockerfile.md)：為 Dockerfile 上色並安裝其語言伺服器（尚未發行）。
+- [Dockerfile 醒目提示與程式碼完成](dockerfile.md)：為 Dockerfile 上色並安裝其語言伺服器。
 
 ### 撰寫程式碼 {#write-code}
 
@@ -41,6 +41,7 @@
 - [文字範本（T4）](text-templates.md)：執行會寫出程式碼或文字的 `.tt` 範本。
 - [視覺化設計工具](designers.md)：XAML 檔案和表單的設計檢視。
 - [搭配 WPF 和 Windows Forms 的 Visual Basic 與 F#](vb-fsharp-desktop.md)：範本、設計工具和一項建置限制。
+- [C++ 專案](cpp-projects.md)：在 Windows 上需要安裝什麼，以及錯誤訊息的意思。
 
 ### 建置、執行與測試 {#build-run-and-test}
 

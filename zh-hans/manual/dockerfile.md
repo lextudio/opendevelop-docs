@@ -1,6 +1,6 @@
 # Dockerfile 高亮和补全
 
-此功能尚未发布。它是 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 仓库中 Container Manager 插件的一部分，需要 OpenDevelop 6.0.0 RC4 或更新版本。撰写本文时该插件尚未发布。
+这是 Container Manager 插件的一部分，属于[扩展插件](extra-addins.md)，需要 OpenDevelop 6.0.0 RC4 或更新版本。
 
 仅凭该插件，OpenDevelop 就能为 Dockerfile 着色。补全、悬停提示、问题提示、格式化和大纲需要一个 OpenDevelop 不会安装的语言服务器。你不需要 Docker。
 
@@ -26,7 +26,7 @@
 - 语义着色。
 - **大纲**面板。
 - 重命名。把插入符放在阶段名上按 Ctrl+R，或使用**查找**菜单。声明及其引用处（例如 `COPY --from=...`）一起修改。只有原名称含有 `-` 或 `.` 时，新名称才可以包含它们。
-- 快速修复。插入符处的灯泡提供服务器给出的修复，例如把 `from` 改成大写。这需要用新 SDK 生成的 Container Manager 包。
+- 快速修复。插入符处的灯泡提供服务器给出的修复，例如把 `from` 改成大写。
 
 查找引用不可用，因为该服务器不提供此功能。
 
@@ -65,4 +65,4 @@ OpenDevelop 用在服务器旁边找到的 `node` 来运行它。所以 `nvm` �
 
 在搭载 Apple 芯片的 macOS 上，使用在 `PATH` 中找到的 `dockerfile-language-server-nodejs` 0.15.0，在 IDE 中：问题提示、补全、悬停提示、转到定义、格式化、语义着色和**大纲**面板均正常，对名为 `Dockerfile.dev` 的文件也一样。灯泡在编辑器中应用了一个修复。一个阶段在声明处和引用处被重命名。该重命名是通过语言服务完成的；重命名对话框本身没有试过。缺少服务器时的消息、其链接以及无需重启即可找到服务器，是用服务器的替身试的。
 
-在 Linux 上，只有查找服务器的测试在容器中通过。没有在那里试过 IDE。Windows 完全没有试过。
+在 Linux 上，只有查找服务器的测试在容器中通过。没有在那里试过 IDE。在 Windows 上，开发者看到过着色效果，但没有人试过语言服务器。

@@ -30,7 +30,7 @@
 
 ## 来自 opendevelop-addins 仓库的插件 {#addins-from-the-opendevelop-addins-repository}
 
-仓库 `lextudio/opendevelop-addins` 发布不随 OpenDevelop 安装包提供的插件，例如 HTTP 客户端、性能探查器、代码覆盖率和工作流设计器。与 OpenDevelop 自带的插件相比，它们不够稳定，获得的支持也较少。[扩展插件（预览）](extra-addins.md)列出了它们以及试用时看到的情况。
+仓库 `lextudio/opendevelop-addins` 发布不随 OpenDevelop 安装包提供的插件，例如 HTTP 客户端、性能探查器、代码覆盖率、C++ 项目和工作流设计器。与 OpenDevelop 自带的插件相比，它们不够稳定，获得的支持也较少。[扩展插件（预览）](extra-addins.md)列出了它们以及试用时看到的情况。
 
 ## 编写自己的插件 {#write-your-own}
 

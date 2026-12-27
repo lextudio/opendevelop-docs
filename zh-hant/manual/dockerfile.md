@@ -1,6 +1,6 @@
 # Dockerfile 醒目提示與程式碼完成
 
-這項功能尚未發行。它屬於 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 存放庫中的 Container Manager 增益集，需要 OpenDevelop 6.0.0 RC4 或更新版本。撰寫本文時，該增益集尚未發行。
+這是 Container Manager 增益集的一部分，屬於[額外的增益集](extra-addins.md)，需要 OpenDevelop 6.0.0 RC4 或更新版本。
 
 OpenDevelop 只靠這個增益集就能為 Dockerfile 上色。程式碼完成、停留提示、問題、格式化和大綱需要語言伺服器，OpenDevelop 不會安裝它。你不需要 Docker。
 
@@ -26,7 +26,7 @@ OpenDevelop 只靠這個增益集就能為 Dockerfile 上色。程式碼完成�
 - 語意上色。
 - **大綱**窗格。
 - 重新命名。把游標放在階段名稱上並按 Ctrl+R，或使用**尋找**功能表。宣告和它的使用處（例如 `COPY --from=...`）會一起變更。只有舊名稱含有 `-` 或 `.` 時，新名稱才可以含有它們。
-- 快速修正。游標處的燈泡提供伺服器的修正建議，例如把 `from` 改成大寫。這需要用新 SDK 建置的 Container Manager 套件。
+- 快速修正。游標處的燈泡提供伺服器的修正建議，例如把 `from` 改成大寫。
 
 無法使用「尋找參考」，因為這個伺服器不提供。
 
@@ -65,4 +65,4 @@ OpenDevelop 用在伺服器旁邊找到的 `node` 執行它。因此 `nvm` 可�
 
 在 Apple 晶片的 macOS 上，使用在 `PATH` 中找到的 `dockerfile-language-server-nodejs` 0.15.0，於 IDE 中：問題、程式碼完成、停留提示、移至定義、格式化、語意上色和**大綱**窗格都可用，名為 `Dockerfile.dev` 的檔案也一樣。燈泡在編輯器中套用了修正。一個階段在其宣告和使用處被重新命名。該重新命名是透過語言服務進行的；重新命名對話方塊本身沒有試過。缺少伺服器時的訊息、它的連結，以及不重新啟動就找到伺服器，是用伺服器的替身試的。
 
-在 Linux 上，只有搜尋伺服器的測試在容器中通過。那裡沒有試過 IDE。Windows 完全沒有試過。
+在 Linux 上，只有搜尋伺服器的測試在容器中通過。那裡沒有試過 IDE。在 Windows 上，開發者看過上色效果，但沒有人試過語言伺服器。

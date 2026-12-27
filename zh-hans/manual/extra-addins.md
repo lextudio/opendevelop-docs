@@ -12,26 +12,27 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 2. 在**可用**中选择插件并选择**安装**。不会出现确认对话框。
 3. 重新启动 OpenDevelop。插件在重启后加载。
 
-管理器提供仓库的最新发布版本，包括预发布版本。在 OpenDevelop 6.0 RC2 中它安装的是 `v6.0.0-rc2.3` 版本。十六进制编辑器是用该版本试的。`v6.0.0-rc2.1` 改过的其他插件用 `v6.0.0-rc2.1` 试过，其余的用 `v6.0.0-rc2` 试过。
+管理器提供仓库的最新发布版本，包括预发布版本。
 
-`v6.0.0-rc9` 版本的插件是为 OpenDevelop 6.0.0 RC9 制作的。OpenDevelop 的开发者在 RC9 的插件管理器中安装了其中支持 macOS 的 18 个插件。没有在 Windows 和 Linux 上试过。为更早候选版本制作的插件可能无法使用。新版本会在 RC12 发布之后提供，其中包括 Windows 上的 C++ 项目。
+**请先安装 OpenDevelop 6.0.0 RC12，再安装 `v6.0.0-rc12` 版本的插件。** 插件管理器分不清 6.0.0 的各个候选版本，所以在更早的候选版本里也会列出这些插件，而它们在那里可能无法使用。
 
 不支持你所用系统的插件不会被安装。在 macOS 上，**C++ Binding** 显示 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."。**File Type Registerer** 在 macOS 上同样无法安装。
 
-其他 18 个插件的下载大小合计约 216 MB，其中 Stride Game Studio 就占 164 MB。
+`v6.0.0-rc12` 的 19 个插件下载大小合计约 123 MB，其中 Stride Game Studio 就占 70 MB。
 
 ## 插件列表 {#the-addins}
 
-备注说明的是在 macOS（Apple 芯片）上用 OpenDevelop 6.0 RC2 时的情况。Windows 和 Linux 没有试过。
+除非另有说明，最后一列是在 macOS（Apple 芯片）上用 OpenDevelop 6.0 RC2 时的情况。在 Windows 上，开发者在 RC11 中安装过 RC12 之前不久生成的插件，全部都能加载。我自己没有安装过 `v6.0.0-rc12` 版本，Linux 上也没有人试过。
 
-| 插件 | 功能 | 在哪里找到 | 在 macOS 上的情况 |
+| 插件 | 功能 | 在哪里找到 | 试用情况 |
 |---|---|---|---|
-| HTTP Client | 从 `.http` 文件发送请求 | **工具 > Send HTTP Request** | 可用 |
+| HTTP Client | 从 `.http` 文件发送请求 | **工具 > HTTP Client** | 可用 |
 | Resource Editor | 编辑 `.resx` 文件 | 打开 `.resx` 文件 | 可用 |
 | 正则表达式工具包 | 测试正则表达式 | **工具 > 正则表达式工具包** | 可用 |
 | Hex Editor | 以十六进制显示二进制文件 | 打开二进制文件 | 可用 |
-| Workflow Designer | 设计 Windows Workflow Foundation（CoreWF）活动 | 打开工作流 `.xaml` 文件 | 可用 |
+| [Workflow Designer](#workflow-designer-and-mewui-designer) | 设计 Windows Workflow Foundation（CoreWF）活动 | 打开工作流 `.xaml` 文件 | 可用 |
 | MewUI Designer | 设计 Aprillz.MewUI 窗口 | 打开 `.mxaml` 文件 | 可用 |
+| [GTK Designer](#gtk-designer) | 设计 GTK 4 窗口 | 打开 GTK 4 的 `.ui` 文件 | 在 Windows 上可用（RC11） |
 | 类图 | 绘制项目中的类型 | 项目右键菜单中的**类图** | 可用，有缺漏 |
 | 探查器 | 记录 CPU 和内存分配分析数据 | **分析 > 探查器** | 可用，有缺漏 |
 | 代码覆盖率 | 显示测试运行了哪些代码 | **分析 > 测试 > 运行所有代码覆盖率测试** | 可用，有缺漏 |
@@ -42,18 +43,20 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | [Aspire](aspire.md) | 创建 Aspire 应用、运行 AppHost 并附加调试器 | **工具 > Aspire...** | 可用，有缺漏（尚未发布） |
 | 数据库资源管理器 | 浏览数据库连接 | **查看 > 数据库资源管理器** | 面板能打开 |
 | Code Quality | 显示程序集的依赖项矩阵 | **分析 > 分析代码质量** | 能打开 |
-| Icon Editor | 编辑 `.ico` 文件 | 打开 `.ico` 文件 | 不可用 |
+| Icon Editor | 编辑 `.ico` 文件 | 打开 `.ico` 文件 | 在 Windows 上可用（RC12） |
 | AddIn Scout | 浏览已加载的插件树 | **工具 > AddIn Scout** | 文字缺失 |
 | File Type Registerer | 注册 OpenDevelop 文件类型 | **工具 > 选项 > 常规 > 文件格式关联** | 仅限 Windows |
-| Reporting | 设计报表 | 打开 `.srd` 文件 | 能打开和关闭（RC9）。删除后撤消不起作用 |
+| [Reporting](#report-designer) | 设计报表 | 打开 `.srd` 文件 | 在 Windows 上可用，有缺漏（RC12） |
 | [Stride Game Studio](#stride-game-studio) | 承载 Stride 资源和场景编辑器 | 打开 Stride 游戏的 `.sdpkg` 文件 | 可用，有缺漏（RC9） |
-| C++ Binding | C++ 项目支持 | | 仅限 Windows |
+| [C++ Binding](cpp-projects.md) | 打开和生成 C++ 项目 | 打开 `.vcxproj` 文件 | 在 Windows 上可用，有缺漏（RC12）。仅限 Windows |
 
 ## 各插件说明 {#notes-per-addin}
 
 ### HTTP Client {#http-client}
 
-`.http` 文件有语法着色。把插入符放在某个请求上，选择**工具 > Send HTTP Request**。响应在新文档中打开，包含状态行、标头和正文。
+`.http` 文件有语法着色。把插入符放在某个请求上，选择**工具 > HTTP Client > Send HTTP Request**，或使用右键菜单中的同名命令。响应在新文档中打开，包含状态行、标头和正文。
+
+从 `v6.0.0-rc12` 版本起，这个插件的所有命令都在**工具 > HTTP Client** 中。以前它们直接放在**工具**菜单里。
 
 它与 ASP.NET Core 项目配合得很好。`webapi` 模板会生成 `Api.http`，其中有一个 `GET {{Api_HostAddress}}/weatherforecast/` 请求：
 
@@ -83,6 +86,45 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 - **Workflow Designer：** 工具箱列出 60 个活动，状态栏报告工作流中的活动数。
 - **MewUI Designer：** 预览绘制窗口。
 
+**查找工作流中的错误。** 选中一个活动，点设计视图上方的 **Breakpoint** 按钮（Ctrl+E, B），再点 **Run**。停下之后，用旁边的按钮继续：
+
+| 按钮 | 作用 | 按键 |
+|---|---|---|
+| **Continue** | 运行到下一个断点 | Ctrl+E, D |
+| **Step** | 到下一个活动，包括内层的活动 | Ctrl+E, S |
+| **Step Over** | 到同一层的下一个活动，内层活动照常运行，但不停下 | |
+| **Step Out** | 运行到离开外层的活动为止 | |
+
+从 `v6.0.0-rc12` 版本起，断点会在活动运行之前停下，修改工作流后断点仍留在原来的活动上。流程图中没有连接的步骤也会显示出来。这些内容来自发布说明和插件的源代码，我没有试过。运行工作流的引擎来自 Andrei Oros 的 [Rehosted Workflow Designer](/zh-hans/openavalon/showcase#rehosted-workflow-designer)。
+
+### GTK Designer {#gtk-designer}
+
+它为 GTK 4 的 `.ui` 文件添加**设计**选项卡。GTK 3 的文件只在文本编辑器中打开。计算机上必须装有 GTK 4。
+
+从 `v6.0.0-rc12` 版本起，在设计器中重命名对象时，代码中的名称会一起修改，**撤消**会同时恢复两者。开发者在 Windows 上用这个设计器打开过一个窗口。我没有试过。
+
+### 报表设计器 {#report-designer}
+
+**Reporting** 插件用来设计报表，也就是 `.srd` 文件。选择**文件 > 新建 > 文件**并搜索 `report`，可以创建一个空报表。报表有三个选项卡：设计、显示 XML 的 **XmlView**，以及预览 **WpfPreview**。
+
+从 `v6.0.0-rc12` 版本起，又可以用鼠标操作了：
+
+- **添加项目：** 从**工具箱**面板拖到某个节上，或者在工具箱中选中后在节上画出来。可用的有 `Label`、`DataField`、`Line`、`Rectangle`、`Circle`、`GroupHeader`、`DataRow` 和 `Image`。
+- **修改项目：** 移动它（也可以移到另一个节），或拖动它的控制点。拖出一个框可以选中多个项目，**属性**面板会显示它们共有的属性。
+- **其他命令：** 右键单击项目，有**剪切**、**复制**、**粘贴**、**删除**和 **View Code**。在节的空白处只能**粘贴**。节本身不能删除。
+
+保存用 SharpDevelop 4 制作的报表时，这个设计器不认识的内容会保留下来。
+
+目前还不能做到的：
+
+- IDE 不能把报表导出为 PDF。计划在下一个插件版本中提供。
+- 不能为图片选择文件，这也在计划中。如果报表里已经指定了图片文件，它会保留。
+- 如果计算机上没有报表使用的某种字体，保存时会把另一种字体写进文件。
+- 文字超过 200 个字符的项目可能无法删除。
+- 焦点在设计视图中时，按 Ctrl+O（打开文件）没有反应。请先点一下别的面板。
+
+开发者在 Windows 上用自己生成的 RC12 和这个插件试过。我没有试过。
+
 ### Stride Game Studio {#stride-game-studio}
 
 OpenDevelop 的开发者在 macOS 上用 `v6.0.0-rc9` 版本打开过场景。同一时间只能打开一个 Stride 游戏。
@@ -92,7 +134,7 @@ OpenDevelop 的开发者在 macOS 上用 `v6.0.0-rc9` 版本打开过场景。�
 - **Skip**（跳过）：什么也不改，游戏不会打开。
 - **Upgrade**（升级）：修改项目并打开游戏。原来的项目文件保存在游戏旁边名为 `.stride-backup-` 加时间的文件夹中。
 
-升级可能会损坏资源，所以请先提交或复制游戏。在这个版本中，选择 **Skip** 之后请重新启动 OpenDevelop：在此之前任何 Stride 游戏都打不开，尽管提示说可以关闭文件再重新打开。
+升级可能会损坏资源，所以请先提交或复制游戏。在 `v6.0.0-rc9` 中，选择 **Skip** 之后请重新启动 OpenDevelop：在此之前任何 Stride 游戏都打不开，尽管提示说可以关闭文件再重新打开。
 
 我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 RC9 和一个没有资源的小游戏试过这两种回答。在 `v6.0.0-rc9` 之前的版本中，升级不会询问，直接进行。
 
@@ -118,9 +160,9 @@ OpenDevelop 的开发者在 macOS 上用 `v6.0.0-rc9` 版本打开过场景。�
 
 **Containers** 面板找到了 Apple 的 `container` 命令行工具，显示其版本和计数，例如 "1 containers (1 running), 8 images"。列表本身一直是空的。**工具 > Container Manager...** 没有试过。
 
-该插件还为 Dockerfile 着色。这尚未发布；参见[Dockerfile 高亮和补全](dockerfile.md)。
+该插件还为 Dockerfile 着色。参见 [Dockerfile 高亮和补全](dockerfile.md)。
 
-**在容器中调试 .NET 项目。**这也尚未发布，我没有试过。项目必须面向 .NET 10 或更新版本。
+**在容器中调试 .NET 项目。** 我没有试过这项功能。项目必须面向 .NET 10 或更新版本。
 
 - 项目右键菜单中的 **Add Container Launch Profile** 会写入一个带 `"commandName": "Docker"` 的启动配置文件。使用它时，F5 在一个新的 Linux 容器中调试项目，Ctrl+F5 在其中运行项目。程序结束后容器会被删除。
 - 容器列表中的 **Attach Debugger** 把调试器附加到正在运行的容器里的 .NET 程序。
@@ -147,13 +189,13 @@ OpenDevelop 的开发者在 macOS 上用 `v6.0.0-rc9` 版本打开过场景。�
 
 选项卡打开后左侧是树，右侧是详细信息，但在 macOS 上树项和标签没有文字，因此无法使用。
 
-### 不可用的插件 {#addins-that-did-not-work}
+### Icon Editor {#addins-that-did-not-work}
 
-- **Icon Editor：** 旧的 16 色图标打开失败，提示 "Value does not fall within the expected range."。32 位图标能打开并列出其尺寸，但预览是空白的。
+从 `v6.0.0-rc12` 版本起，它能显示图标中各种颜色深度的图像。在更早的版本中，有些图像是空白的，旧的 16 色图标打不开。开发者在 Windows 上试过。
 
 ### StyleCop 规则 {#stylecop}
 
-用 StyleCop 检查代码的 Source Analysis 插件在 6.0.0 RC12 中移除，也不再需要它：给 C# 项目[添加 NuGet 包](packages.md#add-a-package) `StyleCop.Analyzers` 即可。生成时，编译器会以警告的形式报告这些规则，编号类似 SA1300。我在 macOS 上用一个小的控制台项目和 `dotnet build` 试过这个包的 1.2.0-beta.556 版，没有在 IDE 里试过。
+用 StyleCop 检查代码的 Source Analysis 插件从 `v6.0.0-rc12` 版本起不再提供。如果你装了它，请在**插件管理器**中卸载。现在也不需要它了：给 C# 项目[添加 NuGet 包](packages.md#add-a-package) `StyleCop.Analyzers` 即可。生成时，编译器会以警告的形式报告这些规则，编号类似 SA1300。我在 macOS 上用一个小的控制台项目和 `dotnet build` 试过这个包的 1.2.0-beta.556 版，没有在 IDE 里试过。
 
 ## 移除插件 {#remove-an-addin}
 

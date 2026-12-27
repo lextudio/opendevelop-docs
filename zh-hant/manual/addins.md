@@ -30,7 +30,7 @@
 
 ## 來自 opendevelop-addins 存放庫的增益集 {#addins-from-the-opendevelop-addins-repository}
 
-`lextudio/opendevelop-addins` 存放庫發行 OpenDevelop 套件中沒有附帶的增益集，例如 HTTP 用戶端、分析工具、程式碼覆寫率和 Workflow Designer。它們比 OpenDevelop 隨附的增益集較不穩定，獲得的支援也較少。[額外的增益集（預覽）](extra-addins.md)列出它們以及試用時看到的結果。
+`lextudio/opendevelop-addins` 存放庫發行 OpenDevelop 套件中沒有附帶的增益集，例如 HTTP 用戶端、分析工具、程式碼覆寫率、C++ 專案和 Workflow Designer。它們比 OpenDevelop 隨附的增益集較不穩定，獲得的支援也較少。[額外的增益集（預覽）](extra-addins.md)列出它們以及試用時看到的結果。
 
 ## 撰寫自己的增益集 {#write-your-own}
 
