@@ -4,7 +4,7 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 
 # 網頁版 OpenDevelop
 
-網頁版就是在網頁中執行的 IDE：[ide.opendevelop.net](https://ide.opendevelop.net/)。什麼都不用安裝，連 .NET 也不用。伺服器只負責傳送檔案，編輯器、編譯器和你的程式都在你電腦上的瀏覽器中執行。
+網頁版就是在網頁中執行的 IDE：[ide.opendevelop.net](https://ide.opendevelop.net/)。什麼都不用安裝，連 .NET 也不用。編輯器、編譯器和你的程式都在你電腦上的瀏覽器中執行。你還可以用網址直接[開啟 GitHub 儲存庫](#open-a-repository)。
 
 ::: warning 這是預覽版
 它是比 OpenDevelop 6.0.0 RC11 更新的開發版，不如桌面版穩定。請把重要的專案放在[電腦的資料夾](#where-your-files-are)中。日常工作請[安裝 OpenDevelop](installation.md)。
@@ -13,10 +13,11 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 ## 完全開放原始碼，沒有隱藏的後台 {#open-source}
 
 - **任何人都可以取得程式碼。** OpenDevelop 以 MIT 授權條款開放原始碼，網頁版也一樣：這裡是[它的原始碼](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)，這裡是[做好的網站](https://github.com/lextudio/opendevelop-web)。你可以閱讀、建置和修改它，也可以[放到自己的伺服器上](web-server.md)。網站儲存庫的提交歷史寫明了每次更新是用 OpenDevelop 的哪個提交建置的。
-- **在一個網頁中完成開發。** 建立、編輯、設計、建置、執行和偵錯程式，都在這裡進行。每種專案能做什麼，請見[下面的表格](#project-types)。
-- **一切都在瀏覽器的沙箱中執行。** IDE、編譯器和你的程式都是 WebAssembly，在 Chrome 或 Edge 中執行。伺服器只傳送檔案，不做別的事：不需要帳號，網頁背後也沒有接收你程式碼的服務。
+- **在一個網頁中完成開發。** 建立或複製專案，編輯、設計、建置、執行和偵錯程式，都在這裡進行。每種專案能做什麼，請見[下面的表格](#project-types)。
+- **一切都在瀏覽器的沙箱中執行。** IDE、編譯器和你的程式都是 WebAssembly，在 Chrome 或 Edge 中執行。不需要在我們這裡註冊帳號。
+- **伺服器只做兩件事。** 一是傳送網站的檔案；二是在你透過 Git 使用 GitHub 時轉送 Git 的要求，因為 GitHub 不回應其他網站的網頁。這時，你複製或推送的內容會經過它，但它什麼都不儲存。[它的程式](https://github.com/lextudio/opendevelop-web/blob/master/server.js)你也可以閱讀。
 
-這些你都可以自己檢查：開啟瀏覽器的開發人員工具，查看**網路**索引標籤。除了網站本身，IDE 只在搜尋或還原套件時連線到 nuget.org 和你新增的套件來源。你執行的程式可以自行連線到其他伺服器。請見[隱私權頁面](../privacy.md#opendevelop-in-the-browser)。
+這些你都可以自己檢查：開啟瀏覽器的開發人員工具，查看**網路**索引標籤。除了網站本身，IDE 只在搜尋或還原套件時連線到 nuget.org 和你新增的套件來源。Git 的要求傳送給網站本身，位址以 `/github/` 開頭。你執行的程式可以自行連線到其他伺服器。請見[隱私權頁面](../privacy.md#opendevelop-in-the-browser)。
 
 ## 需要準備什麼 {#what-you-need}
 
@@ -34,9 +35,70 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 
 其他範例是 `FSharp`、`VisualBasic` 和 `Mouse`。
 
+## 開啟 GitHub 儲存庫 {#open-a-repository}
+
+在 `https://ide.opendevelop.net/open/` 後面寫上儲存庫的擁有者和名稱：
+
+```text
+https://ide.opendevelop.net/open/<擁有者>/<儲存庫>
+https://ide.opendevelop.net/open/<擁有者>/<儲存庫>/tree/<分支>
+```
+
+1. 在 Chrome 或 Edge 中開啟這個位址。可以[登入](#github-sign-in)之後，IDE 載入時網頁會請你登入 GitHub。這時選擇**登入**，然後在開啟的視窗中允許 **OpenDevelop Web** 這個應用程式。請見[登入 GitHub](#github-sign-in)。
+2. 儲存庫會連同子模組一起複製，網頁會顯示進度。選擇**取消**可以停止。
+3. OpenDevelop 會問你是否信任這個資料夾，然後開啟方案。如果沒有方案，就開啟專案或 README。
+
+複製的儲存庫在瀏覽器中的 `/home/repos/<擁有者>/<儲存庫>`。再次開啟同一個位址時，OpenDevelop 會直接開啟它，你的修改都在，不會重新下載。要取得新的提交，請用 `git pull`。
+
+你可以把這樣的位址寫進自己專案的 README，別人不用安裝任何東西就能開啟它。
+
+## 使用 Git {#git}
+
+在**終端機**面板中輸入 `git` 指令。第一次提交之前，請告訴 Git 你是誰，填寫希望在提交中顯示的姓名和電子郵件：
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+然後在儲存庫的資料夾中：
+
+```bash
+git status
+git add .
+git commit -m "Describe the change"
+git push
+```
+
+`clone`、`diff`、`pull`、`fetch`、`branch`、`switch`、`merge`、`log`、`blame` 和 `submodule` 也能使用。`rebase`、`stash`、`tag`、hook 和 Git LFS 不能使用。
+
+**專案**面板的右鍵功能表中有 **Git 提交**、**Git 差異**和 **Git 顯示記錄**。**Git 提交**會請你填寫說明，然後提交儲存庫中所有修改過的檔案。它不會推送，推送請在**終端機**面板中用 `git push`。
+
+- 只支援 github.com 上的儲存庫，透過 HTTPS 連線。GitHub 的 SSH 位址會當作 HTTPS 位址使用。
+- [電腦上的資料夾](#open-a-folder-of-your-computer)中不能使用 Git，因為其中的 `.git` 不會進入網頁。在那裡請使用電腦上的 Git。
+- 整個儲存庫必須能放進瀏覽器的記憶體，一次推送最多約 100 MB。
+
+### 登入 GitHub {#github-sign-in}
+
+::: warning 目前還不能登入
+截至 2026 年 12 月 27 日，網頁版還不能登入 GitHub。不登入也可以開啟和提取公開的儲存庫，但不能開啟私人的儲存庫，也不能使用 `git push`。本節其餘內容說明的是登入可用之後的情況。
+:::
+
+所有要連線到 GitHub 的操作都需要登入：複製（包括公開的儲存庫）、`git pull` 和 `git push`。需要時網頁會提示你，登入在 GitHub 自己的網頁上進行。**OpenDevelop Web** 是一個 GitHub App，網站不儲存帳號和密碼。登入資訊只在網頁的記憶體中，關閉或重新載入網頁後就沒有了，最長保留八小時。
+
+| 要做的事 | 需要什麼 |
+|---|---|
+| 複製公開的儲存庫 | 登入 |
+| 複製私人的儲存庫 | 登入，並為這個儲存庫安裝該應用程式 |
+| 推送 | 登入，為這個儲存庫安裝該應用程式，並且你有寫入權限 |
+
+如果沒有為儲存庫安裝該應用程式，錯誤訊息中會給出安裝位址。你可以在 GitHub 上選擇允許它使用哪些儲存庫。要修改別人的儲存庫，請先在 GitHub 上建立分支（fork），再開啟你自己的那一份。
+
+新增專案、使用電腦上的資料夾，以及編輯、建置、執行和偵錯，都不需要登入。
+
 ## 能使用哪些專案 {#project-types}
 
-**檔案 > 新增 > 方案**中提供前四種專案，還有在這裡不能使用的 **Node Project**。新增的主控台程式和類別庫以 .NET 11 為目標；新增的 WPF 程式以 .NET 10 為目標，除非你選擇了別的 **Framework**。兩種都能執行。
+**檔案 > 新增 > 方案**中提供前五種專案。新增的主控台程式和類別庫以 .NET 11 為目標；新增的 WPF 程式以 .NET 10 為目標，除非你選擇了別的 **Framework**。兩種都能執行。
 
 | 專案 | 編輯 | 建置 | 設計 | 執行 | 偵錯 |
 |---|---|---|---|---|---|
@@ -44,11 +106,11 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 | **Class Library**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 由使用它的程式執行 | 透過使用它的主控台程式偵錯 |
 | **OpenAvalon WPF Application**（C# 或 Visual Basic） | 可以 | 可以 | 可以 | 可以，在[單獨的分頁](#run-a-wpf-program)中 | [可以](#debug-a-wpf-program) |
 | **OpenAvalon WPF Application**（F#） | 可以 | 可以 | 沒有試過 | 可以，在[單獨的分頁](#run-a-wpf-program)中 | [可以](#debug-a-wpf-program) |
-| OpenAvalon Windows Forms 專案 | 可以，以文字形式 | 可以 | 不可以 | 不可以 | 不可以 |
+| **OpenAvalon Windows Forms App**（C#、Visual Basic 或 F#） | 可以，表單以文字形式開啟 | 可以 | 不可以 | 可以，在[單獨的分頁](#run-a-wpf-program)中 | [可以](#debug-a-wpf-program) |
 | 測試專案（xUnit、NUnit、MSTest） | 可以 | 可以 | | 不可以 | 不可以 |
 | ASP.NET Core 和 Node.js | 以文字形式 | 不可以 | | 不可以 | 不可以 |
 
-後三種專案可以開啟現有的，但要執行它們，請用[桌面版](installation.md)。
+後兩種專案可以開啟現有的，但要執行它們，請用[桌面版](installation.md)。
 
 ## 建立第一個專案 {#make-a-project}
 
@@ -63,7 +125,7 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 
 Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。這些命令請用功能表執行。
 
-## 執行 WPF 程式 {#run-a-wpf-program}
+## 執行 WPF 或 Windows Forms 程式 {#run-a-wpf-program}
 
 按 Ctrl+F5，或選擇**偵錯 > 執行（不偵錯）**。程式會在瀏覽器的新分頁中開啟。
 
@@ -72,14 +134,15 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 - 程式這樣結束時，它修改過的檔案會回到 IDE。如果從 IDE 中停止程式，這些修改會遺失。
 - 背景的分頁會暫停，所以查看 IDE 時，沒有在偵錯的程式會停在原處。
 - 視窗由網頁自帶的 OpenAvalon 繪製，而不是專案中指定的版本。
+- 對 Windows Forms 程式來說，分頁就是螢幕：每個表單在裡面都有自己的標題列，可以移動、調整大小、最大化和最小化，但不能移到分頁外面。拖放只能在程式內部使用，不能與其他視窗互相拖放。
 
-### 偵錯 WPF 程式 {#debug-a-wpf-program}
+### 偵錯 WPF 或 Windows Forms 程式 {#debug-a-wpf-program}
 
 按 F5。程式會在單獨的瀏覽器視窗中開啟，方便你把它放在 IDE 旁邊。中斷點、區域變數和逐步執行的用法與主控台程式相同。程式停下時，它的視窗不接受輸入。按 Shift+F5 會結束程式並關閉它的視窗。
 
-**偵錯 > 中斷**只有在程式的視窗中發生了什麼時才會讓 WPF 程式停下，例如你按了一個按鈕。
+**偵錯 > 中斷**只有在程式的視窗中發生了什麼時才會讓這類程式停下，例如你按了一個按鈕。
 
-在 F# 專案中，XAML 的錯誤只出現在建置的輸出中，**錯誤清單**面板只會說建置失敗。
+在 F# 的 WPF 專案中，XAML 的錯誤只出現在建置的輸出中，**錯誤清單**面板只會說建置失敗。
 
 ## 開啟電腦上的資料夾 {#open-a-folder-of-your-computer}
 
@@ -89,7 +152,7 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 你儲存的內容會寫入磁碟，其他程式在那裡做的修改也會進入網頁。如果兩邊都改了同一個檔案，OpenDevelop 會詢問保留哪一個。如果你刪除了十個以上的檔案，它會先詢問，再從磁碟上刪除。
 
-- `bin`、`obj`、`.git` 和 `node_modules` 不會同步。
+- `bin`、`obj`、`.git` 和 `node_modules` 不會同步，所以在這樣的資料夾中[不能使用 Git](#git)。
 - 一個資料夾最多可以有 20,000 個檔案，總大小不超過 1 GB。超過 100 MB 的檔案會被略過。
 - 下次造訪時，瀏覽器可能會再次請求許可。
 
@@ -98,9 +161,9 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 | 檔案 | 位置 | 什麼時候會遺失 |
 |---|---|---|
 | 你開啟的電腦資料夾 | 在你的磁碟上 | 與其他程式的檔案一樣 |
-| 其他所有內容：新增的專案、套件、設定 | 在這部電腦的這個瀏覽器中，只屬於這個位址 | 刪除瀏覽器中 `ide.opendevelop.net` 的資料，或關閉無痕視窗時 |
+| 其他所有內容：新增的專案、複製的儲存庫、套件、設定 | 在這部電腦的這個瀏覽器中，只屬於這個位址 | 刪除瀏覽器中 `ide.opendevelop.net` 的資料，或關閉無痕視窗時 |
 
-伺服器上不儲存任何內容，所以遺失的檔案誰也找不回來，在其他瀏覽器或電腦上也看不到它們。要把專案從瀏覽器移到磁碟，請先開啟電腦上的一個資料夾，再在**終端機**面板中複製專案，例如 `cp -r "/home/OpenDevelop Projects/HelloWorld" /folders/Projects`。
+**清除網站資料會刪除你的專案和複製的儲存庫，包括所有還沒有推送的提交。** 我們的伺服器上不儲存任何內容，所以遺失的檔案誰也找不回來，在其他瀏覽器或電腦上也看不到它們。在可以[推送](#github-sign-in)提交之前，請及時把專案複製到磁碟。要把專案從瀏覽器移到磁碟，請先開啟電腦上的一個資料夾，再在**終端機**面板中複製專案，例如 `cp -r "/home/OpenDevelop Projects/HelloWorld" /folders/Projects`。
 
 請只用一個分頁。在第二個分頁中，網頁會提示 OpenDevelop 已在另一個分頁中開啟，那裡的修改不會保留。
 
@@ -109,17 +172,20 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 - 編輯 C# 和 Visual Basic，有自動完成和錯誤提示。F# 只有語法上色。
 - 建置、執行和偵錯 C#、Visual Basic 和 F# 主控台程式，可以使用條件中斷點、逐步執行、呼叫堆疊、變數和例外狀況。
 - 設計 WPF 視窗，適用於使用 [OpenAvalon](../ui-framework/use-openavalon.md) 的專案；用 C#、Visual Basic 和 F# 撰寫的程式都可以[執行和偵錯](#run-a-wpf-program)。沒有用 F# 專案試過設計工具。
+- [執行和偵錯 Windows Forms 程式](#run-a-wpf-program)，適用於使用 OpenAvalon 的 C#、Visual Basic 和 F# 專案。
+- [複製 GitHub 儲存庫](#open-a-repository)，以及[提交、提取和推送](#git)。
 - 從 nuget.org 還原 NuGet 套件。其他套件來源只有允許網頁讀取（CORS）時才能使用。
-- 用[反編譯器](assemblies.md)查看組件。
-- 使用**終端機**面板中的一小組指令，包括 `dotnet build` 和 `dotnet run`。輸入 `help` 可以查看其他指令。使用 `dotnet build` 時，請給出專案的完整路徑，例如 `dotnet build /home/Projects/Hello/Hello.csproj`；否則指令會失敗，並顯示 `DllNotFoundException: libc`。
+- 用[反編譯器](assemblies.md)查看組件。要取得程式碼，請在組件的**原始程式碼**資料夾上按右鍵，選擇**下載原始碼 (.zip)**。檔案中有全部 C# 檔案，但沒有專案檔和資源，所以不能直接建置。
+- 使用**終端機**面板中的一小組指令，包括 `dotnet build` 和 `dotnet run`。輸入 `help` 可以查看其他指令。
 
 ## 與桌面版相比缺少什麼 {#what-does-not-work}
 
-- **你的程式：** 不能執行 Windows Forms 和 ASP.NET Core 程式；程式不能啟動其他程式，也不能開啟網路通訊端。沒有 `dotnet publish`，發佈程式請用桌面版。不能執行沒有專案的 C# 檔案。
+- **你的程式：** 不能執行 ASP.NET Core 程式；程式不能啟動其他程式，也不能開啟網路通訊端。沒有 `dotnet publish`，發佈程式請用桌面版。不能執行沒有專案的 C# 檔案。
 - **設計工具：** 沒有 Windows Forms 設計工具，表單會以文字形式開啟。
 - **偵錯工具：** 沒有熱重新載入，不能附加至程式，沒有記憶體傾印，不能設定下一個陳述式，監看運算式中不能使用 lambda，也不能進入沒有符號的程式碼，例如 .NET 本身。
 - **測試：** 「單元測試」面板不能執行測試。
-- **工具：** 沒有 Git、Chat、C# 和 F# Interactive、Android 和 iOS 工具，以及其他語言的語言伺服器。不能安裝增益集。
+- **Git：** 只能[與 GitHub 一起使用](#git)，指令較少，功能表中沒有推送。
+- **工具：** 沒有 Chat、C# 和 F# Interactive、Android 和 iOS 工具，以及其他語言的語言伺服器。不能安裝增益集。
 - **SDK：** 網頁自帶一個 .NET 11 SDK，不能選擇其他 SDK。
 
 ## 判斷作業系統的專案檔 {#msbuild}
@@ -154,7 +220,6 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 ## 如果它停止執行 {#if-it-stops}
 
 - 如果 OpenDevelop 因錯誤而停止，網頁會自動重新啟動。如果三分鐘內發生兩次，它會提供 **Start again** 和 **Start with nothing open** 兩個按鈕。
-- 等待輸入的主控台程式可能自行結束，代碼為 134。我啟動四次，遇到了兩次。再啟動一次即可。
 - 已儲存的檔案會保留。沒有儲存的文字也會復原，關閉分頁後再開啟也一樣。無法復原的文字會放在 `/home/unsaved-` 開頭、後面帶有時間的資料夾中。
 - 網站有新版本時，網頁會告訴你。選擇 **Load it now** 會保留你的檔案。
 
@@ -170,4 +235,4 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 2026 年 12 月 23 日，我在 macOS 上用 Chrome 試過一個開發版：範例，三種語言的建置、執行和中斷點，電腦上的資料夾，反編譯器，更新套件，重新載入後已儲存的檔案，以及第二個分頁。2026 年 12 月 26 日，我在 macOS 上用另一個程式中內嵌的瀏覽器（以 Chromium 為基礎）試過公開的網站：C# 範例的中斷點和逐步執行，新增主控台專案，**終端機**面板中的指令，以及新增 C# 的 WPF 專案。我在 XAML 中修改了它的視窗，在設計工具中看到了變化，執行了程式，並在按鈕的 Click 事件處理常式中設定中斷點偵錯。重新載入後，檔案都還在。這個瀏覽器不能開啟電腦上的資料夾，也沒有自動開啟程式的分頁，所以這兩項我沒有在公開的網站上試過。
 
-開發者也用 Ardia（另一個以 Chromium 為基礎的瀏覽器）在公開的網站上執行並偵錯過 C# 的 WPF 程式。F# 的 WPF 程式，他們是在網站發佈之前，用做好的網站執行和偵錯的。他們沒有偵錯過 Visual Basic 的 WPF 程式。本頁的其他內容來自網頁版的原始碼及其開發者，他們的自動測試也包括 WPF 設計工具和執行 WPF 程式。沒有試過 Edge、Windows 和 Linux。
+開發者也用 Ardia（另一個以 Chromium 為基礎的瀏覽器）在公開的網站上執行並偵錯過 C# 的 WPF 程式。F# 的 WPF 程式，他們是在網站發佈之前，用做好的網站執行和偵錯的。他們沒有偵錯過 Visual Basic 的 WPF 程式。本頁的其他內容來自網頁版的原始碼及其開發者，他們的自動測試也包括 WPF 設計工具和執行 WPF 程式。沒有試過 Edge、Windows 和 Linux。2026 年 12 月 27 日，我用同一個瀏覽器在公開的網站上試了新版本：用網址開啟公開的儲存庫，`git status`、`git log`、`git pull`，沒有登入時 `git push` 的提示，`dotnet build` 和 `dotnet run`，以及新增一個 C# 的 Windows Forms 專案，它可以建置並顯示表單。`git commit`、偵錯 Windows Forms 程式、下載反編譯程式碼和登入 GitHub，我還沒有試過，這些內容根據原始碼寫成。

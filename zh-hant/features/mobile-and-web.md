@@ -20,7 +20,8 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 | 編輯 C#，附自動完成和錯誤提示 | 可以，也支援 Visual Basic | 可以 | 可以 |
 | 建置專案，還原 NuGet 套件 | 可以 | 可以 | 可以 |
 | WPF 設計工具 | 有 | 有 | 沒有 |
-| 執行和偵錯建置出來的程式 | C#、Visual Basic 和 F# 的主控台程式和 WPF 程式可以 | 不可以 | 主控台程式和 ASP.NET Core 可以 |
+| 執行和偵錯建置出來的程式 | C#、Visual Basic 和 F# 的主控台、WPF 和 Windows Forms 程式可以 | 不可以 | 主控台程式和 ASP.NET Core 可以 |
+| Git | 有，用於 GitHub 儲存庫 | 沒有 | 沒有 |
 | 終端機 | 有，提供一小組指令 | 有，使用 Android 內建的 shell | 有，提供一小組指令 |
 
 ## 網頁版 {#in-the-browser}
@@ -28,13 +29,14 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 開啟 [ide.opendevelop.net](https://ide.opendevelop.net/) 就能使用 IDE。什麼都不用安裝，連 .NET 也不用：網頁自帶 .NET SDK。
 
 - **完全開放原始碼：**和整個 OpenDevelop 一樣採用 MIT 授權條款，任何人都可以取得[程式碼](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)、修改它，並執行自己的一份。
-- **一切都在網頁中完成，不經過伺服器。**IDE、編譯器和你的程式都是 WebAssembly，在 Chrome 或 Edge 的沙箱中執行。伺服器只傳送檔案：不需要帳號，也[沒有接收你程式碼的隱藏後台](../manual/web.md#open-source)。NuGet 套件直接從 nuget.org 下載。
+- **IDE 在網頁中執行，不在伺服器上。**IDE、編譯器和你的程式都是 WebAssembly，在 Chrome 或 Edge 的沙箱中執行。伺服器負責傳送檔案，並在你使用 Git 時把要求轉送給 GitHub，[什麼都不儲存](../manual/web.md#open-source)。NuGet 套件直接從 nuget.org 下載。
 - **完整的開發過程：**建立、編輯、設計、建置、執行和偵錯。
+- **用網址開啟 GitHub 儲存庫：**`https://ide.opendevelop.net/open/<擁有者>/<儲存庫>` 會複製公開的儲存庫並開啟其中的方案。私人的儲存庫和 `git push` 需要[登入 GitHub](../manual/web.md#github-sign-in)，目前還不能登入。
 - **建置、執行和偵錯主控台程式，**支援 C#、Visual Basic 和 F#。條件中斷點、逐步執行、呼叫堆疊、變數和例外狀況都可以使用。
-- **開啟電腦上的資料夾。**兩邊的修改會互相同步。沒有放在這類資料夾裡的檔案會存放在瀏覽器中，關閉網頁後也還在。
-- **設計 WPF 視窗**，適用於使用 [OpenAvalon](/zh-hant/openavalon/) 的專案，並在單獨的分頁或視窗中執行和偵錯程式。
+- **開啟電腦上的資料夾。**兩邊的修改會互相同步。沒有放在這類資料夾裡的檔案會存放在瀏覽器中，關閉網頁後也還在，直到你清除網站資料。
+- **設計 WPF 視窗**，適用於使用 [OpenAvalon](/zh-hant/openavalon/) 的專案，並在單獨的分頁或視窗中執行和偵錯程式。Windows Forms 程式也可以這樣執行和偵錯。
 
-暫不提供的功能：Windows Forms 設計工具、Git、Chat、熱重新載入、`dotnet publish`，以及執行 Windows Forms 或 ASP.NET Core 程式。F# 檔案有語法上色，但沒有自動完成。不支援 Firefox 和 Safari。第一次造訪的下載量很大，開啟專案時還會再下載 SDK；瀏覽器會把它們保留下來，供下次使用。
+暫不提供的功能：Windows Forms 設計工具、Chat、熱重新載入、`dotnet publish`，以及執行 ASP.NET Core 程式。F# 檔案有語法上色，但沒有自動完成。不支援 Firefox 和 Safari。第一次造訪的下載量很大，開啟專案時還會再下載 SDK；瀏覽器會把它們保留下來，供下次使用。
 
 如何開始、能執行哪些專案、檔案存放在哪裡，請見手冊中的[網頁版 OpenDevelop](../manual/web.md)。想自行決定何時更換版本，可以[把網頁版放到自己的伺服器上](../manual/web-server.md)。
 

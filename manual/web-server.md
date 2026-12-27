@@ -5,8 +5,8 @@ description: Serve the web version of OpenDevelop from an address of your own. H
 # Put the web version on your own server
 
 [ide.opendevelop.net](web.md) gets a new version when we publish one. To decide yourself when it changes, serve the web version from your own address. It
-is a folder of finished files, in the repository [lextudio/opendevelop-web](https://github.com/lextudio/opendevelop-web). Everything runs in the visitor's browser, so
-the server needs no .NET and no database.
+is a folder of finished files, in the repository [lextudio/opendevelop-web](https://github.com/lextudio/opendevelop-web). The IDE runs in the visitor's browser, so
+the server needs no .NET and no database. Only [Git](web.md#git) needs a small program on the server, which is ready for Cloudflare.
 
 ## Choose the address first
 
@@ -31,10 +31,22 @@ npm run deploy
 
 Turn off what changes files on the way, such as Rocket Loader and Email Address Obfuscation.
 
+### Git and the sign-in at GitHub {#github-app}
+
+`server.js` in the repository passes Git's requests on to GitHub, and answers the addresses that start with `/open/`. In `wrangler.jsonc`, `GITHUB_APP_ID` and `GITHUB_APP_NAME` name the app of
+ide.opendevelop.net, which does not work for your address. Choose one:
+
+- **No sign-in:** take the two values out. Then everybody who can open your site can clone public repositories through it. Private repositories and `git push` do not work.
+- **An app of your own:** everybody has to sign in, and private repositories and `git push` work.
+  1. [Register a GitHub App](https://github.com/settings/apps/new) with the callback address `https://<your address>/github/signed-in` and the repository permission **Contents: Read and write**. Let any account
+     install it, keep the expiration of user tokens on, and turn the webhook off.
+  2. Put its client ID into `GITHUB_APP_ID`, and the last part of its public address into `GITHUB_APP_NAME`.
+  3. Create a client secret for the app, and add it to the Worker in Cloudflare's dashboard as the secret `GITHUB_APP_SECRET`. Never put it into a file of the repository.
+
 ## Use another server
 
 Any server for static files works if it sends the folder `site` with these headers. They are in the file `_headers`, which Cloudflare reads and most
-other servers do not, so enter them in the configuration of your server.
+other servers do not, so enter them in the configuration of your server. `/open/` and Git do not work there, unless you run `server.js` in some way of your own.
 
 | For | Header | Why |
 |---|---|---|
@@ -59,7 +71,7 @@ not there yet. Leave the old folder in place for a while, for the tabs that are 
 
 ## What you are responsible for
 
-You run this server, so its logs and its privacy notice are your matter. The [privacy page](../privacy.md#opendevelop-in-the-browser) of this site is
+You run this server, so its logs and its privacy notice are your matter. With Git, the code and the sign-in of your users pass through it. The [privacy page](../privacy.md#opendevelop-in-the-browser) of this site is
 about ide.opendevelop.net only. Your users' browsers also contact nuget.org, or the package sources that they added, when packages are restored.
 
 The licenses of everything in the site are in its folder `licenses`. Leave that folder in place.

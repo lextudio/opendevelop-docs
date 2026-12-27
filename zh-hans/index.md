@@ -48,7 +48,7 @@ features:
     details: 直接在 iPad 上编辑、生成、运行和调试 C# 控制台程序。
     link: /zh-hans/features/mobile-and-web#on-the-ipad
   - title: 预览：网页版
-    details: 在 Chrome 或 Edge 里编写、生成和调试控制台程序，什么都不用安装。
+    details: 在 Chrome 或 Edge 里打开 GitHub 仓库，编辑、生成和调试，什么都不用安装。
     link: /zh-hans/manual/web
   - title: SharpDevelop 的延续
     details: 熟悉的工作台，用上现在的 .NET，支持三种系统。

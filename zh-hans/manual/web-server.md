@@ -4,7 +4,7 @@ description: 用自己的地址提供网页版 OpenDevelop。介绍怎样部署�
 
 # 把网页版放到自己的服务器上
 
-我们发布新版本时，[ide.opendevelop.net](web.md) 会随之更换。如果想自己决定何时更换，可以用自己的地址提供网页版。它是一个由现成文件组成的文件夹，放在 [lextudio/opendevelop-web](https://github.com/lextudio/opendevelop-web) 仓库里。所有程序都在访问者的浏览器里运行，服务器不需要 .NET，也不需要数据库。
+我们发布新版本时，[ide.opendevelop.net](web.md) 会随之更换。如果想自己决定何时更换，可以用自己的地址提供网页版。它是一个由现成文件组成的文件夹，放在 [lextudio/opendevelop-web](https://github.com/lextudio/opendevelop-web) 仓库里。IDE 在访问者的浏览器里运行，服务器不需要 .NET，也不需要数据库。只有 [Git](web.md#git) 需要服务器上的一个小程序，它已经为 Cloudflare 准备好了。
 
 ## 先选好地址 {#choose-the-address-first}
 
@@ -28,9 +28,19 @@ npm run deploy
 
 请关闭会在传输途中修改文件的功能，例如 Rocket Loader 和 Email Address Obfuscation。
 
+### Git 和登录 GitHub {#github-app}
+
+仓库里的 `server.js` 负责把 Git 的请求转发给 GitHub，并响应以 `/open/` 开头的地址。`wrangler.jsonc` 里的 `GITHUB_APP_ID` 和 `GITHUB_APP_NAME` 是 ide.opendevelop.net 的应用，不能用于你的地址。请选择一种做法：
+
+- **不使用登录：**删除这两个值。这样，能打开你网站的人都可以通过它克隆公开的仓库，但不能使用私有的仓库和 `git push`。
+- **使用自己的应用：**每个人都必须登录，可以使用私有的仓库和 `git push`。
+  1. [注册一个 GitHub App](https://github.com/settings/apps/new)，回调地址为 `https://<你的地址>/github/signed-in`，仓库权限为 **Contents: Read and write**。允许任何账号安装，保持用户令牌会过期的设置，并关闭 webhook。
+  2. 把它的 client ID 填入 `GITHUB_APP_ID`，把它公开地址的最后一段填入 `GITHUB_APP_NAME`。
+  3. 为这个应用创建一个 client secret，在 Cloudflare 的控制台里把它添加为 Worker 的机密 `GITHUB_APP_SECRET`。不要把它写进仓库的任何文件。
+
 ## 使用其他服务器 {#use-another-server}
 
-任何静态文件服务器都可以，只要它发送 `site` 文件夹时带上以下标头。这些标头写在 `_headers` 文件里，Cloudflare 会读取它，而大多数其他服务器不会，所以请把它们写入服务器的配置。
+任何静态文件服务器都可以，只要它发送 `site` 文件夹时带上以下标头。这些标头写在 `_headers` 文件里，Cloudflare 会读取它，而大多数其他服务器不会，所以请把它们写入服务器的配置。在这样的服务器上，`/open/` 和 Git 不能使用，除非你自己设法运行 `server.js`。
 
 | 对象 | 标头 | 原因 |
 |---|---|---|
@@ -53,7 +63,7 @@ npm run deploy
 
 ## 由你负责的事项 {#what-you-are-responsible-for}
 
-服务器由你运营，日志和隐私说明也由你负责。本站的[隐私页面](../privacy.md#opendevelop-in-the-browser)只针对 ide.opendevelop.net。还原包时，用户的浏览器还会访问 nuget.org 或用户添加的包源。
+服务器由你运营，日志和隐私说明也由你负责。使用 Git 时，用户的代码和登录信息会经过它。本站的[隐私页面](../privacy.md#opendevelop-in-the-browser)只针对 ide.opendevelop.net。还原包时，用户的浏览器还会访问 nuget.org 或用户添加的包源。
 
 网站全部内容的许可证在 `licenses` 文件夹里，请保留这个文件夹。
 

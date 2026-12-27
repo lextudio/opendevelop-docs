@@ -4,7 +4,7 @@ description: 用自己的位址提供網頁版 OpenDevelop。介紹如何部署�
 
 # 把網頁版放到自己的伺服器上
 
-我們發行新版本時，[ide.opendevelop.net](web.md) 會隨之更換。如果想自行決定何時更換，可以用自己的位址提供網頁版。它是一個由現成檔案組成的資料夾，放在 [lextudio/opendevelop-web](https://github.com/lextudio/opendevelop-web) 儲存庫中。所有程式都在訪客的瀏覽器中執行，伺服器不需要 .NET，也不需要資料庫。
+我們發行新版本時，[ide.opendevelop.net](web.md) 會隨之更換。如果想自行決定何時更換，可以用自己的位址提供網頁版。它是一個由現成檔案組成的資料夾，放在 [lextudio/opendevelop-web](https://github.com/lextudio/opendevelop-web) 儲存庫中。IDE 在訪客的瀏覽器中執行，伺服器不需要 .NET，也不需要資料庫。只有 [Git](web.md#git) 需要伺服器上的一個小程式，它已經為 Cloudflare 準備好了。
 
 ## 先選好位址 {#choose-the-address-first}
 
@@ -28,9 +28,19 @@ npm run deploy
 
 請關閉會在傳輸途中修改檔案的功能，例如 Rocket Loader 和 Email Address Obfuscation。
 
+### Git 和登入 GitHub {#github-app}
+
+儲存庫中的 `server.js` 負責把 Git 的要求轉送給 GitHub，並回應以 `/open/` 開頭的位址。`wrangler.jsonc` 中的 `GITHUB_APP_ID` 和 `GITHUB_APP_NAME` 是 ide.opendevelop.net 的應用程式，不能用於你的位址。請選擇一種做法：
+
+- **不使用登入：**刪除這兩個值。這樣，能開啟你網站的人都可以透過它複製公開的儲存庫，但不能使用私人的儲存庫和 `git push`。
+- **使用自己的應用程式：**每個人都必須登入，可以使用私人的儲存庫和 `git push`。
+  1. [註冊一個 GitHub App](https://github.com/settings/apps/new)，回呼位址為 `https://<你的位址>/github/signed-in`，儲存庫權限為 **Contents: Read and write**。允許任何帳號安裝，保持使用者權杖會過期的設定，並關閉 webhook。
+  2. 把它的 client ID 填入 `GITHUB_APP_ID`，把它公開位址的最後一段填入 `GITHUB_APP_NAME`。
+  3. 為這個應用程式建立一個 client secret，在 Cloudflare 的主控台中把它新增為 Worker 的祕密 `GITHUB_APP_SECRET`。不要把它寫進儲存庫的任何檔案。
+
 ## 使用其他伺服器 {#use-another-server}
 
-任何靜態檔案伺服器都可以，只要它傳送 `site` 資料夾時帶上以下標頭。這些標頭寫在 `_headers` 檔案中，Cloudflare 會讀取它，而大多數其他伺服器不會，所以請把它們寫入伺服器的設定。
+任何靜態檔案伺服器都可以，只要它傳送 `site` 資料夾時帶上以下標頭。這些標頭寫在 `_headers` 檔案中，Cloudflare 會讀取它，而大多數其他伺服器不會，所以請把它們寫入伺服器的設定。在這樣的伺服器上，`/open/` 和 Git 不能使用，除非你自己設法執行 `server.js`。
 
 | 對象 | 標頭 | 原因 |
 |---|---|---|
@@ -53,7 +63,7 @@ npm run deploy
 
 ## 由你負責的事項 {#what-you-are-responsible-for}
 
-伺服器由你營運，記錄檔和隱私權說明也由你負責。本站的[隱私權頁面](../privacy.md#opendevelop-in-the-browser)只針對 ide.opendevelop.net。還原套件時，使用者的瀏覽器還會連線到 nuget.org 或使用者新增的套件來源。
+伺服器由你營運，記錄檔和隱私權說明也由你負責。使用 Git 時，使用者的程式碼和登入資訊會經過它。本站的[隱私權頁面](../privacy.md#opendevelop-in-the-browser)只針對 ide.opendevelop.net。還原套件時，使用者的瀏覽器還會連線到 nuget.org 或使用者新增的套件來源。
 
 網站全部內容的授權條款在 `licenses` 資料夾中，請保留這個資料夾。
 

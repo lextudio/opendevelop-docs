@@ -35,8 +35,8 @@ the [privacy policy of Cloudflare](https://www.cloudflare.com/privacypolicy/).
 
 ## OpenDevelop in the browser
 
-The web version runs in your browser at [ide.opendevelop.net](https://ide.opendevelop.net/). There is no server of ours that sees
-your code. This section is about that address only. If you use the web version on [somebody else's server](manual/web-server.md), ask those who
+The web version runs in your browser at [ide.opendevelop.net](https://ide.opendevelop.net/). The IDE works in your browser and does
+not send your code to us. Only when you use Git with GitHub, what you clone and push passes through our server. This section is about that address only. If you use the web version on [somebody else's server](manual/web-server.md), ask those who
 run it.
 
 - Your files, your settings and the packages that you restore stay in this browser, in the storage that it keeps for that address. If you
@@ -45,6 +45,13 @@ run it.
   solution and files and the place of the cursor. The copy goes when you save or close the document. Text that could not be brought back after
   a crash stays until you delete it.
 - Cloudflare delivers the page, as it does this site.
+- When you clone, pull or push, your browser sends Git's requests to ide.opendevelop.net, and a small program there, which runs at Cloudflare, passes them on to GitHub. GitHub does not
+  answer pages of other sites directly. The names of the repositories, their content and your sign-in pass through that program. It stores and logs none of it. The program runs at Cloudflare, which as the provider may keep access records of its own: see
+  [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/). You can read
+  [its code](https://github.com/lextudio/opendevelop-web/blob/master/server.js).
+- The sign-in at GitHub is not available yet. When it is, you sign in on GitHub's own page, with the GitHub App **OpenDevelop Web**, so we never get your password. GitHub gives the page a key for eight hours at most. It is only in the memory of the page, and is gone when you close or
+  reload it. In your settings at GitHub, you can take the permission back at any time. See the [privacy statement of GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+- Without Git, you need no sign-in, and none of this happens.
 - When you restore or search packages, your browser contacts nuget.org and any other package source that you added. They receive
   your IP address and the names of the packages. See the [privacy statement of Microsoft](https://go.microsoft.com/fwlink/?LinkId=521839)
   for nuget.org.

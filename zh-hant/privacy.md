@@ -26,11 +26,14 @@
 
 ## 網頁版 OpenDevelop {#opendevelop-in-the-browser}
 
-網頁版在你的瀏覽器中執行，位址是 [ide.opendevelop.net](https://ide.opendevelop.net/)。我們沒有任何伺服器會看到你的程式碼。這一節只針對這個位址。如果你使用的是[別人伺服器上](manual/web-server.md)的網頁版，請向其營運者了解。
+網頁版在你的瀏覽器中執行，位址是 [ide.opendevelop.net](https://ide.opendevelop.net/)。IDE 在你的瀏覽器中工作，不會把你的程式碼傳給我們。只有當你透過 Git 使用 GitHub 時，複製和推送的內容才會經過我們的伺服器。這一節只針對這個位址。如果你使用的是[別人伺服器上](manual/web-server.md)的網頁版，請向其營運者了解。
 
 - 你的檔案、設定和還原的套件都留在這個瀏覽器中，存放在它為該位址保留的儲存空間裡。如果你開啟電腦上的資料夾，OpenDevelop 會在瀏覽器徵得你同意後，讀取和修改其中的檔案。
 - 文件有尚未儲存的變更時，瀏覽器會在同一儲存空間中保留一份文字副本，以及開啟的方案和檔案的名稱、游標的位置。儲存或關閉文件後，副本就會刪除。當機後無法復原的文字會一直保留，直到你刪除它。
 - 網頁由 Cloudflare 傳送，和本站一樣。
+- 複製、提取或推送時，你的瀏覽器把 Git 的要求傳給 ide.opendevelop.net，那裡有一個在 Cloudflare 上執行的小程式，把要求轉送給 GitHub。這是因為 GitHub 不直接回應其他網站的網頁。儲存庫的名稱、內容和你的登入資訊都會經過這個程式，但它不儲存，也不記錄。這個程式在 Cloudflare 上執行，Cloudflare 作為服務供應商可能保留自己的存取記錄，請見 [Cloudflare 的隱私權政策](https://www.cloudflare.com/privacypolicy/)（英文）。你可以閱讀[它的程式碼](https://github.com/lextudio/opendevelop-web/blob/master/server.js)。
+- 目前還不能登入 GitHub。可以登入之後，登入會在 GitHub 自己的網頁上進行，使用名為 **OpenDevelop Web** 的 GitHub App，所以我們不會得到你的密碼。GitHub 會給網頁一個最長八小時有效的金鑰。它只在網頁的記憶體中，關閉或重新載入網頁後就沒有了。你隨時可以在 GitHub 的設定中撤銷授權。請見 [GitHub 的隱私權聲明](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)（英文）。
+- 不使用 Git 時不需要登入，也不會發生上面這些事。
 - 還原或搜尋套件時，你的瀏覽器會連線到 nuget.org，以及你新增的其他套件來源。它們會收到你的 IP 位址和套件名稱。關於 nuget.org，請見 [Microsoft 隱私權聲明](https://go.microsoft.com/fwlink/?LinkId=521839)。
 - 你執行的程式可能會自行連線到其他伺服器。
 - 網頁版沒有使用 Google Analytics。如果你在 opendevelop.net 上同意使用它，你的瀏覽器也會把那兩個 Cookie 傳送給 ide.opendevelop.net，但我們在那裡不使用它們。

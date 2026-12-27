@@ -5,7 +5,7 @@ description: Use the free OpenDevelop IDE in Chrome or Edge without installing i
 # OpenDevelop in the browser
 
 The web version is the IDE in a web page: [ide.opendevelop.net](https://ide.opendevelop.net/). There is nothing to install, not even .NET. The
-server only sends files. The editor, the compiler and your programs run in the browser, on your computer.
+editor, the compiler and your programs run in the browser, on your computer. You can also [open a repository of GitHub](#open-a-repository) by its address.
 
 ::: warning This is a preview
 It is a development build, newer than OpenDevelop 6.0.0 RC11, and not as stable as the desktop version. Keep projects that matter in
@@ -17,13 +17,14 @@ It is a development build, newer than OpenDevelop 6.0.0 RC11, and not as stable 
 - **Anyone can get the code.** OpenDevelop is open source under the MIT License, the web version included: here is [its source](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser), and here is
   [the finished site](https://github.com/lextudio/opendevelop-web). You can read it, build it, change it and [put it on your own server](web-server.md). The history of the site's
   repository names the OpenDevelop commit that each update was built from.
-- **The whole work on a program, in one page.** Create a project, edit it, design its windows, build, run and debug it. [The table below](#project-types) says what works for
+- **The whole work on a program, in one page.** Create a project or clone one, edit it, design its windows, build, run and debug it. [The table below](#project-types) says what works for
   which project.
-- **Everything runs in the browser's sandbox.** The IDE, the compilers and your programs are WebAssembly in Chrome or Edge. The server sends files and does nothing
-  else: there is no account, and no service behind the page that gets your code.
+- **Everything runs in the browser's sandbox.** The IDE, the compilers and your programs are WebAssembly in Chrome or Edge. There is no account of ours.
+- **The server does two things.** It sends the files of the site. And when you use Git with GitHub, it passes Git's requests on, because GitHub does not answer pages of other sites.
+  What you clone or push goes through it then, but it stores nothing. You can read [its program](https://github.com/lextudio/opendevelop-web/blob/master/server.js) too.
 
 You need not take our word for it. Open the browser's developer tools and look at the **Network** tab. Apart from the site itself, the IDE contacts nuget.org and
-the package sources that you added, when you search or restore packages. A program that you run can contact other servers itself. See the
+the package sources that you added, when you search or restore packages. Git's requests go to the site, at addresses that start with `/github/`. A program that you run can contact other servers itself. See the
 [privacy page](../privacy.md#opendevelop-in-the-browser).
 
 ## What you need
@@ -43,9 +44,74 @@ If the browser lacks something, the page says what, before the large download st
 
 The other samples are `FSharp`, `VisualBasic` and `Mouse`.
 
+## Open a repository of GitHub {#open-a-repository}
+
+Put the owner and the name of the repository after `https://ide.opendevelop.net/open/`:
+
+```text
+https://ide.opendevelop.net/open/<owner>/<repository>
+https://ide.opendevelop.net/open/<owner>/<repository>/tree/<branch>
+```
+
+1. Open that address in Chrome or Edge. When the [sign-in](#github-sign-in) is available, the page asks you for it while the IDE loads. Then choose **Sign in**, and allow the app **OpenDevelop Web** in the window that opens. See
+   [Sign in at GitHub](#github-sign-in).
+2. The repository is cloned with its submodules, and the page shows the progress. **Cancel** stops it.
+3. OpenDevelop asks whether you trust the folder. Then it opens the solution. If there is none, it opens a project or the README.
+
+The clone is in `/home/repos/<owner>/<repository>`, in the browser. If you open the same address again, OpenDevelop opens that clone with your changes and does not download it again. To get new commits, use `git pull`.
+
+You can put such an address into the README of your own project, so that others can look at it without installing anything.
+
+## Use Git {#git}
+
+Type `git` commands in the **Terminal** pad. Before your first commit, tell Git who you are, and use the name and address that the commits should show:
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+Then, in the folder of the repository:
+
+```bash
+git status
+git add .
+git commit -m "Describe the change"
+git push
+```
+
+`clone`, `diff`, `pull`, `fetch`, `branch`, `switch`, `merge`, `log`, `blame` and `submodule` work too. `rebase`, `stash`, `tag`, hooks and Git LFS do not.
+
+The context menu of the **Projects** pad has **Git Commit**, **Git Diff** and **Git Show Log**. **Git Commit** asks for a message and commits all changed files of the repository. It does not push: use `git push` in the **Terminal** pad.
+
+- Only repositories of github.com work, over HTTPS. An SSH address of GitHub is used as one for HTTPS.
+- There is no Git in [a folder of your computer](#open-a-folder-of-your-computer), because its `.git` stays out of the page. Use the Git of your computer there.
+- The whole repository must fit into the browser's memory, and one push can have about 100 MB at most.
+
+### Sign in at GitHub {#github-sign-in}
+
+::: warning Not available yet
+On 27 December 2026, you cannot sign in at GitHub from the web version. You can open and pull public repositories without a sign-in. You cannot open private repositories, and `git push` does not work. The rest of this section says how it works when the
+sign-in is available.
+:::
+
+Everything that goes to GitHub needs a sign-in: cloning, also of a public repository, `git pull` and `git push`. The page asks for it when it is needed, and you sign in on GitHub's own page.
+**OpenDevelop Web** is a GitHub App, and the site keeps no account and no password. The sign-in is only in the memory of the page. It ends when you close or reload the page, and after eight hours at most.
+
+| To do this | You need |
+|---|---|
+| Clone a public repository | The sign-in |
+| Clone a private repository | The sign-in, and the app installed for that repository |
+| Push | The sign-in, the app installed for that repository, and the right to write to it |
+
+When the app is not installed for a repository, the error message has the address where you install it. GitHub lets you choose which repositories the app may use.
+To change somebody else's repository, fork it at GitHub first, and open your fork.
+
+You need no sign-in for new projects, for folders of your computer, or to edit, build, run and debug.
+
 ## Which projects work {#project-types}
 
-**File > New > Solution** offers the first four types, and **Node Project**, which does not work here. A new console program or library is for .NET 11, and a new WPF program for .NET 10
+**File > New > Solution** offers the first five types. A new console program or library is for .NET 11, and a new WPF program for .NET 10
 unless you choose another **Framework**. Both kinds run.
 
 | Project | Edit | Build | Design | Run | Debug |
@@ -54,11 +120,11 @@ unless you choose another **Framework**. Both kinds run.
 | **Class Library** in C#, Visual Basic or F# | Yes | Yes | | From a program that uses it | From a console program that uses it |
 | **OpenAvalon WPF Application** in C# or Visual Basic | Yes | Yes | Yes | Yes, in [a tab of its own](#run-a-wpf-program) | [Yes](#debug-a-wpf-program) |
 | **OpenAvalon WPF Application** in F# | Yes | Yes | Not tried | Yes, in [a tab of its own](#run-a-wpf-program) | [Yes](#debug-a-wpf-program) |
-| OpenAvalon Windows Forms | Yes, as text | Yes | No | No | No |
+| **OpenAvalon Windows Forms App** in C#, Visual Basic or F# | Yes, forms as text | Yes | No | Yes, in [a tab of its own](#run-a-wpf-program) | [Yes](#debug-a-wpf-program) |
 | Test projects (xUnit, NUnit, MSTest) | Yes | Yes | | No | No |
 | ASP.NET Core and Node.js | As text | No | | No | No |
 
-You can open existing projects of the last three types, but use the [desktop version](installation.md) to run them.
+You can open existing projects of the last two types, but use the [desktop version](installation.md) to run them.
 
 ## Make your first project {#make-a-project}
 
@@ -74,7 +140,7 @@ These steps differ from [those of the desktop version](first-project.md).
 
 Chrome and Edge keep some shortcuts for themselves, such as Ctrl+N, Ctrl+T and Ctrl+W. Use the menus for those commands.
 
-## Run a WPF program
+## Run a WPF or Windows Forms program {#run-a-wpf-program}
 
 Press Ctrl+F5, or choose **Debug > Run without debugger**. The program opens in a new tab of the browser.
 
@@ -83,15 +149,17 @@ Press Ctrl+F5, or choose **Debug > Run without debugger**. The program opens in 
 - Files that the program changed come back to the IDE when it ends that way. If you stop it from the IDE, those changes are lost.
 - A tab in the background stands still, so a program that you do not debug waits while you look at the IDE.
 - The page's own version of OpenAvalon draws the windows, not the version that your project names.
+- For Windows Forms, the tab is the screen: each form has a title bar in it, and you can move, resize, maximize and minimize the form there, but not move it out. Drag and drop works within
+  the program, not from or to other windows.
 
-### Debug a WPF program {#debug-a-wpf-program}
+### Debug a WPF or Windows Forms program {#debug-a-wpf-program}
 
 Press F5. The program opens in a browser window of its own, so that you can place it beside the IDE. Breakpoints, local variables and steps work as in a console
 program, and the program's window takes no input while the program is stopped. Shift+F5 ends the program and closes its window.
 
-**Debug > Break** stops a WPF program only when something happens in its window, for example when you click a button.
+**Debug > Break** stops such a program only when something happens in its window, for example when you click a button.
 
-In an F# project, an error in the XAML is only in the output of the build. The **Error List** pad just says that the build failed.
+In an F# project for WPF, an error in the XAML is only in the output of the build. The **Error List** pad just says that the build failed.
 
 ## Open a folder of your computer
 
@@ -102,7 +170,7 @@ In an F# project, an error in the XAML is only in the output of the build. The *
 What you save goes to your disk, and what other programs change there comes to the page. If a file changed on both sides, OpenDevelop asks which one to keep. If you delete
 more than ten files, it asks before it deletes them on the disk.
 
-- `bin`, `obj`, `.git` and `node_modules` are not exchanged.
+- `bin`, `obj`, `.git` and `node_modules` are not exchanged. So there is [no Git](#git) in such a folder.
 - A folder can have up to 20,000 files and 1 GB. Files of more than 100 MB are left out.
 - At the next visit, the browser may ask for the permission again.
 
@@ -111,9 +179,10 @@ more than ten files, it asks before it deletes them on the disk.
 | Files | Where | When they are gone |
 |---|---|---|
 | A folder of your computer that you opened | On your disk | As with any other program |
-| Everything else: new projects, packages, settings | In this browser, on this computer, for this address | When you delete the browser's data for `ide.opendevelop.net`, or close a private window |
+| Everything else: new projects, clones of repositories, packages, settings | In this browser, on this computer, for this address | When you delete the browser's data for `ide.opendevelop.net`, or close a private window |
 
-Nothing is stored on a server, so nobody can bring lost files back, and another browser or computer does not show them. To move a project from the browser to your disk, open a folder of your
+**Clearing the data of the site deletes your projects and clones, with all commits that you did not push.** Nothing is stored on a server of ours, so nobody can bring them back, and another browser or computer does not show them.
+Until you can [push](#github-sign-in) your commits, copy the project to your disk in time. To move a project from the browser to your disk, open a folder of your
 computer and copy the project in the **Terminal** pad, for example with `cp -r "/home/OpenDevelop Projects/HelloWorld" /folders/Projects`.
 
 Use one tab. A second one says that OpenDevelop is open in another tab, and does not keep your changes.
@@ -123,18 +192,21 @@ Use one tab. A second one says that OpenDevelop is open in another tab, and does
 - Edit C# and Visual Basic with completion and error marks. F# has colors only.
 - Build, run and debug console programs in C#, Visual Basic and F#, with conditional breakpoints, steps, the call stack, variables and exceptions.
 - Design WPF windows of projects that use [OpenAvalon](../ui-framework/use-openavalon.md), and [run and debug these programs](#run-a-wpf-program) in C#, Visual Basic and F#. The designer was not tried with F# projects.
+- [Run and debug Windows Forms programs](#run-a-wpf-program) of projects that use OpenAvalon, in C#, Visual Basic and F#.
+- [Clone a repository of GitHub](#open-a-repository), and [commit, pull and push](#git).
 - Restore NuGet packages from nuget.org. Another package source works only if it lets web pages read it (CORS).
-- Look into assemblies with the [decompiler](assemblies.md).
+- Look into assemblies with the [decompiler](assemblies.md). To get the code, right-click the **Source** folder of the assembly and choose **Download Source (.zip)**. The file has all C# files,
+  but no project file and no resources, so you cannot build it as it is.
 - Use the **Terminal** pad with a small set of commands, `dotnet build` and `dotnet run` among them. Type `help` to see the others.
-  Give `dotnet build` the full path of the project, such as `dotnet build /home/Projects/Hello/Hello.csproj`. Without it, the command fails with `DllNotFoundException: libc`.
 
 ## What the desktop version has and this one lacks {#what-does-not-work}
 
-- **Your program:** Windows Forms and ASP.NET Core programs do not run. A program cannot start others or open network sockets. There is no `dotnet publish`: to publish a program, use the desktop version. C# files without a project do not run.
+- **Your program:** ASP.NET Core programs do not run. A program cannot start others or open network sockets. There is no `dotnet publish`: to publish a program, use the desktop version. C# files without a project do not run.
 - **Designers:** no Windows Forms designer. Forms open as text.
 - **Debugger:** no Hot Reload, no attaching, no memory dumps, no **Set Next Statement**, no lambdas in watches, and no stepping into code without symbols, such as .NET itself.
 - **Tests:** the **Unit Tests** pad does not run them.
-- **Tools:** no Git, Chat, C# and F# Interactive, Android and iOS tools, or language servers for other languages. You cannot install AddIns.
+- **Git:** only [with GitHub](#git), with fewer commands, and no command for push in the menus.
+- **Tools:** no Chat, C# and F# Interactive, Android and iOS tools, or language servers for other languages. You cannot install AddIns.
 - **SDK:** the page has one .NET 11 SDK. You cannot choose another one.
 
 ## Project files that ask for the system {#msbuild}
@@ -173,7 +245,6 @@ desktop. See [Why OpenDevelop asks whether you trust a folder](workspace-trust.m
 ## If it stops
 
 - When OpenDevelop stops because of an error, the page starts again by itself. If that happens twice within three minutes, it offers **Start again** and **Start with nothing open**.
-- A console program that waits for input can end by itself with the code 134. This happened to me in two of four starts. Start it again.
 - Saved files are kept. Text that you had not saved comes back too, also after you closed the tab. Text that could not be brought back is in a
   folder `/home/unsaved-` with the time in its name.
 - When there is a new version of the site, the page says so. **Load it now** keeps your files.
@@ -192,4 +263,5 @@ On 23 December 2026, I tried a development build in Chrome on macOS: the sample,
 a package update, saved files after a reload, and the second tab. On 26 December 2026, I tried the public site on macOS, in a browser based on Chromium that is part of another program: the C# sample with a breakpoint and steps, a new console project, commands in the **Terminal** pad, and a new WPF project in C#. I changed its window in the XAML, saw the change in the designer, ran the program, and debugged it with a breakpoint in the click handler of a button. The files were still there after a reload. That browser cannot open folders of the computer and did not open the tab of the program by itself, so I did not try these two on the public site.
 
 The developers also ran and debugged a C# WPF program on the public site, in Ardia, another browser based on Chromium. In F#, they ran and debugged such a program on the finished site before it was published. They did not debug a WPF program in Visual Basic. The rest of this page comes from the source of the web version and from its developers, whose automatic
-tests also cover the WPF designer and running a WPF program. Edge, Windows and Linux were not tried.
+tests also cover the WPF designer and running a WPF program. Edge, Windows and Linux were not tried. On 27 December 2026, I tried the next version on the public site in the same browser: a public repository opened by its address, `git status`, `git log`, `git pull` and the message of `git push` without a sign-in, `dotnet build` and `dotnet run`, and a new Windows Forms project in C#, which built and
+showed its form. I have not tried `git commit`, debugging a Windows Forms program, the download of decompiled code, or the sign-in at GitHub: those parts follow the source.
