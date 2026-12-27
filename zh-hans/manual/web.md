@@ -7,13 +7,13 @@ description: 不用安装，直接在 Chrome 或 Edge 里使用免费的 OpenDev
 网页版就是在网页里运行的 IDE：[ide.opendevelop.net](https://ide.opendevelop.net/)。什么都不用安装，连 .NET 也不用。编辑器、编译器和你的程序都在你电脑上的浏览器里运行。你还可以用网址直接[打开 GitHub 仓库](#open-a-repository)。
 
 ::: warning 这是预览版
-它是比 OpenDevelop 6.0.0 RC11 更新的开发版，不如桌面版稳定。请把重要的项目放在[电脑的文件夹](#where-your-files-are)里。日常工作请[安装 OpenDevelop](installation.md)。
+它是比 OpenDevelop 6.0.0 RC11 更新的开发版，不如桌面版稳定。请把重要的项目放在[电脑的文件夹](#where-your-files-are)里，或推送到 GitHub。日常工作请[安装 OpenDevelop](installation.md)。
 :::
 
 ## 完全开源，没有隐藏的后台 {#open-source}
 
 - **任何人都可以获取代码。** OpenDevelop 以 MIT 许可证开源，网页版也一样：这里是[它的源代码](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)，这里是[做好的网站](https://github.com/lextudio/opendevelop-web)。你可以阅读、生成和修改它，也可以[放到自己的服务器上](web-server.md)。网站仓库的提交历史写明了每次更新是用 OpenDevelop 的哪个提交生成的。
-- **在一个网页里完成开发。** 创建或克隆项目，编辑、设计、生成、运行和调试程序，都在这里进行。每种项目能做什么，见[下面的表格](#project-types)。
+- **在一个网页里完成开发。** 创建或克隆项目，编辑、设计、生成、运行和调试程序，再推送你的修改，都在这里进行。每种项目能做什么，见[下面的表格](#project-types)。
 - **一切都在浏览器的沙盒里运行。** IDE、编译器和你的程序都是 WebAssembly，运行在 Chrome 或 Edge 里。不需要在我们这里注册账号。
 - **服务器只做两件事。** 一是发送网站的文件；二是在你通过 Git 使用 GitHub 时转发 Git 的请求，因为 GitHub 不响应其他网站的网页。这时，你克隆或推送的内容会经过它，但它没有保存这些内容的代码。Cloudflare 可能记录什么，见[隐私页面](../privacy.md#opendevelop-in-the-browser)。[它的程序](https://github.com/lextudio/opendevelop-web/blob/master/server.js)你也可以阅读。
 
@@ -44,7 +44,7 @@ https://ide.opendevelop.net/open/<所有者>/<仓库>
 https://ide.opendevelop.net/open/<所有者>/<仓库>/tree/<分支>
 ```
 
-1. 在 Chrome 或 Edge 里打开这个地址。可以[登录](#github-sign-in)之后，IDE 加载时网页会请你登录 GitHub。这时选择**登录**，然后在打开的窗口里允许 **OpenDevelop Web** 这个应用。参见[登录 GitHub](#github-sign-in)。
+1. 在 Chrome 或 Edge 里打开这个地址。IDE 加载时，网页会请你登录 GitHub。选择**登录**，然后在打开的窗口里允许 **OpenDevelop Web** 这个应用。参见[登录 GitHub](#github-sign-in)。
 2. 仓库会连同子模块一起克隆，网页显示进度。选择**取消**可以停止。
 3. OpenDevelop 会问你是否信任这个文件夹，然后打开解决方案。如果没有解决方案，就打开项目或 README。
 
@@ -80,10 +80,6 @@ git push
 - 能打开的仓库不一定能生成。有一个 Uno Platform 项目，还原包时内存不足。
 
 ### 登录 GitHub {#github-sign-in}
-
-::: warning 目前还不能登录
-截至 2026 年 12 月 27 日，网页版还不能登录 GitHub。不登录也可以打开和拉取公开的仓库，但不能打开私有的仓库，也不能使用 `git push`。本节其余内容说明的是登录可用之后的情况。
-:::
 
 所有要连接 GitHub 的操作都需要登录：克隆（包括公开的仓库）、`git pull` 和 `git push`。需要时网页会提示你，登录在 GitHub 自己的网页上进行。**OpenDevelop Web** 是一个 GitHub App，网站不保存账号和密码。登录信息只在网页的内存里，关闭或重新加载网页后就没有了，最长保留八小时。
 
@@ -164,7 +160,7 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 | 你打开的电脑文件夹 | 在你的磁盘上 | 与其他程序的文件一样 |
 | 其他所有内容：新建的项目、克隆的仓库、包、设置 | 在这台电脑的这个浏览器里，只属于这个地址 | 删除浏览器中 `ide.opendevelop.net` 的数据，或关闭无痕窗口时 |
 
-**清除网站数据会删除你的项目和克隆的仓库，包括所有还没有推送的提交。** 我们的服务器上不保存任何内容，所以丢失的文件谁也找不回来，在其他浏览器或电脑上也看不到它们。在可以[推送](#github-sign-in)提交之前，请及时把项目复制到磁盘。要把项目从浏览器移到磁盘，请先打开电脑上的一个文件夹，再在**终端**面板里复制项目，例如 `cp -r "/home/OpenDevelop Projects/HelloWorld" /folders/Projects`。
+**清除网站数据会删除你的项目和克隆的仓库，包括所有还没有推送的提交。** 我们的服务器上不保存任何内容，所以丢失的文件谁也找不回来，在其他浏览器或电脑上也看不到它们。请及时用 `git push` 推送提交，或把项目复制到磁盘。要把项目从浏览器移到磁盘，请先打开电脑上的一个文件夹，再在**终端**面板里复制项目，例如 `cp -r "/home/OpenDevelop Projects/HelloWorld" /folders/Projects`。
 
 请只用一个标签页。在第二个标签页里，网页会提示 OpenDevelop 已在另一个标签页中打开，那里的修改不会保存。
 
@@ -236,4 +232,4 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 2026 年 12 月 23 日，我在 macOS 上用 Chrome 试过一个开发版：示例，三种语言的生成、运行和断点，电脑上的文件夹，反编译器，更新包，重新加载后已保存的文件，以及第二个标签页。2026 年 12 月 26 日，我在 macOS 上用另一个程序里内嵌的浏览器（基于 Chromium）试过公开的网站：C# 示例的断点和单步，新建控制台项目，**终端**面板里的命令，以及新建 C# 的 WPF 项目。我在 XAML 里修改了它的窗口，在设计器里看到了变化，运行了程序，并在按钮的点击事件处理程序里设置断点调试。重新加载后，文件都还在。这个浏览器不能打开电脑上的文件夹，也没有自动打开程序的标签页，所以这两项我没有在公开的网站上试过。
 
-开发者也用 Ardia（另一个基于 Chromium 的浏览器）在公开的网站上运行并调试过 C# 的 WPF 程序。F# 的 WPF 程序，他们是在网站发布之前，用做好的网站运行和调试的。他们没有调试过 Visual Basic 的 WPF 程序。本页的其他内容来自网页版的源代码及其开发者，他们的自动测试也包括 WPF 设计器和运行 WPF 程序。没有试过 Edge、Windows 和 Linux。2026 年 12 月 27 日，我用同一个浏览器在公开的网站上试了新版本：用网址打开公开的仓库，`git status`、`git log`、`git pull`，没有登录时 `git push` 的提示，`dotnet build` 和 `dotnet run`，以及新建一个 C# 的 Windows 窗体项目，它可以生成并显示窗体。`git commit`、调试 Windows 窗体程序、下载反编译代码和登录 GitHub，我还没有试过，这些内容根据源代码写成。开发者在网站发布之前，用做好的网站试过除 `git commit` 以外的这些功能，其中登录和推送只用模拟的 GitHub 试过。
+开发者也用 Ardia（另一个基于 Chromium 的浏览器）在公开的网站上运行并调试过 C# 的 WPF 程序。F# 的 WPF 程序，他们是在网站发布之前，用做好的网站运行和调试的。他们没有调试过 Visual Basic 的 WPF 程序。本页的其他内容来自网页版的源代码及其开发者，他们的自动测试也包括 WPF 设计器和运行 WPF 程序。没有试过 Edge、Windows 和 Linux。2026 年 12 月 27 日，我用同一个浏览器在公开的网站上试了新版本：用网址打开公开的仓库，`git status`、`git log`、`git pull`（当时还不需要登录），`dotnet build` 和 `dotnet run`，以及新建一个 C# 的 Windows 窗体项目，它可以生成并显示窗体。当天晚些时候，登录 GitHub 的功能开通了，我看到网页要求登录，但没有登录。`git commit`、`git push`、调试 Windows 窗体程序、下载反编译代码和完整的登录过程，我还没有试过，这些内容根据源代码写成。开发者在网站发布之前，用做好的网站试过除 `git commit` 以外的这些功能，其中登录和推送只用模拟的 GitHub 试过。

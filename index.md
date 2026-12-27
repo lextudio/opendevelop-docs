@@ -48,7 +48,7 @@ features:
     details: Edit, build, run and debug C# console programs on the iPad itself.
     link: /features/mobile-and-web#on-the-ipad
   - title: 'Preview: in the browser'
-    details: Open a GitHub repository in Chrome or Edge, then edit, build and debug, with nothing to install.
+    details: Open a GitHub repository in Chrome or Edge, then edit, build, debug and push, with nothing to install.
     link: /manual/web
   - title: From SharpDevelop
     details: The same workbench, brought to current .NET and to three systems.

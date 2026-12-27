@@ -7,13 +7,13 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 網頁版就是在網頁中執行的 IDE：[ide.opendevelop.net](https://ide.opendevelop.net/)。什麼都不用安裝，連 .NET 也不用。編輯器、編譯器和你的程式都在你電腦上的瀏覽器中執行。你還可以用網址直接[開啟 GitHub 儲存庫](#open-a-repository)。
 
 ::: warning 這是預覽版
-它是比 OpenDevelop 6.0.0 RC11 更新的開發版，不如桌面版穩定。請把重要的專案放在[電腦的資料夾](#where-your-files-are)中。日常工作請[安裝 OpenDevelop](installation.md)。
+它是比 OpenDevelop 6.0.0 RC11 更新的開發版，不如桌面版穩定。請把重要的專案放在[電腦的資料夾](#where-your-files-are)中，或推送到 GitHub。日常工作請[安裝 OpenDevelop](installation.md)。
 :::
 
 ## 完全開放原始碼，沒有隱藏的後台 {#open-source}
 
 - **任何人都可以取得程式碼。** OpenDevelop 以 MIT 授權條款開放原始碼，網頁版也一樣：這裡是[它的原始碼](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)，這裡是[做好的網站](https://github.com/lextudio/opendevelop-web)。你可以閱讀、建置和修改它，也可以[放到自己的伺服器上](web-server.md)。網站儲存庫的提交歷史寫明了每次更新是用 OpenDevelop 的哪個提交建置的。
-- **在一個網頁中完成開發。** 建立或複製專案，編輯、設計、建置、執行和偵錯程式，都在這裡進行。每種專案能做什麼，請見[下面的表格](#project-types)。
+- **在一個網頁中完成開發。** 建立或複製專案，編輯、設計、建置、執行和偵錯程式，再推送你的修改，都在這裡進行。每種專案能做什麼，請見[下面的表格](#project-types)。
 - **一切都在瀏覽器的沙箱中執行。** IDE、編譯器和你的程式都是 WebAssembly，在 Chrome 或 Edge 中執行。不需要在我們這裡註冊帳號。
 - **伺服器只做兩件事。** 一是傳送網站的檔案；二是在你透過 Git 使用 GitHub 時轉送 Git 的要求，因為 GitHub 不回應其他網站的網頁。這時，你複製或推送的內容會經過它，但它沒有儲存這些內容的程式碼。Cloudflare 可能記錄什麼，請見[隱私權頁面](../privacy.md#opendevelop-in-the-browser)。[它的程式](https://github.com/lextudio/opendevelop-web/blob/master/server.js)你也可以閱讀。
 
@@ -44,7 +44,7 @@ https://ide.opendevelop.net/open/<擁有者>/<儲存庫>
 https://ide.opendevelop.net/open/<擁有者>/<儲存庫>/tree/<分支>
 ```
 
-1. 在 Chrome 或 Edge 中開啟這個位址。可以[登入](#github-sign-in)之後，IDE 載入時網頁會請你登入 GitHub。這時選擇**登入**，然後在開啟的視窗中允許 **OpenDevelop Web** 這個應用程式。請見[登入 GitHub](#github-sign-in)。
+1. 在 Chrome 或 Edge 中開啟這個位址。IDE 載入時，網頁會請你登入 GitHub。選擇**登入**，然後在開啟的視窗中允許 **OpenDevelop Web** 這個應用程式。請見[登入 GitHub](#github-sign-in)。
 2. 儲存庫會連同子模組一起複製，網頁會顯示進度。選擇**取消**可以停止。
 3. OpenDevelop 會問你是否信任這個資料夾，然後開啟方案。如果沒有方案，就開啟專案或 README。
 
@@ -80,10 +80,6 @@ git push
 - 能開啟的儲存庫不一定能建置。有一個 Uno Platform 專案，還原套件時記憶體不足。
 
 ### 登入 GitHub {#github-sign-in}
-
-::: warning 目前還不能登入
-截至 2026 年 12 月 27 日，網頁版還不能登入 GitHub。不登入也可以開啟和提取公開的儲存庫，但不能開啟私人的儲存庫，也不能使用 `git push`。本節其餘內容說明的是登入可用之後的情況。
-:::
 
 所有要連線到 GitHub 的操作都需要登入：複製（包括公開的儲存庫）、`git pull` 和 `git push`。需要時網頁會提示你，登入在 GitHub 自己的網頁上進行。**OpenDevelop Web** 是一個 GitHub App，網站不儲存帳號和密碼。登入資訊只在網頁的記憶體中，關閉或重新載入網頁後就沒有了，最長保留八小時。
 
@@ -164,7 +160,7 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 | 你開啟的電腦資料夾 | 在你的磁碟上 | 與其他程式的檔案一樣 |
 | 其他所有內容：新增的專案、複製的儲存庫、套件、設定 | 在這部電腦的這個瀏覽器中，只屬於這個位址 | 刪除瀏覽器中 `ide.opendevelop.net` 的資料，或關閉無痕視窗時 |
 
-**清除網站資料會刪除你的專案和複製的儲存庫，包括所有還沒有推送的提交。** 我們的伺服器上不儲存任何內容，所以遺失的檔案誰也找不回來，在其他瀏覽器或電腦上也看不到它們。在可以[推送](#github-sign-in)提交之前，請及時把專案複製到磁碟。要把專案從瀏覽器移到磁碟，請先開啟電腦上的一個資料夾，再在**終端機**面板中複製專案，例如 `cp -r "/home/OpenDevelop Projects/HelloWorld" /folders/Projects`。
+**清除網站資料會刪除你的專案和複製的儲存庫，包括所有還沒有推送的提交。** 我們的伺服器上不儲存任何內容，所以遺失的檔案誰也找不回來，在其他瀏覽器或電腦上也看不到它們。請及時用 `git push` 推送提交，或把專案複製到磁碟。要把專案從瀏覽器移到磁碟，請先開啟電腦上的一個資料夾，再在**終端機**面板中複製專案，例如 `cp -r "/home/OpenDevelop Projects/HelloWorld" /folders/Projects`。
 
 請只用一個分頁。在第二個分頁中，網頁會提示 OpenDevelop 已在另一個分頁中開啟，那裡的修改不會保留。
 
@@ -236,4 +232,4 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 2026 年 12 月 23 日，我在 macOS 上用 Chrome 試過一個開發版：範例，三種語言的建置、執行和中斷點，電腦上的資料夾，反編譯器，更新套件，重新載入後已儲存的檔案，以及第二個分頁。2026 年 12 月 26 日，我在 macOS 上用另一個程式中內嵌的瀏覽器（以 Chromium 為基礎）試過公開的網站：C# 範例的中斷點和逐步執行，新增主控台專案，**終端機**面板中的指令，以及新增 C# 的 WPF 專案。我在 XAML 中修改了它的視窗，在設計工具中看到了變化，執行了程式，並在按鈕的 Click 事件處理常式中設定中斷點偵錯。重新載入後，檔案都還在。這個瀏覽器不能開啟電腦上的資料夾，也沒有自動開啟程式的分頁，所以這兩項我沒有在公開的網站上試過。
 
-開發者也用 Ardia（另一個以 Chromium 為基礎的瀏覽器）在公開的網站上執行並偵錯過 C# 的 WPF 程式。F# 的 WPF 程式，他們是在網站發佈之前，用做好的網站執行和偵錯的。他們沒有偵錯過 Visual Basic 的 WPF 程式。本頁的其他內容來自網頁版的原始碼及其開發者，他們的自動測試也包括 WPF 設計工具和執行 WPF 程式。沒有試過 Edge、Windows 和 Linux。2026 年 12 月 27 日，我用同一個瀏覽器在公開的網站上試了新版本：用網址開啟公開的儲存庫，`git status`、`git log`、`git pull`，沒有登入時 `git push` 的提示，`dotnet build` 和 `dotnet run`，以及新增一個 C# 的 Windows Forms 專案，它可以建置並顯示表單。`git commit`、偵錯 Windows Forms 程式、下載反編譯程式碼和登入 GitHub，我還沒有試過，這些內容根據原始碼寫成。開發者在網站發佈之前，用做好的網站試過除 `git commit` 以外的這些功能，其中登入和推送只用模擬的 GitHub 試過。
+開發者也用 Ardia（另一個以 Chromium 為基礎的瀏覽器）在公開的網站上執行並偵錯過 C# 的 WPF 程式。F# 的 WPF 程式，他們是在網站發佈之前，用做好的網站執行和偵錯的。他們沒有偵錯過 Visual Basic 的 WPF 程式。本頁的其他內容來自網頁版的原始碼及其開發者，他們的自動測試也包括 WPF 設計工具和執行 WPF 程式。沒有試過 Edge、Windows 和 Linux。2026 年 12 月 27 日，我用同一個瀏覽器在公開的網站上試了新版本：用網址開啟公開的儲存庫，`git status`、`git log`、`git pull`（當時還不需要登入），`dotnet build` 和 `dotnet run`，以及新增一個 C# 的 Windows Forms 專案，它可以建置並顯示表單。當天稍晚，登入 GitHub 的功能開通了，我看到網頁要求登入，但沒有登入。`git commit`、`git push`、偵錯 Windows Forms 程式、下載反編譯程式碼和完整的登入過程，我還沒有試過，這些內容根據原始碼寫成。開發者在網站發佈之前，用做好的網站試過除 `git commit` 以外的這些功能，其中登入和推送只用模擬的 GitHub 試過。

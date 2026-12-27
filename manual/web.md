@@ -9,7 +9,7 @@ editor, the compiler and your programs run in the browser, on your computer. You
 
 ::: warning This is a preview
 It is a development build, newer than OpenDevelop 6.0.0 RC11, and not as stable as the desktop version. Keep projects that matter in
-[a folder of your computer](#where-your-files-are). For daily work, [install OpenDevelop](installation.md).
+[a folder of your computer](#where-your-files-are) or push them to GitHub. For daily work, [install OpenDevelop](installation.md).
 :::
 
 ## Open source, with no hidden server {#open-source}
@@ -17,7 +17,7 @@ It is a development build, newer than OpenDevelop 6.0.0 RC11, and not as stable 
 - **Anyone can get the code.** OpenDevelop is open source under the MIT License, the web version included: here is [its source](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser), and here is
   [the finished site](https://github.com/lextudio/opendevelop-web). You can read it, build it, change it and [put it on your own server](web-server.md). The history of the site's
   repository names the OpenDevelop commit that each update was built from.
-- **The whole work on a program, in one page.** Create a project or clone one, edit it, design its windows, build, run and debug it. [The table below](#project-types) says what works for
+- **The whole work on a program, in one page.** Create a project or clone one, edit it, design its windows, build, run and debug it, and push your changes. [The table below](#project-types) says what works for
   which project.
 - **Everything runs in the browser's sandbox.** The IDE, the compilers and your programs are WebAssembly in Chrome or Edge. There is no account of ours.
 - **The server does two things.** It sends the files of the site. And when you use Git with GitHub, it passes Git's requests on, because GitHub does not answer pages of other sites.
@@ -53,7 +53,7 @@ https://ide.opendevelop.net/open/<owner>/<repository>
 https://ide.opendevelop.net/open/<owner>/<repository>/tree/<branch>
 ```
 
-1. Open that address in Chrome or Edge. When the [sign-in](#github-sign-in) is available, the page asks you for it while the IDE loads. Then choose **Sign in**, and allow the app **OpenDevelop Web** in the window that opens. See
+1. Open that address in Chrome or Edge. While the IDE loads, the page asks you to sign in at GitHub. Choose **Sign in**, and allow the app **OpenDevelop Web** in the window that opens. See
    [Sign in at GitHub](#github-sign-in).
 2. The repository is cloned with its submodules, and the page shows the progress. **Cancel** stops it.
 3. OpenDevelop asks whether you trust the folder. Then it opens the solution. If there is none, it opens a project or the README.
@@ -90,11 +90,6 @@ The context menu of the **Projects** pad has **Git Commit**, **Git Diff** and **
 - A repository that opens may still not build. With an Uno Platform project, the restore of the packages ran out of memory.
 
 ### Sign in at GitHub {#github-sign-in}
-
-::: warning Not available yet
-On 27 December 2026, you cannot sign in at GitHub from the web version. You can open and pull public repositories without a sign-in. You cannot open private repositories, and `git push` does not work. The rest of this section says how it works when the
-sign-in is available.
-:::
 
 Everything that goes to GitHub needs a sign-in: cloning, also of a public repository, `git pull` and `git push`. The page asks for it when it is needed, and you sign in on GitHub's own page.
 **OpenDevelop Web** is a GitHub App, and the site keeps no account and no password. The sign-in is only in the memory of the page. It ends when you close or reload the page, and after eight hours at most.
@@ -183,7 +178,7 @@ more than ten files, it asks before it deletes them on the disk.
 | Everything else: new projects, clones of repositories, packages, settings | In this browser, on this computer, for this address | When you delete the browser's data for `ide.opendevelop.net`, or close a private window |
 
 **Clearing the data of the site deletes your projects and clones, with all commits that you did not push.** Nothing is stored on a server of ours, so nobody can bring them back, and another browser or computer does not show them.
-Until you can [push](#github-sign-in) your commits, copy the project to your disk in time. To move a project from the browser to your disk, open a folder of your
+Push your commits with `git push`, or copy the project to your disk in time. To move a project from the browser to your disk, open a folder of your
 computer and copy the project in the **Terminal** pad, for example with `cp -r "/home/OpenDevelop Projects/HelloWorld" /folders/Projects`.
 
 Use one tab. A second one says that OpenDevelop is open in another tab, and does not keep your changes.
@@ -264,6 +259,6 @@ On 23 December 2026, I tried a development build in Chrome on macOS: the sample,
 a package update, saved files after a reload, and the second tab. On 26 December 2026, I tried the public site on macOS, in a browser based on Chromium that is part of another program: the C# sample with a breakpoint and steps, a new console project, commands in the **Terminal** pad, and a new WPF project in C#. I changed its window in the XAML, saw the change in the designer, ran the program, and debugged it with a breakpoint in the click handler of a button. The files were still there after a reload. That browser cannot open folders of the computer and did not open the tab of the program by itself, so I did not try these two on the public site.
 
 The developers also ran and debugged a C# WPF program on the public site, in Ardia, another browser based on Chromium. In F#, they ran and debugged such a program on the finished site before it was published. They did not debug a WPF program in Visual Basic. The rest of this page comes from the source of the web version and from its developers, whose automatic
-tests also cover the WPF designer and running a WPF program. Edge, Windows and Linux were not tried. On 27 December 2026, I tried the next version on the public site in the same browser: a public repository opened by its address, `git status`, `git log`, `git pull` and the message of `git push` without a sign-in, `dotnet build` and `dotnet run`, and a new Windows Forms project in C#, which built and
-showed its form. I have not tried `git commit`, debugging a Windows Forms program, the download of decompiled code, or the sign-in at GitHub: those parts follow the source. The developers tried all but `git commit` on the finished
+tests also cover the WPF designer and running a WPF program. Edge, Windows and Linux were not tried. On 27 December 2026, I tried the next version on the public site in the same browser: a public repository opened by its address, `git status`, `git log` and `git pull`, which did not need a sign-in at that time, `dotnet build` and `dotnet run`, and a new Windows Forms project in C#, which built and
+showed its form. Later that day the sign-in at GitHub was switched on, and I saw the page ask for it. I did not sign in. I have not tried `git commit` or `git push`, debugging a Windows Forms program, the download of decompiled code, or a complete sign-in: those parts follow the source. The developers tried all but `git commit` on the finished
 site before it was published, the sign-in and the push only with a simulated GitHub.

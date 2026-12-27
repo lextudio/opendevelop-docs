@@ -31,7 +31,7 @@ OpenDevelop 也能直接在**网页**里运行：[ide.opendevelop.net](https://i
 - **完全开源：**和整个 OpenDevelop 一样采用 MIT 许可证，任何人都可以获取[代码](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)、修改它，并运行自己的一份。
 - **IDE 在网页里运行，不在服务器上。**IDE、编译器和你的程序都是 WebAssembly，运行在 Chrome 或 Edge 的沙盒里。服务器负责发送文件，并在你使用 Git 时把请求转发给 GitHub，[什么都不保存](../manual/web.md#open-source)。NuGet 包直接从 nuget.org 下载。
 - **完整的开发过程：**创建、编辑、设计、生成、运行和调试。
-- **用网址打开 GitHub 仓库：**`https://ide.opendevelop.net/open/<所有者>/<仓库>` 会克隆公开的仓库并打开其中的解决方案。私有的仓库和 `git push` 需要[登录 GitHub](../manual/web.md#github-sign-in)，目前还不能登录。
+- **用网址打开 GitHub 仓库：**`https://ide.opendevelop.net/open/<所有者>/<仓库>` 会克隆仓库并打开其中的解决方案。用 Git 提交和推送你的修改。使用 Git 需要[登录 GitHub](../manual/web.md#github-sign-in)，其他功能都不需要。
 - **生成、运行和调试控制台程序，**支持 C#、Visual Basic 和 F#。条件断点、单步执行、调用堆栈、变量和异常都可以使用。
 - **打开电脑上的文件夹。**两边的修改会互相同步。没有放在这类文件夹里的文件保存在浏览器中，关闭网页后也还在，直到你清除网站数据。
 - **设计 WPF 窗口**，适用于使用 [OpenAvalon](/zh-hans/openavalon/) 的项目，并在单独的标签页或窗口里运行和调试程序。Windows 窗体程序也可以这样运行和调试。

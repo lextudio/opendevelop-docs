@@ -31,7 +31,7 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 - **完全開放原始碼：**和整個 OpenDevelop 一樣採用 MIT 授權條款，任何人都可以取得[程式碼](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)、修改它，並執行自己的一份。
 - **IDE 在網頁中執行，不在伺服器上。**IDE、編譯器和你的程式都是 WebAssembly，在 Chrome 或 Edge 的沙箱中執行。伺服器負責傳送檔案，並在你使用 Git 時把要求轉送給 GitHub，[什麼都不儲存](../manual/web.md#open-source)。NuGet 套件直接從 nuget.org 下載。
 - **完整的開發過程：**建立、編輯、設計、建置、執行和偵錯。
-- **用網址開啟 GitHub 儲存庫：**`https://ide.opendevelop.net/open/<擁有者>/<儲存庫>` 會複製公開的儲存庫並開啟其中的方案。私人的儲存庫和 `git push` 需要[登入 GitHub](../manual/web.md#github-sign-in)，目前還不能登入。
+- **用網址開啟 GitHub 儲存庫：**`https://ide.opendevelop.net/open/<擁有者>/<儲存庫>` 會複製儲存庫並開啟其中的方案。用 Git 提交和推送你的修改。使用 Git 需要[登入 GitHub](../manual/web.md#github-sign-in)，其他功能都不需要。
 - **建置、執行和偵錯主控台程式，**支援 C#、Visual Basic 和 F#。條件中斷點、逐步執行、呼叫堆疊、變數和例外狀況都可以使用。
 - **開啟電腦上的資料夾。**兩邊的修改會互相同步。沒有放在這類資料夾裡的檔案會存放在瀏覽器中，關閉網頁後也還在，直到你清除網站資料。
 - **設計 WPF 視窗**，適用於使用 [OpenAvalon](/zh-hant/openavalon/) 的專案，並在單獨的分頁或視窗中執行和偵錯程式。Windows Forms 程式也可以這樣執行和偵錯。

@@ -36,8 +36,8 @@ Open [ide.opendevelop.net](https://ide.opendevelop.net/), and the IDE is there. 
 - **It works in the page, not on a server.** The IDE, the compilers and your program are WebAssembly in the sandbox of Chrome or Edge. The server sends files, and it
   passes Git's requests on to GitHub when you use Git. It [stores nothing](../manual/web.md#open-source). NuGet packages come directly from nuget.org.
 - **It is made for the whole work on a program:** create, edit, design, build, run and debug.
-- **Open a repository of GitHub by its address:** `https://ide.opendevelop.net/open/<owner>/<repository>` clones it and opens its solution, if it is public. Private repositories and `git push` need
-  [a sign-in at GitHub](../manual/web.md#github-sign-in), which is not available yet.
+- **Open a repository of GitHub by its address:** `https://ide.opendevelop.net/open/<owner>/<repository>` clones it and opens its solution. Commit and push your changes with Git.
+  Git needs [a sign-in at GitHub](../manual/web.md#github-sign-in); everything else works without one.
 - **Build, run and debug console programs** in C#, Visual Basic and F#. Breakpoints with conditions, steps, the call stack, variables and
   exceptions work.
 - **Open a folder of your computer.** Changes go both ways. Files that you do not keep in such a folder stay in the browser, also after you

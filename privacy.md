@@ -49,7 +49,7 @@ run it.
   answer pages of other sites directly. The names of the repositories, their content and your sign-in pass through that program. The program itself has no code that stores or logs them. It runs at Cloudflare, though, which may keep logs of the requests, with your IP address and the names of the repositories: see
   [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/). You can read
   [its code](https://github.com/lextudio/opendevelop-web/blob/master/server.js).
-- The sign-in at GitHub is not available yet. When it is, you sign in on GitHub's own page, with the GitHub App **OpenDevelop Web**, so we never get your password. GitHub gives the page a key for eight hours at most. It is only in the memory of the page, and is gone when you close or
+- You sign in on GitHub's own page, with the GitHub App **OpenDevelop Web**, so we never get your password. GitHub gives the page a key for eight hours at most. It is only in the memory of the page, and is gone when you close or
   reload it. In your settings at GitHub, you can take the permission back at any time. See the [privacy statement of GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 - Without Git, you need no sign-in, and none of this happens.
 - When you restore or search packages, your browser contacts nuget.org and any other package source that you added. They receive
