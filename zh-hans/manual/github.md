@@ -25,6 +25,8 @@
 3. 如果需要，选择其他**分支**或**文件夹**。
 4. 选择**克隆**。
 
+**取消**会停止正在进行的克隆，并删除它新建的文件夹。
+
 OpenDevelop 也会获取子模块，然后打开解决方案；如果没有解决方案，就打开项目或 `README.md`。如果文件夹里已经有这个仓库，按钮会变成**打开**。
 
 对于第一次打开的文件夹，OpenDevelop 可能会先问你是否[信任](workspace-trust.md)它。
@@ -34,7 +36,7 @@ OpenDevelop 也会获取子模块，然后打开解决方案；如果没有解�
 1. 选择菜单行最右边的**登录**。一个表格会说明登录后增加的功能。
 2. 在那里选择**登录**。OpenDevelop 会显示一个代码。
 3. 选择**复制代码并打开 GitHub**。浏览器会打开。
-4. 在 GitHub 上输入代码，并允许 **OpenDevelop Web** 这个应用。桌面版和网页版使用同一个应用。
+4. 在 GitHub 上输入代码，并允许 **OpenDevelop Desktop** 这个应用。它只能读取你的仓库。网页版使用另一个应用。
 
 之后，你的头像和名字会代替**登录**。只输入 OpenDevelop 显示给你的代码，不要输入别人发给你的代码。
 
@@ -56,6 +58,6 @@ OpenDevelop 只能看到你授权这个应用访问的私有仓库：
 
 ## 退出登录 {#sign-out}
 
-点击你的名字，选择**退出登录**。这会从你的电脑上删除登录信息。如果还要撤销授权，请在 [GitHub 的设置](https://github.com/settings/apps/authorizations)里移除 **OpenDevelop Web**。
+点击你的名字，选择**退出登录**。这会从你的电脑上删除登录信息。如果还要撤销授权，请在 [GitHub 的设置](https://github.com/settings/apps/authorizations)里移除 **OpenDevelop Desktop**。
 
 本页根据源代码写成。还没有人在桌面版里用真实账号登录过，其他步骤我也还没有试过。

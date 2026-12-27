@@ -25,6 +25,8 @@ You need `git` on your computer.
 3. Choose another **Branch** or **Folder** if you want to.
 4. Choose **Clone**.
 
+**Cancel** stops a running clone and removes its new folder.
+
 OpenDevelop also gets the submodules. Then it opens the solution, or else a project or the `README.md`. If the repository is already in the folder, the button is **Open**.
 
 A folder that is new to OpenDevelop may ask for your [trust](workspace-trust.md) first.
@@ -34,7 +36,7 @@ A folder that is new to OpenDevelop may ask for your [trust](workspace-trust.md)
 1. Choose **Sign In** at the right end of the menu row. A table shows what the sign-in adds.
 2. Choose **Sign In** there. OpenDevelop shows a code.
 3. Choose **Copy Code and Open GitHub**. Your browser opens.
-4. Enter the code at GitHub, and allow the app **OpenDevelop Web**. The desktop version uses the same app as the web version.
+4. Enter the code at GitHub, and allow the app **OpenDevelop Desktop**. It may only read your repositories. The web version uses another app.
 
 Your picture and name then replace **Sign In**. Enter only a code that OpenDevelop shows you, never one that somebody sends you.
 
@@ -56,6 +58,6 @@ OpenDevelop sees only the private repositories to which you have given the app a
 
 ## Sign out
 
-Click your name, and choose **Sign Out**. This deletes the sign-in from your computer. To take the permission back as well, remove **OpenDevelop Web** in [your settings at GitHub](https://github.com/settings/apps/authorizations).
+Click your name, and choose **Sign Out**. This deletes the sign-in from your computer. To take the permission back as well, remove **OpenDevelop Desktop** in [your settings at GitHub](https://github.com/settings/apps/authorizations).
 
 This page was written from the source code. Nobody has signed in with a real account in the desktop version yet, and I have not tried the other steps either.

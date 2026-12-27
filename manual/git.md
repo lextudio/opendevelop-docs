@@ -54,7 +54,7 @@ To correct the last commit, select **Amend** first. If the message is empty, Ope
 
 The buttons at the top fetch, pull, push and stash. A number on **Pull** or **Push** says how many commits wait.
 
-A file appears in the list when you save it. **Refresh** reads the repository again.
+A file appears in the list as soon as you save, create, delete or rename it in OpenDevelop.
 
 ## Compare a file
 
