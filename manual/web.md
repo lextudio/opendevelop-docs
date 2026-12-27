@@ -45,7 +45,8 @@ The other samples are `FSharp`, `VisualBasic` and `Mouse`.
 
 ## Which projects work {#project-types}
 
-**File > New > Solution** offers the first four types. All new projects are for .NET 11.
+**File > New > Solution** offers the first four types, and **Node Project**, which does not work here. A new console program or library is for .NET 11, and a new WPF program for .NET 10
+unless you choose another **Framework**. Both kinds run.
 
 | Project | Edit | Build | Design | Run | Debug |
 |---|---|---|---|---|---|
@@ -63,8 +64,8 @@ You can open existing projects of the last three types, but use the [desktop ver
 
 These steps differ from [those of the desktop version](first-project.md).
 
-1. Choose **File > New > Solution**, select **Console App** and choose **Next**.
-2. Enter the name `HelloWorld`. For the location, enter a folder in the browser, such as `/home/projects`, or one of your computer below `/folders`: see
+1. Choose **File > New > Solution**, select **Console App** and choose **Next**. If the list is short, it has only the templates that you used before: choose **All project types**.
+2. Enter the name `HelloWorld`. Keep the location `/home/OpenDevelop Projects`, which is in the browser, or enter a folder of your computer below `/folders`: see
    [below](#open-a-folder-of-your-computer).
 3. Leave **Create directory for solution** selected, and choose **Create**. A project that lies directly in `/home` or `/folders` does not build.
 4. With the first project, the page downloads the .NET SDK and says **Loading the .NET SDK…**. Wait until the project is in the **Projects** pad.
@@ -113,7 +114,7 @@ more than ten files, it asks before it deletes them on the disk.
 | Everything else: new projects, packages, settings | In this browser, on this computer, for this address | When you delete the browser's data for `ide.opendevelop.net`, or close a private window |
 
 Nothing is stored on a server, so nobody can bring lost files back, and another browser or computer does not show them. To move a project from the browser to your disk, open a folder of your
-computer and copy the project in the **Terminal** pad, for example with `cp -r /home/MyProject /folders/Projects`.
+computer and copy the project in the **Terminal** pad, for example with `cp -r "/home/OpenDevelop Projects/HelloWorld" /folders/Projects`.
 
 Use one tab. A second one says that OpenDevelop is open in another tab, and does not keep your changes.
 
@@ -125,6 +126,7 @@ Use one tab. A second one says that OpenDevelop is open in another tab, and does
 - Restore NuGet packages from nuget.org. Another package source works only if it lets web pages read it (CORS).
 - Look into assemblies with the [decompiler](assemblies.md).
 - Use the **Terminal** pad with a small set of commands, `dotnet build` and `dotnet run` among them. Type `help` to see the others.
+  Give `dotnet build` the full path of the project, such as `dotnet build /home/Projects/Hello/Hello.csproj`. Without it, the command fails with `DllNotFoundException: libc`.
 
 ## What the desktop version has and this one lacks {#what-does-not-work}
 
@@ -159,8 +161,8 @@ To leave such a step out in the web version only, ask for the browser:
 </Target>
 ```
 
-On the desktop, the step runs as before. The developers of the web version measured the values above in a local copy of the page, with the .NET SDK 11.0.101. I tried such a
-condition on macOS, where the step runs, but not in the browser.
+On the desktop, the step runs as before. I checked the values above, this condition and the error on the public site on 26 December 2026, with the .NET SDK 11.0.101, and the condition also on
+macOS, where the step runs.
 
 ## Only run code that you trust
 
@@ -171,6 +173,7 @@ desktop. See [Why OpenDevelop asks whether you trust a folder](workspace-trust.m
 ## If it stops
 
 - When OpenDevelop stops because of an error, the page starts again by itself. If that happens twice within three minutes, it offers **Start again** and **Start with nothing open**.
+- A console program that waits for input can end by itself with the code 134. This happened to me in two of four starts. Start it again.
 - Saved files are kept. Text that you had not saved comes back too, also after you closed the tab. Text that could not be brought back is in a
   folder `/home/unsaved-` with the time in its name.
 - When there is a new version of the site, the page says so. **Load it now** keeps your files.
@@ -186,5 +189,7 @@ See the [licenses](https://ide.opendevelop.net/licenses/) of everything that the
 ## What was tried
 
 On 23 December 2026, I tried a development build in Chrome on macOS: the sample, building, running and breakpoints in the three languages, a folder of the computer, the decompiler,
-a package update, saved files after a reload, and the second tab. I have not tried the public site yet, nor running a WPF program. The developers did both on 26 December 2026, on the public site in Ardia, a browser based on Chromium, on macOS: they created a WPF project in C#, built it, ran it in its own tab, and debugged it with a breakpoint in the click handler of a button. In F#, they ran and debugged such a program on the finished site before it was published. They did not debug a WPF program in Visual Basic. The rest of this page comes from the source of the web version and from its developers, whose automatic
+a package update, saved files after a reload, and the second tab. On 26 December 2026, I tried the public site on macOS, in a browser based on Chromium that is part of another program: the C# sample with a breakpoint and steps, a new console project, commands in the **Terminal** pad, and a new WPF project in C#. I changed its window in the XAML, saw the change in the designer, ran the program, and debugged it with a breakpoint in the click handler of a button. The files were still there after a reload. That browser cannot open folders of the computer and did not open the tab of the program by itself, so I did not try these two on the public site.
+
+The developers also ran and debugged a C# WPF program on the public site, in Ardia, another browser based on Chromium. In F#, they ran and debugged such a program on the finished site before it was published. They did not debug a WPF program in Visual Basic. The rest of this page comes from the source of the web version and from its developers, whose automatic
 tests also cover the WPF designer and running a WPF program. Edge, Windows and Linux were not tried.

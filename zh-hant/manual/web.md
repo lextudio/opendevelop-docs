@@ -36,7 +36,7 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 
 ## 能使用哪些專案 {#project-types}
 
-**檔案 > 新增 > 方案**中提供前四種專案。新增的專案都以 .NET 11 為目標。
+**檔案 > 新增 > 方案**中提供前四種專案，還有在這裡不能使用的 **Node Project**。新增的主控台程式和類別庫以 .NET 11 為目標；新增的 WPF 程式以 .NET 10 為目標，除非你選擇了別的 **Framework**。兩種都能執行。
 
 | 專案 | 編輯 | 建置 | 設計 | 執行 | 偵錯 |
 |---|---|---|---|---|---|
@@ -54,8 +54,8 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 
 這裡的步驟與[桌面版的步驟](first-project.md)不同。
 
-1. 選擇**檔案 > 新增 > 方案**，選取 **Console App**，然後選擇**Next**。
-2. 輸入名稱 `HelloWorld`。位置可以填瀏覽器中的資料夾，例如 `/home/projects`；也可以填 `/folders` 下面你電腦上的資料夾，請見[下一節](#open-a-folder-of-your-computer)。
+1. 選擇**檔案 > 新增 > 方案**，選取 **Console App**，然後選擇 **Next**。如果清單很短，表示它只顯示你用過的範本，請選擇 **All project types**。
+2. 輸入名稱 `HelloWorld`。位置可以保留 `/home/OpenDevelop Projects`，它在瀏覽器中；也可以填 `/folders` 下面你電腦上的資料夾，請見[下一節](#open-a-folder-of-your-computer)。
 3. 保持**建立方案的目錄**為選取狀態，然後選擇**建立**。直接放在 `/home` 或 `/folders` 中的專案不能建置。
 4. 第一次建立專案時，網頁會下載 .NET SDK，並顯示 **Loading the .NET SDK…**。請等到專案出現在**專案**面板中。
 5. 按 Ctrl+F5。程式建置後會在**終端機**面板中執行，因為這裡沒有主控台視窗。
@@ -100,7 +100,7 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 | 你開啟的電腦資料夾 | 在你的磁碟上 | 與其他程式的檔案一樣 |
 | 其他所有內容：新增的專案、套件、設定 | 在這部電腦的這個瀏覽器中，只屬於這個位址 | 刪除瀏覽器中 `ide.opendevelop.net` 的資料，或關閉無痕視窗時 |
 
-伺服器上不儲存任何內容，所以遺失的檔案誰也找不回來，在其他瀏覽器或電腦上也看不到它們。要把專案從瀏覽器移到磁碟，請先開啟電腦上的一個資料夾，再在**終端機**面板中複製專案，例如 `cp -r /home/MyProject /folders/Projects`。
+伺服器上不儲存任何內容，所以遺失的檔案誰也找不回來，在其他瀏覽器或電腦上也看不到它們。要把專案從瀏覽器移到磁碟，請先開啟電腦上的一個資料夾，再在**終端機**面板中複製專案，例如 `cp -r "/home/OpenDevelop Projects/HelloWorld" /folders/Projects`。
 
 請只用一個分頁。在第二個分頁中，網頁會提示 OpenDevelop 已在另一個分頁中開啟，那裡的修改不會保留。
 
@@ -111,7 +111,7 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 - 設計 WPF 視窗，適用於使用 [OpenAvalon](../ui-framework/use-openavalon.md) 的專案；用 C#、Visual Basic 和 F# 撰寫的程式都可以[執行和偵錯](#run-a-wpf-program)。沒有用 F# 專案試過設計工具。
 - 從 nuget.org 還原 NuGet 套件。其他套件來源只有允許網頁讀取（CORS）時才能使用。
 - 用[反編譯器](assemblies.md)查看組件。
-- 使用**終端機**面板中的一小組指令，包括 `dotnet build` 和 `dotnet run`。輸入 `help` 可以查看其他指令。
+- 使用**終端機**面板中的一小組指令，包括 `dotnet build` 和 `dotnet run`。輸入 `help` 可以查看其他指令。使用 `dotnet build` 時，請給出專案的完整路徑，例如 `dotnet build /home/Projects/Hello/Hello.csproj`；否則指令會失敗，並顯示 `DllNotFoundException: libc`。
 
 ## 與桌面版相比缺少什麼 {#what-does-not-work}
 
@@ -145,7 +145,7 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 </Target>
 ```
 
-在桌面版中，這個步驟照常執行。上面的值是網頁版的開發者用網頁的本機複本和 .NET SDK 11.0.101 測得的。這樣的條件我在 macOS 上試過，步驟會執行；沒有在瀏覽器中試過。
+在桌面版中，這個步驟照常執行。上面的值、這個條件和這個錯誤，我於 2026 年 12 月 26 日在公開的網站上用 .NET SDK 11.0.101 核實過；這個條件我也在 macOS 上試過，步驟會執行。
 
 ## 只執行你信任的程式碼 {#only-run-code-that-you-trust}
 
@@ -154,6 +154,7 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 ## 如果它停止執行 {#if-it-stops}
 
 - 如果 OpenDevelop 因錯誤而停止，網頁會自動重新啟動。如果三分鐘內發生兩次，它會提供 **Start again** 和 **Start with nothing open** 兩個按鈕。
+- 等待輸入的主控台程式可能自行結束，代碼為 134。我啟動四次，遇到了兩次。再啟動一次即可。
 - 已儲存的檔案會保留。沒有儲存的文字也會復原，關閉分頁後再開啟也一樣。無法復原的文字會放在 `/home/unsaved-` 開頭、後面帶有時間的資料夾中。
 - 網站有新版本時，網頁會告訴你。選擇 **Load it now** 會保留你的檔案。
 
@@ -167,4 +168,6 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 ## 試過什麼 {#what-was-tried}
 
-2026 年 12 月 23 日，我在 macOS 上用 Chrome 試過一個開發版：範例，三種語言的建置、執行和中斷點，電腦上的資料夾，反編譯器，更新套件，重新載入後已儲存的檔案，以及第二個分頁。公開的網站和執行 WPF 程式我還沒有試過。開發者於 2026 年 12 月 26 日在 macOS 上用 Ardia（以 Chromium 為基礎的瀏覽器）在公開的網站上試過：新增 C# 的 WPF 專案，建置，在單獨的分頁中執行，並在按鈕的 Click 事件處理常式中設定中斷點偵錯。F# 的 WPF 程式，他們是在網站發佈之前，用做好的網站執行和偵錯的。他們沒有偵錯過 Visual Basic 的 WPF 程式。本頁的其他內容來自網頁版的原始碼及其開發者，他們的自動測試也包括 WPF 設計工具和執行 WPF 程式。沒有試過 Edge、Windows 和 Linux。
+2026 年 12 月 23 日，我在 macOS 上用 Chrome 試過一個開發版：範例，三種語言的建置、執行和中斷點，電腦上的資料夾，反編譯器，更新套件，重新載入後已儲存的檔案，以及第二個分頁。2026 年 12 月 26 日，我在 macOS 上用另一個程式中內嵌的瀏覽器（以 Chromium 為基礎）試過公開的網站：C# 範例的中斷點和逐步執行，新增主控台專案，**終端機**面板中的指令，以及新增 C# 的 WPF 專案。我在 XAML 中修改了它的視窗，在設計工具中看到了變化，執行了程式，並在按鈕的 Click 事件處理常式中設定中斷點偵錯。重新載入後，檔案都還在。這個瀏覽器不能開啟電腦上的資料夾，也沒有自動開啟程式的分頁，所以這兩項我沒有在公開的網站上試過。
+
+開發者也用 Ardia（另一個以 Chromium 為基礎的瀏覽器）在公開的網站上執行並偵錯過 C# 的 WPF 程式。F# 的 WPF 程式，他們是在網站發佈之前，用做好的網站執行和偵錯的。他們沒有偵錯過 Visual Basic 的 WPF 程式。本頁的其他內容來自網頁版的原始碼及其開發者，他們的自動測試也包括 WPF 設計工具和執行 WPF 程式。沒有試過 Edge、Windows 和 Linux。

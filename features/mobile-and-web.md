@@ -71,6 +71,5 @@ On an iPad, everything has to run in one app. So there are no designers, no Git 
 ## What was tried
 
 The development builds for Android ran on an emulator, not yet on a real tablet, and those for the iPad on one iPad with iPadOS 17. These are the results of the developers; I have not
-used the two versions for this page. I tried a development build of the web version in Chrome
-on a Mac with Apple silicon, but not the public site yet. Its developers
-created, built, ran and debugged a C# WPF program on the public site, in another browser based on Chromium.
+used the two versions for this page. I tried the public site of the web version on a Mac with Apple silicon, in a
+browser based on Chromium: I built, ran and debugged console and WPF programs in C#.

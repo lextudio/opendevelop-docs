@@ -36,7 +36,7 @@ description: 不用安装，直接在 Chrome 或 Edge 里使用免费的 OpenDev
 
 ## 能使用哪些项目 {#project-types}
 
-**文件 > 新建 > 解决方案**里提供前四种项目。新建的项目都面向 .NET 11。
+**文件 > 新建 > 解决方案**里提供前四种项目，还有在这里不能使用的 **Node Project**。新建的控制台程序和类库面向 .NET 11；新建的 WPF 程序面向 .NET 10，除非你选择了别的 **Framework**。两种都能运行。
 
 | 项目 | 编辑 | 生成 | 设计 | 运行 | 调试 |
 |---|---|---|---|---|---|
@@ -54,8 +54,8 @@ description: 不用安装，直接在 Chrome 或 Edge 里使用免费的 OpenDev
 
 这里的步骤与[桌面版的步骤](first-project.md)不同。
 
-1. 选择**文件 > 新建 > 解决方案**，选中 **Console App**，然后选择**Next**。
-2. 输入名称 `HelloWorld`。位置可以填浏览器里的文件夹，例如 `/home/projects`；也可以填 `/folders` 下面你电脑上的文件夹，参见[下一节](#open-a-folder-of-your-computer)。
+1. 选择**文件 > 新建 > 解决方案**，选中 **Console App**，然后选择 **Next**。如果列表很短，说明它只显示你用过的模板，请选择 **All project types**。
+2. 输入名称 `HelloWorld`。位置可以保留 `/home/OpenDevelop Projects`，它在浏览器里；也可以填 `/folders` 下面你电脑上的文件夹，参见[下一节](#open-a-folder-of-your-computer)。
 3. 保持**创建解决方案的目录**选中，然后选择**创建**。直接放在 `/home` 或 `/folders` 里的项目不能生成。
 4. 第一次创建项目时，网页会下载 .NET SDK，并显示 **Loading the .NET SDK…**。请等到项目出现在**项目**面板里。
 5. 按 Ctrl+F5。程序生成后会在**终端**面板里运行，因为这里没有控制台窗口。
@@ -100,7 +100,7 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 | 你打开的电脑文件夹 | 在你的磁盘上 | 与其他程序的文件一样 |
 | 其他所有内容：新建的项目、包、设置 | 在这台电脑的这个浏览器里，只属于这个地址 | 删除浏览器中 `ide.opendevelop.net` 的数据，或关闭无痕窗口时 |
 
-服务器上不保存任何内容，所以丢失的文件谁也找不回来，在其他浏览器或电脑上也看不到它们。要把项目从浏览器移到磁盘，请先打开电脑上的一个文件夹，再在**终端**面板里复制项目，例如 `cp -r /home/MyProject /folders/Projects`。
+服务器上不保存任何内容，所以丢失的文件谁也找不回来，在其他浏览器或电脑上也看不到它们。要把项目从浏览器移到磁盘，请先打开电脑上的一个文件夹，再在**终端**面板里复制项目，例如 `cp -r "/home/OpenDevelop Projects/HelloWorld" /folders/Projects`。
 
 请只用一个标签页。在第二个标签页里，网页会提示 OpenDevelop 已在另一个标签页中打开，那里的修改不会保存。
 
@@ -111,7 +111,7 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 - 设计 WPF 窗口，适用于使用 [OpenAvalon](../ui-framework/use-openavalon.md) 的项目；用 C#、Visual Basic 和 F# 编写的程序都可以[运行和调试](#run-a-wpf-program)。没有用 F# 项目试过设计器。
 - 从 nuget.org 还原 NuGet 包。其他包源只有允许网页读取（CORS）时才能用。
 - 用[反编译器](assemblies.md)查看程序集。
-- 使用**终端**面板里的一小组命令，包括 `dotnet build` 和 `dotnet run`。输入 `help` 可以查看其他命令。
+- 使用**终端**面板里的一小组命令，包括 `dotnet build` 和 `dotnet run`。输入 `help` 可以查看其他命令。使用 `dotnet build` 时，请给出项目的完整路径，例如 `dotnet build /home/Projects/Hello/Hello.csproj`；否则命令会失败，并显示 `DllNotFoundException: libc`。
 
 ## 与桌面版相比缺少什么 {#what-does-not-work}
 
@@ -145,7 +145,7 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 </Target>
 ```
 
-在桌面版里，这个步骤照常运行。上面的值是网页版的开发者用网页的本地副本和 .NET SDK 11.0.101 测得的。这样的条件我在 macOS 上试过，步骤会运行；没有在浏览器里试过。
+在桌面版里，这个步骤照常运行。上面的值、这个条件和这个错误，我于 2026 年 12 月 26 日在公开的网站上用 .NET SDK 11.0.101 核实过；这个条件我也在 macOS 上试过，步骤会运行。
 
 ## 只运行你信任的代码 {#only-run-code-that-you-trust}
 
@@ -154,6 +154,7 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 ## 如果它停止运行 {#if-it-stops}
 
 - 如果 OpenDevelop 因错误而停止，网页会自动重新启动。如果三分钟内发生两次，它会提供 **Start again** 和 **Start with nothing open** 两个按钮。
+- 等待输入的控制台程序可能自己结束，代码为 134。我启动四次，遇到了两次。再启动一次即可。
 - 已保存的文件会保留。没有保存的文字也会恢复，关闭标签页后再打开也一样。无法恢复的文字会放在 `/home/unsaved-` 开头、后面带时间的文件夹里。
 - 网站有新版本时，网页会告诉你。选择 **Load it now** 会保留你的文件。
 
@@ -167,4 +168,6 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 ## 试过什么 {#what-was-tried}
 
-2026 年 12 月 23 日，我在 macOS 上用 Chrome 试过一个开发版：示例，三种语言的生成、运行和断点，电脑上的文件夹，反编译器，更新包，重新加载后已保存的文件，以及第二个标签页。公开的网站和运行 WPF 程序我还没有试过。开发者于 2026 年 12 月 26 日在 macOS 上用 Ardia（基于 Chromium 的浏览器）在公开的网站上试过：新建 C# 的 WPF 项目，生成，在单独的标签页里运行，并在按钮的点击事件处理程序里设置断点调试。F# 的 WPF 程序，他们是在网站发布之前，用做好的网站运行和调试的。他们没有调试过 Visual Basic 的 WPF 程序。本页的其他内容来自网页版的源代码及其开发者，他们的自动测试也包括 WPF 设计器和运行 WPF 程序。没有试过 Edge、Windows 和 Linux。
+2026 年 12 月 23 日，我在 macOS 上用 Chrome 试过一个开发版：示例，三种语言的生成、运行和断点，电脑上的文件夹，反编译器，更新包，重新加载后已保存的文件，以及第二个标签页。2026 年 12 月 26 日，我在 macOS 上用另一个程序里内嵌的浏览器（基于 Chromium）试过公开的网站：C# 示例的断点和单步，新建控制台项目，**终端**面板里的命令，以及新建 C# 的 WPF 项目。我在 XAML 里修改了它的窗口，在设计器里看到了变化，运行了程序，并在按钮的点击事件处理程序里设置断点调试。重新加载后，文件都还在。这个浏览器不能打开电脑上的文件夹，也没有自动打开程序的标签页，所以这两项我没有在公开的网站上试过。
+
+开发者也用 Ardia（另一个基于 Chromium 的浏览器）在公开的网站上运行并调试过 C# 的 WPF 程序。F# 的 WPF 程序，他们是在网站发布之前，用做好的网站运行和调试的。他们没有调试过 Visual Basic 的 WPF 程序。本页的其他内容来自网页版的源代码及其开发者，他们的自动测试也包括 WPF 设计器和运行 WPF 程序。没有试过 Edge、Windows 和 Linux。
