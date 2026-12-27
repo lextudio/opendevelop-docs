@@ -58,6 +58,7 @@
 ### 其他工具 {#other-tools}
 
 - [Git](git.md)：查看改动的文件和行，提交、比较并阅读历史记录。
+- [GitHub](github.md)：登录，以及克隆并打开仓库。
 - [终端](terminal.md)：IDE 内置的命令行。
 - [C# 和 F# 交互窗口](interactive.md)：不需要项目，输入代码就能运行。
 - [Google Cloud](google-cloud.md)：查看 Cloud Run 服务和日志，并用 `gcloud` 部署到 Cloud Run（预览插件）。

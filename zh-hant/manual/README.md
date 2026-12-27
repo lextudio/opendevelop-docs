@@ -58,6 +58,7 @@
 ### 其他工具 {#other-tools}
 
 - [Git](git.md)：查看變更的檔案和行、提交、比較並閱讀歷程記錄。
+- [GitHub](github.md)：登入，以及複製並開啟儲存庫。
 - [終端機](terminal.md)：IDE 內的命令列。
 - [C# 和 F# 互動視窗](interactive.md)：不需要專案，輸入程式碼就能執行。
 - [Google Cloud](google-cloud.md)：查看 Cloud Run 服務和記錄，並用 `gcloud` 部署到 Cloud Run（預覽增益集）。

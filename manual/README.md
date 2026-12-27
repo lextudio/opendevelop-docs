@@ -59,6 +59,7 @@ pages list facts to look up.
 ### Other tools
 
 - [Git](git.md): see changed files and lines, commit, compare and read the history.
+- [GitHub](github.md): sign in, and clone and open a repository.
 - [The terminal](terminal.md): a command line inside the IDE.
 - [C# and F# Interactive](interactive.md): run code as you enter it, without a project.
 - [Google Cloud](google-cloud.md): see Cloud Run services and logs, and deploy to Cloud Run with `gcloud` (preview AddIn).

@@ -133,3 +133,5 @@ The developers tested these views on macOS, except the tab that [resolves confli
 
 For everything else, open the **Terminal** pad and use `git` there. **Git Workbench** shows the result by itself. The terminal
 starts in the folder of the project you right-click with **Open in Terminal**.
+
+To clone a repository of GitHub, see [GitHub](github.md).

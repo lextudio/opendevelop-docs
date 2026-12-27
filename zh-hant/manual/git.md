@@ -130,3 +130,5 @@ OpenDevelop 會顯示檔案的 Git 狀態。從 6.0.0 RC12 起，它還為儲存
 ## 其他 Git 操作 {#other-git-work}
 
 其他操作請開啟**終端機**面板，在那裡使用 `git`。**Git Workbench** 會自動顯示結果。用**在終端機中開啟**時，終端機會從你按右鍵的專案資料夾啟動。
+
+要複製 GitHub 上的儲存庫，請見 [GitHub](github.md)。

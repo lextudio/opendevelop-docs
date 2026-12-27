@@ -130,3 +130,5 @@ OpenDevelop 会显示文件的 Git 状态。从 6.0.0 RC12 起，它还为仓库
 ## 其他 Git 操作 {#other-git-work}
 
 其他操作请打开**终端**面板，在里面使用 `git`。**Git Workbench** 会自动显示结果。在项目上右键单击并选择**在终端中打开**，终端会从该项目的文件夹启动。
+
+要克隆 GitHub 上的仓库，参见 [GitHub](github.md)。
