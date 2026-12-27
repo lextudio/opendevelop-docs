@@ -16,7 +16,7 @@ OpenDevelop 6.0 trusts `lextudio/opendevelop-addins` out of the box. Its AddIns 
 2. Select an AddIn in **Available** and choose **Install**. No confirmation dialog appears.
 3. Restart OpenDevelop. The AddIn is loaded after the restart.
 
-The manager offers the newest release of the repository, prereleases included.
+The manager offers the newest release of the repository, prereleases included. If it still shows an older one, choose **Refresh**: the list can come from an earlier visit.
 
 **Install OpenDevelop 6.0.0 RC12 before the AddIns of release `v6.0.0-rc12`.** The AddIn Manager cannot tell the release candidates of 6.0.0 apart, so it offers
 these AddIns to an older one too, where they may not work.
@@ -28,8 +28,8 @@ The 19 AddIns of `v6.0.0-rc12` are together a download of about 123 MB. Stride G
 
 ## The AddIns
 
-The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2, if they name nothing else. On Windows, the developers installed the AddIns of a build from just before RC12 in RC11, and all of them
-loaded. I have not installed release `v6.0.0-rc12` myself, and nobody has tried Linux.
+The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2, if they name nothing else. On Windows, the developers installed three AddIns of release
+`v6.0.0-rc12` with the AddIn Manager, in a build a little newer than RC12: C++ Binding, Reporting and Workflow Designer. All three loaded. The others loaded there in a build from just before RC12, in RC11. Nobody has tried Linux.
 
 | AddIn | What it does | Where to find it | What was seen |
 |---|---|---|---|
@@ -97,7 +97,7 @@ scrolled. Copying bytes was not tried.
 
 Both open with a **Design** and a source view side by side, and a toolbox.
 
-- **Workflow Designer:** the toolbox lists 60 activities, and the status line reports the number of activities in the
+- **Workflow Designer:** There is no template for a workflow, so open a `.xaml` file that has one. The toolbox lists 60 activities, and the status line reports the number of activities in the
   workflow.
 - **MewUI Designer:** the preview draws the window.
 
@@ -110,8 +110,12 @@ Both open with a **Design** and a source view side by side, and a toolbox.
 | **Step Over** | Goes to the next activity on the same level and runs the inner ones without a stop | |
 | **Step Out** | Runs until the activity around this one is left | |
 
-From release `v6.0.0-rc12`, a breakpoint stops before its activity runs, and it stays with the activity when you change the workflow. Steps of a flowchart that are not connected are shown too. This is from the notes of the release and the source of the AddIn;
-I have not tried it. The engine that runs the workflow comes from [Rehosted Workflow Designer](/openavalon/showcase#rehosted-workflow-designer) by Andrei Oros.
+From release `v6.0.0-rc12`, a breakpoint stops before its activity runs, and it stays with the activity when you change the workflow. Steps of a flowchart that are not connected are shown too. The developers tried a breakpoint and **Step Over** with
+this release on Windows. The other buttons and the rest of this paragraph follow the notes of the release and the source.
+
+When the workflow stops, the design does not scroll to the current activity. The line below the design names it.
+
+The engine that runs the workflow comes from [Rehosted Workflow Designer](/openavalon/showcase#rehosted-workflow-designer) by Andrei Oros.
 
 ### GTK Designer {#gtk-designer}
 
@@ -139,7 +143,7 @@ What does not work yet:
 - An item with a text of more than 200 characters may fail to be deleted.
 - **File > Open** by its keys, Ctrl+O, does nothing while the design has the focus. Click another pad first.
 
-The developers tried this on Windows with builds of RC12 and of the AddIn. I have not tried it.
+The developers tried this on Windows with builds of RC12 and of the AddIn. With the released AddIn, they moved an item, saved the report and opened the right-click menu.
 
 ### Stride Game Studio
 

@@ -12,7 +12,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 2. 在**可用**中選取增益集並選擇**安裝**。不會出現確認對話方塊。
 3. 重新啟動 OpenDevelop。增益集在重新啟動後載入。
 
-管理器提供存放庫的最新發行版本，包括發行前版本。
+管理器提供存放庫的最新發行版本，包括發行前版本。如果列出的還是舊版本，請選擇**重新整理**：清單可能是上次儲存下來的。
 
 **請先安裝 OpenDevelop 6.0.0 RC12，再安裝 `v6.0.0-rc12` 版本的增益集。** 增益集管理器分不清 6.0.0 的各個候選版本，所以在更早的候選版本中也會列出這些增益集，而它們在那裡可能無法使用。
 
@@ -22,7 +22,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 ## 增益集清單 {#the-addins}
 
-除非另有說明，最後一欄是在 macOS（Apple 晶片）上搭配 OpenDevelop 6.0 RC2 的情況。在 Windows 上，開發者在 RC11 中安裝過 RC12 之前不久建置的增益集，全部都能載入。我自己沒有安裝過 `v6.0.0-rc12` 版本，Linux 上也沒有人試過。
+除非另有說明，最後一欄是在 macOS（Apple 晶片）上搭配 OpenDevelop 6.0 RC2 的情況。在 Windows 上，開發者在比 RC12 稍新的 IDE 中，用增益集管理器安裝過 `v6.0.0-rc12` 版本的三個增益集：C++ Binding、Reporting 和 Workflow Designer，都能載入。其他增益集是用 RC12 之前不久建置的版本在 RC11 中試的，也都能載入。Linux 上沒有人試過。
 
 | 增益集 | 功能 | 在哪裡找到 | 試用情況 |
 |---|---|---|---|
@@ -83,7 +83,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 兩者開啟時都並排顯示**設計**和原始碼檢視，以及一個工具箱。
 
-- **Workflow Designer：** 工具箱列出 60 個活動，狀態列回報工作流程中的活動數目。
+- **Workflow Designer：** 沒有工作流程範本，請開啟現有的工作流程 `.xaml` 檔案。工具箱列出 60 個活動，狀態列回報工作流程中的活動數目。
 - **MewUI Designer：** 預覽會繪製視窗。
 
 **找出工作流程中的錯誤。** 選取一個活動，按設計檢視上方的 **Breakpoint** 按鈕（Ctrl+E, B），再按 **Run**。停下之後，用旁邊的按鈕繼續：
@@ -95,7 +95,11 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 | **Step Over** | 到同一層的下一個活動，內層活動照常執行，但不停下 | |
 | **Step Out** | 執行到離開外層的活動為止 | |
 
-從 `v6.0.0-rc12` 版本起，中斷點會在活動執行之前停下，修改工作流程後中斷點仍留在原來的活動上。流程圖中沒有連接的步驟也會顯示出來。這些內容來自發行說明和增益集的原始碼，我沒有試過。執行工作流程的引擎來自 Andrei Oros 的 [Rehosted Workflow Designer](/zh-hant/openavalon/showcase#rehosted-workflow-designer)。
+從 `v6.0.0-rc12` 版本起，中斷點會在活動執行之前停下，修改工作流程後中斷點仍留在原來的活動上。流程圖中沒有連接的步驟也會顯示出來。開發者在 Windows 上用這個版本試過中斷點和 **Step Over**。其他按鈕和本段其餘內容來自發行說明和原始碼。
+
+工作流程停下時，設計檢視不會自動捲動到目前的活動。設計檢視下方的一行文字會寫出它的名稱。
+
+執行工作流程的引擎來自 Andrei Oros 的 [Rehosted Workflow Designer](/zh-hant/openavalon/showcase#rehosted-workflow-designer)。
 
 ### GTK Designer {#gtk-designer}
 
@@ -123,7 +127,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 - 文字超過 200 個字元的項目可能無法刪除。
 - 焦點在設計檢視中時，按 Ctrl+O（開啟檔案）沒有反應。請先按一下別的窗格。
 
-開發者在 Windows 上用自己建置的 RC12 和這個增益集試過。我沒有試過。
+開發者在 Windows 上用自己建置的 RC12 和這個增益集試過。用正式發行的增益集時，他們試過移動項目、儲存報表和開啟快顯功能表。
 
 ### Stride Game Studio {#stride-game-studio}
 

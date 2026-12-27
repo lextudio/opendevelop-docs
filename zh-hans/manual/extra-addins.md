@@ -12,7 +12,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 2. 在**可用**中选择插件并选择**安装**。不会出现确认对话框。
 3. 重新启动 OpenDevelop。插件在重启后加载。
 
-管理器提供仓库的最新发布版本，包括预发布版本。
+管理器提供仓库的最新发布版本，包括预发布版本。如果列出的还是旧版本，请选择**刷新**：列表可能是上次保存下来的。
 
 **请先安装 OpenDevelop 6.0.0 RC12，再安装 `v6.0.0-rc12` 版本的插件。** 插件管理器分不清 6.0.0 的各个候选版本，所以在更早的候选版本里也会列出这些插件，而它们在那里可能无法使用。
 
@@ -22,7 +22,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 ## 插件列表 {#the-addins}
 
-除非另有说明，最后一列是在 macOS（Apple 芯片）上用 OpenDevelop 6.0 RC2 时的情况。在 Windows 上，开发者在 RC11 中安装过 RC12 之前不久生成的插件，全部都能加载。我自己没有安装过 `v6.0.0-rc12` 版本，Linux 上也没有人试过。
+除非另有说明，最后一列是在 macOS（Apple 芯片）上用 OpenDevelop 6.0 RC2 时的情况。在 Windows 上，开发者在比 RC12 稍新的 IDE 中，用插件管理器安装过 `v6.0.0-rc12` 版本的三个插件：C++ Binding、Reporting 和 Workflow Designer，都能加载。其他插件是用 RC12 之前不久生成的版本在 RC11 中试的，也都能加载。Linux 上没有人试过。
 
 | 插件 | 功能 | 在哪里找到 | 试用情况 |
 |---|---|---|---|
@@ -83,7 +83,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 两者都以**设计**视图和源码视图并排打开，并带工具箱。
 
-- **Workflow Designer：** 工具箱列出 60 个活动，状态栏报告工作流中的活动数。
+- **Workflow Designer：** 没有工作流模板，请打开已有的工作流 `.xaml` 文件。工具箱列出 60 个活动，状态栏报告工作流中的活动数。
 - **MewUI Designer：** 预览绘制窗口。
 
 **查找工作流中的错误。** 选中一个活动，点设计视图上方的 **Breakpoint** 按钮（Ctrl+E, B），再点 **Run**。停下之后，用旁边的按钮继续：
@@ -95,7 +95,11 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | **Step Over** | 到同一层的下一个活动，内层活动照常运行，但不停下 | |
 | **Step Out** | 运行到离开外层的活动为止 | |
 
-从 `v6.0.0-rc12` 版本起，断点会在活动运行之前停下，修改工作流后断点仍留在原来的活动上。流程图中没有连接的步骤也会显示出来。这些内容来自发布说明和插件的源代码，我没有试过。运行工作流的引擎来自 Andrei Oros 的 [Rehosted Workflow Designer](/zh-hans/openavalon/showcase#rehosted-workflow-designer)。
+从 `v6.0.0-rc12` 版本起，断点会在活动运行之前停下，修改工作流后断点仍留在原来的活动上。流程图中没有连接的步骤也会显示出来。开发者在 Windows 上用这个版本试过断点和 **Step Over**。其他按钮和本段其余内容来自发布说明和源代码。
+
+工作流停下时，设计视图不会自动滚动到当前活动。设计视图下方的一行文字会写出它的名称。
+
+运行工作流的引擎来自 Andrei Oros 的 [Rehosted Workflow Designer](/zh-hans/openavalon/showcase#rehosted-workflow-designer)。
 
 ### GTK Designer {#gtk-designer}
 
@@ -123,7 +127,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 - 文字超过 200 个字符的项目可能无法删除。
 - 焦点在设计视图中时，按 Ctrl+O（打开文件）没有反应。请先点一下别的面板。
 
-开发者在 Windows 上用自己生成的 RC12 和这个插件试过。我没有试过。
+开发者在 Windows 上用自己生成的 RC12 和这个插件试过。用正式发布的插件时，他们试过移动项目、保存报表和打开右键菜单。
 
 ### Stride Game Studio {#stride-game-studio}
 

@@ -23,7 +23,7 @@ see [Modify Visual Studio](https://learn.microsoft.com/visualstudio/install/modi
 
 Then choose **File > New > Solution** and search for `C++`. The templates are **C++ Console Program**, **C++ Static Library** and **C++/CLI Class Library**. The new project opens with its source file, `main.cpp` or `MyClass.cpp`.
 
-C and C++ files get their colors from the AddIn. For completion and problems while you type, install the individual component **C++ Clang tools for Windows** as well, or LLVM: the AddIn then uses their language server `clangd`. Restart OpenDevelop after that.
+C and C++ files get their colors from the AddIn. For completion and problems while you type, install the individual component **C++ Clang tools for Windows** as well, or LLVM: the AddIn then uses their language server `clangd`. Restart OpenDevelop after that. Without `clangd`, there is no completion, errors show only after a build, and OpenDevelop does not say why.
 
 ## How it works {#how-it-works}
 
@@ -133,9 +133,11 @@ OpenDevelop names the platform itself. If you see the message there, or it stays
 
 - C++ projects work on Windows only.
 - You cannot debug a plain C++ program with F5. Run it with Ctrl+F5. You can debug the [C++ library of a C# program](debugging.md#native-code).
+- A new C++ solution can open with a tab that says it was created with a previous version. There is nothing to upgrade: close the tab.
 - C++/CLI is for libraries. .NET has no support for C++/CLI programs.
 - The C# editor completes the types of a C++/CLI library after you have built it for the first time.
 
 The developers tried a C# project for .NET 11 with a reference to a C++/CLI project on Windows, with Build Tools 2026 18.11 and .NET SDK 11.0.100, without Visual Studio. It built, ran, and stopped at breakpoints in the C# code with F5, and the C# editor completed the types of the library.
 Older versions were not tried. They also built a console program and a static library in Debug and Release, ran the program, and double-clicked compiler errors in the **Error List**.
-The rest of this page, `clangd` included, is from the source of the AddIn. I have not tried it myself.
+With the AddIn of release `v6.0.0-rc12`, they built the console program on a computer without `clangd`: colors and the **Error List** worked.
+The rest of this page, `clangd` itself included, is from the source of the AddIn. I have not tried it myself.
