@@ -15,8 +15,8 @@ It is a development build, newer than OpenDevelop 6.0.0 RC11, and not as stable 
 ## Open source, with no hidden server {#open-source}
 
 - **Anyone can get the code.** OpenDevelop is open source under the MIT License, the web version included: here is [its source](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser), and here is
-  [the finished site](https://github.com/lextudio/opendevelop-web). You can read it, build it, change it and [put it on your own server](web-server.md). The site can be newer than
-  the source on GitHub until the next push.
+  [the finished site](https://github.com/lextudio/opendevelop-web). You can read it, build it, change it and [put it on your own server](web-server.md). The history of the site's
+  repository names the OpenDevelop commit that each update was built from.
 - **The whole work on a program, in one page.** Create a project, edit it, design its windows, build, run and debug it. [The table below](#project-types) says what works for
   which project.
 - **Everything runs in the browser's sandbox.** The IDE, the compilers and your programs are WebAssembly in Chrome or Edge. The server sends files and does nothing

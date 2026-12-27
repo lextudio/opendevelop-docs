@@ -12,7 +12,7 @@ description: 不用安装，直接在 Chrome 或 Edge 里使用免费的 OpenDev
 
 ## 完全开源，没有隐藏的后台 {#open-source}
 
-- **任何人都可以获取代码。** OpenDevelop 以 MIT 许可证开源，网页版也一样：这里是[它的源代码](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)，这里是[做好的网站](https://github.com/lextudio/opendevelop-web)。你可以阅读、生成和修改它，也可以[放到自己的服务器上](web-server.md)。网站有时会比 GitHub 上的源代码新，要等下一次推送才一致。
+- **任何人都可以获取代码。** OpenDevelop 以 MIT 许可证开源，网页版也一样：这里是[它的源代码](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)，这里是[做好的网站](https://github.com/lextudio/opendevelop-web)。你可以阅读、生成和修改它，也可以[放到自己的服务器上](web-server.md)。网站仓库的提交历史写明了每次更新是用 OpenDevelop 的哪个提交生成的。
 - **在一个网页里完成开发。** 创建、编辑、设计、生成、运行和调试程序，都在这里进行。每种项目能做什么，见[下面的表格](#project-types)。
 - **一切都在浏览器的沙盒里运行。** IDE、编译器和你的程序都是 WebAssembly，运行在 Chrome 或 Edge 里。服务器只发送文件，不做别的事：不需要账号，网页背后也没有接收你代码的服务。
 
