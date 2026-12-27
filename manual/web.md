@@ -8,7 +8,7 @@ The web version is the IDE in a web page: [ide.opendevelop.net](https://ide.open
 editor, the compiler and your programs run in the browser, on your computer. You can also [open a repository of GitHub](#open-a-repository) by its address.
 
 ::: warning This is a preview
-It is a development build, newer than OpenDevelop 6.0.0 RC11, and not as stable as the desktop version. Keep projects that matter in
+It is a development build. It can be newer than the latest release, and it is not as stable as the desktop version. Keep projects that matter in
 [a folder of your computer](#where-your-files-are) or push them to GitHub. For daily work, [install OpenDevelop](installation.md).
 :::
 

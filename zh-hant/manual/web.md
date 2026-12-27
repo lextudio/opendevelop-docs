@@ -7,7 +7,7 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 網頁版就是在網頁中執行的 IDE：[ide.opendevelop.net](https://ide.opendevelop.net/)。什麼都不用安裝，連 .NET 也不用。編輯器、編譯器和你的程式都在你電腦上的瀏覽器中執行。你還可以用網址直接[開啟 GitHub 儲存庫](#open-a-repository)。
 
 ::: warning 這是預覽版
-它是比 OpenDevelop 6.0.0 RC11 更新的開發版，不如桌面版穩定。請把重要的專案放在[電腦的資料夾](#where-your-files-are)中，或推送到 GitHub。日常工作請[安裝 OpenDevelop](installation.md)。
+它是開發版，可能比最新發行的版本更新，不如桌面版穩定。請把重要的專案放在[電腦的資料夾](#where-your-files-are)中，或推送到 GitHub。日常工作請[安裝 OpenDevelop](installation.md)。
 :::
 
 ## 完全開放原始碼，沒有隱藏的後台 {#open-source}
