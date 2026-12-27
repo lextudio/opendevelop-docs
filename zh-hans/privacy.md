@@ -33,6 +33,7 @@
 - 网页由 Cloudflare 分发，和本站一样。
 - 克隆、拉取或推送时，你的浏览器把 Git 的请求发给 ide.opendevelop.net，那里有一个在 Cloudflare 上运行的小程序，把请求转发给 GitHub。这是因为 GitHub 不直接响应其他网站的网页。仓库的名称、内容和你的登录信息都会经过这个程序，程序本身没有保存或记录它们的代码。不过，它运行在 Cloudflare 上，Cloudflare 可能保留请求的日志，其中有你的 IP 地址和仓库的名称，参见 [Cloudflare 的隐私政策（英文）](https://www.cloudflare.com/privacypolicy/)。你可以阅读[它的代码](https://github.com/lextudio/opendevelop-web/blob/master/server.js)。
 - 登录在 GitHub 自己的网页上进行，使用名为 **OpenDevelop Web** 的 GitHub App，所以我们不会得到你的密码。GitHub 会给网页一个最长八小时有效的密钥。它只在网页的内存里，关闭或重新加载网页后就没有了。你随时可以在 GitHub 的设置里撤销授权。参见 [GitHub 的隐私声明（英文）](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)。
+- 登录后，你的浏览器会直接从 GitHub 获取你的名字、头像和仓库列表。
 - 不使用 Git 时不需要登录，也不会发生上面这些事。
 - 还原或搜索包时，你的浏览器会访问 nuget.org，以及你添加的其他包源。它们会收到你的 IP 地址和包的名称。关于 nuget.org，参见 [Microsoft 隐私声明](https://go.microsoft.com/fwlink/?LinkId=521839)。
 - 你运行的程序可能会自行访问其他服务器。

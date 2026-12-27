@@ -33,6 +33,7 @@
 - 網頁由 Cloudflare 傳送，和本站一樣。
 - 複製、提取或推送時，你的瀏覽器把 Git 的要求傳給 ide.opendevelop.net，那裡有一個在 Cloudflare 上執行的小程式，把要求轉送給 GitHub。這是因為 GitHub 不直接回應其他網站的網頁。儲存庫的名稱、內容和你的登入資訊都會經過這個程式，程式本身沒有儲存或記錄它們的程式碼。不過，它在 Cloudflare 上執行，Cloudflare 可能保留要求的記錄檔，其中有你的 IP 位址和儲存庫的名稱，請見 [Cloudflare 的隱私權政策](https://www.cloudflare.com/privacypolicy/)（英文）。你可以閱讀[它的程式碼](https://github.com/lextudio/opendevelop-web/blob/master/server.js)。
 - 登入在 GitHub 自己的網頁上進行，使用名為 **OpenDevelop Web** 的 GitHub App，所以我們不會得到你的密碼。GitHub 會給網頁一個最長八小時有效的金鑰。它只在網頁的記憶體中，關閉或重新載入網頁後就沒有了。你隨時可以在 GitHub 的設定中撤銷授權。請見 [GitHub 的隱私權聲明](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)（英文）。
+- 登入後，你的瀏覽器會直接從 GitHub 取得你的名字、圖片和儲存庫清單。
 - 不使用 Git 時不需要登入，也不會發生上面這些事。
 - 還原或搜尋套件時，你的瀏覽器會連線到 nuget.org，以及你新增的其他套件來源。它們會收到你的 IP 位址和套件名稱。關於 nuget.org，請見 [Microsoft 隱私權聲明](https://go.microsoft.com/fwlink/?LinkId=521839)。
 - 你執行的程式可能會自行連線到其他伺服器。

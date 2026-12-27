@@ -46,6 +46,15 @@ The other samples are `FSharp`, `VisualBasic` and `Mouse`.
 
 ## Open a repository of GitHub {#open-a-repository}
 
+### From the IDE {#from-the-ide}
+
+1. Choose **File > Open GitHub Repository**, or the button on the Start Page.
+2. [Sign in](#github-sign-in). The window then lists your repositories.
+3. Select one, or enter `owner/name` or an address of github.com in **Repository**. You can choose another branch.
+4. Choose **Clone**. OpenDevelop clones the repository with its submodules, and opens it.
+
+### By an address {#by-an-address}
+
 Put the owner and the name of the repository after `https://ide.opendevelop.net/open/`:
 
 ```text
@@ -64,7 +73,7 @@ You can put such an address into the README of your own project, so that others 
 
 ## Use Git {#git}
 
-Type `git` commands in the **Terminal** pad. Before your first commit, tell Git who you are, and use the name and address that the commits should show:
+Type `git` commands in the **Terminal** pad. [Git Changes and Git Workbench](git.md) work only in the desktop version. Before your first commit, tell Git who you are, and use the name and address that the commits should show:
 
 ```bash
 git config --global user.name "Your Name"
@@ -92,6 +101,8 @@ The context menu of the **Projects** pad has **Git Commit**, **Git Diff** and **
 ### Sign in at GitHub {#github-sign-in}
 
 Everything that goes to GitHub needs a sign-in: cloning, also of a public repository, `git pull` and `git push`. The page asks for it when it is needed, and you sign in on GitHub's own page.
+You can also sign in yourself: choose **Sign In** at the right end of the menu row. A table shows what works without a sign-in and with one. Afterwards, your picture and name are there, with a menu to manage the access and to sign out.
+
 **OpenDevelop Web** is a GitHub App, and the site keeps no account and no password. The sign-in is only in the memory of the page. It ends when you close or reload the page, and after eight hours at most.
 
 | To do this | You need |
@@ -100,10 +111,12 @@ Everything that goes to GitHub needs a sign-in: cloning, also of a public reposi
 | Clone a private repository | The sign-in, and the app installed for that repository |
 | Push | The sign-in, the app installed for that repository, and the right to write to it |
 
-When the app is not installed for a repository, the error message has the address where you install it. GitHub lets you choose which repositories the app may use.
+When the app is not installed for a repository, choose **Manage Repository Access** in the menu below your name. The error message of `git` has the address too. GitHub lets you choose which repositories the app may use.
 To change somebody else's repository, fork it at GitHub first, and open your fork.
 
 You need no sign-in for new projects, for folders of your computer, or to edit, build, run and debug.
+
+The developers tested **Sign In** and **Open GitHub Repository** with a program that stands in for GitHub, not yet with GitHub itself.
 
 ## Which projects work {#project-types}
 

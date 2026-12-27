@@ -51,6 +51,7 @@ run it.
   [its code](https://github.com/lextudio/opendevelop-web/blob/master/server.js).
 - You sign in on GitHub's own page, with the GitHub App **OpenDevelop Web**, so we never get your password. GitHub gives the page a key for eight hours at most. It is only in the memory of the page, and is gone when you close or
   reload it. In your settings at GitHub, you can take the permission back at any time. See the [privacy statement of GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+- After you have signed in, your browser gets your name, your picture and the list of your repositories directly from GitHub.
 - Without Git, you need no sign-in, and none of this happens.
 - When you restore or search packages, your browser contacts nuget.org and any other package source that you added. They receive
   your IP address and the names of the packages. See the [privacy statement of Microsoft](https://go.microsoft.com/fwlink/?LinkId=521839)

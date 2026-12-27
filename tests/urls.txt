@@ -939,7 +939,9 @@
 /manual/vb-fsharp-desktop#the-designer
 /manual/vb-fsharp-desktop#visual-basic-and-f-with-wpf-and-windows-forms
 /manual/web
+/manual/web#by-an-address
 /manual/web#debug-a-wpf-program
+/manual/web#from-the-ide
 /manual/web#git
 /manual/web#github-sign-in
 /manual/web#if-it-stops
@@ -1652,7 +1654,9 @@
 /zh-hans/manual/vb-fsharp-desktop#the-designer
 /zh-hans/manual/vb-fsharp-desktop#用-visual-basic-和-f-开发-wpf-与-windows-窗体
 /zh-hans/manual/web
+/zh-hans/manual/web#by-an-address
 /zh-hans/manual/web#debug-a-wpf-program
+/zh-hans/manual/web#from-the-ide
 /zh-hans/manual/web#git
 /zh-hans/manual/web#github-sign-in
 /zh-hans/manual/web#if-it-stops
@@ -2365,7 +2369,9 @@
 /zh-hant/manual/vb-fsharp-desktop#the-designer
 /zh-hant/manual/vb-fsharp-desktop#用-visual-basic-和-f-開發-wpf-與-windows-forms
 /zh-hant/manual/web
+/zh-hant/manual/web#by-an-address
 /zh-hant/manual/web#debug-a-wpf-program
+/zh-hant/manual/web#from-the-ide
 /zh-hant/manual/web#git
 /zh-hant/manual/web#github-sign-in
 /zh-hant/manual/web#if-it-stops
