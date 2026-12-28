@@ -15,7 +15,7 @@ OpenAvalon 将熟悉的 WPF 应用模型带到桌面、移动端和浏览器。O
 
 OpenAvalon 在 Windows、macOS 和 Linux 上运行 WPF 程序和 Windows Forms 程序，在 iOS、Android 和浏览器（WebAssembly）中运行 WPF 程序。一个程序可以用 WPF、Windows Forms 或两者。它们底下的图形引擎用 Metal、Vulkan 或 Direct3D 12 绘制，在浏览器中用 WebGPU。你通常不需要自己选择这些部分：`OpenAvalon.Sdk` 会把它们带进来。
 
-OpenAvalon 与 OpenDevelop 一样由 LeXtudio 维护，使用 MIT 许可证。
+OpenAvalon 与 OpenDevelop 一样由 LeXtudio 维护。它自己的代码使用 [MIT 许可证](https://github.com/lextudio/openavalon/blob/main/LICENSE)（英文）。它包含的项目及其许可证列在[第三方声明](https://github.com/lextudio/openavalon/blob/main/THIRD-PARTY-NOTICES.md)（英文）中。
 
 ## 它从哪里来 {#where-it-comes-from}
 

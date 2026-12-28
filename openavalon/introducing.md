@@ -25,4 +25,6 @@ OpenAvalon packages are preview releases. API compatibility, rendering, accessib
 
 OpenAvalon builds on Microsoft's open-source WPF and Windows Forms, and on LibreWPF, LibreWinForms and ProGPU. We take in new work from these projects and offer our repairs and improvements back to them. We thank their maintainers and contributors: without them, there would be no OpenAvalon.
 
+OpenAvalon's own code uses the [MIT License](https://github.com/lextudio/openavalon/blob/main/LICENSE). The [third-party notices](https://github.com/lextudio/openavalon/blob/main/THIRD-PARTY-NOTICES.md) list the projects it includes and their licenses.
+
 [Get the packages](/ui-framework/use-openavalon) · [Browse the source](https://github.com/lextudio/openavalon) · [Explore the samples](https://github.com/lextudio/openavalon/tree/main/samples)

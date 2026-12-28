@@ -25,4 +25,6 @@ OpenAvalon 开发包目前是预览版本。API 兼容性、渲染、辅助功�
 
 OpenAvalon 建立在微软开源的 WPF 和 Windows Forms，以及 LibreWPF、LibreWinForms 和 ProGPU 之上。我们吸收这些项目的新成果，也把自己的修复和改进提交回去。感谢它们的维护者和贡献者：没有他们，就没有 OpenAvalon。
 
+OpenAvalon 自己的代码使用 [MIT 许可证](https://github.com/lextudio/openavalon/blob/main/LICENSE)（英文）。它包含的项目及其许可证列在[第三方声明](https://github.com/lextudio/openavalon/blob/main/THIRD-PARTY-NOTICES.md)（英文）中。
+
 [获取开发包](/zh-hans/ui-framework/use-openavalon) · [查看源代码](https://github.com/lextudio/openavalon) · [探索示例](https://github.com/lextudio/openavalon/tree/main/samples)

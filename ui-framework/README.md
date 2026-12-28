@@ -19,7 +19,9 @@ OpenAvalon runs WPF programs and Windows Forms programs on Windows, macOS and Li
 browser, in WebAssembly. A program can use WPF, Windows Forms or both. The graphics engine below them draws with Metal, Vulkan or
 Direct3D 12, and in the browser with WebGPU. You normally do not choose the parts yourself: the `OpenAvalon.Sdk` brings them.
 
-OpenAvalon is maintained by LeXtudio, like OpenDevelop, and it uses the MIT License.
+OpenAvalon is maintained by LeXtudio, like OpenDevelop. Its own code uses the [MIT License](https://github.com/lextudio/openavalon/blob/main/LICENSE); the
+[third-party notices](https://github.com/lextudio/openavalon/blob/main/THIRD-PARTY-NOTICES.md) list the projects it includes and
+their licenses.
 
 ## Where it comes from
 
