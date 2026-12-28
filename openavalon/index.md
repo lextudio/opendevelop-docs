@@ -7,7 +7,7 @@ description: Build .NET applications with a familiar WPF programming model acros
 hero:
   name: OpenAvalon
   text: Familiar WPF. More possibilities.
-  tagline: One familiar programming model, across desktop, mobile and the web. Open source, developed by LeXtudio.
+  tagline: One familiar programming model, across desktop, mobile and the web. An open-source distribution of WPF and Windows Forms, maintained by LeXtudio.
   image:
     src: /openavalon/mark.svg
     alt: OpenAvalon mark
@@ -35,7 +35,7 @@ features:
     link: /openavalon/showcase
     linkText: See the showcase
   - title: Open development
-    details: Built on WPF and the work of LibreWPF, LibreWinForms and ProGPU, and maintained by LeXtudio.
+    details: OpenAvalon builds on Microsoft's open-source WPF and Windows Forms, and on LibreWPF, LibreWinForms and ProGPU. LeXtudio maintains it and adds its own design work and patches.
 ---
 
 ## Showcase
@@ -60,3 +60,5 @@ platform hosts and graphics components in a coordinated release. [Explore the sa
 
 These are captures of the same wellness showcase from an earlier OpenAvalon preview. The browser image uses WebGPU. The dashboard uses demonstration data and does not provide medical advice.
 It is adapted from the cross-platform XsgApp sample.
+
+OpenAvalon is not affiliated with or endorsed by Microsoft.

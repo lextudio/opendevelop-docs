@@ -7,7 +7,7 @@ description: 使用熟悉的 WPF 编程模型和 XAML，为桌面、移动端和
 hero:
   name: OpenAvalon
   text: 熟悉的 WPF，更多可能。
-  tagline: 一套熟悉的应用模型，面向桌面、移动端和 Web。由 LeXtudio 开发，开源。
+  tagline: 一套熟悉的应用模型，面向桌面、移动端和 Web。WPF 和 Windows Forms 的开源发行版，由 LeXtudio 维护。
   image:
     src: /openavalon/mark.svg
     alt: OpenAvalon 山岛图标
@@ -35,7 +35,7 @@ features:
     link: /zh-hans/openavalon/showcase
     linkText: 查看应用案例
   - title: 开放开发
-    details: 基于 WPF 和 LibreWPF、LibreWinForms、ProGPU 的工作，由 LeXtudio 持续维护。
+    details: OpenAvalon 建立在微软开源的 WPF 和 Windows Forms，以及 LibreWPF、LibreWinForms 和 ProGPU 的基础上，由 LeXtudio 维护，并加入自己的设计和补丁。
 ---
 
 ## 应用案例 {#showcase}
@@ -55,3 +55,5 @@ OpenAvalon 开发包以预览版本发布在 nuget.org。功能和应用兼容�
 ![OpenAvalon 健康演示运行在 macOS、iOS、Android 和 Web 上](/openavalon/poster-preview184.png)
 
 图中展示同一个 XAML 健康示例，拍摄于较早的 OpenAvalon 预览版本；浏览器使用 WebGPU。示例数据为虚构，不提供医疗建议。
+
+OpenAvalon 与微软没有关联，也未获得微软的认可。
