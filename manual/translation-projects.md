@@ -38,7 +38,10 @@ Two columns tell you how far you can trust a translation:
 | **Origin** | Who made the translation: the name of a person, or the name of an AI tool. **Unknown** means that nothing shows who made it. An AI tool whose model is not known is named as such. |
 | **Review** | Whether a person has checked it: **Not reviewed**, **Partly reviewed** or **Reviewed**, with the name of the reviewer. |
 
-A translation by AI is always named as one. It stays **Not reviewed** until a person has read it and marked it.
+A translation by AI is always named as one. It normally stays **Not reviewed** until a person has read it and marked it.
+
+The exception: some texts are **Reviewed** without the name of a reviewer. They are the same as Microsoft's translation of the same option,
+command or property, and the **Notes** column has the link to it.
 
 **Partly reviewed** means that the text came with a pull request of which a person checked only a part. When the original
 text changes, its translation has to be checked again.
