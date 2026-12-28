@@ -65,20 +65,35 @@ The button **Details of the selected entry** in the toolbar hides this part and 
 
 ## See who translated a text, and who checked it
 
-Two columns tell you how far you can trust a translation. **Origin** is there after you choose **Show all columns** in the toolbar:
+The column **State** shows how far each text has come, and so what there is to do:
+
+| State | What to do |
+|---|---|
+| **Untranslated** | Write the translation. |
+| **Needs checking** | Compare the translation with the original and correct it, for example because the original text has changed. |
+| **To review** | Read the translation, and correct it if necessary. |
+| **Partly reviewed** | The same. The text came with a pull request of which a person checked only a part. |
+| **Reviewed** | Nothing. If you change the translation, it has to be reviewed again. |
+
+After each of the first four, press Ctrl+Enter. Click the heading **State** to sort the list, with the texts that need work first.
+
+Rest the mouse on a state to see these steps as a small diagram. It marks the present step and names who translated and who
+reviewed the text, as far as that is known, and what to do next.
+
+**Show all columns** in the toolbar shows what the translation file records, in separate columns. Two of them tell you how far you
+can trust a translation:
 
 | Column | What it says |
 |---|---|
 | **Origin** | Who made the translation: the name of a person, or the name of an AI tool. **Unknown** means that nothing shows who made it. An AI tool whose model is not known is named as such. |
 | **Review** | Whether a person has checked it: **Not reviewed**, **Partly reviewed** or **Reviewed**, with the name of the reviewer. |
 
-A translation by AI is always named as one. It normally stays **Not reviewed** until a person has read it and marked it.
+A translation by AI is always named as one. It normally stays **To review** until a person has read it and marked it.
 
 The exception: some texts are **Reviewed** without the name of a reviewer. They are the same as Microsoft's translation of the same option,
 command or property, and the note of the selected text has the link to it.
 
-**Partly reviewed** means that the text came with a pull request of which a person checked only a part. When the original
-text changes, its translation has to be checked again.
+When the original text changes, its translation has to be checked again.
 
 ## Work with the translation files
 
