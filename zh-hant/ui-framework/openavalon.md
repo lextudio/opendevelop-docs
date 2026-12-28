@@ -1,8 +1,8 @@
 # OpenAvalon
 
-[OpenAvalon](/zh-hant/openavalon/) 是由 LeXtudio 開發的開放原始碼 .NET UI 框架。它將熟悉的 WPF 應用程式模型帶到桌面、行動裝置和瀏覽器。OpenDevelop 使用 OpenAvalon，其他應用程式也能獨立使用它。開發套件為預覽版本，相容性取決於應用程式和平台。
+[OpenAvalon](/zh-hant/openavalon/) 是 WPF 和 Windows Forms 的開放原始碼發行版，由 LeXtudio 維護。它將熟悉的應用程式模型帶到桌面、行動裝置和瀏覽器。OpenDevelop 使用 OpenAvalon，其他應用程式不依賴 OpenDevelop 也能使用它。開發套件為預覽版本，相容性取決於應用程式和平台。
 
-OpenAvalon 建立在 Wiesław Šoltés 的三個實驗專案的程式碼之上，我們很感謝。此後 LeXtudio 獨立開發了它。它是一個有自己套件的獨立框架，套件名稱為 `OpenAvalon.*`，使用它的程式不參照那些專案。
+OpenAvalon 整合了 Wiesław Šoltés 的三個開放原始碼專案 LibreWPF、LibreWinForms 和 ProGPU 的程式碼，並加入我們自己的設計和修補。我們感謝這些專案，會吸收它們的新成果，也把自己的變更提交回去。套件名稱為 `OpenAvalon.*`，彼此搭配，所以你的程式只需要參照它們。
 
 ## 文字如何繪製 {#how-text-is-drawn}
 

@@ -1,6 +1,6 @@
 ---
 title: OpenAvalon 應用案例
-description: 用 OpenAvalon 建置的實際應用程式，包括一個 IDE 和一個工作流程設計工具。OpenAvalon 是開放原始碼的 .NET UI 框架，沿用 WPF 程式設計模型。
+description: 用 OpenAvalon 建置的實際應用程式，包括一個 IDE 和一個工作流程設計工具。OpenAvalon 是 WPF 和 Windows Forms 的開放原始碼發行版。
 ---
 
 # OpenAvalon 應用案例

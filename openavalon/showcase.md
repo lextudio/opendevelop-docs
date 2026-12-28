@@ -1,6 +1,6 @@
 ---
 title: OpenAvalon showcase
-description: Real applications built with OpenAvalon, the open-source .NET UI framework with a WPF programming model, such as an IDE and a workflow designer.
+description: Real applications built with OpenAvalon, the open-source distribution of WPF and Windows Forms, such as an IDE and a workflow designer.
 ---
 
 # OpenAvalon showcase

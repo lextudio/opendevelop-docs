@@ -1,12 +1,12 @@
 # OpenAvalon
 
-[OpenAvalon](/openavalon/) is an open-source .NET UI framework developed by LeXtudio. It brings a familiar WPF
+[OpenAvalon](/openavalon/) is an open-source distribution of WPF and Windows Forms, maintained by LeXtudio. It brings a familiar
 programming model to desktop, mobile and browser targets. OpenDevelop uses OpenAvalon, and other applications can use it
-independently. Packages are preview releases, and compatibility depends on the application and platform.
+without OpenDevelop. Packages are preview releases, and compatibility depends on the application and platform.
 
-OpenAvalon is built on the code of three experimental projects by Wiesław Šoltés, and we are grateful for them. LeXtudio has
-developed it on its own since then. It is a separate framework with its own packages, named `OpenAvalon.*`, and a program that
-uses it does not refer to those projects.
+OpenAvalon brings together the code of three open-source projects by Wiesław Šoltés, LibreWPF, LibreWinForms and ProGPU, and adds
+our own design work and patches. We are grateful for these projects: we take in their new work and offer our changes back to them.
+The packages are named `OpenAvalon.*` and fit each other, so your program refers only to them.
 
 ## How text is drawn
 
