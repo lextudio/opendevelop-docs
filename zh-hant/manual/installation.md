@@ -1,6 +1,6 @@
 ---
 title: '安裝 OpenDevelop'
-description: 在 Windows、macOS 和 Linux 上下載並安裝免費開源的 OpenDevelop，以及執行時需要的 .NET 版本。
+description: 在 Windows、macOS 和 Ubuntu 上下載並安裝免費開源的 OpenDevelop，以及執行時需要的 .NET 版本。
 ---
 
 # 安裝 OpenDevelop
@@ -11,10 +11,25 @@ description: 在 Windows、macOS 和 Linux 上下載並安裝免費開源的 Ope
 
 ## 需要準備什麼
 
-- Windows（x64 或 ARM64）、搭載 Apple 晶片的 Mac，或 Linux（x64 或 ARM64）。Linux 需要 glibc 2.43 或更新版本，例如 Ubuntu 26.04。[Android 平板版](../features/mobile-and-web.md#on-an-android-tablet)和 [iPad 版](../features/mobile-and-web.md#on-the-ipad)即將推出。
+- 一台執行 Windows、macOS 或 Ubuntu 的電腦，請見[支援的系統](#supported-systems)。[Android 平板版](../features/mobile-and-web.md#on-an-android-tablet)和 [iPad 版](../features/mobile-and-web.md#on-the-ipad)即將推出。
 - [.NET 11 執行階段](https://dotnet.microsoft.com/download/dotnet/11.0)，用來執行 OpenDevelop。
 - .NET SDK，用來建置您的專案。SDK 的安裝程式已包含對應的執行階段，所以安裝 .NET 11 SDK 就夠了。如果也安裝了 .NET 10 執行階段，新專案預設以 .NET 10 為目標，否則以已安裝的最新版本為目標。
 - 如果要開啟現有的專案，它們必須是 [SDK 樣式](projects.md#sdk-style)。不支援舊的專案檔。
+
+## 支援的系統 {#supported-systems}
+
+| 系統 | 處理器 | 支援方式 |
+|---|---|---|
+| Windows | x64、ARM64 | 官方支援 |
+| macOS | Apple 晶片 | 官方支援 |
+| Ubuntu 26.04 或更新版本 | x64、ARM64 | 官方支援 |
+| 其他 Linux 發行版 | x64、ARM64 | 盡力而為 |
+
+**官方支援**：我們為這個系統建置並測試 OpenDevelop，也會處理在它上面發生的問題。
+
+**盡力而為**：OpenDevelop 也許能執行，但我們不做測試。發行版需要 glibc 2.43 或更新版本。你可以回報問題，但我們不承諾修正。如果同樣的問題在 Ubuntu 上也會發生，請在回報中寫明。
+
+這本手冊中關於 IDE 在 Linux 上的說明，以 Ubuntu 為準。
 
 <a id="download-and-start"></a>
 
@@ -32,7 +47,7 @@ description: 在 Windows、macOS 和 Linux 上下載並安裝免費開源的 Ope
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 ```
 
-**Linux：** 解壓縮 `OpenDevelop-linux-x64.tar.xz` 或 `OpenDevelop-linux-arm64.tar.xz`，執行其中的 `OpenDevelop`。如果無法啟動，請見[所需的程式庫（英文）](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)。
+**Ubuntu 和其他 Linux 發行版：** 解壓縮 `OpenDevelop-linux-x64.tar.xz` 或 `OpenDevelop-linux-arm64.tar.xz`，執行其中的 `OpenDevelop`。如果無法啟動，請見[所需的程式庫（英文）](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)。
 
 開啟和儲存檔案、資料夾的對話方塊由 `zenity` 或 `kdialog` 提供。兩個都沒有安裝時，對話方塊不會出現。在 Ubuntu 上可以執行 `sudo apt install zenity` 安裝。
 

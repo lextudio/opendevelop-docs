@@ -16,7 +16,7 @@ OpenDevelop 也能直接在**网页**里运行：[ide.opendevelop.net](https://i
 | | 桌面版 | 网页版 | Android 平板版 | iPad 版 |
 |---|---|---|---|---|
 | 状态 | 已发布：[安装](../manual/installation.md) | 预览版：[打开](https://ide.opendevelop.net/) | 即将推出 | 即将推出 |
-| 需要 | Windows、Apple 芯片的 macOS 或 Linux，以及 .NET 11 | 电脑上的 Chrome 或 Edge | ARM64 平板，Android 11 或更高版本 | iPadOS 17 或更高版本 |
+| 需要 | Windows、Apple 芯片的 macOS 或 Ubuntu，以及 .NET 11 | 电脑上的 Chrome 或 Edge | ARM64 平板，Android 11 或更高版本 | iPadOS 17 或更高版本 |
 | 编辑 C#，带补全和错误提示 | 可以，也支持 Visual Basic | 可以，也支持 Visual Basic | 可以 | 可以 |
 | 生成项目，还原 NuGet 包 | 可以 | 可以 | 可以 | 可以 |
 | WPF 设计器 | 有 | 有 | 有 | 没有 |

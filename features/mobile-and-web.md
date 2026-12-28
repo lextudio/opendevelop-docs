@@ -19,7 +19,7 @@ release.
 | | Desktop | Browser | Android tablet | iPad |
 |---|---|---|---|---|
 | State | Released: [install it](../manual/installation.md) | Preview: [open it](https://ide.opendevelop.net/) | Coming soon | Coming soon |
-| Needs | Windows, macOS on Apple silicon or Linux, with .NET 11 | Chrome or Edge on a computer | An ARM64 tablet with Android 11 or newer | iPadOS 17 or newer |
+| Needs | Windows, macOS on Apple silicon or Ubuntu, with .NET 11 | Chrome or Edge on a computer | An ARM64 tablet with Android 11 or newer | iPadOS 17 or newer |
 | Edit C# with completion and error marks | Yes, Visual Basic too | Yes, Visual Basic too | Yes | Yes |
 | Build and restore NuGet packages | Yes | Yes | Yes | Yes |
 | WPF designer | Yes | Yes | Yes | No |

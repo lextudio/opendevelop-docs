@@ -1,11 +1,11 @@
 ---
 title: 'OpenDevelop 功能：免費的 C# 與 .NET IDE'
-description: 免費開源的 OpenDevelop 在 Windows、macOS 和 Linux 上能為 C# 與 .NET 開發人員做什麼，以及哪些功能需要另外安裝增益集。
+description: 免費開源的 OpenDevelop 在 Windows、macOS 和 Ubuntu 上能為 C# 與 .NET 開發人員做什麼，以及哪些功能需要另外安裝增益集。
 ---
 
 # 功能
 
-OpenDevelop 是免費開源的 C# 與 .NET 整合式開發環境，支援 Windows、macOS 和 Linux。這裡介紹的是 6.0 版。
+OpenDevelop 是免費開源的 C# 與 .NET 整合式開發環境，[官方支援](../manual/installation.md#supported-systems) Windows、macOS 和 Ubuntu，對其他 Linux 發行版只是盡力而為。這裡介紹的是 6.0 版。
 
 | 功能 | 用途 |
 |---|---|

@@ -1,5 +1,5 @@
 ---
-description: Download and install OpenDevelop on Windows, macOS or Linux, and choose the .NET runtime and SDK that it needs.
+description: Download and install OpenDevelop on Windows, macOS or Ubuntu, and choose the .NET runtime and SDK that it needs.
 ---
 
 # Installing OpenDevelop
@@ -9,12 +9,27 @@ not as stable as the version that you install.
 
 ## What you need
 
-- Windows on x64 or ARM64, macOS on Apple silicon, or Linux on x64 or ARM64. The Linux builds need glibc 2.43 or newer, as in
-  Ubuntu 26.04. Versions for [Android tablets](../features/mobile-and-web.md#on-an-android-tablet) and [iPad](../features/mobile-and-web.md#on-the-ipad) are coming soon.
+- A computer with Windows, macOS or Ubuntu. See [Supported systems](#supported-systems). Versions for [Android tablets](../features/mobile-and-web.md#on-an-android-tablet) and [iPad](../features/mobile-and-web.md#on-the-ipad) are coming soon.
 - The [.NET 11 runtime](https://dotnet.microsoft.com/download/dotnet/11.0), which runs OpenDevelop itself.
 - A .NET SDK, which builds your projects. The SDK installer includes the matching runtime, so the .NET 11 SDK covers both.
   New projects target .NET 10 if its runtime is installed too, and otherwise the newest version that you have.
 - For projects that you already have: they have to be [SDK-style](projects.md#sdk-style). Older project files are not supported.
+
+## Supported systems {#supported-systems}
+
+| System | Processor | Support |
+|---|---|---|
+| Windows | x64, ARM64 | Official |
+| macOS | Apple silicon | Official |
+| Ubuntu 26.04 or newer | x64, ARM64 | Official |
+| Other Linux distributions | x64, ARM64 | Best effort |
+
+**Official** means that we build and test OpenDevelop for this system, and work on the faults that occur there.
+
+**Best effort** means that OpenDevelop may run there, but we do not test it. The distribution needs glibc 2.43 or newer. You can
+report a fault, but we do not promise a repair. If the fault also occurs on Ubuntu, say so in the report.
+
+What this manual says about the IDE on Linux applies to Ubuntu.
 
 ## Download and start
 
@@ -36,7 +51,7 @@ the quarantine mark and start it again:
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 ```
 
-**Linux.** Extract `OpenDevelop-linux-x64.tar.xz` or `OpenDevelop-linux-arm64.tar.xz` and run the `OpenDevelop` file inside.
+**Ubuntu and other Linux distributions.** Extract `OpenDevelop-linux-x64.tar.xz` or `OpenDevelop-linux-arm64.tar.xz` and run the `OpenDevelop` file inside.
 If it does not start, see [Launching OpenDevelop on Linux](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md) for
 the libraries it needs.
 

@@ -16,7 +16,7 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 | | 桌面版 | 網頁版 | Android 平板版 | iPad 版 |
 |---|---|---|---|---|
 | 狀態 | 已發行：[安裝](../manual/installation.md) | 預覽版：[開啟](https://ide.opendevelop.net/) | 即將推出 | 即將推出 |
-| 需要 | Windows、Apple 晶片的 macOS 或 Linux，以及 .NET 11 | 電腦上的 Chrome 或 Edge | ARM64 平板，Android 11 或更新版本 | iPadOS 17 或更新版本 |
+| 需要 | Windows、Apple 晶片的 macOS 或 Ubuntu，以及 .NET 11 | 電腦上的 Chrome 或 Edge | ARM64 平板，Android 11 或更新版本 | iPadOS 17 或更新版本 |
 | 編輯 C#，附自動完成和錯誤提示 | 可以，也支援 Visual Basic | 可以，也支援 Visual Basic | 可以 | 可以 |
 | 建置專案，還原 NuGet 套件 | 可以 | 可以 | 可以 | 可以 |
 | WPF 設計工具 | 有 | 有 | 有 | 沒有 |

@@ -1,6 +1,6 @@
 ---
 title: '安装 OpenDevelop'
-description: 在 Windows、macOS 和 Linux 上下载并安装免费开源的 OpenDevelop，以及运行它需要的 .NET 版本。
+description: 在 Windows、macOS 和 Ubuntu 上下载并安装免费开源的 OpenDevelop，以及运行它需要的 .NET 版本。
 ---
 
 # 安装 OpenDevelop
@@ -11,10 +11,25 @@ description: 在 Windows、macOS 和 Linux 上下载并安装免费开源的 Ope
 
 ## 需要准备什么
 
-- Windows（x64 或 ARM64）、搭载 Apple 芯片的 Mac，或 Linux（x64 或 ARM64）。Linux 需要 glibc 2.43 或更高版本，例如 Ubuntu 26.04。[Android 平板版](../features/mobile-and-web.md#on-an-android-tablet)和 [iPad 版](../features/mobile-and-web.md#on-the-ipad)即将推出。
+- 一台运行 Windows、macOS 或 Ubuntu 的电脑，参见[支持的系统](#supported-systems)。[Android 平板版](../features/mobile-and-web.md#on-an-android-tablet)和 [iPad 版](../features/mobile-and-web.md#on-the-ipad)即将推出。
 - [.NET 11 运行时](https://dotnet.microsoft.com/download/dotnet/11.0)，用来运行 OpenDevelop。
 - .NET SDK，用来生成你的项目。SDK 的安装程序已包含对应的运行时，所以装 .NET 11 SDK 就够了。如果也装了 .NET 10 运行时，新项目默认面向 .NET 10，否则面向已安装的最新版本。
 - 如果要打开已有的项目，它们必须是 [SDK 样式](projects.md#sdk-style)。不支持旧的项目文件。
+
+## 支持的系统 {#supported-systems}
+
+| 系统 | 处理器 | 支持方式 |
+|---|---|---|
+| Windows | x64、ARM64 | 官方支持 |
+| macOS | Apple 芯片 | 官方支持 |
+| Ubuntu 26.04 或更高版本 | x64、ARM64 | 官方支持 |
+| 其他 Linux 发行版 | x64、ARM64 | 尽力而为 |
+
+**官方支持**：我们为这个系统构建并测试 OpenDevelop，也会处理在它上面出现的问题。
+
+**尽力而为**：OpenDevelop 也许能运行，但我们不做测试。发行版需要 glibc 2.43 或更高版本。你可以报告问题，但我们不承诺修复。如果同样的问题在 Ubuntu 上也会出现，请在报告里写明。
+
+本手册中关于 IDE 在 Linux 上的说明，以 Ubuntu 为准。
 
 <a id="download-and-start"></a>
 
@@ -32,7 +47,7 @@ description: 在 Windows、macOS 和 Linux 上下载并安装免费开源的 Ope
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 ```
 
-**Linux：** 解压 `OpenDevelop-linux-x64.tar.xz` 或 `OpenDevelop-linux-arm64.tar.xz`，运行其中的 `OpenDevelop`。如果无法启动，请查看[所需的库（英文）](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)。
+**Ubuntu 和其他 Linux 发行版：** 解压 `OpenDevelop-linux-x64.tar.xz` 或 `OpenDevelop-linux-arm64.tar.xz`，运行其中的 `OpenDevelop`。如果无法启动，请查看[所需的库（英文）](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)。
 
 打开和保存文件、文件夹的对话框由 `zenity` 或 `kdialog` 提供。两个都没有安装时，对话框不会出现。在 Ubuntu 上可以运行 `sudo apt install zenity` 安装。
 

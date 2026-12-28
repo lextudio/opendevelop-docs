@@ -1,6 +1,7 @@
 # OpenDevelop user manual
 
-This manual is for people who use OpenDevelop to write programs. It describes version 6.0.0 on Windows, macOS and Linux.
+This manual is for people who use OpenDevelop to write programs. It describes version 6.0.0 on
+Windows, macOS and Ubuntu, the [supported systems](installation.md#supported-systems). Other Linux distributions are best effort.
 
 ## Start here
 

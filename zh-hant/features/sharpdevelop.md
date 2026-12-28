@@ -1,6 +1,6 @@
 ---
 title: '從 SharpDevelop 到 OpenDevelop：支援現在的 .NET'
-description: OpenDevelop 在現在的 .NET 上延續 SharpDevelop，支援 Windows、macOS 和 Linux。了解哪些保留、哪些更換，以及移轉前的注意事項。
+description: OpenDevelop 在現在的 .NET 上延續 SharpDevelop，支援 Windows、macOS 和 Ubuntu。了解哪些保留、哪些更換，以及移轉前的注意事項。
 ---
 
 # 從 SharpDevelop 移轉
@@ -15,7 +15,7 @@ OpenDevelop 是 SharpDevelop 的分支，建立於 2026 年 7 月，保留了完
 
 | | SharpDevelop 5.1 | OpenDevelop |
 |---|---|---|
-| 系統 | Windows | Windows、macOS 和 Linux |
+| 系統 | Windows | Windows、macOS 和 Ubuntu；對[其他 Linux 發行版](../manual/installation.md#supported-systems)盡力而為 |
 | 專案 | .NET Framework | 以現在的 .NET 為目標的 SDK 樣式專案 |
 | C# 和 Visual Basic | NRefactory | Roslyn |
 | 偵錯工具 | 自有，適用於 .NET Framework | SharpDbg，適用於 .NET |

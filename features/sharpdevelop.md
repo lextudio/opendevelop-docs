@@ -1,6 +1,6 @@
 ---
 title: 'SharpDevelop for current .NET: what changed in OpenDevelop'
-description: OpenDevelop continues SharpDevelop on current .NET, on Windows, macOS and Linux. See what stayed, what was replaced and what to know before you switch.
+description: OpenDevelop continues SharpDevelop on current .NET, on Windows, macOS and Ubuntu. See what stayed, what was replaced and what to know before you switch.
 ---
 
 # Coming from SharpDevelop
@@ -17,7 +17,7 @@ add-ins. It is still free and open source.
 
 | | SharpDevelop 5.1 | OpenDevelop |
 |---|---|---|
-| Systems | Windows | Windows, macOS and Linux |
+| Systems | Windows | Windows, macOS and Ubuntu; [other Linux distributions](../manual/installation.md#supported-systems) are best effort |
 | Your projects | .NET Framework | SDK-style projects for current .NET |
 | C# and Visual Basic | NRefactory | Roslyn |
 | Debugger | Its own, for .NET Framework | SharpDbg, for .NET |

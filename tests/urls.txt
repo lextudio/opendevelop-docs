@@ -822,6 +822,7 @@
 /manual/installation#download-and-start
 /manual/installation#installing-opendevelop
 /manual/installation#language-of-the-ide
+/manual/installation#supported-systems
 /manual/installation#updates
 /manual/installation#what-you-need
 /manual/interactive
@@ -1567,6 +1568,7 @@
 /zh-hans/manual/installation#choose-the-net-sdk
 /zh-hans/manual/installation#download-and-start
 /zh-hans/manual/installation#language-of-the-ide
+/zh-hans/manual/installation#supported-systems
 /zh-hans/manual/installation#updates
 /zh-hans/manual/installation#what-you-need
 /zh-hans/manual/installation#下载并启动
@@ -2318,6 +2320,7 @@
 /zh-hant/manual/installation#choose-the-net-sdk
 /zh-hant/manual/installation#download-and-start
 /zh-hant/manual/installation#language-of-the-ide
+/zh-hant/manual/installation#supported-systems
 /zh-hant/manual/installation#updates
 /zh-hant/manual/installation#what-you-need
 /zh-hant/manual/installation#下載並啟動
