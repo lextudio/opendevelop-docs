@@ -49,7 +49,7 @@ the package sources that you added, when you search or restore packages. Git's r
 
 On a smaller screen, make room for the designer: turn on [auto hide](windows.md) for pads such as **Output** and **Git Changes**, or close them.
 
-If the browser lacks something, the page says what, before the large download starts.
+If the browser or the screen cannot run OpenDevelop, the page says what is missing before the large download starts, and links to the desktop version.
 
 ## Try an idea in a new project {#make-a-project}
 
