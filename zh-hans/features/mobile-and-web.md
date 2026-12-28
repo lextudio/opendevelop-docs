@@ -13,17 +13,22 @@ OpenDevelop 也能直接在**网页**里运行：[ide.opendevelop.net](https://i
 
 ## 概览 {#at-a-glance}
 
-| | 网页版 | Android 平板版 | iPad 版 |
-|---|---|---|---|
-| 状态 | 预览版，不如桌面版稳定 | 即将推出 | 即将推出 |
-| 需要 | 电脑上的 Chrome 或 Edge | ARM64 平板，Android 11 或更高版本 | iPadOS 17 或更高版本 |
-| 编辑 C#，带补全和错误提示 | 可以，也支持 Visual Basic | 可以 | 可以 |
-| 生成项目，还原 NuGet 包 | 可以 | 可以 | 可以 |
-| WPF 设计器 | 有 | 有 | 没有 |
-| Windows 窗体设计器 | 有 | 没有 | 没有 |
-| 运行和调试生成的程序 | C#、Visual Basic 和 F# 的控制台、WPF 和 Windows 窗体程序可以 | 不可以 | 控制台程序和 ASP.NET Core 可以 |
-| Git | 有，就是 Git 本身，用于 GitHub 仓库 | 没有 | 没有 |
-| 终端 | 有，提供一小组命令 | 有，使用 Android 自带的 shell | 有，提供一小组命令 |
+| | 桌面版 | 网页版 | Android 平板版 | iPad 版 |
+|---|---|---|---|---|
+| 状态 | 已发布：[安装](../manual/installation.md) | 预览版：[打开](https://ide.opendevelop.net/) | 即将推出 | 即将推出 |
+| 需要 | Windows、Apple 芯片的 macOS 或 Linux，以及 .NET 11 | 电脑上的 Chrome 或 Edge | ARM64 平板，Android 11 或更高版本 | iPadOS 17 或更高版本 |
+| 编辑 C#，带补全和错误提示 | 可以，也支持 Visual Basic | 可以，也支持 Visual Basic | 可以 | 可以 |
+| 生成项目，还原 NuGet 包 | 可以 | 可以 | 可以 | 可以 |
+| WPF 设计器 | 有 | 有 | 有 | 没有 |
+| Windows 窗体设计器 | 有 | 有 | 没有 | 没有 |
+| 运行和调试控制台、WPF 和 Windows 窗体程序 | 可以 | 可以 | 可以 | 可以 |
+| 运行和调试 ASP.NET Core 程序 | [可以](../manual/web-projects.md) | 不可以 | 可以 | 可以 |
+| 热重载 | [有](../manual/debugging.md#change-code-while-it-runs) | 没有 | 没有 | 没有 |
+| 单元测试 | [有](../manual/unit-testing.md) | 没有 | 支持 xUnit.net v3 和 MSTest | 没有 |
+| 发布程序 | [可以](../manual/web-projects.md#publish) | 不可以 | 没有试过 | 没有试过 |
+| Git | 有，使用电脑上的 Git，可以连接任何服务器 | 有，就是 Git 本身，用于 GitHub 仓库 | 有，就是 Git 本身 | 有，使用应用内置的 Git |
+| 与编程代理聊天 | [有](../manual/chat.md) | 没有 | 没有 | 没有 |
+| 终端 | 有，使用系统自带的 shell | 有，提供一小组命令 | 有，使用 Android 自带的 shell | 有，提供一小组命令 |
 
 ## 网页版 {#in-the-browser}
 
@@ -45,20 +50,23 @@ OpenDevelop 也能直接在**网页**里运行：[ide.opendevelop.net](https://i
 
 - **编辑和生成：**直接在平板上编辑和生成 C# 项目，可以使用 NuGet 包，不需要电脑，也不需要服务器。
 - **用触摸设计 WPF 窗口：**从工具箱拖出控件、移动它、修改它的属性。
+- **运行和调试：** 支持控制台、WPF、Windows 窗体和 ASP.NET Core 程序，以及 xUnit.net v3 和 MSTest 的单元测试。带窗口的程序运行时会盖住 IDE。
+- **使用 Git 本身，** 在 IDE 和终端里都可以。
 - **使用终端：**另有一排按键，提供屏幕键盘上没有的 Esc、Tab 和 Ctrl 等键。
 
-Android 不允许应用启动其他程序。因此，在平板上不能运行或调试你生成的程序，也没有 Git、聊天和 Windows 窗体设计器。
+暂不提供 Windows 窗体设计器、F# 项目、热重载、聊天，以及 C# 和 F# Interactive。
 
 这里说的是在平板上使用 IDE。如果想用桌面版 IDE 开发 Android 应用，请看 [Android 和 iOS 应用](mobile.md)。
 
 ## iPad 版 {#on-the-ipad}
 
-- **编辑、生成和运行：** 直接在 iPad 上处理 C# 控制台程序和 ASP.NET Core 项目。可以使用 NuGet 包，不需要电脑，也不需要服务器。
-- **调试：** 可以使用断点、单步执行、调用堆栈和变量。
+- **编辑、生成和运行：** 直接在 iPad 上处理控制台、WPF、Windows 窗体和 ASP.NET Core 程序。可以使用 NuGet 包，不需要电脑，也不需要服务器。
+- **调试：** 可以使用断点、单步执行、调用堆栈和变量。带窗口的程序会在 IDE 旁边打开自己的窗口。
+- **使用 Git：** 在 IDE 和终端里都可以，Git 是应用的一部分。
 - **打开“文件”应用里的文件夹**，并修改其中的文件。
 - **编辑 XAML**，带补全。
 
-在 iPad 上，所有工作都必须在同一个应用里完成。因此没有设计器、Git 和聊天，“单元测试”面板不能运行测试，WPF 和 Windows 窗体程序也不能启动。
+在 iPad 上，所有工作都必须在同一个应用里完成。因此没有设计器、F# 项目、单元测试、热重载和聊天，也不能安装插件。
 
 ## 试过的内容 {#what-was-tried}
 

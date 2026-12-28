@@ -16,17 +16,22 @@ release.
 
 ## At a glance
 
-| | Browser | Android tablet | iPad |
-|---|---|---|---|
-| State | Preview; not as stable as the desktop version | Coming soon | Coming soon |
-| Needs | Chrome or Edge on a computer | An ARM64 tablet with Android 11 or newer | iPadOS 17 or newer |
-| Edit C# with completion and error marks | Yes, Visual Basic too | Yes | Yes |
-| Build and restore NuGet packages | Yes | Yes | Yes |
-| WPF designer | Yes | Yes | No |
-| Windows Forms designer | Yes | No | No |
-| Run and debug the program you built | Console, WPF and Windows Forms programs in C#, Visual Basic and F# | No | Console programs and ASP.NET Core |
-| Git | Yes, Git itself, with repositories of GitHub | No | No |
-| Terminal | Yes, with a small set of commands | Yes, with the shell of Android | Yes, with a small set of commands |
+| | Desktop | Browser | Android tablet | iPad |
+|---|---|---|---|---|
+| State | Released: [install it](../manual/installation.md) | Preview: [open it](https://ide.opendevelop.net/) | Coming soon | Coming soon |
+| Needs | Windows, macOS on Apple silicon or Linux, with .NET 11 | Chrome or Edge on a computer | An ARM64 tablet with Android 11 or newer | iPadOS 17 or newer |
+| Edit C# with completion and error marks | Yes, Visual Basic too | Yes, Visual Basic too | Yes | Yes |
+| Build and restore NuGet packages | Yes | Yes | Yes | Yes |
+| WPF designer | Yes | Yes | Yes | No |
+| Windows Forms designer | Yes | Yes | No | No |
+| Run and debug console, WPF and Windows Forms programs | Yes | Yes | Yes | Yes |
+| Run and debug ASP.NET Core programs | [Yes](../manual/web-projects.md) | No | Yes | Yes |
+| Hot Reload | [Yes](../manual/debugging.md#change-code-while-it-runs) | No | No | No |
+| Unit tests | [Yes](../manual/unit-testing.md) | No | xUnit.net v3 and MSTest | No |
+| Publish a program | [Yes](../manual/web-projects.md#publish) | No | Not tried | Not tried |
+| Git | Yes, with the Git of your computer and any server | Yes, Git itself, with repositories of GitHub | Yes, Git itself | Yes, a Git that is part of the app |
+| Chat with coding agents | [Yes](../manual/chat.md) | No | No | No |
+| Terminal | Yes, with the shell of your system | Yes, with a small set of commands | Yes, with the shell of Android | Yes, with a small set of commands |
 
 ## In the browser
 
@@ -56,21 +61,23 @@ yourself when it changes, [put the web version on your own server](../manual/web
 
 - **Edit and build** C# projects on the tablet itself, with NuGet packages. The build needs no computer and no server.
 - **Design WPF windows** by touch: drag a control from the toolbox, move it, and change its properties.
+- **Run and debug** console, WPF, Windows Forms and ASP.NET Core programs, and unit tests of xUnit.net v3 and MSTest. A program with windows covers the IDE while it runs.
+- **Use Git itself**, in the IDE and in the terminal.
 - **Use the terminal**, with a row of keys such as Esc, Tab and Ctrl that the on-screen keyboard lacks.
 
-Android does not let an app start other programs. So you cannot run or debug what you built on the tablet, and Git, Chat and the Windows Forms
-designer are left out.
+It leaves out the Windows Forms designer, F# projects, Hot Reload, Chat, and C# and F# Interactive.
 
 This is about the IDE on a tablet. To make apps **for** Android with the desktop IDE, see [Android and iOS apps](mobile.md).
 
 ## On the iPad
 
-- **Edit, build and run** C# console programs and ASP.NET Core projects on the iPad itself. NuGet packages work, and the build needs no computer and no server.
-- **Debug them** with breakpoints, steps, the call stack and variables.
+- **Edit, build and run** console, WPF, Windows Forms and ASP.NET Core programs on the iPad itself. NuGet packages work, and the build needs no computer and no server.
+- **Debug them** with breakpoints, steps, the call stack and variables. A program with windows opens in a window of its own beside the IDE.
+- **Use Git** in the IDE and in the terminal. It is a part of the app.
 - **Open folders of the Files app** and change the files there.
 - **Edit XAML** with completion.
 
-On an iPad, everything has to run in one app. So there are no designers, no Git and no Chat, the Unit Tests pad cannot run tests, and WPF and Windows Forms programs do not start.
+On an iPad, everything has to run in one app. So there are no designers, no F# projects, no unit tests, no Hot Reload and no Chat, and you cannot install AddIns.
 
 ## What was tried
 

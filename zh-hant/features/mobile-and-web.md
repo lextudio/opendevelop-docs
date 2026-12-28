@@ -13,17 +13,22 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 
 ## 概覽 {#at-a-glance}
 
-| | 網頁版 | Android 平板版 | iPad 版 |
-|---|---|---|---|
-| 狀態 | 預覽版，不如桌面版穩定 | 即將推出 | 即將推出 |
-| 需要 | 電腦上的 Chrome 或 Edge | ARM64 平板，Android 11 或更新版本 | iPadOS 17 或更新版本 |
-| 編輯 C#，附自動完成和錯誤提示 | 可以，也支援 Visual Basic | 可以 | 可以 |
-| 建置專案，還原 NuGet 套件 | 可以 | 可以 | 可以 |
-| WPF 設計工具 | 有 | 有 | 沒有 |
-| Windows Forms 設計工具 | 有 | 沒有 | 沒有 |
-| 執行和偵錯建置出來的程式 | C#、Visual Basic 和 F# 的主控台、WPF 和 Windows Forms 程式可以 | 不可以 | 主控台程式和 ASP.NET Core 可以 |
-| Git | 有，就是 Git 本身，用於 GitHub 儲存庫 | 沒有 | 沒有 |
-| 終端機 | 有，提供一小組指令 | 有，使用 Android 內建的 shell | 有，提供一小組指令 |
+| | 桌面版 | 網頁版 | Android 平板版 | iPad 版 |
+|---|---|---|---|---|
+| 狀態 | 已發行：[安裝](../manual/installation.md) | 預覽版：[開啟](https://ide.opendevelop.net/) | 即將推出 | 即將推出 |
+| 需要 | Windows、Apple 晶片的 macOS 或 Linux，以及 .NET 11 | 電腦上的 Chrome 或 Edge | ARM64 平板，Android 11 或更新版本 | iPadOS 17 或更新版本 |
+| 編輯 C#，附自動完成和錯誤提示 | 可以，也支援 Visual Basic | 可以，也支援 Visual Basic | 可以 | 可以 |
+| 建置專案，還原 NuGet 套件 | 可以 | 可以 | 可以 | 可以 |
+| WPF 設計工具 | 有 | 有 | 有 | 沒有 |
+| Windows Forms 設計工具 | 有 | 有 | 沒有 | 沒有 |
+| 執行和偵錯主控台、WPF 和 Windows Forms 程式 | 可以 | 可以 | 可以 | 可以 |
+| 執行和偵錯 ASP.NET Core 程式 | [可以](../manual/web-projects.md) | 不可以 | 可以 | 可以 |
+| 熱重新載入 | [有](../manual/debugging.md#change-code-while-it-runs) | 沒有 | 沒有 | 沒有 |
+| 單元測試 | [有](../manual/unit-testing.md) | 沒有 | 支援 xUnit.net v3 和 MSTest | 沒有 |
+| 發佈程式 | [可以](../manual/web-projects.md#publish) | 不可以 | 沒有試過 | 沒有試過 |
+| Git | 有，使用電腦上的 Git，可以連接任何伺服器 | 有，就是 Git 本身，用於 GitHub 儲存庫 | 有，就是 Git 本身 | 有，使用 App 內建的 Git |
+| 與程式設計代理程式對話 | [有](../manual/chat.md) | 沒有 | 沒有 | 沒有 |
+| 終端機 | 有，使用系統內建的 shell | 有，提供一小組指令 | 有，使用 Android 內建的 shell | 有，提供一小組指令 |
 
 ## 網頁版 {#in-the-browser}
 
@@ -45,20 +50,23 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 
 - **編輯和建置：**直接在平板上編輯和建置 C# 專案，可以使用 NuGet 套件，不需要電腦，也不需要伺服器。
 - **用觸控設計 WPF 視窗：**從工具箱拖出控制項、移動它、修改它的屬性。
+- **執行和偵錯：** 支援主控台、WPF、Windows Forms 和 ASP.NET Core 程式，以及 xUnit.net v3 和 MSTest 的單元測試。有視窗的程式執行時會蓋住 IDE。
+- **使用 Git 本身，** 在 IDE 和終端機中都可以。
 - **使用終端機：**另有一排按鍵，提供螢幕鍵盤上沒有的 Esc、Tab 和 Ctrl 等按鍵。
 
-Android 不允許應用程式啟動其他程式。因此，在平板上不能執行或偵錯你建置的程式，也沒有 Git、Chat 和 Windows Forms 設計工具。
+暫不提供 Windows Forms 設計工具、F# 專案、熱重新載入、Chat，以及 C# 和 F# Interactive。
 
 這裡說的是在平板上使用 IDE。如果想用桌面版 IDE 開發 Android 應用程式，請見 [Android 與 iOS 應用程式](mobile.md)。
 
 ## iPad 版 {#on-the-ipad}
 
-- **編輯、建置和執行：** 直接在 iPad 上處理 C# 主控台程式和 ASP.NET Core 專案。可以使用 NuGet 套件，不需要電腦，也不需要伺服器。
-- **偵錯：** 可以使用中斷點、逐步執行、呼叫堆疊和變數。
+- **編輯、建置和執行：** 直接在 iPad 上處理主控台、WPF、Windows Forms 和 ASP.NET Core 程式。可以使用 NuGet 套件，不需要電腦，也不需要伺服器。
+- **偵錯：** 可以使用中斷點、逐步執行、呼叫堆疊和變數。有視窗的程式會在 IDE 旁邊開啟自己的視窗。
+- **使用 Git：** 在 IDE 和終端機中都可以，Git 是 App 的一部分。
 - **開啟「檔案」App 中的資料夾**，並修改其中的檔案。
 - **編輯 XAML**，附自動完成。
 
-在 iPad 上，所有工作都必須在同一個 App 中完成。因此沒有設計工具、Git 和 Chat，「單元測試」面板不能執行測試，WPF 和 Windows Forms 程式也不能啟動。
+在 iPad 上，所有工作都必須在同一個 App 中完成。因此沒有設計工具、F# 專案、單元測試、熱重新載入和 Chat，也不能安裝增益集。
 
 ## 試過的內容 {#what-was-tried}
 

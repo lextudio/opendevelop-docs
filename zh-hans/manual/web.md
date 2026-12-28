@@ -10,6 +10,18 @@ description: 不用安装，直接在 Chrome 或 Edge 里使用免费的 OpenDev
 它是开发版，可能比最新发布的版本更新，不如桌面版稳定。请把重要的项目放在[电脑的文件夹](#where-your-files-are)里，或推送到 GitHub。日常工作请[安装 OpenDevelop](installation.md)。
 :::
 
+## 什么时候用桌面版 {#desktop-version}
+
+网页版适合初次了解 OpenDevelop、查看仓库和编写小程序。如果你想做下面这些事，请[安装桌面版](installation.md)：
+
+- 运行 ASP.NET Core 程序，或运行单元测试
+- 用热重载在程序运行时修改代码
+- 发布程序
+- 在**聊天**面板里使用编程代理，或安装插件
+- 使用 GitHub 以外的 Git 服务器
+
+[这张表](../features/mobile-and-web.md#at-a-glance)比较了所有版本，[下面的列表](#what-does-not-work)有详细说明。
+
 ## 完全开源，没有隐藏的后台 {#open-source}
 
 - **任何人都可以获取代码。** OpenDevelop 以 MIT 许可证开源，网页版也一样：这里是[它的源代码](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)，这里是[做好的网站](https://github.com/lextudio/opendevelop-web)。你可以阅读、生成和修改它，也可以[放到自己的服务器上](web-server.md)。网站仓库的提交历史写明了每次更新是用 OpenDevelop 的哪个提交生成的。
@@ -59,7 +71,16 @@ https://ide.opendevelop.net/open/<所有者>/<仓库>/tree/<分支>
 
 克隆的仓库在浏览器里的 `/home/repos/<所有者>/<仓库>`。再次打开同一个地址时，OpenDevelop 会直接打开它，你的修改都在，不会重新下载。要获取新的提交，请用 `git pull`。
 
-你可以把这样的地址写进自己项目的 README，别人不用安装任何东西就能打开它。
+### 链接到你自己的仓库 {#link-to-your-repository}
+
+把这样的地址写进 README，别人不用安装任何东西就能打开你的项目。复制下面这一行，填上仓库的所有者和名称：
+
+```markdown
+[在 OpenDevelop 中打开](https://ide.opendevelop.net/open/<所有者>/<仓库>)
+```
+
+- 访问者需要使用电脑上的 Chrome 或 Edge，并登录 GitHub，公开仓库也一样。请在链接旁边说明这一点。
+- 请先自己打开这个链接，并在那里生成项目。[不是所有项目都能用](#project-types)。
 
 ## 使用 Git {#git}
 

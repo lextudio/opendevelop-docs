@@ -12,6 +12,18 @@ It is a development build. It can be newer than the latest release, and it is no
 [a folder of your computer](#where-your-files-are) or push them to GitHub. For daily work, [install OpenDevelop](installation.md).
 :::
 
+## When to use the desktop version {#desktop-version}
+
+The web version is good for a first look at OpenDevelop, for looking into a repository, and for small programs. [Install the desktop version](installation.md) when you want to:
+
+- run ASP.NET Core programs, or run unit tests
+- change code while the program runs, with Hot Reload
+- publish a program
+- work with coding agents in the **Chat** pad, or install AddIns
+- use a Git server other than GitHub
+
+[This table](../features/mobile-and-web.md#at-a-glance) compares all versions, and [the list below](#what-does-not-work) has the details.
+
 ## Open source, with no hidden server {#open-source}
 
 - **Anyone can get the code.** OpenDevelop is open source under the MIT License, the web version included: here is [its source](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser), and here is
@@ -69,7 +81,16 @@ https://ide.opendevelop.net/open/<owner>/<repository>/tree/<branch>
 
 The clone is in `/home/repos/<owner>/<repository>`, in the browser. If you open the same address again, OpenDevelop opens that clone with your changes and does not download it again. To get new commits, use `git pull`.
 
-You can put such an address into the README of your own project, so that others can look at it without installing anything.
+### Link to your own repository {#link-to-your-repository}
+
+With such an address in your README, others can open your project without installing anything. Copy this line, and put in the owner and the name of your repository:
+
+```markdown
+[Open in OpenDevelop](https://ide.opendevelop.net/open/<owner>/<repository>)
+```
+
+- Visitors need Chrome or Edge on a computer, and have to sign in at GitHub, also for a public repository. Say so beside the link.
+- Open the link yourself first, and build the project there. [Not every project works](#project-types).
 
 ## Use Git {#git}
 

@@ -10,6 +10,18 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 它是開發版，可能比最新發行的版本更新，不如桌面版穩定。請把重要的專案放在[電腦的資料夾](#where-your-files-are)中，或推送到 GitHub。日常工作請[安裝 OpenDevelop](installation.md)。
 :::
 
+## 什麼時候用桌面版 {#desktop-version}
+
+網頁版適合初次認識 OpenDevelop、查看儲存庫和撰寫小程式。如果你想做下面這些事，請[安裝桌面版](installation.md)：
+
+- 執行 ASP.NET Core 程式，或執行單元測試
+- 用熱重新載入在程式執行時修改程式碼
+- 發佈程式
+- 在 **Chat** 面板中使用程式設計代理程式，或安裝增益集
+- 使用 GitHub 以外的 Git 伺服器
+
+[這張表](../features/mobile-and-web.md#at-a-glance)比較了所有版本，[下面的清單](#what-does-not-work)有詳細說明。
+
 ## 完全開放原始碼，沒有隱藏的後台 {#open-source}
 
 - **任何人都可以取得程式碼。** OpenDevelop 以 MIT 授權條款開放原始碼，網頁版也一樣：這裡是[它的原始碼](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)，這裡是[做好的網站](https://github.com/lextudio/opendevelop-web)。你可以閱讀、建置和修改它，也可以[放到自己的伺服器上](web-server.md)。網站儲存庫的提交歷史寫明了每次更新是用 OpenDevelop 的哪個提交建置的。
@@ -59,7 +71,16 @@ https://ide.opendevelop.net/open/<擁有者>/<儲存庫>/tree/<分支>
 
 複製的儲存庫在瀏覽器中的 `/home/repos/<擁有者>/<儲存庫>`。再次開啟同一個位址時，OpenDevelop 會直接開啟它，你的修改都在，不會重新下載。要取得新的提交，請用 `git pull`。
 
-你可以把這樣的位址寫進自己專案的 README，別人不用安裝任何東西就能開啟它。
+### 連結到你自己的儲存庫 {#link-to-your-repository}
+
+把這樣的位址寫進 README，別人不用安裝任何東西就能開啟你的專案。複製下面這一行，填上儲存庫的擁有者和名稱：
+
+```markdown
+[在 OpenDevelop 中開啟](https://ide.opendevelop.net/open/<擁有者>/<儲存庫>)
+```
+
+- 訪客需要使用電腦上的 Chrome 或 Edge，並登入 GitHub，公開儲存庫也一樣。請在連結旁邊說明這一點。
+- 請先自己開啟這個連結，並在那裡建置專案。[不是所有專案都能用](#project-types)。
 
 ## 使用 Git {#git}
 
