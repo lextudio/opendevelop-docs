@@ -933,6 +933,7 @@
 /manual/text-templates#text-templates-t4
 /manual/translation-projects
 /manual/translation-projects#find-what-to-work-on
+/manual/translation-projects#if-you-do-not-use-git
 /manual/translation-projects#keep-both-kinds-of-files-the-same
 /manual/translation-projects#keep-only-the-translation-files
 /manual/translation-projects#make-a-project-for-your-own-app
@@ -1685,6 +1686,7 @@
 /zh-hans/manual/text-templates#文本模板-t4
 /zh-hans/manual/translation-projects
 /zh-hans/manual/translation-projects#find-what-to-work-on
+/zh-hans/manual/translation-projects#if-you-do-not-use-git
 /zh-hans/manual/translation-projects#keep-both-kinds-of-files-the-same
 /zh-hans/manual/translation-projects#keep-only-the-translation-files
 /zh-hans/manual/translation-projects#make-a-project-for-your-own-app
@@ -2437,6 +2439,7 @@
 /zh-hant/manual/text-templates#文字範本t4
 /zh-hant/manual/translation-projects
 /zh-hant/manual/translation-projects#find-what-to-work-on
+/zh-hant/manual/translation-projects#if-you-do-not-use-git
 /zh-hant/manual/translation-projects#keep-both-kinds-of-files-the-same
 /zh-hant/manual/translation-projects#keep-only-the-translation-files
 /zh-hant/manual/translation-projects#make-a-project-for-your-own-app

@@ -15,12 +15,25 @@ file it is in, and the same terms are used everywhere. OpenDevelop itself is tra
 5. Enter your name in the **Your name** box. It is written into the translation files with what you translate or review.
 6. Translate in the **Translation** column, or read a translation that is there and choose **Mark as reviewed** if it is right.
 7. Save with **File > Save All**. This writes the translation file of your language, such as `translations/xliff/fr.xlf`.
-8. Commit this file, and `translations/OpenDevelop.tbx` if you changed terms, and open a pull request.
+8. Commit this file with Git, and `translations/OpenDevelop.tbx` if you changed terms, and open a pull request.
 
 The files that OpenDevelop reads are made from the translation files when it is built, so there is nothing else to change. The
 English texts are in `StringResources.resx` and in the `string-resources.json` files of the add-ins.
 
 You do not have to finish a language. A pull request with a few reviewed texts helps too.
+
+### If you do not use Git {#if-you-do-not-use-git}
+
+Git and a pull request are the way that we recommend: we see exactly what you changed, and your name is in the history. If you
+do not use Git, you can send the file instead:
+
+1. In place of step 1, download the [source code as a ZIP file](https://github.com/lextudio/OpenDevelop/archive/refs/heads/master.zip) and extract it.
+2. Do steps 2 to 7.
+3. Put the translation file of your language into a ZIP file. GitHub does not accept `.xlf` files as they are.
+4. Attach the ZIP file to a comment in the [issue of your language](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22),
+   and say on which day you downloaded the source code. We add your changes for you.
+
+Send the file soon after you downloaded the source code. The longer you wait, the more texts have changed in the meantime.
 
 ## Find what to work on
 

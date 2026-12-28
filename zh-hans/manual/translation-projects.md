@@ -11,11 +11,22 @@
 5. 在**你的姓名**框中填写姓名。它会随你翻译或审阅的内容写入翻译文件。
 6. 在**译文**列中翻译；已有的译文读过后确认无误，就选择**标记为已审阅**。
 7. 用**文件 > 全部保存**保存。这会写入该语言的翻译文件，例如 `translations/xliff/fr.xlf`。
-8. 提交这个文件；如果改动了术语，再加上 `translations/OpenDevelop.tbx`，然后创建拉取请求。
+8. 用 Git 提交这个文件；如果改动了术语，再加上 `translations/OpenDevelop.tbx`，然后创建拉取请求。
 
 OpenDevelop 读取的文件在编译时由翻译文件生成，因此不需要改动其他文件。英文原文在 `StringResources.resx` 和各插件的 `string-resources.json` 中。
 
 不必完成整种语言，只审阅几条文本的拉取请求也有帮助。
+
+### 如果你不用 Git {#if-you-do-not-use-git}
+
+我们推荐使用 Git 和拉取请求：这样能准确看到你改了什么，你的名字也会留在历史记录里。如果你不用 Git，也可以把文件发给我们：
+
+1. 第 1 步改为下载[源代码的 ZIP 文件](https://github.com/lextudio/OpenDevelop/archive/refs/heads/master.zip)并解压。
+2. 完成第 2 到第 7 步。
+3. 把你的语言的翻译文件压缩成 ZIP 文件。GitHub 不接受直接上传 `.xlf` 文件。
+4. 在[你的语言对应的 issue](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22) 中发表评论，附上这个 ZIP 文件，并写明你是哪一天下载源代码的。我们会替你合并改动。
+
+下载源代码后请尽早把文件发来。间隔越久，期间变动的文本就越多。
 
 ## 找到要处理的内容 {#find-what-to-work-on}
 
