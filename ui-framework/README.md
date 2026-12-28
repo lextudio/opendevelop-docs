@@ -36,8 +36,12 @@ framework with its own packages.
 | Part of the .NET SDK | Yes | No, the project file names the `OpenAvalon.Sdk` package |
 | Printing and accessibility | Yes | Vary by distribution and platform; see [OpenAvalon](openavalon.md) |
 
-If your program only has to run on Windows, stay with Microsoft's version. OpenDevelop works with both. The design view of
-a project that uses Microsoft's version is available on Windows only.
+OpenDevelop works with both. For a new project, consider starting with `OpenAvalon.Sdk`, also when the program is for Windows
+first: it works best with OpenDevelop. The project templates are included, the design view works on Windows, macOS and Linux,
+and the program can run on the other systems later. [Your first OpenAvalon program](first-program.md) shows how to start.
+
+Choose Microsoft's version if you need a supported product rather than a preview. The design view of a project that uses it is
+available on Windows only.
 
 ## Getting help
 

@@ -30,7 +30,9 @@ OpenAvalon 建立在 Wiesław Šoltés 的三个实验项目的代码之上：Li
 | 是否为 .NET SDK 的一部分 | 是 | 否，项目文件指定 `OpenAvalon.Sdk` 包 |
 | 打印和辅助功能 | 支持 | 因发行版和平台而异；见 [OpenAvalon](openavalon.md) |
 
-如果你的程序只需在 Windows 上运行，请继续用微软的版本。OpenDevelop 两者都支持。使用微软版本的项目，其设计视图仅在 Windows 上可用。
+OpenDevelop 两者都支持。新项目可以考虑直接从 `OpenAvalon.Sdk` 开始，即使程序首先面向 Windows：它与 OpenDevelop 配合得最好。IDE 自带项目模板，设计视图在 Windows、macOS 和 Linux 上都能用，程序以后也可以在其他系统上运行。怎样开始见[第一个 OpenAvalon 程序](first-program.md)。
+
+如果你需要的是受支持的产品，而不是预览版，请选择微软的版本。使用微软版本的项目，其设计视图仅在 Windows 上可用。
 
 ## 获取帮助 {#getting-help}
 
