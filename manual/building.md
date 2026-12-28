@@ -9,8 +9,7 @@
 | Delete the build output | **Build > Clean Solution** | |
 | Stop a running build | **Build > Abort build** | |
 
-In 6.0.0 RC7 and older, **Abort build** only stops waiting: `dotnet build` goes on in the background. From RC8, it
-ends `dotnet build` and everything that it started. I have not tried the command for this page.
+**Abort build** ends `dotnet build` and everything that it started. I have not tried the command for this page.
 
 When a project is selected, the **Build** menu also has commands for that project alone: F9 builds it and Alt+F9 rebuilds it.
 
@@ -48,16 +47,16 @@ Where packages come from is set in **Tools > Options > Package Management > Pack
 - what is built before a program starts;
 - whether a build stops after the first project that fails.
 
-A solution can contain projects that OpenDevelop could not load. From 6.0.0 RC12, the end of the build output names them, because they were not built.
+A solution can contain projects that OpenDevelop could not load. The end of the build output names them, because they were not built.
 
 ### Options of a project {#project-options}
 
-The options of a single project are in **Project > Project Options**. From 6.0.0 RC12, two pages are back:
+The options of a single project are in **Project > Project Options**. Two of its pages:
 
 - **Compiling**, for C# and F#: the options of the compiler, such as conditional symbols and optimization. For F#, also tail calls, the language version, nullable reference types and other flags.
 - **Assembly Info**, for C#: the title, the company, the copyright, the versions and the other details of the program file. If the project keeps these values in its source code, the page says so and changes nothing.
 
-From RC12, all pages show the values that the build really uses, also those from `Directory.Build.props`. Saving writes only what you changed. I have not tried these pages yet.
+All pages show the values that the build really uses, also those from `Directory.Build.props`. Saving writes only what you changed. I have not tried these pages yet.
 
 ## If a build does not start
 

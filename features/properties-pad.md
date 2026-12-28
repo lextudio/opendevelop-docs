@@ -5,7 +5,7 @@ description: Set fonts, colors, gradients, sizes and margins in the free OpenDev
 
 # Property editors for WPF and Windows Forms
 
-The **Properties** pad of OpenDevelop shows what you can change about the element that you selected in a design. From 6.0.0 RC11,
+The **Properties** pad of OpenDevelop shows what you can change about the element that you selected in a design. From 6.0.0,
 fonts, colors and layout have editors of their own there. They look the same for a WPF window and for a Windows Forms form.
 
 ## What you can do
@@ -33,7 +33,7 @@ ok.BackColor = System.Drawing.SystemColors.Highlight;
 - Windows Forms has no gradients or images in this editor, because its colors are plain colors.
 - For Microsoft's WPF and Windows Forms, the design view works only on Windows. On macOS and Linux, the project needs
   [OpenAvalon](../ui-framework/migrating.md).
-- I tried these editors on macOS with Apple silicon, with a development build of RC11. The manual says
+- I tried these editors on macOS with Apple silicon, with a test version of 6.0.0. The manual says
   [what was tried and what was not](../manual/designers.md#brush-area).
 
 See also the [WPF designer](wpf-designer.md) and the [Windows Forms designer](windows-forms-designer.md).

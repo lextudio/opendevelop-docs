@@ -32,18 +32,18 @@ written in C#. OpenDevelop uses [a fork](https://github.com/lextudio/sharpdbg) w
 | Debug one file | [C# files without a project](csharp-scripts.md) |
 | Debug on a phone | [Android and iOS apps](mobile.md) |
 
-The first two and the memory dump need 6.0.0 RC8 or later, and decompiled code needs RC10.
+The first two, the memory dump and decompiled code need 6.0.0 or later.
 
-## New in 6.0.0 RC5
+<a id="new-in-600-rc5"></a><a id="new-in-600-rc8"></a><a id="new-in-600-rc10"></a>
+
+## New in 6.0.0 {#new-in-6-0-0}
+
+I tried most of these on test versions of 6.0.0 on macOS.
+[Debugging](../manual/debugging.md#more-debugger-windows) says what worked and what did not. On Linux, only basic debugging is checked.
 
 - Debug several programs at once, such as [several startup projects](../manual/several-projects.md).
 - Stop in the code of a Blazor WebAssembly page, in a Chromium browser.
 - Debug the services of an [Aspire](../manual/aspire.md) app, with the Aspire AddIn.
-
-## New in 6.0.0 RC8
-
-I tried most of these on a development build of RC8 on macOS.
-[Debugging](../manual/debugging.md#new-in-6-0-0-rc8) says what worked and what did not. On Linux, only basic debugging is checked.
 
 - More debugger windows: Autos, Tasks, Parallel Stacks, Parallel Watch, Memory, Registers, Disassembly, QuickWatch and Stack Trace Explorer.
 - The Live Visual Tree of a running WPF program.
@@ -53,12 +53,9 @@ I tried most of these on a development build of RC8 on macOS.
 - An exception card under the line, PerfTips, pinned data tips, and visualizers for JSON and images.
 - The original symbols and source of a library, before the decompiler.
 - Open a memory dump from **Debug > Debug Memory Dump**.
+- [Debug code that has no source](../manual/debugging.md#decompiled-code): set breakpoints and step in a decompiled library.
 
 [Debugging](../manual/debugging.md) in the manual has the commands and shortcuts.
-
-## New in 6.0.0 RC10
-
-- [Debug code that has no source](../manual/debugging.md#decompiled-code): set breakpoints and step in a decompiled library.
 
 ## Not supported
 

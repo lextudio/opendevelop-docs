@@ -14,9 +14,8 @@ description: 在 OpenDevelop 中建立、建置並執行第一個 C# 主控台�
 2. 在搜尋方塊中輸入 `console`，選取 **Console App**，然後選擇**Next**。範本來自 .NET SDK，所以你用 `dotnet new install` 安裝的範本也會列在清單中。
 3. 輸入專案名稱 `HelloWorld` 並選擇位置。除非你修改，否則方案會使用相同的名稱。
 4. 保持**建立方案的目錄**為選取狀態，然後選擇**建立**。
-5. OpenDevelop 會詢問你是否信任新的資料夾。選擇**信任此資料夾**，或選擇**信任父資料夾**，這樣在同一位置建立下一個新專案時就不會再詢問。
 
-OpenDevelop 會建立方案檔 `HelloWorld.slnx` 和專案資料夾，並開啟方案。**專案**窗格顯示其內容。按兩下 `Program.cs` 即可開啟。
+OpenDevelop 會建立方案檔 `HelloWorld.slnx` 和專案資料夾，並開啟方案。**專案**窗格顯示其內容，`Program.cs` 會在編輯器中開啟。如果沒有開啟，請在窗格中按兩下它；這一步我還沒有在正式版中試過。
 
 ![「專案」窗格中的新方案，以及編輯器中的 Program.cs](images/first-project.png)
 
@@ -36,7 +35,7 @@ OpenDevelop 會建立方案檔 `HelloWorld.slnx` 和專案資料夾，並開啟�
 
 **工具 > 工作區信任**顯示你信任的資料夾，並讓你信任目前開啟的資料夾或撤銷信任。
 
-從 6.0.0 RC3 起，在 OpenDevelop 中建立的方案是受信任的：我建立了一個主控台專案並立即建置。在 RC2 中，OpenDevelop 對它也會詢問。遇到這種情況時，請對你建立專案的資料夾選擇**信任父資料夾**，其中的新方案開啟時就不會詢問。
+在 OpenDevelop 中建立的方案是受信任的：我建立了一個主控台專案並立即建置。
 
 ## 在方案中新增內容 {#add-to-the-solution}
 

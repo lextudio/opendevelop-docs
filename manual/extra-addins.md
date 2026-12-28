@@ -16,10 +16,14 @@ OpenDevelop 6.0 trusts `lextudio/opendevelop-addins` out of the box. Its AddIns 
 2. Select an AddIn in **Available** and choose **Install**. No confirmation dialog appears.
 3. Restart OpenDevelop. The AddIn is loaded after the restart.
 
-The manager offers the newest release of the repository, prereleases included. If it still shows an older one, choose **Refresh**: the list can come from an earlier visit.
+The manager offers the newest release of the repository. If it still shows an older one, choose **Refresh**: the list can come from an earlier visit.
 
-**Install OpenDevelop 6.0.0 RC12 before the AddIns of release `v6.0.0-rc12`.** The AddIn Manager cannot tell the release candidates of 6.0.0 apart, so it offers
-these AddIns to an older one too, where they may not work.
+::: warning The list can be empty in OpenDevelop 6.0.0
+The AddIns for 6.0 follow a little after OpenDevelop 6.0.0. Until then their newest release is `v6.0.0-rc12`, which is marked as a prerelease, and OpenDevelop 6.0.0 does not list
+prereleases at first. To see it, select **Show prereleases** in the manager. That these AddIns work in 6.0.0 has not been tried yet.
+:::
+
+The AddIns of release `v6.0.0-rc12` may not work in versions before 6.0.0.
 
 An AddIn that does not support your system is not installed. On macOS, **C++ Binding** shows "Cpp Binding cannot be installed
 here: it supports only windows, and this is macos." **File Type Registerer** is not installed on macOS either.
@@ -28,8 +32,8 @@ The 19 AddIns of `v6.0.0-rc12` are together a download of about 123 MB. Stride G
 
 ## The AddIns
 
-The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2, if they name nothing else. On Windows, the developers installed three AddIns of release
-`v6.0.0-rc12` with the AddIn Manager, in a build a little newer than RC12: C++ Binding, Reporting and Workflow Designer. All three loaded. The others loaded there in a build from just before RC12, in RC11. Nobody has tried Linux.
+The notes say what happened on macOS (Apple silicon) with an early test version of OpenDevelop 6.0, if they name nothing else. On Windows, the developers installed three AddIns of release
+`v6.0.0-rc12` with the AddIn Manager, in a late test version of 6.0.0: C++ Binding, Reporting and Workflow Designer. All three loaded. Slightly older builds of the others loaded there too. Nobody has tried Linux.
 
 | AddIn | What it does | Where to find it | What was seen |
 |---|---|---|---|
@@ -39,7 +43,7 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2, i
 | Hex Editor | Shows binary files as hex | Open a binary file | Works |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Designs Windows Workflow Foundation (CoreWF) activities | Open a workflow `.xaml` file | Works |
 | MewUI Designer | Designs Aprillz.MewUI windows | Open a `.mxaml` file | Works |
-| [GTK Designer](#gtk-designer) | Designs windows for GTK 4 | Open a `.ui` file for GTK 4 | Works on Windows (RC11) |
+| [GTK Designer](#gtk-designer) | Designs windows for GTK 4 | Open a `.ui` file for GTK 4 | Works on Windows |
 | Class Diagram | Draws the types of a project | **Class Diagram** in the project's context menu | Works, with gaps |
 | Profiler | Records CPU and allocation profiles | **Analysis > Profiler** | Works, with gaps |
 | Code Coverage | Shows which code the tests ran | **Analysis > Test > Run all tests with code coverage** | Works, with gaps |
@@ -50,12 +54,12 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2, i
 | [Aspire](aspire.md) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools > Aspire...** | Works, with gaps (not released yet) |
 | Database Explorer | Browses database connections | **View > Database Explorer** | Pad opens |
 | Code Quality | Shows dependency matrices of assemblies | **Analysis > Analyze Code Quality** | Opens |
-| Icon Editor | Edits `.ico` files | Open a `.ico` file | Works on Windows (RC12) |
+| Icon Editor | Edits `.ico` files | Open a `.ico` file | Works on Windows |
 | AddIn Scout | Browses the loaded AddIn tree | **Tools > AddIn Scout** | Text missing |
 | File Type Registerer | Registers OpenDevelop file types | **Tools > Options > General > File Format Associations** | Windows only |
-| [Reporting](#report-designer) | Designs reports | Open a `.srd` file | Works on Windows, with gaps (RC12) |
-| [Stride Game Studio](#stride-game-studio) | Hosts the Stride asset and scene editors | Open the `.sdpkg` file of a Stride game | Works, with gaps (RC9) |
-| [C++ Binding](cpp-projects.md) | Opens and builds C++ projects | Open a `.vcxproj` file | Works on Windows, with gaps (RC12). Windows only |
+| [Reporting](#report-designer) | Designs reports | Open a `.srd` file | Works on Windows, with gaps |
+| [Stride Game Studio](#stride-game-studio) | Hosts the Stride asset and scene editors | Open the `.sdpkg` file of a Stride game | Works, with gaps |
+| [C++ Binding](cpp-projects.md) | Opens and builds C++ projects | Open a `.vcxproj` file | Works on Windows, with gaps. Windows only |
 
 ## Notes per AddIn
 
@@ -64,7 +68,7 @@ The notes say what happened on macOS (Apple silicon) with OpenDevelop 6.0 RC2, i
 `.http` files get syntax colouring. Put the caret on a request and choose **Tools > HTTP Client > Send HTTP Request**, or
 the same command in the right-click menu. The response opens in a new document with the status line, the headers and the body.
 
-From release `v6.0.0-rc12`, all commands of this AddIn are in **Tools > HTTP Client**. Before, they were directly in the **Tools** menu.
+All commands of this AddIn are in **Tools > HTTP Client**.
 
 This works well with an ASP.NET Core project. The `webapi` template creates `Api.http` with a
 `GET {{Api_HostAddress}}/weatherforecast/` request:
@@ -110,8 +114,7 @@ Both open with a **Design** and a source view side by side, and a toolbox.
 | **Step Over** | Goes to the next activity on the same level and runs the inner ones without a stop | |
 | **Step Out** | Runs until the activity around this one is left | |
 
-From release `v6.0.0-rc12`, a breakpoint stops before its activity runs, and it stays with the activity when you change the workflow. Steps of a flowchart that are not connected are shown too. The developers tried a breakpoint and **Step Over** with
-this release on Windows. The other buttons and the rest of this paragraph follow the notes of the release and the source.
+A breakpoint stops before its activity runs, and it stays with the activity when you change the workflow. Steps of a flowchart that are not connected are shown too. The developers tried a breakpoint and **Step Over** with release `v6.0.0-rc12` on Windows. The other buttons and the rest of this paragraph follow the notes of the release and the source.
 
 When the workflow stops, the design does not scroll to the current activity. The line below the design names it.
 
@@ -121,13 +124,13 @@ The engine that runs the workflow comes from [Rehosted Workflow Designer](/opena
 
 It adds a **Design** tab to `.ui` files that are made for GTK 4. Files for GTK 3 open in the text editor only. GTK 4 has to be installed on your computer.
 
-From release `v6.0.0-rc12`, an object that you rename in the designer gets the new name in the code too, and **Undo** takes both back. The developers opened a window with the designer on Windows. I have not tried it.
+An object that you rename in the designer gets the new name in the code too, and **Undo** takes both back. The developers opened a window with the designer on Windows. I have not tried it.
 
 ### Report designer {#report-designer}
 
 The AddIn **Reporting** designs reports, which are `.srd` files. Choose **File > New > File** and search for `report` to create an empty one. A report has three tabs: the design, its XML in **XmlView**, and a preview in **WpfPreview**.
 
-From release `v6.0.0-rc12`, you work with the mouse again:
+You work with the mouse:
 
 - **Add an item:** drag it from the **Toolbox** pad onto a section, or select it there and draw it. There are `Label`, `DataField`, `Line`, `Rectangle`, `Circle`, `GroupHeader`, `DataRow` and `Image`.
 - **Change it:** move it, also into another section, or drag its handles. Draw a frame around several items to select them. The **Properties** pad shows what they have in common.
@@ -143,7 +146,7 @@ What does not work yet:
 - An item with a text of more than 200 characters may fail to be deleted.
 - **File > Open** by its keys, Ctrl+O, does nothing while the design has the focus. Click another pad first.
 
-The developers tried this on Windows with builds of RC12 and of the AddIn. With the released AddIn, they moved an item, saved the report and opened the right-click menu.
+The developers tried this on Windows with their own builds of OpenDevelop and the AddIn. With release `v6.0.0-rc12`, they moved an item, saved the report and opened the right-click menu.
 
 ### Stride Game Studio
 
@@ -154,11 +157,10 @@ A game that was made with an older version of Stride needs an upgrade, for examp
 - **Skip** changes nothing. The game does not open.
 - **Upgrade** changes the project and opens the game. The original project file is kept in a folder `.stride-backup-` with the time, beside the game.
 
-An upgrade can break assets, so commit or copy the game before. In `v6.0.0-rc9`, restart OpenDevelop after **Skip**: until then no Stride game opens,
+An upgrade can break assets, so commit or copy the game before. Restart OpenDevelop after **Skip**: in release `v6.0.0-rc9`, until then no Stride game opens,
 although the message says that you can close the file and open it again.
 
-I tried both answers with a small game without assets, in OpenDevelop 6.0.0 RC9 on macOS with Apple silicon. In releases before `v6.0.0-rc9`, the
-upgrade ran without a question.
+I tried both answers with a small game without assets, in a test version of OpenDevelop 6.0.0 on macOS with Apple silicon.
 
 ### Class Diagram
 
@@ -209,7 +211,7 @@ and Linux were not tested.
 
 The pad shows **Add connection...** and a **Databases** node. No connection was tried.
 
-From 6.0.0 RC5 [Chat](chat.md) is part of OpenDevelop and no longer an AddIn that you install.
+[Chat](chat.md) is part of OpenDevelop and not an AddIn that you install.
 
 ### Code Quality
 
@@ -229,11 +231,11 @@ cannot be used.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-From release `v6.0.0-rc12`, it shows the pictures of an icon in all color depths. In older releases, some pictures stayed blank and an old 16-color icon did not open. The developers tried it on Windows.
+It shows the pictures of an icon in all color depths. The developers tried it on Windows.
 
 ### StyleCop rules {#stylecop}
 
-The Source Analysis AddIn, which checked code with StyleCop, is not in release `v6.0.0-rc12` any more. If you have it, remove it in the **AddIn Manager**. It is not needed: [add the NuGet package](packages.md#add-a-package) `StyleCop.Analyzers` to
+The Source Analysis AddIn, which checked code with StyleCop, is no longer released. If you have it, remove it in the **AddIn Manager**. It is not needed: [add the NuGet package](packages.md#add-a-package) `StyleCop.Analyzers` to
 your C# project. When you build, the compiler reports the rules as warnings with numbers such as SA1300.
 I tried version 1.2.0-beta.556 of the package with a small console project on macOS and `dotnet build`, not in the IDE.
 

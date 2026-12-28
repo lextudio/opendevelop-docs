@@ -2,7 +2,7 @@
 
 This page creates a small window and runs it. The steps are the same on Windows, macOS and Linux.
 
-You need OpenDevelop 6.0.0 RC8 or newer and the .NET 10 SDK or a later one; see [Installing OpenDevelop](../manual/installation.md). The packages come from
+You need OpenDevelop 6.0.0 or newer and the .NET 10 SDK or a later one; see [Installing OpenDevelop](../manual/installation.md). The packages come from
 nuget.org, so there is nothing else to set up. [OpenAvalon](openavalon.md) says what the framework is.
 
 ## Create the project
@@ -55,5 +55,5 @@ and creates the missing code, and then the marks disappear.
 - [Migrate a program you already have](migrating.md).
 - [Editing code](../manual/editor.md) and [Debugging](../manual/debugging.md) work as for every other project.
 
-I tried a project of this template in OpenDevelop 6.0.0 RC10 on macOS with Apple silicon and .NET 11, through the IDE's automation: it opened in the
+I tried a project of this template in a test version of 6.0.0 on macOS with Apple silicon and .NET 11, through the IDE's automation: it opened in the
 designer and started. I made the project on the command line, not in the dialog. With OpenAvalon 12.0.0-preview.227 I only built it on macOS. On Windows, a new project was built and started with 12.0.0-preview.225. I did not try Linux.

@@ -2,7 +2,7 @@
 
 T4 範本是副檔名為 `.tt` 的檔案，用來產生另一個檔案：類別、常數清單或文字檔。**Text Templating** 增益集在 OpenDevelop 中執行這類範本。用**工具 > 處理 T4 範本...** 執行方案中的所有範本。
 
-以下步驟是在 macOS（Apple 晶片）上，以 OpenDevelop 6.0 RC1 中的主控台應用程式專案實際操作過的。關於錯誤的那一節在 6.0 RC2 中又試了一次。我沒有試過 5.9.8。
+以下步驟是在 macOS（Apple 晶片）上，以 OpenDevelop 6.0.0 的測試版中的主控台應用程式專案實際操作過的。我沒有試過 5.9.8。
 
 ## 設定範本 {#set-up-a-template}
 
@@ -52,11 +52,9 @@ Line <#= i #>
 
 ## 範本中的錯誤 {#errors-in-a-template}
 
-有語法錯誤的範本（第 2 行的 `<# int x = ; #>`）不會寫出任何輸出檔。在 6.0 RC2 中，儲存範本會在**錯誤清單**中加入一筆項目：「Invalid expression term ';'」，檔案是 `Broken.tt`，第 2 行第 10 欄。**輸出**面板的**自訂工具**類別有同樣的訊息，前面是一行「Custom tool 'TextTemplatingFileGenerator' failed for」和範本的路徑。
+有語法錯誤的範本（第 2 行的 `<# int x = ; #>`）不會寫出任何輸出檔。儲存範本會在**錯誤清單**中加入一筆項目：「Invalid expression term ';'」，檔案是 `Broken.tt`，第 2 行第 10 欄。**輸出**面板的**自訂工具**類別有同樣的訊息，前面是一行「Custom tool 'TextTemplatingFileGenerator' failed for」和範本的路徑。
 
 錯誤在被包含的檔案中（`<#@ include file="Common.ttinclude" #>`）時，項目指向 `Common.ttinclude` 和該檔案中的行號。修正錯誤並再次儲存範本後，項目消失，輸出檔也寫出來了。
-
-在 6.0 RC1 中，IDE 不顯示這些錯誤，訊息只出現在 OpenDevelop 寫到主控台的文字裡。
 
 ## 沒有試過的部分 {#not-tried}
 

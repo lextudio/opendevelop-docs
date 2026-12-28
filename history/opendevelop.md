@@ -103,15 +103,13 @@ Visual Studio, Rider and C# Dev Kit have their own product terms; C# Dev Kit is 
 | 5.7 | 30 October 2026 | An integrated terminal; Linux packages for x64 and ARM64 |
 | 5.8 | 12 November 2026 | Launch profiles, debugging of Android and iOS apps, Device Manager, a new NuGet window |
 | 5.9 | 15 November 2026 | Runs on .NET 11; later updates added Razor, `.editorconfig` and the OpenMono fonts |
-| 6.0 | December 2026 (release candidates) | A new [extension API](../extensibility/README.md); the add-in API inherited from SharpDevelop is deprecated |
+| 6.0 | December 2026 | A new [extension API](../extensibility/README.md); the add-in API inherited from SharpDevelop is deprecated |
 
 The [releases page](https://github.com/lextudio/OpenDevelop/releases) has the notes for every release.
 
-6.0.0 RC10, on 25 December 2026, changed how OpenDevelop uses ILSpy: an assembly opens as a read-only project in the
-**Projects** pad, and you can set breakpoints in the decompiled code ([release notes][rc10]). The release notes also list
-its limits. It needs the .NET 11 runtime, and a .NET 10 project needs a .NET 10 SDK chosen in the options. On Linux "there
-can be many issues". A project saved from a decompiled .NET Standard assembly may need changes by hand before it builds. In
-RC10 the **Projects** pad lists the decompiled files directly below the assembly; namespaces, types and members came in RC11
+6.0 changed how OpenDevelop uses ILSpy: an assembly opens as a read-only project in the
+**Projects** pad, and you can set breakpoints in the decompiled code ([release notes][rc10] of a release candidate). These notes also list its limits. It needs the .NET 11 runtime, and a .NET 10 project needs a .NET 10 SDK chosen in the options. On Linux "there
+can be many issues". A project saved from a decompiled .NET Standard assembly may need changes by hand before it builds. The **Projects** pad lists the namespaces, types and members of the assembly
 ([Read an assembly without its source](../manual/assemblies.md)). The README says that OpenDevelop "is not yet a complete replacement for Visual
 Studio or Rider" ([README][readme]).
 

@@ -1,6 +1,6 @@
 # GitHub
 
-从 6.0.0 RC12 起，OpenDevelop 可以列出你在 GitHub 上的仓库，并克隆和打开其中一个。本页介绍桌面版。[网页版](web.md#git)的登录方式不同。
+OpenDevelop 可以列出你在 GitHub 上的仓库，并克隆和打开其中一个。本页介绍桌面版。[网页版](web.md#git)的登录方式不同。
 
 使用 OpenDevelop 不需要 GitHub 账号，它也不会主动要求你登录。
 

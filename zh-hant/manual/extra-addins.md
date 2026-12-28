@@ -12,9 +12,13 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 2. 在**可用**中選取增益集並選擇**安裝**。不會出現確認對話方塊。
 3. 重新啟動 OpenDevelop。增益集在重新啟動後載入。
 
-管理器提供存放庫的最新發行版本，包括發行前版本。如果列出的還是舊版本，請選擇**重新整理**：清單可能是上次儲存下來的。
+管理器提供存放庫的最新發行版本。如果列出的還是舊版本，請選擇**重新整理**：清單可能是上次儲存下來的。
 
-**請先安裝 OpenDevelop 6.0.0 RC12，再安裝 `v6.0.0-rc12` 版本的增益集。** 增益集管理器分不清 6.0.0 的各個候選版本，所以在更早的候選版本中也會列出這些增益集，而它們在那裡可能無法使用。
+::: warning OpenDevelop 6.0.0 中的清單可能是空的
+適用於 6.0 的增益集會在 OpenDevelop 6.0.0 之後不久發行。在那之前，最新的增益集版本是 `v6.0.0-rc12`，它被標記為發行前版本，而 OpenDevelop 6.0.0 預設不列出發行前版本。要看到它，請在管理器中勾選**顯示預發行版**。還沒有人試過這些增益集在 6.0.0 中能否正常使用。
+:::
+
+`v6.0.0-rc12` 版本的增益集在 6.0.0 之前的版本中可能無法使用。
 
 不支援你系統的增益集不會安裝。在 macOS 上，**C++ Binding** 顯示 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."。**File Type Registerer** 在 macOS 上也不會安裝。
 
@@ -22,7 +26,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 ## 增益集清單 {#the-addins}
 
-除非另有說明，最後一欄是在 macOS（Apple 晶片）上搭配 OpenDevelop 6.0 RC2 的情況。在 Windows 上，開發者在比 RC12 稍新的 IDE 中，用增益集管理器安裝過 `v6.0.0-rc12` 版本的三個增益集：C++ Binding、Reporting 和 Workflow Designer，都能載入。其他增益集是用 RC12 之前不久建置的版本在 RC11 中試的，也都能載入。Linux 上沒有人試過。
+除非另有說明，最後一欄是在 macOS（Apple 晶片）上搭配 OpenDevelop 6.0 早期測試版的情況。在 Windows 上，開發者在 6.0.0 的較晚測試版中，用增益集管理器安裝過 `v6.0.0-rc12` 版本的三個增益集：C++ Binding、Reporting 和 Workflow Designer，都能載入。其他增益集稍早的版本在那裡也都能載入。Linux 上沒有人試過。
 
 | 增益集 | 功能 | 在哪裡找到 | 試用情況 |
 |---|---|---|---|
@@ -32,7 +36,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 | Hex Editor | 以十六進位顯示二進位檔案 | 開啟二進位檔案 | 可用 |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | 設計 Windows Workflow Foundation（CoreWF）活動 | 開啟工作流程 `.xaml` 檔案 | 可用 |
 | MewUI Designer | 設計 Aprillz.MewUI 視窗 | 開啟 `.mxaml` 檔案 | 可用 |
-| [GTK Designer](#gtk-designer) | 設計 GTK 4 視窗 | 開啟 GTK 4 的 `.ui` 檔案 | 在 Windows 上可用（RC11） |
+| [GTK Designer](#gtk-designer) | 設計 GTK 4 視窗 | 開啟 GTK 4 的 `.ui` 檔案 | 在 Windows 上可用 |
 | 類別圖 | 繪製專案的型別 | 專案快顯功能表中的**類別圖** | 可用，但有缺漏 |
 | 分析工具 | 記錄 CPU 和配置的分析資料 | **分析 > 分析工具** | 可用，但有缺漏 |
 | 程式碼覆寫率 | 顯示測試執行過哪些程式碼 | **分析 > 測試 > 執行所有程式碼覆寫率測試** | 可用，但有缺漏 |
@@ -43,12 +47,12 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 | [Aspire](aspire.md) | 建立 Aspire 應用程式、執行 AppHost 並附加偵錯工具 | **工具 > Aspire...** | 可用，但有缺漏（尚未發行） |
 | 資料庫總管 | 瀏覽資料庫連線 | **檢視 > 資料庫總管** | 窗格可開啟 |
 | Code Quality | 顯示組件的相依性矩陣 | **分析 > 分析程式碼品質** | 可開啟 |
-| 圖示編輯器 | 編輯 `.ico` 檔案 | 開啟 `.ico` 檔案 | 在 Windows 上可用（RC12） |
+| 圖示編輯器 | 編輯 `.ico` 檔案 | 開啟 `.ico` 檔案 | 在 Windows 上可用 |
 | AddIn Scout | 瀏覽已載入的增益集樹狀結構 | **工具 > AddIn Scout** | 缺少文字 |
 | File Type Registerer | 註冊 OpenDevelop 檔案類型 | **工具 > 選項 > 一般 > 檔案格式關聯** | 僅限 Windows |
-| [Reporting](#report-designer) | 設計報表 | 開啟 `.srd` 檔案 | 在 Windows 上可用，但有缺漏（RC12） |
-| [Stride Game Studio](#stride-game-studio) | 裝載 Stride 資產和場景編輯器 | 開啟 Stride 遊戲的 `.sdpkg` 檔案 | 可用，但有缺漏（RC9） |
-| [C++ Binding](cpp-projects.md) | 開啟和建置 C++ 專案 | 開啟 `.vcxproj` 檔案 | 在 Windows 上可用，但有缺漏（RC12）。僅限 Windows |
+| [Reporting](#report-designer) | 設計報表 | 開啟 `.srd` 檔案 | 在 Windows 上可用，但有缺漏 |
+| [Stride Game Studio](#stride-game-studio) | 裝載 Stride 資產和場景編輯器 | 開啟 Stride 遊戲的 `.sdpkg` 檔案 | 可用，但有缺漏 |
+| [C++ Binding](cpp-projects.md) | 開啟和建置 C++ 專案 | 開啟 `.vcxproj` 檔案 | 在 Windows 上可用，但有缺漏。僅限 Windows |
 
 ## 各增益集的備註 {#notes-per-addin}
 
@@ -56,7 +60,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 `.http` 檔案會有語法上色。把游標放在某個要求上，選擇**工具 > HTTP Client > Send HTTP Request**，或使用快顯功能表中的同名命令。回應會在新文件中開啟，包含狀態行、標頭和本文。
 
-從 `v6.0.0-rc12` 版本起，這個增益集的所有命令都在**工具 > HTTP Client** 中。以前它們直接放在**工具**功能表裡。
+這個增益集的所有命令都在**工具 > HTTP Client** 中。
 
 它和 ASP.NET Core 專案搭配得很好。`webapi` 範本會建立含有 `GET {{Api_HostAddress}}/weatherforecast/` 要求的 `Api.http`：
 
@@ -95,7 +99,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 | **Step Over** | 到同一層的下一個活動，內層活動照常執行，但不停下 | |
 | **Step Out** | 執行到離開外層的活動為止 | |
 
-從 `v6.0.0-rc12` 版本起，中斷點會在活動執行之前停下，修改工作流程後中斷點仍留在原來的活動上。流程圖中沒有連接的步驟也會顯示出來。開發者在 Windows 上用這個版本試過中斷點和 **Step Over**。其他按鈕和本段其餘內容來自發行說明和原始碼。
+中斷點會在活動執行之前停下，修改工作流程後中斷點仍留在原來的活動上。流程圖中沒有連接的步驟也會顯示出來。開發者在 Windows 上用 `v6.0.0-rc12` 版本試過中斷點和 **Step Over**。其他按鈕和本段其餘內容來自發行說明和原始碼。
 
 工作流程停下時，設計檢視不會自動捲動到目前的活動。設計檢視下方的一行文字會寫出它的名稱。
 
@@ -105,13 +109,13 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 它為 GTK 4 的 `.ui` 檔案加上**設計**索引標籤。GTK 3 的檔案只在文字編輯器中開啟。電腦上必須裝有 GTK 4。
 
-從 `v6.0.0-rc12` 版本起，在設計工具中重新命名物件時，程式碼中的名稱會一起修改，**復原**會同時還原兩者。開發者在 Windows 上用這個設計工具開啟過一個視窗。我沒有試過。
+在設計工具中重新命名物件時，程式碼中的名稱會一起修改，**復原**會同時還原兩者。開發者在 Windows 上用這個設計工具開啟過一個視窗。我沒有試過。
 
 ### 報表設計工具 {#report-designer}
 
 **Reporting** 增益集用來設計報表，也就是 `.srd` 檔案。選擇**檔案 > 新增 > 檔案**並搜尋 `report`，可以建立一個空報表。報表有三個索引標籤：設計、顯示 XML 的 **XmlView**，以及預覽 **WpfPreview**。
 
-從 `v6.0.0-rc12` 版本起，又可以用滑鼠操作了：
+可以用滑鼠操作：
 
 - **加入項目：** 從**工具箱**窗格拖到某個區段上，或者在工具箱中選取後在區段上畫出來。可用的有 `Label`、`DataField`、`Line`、`Rectangle`、`Circle`、`GroupHeader`、`DataRow` 和 `Image`。
 - **修改項目：** 移動它（也可以移到另一個區段），或拖曳它的控點。拖出一個框可以選取多個項目，**屬性**窗格會顯示它們共有的屬性。
@@ -127,7 +131,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 - 文字超過 200 個字元的項目可能無法刪除。
 - 焦點在設計檢視中時，按 Ctrl+O（開啟檔案）沒有反應。請先按一下別的窗格。
 
-開發者在 Windows 上用自己建置的 RC12 和這個增益集試過。用正式發行的增益集時，他們試過移動項目、儲存報表和開啟快顯功能表。
+開發者在 Windows 上用自己建置的 OpenDevelop 和這個增益集試過。用 `v6.0.0-rc12` 版本時，他們試過移動項目、儲存報表和開啟快顯功能表。
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -138,9 +142,9 @@ OpenDevelop 的開發者在 macOS 上用 `v6.0.0-rc9` 版本開啟過場景。�
 - **Skip**（略過）：什麼也不變更，遊戲不會開啟。
 - **Upgrade**（升級）：修改專案並開啟遊戲。原來的專案檔保存在遊戲旁邊名為 `.stride-backup-` 加時間的資料夾中。
 
-升級可能會損壞資產，所以請先提交或複製遊戲。在 `v6.0.0-rc9` 中，選擇 **Skip** 之後請重新啟動 OpenDevelop：在此之前任何 Stride 遊戲都無法開啟，儘管提示說可以關閉檔案再重新開啟。
+升級可能會損壞資產，所以請先提交或複製遊戲。選擇 **Skip** 之後請重新啟動 OpenDevelop：在 `v6.0.0-rc9` 版本中，在此之前任何 Stride 遊戲都無法開啟，儘管提示說可以關閉檔案再重新開啟。
 
-我在搭載 Apple 晶片的 macOS 上，用 OpenDevelop 6.0.0 RC9 和一個沒有資產的小遊戲試過這兩種回答。在 `v6.0.0-rc9` 之前的版本中，升級不會詢問，直接進行。
+我在搭載 Apple 晶片的 macOS 上，用 OpenDevelop 6.0.0 的測試版和一個沒有資產的小遊戲試過這兩種回答。
 
 ### Class Diagram {#class-diagram}
 
@@ -179,7 +183,7 @@ OpenDevelop 的開發者在 macOS 上用 `v6.0.0-rc9` 版本開啟過場景。�
 
 窗格顯示**新增連線...** 和一個**資料庫**節點。沒有試過任何連線。
 
-從 6.0.0 RC5 起，[Chat](chat.md) 是 OpenDevelop 的一部分，不再是需要安裝的增益集。
+[Chat](chat.md) 是 OpenDevelop 的一部分，不是需要安裝的增益集。
 
 ### Code Quality {#code-quality}
 
@@ -195,11 +199,11 @@ OpenDevelop 的開發者在 macOS 上用 `v6.0.0-rc9` 版本開啟過場景。�
 
 ### 圖示編輯器 {#addins-that-did-not-work}
 
-從 `v6.0.0-rc12` 版本起，它能顯示圖示中各種色彩深度的影像。在更早的版本中，有些影像是空白的，舊的 16 色圖示打不開。開發者在 Windows 上試過。
+它能顯示圖示中各種色彩深度的影像。開發者在 Windows 上試過。
 
 ### StyleCop 規則 {#stylecop}
 
-用 StyleCop 檢查程式碼的 Source Analysis 增益集從 `v6.0.0-rc12` 版本起不再提供。如果你裝了它，請在**增益集管理器**中解除安裝。現在也不需要它了：為 C# 專案[加入 NuGet 套件](packages.md#add-a-package) `StyleCop.Analyzers` 即可。建置時，編譯器會以警告的形式回報這些規則，編號類似 SA1300。我在 macOS 上用一個小的主控台專案和 `dotnet build` 試過這個套件的 1.2.0-beta.556 版，沒有在 IDE 中試過。
+用 StyleCop 檢查程式碼的 Source Analysis 增益集不再提供。如果你裝了它，請在**增益集管理器**中解除安裝。現在也不需要它了：為 C# 專案[加入 NuGet 套件](packages.md#add-a-package) `StyleCop.Analyzers` 即可。建置時，編譯器會以警告的形式回報這些規則，編號類似 SA1300。我在 macOS 上用一個小的主控台專案和 `dotnet build` 試過這個套件的 1.2.0-beta.556 版，沒有在 IDE 中試過。
 
 ## 移除增益集 {#remove-an-addin}
 

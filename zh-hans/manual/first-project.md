@@ -14,9 +14,8 @@ description: 在 OpenDevelop 中创建、生成并运行你的第一个 C# 控�
 2. 在搜索框中输入 `console`，选中 **Console App**，然后选择**Next**。模板来自 .NET SDK，所以你用 `dotnet new install` 安装的模板也在列表中。
 3. 输入项目名称 `HelloWorld` 并选择位置。除非你修改，解决方案使用同样的名称。
 4. 保持**创建解决方案的目录**选中，然后选择**创建**。
-5. OpenDevelop 会询问你是否信任这个新文件夹。选择**信任此文件夹**，或者选择**信任父文件夹**，这样以后在同一位置新建的项目就不会再询问。
 
-OpenDevelop 创建解决方案文件 `HelloWorld.slnx` 和项目文件夹，并打开解决方案。**项目**面板显示其内容。双击 `Program.cs` 打开它。
+OpenDevelop 创建解决方案文件 `HelloWorld.slnx` 和项目文件夹，并打开解决方案。**项目**面板显示其内容，`Program.cs` 会在编辑器中打开。如果没有打开，请在面板中双击它；这一步我还没有在正式版中试过。
 
 ![“项目”面板中的新解决方案，以及编辑器中的 Program.cs](images/first-project.png)
 
@@ -36,7 +35,7 @@ OpenDevelop 创建解决方案文件 `HelloWorld.slnx` 和项目文件夹，并�
 
 **工具 > 工作区信任**显示你信任的文件夹，可以在此信任当前打开的文件夹，或撤销信任。
 
-从 6.0.0 RC3 起，在 OpenDevelop 中创建的解决方案是受信任的：我创建了一个控制台项目并立即生成。在 RC2 中 OpenDevelop 对它也会询问。在 RC2 中，请对你创建项目所用的文件夹选择**信任父文件夹**，此后其中的新解决方案打开时不再询问。
+在 OpenDevelop 中创建的解决方案是受信任的：我创建了一个控制台项目并立即生成。
 
 ## 向解决方案添加内容 {#add-to-the-solution}
 

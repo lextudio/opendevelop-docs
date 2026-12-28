@@ -8,7 +8,7 @@ OpenDevelop 可以创建、生成和运行 .NET SDK 的 ASP.NET Core 项目类�
 2. 检查 `Properties/launchSettings.json` 中的端口。参见[设置端口](#set-the-ports)。
 3. 选择**生成 > 生成解决方案**。
 4. 选择**调试 > 运行**（不调试）。应用用 `dotnet` 启动。服务器会打印它监听的地址，例如 `Now listening on: http://localhost:5101`。这段文字在 IDE 的什么地方显示，本页没有核实。
-5. 在浏览器中打开该地址。如果 `launchSettings.json` 中的启动配置有 `"launchBrowser": true`，服务器一有响应，页面就会自动打开。从 6.0.0 RC11 起，**调试 > 运行**也是这样。这由 OpenDevelop 的开发者测试过，我没有试过。从 6.0.0 RC12 起，即使程序启动时没有输出任何内容，浏览器也会打开。如果想先运行起始页的代码，让其中的断点在浏览器打开之前命中，请在项目选项的 **ASP.NET Core 启动**页勾选**打开浏览器前先请求起始页**。它默认关闭。
+5. 在浏览器中打开该地址。如果 `launchSettings.json` 中的启动配置有 `"launchBrowser": true`，服务器一有响应，页面就会自动打开。**调试 > 运行**也是这样。这由 OpenDevelop 的开发者测试过，我没有试过。即使程序启动时没有输出任何内容，浏览器也会打开。如果想先运行起始页的代码，让其中的断点在浏览器打开之前命中，请在项目选项的 **ASP.NET Core 启动**页勾选**打开浏览器前先请求起始页**。它默认关闭。
 
 要在断点处停下，请改用**调试 > 运行**启动。参见[调试 Web 应用](#debug-a-web-app)。
 
@@ -69,9 +69,9 @@ Worker Service 是在后台运行、没有网页的程序。`Worker.cs` 中有�
 
 在处理请求的代码中设置断点，例如在 Web API 项目的 `/weatherforecast` 处理程序中的某一行，然后选择**调试 > 运行**。应用启动后，从浏览器或 `.http` 文件发送请求。调试器停在该行，**局部变量**面板显示处理程序的变量。在试过的 Web API 项目中，面板列出了 `index` 和 `summaries`。继续操作请使用[调试](debugging.md)中说明的命令。
 
-页面自身的代码在 Chrome、Edge 或 Chromium 中调试。6.0.0 RC6 移除了 RC5 中对 Arc 的支持。要使用其他 Chromium 浏览器，请在启动 OpenDevelop 之前把变量 `CHROME_PATH` 设为它的程序路径。这一点我没有试过。
+页面自身的代码在 Chrome、Edge 或 Chromium 中调试。不支持 Arc。要使用其他 Chromium 浏览器，请在启动 OpenDevelop 之前把变量 `CHROME_PATH` 设为它的程序路径。这一点我没有试过。
 
-浏览器使用全新的空白配置文件启动，所以你在其中没有登录任何网站。从 6.0.0 RC12 起，Edge 以来宾身份打开，因为它原本会用 Windows 的工作账号登录并同步你的数据。调试结束时，OpenDevelop 会删除这个配置文件。这些来自源代码，我还没有试过。
+浏览器使用全新的空白配置文件启动，所以你在其中没有登录任何网站。Edge 以来宾身份打开，因为它原本会用 Windows 的工作账号登录并同步你的数据。调试结束时，OpenDevelop 会删除这个配置文件。这些来自源代码，我还没有试过。
 
 ## 编辑 Web 项目的文件 {#editing-the-files-of-a-web-project}
 

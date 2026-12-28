@@ -8,7 +8,7 @@ OpenDevelop 可以建立、建置和執行 .NET SDK 的 ASP.NET Core 專案類�
 2. 檢查 `Properties/launchSettings.json` 中的連接埠。請見[設定連接埠](#set-the-ports)。
 3. 選擇**建置 > 建置方案**。
 4. 選擇**偵錯 > 執行**（不偵錯）。應用程式以 `dotnet` 啟動。伺服器會印出它接聽的位址，例如 `Now listening on: http://localhost:5101`。這段文字顯示在 IDE 的哪裡，撰寫本頁時沒有查過。
-5. 在瀏覽器中開啟該位址。如果 `launchSettings.json` 中的啟動設定檔有 `"launchBrowser": true`，伺服器一有回應，頁面就會自動開啟。從 6.0.0 RC11 起，**偵錯 > 執行**也是如此。這由 OpenDevelop 的開發者測試過，我沒有試過。從 6.0.0 RC12 起，即使程式啟動時沒有輸出任何內容，瀏覽器也會開啟。如果想先執行起始頁的程式碼，讓其中的中斷點在瀏覽器開啟之前命中，請在專案選項的 **ASP.NET Core 啟動**頁勾選**開啟瀏覽器前先要求起始頁**。它預設關閉。
+5. 在瀏覽器中開啟該位址。如果 `launchSettings.json` 中的啟動設定檔有 `"launchBrowser": true`，伺服器一有回應，頁面就會自動開啟。**偵錯 > 執行**也是如此。這由 OpenDevelop 的開發者測試過，我沒有試過。即使程式啟動時沒有輸出任何內容，瀏覽器也會開啟。如果想先執行起始頁的程式碼，讓其中的中斷點在瀏覽器開啟之前命中，請在專案選項的 **ASP.NET Core 啟動**頁勾選**開啟瀏覽器前先要求起始頁**。它預設關閉。
 
 要停在中斷點上，請改用**偵錯 > 執行**。請見[偵錯 Web 應用程式](#debug-a-web-app)。
 
@@ -69,9 +69,9 @@ Worker Service 是在背景執行、沒有網頁的程式。`Worker.cs` 有一�
 
 在處理要求的程式碼中設定中斷點，例如 Web API 專案 `/weatherforecast` 處理常式中的某一行，然後選擇**偵錯 > 執行**。應用程式啟動後，從瀏覽器或 `.http` 檔案發出要求。偵錯器會停在該行，**區域變數**面板顯示處理常式的變數。在試過的 Web API 專案中，面板列出了 `index` 和 `summaries`。之後用[偵錯](debugging.md)中說明的指令繼續。
 
-頁面本身的程式碼在 Chrome、Edge 或 Chromium 中偵錯。6.0.0 RC6 移除了 RC5 中對 Arc 的支援。要使用其他 Chromium 瀏覽器，啟動 OpenDevelop 前把變數 `CHROME_PATH` 設為它的程式。我沒有試過。
+頁面本身的程式碼在 Chrome、Edge 或 Chromium 中偵錯。不支援 Arc。要使用其他 Chromium 瀏覽器，啟動 OpenDevelop 前把變數 `CHROME_PATH` 設為它的程式。我沒有試過。
 
-瀏覽器使用全新的空白設定檔啟動，所以你在其中沒有登入任何網站。從 6.0.0 RC12 起，Edge 以來賓身分開啟，因為它原本會用 Windows 的公司帳號登入並同步你的資料。偵錯結束時，OpenDevelop 會刪除這個設定檔。這些來自原始碼，我還沒有試過。
+瀏覽器使用全新的空白設定檔啟動，所以你在其中沒有登入任何網站。Edge 以來賓身分開啟，因為它原本會用 Windows 的公司帳號登入並同步你的資料。偵錯結束時，OpenDevelop 會刪除這個設定檔。這些來自原始碼，我還沒有試過。
 
 ## 編輯 Web 專案的檔案 {#editing-the-files-of-a-web-project}
 

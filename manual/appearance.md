@@ -4,17 +4,17 @@
 
 Choose the theme of the windows and menus in **Tools > Options > General > IDE theme**: Visual Studio Light, Dark or Blue.
 
-From 6.0.0 RC11, the title bars of the window and the dialogs follow the theme on Windows. On Windows 10 they are only light or dark. On Linux they follow it where the desktop
+The title bars of the window and the dialogs follow the theme on Windows. On Windows 10 they are only light or dark. On Linux they follow it where the desktop
 lets the program choose. I did not try this.
 
-From 6.0.0 RC12, the title bar of a dialog on macOS is light or dark with the theme too. Before, it followed the system.
+The title bar of a dialog on macOS is light or dark with the theme too.
 
 On macOS, **Tools > Options > General > macOS Window** decides whether the menu is in the macOS menu bar and whether the
 window is translucent.
 
 ## Questions and warnings {#message-boxes}
 
-From 6.0.0 RC12, the boxes with questions and warnings follow the theme. Press Y or N to answer a yes-or-no question, and Ctrl+C to copy the text, for example for a bug report. Escape cancels, but a question that has only **Yes** and **No**
+The boxes with questions and warnings follow the theme. Press Y or N to answer a yes-or-no question, and Ctrl+C to copy the text, for example for a bug report. Escape cancels, but a question that has only **Yes** and **No**
 stays open. I have not tried this yet.
 
 ## Editor font
@@ -24,8 +24,6 @@ font does not change menus and pads.
 
 The default is OpenMono, which comes with OpenDevelop, so it does not have to be installed. The terminal has its own font, in
 **Tools > Options > General > Terminal**.
-
-In 6.0.0 RC7 and older, opening a page with a font list can take several gigabytes of memory on a computer with many fonts. From RC8, it takes much less.
 
 To use another font, install it in the operating system first:
 
@@ -57,7 +55,7 @@ The theme also colors the names that the language service knows, such as classes
 
 ### Your own syntax themes
 
-Custom syntax themes are new in 6.0.0 RC3. They are on the page **Tools > Options > Text Editor > Custom Syntax Themes**.
+Custom syntax themes are new in 6.0.0. They are on the page **Tools > Options > Text Editor > Custom Syntax Themes**.
 Each theme has a name, and it is kept until you delete it. It appears under **Syntax Theme** as "*name* (custom)", on the
 light or the dark side.
 
@@ -84,7 +82,7 @@ file is not read either.
 **Rename** and **Delete** are on the same page; Delete asks first. If you delete the theme that is in use, the editor goes
 back to LightPlus or DarkPlus.
 
-These steps were checked in 6.0.0 RC3 on macOS through the IDE's automation, not by hand. The **Edit colours** window itself was not opened.
+These steps were checked in a test version of 6.0.0 on macOS through the IDE's automation, not by hand. The **Edit colours** window itself was not opened.
 
 **Tools > Options > Text Editor > Highlighting** changes the colors around the code: the background and normal text, the
 selection, line numbers, markers and the column ruler. Its import button takes these colors from a Visual Studio

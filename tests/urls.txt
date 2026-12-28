@@ -493,6 +493,7 @@
 /features/debugging
 /features/debugging#debug-net-programs
 /features/debugging#jobs
+/features/debugging#new-in-6-0-0
 /features/debugging#new-in-600-rc10
 /features/debugging#new-in-600-rc5
 /features/debugging#new-in-600-rc8
@@ -685,6 +686,7 @@
 /manual/debugging#decompiled-code
 /manual/debugging#if-a-breakpoint-is-not-hit
 /manual/debugging#look-at-the-program
+/manual/debugging#more-debugger-windows
 /manual/debugging#native-code
 /manual/debugging#new-in-600-rc8
 /manual/debugging#step-into-a-package
@@ -701,6 +703,7 @@
 /manual/designers#if-the-design-view-is-empty
 /manual/designers#layout-area
 /manual/designers#live-design
+/manual/designers#place-a-control
 /manual/designers#raster
 /manual/designers#suggested-actions
 /manual/designers#the-design-view
@@ -867,6 +870,7 @@
 /manual/projects#drop-and-paste
 /manual/projects#edit-the-project-file
 /manual/projects#file-based-apps
+/manual/projects#file-properties
 /manual/projects#find-the-files-on-disk
 /manual/projects#missing-files
 /manual/projects#node-projects
@@ -1222,6 +1226,7 @@
 /zh-hans/features/debugging
 /zh-hans/features/debugging#600-rc5-新增
 /zh-hans/features/debugging#jobs
+/zh-hans/features/debugging#new-in-6-0-0
 /zh-hans/features/debugging#new-in-6-0-0-rc10
 /zh-hans/features/debugging#new-in-6-0-0-rc8
 /zh-hans/features/debugging#不支持
@@ -1413,6 +1418,7 @@
 /zh-hans/manual/debugging#decompiled-code
 /zh-hans/manual/debugging#if-a-breakpoint-is-not-hit
 /zh-hans/manual/debugging#look-at-the-program
+/zh-hans/manual/debugging#more-debugger-windows
 /zh-hans/manual/debugging#native-code
 /zh-hans/manual/debugging#new-in-6-0-0-rc8
 /zh-hans/manual/debugging#step-into-a-package
@@ -1430,6 +1436,7 @@
 /zh-hans/manual/designers#if-the-design-view-is-empty
 /zh-hans/manual/designers#layout-area
 /zh-hans/manual/designers#live-design
+/zh-hans/manual/designers#place-a-control
 /zh-hans/manual/designers#raster
 /zh-hans/manual/designers#suggested-actions
 /zh-hans/manual/designers#the-design-view
@@ -1601,6 +1608,7 @@
 /zh-hans/manual/projects#drop-and-paste
 /zh-hans/manual/projects#edit-the-project-file
 /zh-hans/manual/projects#file-based-apps
+/zh-hans/manual/projects#file-properties
 /zh-hans/manual/projects#find-the-files-on-disk
 /zh-hans/manual/projects#missing-files
 /zh-hans/manual/projects#node-projects
@@ -1956,6 +1964,7 @@
 /zh-hant/features/debugging
 /zh-hant/features/debugging#600-rc5-新增功能
 /zh-hant/features/debugging#jobs
+/zh-hant/features/debugging#new-in-6-0-0
 /zh-hant/features/debugging#new-in-6-0-0-rc10
 /zh-hant/features/debugging#new-in-6-0-0-rc8
 /zh-hant/features/debugging#不支援
@@ -2147,6 +2156,7 @@
 /zh-hant/manual/debugging#decompiled-code
 /zh-hant/manual/debugging#if-a-breakpoint-is-not-hit
 /zh-hant/manual/debugging#look-at-the-program
+/zh-hant/manual/debugging#more-debugger-windows
 /zh-hant/manual/debugging#native-code
 /zh-hant/manual/debugging#new-in-6-0-0-rc8
 /zh-hant/manual/debugging#step-into-a-package
@@ -2164,6 +2174,7 @@
 /zh-hant/manual/designers#if-the-design-view-is-empty
 /zh-hant/manual/designers#layout-area
 /zh-hant/manual/designers#live-design
+/zh-hant/manual/designers#place-a-control
 /zh-hant/manual/designers#raster
 /zh-hant/manual/designers#suggested-actions
 /zh-hant/manual/designers#the-design-view
@@ -2335,6 +2346,7 @@
 /zh-hant/manual/projects#drop-and-paste
 /zh-hant/manual/projects#edit-the-project-file
 /zh-hant/manual/projects#file-based-apps
+/zh-hant/manual/projects#file-properties
 /zh-hant/manual/projects#find-the-files-on-disk
 /zh-hant/manual/projects#missing-files
 /zh-hant/manual/projects#node-projects

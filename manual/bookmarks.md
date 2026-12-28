@@ -4,7 +4,7 @@ A bookmark marks a line that you want to come back to. The **Bookmarks** pad lis
 to the next.
 
 These steps were tried on macOS in OpenDevelop 5.9.8 with the TipCalculator sample of
-[Your first OpenAvalon program](../ui-framework/first-program.md). Where the text says 6.0 RC1, I tried it again in that version.
+[Your first OpenAvalon program](../ui-framework/first-program.md). Where the text says 6.0, I tried it again in a test version of 6.0.0.
 
 ## Set a bookmark
 
@@ -32,12 +32,12 @@ With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to
 back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other.
 **Delete all bookmarks in all buffers** emptied the list. Ctrl+M on a line that already has a bookmark removed it.
 
-When I added three lines at the top of the file in 6.0 RC1, the icon in the margin moved down with its line. The **Bookmarks** pad followed:
+When I added three lines at the top of the file in 6.0, the icon in the margin moved down with its line. The **Bookmarks** pad followed:
 bookmarks that were on lines 12 and 21 were listed as `@line 15` and `@line 24` after the edit. In 5.9.8 the pad kept the old line
 numbers. In the test the pad listed the later line first, `@line 21` before `@line 12`, and `@line 24` before `@line 15`.
 Double-clicking an entry in the pad was not tried after such an edit.
 
 The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All
-Bookmarks**. The menu shows Ctrl+comma and Ctrl+period for the previous and the next bookmark. In 6.0 RC1 I sent Ctrl+period twice and Ctrl+comma once as keystrokes from a test tool, with the caret on a line that had a
+Bookmarks**. The menu shows Ctrl+comma and Ctrl+period for the previous and the next bookmark. In 6.0 I sent Ctrl+period twice and Ctrl+comma once as keystrokes from a test tool, with the caret on a line that had a
 bookmark and another bookmark below it. The caret did not move to the other bookmark; the characters `.` and `,` were typed into the file. I
 cannot say whether the keys work on a real keyboard, because the test tool may not send them the way a keyboard does.

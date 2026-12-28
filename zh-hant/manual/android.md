@@ -2,7 +2,7 @@
 
 OpenDevelop 有兩個處理 Android 工具的視窗：**Android SDK 管理員**安裝和移除 Android SDK 的各部分，**裝置管理員**列出設計工具可以指定的裝置，包括 Android 模擬器。兩者都啟動 Android SDK 的命令列工具（`sdkmanager`、`avdmanager`），並顯示它們回報的內容。
 
-這些視窗是在 macOS（Apple 晶片）上試過的，Android SDK 已經安裝在 `~/Library/Android/sdk`，使用 OpenDevelop 5.9.8 和 6.0 RC1，如下所述。Windows 和 Linux 沒有試過。
+這些視窗是在 macOS（Apple 晶片）上試過的，Android SDK 已經安裝在 `~/Library/Android/sdk`，使用 OpenDevelop 5.9.8 和 6.0.0 的測試版，如下所述。Windows 和 Linux 沒有試過。
 
 ## 開啟視窗 {#open-the-windows}
 
@@ -10,7 +10,7 @@ OpenDevelop 有兩個處理 Android 工具的視窗：**Android SDK 管理員**�
 
 ## 使用哪個 Android SDK {#which-android-sdk-is-used}
 
-從 6.0.0 RC5 起，IDE 中的建置和偵錯使用同一個 SDK。IDE 依序取第一個可用的：
+IDE 中的建置和偵錯使用同一個 SDK。IDE 依序取第一個可用的：
 
 1. `AndroidSdkDirectory`（如果你的專案有設定）。
 2. 啟動 IDE 時帶有的環境變數 `AndroidSdkDirectory`。
@@ -41,7 +41,7 @@ OpenDevelop 有兩個處理 Android 工具的視窗：**Android SDK 管理員**�
 
 勾選套件，或取消勾選已安裝的套件，然後按**套用變更**。安裝進行中時，狀態欄顯示「待安裝」，之後顯示「已安裝」。移除過程中的文字我沒有看到。
 
-我用小套件 `sources;android-30`（「Sources for Android 30」）試過。它顯示「待安裝」，約 20 秒後顯示「已安裝」，資料夾 `~/Library/Android/sdk/sources/android-30` 存在。我用同樣方式移除它，資料夾就消失了。這是在 6.0 RC1 中。OpenDevelop 開發者說，在 5.9.8 中安裝套件可能以「Broken pipe」失敗；我沒有在 5.9.8 中試過。較大的套件和系統映像沒有試過。
+我用小套件 `sources;android-30`（「Sources for Android 30」）試過。它顯示「待安裝」，約 20 秒後顯示「已安裝」，資料夾 `~/Library/Android/sdk/sources/android-30` 存在。我用同樣方式移除它，資料夾就消失了。這是在 6.0.0 的測試版中做的。OpenDevelop 開發者說，在 5.9.8 中安裝套件可能以「Broken pipe」失敗；我沒有在 5.9.8 中試過。較大的套件和系統映像沒有試過。
 
 沒有試過：**工具**索引標籤、**...** 按鈕、選擇其他 SDK 位置，以及「Updates Available」按鈕。
 

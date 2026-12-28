@@ -99,4 +99,4 @@
 
 如果某功能在微软版本上可用而在这里不行，请附上能复现问题的小程序[提交 issue](README.md#getting-help)。
 
-我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 RC10，通过 IDE 的自动化功能试过两个示例：使用 .NET 11 时，可以生成、在设计器中打开并启动；使用 .NET 10 时，可以生成和启动。当时使用的是 12.0.0-preview.220；使用 12.0.0-preview.227 时，我只生成过它们。没有试过 Windows 和 Linux。
+我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 的测试版，通过 IDE 的自动化功能试过两个示例：使用 .NET 11 时，可以生成、在设计器中打开并启动；使用 .NET 10 时，可以生成和启动。当时使用的是 12.0.0-preview.220；使用 12.0.0-preview.227 时，我只生成过它们。没有试过 Windows 和 Linux。

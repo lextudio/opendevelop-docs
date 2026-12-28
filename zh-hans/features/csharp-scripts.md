@@ -12,7 +12,7 @@ var name = args.Length > 0 ? args[0] : "world";
 Console.WriteLine($"Hello, {name}!");
 ```
 
-本页介绍 6.0.0 RC10 及更高版本。
+本页介绍 6.0.0 及更高版本。
 
 ## 运行和调试文件 {#run}
 

@@ -49,10 +49,6 @@ simulator once yourself (`xcrun simctl boot ...` and `xcrun simctl bootstatus ..
 
 ## Debug on an iPhone or iPad {#debug-on-an-iphone-or-ipad}
 
-::: tip From 6.0.0 RC8
-6.0.0 RC7 and older list only simulators.
-:::
-
 The app is not a process of your Mac there, so the debugger cannot attach to it from outside. OpenDevelop puts a small agent
 (`SharpDbg.IosAgent`) into the app. The agent runs inside the app and talks to the IDE over the USB cable, or over Wi-Fi.
 

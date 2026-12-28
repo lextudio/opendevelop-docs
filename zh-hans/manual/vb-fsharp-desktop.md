@@ -26,7 +26,7 @@ WPF 和 Windows 窗体程序也可以用 Visual Basic 或 F# 编写。使用 [Op
 | | WPF | Windows 窗体 |
 |---|---|---|
 | Visual Basic | 可用，包括事件 | 可用，包括事件 |
-| F# | 可用，从 RC11 起包括事件 | 不可用，请用代码编写窗体 |
+| F# | 可用，包括事件 | 不可用，请用代码编写窗体 |
 
 在 Visual Basic 窗口中，新按钮被写入 XAML；事件步骤在那里写入 `Click="okButton_Click"`，并在 `MainWindow.xaml.vb` 中写入这个方法：
 
@@ -54,17 +54,17 @@ let main _ =
 
 启动程序时要用这个类，而不是 `MainWindow`。每个带 `x:Name` 的元素都是窗口的字段，所以也可以在代码中附加事件：`window.okButton.Click.Add(fun _ -> ...)`。
 
-从 6.0.0 RC11 起，设计器的事件步骤会在继承窗口的类中添加方法，并在 XAML 中写入 `Click="okButton_Click"`。一次**撤消**会同时取消这两处修改。新方法暂时什么都不做：
+设计器的事件步骤会在继承窗口的类中添加方法，并在 XAML 中写入 `Click="okButton_Click"`。一次**撤消**会同时取消这两处修改。新方法暂时什么都不做：
 
 ```fsharp
     member this.okButton_Click(sender: obj, e: System.Windows.RoutedEventArgs) = ()
 ```
 
-从 RC11 起，**OpenAvalon WPF Application** 模板带有这样的类，即 `MainWindow.fs` 中的 `MainWindowCode`，`Program.fs` 用它启动程序。以前创建的项目没有这样的类，这时设计器不会改动 XAML，并会提示要添加哪一行。写好这个类，改用它启动程序，然后重新选择事件。
+**OpenAvalon WPF Application** 模板带有这样的类，即 `MainWindow.fs` 中的 `MainWindowCode`，`Program.fs` 用它启动程序。以前创建的项目没有这样的类，这时设计器不会改动 XAML，并会提示要添加哪一行。写好这个类，改用它启动程序，然后重新选择事件。
 
-也可以在事件列表中[自己输入方法的名称](designers.md#event-names)，设计器会用同样的方式添加这个名称的方法。在 RC10 及更早版本中，两种做法都只改变 XAML，需要自己添加方法。
+也可以在事件列表中[自己输入方法的名称](designers.md#event-names)，设计器会用同样的方式添加这个名称的方法。
 
-没有这个方法时，程序仍能生成，但启动时会停止，并提示 “Method 'MainWindow.okButton_Click' not found”。从 OpenAvalon 12.0.0-preview.225 起，生成时会出现警告 `LWXSG1004`，指出 XAML 中的行、方法的名称和需要它的类。我在用新模板创建的项目中看到了这个警告，添加方法后它就消失了。在 macOS 上的 RC11 中，设计器也能把方法添加到 `MainWindowCode`，程序可以生成并启动。
+没有这个方法时，程序仍能生成，但启动时会停止，并提示 “Method 'MainWindow.okButton_Click' not found”。从 OpenAvalon 12.0.0-preview.225 起，生成时会出现警告 `LWXSG1004`，指出 XAML 中的行、方法的名称和需要它的类。我在用新模板创建的项目中看到了这个警告，添加方法后它就消失了。在 macOS 上的 6.0.0 测试版中，设计器也能把方法添加到 `MainWindowCode`，程序可以生成并启动。
 
 ## 用 OpenAvalon 生成 {#building-with-librewpf-and-librewinforms}
 
@@ -77,4 +77,4 @@ let main _ =
 | 改过第一行的 `wpf` | Visual Basic |
 | 改过第一行的 `winforms` | Visual Basic |
 
-设计器是在 OpenDevelop 6.0.0 RC10 中通过 IDE 的自动化功能试的，F# 窗口的事件用的是 RC11 的开发版。没有试过 Windows 和 Linux，也没有试过只能在 Windows 上运行的微软 WPF 或微软 Windows 窗体项目。
+设计器和 F# 窗口的事件是用 6.0.0 的测试版，通过 IDE 的自动化功能试的。没有试过 Windows 和 Linux，也没有试过只能在 Windows 上运行的微软 WPF 或微软 Windows 窗体项目。

@@ -6,15 +6,15 @@
 
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
-## RC10 中的變化 {#moved}
+## 6.0 中的變化 {#moved}
 
-直到 RC9，OpenDevelop 使用 ILSpy 自己的**組件**面板。從 6.0.0 RC10 起：
+6.0 之前，OpenDevelop 使用 ILSpy 自己的**組件**面板。現在：
 
-| ILSpy 和 RC9 及以前 | 從 RC10 起 |
+| 在 ILSpy 和 6.0 之前 | 從 6.0.0 起 |
 |---|---|
 | 組件樹 | **專案**面板，每個組件是一個唯讀專案 |
-| 樹中的命名空間、型別和成員 | 從 RC11 起，在**專案**面板中，位於[組件下面](assemblies.md#find-a-type)。在 RC10 中，只有這個專案的檔案 |
-| 樹中的基底型別和衍生型別 | 從 RC11 起，位於每個型別下面。編輯器功能表中也有**尋找基底符號**和**尋找衍生符號** |
+| 樹中的命名空間、型別和成員 | 在**專案**面板中，位於[組件下面](assemblies.md#find-a-type) |
+| 樹中的基底型別和衍生型別 | 位於每個型別下面。編輯器功能表中也有**尋找基底符號**和**尋找衍生符號** |
 | **後設資料**、**引用**和**資源** | 在**專案**面板中，位於組件下面 |
 | 組件的功能表 | **專案**面板中組件的功能表 |
 | **搜尋**和**分析**面板 | 仍是這兩個面板 |
@@ -79,7 +79,7 @@ ILSpy 工具列的語言清單也有 **C#**、**IL** 和 **IL with C#**。它只
 組件清單是一組有名稱的已開啟組件。在 ILSpy 工具列中選擇一個清單後，OpenDevelop 會關閉不在其中的組件。用**管理組件清單**新增和刪除清單。
 
 **選項...** 開啟 ILSpy 自己的選項，其中的開關比**工具 > 選項 > 反編譯器**多。
-<!-- RECHECK in RC10: five switches show raw names such as DecompilerSettings.InlineArrays. -->
+<!-- RECHECK in 6.0.0: five switches show raw names such as DecompilerSettings.InlineArrays. -->
 
 ## 選擇介面語言 {#language}
 

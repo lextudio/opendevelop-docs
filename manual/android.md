@@ -5,7 +5,7 @@ the **Device Manager** lists the devices that the designers can target, includin
 command-line tools of the Android SDK (`sdkmanager`, `avdmanager`) and show what they report.
 
 These windows were tried on macOS (Apple silicon) with an Android SDK that was already installed in `~/Library/Android/sdk`, and with
-OpenDevelop 5.9.8 and 6.0 RC1, as noted below. Windows and Linux were not tried.
+OpenDevelop 5.9.8 and a test version of 6.0.0, as noted below. Windows and Linux were not tried.
 
 ## Open the windows
 
@@ -13,7 +13,7 @@ Both entries are in the **Tools** menu: **Android SDK Manager...** and **Device 
 
 ## Which Android SDK is used
 
-From 6.0.0 RC5, builds and debugging in the IDE use the same SDK. The IDE takes the first of these:
+Builds and debugging in the IDE use the same SDK. The IDE takes the first of these:
 
 1. `AndroidSdkDirectory`, if your project sets it.
 2. An environment variable `AndroidSdkDirectory` that the IDE was started with.
@@ -54,7 +54,7 @@ ran, and then "Installed". I did not see the text during a removal.
 
 I tried this with the small package `sources;android-30` ("Sources for Android 30"). It showed "To be installed", then "Installed" after
 about 20 seconds, and the folder `~/Library/Android/sdk/sources/android-30` existed. I removed it again the same way, and the folder
-was gone. This was in 6.0 RC1. The OpenDevelop developers say that installing a package in 5.9.8 could fail with "Broken
+was gone. This was in a test version of 6.0.0. The OpenDevelop developers say that installing a package in 5.9.8 could fail with "Broken
 pipe"; I did not try this in 5.9.8. Larger packages and system images were not tried.
 
 Not tried: the **Tools** tab, the **...** button, choosing another SDK location, and the "Updates Available" button.

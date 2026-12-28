@@ -7,7 +7,7 @@ description: Open and build C++ and C++/CLI projects in OpenDevelop on Windows. 
 On Windows, the **C++ Binding** AddIn opens and builds C++ projects (`.vcxproj`). This page says what has to be installed for that, how OpenDevelop finds it, and how to find
 the fault when a project does not load or build.
 
-You need OpenDevelop 6.0.0 RC12 or later and the [AddIn](extra-addins.md). C++ projects cannot be opened on macOS and Linux.
+You need OpenDevelop 6.0.0 or later and the [AddIn](extra-addins.md). C++ projects cannot be opened on macOS and Linux.
 
 ## What you need {#what-you-need}
 
@@ -120,7 +120,7 @@ The C++ build tools are there, but the part for `/clr` is missing for the platfo
 This says that an imported file does not exist and appears to be part of a Visual Studio component. The .NET SDK tried to read a C++ project. You see it when you use `dotnet build` for a C++ project, or for a project that refers to one. Use
 `MSBuild.exe` as in the [fourth check](#build-outside).
 
-If it appears in OpenDevelop itself, check that you have 6.0.0 RC12 or later.
+If it appears in OpenDevelop itself, check that you have 6.0.0 or later.
 
 ### NETSDK1145 {#netsdk1145}
 

@@ -12,9 +12,13 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 2. 在**可用**中选择插件并选择**安装**。不会出现确认对话框。
 3. 重新启动 OpenDevelop。插件在重启后加载。
 
-管理器提供仓库的最新发布版本，包括预发布版本。如果列出的还是旧版本，请选择**刷新**：列表可能是上次保存下来的。
+管理器提供仓库的最新发布版本。如果列出的还是旧版本，请选择**刷新**：列表可能是上次保存下来的。
 
-**请先安装 OpenDevelop 6.0.0 RC12，再安装 `v6.0.0-rc12` 版本的插件。** 插件管理器分不清 6.0.0 的各个候选版本，所以在更早的候选版本里也会列出这些插件，而它们在那里可能无法使用。
+::: warning OpenDevelop 6.0.0 中的列表可能是空的
+适用于 6.0 的插件会在 OpenDevelop 6.0.0 之后不久发布。在那之前，最新的插件版本是 `v6.0.0-rc12`，它被标记为预发布版本，而 OpenDevelop 6.0.0 默认不列出预发布版本。要看到它，请在管理器中勾选**显示预发行版**。还没有人试过这些插件在 6.0.0 中能否正常使用。
+:::
+
+`v6.0.0-rc12` 版本的插件在 6.0.0 之前的版本中可能无法使用。
 
 不支持你所用系统的插件不会被安装。在 macOS 上，**C++ Binding** 显示 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."。**File Type Registerer** 在 macOS 上同样无法安装。
 
@@ -22,7 +26,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 ## 插件列表 {#the-addins}
 
-除非另有说明，最后一列是在 macOS（Apple 芯片）上用 OpenDevelop 6.0 RC2 时的情况。在 Windows 上，开发者在比 RC12 稍新的 IDE 中，用插件管理器安装过 `v6.0.0-rc12` 版本的三个插件：C++ Binding、Reporting 和 Workflow Designer，都能加载。其他插件是用 RC12 之前不久生成的版本在 RC11 中试的，也都能加载。Linux 上没有人试过。
+除非另有说明，最后一列是在 macOS（Apple 芯片）上用 OpenDevelop 6.0 的早期测试版时的情况。在 Windows 上，开发者在 6.0.0 的较晚测试版中，用插件管理器安装过 `v6.0.0-rc12` 版本的三个插件：C++ Binding、Reporting 和 Workflow Designer，都能加载。其他插件稍早的版本在那里也都能加载。Linux 上没有人试过。
 
 | 插件 | 功能 | 在哪里找到 | 试用情况 |
 |---|---|---|---|
@@ -32,7 +36,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | Hex Editor | 以十六进制显示二进制文件 | 打开二进制文件 | 可用 |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | 设计 Windows Workflow Foundation（CoreWF）活动 | 打开工作流 `.xaml` 文件 | 可用 |
 | MewUI Designer | 设计 Aprillz.MewUI 窗口 | 打开 `.mxaml` 文件 | 可用 |
-| [GTK Designer](#gtk-designer) | 设计 GTK 4 窗口 | 打开 GTK 4 的 `.ui` 文件 | 在 Windows 上可用（RC11） |
+| [GTK Designer](#gtk-designer) | 设计 GTK 4 窗口 | 打开 GTK 4 的 `.ui` 文件 | 在 Windows 上可用 |
 | 类图 | 绘制项目中的类型 | 项目右键菜单中的**类图** | 可用，有缺漏 |
 | 探查器 | 记录 CPU 和内存分配分析数据 | **分析 > 探查器** | 可用，有缺漏 |
 | 代码覆盖率 | 显示测试运行了哪些代码 | **分析 > 测试 > 运行所有代码覆盖率测试** | 可用，有缺漏 |
@@ -43,12 +47,12 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | [Aspire](aspire.md) | 创建 Aspire 应用、运行 AppHost 并附加调试器 | **工具 > Aspire...** | 可用，有缺漏（尚未发布） |
 | 数据库资源管理器 | 浏览数据库连接 | **查看 > 数据库资源管理器** | 面板能打开 |
 | Code Quality | 显示程序集的依赖项矩阵 | **分析 > 分析代码质量** | 能打开 |
-| Icon Editor | 编辑 `.ico` 文件 | 打开 `.ico` 文件 | 在 Windows 上可用（RC12） |
+| Icon Editor | 编辑 `.ico` 文件 | 打开 `.ico` 文件 | 在 Windows 上可用 |
 | AddIn Scout | 浏览已加载的插件树 | **工具 > AddIn Scout** | 文字缺失 |
 | File Type Registerer | 注册 OpenDevelop 文件类型 | **工具 > 选项 > 常规 > 文件格式关联** | 仅限 Windows |
-| [Reporting](#report-designer) | 设计报表 | 打开 `.srd` 文件 | 在 Windows 上可用，有缺漏（RC12） |
-| [Stride Game Studio](#stride-game-studio) | 承载 Stride 资源和场景编辑器 | 打开 Stride 游戏的 `.sdpkg` 文件 | 可用，有缺漏（RC9） |
-| [C++ Binding](cpp-projects.md) | 打开和生成 C++ 项目 | 打开 `.vcxproj` 文件 | 在 Windows 上可用，有缺漏（RC12）。仅限 Windows |
+| [Reporting](#report-designer) | 设计报表 | 打开 `.srd` 文件 | 在 Windows 上可用，有缺漏 |
+| [Stride Game Studio](#stride-game-studio) | 承载 Stride 资源和场景编辑器 | 打开 Stride 游戏的 `.sdpkg` 文件 | 可用，有缺漏 |
+| [C++ Binding](cpp-projects.md) | 打开和生成 C++ 项目 | 打开 `.vcxproj` 文件 | 在 Windows 上可用，有缺漏。仅限 Windows |
 
 ## 各插件说明 {#notes-per-addin}
 
@@ -56,7 +60,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 `.http` 文件有语法着色。把插入符放在某个请求上，选择**工具 > HTTP Client > Send HTTP Request**，或使用右键菜单中的同名命令。响应在新文档中打开，包含状态行、标头和正文。
 
-从 `v6.0.0-rc12` 版本起，这个插件的所有命令都在**工具 > HTTP Client** 中。以前它们直接放在**工具**菜单里。
+这个插件的所有命令都在**工具 > HTTP Client** 中。
 
 它与 ASP.NET Core 项目配合得很好。`webapi` 模板会生成 `Api.http`，其中有一个 `GET {{Api_HostAddress}}/weatherforecast/` 请求：
 
@@ -95,7 +99,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | **Step Over** | 到同一层的下一个活动，内层活动照常运行，但不停下 | |
 | **Step Out** | 运行到离开外层的活动为止 | |
 
-从 `v6.0.0-rc12` 版本起，断点会在活动运行之前停下，修改工作流后断点仍留在原来的活动上。流程图中没有连接的步骤也会显示出来。开发者在 Windows 上用这个版本试过断点和 **Step Over**。其他按钮和本段其余内容来自发布说明和源代码。
+断点会在活动运行之前停下，修改工作流后断点仍留在原来的活动上。流程图中没有连接的步骤也会显示出来。开发者在 Windows 上用 `v6.0.0-rc12` 版本试过断点和 **Step Over**。其他按钮和本段其余内容来自发布说明和源代码。
 
 工作流停下时，设计视图不会自动滚动到当前活动。设计视图下方的一行文字会写出它的名称。
 
@@ -105,13 +109,13 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 它为 GTK 4 的 `.ui` 文件添加**设计**选项卡。GTK 3 的文件只在文本编辑器中打开。计算机上必须装有 GTK 4。
 
-从 `v6.0.0-rc12` 版本起，在设计器中重命名对象时，代码中的名称会一起修改，**撤消**会同时恢复两者。开发者在 Windows 上用这个设计器打开过一个窗口。我没有试过。
+在设计器中重命名对象时，代码中的名称会一起修改，**撤消**会同时恢复两者。开发者在 Windows 上用这个设计器打开过一个窗口。我没有试过。
 
 ### 报表设计器 {#report-designer}
 
 **Reporting** 插件用来设计报表，也就是 `.srd` 文件。选择**文件 > 新建 > 文件**并搜索 `report`，可以创建一个空报表。报表有三个选项卡：设计、显示 XML 的 **XmlView**，以及预览 **WpfPreview**。
 
-从 `v6.0.0-rc12` 版本起，又可以用鼠标操作了：
+可以用鼠标操作：
 
 - **添加项目：** 从**工具箱**面板拖到某个节上，或者在工具箱中选中后在节上画出来。可用的有 `Label`、`DataField`、`Line`、`Rectangle`、`Circle`、`GroupHeader`、`DataRow` 和 `Image`。
 - **修改项目：** 移动它（也可以移到另一个节），或拖动它的控制点。拖出一个框可以选中多个项目，**属性**面板会显示它们共有的属性。
@@ -127,7 +131,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 - 文字超过 200 个字符的项目可能无法删除。
 - 焦点在设计视图中时，按 Ctrl+O（打开文件）没有反应。请先点一下别的面板。
 
-开发者在 Windows 上用自己生成的 RC12 和这个插件试过。用正式发布的插件时，他们试过移动项目、保存报表和打开右键菜单。
+开发者在 Windows 上用自己生成的 OpenDevelop 和这个插件试过。用 `v6.0.0-rc12` 版本时，他们试过移动项目、保存报表和打开右键菜单。
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -138,9 +142,9 @@ OpenDevelop 的开发者在 macOS 上用 `v6.0.0-rc9` 版本打开过场景。�
 - **Skip**（跳过）：什么也不改，游戏不会打开。
 - **Upgrade**（升级）：修改项目并打开游戏。原来的项目文件保存在游戏旁边名为 `.stride-backup-` 加时间的文件夹中。
 
-升级可能会损坏资源，所以请先提交或复制游戏。在 `v6.0.0-rc9` 中，选择 **Skip** 之后请重新启动 OpenDevelop：在此之前任何 Stride 游戏都打不开，尽管提示说可以关闭文件再重新打开。
+升级可能会损坏资源，所以请先提交或复制游戏。选择 **Skip** 之后请重新启动 OpenDevelop：在 `v6.0.0-rc9` 版本中，在此之前任何 Stride 游戏都打不开，尽管提示说可以关闭文件再重新打开。
 
-我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 RC9 和一个没有资源的小游戏试过这两种回答。在 `v6.0.0-rc9` 之前的版本中，升级不会询问，直接进行。
+我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 的测试版和一个没有资源的小游戏试过这两种回答。
 
 ### 类图 {#class-diagram}
 
@@ -179,7 +183,7 @@ OpenDevelop 的开发者在 macOS 上用 `v6.0.0-rc9` 版本打开过场景。�
 
 面板显示**添加连接...** 和一个**数据库**节点。没有试过任何连接。
 
-从 6.0.0 RC5 起，[聊天](chat.md)是 OpenDevelop 的一部分，不再是需要安装的插件。
+[聊天](chat.md)是 OpenDevelop 的一部分，不是需要安装的插件。
 
 ### Code Quality {#code-quality}
 
@@ -195,11 +199,11 @@ OpenDevelop 的开发者在 macOS 上用 `v6.0.0-rc9` 版本打开过场景。�
 
 ### Icon Editor {#addins-that-did-not-work}
 
-从 `v6.0.0-rc12` 版本起，它能显示图标中各种颜色深度的图像。在更早的版本中，有些图像是空白的，旧的 16 色图标打不开。开发者在 Windows 上试过。
+它能显示图标中各种颜色深度的图像。开发者在 Windows 上试过。
 
 ### StyleCop 规则 {#stylecop}
 
-用 StyleCop 检查代码的 Source Analysis 插件从 `v6.0.0-rc12` 版本起不再提供。如果你装了它，请在**插件管理器**中卸载。现在也不需要它了：给 C# 项目[添加 NuGet 包](packages.md#add-a-package) `StyleCop.Analyzers` 即可。生成时，编译器会以警告的形式报告这些规则，编号类似 SA1300。我在 macOS 上用一个小的控制台项目和 `dotnet build` 试过这个包的 1.2.0-beta.556 版，没有在 IDE 里试过。
+用 StyleCop 检查代码的 Source Analysis 插件不再提供。如果你装了它，请在**插件管理器**中卸载。现在也不需要它了：给 C# 项目[添加 NuGet 包](packages.md#add-a-package) `StyleCop.Analyzers` 即可。生成时，编译器会以警告的形式报告这些规则，编号类似 SA1300。我在 macOS 上用一个小的控制台项目和 `dotnet build` 试过这个包的 1.2.0-beta.556 版，没有在 IDE 里试过。
 
 ## 移除插件 {#remove-an-addin}
 

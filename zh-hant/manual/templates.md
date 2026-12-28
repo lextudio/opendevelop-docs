@@ -2,7 +2,7 @@
 
 **檔案 > 新增 > 方案**會開啟「新增專案」視窗。其中的範本來自**工具 > 選項 > 一般 > .NET SDK** 中選定的 .NET SDK，所以清單就是 `dotnet new list` 針對該 SDK 顯示的內容。你用 `dotnet new install` 新增的範本也會出現。
 
-視窗分兩步：先選擇範本，再為專案命名和設定。本頁描述的是 macOS 上 OpenDevelop 6.0 RC2 的視窗。更舊的版本只有單一頁面。
+視窗分兩步：先選擇範本，再為專案命名和設定。本頁描述的是 macOS 上 OpenDevelop 6.0 的視窗。更舊的版本只有單一頁面。
 
 ## 第 1 步：選擇範本 {#step-1-choose-a-template}
 
@@ -37,7 +37,7 @@
 | 命令列程式 | **Console App** |
 | 用來共用程式碼的程式庫 | **Class Library** |
 | Windows 桌面應用程式 | **WPF Application** 或 **Windows Forms App**；請見 [UI 架構](../ui-framework/README.md) |
-| 適用於 Windows、macOS 和 Linux 的 WPF 應用程式 | **WPF Application (OpenAvalon)**，從 6.0.0 RC8 起提供。在 macOS 上試過：可以建置、用 F5 啟動，也能在設計工具中開啟 |
+| 適用於 Windows、macOS 和 Linux 的 WPF 應用程式 | **WPF Application (OpenAvalon)**。在 macOS 上試過：可以建置、用 F5 啟動，也能在設計工具中開啟 |
 | 網站或服務 | **ASP.NET Core** 範本、**Blazor Web App**、**Web API**、**Worker Service** |
 | 測試 | **xUnit**、**MSTest** 或 **NUnit** 測試專案；請見[單元測試](unit-testing.md) |
 | 手機或跨平台應用程式 | **.NET MAUI**、**Avalonia**、**Uno Platform** |

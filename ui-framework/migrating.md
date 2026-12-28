@@ -108,5 +108,5 @@ Then test the program on every system you want to support.
 If something works with Microsoft's version and not here, please [open an issue](README.md#getting-help) with a small
 program that shows it.
 
-I tried both samples in OpenDevelop 6.0.0 RC10 on macOS with Apple silicon, through the IDE's automation: with .NET 11 they built, opened in the designer
+I tried both samples in a test version of 6.0.0 on macOS with Apple silicon, through the IDE's automation: with .NET 11 they built, opened in the designer
 and started. With .NET 10 they built and started. That was with 12.0.0-preview.220. With 12.0.0-preview.227 I only built them. I did not try Windows and Linux.

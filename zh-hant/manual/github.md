@@ -1,6 +1,6 @@
 # GitHub
 
-從 6.0.0 RC12 起，OpenDevelop 可以列出你在 GitHub 上的儲存庫，並複製和開啟其中一個。本頁介紹桌面版。[網頁版](web.md#git)的登入方式不同。
+OpenDevelop 可以列出你在 GitHub 上的儲存庫，並複製和開啟其中一個。本頁介紹桌面版。[網頁版](web.md#git)的登入方式不同。
 
 使用 OpenDevelop 不需要 GitHub 帳號，它也不會主動要求你登入。
 

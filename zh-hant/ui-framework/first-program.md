@@ -2,7 +2,7 @@
 
 本頁建立一個小視窗並執行它。步驟在 Windows、macOS 和 Linux 上相同。
 
-你需要 OpenDevelop 6.0.0 RC8 或更新版本，以及 .NET 10 或更新版本的 SDK；請見[安裝 OpenDevelop](../manual/installation.md)。套件來自 nuget.org，所以不需要其他設定。這個架構是什麼，請見 [OpenAvalon](openavalon.md)。
+你需要 OpenDevelop 6.0.0 或更新版本，以及 .NET 10 或更新版本的 SDK；請見[安裝 OpenDevelop](../manual/installation.md)。套件來自 nuget.org，所以不需要其他設定。這個架構是什麼，請見 [OpenAvalon](openavalon.md)。
 
 ## 建立專案 {#create-the-project}
 
@@ -51,4 +51,4 @@
 - [移轉你已有的程式](migrating.md)。
 - [編輯程式碼](../manual/editor.md)和[偵錯](../manual/debugging.md)的用法與其他專案相同。
 
-我在搭載 Apple 晶片的 macOS 上，用 OpenDevelop 6.0.0 RC10 和 .NET 11，透過 IDE 的自動化功能試過這個範本的專案：可以在設計工具中開啟，也能啟動。專案是用命令列建立的，沒有使用對話方塊。使用 OpenAvalon 12.0.0-preview.227 時，我在 macOS 上只建置過它。在 Windows 上，使用 12.0.0-preview.225 新建的專案可以建置並啟動。沒有試過 Linux。
+我在搭載 Apple 晶片的 macOS 上，用 OpenDevelop 6.0.0 的測試版和 .NET 11，透過 IDE 的自動化功能試過這個範本的專案：可以在設計工具中開啟，也能啟動。專案是用命令列建立的，沒有使用對話方塊。使用 OpenAvalon 12.0.0-preview.227 時，我在 macOS 上只建置過它。在 Windows 上，使用 12.0.0-preview.225 新建的專案可以建置並啟動。沒有試過 Linux。

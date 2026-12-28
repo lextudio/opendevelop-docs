@@ -2,7 +2,7 @@
 
 以下是功能表的快速鍵，以 Windows 和 Linux 的寫法列出。在 macOS 上，用 Command 代替 Ctrl，而且 macOS 會保留某些按鍵給自己使用。任何快速鍵都可以在**工具 > 選項 > 一般 > 鍵盤**中修改。
 
-從 6.0.0 RC11 起，**尋找基底符號**的快速鍵是 Shift+F6。先前是 Ctrl+F6，它在 Windows 和 Linux 上仍然可用。macOS 會把 Ctrl+F6 保留給自己使用，所以在 macOS 上使用 RC10 時，請從功能表選擇這個命令。
+**尋找基底符號**的快速鍵是 Shift+F6。先前是 Ctrl+F6，它在 Windows 和 Linux 上仍然可用。macOS 會把 Ctrl+F6 保留給自己使用。
 
 ## 檔案 {#files}
 

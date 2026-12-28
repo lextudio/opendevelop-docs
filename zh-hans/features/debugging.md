@@ -31,20 +31,17 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上调试 .NET 程序。它的�
 | 调试单个文件 | [不用项目的 C# 文件](csharp-scripts.md) |
 | 在手机上调试 | [Android 和 iOS 应用](mobile.md) |
 
-前两项和内存转储需要 6.0.0 RC8 或更高版本，反编译的代码需要 RC10。
+前两项、内存转储和反编译的代码需要 6.0.0 或更高版本。
 
-## 6.0.0 RC5 新增
+<a id="600-rc5-新增"></a><a id="new-in-6-0-0-rc8"></a><a id="new-in-6-0-0-rc10"></a>
+
+## 6.0.0 新增 {#new-in-6-0-0}
+
+其中大部分我在 macOS 上用 6.0.0 的测试版试过。[调试](../manual/debugging.md#more-debugger-windows)写明了哪些可用、哪些不可用。在 Linux 上只检查了基本的调试。
 
 - 同时调试多个程序，例如[多个启动项目](../manual/several-projects.md)。
 - 在 Chromium 浏览器里调试 Blazor WebAssembly 页面的代码。
 - 安装 Aspire 插件后，调试 [Aspire](../manual/aspire.md)应用的各个服务。
-
-命令和快捷键见手册的[调试](../manual/debugging.md)。
-
-## 6.0.0 RC8 新增 {#new-in-6-0-0-rc8}
-
-其中大部分我在 macOS 上用 RC8 的开发版试过。[调试](../manual/debugging.md#new-in-6-0-0-rc8)写明了哪些可用、哪些不可用。在 Linux 上只检查了基本的调试。
-
 - 更多调试器窗口：自动窗口、任务、并行堆栈、并行监视、内存、寄存器、反汇编、快速监视和堆栈跟踪资源管理器。
 - 正在运行的 WPF 程序的实时可视化树。
 - 调试时修改值，在变量窗口和工具提示中都可以。
@@ -53,10 +50,9 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上调试 .NET 程序。它的�
 - 行下方的异常卡片、PerfTips、固定的数据提示，以及 JSON 和图像的可视化工具。
 - 在反编译器之前，先找库的原始符号和源码。
 - 用**调试 > 调试内存转储**打开内存转储。
-
-## 6.0.0 RC10 新增 {#new-in-6-0-0-rc10}
-
 - [调试没有源代码的代码](../manual/debugging.md#decompiled-code)：在反编译的库中设置断点和单步执行。
+
+命令和快捷键见手册的[调试](../manual/debugging.md)。
 
 ## 不支持
 

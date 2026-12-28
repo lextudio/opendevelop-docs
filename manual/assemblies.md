@@ -3,7 +3,7 @@
 OpenDevelop shows a compiled .NET program or library as C# code. Use it to see how a library that you use works, or to look into a
 program that you built. The decompiler is the engine of [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-From 6.0.0 RC10, an assembly opens as a read-only project in the **Projects** pad. The **Assemblies** pad of earlier versions is gone. For ILSpy's own functions, such as **Analyze**, metadata tables and comparing, see
+An assembly opens as a read-only project in the **Projects** pad. The **Assemblies** pad of earlier versions is gone. For ILSpy's own functions, such as **Analyze**, metadata tables and comparing, see
 [Use OpenDevelop as an ILSpy replacement](ilspy.md).
 
 ## Open an assembly {#open-an-assembly}
@@ -30,7 +30,7 @@ one, right-click it in the **Projects** pad and choose **Close**.
 
 ## Find a type or a member {#find-a-type}
 
-Expand the assembly in the **Projects** pad. From 6.0.0 RC11, its namespaces are there. Expand a namespace to see its types, and a type to
+Expand the assembly in the **Projects** pad to see its namespaces. Expand a namespace to see its types, and a type to
 see its members. A type also has **Base Types** and, if other types can derive from it, **Derived Types**.
 
 - Click a type or member once to see which file has its code. The folder **Source** opens, and a frame marks the file. What you clicked
@@ -40,7 +40,7 @@ see its members. A type also has **Base Types** and, if other types can derive f
   **Save Code...**.
 
 The folder **Source** has all C# files of the assembly, one for each type, and is closed at first. The file that you have in the editor is
-marked there too. In RC10, the files are directly below the assembly, and the pad shows no namespaces, types or members.
+marked there too.
 
 <a id="the-toolbar"></a>
 
@@ -70,7 +70,7 @@ A message says how many parts could not be decompiled. Resources are saved too, 
 
 The saved code is a start, and it may not build without changes. The project of a .NET Standard library can refer to files of the .NET
 runtime on your computer. If it does not build, replace these references with the NuGet packages that the library uses.
-<!-- RECHECK in RC10: task 479, Serilog 4.4.2 (netstandard2.0). Remove the last two sentences when it builds. -->
+<!-- RECHECK in 6.0.0: task 479, Serilog 4.4.2 (netstandard2.0). Remove the last two sentences when it builds. -->
 
 ## Options {#options}
 
@@ -84,5 +84,5 @@ Clear **Decompile code without symbols while debugging** if you do not want deco
 I tried these steps on macOS and Linux with Newtonsoft.Json, Serilog, the libraries of .NET and programs of my own, mostly through the IDE's
 automation. On Windows the developers tried opening from the GAC and from a running process.
 
-I tried the types and members in the **Projects** pad with Newtonsoft.Json in a development build of RC11 on macOS, through the automation,
+I tried the types and members in the **Projects** pad with Newtonsoft.Json in a test version of 6.0.0 on macOS, through the automation,
 not with a real mouse.

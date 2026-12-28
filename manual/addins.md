@@ -21,7 +21,7 @@ Type in the **Search** box to narrow a list.
 ## Install an AddIn
 
 Select an AddIn in **Available** and choose **Install**. To install an AddIn from a file, choose **Install from archive** and
-select its `.odaddin` or `.addin` file. A change takes effect after you restart OpenDevelop. An AddIn is turned off with
+select its `.odaddin` or `.addin` file. When you open an `.odaddin` file with **File > Open > File**, OpenDevelop also asks whether to install it; I have not tried that. A change takes effect after you restart OpenDevelop. An AddIn is turned off with
 **Disable** and removed with **Uninstall**.
 
 ## Where AddIns come from

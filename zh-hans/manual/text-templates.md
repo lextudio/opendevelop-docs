@@ -2,7 +2,7 @@
 
 T4 模板是扩展名为 `.tt` 的文件，它用来生成另一个文件：一个类、一组常量或一个文本文件。**Text Templating** 插件在 OpenDevelop 中运行这类模板。用**工具 > 处理 T4 模板...** 运行解决方案中的所有模板。
 
-这些步骤在 macOS（Apple 芯片）上的 OpenDevelop 6.0 RC1 中用一个控制台应用项目试过。关于错误的那一节在 6.0 RC2 中又试了一次。我没有试过 5.9.8。
+这些步骤在 macOS（Apple 芯片）上的 OpenDevelop 6.0.0 的测试版中用一个控制台应用项目试过。我没有试过 5.9.8。
 
 ## 设置模板 {#set-up-a-template}
 
@@ -52,11 +52,9 @@ Line <#= i #>
 
 ## 模板中的错误 {#errors-in-a-template}
 
-有语法错误的模板（第 2 行是 `<# int x = ; #>`）不会生成输出文件。在 6.0 RC2 中，保存模板会在**错误列表**中添加一条记录："Invalid expression term ';'"，文件为 `Broken.tt`，第 2 行第 10 列。**输出**面板的**自定义工具**类别中有同样的消息，前面一行是 "Custom tool 'TextTemplatingFileGenerator' failed for" 和模板路径。
+有语法错误的模板（第 2 行是 `<# int x = ; #>`）不会生成输出文件。保存模板会在**错误列表**中添加一条记录："Invalid expression term ';'"，文件为 `Broken.tt`，第 2 行第 10 列。**输出**面板的**自定义工具**类别中有同样的消息，前面一行是 "Custom tool 'TextTemplatingFileGenerator' failed for" 和模板路径。
 
 当错误出现在被包含的文件中（`<#@ include file="Common.ttinclude" #>`）时，记录中给出的是 `Common.ttinclude` 和该文件中的行号。我改正错误并重新保存模板后，记录消失，输出文件也写出来了。
-
-在 6.0 RC1 中，IDE 不显示这些错误。消息只出现在 OpenDevelop 写到控制台的文本中。
 
 ## 没有试过的内容 {#not-tried}
 

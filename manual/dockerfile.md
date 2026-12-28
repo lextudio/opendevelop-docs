@@ -1,6 +1,6 @@
 # Dockerfile highlighting and completion
 
-This is part of the Container Manager AddIn, one of the [extra AddIns](extra-addins.md), and it needs OpenDevelop 6.0.0 RC4 or newer.
+This is part of the Container Manager AddIn, one of the [extra AddIns](extra-addins.md), and it needs OpenDevelop 6.0.0 or newer.
 
 OpenDevelop colors Dockerfiles with the AddIn alone. Completion, hover, problems, formatting and the outline need a language
 server, which OpenDevelop does not install. You do not need Docker.

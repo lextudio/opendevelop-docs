@@ -13,9 +13,9 @@ a change in the XAML file.
 ## What you can do
 
 - Drag controls from the **Toolbox** pad onto the window.
-- Type XAML, and see the design [follow while you type](../manual/designers.md#live-design), from 6.0.0 RC12.
+- Type XAML, and see the design [follow while you type](../manual/designers.md#live-design).
 - Select an element in the picture or in the **Outline**, and change it in the **Properties** pad.
-- Add an event handler: the designer writes the attribute in the XAML and the empty method in the code. This works in C#, Visual Basic and, from 6.0.0 RC11, F#.
+- Add an event handler: the designer writes the attribute in the XAML and the empty method in the code. This works in C#, Visual Basic and F#.
 - See a change in a running program with XAML Hot Reload.
 
 [Visual designers](../manual/designers.md) in the manual has the steps.

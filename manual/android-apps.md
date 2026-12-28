@@ -21,7 +21,7 @@ dotnet build -c Debug
 
 **This failed at first** with `error XA5207: Could not find android.jar for API level 37.0`. The template targets the newest API level, and
 the build looked for the SDK in `~/Library/Developer/Xamarin/android-sdk-macosx`, not in `~/Library/Android/sdk` where Android Studio
-and OpenDevelop's SDK Manager put it. From 6.0.0 RC5 the IDE's own builds find that folder (see
+and OpenDevelop's SDK Manager put it. The IDE's own builds find that folder (see
 [Which Android SDK is used](android.md#which-android-sdk-is-used)); on the command line, either install the platform the
 message names, or tell the build where the SDK is:
 

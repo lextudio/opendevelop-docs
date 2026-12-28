@@ -12,7 +12,7 @@ Keep typing to narrow it, use the arrow keys to move, and press Tab or Enter to 
 
 **Tools > Options > Text Editor > Code Completion** decides when the list opens and which keys insert an entry.
 
-From 6.0.0 RC12, the list tells you more, as in the picture:
+The list also tells you more, as in the picture:
 
 - Beside a name you see its parameters, and at the end of the row its type or namespace. The letters that you typed are bold, and an obsolete member is struck out.
 - The buttons below the list show only some kinds of entries, such as methods or types. Point at a button to see its kind.
@@ -24,7 +24,7 @@ How much you see depends on the language. The picture is from Windows. I have no
 
 ## Hints while you read
 
-From 6.0.0 RC4 the editor shows more of what the language knows. This works in C# and in any language whose language server
+The editor shows more of what the language knows. This works in C# and in any language whose language server
 offers it.
 
 ![C# code with inlay hints, a highlighted symbol and fold markers in the gutter](images/editor-language.png)
@@ -67,14 +67,14 @@ from Roslyn and from the analyzers of your project.
 callers and the called methods are shown in the **Search Results** pad. Go to Implementation and Go to Type Definition jump
 to the place. What they do when there are several places was not tried.
 
-Up to 6.0.0 RC10 the key of **Find base symbols** is Ctrl+F6. It still works on Windows and Linux, but macOS keeps it for itself.
+The older key Ctrl+F6 of **Find base symbols** still works on Windows and Linux, but macOS keeps it for itself.
 
 A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and
 the previous one. The **Bookmarks** pad lists them all.
 
 ## Drag and drop {#drag-and-drop}
 
-From 6.0.0 RC11, you can use the mouse between OpenDevelop and other programs:
+You can use the mouse between OpenDevelop and other programs:
 
 - Drop a file on the editor to open it.
 - Drag selected text to another program, or text from another program into the editor. Escape cancels the drag.
@@ -97,12 +97,12 @@ solution, unlike find and replace, which only compares text.
 The **Edit > Format** menu indents, reformats and comments out code, changes case, sorts lines, and converts between tabs and
 spaces. The context menu of the editor also has commands to comment out, indent and reformat the code.
 
-From 6.0.0 RC5, **Reformat** (Ctrl+Shift+I) also works in project files and other XML files. It formats the selection, or
+**Reformat** (Ctrl+Shift+I) also works in project files and other XML files. It formats the selection, or
 the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed
 XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `.xml` file, on
 macOS with Apple silicon, but not a selection, a project file or the shortcut.
 
-From 6.0.0 RC6 the editor can do this when you save. In **Tools > Options > Text Editor > Behavior**, under **Saving**,
+The editor can do this when you save. In **Tools > Options > Text Editor > Behavior**, under **Saving**,
 choose **Format the document on Save and Save All**. The option beside it removes and sorts `using` directives on save.
 Both are off at first. I tried formatting with **File > Save** on a C# file; I did not try the `using` option.
 
@@ -119,20 +119,18 @@ open file.
 
 ## Large files
 
-From 6.0.0 RC6 a file over 3,000,000 characters opens with a **Large File** notice. According to the notice, syntax
+A file over 3,000,000 characters opens with a **Large File** notice. According to the notice, syntax
 coloring, search, editing and completion with Ctrl+Space still work, while semantic coloring, live diagnostics, OpenLens,
 inlay hints, folding and completion while you type are off for that file. I checked only that the notice appears and that
 the file has syntax coloring.
 
 ## Typing Chinese, Japanese or Korean
 
-From 6.0.0 RC8, text that you compose with an input method on macOS or Linux is underlined until you accept it. One **Undo** then removes the whole text.
-Before, **Undo** went back through every letter that you had typed for it. I did not try this.
+Text that you compose with an input method on macOS or Linux is underlined until you accept it. One **Undo** then removes the whole text. I did not try this.
 
 ## Unsaved files
 
-From 6.0.0 RC8, OpenDevelop asks about every changed file when you close it. Before, a changed file that belonged to no open solution
-was closed without a question, and your changes were lost. In RC7 and older, save such files yourself before you close the IDE. I tried it
+OpenDevelop asks about every changed file when you close it, also about one that belongs to no open solution. I tried it
 with two text files, through the IDE's automation on macOS: cancelling kept the IDE open, and saving wrote both files.
 
 ## Folding
@@ -150,8 +148,7 @@ change the templates and add your own in **Tools > Options > Coding > Code Templ
 **Tools > Options > Text Editor** has the pages for the editor:
 
 - **General**: line numbers, the minimap, word wrap, folding, and the reference counts above types and members. The minimap
-  shows the whole file at the right edge, between the text and the vertical scroll bar. It was on by default in 6.0.0 RC3 and
-  is off by default from RC4.
+  shows the whole file at the right edge, between the text and the vertical scroll bar. It is off by default.
 - **Markers and Rulers**: spaces, tabs, the current line, a column ruler, highlighted symbols and inlay hints.
 - **Behavior**: tabs, indentation and the mouse wheel.
 
@@ -159,7 +156,7 @@ For fonts and colors, see [Fonts, colors and themes](appearance.md).
 
 ## What was tried
 
-In 6.0.0 RC4 on macOS with Apple silicon, through the IDE's automation. The checks are in `tests/check-features.py`.
+In a test version of 6.0.0 on macOS with Apple silicon, through the IDE's automation. The checks are in `tests/check-features.py`.
 
 In a C# console project:
 
@@ -184,4 +181,4 @@ fixes: the IDE answered that it does not handle code actions.
 
 Not tried: Ctrl+Shift+Space, turning the inlay hints and the highlights off, other language servers, Windows and Linux. The
 automation has no way to press that shortcut or to change those options, and I did not click through the windows by hand. The
-light bulb is larger and has no frame in RC4; I did not compare it with RC3.
+light bulb has no frame.

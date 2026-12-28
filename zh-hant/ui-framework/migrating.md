@@ -99,4 +99,4 @@
 
 如果某項功能在微軟版本中可以運作、在這裡不行，請[開一個 issue](README.md#getting-help)，附上能重現問題的小程式。
 
-我在搭載 Apple 晶片的 macOS 上，用 OpenDevelop 6.0.0 RC10，透過 IDE 的自動化功能試過兩個範例：使用 .NET 11 時，可以建置、在設計工具中開啟並啟動；使用 .NET 10 時，可以建置和啟動。當時使用的是 12.0.0-preview.220；使用 12.0.0-preview.227 時，我只建置過它們。沒有試過 Windows 和 Linux。
+我在搭載 Apple 晶片的 macOS 上，用 OpenDevelop 6.0.0 的測試版，透過 IDE 的自動化功能試過兩個範例：使用 .NET 11 時，可以建置、在設計工具中開啟並啟動；使用 .NET 10 時，可以建置和啟動。當時使用的是 12.0.0-preview.220；使用 12.0.0-preview.227 時，我只建置過它們。沒有試過 Windows 和 Linux。

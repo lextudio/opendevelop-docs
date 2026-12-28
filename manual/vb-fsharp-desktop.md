@@ -27,7 +27,7 @@ A Visual Basic project from a template of the .NET SDK needs one change, the fir
 | | WPF | Windows Forms |
 |---|---|---|
 | Visual Basic | Works, events included | Works, events included |
-| F# | Works, events included from RC11 | Not available. Write the form in code |
+| F# | Works, events included | Not available. Write the form in code |
 
 In a Visual Basic window, a new button was added to the XAML, and the event step wrote `Click="okButton_Click"` there and this method in `MainWindow.xaml.vb`:
 
@@ -57,22 +57,21 @@ let main _ =
 Start the program with this class, not with `MainWindow`. Each element with an `x:Name` is a field of the window, so you can also attach an event
 in code: `window.okButton.Click.Add(fun _ -> ...)`.
 
-From 6.0.0 RC11, the event step of the designer adds the method to the class that inherits from the window, and writes `Click="okButton_Click"` to the XAML. One
+The event step of the designer adds the method to the class that inherits from the window, and writes `Click="okButton_Click"` to the XAML. One
 **Undo** takes back both. The new method does nothing yet:
 
 ```fsharp
     member this.okButton_Click(sender: obj, e: System.Windows.RoutedEventArgs) = ()
 ```
 
-The template **OpenAvalon WPF Application** has this class from RC11 on. It is `MainWindowCode` in `MainWindow.fs`, and `Program.fs` starts the program with it. A project that you
+The template **OpenAvalon WPF Application** has this class. It is `MainWindowCode` in `MainWindow.fs`, and `Program.fs` starts the program with it. A project that you
 made earlier has no such class. The designer then leaves the XAML as it is, and a message shows the line to add. Write the class, start the program with it, and choose the
 event again.
 
-You can also [type the name of the method](designers.md#event-names) into the list of events. The designer then adds a method with that name in the same way. Up to RC10, both ways
-change only the XAML. Add the method yourself then.
+You can also [type the name of the method](designers.md#event-names) into the list of events. The designer then adds a method with that name in the same way.
 
 Without the method the program still builds, but it stops at start with "Method 'MainWindow.okButton_Click' not found". From OpenAvalon 12.0.0-preview.225, the build warns you. The warning
-`LWXSG1004` names the line in the XAML, the method and the class that needs it. I saw it in a project from the new template, and it went away when I added the method. In RC11 on macOS, the designer also added the method
+`LWXSG1004` names the line in the XAML, the method and the class that needs it. I saw it in a project from the new template, and it went away when I added the method. In a test version of 6.0.0 on macOS, the designer also added the method
 to `MainWindowCode`, and the program built and started.
 
 ## Building with OpenAvalon {#building-with-librewpf-and-librewinforms}
@@ -86,5 +85,5 @@ These projects build on macOS with Apple silicon, .NET 11 and `OpenAvalon.Sdk` 1
 | `wpf` with the changed first line | Visual Basic |
 | `winforms` with the changed first line | Visual Basic |
 
-I tried the designer in OpenDevelop 6.0.0 RC10 through the IDE's automation, and the events of an F# window in a development build of RC11. I did not try Windows, Linux, or projects that use Microsoft WPF or Microsoft Windows
+I tried the designer and the events of an F# window in test versions of 6.0.0, through the IDE's automation. I did not try Windows, Linux, or projects that use Microsoft WPF or Microsoft Windows
 Forms, which run only on Windows.

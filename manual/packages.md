@@ -24,9 +24,8 @@ OpenDevelop adds a line to the project file, for example:
 The package is restored the next time you build. **Project > Restore Packages** downloads the packages that a project refers to
 without building. Until then the **Installed** tab says "Not restored yet" for the package.
 
-From 6.0.0 RC8, **Restore Packages** uses the SDK that you chose in **Tools > Options > General > .NET SDK**. Before, it used
-the `dotnet` that the system found first. It also no longer runs in [Restricted Mode](workspace-trust.md). I tried both on a development
-build on macOS.
+**Restore Packages** uses the SDK that you chose in **Tools > Options > General > .NET SDK**. It does
+not run in [Restricted Mode](workspace-trust.md). I tried both on macOS.
 
 ## Remove or update a package
 
@@ -43,7 +42,7 @@ Management > Package Sources**. Tick **Include Prerelease** to see preview versi
 
 ## The check of signatures {#signatures}
 
-NuGet checks the signature of a package before it installs it. When this check fails on your computer although the package is good, you can turn it off from 6.0.0 RC11, on macOS and Linux:
+NuGet checks the signature of a package before it installs it. When this check fails on your computer although the package is good, you can turn it off, on macOS and Linux:
 tick **Do not check the signatures of NuGet packages** in **Tools > Options > Package Management > General**. Without the check, nobody notices a forged or changed package, so
 leave it on unless you need this. On Windows, NuGet always checks. I did not try this option.
 

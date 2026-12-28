@@ -13,7 +13,7 @@ var name = args.Length > 0 ? args[0] : "world";
 Console.WriteLine($"Hello, {name}!");
 ```
 
-This page is about 6.0.0 RC10 and later.
+This page is about 6.0.0 and later.
 
 ## Run and debug a file {#run}
 

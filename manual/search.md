@@ -3,7 +3,7 @@
 **Search > Find...** (Ctrl+Shift+F) opens the **Find in Files** window. It searches text in the files of your solution, and it
 shows the matches in the **Search Results** pad. For renaming a symbol, see [Editing code](editor.md).
 
-These steps were tried on macOS with the TipCalculator sample of [Your first OpenAvalon program](../ui-framework/first-program.md). The window and the options were tried again in OpenDevelop 6.0 RC1, as noted below; earlier tests were done in 5.9.8.
+These steps were tried on macOS with the TipCalculator sample of [Your first OpenAvalon program](../ui-framework/first-program.md). The window and the options were tried again in a test version of 6.0.0, as noted below; earlier tests were done in 5.9.8.
 
 ## The Find in Files window
 
@@ -18,7 +18,7 @@ These steps were tried on macOS with the TipCalculator sample of [Your first Ope
 | **Match whole word** | Finds the text only as a whole word. |
 | **Use regular expressions** | Reads the text as a regular expression. |
 
-**Find All** runs the search and lists every match. **Find Next** is not available until you have typed text. In 6.0 RC1 I typed `Percent` and pressed **Find Next** three times. Each time the editor selected the next match, without Match case: `percent` on
+**Find All** runs the search and lists every match. **Find Next** is not available until you have typed text. In 6.0 I typed `Percent` and pressed **Find Next** three times. Each time the editor selected the next match, without Match case: `percent` on
 line 8, `Percent` on line 18 and `percent` on line 20 of `Tip.cs`. The window stayed open meanwhile. I sent F3 once from a test tool after closing
 the window; the selection did not move, but the tool may not send the key the way a keyboard does, so F3 and **Search > Find Next** are not confirmed.
 
@@ -30,7 +30,7 @@ solution was tried. The options were tried with a test command that runs the sam
 - **Match whole word** left out `PercentX` and `xPercent`. With **Match case** also on, only the exact whole word was found.
 - With **Use regular expressions**, `a.b` found `a.b`, `a1b` and `a+b`. Without it, only `a.b`. A pattern with a missing
   bracket, `(`, gave the error "Invalid pattern '(' at offset 1. Not enough )'s." and no results.
-- **File types**: in 5.9.8 this field had no effect in the test. In 6.0 RC1 the same test command, run for the whole solution and for the open files,
+- **File types**: in 5.9.8 this field had no effect in the test. In 6.0 the same test command, run for the whole solution and for the open files,
   found matches in `.cs` and `.xaml` files with `*.*` and with `*.cs;*.xaml`, only in `.cs` files with `*.cs`, only in `.xaml` files with `*.xaml`,
   and nothing with `*.txt`. I then put the same patterns into the **File types** field of the window itself and pressed **Find All**. The Search Results
   pad showed 6 matches for `*.cs`, 2 for `*.xaml`, 8 for `*.cs;*.xaml` and none for `*.txt`.

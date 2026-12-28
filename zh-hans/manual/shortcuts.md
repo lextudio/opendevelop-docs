@@ -2,7 +2,7 @@
 
 下面是菜单的快捷键，按 Windows 和 Linux 的写法列出。在 macOS 上用 Command 代替 Ctrl，另外有些按键被 macOS 自己占用。任何快捷键都可以在**工具 > 选项 > 常规 > 键盘**里修改。
 
-从 6.0.0 RC11 起，**查找基符号**的快捷键是 Shift+F6。以前是 Ctrl+F6，它在 Windows 和 Linux 上仍然可用。macOS 自己占用 Ctrl+F6，所以在 macOS 上使用 RC10 时，请从菜单中选择这个命令。
+**查找基符号**的快捷键是 Shift+F6。以前是 Ctrl+F6，它在 Windows 和 Linux 上仍然可用。macOS 自己占用 Ctrl+F6。
 
 ## 文件 {#files}
 

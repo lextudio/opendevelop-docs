@@ -5,7 +5,7 @@
 add with `dotnet new install` appear too.
 
 The window has two steps: first you choose a template, then you name and set up the project. This page describes the window
-of OpenDevelop 6.0 RC2 on macOS. Older versions had a single page.
+of OpenDevelop 6.0 on macOS. Older versions had a single page.
 
 ## Step 1: choose a template
 
@@ -52,7 +52,7 @@ whether I trust the folder; see [Your first project](first-project.md#open-a-pro
 | A command-line program | **Console App** |
 | A library to share code | **Class Library** |
 | A Windows desktop app | **WPF Application** or **Windows Forms App**; see [UI frameworks](../ui-framework/README.md) |
-| A WPF app for Windows, macOS and Linux | **WPF Application (OpenAvalon)**, from 6.0.0 RC8. Tried on macOS: it builds, starts with F5 and opens in the designer |
+| A WPF app for Windows, macOS and Linux | **WPF Application (OpenAvalon)**. Tried on macOS: it builds, starts with F5 and opens in the designer |
 | A web site or service | **ASP.NET Core** templates, **Blazor Web App**, **Web API**, **Worker Service** |
 | Tests | **xUnit**, **MSTest** or **NUnit** test projects; see [Unit testing](unit-testing.md) |
 | A phone or cross-platform app | **.NET MAUI**, **Avalonia**, **Uno Platform** |

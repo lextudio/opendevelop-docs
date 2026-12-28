@@ -73,16 +73,16 @@ F5 starts the startup project, which you set with **Project > Set as StartUp Pro
 profiles from its `Properties/launchSettings.json`, which set arguments, environment variables and URLs. For a project that
 targets several platforms, it also decides which one runs.
 
-From 6.0.0 RC6 a folder that you [open without a solution](projects.md#open-a-folder) can be debugged through its
+A folder that you [open without a solution](projects.md#open-a-folder) can be debugged through its
 `.vscode/launch.json`. I tried one `node` configuration: the toolbar's **Run** button started the program with its `args`
 and stopped at a breakpoint. This needs Node.js. Other configuration types were not tried.
 
 ## Debug something that already runs
 
 **Debug > Attach to Process** connects the debugger to a running .NET program. **Debug > Debug executable** starts a program
-that is not part of the solution. From 6.0.0 RC5 you can also attach while you already debug a program.
+that is not part of the solution. You can also attach while you already debug a program.
 
-To end debugging, choose one of these. This is how it works from 6.0.0 RC10:
+To end debugging, choose one of these:
 
 | Command | A program that you attached to | A program that OpenDevelop started |
 |---|---|---|
@@ -92,45 +92,37 @@ To end debugging, choose one of these. This is how it works from 6.0.0 RC10:
 Both act on all programs that you debug. An attached program also runs on when you close OpenDevelop. I tried the two commands on macOS with
 console apps, not on Windows or Linux, and I did not try closing OpenDevelop.
 
-::: warning Before 6.0.0 RC10
-In RC9 and older, **Stop process** ends the program, also when you only attached to it, and **Detach** is not in the menu. A program in a container runs on.
-:::
-
-From RC8, **Debug > Reattach to Process** attaches again to the last program, also when it was started again in the meantime. I tried it with a
+**Debug > Reattach to Process** attaches again to the last program, also when it was started again in the meantime. I tried it with a
 console app on macOS.
 
 ## Debug several programs
 
-From 6.0.0 RC5.
-
 The debugger can debug more than one program at a time, for example several [startup projects](projects.md#the-startup-project),
-the services of an [Aspire](aspire.md) app, or a process that you attach to while you debug. When one program stops, the others keep running.
-From RC8 the others are paused as well, and **Continue** runs them all on. To keep the old way, clear
+the services of an [Aspire](aspire.md) app, or a process that you attach to while you debug. When one program stops, the others are paused as well, and **Continue** runs them all on. To let the others run, clear
 **Break all programs when one of them stops** in **Tools > Options > Debugging**. I did not try this pause.
 
 The debugger pads, **Continue** and the step commands follow one program. To choose it, use the list of processes on the
 Debug toolbar, or double-click it in the **Processes** window. If another program stops while you look at a stopped one, the
 IDE shows it after you continue.
 
-**Stop** ends debugging of all of them. From 6.0.0 RC10, those that you attached to run on.
+**Stop** ends debugging of all of them. Those that you attached to run on.
 
 I tried two startup projects and two services of an Aspire app on macOS with Apple silicon, through the IDE's automation:
-both programs were listed, each could be chosen, and **Stop** ended them. In a development build before
-RC10 I also attached to a second program: **Stop** ended the started one, and the attached one ran on. I did not try another program stopping while
+both programs were listed, each could be chosen, and **Stop** ended them. I also attached to a second program: **Stop** ended the started one, and the attached one ran on. I did not try another program stopping while
 you look at one.
 
 ## Step into a package
 
-From 6.0.0 RC3 the debugger can open the source of a NuGet package through SourceLink, when the package records where its
+The debugger can open the source of a NuGet package through SourceLink, when the package records where its
 source is. The source is downloaded when you step into the package or select one of its frames. I have not tried this.
 
 ## Debug code that has no source {#decompiled-code}
 
-From 6.0.0 RC10, you can debug a library without its source code. OpenDevelop decompiles it to C#.
+You can debug a library without its source code. OpenDevelop decompiles it to C#.
 
 1. Pause the program, for example at a breakpoint.
 2. The **Callstack** window leaves out the frames of libraries. Right-click in it and choose **Show External Code**.
-   From 6.0.0 RC11, the decompiled frame in which the program stopped is always in the list.
+   The decompiled frame in which the program stopped is always in the list.
 3. Double-click a frame of the library. The decompiled file opens at the statement that runs.
 4. Set breakpoints in that file, look at the local variables, or step.
 
@@ -156,7 +148,7 @@ I tried this on macOS and Linux, and the developers tried it on Windows, with li
 
 ## Debug C# and C++ together {#native-code}
 
-From 6.0.0 RC12, on Windows x64, one debugging session can cover a C# program and the C++ libraries that it calls.
+On Windows x64, one debugging session can cover a C# program and the C++ libraries that it calls.
 
 1. Build the C++ library with debug information, and keep its `.pdb` file.
 2. Open the options of the C# project with **Project > Project Options**. On the **Debug** page, select **Debug native code too (C++, on Windows x64)**.
@@ -191,7 +183,7 @@ What it does not do:
 
 C++/CLI libraries, which are built with `/clr`, do not need the option: their managed code is debugged like C#.
 
-The developers tried this in the IDE on Windows x64, with a build from just before RC12 and the debugger that comes with it. I have not tried it.
+The developers tried this in the IDE on Windows x64, with a test version of 6.0.0 and the debugger that comes with it. I have not tried it.
 
 To open and build the C++ library in OpenDevelop too, see [C++ projects](cpp-projects.md).
 
@@ -201,14 +193,16 @@ To open and build the C++ library in OpenDevelop too, see [C++ projects](cpp-pro
 choose **Debug > Apply Hot Reload Changes**. **Tools > Options > Debugging > General** can apply changes each time you save.
 Hot Reload is off while you [debug C++ code too](#native-code).
 
-From RC8, C# Hot Reload also works after **Debug > Attach to Process** if the program was started with the environment variable
+C# Hot Reload also works after **Debug > Attach to Process** if the program was started with the environment variable
 `DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. I tried it
 on macOS with a console app: a change that was not saved was applied. It has not run on Linux. When the program cannot take edits, for example because
-the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. Before RC8 no such line appeared. For containers, see [Container Manager](extra-addins.md#container-manager).
+the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. For containers, see [Container Manager](extra-addins.md#container-manager).
 
-## New in 6.0.0 RC8
+<a id="new-in-600-rc8"></a>
 
-I tried this part on a development build of RC8 on macOS with Apple silicon, with a small console
+## More windows and commands {#more-debugger-windows}
+
+I tried this part on a test version of 6.0.0 on macOS with Apple silicon, with a small console
 app, through the IDE's automation. What I did not try is marked. The project's own tests of these features run on Windows and macOS. On Linux, only basic
 debugging is checked.
 
@@ -238,7 +232,7 @@ that cannot be started.
 elements of an expanded value there. Changing them in **Watch**, **QuickWatch** and the tooltip was not tried.
 
 **Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values.
-From 6.0.0 RC12, it is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again.
+It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again.
 **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.
 
 **Collections.** The visualizer of a list or an array shows one row for each item and one column for each of its members. You can filter
@@ -280,7 +274,7 @@ with Newtonsoft.Json. Source that a PDB embeds is shown too; that was not tried.
 The dump must come from the same operating system and architecture as the IDE. I opened a dump that the .NET runtime wrote when a
 program crashed (`DOTNET_DbgEnableMiniDump=1`), and one that I saved at a breakpoint with **Debug > Save Dump As**.
 
-**Just My Code.** The option in **Tools > Options > Debugging** now takes effect. Before, it was ignored and always on. With
+**Just My Code.** The option in **Tools > Options > Debugging** is on at first. With
 the option off, **Step Into** goes [into libraries](#decompiled-code).
 
 ## If a breakpoint is not hit

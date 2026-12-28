@@ -15,10 +15,10 @@ format of its own.
 - Drag controls from the **Toolbox** pad onto a form.
 - Change them in the **Properties** pad; each change becomes a line of code in `InitializeComponent`.
 - Add event handlers from the list of events.
-- Set the font, its size and its styles in one place, from 6.0.0 RC11.
-- Choose an image from the resources of the project, from RC11. The form shows it without a build.
-- Move and paste controls between containers and forms, from RC11.
-- Set the text that a `ToolTip` or an `ErrorProvider` gives to a control, from RC10.
+- Set the font, its size and its styles in one place.
+- Choose an image from the resources of the project. The form shows it without a build.
+- Move and paste controls between containers and forms.
+- Set the text that a `ToolTip` or an `ErrorProvider` gives to a control.
 
 [Visual designers](../manual/designers.md#windows-forms) in the manual has the steps, and says what was tried on which system.
 
@@ -32,7 +32,7 @@ open-source framework that runs Windows Forms there. For many programs that is o
 
 ## Good to know
 
-From 6.0.0 RC12, a change touches only its own statements, in the order that Visual Studio writes. In RC11 and older, the order is different, so the first change in a form can touch more lines than you expect.
+A change touches only its own statements, in the order that Visual Studio writes.
 Commit your work before you try it on an existing form.
 
 Next: [install OpenDevelop](../manual/installation.md).

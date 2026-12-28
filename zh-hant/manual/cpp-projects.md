@@ -6,7 +6,7 @@ description: 在 Windows 上用 OpenDevelop 開啟和建置 C++ 與 C++/CLI 專�
 
 在 Windows 上，**C++ Binding** 增益集可以開啟和建置 C++ 專案（`.vcxproj`）。本頁說明需要安裝什麼、OpenDevelop 怎樣找到它，以及專案無法載入或建置時怎樣自己找出原因。
 
-需要 OpenDevelop 6.0.0 RC12 或更新的版本，以及這個[增益集](extra-addins.md)。在 macOS 和 Linux 上不能開啟 C++ 專案。
+需要 OpenDevelop 6.0.0 或更新的版本，以及這個[增益集](extra-addins.md)。在 macOS 和 Linux 上不能開啟 C++ 專案。
 
 ## 需要什麼 {#what-you-need}
 
@@ -112,7 +112,7 @@ C++ 建置工具已經安裝，但缺少目前建置平台所需的 `/clr` 部�
 
 這則訊息表示，某個要匯入的檔案不存在，它看起來屬於 Visual Studio 的元件。這是 .NET SDK 試圖讀取 C++ 專案造成的。對 C++ 專案，或對參考了 C++ 專案的專案使用 `dotnet build` 時，就會出現。請像[第四項檢查](#build-outside)那樣使用 `MSBuild.exe`。
 
-如果它出現在 OpenDevelop 中，請確認版本是 6.0.0 RC12 或更新的版本。
+如果它出現在 OpenDevelop 中，請確認版本是 6.0.0 或更新的版本。
 
 ### NETSDK1145 {#netsdk1145}
 

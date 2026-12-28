@@ -8,15 +8,15 @@ about the functions that you know from ILSpy.
 
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
-## What moved in RC10 {#moved}
+## What moved in 6.0 {#moved}
 
-Up to RC9, OpenDevelop had ILSpy's own **Assemblies** pad. From 6.0.0 RC10:
+Before 6.0, OpenDevelop had ILSpy's own **Assemblies** pad. Now:
 
-| In ILSpy and up to RC9 | From RC10 |
+| In ILSpy and before 6.0 | From 6.0.0 |
 |---|---|
 | The tree of assemblies | The **Projects** pad. Each assembly is a read-only project |
-| Namespaces, types and members in the tree | From RC11, [below the assembly](assemblies.md#find-a-type) in the **Projects** pad. In RC10, only the files of that project |
-| Base types and derived types in the tree | From RC11, below each type. Also **Find base symbols** and **Find derived symbols** in the editor's menu |
+| Namespaces, types and members in the tree | [Below the assembly](assemblies.md#find-a-type) in the **Projects** pad |
+| Base types and derived types in the tree | Below each type. Also **Find base symbols** and **Find derived symbols** in the editor's menu |
 | **Metadata**, **References** and **Resources** | Below the assembly in the **Projects** pad |
 | The menu of an assembly | The menu of the assembly in the **Projects** pad |
 | The **Search** and **Analyze** pads | The same pads |
@@ -94,7 +94,7 @@ An assembly list is a named set of open assemblies. Choose one in the ILSpy tool
 in it. **Manage assembly lists** adds and removes lists.
 
 **Options...** opens ILSpy's own options, with more switches than **Tools > Options > Decompiler**.
-<!-- RECHECK in RC10: five switches show raw names such as DecompilerSettings.InlineArrays. -->
+<!-- RECHECK in 6.0.0: five switches show raw names such as DecompilerSettings.InlineArrays. -->
 
 ## Choose the interface language {#language}
 

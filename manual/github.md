@@ -1,6 +1,6 @@
 # GitHub
 
-From 6.0.0 RC12, OpenDevelop can show your repositories at GitHub, and clone and open one of them. This page is about the desktop version. The [web version](web.md#git) signs in differently.
+OpenDevelop can show your repositories at GitHub, and clone and open one of them. This page is about the desktop version. The [web version](web.md#git) signs in differently.
 
 You need no account at GitHub to use OpenDevelop, and it never asks you to sign in by itself.
 

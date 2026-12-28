@@ -3,8 +3,8 @@
 These are the shortcuts of the menus, as written for Windows and Linux. On macOS, Command works in place of Ctrl, and macOS
 keeps some keys for itself. Change any shortcut in **Tools > Options > General > Keyboard**.
 
-**Find base symbols** has the key Shift+F6 from 6.0.0 RC11. Before, it was Ctrl+F6, which still works on Windows and Linux. macOS keeps
-Ctrl+F6 for itself, so in RC10 choose the command in the menu there.
+**Find base symbols** has the key Shift+F6. The older key Ctrl+F6 still works on Windows and Linux. macOS keeps
+Ctrl+F6 for itself.
 
 ## Files
 

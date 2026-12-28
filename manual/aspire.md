@@ -5,7 +5,7 @@ apps and runs them from OpenDevelop, with your own `aspire` command-line tool.
 
 This is not released yet. The AddIn is in the
 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) repository and is not listed in the AddIn Manager.
-It needs OpenDevelop 6.0.0 RC4 or newer. [F5](#run-with-f5) needs 6.0.0 RC5.
+It needs OpenDevelop 6.0.0 or newer.
 
 ## What you need
 
@@ -29,8 +29,6 @@ If the solution has an AppHost already, the projects are added to it. Your servi
 one service to another, use `WithReference` in the AppHost's source yourself.
 
 ## Run with F5
-
-From 6.0.0 RC5.
 
 With the AppHost as the startup project, **F5** starts the AppHost and its .NET services from the IDE, without the
 `aspire` command. Containers and other programs are still started by Aspire.
@@ -78,7 +76,7 @@ you copy it into a bug report.
 
 ## What was tried
 
-On macOS with Apple silicon, OpenDevelop 6.0.0 RC4 and Aspire CLI 17.0.2, without a container runtime, through the IDE's
+On macOS with Apple silicon, a test version of 6.0.0 and Aspire CLI 17.0.2, without a container runtime, through the IDE's
 automation. The checks are in `tests/check-aspire.py`.
 
 - **Add Aspire Support** on a solution with two web projects, **Run**, attaching the debugger and stopping at a
@@ -86,7 +84,7 @@ automation. The checks are in `tests/check-aspire.py`.
 - **File > New Aspire App**, run as a command and not clicked with the mouse.
 - **Follow Logs** and **Add an Integration** opened their Terminal tabs. I did not read the logs or add an integration.
 
-With 6.0.0 RC5, F5 with a breakpoint in each of two services was also tried: both were debugged and stopped at their line,
+With a later test version, F5 with a breakpoint in each of two services was also tried: both were debugged and stopped at their line,
 and **Stop** ended them. The rest of [Run with F5](#run-with-f5) was not tried.
 
 Not tried: the button for a new app, the menu of a single project, the dashboard and endpoint buttons, the result of

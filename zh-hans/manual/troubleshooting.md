@@ -21,7 +21,7 @@
 - **从未生成过的程序没有内容可显示。** 请先生成解决方案。参见[可视化设计器](designers.md)。
 - **在 macOS 和 Linux 上，使用 Microsoft WPF 的程序无法绘制。** 设计视图会这样提示。请把项目改为使用 OpenAvalon。参见[迁移 WPF 或 Windows 窗体程序](../ui-framework/migrating.md)。
 
-- **Windows 窗体只显示方框，不显示控件。** 在较慢的计算机上，对于使用 OpenAvalon 的项目，启动 IDE 后打开的第一个窗体可能一直显示为线框。选择任意一个控件，窗体就会绘制出来。代码不受影响。这是 6.0.0 RC11 的已知问题。从 RC12 起，画面准备好后，窗体会自动绘制出来。
+- **Windows 窗体只显示方框，不显示控件。** 在较慢的计算机上，对于使用 OpenAvalon 的项目，启动 IDE 后打开的第一个窗体可能一直显示为线框。代码不受影响。画面准备好后，窗体会自动绘制出来。
 
 ## “单元测试”面板没有显示测试，或无法运行它们 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
@@ -35,14 +35,7 @@
 
 文件的语言是按扩展名识别的，请先检查扩展名。处于受限模式的解决方案只有基本的语法高亮。参见[字体、颜色和主题](appearance.md)和 [HTML IntelliSense](html-intellisense.md)。
 
-## 6.0 RC2 的已知问题 {#known-problems-in-60-rc2}
-
-我在 macOS（Apple 芯片）上的 OpenDevelop 6.0 RC2 里遇到了这些问题。除非条目另有说明，每个问题都有一个我在该版本里试过的绕过办法。
-
-- **新建解决方案时会询问是否信任它的文件夹。** 文件 > 新建 > 解决方案创建解决方案后，会在打开之前显示“您信任此文件夹的作者吗？”。绕过办法：选择**信任父文件夹**。这会信任你存放新项目的文件夹，之后在那里创建的解决方案打开时就不再询问。我在同一个文件夹里用两个新解决方案试过。参见[第一个项目](first-project.md#open-a-project-you-already-have)。
-- **在选项里添加的标记不起作用。** 在**工具 > 选项 > 常规 > 任务列表**里，**添加**会把新标记放进列表，但**任务列表**面板不显示带该标记的注释，而且重启后标记就没了。绕过办法：用五个内置标记之一开头写注释，例如 `// TODO REVIEW: check this`。`// TODO now` 这样的注释被列出过；上面这段原文我没有试过。要查找你自定义的词，请使用**查找 > 在文件中查找**，范围设为整个解决方案；它找到了 `// REVIEW:` 注释。参见[错误和任务](problems.md#tags)。
-- **带下划线的标签。** 同一个选项页的部分标签显示为 "_Token list" 和 "_Name"。这只是标签的显示问题，页面功能与上面描述的一致。
-- **被截断的选项名称。** 在“新建项目”窗口的第二步，Console App 显示了选项 "Do not use top-level staten"。完整名称是 "Do not use top-level statements"。它是 `dotnet new console` 的 `--use-program-main` 选项，按 `dotnet new console --help` 的说明，它会生成带 `Main` 方法的 `Program` 类，而不是顶级语句。我没有勾选它创建过项目。
+<a id="known-problems-in-60-rc2"></a>
 
 ## 仍然解决不了 {#still-stuck}
 

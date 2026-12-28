@@ -2,7 +2,7 @@
 
 本页创建一个小窗口并运行它。步骤在 Windows、macOS 和 Linux 上相同。
 
-你需要 OpenDevelop 6.0.0 RC8 或更高版本，以及 .NET 10 或更高版本的 SDK；见[安装 OpenDevelop](../manual/installation.md)。包来自 nuget.org，所以不需要其他设置。这个框架是什么，见 [OpenAvalon](openavalon.md)。
+你需要 OpenDevelop 6.0.0 或更高版本，以及 .NET 10 或更高版本的 SDK；见[安装 OpenDevelop](../manual/installation.md)。包来自 nuget.org，所以不需要其他设置。这个框架是什么，见 [OpenAvalon](openavalon.md)。
 
 ## 创建项目 {#create-the-project}
 
@@ -51,4 +51,4 @@
 - [迁移你已有的程序](migrating.md)。
 - [编辑代码](../manual/editor.md)和[调试](../manual/debugging.md)的用法与其他项目相同。
 
-我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 RC10 和 .NET 11，通过 IDE 的自动化功能试过这个模板的项目：可以在设计器中打开，也能启动。项目是用命令行创建的，没有使用对话框。使用 OpenAvalon 12.0.0-preview.227 时，我在 macOS 上只生成过它。在 Windows 上，使用 12.0.0-preview.225 新建的项目可以生成并启动。没有试过 Linux。
+我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 的测试版和 .NET 11，通过 IDE 的自动化功能试过这个模板的项目：可以在设计器中打开，也能启动。项目是用命令行创建的，没有使用对话框。使用 OpenAvalon 12.0.0-preview.227 时，我在 macOS 上只生成过它。在 Windows 上，使用 12.0.0-preview.225 新建的项目可以生成并启动。没有试过 Linux。

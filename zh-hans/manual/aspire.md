@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/) 从一个 C# 项目（即 **AppHost**）启动一组服务。Aspire 插件用你自己的 `aspire` 命令行工具创建这类应用，并在 OpenDevelop 里运行它们。
 
-它还没有发布。该插件位于 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 仓库，没有列在插件管理器里。它需要 OpenDevelop 6.0.0 RC4 或更高版本。[F5](#run-with-f5) 需要 6.0.0 RC5。
+它还没有发布。该插件位于 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 仓库，没有列在插件管理器里。它需要 OpenDevelop 6.0.0 或更高版本。
 
 ## 你需要什么 {#what-you-need}
 
@@ -19,8 +19,6 @@ OpenDevelop 依次在以下位置查找 `aspire`：**工具 > 选项 > 工具 > 
 **现有解决方案。** 在解决方案或 Web 项目的右键菜单里选择 **Add Aspire Support...**，然后选中要由 Aspire 启动的项目。一个新的 AppHost 项目会加入解决方案并成为启动项目。如果解决方案里已经有 AppHost，这些项目会添加到它里面。你的服务项目不会被改动。要把一个服务连接到另一个服务，请自己在 AppHost 的源代码里使用 `WithReference`。
 
 ## 按 F5 运行 {#run-with-f5}
-
-从 6.0.0 RC5 起。
 
 当 AppHost 是启动项目时，按 **F5** 由 IDE 启动 AppHost 和它的 .NET 服务，不经过 `aspire` 命令。容器和其他程序仍由 Aspire 启动。
 
@@ -62,12 +60,12 @@ aspire certs trust
 
 ## 测试过什么 {#what-was-tried}
 
-在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 RC4 和 Aspire CLI 17.0.2，没有容器运行时，通过 IDE 的自动化进行。检查脚本在 `tests/check-aspire.py`。
+在搭载 Apple 芯片的 macOS 上，用 6.0.0 的测试版和 Aspire CLI 17.0.2，没有容器运行时，通过 IDE 的自动化进行。检查脚本在 `tests/check-aspire.py`。
 
 - 在有两个 Web 项目的解决方案上执行 **Add Aspire Support**、**Run**，附加调试器并停在断点处，然后 **Stop**。
 - **文件 > New Aspire App**，以命令方式运行，而不是用鼠标点击。
 - **Follow Logs** 和 **Add an Integration** 打开了各自的终端选项卡。我没有查看日志，也没有添加集成。
 
-在 6.0.0 RC5 上还试过在两个服务里各设一个断点后按 F5：两个服务都被调试并停在各自的行上，**Stop** 结束了它们。[按 F5 运行](#run-with-f5)一节的其余内容没有试过。
+在较新的测试版上还试过在两个服务里各设一个断点后按 F5：两个服务都被调试并停在各自的行上，**Stop** 结束了它们。[按 F5 运行](#run-with-f5)一节的其余内容没有试过。
 
 没有试过：新建应用的按钮、单个项目的菜单、仪表板和端点按钮、**Check Environment** 的结果、启动和停止单个资源、选项页、容器中的资源、Windows 和 Linux。

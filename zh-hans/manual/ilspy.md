@@ -6,15 +6,15 @@
 
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
-## RC10 中的变化 {#moved}
+## 6.0 中的变化 {#moved}
 
-直到 RC9，OpenDevelop 使用 ILSpy 自己的**程序集**面板。从 6.0.0 RC10 起：
+6.0 之前，OpenDevelop 使用 ILSpy 自己的**程序集**面板。现在：
 
-| ILSpy 和 RC9 及以前 | 从 RC10 起 |
+| 在 ILSpy 和 6.0 之前 | 从 6.0.0 起 |
 |---|---|
 | 程序集树 | **项目**面板，每个程序集是一个只读项目 |
-| 树中的命名空间、类型和成员 | 从 RC11 起，在**项目**面板中，位于[程序集下面](assemblies.md#find-a-type)。在 RC10 中，只有这个项目的文件 |
-| 树中的基类型和派生类型 | 从 RC11 起，位于每个类型下面。编辑器菜单中也有**查找基符号**和**查找派生符号** |
+| 树中的命名空间、类型和成员 | 在**项目**面板中，位于[程序集下面](assemblies.md#find-a-type) |
+| 树中的基类型和派生类型 | 位于每个类型下面。编辑器菜单中也有**查找基符号**和**查找派生符号** |
 | **元数据**、**引用**和**资源** | 在**项目**面板中，位于程序集下面 |
 | 程序集的菜单 | **项目**面板中程序集的菜单 |
 | **搜索**和**分析**面板 | 仍是这两个面板 |
@@ -79,7 +79,7 @@ ILSpy 工具栏的语言列表也有 **C#**、**IL** 和 **IL with C#**。它只
 程序集列表是一组有名称的已打开程序集。在 ILSpy 工具栏中选择一个列表后，OpenDevelop 会关闭不在其中的程序集。用**管理程序集列表**添加和删除列表。
 
 **选项...** 打开 ILSpy 自己的选项，其中的开关比**工具 > 选项 > 反编译器**多。
-<!-- RECHECK in RC10: five switches show raw names such as DecompilerSettings.InlineArrays. -->
+<!-- RECHECK in 6.0.0: five switches show raw names such as DecompilerSettings.InlineArrays. -->
 
 ## 选择界面语言 {#language}
 

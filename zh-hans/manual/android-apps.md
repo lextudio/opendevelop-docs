@@ -18,7 +18,7 @@ cd AndroidApp
 dotnet build -c Debug
 ```
 
-**一开始这样会失败**，报 `error XA5207: Could not find android.jar for API level 37.0`。模板面向最新的 API 级别，而生成过程在 `~/Library/Developer/Xamarin/android-sdk-macosx` 中查找 SDK，而不是 Android Studio 和 OpenDevelop 的 SDK 管理器放置它的 `~/Library/Android/sdk`。从 6.0.0 RC5 起，IDE 自己的生成能找到那个文件夹（参见[使用哪个 Android SDK](android.md#which-android-sdk-is-used)）；在命令行上，要么安装消息中指出的平台，要么告诉生成过程 SDK 在哪里：
+**一开始这样会失败**，报 `error XA5207: Could not find android.jar for API level 37.0`。模板面向最新的 API 级别，而生成过程在 `~/Library/Developer/Xamarin/android-sdk-macosx` 中查找 SDK，而不是 Android Studio 和 OpenDevelop 的 SDK 管理器放置它的 `~/Library/Android/sdk`。IDE 自己的生成能找到那个文件夹（参见[使用哪个 Android SDK](android.md#which-android-sdk-is-used)）；在命令行上，要么安装消息中指出的平台，要么告诉生成过程 SDK 在哪里：
 
 ```
 dotnet build -c Debug -p:AndroidSdkDirectory=$HOME/Library/Android/sdk -p:JavaSdkDirectory=$(/usr/libexec/java_home -v 17) -p:EmbedAssembliesIntoApk=true

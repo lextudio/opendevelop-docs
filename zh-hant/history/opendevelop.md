@@ -72,11 +72,11 @@ Visual Studio、Rider 和 C# Dev Kit 各有產品條款；C# Dev Kit 與開放�
 | 5.7 | 2026 年 10 月 30 日 | 整合終端機；x64 和 ARM64 的 Linux 套件 |
 | 5.8 | 2026 年 11 月 12 日 | 啟動設定檔、Android 和 iOS 應用程式偵錯、Device Manager、新的 NuGet 視窗 |
 | 5.9 | 2026 年 11 月 15 日 | 在 .NET 11 上執行；後續更新加入 Razor、`.editorconfig` 和 OpenMono 字型 |
-| 6.0 | 2026 年 12 月（候選版本） | 新的[擴充功能 API](../extensibility/README.md)；從 SharpDevelop 沿襲下來的增益集 API 已淘汰 |
+| 6.0 | 2026 年 12 月 | 新的[擴充功能 API](../extensibility/README.md)；從 SharpDevelop 沿襲下來的增益集 API 已淘汰 |
 
 [發行頁面](https://github.com/lextudio/OpenDevelop/releases)（英文）有每個版本的版本資訊。
 
-2026 年 12 月 25 日的 6.0.0 RC10 改變了 OpenDevelop 使用 ILSpy 的方式：組件會以唯讀專案的形式在**專案**面板中開啟，也可以在反編譯出的程式碼中設定中斷點（[版本資訊][rc10]（英文））。版本資訊也列出了它的限制。它需要 .NET 11 執行階段，.NET 10 專案還需要在選項中選取 .NET 10 SDK。在 Linux 上「there can be many issues」（可能有許多問題）。從反編譯的 .NET Standard 組件儲存出來的專案，可能要手動修改才能建置。在 RC10 中，**專案**面板把反編譯出的檔案直接列在組件下面；命名空間、型別和成員是 RC11 才加入的（[閱讀沒有原始碼的組件](../manual/assemblies.md)）。README 寫道，OpenDevelop「is not yet a complete replacement for Visual Studio or Rider」（還不能完全取代 Visual Studio 或 Rider）（[README][readme]（英文））。
+6.0 改變了 OpenDevelop 使用 ILSpy 的方式：組件會以唯讀專案的形式在**專案**面板中開啟，也可以在反編譯出的程式碼中設定中斷點（[某個候選版本的版本資訊][rc10]（英文））。版本資訊也列出了它的限制。它需要 .NET 11 執行階段，.NET 10 專案還需要在選項中選取 .NET 10 SDK。在 Linux 上「there can be many issues」（可能有許多問題）。從反編譯的 .NET Standard 組件儲存出來的專案，可能要手動修改才能建置。**專案**面板會列出組件的命名空間、型別和成員（[閱讀沒有原始碼的組件](../manual/assemblies.md)）。README 寫道，OpenDevelop「is not yet a complete replacement for Visual Studio or Rider」（還不能完全取代 Visual Studio 或 Rider）（[README][readme]（英文））。
 
 ## 參與者與工具 {#people-and-tools}
 

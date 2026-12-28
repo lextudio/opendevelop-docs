@@ -13,8 +13,7 @@ not as stable as the version that you install.
   Ubuntu 26.04. Versions for [Android tablets](../features/mobile-and-web.md#on-an-android-tablet) and [iPad](../features/mobile-and-web.md#on-the-ipad) are coming soon.
 - The [.NET 11 runtime](https://dotnet.microsoft.com/download/dotnet/11.0), which runs OpenDevelop itself.
 - A .NET SDK, which builds your projects. The SDK installer includes the matching runtime, so the .NET 11 SDK covers both.
-  New projects target .NET 10 if its runtime is installed too, and otherwise the newest version that you have. Up to 6.0.0 RC8, they
-  can target .NET 10 without its runtime, and then do not start.
+  New projects target .NET 10 if its runtime is installed too, and otherwise the newest version that you have.
 - For projects that you already have: they have to be [SDK-style](projects.md#sdk-style). Older project files are not supported.
 
 ## Download and start
@@ -25,9 +24,8 @@ known issues in the release notes.
 **Windows.** Extract `OpenDevelop-win.7z`. Windows 11 opens `.7z` files itself; older versions need 7-Zip. Run
 `OpenDevelop.exe`, or `OpenDevelopARM64.exe` on an ARM64 machine.
 
-From 6.0.0 RC5, the releases also have `OpenDevelop-setup.exe` for Windows 11. It downloads
-OpenDevelop, asks for a folder and installs it there. It takes the latest release. From RC8 this can be a release candidate, so you
-do not need the box for pre-releases. A folder in your user profile needs no administrator rights. The setup does not install .NET: it warns
+The releases also have `OpenDevelop-setup.exe` for Windows 11. It downloads
+OpenDevelop, asks for a folder and installs it there. It takes the latest release. A folder in your user profile needs no administrator rights. The setup does not install .NET: it warns
 when the runtime is missing. See
 [Launching OpenDevelop on Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md) if the IDE does not start.
 
@@ -58,9 +56,9 @@ extracted to a folder, choose **Add Custom Path...**.
 **Help > Check for Updates** looks for a newer release. To update, download the new version and replace the old one. Your
 settings are kept in a folder of your user account, not in the program folder.
 
-::: warning RC8 and older do not tell you about RC9
-Up to 6.0.0 RC8, the check ignores the "rc" part of a version, so a release candidate says that you have the latest version. Download the new version
-from the [releases page](https://github.com/lextudio/OpenDevelop/releases) once. From RC9, the check knows the next release candidate and the final 6.0.0.
+::: tip If you have a release candidate of 6.0.0
+**Check for Updates** offers 6.0.0 in RC9 and later. In RC8 and older, it says that you have the latest version: download 6.0.0
+from the [releases page](https://github.com/lextudio/OpenDevelop/releases) yourself.
 :::
 
 If you installed OpenDevelop on Windows with `OpenDevelop-setup.exe`, run it again to update. You can remove OpenDevelop in
@@ -72,7 +70,7 @@ Choose the language of the menus and windows in **Tools > Options > General > UI
 Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian,
 Polish, Portuguese (Portugal and Brazil), Russian, Spanish (Spain and Mexico), Swedish and Turkish.
 
-In 6.0.0 RC5 all of them are complete; older versions show part of the texts in English. Many texts are AI translations that no
+Many texts are AI translations that no
 native speaker has read yet. Tell us what is wrong in the
 [issue of your language](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 

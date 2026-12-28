@@ -2,7 +2,7 @@
 
 互動視窗會立即執行你輸入的程式碼，不需要專案。適合試一個運算式，或者試檔案中的幾行程式碼。OpenDevelop 有 **C# Interactive** 和 **F# Interactive**，都在[**終端機**](terminal.md)面板中。
 
-兩者從 6.0.0 RC10 起提供。RC9 及更早的版本沒有 C# Interactive；它們的 F# Interactive 需要 .NET Framework 的 `fsi.exe`，所以在 macOS 和 Linux 上不能用。
+從 6.0.0 起，OpenDevelop 內建這兩種視窗。更早的版本沒有 C# Interactive；它們的 F# Interactive 需要 .NET Framework 的 `fsi.exe`，所以在 macOS 和 Linux 上不能用。
 
 ## 開啟互動視窗 {#open}
 
@@ -59,4 +59,4 @@ F# Interactive 就是 SDK 中的 `dotnet fsi`。`#help;;` 列出它的命令，`
 
 ## 我試過的內容 {#what-i-tried}
 
-在搭載 Apple 晶片的 macOS 和 .NET SDK 11 上，用 RC10 之前的開發版本試過：兩個互動視窗、在兩種語言中用 Alt+Enter 逐行傳送、一個 C# 錯誤和一個例外狀況、`#help`、在無窮迴圈中按 Ctrl+C，以及在 `#quit;;` 之後再次啟動 F# Interactive。沒有試過 `#r`、`#load`、`#reset`、名稱自動完成，也沒有在 Windows 和 Linux 上試過。
+在搭載 Apple 晶片的 macOS 和 .NET SDK 11 上，用 6.0.0 的測試版試過：兩個互動視窗、在兩種語言中用 Alt+Enter 逐行傳送、一個 C# 錯誤和一個例外狀況、`#help`、在無窮迴圈中按 Ctrl+C，以及在 `#quit;;` 之後再次啟動 F# Interactive。沒有試過 `#r`、`#load`、`#reset`、名稱自動完成，也沒有在 Windows 和 Linux 上試過。

@@ -1,6 +1,6 @@
 # Dockerfile 高亮和补全
 
-这是 Container Manager 插件的一部分，属于[扩展插件](extra-addins.md)，需要 OpenDevelop 6.0.0 RC4 或更新版本。
+这是 Container Manager 插件的一部分，属于[扩展插件](extra-addins.md)，需要 OpenDevelop 6.0.0 或更新版本。
 
 仅凭该插件，OpenDevelop 就能为 Dockerfile 着色。补全、悬停提示、问题提示、格式化和大纲需要一个 OpenDevelop 不会安装的语言服务器。你不需要 Docker。
 

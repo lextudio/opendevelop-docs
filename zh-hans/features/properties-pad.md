@@ -5,7 +5,7 @@ description: 在免费的 OpenDevelop 里设置字体、颜色、渐变、大小
 
 # WPF 和 Windows Forms 属性编辑器
 
-在设计视图里选中元素后，OpenDevelop 的**属性**面板会列出可以修改的内容。从 6.0.0 RC11 起，字体、颜色和布局在这里有了专门的编辑器，WPF 窗口和 Windows Forms 窗体用的是同样的界面。
+在设计视图里选中元素后，OpenDevelop 的**属性**面板会列出可以修改的内容。字体、颜色和布局在这里有了专门的编辑器，WPF 窗口和 Windows Forms 窗体用的是同样的界面。
 
 ## 可以做什么
 
@@ -30,7 +30,7 @@ ok.BackColor = System.Drawing.SystemColors.Highlight;
 
 - Windows Forms 的颜色只是单一颜色，所以这个编辑器不为它提供渐变和图像。
 - 使用微软 WPF 或 Windows Forms 的项目，只有在 Windows 上才能显示设计视图。在 macOS 和 Linux 上，项目需要使用 [OpenAvalon](../ui-framework/migrating.md)。
-- 我用 RC11 的开发版，在搭载 Apple 芯片的 macOS 上试过这些编辑器。手册写明了[试过什么、没有试过什么](../manual/designers.md#brush-area)。
+- 我用 6.0.0 的测试版，在搭载 Apple 芯片的 macOS 上试过这些编辑器。手册写明了[试过什么、没有试过什么](../manual/designers.md#brush-area)。
 
 另见 [WPF 设计器](wpf-designer.md)和 [Windows Forms 设计器](windows-forms-designer.md)。
 

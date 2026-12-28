@@ -15,7 +15,7 @@ To use the IDE itself on a tablet, see [On Android tablets and in the browser](m
 - Choose an emulator, simulator or connected device, and press F5.
 - Install Android platforms with the **Android SDK Manager**, and create emulators with the **Device Manager**.
 - Stop at breakpoints in the app.
-- From 6.0.0 RC5, debug the app and its server together as [several startup projects](../manual/several-projects.md).
+- Debug the app and its server together as [several startup projects](../manual/several-projects.md).
 
 ## What you need
 

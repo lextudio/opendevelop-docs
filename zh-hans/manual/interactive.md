@@ -2,7 +2,7 @@
 
 交互窗口会立即运行你输入的代码，不需要项目。适合试一个表达式，或者试文件里的几行代码。OpenDevelop 有 **C# Interactive** 和 **F# Interactive**，都在[**终端**](terminal.md)面板中。
 
-两者从 6.0.0 RC10 起提供。RC9 及更早的版本没有 C# Interactive；它们的 F# Interactive 需要 .NET Framework 的 `fsi.exe`，所以在 macOS 和 Linux 上不能用。
+从 6.0.0 起，OpenDevelop 自带这两种窗口。更早的版本没有 C# Interactive；它们的 F# Interactive 需要 .NET Framework 的 `fsi.exe`，所以在 macOS 和 Linux 上不能用。
 
 ## 打开交互窗口 {#open}
 
@@ -59,4 +59,4 @@ F# Interactive 就是 SDK 中的 `dotnet fsi`。`#help;;` 列出它的命令，`
 
 ## 我试过的内容 {#what-i-tried}
 
-在搭载 Apple 芯片的 macOS 和 .NET SDK 11 上，用 RC10 之前的开发版本试过：两个交互窗口、在两种语言中用 Alt+Enter 逐行发送、一个 C# 错误和一个异常、`#help`、在死循环中按 Ctrl+C，以及在 `#quit;;` 之后再次启动 F# Interactive。没有试过 `#r`、`#load`、`#reset`、名称补全，也没有在 Windows 和 Linux 上试过。
+在搭载 Apple 芯片的 macOS 和 .NET SDK 11 上，用 6.0.0 的测试版试过：两个交互窗口、在两种语言中用 Alt+Enter 逐行发送、一个 C# 错误和一个异常、`#help`、在死循环中按 Ctrl+C，以及在 `#quit;;` 之后再次启动 F# Interactive。没有试过 `#r`、`#load`、`#reset`、名称补全，也没有在 Windows 和 Linux 上试过。

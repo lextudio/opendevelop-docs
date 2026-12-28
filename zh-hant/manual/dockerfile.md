@@ -1,6 +1,6 @@
 # Dockerfile 醒目提示與程式碼完成
 
-這是 Container Manager 增益集的一部分，屬於[額外的增益集](extra-addins.md)，需要 OpenDevelop 6.0.0 RC4 或更新版本。
+這是 Container Manager 增益集的一部分，屬於[額外的增益集](extra-addins.md)，需要 OpenDevelop 6.0.0 或更新版本。
 
 OpenDevelop 只靠這個增益集就能為 Dockerfile 上色。程式碼完成、停留提示、問題、格式化和大綱需要語言伺服器，OpenDevelop 不會安裝它。你不需要 Docker。
 

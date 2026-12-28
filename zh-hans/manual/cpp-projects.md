@@ -6,7 +6,7 @@ description: 在 Windows 上用 OpenDevelop 打开和生成 C++ 与 C++/CLI 项�
 
 在 Windows 上，**C++ Binding** 插件可以打开和生成 C++ 项目（`.vcxproj`）。本页说明需要安装什么、OpenDevelop 怎样找到它，以及项目无法加载或生成时怎样自己查找原因。
 
-需要 OpenDevelop 6.0.0 RC12 或更高版本，以及这个[插件](extra-addins.md)。在 macOS 和 Linux 上不能打开 C++ 项目。
+需要 OpenDevelop 6.0.0 或更高版本，以及这个[插件](extra-addins.md)。在 macOS 和 Linux 上不能打开 C++ 项目。
 
 ## 需要什么 {#what-you-need}
 
@@ -112,7 +112,7 @@ C++ 生成工具已经安装，但缺少当前生成平台所需的 `/clr` 部�
 
 这条信息表示，某个要导入的文件不存在，它看起来属于 Visual Studio 的组件。这是 .NET SDK 试图读取 C++ 项目造成的。对 C++ 项目，或对引用了 C++ 项目的项目使用 `dotnet build` 时，就会出现。请像[第四项检查](#build-outside)那样使用 `MSBuild.exe`。
 
-如果它出现在 OpenDevelop 中，请确认版本是 6.0.0 RC12 或更高。
+如果它出现在 OpenDevelop 中，请确认版本是 6.0.0 或更高。
 
 ### NETSDK1145 {#netsdk1145}
 

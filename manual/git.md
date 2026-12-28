@@ -1,6 +1,6 @@
 # Git
 
-OpenDevelop shows the Git status of your files. From 6.0.0 RC12, it also has two views for a repository:
+OpenDevelop shows the Git status of your files. It also has two views for a repository:
 
 - **[Git Changes](#stage-and-commit)** stages and commits your changes.
 - **[Git Workbench](#git-workbench)** shows the graph of all commits, and works with branches, tags and stash entries.
@@ -33,7 +33,7 @@ Pointing at a bar is meant to show the committed version of those lines in a pop
 
 Right-click a solution, project, folder or file in the **Projects** pad. These commands are at the end of the menu:
 
-| To do this | Command | From RC12, it opens |
+| To do this | Command | What opens |
 |---|---|---|
 | Commit your changes | **Git Commit** | **Git Changes** |
 | See what changed | **Git Diff** | The [comparison](#compare-a-file) of a file, or **Git Changes** for a folder |

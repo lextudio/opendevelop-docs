@@ -13,7 +13,7 @@ Definition View, Unit Tests and XPath Query. The **Debug** item holds the pads f
 Loaded modules, Local variables, Threads and Watch. **Terminal**, [C# Interactive and F# Interactive](interactive.md) are also in the View menu.
 
 A pad that is not open does not show in the window. Choose its item in the View menu to show it. The close button in the title
-bar of a pad hides it again. From 6.0.0 RC11, a pad that you hid opens at its own side again, such as the Terminal at the bottom. In a fresh window the Outline pad is hidden on the left side and the Search Results, Bookmarks and
+bar of a pad hides it again. A pad that you hid opens at its own side again, such as the Terminal at the bottom. In a fresh window the Outline pad is hidden on the left side and the Search Results, Bookmarks and
 Definition View pads are hidden at the bottom.
 
 Reading the source, the title bar of a pad has three buttons:
@@ -28,7 +28,7 @@ it off; it was not tried. There is no command that resets a single pad.
 
 ## Layouts
 
-A layout is the arrangement of the pads, saved under a name. The layouts are in the **Window** menu of OpenDevelop 6.0 RC1:
+A layout is the arrangement of the pads, saved under a name. The layouts are in the **Window** menu of OpenDevelop 6.0:
 
 | Menu item | What it does |
 |---|---|
@@ -40,7 +40,7 @@ A layout is the arrangement of the pads, saved under a name. The layouts are in 
 The older toolbar list that said **Default layout**, and the **&lt;Edit&gt;** entry with its **Edit layouts** window, are not in this
 version.
 
-These steps were tried with 6.0 RC1 on macOS through the IDE's automation, which does what the menu items do without their windows.
+These steps were tried with a test version of 6.0.0 on macOS through the IDE's automation, which does what the menu items do without their windows.
 I did not open **Save Window Layout...**, **Manage Window Layouts...** or the **Apply Window Layout** submenu with the mouse; the names in the submenu come from the menu list of the automation:
 
 - With the Projects, Properties and Task List pads open, I saved the layout as `Mine`. Then I hid every pad. The window showed only
@@ -55,7 +55,7 @@ More from the same version:
 
 - A layout that I saved was still listed after I closed the IDE and started it again with the same settings folder, and applying it
   reported success.
-- In a development build of RC10, switching to the **ILSpy layout** put the Projects, Tools and Unit Tests tabs on the left, the Search pad
+- Switching to the **ILSpy layout** put the Projects, Toolbox and Unit Tests tabs on the left, the Search pad
   above the editor, the Properties and Chat tabs on the right, and the Analyze, Error List, Output and Task List pads at the bottom.
 - I debugged a small console program to a breakpoint. During the session the active layout was named Debug, and after I stopped the session
   it was Default again.

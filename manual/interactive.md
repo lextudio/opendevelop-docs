@@ -3,7 +3,7 @@
 An interactive window runs code as you enter it, without a project. Use it to try an expression or a few lines of a file. OpenDevelop has
 **C# Interactive** and **F# Interactive**, both in the [**Terminal**](terminal.md) pad.
 
-Both are part of OpenDevelop from 6.0.0 RC10. RC9 and older have no C# Interactive, and their F# Interactive needs `fsi.exe` of the .NET Framework,
+Both are part of OpenDevelop from 6.0.0. Older versions have no C# Interactive, and their F# Interactive needs `fsi.exe` of the .NET Framework,
 so it does not work on macOS and Linux.
 
 ## Open one {#open}
@@ -64,6 +64,6 @@ To stop at breakpoints, debug the file instead: see [C# file-based apps](project
 
 ## What I tried
 
-On macOS with Apple silicon and .NET SDK 11, with a development build before RC10: both windows, Alt+Enter by line in both languages, a C# error and an
+On macOS with Apple silicon and .NET SDK 11, with a test version of 6.0.0: both windows, Alt+Enter by line in both languages, a C# error and an
 exception, `#help`, Ctrl+C in an endless loop, and starting F# Interactive again after `#quit;;`. I did not try `#r`, `#load`, `#reset`, completion, or
 Windows and Linux.

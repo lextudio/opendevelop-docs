@@ -10,14 +10,14 @@ the same commands, and stop in it with the same debugger. The decompiler is the 
 
 ![The program is stopped at a breakpoint in the decompiled code of Newtonsoft.Json, with its types at the left and the variables below](images/decompiled-debugging.jpg)
 
-This page is about 6.0.0 RC10 and later. What needs RC11 is marked.
+This page is about 6.0.0 and later.
 
 ## Open a DLL as a project {#open}
 
 Choose **File > Open > Assembly...** and pick a `.dll`, an `.exe` or a NuGet package. You need no solution, and there is nothing to export or set up.
 The assembly appears in the **Projects** pad.
 
-From RC11, you see its namespaces, types and members there, with the base types and derived types of each type. Double-click one to open its code.
+You see its namespaces, types and members there, with the base types and derived types of each type. Double-click one to open its code.
 
 [Read an assembly without its source](../manual/assemblies.md) has the steps.
 
