@@ -50,6 +50,9 @@ features:
   - title: 預覽：網頁版
     details: 在 Chrome 或 Edge 中開啟 GitHub 儲存庫，編輯、建置、偵錯並推送，什麼都不用安裝。
     link: /zh-hant/manual/web
+  - title: '在瀏覽器中學 C#'
+    details: 不用安裝 Visual Studio、VS Code 或 .NET SDK，新增一個專案就能撰寫、執行和偵錯。
+    link: /zh-hant/manual/web#learn-csharp
   - title: 延續 SharpDevelop
     details: 熟悉的工作環境，搭配現在的 .NET，支援三種作業系統。
     link: /zh-hant/features/sharpdevelop

@@ -50,6 +50,9 @@ features:
   - title: 'Preview: in the browser'
     details: Open a GitHub repository in Chrome or Edge, then edit, build, debug and push, with nothing to install.
     link: /manual/web
+  - title: 'Learn C# in the browser'
+    details: Make a project, then write, run and debug it, without installing Visual Studio, VS Code or a .NET SDK.
+    link: /manual/web#learn-csharp
   - title: From SharpDevelop
     details: The same workbench, brought to current .NET and to three systems.
     link: /features/sharpdevelop

@@ -50,6 +50,9 @@ features:
   - title: 预览：网页版
     details: 在 Chrome 或 Edge 里打开 GitHub 仓库，编辑、生成、调试并推送，什么都不用安装。
     link: /zh-hans/manual/web
+  - title: '在浏览器里学 C#'
+    details: 不用安装 Visual Studio、VS Code 或 .NET SDK，新建一个项目就能编写、运行和调试。
+    link: /zh-hans/manual/web#learn-csharp
   - title: SharpDevelop 的延续
     details: 熟悉的工作台，用上现在的 .NET，支持三种系统。
     link: /zh-hans/features/sharpdevelop
