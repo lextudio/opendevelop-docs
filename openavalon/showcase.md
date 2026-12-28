@@ -10,7 +10,7 @@ These applications use OpenAvalon. Both began as WPF programs for Windows, and b
 | Application | What it is | Before | With OpenAvalon |
 |---|---|---|---|
 | [OpenDevelop](#opendevelop) | An IDE for C# and .NET | SharpDevelop, for Windows | Windows, macOS and Linux |
-| [Rehosted Workflow Designer](#rehosted-workflow-designer) | A designer for workflows | .NET Framework 4.5.2, for Windows | .NET 10, tested on Linux |
+| [Rehosted Workflow Designer](#rehosted-workflow-designer) | A designer for workflows | .NET Framework 4.5.2, for Windows | .NET 10, for Linux, macOS and Windows |
 
 ## OpenDevelop
 
@@ -34,7 +34,7 @@ In December 2026, its author moved it to .NET 10 and OpenAvalon, with [CoreWF](h
 
 - **More than before:** the new version can debug a workflow, with breakpoints, single steps and a call stack. The original could not.
 - **Open source helps:** Microsoft's own workflow designer was never ported. This one is based on the designer in the [OpenDevelop add-ins](https://github.com/lextudio/opendevelop-addins).
-- **Where it runs:** the author has tested the application on Linux (Wayland). It builds on Windows, macOS and Linux, but has not been tried on Windows or macOS yet.
+- **Where it runs:** Linux, macOS and Windows, as its author says in the project's description.
 
 [Source code](https://github.com/orosandrei/Rehosted-Workflow-Designer) · [What changed from the Windows version](https://github.com/orosandrei/Rehosted-Workflow-Designer#differences-from-master-windows)
 

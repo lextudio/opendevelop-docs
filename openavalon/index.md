@@ -40,11 +40,17 @@ features:
 
 ## Showcase
 
-OpenDevelop brings a whole IDE to three systems with OpenAvalon. Rehosted Workflow Designer, a WPF program from 2014 for the .NET Framework, now runs on Linux. [See the applications](/openavalon/showcase).
+**OpenDevelop** is a whole IDE for C# and .NET, with visual designers, a debugger and a terminal. It grew out of SharpDevelop, which ran only on Windows. With OpenAvalon it runs on Windows, macOS and Linux.
+
+[![OpenDevelop with its WPF designer](../manual/images/designer.png)](/openavalon/showcase#opendevelop)
+
+**Rehosted Workflow Designer**, a WPF program from 2014 for the .NET Framework, now runs on Linux and macOS too.
 
 [![Rehosted Workflow Designer, stopped at a breakpoint in a flowchart](/openavalon/showcase/rehosted-workflow-designer.png)](/openavalon/showcase#rehosted-workflow-designer)
 
-*Rehosted Workflow Designer. Picture: Andrei Oros.*
+*Picture: Andrei Oros.*
+
+[More about these applications](/openavalon/showcase)
 
 ## Start exploring
 

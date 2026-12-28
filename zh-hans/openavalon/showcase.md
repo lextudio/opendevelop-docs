@@ -10,7 +10,7 @@ description: 用 OpenAvalon 构建的真实应用，包括一个 IDE 和一个�
 | 应用 | 用途 | 原来 | 使用 OpenAvalon 之后 |
 |---|---|---|---|
 | [OpenDevelop](#opendevelop) | C# 和 .NET 的 IDE | SharpDevelop，只支持 Windows | Windows、macOS 和 Linux |
-| [Rehosted Workflow Designer](#rehosted-workflow-designer) | 工作流设计器 | .NET Framework 4.5.2，只支持 Windows | .NET 10，已在 Linux 上测试 |
+| [Rehosted Workflow Designer](#rehosted-workflow-designer) | 工作流设计器 | .NET Framework 4.5.2，只支持 Windows | .NET 10，支持 Linux、macOS 和 Windows |
 
 ## OpenDevelop
 
@@ -32,7 +32,7 @@ Andrei Oros 的 [Rehosted Workflow Designer](https://github.com/orosandrei/Rehos
 
 - **功能比原来更多：** 新版本可以调试工作流，支持断点、单步执行和调用堆栈。原版不能调试。
 - **开源带来的便利：** 微软自己的工作流设计器一直没有移植。这个设计器以 [OpenDevelop 插件](https://github.com/lextudio/opendevelop-addins)中的设计器为基础。
-- **支持的系统：** 作者在 Linux（Wayland）上测试过这个应用。它可以在 Windows、macOS 和 Linux 上生成，但还没有在 Windows 和 macOS 上试用过。
+- **运行平台：** Linux、macOS 和 Windows，依据作者在项目说明中的介绍。
 
 [源代码](https://github.com/orosandrei/Rehosted-Workflow-Designer) · [与 Windows 版本的区别（英文）](https://github.com/orosandrei/Rehosted-Workflow-Designer#differences-from-master-windows)
 

@@ -10,7 +10,7 @@ description: 用 OpenAvalon 建置的實際應用程式，包括一個 IDE 和�
 | 應用程式 | 用途 | 原來 | 使用 OpenAvalon 之後 |
 |---|---|---|---|
 | [OpenDevelop](#opendevelop) | C# 和 .NET 的 IDE | SharpDevelop，只支援 Windows | Windows、macOS 和 Linux |
-| [Rehosted Workflow Designer](#rehosted-workflow-designer) | 工作流程設計工具 | .NET Framework 4.5.2，只支援 Windows | .NET 10，已在 Linux 上測試 |
+| [Rehosted Workflow Designer](#rehosted-workflow-designer) | 工作流程設計工具 | .NET Framework 4.5.2，只支援 Windows | .NET 10，支援 Linux、macOS 和 Windows |
 
 ## OpenDevelop
 
@@ -32,7 +32,7 @@ Andrei Oros 的 [Rehosted Workflow Designer](https://github.com/orosandrei/Rehos
 
 - **功能比原來更多：** 新版本可以偵錯工作流程，支援中斷點、逐步執行和呼叫堆疊。原版不能偵錯。
 - **開放原始碼帶來的便利：** Microsoft 自己的工作流程設計工具一直沒有移植。這個設計工具以 [OpenDevelop 增益集](https://github.com/lextudio/opendevelop-addins)中的設計工具為基礎。
-- **支援的系統：** 作者在 Linux（Wayland）上測試過這個應用程式。它可以在 Windows、macOS 和 Linux 上建置，但還沒有在 Windows 和 macOS 上試用過。
+- **執行平台：** Linux、macOS 和 Windows，依據作者在專案說明中的介紹。
 
 [原始碼](https://github.com/orosandrei/Rehosted-Workflow-Designer) · [與 Windows 版本的差異（英文）](https://github.com/orosandrei/Rehosted-Workflow-Designer#differences-from-master-windows)
 

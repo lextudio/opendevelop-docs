@@ -40,11 +40,17 @@ features:
 
 ## 應用案例 {#showcase}
 
-OpenDevelop 用 OpenAvalon 把一個完整的 IDE 帶到三個系統。Rehosted Workflow Designer 是 2014 年為 .NET Framework 撰寫的 WPF 程式，現在可以在 Linux 上執行。[查看這些應用程式](/zh-hant/openavalon/showcase)。
+**OpenDevelop** 是一個完整的 C# 和 .NET IDE，具備視覺化設計工具、偵錯工具和終端機。它源自只能在 Windows 上執行的 SharpDevelop，有了 OpenAvalon，可以在 Windows、macOS 和 Linux 上執行。
+
+[![OpenDevelop 和它的 WPF 設計工具](../manual/images/designer.png)](/zh-hant/openavalon/showcase#opendevelop)
+
+**Rehosted Workflow Designer** 是 2014 年為 .NET Framework 撰寫的 WPF 程式，現在也可以在 Linux 和 macOS 上執行。
 
 [![Rehosted Workflow Designer 停在流程圖的中斷點上](/openavalon/showcase/rehosted-workflow-designer.png)](/zh-hant/openavalon/showcase#rehosted-workflow-designer)
 
-*Rehosted Workflow Designer。圖片：Andrei Oros。*
+*圖片：Andrei Oros。*
+
+[進一步了解這些應用程式](/zh-hant/openavalon/showcase)
 
 ## 開始探索
 
