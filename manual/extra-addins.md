@@ -19,7 +19,7 @@ OpenDevelop 6.0 trusts `lextudio/opendevelop-addins` out of the box. Its AddIns 
 The manager offers the newest release of the repository. If it still shows an older one, choose **Refresh**: the list can come from an earlier visit.
 
 ::: warning The list can be empty in OpenDevelop 6.0.0
-The AddIns for 6.0 follow a little after OpenDevelop 6.0.0. Until then their newest release is `v6.0.0-rc12`, which is marked as a prerelease, and OpenDevelop 6.0.0 does not list
+There is no release of the AddIns for 6.0.0 itself yet. Their newest release is `v6.0.0-rc12`, which is marked as a prerelease, and OpenDevelop 6.0.0 does not list
 prereleases at first. To see it, select **Show prereleases** in the manager. That these AddIns work in 6.0.0 has not been tried yet.
 :::
 

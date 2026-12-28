@@ -120,6 +120,7 @@ You can expand a C# file of a project in the **Projects** pad. Below it are its 
 
 - Double-click a type or a member to open the file at that line. One click only selects it.
 - Double-click the file itself to open it, as before.
+- Enter opens the selected file, too. I have not tried this key yet.
 
 The list follows the editor: when you change the code, it is up to date a moment after you stop typing. You need not save the file.
 

@@ -88,6 +88,7 @@
 | `D3DImage`、Direct3D 或視窗內的原生控制項 | 無法移植。請規劃替代方案。 |
 | WPF 程式的列印 | 在 macOS 和 Linux 上使用 CUPS。請用你自己的文件測試。 |
 | Windows Forms 程式的列印 | 只能在 Windows 上使用。從 12.0.0-preview.225 起，預覽列印在 macOS 和 Linux 上也能開啟，但其中的**列印**按鈕在那裡會失敗。 |
+| `NotifyIcon`，通知區域中的圖示 | 程式可以在 macOS 和 Linux 上執行，但那裡不會顯示圖示。不要讓它成為開啟或關閉視窗的唯一方法。 |
 | `RenderTargetBitmap`，例如把視窗儲存成圖片 | 在 macOS 上用一個小程式試過，可以使用。請在其他系統上測試。 |
 | 螢幕助讀程式和其他協助工具 | Windows 和 macOS 上部分支援，Linux 上還沒有。 |
 | 其他公司的程式庫 | 許多不需修改即可使用。請逐一測試，尤其是它自己會呼叫 Windows 的程式庫。 |

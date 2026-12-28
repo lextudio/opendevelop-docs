@@ -88,6 +88,7 @@
 | `D3DImage`、Direct3D 或窗口内的原生控件 | 无法移植。请规划替代方案。 |
 | WPF 程序的打印 | 在 macOS 和 Linux 上使用 CUPS。请用你自己的文档测试。 |
 | Windows 窗体程序的打印 | 只能在 Windows 上使用。从 12.0.0-preview.225 起，打印预览在 macOS 和 Linux 上也能打开，但其中的**打印**按钮在那里会失败。 |
+| `NotifyIcon`，通知区域里的图标 | 程序可以在 macOS 和 Linux 上运行，但那里不会显示图标。不要让它成为打开或关闭窗口的唯一方法。 |
 | `RenderTargetBitmap`，例如用于把窗口保存为图片 | 在 macOS 上用一个小程序试过，可以使用。请在其他系统上测试。 |
 | 屏幕阅读器和其他辅助工具 | Windows 和 macOS 上部分支持，Linux 上还没有。 |
 | 第三方公司的库 | 很多无需改动即可工作。请逐一测试，尤其是自身会调用 Windows 的库。 |

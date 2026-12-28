@@ -96,6 +96,7 @@ A program that builds is not finished. These parts depend on Windows, so look at
 | `D3DImage`, Direct3D or native controls inside a window | Not portable. Plan a replacement. |
 | Printing in a WPF program | Uses CUPS on macOS and Linux. Test it with your own documents. |
 | Printing in a Windows Forms program | Works only on Windows. From 12.0.0-preview.225, the print preview opens on macOS and Linux too, but its **Print** button fails there. |
+| `NotifyIcon`, an icon in the notification area | The program runs on macOS and Linux, but no icon shows there. Do not make it the only way to open or close a window. |
 | `RenderTargetBitmap`, for example to save a window as a picture | Worked in a small program on macOS. Test it on the other systems. |
 | Screen readers and other accessibility tools | Partial on Windows and macOS, and nothing on Linux yet. |
 | Libraries from other companies | Many work without a change. Test each one, above all if it calls Windows itself. |
