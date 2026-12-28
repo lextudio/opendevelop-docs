@@ -42,8 +42,12 @@ the package sources that you added, when you search or restore packages. Git's r
 ## What you need
 
 - A current Chrome or Edge on a computer, with graphics acceleration on. Firefox, Safari and phones do not work.
+- A screen of 1440 × 900 or more. For the designers, 1920 × 1080 is better. These are the sizes after the scaling of your system: a screen of 2880 × 1800 at 200 % counts as 1440 × 900.
+  The page does not start on a screen whose shorter side is below 500.
 - A good connection for the first visit: about 90 MB before the window shows, and about 130 MB more when you open the first project, for the
   .NET SDK, the build and the C# service. These numbers are calculated from the files of the site. The browser keeps the files, so later visits start faster.
+
+On a smaller screen, make room for the designer: turn on [auto hide](windows.md) for pads such as **Output** and **Git Changes**, or close them.
 
 If the browser lacks something, the page says what, before the large download starts.
 
@@ -335,3 +339,5 @@ showed its form. Later that day the sign-in at GitHub was switched on, and I saw
 In the evening of that day, I tried the version with the Windows Forms designer and with Git itself on the public site: a new Windows Forms project in C# and one in Visual Basic, with a button dragged from the **Toolbox** pad, and in Visual Basic its click handler. In a new
 repository in the browser, I tried commits, a tag, `git stash` and `git rebase` in the **Terminal** pad, a commit in **Git Changes**, and **Git Workbench**. I have not tried `git push`, submodules, pictures in a form, controls of the project in a form, debugging a Windows Forms program,
 the download of decompiled code, or a complete sign-in: those parts follow the source and the developers' tests. They tried the sign-in and the push only with a simulated GitHub.
+
+The screen sizes come from a test of the developers on 28 December 2026: a new WPF project with all pads open, on the public site in Ardia. The Windows Forms designer and a C# file on its own were not tested at different sizes.
