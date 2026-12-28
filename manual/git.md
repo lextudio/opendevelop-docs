@@ -133,7 +133,7 @@ In **Tools > Options > Git AddIn**:
 
 - In a folder that you do not [trust](workspace-trust.md), you can look at the repository, but not change it: `git` can start programs that the repository names.
 - There is no interactive rebase, and you cannot add or edit remotes.
-- **Git Workbench** and **Git Changes** do not work in the [web version](web.md). It has [commands of its own](web.md#git).
+- The [web version](web.md) has these views too, for repositories of GitHub. It has [no hooks, no SSH and no Git LFS](web.md#git).
 
 The developers tried these views on Windows and macOS, and the tab that [resolves conflicts](#resolve-conflicts) only on Windows. I have not tried them.
 

@@ -63,7 +63,7 @@ https://ide.opendevelop.net/open/<擁有者>/<儲存庫>/tree/<分支>
 
 ## 使用 Git {#git}
 
-在**終端機**面板中輸入 `git` 指令。[Git 變更和 Git Workbench](git.md)只能在桌面版中使用。第一次提交之前，請告訴 Git 你是誰，填寫希望在提交中顯示的姓名和電子郵件：
+[Git 變更和 Git Workbench](git.md) 的用法與桌面版相同：暫存、提交、比較檔案和檢視歷史都可以在那裡完成。你也可以在**終端機**面板中輸入 `git` 指令。網頁中執行的就是 [Git 本身](https://github.com/lextudio/web-git)，版本為 2.98。第一次提交之前，請告訴 Git 你是誰，填寫希望在提交中顯示的姓名和電子郵件：
 
 ```bash
 git config --global user.name "Your Name"
@@ -79,9 +79,11 @@ git commit -m "Describe the change"
 git push
 ```
 
-`clone`、`diff`、`pull`、`fetch`、`branch`、`switch`、`merge`、`log`、`blame` 和 `submodule` 也能使用。`rebase`、`stash`、`tag`、hook 和 Git LFS 不能使用。
+分支、`merge`、`rebase`、`stash`、`tag`、`submodule` 和帶 `--depth` 的複製也能使用。需要啟動其他程式的功能不能使用：hook、SSH、Git LFS、分頁程式和編輯器。因此，提交說明請用 `-m` 填寫。
 
-**專案**面板的右鍵功能表中有 **Git 提交**、**Git 差異**和 **Git 顯示記錄**。**Git 提交**會請你填寫說明，然後提交儲存庫中所有修改過的檔案。它不會推送，推送請在**終端機**面板中用 `git push`。
+如果你和別人都有新的提交，`git pull` 會要求你指定合併方式。請用 `git pull --rebase` 或 `git pull --no-rebase`。
+
+要在新專案中使用 Git，請在專案的資料夾中輸入 `git init`。新專案沒有 `.gitignore`，請在第一次 `git add .` 之前建立一個，寫入 `bin/`、`obj/` 和 `.od/` 三行。
 
 - 只支援 github.com 上的儲存庫，透過 HTTPS 連線。GitHub 的 SSH 位址會當作 HTTPS 位址使用。
 - [電腦上的資料夾](#open-a-folder-of-your-computer)中不能使用 Git，因為其中的 `.git` 不會進入網頁。在那裡請使用電腦上的 Git。
@@ -104,7 +106,7 @@ git push
 
 如果沒有為儲存庫安裝該應用程式，請在你名字下面的功能表中選擇**管理儲存庫存取權**。`git` 的錯誤訊息中也會給出位址。你可以在 GitHub 上選擇允許它使用哪些儲存庫。要修改別人的儲存庫，請先在 GitHub 上建立分支（fork），再開啟你自己的那一份。
 
-新增專案、使用電腦上的資料夾，以及編輯、建置、執行和偵錯，都不需要登入。
+新增專案、使用電腦上的資料夾、提交，以及編輯、建置、執行和偵錯，都不需要登入。
 
 開發者用一個模擬 GitHub 的程式測試了**登入**和**開啟 GitHub 儲存庫**，還沒有用真正的 GitHub 測試過。
 
@@ -118,7 +120,8 @@ git push
 | **Class Library**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 由使用它的程式執行 | 透過使用它的主控台程式偵錯 |
 | **OpenAvalon WPF Application**（C# 或 Visual Basic） | 可以 | 可以 | 可以 | 可以，在[單獨的分頁](#run-a-wpf-program)中 | [可以](#debug-a-wpf-program) |
 | **OpenAvalon WPF Application**（F#） | 可以 | 可以 | 沒有試過 | 可以，在[單獨的分頁](#run-a-wpf-program)中 | [可以](#debug-a-wpf-program) |
-| **OpenAvalon Windows Forms App**（C#、Visual Basic 或 F#） | 可以，表單以文字形式開啟 | 可以 | 不可以 | 可以，在[單獨的分頁](#run-a-wpf-program)中 | [可以](#debug-a-wpf-program) |
+| **OpenAvalon Windows Forms App**（C# 或 Visual Basic） | 可以 | 可以 | [可以](#design-a-form) | 可以，在[單獨的分頁](#run-a-wpf-program)中 | [可以](#debug-a-wpf-program) |
+| **OpenAvalon Windows Forms App**（F#） | 可以 | 可以 | 不可以，請用程式碼撰寫表單 | 可以，在[單獨的分頁](#run-a-wpf-program)中 | [可以](#debug-a-wpf-program) |
 | 測試專案（xUnit、NUnit、MSTest） | 可以 | 可以 | | 不可以 | 不可以 |
 | ASP.NET Core 和 Node.js | 以文字形式 | 不可以 | | 不可以 | 不可以 |
 
@@ -131,11 +134,18 @@ git push
 1. 選擇**檔案 > 新增 > 方案**，選取 **Console App**，然後選擇 **Next**。如果清單很短，表示它只顯示你用過的範本，請選擇 **All project types**。
 2. 輸入名稱 `HelloWorld`。位置可以保留 `/home/OpenDevelop Projects`，它在瀏覽器中；也可以填 `/folders` 下面你電腦上的資料夾，請見[下一節](#open-a-folder-of-your-computer)。
 3. 保持**建立方案的目錄**為選取狀態，然後選擇**建立**。直接放在 `/home` 或 `/folders` 中的專案不能建置。
-4. 第一次建立專案時，網頁會下載 .NET SDK，並顯示 **Loading the .NET SDK…**。請等到專案出現在**專案**面板中。
+4. 第一次建立專案時，網頁會下載 .NET SDK，並顯示 **Loading the .NET SDK…**。請等到專案出現在**專案**面板中，隨後會開啟它的主要原始程式檔。
 5. 按 Ctrl+F5。程式建置後會在**終端機**面板中執行，因為這裡沒有主控台視窗。
 6. 按 F5 偵錯。這個偵錯工具是專為瀏覽器製作的，功能[比桌面版少](#what-does-not-work)。
 
 Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。這些命令請用功能表執行。
+
+## 設計 Windows Forms 表單 {#design-a-form}
+
+新增的 Windows Forms 專案會在[設計工具](designers.md#windows-forms-programs)中開啟表單，下方是原始碼。從**工具箱**面板把控制項拖到表單上，在**屬性**面板中修改，按兩下按鈕可以撰寫它的 Click 事件處理常式。
+
+- **請先建置一次新專案。**在此之前，表單下方可能有一行提示，說找不到型別 `System.ComponentModel.Container`。建置後它就會消失。
+- 你自己專案中的控制項，也要建置之後才會顯示在表單上。
 
 ## 執行 WPF 或 Windows Forms 程式 {#run-a-wpf-program}
 
@@ -184,8 +194,8 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 - 編輯 C# 和 Visual Basic，有自動完成和錯誤提示。F# 只有語法上色。
 - 建置、執行和偵錯 C#、Visual Basic 和 F# 主控台程式，可以使用條件中斷點、逐步執行、呼叫堆疊、變數和例外狀況。
 - 設計 WPF 視窗，適用於使用 [OpenAvalon](../ui-framework/use-openavalon.md) 的專案；用 C#、Visual Basic 和 F# 撰寫的程式都可以[執行和偵錯](#run-a-wpf-program)。沒有用 F# 專案試過設計工具。
-- [執行和偵錯 Windows Forms 程式](#run-a-wpf-program)，適用於使用 OpenAvalon 的 C#、Visual Basic 和 F# 專案。
-- [複製 GitHub 儲存庫](#open-a-repository)，以及[提交、提取和推送](#git)。
+- [設計 Windows Forms 表單](#design-a-form)，支援 C# 和 Visual Basic；用 C#、Visual Basic 和 F# 撰寫的程式都可以[執行和偵錯](#run-a-wpf-program)。專案需要使用 OpenAvalon。
+- [複製 GitHub 儲存庫](#open-a-repository)，並在 IDE 和**終端機**面板中[使用 Git](#git)。
 - 從 nuget.org 還原 NuGet 套件。其他套件來源只有允許網頁讀取（CORS）時才能使用。
 - 用[反編譯器](assemblies.md)查看組件。要取得程式碼，請在組件的**原始程式碼**資料夾上按右鍵，選擇**下載原始碼 (.zip)**。檔案中有全部 C# 檔案，但沒有專案檔和資源，所以不能直接建置。
 - 使用**終端機**面板中的一小組指令，包括 `dotnet build` 和 `dotnet run`。輸入 `help` 可以查看其他指令。
@@ -193,10 +203,9 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 ## 與桌面版相比缺少什麼 {#what-does-not-work}
 
 - **你的程式：** 不能執行 ASP.NET Core 程式；程式不能啟動其他程式，也不能開啟網路通訊端。沒有 `dotnet publish`，發佈程式請用桌面版。不能執行沒有專案的 C# 檔案。
-- **設計工具：** 沒有 Windows Forms 設計工具，表單會以文字形式開啟。
 - **偵錯工具：** 沒有熱重新載入，不能附加至程式，沒有記憶體傾印，不能設定下一個陳述式，監看運算式中不能使用 lambda，也不能進入沒有符號的程式碼，例如 .NET 本身。
 - **測試：** 「單元測試」面板不能執行測試。
-- **Git：** 只能[與 GitHub 一起使用](#git)，指令較少，功能表中沒有推送。
+- **Git：** 伺服器只支援 [GitHub](#git)，沒有 hook、SSH 和 Git LFS。
 - **工具：** 沒有 Chat、C# 和 F# Interactive、Android 和 iOS 工具，以及其他語言的語言伺服器。不能安裝增益集。
 - **SDK：** 網頁自帶一個 .NET 11 SDK，不能選擇其他 SDK。
 
@@ -241,10 +250,12 @@ Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 ## 授權條款與隱私權 {#licenses-and-privacy}
 
-請見網頁所含全部內容的[授權條款（英文）](https://ide.opendevelop.net/licenses/)，以及[隱私權頁面](../privacy.md#opendevelop-in-the-browser)。
+請見網頁所含全部內容的[授權條款（英文）](https://ide.opendevelop.net/licenses/)。Git 有自己的授權條款 GPL 2，[它的原始碼](https://github.com/lextudio/web-git)也是公開的。另請見[隱私權頁面](../privacy.md#opendevelop-in-the-browser)。
 
 ## 試過什麼 {#what-was-tried}
 
 2026 年 12 月 23 日，我在 macOS 上用 Chrome 試過一個開發版：範例，三種語言的建置、執行和中斷點，電腦上的資料夾，反編譯器，更新套件，重新載入後已儲存的檔案，以及第二個分頁。2026 年 12 月 26 日，我在 macOS 上用另一個程式中內嵌的瀏覽器（以 Chromium 為基礎）試過公開的網站：C# 範例的中斷點和逐步執行，新增主控台專案，**終端機**面板中的指令，以及新增 C# 的 WPF 專案。我在 XAML 中修改了它的視窗，在設計工具中看到了變化，執行了程式，並在按鈕的 Click 事件處理常式中設定中斷點偵錯。重新載入後，檔案都還在。這個瀏覽器不能開啟電腦上的資料夾，也沒有自動開啟程式的分頁，所以這兩項我沒有在公開的網站上試過。
 
-開發者也用 Ardia（另一個以 Chromium 為基礎的瀏覽器）在公開的網站上執行並偵錯過 C# 的 WPF 程式。F# 的 WPF 程式，他們是在網站發佈之前，用做好的網站執行和偵錯的。他們沒有偵錯過 Visual Basic 的 WPF 程式。本頁的其他內容來自網頁版的原始碼及其開發者，他們的自動測試也包括 WPF 設計工具和執行 WPF 程式。沒有試過 Edge、Windows 和 Linux。2026 年 12 月 27 日，我用同一個瀏覽器在公開的網站上試了新版本：用網址開啟公開的儲存庫，`git status`、`git log`、`git pull`（當時還不需要登入），`dotnet build` 和 `dotnet run`，以及新增一個 C# 的 Windows Forms 專案，它可以建置並顯示表單。當天稍晚，登入 GitHub 的功能開通了，我看到網頁要求登入，但沒有登入。`git commit`、`git push`、偵錯 Windows Forms 程式、下載反編譯程式碼和完整的登入過程，我還沒有試過，這些內容根據原始碼寫成。開發者在網站發佈之前，用做好的網站試過除 `git commit` 以外的這些功能，其中登入和推送只用模擬的 GitHub 試過。
+開發者也用 Ardia（另一個以 Chromium 為基礎的瀏覽器）在公開的網站上執行並偵錯過 C# 的 WPF 程式。F# 的 WPF 程式，他們是在網站發佈之前，用做好的網站執行和偵錯的。他們沒有偵錯過 Visual Basic 的 WPF 程式。本頁的其他內容來自網頁版的原始碼及其開發者，他們的自動測試也包括 WPF 設計工具和執行 WPF 程式。沒有試過 Edge、Windows 和 Linux。2026 年 12 月 27 日，我用同一個瀏覽器在公開的網站上試了新版本：用網址開啟公開的儲存庫，`git status`、`git log`、`git pull`（當時還不需要登入），`dotnet build` 和 `dotnet run`，以及新增一個 C# 的 Windows Forms 專案，它可以建置並顯示表單。當天稍晚，登入 GitHub 的功能開通了，我看到網頁要求登入，但沒有登入。
+
+當天晚上，我在公開的網站上試了帶有 Windows Forms 設計工具和 Git 本身的版本：新增 C# 和 Visual Basic 的 Windows Forms 專案各一個，從**工具箱**面板拖入按鈕，並在 Visual Basic 專案中產生按鈕的 Click 事件處理常式。在瀏覽器中新建的儲存庫裡，我在**終端機**面板中試了提交、標籤、`git stash` 和 `git rebase`，在 **Git 變更**中試了提交，還開啟了 **Git Workbench**。`git push`、子模組、表單中的圖片、表單中的專案自有控制項、偵錯 Windows Forms 程式、下載反編譯程式碼和完整的登入過程，我還沒有試過，這些內容根據原始碼和開發者的測試寫成。登入和推送，開發者只用模擬的 GitHub 試過。

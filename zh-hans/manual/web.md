@@ -63,7 +63,7 @@ https://ide.opendevelop.net/open/<所有者>/<仓库>/tree/<分支>
 
 ## 使用 Git {#git}
 
-在**终端**面板里输入 `git` 命令。[Git 更改和 Git Workbench](git.md)只能在桌面版里使用。第一次提交之前，请告诉 Git 你是谁，填写希望在提交里显示的姓名和邮箱：
+[Git 更改和 Git Workbench](git.md) 的用法与桌面版相同：暂存、提交、比较文件和查看历史都可以在那里完成。你也可以在**终端**面板里输入 `git` 命令。网页里运行的就是 [Git 本身](https://github.com/lextudio/web-git)，版本为 2.98。第一次提交之前，请告诉 Git 你是谁，填写希望在提交里显示的姓名和邮箱：
 
 ```bash
 git config --global user.name "Your Name"
@@ -79,9 +79,11 @@ git commit -m "Describe the change"
 git push
 ```
 
-`clone`、`diff`、`pull`、`fetch`、`branch`、`switch`、`merge`、`log`、`blame` 和 `submodule` 也能用。`rebase`、`stash`、`tag`、钩子和 Git LFS 不能用。
+分支、`merge`、`rebase`、`stash`、`tag`、`submodule` 和带 `--depth` 的克隆也能用。需要启动其他程序的功能不能用：钩子、SSH、Git LFS、分页器和编辑器。因此，提交说明请用 `-m` 填写。
 
-**项目**面板的右键菜单里有 **Git 提交**、**Git 差异**和 **Git 查看日志**。**Git 提交** 会请你填写说明，然后提交仓库里所有修改过的文件。它不会推送，推送请在**终端**面板里用 `git push`。
+如果你和别人都有新的提交，`git pull` 会要求你指定合并方式。请用 `git pull --rebase` 或 `git pull --no-rebase`。
+
+要在新项目里使用 Git，请在项目的文件夹里输入 `git init`。新项目没有 `.gitignore`，请在第一次 `git add .` 之前创建一个，写入 `bin/`、`obj/` 和 `.od/` 三行。
 
 - 只支持 github.com 上的仓库，通过 HTTPS 访问。GitHub 的 SSH 地址会当作 HTTPS 地址使用。
 - [电脑上的文件夹](#open-a-folder-of-your-computer)里不能使用 Git，因为其中的 `.git` 不会进入网页。在那里请使用电脑上的 Git。
@@ -104,7 +106,7 @@ git push
 
 如果没有为仓库安装该应用，请在你名字下面的菜单里选择**管理仓库访问权限**。`git` 的错误信息里也会给出地址。你可以在 GitHub 上选择允许它使用哪些仓库。要修改别人的仓库，请先在 GitHub 上复刻（fork）它，再打开你的复刻。
 
-新建项目、使用电脑上的文件夹，以及编辑、生成、运行和调试，都不需要登录。
+新建项目、使用电脑上的文件夹、提交，以及编辑、生成、运行和调试，都不需要登录。
 
 开发者用一个模拟 GitHub 的程序测试了**登录**和**打开 GitHub 仓库**，还没有用真正的 GitHub 测试过。
 
@@ -118,7 +120,8 @@ git push
 | **Class Library**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 由使用它的程序运行 | 通过使用它的控制台程序调试 |
 | **OpenAvalon WPF Application**（C# 或 Visual Basic） | 可以 | 可以 | 可以 | 可以，在[单独的标签页](#run-a-wpf-program)里 | [可以](#debug-a-wpf-program) |
 | **OpenAvalon WPF Application**（F#） | 可以 | 可以 | 没有试过 | 可以，在[单独的标签页](#run-a-wpf-program)里 | [可以](#debug-a-wpf-program) |
-| **OpenAvalon Windows Forms App**（C#、Visual Basic 或 F#） | 可以，窗体以文本形式打开 | 可以 | 不可以 | 可以，在[单独的标签页](#run-a-wpf-program)里 | [可以](#debug-a-wpf-program) |
+| **OpenAvalon Windows Forms App**（C# 或 Visual Basic） | 可以 | 可以 | [可以](#design-a-form) | 可以，在[单独的标签页](#run-a-wpf-program)里 | [可以](#debug-a-wpf-program) |
+| **OpenAvalon Windows Forms App**（F#） | 可以 | 可以 | 不可以，请用代码编写窗体 | 可以，在[单独的标签页](#run-a-wpf-program)里 | [可以](#debug-a-wpf-program) |
 | 测试项目（xUnit、NUnit、MSTest） | 可以 | 可以 | | 不可以 | 不可以 |
 | ASP.NET Core 和 Node.js | 以文本形式 | 不可以 | | 不可以 | 不可以 |
 
@@ -131,11 +134,18 @@ git push
 1. 选择**文件 > 新建 > 解决方案**，选中 **Console App**，然后选择 **Next**。如果列表很短，说明它只显示你用过的模板，请选择 **All project types**。
 2. 输入名称 `HelloWorld`。位置可以保留 `/home/OpenDevelop Projects`，它在浏览器里；也可以填 `/folders` 下面你电脑上的文件夹，参见[下一节](#open-a-folder-of-your-computer)。
 3. 保持**创建解决方案的目录**选中，然后选择**创建**。直接放在 `/home` 或 `/folders` 里的项目不能生成。
-4. 第一次创建项目时，网页会下载 .NET SDK，并显示 **Loading the .NET SDK…**。请等到项目出现在**项目**面板里。
+4. 第一次创建项目时，网页会下载 .NET SDK，并显示 **Loading the .NET SDK…**。请等到项目出现在**项目**面板里，随后会打开它的主要源文件。
 5. 按 Ctrl+F5。程序生成后会在**终端**面板里运行，因为这里没有控制台窗口。
 6. 按 F5 调试。这个调试器是专为浏览器制作的，功能[比桌面版少](#what-does-not-work)。
 
 Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。这些命令请用菜单执行。
+
+## 设计 Windows 窗体 {#design-a-form}
+
+新建的 Windows 窗体项目会在[设计器](designers.md#windows-forms-programs)里打开窗体，下方是源代码。从**工具箱**面板把控件拖到窗体上，在**属性**面板里修改，双击按钮可以编写它的点击事件处理程序。
+
+- **请先生成一次新项目。**在此之前，窗体下方可能有一行提示，说找不到类型 `System.ComponentModel.Container`。生成后它就会消失。
+- 你自己项目里的控件，也要生成之后才会显示在窗体上。
 
 ## 运行 WPF 或 Windows 窗体程序 {#run-a-wpf-program}
 
@@ -184,8 +194,8 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 - 编辑 C# 和 Visual Basic，有补全和错误提示。F# 只有语法着色。
 - 生成、运行和调试 C#、Visual Basic 和 F# 控制台程序，可以使用条件断点、单步执行、调用堆栈、变量和异常。
 - 设计 WPF 窗口，适用于使用 [OpenAvalon](../ui-framework/use-openavalon.md) 的项目；用 C#、Visual Basic 和 F# 编写的程序都可以[运行和调试](#run-a-wpf-program)。没有用 F# 项目试过设计器。
-- [运行和调试 Windows 窗体程序](#run-a-wpf-program)，适用于使用 OpenAvalon 的 C#、Visual Basic 和 F# 项目。
-- [克隆 GitHub 仓库](#open-a-repository)，以及[提交、拉取和推送](#git)。
+- [设计 Windows 窗体](#design-a-form)，支持 C# 和 Visual Basic；用 C#、Visual Basic 和 F# 编写的程序都可以[运行和调试](#run-a-wpf-program)。项目需要使用 OpenAvalon。
+- [克隆 GitHub 仓库](#open-a-repository)，并在 IDE 和**终端**面板里[使用 Git](#git)。
 - 从 nuget.org 还原 NuGet 包。其他包源只有允许网页读取（CORS）时才能用。
 - 用[反编译器](assemblies.md)查看程序集。要取得代码，请右键单击程序集的**源代码**文件夹，选择**下载源代码 (.zip)**。文件里有全部 C# 文件，但没有项目文件和资源，所以不能直接生成。
 - 使用**终端**面板里的一小组命令，包括 `dotnet build` 和 `dotnet run`。输入 `help` 可以查看其他命令。
@@ -193,10 +203,9 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 ## 与桌面版相比缺少什么 {#what-does-not-work}
 
 - **你的程序：** 不能运行 ASP.NET Core 程序；程序不能启动其他程序，也不能打开网络套接字。没有 `dotnet publish`，发布程序请用桌面版。不能运行没有项目的 C# 文件。
-- **设计器：** 没有 Windows 窗体设计器，窗体会以文本形式打开。
 - **调试器：** 没有热重载，不能附加到程序，没有内存转储，不能设置下一条语句，监视表达式中不能使用 lambda，也不能进入没有符号的代码，例如 .NET 本身。
 - **测试：** “单元测试”面板不能运行测试。
-- **Git：** 只能[与 GitHub 一起使用](#git)，命令较少，菜单里没有推送。
+- **Git：** 服务器只支持 [GitHub](#git)，没有钩子、SSH 和 Git LFS。
 - **工具：** 没有聊天、C# 和 F# Interactive、Android 和 iOS 工具，以及其他语言的语言服务器。不能安装插件。
 - **SDK：** 网页自带一个 .NET 11 SDK，不能选择其他 SDK。
 
@@ -241,10 +250,12 @@ Chrome 和 Edge 会保留一些快捷键，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。�
 
 ## 许可证和隐私 {#licenses-and-privacy}
 
-请看网页所含全部内容的[许可证（英文）](https://ide.opendevelop.net/licenses/)，以及[隐私页面](../privacy.md#opendevelop-in-the-browser)。
+请看网页所含全部内容的[许可证（英文）](https://ide.opendevelop.net/licenses/)。Git 有自己的许可证 GPL 2，[它的源代码](https://github.com/lextudio/web-git)也是公开的。另见[隐私页面](../privacy.md#opendevelop-in-the-browser)。
 
 ## 试过什么 {#what-was-tried}
 
 2026 年 12 月 23 日，我在 macOS 上用 Chrome 试过一个开发版：示例，三种语言的生成、运行和断点，电脑上的文件夹，反编译器，更新包，重新加载后已保存的文件，以及第二个标签页。2026 年 12 月 26 日，我在 macOS 上用另一个程序里内嵌的浏览器（基于 Chromium）试过公开的网站：C# 示例的断点和单步，新建控制台项目，**终端**面板里的命令，以及新建 C# 的 WPF 项目。我在 XAML 里修改了它的窗口，在设计器里看到了变化，运行了程序，并在按钮的点击事件处理程序里设置断点调试。重新加载后，文件都还在。这个浏览器不能打开电脑上的文件夹，也没有自动打开程序的标签页，所以这两项我没有在公开的网站上试过。
 
-开发者也用 Ardia（另一个基于 Chromium 的浏览器）在公开的网站上运行并调试过 C# 的 WPF 程序。F# 的 WPF 程序，他们是在网站发布之前，用做好的网站运行和调试的。他们没有调试过 Visual Basic 的 WPF 程序。本页的其他内容来自网页版的源代码及其开发者，他们的自动测试也包括 WPF 设计器和运行 WPF 程序。没有试过 Edge、Windows 和 Linux。2026 年 12 月 27 日，我用同一个浏览器在公开的网站上试了新版本：用网址打开公开的仓库，`git status`、`git log`、`git pull`（当时还不需要登录），`dotnet build` 和 `dotnet run`，以及新建一个 C# 的 Windows 窗体项目，它可以生成并显示窗体。当天晚些时候，登录 GitHub 的功能开通了，我看到网页要求登录，但没有登录。`git commit`、`git push`、调试 Windows 窗体程序、下载反编译代码和完整的登录过程，我还没有试过，这些内容根据源代码写成。开发者在网站发布之前，用做好的网站试过除 `git commit` 以外的这些功能，其中登录和推送只用模拟的 GitHub 试过。
+开发者也用 Ardia（另一个基于 Chromium 的浏览器）在公开的网站上运行并调试过 C# 的 WPF 程序。F# 的 WPF 程序，他们是在网站发布之前，用做好的网站运行和调试的。他们没有调试过 Visual Basic 的 WPF 程序。本页的其他内容来自网页版的源代码及其开发者，他们的自动测试也包括 WPF 设计器和运行 WPF 程序。没有试过 Edge、Windows 和 Linux。2026 年 12 月 27 日，我用同一个浏览器在公开的网站上试了新版本：用网址打开公开的仓库，`git status`、`git log`、`git pull`（当时还不需要登录），`dotnet build` 和 `dotnet run`，以及新建一个 C# 的 Windows 窗体项目，它可以生成并显示窗体。当天晚些时候，登录 GitHub 的功能开通了，我看到网页要求登录，但没有登录。
+
+当天晚上，我在公开的网站上试了带有 Windows 窗体设计器和 Git 本身的版本：新建 C# 和 Visual Basic 的 Windows 窗体项目各一个，从**工具箱**面板拖入按钮，并在 Visual Basic 项目里生成按钮的点击事件处理程序。在浏览器里新建的仓库中，我在**终端**面板里试了提交、标签、`git stash` 和 `git rebase`，在 **Git 更改**里试了提交，还打开了 **Git Workbench**。`git push`、子模块、窗体里的图片、窗体里的项目自有控件、调试 Windows 窗体程序、下载反编译代码和完整的登录过程，我还没有试过，这些内容根据源代码和开发者的测试写成。登录和推送，开发者只用模拟的 GitHub 试过。

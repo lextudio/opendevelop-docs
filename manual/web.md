@@ -73,7 +73,8 @@ You can put such an address into the README of your own project, so that others 
 
 ## Use Git {#git}
 
-Type `git` commands in the **Terminal** pad. [Git Changes and Git Workbench](git.md) work only in the desktop version. Before your first commit, tell Git who you are, and use the name and address that the commits should show:
+[Git Changes and Git Workbench](git.md) work as in the desktop version: stage, commit, compare files and look at the history there. You can also type `git` commands in the **Terminal** pad. It is
+[Git itself](https://github.com/lextudio/web-git), version 2.98, in the page. Before your first commit, tell Git who you are, and use the name and address that the commits should show:
 
 ```bash
 git config --global user.name "Your Name"
@@ -89,9 +90,11 @@ git commit -m "Describe the change"
 git push
 ```
 
-`clone`, `diff`, `pull`, `fetch`, `branch`, `switch`, `merge`, `log`, `blame` and `submodule` work too. `rebase`, `stash`, `tag`, hooks and Git LFS do not.
+Branches, `merge`, `rebase`, `stash`, `tag`, `submodule` and clones with `--depth` work too. What needs another program does not: hooks, SSH, Git LFS, a pager, and an editor. So give the message of a commit with `-m`.
 
-The context menu of the **Projects** pad has **Git Commit**, **Git Diff** and **Git Show Log**. **Git Commit** asks for a message and commits all changed files of the repository. It does not push: use `git push` in the **Terminal** pad.
+When you and somebody else have both made commits, `git pull` asks how to join them. Use `git pull --rebase` or `git pull --no-rebase`.
+
+To use Git in a new project, type `git init` in its folder. New projects have no `.gitignore`, so make one with the lines `bin/`, `obj/` and `.od/` before the first `git add .`.
 
 - Only repositories of github.com work, over HTTPS. An SSH address of GitHub is used as one for HTTPS.
 - There is no Git in [a folder of your computer](#open-a-folder-of-your-computer), because its `.git` stays out of the page. Use the Git of your computer there.
@@ -114,7 +117,7 @@ You can also sign in yourself: choose **Sign In** at the right end of the menu r
 When the app is not installed for a repository, choose **Manage Repository Access** in the menu below your name. The error message of `git` has the address too. GitHub lets you choose which repositories the app may use.
 To change somebody else's repository, fork it at GitHub first, and open your fork.
 
-You need no sign-in for new projects, for folders of your computer, or to edit, build, run and debug.
+You need no sign-in for new projects, for folders of your computer, for commits, or to edit, build, run and debug.
 
 The developers tested **Sign In** and **Open GitHub Repository** with a program that stands in for GitHub, not yet with GitHub itself.
 
@@ -129,7 +132,8 @@ unless you choose another **Framework**. Both kinds run.
 | **Class Library** in C#, Visual Basic or F# | Yes | Yes | | From a program that uses it | From a console program that uses it |
 | **OpenAvalon WPF Application** in C# or Visual Basic | Yes | Yes | Yes | Yes, in [a tab of its own](#run-a-wpf-program) | [Yes](#debug-a-wpf-program) |
 | **OpenAvalon WPF Application** in F# | Yes | Yes | Not tried | Yes, in [a tab of its own](#run-a-wpf-program) | [Yes](#debug-a-wpf-program) |
-| **OpenAvalon Windows Forms App** in C#, Visual Basic or F# | Yes, forms as text | Yes | No | Yes, in [a tab of its own](#run-a-wpf-program) | [Yes](#debug-a-wpf-program) |
+| **OpenAvalon Windows Forms App** in C# or Visual Basic | Yes | Yes | [Yes](#design-a-form) | Yes, in [a tab of its own](#run-a-wpf-program) | [Yes](#debug-a-wpf-program) |
+| **OpenAvalon Windows Forms App** in F# | Yes | Yes | No, write the form in code | Yes, in [a tab of its own](#run-a-wpf-program) | [Yes](#debug-a-wpf-program) |
 | Test projects (xUnit, NUnit, MSTest) | Yes | Yes | | No | No |
 | ASP.NET Core and Node.js | As text | No | | No | No |
 
@@ -143,11 +147,19 @@ These steps differ from [those of the desktop version](first-project.md).
 2. Enter the name `HelloWorld`. Keep the location `/home/OpenDevelop Projects`, which is in the browser, or enter a folder of your computer below `/folders`: see
    [below](#open-a-folder-of-your-computer).
 3. Leave **Create directory for solution** selected, and choose **Create**. A project that lies directly in `/home` or `/folders` does not build.
-4. With the first project, the page downloads the .NET SDK and says **Loading the .NET SDK…**. Wait until the project is in the **Projects** pad.
+4. With the first project, the page downloads the .NET SDK and says **Loading the .NET SDK…**. Wait until the project is in the **Projects** pad. Then its main source file opens.
 5. Press Ctrl+F5. The program is built and runs in the **Terminal** pad, as there is no console window.
 6. Press F5 to debug it. The debugger is one made for the browser, and it [can do less](#what-does-not-work) than the one of the desktop version.
 
 Chrome and Edge keep some shortcuts for themselves, such as Ctrl+N, Ctrl+T and Ctrl+W. Use the menus for those commands.
+
+## Design a Windows Forms form {#design-a-form}
+
+A new Windows Forms project opens its form in the [designer](designers.md#windows-forms-programs), with the source below it. Drag controls from the **Toolbox** pad onto the form, change them in the **Properties** pad, and double-click a button to write its
+click handler.
+
+- **Build a new project once.** Until then, a line below the form can say that the type `System.ComponentModel.Container` was not found. The build removes it.
+- Controls of your own project show in the form after a build, too.
 
 ## Run a WPF or Windows Forms program {#run-a-wpf-program}
 
@@ -201,8 +213,8 @@ Use one tab. A second one says that OpenDevelop is open in another tab, and does
 - Edit C# and Visual Basic with completion and error marks. F# has colors only.
 - Build, run and debug console programs in C#, Visual Basic and F#, with conditional breakpoints, steps, the call stack, variables and exceptions.
 - Design WPF windows of projects that use [OpenAvalon](../ui-framework/use-openavalon.md), and [run and debug these programs](#run-a-wpf-program) in C#, Visual Basic and F#. The designer was not tried with F# projects.
-- [Run and debug Windows Forms programs](#run-a-wpf-program) of projects that use OpenAvalon, in C#, Visual Basic and F#.
-- [Clone a repository of GitHub](#open-a-repository), and [commit, pull and push](#git).
+- [Design Windows Forms forms](#design-a-form) in C# and Visual Basic, and [run and debug the programs](#run-a-wpf-program) in C#, Visual Basic and F#, in projects that use OpenAvalon.
+- [Clone a repository of GitHub](#open-a-repository), and [use Git](#git) in the IDE and in the **Terminal** pad.
 - Restore NuGet packages from nuget.org. Another package source works only if it lets web pages read it (CORS).
 - Look into assemblies with the [decompiler](assemblies.md). To get the code, right-click the **Source** folder of the assembly and choose **Download Source (.zip)**. The file has all C# files,
   but no project file and no resources, so you cannot build it as it is.
@@ -211,10 +223,9 @@ Use one tab. A second one says that OpenDevelop is open in another tab, and does
 ## What the desktop version has and this one lacks {#what-does-not-work}
 
 - **Your program:** ASP.NET Core programs do not run. A program cannot start others or open network sockets. There is no `dotnet publish`: to publish a program, use the desktop version. C# files without a project do not run.
-- **Designers:** no Windows Forms designer. Forms open as text.
 - **Debugger:** no Hot Reload, no attaching, no memory dumps, no **Set Next Statement**, no lambdas in watches, and no stepping into code without symbols, such as .NET itself.
 - **Tests:** the **Unit Tests** pad does not run them.
-- **Git:** only [with GitHub](#git), with fewer commands, and no command for push in the menus.
+- **Git:** the only server is [GitHub](#git), and there are no hooks, no SSH and no Git LFS.
 - **Tools:** no Chat, C# and F# Interactive, Android and iOS tools, or language servers for other languages. You cannot install AddIns.
 - **SDK:** the page has one .NET 11 SDK. You cannot choose another one.
 
@@ -264,7 +275,7 @@ You can [put the web version on your own server](web-server.md), for example to 
 
 ## Licenses and privacy
 
-See the [licenses](https://ide.opendevelop.net/licenses/) of everything that the page sends, and the [privacy page](../privacy.md#opendevelop-in-the-browser).
+See the [licenses](https://ide.opendevelop.net/licenses/) of everything that the page sends. Git has a license of its own, the GPL 2, and [its source is public](https://github.com/lextudio/web-git) too. See also the [privacy page](../privacy.md#opendevelop-in-the-browser).
 
 ## What was tried
 
@@ -273,5 +284,8 @@ a package update, saved files after a reload, and the second tab. On 26 December
 
 The developers also ran and debugged a C# WPF program on the public site, in Ardia, another browser based on Chromium. In F#, they ran and debugged such a program on the finished site before it was published. They did not debug a WPF program in Visual Basic. The rest of this page comes from the source of the web version and from its developers, whose automatic
 tests also cover the WPF designer and running a WPF program. Edge, Windows and Linux were not tried. On 27 December 2026, I tried the next version on the public site in the same browser: a public repository opened by its address, `git status`, `git log` and `git pull`, which did not need a sign-in at that time, `dotnet build` and `dotnet run`, and a new Windows Forms project in C#, which built and
-showed its form. Later that day the sign-in at GitHub was switched on, and I saw the page ask for it. I did not sign in. I have not tried `git commit` or `git push`, debugging a Windows Forms program, the download of decompiled code, or a complete sign-in: those parts follow the source. The developers tried all but `git commit` on the finished
-site before it was published, the sign-in and the push only with a simulated GitHub.
+showed its form. Later that day the sign-in at GitHub was switched on, and I saw the page ask for it. I did not sign in.
+
+In the evening of that day, I tried the version with the Windows Forms designer and with Git itself on the public site: a new Windows Forms project in C# and one in Visual Basic, with a button dragged from the **Toolbox** pad, and in Visual Basic its click handler. In a new
+repository in the browser, I tried commits, a tag, `git stash` and `git rebase` in the **Terminal** pad, a commit in **Git Changes**, and **Git Workbench**. I have not tried `git push`, submodules, pictures in a form, controls of the project in a form, debugging a Windows Forms program,
+the download of decompiled code, or a complete sign-in: those parts follow the source and the developers' tests. They tried the sign-in and the push only with a simulated GitHub.

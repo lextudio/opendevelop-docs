@@ -959,6 +959,7 @@
 /manual/web
 /manual/web#by-an-address
 /manual/web#debug-a-wpf-program
+/manual/web#design-a-form
 /manual/web#from-the-ide
 /manual/web#git
 /manual/web#github-sign-in
@@ -1692,6 +1693,7 @@
 /zh-hans/manual/web
 /zh-hans/manual/web#by-an-address
 /zh-hans/manual/web#debug-a-wpf-program
+/zh-hans/manual/web#design-a-form
 /zh-hans/manual/web#from-the-ide
 /zh-hans/manual/web#git
 /zh-hans/manual/web#github-sign-in
@@ -2425,6 +2427,7 @@
 /zh-hant/manual/web
 /zh-hant/manual/web#by-an-address
 /zh-hant/manual/web#debug-a-wpf-program
+/zh-hant/manual/web#design-a-form
 /zh-hant/manual/web#from-the-ide
 /zh-hant/manual/web#git
 /zh-hant/manual/web#github-sign-in

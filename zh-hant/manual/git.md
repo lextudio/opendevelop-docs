@@ -131,7 +131,7 @@ OpenDevelop 會顯示檔案的 Git 狀態。從 6.0.0 RC12 起，它還為儲存
 
 - 在你沒有[信任](workspace-trust.md)的資料夾中，只能檢視儲存庫，不能變更它，因為 `git` 可能會啟動儲存庫指定的程式。
 - 沒有互動式重定基底，也不能新增或編輯遠端。
-- **Git Workbench** 和 **Git 變更**不能在[網頁版](web.md)中使用。網頁版有[自己的命令](web.md#git)。
+- [網頁版](web.md)也有這些檢視，用於 GitHub 儲存庫，但[沒有 hook、SSH 和 Git LFS](web.md#git)。
 
 開發者在 Windows 和 macOS 上試過這些檢視，其中[解決衝突](#resolve-conflicts)的索引標籤只在 Windows 上試過。我還沒有試過。
 

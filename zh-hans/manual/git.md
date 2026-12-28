@@ -131,7 +131,7 @@ OpenDevelop 会显示文件的 Git 状态。从 6.0.0 RC12 起，它还为仓库
 
 - 在你没有[信任](workspace-trust.md)的文件夹里，只能查看仓库，不能更改它，因为 `git` 可能会启动仓库指定的程序。
 - 没有交互式变基，也不能添加或编辑远程仓库。
-- **Git Workbench** 和 **Git 更改**不能在[网页版](web.md)里使用。网页版有[自己的命令](web.md#git)。
+- [网页版](web.md)也有这些视图，用于 GitHub 仓库，但[没有钩子、SSH 和 Git LFS](web.md#git)。
 
 开发者在 Windows 和 macOS 上试过这些视图，其中[解决冲突](#resolve-conflicts)的标签页只在 Windows 上试过。我还没有试过。
 
