@@ -96,10 +96,53 @@ Without it the project has no translation files, and the Translator does not sho
 
 ### Keep both kinds of files the same {#keep-both-kinds-of-files-the-same}
 
-In your own project, put the translation files and the files of the program into the repository. Saving a language in the Translator writes both. To do it by
-hand, right-click the project in the **Projects** pad:
+In a project from the template, put the translation files and the files of the program into the repository. Saving a language in
+the Translator writes both. To do it by hand, right-click the project in the **Projects** pad:
 
 - **Update Translation Files** takes over texts that were added, changed or removed in the files of the program, for example after you pulled new commits.
 - **Write Program Files** writes the files of the program from the translation files, for example after you edited an `.xlf` file with another tool.
 
 If a translation was changed in both places, the text of the program's file is kept and has to be checked again. The other one is in the **Notes** column.
+
+### Keep only the translation files {#keep-only-the-translation-files}
+
+With the [LeXtudio.Translation.Sdk](https://www.nuget.org/packages/LeXtudio.Translation.Sdk) package, the build makes
+the `.resx` files of the other languages, as in OpenDevelop's own project. Only the `.xlf` files are then in the repository. The
+package is a preview version. The **Translation Project** template does not use it, so change the project by hand:
+
+1. If your program already has translations, choose **Update Translation Files** first, so that the `.xlf` files have all of them.
+   Commit the `.xlf` files, then delete the old files of the other languages, such as `Texts.fr.resx`. If they stay, the
+   build of the program stops with error MSB3577, because each language is there twice.
+2. Name the SDK and its version in the first line of the `.transproj` file, and list the languages. This example is in a
+   `translations` folder beside the `App` folder of the program:
+
+   ```xml
+   <Project Sdk="LeXtudio.Translation.Sdk/0.1.0-preview.7.1">
+     <PropertyGroup>
+       <Languages>de;fr</Languages>
+       <TranslationRoot>..</TranslationRoot>
+     </PropertyGroup>
+     <ItemGroup>
+       <TranslationSource Include="../App/Resources/*.resx" />
+     </ItemGroup>
+   </Project>
+   ```
+
+   `<TranslationRoot>` is a folder that has all files with original texts below it.
+3. Add this target to the project file of the program. The folder in `Link` is the one that has the original `.resx` file:
+
+   ```xml
+   <Target Name="AddTranslations" BeforeTargets="AssignTargetPaths">
+     <MSBuild Projects="../translations/App.transproj" RemoveProperties="TargetFramework;RuntimeIdentifier;OutputPath">
+       <Output TaskParameter="TargetOutputs" ItemName="Translation" />
+     </MSBuild>
+     <ItemGroup>
+       <EmbeddedResource Include="@(Translation)" Link="Resources\%(Filename)%(Extension)" />
+     </ItemGroup>
+   </Target>
+   ```
+
+4. Build the program, and check that it shows the translations. The build writes the files of the other languages below
+   `obj/culture` in the folder of the translation project.
+
+OpenDevelop has the SDK in it. `dotnet build` takes it from nuget.org, and needs .NET 10 or later.

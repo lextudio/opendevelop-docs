@@ -933,6 +933,7 @@
 /manual/translation-projects
 /manual/translation-projects#find-what-to-work-on
 /manual/translation-projects#keep-both-kinds-of-files-the-same
+/manual/translation-projects#keep-only-the-translation-files
 /manual/translation-projects#make-a-project-for-your-own-app
 /manual/translation-projects#see-who-translated-a-text-and-who-checked-it
 /manual/translation-projects#translate-many-files-together
@@ -1683,6 +1684,7 @@
 /zh-hans/manual/translation-projects
 /zh-hans/manual/translation-projects#find-what-to-work-on
 /zh-hans/manual/translation-projects#keep-both-kinds-of-files-the-same
+/zh-hans/manual/translation-projects#keep-only-the-translation-files
 /zh-hans/manual/translation-projects#make-a-project-for-your-own-app
 /zh-hans/manual/translation-projects#see-who-translated-a-text-and-who-checked-it
 /zh-hans/manual/translation-projects#translate-opendevelop
@@ -2433,6 +2435,7 @@
 /zh-hant/manual/translation-projects
 /zh-hant/manual/translation-projects#find-what-to-work-on
 /zh-hant/manual/translation-projects#keep-both-kinds-of-files-the-same
+/zh-hant/manual/translation-projects#keep-only-the-translation-files
 /zh-hant/manual/translation-projects#make-a-project-for-your-own-app
 /zh-hant/manual/translation-projects#see-who-translated-a-text-and-who-checked-it
 /zh-hant/manual/translation-projects#translate-opendevelop

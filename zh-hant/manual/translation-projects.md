@@ -78,9 +78,46 @@ AI 翻譯的內容一律會註明。在有人讀過並標記之前，它一直�
 
 ### 讓兩種檔案保持一致 {#keep-both-kinds-of-files-the-same}
 
-在你自己的專案中，翻譯檔案和程式的檔案都要放進儲存庫。在翻譯工具中儲存一種語言時，兩者都會寫入。需要手動操作時，在**專案**面板中以滑鼠右鍵按一下該專案：
+在用範本建立的專案中，翻譯檔案和程式的檔案都要放進儲存庫。在翻譯工具中儲存一種語言時，兩者都會寫入。需要手動操作時，在**專案**面板中以滑鼠右鍵按一下該專案：
 
 - **更新翻譯檔案**：取得程式檔案中新增、變更和刪除的文字，例如在提取新的提交之後使用。
 - **寫入程式檔案**：根據翻譯檔案寫出程式的檔案，例如在用其他工具編輯 `.xlf` 檔案之後使用。
 
 如果同一段譯文在兩處都有變更，會保留程式檔案中的文字，並需要重新檢查；另一段顯示在**說明**欄中。
+
+### 只保留翻譯檔案 {#keep-only-the-translation-files}
+
+使用 [LeXtudio.Translation.Sdk](https://www.nuget.org/packages/LeXtudio.Translation.Sdk) 套件時，其他語言的 `.resx` 檔案由建置產生，與 OpenDevelop 自己的專案一樣，儲存庫裡只需要 `.xlf` 檔案。這個套件目前是預覽版。**Translation Project** 範本沒有使用它，需要手動修改專案：
+
+1. 如果程式已經有譯文，先選擇**更新翻譯檔案**，讓 `.xlf` 檔案包含全部譯文。提交 `.xlf` 檔案，然後刪除其他語言的舊檔案，例如 `Texts.fr.resx`。如果保留它們，每種語言就會出現兩次，程式的建置會因錯誤 MSB3577 而停止。
+2. 在 `.transproj` 檔案的第一行寫明 SDK 及其版本，並列出語言。下面的範例位於 `translations` 資料夾，與程式的 `App` 資料夾並列：
+
+   ```xml
+   <Project Sdk="LeXtudio.Translation.Sdk/0.1.0-preview.7.1">
+     <PropertyGroup>
+       <Languages>de;fr</Languages>
+       <TranslationRoot>..</TranslationRoot>
+     </PropertyGroup>
+     <ItemGroup>
+       <TranslationSource Include="../App/Resources/*.resx" />
+     </ItemGroup>
+   </Project>
+   ```
+
+   `<TranslationRoot>` 是一個資料夾，所有原文檔案都在它下面。
+3. 在程式的專案檔中加入這個目標。`Link` 中的資料夾就是原文 `.resx` 檔案所在的資料夾：
+
+   ```xml
+   <Target Name="AddTranslations" BeforeTargets="AssignTargetPaths">
+     <MSBuild Projects="../translations/App.transproj" RemoveProperties="TargetFramework;RuntimeIdentifier;OutputPath">
+       <Output TaskParameter="TargetOutputs" ItemName="Translation" />
+     </MSBuild>
+     <ItemGroup>
+       <EmbeddedResource Include="@(Translation)" Link="Resources\%(Filename)%(Extension)" />
+     </ItemGroup>
+   </Target>
+   ```
+
+4. 建置程式，確認它能顯示譯文。建置會把其他語言的檔案寫到翻譯專案資料夾的 `obj/culture` 下面。
+
+OpenDevelop 內建這個 SDK。`dotnet build` 從 nuget.org 取得它，並且需要 .NET 10 或更新版本。
