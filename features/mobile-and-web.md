@@ -37,6 +37,8 @@ release.
 
 Open [ide.opendevelop.net](https://ide.opendevelop.net/), and the IDE is there. There is nothing to install, not even .NET: a .NET SDK comes with the page.
 
+- **Try an idea at any time** in a new project: a console program, a WPF window, a Windows Forms form or a library, in C#, Visual Basic or F#. It needs [no sign-in and no preparation](../manual/web.md#make-a-project).
+- **Learn C# without setting up a computer.** Beginners can [write, run and debug a first program](../manual/web.md#learn-csharp) with no Visual Studio, no Visual Studio Code and no .NET SDK.
 - **It is open source,** like all of OpenDevelop, under the MIT License. Anyone can get [the code](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser), change it, and
   run a copy.
 - **It works in the page, not on a server.** The IDE, the compilers and your program are WebAssembly in the sandbox of Chrome or Edge. The server sends files, and it

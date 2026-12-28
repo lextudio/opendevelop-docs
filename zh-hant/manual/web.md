@@ -4,7 +4,7 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 
 # 網頁版 OpenDevelop
 
-網頁版就是在網頁中執行的 IDE：[ide.opendevelop.net](https://ide.opendevelop.net/)。什麼都不用安裝，連 .NET 也不用。編輯器、編譯器和你的程式都在你電腦上的瀏覽器中執行。你還可以用網址直接[開啟 GitHub 儲存庫](#open-a-repository)。
+網頁版就是在網頁中執行的 IDE：[ide.opendevelop.net](https://ide.opendevelop.net/)。什麼都不用安裝，連 .NET 也不用。編輯器、編譯器和你的程式都在你電腦上的瀏覽器中執行。有了想法，隨時可以[新增專案](#make-a-project)來試驗。你還可以用網址直接[開啟 GitHub 儲存庫](#open-a-repository)。
 
 ::: warning 這是預覽版
 它是開發版，可能比最新發行的版本更新，不如桌面版穩定。請把重要的專案放在[電腦的資料夾](#where-your-files-are)中，或推送到 GitHub。日常工作請[安裝 OpenDevelop](installation.md)。
@@ -12,7 +12,7 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 
 ## 什麼時候用桌面版 {#desktop-version}
 
-網頁版適合初次認識 OpenDevelop、查看儲存庫和撰寫小程式。如果你想做下面這些事，請[安裝桌面版](installation.md)：
+網頁版適合隨時新增專案試驗想法、查看儲存庫和撰寫小程式。如果你想做下面這些事，請[安裝桌面版](installation.md)：
 
 - 執行 ASP.NET Core 程式，或執行單元測試
 - 用熱重新載入在程式執行時修改程式碼
@@ -37,6 +37,42 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 - 第一次造訪需要較好的網路：視窗出現之前大約要下載 90 MB；第一次開啟專案時，還要為 .NET SDK、建置過程和 C# 服務再下載大約 130 MB。這兩個數字是依網站的檔案計算的。瀏覽器會保留這些檔案，以後啟動會更快。
 
 如果瀏覽器缺少什麼，網頁會在開始大量下載之前告訴你。
+
+## 新增專案，試驗想法 {#make-a-project}
+
+想試點什麼，就新增一個專案：不用登入，不用安裝，也不用選擇電腦上的資料夾。依你的想法選擇範本：
+
+| 想試驗 | 範本 |
+|---|---|
+| 一段程式碼、一個演算法或一個 NuGet 套件 | **Console App** |
+| 用 XAML 撰寫的視窗 | **OpenAvalon WPF Application** |
+| 有控制項的表單 | **OpenAvalon Windows Forms App** |
+| 供多個程式共用的程式碼 | **Class Library** |
+
+每種範本都有 C#、Visual Basic 和 F# 版本。各自能做什麼，請見[這張表](#project-types)。
+
+下面以主控台程式為例，步驟與[桌面版](first-project.md)不同。
+
+1. 選擇**檔案 > 新增 > 方案**，選取 **Console App**，然後選擇 **Next**。如果清單很短，表示它只顯示你用過的範本，請選擇 **All project types**。
+2. 輸入名稱 `HelloWorld`。位置可以保留 `/home/OpenDevelop Projects`，它在瀏覽器中；也可以填 `/folders` 下面你電腦上的資料夾，請見[下文](#open-a-folder-of-your-computer)。
+3. 保持**建立方案的目錄**為選取狀態，然後選擇**建立**。直接放在 `/home` 或 `/folders` 中的專案不能建置。
+4. 第一次建立專案時，網頁會下載 .NET SDK，並顯示 **Loading the .NET SDK…**。請等到專案出現在**專案**面板中，隨後會開啟它的主要原始程式檔。
+5. 按 Ctrl+F5。程式建置後會在**終端機**面板中執行，因為這裡沒有主控台視窗。
+6. 按 F5 偵錯。這個偵錯工具是專為瀏覽器製作的，功能[比桌面版少](#what-does-not-work)。
+
+Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。這些命令請用功能表執行。
+
+WPF 和 Windows Forms 專案的建立步驟相同。它們的視窗或表單會在設計工具中開啟（F# 表單除外），[程式在單獨的分頁中執行](#run-a-wpf-program)。
+
+想試用某個套件，請選擇**專案 > 管理套件...**。想保留專案，請[複製到自己的磁碟或推送到 GitHub](#where-your-files-are)。
+
+### 如果你正在學 C# {#learn-csharp}
+
+不用先設定電腦，就能寫出並執行第一個程式。你不需要 Visual Studio、Visual Studio Code、.NET SDK，也不需要帳號：開啟網頁，新增一個 **Console App**，再按 Ctrl+F5。自動完成、錯誤提示和有中斷點的偵錯工具一開始就有。如果電腦不允許你安裝程式，只要有 Chrome 或 Edge，也可以這樣學。
+
+Visual Studio Code 也有網頁版，但它主要用來閱讀和編輯程式碼。它的[文件](https://code.visualstudio.com/docs/setup/vscode-web)說明，網頁版沒有終端機和偵錯工具；要執行程式碼，建議改用桌面版、GitHub Codespaces，或透過通道連線到另一台電腦。OpenDevelop 直接在網頁中建置、執行和偵錯你的程式，背後沒有另一台電腦。
+
+開始之前請注意：第一次造訪的[下載量很大](#what-you-need)；你的程式只存放在這個瀏覽器中，直到你把它們[儲存到別處](#where-your-files-are)。
 
 ## 試試範例 {#try-a-sample}
 
@@ -133,7 +169,7 @@ git push
 
 ## 能使用哪些專案 {#project-types}
 
-**檔案 > 新增 > 方案**中提供前五種專案。新增的主控台程式和類別庫以 .NET 11 為目標；新增的 WPF 程式以 .NET 10 為目標，除非你選擇了別的 **Framework**。兩種都能執行。
+**檔案 > 新增 > 方案**中提供下表中除最後兩種以外的所有專案。新增的主控台程式和類別庫以 .NET 11 為目標；新增的 WPF 程式以 .NET 10 為目標，除非你選擇了別的 **Framework**。兩種都能執行。
 
 | 專案 | 編輯 | 建置 | 設計 | 執行 | 偵錯 |
 |---|---|---|---|---|---|
@@ -147,19 +183,6 @@ git push
 | ASP.NET Core 和 Node.js | 以文字形式 | 不可以 | | 不可以 | 不可以 |
 
 後兩種專案可以開啟現有的，但要執行它們，請用[桌面版](installation.md)。
-
-## 建立第一個專案 {#make-a-project}
-
-這裡的步驟與[桌面版的步驟](first-project.md)不同。
-
-1. 選擇**檔案 > 新增 > 方案**，選取 **Console App**，然後選擇 **Next**。如果清單很短，表示它只顯示你用過的範本，請選擇 **All project types**。
-2. 輸入名稱 `HelloWorld`。位置可以保留 `/home/OpenDevelop Projects`，它在瀏覽器中；也可以填 `/folders` 下面你電腦上的資料夾，請見[下一節](#open-a-folder-of-your-computer)。
-3. 保持**建立方案的目錄**為選取狀態，然後選擇**建立**。直接放在 `/home` 或 `/folders` 中的專案不能建置。
-4. 第一次建立專案時，網頁會下載 .NET SDK，並顯示 **Loading the .NET SDK…**。請等到專案出現在**專案**面板中，隨後會開啟它的主要原始程式檔。
-5. 按 Ctrl+F5。程式建置後會在**終端機**面板中執行，因為這裡沒有主控台視窗。
-6. 按 F5 偵錯。這個偵錯工具是專為瀏覽器製作的，功能[比桌面版少](#what-does-not-work)。
-
-Chrome 和 Edge 會保留一些快速鍵，例如 Ctrl+N、Ctrl+T 和 Ctrl+W。這些命令請用功能表執行。
 
 ## 設計 Windows Forms 表單 {#design-a-form}
 

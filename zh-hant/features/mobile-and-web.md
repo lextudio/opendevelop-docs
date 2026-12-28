@@ -34,6 +34,8 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 
 開啟 [ide.opendevelop.net](https://ide.opendevelop.net/) 就能使用 IDE。什麼都不用安裝，連 .NET 也不用：網頁自帶 .NET SDK。
 
+- **隨時新增專案，試驗想法：** 主控台程式、WPF 視窗、Windows Forms 表單或類別庫，C#、Visual Basic 和 F# 都可以，[不用登入，也不用準備什麼](../manual/web.md#make-a-project)。
+- **學習 C#，不用先設定電腦：** 初學者不用安裝 Visual Studio、Visual Studio Code 或 .NET SDK，就能[撰寫、執行和偵錯第一個程式](../manual/web.md#learn-csharp)。
 - **完全開放原始碼：**和整個 OpenDevelop 一樣採用 MIT 授權條款，任何人都可以取得[程式碼](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)、修改它，並執行自己的一份。
 - **IDE 在網頁中執行，不在伺服器上。**IDE、編譯器和你的程式都是 WebAssembly，在 Chrome 或 Edge 的沙箱中執行。伺服器負責傳送檔案，並在你使用 Git 時把要求轉送給 GitHub，[什麼都不儲存](../manual/web.md#open-source)。NuGet 套件直接從 nuget.org 下載。
 - **完整的開發過程：**建立、編輯、設計、建置、執行和偵錯。

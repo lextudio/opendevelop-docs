@@ -969,6 +969,7 @@
 /manual/web#git
 /manual/web#github-sign-in
 /manual/web#if-it-stops
+/manual/web#learn-csharp
 /manual/web#licenses-and-privacy
 /manual/web#link-to-your-repository
 /manual/web#make-a-project
@@ -1709,6 +1710,7 @@
 /zh-hans/manual/web#git
 /zh-hans/manual/web#github-sign-in
 /zh-hans/manual/web#if-it-stops
+/zh-hans/manual/web#learn-csharp
 /zh-hans/manual/web#licenses-and-privacy
 /zh-hans/manual/web#link-to-your-repository
 /zh-hans/manual/web#make-a-project
@@ -2449,6 +2451,7 @@
 /zh-hant/manual/web#git
 /zh-hant/manual/web#github-sign-in
 /zh-hant/manual/web#if-it-stops
+/zh-hant/manual/web#learn-csharp
 /zh-hant/manual/web#licenses-and-privacy
 /zh-hant/manual/web#link-to-your-repository
 /zh-hant/manual/web#make-a-project

@@ -5,7 +5,7 @@ description: Use the free OpenDevelop IDE in Chrome or Edge without installing i
 # OpenDevelop in the browser
 
 The web version is the IDE in a web page: [ide.opendevelop.net](https://ide.opendevelop.net/). There is nothing to install, not even .NET. The
-editor, the compiler and your programs run in the browser, on your computer. You can also [open a repository of GitHub](#open-a-repository) by its address.
+editor, the compiler and your programs run in the browser, on your computer. [Make a new project](#make-a-project) whenever you want to try an idea. You can also [open a repository of GitHub](#open-a-repository) by its address.
 
 ::: warning This is a preview
 It is a development build. It can be newer than the latest release, and it is not as stable as the desktop version. Keep projects that matter in
@@ -14,7 +14,7 @@ It is a development build. It can be newer than the latest release, and it is no
 
 ## When to use the desktop version {#desktop-version}
 
-The web version is good for a first look at OpenDevelop, for looking into a repository, and for small programs. [Install the desktop version](installation.md) when you want to:
+The web version is good for trying an idea in a new project at any time, for looking into a repository, and for small programs. [Install the desktop version](installation.md) when you want to:
 
 - run ASP.NET Core programs, or run unit tests
 - change code while the program runs, with Hot Reload
@@ -46,6 +46,45 @@ the package sources that you added, when you search or restore packages. Git's r
   .NET SDK, the build and the C# service. These numbers are calculated from the files of the site. The browser keeps the files, so later visits start faster.
 
 If the browser lacks something, the page says what, before the large download starts.
+
+## Try an idea in a new project {#make-a-project}
+
+When you want to try something, make a new project. It needs no sign-in, no installation and no folder of your computer. Choose the template that fits:
+
+| To try | Template |
+|---|---|
+| A piece of code, an algorithm, or a NuGet package | **Console App** |
+| A window with XAML | **OpenAvalon WPF Application** |
+| A form with controls | **OpenAvalon Windows Forms App** |
+| Code that several programs share | **Class Library** |
+
+Each one is there for C#, Visual Basic and F#. [This table](#project-types) says what works for which.
+
+For a console program, these are the steps. They differ from [those of the desktop version](first-project.md).
+
+1. Choose **File > New > Solution**, select **Console App** and choose **Next**. If the list is short, it has only the templates that you used before: choose **All project types**.
+2. Enter the name `HelloWorld`. Keep the location `/home/OpenDevelop Projects`, which is in the browser, or enter a folder of your computer below `/folders`: see
+   [below](#open-a-folder-of-your-computer).
+3. Leave **Create directory for solution** selected, and choose **Create**. A project that lies directly in `/home` or `/folders` does not build.
+4. With the first project, the page downloads the .NET SDK and says **Loading the .NET SDK…**. Wait until the project is in the **Projects** pad. Then its main source file opens.
+5. Press Ctrl+F5. The program is built and runs in the **Terminal** pad, as there is no console window.
+6. Press F5 to debug it. The debugger is one made for the browser, and it [can do less](#what-does-not-work) than the one of the desktop version.
+
+Chrome and Edge keep some shortcuts for themselves, such as Ctrl+N, Ctrl+T and Ctrl+W. Use the menus for those commands.
+
+A WPF or Windows Forms project starts the same way. Its window or form opens in the designer, except for a form in F#, and [the program runs in a tab of its own](#run-a-wpf-program).
+
+To try a package, choose **Project > Manage Packages...**. To keep the project, [copy it to your disk or push it](#where-your-files-are).
+
+### If you are learning C# {#learn-csharp}
+
+You can write and run your first program without setting up a computer for it. You need no Visual Studio, no Visual Studio Code, no .NET SDK and no account: open the page, make a **Console App**, and press Ctrl+F5.
+Completion, error marks and a debugger with breakpoints are there from the start. This also helps on a computer where you may not install programs, if it has Chrome or Edge.
+
+Visual Studio Code has a web version too, but it is made for reading and editing. Its [documentation](https://code.visualstudio.com/docs/setup/vscode-web) says that the terminal and the debugger are not available there, and recommends the desktop application, GitHub Codespaces or
+a tunnel to another computer for running code. OpenDevelop builds, runs and debugs your program in the page itself, with no computer behind it.
+
+Before you begin, know this: the first visit is [a large download](#what-you-need), and your programs are only in this browser until you [save them elsewhere](#where-your-files-are).
 
 ## Try a sample
 
@@ -144,7 +183,7 @@ The developers tested **Sign In** and **Open GitHub Repository** with a program 
 
 ## Which projects work {#project-types}
 
-**File > New > Solution** offers the first five types. A new console program or library is for .NET 11, and a new WPF program for .NET 10
+**File > New > Solution** offers all types of this table but the last two. A new console program or library is for .NET 11, and a new WPF program for .NET 10
 unless you choose another **Framework**. Both kinds run.
 
 | Project | Edit | Build | Design | Run | Debug |
@@ -159,20 +198,6 @@ unless you choose another **Framework**. Both kinds run.
 | ASP.NET Core and Node.js | As text | No | | No | No |
 
 You can open existing projects of the last two types, but use the [desktop version](installation.md) to run them.
-
-## Make your first project {#make-a-project}
-
-These steps differ from [those of the desktop version](first-project.md).
-
-1. Choose **File > New > Solution**, select **Console App** and choose **Next**. If the list is short, it has only the templates that you used before: choose **All project types**.
-2. Enter the name `HelloWorld`. Keep the location `/home/OpenDevelop Projects`, which is in the browser, or enter a folder of your computer below `/folders`: see
-   [below](#open-a-folder-of-your-computer).
-3. Leave **Create directory for solution** selected, and choose **Create**. A project that lies directly in `/home` or `/folders` does not build.
-4. With the first project, the page downloads the .NET SDK and says **Loading the .NET SDK…**. Wait until the project is in the **Projects** pad. Then its main source file opens.
-5. Press Ctrl+F5. The program is built and runs in the **Terminal** pad, as there is no console window.
-6. Press F5 to debug it. The debugger is one made for the browser, and it [can do less](#what-does-not-work) than the one of the desktop version.
-
-Chrome and Edge keep some shortcuts for themselves, such as Ctrl+N, Ctrl+T and Ctrl+W. Use the menus for those commands.
 
 ## Design a Windows Forms form {#design-a-form}
 
