@@ -1,0 +1,105 @@
+# Translate many files together
+
+A translation project puts all files with texts into one work area. You see every text of a language in one list, with the
+file it is in, and the same terms are used everywhere. OpenDevelop itself is translated with one. To edit a single file, see
+[Translate .resx files](translator.md).
+
+## Translate OpenDevelop
+
+1. Get the source code: clone `https://github.com/lextudio/OpenDevelop`.
+2. Choose **File > Open > Project/Solution** and open `translations/OpenDevelop.transproj` in it. You do not need to build
+   OpenDevelop.
+3. In the **Projects** pad, right-click the project and choose **Translate**. A tab lists the languages and the files, and how
+   far each one is.
+4. Choose **Open** beside your language.
+5. Enter your name in the **Your name** box. It is written into the translation files with what you translate or review.
+6. Translate in the **Translation** column, or read a translation that is there and choose **Mark as reviewed** if it is right.
+7. Save with **File > Save All**. This writes the translation file of your language, such as `translations/xliff/fr.xlf`.
+8. Commit this file, and `translations/OpenDevelop.tbx` if you changed terms, and open a pull request.
+
+The files that OpenDevelop reads are made from the translation files when it is built, so there is nothing else to change. The
+English texts are in `StringResources.resx` and in the `string-resources.json` files of the add-ins.
+
+You do not have to finish a language. A pull request with a few reviewed texts helps too.
+
+## Find what to work on
+
+- The first box shows only some of the texts, such as those without a translation or with a problem.
+- **Not reviewed** in the first box shows the translations that nobody has checked yet.
+- The second box shows only the texts of one file.
+- **Reference language** shows another language beside the original.
+
+## See who translated a text, and who checked it
+
+Two columns tell you how far you can trust a translation:
+
+| Column | What it says |
+|---|---|
+| **Origin** | Who made the translation: the name of a person, or the name of an AI tool. **Unknown** means that nothing shows who made it. An AI tool whose model is not known is named as such. |
+| **Review** | Whether a person has checked it: **Not reviewed**, **Partly reviewed** or **Reviewed**, with the name of the reviewer. |
+
+A translation by AI is always named as one. It stays **Not reviewed** until a person has read it and marked it.
+
+**Partly reviewed** means that the text came with a pull request of which a person checked only a part. When the original
+text changes, its translation has to be checked again.
+
+## Work with the translation files
+
+Translators work on one file for each language, such as `xliff/fr.xlf` in the folder of the project. It has the texts of all
+files of the program, and also what those files cannot hold: the origin, the review and notes. The program does not read it.
+It reads its own `.resx` and `string-resources.json` files, which are written from the translation file.
+
+In OpenDevelop's own project the build writes them, and only the translation files are in the repository. If you add an English text to OpenDevelop, right-click
+the project in the **Projects** pad, choose **Update Translation Files**, and commit the changed `.xlf` files with it.
+
+The translation files are XLIFF 2.1, a standard format, so a translation tool that reads XLIFF 2.1 can edit them too.
+The origin of a text changed that way is **Unknown**, and it
+counts as **Not reviewed** until somebody marks it in the Translator.
+
+## Use the same terms
+
+The terms are on the right. Each has a preferred translation, and may have others that are allowed, forms of the word, and
+translations that must not be used.
+
+- Select a text to see the terms in it.
+- Select a term and choose the filter button to see all texts that use it. The list also says how many of them do not follow
+  the term.
+- Change the preferred translation of a term, and the Translator lists the texts that have the old one, with the new text beside
+  it. Clear the box of those to leave alone, and choose **Replace selected**.
+- For a language with endings, such as Russian or Finnish, enter the part of the word that never changes as a word form.
+
+The terms are in a TBX file, a standard format that other translation tools read too. The import button takes over the
+terms of another TBX file that your texts use.
+
+## Make a project for your own app
+
+Choose **File > New > Solution** and pick **Translation Project**. The `.transproj` file names the files to translate:
+
+```xml
+<ItemGroup>
+  <TranslationSource Include="**/*.resx" Exclude="**/bin/**;**/obj/**" />
+</ItemGroup>
+```
+
+It names the files with the original texts. The translations, such as `Text.fr.resx` for `Text.resx`, are found by
+their names, and a file that is missing is made with its first translation. `<Languages>` lists the languages, such as
+`de;fr`. When it is empty, the project has the languages that its files have.
+
+`<XliffFolder>` names the folder of the translation files. A new project has it. Add this line to a `<PropertyGroup>` of an
+older one:
+
+```xml
+<XliffFolder>xliff</XliffFolder>
+```
+
+Without it the project has no translation files, and the Translator does not show who translated and who checked a text.
+
+### Keep both kinds of files the same {#keep-both-kinds-of-files-the-same}
+
+In your own project, put the translation files and the files of the program into the repository. Saving a language in the Translator writes both. To do it by
+hand, right-click the project in the **Projects** pad:
+
+- **Update Translation Files** takes over texts that were added, changed or removed in the files of the program, for example after you pulled new commits.
+- **Write Program Files** writes the files of the program from the translation files, for example after you edited an `.xlf` file with another tool.
+
+If a translation was changed in both places, the text of the program's file is kept and has to be checked again. The other one is in the **Notes** column.

@@ -36,6 +36,7 @@
 - [书签](bookmarks.md)：标记代码行并在它们之间跳转。
 - [聊天和 AI 代码补全](chat.md)：使用你自己安装的编程代理。
 - [翻译 .resx 文件](translator.md)：编辑并检查译文。
+- [一起翻译多个文件](translation-projects.md)：应用的所有文件在一个列表里，使用同一套术语。
 - [搜索](search.md)：在文件中查找文本，阅读“搜索结果”面板。
 - [NuGet 包](packages.md)：添加、移除和还原项目的包。
 - [文本模板（T4）](text-templates.md)：运行生成代码或文本的 `.tt` 模板。

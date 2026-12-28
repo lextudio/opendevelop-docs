@@ -36,6 +36,7 @@
 - [書籤](bookmarks.md)：標記行並在之間跳轉。
 - [Chat 與 AI 程式碼完成](chat.md)：搭配你自行安裝的程式設計代理程式工作。
 - [翻譯 .resx 檔案](translator.md)：編輯翻譯並檢查。
+- [一起翻譯多個檔案](translation-projects.md)：應用程式的所有檔案在一個清單裡，使用同一套術語。
 - [搜尋](search.md)：在檔案中尋找文字，並閱讀「搜尋結果」窗格。
 - [NuGet 套件](packages.md)：新增、移除和還原專案的套件。
 - [文字範本（T4）](text-templates.md)：執行會寫出程式碼或文字的 `.tt` 範本。
