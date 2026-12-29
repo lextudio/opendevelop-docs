@@ -5,6 +5,10 @@ A **layout** is an arrangement of them.
 
 Parts of this page come from reading the source of OpenDevelop and were not tried in the IDE. Those parts say so.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+<!-- /walkthroughs -->
+
 ## Show and hide a pad {#show-and-hide-a-pad}
 
 The **View** menu lists the pads: Tools, Outline, Errors, Task List, Output, Properties (F4), Projects, Package Management

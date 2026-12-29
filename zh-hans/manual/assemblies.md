@@ -1,8 +1,14 @@
-# 阅读没有源代码的程序集 {#浏览程序集}
+# 阅读没有源代码的程序集 {#browse-an-assembly}
+
+<a id="浏览程序集"></a><a id="瀏覽組件"></a>
 
 OpenDevelop 可以把已编译的 .NET 程序或库显示为 C# 代码。用它可以了解你使用的库是怎么工作的，或者查看自己生成的程序。反编译器使用 [ILSpy](https://github.com/icsharpcode/ILSpy)（英文）的引擎。
 
 程序集作为只读项目在**项目**面板中打开。以前版本中的**程序集**面板不再提供。ILSpy 自己的功能，例如**分析**、元数据表和比较，参见[用 OpenDevelop 代替 ILSpy](ilspy.md)。
+
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[查看没有源代码的代码](walkthroughs/code-without-source.md)。
+<!-- /walkthroughs -->
 
 ## 打开程序集 {#open-an-assembly}
 

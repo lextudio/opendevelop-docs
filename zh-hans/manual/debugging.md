@@ -16,7 +16,7 @@ Console.WriteLine(total);
 ```
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-想在 IDE 中跟着步骤操作，可以使用学习导览：[学习 C#](walkthroughs/learn-csharp.md)、[第一个控制台程序](walkthroughs/first-console-program.md)、[高级调试](walkthroughs/advanced-debugging.md)。
+想在 IDE 中跟着步骤操作，可以使用学习导览：[学习 C#](walkthroughs/learn-csharp.md)、[第一个控制台程序](walkthroughs/first-console-program.md)、[编写 TypeScript 程序](walkthroughs/first-node-program.md)、[高级调试](walkthroughs/advanced-debugging.md)。
 <!-- /walkthroughs -->
 
 ## 在某一行停下 {#stop-at-a-line}
@@ -173,7 +173,7 @@ F5 启动启动项目，启动项目用**项目 > 设为启动项目**设置。�
 
 用**调试 > 附加到进程**之后也可以使用 C# 热重载，条件是程序启动时带有环境变量 `DOTNET_MODIFIABLE_ASSEMBLIES=debug`，并且运行的是项目输出文件夹中的那次生成。我在 macOS 上用控制台程序试过：没有保存的修改也生效了。还没有在 Linux 上运行过。如果程序不能接受修改，例如缺少这个变量，**调试**输出中会有一行以“No Hot Reload:”开头的信息，说明原因。容器的情况见 [Container Manager](extra-addins.md#container-manager)。
 
-<a id="new-in-6-0-0-rc8"></a>
+<a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 
 ## 更多窗口和命令 {#more-debugger-windows}
 

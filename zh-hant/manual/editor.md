@@ -1,5 +1,9 @@
 # 編輯程式碼
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[閱讀和改進程式碼](walkthroughs/improve-code.md)。
+<!-- /walkthroughs -->
+
 ## 程式碼完成 {#completion}
 
 在 C# 和 Visual Basic 檔案，以及其他有語言支援的語言中，輸入時會開啟建議清單。繼續輸入可縮小範圍，用方向鍵移動，按 Tab 或 Enter 插入選取的項目。

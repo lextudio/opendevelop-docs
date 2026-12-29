@@ -4,6 +4,10 @@ A **solution** groups the projects that belong together, and a **project** build
 pad shows both as a tree: the solution, its projects, and the files and dependencies of each project. If the pad is not
 visible, open it from the **View** menu.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md), [Work with several projects](walkthroughs/several-projects.md).
+<!-- /walkthroughs -->
+
 ## Open a solution {#open-a-solution}
 
 Choose **File > Open > Project/Solution** (Ctrl+Shift+O) and select a solution file (`.sln` or `.slnx`) or a project file.

@@ -18,10 +18,18 @@ Open MainWindow.xaml. Drag a Button from the Toolbox pad to the window, and chan
 
 ## 3. Let the button do something {#code}
 
-Double-click the button in the designer. The editor opens its Click handler. Write this line between the braces:
+Double-click the button in the designer. The editor opens its Click handler. Write this line into it:
+
+C#:
 
 ```csharp
 MessageBox.Show("Hello!");
+```
+
+Visual Basic:
+
+```vb
+MessageBox.Show("Hello!")
 ```
 
 ## 4. Run the program {#run}

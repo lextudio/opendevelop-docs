@@ -4,9 +4,15 @@ T4 範本是副檔名為 `.tt` 的檔案，用來產生另一個檔案：類別�
 
 以下步驟是在 macOS（Apple 晶片）上，以 OpenDevelop 6.0.0 的測試版中的主控台應用程式專案實際操作過的。我沒有試過 5.9.8。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[用範本產生程式碼](walkthroughs/text-templates.md)。
+<!-- /walkthroughs -->
+
 ## 設定範本 {#set-up-a-template}
 
-這個指令只執行專案項目中指定了產生器的範本。Visual Studio 會把這項設定寫進專案檔，我也照著寫：
+這個指令只執行專案項目中指定了產生器的範本。要建立這樣的範本，請在**專案**面板中的專案上按右鍵，選擇**新增 > 新增項目**，然後選擇 **Text Template (.tt)**。OpenDevelop 會把產生器寫進專案檔。根據程式碼，**新增 > 新增檔案**不會這麼做。這兩種方式我都沒有試過。
+
+我是自己寫入這幾行的，內容與 Visual Studio 寫的相同：
 
 ```xml
 <ItemGroup>
@@ -19,7 +25,7 @@ T4 範本是副檔名為 `.tt` 的檔案，用來產生另一個檔案：類別�
 
 少了 `Generator` 元素，指令什麼也不做，也不會告訴你。產生器有兩種：`TextTemplatingFileGenerator` 會執行範本，`TextTemplatingFilePreprocessor` 會寫出一個類別（見下文）。
 
-我沒有試過用**新增 > 新檔案**視窗建立 `.tt` 檔案時，它是否會加入產生器。測試中，`.tt` 和 `.ttinclude` 檔案沒有列在**專案**面板裡，所以請用**檔案 > 開啟**開啟它們。
+測試中，`.tt` 和 `.ttinclude` 檔案沒有列在**專案**面板裡，所以請用**檔案 > 開啟**開啟它們。
 
 ## 執行範本 {#run-a-template}
 
@@ -59,6 +65,6 @@ Line <#= i #>
 ## 沒有試過的部分 {#not-tried}
 
 - Windows 和 Linux。
-- 用**新增 > 新檔案**視窗建立 `.tt` 檔案，以及**專案**面板中範本的右鍵指令。
+- 「新增項目」視窗中的範本 **Text Template (.tt)**，以及**專案**面板中範本的右鍵指令。
 - Visual Basic 中的範本，以及 `assembly` 和 `parameter` 指示詞。
 - 主控台應用程式以外的專案中的範本。

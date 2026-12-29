@@ -8,6 +8,10 @@ OpenAvalon brings together the code of three open-source projects by Wiesław Š
 our own design work and patches. We are grateful for these projects: we take in their new work and offer our changes back to them.
 The packages are named `OpenAvalon.*` and fit each other, so your program refers only to them.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Run a WPF or Windows Forms program on every system](../manual/walkthroughs/move-to-openavalon.md).
+<!-- /walkthroughs -->
+
 ## How text is drawn {#how-text-is-drawn}
 
 Layout and glyph positions come from OpenAvalon's own graphics engine, so lines break at the same places in every mode. Only the pixels of the glyphs differ. They can come from

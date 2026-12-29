@@ -4,6 +4,10 @@
 
 你看得到哪些頁面，取決於你的系統和所安裝的[增益集](addins.md)。例如**在 macOS 上**只在 macOS 上出現。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[認識 OpenDevelop](walkthroughs/know-the-ide.md)。
+<!-- /walkthroughs -->
+
 ## 一般 {#general}
 
 | 頁面 | 設定內容 |

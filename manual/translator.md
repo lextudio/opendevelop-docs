@@ -3,6 +3,10 @@
 The Translator edits the translations of an app. It opens a culture file, such as `Text.fr.resx`, that is next to the
 file with the original texts, `Text.resx`. Choose the **Translator** tab of the file. It also edits gettext `.po` files.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+<!-- /walkthroughs -->
+
 ## What it shows {#what-it-shows}
 
 Each row is one text, with the original, your translation and a state. A text without a translation is **Untranslated**.

@@ -7,6 +7,10 @@ open the window, select **Text Editor**, then **General**.
 Which pages you see depends on your system and on the [AddIns](addins.md) you have. **macOS Window**, for example, is only
 there on macOS.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+<!-- /walkthroughs -->
+
 ## General {#general}
 
 | Page | What it sets |

@@ -4,6 +4,10 @@
 
 擴充功能需要 OpenDevelop 6.0.0 或更新版本，請在你的 README 和版本資訊中說明。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[發佈增益集](../manual/walkthroughs/publish-extension.md)。
+<!-- /walkthroughs -->
+
 ## 建立套件 {#create-the-package}
 
 ```bash

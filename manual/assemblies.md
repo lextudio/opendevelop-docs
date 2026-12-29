@@ -1,10 +1,16 @@
 # Read an assembly without its source {#browse-an-assembly}
 
+<a id="浏览程序集"></a><a id="瀏覽組件"></a>
+
 OpenDevelop shows a compiled .NET program or library as C# code. Use it to see how a library that you use works, or to look into a
 program that you built. The decompiler is the engine of [ILSpy](https://github.com/icsharpcode/ILSpy).
 
 An assembly opens as a read-only project in the **Projects** pad. The **Assemblies** pad of earlier versions is gone. For ILSpy's own functions, such as **Analyze**, metadata tables and comparing, see
 [Use OpenDevelop as an ILSpy replacement](ilspy.md).
+
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+<!-- /walkthroughs -->
 
 ## Open an assembly {#open-an-assembly}
 

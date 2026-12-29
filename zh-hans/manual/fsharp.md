@@ -23,6 +23,10 @@ OpenDevelop 可以打开、编辑、生成、运行和调试 F# 项目。F# 支�
 | [类型提供程序](#type-providers) | 没有用真实的包试过 |
 | F# 代码的热重载 | 不支持 |
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[学习 F#](walkthroughs/learn-fsharp.md)。
+<!-- /walkthroughs -->
+
 ## 创建项目 {#create-a-project}
 
 选择**文件 > 新建 > 解决方案**，把语言框设为 F#。列表来自 .NET SDK。SDK 11 有这些 F# 模板：**控制台应用**（Console App）、**类库**（Class Library）、**辅助角色服务**（Worker Service）、**ASP.NET Core 空**（ASP.NET Core Empty）、**ASP.NET Core Web API**、**ASP.NET Core Web 应用(模型-视图-控制器)**（ASP.NET Core Web App (Model-View-Controller)），以及 xUnit、NUnit 和 MSTest 的测试项目。OpenAvalon 另外提供 [WPF 和 Windows 窗体应用](vb-fsharp-desktop.md#templates)。

@@ -4,6 +4,10 @@
 
 ![编辑器下方的“终端”面板，从项目文件夹启动](images/git.png)
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[使用终端](walkthroughs/use-the-terminal.md)。
+<!-- /walkthroughs -->
+
 ## 在某个文件夹里启动终端 {#start-a-terminal-in-a-folder}
 
 在**项目**面板里右键单击解决方案、项目或文件，选择**在终端中打开**。终端会从该文件夹启动。

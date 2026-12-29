@@ -4,7 +4,7 @@ A designer shows a window or a form as it looks, next to its code. OpenDevelop h
 for Windows Forms.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## The design view {#the-design-view}

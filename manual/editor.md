@@ -1,5 +1,9 @@
 # Editing code
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Read and improve code](walkthroughs/improve-code.md).
+<!-- /walkthroughs -->
+
 ## Completion {#completion}
 
 In C# and Visual Basic files, and in other languages that have language support, a list of suggestions opens while you type.

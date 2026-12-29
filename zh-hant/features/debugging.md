@@ -33,7 +33,7 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上偵錯 .NET 程式。它的�
 
 前兩項、記憶體傾印和反編譯的程式碼需要 6.0.0 或更新版本。
 
-<a id="600-rc5-新增功能"></a><a id="new-in-6-0-0-rc8"></a><a id="new-in-6-0-0-rc10"></a>
+<a id="new-in-600-rc5"></a><a id="new-in-600-rc8"></a><a id="new-in-600-rc10"></a><a id="600-rc5-新增"></a><a id="600-rc5-新增功能"></a><a id="new-in-6-0-0-rc8"></a><a id="new-in-6-0-0-rc10"></a>
 
 ## 6.0.0 新增功能 {#new-in-6-0-0}
 
@@ -42,6 +42,7 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上偵錯 .NET 程式。它的�
 - 同時偵錯多個程式，例如[多個啟始專案](../manual/several-projects.md)。
 - 在 Chromium 瀏覽器中偵錯 Blazor WebAssembly 網頁的程式碼。
 - 安裝 Aspire 增益集後，偵錯 [Aspire](../manual/aspire.md)應用程式的各項服務。
+
 - 更多偵錯工具視窗：自動變數、工作、平行堆疊、平行監看式、記憶體、暫存器、反組譯碼、快速監看式和堆疊追蹤總管。
 - 執行中的 WPF 程式的即時視覺化樹狀結構。
 - 偵錯時修改值，在變數視窗和工具提示中都可以。

@@ -3,7 +3,7 @@ title: 'OpenDevelop tools: standalone apps built on the IDE'
 description: OpenWharf, OpenDecompile and OpenProbe are single-purpose apps that run one OpenDevelop extension without the IDE. This page says what each one is and what state it is in.
 ---
 
-# Standalone tools
+# Standalone tools {#standalone-tools}
 
 OpenWharf, OpenDecompile and OpenProbe are small apps for one job each. Each is an OpenDevelop add-in that also loads in the IDE, started
 on its own, with its own name and icon and only the windows it needs. You do not need the IDE, and the apps do not share

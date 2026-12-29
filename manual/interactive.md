@@ -6,6 +6,10 @@ An interactive window runs code as you enter it, without a project. Use it to tr
 Both are part of OpenDevelop from 6.0.0. Older versions have no C# Interactive, and their F# Interactive needs `fsi.exe` of the .NET Framework,
 so it does not work on macOS and Linux.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Try C# at once](walkthroughs/csharp-interactive.md), [Learn F#](walkthroughs/learn-fsharp.md).
+<!-- /walkthroughs -->
+
 ## Open one {#open}
 
 Choose **View > C# Interactive** or **View > F# Interactive**. It runs with the .NET SDK selected in **Tools > Options > .NET SDK**, see

@@ -9,7 +9,7 @@ description: 在 OpenDevelop 中创建、生成并运行你的第一个 C# 控�
 本页针对安装在电脑上的版本。[网页版](web.md)能运行的项目类型较少，[步骤也不同](web.md#make-a-project)。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-想在 IDE 中跟着步骤操作，可以使用学习导览：[学习 C#](walkthroughs/learn-csharp.md)、[第一个控制台程序](walkthroughs/first-console-program.md)。
+想在 IDE 中跟着步骤操作，可以使用学习导览：[打开已有的项目](walkthroughs/open-existing-project.md)、[学习 C#](walkthroughs/learn-csharp.md)、[第一个控制台程序](walkthroughs/first-console-program.md)、[学习 Visual Basic](walkthroughs/learn-visual-basic.md)。
 <!-- /walkthroughs -->
 
 ## 创建项目 {#create-the-project}

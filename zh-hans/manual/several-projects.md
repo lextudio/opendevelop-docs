@@ -2,6 +2,10 @@
 
 实际的程序往往不止一个项目：一个应用程序和它使用的类库。本页就搭建这样一个解决方案并运行它。“项目”面板的其他命令见[项目和解决方案](projects.md)。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[使用多个项目](walkthroughs/several-projects.md)。
+<!-- /walkthroughs -->
+
 ## 从应用程序开始 {#start-with-the-app}
 
 按[你的第一个项目](first-project.md)中的做法创建一个名为 `App` 的**控制台应用**（Console App）。它的解决方案是 `App.slnx`。

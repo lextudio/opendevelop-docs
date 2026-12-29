@@ -4,6 +4,10 @@
 
 OpenAvalon 整合了 Wiesław Šoltés 的三個開放原始碼專案 LibreWPF、LibreWinForms 和 ProGPU 的程式碼，並加入我們自己的設計和修補。我們感謝這些專案，會吸收它們的新成果，也把自己的變更提交回去。套件名稱為 `OpenAvalon.*`，彼此搭配，所以你的程式只需要參照它們。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[讓 WPF 或 Windows Forms 程式在各個系統上執行](../manual/walkthroughs/move-to-openavalon.md)。
+<!-- /walkthroughs -->
+
 ## 文字如何繪製 {#how-text-is-drawn}
 
 版面配置和字形位置來自 OpenAvalon 自己的圖形引擎，所以在每種方式下，換行的位置都相同，不同的只是字形的像素。這些像素可以來自系統的點陣化器，看起來與系統中其他程式的文字一樣；也可以來自 OpenAvalon 自己的點陣化器（ProGPU），在每個系統上看起來都相同。

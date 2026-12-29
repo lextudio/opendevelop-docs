@@ -5,6 +5,10 @@ IDE. Open it with **View > Terminal** (Ctrl and the backtick key). **View > New 
 
 ![The Terminal pad below the editor, started in the project folder](images/git.png)
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+<!-- /walkthroughs -->
+
 ## Start a terminal in a folder {#start-a-terminal-in-a-folder}
 
 Right-click a solution, project or file in the **Projects** pad and choose **Open in Terminal**. The terminal starts in that

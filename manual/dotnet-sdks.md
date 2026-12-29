@@ -3,6 +3,10 @@
 OpenDevelop uses .NET in two separate roles. This page explains them, so that you know which install a problem comes from.
 To choose an SDK, see [Installing OpenDevelop](installation.md#choose-the-net-sdk).
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+<!-- /walkthroughs -->
+
 ## The runtime runs the IDE {#the-runtime-runs-the-ide}
 
 OpenDevelop is itself a .NET program. It needs the .NET 11 runtime, and it picks that runtime when it starts. This choice

@@ -1,10 +1,11 @@
-// Writes the walkthroughs of the IDE as pages of the manual, in the three languages of the site.
+// Writes the walkthroughs of the IDE as pages of the manual, in every language of the site: those whose folder has an index.md.
 //   node scripts/generate-walkthroughs.mjs [--check] [OpenDevelop checkout, default ../OpenDevelop] [commit or tag, default HEAD]
 //
 // The IDE is the only place where these texts are written and translated: the steps are in its C# code, the English texts in its
 // resources, the translations in translations/xliff. This script reads the committed files, so changes in the working tree do not count.
 //   manual/walkthroughs/*.md   one page for each walkthrough, and _list.md, which manual/walkthroughs.md includes
 //   the articles               one line between two comments, with the walkthroughs that belong to the article
+// The list has the groups of the pad in the IDE, in the same order.
 // walkthroughs.json says which articles belong to a walkthrough; the first one, and all without an anchor, get the line.
 // With --check nothing is written: the exit code is 1 when a file is out of date.
 import { execFileSync } from 'node:child_process'
@@ -21,7 +22,7 @@ const articles = JSON.parse(readFileSync(resolve(root, 'scripts/walkthroughs.jso
 
 const languages = [
   {
-    folder: '', xliff: undefined,
+    folder: '', xliff: undefined, space: ' ',
     generated: 'Generated from OpenDevelop by scripts/generate-walkthroughs.mjs. Do not edit: change the text in the IDE.',
     intro: (help, menu, title) => `This is the walkthrough **${title}** of the IDE. There, **${help} > ${menu}** shows the same steps and ticks what you have done.`,
     desktop: 'It is not in the web version.', button: 'Button in the IDE:', more: 'Read more', separator: ', ', stop: '.', colon: ': ',
@@ -40,8 +41,59 @@ const languages = [
     intro: (help, menu, title) => `這是 IDE 中的學習導覽**${title}**。在 IDE 中選擇**${help} > ${menu}**，可以看到同樣的步驟，並標出已經完成的部分。`,
     desktop: '網頁版中沒有這個導覽。', button: 'IDE 中的按鈕：', more: '更多內容', separator: '、', stop: '。', colon: '：',
     article: '想在 IDE 中跟著步驟操作，可以使用學習導覽', name: '學習導覽', content: '做什麼'
+  },
+  {
+    folder: 'ja/', xliff: 'ja',
+    generated: 'scripts/generate-walkthroughs.mjs が OpenDevelop から生成します。編集せず、IDE のテキストを変更してください。',
+    intro: (help, menu, title) => `これは IDE のチュートリアル**${title}**です。IDE で**${help} > ${menu}**を選択すると、同じ手順が表示され、終えたものに印が付きます。`,
+    desktop: 'Web 版にはこのチュートリアルはありません。', button: 'IDE のボタン: ', more: '関連項目', separator: '、', stop: '。', colon: ': ',
+    article: 'IDE の中で手順に沿って進めるには、チュートリアルを使います', name: 'チュートリアル', content: '内容'
+  },
+  {
+    folder: 'ko/', xliff: 'ko', space: ' ',
+    generated: 'scripts/generate-walkthroughs.mjs가 OpenDevelop에서 생성합니다. 편집하지 말고 IDE의 텍스트를 바꾸세요.',
+    intro: (help, menu, title) => `IDE의 따라 하기 **${title}** 내용입니다. IDE에서 **${help} > ${menu}**를 선택하면 같은 단계가 표시되고, 마친 단계에 표시가 됩니다.`,
+    desktop: '웹 버전에는 없습니다.', button: 'IDE의 단추:', more: '더 읽을거리', separator: ', ', stop: '.', colon: ': ',
+    article: 'IDE에서 단계를 따라가려면 따라 하기를 사용하세요', name: '따라 하기', content: '내용'
+  },
+  {
+    folder: 'de/', xliff: 'de', space: ' ',
+    generated: 'Von scripts/generate-walkthroughs.mjs aus OpenDevelop erzeugt. Nicht bearbeiten: Ändern Sie den Text in der IDE.',
+    intro: (help, menu, title) => `Dies ist die Einführung **${title}** der IDE. Dort zeigt **${help} > ${menu}** dieselben Schritte und hakt ab, was Sie erledigt haben.`,
+    desktop: 'In der Webversion gibt es sie nicht.', button: 'Schaltfläche in der IDE:', more: 'Mehr dazu', separator: ', ', stop: '.', colon: ': ',
+    article: 'Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung', name: 'Einführung', content: 'Was Sie tun'
+  },
+  {
+    folder: 'fr/', xliff: 'fr', space: ' ',
+    generated: "Généré à partir d'OpenDevelop par scripts/generate-walkthroughs.mjs. Ne pas modifier : changez le texte dans l'IDE.",
+    intro: (help, menu, title) => `Ceci est la visite guidée **${title}** de l'IDE. Dans l'IDE, **${help} > ${menu}** montre les mêmes étapes et coche ce que vous avez fait.`,
+    desktop: "Elle n'existe pas dans la version web.", button: "Bouton dans l'IDE\u00a0:", more: 'En savoir plus', separator: ', ', stop: '.', colon: '\u00a0: ',
+    article: "Pour suivre les étapes dans l'IDE, utilisez une visite guidée", name: 'Visite guidée', content: 'Ce que vous faites'
+  },
+  {
+    folder: 'es/', xliff: 'es', space: ' ',
+    generated: 'Generado a partir de OpenDevelop por scripts/generate-walkthroughs.mjs. No lo edite: cambie el texto en el IDE.',
+    intro: (help, menu, title) => `Esta es la guía paso a paso **${title}** del IDE. En él, **${help} > ${menu}** muestra los mismos pasos y marca lo que ya ha hecho.`,
+    desktop: 'No está en la versión web.', button: 'Botón en el IDE:', more: 'Más información', separator: ', ', stop: '.', colon: ': ',
+    article: 'Para seguir los pasos en el IDE, use una guía paso a paso', name: 'Guía', content: 'Lo que hará'
+  },
+  {
+    folder: 'pt-br/', xliff: 'pt-br', space: ' ',
+    generated: 'Gerado a partir do OpenDevelop por scripts/generate-walkthroughs.mjs. Não edite: altere o texto no IDE.',
+    intro: (help, menu, title) => `Este é o guia passo a passo **${title}** do IDE. Nele, **${help} > ${menu}** mostra as mesmas etapas e marca o que você já fez.`,
+    desktop: 'Ele não está na versão Web.', button: 'Botão no IDE:', more: 'Saiba mais', separator: ', ', stop: '.', colon: ': ',
+    article: 'Para seguir as etapas no IDE, use um guia passo a passo', name: 'Guia', content: 'O que você faz'
+  },
+  {
+    folder: 'ru/', xliff: 'ru', space: ' ',
+    generated: 'Создано из OpenDevelop скриптом scripts/generate-walkthroughs.mjs. Не редактируйте: измените текст в IDE.',
+    intro: (help, menu, title) => `Это пошаговое руководство **${title}** из IDE. Там **${help} > ${menu}** показывает те же шаги и отмечает то, что вы уже сделали.`,
+    desktop: 'В веб-версии его нет.', button: 'Кнопка в IDE:', more: 'Дополнительные сведения', separator: ', ', stop: '.', colon: ': ',
+    article: 'Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство', name: 'Руководство', content: 'Что вы делаете'
   }
 ]
+// The site has a language as soon as it has its first page.
+const written = languages.filter(({ folder }) => existsSync(resolve(root, folder, 'index.md')))
 
 const git = (...command) => execFileSync('git', ['-C', checkout, ...command], { encoding: 'utf8', maxBuffer: 1 << 28 })
 const show = path => git('show', `${commit}:${path}`).replace(/^\ufeff/, '').replace(/\r\n/g, '\n')
@@ -54,6 +106,8 @@ const files = git('ls-tree', '-r', '--name-only', commit).split('\n')
 const english = new Map()
 for (const [, key, value] of show('data/resources/StringResources.resx').matchAll(/<data name="([^"]+)"[^>]*>\s*<value>([\s\S]*?)<\/value>/g))
   english.set(key, unescape(value))
+// The IDE writes the version of its own OpenAvalon at this place.
+const openAvalon = JSON.parse(show('global.json').replace(/^\s*\/\/.*$/gm, ''))['msbuild-sdks']['OpenAvalon.Sdk']
 for (const file of files.filter(file => /^src\/.*\/\.vsextension\/string-resources\.json$/.test(file)))
   for (const [key, value] of Object.entries(JSON.parse(show(file)))) if (!english.has(key)) english.set(key, value)
 
@@ -76,6 +130,8 @@ function translations(name) {
 
 const literal = String.raw`"((?:[^"\\]|\\.)*)"`
 const walkthroughs = []
+const groups = [...show('src/Main/Extensibility/OpenDevelop.Extensibility/Walkthroughs.cs').matchAll(/public static WalkthroughGroup (\w+) \{ get; \} = new\("([^"]+)"/g)]
+  .map(([, name, title]) => ({ name, title }))
 for (const file of files.filter(file => /^src\/.*Walkthroughs?\.cs$/.test(file))) {
   const code = show(file).replace(/^\s*\/\/.*$/gm, '')
   const actions = new Map([...code.matchAll(new RegExp(String.raw`WalkthroughAction (\w+) => WalkthroughAction\.Command<\w+>\(${literal}\)`, 'g'))].map(match => [match[1], match[2]]))
@@ -94,33 +150,44 @@ for (const file of files.filter(file => /^src\/.*Walkthroughs?\.cs$/.test(file))
       return { name, heading, text, button: command ? command[1] : actions.get(action), address: command?.[2] }
     })
     const order = +(body.match(/\bOrder = (\d+)/)?.[1] ?? 0)
-    walkthroughs.push({ id, title, description, steps, order, desktop: /VisibleWhen = !ActivationConstraint\.ClientContext\([^)]*IsBrowser/.test(body) })
+    const group = groups.findIndex(({ name }) => name === body.match(/\bGroup = WalkthroughGroup\.(\w+)/)?.[1])
+    if (group < 0) throw new Error(`${id} has no group`)
+    walkthroughs.push({ id, title, description, steps, order, group, desktop: /VisibleWhen = !ActivationConstraint\.ClientContext\([^)]*IsBrowser/.test(body) })
     if (/VisibleWhen = (?!!ActivationConstraint\.ClientContext\([^)]*IsBrowser)/.test(body)) throw new Error(`Cannot read when ${id} is visible`)
   })
 }
 if (walkthroughs.length === 0) throw new Error(`No walkthroughs in ${checkout}`)
-walkthroughs.sort((a, b) => a.order - b.order)
+walkthroughs.sort((a, b) => a.group - b.group || a.order - b.order)
 for (const { id } of walkthroughs) if (!articles[id]) throw new Error(`scripts/walkthroughs.json has no articles for ${id}`)
 for (const id of Object.keys(articles)) if (!walkthroughs.some(walkthrough => walkthrough.id === id)) throw new Error(`The IDE has no walkthrough ${id}`)
 
 // ---- The pages
 
 const outputs = new Map()
+// An address in a sentence is an example, not a link.
 const escape = text => text.replace(/[\\`*_[\]<|{}]/g, '\\$&').replace(/^(#|>|[-+] |\d+\. )/, '\\$1')
+  .replace(/\bhttps?:\/\/[\w.:/-]*\w/g, '`$&`')
 const label = text => escape(text.replace(/\((?:&)\w\)/, '').replace(/&/g, '').replace(/(\.\.\.|…)$/, ''))
 const keys = /\$\{res:([^}]+)\}|%([\w.]+)%/g
 
-/** The kind of code in the fence. */
-const kind = lines => lines.some(line => /^(npm|dotnet|git|codex|claude|opencode) /.test(line)) ? 'bash' : lines.every(line => /^\s*"/.test(line)) ? 'json'
-  : lines.some(line => /[;{]$|^#:/.test(line)) ? 'csharp' : 'text'
+/** The kind of code in the fence. "C#:" or "Visual Basic:" can stand above it, and some walkthroughs are about one language. */
+const languageOf = { 'learn-fsharp': 'fsharp', 'learn-visual-basic': 'vb', 'first-node-program': 'typescript' }
+const kind = (lines, above, id) => {
+  const first = lines.find(line => line.trim())
+  return above === 'C#:' ? 'csharp' : above === 'Visual Basic:' ? 'vb'
+    : lines.some(line => /^(npm|dotnet|git|gh|codex|claude|opencode) /.test(line)) ? 'bash'
+    : /^\s*</.test(first) && !first.startsWith('<#') ? 'xml'
+    : first.startsWith('@page') ? 'razor'
+    : languageOf[id] ?? (lines.every(line => /^\s*"/.test(line)) ? 'json' : lines.some(line => /[;{]$|^#:/.test(line)) && !first.startsWith('<#') ? 'csharp' : 'text')
+}
 
-for (const language of languages) {
+for (const language of written) {
   const translate = language.xliff ? translations(language.xliff) : key => {
     if (!english.has(key)) throw new Error(`No text ${key}`)
     return english.get(key)
   }
   // The key can have another kind of text around it, such as "\n\n" between two.
-  const fill = (text, resolveKey) => text.replace(/\\n/g, '\n').replace(keys, (_, resource, percent) => resolveKey(resource ?? percent))
+  const fill = (text, resolveKey) => text.replace(/\\n/g, '\n').replace(keys, (_, resource, percent) => resolveKey(resource ?? percent)).replaceAll('${OpenAvalonVersion}', openAvalon)
   const localize = text => fill(text, translate)
   const [help, menu] = [label(translate('XML.MainMenu.HelpMenu')), label(translate('Walkthrough.Title'))]
 
@@ -132,7 +199,7 @@ for (const language of languages) {
     return line => versions.every(version => version.has(skeleton(line))) && !/[:：]$/.test(line)
   }
 
-  const markdown = text => {
+  const markdown = (text, id) => {
     const isCode = untranslated(text)
     const blocks = []
     for (const paragraph of localize(text).split(/\n{2,}/)) {
@@ -142,28 +209,35 @@ for (const language of languages) {
         else blocks.push({ code, lines: [line] })
       })
     }
-    return blocks.map(({ code, lines }) => code ? ['```' + kind(lines), ...lines, '```'].join('\n') : lines.map(escape).join('  \n')).join('\n\n')
+    return blocks.map(({ code, lines }, index) => code ? ['```' + kind(lines, blocks[index - 1]?.lines.at(-1), id), ...lines, '```'].join('\n') : lines.map(escape).join('  \n')).join('\n\n')
   }
 
+  const translated = path => existsSync(resolve(root, language.folder, path))
+  // An article that this language does not have yet is there in English.
   const heading = path => {
-    const file = resolve(root, language.folder, path)
+    const file = resolve(root, translated(path) ? language.folder : '', path)
     return existsSync(file) ? /^# (.+?)(?: \{#[^}]*\})?$/m.exec(readFileSync(file, 'utf8'))[1] : undefined
   }
-  const list = [`| ${language.name} | ${language.content} |`, '|---|---|']
+  const list = []
   const lines = new Map()
 
-  for (const walkthrough of walkthroughs) {
+  walkthroughs.forEach((walkthrough, index) => {
+    if (walkthrough.group !== walkthroughs[index - 1]?.group) {
+      const { name, title } = groups[walkthrough.group]
+      const anchor = name.replace(/(?<=.)[A-Z]/g, letter => `-${letter}`).toLowerCase()
+      list.push(...(index > 0 ? [''] : []), `## ${escape(localize(title))} {#${anchor}}`, '', `| ${language.name} | ${language.content} |`, '|---|---|')
+    }
     const title = escape(localize(walkthrough.title))
-    const link = path => posix.relative('manual/walkthroughs', path)
+    const link = path => posix.relative(`${language.folder}manual/walkthroughs`, (translated(path.split('#')[0]) ? language.folder : '') + path)
     const page = [`<!-- ${language.generated} -->`, `# ${title}`, escape(localize(walkthrough.description)),
-      language.intro(help, menu, title) + (walkthrough.desktop ? (language.xliff ? '' : ' ') + language.desktop : '')]
+      language.intro(help, menu, title) + (walkthrough.desktop ? (language.space ?? '') + language.desktop : '')]
     walkthrough.steps.forEach((step, index) => {
-      page.push(`## ${index + 1}. ${escape(localize(step.heading))} {#${step.name}}`, markdown(step.text))
+      page.push(`## ${index + 1}. ${escape(localize(step.heading))} {#${step.name}}`, markdown(step.text, walkthrough.id))
       if (step.address) {
         // An address of this site leads to the same language.
         const own = step.address.match(/^https:\/\/opendevelop\.net\/(.+)$/)?.[1]
-        page.push(`[${label(localize(step.button))}](${own ? link(`${own}.md`) : step.address})`)
-      } else if (step.button) page.push(`${language.button}${language.xliff ? '' : ' '}**${label(localize(step.button))}**`)
+        page.push(`[${label(localize(step.button))}](${own ? link(own.endsWith('/') ? `${own}README.md` : `${own}.md`) : step.address})`)
+      } else if (step.button) page.push(`${language.button}${language.space ?? ''}**${label(localize(step.button))}**`)
     })
     const related = articles[walkthrough.id].filter(path => heading(path.split('#')[0]))
     // Not the page that a step has a link to already.
@@ -172,11 +246,11 @@ for (const language of languages) {
     if (related.length === 0) console.warn(`${language.folder}${walkthrough.id}: no article exists yet (${articles[walkthrough.id].join(', ')})`)
     outputs.set(`${language.folder}manual/walkthroughs/${walkthrough.id}.md`, page.join('\n\n') + '\n')
     list.push(`| [${title}](walkthroughs/${walkthrough.id}.md) | ${escape(localize(walkthrough.description))} |`)
-    for (const path of related.filter(path => !path.includes('#'))) {
+    for (const path of related.filter(path => !path.includes('#') && translated(path))) {
       const target = posix.relative(posix.dirname(path), `manual/walkthroughs/${walkthrough.id}.md`)
       lines.set(path, [...lines.get(path) ?? [], `[${title}](${target})`])
     }
-  }
+  })
   outputs.set(`${language.folder}manual/walkthroughs/_list.md`, list.join('\n') + '\n')
 
   for (const [path, links] of lines) {
@@ -200,7 +274,7 @@ function cached(name) {
 // ---- Write or compare
 
 const outdated = [...outputs].filter(([name, text]) => !existsSync(resolve(root, name)) || readFileSync(resolve(root, name), 'utf8') !== text).map(([name]) => name)
-const removed = languages.map(language => `${language.folder}manual/walkthroughs`).filter(folder => existsSync(resolve(root, folder)))
+const removed = written.map(language => `${language.folder}manual/walkthroughs`).filter(folder => existsSync(resolve(root, folder)))
   .flatMap(folder => readdirSync(resolve(root, folder)).map(name => `${folder}/${name}`)).filter(name => !outputs.has(name))
 if (check) {
   for (const name of [...outdated, ...removed]) console.error(`Out of date: ${name}`)

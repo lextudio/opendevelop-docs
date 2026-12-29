@@ -4,6 +4,10 @@ NuGet 包是可以添加到项目中的库。OpenDevelop 在**管理包**窗口�
 
 这些步骤在 macOS 上用一个 Windows 窗体项目和包源 nuget.org 试过。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[使用 NuGet 包](walkthroughs/use-a-package.md)。
+<!-- /walkthroughs -->
+
 ## 添加包 {#add-a-package}
 
 1. 在**项目**面板中选中项目。

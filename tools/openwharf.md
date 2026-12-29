@@ -1,4 +1,4 @@
-# OpenWharf
+# OpenWharf {#openwharf}
 
 OpenWharf manages containers. It is the Container Manager add-in of OpenDevelop on its own, without the IDE. Read
 [Standalone tools](README.md) first for what state it is in: it was built and tried on macOS with Apple silicon only, and

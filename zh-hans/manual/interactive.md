@@ -4,6 +4,10 @@
 
 从 6.0.0 起，OpenDevelop 自带这两种窗口。更早的版本没有 C# Interactive；它们的 F# Interactive 需要 .NET Framework 的 `fsi.exe`，所以在 macOS 和 Linux 上不能用。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[即时试用 C#](walkthroughs/csharp-interactive.md)、[学习 F#](walkthroughs/learn-fsharp.md)。
+<!-- /walkthroughs -->
+
 ## 打开交互窗口 {#open}
 
 选择**视图 > C# Interactive** 或**视图 > F# Interactive**。它使用在**工具 > 选项 > .NET SDK** 中选定的 .NET SDK，参见 [.NET SDK](dotnet-sdks.md)。工作文件夹是已打开的解决方案所在的文件夹，或已打开的文件夹。

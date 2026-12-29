@@ -4,6 +4,10 @@ IDE 視窗由編輯器周圍的**窗格**組成。「專案」窗格、「屬性
 
 本頁有些內容來自閱讀 OpenDevelop 的原始碼，沒有在 IDE 中試過。那些部分會註明。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[認識 OpenDevelop](walkthroughs/know-the-ide.md)。
+<!-- /walkthroughs -->
+
 ## 顯示與隱藏窗格 {#show-and-hide-a-pad}
 
 **檢視**功能表列出窗格：工具、大綱、錯誤、工作清單、輸出、屬性（F4）、專案、套件管理主控台和 WPF 設計工具縮圖檢視。其下的**工具**項目中還有更多：搜尋結果、書籤、定義檢視、單元測試和 XPath查詢。**偵錯**項目中是偵錯用的窗格：中斷點、呼叫堆疊、主控台、已載入的模組、區域變數、執行緒和監看。**終端機**、[C# Interactive 和 F# Interactive](interactive.md) 也在「檢視」功能表中。

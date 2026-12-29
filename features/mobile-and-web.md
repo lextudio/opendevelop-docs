@@ -5,6 +5,8 @@ description: Try the free OpenDevelop IDE in Chrome or Edge, with nothing to ins
 
 # In the browser, on Android tablets and iPad {#on-android-tablets-and-in-the-browser}
 
+<a id="android-平板版和网页版"></a><a id="android-平板版與網頁版"></a>
+
 OpenDevelop also runs **in a web page**: [ide.opendevelop.net](https://ide.opendevelop.net/) has a preview of the next version. Versions for **Android tablets**
 and for the **iPad** are coming soon. All of them are the real IDE and not a smaller copy: the same workbench, editor and C# service as on the desktop, drawn
 by [OpenAvalon](/openavalon/).

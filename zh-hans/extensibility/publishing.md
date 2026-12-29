@@ -4,6 +4,10 @@
 
 扩展需要 OpenDevelop 6.0.0 或更高版本，请在 README 和发布说明里写明这一点。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[发布插件](../manual/walkthroughs/publish-extension.md)。
+<!-- /walkthroughs -->
+
 ## 创建包 {#create-the-package}
 
 ```bash

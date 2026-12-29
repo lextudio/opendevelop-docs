@@ -4,6 +4,10 @@ NuGet 套件是你加入專案的程式庫。OpenDevelop 在**管理套件**視�
 
 以下步驟是在 macOS 上，以一個 Windows Forms 專案和套件來源 nuget.org 實際操作過的。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[使用 NuGet 套件](walkthroughs/use-a-package.md)。
+<!-- /walkthroughs -->
+
 ## 新增套件 {#add-a-package}
 
 1. 在**專案**面板中選取專案。

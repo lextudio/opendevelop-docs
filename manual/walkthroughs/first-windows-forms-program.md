@@ -18,10 +18,18 @@ Open Form1.cs. Drag a Button from the Toolbox pad to the form, and change its Te
 
 ## 3. Let the button do something {#code}
 
-Double-click the button in the designer. The editor opens its Click handler. Write this line between the braces:
+Double-click the button in the designer. The editor opens its Click handler. Write this line into it:
+
+C#:
 
 ```csharp
 MessageBox.Show("Hello!");
+```
+
+Visual Basic:
+
+```vb
+MessageBox.Show("Hello!")
 ```
 
 Press F5, and click your button in the window that opens.

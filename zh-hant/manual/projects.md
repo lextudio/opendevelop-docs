@@ -2,6 +2,10 @@
 
 **方案**把相關的專案歸在一起，**專案**建置一個程式或程式庫。**專案**窗格以樹狀結構顯示兩者：方案、其中的專案，以及每個專案的檔案和相依性。如果看不到該窗格，請從**檢視**功能表開啟。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[開啟已有的專案](walkthroughs/open-existing-project.md)、[使用多個專案](walkthroughs/several-projects.md)。
+<!-- /walkthroughs -->
+
 ## 開啟方案 {#open-a-solution}
 
 選擇**檔案 > 開啟 > 專案/方案**（Ctrl+Shift+O），選取方案檔（`.sln` 或 `.slnx`）或專案檔。專案檔會以它自己的方案開啟。要建立新的，請見[第一個專案](first-project.md)。

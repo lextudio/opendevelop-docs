@@ -3,7 +3,7 @@
 OpenDevelop 可以建立、建置和執行 .NET SDK 的 ASP.NET Core 專案類型。本頁說明每種類型提供什麼，以及怎麼執行。它們的步驟都一樣，所以先講步驟。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-想在 IDE 中跟著步驟操作，可以使用學習導覽：[您的第一個網頁](walkthroughs/first-web-page.md)。
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[您的第一個網頁](walkthroughs/first-web-page.md)、[用 Blazor 撰寫 Web 應用程式](walkthroughs/first-blazor-app.md)、[撰寫 Web API](walkthroughs/first-web-api.md)。
 <!-- /walkthroughs -->
 
 ## 建立、執行和停止 {#create-run-and-stop}

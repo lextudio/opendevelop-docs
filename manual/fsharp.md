@@ -24,6 +24,10 @@ works and what does not.
 | [Type providers](#type-providers) | Not tried with a real one |
 | Hot Reload of F# code | No |
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Learn F#](walkthroughs/learn-fsharp.md).
+<!-- /walkthroughs -->
+
 ## Create a project {#create-a-project}
 
 Choose **File > New > Solution** and set the language box to F#. The list comes from the .NET SDK. SDK 11 has these templates for F#: **Console App**, **Class Library**,
@@ -153,7 +157,7 @@ After a step out of a function, you also see the value that it returned.
 | `if a then b else c` | `a ? b : c` |
 | `Greeter().Greet("x")` | `new Greeter().Greet("x")` |
 
-::: warning
+::: warning Warning
 `n = 2` changes your program. In C# it is an assignment: a breakpoint with this condition sets `n` to 2 each time, and then stops with an error message. Write `n == 2`.
 :::
 

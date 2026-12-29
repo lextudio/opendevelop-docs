@@ -4,6 +4,10 @@
 
 ![編輯器下方的「終端機」面板，從專案資料夾啟動](images/git.png)
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[使用終端機](walkthroughs/use-the-terminal.md)。
+<!-- /walkthroughs -->
+
 ## 在資料夾中啟動終端機 {#start-a-terminal-in-a-folder}
 
 在**專案**面板中，對方案、專案或檔案按一下滑鼠右鍵，選擇**在終端機中開啟**。終端機會在該資料夾中啟動。

@@ -4,7 +4,7 @@ OpenDevelop creates, builds and runs the ASP.NET Core project types of the .NET 
 and how to run it. The steps are the same for all of them, so they come first.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first web page](walkthroughs/first-web-page.md).
+To follow the steps in the IDE, use a walkthrough: [Your first web page](walkthroughs/first-web-page.md), [Write a web app with Blazor](walkthroughs/first-blazor-app.md), [Write a web API](walkthroughs/first-web-api.md).
 <!-- /walkthroughs -->
 
 ## Create, run and stop {#create-run-and-stop}

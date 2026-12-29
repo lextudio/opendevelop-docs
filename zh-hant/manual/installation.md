@@ -1,5 +1,4 @@
 ---
-title: '安裝 OpenDevelop'
 description: 在 Windows、macOS 和 Ubuntu 上下載並安裝免費開源的 OpenDevelop，以及執行時需要的 .NET 版本。
 ---
 

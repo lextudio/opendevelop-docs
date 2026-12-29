@@ -1,5 +1,9 @@
 # 编辑代码
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[阅读和改进代码](walkthroughs/improve-code.md)。
+<!-- /walkthroughs -->
+
 ## 补全 {#completion}
 
 在 C# 和 Visual Basic 文件，以及其他有语言支持的语言中，键入时会弹出建议列表。继续键入可缩小范围，用方向键移动，按 Tab 或 Enter 插入所选项。

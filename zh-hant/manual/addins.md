@@ -6,6 +6,10 @@
 
 ![增益集管理器](images/addin-manager.png)
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[發佈增益集](walkthroughs/publish-extension.md)。
+<!-- /walkthroughs -->
+
 ## 清單 {#the-lists}
 
 管理器有三個清單：

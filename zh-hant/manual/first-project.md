@@ -9,7 +9,7 @@ description: 在 OpenDevelop 中建立、建置並執行第一個 C# 主控台�
 本頁針對安裝在電腦上的版本。[網頁版](web.md)能執行的專案類型較少，[步驟也不同](web.md#make-a-project)。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-想在 IDE 中跟著步驟操作，可以使用學習導覽：[學習 C#](walkthroughs/learn-csharp.md)、[您的第一個主控台程式](walkthroughs/first-console-program.md)。
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[開啟已有的專案](walkthroughs/open-existing-project.md)、[學習 C#](walkthroughs/learn-csharp.md)、[您的第一個主控台程式](walkthroughs/first-console-program.md)、[學習 Visual Basic](walkthroughs/learn-visual-basic.md)。
 <!-- /walkthroughs -->
 
 ## 建立專案 {#create-the-project}

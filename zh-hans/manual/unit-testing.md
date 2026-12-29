@@ -2,6 +2,10 @@
 
 **单元测试**面板查找解决方案中的测试、运行它们并显示哪些通过了。它位于左侧，**项目**面板旁边。如果没有显示，请从**视图**菜单打开。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[测试你的代码](walkthroughs/unit-tests.md)。
+<!-- /walkthroughs -->
+
 ## 使用 Microsoft.Testing.Platform {#microsoft-testing-platform}
 
 面板通过 [Microsoft.Testing.Platform](https://learn.microsoft.com/dotnet/core/testing/microsoft-testing-platform-intro)（英文）运行测试，它是内置于测试项目本身的测试运行器。不支持较旧的 VSTest 运行器。这对项目模板有影响：.NET 10 SDK 的 **xUnit 测试项目**（xUnit Test Project）、**MSTest 测试项目**（MSTest Test Project）和 **NUnit 测试项目**（NUnit Test Project）模板创建的是 VSTest 项目。面板能从源代码中列出它们的测试，但无法运行，并会给出提示和指向本节的链接。

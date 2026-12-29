@@ -34,7 +34,7 @@ written in C#. OpenDevelop uses [a fork](https://github.com/lextudio/sharpdbg) w
 
 The first two, the memory dump and decompiled code need 6.0.0 or later.
 
-<a id="new-in-600-rc5"></a><a id="new-in-600-rc8"></a><a id="new-in-600-rc10"></a>
+<a id="new-in-600-rc5"></a><a id="new-in-600-rc8"></a><a id="new-in-600-rc10"></a><a id="600-rc5-新增"></a><a id="600-rc5-新增功能"></a><a id="new-in-6-0-0-rc8"></a><a id="new-in-6-0-0-rc10"></a>
 
 ## New in 6.0.0 {#new-in-6-0-0}
 

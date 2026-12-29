@@ -2,6 +2,10 @@
 
 **解决方案**把相关的项目组织在一起，**项目**生成一个程序或库。**项目**面板以树形显示两者：解决方案、它的项目，以及每个项目的文件和依赖项。如果看不到该面板，请从**视图**菜单打开它。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[打开已有的项目](walkthroughs/open-existing-project.md)、[使用多个项目](walkthroughs/several-projects.md)。
+<!-- /walkthroughs -->
+
 ## 打开解决方案 {#open-a-solution}
 
 选择**文件 > 打开 > 项目/解决方案**（Ctrl+Shift+O），然后选择解决方案文件（`.sln` 或 `.slnx`）或项目文件。项目文件会在它自己的解决方案中打开。要创建新的解决方案，参见[你的第一个项目](first-project.md)。

@@ -1,11 +1,13 @@
-# 第一个 OpenAvalon 程序 {#第一个-librewpf-程序}
+# 第一个 OpenAvalon 程序 {#your-first-librewpf-program}
+
+<a id="第一个-librewpf-程序"></a><a id="你的第一個-librewpf-程式"></a>
 
 本页创建一个小窗口并运行它。步骤在 Windows、macOS 和 Linux 上相同。
 
 你需要 OpenDevelop 6.0.0 或更高版本，以及 .NET 10 或更高版本的 SDK；见[安装 OpenDevelop](../manual/installation.md)。包来自 nuget.org，所以不需要其他设置。这个框架是什么，见 [OpenAvalon](openavalon.md)。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-想在 IDE 中跟着步骤操作，可以使用学习导览：[第一个 WPF 程序](../manual/walkthroughs/first-wpf-program.md)。
+想在 IDE 中跟着步骤操作，可以使用学习导览：[第一个 WPF 程序](../manual/walkthroughs/first-wpf-program.md)、[在 WPF 窗口中显示数据](../manual/walkthroughs/wpf-data-and-styles.md)。
 <!-- /walkthroughs -->
 
 ## 创建项目 {#create-the-project}

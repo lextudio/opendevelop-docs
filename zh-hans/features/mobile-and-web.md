@@ -3,7 +3,9 @@ title: 'OpenDevelop 网页版、Android 平板版和 iPad 版'
 description: 在 Chrome 或 Edge 里试用免费的 OpenDevelop IDE，什么都不用安装。Android 平板版和 iPad 版即将推出。这里介绍每个版本能做什么，以及暂不提供哪些功能。
 ---
 
-# 网页版、Android 平板版和 iPad 版 {#android-平板版和网页版}
+# 网页版、Android 平板版和 iPad 版 {#on-android-tablets-and-in-the-browser}
+
+<a id="android-平板版和网页版"></a><a id="android-平板版與網頁版"></a>
 
 OpenDevelop 也能直接在**网页**里运行：[ide.opendevelop.net](https://ide.opendevelop.net/) 提供下一个版本的预览。**Android 平板**版和 **iPad** 版即将推出。它们都是真正的 IDE，不是精简版：工作台、编辑器和 C# 服务与桌面版相同，界面由 [OpenAvalon](/zh-hans/openavalon/) 绘制。
 

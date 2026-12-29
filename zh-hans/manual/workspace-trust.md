@@ -2,6 +2,10 @@
 
 当你从一个它没见过的文件夹打开解决方案时，OpenDevelop 会询问你是否信任该文件夹。本页解释原因。如何回答见[第一个项目](first-project.md#open-a-project-you-already-have)。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[打开已有的项目](walkthroughs/open-existing-project.md)。
+<!-- /walkthroughs -->
+
 ## 打开项目可能运行其中的代码 {#opening-a-project-can-run-its-code}
 
 解决方案不只是文本。IDE 对它做的好几件事都会执行随解决方案一起来的代码：

@@ -2,6 +2,10 @@
 
 翻译器用来编辑应用程序的译文。它打开与原文文件 `Text.resx` 位于同一位置的区域性文件，例如 `Text.fr.resx`。选择该文件的**翻译**选项卡。它也能编辑 gettext 的 `.po` 文件。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[翻译一个程序](walkthroughs/translate-a-program.md)。
+<!-- /walkthroughs -->
+
 ## 显示内容 {#what-it-shows}
 
 每一行是一条文本，包含原文、你的译文和状态。没有译文的文本是**未翻译**。

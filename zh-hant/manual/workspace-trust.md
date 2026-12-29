@@ -2,6 +2,10 @@
 
 當你從一個 OpenDevelop 沒見過的資料夾開啟方案時，它會詢問你是否信任該資料夾。本頁說明原因。如何回答請見[第一個專案](first-project.md#open-a-project-you-already-have)。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[開啟已有的專案](walkthroughs/open-existing-project.md)。
+<!-- /walkthroughs -->
+
 ## 開啟專案可能會執行它的程式碼 {#opening-a-project-can-run-its-code}
 
 方案不只是文字。IDE 對它做的若干工作，會執行方案附帶的程式碼：

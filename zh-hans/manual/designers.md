@@ -3,7 +3,7 @@
 设计器按实际外观显示窗口或窗体，并把它放在代码旁边。OpenDevelop 为 WPF 程序的 XAML 文件提供一个设计器，为 Windows 窗体提供另一个。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-想在 IDE 中跟着步骤操作，可以使用学习导览：[第一个 WPF 程序](walkthroughs/first-wpf-program.md)、[第一个 Windows Forms 程序](walkthroughs/first-windows-forms-program.md)。
+想在 IDE 中跟着步骤操作，可以使用学习导览：[第一个 WPF 程序](walkthroughs/first-wpf-program.md)、[在 WPF 窗口中显示数据](walkthroughs/wpf-data-and-styles.md)、[第一个 Windows Forms 程序](walkthroughs/first-windows-forms-program.md)。
 <!-- /walkthroughs -->
 
 ## 设计视图 {#the-design-view}

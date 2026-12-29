@@ -2,6 +2,10 @@
 
 翻譯工具（Translator）用來編輯應用程式的翻譯。它開啟放在原文檔案 `Text.resx` 旁邊的文化特性檔案，例如 `Text.fr.resx`。選擇該檔案的**翻譯**索引標籤。它也能編輯 gettext `.po` 檔案。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[翻譯一個程式](walkthroughs/translate-a-program.md)。
+<!-- /walkthroughs -->
+
 ## 它顯示什麼 {#what-it-shows}
 
 每一列是一段文字，包含原文、你的翻譯和狀態。沒有翻譯的文字是**未翻譯**。

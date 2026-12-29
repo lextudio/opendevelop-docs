@@ -1,8 +1,14 @@
-# 閱讀沒有原始碼的組件 {#瀏覽組件}
+# 閱讀沒有原始碼的組件 {#browse-an-assembly}
+
+<a id="浏览程序集"></a><a id="瀏覽組件"></a>
 
 OpenDevelop 可以把編譯好的 .NET 程式或程式庫顯示為 C# 程式碼。你可以用它了解所用的程式庫如何運作，或查看自己建置的程式。反編譯器使用 [ILSpy](https://github.com/icsharpcode/ILSpy)（英文）的引擎。
 
 組件會以唯讀專案的形式在**專案**面板中開啟。先前版本的**組件**面板不再提供。ILSpy 自己的功能，例如**分析**、中繼資料表和比較，請見[用 OpenDevelop 取代 ILSpy](ilspy.md)。
+
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[查看沒有原始碼的程式碼](walkthroughs/code-without-source.md)。
+<!-- /walkthroughs -->
 
 ## 開啟組件 {#open-an-assembly}
 

@@ -1,4 +1,4 @@
-# Keystone Shell: products built on the OpenDevelop host
+# Keystone Shell: products built on the OpenDevelop host {#keystone-shell-products-built-on-the-opendevelop-host}
 
 Keystone Shell is an experiment that cuts OpenDevelop down into standalone products. A product is the OpenDevelop window and
 add-in loader, with its own name and icon, only the parts of the IDE that it needs, and one or more extensions. Visual Studio

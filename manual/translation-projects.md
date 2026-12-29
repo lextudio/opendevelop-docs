@@ -4,6 +4,10 @@ A translation project puts all files with texts into one work area. You see ever
 file it is in, and the same terms are used everywhere. OpenDevelop itself is translated with one. To edit a single file, see
 [Translate .resx files](translator.md).
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+<!-- /walkthroughs -->
+
 ## Translate OpenDevelop {#translate-opendevelop}
 
 1. Get the source code: clone `https://github.com/lextudio/OpenDevelop`.

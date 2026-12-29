@@ -4,9 +4,15 @@ T4 模板是扩展名为 `.tt` 的文件，它用来生成另一个文件：一�
 
 这些步骤在 macOS（Apple 芯片）上的 OpenDevelop 6.0.0 的测试版中用一个控制台应用项目试过。我没有试过 5.9.8。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[用模板生成代码](walkthroughs/text-templates.md)。
+<!-- /walkthroughs -->
+
 ## 设置模板 {#set-up-a-template}
 
-这个命令只运行项目项中指定了生成器的模板。Visual Studio 会把它写进项目文件，我也是这样写的：
+这个命令只运行项目项中指定了生成器的模板。要创建这样的模板，请在**项目**面板中右键单击项目，选择**添加 > 新建项**，然后选择 **Text Template (.tt)**。OpenDevelop 会把生成器写进项目文件。根据程序代码，**添加 > 新建文件**不会这样做。这两种方式我都没有试过。
+
+我是自己写入这几行的，内容与 Visual Studio 写的相同：
 
 ```xml
 <ItemGroup>
@@ -19,7 +25,7 @@ T4 模板是扩展名为 `.tt` 的文件，它用来生成另一个文件：一�
 
 如果没有 `Generator` 元素，命令什么也不做，也不会提示。生成器有两个：`TextTemplatingFileGenerator` 运行模板，`TextTemplatingFilePreprocessor` 生成一个类（见下文）。
 
-我没有试过**添加 > 新建文件**窗口是否会为 `.tt` 文件添加生成器。测试中 `.tt` 和 `.ttinclude` 文件没有列在项目面板中，所以请用**文件 > 打开**打开它们。
+测试中 `.tt` 和 `.ttinclude` 文件没有列在项目面板中，所以请用**文件 > 打开**打开它们。
 
 ## 运行模板 {#run-a-template}
 
@@ -59,6 +65,6 @@ Line <#= i #>
 ## 没有试过的内容 {#not-tried}
 
 - Windows 和 Linux。
-- 用**添加 > 新建文件**窗口创建 `.tt` 文件，以及项目面板中模板的右键命令。
+- “新建项”窗口中的模板 **Text Template (.tt)**，以及项目面板中模板的右键命令。
 - Visual Basic 中的模板，以及 `assembly` 和 `parameter` 指令。
 - 控制台应用以外的项目中的模板。

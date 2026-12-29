@@ -6,6 +6,10 @@
 
 ![插件管理器](images/addin-manager.png)
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[发布插件](walkthroughs/publish-extension.md)。
+<!-- /walkthroughs -->
+
 ## 列表 {#the-lists}
 
 管理器有三个列表：

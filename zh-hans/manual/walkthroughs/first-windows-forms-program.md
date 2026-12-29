@@ -18,10 +18,18 @@ IDE 中的按钮：**新建解决方案**
 
 ## 3. 让按钮做点事情 {#code}
 
-在设计器中双击按钮，编辑器会打开它的 Click 处理方法。在大括号之间写下这一行：
+在设计器中双击该按钮，编辑器会打开它的 Click 处理程序。在其中写入这一行：
+
+C#:
 
 ```csharp
-MessageBox.Show("你好！");
+MessageBox.Show("Hello!");
+```
+
+Visual Basic:
+
+```vb
+MessageBox.Show("Hello!")
 ```
 
 按 F5，然后在打开的窗口中单击你的按钮。

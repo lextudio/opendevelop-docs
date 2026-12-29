@@ -2,6 +2,10 @@
 
 OpenDevelop 在两个不同的角色上使用 .NET。本页解释这两个角色，让你知道问题出自哪一套安装。要选择 SDK，参见[安装 OpenDevelop](installation.md#choose-the-net-sdk)。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[打开已有的项目](walkthroughs/open-existing-project.md)。
+<!-- /walkthroughs -->
+
 ## 运行时用来运行 IDE {#the-runtime-runs-the-ide}
 
 OpenDevelop 本身是一个 .NET 程序。它需要 .NET 11 运行时，并在启动时选定该运行时。这个选择只决定 IDE 如何运行，不决定你的项目如何生成。

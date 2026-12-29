@@ -1,12 +1,14 @@
 # Your first OpenAvalon program {#your-first-librewpf-program}
 
+<a id="第一个-librewpf-程序"></a><a id="你的第一個-librewpf-程式"></a>
+
 This page creates a small window and runs it. The steps are the same on Windows, macOS and Linux.
 
 You need OpenDevelop 6.0.0 or newer and the .NET 10 SDK or a later one; see [Installing OpenDevelop](../manual/installation.md). The packages come from
 nuget.org, so there is nothing else to set up. [OpenAvalon](openavalon.md) says what the framework is.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md).
+To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md), [Show data in a WPF window](../manual/walkthroughs/wpf-data-and-styles.md).
 <!-- /walkthroughs -->
 
 ## Create the project {#create-the-project}

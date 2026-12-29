@@ -1,4 +1,4 @@
-# OpenDecompile
+# OpenDecompile {#opendecompile}
 
 OpenDecompile opens .NET assemblies and shows them as C#. It is the ILSpy add-in of OpenDevelop on its own, without the IDE.
 Read [Standalone tools](README.md) first for what state it is in: it was built and tried on macOS with Apple silicon only, and

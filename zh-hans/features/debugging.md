@@ -33,7 +33,7 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上调试 .NET 程序。它的�
 
 前两项、内存转储和反编译的代码需要 6.0.0 或更高版本。
 
-<a id="600-rc5-新增"></a><a id="new-in-6-0-0-rc8"></a><a id="new-in-6-0-0-rc10"></a>
+<a id="new-in-600-rc5"></a><a id="new-in-600-rc8"></a><a id="new-in-600-rc10"></a><a id="600-rc5-新增"></a><a id="600-rc5-新增功能"></a><a id="new-in-6-0-0-rc8"></a><a id="new-in-6-0-0-rc10"></a>
 
 ## 6.0.0 新增 {#new-in-6-0-0}
 
@@ -42,6 +42,7 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上调试 .NET 程序。它的�
 - 同时调试多个程序，例如[多个启动项目](../manual/several-projects.md)。
 - 在 Chromium 浏览器里调试 Blazor WebAssembly 页面的代码。
 - 安装 Aspire 插件后，调试 [Aspire](../manual/aspire.md)应用的各个服务。
+
 - 更多调试器窗口：自动窗口、任务、并行堆栈、并行监视、内存、寄存器、反汇编、快速监视和堆栈跟踪资源管理器。
 - 正在运行的 WPF 程序的实时可视化树。
 - 调试时修改值，在变量窗口和工具提示中都可以。

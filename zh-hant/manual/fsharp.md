@@ -23,6 +23,10 @@ OpenDevelop 可以開啟、編輯、建置、執行和偵錯 F# 專案。F# 支�
 | [型別提供者](#type-providers) | 沒有用真正的套件試過 |
 | F# 程式碼的熱重新載入 | 不支援 |
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[學習 F#](walkthroughs/learn-fsharp.md)。
+<!-- /walkthroughs -->
+
 ## 建立專案 {#create-a-project}
 
 選擇**檔案 > 新增 > 方案**，把語言方塊設為 F#。清單來自 .NET SDK。SDK 11 有這些 F# 範本：**主控台應用程式**（Console App）、**類別庫**（Class Library）、**背景工作服務**（Worker Service）、**空的 ASP.NET Core**（ASP.NET Core Empty）、**ASP.NET Core Web API**、**ASP.NET Core Web 應用程式 (Model-View-Controller)**（ASP.NET Core Web App (Model-View-Controller)），以及 xUnit、NUnit 和 MSTest 的測試專案。OpenAvalon 另外提供 [WPF 和 Windows Forms 應用程式](vb-fsharp-desktop.md#templates)。

@@ -4,6 +4,10 @@ IDE 窗口由环绕编辑器的**面板**组成。“项目”面板、“属性
 
 本页的部分内容来自阅读 OpenDevelop 源代码，没有在 IDE 中试过。这些部分会加以说明。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[认识 OpenDevelop](walkthroughs/know-the-ide.md)。
+<!-- /walkthroughs -->
+
 ## 显示和隐藏面板 {#show-and-hide-a-pad}
 
 **视图**菜单列出面板：工具箱、大纲、错误、任务列表、输出、属性（F4）、项目、包管理控制台和 WPF 设计器缩略图视图。其下的**工具**项包含更多：搜索结果、书签、定义视图、单元测试和 XPath查询。**调试**项包含调试用的面板：断点、调用堆栈、控制台、已装载的模块、局部变量、线程和监视。**终端**、[C# Interactive 和 F# Interactive](interactive.md) 也在“视图”菜单中。

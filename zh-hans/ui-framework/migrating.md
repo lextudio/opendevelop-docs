@@ -2,6 +2,10 @@
 
 对很多程序来说，迁移到 [OpenAvalon](openavalon.md) 只需改项目文件里的一行。本页在 OpenDevelop 中用两个小示例演示。截图来自 macOS。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[让 WPF 或 Windows Forms 程序在各个系统上运行](../manual/walkthroughs/move-to-openavalon.md)。
+<!-- /walkthroughs -->
+
 ## 开始之前 {#before-you-start}
 
 - 使用 OpenDevelop 6.0.0 或更高版本。

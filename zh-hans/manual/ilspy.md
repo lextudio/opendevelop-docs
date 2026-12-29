@@ -6,6 +6,10 @@
 
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[查看没有源代码的代码](walkthroughs/code-without-source.md)。
+<!-- /walkthroughs -->
+
 ## 6.0 中的变化 {#moved}
 
 6.0 之前，OpenDevelop 使用 ILSpy 自己的**程序集**面板。现在：

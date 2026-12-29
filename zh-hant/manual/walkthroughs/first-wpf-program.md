@@ -18,10 +18,18 @@ IDE 中的按鈕：**新增方案**
 
 ## 3. 讓按鈕做點事情 {#code}
 
-在設計工具中按兩下按鈕，編輯器會開啟它的 Click 處理常式。在大括號之間寫下這一行：
+在設計工具中按兩下該按鈕，編輯器會開啟它的 Click 處理常式。在其中寫入這一行：
+
+C#:
 
 ```csharp
 MessageBox.Show("Hello!");
+```
+
+Visual Basic:
+
+```vb
+MessageBox.Show("Hello!")
 ```
 
 ## 4. 執行程式 {#run}

@@ -5,6 +5,10 @@ Packages** window and writes the result into the project file.
 
 These steps were tried on macOS with a Windows Forms project and the package source nuget.org.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Use a NuGet package](walkthroughs/use-a-package.md).
+<!-- /walkthroughs -->
+
 ## Add a package {#add-a-package}
 
 1. Select the project in the **Projects** pad.

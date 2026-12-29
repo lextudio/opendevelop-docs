@@ -3,6 +3,10 @@
 When you open a solution from a folder that is new to it, OpenDevelop asks whether you trust that folder. This page explains
 why. How to answer is in [Your first project](first-project.md#open-a-project-you-already-have).
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+<!-- /walkthroughs -->
+
 ## Opening a project can run its code {#opening-a-project-can-run-its-code}
 
 A solution is more than text. Several things that an IDE does with it execute code that came with the solution:

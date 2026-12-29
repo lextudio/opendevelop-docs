@@ -8,7 +8,7 @@ OpenDevelop 會顯示檔案的 Git 狀態。它還為儲存庫提供兩個檢視
 它們使用你電腦上的 `git`，以及你的設定、登入資訊和 hook。如果 OpenDevelop 找不到 `git`，請[設定它的路徑](#options)。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-想在 IDE 中跟著步驟操作，可以使用學習導覽：[用 Git 管理版本](walkthroughs/use-git.md)、[使用 GitHub](walkthroughs/use-github.md)。
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[用 Git 管理版本](walkthroughs/use-git.md)、[在 Git 中合併分支](walkthroughs/git-branches.md)、[使用 GitHub](walkthroughs/use-github.md)。
 <!-- /walkthroughs -->
 
 ## 「專案」面板顯示的內容 {#what-the-projects-pad-shows}

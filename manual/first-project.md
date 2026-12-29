@@ -9,7 +9,7 @@ This page creates a console app, builds it and runs it.
 It is about the version that you install. The [web version](web.md) runs fewer types of projects and has [steps of its own](web.md#make-a-project).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn-csharp.md), [Your first console program](walkthroughs/first-console-program.md).
+To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md), [Learn C#](walkthroughs/learn-csharp.md), [Your first console program](walkthroughs/first-console-program.md), [Learn Visual Basic](walkthroughs/learn-visual-basic.md).
 <!-- /walkthroughs -->
 
 ## Create the project {#create-the-project}

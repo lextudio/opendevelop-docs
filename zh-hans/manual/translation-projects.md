@@ -2,6 +2,10 @@
 
 翻译项目把所有带文本的文件放进同一个工作区。一种语言的全部文本显示在一个列表里，并注明各自来自哪个文件，所有地方使用同一套术语。OpenDevelop 自己就是用它翻译的。只编辑一个文件时，见[翻译 .resx 文件](translator.md)。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[翻译一个程序](walkthroughs/translate-a-program.md)。
+<!-- /walkthroughs -->
+
 ## 翻译 OpenDevelop {#translate-opendevelop}
 
 1. 获取源代码：克隆 `https://github.com/lextudio/OpenDevelop`。

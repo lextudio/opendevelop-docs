@@ -4,6 +4,10 @@
 
 你能看到哪些页面取决于你的系统和安装的[插件](addins.md)。例如 **macOS Window** 只在 macOS 上出现。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[认识 OpenDevelop](walkthroughs/know-the-ide.md)。
+<!-- /walkthroughs -->
+
 ## 常规 {#general}
 
 | 页面 | 设置内容 |

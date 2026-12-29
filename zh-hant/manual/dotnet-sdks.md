@@ -2,6 +2,10 @@
 
 OpenDevelop 以兩種不同的角色使用 .NET。本頁說明這兩者，讓你知道問題是出自哪一個安裝。要選擇 SDK，請見[安裝 OpenDevelop](installation.md#choose-the-net-sdk)。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[開啟已有的專案](walkthroughs/open-existing-project.md)。
+<!-- /walkthroughs -->
+
 ## 執行階段負責執行 IDE {#the-runtime-runs-the-ide}
 
 OpenDevelop 本身是 .NET 程式。它需要 .NET 11 執行階段，並在啟動時選定該執行階段。這個選擇只決定 IDE 如何執行，不決定你的專案如何建置。

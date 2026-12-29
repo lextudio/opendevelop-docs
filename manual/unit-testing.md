@@ -3,6 +3,10 @@
 The **Unit Tests** pad finds the tests in your solution, runs them and shows which passed. It is on the left, next to the
 **Projects** pad. If it is not visible, open it from the **View** menu.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+<!-- /walkthroughs -->
+
 ## Use Microsoft.Testing.Platform {#microsoft-testing-platform}
 
 The pad runs tests through [Microsoft.Testing.Platform](https://learn.microsoft.com/dotnet/core/testing/microsoft-testing-platform-intro),

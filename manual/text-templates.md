@@ -5,9 +5,16 @@ A T4 template is a file with the extension `.tt` that writes another file: a cla
 
 These steps were tried on macOS (Apple silicon) with a Console App project in a test version of 6.0.0. I did not try 5.9.8.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+<!-- /walkthroughs -->
+
 ## Set up a template {#set-up-a-template}
 
-The command only runs templates whose project item names a generator. Visual Studio writes this into the project file, and so did I:
+The command only runs templates whose project item names a generator. To get such a template, right-click the project in the **Projects** pad, choose **Add > New Item** and
+select **Text Template (.tt)**. OpenDevelop then writes the generator into the project file. According to the program code, **Add > New File** does not. I have not tried either.
+
+I wrote the lines myself, as Visual Studio writes them:
 
 ```xml
 <ItemGroup>
@@ -21,7 +28,7 @@ The command only runs templates whose project item names a generator. Visual Stu
 Without the `Generator` element the command does nothing, and it does not say so. The generators are `TextTemplatingFileGenerator`, which
 runs the template, and `TextTemplatingFilePreprocessor`, which writes a class (see below).
 
-I did not try the **Add > New File** window to see whether it adds the generator for a `.tt` file. In the test the `.tt` and `.ttinclude`
+In the test the `.tt` and `.ttinclude`
 files were not listed in the Projects pad, so open them with **File > Open**.
 
 ## Run a template {#run-a-template}
@@ -72,6 +79,6 @@ file. After I fixed the error and saved the template again, the entry went away 
 ## Not tried {#not-tried}
 
 - Windows and Linux.
-- The **Add > New File** window for a `.tt` file, and the right-click commands of the Projects pad for a template.
+- The template **Text Template (.tt)** of the New Item window, and the right-click commands of the Projects pad for a template.
 - Templates in Visual Basic, and the directives `assembly` and `parameter`.
 - A template in a project other than a Console App.

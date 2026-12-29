@@ -17,7 +17,7 @@ Console.WriteLine(total);
 ```
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn-csharp.md), [Your first console program](walkthroughs/first-console-program.md), [Advanced debugging](walkthroughs/advanced-debugging.md).
+To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn-csharp.md), [Your first console program](walkthroughs/first-console-program.md), [Write a TypeScript program](walkthroughs/first-node-program.md), [Advanced debugging](walkthroughs/advanced-debugging.md).
 <!-- /walkthroughs -->
 
 ## Stop at a line {#stop-at-a-line}
@@ -202,7 +202,7 @@ C# Hot Reload also works after **Debug > Attach to Process** if the program was 
 on macOS with a console app: a change that was not saved was applied. It has not run on Linux. When the program cannot take edits, for example because
 the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. For containers, see [Container Manager](extra-addins.md#container-manager).
 
-<a id="new-in-600-rc8"></a>
+<a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 
 ## More windows and commands {#more-debugger-windows}
 

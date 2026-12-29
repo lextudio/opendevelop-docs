@@ -16,7 +16,7 @@ Console.WriteLine(total);
 ```
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-想在 IDE 中跟著步驟操作，可以使用學習導覽：[學習 C#](walkthroughs/learn-csharp.md)、[您的第一個主控台程式](walkthroughs/first-console-program.md)、[進階偵錯](walkthroughs/advanced-debugging.md)。
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[學習 C#](walkthroughs/learn-csharp.md)、[您的第一個主控台程式](walkthroughs/first-console-program.md)、[撰寫 TypeScript 程式](walkthroughs/first-node-program.md)、[進階偵錯](walkthroughs/advanced-debugging.md)。
 <!-- /walkthroughs -->
 
 ## 在某一行停下 {#stop-at-a-line}
@@ -173,7 +173,7 @@ F5 啟動啟動專案，用**專案 > 設為啟動專案**設定。偵錯工具�
 
 用**偵錯 > 附加至處理序**之後也可以使用 C# 熱重新載入，條件是程式啟動時帶有環境變數 `DOTNET_MODIFIABLE_ASSEMBLIES=debug`，而且執行的是專案輸出資料夾中的那次建置。我在 macOS 上用主控台程式試過：沒有儲存的修改也生效了。還沒有在 Linux 上執行過。如果程式不能接受修改，例如缺少這個變數，**偵錯**輸出中會有一行以「No Hot Reload:」開頭的訊息，說明原因。容器的情況請見 [Container Manager](extra-addins.md#container-manager)。
 
-<a id="new-in-6-0-0-rc8"></a>
+<a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 
 ## 更多視窗和命令 {#more-debugger-windows}
 

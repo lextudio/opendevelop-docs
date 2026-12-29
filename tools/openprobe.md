@@ -1,4 +1,4 @@
-# OpenProbe
+# OpenProbe {#openprobe}
 
 OpenProbe profiles .NET programs. It is the Profiler add-in of OpenDevelop on its own, without the IDE. Read
 [Standalone tools](README.md) first for what state it is in: it was built and tried on macOS with Apple silicon only, and

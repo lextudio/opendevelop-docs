@@ -3,6 +3,10 @@
 A real program is often more than one project: an app and a class library that it uses. This page builds exactly that and runs
 it. For the other commands of the **Projects** pad, see [Projects and solutions](projects.md).
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+<!-- /walkthroughs -->
+
 ## Start with the app {#start-with-the-app}
 
 Create a **Console App** named `App` as in [Your first project](first-project.md). Its solution is `App.slnx`.

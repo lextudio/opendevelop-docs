@@ -2,6 +2,10 @@
 
 真正的程式往往不只一個專案：一個應用程式，加上它使用的類別庫。本頁就建立這樣的組合並執行它。**專案**窗格的其他命令請見[專案與方案](projects.md)。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[使用多個專案](walkthroughs/several-projects.md)。
+<!-- /walkthroughs -->
+
 ## 從應用程式開始 {#start-with-the-app}
 
 依照[第一個專案](first-project.md)建立名為 `App` 的**主控台應用程式**（Console App）。它的方案是 `App.slnx`。
