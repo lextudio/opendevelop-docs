@@ -9,10 +9,10 @@ file it is in, and the same terms are used everywhere. OpenDevelop itself is tra
 1. Get the source code: clone `https://github.com/lextudio/OpenDevelop`.
 2. Choose **File > Open > Project/Solution** and open `translations/OpenDevelop.transproj` in it. You do not need to build
    OpenDevelop.
-3. In the **Projects** pad, right-click the project and choose **Translate**. A tab lists the languages and the files, and how
-   far each one is.
+3. A tab lists the languages and the files, and how far each one is. If it does not open by itself, right-click the project in the
+   **Projects** pad and choose **Translate**.
 4. Choose **Open** beside your language.
-5. Check your name in the box beside the picture of a person. It comes from your GitHub account when you are signed in, or else from
+5. Check your name above the list, in the box with the picture of a person. It comes from your GitHub account when you are signed in, or else from
    your Git settings, and you can type another one. It is written into the translation files with what you translate or review, so
    everybody can read it.
 6. Select a text and read the original and the translation in the two large boxes below the list. Correct the translation if it
@@ -24,7 +24,8 @@ file it is in, and the same terms are used everywhere. OpenDevelop itself is tra
 The files that OpenDevelop reads are made from the translation files when it is built, so there is nothing else to change. The
 English texts are in `StringResources.resx` and in the `string-resources.json` files of the add-ins.
 
-You do not have to finish a language. A pull request with a few reviewed texts helps too.
+You do not have to finish a language. A pull request with a few reviewed texts helps too. When you open the project again, the
+Translator shows the language, the filters and the text where you stopped.
 
 ### If you do not use Git {#if-you-do-not-use-git}
 
@@ -54,14 +55,18 @@ Send the file soon after you downloaded the source code. The longer you wait, th
 
 A short text can often be translated in several ways. Below the list you see what helps to decide:
 
-- **Where it appears** names the places of the text in the program, up to three. When no place was found in the source code, it says so.
+- **Where it appears** names the places of the text in the program, up to three.
 - A text of a menu is shown in its menu, with the translations of the items around it. An access key that the menu has more than
   once is marked. Click an item to go to its text.
 - A diagram shows related texts: those with the same or a similar original, with the same term, or from the same area. Point at a
   card to see how it is related, and click it to go there. The arrow in the toolbar goes back. The button **Show as diagram**
   switches between the diagram and a list.
 
-The button **Details of the selected entry** in the toolbar hides this part and shows it again.
+A part that has nothing to show for a text is hidden. The button **Details of the selected entry** in the toolbar hides all of it
+and shows it again.
+
+Some texts have an access key, such as `&Open`, or a placeholder, such as `{0}`. Rest the mouse on the box of the original or of
+the translation to read what to do with it.
 
 ## See who translated a text, and who checked it
 
@@ -169,7 +174,7 @@ package is a preview version. The **Translation Project** template does not use 
    `translations` folder beside the `App` folder of the program:
 
    ```xml
-   <Project Sdk="LeXtudio.Translation.Sdk/0.1.0-preview.7.1">
+   <Project Sdk="LeXtudio.Translation.Sdk/0.1.0-preview.12.1">
      <PropertyGroup>
        <Languages>de;fr</Languages>
        <TranslationRoot>..</TranslationRoot>
@@ -198,3 +203,22 @@ package is a preview version. The **Translation Project** template does not use 
    `obj/culture` in the folder of the translation project.
 
 OpenDevelop has the SDK in it. `dotnet build` takes it from nuget.org, and needs .NET 10 or later.
+
+### Use the terms of another project {#use-the-terms-of-another-project}
+
+An extension should use the same words as the program that it extends. With the SDK, its translation project can refer to the one
+of the program:
+
+```xml
+<ItemGroup>
+  <ProjectReference Include="../../App/translations/App.transproj" />
+</ItemGroup>
+```
+
+- The terms of the other project count here too. They can only be changed there.
+- A term belongs to one project only. If a word is in both lists, the build stops with error LXTR005, which names it. Remove it from
+  your own list.
+- Without `<Languages>`, the project has the languages of the other one.
+- The texts of the other project stay there. They are neither built nor counted here.
+
+This needs version 0.1.0-preview.12.1 of the SDK or a later one.

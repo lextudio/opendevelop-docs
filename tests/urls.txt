@@ -942,6 +942,7 @@
 /manual/translation-projects#translate-many-files-together
 /manual/translation-projects#translate-opendevelop
 /manual/translation-projects#use-the-same-terms
+/manual/translation-projects#use-the-terms-of-another-project
 /manual/translation-projects#work-with-the-translation-files
 /manual/translator
 /manual/translator#translate-resx-files
@@ -1695,6 +1696,7 @@
 /zh-hans/manual/translation-projects#see-who-translated-a-text-and-who-checked-it
 /zh-hans/manual/translation-projects#translate-opendevelop
 /zh-hans/manual/translation-projects#use-the-same-terms
+/zh-hans/manual/translation-projects#use-the-terms-of-another-project
 /zh-hans/manual/translation-projects#work-with-the-translation-files
 /zh-hans/manual/translation-projects#一起翻译多个文件
 /zh-hans/manual/translator
@@ -2449,6 +2451,7 @@
 /zh-hant/manual/translation-projects#see-who-translated-a-text-and-who-checked-it
 /zh-hant/manual/translation-projects#translate-opendevelop
 /zh-hant/manual/translation-projects#use-the-same-terms
+/zh-hant/manual/translation-projects#use-the-terms-of-another-project
 /zh-hant/manual/translation-projects#work-with-the-translation-files
 /zh-hant/manual/translation-projects#一起翻譯多個檔案
 /zh-hant/manual/translator
