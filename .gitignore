@@ -11,3 +11,5 @@ node_modules/
 .vitepress/dist/
 .wrangler/
 **/__pycache__/
+# The feed of this machine for a version of the translation SDK that is not on nuget.org yet
+translations/nuget.config

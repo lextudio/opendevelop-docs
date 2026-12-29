@@ -78,7 +78,7 @@ moves or a list that changes its order: that is a fault of the IDE to fix.
 
 ## Walkthroughs
 
-The pages in `manual/walkthroughs/`, also the Chinese ones, are generated from the walkthroughs of the IDE. Do not edit them. Change the text in
+The pages in `manual/walkthroughs/`, in every language, are generated from the walkthroughs of the IDE. Do not edit them. Change the text in
 OpenDevelop, or its translation there, commit it, and run this. It needs Node.js and an OpenDevelop checkout, by default `../OpenDevelop`:
 
 ```bash
@@ -89,19 +89,46 @@ node scripts/generate-walkthroughs.mjs
 comments. A new walkthrough stops the script until it has an entry there. With `--check`, the script only reports what is out of date.
 For a release, give the checkout and the tag: `node scripts/generate-walkthroughs.mjs ../OpenDevelop v6.0.0`.
 
-## Features and Chinese pages
+## Features
 
 The pages in `features/` introduce the IDE to people who do not know it yet, often from a search engine. Claim only what the
 manual or a test supports, say where something does not work, and give each page a `title` and a `description` of its own.
 Other pages get the first paragraph as their description.
 
-`zh-hans/` has the Simplified and `zh-hant/` the Traditional Chinese pages, each under the same path as the English one. Change
-them together. Traditional Chinese is written with the terms of Taiwan, not converted. Use the menu names that the IDE shows in
-that language. A link to a page that is only in English says so.
+## Translations
+
+Do not edit a page in the folder of a language: it is written from the English page and the translations in
+`translations/xliff/`, one file for each language. Two kinds of pages are different: the home pages in `zh-hans/` and `zh-hant/`
+are written by hand, and the walkthroughs come from the IDE, as described above.
+
+The tool is [LeXtudio.Translation.Sdk](https://github.com/lextudio/translation-sdk); its README explains all commands. It needs
+the .NET SDK. After a change of an English page:
+
+```bash
+dotnet build translations/Docs.transproj
+node scripts/generate-walkthroughs.mjs
+```
+
+A text that has no translation yet is written in English, and a page of which less than 80 % is translated is not written; links
+then lead to the English page. To translate, edit the XLIFF file in the Translator of OpenDevelop or in another XLIFF editor, or
+use these for German, for example, with your own name:
+
+```bash
+dotnet build translations/Docs.transproj -t:TranslationStatus
+dotnet build translations/Docs.transproj -t:TranslationTodo -p:TranslationLanguage=de
+dotnet build translations/Docs.transproj -t:TranslationApply -p:TranslationLanguage=de -p:TranslationPerson="Your Name"
+dotnet build translations/Docs.transproj -t:TranslationCheckNames -p:TranslationLanguage=de
+```
+
+`TranslationTodo` writes the open texts to `translations/obj/todo.de.json`, and `TranslationApply` takes them from there. Use the names
+of menus and windows that the IDE shows in that language; `TranslationCheckNames` compares them with an OpenDevelop checkout beside
+this one. Give every English heading a fixed address, `## Start {#start}`, so that links to it work in all languages. Traditional Chinese
+is written with the terms of Taiwan, not converted.
 
 English is at the root. Every other language has a folder named by its language tag in lower case: `de/` would be German. The
-folder is part of the address, so do not rename it once it is published. To add a language, add its words to
-`.vitepress/languages.ts` and `.vitepress/theme/texts.ts`. It is on the site as soon as its folder has an `index.md`. The build
+folder is part of the address, so do not rename it once it is published. To add a language, add it to
+`translations/Docs.transproj` and `scripts/generate-walkthroughs.mjs`, and its words to `.vitepress/languages.ts` and
+`.vitepress/theme/texts.ts`. It is on the site as soon as its folder has an `index.md`. The build
 links each page to the versions of it that exist, and the sidebar shows the English page for one that is missing. The `notice`
 in `texts.ts` says that no native speaker has checked the pages; take it out when somebody has.
 

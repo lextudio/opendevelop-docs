@@ -1,0 +1,21 @@
+<!--
+  Translates the English pages of the site. The translations are in xliff, one file for each language; the pages in the folders of the
+  languages are written from them, except those that are left out below. How to work with it: ../CONTRIBUTING.md
+-->
+<Project Sdk="LeXtudio.Translation.Sdk/0.1.0-preview.20.1">
+  <PropertyGroup>
+    <Languages>zh-hans;zh-hant;ja;ko;de;fr;es;pt-br;ru</Languages>
+    <TranslationRoot>..</TranslationRoot>
+    <TranslationOutputPath>..</TranslationOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <TranslationSource Include="../index.md;../privacy.md;../devflow/**/*.md;../extensibility/**/*.md;../features/**/*.md;../history/**/*.md;../manual/**/*.md;../openavalon/**/*.md;../tools/**/*.md;../ui-framework/**/*.md"
+                       Exclude="../manual/walkthroughs/**;../extensibility/reference/**" />
+    <!-- The Chinese home page has its buttons in another order. -->
+    <TranslationSource Update="../index.md" ExcludeLanguages="zh-hans;zh-hant" />
+    <!-- Written by scripts/generate-walkthroughs.mjs in every language. -->
+    <TranslationPage Include="../manual/walkthroughs/*.md" Exclude="../manual/walkthroughs/_list.md" />
+    <!-- The names of menus and windows, for -t:TranslationCheckNames and -t:TranslationTodo. -->
+    <TranslationInterface Include="../../OpenDevelop/translations/xliff" Condition="Exists('../../OpenDevelop/translations/xliff')" />
+  </ItemGroup>
+</Project>
