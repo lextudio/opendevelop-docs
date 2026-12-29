@@ -25,7 +25,7 @@ OpenDevelop 可以打开、编辑、生成、运行和调试 F# 项目。F# 支�
 
 ## 创建项目 {#create-a-project}
 
-选择**文件 > 新建 > 解决方案**，把语言框设为 F#。列表来自 .NET SDK。SDK 11 有这些 F# 模板：**Console App**、**Class Library**、**Worker Service**、**ASP.NET Core Empty**、**ASP.NET Core Web API**、**ASP.NET Core Web App (Model-View-Controller)**，以及 xUnit、NUnit 和 MSTest 的测试项目。OpenAvalon 另外提供 [WPF 和 Windows 窗体应用](vb-fsharp-desktop.md#templates)。
+选择**文件 > 新建 > 解决方案**，把语言框设为 F#。列表来自 .NET SDK。SDK 11 有这些 F# 模板：**控制台应用**（Console App）、**类库**（Class Library）、**辅助角色服务**（Worker Service）、**ASP.NET Core 空**（ASP.NET Core Empty）、**ASP.NET Core Web API**、**ASP.NET Core Web 应用(模型-视图-控制器)**（ASP.NET Core Web App (Model-View-Controller)），以及 xUnit、NUnit 和 MSTest 的测试项目。OpenAvalon 另外提供 [WPF 和 Windows 窗体应用](vb-fsharp-desktop.md#templates)。
 
 F# 编译器的设置在项目选项的**生成**页上，参见[生成](building.md#project-options)。
 
@@ -104,7 +104,7 @@ dotnet fsi script.fsx
 
 ## 测试 {#test}
 
-如果测试项目使用 [Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform)，**单元测试**面板对 F# 和 C# 的支持是一样的。创建新项目时，选择 **xUnit Test Project**，并在选项中把 xUnit 版本设为 **v3**。测试可以是模块中的函数，也可以是类的成员。像下面这样的名称，面板会照原样显示：
+如果测试项目使用 [Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform)，**单元测试**面板对 F# 和 C# 的支持是一样的。创建新项目时，选择 **xUnit 测试项目**（xUnit Test Project），并在选项中把 xUnit 版本设为 **v3**。测试可以是模块中的函数，也可以是类的成员。像下面这样的名称，面板会照原样显示：
 
 ```fsharp
 module Samples

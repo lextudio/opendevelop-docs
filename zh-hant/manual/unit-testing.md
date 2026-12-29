@@ -4,7 +4,7 @@
 
 ## 使用 Microsoft.Testing.Platform {#microsoft-testing-platform}
 
-面板透過 [Microsoft.Testing.Platform](https://learn.microsoft.com/dotnet/core/testing/microsoft-testing-platform-intro)（內建於測試專案本身的測試執行器）執行測試。較舊的 VSTest 執行器不支援。這對專案範本有影響：.NET 10 SDK 的 **xUnit Test Project**、**MSTest Test Project** 和 **NUnit Test Project** 範本會建立 VSTest 專案。面板會從原始碼列出它們的測試，但無法執行，並會說明原因，附上指向本節的連結。
+面板透過 [Microsoft.Testing.Platform](https://learn.microsoft.com/dotnet/core/testing/microsoft-testing-platform-intro)（內建於測試專案本身的測試執行器）執行測試。較舊的 VSTest 執行器不支援。這對專案範本有影響：.NET 10 SDK 的 **xUnit 測試專案**（xUnit Test Project）、**MSTest 測試專案**（MSTest Test Project）和 **NUnit 測試專案**（NUnit Test Project）範本會建立 VSTest 專案。面板會從原始碼列出它們的測試，但無法執行，並會說明原因，附上指向本節的連結。
 
 ### 新專案 {#a-new-project}
 

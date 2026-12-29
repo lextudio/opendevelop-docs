@@ -4,7 +4,7 @@
 
 ## 从应用程序开始 {#start-with-the-app}
 
-按[你的第一个项目](first-project.md)中的做法创建一个名为 `App` 的 **Console App**。它的解决方案是 `App.slnx`。
+按[你的第一个项目](first-project.md)中的做法创建一个名为 `App` 的**控制台应用**（Console App）。它的解决方案是 `App.slnx`。
 
 ## 添加类库 {#add-a-class-library}
 

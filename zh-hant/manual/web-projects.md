@@ -36,14 +36,14 @@ OpenDevelop 可以建立、建置和執行 .NET SDK 的 ASP.NET Core 專案類�
 
 | 範本 | 得到什麼 | 執行後 |
 |---|---|---|
-| **ASP.NET Core Empty** | `Program.cs`，對每個要求回傳一段文字 | `GET /` 回傳 `Hello World!` |
+| **空的 ASP.NET Core**（ASP.NET Core Empty） | `Program.cs`，對每個要求回傳一段文字 | `GET /` 回傳 `Hello World!` |
 | **ASP.NET Core Web API** | 有 `/weatherforecast` 端點的 `Program.cs`、`.http` 檔案、OpenAPI 文件 | `GET /weatherforecast` 回傳 JSON |
-| **ASP.NET Core Web App (Razor Pages)** | `Pages/`，含 `.cshtml` 頁面及其 `.cshtml.cs` 類別 | `GET /` 回傳首頁 |
-| **ASP.NET Core Web App (Model-View-Controller)** | `Controllers/`、`Models/` 和 `Views/` | `GET /` 回傳首頁 |
-| **Blazor Web App** | `Components/`，含 `App.razor`、版面配置和 `Counter.razor` 等頁面 | `GET /` 回傳應用程式頁面 |
-| **Blazor WebAssembly Standalone App** | `App.razor`、`Layout/`、`Pages/`；在瀏覽器中執行 | `GET /` 回傳載入應用程式的頁面 |
-| **ASP.NET Core gRPC Service** | `Protos/greet.proto` 和 `Services/GreeterService.cs` | 回應 gRPC 用戶端 |
-| **Worker Service** | `Program.cs` 和 `Worker.cs`；沒有網頁 | 每秒記錄一行 |
+| **ASP.NET Core Web 應用程式 (Razor Pages)**（ASP.NET Core Web App (Razor Pages)） | `Pages/`，含 `.cshtml` 頁面及其 `.cshtml.cs` 類別 | `GET /` 回傳首頁 |
+| **ASP.NET Core Web 應用程式 (Model-View-Controller)**（ASP.NET Core Web App (Model-View-Controller)） | `Controllers/`、`Models/` 和 `Views/` | `GET /` 回傳首頁 |
+| **Blazor Web 應用程式**（Blazor Web App） | `Components/`，含 `App.razor`、版面配置和 `Counter.razor` 等頁面 | `GET /` 回傳應用程式頁面 |
+| **Blazor WebAssembly 獨立應用程式**（Blazor WebAssembly Standalone App） | `App.razor`、`Layout/`、`Pages/`；在瀏覽器中執行 | `GET /` 回傳載入應用程式的頁面 |
+| **ASP.NET Core gRPC 服務**（ASP.NET Core gRPC Service） | `Protos/greet.proto` 和 `Services/GreeterService.cs` | 回應 gRPC 用戶端 |
+| **背景工作服務**（Worker Service） | `Program.cs` 和 `Worker.cs`；沒有網頁 | 每秒記錄一行 |
 
 每一種都能在 OpenDevelop 中建置和啟動。下面逐一說明，之後是它們共有的功能。
 
@@ -57,17 +57,17 @@ OpenDevelop 可以建立、建置和執行 .NET SDK 的 ASP.NET Core 專案類�
 
 ### Blazor {#blazor}
 
-**Blazor Web App** 在伺服器上轉譯元件，例如 `Counter.razor`。**Blazor WebAssembly Standalone App** 本身沒有伺服器程式碼：瀏覽器下載 .NET 執行階段並執行元件。兩者中，元件都是含標記和 `@code` 區塊的 `.razor` 檔案。編輯器把 `.razor` 檔案視為 Razor，把 `.razor.css` 檔案視為 CSS。
+**Blazor Web 應用程式**在伺服器上轉譯元件，例如 `Counter.razor`。**Blazor WebAssembly 獨立應用程式**本身沒有伺服器程式碼：瀏覽器下載 .NET 執行階段並執行元件。兩者中，元件都是含標記和 `@code` 區塊的 `.razor` 檔案。編輯器把 `.razor` 檔案視為 Razor，把 `.razor.css` 檔案視為 CSS。
 
 ### gRPC {#grpc}
 
 服務定義在 `Protos/greet.proto` 中，由 `Services/GreeterService.cs` 實作。瀏覽器向服務位址發出的一般要求會得到 `400 Bad Request`，因為該位址使用 gRPC 而非一般 HTTP。請用 gRPC 用戶端呼叫它。本頁沒有試過任何用戶端。
 
-### Worker Service {#worker-service}
+### 背景工作服務（Worker Service） {#worker-service}
 
-Worker Service 是在背景執行、沒有網頁的程式。`Worker.cs` 有一個每秒記錄一次時間的迴圈，由 `Program.cs` 啟動。用**偵錯 > 執行**（不偵錯）執行；記錄行出現在程式的主控台輸出中。
+背景工作服務是在背景執行、沒有網頁的程式。`Worker.cs` 有一個每秒記錄一次時間的迴圈，由 `Program.cs` 啟動。用**偵錯 > 執行**（不偵錯）執行；記錄行出現在程式的主控台輸出中。
 
-新專案視窗可能列出兩個名為 **Worker Service** 的範本。其中一個來自 Microsoft 身分識別範本套件（如果你的 .NET SDK 安裝了該套件），是另一個較舊的專案。請選簡短名稱為 `worker` 的項目；視窗在範本說明下方顯示簡短名稱。
+新專案視窗可能列出兩個名為**背景工作服務**的範本。其中一個來自 Microsoft 身分識別範本套件（如果你的 .NET SDK 安裝了該套件），是另一個較舊的專案。請選簡短名稱為 `worker` 的項目；視窗在範本說明下方顯示簡短名稱。
 
 ## 偵錯 Web 應用程式 {#debug-a-web-app}
 

@@ -10,7 +10,7 @@
 
 每个模板都列出图标、说明，以及一行语言和标签，例如 `C# · F# · VB · Common · Console`。列表下方的一行显示当前展示了多少个模板。
 
-- **搜索框。** 输入名称、短名称、说明或标签的一部分，例如 `console` 或 `blazor`。框里显示快捷键 Ctrl+E，我没有试过。输入 `console` 时，该行显示 "1 of 238 template(s) match."
+- **搜索框。** 输入名称、短名称、说明或标签的一部分，例如 `console` 或 `blazor`。框里显示快捷键 Ctrl+E，我没有试过。输入 `console` 时，该行显示 "1 of 238 template(s) match."。IDE 使用其他语言时，如果 SDK 有译名，其模板会显示该语言的名称。这时搜不到英文名称，但仍可以用短名称搜索，例如 `console`、`classlib`、`xunit` 或 `webapi`。
 - **左侧。** **项目类型**把列表缩小到一个分组：**Console**、**Desktop**、**Web**、**Mobile**、**Library**、**Test**、**Cloud and services**、**AI** 或 **Other**。**平台**把列表缩小到适用于 **Windows**、**macOS**、**Linux**、**Android**、**iOS**、**Mac Catalyst**、**Browser** 或 **Tizen** 的模板。**所有项目类型**显示全部；在本页所用的版本上共有 55 项。创建过项目之后，顶部会出现**最近**一项，列出你用过的模板。窗口也会记住你上次选的分组。
 - **语言框。** 搜索框旁边的框按语言筛选，初始为**所有语言**。我无法确认它提供哪些选项，因为测试工具读不出它展开的列表。
 
@@ -25,7 +25,7 @@
 1. 输入**项目名称**并检查**位置**，第一次使用时尤其要检查。除非你修改，**解决方案名称**会跟随项目名称。底部的 **Create in** 一行显示将要创建的文件夹。
 2. 保持勾选**创建解决方案的目录**，让解决方案文件放在单独的文件夹里。
 3. **语言**显示模板的语言及 .NET 版本，例如 `C# (.NET 10)`。
-4. 按需设置**模板选项**。它们是模板自身的选项。例如 Console App 提供 **Framework**、**Target framework override**、**Language version**、**Skip restore**、**Do not use top-level statements** 和 **Enable native AOT publish**。**其他模板选项**（高级）接受任何其他选项，写法与在 `dotnet new` 后面键入的一样。
+4. 按需设置**模板选项**。它们是模板自身的选项。例如控制台应用提供 **Framework**、**Target framework override**、**Language version**、**Skip restore**、**Do not use top-level statements** 和 **Enable native AOT publish**。**其他模板选项**（高级）接受任何其他选项，写法与在 `dotnet new` 后面键入的一样。
 5. 选择**创建**。项目名称为空时该按钮不可用。**Back** 回到第一步。
 
 当我选择**创建**后，OpenDevelop 写出了 `HelloWorld.slnx` 和项目文件夹。打开解决方案之前，它询问我是否信任该文件夹；参见[第一个项目](first-project.md#open-a-project-you-already-have)。
@@ -34,11 +34,11 @@
 
 | 你想做 | 查找 |
 |---|---|
-| 命令行程序 | **Console App** |
-| 用于共享代码的库 | **Class Library** |
-| Windows 桌面应用 | **WPF Application** 或 **Windows Forms App**；参见 [UI 框架](../ui-framework/README.md) |
+| 命令行程序 | **控制台应用**（Console App） |
+| 用于共享代码的库 | **类库**（Class Library） |
+| Windows 桌面应用 | **WPF 应用程序**（WPF Application）或 **Windows 窗体应用**（Windows Forms App）；参见 [UI 框架](../ui-framework/README.md) |
 | 面向 Windows、macOS 和 Linux 的 WPF 应用 | **WPF Application (OpenAvalon)**。在 macOS 上试过：可以生成、用 F5 启动，也能在设计器中打开 |
-| 网站或服务 | **ASP.NET Core** 模板、**Blazor Web App**、**Web API**、**Worker Service** |
+| 网站或服务 | **ASP.NET Core** 模板、**Blazor Web 应用**（Blazor Web App）、**Web API**、**辅助角色服务**（Worker Service） |
 | 测试 | **xUnit**、**MSTest** 或 **NUnit** 测试项目；参见[单元测试](unit-testing.md) |
 | 手机或跨平台应用 | **.NET MAUI**、**Avalonia**、**Uno Platform** |
 

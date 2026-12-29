@@ -47,16 +47,16 @@ description: 不用安装，直接在 Chrome 或 Edge 里使用免费的 OpenDev
 
 | 想试验 | 模板 |
 |---|---|
-| 一段代码、一个算法或一个 NuGet 包 | **Console App** |
+| 一段代码、一个算法或一个 NuGet 包 | **控制台应用**（Console App） |
 | 用 XAML 编写的窗口 | **OpenAvalon WPF Application** |
 | 带控件的窗体 | **OpenAvalon Windows Forms App** |
-| 供多个程序共用的代码 | **Class Library** |
+| 供多个程序共用的代码 | **类库**（Class Library） |
 
 每种模板都有 C#、Visual Basic 和 F# 版本。各自能做什么，见[这张表](#project-types)。
 
 下面以控制台程序为例，步骤与[桌面版](first-project.md)不同。
 
-1. 选择**文件 > 新建 > 解决方案**，选中 **Console App**，然后选择 **Next**。如果列表很短，说明它只显示你用过的模板，请选择 **All project types**。
+1. 选择**文件 > 新建 > 解决方案**，选中**控制台应用**，然后选择 **Next**。如果列表很短，说明它只显示你用过的模板，请选择 **All project types**。
 2. 输入名称 `HelloWorld`。位置可以保留 `/home/OpenDevelop Projects`，它在浏览器里；也可以填 `/folders` 下面你电脑上的文件夹，参见[下文](#open-a-folder-of-your-computer)。
 3. 保持**创建解决方案的目录**选中，然后选择**创建**。直接放在 `/home` 或 `/folders` 里的项目不能生成。
 4. 第一次创建项目时，网页会下载 .NET SDK，并显示 **Loading the .NET SDK…**。请等到项目出现在**项目**面板里，随后会打开它的主要源文件。
@@ -71,7 +71,7 @@ WPF 和 Windows 窗体项目的创建步骤相同。它们的窗口或窗体会�
 
 ### 如果你正在学 C# {#learn-csharp}
 
-不用先配置电脑，就能写出并运行第一个程序。你不需要 Visual Studio、Visual Studio Code、.NET SDK，也不需要账号：打开网页，新建一个 **Console App**，再按 Ctrl+F5。代码补全、错误提示和带断点的调试器一开始就有。如果电脑不允许你安装程序，只要有 Chrome 或 Edge，也可以这样学。
+不用先配置电脑，就能写出并运行第一个程序。你不需要 Visual Studio、Visual Studio Code、.NET SDK，也不需要账号：打开网页，新建一个**控制台应用**，再按 Ctrl+F5。代码补全、错误提示和带断点的调试器一开始就有。如果电脑不允许你安装程序，只要有 Chrome 或 Edge，也可以这样学。
 
 Visual Studio Code 也有网页版，但它主要用来阅读和编辑代码。它的[文档](https://code.visualstudio.com/docs/setup/vscode-web)说明，网页版没有终端和调试器；要运行代码，建议改用桌面版、GitHub Codespaces，或通过隧道连接另一台电脑。OpenDevelop 直接在网页里生成、运行和调试你的程序，背后没有另一台电脑。
 
@@ -174,8 +174,8 @@ git push
 
 | 项目 | 编辑 | 生成 | 设计 | 运行 | 调试 |
 |---|---|---|---|---|---|
-| **Console App**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 可以，在**终端**面板里 | 可以 |
-| **Class Library**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 由使用它的程序运行 | 通过使用它的控制台程序调试 |
+| **控制台应用**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 可以，在**终端**面板里 | 可以 |
+| **类库**（C#、Visual Basic 或 F#） | 可以 | 可以 | | 由使用它的程序运行 | 通过使用它的控制台程序调试 |
 | **OpenAvalon WPF Application**（C# 或 Visual Basic） | 可以 | 可以 | 可以 | 可以，在[单独的标签页](#run-a-wpf-program)里 | [可以](#debug-a-wpf-program) |
 | **OpenAvalon WPF Application**（F#） | 可以 | 可以 | 没有试过 | 可以，在[单独的标签页](#run-a-wpf-program)里 | [可以](#debug-a-wpf-program) |
 | **OpenAvalon Windows Forms App**（C# 或 Visual Basic） | 可以 | 可以 | [可以](#design-a-form) | 可以，在[单独的标签页](#run-a-wpf-program)里 | [可以](#debug-a-wpf-program) |

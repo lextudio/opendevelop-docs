@@ -16,6 +16,8 @@ Each template is listed with its icon, its description, and a line with its lang
 
 - **Search box.** Type part of a name, a short name, a description or a tag, such as `console` or `blazor`. The box shows the
   shortcut Ctrl+E, which I did not try. With `console` the line read "1 of 238 template(s) match."
+  When the IDE runs in another language, the SDK's templates have names in that language if the SDK has them. The box then does not find the
+  English name, but still the short name, such as `console`, `classlib`, `xunit` or `webapi`.
 - **Left side.** **Project type** narrows the list to one group: **Console**, **Desktop**, **Web**, **Mobile**, **Library**,
   **Test**, **Cloud and services**, **AI** or **Other**. **Platform** narrows it to the templates for **Windows**, **macOS**,
   **Linux**, **Android**, **iOS**, **Mac Catalyst**, **Browser** or **Tizen**. **All project types** shows everything; on

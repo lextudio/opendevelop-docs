@@ -36,14 +36,14 @@ OpenDevelop 可以创建、生成和运行 .NET SDK 的 ASP.NET Core 项目类�
 
 | 模板 | 得到什么 | 运行后 |
 |---|---|---|
-| **ASP.NET Core Empty** | `Program.cs`，用一段文本回应每个请求 | `GET /` 返回 `Hello World!` |
+| **ASP.NET Core 空**（ASP.NET Core Empty） | `Program.cs`，用一段文本回应每个请求 | `GET /` 返回 `Hello World!` |
 | **ASP.NET Core Web API** | 带 `/weatherforecast` 端点的 `Program.cs`、一个 `.http` 文件、一个 OpenAPI 文档 | `GET /weatherforecast` 返回 JSON |
-| **ASP.NET Core Web App (Razor Pages)** | `Pages/`，含 `.cshtml` 页面及其 `.cshtml.cs` 类 | `GET /` 返回主页 |
-| **ASP.NET Core Web App (Model-View-Controller)** | `Controllers/`、`Models/` 和 `Views/` | `GET /` 返回主页 |
-| **Blazor Web App** | `Components/`，含 `App.razor`、布局以及 `Counter.razor` 等页面 | `GET /` 返回应用页面 |
-| **Blazor WebAssembly Standalone App** | `App.razor`、`Layout/`、`Pages/`；在浏览器中运行 | `GET /` 返回加载该应用的页面 |
-| **ASP.NET Core gRPC Service** | `Protos/greet.proto` 和 `Services/GreeterService.cs` | 回应 gRPC 客户端 |
-| **Worker Service** | `Program.cs` 和 `Worker.cs`；没有网页 | 每秒记录一行日志 |
+| **ASP.NET Core Web 应用(Razor Pages)**（ASP.NET Core Web App (Razor Pages)） | `Pages/`，含 `.cshtml` 页面及其 `.cshtml.cs` 类 | `GET /` 返回主页 |
+| **ASP.NET Core Web 应用(模型-视图-控制器)**（ASP.NET Core Web App (Model-View-Controller)） | `Controllers/`、`Models/` 和 `Views/` | `GET /` 返回主页 |
+| **Blazor Web 应用**（Blazor Web App） | `Components/`，含 `App.razor`、布局以及 `Counter.razor` 等页面 | `GET /` 返回应用页面 |
+| **Blazor WebAssembly 独立应用**（Blazor WebAssembly Standalone App） | `App.razor`、`Layout/`、`Pages/`；在浏览器中运行 | `GET /` 返回加载该应用的页面 |
+| **ASP.NET Core gRPC 服务**（ASP.NET Core gRPC Service） | `Protos/greet.proto` 和 `Services/GreeterService.cs` | 回应 gRPC 客户端 |
+| **辅助角色服务**（Worker Service） | `Program.cs` 和 `Worker.cs`；没有网页 | 每秒记录一行日志 |
 
 它们都能在 OpenDevelop 中生成和启动。下面每种类型有一节，之后是它们共有的功能。
 
@@ -57,17 +57,17 @@ OpenDevelop 可以创建、生成和运行 .NET SDK 的 ASP.NET Core 项目类�
 
 ### Blazor {#blazor}
 
-**Blazor Web App** 在服务器上渲染它的组件，例如 `Counter.razor`。**Blazor WebAssembly Standalone App** 本身没有服务器代码：浏览器下载 .NET 运行时并运行这些组件。两者的组件都是带有标记和 `@code` 块的 `.razor` 文件。编辑器把 `.razor` 文件当作 Razor，把 `.razor.css` 文件当作 CSS。
+**Blazor Web 应用**在服务器上渲染它的组件，例如 `Counter.razor`。**Blazor WebAssembly 独立应用**本身没有服务器代码：浏览器下载 .NET 运行时并运行这些组件。两者的组件都是带有标记和 `@code` 块的 `.razor` 文件。编辑器把 `.razor` 文件当作 Razor，把 `.razor.css` 文件当作 CSS。
 
 ### gRPC {#grpc}
 
 服务在 `Protos/greet.proto` 中描述，由 `Services/GreeterService.cs` 实现。浏览器向服务地址发送的普通请求会得到 `400 Bad Request`，因为该地址使用 gRPC 而不是普通 HTTP。请用 gRPC 客户端调用它。本页没有试过任何客户端。
 
-### Worker Service {#worker-service}
+### 辅助角色服务（Worker Service） {#worker-service}
 
-Worker Service 是在后台运行、没有网页的程序。`Worker.cs` 中有一个每秒记录一次时间的循环，`Program.cs` 启动它。用**调试 > 运行**（不调试）运行；日志行出现在程序的控制台输出中。
+辅助角色服务是在后台运行、没有网页的程序。`Worker.cs` 中有一个每秒记录一次时间的循环，`Program.cs` 启动它。用**调试 > 运行**（不调试）运行；日志行出现在程序的控制台输出中。
 
-“新建项目”窗口可能列出两个名为 **Worker Service** 的模板。如果你的 .NET SDK 安装了 Microsoft 标识模板包，其中一个来自该包，是一个较旧的、不同的项目。请选择短名称为 `worker` 的那一项；窗口在模板说明下方显示短名称。
+“新建项目”窗口可能列出两个名为**辅助角色服务**的模板。如果你的 .NET SDK 安装了 Microsoft 标识模板包，其中一个来自该包，是一个较旧的、不同的项目。请选择短名称为 `worker` 的那一项；窗口在模板说明下方显示短名称。
 
 ## 调试 Web 应用 {#debug-a-web-app}
 

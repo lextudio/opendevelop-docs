@@ -18,7 +18,7 @@
 
 ## 改用現有的微軟 WPF 專案 {#switch-to-librewpf}
 
-另一個 **WPF Application** 範本建立的是微軟 WPF 專案，只能在 Windows 上執行。改一行就能切換：在**專案**面板中對專案按右鍵，選擇**編輯專案檔**，把第一行 `<Project Sdk="Microsoft.NET.Sdk">` 改為：
+另一個 **WPF 應用程式**（WPF Application）範本建立的是微軟 WPF 專案，只能在 Windows 上執行。改一行就能切換：在**專案**面板中對專案按右鍵，選擇**編輯專案檔**，把第一行 `<Project Sdk="Microsoft.NET.Sdk">` 改為：
 
 ```xml
 <Project Sdk="OpenAvalon.Sdk/12.0.0-preview.227">

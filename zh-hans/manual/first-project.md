@@ -15,7 +15,7 @@ description: 在 OpenDevelop 中创建、生成并运行你的第一个 C# 控�
 ## 创建项目 {#create-the-project}
 
 1. 选择**文件 > 新建 > 解决方案**。“新建项目”窗口随即打开。模板列表可能要过一会儿才填满。
-2. 在搜索框中输入 `console`，选中 **Console App**，然后选择**Next**。模板来自 .NET SDK，所以你用 `dotnet new install` 安装的模板也在列表中。
+2. 在搜索框中输入 `console`，选中**控制台应用**（Console App），然后选择**Next**。模板来自 .NET SDK，所以你用 `dotnet new install` 安装的模板也在列表中。
 3. 输入项目名称 `HelloWorld` 并选择位置。除非你修改，解决方案使用同样的名称。
 4. 保持**创建解决方案的目录**选中，然后选择**创建**。
 
