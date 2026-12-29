@@ -76,7 +76,7 @@
 
 ## 如果編輯器仍顯示錯誤 {#if-the-editor-still-shows-errors}
 
-建置方案。在建置下載套件並產生缺少的程式碼之前，編輯器會把新 SDK 的型別以及 WPF 專案中的 `InitializeComponent` 標示為錯誤。
+建置方案。在建置下載套件並產生缺少的程式碼之前，編輯器可能會把新 SDK 的型別和其他名稱標示為錯誤。
 
 ## 需要額外處理的部分 {#what-needs-more-work}
 

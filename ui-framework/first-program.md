@@ -51,7 +51,7 @@ Open `MainWindow.xaml` and replace its last lines, from `Title` on, with these:
 
 3. Choose **Debug > Run without debugger**. The window opens.
 
-Until the first build, the editor marks `InitializeComponent` and the WPF types as errors. The build downloads the packages
+Until the first build, the editor can mark WPF types and other names as errors. The build downloads the packages
 and creates the missing code, and then the marks disappear.
 
 ## Next steps {#next-steps}

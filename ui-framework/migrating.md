@@ -83,7 +83,7 @@ to it. Change every project that uses WPF or Windows Forms. Projects that use ne
 
 ## If the editor still shows errors {#if-the-editor-still-shows-errors}
 
-Build the solution. The editor marks the types of the new SDK, and `InitializeComponent` in WPF projects, as errors until a
+Build the solution. The editor can mark the types of the new SDK, and other names, as errors until a
 build has downloaded the packages and created the missing code.
 
 ## What needs more work {#what-needs-more-work}

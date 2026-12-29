@@ -76,7 +76,7 @@
 
 ## 如果编辑器仍显示错误 {#if-the-editor-still-shows-errors}
 
-生成解决方案。在生成下载好包并创建缺少的代码之前，编辑器会把新 SDK 的类型，以及 WPF 项目中的 `InitializeComponent` 标记为错误。
+生成解决方案。在生成下载好包并创建缺少的代码之前，编辑器可能会把新 SDK 的类型和其他名称标记为错误。
 
 ## 需要更多工作的部分 {#what-needs-more-work}
 

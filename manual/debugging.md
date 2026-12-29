@@ -227,8 +227,9 @@ The **Registers** window also has the vector and floating point control register
 x64. A 32-bit x86 program has none. They show only while the top frame of the call stack is selected. The tooltip of a vector register reads it as
 doubles, floats and integers. I saw `V0` to `V31` on macOS with Apple silicon; x64 was not tried.
 
-**Console programs in the Terminal.** With **Run console programs in the Terminal window, which takes their input** turned on in
-**Tools > Options > Debugging**, the **Terminal** pad now stays in front while you debug and after the program ends. If the program
+**Console programs in the Terminal.** A console program that you debug runs in the **Terminal** pad, where you can type its input. The pad stays in
+front while you debug and after the program ends. To have the output in the **Debug** output instead, turn off **Run console programs in the Terminal window, which
+takes their input** in **Tools > Options > Debugging**. If the program
 could not be started, the **Debug** output comes to the front instead, with the reason. I did not try a program
 that cannot be started.
 

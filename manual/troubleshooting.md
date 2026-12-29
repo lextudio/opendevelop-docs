@@ -19,7 +19,7 @@ downloads that too. Later builds are fast. See [Building](building.md#packages).
 
 ## The editor marks errors that the build does not have {#the-editor-marks-errors-that-the-build-does-not-have}
 
-Before the first build, the editor marks types it cannot find yet, and `InitializeComponent` in WPF projects. The build
+Before the first build, the editor can mark types and other names that it does not find yet. The build
 downloads the packages and creates the missing code, and then the marks disappear. Build the solution. See
 [Your first OpenAvalon program](../ui-framework/first-program.md).
 
@@ -28,7 +28,8 @@ downloads the packages and creates the missing code, and then the marks disappea
 - **A program that has never been built has nothing to show.** Build the solution first. See [Visual designers](designers.md).
 - **On macOS and Linux, a program that uses Microsoft WPF cannot be drawn.** The design view says so. Change the project to
   OpenAvalon. See [Migrating a WPF or Windows Forms program](../ui-framework/migrating.md).
-
+- **The project uses a newer OpenAvalon than the IDE.** The design view then asks you to update OpenDevelop. Building and running the program still work.
+  See [Updates](installation.md#updates).
 - **A Windows form shows boxes instead of its controls.** On a slow computer, the first form that you open after the start of
   the IDE can stay a wire frame, in a project that uses OpenAvalon. The design draws the form by itself when its picture is ready. Your code is not affected.
 

@@ -14,14 +14,14 @@
 
 ## 編輯器標出建置時並不存在的錯誤 {#the-editor-marks-errors-that-the-build-does-not-have}
 
-第一次建置之前，編輯器會標出它還找不到的型別，WPF 專案中還有 `InitializeComponent`。建置會下載套件並產生缺少的程式碼，之後這些標記就會消失。請建置方案。請見[第一個 OpenAvalon 程式](../ui-framework/first-program.md)。
+第一次建置之前，編輯器可能會標出它還找不到的型別和其他名稱。建置會下載套件並產生缺少的程式碼，之後這些標記就會消失。請建置方案。請見[第一個 OpenAvalon 程式](../ui-framework/first-program.md)。
 
 ## 設計檢視是空白的，或顯示無法繪製 {#the-design-view-is-empty-or-says-it-cannot-draw}
 
 - **從未建置過的程式沒有東西可以顯示。** 請先建置方案。請見[視覺化設計工具](designers.md)。
 - **在 macOS 和 Linux 上，使用微軟 WPF 的程式無法繪製。** 設計檢視會說明這一點。請把專案改用 OpenAvalon。請見[移轉 WPF 或 Windows Forms 程式](../ui-framework/migrating.md)。
-
-- **Windows 表單只顯示方框，不顯示控制項。** 在較慢的電腦上，對於使用 OpenAvalon 的專案，啟動 IDE 後開啟的第一個表單可能一直顯示為線框。選擇任何一個控制項，表單就會繪製出來。程式碼不受影響。畫面準備好後，表單會自動繪製出來。
+- **專案使用的 OpenAvalon 比 IDE 的新。** 這時設計檢視會請你更新 OpenDevelop。程式仍然可以建置和執行。請見[更新](installation.md#updates)。
+- **Windows 表單只顯示方框，不顯示控制項。** 在較慢的電腦上，對於使用 OpenAvalon 的專案，啟動 IDE 後開啟的第一個表單可能一直顯示為線框。程式碼不受影響。畫面準備好後，表單會自動繪製出來。
 
 ## 「單元測試」面板沒有顯示測試，或無法執行測試 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 

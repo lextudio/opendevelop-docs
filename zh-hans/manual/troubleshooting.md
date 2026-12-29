@@ -14,13 +14,13 @@
 
 ## 编辑器标出了生成时并不存在的错误 {#the-editor-marks-errors-that-the-build-does-not-have}
 
-第一次生成之前，编辑器会标出它暂时找不到的类型，以及 WPF 项目里的 `InitializeComponent`。生成过程会下载包并创建缺少的代码，之后这些标记就会消失。请生成解决方案。参见[第一个 OpenAvalon 程序](../ui-framework/first-program.md)。
+第一次生成之前，编辑器可能会标出它暂时找不到的类型和其他名称。生成过程会下载包并创建缺少的代码，之后这些标记就会消失。请生成解决方案。参见[第一个 OpenAvalon 程序](../ui-framework/first-program.md)。
 
 ## 设计视图是空白的，或提示无法绘制 {#the-design-view-is-empty-or-says-it-cannot-draw}
 
 - **从未生成过的程序没有内容可显示。** 请先生成解决方案。参见[可视化设计器](designers.md)。
 - **在 macOS 和 Linux 上，使用 Microsoft WPF 的程序无法绘制。** 设计视图会这样提示。请把项目改为使用 OpenAvalon。参见[迁移 WPF 或 Windows 窗体程序](../ui-framework/migrating.md)。
-
+- **项目使用的 OpenAvalon 比 IDE 的新。** 这时设计视图会请你更新 OpenDevelop。程序仍然可以生成和运行。参见[更新](installation.md#updates)。
 - **Windows 窗体只显示方框，不显示控件。** 在较慢的计算机上，对于使用 OpenAvalon 的项目，启动 IDE 后打开的第一个窗体可能一直显示为线框。代码不受影响。画面准备好后，窗体会自动绘制出来。
 
 ## “单元测试”面板没有显示测试，或无法运行它们 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
