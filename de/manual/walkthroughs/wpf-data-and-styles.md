@@ -1,0 +1,101 @@
+<!-- Von scripts/generate-walkthroughs.mjs aus OpenDevelop erzeugt. Nicht bearbeiten: Ändern Sie den Text in der IDE. -->
+
+# Daten in einem WPF-Fenster anzeigen
+
+Binden Sie Steuerelemente an Daten, geben Sie ihnen ein einheitliches Aussehen und zeigen Sie eine Liste an.
+
+Dies ist die Einführung **Daten in einem WPF-Fenster anzeigen** der IDE. Dort zeigt **Hilfe > Einführungen** dieselben Schritte und hakt ab, was Sie erledigt haben. In der Webversion gibt es sie nicht.
+
+## 1. Ein WPF-Projekt anlegen {#create}
+
+Wählen Sie eine WPF-Anwendung, geben Sie einen Namen ein und erstellen Sie die Projektmappe. „OpenAvalon WPF Application“ läuft unter Windows, macOS und Linux.
+
+Schaltfläche in der IDE: **Neue Projektmappe**
+
+## 2. Ein Steuerelement an ein anderes binden {#bind}
+
+Öffnen Sie MainWindow.xaml und schreiben Sie diese Zeilen zwischen \<Grid> und \</Grid>:
+
+```xml
+<StackPanel Margin="20">
+    <TextBox x:Name="NameBox" Text="World" />
+    <TextBlock Text="{Binding Text, ElementName=NameBox, StringFormat='Hello, {0}!'}" />
+</StackPanel>
+```
+
+Eine Bindung verbindet eine Eigenschaft mit Daten; hier folgt der Text dem, was jemand in das Feld darüber eingibt.
+
+## 3. Allen Texten dasselbe Aussehen geben {#style}
+
+Fügen Sie diese Zeilen über \<Grid> ein:
+
+```xml
+<Window.Resources>
+    <Style TargetType="TextBlock">
+        <Setter Property="FontSize" Value="24" />
+        <Setter Property="Foreground" Value="SteelBlue" />
+    </Style>
+</Window.Resources>
+```
+
+Ein Stil ohne Namen gilt für jeden TextBlock im Fenster. Die Entwurfsansicht zeigt die Änderung sofort.
+
+Markieren Sie diesen Schritt dann als erledigt.
+
+## 4. Dem Fenster Daten geben {#data}
+
+Öffnen Sie den Code des Fensters. Fügen Sie die Zeilen in C# unter InitializeComponent ein, in Visual Basic innerhalb der Klasse.
+
+C#:
+
+```csharp
+DataContext = new[] {
+    new { Name = "Basil", Height = 40 },
+    new { Name = "Mint", Height = 60 }
+};
+```
+
+Visual Basic:
+
+```vb
+Public Sub New()
+    InitializeComponent()
+    DataContext = {
+        New With {.Name = "Basil", .Height = 40},
+        New With {.Name = "Mint", .Height = 60}
+    }
+End Sub
+```
+
+Die Steuerelemente eines Fensters suchen ihre Daten in dessen DataContext.
+
+Markieren Sie diesen Schritt dann als erledigt.
+
+## 5. Die Daten in einer Liste anzeigen {#list}
+
+Fügen Sie in MainWindow.xaml diese Zeilen über \</StackPanel> ein:
+
+```xml
+<ListBox ItemsSource="{Binding}">
+    <ListBox.ItemTemplate>
+        <DataTemplate>
+            <TextBlock Text="{Binding Name}" />
+        </DataTemplate>
+    </ListBox.ItemTemplate>
+</ListBox>
+```
+
+Die Vorlage legt fest, wie ein Element aussieht. Im Designer ist die Liste leer, weil das Programm nicht läuft.
+
+Markieren Sie diesen Schritt dann als erledigt.
+
+## 6. Das Programm ausführen {#run}
+
+Drücken Sie F5. Geben Sie etwas in das Feld ein, und der Text darunter folgt. Die Liste zeigt Basil und Mint.
+
+Schaltfläche in der IDE: **Debuggen starten**
+
+## Mehr dazu {#read-more}
+
+- [Visual designers](../../../manual/designers.md)
+- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
