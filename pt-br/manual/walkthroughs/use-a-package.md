@@ -12,7 +12,7 @@ Escolha "Arquivo > Novo > Solução". Na janela, escolha "Aplicativo do Console"
 
 ## 2. Adicionar um pacote {#add}
 
-Pesquise Humanizer.Core na guia "Disponíveis" e escolha "Adicionar" na linha dele. O lado direito mostra quem escreveu um pacote e a licença dele.
+Pesquise Humanizer.Core na guia "Disponíveis" e selecione a linha "Humanizer Locale (en)". O lado direito mostra a ID Humanizer.Core, quem escreveu o pacote e a licença dele. Escolha "Adicionar" na linha.
 
 Botão no IDE: **Gerenciar Pacotes**
 

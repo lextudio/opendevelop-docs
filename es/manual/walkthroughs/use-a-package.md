@@ -12,7 +12,7 @@ Elija Archivo > Nuevo > Solución. En la ventana, elija «Aplicación de consola
 
 ## 2. Agregar un paquete {#add}
 
-Busque Humanizer.Core en la pestaña «Disponibles» y elija «Agregar» en su fila. A la derecha se ve quién escribió un paquete y su licencia.
+Busque Humanizer.Core en la pestaña «Disponibles» y seleccione la fila «Humanizer Locale (en)». A la derecha se ven el id. Humanizer.Core, quién escribió el paquete y su licencia. Elija «Agregar» en la fila.
 
 Botón en el IDE: **Administrar paquetes**
 

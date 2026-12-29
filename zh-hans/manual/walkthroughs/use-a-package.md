@@ -12,7 +12,7 @@
 
 ## 2. 添加包 {#add}
 
-在“可用”选项卡中搜索 Humanizer.Core，在它的那一行选择“添加”。右侧显示包的作者和许可证。
+在“可用”选项卡中搜索 Humanizer.Core，选中“Humanizer Locale (en)”这一行。右侧显示 ID Humanizer.Core、包的作者和许可证。在这一行选择“添加”。
 
 IDE 中的按钮：**管理包**
 

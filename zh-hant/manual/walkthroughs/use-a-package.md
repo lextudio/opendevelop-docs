@@ -12,7 +12,7 @@
 
 ## 2. 新增套件 {#add}
 
-在「可用」索引標籤中搜尋 Humanizer.Core，在它的那一行選擇「新增」。右側顯示套件的作者和授權。
+在「可用」索引標籤中搜尋 Humanizer.Core，選取「Humanizer Locale (en)」這一行。右側顯示識別碼 Humanizer.Core、套件的作者和授權。在這一行選擇「新增」。
 
 IDE 中的按鈕：**管理套件**
 

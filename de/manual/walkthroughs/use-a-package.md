@@ -12,7 +12,7 @@ Wählen Sie Datei > Neu > Projektmappe. Wählen Sie im Fenster „Konsolen-App�
 
 ## 2. Ein Paket hinzufügen {#add}
 
-Suchen Sie auf der Registerkarte „Verfügbar“ nach Humanizer.Core und wählen Sie in der Zeile „Hinzufügen“. Rechts sehen Sie, wer ein Paket geschrieben hat und welche Lizenz es hat.
+Suchen Sie auf der Registerkarte „Verfügbar“ nach Humanizer.Core und wählen Sie die Zeile „Humanizer Locale (en)“ aus. Rechts sehen Sie die ID Humanizer.Core, wer das Paket geschrieben hat und welche Lizenz es hat. Wählen Sie in der Zeile „Hinzufügen“.
 
 Schaltfläche in der IDE: **Pakete verwalten**
 

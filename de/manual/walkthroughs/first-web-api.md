@@ -30,7 +30,7 @@ Schaltfläche in der IDE: **Debuggen starten**
 
 ## 4. Eine Anforderung debuggen {#breakpoint}
 
-Beenden Sie das Programm mit Umschalt+F5. Klicken Sie in Ihrer Zeile auf new, drücken Sie F9, um dort einen Haltepunkt zu setzen, und drücken Sie F5. Laden Sie die Adresse im Browser neu: Das Programm hält an, und der Bereich „Lokale Variablen“ zeigt den Namen. F5 sendet die Antwort.
+Lassen Sie das Programm laufen. Klicken Sie in Ihrer Zeile auf new, und drücken Sie F7, um dort einen Haltepunkt zu setzen. Laden Sie die Adresse im Browser neu: Das Programm hält an, und der Bereich „Lokale Variablen“ zeigt den Namen. F5 sendet die Antwort.
 
 ## 5. Die API für andere beschreiben {#openapi}
 

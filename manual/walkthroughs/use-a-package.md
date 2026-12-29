@@ -12,7 +12,7 @@ Choose File > New > Solution. In the window, choose Console App, enter a name an
 
 ## 2. Add a package {#add}
 
-Search for Humanizer.Core on the tab Available and choose Add on its row. The right side shows who wrote a package and its license.
+Search for Humanizer.Core on the tab Available and select the row "Humanizer Locale (en)". The right side shows the ID Humanizer.Core, who wrote the package and its license. Choose Add on the row.
 
 Button in the IDE: **Manage Packages**
 

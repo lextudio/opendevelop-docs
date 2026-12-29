@@ -12,7 +12,7 @@ Choisissez Fichier > Nouveau > Solution. Dans la fenêtre, choisissez « Applica
 
 ## 2. Ajouter un package {#add}
 
-Recherchez Humanizer.Core dans l'onglet « Disponible » et choisissez « Ajouter » sur sa ligne. À droite, vous voyez qui a écrit un package et sa licence.
+Recherchez Humanizer.Core dans l'onglet « Disponible » et sélectionnez la ligne « Humanizer Locale (en) ». À droite, vous voyez l'ID Humanizer.Core, qui a écrit le package et sa licence. Choisissez « Ajouter » sur la ligne.
 
 Bouton dans l'IDE : **Gestion des packages**
 
