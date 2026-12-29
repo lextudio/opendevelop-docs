@@ -11111,10 +11111,10 @@
         <target>| [单元测试](<mrk id="m1" translate="no">#test</mrk>) | 支持，需使用 <mrk id="m2" translate="no">Microsoft.Testing.Platform</mrk> |</target>
       </segment>
     </unit>
-    <unit id="u-eef67acf8354" name="f-projects/8bb389be4d29" its:tool="Claude" lx:written="806be9d5168e">
+    <unit id="u-eef67acf8354" name="f-projects/8bb389be4d29" its:tool="Claude Opus 5.6" lx:written="8d9d766d5251">
       <segment state="translated">
-        <source>| [Debugging](<mrk id="m1" translate="no">#debug</mrk>) | Yes. Expressions are written in C# |</source>
-        <target>| [调试](<mrk id="m1" translate="no">#debug</mrk>) | 支持。表达式要用 C# 写 |</target>
+        <source>| [Debugging](<mrk id="m1" translate="no">#debug</mrk>) | Yes. Expressions are written in C#, with [three operators of F#](<mrk id="m2" translate="no">#expressions</mrk>) |</source>
+        <target>| [调试](<mrk id="m1" translate="no">#debug</mrk>) | 支持。表达式要用 C# 写，但有[三个运算符沿用 F#](<mrk id="m2" translate="no">#expressions</mrk>) |</target>
       </segment>
     </unit>
     <unit id="u-61868b386eb9" name="f-projects/592cf013eb06" its:tool="Claude" lx:written="fff2f6da6312">
@@ -11261,28 +11261,22 @@
         <target>| 折叠；`<mrk id="m1" translate="no">#if</mrk>` 排除的代码显示为淡色 | |</target>
       </segment>
     </unit>
-    <unit id="u-4a3f9dc84e1e" name="edit-code/f0df3b8c2a60" its:tool="Claude" lx:written="c5e6c1f6a5ff">
+    <unit id="u-04ff6148dda8" name="edit-code/131561137639" its:tool="Claude Opus 5.6" lx:written="17ea8eac3ad9">
       <segment state="translated">
-        <source>| Light bulb | Replaces an unknown name by a similar one, declares it, or removes unneeded parentheses |</source>
-        <target>| 灯泡 | 把未知的名称换成相近的名称，或者声明它；删除多余的括号 |</target>
+        <source>| Unused `<mrk id="m1" translate="no">open</mrk>` lines and unused names in grey | |</source>
+        <target>| 未使用的 `<mrk id="m1" translate="no">open</mrk>` 行和未使用的名称显示为灰色 | |</target>
       </segment>
     </unit>
-    <unit id="u-8bad6adb3a92" name="edit-code/5e65077f9ab6" its:tool="Claude" lx:written="b8ddc1699043">
+    <unit id="u-69b0899689fb" name="edit-code/5c1c7cb69faf" its:tool="Claude Opus 5.6" lx:written="60e37ef46d43">
       <segment state="translated">
-        <source>What you may miss:</source>
-        <target>可能会缺少的功能：</target>
+        <source>| Light bulb | Adds the `<mrk id="m1" translate="no">open</mrk>` line for an unknown name, such as `open <mrk id="m2" translate="no">System.Text</mrk>` for `<mrk id="m3" translate="no">StringBuilder</mrk>`, or replaces the name by a similar one. Adds the missing cases of a `<mrk id="m4" translate="no">match</mrk>`, the missing fields of a record and the members of an interface. Removes unneeded parentheses |</source>
+        <target>| 灯泡 | 为未知的名称补上 `<mrk id="m1" translate="no">open</mrk>` 行，例如为 `<mrk id="m3" translate="no">StringBuilder</mrk>` 加上 `open <mrk id="m2" translate="no">System.Text</mrk>`，或者换成相近的名称；补上 `<mrk id="m4" translate="no">match</mrk>` 缺少的分支、记录缺少的字段和接口的成员；删除多余的括号 |</target>
       </segment>
     </unit>
-    <unit id="u-377f68e95a36" name="edit-code/0b9251f8e0ca" its:tool="Claude" lx:written="b54c808a9e62">
+    <unit id="u-6873d4dfe828" name="edit-code/aad5dcd31ea8" its:tool="Claude Opus 5.6" lx:written="8909c4a97429">
       <segment state="translated">
-        <source>The editor does not mark an unused `<mrk id="m1" translate="no">open</mrk>` or an unused value.</source>
-        <target>编辑器不标记没有用到的 `<mrk id="m1" translate="no">open</mrk>` 和值。</target>
-      </segment>
-    </unit>
-    <unit id="u-3bc6fd7adbd0" name="edit-code/746430411cc2" its:tool="Claude" lx:written="f6ab4255aefe">
-      <segment state="translated">
-        <source>The light bulb does not add missing cases to a `<mrk id="m1" translate="no">match</mrk>`, or missing fields to a record. The compiler does report both.</source>
-        <target>灯泡不能补上 `<mrk id="m1" translate="no">match</mrk>` 缺少的分支，也不能补上记录缺少的字段。编译器会报告这两种问题。</target>
+        <source>| Enter | After a line that ends in `=`, `-&gt;`, `then`, `do` or an opening bracket, the next line starts one step further right |</source>
+        <target>| Enter | 如果一行以 `=`、`-&gt;`、`then`、`do` 或左括号结尾，下一行会多缩进一级 |</target>
       </segment>
     </unit>
     <unit id="u-362fb4f14b37" name="edit-code/fb8af31b071d" its:tool="Claude" lx:written="96c3ba74253f">
@@ -11321,16 +11315,16 @@
         <target>格式化代码</target>
       </segment>
     </unit>
-    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude" lx:written="be18a39dbb16">
+    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Opus 5.6" lx:written="87ef1d2583be">
       <segment state="translated">
-        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+Shift+I) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes. Install it for a solution, in the folder of the solution:</source>
-        <target>**编辑 &gt; 格式 &gt; 重新格式化**（Ctrl+Shift+I）需要 F# 的格式化工具 [Fantomas](https://fsprojects.github.io/fantomas/)（英文）。没有安装时，代码不会有任何变化。要为一个解决方案安装，请在它的文件夹中运行：</target>
+        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+Shift+I) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
+        <target>**编辑 &gt; 格式 &gt; 重新格式化**（Ctrl+Shift+I）需要 F# 的格式化工具 [Fantomas](https://fsprojects.github.io/fantomas/)（英文）。没有安装时，代码不会有任何变化，并会出现提示，询问是否安装。也可以自己为一个解决方案安装，在它的文件夹中运行：</target>
       </segment>
     </unit>
-    <unit id="u-d59ef8ba8307" name="format-code/9a91ef185951" its:tool="Claude" lx:written="948e9b09a925">
+    <unit id="u-d59ef8ba8307" name="format-code/9a91ef185951" its:tool="Claude Opus 5.6" lx:written="a7e88a8d9f78">
       <segment state="translated">
-        <source>To have it in every solution, use `dotnet tool install <mrk id="m1" translate="no">--global</mrk> fantomas` instead. I tried the first way, not the second.</source>
-        <target>如果想在所有解决方案中使用，请改用 `dotnet tool install <mrk id="m1" translate="no">--global</mrk> fantomas`。我试过第一种方法，没有试第二种。</target>
+        <source>To have it in every solution, use `dotnet tool install <mrk id="m1" translate="no">--global</mrk> fantomas` instead. I tried the first way, but not the second, and not the buttons of the message.</source>
+        <target>如果想在所有解决方案中使用，请改用 `dotnet tool install <mrk id="m1" translate="no">--global</mrk> fantomas`。我试过第一种方法，没有试第二种，也没有试提示中的按钮。</target>
       </segment>
     </unit>
     <unit id="u-ce2d57b33355" name="#interactive" its:tool="Claude" lx:written="030856703ab9">
@@ -11357,10 +11351,10 @@
         <target>脚本</target>
       </segment>
     </unit>
-    <unit id="u-f5f34561675c" name="scripts/97df906747ad" its:tool="Claude" lx:written="af86307721a6">
+    <unit id="u-f5f34561675c" name="scripts/97df906747ad" its:tool="Claude Opus 5.6" lx:written="f260b812ad74">
       <segment state="translated">
-        <source>A `<mrk id="m1" translate="no">.fsx</mrk>` file has completion, hover and error marks, also outside a project, and Alt+Enter sends its lines to F# Interactive. F5 does not start it. To run the whole script, use the **Terminal** pad:</source>
-        <target>`<mrk id="m1" translate="no">.fsx</mrk>` 文件有补全、悬停提示和错误标记，不在项目中也可以；按 Alt+Enter 可以把其中的行发送到 F# Interactive。按 F5 不会启动它。要运行整个脚本，请使用**终端**面板：</target>
+        <source>A `<mrk id="m1" translate="no">.fsx</mrk>` file has completion, hover and error marks, also outside a project, and Alt+Enter sends its lines to F# Interactive. F5 does not start it: the **Error List** pad says that single files are not supported. To run the whole script, use the **Terminal** pad:</source>
+        <target>`<mrk id="m1" translate="no">.fsx</mrk>` 文件有补全、悬停提示和错误标记，不在项目中也可以；按 Alt+Enter 可以把其中的行发送到 F# Interactive。按 F5 不会启动它，**错误列表**面板会提示不支持单个文件。要运行整个脚本，请使用**终端**面板：</target>
       </segment>
     </unit>
     <unit id="u-37f4a537cbd4" name="scripts/ab982a27ce10" its:tool="Claude" lx:written="fb5becd592fd">
@@ -11441,10 +11435,40 @@
         <target>表达式要用 C# 写</target>
       </segment>
     </unit>
-    <unit id="u-e649ddba3729" name="expressions/8b44b0086cf9" its:tool="Claude" lx:written="55db92d40957">
+    <unit id="u-e649ddba3729" name="expressions/8b44b0086cf9" its:tool="Claude Opus 5.6" lx:written="98cebb470089">
       <segment state="translated">
-        <source>**Watch**, **QuickWatch**, **Console** and the conditions of breakpoints read C#, not F#:</source>
-        <target>**监视**、**快速监视**、**控制台**和断点的条件都按 C# 读取，而不是 F#：</target>
+        <source>**Watch**, **QuickWatch**, **Console** and the conditions of breakpoints read C#, not F#. Three operators are those of F# while the program is paused in F# code:</source>
+        <target>**监视**、**快速监视**、**控制台**和断点条件都按 C# 理解表达式，而不是 F#。程序在 F# 代码中暂停时，有三个运算符沿用 F# 的含义：</target>
+      </segment>
+    </unit>
+    <unit id="u-fa9852fb52dc" name="expressions/f0dc765533d7" its:tool="Claude Opus 5.6" lx:written="745ae42d961f">
+      <segment state="translated">
+        <source>| Operator | Meaning |</source>
+        <target>| 运算符 | 含义 |</target>
+      </segment>
+    </unit>
+    <unit id="u-589d8f9237de" name="expressions/5ea51739b362" its:tool="Claude Opus 5.6" lx:written="55075be04bc3">
+      <segment state="translated">
+        <source>| `n = 2` | Compares, as in F#. `n == 2` works too |</source>
+        <target>| `n = 2` | 比较，与 F# 相同。也可以写 `n == 2` |</target>
+      </segment>
+    </unit>
+    <unit id="u-05066d3c5917" name="expressions/781b0a7214eb" its:tool="Claude Opus 5.6" lx:written="343347eebbd0">
+      <segment state="translated">
+        <source>| `n &lt;&gt; 2` | Not equal. `n != 2` works too |</source>
+        <target>| `n &lt;&gt; 2` | 不等于。也可以写 `n != 2` |</target>
+      </segment>
+    </unit>
+    <unit id="u-77f860265fb6" name="expressions/9d7ea37874a0" its:tool="Claude Opus 5.6" lx:written="3607deea0aed">
+      <segment state="translated">
+        <source>| `n &lt;- 2` | Gives `<mrk id="m1" translate="no">n</mrk>` the value 2 |</source>
+        <target>| `<mrk id="m1" translate="no">n</mrk> &lt;- 2` | 把 `n` 的值改为 2 |</target>
+      </segment>
+    </unit>
+    <unit id="u-12a238f6ddbf" name="expressions/e9b2d9a136e6" its:tool="Claude Opus 5.6" lx:written="c20bb5eef0f0">
+      <segment state="translated">
+        <source>Write everything else in C#:</source>
+        <target>其他内容都用 C# 写：</target>
       </segment>
     </unit>
     <unit id="u-32f13ad61b2c" name="expressions/af91b41a7c5a" its:tool="Claude" lx:written="cb0d103dcbca">
@@ -11457,18 +11481,6 @@
       <segment state="translated">
         <source>| `List.length list` or &lt;code&gt;list &amp;#124;&gt; List.length&lt;/code&gt; | `list.Length` |</source>
         <target>| `List.length list` 或 &lt;code&gt;list &amp;#124;&gt; List.length&lt;/code&gt; | `list.Length` |</target>
-      </segment>
-    </unit>
-    <unit id="u-3af0d10abe5e" name="expressions/e981ddae45d8" its:tool="Claude" lx:written="4ffef8f3113a">
-      <segment state="translated">
-        <source>Warning</source>
-        <target>注意</target>
-      </segment>
-    </unit>
-    <unit id="u-f16cc7691a71" name="expressions/bcc27b44133d" its:tool="Claude" lx:written="695d859d9c4d">
-      <segment state="translated">
-        <source>`n = 2` changes your program. In C# it is an assignment: a breakpoint with this condition sets `n` to 2 each time, and then stops with an error message. Write `n == 2`.</source>
-        <target>`n = 2` 会改变你的程序。它在 C# 中是赋值：用它作断点条件时，每次都会把 `n` 设为 2，然后停下并显示一条错误消息。请写 `n == 2`。</target>
       </segment>
     </unit>
     <unit id="u-8a38cc1a3334" name="#debug-limits" its:tool="Claude" lx:written="ef9ccf6ce9c9">
@@ -11525,10 +11537,16 @@
         <target>试过哪些内容</target>
       </segment>
     </unit>
-    <unit id="u-663e8f9f6d83" name="what-was-tried/093f3f62f9c5" its:tool="Claude" lx:written="cdb84f778da3">
+    <unit id="u-663e8f9f6d83" name="what-was-tried/093f3f62f9c5" its:tool="Claude Opus 5.6" lx:written="f08b27a4c1a3">
       <segment state="translated">
-        <source>On macOS with Apple silicon and <mrk id="m1" translate="no">.NET</mrk> SDK 11, with the language server and the debugger of a test version of <mrk id="m2" translate="no">6.0.0</mrk>, but outside the IDE's window: all of the editing, C# project, formatting, debugging and expression parts of this page, with a console app of three files and a C# library, and a run of an xUnit v3 test project. The project's own tests cover the order of the files, the names of tests, the way from F# to C# and Visual Basic files, the keys that take an entry of the completion list, and sending code to F# Interactive with <mrk id="m3" translate="no">.NET</mrk> 10 and 11. Completion in scripts was not tried.</source>
-        <target>环境是搭载 Apple 芯片的 macOS 和 <mrk id="m1" translate="no">.NET</mrk> SDK 11，使用 <mrk id="m2" translate="no">6.0.0</mrk> 的测试版自带的语言服务器和调试器，但没有通过 IDE 的窗口操作。样例是一个有三个文件的控制台应用和一个 C# 库。本页关于编辑、C# 项目、格式化、调试和表达式的内容都这样试过，另外还运行了一个 xUnit v3 测试项目。文件的顺序、测试的名称、从 F# 转到 C# 和 Visual Basic 文件、补全列表中用于选用条目的按键，以及在 <mrk id="m3" translate="no">.NET</mrk> 10 和 11 上把代码发送到 F# Interactive，由 OpenDevelop 自己的测试覆盖。脚本中的补全没有试过。</target>
+        <source>On macOS with Apple silicon and <mrk id="m1" translate="no">.NET</mrk> SDK 11, with the language server and the debugger of a test version of <mrk id="m2" translate="no">6.0.0</mrk>, but outside the IDE's window: all of the editing, C# project, formatting, debugging and expression parts of this page, with a console app of three files and a C# library, and a run of an xUnit v3 test project. The project's own tests cover the order of the files, the names of tests, the way from F# to C# and Visual Basic files, the keys that take an entry of the completion list, and sending code to F# Interactive with <mrk id="m3" translate="no">.NET</mrk> 10 and 11.</source>
+        <target>环境是搭载 Apple 芯片的 macOS 和 <mrk id="m1" translate="no">.NET</mrk> SDK 11，使用 <mrk id="m2" translate="no">6.0.0</mrk> 的测试版自带的语言服务器和调试器，但没有通过 IDE 的窗口操作。样例是一个有三个文件的控制台应用和一个 C# 库。本页关于编辑、C# 项目、格式化、调试和表达式的内容都这样试过，另外还运行了一个 xUnit v3 测试项目。文件的顺序、测试的名称、从 F# 转到 C# 和 Visual Basic 文件、补全列表中用于选用条目的按键，以及在 <mrk id="m3" translate="no">.NET</mrk> 10 和 11 上把代码发送到 F# Interactive，由 OpenDevelop 自己的测试覆盖。</target>
+      </segment>
+    </unit>
+    <unit id="u-6860b4266825" name="what-was-tried/02d37a0205df" its:tool="Claude Opus 5.6" lx:written="33e935311e2e">
+      <segment state="translated">
+        <source>In the IDE's window on Ubuntu, with keyboard and mouse: completion, hover, hints and error marks in a project and in a script, the `<mrk id="m1" translate="no">open</mrk>` line from the light bulb, **Go To Definition** in F# and into a C# file, find references, rename, moving a file, the message about Fantomas, sending a line to F# Interactive, a breakpoint, local variables, the comparisons in **Watch**, stepping into C#, and a run of xUnit v3 tests. The other entries of the light bulb, the grey names, the extra step after Enter and `<mrk id="m2" translate="no">&lt;-</mrk>` are newer than the run on macOS and were not tried in the window. Tests cover the last two.</source>
+        <target>在 Ubuntu 上，在 IDE 的窗口中用键盘和鼠标试过：项目和脚本中的补全、悬停提示、行内提示和错误标记，用灯泡补上 `<mrk id="m1" translate="no">open</mrk>` 行，在 F# 中以及到 C# 文件的**转到定义**，查找引用，重命名，移动文件，关于 Fantomas 的提示，把一行发送到 F# Interactive，断点，局部变量，**监视**中的比较，单步进入 C#，以及运行 xUnit v3 测试。灯泡的其他条目、灰色显示、按 Enter 后多缩进一级和 `<mrk id="m2" translate="no">&lt;-</mrk>` 比 macOS 上的那次试用更新，没有在窗口中试过；其中后两项由测试覆盖。</target>
       </segment>
     </unit>
   </file>

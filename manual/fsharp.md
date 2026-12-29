@@ -17,7 +17,7 @@ works and what does not.
 | [F# Interactive](#interactive) | Yes |
 | [Scripts (`.fsx`)](#scripts) | Partly: they are edited like other F# files and sent to F# Interactive. F5 does not run them |
 | [Unit tests](#test) | Yes, with Microsoft.Testing.Platform |
-| [Debugging](#debug) | Yes. Expressions are written in C# |
+| [Debugging](#debug) | Yes. Expressions are written in C#, with [three operators of F#](#expressions) |
 | [WPF windows](vb-fsharp-desktop.md#events-in-an-f-window) | Yes, with the designer |
 | Windows Forms designer | No. Write the form in code |
 | [Analyzers](#analyzers) of other packages | Not in the editor |
@@ -58,13 +58,11 @@ If a name from another file is "not defined", look at the order first. The edito
 | Callers of a function | |
 | Types in the line, such as `: float` after a name | [Inlay hints](editor.md#hints-while-you-read) |
 | Folding, and faded code that `#if` leaves out | |
-| Light bulb | Replaces an unknown name by a similar one, declares it, or removes unneeded parentheses |
+| Unused `open` lines and unused names in grey | |
+| Light bulb | Adds the `open` line for an unknown name, such as `open System.Text` for `StringBuilder`, or replaces the name by a similar one. Adds the missing cases of a `match`, the missing fields of a record and the members of an interface. Removes unneeded parentheses |
+| Enter | After a line that ends in `=`, `->`, `then`, `do` or an opening bracket, the next line starts one step further right |
 
-What you may miss:
-
-- The editor does not mark an unused `open` or an unused value.
-- The light bulb does not add missing cases to a `match`, or missing fields to a record. The compiler does report both.
-- **Find base symbols** and **Find derived symbols** do not work.
+**Find base symbols** and **Find derived symbols** do not work.
 
 The editor's knowledge of F# comes from a language server, FsAutoComplete, which OpenDevelop includes. It does not start while the folder is in [Restricted Mode](workspace-trust.md).
 
@@ -77,7 +75,7 @@ C# file of your solution, and the same works for a Visual Basic project. **Step 
 
 ## Format code {#format-code}
 
-**Edit > Format > Reformat** (Ctrl+Shift+I) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes. Install it for a solution, in the
+**Edit > Format > Reformat** (Ctrl+Shift+I) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the
 folder of the solution:
 
 ```bash
@@ -88,7 +86,7 @@ dotnet new tool-manifest
 dotnet tool install fantomas
 ```
 
-To have it in every solution, use `dotnet tool install --global fantomas` instead. I tried the first way, not the second.
+To have it in every solution, use `dotnet tool install --global fantomas` instead. I tried the first way, but not the second, and not the buttons of the message.
 
 ## F# Interactive {#interactive}
 
@@ -103,7 +101,7 @@ F# Interactive does not know your project. Load what you need first:
 
 ## Scripts {#scripts}
 
-A `.fsx` file has completion, hover and error marks, also outside a project, and Alt+Enter sends its lines to F# Interactive. F5 does not start it. To run the whole script, use the
+A `.fsx` file has completion, hover and error marks, also outside a project, and Alt+Enter sends its lines to F# Interactive. F5 does not start it: the **Error List** pad says that single files are not supported. To run the whole script, use the
 **Terminal** pad:
 
 ```bash
@@ -144,22 +142,24 @@ After a step out of a function, you also see the value that it returned.
 
 ### Write expressions in C# {#expressions}
 
-**Watch**, **QuickWatch**, **Console** and the conditions of breakpoints read C#, not F#:
+**Watch**, **QuickWatch**, **Console** and the conditions of breakpoints read C#, not F#. Three operators are those of F# while the program is paused in F# code:
+
+| Operator | Meaning |
+|---|---|
+| `n = 2` | Compares, as in F#. `n == 2` works too |
+| `n <> 2` | Not equal. `n != 2` works too |
+| `n <- 2` | Gives `n` the value 2 |
+
+Write everything else in C#:
 
 | Instead of F# | Write |
 |---|---|
-| `n = 2` | `n == 2` |
-| `n <> 2` | `n != 2` |
 | `not list.IsEmpty` | `!list.IsEmpty` |
 | `list.[0]` | `list[0]` |
 | `List.length list` or <code>list &#124;> List.length</code> | `list.Length` |
 | `Shapes.area shape` | `Shapes.area(shape)` |
 | `if a then b else c` | `a ? b : c` |
 | `Greeter().Greet("x")` | `new Greeter().Greet("x")` |
-
-::: warning Warning
-`n = 2` changes your program. In C# it is an assignment: a breakpoint with this condition sets `n` to 2 each time, and then stops with an error message. Write `n == 2`.
-:::
 
 ### Other limits {#debug-limits}
 
@@ -181,4 +181,8 @@ with it. A type provider runs code of the package while you edit. Open such a pr
 
 On macOS with Apple silicon and .NET SDK 11, with the language server and the debugger of a test version of 6.0.0, but outside the IDE's window: all of the editing, C# project, formatting,
 debugging and expression parts of this page, with a console app of three files and a C# library, and a run of an xUnit v3 test project. The project's own tests cover the order of the files,
-the names of tests, the way from F# to C# and Visual Basic files, the keys that take an entry of the completion list, and sending code to F# Interactive with .NET 10 and 11. Completion in scripts was not tried.
+the names of tests, the way from F# to C# and Visual Basic files, the keys that take an entry of the completion list, and sending code to F# Interactive with .NET 10 and 11.
+
+In the IDE's window on Ubuntu, with keyboard and mouse: completion, hover, hints and error marks in a project and in a script, the `open` line from the light bulb, **Go To Definition** in F# and into a C# file, find references, rename,
+moving a file, the message about Fantomas, sending a line to F# Interactive, a breakpoint, local variables, the comparisons in **Watch**, stepping into C#, and a run of xUnit v3 tests. The other entries of the light bulb, the grey names,
+the extra step after Enter and `<-` are newer than the run on macOS and were not tried in the window. Tests cover the last two.

@@ -16,7 +16,7 @@ OpenDevelop 可以打开、编辑、生成、运行和调试 F# 项目。F# 支�
 | [F# Interactive](#interactive) | 支持 |
 | [脚本（`.fsx`）](#scripts) | 部分支持：可以像其他 F# 文件一样编辑，也可以发送到 F# Interactive；按 F5 不能运行 |
 | [单元测试](#test) | 支持，需使用 Microsoft.Testing.Platform |
-| [调试](#debug) | 支持。表达式要用 C# 写 |
+| [调试](#debug) | 支持。表达式要用 C# 写，但有[三个运算符沿用 F#](#expressions) |
 | [WPF 窗口](vb-fsharp-desktop.md#events-in-an-f-window) | 支持，包括设计器 |
 | Windows 窗体设计器 | 不支持，请用代码编写窗体 |
 | 其他包提供的[分析器](#analyzers) | 编辑器中不支持 |
@@ -55,13 +55,11 @@ F# 按项目文件中的顺序编译各个文件。一个文件只能使用排�
 | 查找函数的调用者 | |
 | 行内的类型，例如名称后面的 `: float` | [内联提示](editor.md#hints-while-you-read) |
 | 折叠；`#if` 排除的代码显示为淡色 | |
-| 灯泡 | 把未知的名称换成相近的名称，或者声明它；删除多余的括号 |
+| 未使用的 `open` 行和未使用的名称显示为灰色 | |
+| 灯泡 | 为未知的名称补上 `open` 行，例如为 `StringBuilder` 加上 `open System.Text`，或者换成相近的名称；补上 `match` 缺少的分支、记录缺少的字段和接口的成员；删除多余的括号 |
+| Enter | 如果一行以 `=`、`->`、`then`、`do` 或左括号结尾，下一行会多缩进一级 |
 
-可能会缺少的功能：
-
-- 编辑器不标记没有用到的 `open` 和值。
-- 灯泡不能补上 `match` 缺少的分支，也不能补上记录缺少的字段。编译器会报告这两种问题。
-- **查找基符号**和**查找派生符号**不起作用。
+**查找基符号**和**查找派生符号**不起作用。
 
 编辑器通过语言服务器 FsAutoComplete 理解 F#，OpenDevelop 已自带。文件夹处于[受限模式](workspace-trust.md)时，它不会启动。
 
@@ -73,7 +71,7 @@ F# 项目可以引用 C# 项目。在 F# 文件中，补全、悬停提示、参
 
 ## 格式化代码 {#format-code}
 
-**编辑 > 格式 > 重新格式化**（Ctrl+Shift+I）需要 F# 的格式化工具 [Fantomas](https://fsprojects.github.io/fantomas/)（英文）。没有安装时，代码不会有任何变化。要为一个解决方案安装，请在它的文件夹中运行：
+**编辑 > 格式 > 重新格式化**（Ctrl+Shift+I）需要 F# 的格式化工具 [Fantomas](https://fsprojects.github.io/fantomas/)（英文）。没有安装时，代码不会有任何变化，并会出现提示，询问是否安装。也可以自己为一个解决方案安装，在它的文件夹中运行：
 
 ```bash
 dotnet new tool-manifest
@@ -83,7 +81,7 @@ dotnet new tool-manifest
 dotnet tool install fantomas
 ```
 
-如果想在所有解决方案中使用，请改用 `dotnet tool install --global fantomas`。我试过第一种方法，没有试第二种。
+如果想在所有解决方案中使用，请改用 `dotnet tool install --global fantomas`。我试过第一种方法，没有试第二种，也没有试提示中的按钮。
 
 ## F# Interactive {#interactive}
 
@@ -98,7 +96,7 @@ F# Interactive 不了解你的项目。请先加载需要的内容：
 
 ## 脚本 {#scripts}
 
-`.fsx` 文件有补全、悬停提示和错误标记，不在项目中也可以；按 Alt+Enter 可以把其中的行发送到 F# Interactive。按 F5 不会启动它。要运行整个脚本，请使用**终端**面板：
+`.fsx` 文件有补全、悬停提示和错误标记，不在项目中也可以；按 Alt+Enter 可以把其中的行发送到 F# Interactive。按 F5 不会启动它，**错误列表**面板会提示不支持单个文件。要运行整个脚本，请使用**终端**面板：
 
 ```bash
 dotnet fsi script.fsx
@@ -136,22 +134,24 @@ let ``adds two numbers`` () = Assert.Equal(3, 1 + 2)
 
 ### 表达式要用 C# 写 {#expressions}
 
-**监视**、**快速监视**、**控制台**和断点的条件都按 C# 读取，而不是 F#：
+**监视**、**快速监视**、**控制台**和断点条件都按 C# 理解表达式，而不是 F#。程序在 F# 代码中暂停时，有三个运算符沿用 F# 的含义：
+
+| 运算符 | 含义 |
+|---|---|
+| `n = 2` | 比较，与 F# 相同。也可以写 `n == 2` |
+| `n <> 2` | 不等于。也可以写 `n != 2` |
+| `n <- 2` | 把 `n` 的值改为 2 |
+
+其他内容都用 C# 写：
 
 | F# 的写法 | 请写成 |
 |---|---|
-| `n = 2` | `n == 2` |
-| `n <> 2` | `n != 2` |
 | `not list.IsEmpty` | `!list.IsEmpty` |
 | `list.[0]` | `list[0]` |
 | `List.length list` 或 <code>list &#124;> List.length</code> | `list.Length` |
 | `Shapes.area shape` | `Shapes.area(shape)` |
 | `if a then b else c` | `a ? b : c` |
 | `Greeter().Greet("x")` | `new Greeter().Greet("x")` |
-
-::: warning 注意
-`n = 2` 会改变你的程序。它在 C# 中是赋值：用它作断点条件时，每次都会把 `n` 设为 2，然后停下并显示一条错误消息。请写 `n == 2`。
-:::
 
 ### 其他限制 {#debug-limits}
 
@@ -169,4 +169,6 @@ let ``adds two numbers`` () = Assert.Equal(3, 1 + 2)
 
 ## 试过哪些内容 {#what-was-tried}
 
-环境是搭载 Apple 芯片的 macOS 和 .NET SDK 11，使用 6.0.0 的测试版自带的语言服务器和调试器，但没有通过 IDE 的窗口操作。样例是一个有三个文件的控制台应用和一个 C# 库。本页关于编辑、C# 项目、格式化、调试和表达式的内容都这样试过，另外还运行了一个 xUnit v3 测试项目。文件的顺序、测试的名称、从 F# 转到 C# 和 Visual Basic 文件、补全列表中用于选用条目的按键，以及在 .NET 10 和 11 上把代码发送到 F# Interactive，由 OpenDevelop 自己的测试覆盖。脚本中的补全没有试过。
+环境是搭载 Apple 芯片的 macOS 和 .NET SDK 11，使用 6.0.0 的测试版自带的语言服务器和调试器，但没有通过 IDE 的窗口操作。样例是一个有三个文件的控制台应用和一个 C# 库。本页关于编辑、C# 项目、格式化、调试和表达式的内容都这样试过，另外还运行了一个 xUnit v3 测试项目。文件的顺序、测试的名称、从 F# 转到 C# 和 Visual Basic 文件、补全列表中用于选用条目的按键，以及在 .NET 10 和 11 上把代码发送到 F# Interactive，由 OpenDevelop 自己的测试覆盖。
+
+在 Ubuntu 上，在 IDE 的窗口中用键盘和鼠标试过：项目和脚本中的补全、悬停提示、行内提示和错误标记，用灯泡补上 `open` 行，在 F# 中以及到 C# 文件的**转到定义**，查找引用，重命名，移动文件，关于 Fantomas 的提示，把一行发送到 F# Interactive，断点，局部变量，**监视**中的比较，单步进入 C#，以及运行 xUnit v3 测试。灯泡的其他条目、灰色显示、按 Enter 后多缩进一级和 `<-` 比 macOS 上的那次试用更新，没有在窗口中试过；其中后两项由测试覆盖。
