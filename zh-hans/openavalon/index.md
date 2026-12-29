@@ -58,8 +58,10 @@ OpenAvalon 开发包以预览版本发布在 nuget.org。功能和应用兼容�
 
 ## 一个视图，更多平台 {#one-view-many-places}
 
+OpenAvalon 把 WPF 应用程序模型带到桌面以外。它的 SDK 把框架、各平台的原生宿主和图形组件放在同一套协调一致的版本中发布。[查看示例应用](https://github.com/lextudio/openavalon/tree/main/samples)。
+
 ![OpenAvalon 健康演示运行在 macOS、iOS、Android 和 Web 上](/openavalon/poster-preview184.png)
 
-图中展示同一个 XAML 健康示例，拍摄于较早的 OpenAvalon 预览版本；浏览器使用 WebGPU。示例数据为虚构，不提供医疗建议。
+图中展示同一个 XAML 健康示例，拍摄于较早的 OpenAvalon 预览版本；浏览器使用 WebGPU。示例数据为虚构，不提供医疗建议。它改编自跨平台的 XsgApp 示例。
 
 OpenAvalon 与微软没有关联，也未获得微软的认可。

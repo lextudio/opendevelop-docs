@@ -100,22 +100,22 @@ Visual Studio Code 也有網頁版，但它主要用來閱讀和編輯程式碼�
 在 `https://ide.opendevelop.net/open/` 後面寫上儲存庫的擁有者和名稱：
 
 ```text
-https://ide.opendevelop.net/open/<擁有者>/<儲存庫>
-https://ide.opendevelop.net/open/<擁有者>/<儲存庫>/tree/<分支>
+https://ide.opendevelop.net/open/<owner>/<repository>
+https://ide.opendevelop.net/open/<owner>/<repository>/tree/<branch>
 ```
 
 1. 在 Chrome 或 Edge 中開啟這個位址。IDE 載入時，網頁會請你登入 GitHub。選擇**登入**，然後在開啟的視窗中允許 **OpenDevelop Web** 這個應用程式。請見[登入 GitHub](#github-sign-in)。
 2. 儲存庫會連同子模組一起複製，網頁會顯示進度。選擇**取消**可以停止。
 3. OpenDevelop 會問你是否信任這個資料夾，然後開啟方案。如果沒有方案，就開啟專案或 README。
 
-複製的儲存庫在瀏覽器中的 `/home/repos/<擁有者>/<儲存庫>`。再次開啟同一個位址時，OpenDevelop 會直接開啟它，你的修改都在，不會重新下載。要取得新的提交，請用 `git pull`。
+複製的儲存庫在瀏覽器中的 `/home/repos/<owner>/<repository>`。再次開啟同一個位址時，OpenDevelop 會直接開啟它，你的修改都在，不會重新下載。要取得新的提交，請用 `git pull`。
 
 ### 連結到你自己的儲存庫 {#link-to-your-repository}
 
 把這樣的位址寫進 README，別人不用安裝任何東西就能開啟你的專案。複製下面這一行，填上儲存庫的擁有者和名稱：
 
 ```markdown
-[在 OpenDevelop 中開啟](https://ide.opendevelop.net/open/<擁有者>/<儲存庫>)
+[Open in OpenDevelop](https://ide.opendevelop.net/open/<owner>/<repository>)
 ```
 
 - 訪客需要使用電腦上的 Chrome 或 Edge，並登入 GitHub，公開儲存庫也一樣。請在連結旁邊說明這一點。
@@ -152,9 +152,7 @@ git push
 
 ### 登入 GitHub {#github-sign-in}
 
-所有要連線到 GitHub 的操作都需要登入：複製（包括公開的儲存庫）、`git pull` 和 `git push`。需要時網頁會提示你，登入在 GitHub 自己的網頁上進行。
-
-你也可以自己登入：選擇功能表列最右邊的**登入**。一個表格會說明登入前後各能做什麼。登入後，那裡會顯示你的圖片和名字，功能表中可以管理存取權和登出。
+所有要連線到 GitHub 的操作都需要登入：複製（包括公開的儲存庫）、`git pull` 和 `git push`。需要時網頁會提示你，登入在 GitHub 自己的網頁上進行。你也可以自己登入：選擇功能表列最右邊的**登入**。一個表格會說明登入前後各能做什麼。登入後，那裡會顯示你的圖片和名字，功能表中可以管理存取權和登出。
 
 **OpenDevelop Web** 是一個 GitHub App，網站不儲存帳號和密碼。登入資訊只在網頁的記憶體中，關閉或重新載入網頁後就沒有了，最長保留八小時。
 

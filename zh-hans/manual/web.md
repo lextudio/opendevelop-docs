@@ -100,22 +100,22 @@ Visual Studio Code 也有网页版，但它主要用来阅读和编辑代码。�
 在 `https://ide.opendevelop.net/open/` 后面写上仓库的所有者和名称：
 
 ```text
-https://ide.opendevelop.net/open/<所有者>/<仓库>
-https://ide.opendevelop.net/open/<所有者>/<仓库>/tree/<分支>
+https://ide.opendevelop.net/open/<owner>/<repository>
+https://ide.opendevelop.net/open/<owner>/<repository>/tree/<branch>
 ```
 
 1. 在 Chrome 或 Edge 里打开这个地址。IDE 加载时，网页会请你登录 GitHub。选择**登录**，然后在打开的窗口里允许 **OpenDevelop Web** 这个应用。参见[登录 GitHub](#github-sign-in)。
 2. 仓库会连同子模块一起克隆，网页显示进度。选择**取消**可以停止。
 3. OpenDevelop 会问你是否信任这个文件夹，然后打开解决方案。如果没有解决方案，就打开项目或 README。
 
-克隆的仓库在浏览器里的 `/home/repos/<所有者>/<仓库>`。再次打开同一个地址时，OpenDevelop 会直接打开它，你的修改都在，不会重新下载。要获取新的提交，请用 `git pull`。
+克隆的仓库在浏览器里的 `/home/repos/<owner>/<repository>`。再次打开同一个地址时，OpenDevelop 会直接打开它，你的修改都在，不会重新下载。要获取新的提交，请用 `git pull`。
 
 ### 链接到你自己的仓库 {#link-to-your-repository}
 
 把这样的地址写进 README，别人不用安装任何东西就能打开你的项目。复制下面这一行，填上仓库的所有者和名称：
 
 ```markdown
-[在 OpenDevelop 中打开](https://ide.opendevelop.net/open/<所有者>/<仓库>)
+[Open in OpenDevelop](https://ide.opendevelop.net/open/<owner>/<repository>)
 ```
 
 - 访问者需要使用电脑上的 Chrome 或 Edge，并登录 GitHub，公开仓库也一样。请在链接旁边说明这一点。
@@ -152,9 +152,7 @@ git push
 
 ### 登录 GitHub {#github-sign-in}
 
-所有要连接 GitHub 的操作都需要登录：克隆（包括公开的仓库）、`git pull` 和 `git push`。需要时网页会提示你，登录在 GitHub 自己的网页上进行。
-
-你也可以自己登录：选择菜单行最右边的**登录**。一个表格会说明登录前后各能做什么。登录后，那里会显示你的头像和名字，菜单里可以管理访问权限和退出登录。
+所有要连接 GitHub 的操作都需要登录：克隆（包括公开的仓库）、`git pull` 和 `git push`。需要时网页会提示你，登录在 GitHub 自己的网页上进行。你也可以自己登录：选择菜单行最右边的**登录**。一个表格会说明登录前后各能做什么。登录后，那里会显示你的头像和名字，菜单里可以管理访问权限和退出登录。
 
 **OpenDevelop Web** 是一个 GitHub App，网站不保存账号和密码。登录信息只在网页的内存里，关闭或重新加载网页后就没有了，最长保留八小时。
 

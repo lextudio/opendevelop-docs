@@ -33,5 +33,4 @@ ok.BackColor = System.Drawing.SystemColors.Highlight;
 - 我用 6.0.0 的測試版，在搭載 Apple 晶片的 macOS 上試過這些編輯器。手冊寫明了[試過什麼、沒有試過什麼](../manual/designers.md#brush-area)。
 
 另請參閱 [WPF 設計工具](wpf-designer.md)和 [Windows Forms 設計工具](windows-forms-designer.md)。
-
 下一步：[安裝 OpenDevelop](../manual/installation.md)。

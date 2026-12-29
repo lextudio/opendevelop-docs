@@ -31,6 +31,4 @@ Azure Functions 增益集使用 Azure Functions Core Tools（`func`）建立 Azu
 
 ## 測試過的內容 {#what-was-tried}
 
-整個流程是在 macOS 上以 OpenDevelop 6.0、Core Tools 4.17.0 和 .NET 11 SDK，由驅動 IDE 的測試走過一遍：**New Project...** 建立了含 HTTP 函式的 .NET 10 專案，開啟專案後，**New Function...** 加入計時器函式，**Use Azurite Storage** 保留了該設定，**Run (func start)** 在終端機中啟動專案，它在 `http://localhost:7071/api/Function1` 回應 "Welcome to Azure Functions!"。整個過程約三分半鐘。
-
-第二次執行搭配 Azurite：建立含計時器函式的專案，用 **Start Azurite** 啟動 Azurite，再執行專案；主控端回報正在執行。第三次執行建立含佇列函式的專案，在它的佇列中放入一則訊息，執行專案後，函式從佇列取走了訊息。沒有 Azurite 時，同類型的專案會在啟動時因連接埠 10000 上的 "Connection refused" 而停止。其他範本只在 IDE 之外手動試過，Windows 和 Linux 沒有測試過。
+整個流程是在 macOS 上以 OpenDevelop 6.0、Core Tools 4.17.0 和 .NET 11 SDK，由驅動 IDE 的測試走過一遍：**New Project...** 建立了含 HTTP 函式的 .NET 10 專案，開啟專案後，**New Function...** 加入計時器函式，**Use Azurite Storage** 保留了該設定，**Run (func start)** 在終端機中啟動專案，它在 `http://localhost:7071/api/Function1` 回應 "Welcome to Azure Functions!"。整個過程約三分半鐘。第二次執行搭配 Azurite：建立含計時器函式的專案，用 **Start Azurite** 啟動 Azurite，再執行專案；主控端回報正在執行。第三次執行建立含佇列函式的專案，在它的佇列中放入一則訊息，執行專案後，函式從佇列取走了訊息。沒有 Azurite 時，同類型的專案會在啟動時因連接埠 10000 上的 "Connection refused" 而停止。其他範本只在 IDE 之外手動試過，Windows 和 Linux 沒有測試過。

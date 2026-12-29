@@ -35,5 +35,4 @@ OpenDevelop 是免費開源的 C# 與 .NET 整合式開發環境，[官方支援
 ## 使用前請先了解 {#what-it-is-not}
 
 OpenDevelop 仍在積極開發中，還無法在所有專案上取代 Visual Studio 或 Rider。詳細說明請見[使用手冊](../manual/README.md)。
-
 下一步：[安裝 OpenDevelop](../manual/installation.md)。

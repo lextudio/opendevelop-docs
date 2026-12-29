@@ -52,7 +52,7 @@ public sealed class MarkdownListener : ExtensionPart, ITextViewChangedListener, 
 	};
 
 	public Task TextViewChangedAsync(TextViewChangedArgs args, CancellationToken cancellationToken)
-		=> Task.CompletedTask; // args.After 是新的快照。
+		=> Task.CompletedTask; // args.After is the new snapshot.
 }
 ```
 

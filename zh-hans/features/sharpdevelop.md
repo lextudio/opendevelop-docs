@@ -28,5 +28,4 @@ OpenDevelop 是 SharpDevelop 的分支，创建于 2026 年 7 月，保留了全
 - SharpDevelop 的插件需要修改才能使用，见[插件迁移说明](../extensibility/from-addin-tree.md)。
 
 完整经过见[历史](../history/README.md)。
-
 下一步：[安装 OpenDevelop](../manual/installation.md)。

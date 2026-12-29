@@ -58,8 +58,10 @@ OpenAvalon 開發套件以預覽版本發行於 nuget.org。功能與應用程�
 
 ## 一個檢視，更多平台 {#one-view-many-places}
 
+OpenAvalon 把 WPF 應用程式模型帶到桌面以外。它的 SDK 把架構、各平台的原生主機和圖形元件放在同一套協調一致的版本中發行。[查看範例應用程式](https://github.com/lextudio/openavalon/tree/main/samples)。
+
 ![OpenAvalon 健康展示程式執行於 macOS、iOS、Android 和 Web](/openavalon/poster-preview184.png)
 
-圖中展示同一個 XAML 健康範例，拍攝於較早的 OpenAvalon 預覽版本；瀏覽器使用 WebGPU。範例資料為虛構，不提供醫療建議。
+圖中展示同一個 XAML 健康範例，拍攝於較早的 OpenAvalon 預覽版本；瀏覽器使用 WebGPU。範例資料為虛構，不提供醫療建議。它改編自跨平台的 XsgApp 範例。
 
 OpenAvalon 與 Microsoft 沒有關聯，也未獲得 Microsoft 的認可。

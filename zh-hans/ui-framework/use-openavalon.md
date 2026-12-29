@@ -20,6 +20,8 @@ OpenAvalon 在 [nuget.org](https://www.nuget.org/packages/OpenAvalon.Sdk/12.0.0-
 
 ## 启用 XAML 源生成器 {#turn-on-the-xaml-source-generator}
 
+要用 OpenAvalon 源生成器编译 XAML，请添加：
+
 ```xml
 <PropertyGroup>
   <UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>

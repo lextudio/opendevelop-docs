@@ -101,7 +101,6 @@ The pad also shows every file of a project, such as Razor pages, style sheets an
 
 This section is from the source and the release notes. I have not tried it.
 
-
 The pad follows files that another program creates or deletes in a project folder. You can also right-click in the pad and choose **Refresh** to load the tree from disk again.
 
 ### Set how a file is built {#file-properties}
