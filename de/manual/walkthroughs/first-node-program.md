@@ -24,7 +24,13 @@ function longest(list: string[]): string {
 console.log(longest(words));
 ```
 
-Der Editor vervollständigt Namen und zeigt Fehler während der Eingabe, wie in C#.
+Die Vervollständigung von Namen und die Fehlermarkierungen kommen vom TypeScript-Sprachserver, den Sie einmal installieren. Speichern Sie die Datei, öffnen Sie den Bereich „Terminal“, führen Sie diese Zeile aus, und starten Sie OpenDevelop neu:
+
+```bash
+npm install -g @typescript/native-preview
+```
+
+Ohne den Server färbt der Editor den Text nur ein. Lassen Sie dann den nächsten Schritt aus.
 
 ## 3. Den Compiler einen Fehler finden lassen {#type}
 
@@ -38,7 +44,7 @@ Drücken Sie F5. Beim ersten Erstellen wird der TypeScript-Compiler mit npm heru
 
 ## 5. An einem Haltepunkt anhalten {#breakpoint}
 
-Klicken Sie in den Rand links neben der Zeile mit return, um einen Haltepunkt zu setzen, und drücken Sie F5. Das Programm hält dort an, und der Bereich „Lokale Variablen“ (Ansicht > Debuggen > Lokale Variablen) zeigt a und b. F5 setzt fort.
+Klicken Sie in den Rand links neben der Zeile mit return, um einen Haltepunkt zu setzen, und drücken Sie F5. Das Programm hält dort an, und der Bereich „Lokale Variablen“ (Ansicht > Debuggen > Lokale Variablen) zeigt list. F5 setzt fort.
 
 ## Mehr dazu {#read-more}
 

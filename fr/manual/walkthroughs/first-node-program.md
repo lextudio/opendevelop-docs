@@ -24,7 +24,13 @@ function longest(list: string[]): string {
 console.log(longest(words));
 ```
 
-L'éditeur complète les noms et affiche les erreurs pendant la saisie, comme en C#.
+La complétion des noms et les marques d'erreur viennent du serveur de langage TypeScript, que vous installez une seule fois. Enregistrez le fichier, ouvrez le volet « Terminal », exécutez cette ligne, puis redémarrez OpenDevelop :
+
+```bash
+npm install -g @typescript/native-preview
+```
+
+Sans le serveur, l'éditeur ne fait que colorer le texte. Dans ce cas, sautez l'étape suivante.
 
 ## 3. Laisser le compilateur trouver une erreur {#type}
 
@@ -38,7 +44,7 @@ Appuyez sur F5. La première génération télécharge le compilateur TypeScript
 
 ## 5. S'arrêter à un point d'arrêt {#breakpoint}
 
-Cliquez dans la marge à gauche de la ligne contenant return pour placer un point d'arrêt, puis appuyez sur F5. Le programme s'y arrête, et le volet « Variables locales » (Affichage > Déboguer > Variables locales) affiche a et b. F5 continue.
+Cliquez dans la marge à gauche de la ligne contenant return pour placer un point d'arrêt, puis appuyez sur F5. Le programme s'y arrête, et le volet « Variables locales » (Affichage > Déboguer > Variables locales) affiche list. F5 continue.
 
 ## En savoir plus {#read-more}
 

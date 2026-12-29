@@ -24,7 +24,13 @@ function longest(list: string[]): string {
 console.log(longest(words));
 ```
 
-和 C# 一样，编辑器会在你输入时补全名称并显示错误。
+补全名称和标出错误由 TypeScript 语言服务器提供，只需安装一次。保存文件，打开“终端”面板，运行下面这一行，然后重新启动 OpenDevelop：
+
+```bash
+npm install -g @typescript/native-preview
+```
+
+没有这个服务器时，编辑器只给文本着色，请跳过下一步。
 
 ## 3. 让编译器找出错误 {#type}
 
@@ -38,7 +44,7 @@ console.log(longest(words));
 
 ## 5. 在断点处停下 {#breakpoint}
 
-单击 return 那一行左侧的边距设置断点，然后按 F5。程序会停在那里，“局部变量”面板（视图 > 调试 > 局部变量）显示 a 和 b。F5 继续运行。
+单击 return 那一行左侧的边距设置断点，然后按 F5。程序会停在那里，“局部变量”面板（视图 > 调试 > 局部变量）显示 list。F5 继续运行。
 
 ## 更多内容 {#read-more}
 

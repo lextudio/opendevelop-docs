@@ -24,7 +24,13 @@ function longest(list: string[]): string {
 console.log(longest(words));
 ```
 
-The editor completes names and shows errors while you type, as in C#.
+Completion of names and error marks come from the TypeScript language server, which you install once. Save the file, open the Terminal pad, run this line, and restart OpenDevelop:
+
+```bash
+npm install -g @typescript/native-preview
+```
+
+Without the server, the editor only colors the text. Then leave out the next step.
 
 ## 3. Let the compiler find a mistake {#type}
 
@@ -38,7 +44,7 @@ Press F5. The first build downloads the TypeScript compiler with npm, so it take
 
 ## 5. Stop at a breakpoint {#breakpoint}
 
-Click in the margin to the left of the line with return to set a breakpoint, and press F5. The program stops there, and the Local variables pad (View > Debug > Local variables) shows a and b. F5 continues.
+Click in the margin to the left of the line with return to set a breakpoint, and press F5. The program stops there, and the Local variables pad (View > Debug > Local variables) shows list. F5 continues.
 
 ## Read more {#read-more}
 
