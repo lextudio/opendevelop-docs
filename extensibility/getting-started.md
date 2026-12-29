@@ -2,6 +2,10 @@
 
 This guide creates an extension with one command, runs it and shows where to go next.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+<!-- /walkthroughs -->
+
 ## Before you start
 
 You need:

@@ -2,6 +2,10 @@
 
 設計工具會把視窗或表單呈現成實際的樣子，旁邊就是它的程式碼。OpenDevelop 有兩個設計工具：一個用於 WPF 程式的 XAML 檔案，一個用於 Windows Forms。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[您的第一個 WPF 程式](walkthroughs/first-wpf-program.md)、[您的第一個 Windows Forms 程式](walkthroughs/first-windows-forms-program.md)。
+<!-- /walkthroughs -->
+
 ## 設計檢視 {#the-design-view}
 
 開啟 `.xaml` 檔案或表單的主要檔案時，編輯器分成兩部分：上面是設計畫面，下面是程式碼。設計畫面下方的索引標籤用來切換兩個檢視。索引標籤上方有一行文字說明圖是哪個設計工具畫出來的，例如「由 OpenAvalon 設計宿主算繪」。

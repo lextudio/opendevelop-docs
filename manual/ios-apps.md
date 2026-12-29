@@ -5,6 +5,10 @@ This page walks through a small iOS app, from the template to the iOS Simulator,
 
 ![The template app running in the iOS Simulator](images/ios-hello.png)
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+<!-- /walkthroughs -->
+
 ## What you need first
 
 - A Mac with **Xcode** installed and opened once, so that it has accepted its license and installed the simulators.

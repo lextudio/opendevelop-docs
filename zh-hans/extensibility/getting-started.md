@@ -2,6 +2,10 @@
 
 本指南创建一个带一个命令的扩展，运行它，并告诉你接下来看什么。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[编写一个简单的插件](../manual/walkthroughs/first-extension.md)。
+<!-- /walkthroughs -->
+
 ## 开始之前 {#before-you-start}
 
 你需要：

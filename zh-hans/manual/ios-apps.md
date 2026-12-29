@@ -4,6 +4,10 @@
 
 ![模板应用在 iOS 模拟器中运行](../../manual/images/ios-hello.png)
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[第一个移动应用](walkthroughs/first-mobile-app.md)。
+<!-- /walkthroughs -->
+
 ## 首先需要什么 {#what-you-need-first}
 
 - 一台装有 **Xcode** 的 Mac，并且打开过一次，使它已接受许可协议并安装了模拟器。

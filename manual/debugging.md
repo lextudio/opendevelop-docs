@@ -16,6 +16,10 @@ for (int i = 1; i <= 3; i++)
 Console.WriteLine(total);
 ```
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn-csharp.md), [Your first console program](walkthroughs/first-console-program.md), [Advanced debugging](walkthroughs/advanced-debugging.md).
+<!-- /walkthroughs -->
+
 ## Stop at a line
 
 1. Click in the margin at the left of `total += i;`, or put the caret on the line and press F7. A red mark shows the

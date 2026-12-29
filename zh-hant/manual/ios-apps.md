@@ -4,6 +4,10 @@
 
 ![在 iOS 模擬器中執行的範本應用程式](../../manual/images/ios-hello.png)
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[第一個行動應用程式](walkthroughs/first-mobile-app.md)。
+<!-- /walkthroughs -->
+
 ## 事前準備 {#what-you-need-first}
 
 - 一台安裝了 **Xcode** 的 Mac，且 Xcode 已開啟過一次，已接受授權並安裝模擬器。

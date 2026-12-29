@@ -7,6 +7,10 @@ command-line tools of the Android SDK (`sdkmanager`, `avdmanager`) and show what
 These windows were tried on macOS (Apple silicon) with an Android SDK that was already installed in `~/Library/Android/sdk`, and with
 OpenDevelop 5.9.8 and a test version of 6.0.0, as noted below. Windows and Linux were not tried.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+<!-- /walkthroughs -->
+
 ## Open the windows
 
 Both entries are in the **Tools** menu: **Android SDK Manager...** and **Device Manager...**.

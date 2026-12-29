@@ -2,6 +2,10 @@
 
 本指南建立一個只有一個命令的擴充功能，執行它，並指出下一步該看什麼。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[撰寫簡單的增益集](../manual/walkthroughs/first-extension.md)。
+<!-- /walkthroughs -->
+
 ## 開始之前 {#before-you-start}
 
 你需要：

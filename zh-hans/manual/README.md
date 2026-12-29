@@ -14,6 +14,7 @@
 
 - [你的第一个项目](first-project.md)：创建、生成并运行一个控制台程序。
 - [一个解决方案里的多个项目](several-projects.md)：添加类库、引用它并运行。
+- [学习导览](walkthroughs.md)：C#、桌面、Web 和移动程序，调试、Git、聊天和插件的简短指南。
 
 ## 操作指南 {#everyday-work}
 

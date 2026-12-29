@@ -4,6 +4,10 @@
 
 ![模板应用在 Android 模拟器中运行](../../manual/images/android-hello.png)
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[第一个移动应用](walkthroughs/first-mobile-app.md)。
+<!-- /walkthroughs -->
+
 ## 首先需要什么 {#what-you-need-first}
 
 - .NET **Android 工作负载**：`dotnet workload install android`。

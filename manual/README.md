@@ -16,6 +16,7 @@ pages list facts to look up.
 
 - [Your first project](first-project.md): create, build and run a console app.
 - [Several projects in one solution](several-projects.md): add a class library, reference it, and run.
+- [Walkthroughs](walkthroughs.md): short guides for C#, desktop, web and mobile programs, debugging, Git, Chat and add-ins.
 
 ## How-to guides {#everyday-work}
 

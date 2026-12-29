@@ -7,6 +7,10 @@ OpenDevelop 会显示文件的 Git 状态。它还为仓库提供两个视图：
 
 它们使用你电脑上的 `git`，以及你的设置、登录信息和钩子。如果 OpenDevelop 找不到 `git`，请[设置它的路径](#options)。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[用 Git 管理版本](walkthroughs/use-git.md)、[使用 GitHub](walkthroughs/use-github.md)。
+<!-- /walkthroughs -->
+
 ## “项目”面板显示什么 {#what-the-projects-pad-shows}
 
 当解决方案所在的文件夹是 Git 仓库时，你改过的文件在**项目**面板里的图标上会带一个小标记。

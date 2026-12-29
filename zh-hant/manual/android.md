@@ -4,6 +4,10 @@ OpenDevelop 有兩個處理 Android 工具的視窗：**Android SDK 管理員**�
 
 這些視窗是在 macOS（Apple 晶片）上試過的，Android SDK 已經安裝在 `~/Library/Android/sdk`，使用 OpenDevelop 5.9.8 和 6.0.0 的測試版，如下所述。Windows 和 Linux 沒有試過。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[第一個行動應用程式](walkthroughs/first-mobile-app.md)。
+<!-- /walkthroughs -->
+
 ## 開啟視窗 {#open-the-windows}
 
 兩個項目都在**工具**功能表中：**Android SDK 管理員...** 和**裝置管理員...**。

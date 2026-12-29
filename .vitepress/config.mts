@@ -24,6 +24,13 @@ function pages(folder: string, ...names: string[]): DefaultTheme.SidebarItem[] {
   }))
 }
 
+/** The walkthroughs, which are generated, in the order of their list. */
+function walkthroughs(folder: string): DefaultTheme.SidebarItem {
+  const list = readFileSync(resolve(root, folder, 'walkthroughs/_list.md'), 'utf8')
+  const names = [...list.matchAll(/\((walkthroughs\/[^)]+)\.md\)/g)].map(match => match[1])
+  return { ...pages(folder, 'walkthroughs')[0], collapsed: true, items: pages(folder, ...names) }
+}
+
 function reference(): DefaultTheme.SidebarItem[] {
   return readdirSync(resolve(root, 'extensibility/reference'))
     .filter(file => file.startsWith('OpenDevelop.') && file.endsWith('.md'))
@@ -159,7 +166,7 @@ export default defineConfig({
       ...(english === '' ? [['script', { type: 'application/ld+json' }, JSON.stringify(software)] as HeadConfig] : [])
     ]
   },
-  srcExclude: [...excluded, 'artifacts/**', 'tmp/**', 'extensibility/samples/**', 'ui-framework/samples/**', 'scripts/**'],
+  srcExclude: [...excluded, '**/_*.md', 'artifacts/**', 'tmp/**', 'extensibility/samples/**', 'ui-framework/samples/**', 'scripts/**'],
   rewrites: id => id.replace(/README\.md$/, 'index.md'),
   locales: {
     root: { label: 'English', lang: 'en-US' },
@@ -191,7 +198,7 @@ export default defineConfig({
           ],
           '/zh-hans/manual/': [
             { text: '用户手册', link: '/zh-hans/manual/' },
-            { text: '教程', items: pages('zh-hans/manual', 'first-project', 'several-projects') },
+            { text: '教程', items: [...pages('zh-hans/manual', 'first-project', 'several-projects'), walkthroughs('zh-hans/manual')] },
             {
               text: '操作指南',
               items: [
@@ -268,7 +275,7 @@ export default defineConfig({
           ],
           '/zh-hant/manual/': [
             { text: '使用手冊', link: '/zh-hant/manual/' },
-            { text: '教學', items: pages('zh-hant/manual', 'first-project', 'several-projects') },
+            { text: '教學', items: [...pages('zh-hant/manual', 'first-project', 'several-projects'), walkthroughs('zh-hant/manual')] },
             {
               text: '操作指南',
               items: [
@@ -374,7 +381,7 @@ export default defineConfig({
       ],
       '/manual/': [
         { text: 'User manual', link: '/manual/' },
-        { text: 'Tutorials', items: pages('manual', 'first-project', 'several-projects') },
+        { text: 'Tutorials', items: [...pages('manual', 'first-project', 'several-projects'), walkthroughs('manual')] },
         {
           text: 'How-to guides',
           items: [

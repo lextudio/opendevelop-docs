@@ -4,6 +4,10 @@ OpenDevelop 可以列出你在 GitHub 上的儲存庫，並複製和開啟其中
 
 使用 OpenDevelop 不需要 GitHub 帳號，它也不會主動要求你登入。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[使用 GitHub](walkthroughs/use-github.md)。
+<!-- /walkthroughs -->
+
 ## 登入後增加什麼 {#what-a-sign-in-adds}
 
 | 要做什麼 | 不登入 | 已登入 |

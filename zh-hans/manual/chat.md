@@ -2,6 +2,10 @@
 
 聊天（Chat）窗口是 OpenDevelop 的一部分。它不附带 AI 模型。它与 Codex、Claude Code 和 OpenCode 命令行工具配合使用，你需要自行安装并登录。你发送的内容及其周围的代码会按所用工具的条款传给该工具的服务。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[配置聊天](walkthroughs/set-up-chat.md)。
+<!-- /walkthroughs -->
+
 ## 聊天 {#chat}
 
 用**查看 > Chat** 打开。你可以选择模型，以及模型支持时的推理强度和快速模式。代理工作时你可以发送另一条消息：它可以引导当前回复、排队等待，或停止回复并立即处理。

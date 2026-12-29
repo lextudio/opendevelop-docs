@@ -2,6 +2,10 @@
 
 Chat 視窗是 OpenDevelop 的一部分。它不附帶 AI 模型。它搭配 Codex、Claude Code 和 OpenCode 命令列工具使用，你需要自行安裝並登入。你傳送的內容及其周圍的程式碼，會依你所用工具的條款傳送到該工具的服務。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[設定聊天](walkthroughs/set-up-chat.md)。
+<!-- /walkthroughs -->
+
 ## Chat {#chat}
 
 用**檢視 > Chat** 開啟。你可以選擇模型，並在模型支援時選擇其推理強度和快速模式。代理程式工作時你可以再傳送訊息：它可以引導回覆、排入佇列等候，或停止回覆並立即送出。

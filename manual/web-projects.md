@@ -3,6 +3,10 @@
 OpenDevelop creates, builds and runs the ASP.NET Core project types of the .NET SDK. This page shows what each one gives you
 and how to run it. The steps are the same for all of them, so they come first.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Your first web page](walkthroughs/first-web-page.md).
+<!-- /walkthroughs -->
+
 ## Create, run and stop
 
 1. Choose **File > New > Solution**, search for the template (see [Project types and languages](templates.md)), enter a name,

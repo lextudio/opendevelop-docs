@@ -1,0 +1,15 @@
+{
+  "learn-csharp": ["manual/first-project.md", "manual/debugging.md", "manual/web.md#learn-csharp"],
+  "first-console-program": ["manual/first-project.md", "manual/debugging.md"],
+  "first-wpf-program": ["manual/designers.md", "manual/vb-fsharp-desktop.md", "ui-framework/first-program.md"],
+  "first-windows-forms-program": ["manual/designers.md", "manual/vb-fsharp-desktop.md"],
+  "first-web-page": ["manual/web-projects.md"],
+  "single-file-program": ["features/csharp-scripts.md", "manual/projects.md#file-based-apps"],
+  "first-extension": ["extensibility/getting-started.md"],
+  "advanced-debugging": ["manual/debugging.md"],
+  "publish-program": ["manual/publishing.md"],
+  "first-mobile-app": ["manual/android-apps.md", "manual/ios-apps.md", "manual/android.md"],
+  "set-up-chat": ["manual/chat.md"],
+  "use-git": ["manual/git.md"],
+  "use-github": ["manual/github.md", "manual/git.md"]
+}

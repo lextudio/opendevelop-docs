@@ -4,6 +4,10 @@ OpenDevelop 可以列出你在 GitHub 上的仓库，并克隆和打开其中一
 
 使用 OpenDevelop 不需要 GitHub 账号，它也不会主动要求你登录。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[使用 GitHub](walkthroughs/use-github.md)。
+<!-- /walkthroughs -->
+
 ## 登录后增加什么 {#what-a-sign-in-adds}
 
 | 要做什么 | 不登录 | 已登录 |

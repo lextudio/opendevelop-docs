@@ -4,6 +4,10 @@ The Chat window is part of OpenDevelop. It does not come with an AI model. It wo
 Claude Code and OpenCode command line tools, which you install and sign in to yourself. What you send, and the code around
 it, goes to the service of the tool that you use, under its terms.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+<!-- /walkthroughs -->
+
 ## Chat
 
 Open it with **View > Chat**. You can pick the model, and its reasoning effort and fast mode where the model has them. While

@@ -2,6 +2,10 @@
 
 设计器按实际外观显示窗口或窗体，并把它放在代码旁边。OpenDevelop 为 WPF 程序的 XAML 文件提供一个设计器，为 Windows 窗体提供另一个。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[第一个 WPF 程序](walkthroughs/first-wpf-program.md)、[第一个 Windows Forms 程序](walkthroughs/first-windows-forms-program.md)。
+<!-- /walkthroughs -->
+
 ## 设计视图 {#the-design-view}
 
 打开 `.xaml` 文件或窗体的主文件时，编辑器分为两部分：上面是设计图，下面是代码。设计图下方的选项卡用来在两个视图之间切换。选项卡上方有一行说明是哪个设计器绘制了画面，例如“由 OpenAvalon 设计宿主渲染”。

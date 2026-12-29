@@ -76,6 +76,19 @@ python3 tests/compare-screenshots.py
 Put text that differs on every run, such as times and the caret, in `tests/screenshot-masks.json`. Do not mask a control that
 moves or a list that changes its order: that is a fault of the IDE to fix.
 
+## Walkthroughs
+
+The pages in `manual/walkthroughs/`, also the Chinese ones, are generated from the walkthroughs of the IDE. Do not edit them. Change the text in
+OpenDevelop, or its translation there, commit it, and run this. It needs Node.js and an OpenDevelop checkout, by default `../OpenDevelop`:
+
+```bash
+node scripts/generate-walkthroughs.mjs
+```
+
+`scripts/walkthroughs.json` says which articles belong to a walkthrough. The script also writes a line with the links into these articles, between two
+comments. A new walkthrough stops the script until it has an entry there. With `--check`, the script only reports what is out of date.
+For a release, give the checkout and the tag: `node scripts/generate-walkthroughs.mjs ../OpenDevelop v6.0.0`.
+
 ## Features and Chinese pages
 
 The pages in `features/` introduce the IDE to people who do not know it yet, often from a search engine. Claim only what the

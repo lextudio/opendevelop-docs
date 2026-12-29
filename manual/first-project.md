@@ -8,6 +8,10 @@ This page creates a console app, builds it and runs it.
 
 It is about the version that you install. The [web version](web.md) runs fewer types of projects and has [steps of its own](web.md#make-a-project).
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn-csharp.md), [Your first console program](walkthroughs/first-console-program.md).
+<!-- /walkthroughs -->
+
 ## Create the project
 
 1. Choose **File > New > Solution**. The New Project window opens. It can take a moment until the list of templates is

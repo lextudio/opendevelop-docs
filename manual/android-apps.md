@@ -5,6 +5,10 @@ This page walks through a small Android app, from the template to an Android emu
 
 ![The template app running in the Android emulator](images/android-hello.png)
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+<!-- /walkthroughs -->
+
 ## What you need first
 
 - The .NET **Android workload**: `dotnet workload install android`.

@@ -4,6 +4,10 @@ OpenDevelop can show your repositories at GitHub, and clone and open one of them
 
 You need no account at GitHub to use OpenDevelop, and it never asks you to sign in by itself.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+<!-- /walkthroughs -->
+
 ## What a sign-in adds
 
 | To do this | Without a sign-in | Signed in |

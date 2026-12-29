@@ -14,6 +14,10 @@ Console.WriteLine($"Hello, {name}!");
 
 本頁介紹 6.0.0 及更新版本。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟著步驟操作，可以使用學習導覽：[單一檔案的 C#](../manual/walkthroughs/single-file-program.md)。
+<!-- /walkthroughs -->
+
 ## 執行和偵錯檔案 {#run}
 
 先開啟檔案所在的資料夾，再開啟檔案。

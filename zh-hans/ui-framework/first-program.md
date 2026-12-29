@@ -4,6 +4,10 @@
 
 你需要 OpenDevelop 6.0.0 或更高版本，以及 .NET 10 或更高版本的 SDK；见[安装 OpenDevelop](../manual/installation.md)。包来自 nuget.org，所以不需要其他设置。这个框架是什么，见 [OpenAvalon](openavalon.md)。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[第一个 WPF 程序](../manual/walkthroughs/first-wpf-program.md)。
+<!-- /walkthroughs -->
+
 ## 创建项目 {#create-the-project}
 
 1. 选择**文件 > 新建 > 解决方案**。

@@ -5,6 +5,10 @@ This page creates a small window and runs it. The steps are the same on Windows,
 You need OpenDevelop 6.0.0 or newer and the .NET 10 SDK or a later one; see [Installing OpenDevelop](../manual/installation.md). The packages come from
 nuget.org, so there is nothing else to set up. [OpenAvalon](openavalon.md) says what the framework is.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md).
+<!-- /walkthroughs -->
+
 ## Create the project
 
 1. Choose **File > New > Solution**.

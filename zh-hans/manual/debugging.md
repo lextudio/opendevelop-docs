@@ -15,6 +15,10 @@ for (int i = 1; i <= 3; i++)
 Console.WriteLine(total);
 ```
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[学习 C#](walkthroughs/learn-csharp.md)、[第一个控制台程序](walkthroughs/first-console-program.md)、[高级调试](walkthroughs/advanced-debugging.md)。
+<!-- /walkthroughs -->
+
 ## 在某一行停下 {#stop-at-a-line}
 
 1. 单击 `total += i;` 左侧的边距，或者把插入点放在该行上按 F7。红色标记表示断点。

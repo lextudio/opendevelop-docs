@@ -4,6 +4,10 @@ OpenDevelop 有两个处理 Android 工具的窗口：**Android SDK 管理器**�
 
 这些窗口在 macOS（Apple 芯片）上试过，使用已经安装在 `~/Library/Android/sdk` 中的 Android SDK，OpenDevelop 版本为 5.9.8 和 6.0.0 的测试版，具体见下文。Windows 和 Linux 没有试过。
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+想在 IDE 中跟着步骤操作，可以使用学习导览：[第一个移动应用](walkthroughs/first-mobile-app.md)。
+<!-- /walkthroughs -->
+
 ## 打开窗口 {#open-the-windows}
 
 两个菜单项都在**工具**菜单中：**Android SDK 管理器...** 和**设备管理器...**。

@@ -14,6 +14,7 @@
 
 - [第一個專案](first-project.md)：建立、建置並執行一個主控台應用程式。
 - [一個方案中的多個專案](several-projects.md)：新增類別庫、參考它，然後執行。
+- [學習導覽](walkthroughs.md)：C#、桌面、Web 和行動程式，偵錯、Git、聊天和增益集的簡短指南。
 
 ## 操作指南 {#everyday-work}
 

@@ -3,6 +3,10 @@
 A designer shows a window or a form as it looks, next to its code. OpenDevelop has one for XAML files of WPF programs and one
 for Windows Forms.
 
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+<!-- /walkthroughs -->
+
 ## The design view
 
 When you open a `.xaml` file, or the main file of a form, the editor shows two parts: the design above and the code below.
