@@ -67,7 +67,7 @@ The editor's knowledge of F# comes from a language server, FsAutoComplete, which
 ## Use a C# project {#use-a-csharp-project}
 
 An F# project can refer to a C# project. In an F# file, completion, hover, parameter help and errors know the C# types. **Go To Definition** on such a type or member opens the
-C# file of your solution, and the same works for a Visual Basic project. It does not work yet for a type inside another type. **Step into** goes from F# into the C# file too.
+C# file of your solution, and the same works for a Visual Basic project. It does not work yet for a type inside another type and its members. **Step into** goes from F# into the C# file too.
 
 **Build after you change the C# code.** The editor reads the built library of the C# project. A new C# method is "not defined" in the F# file until you build.
 
