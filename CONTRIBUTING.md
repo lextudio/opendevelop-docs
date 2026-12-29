@@ -100,9 +100,10 @@ them together. Traditional Chinese is written with the terms of Taiwan, not conv
 that language. A link to a page that is only in English says so.
 
 English is at the root. Every other language has a folder named by its language tag in lower case: `de/` would be German. The
-folder is part of the address, so do not rename it once it is published. To add a language, add it to `translations`, `locales`
-and the search box in `.vitepress/config.mts`, and to `.vitepress/theme/texts.ts`; the build then links each page to the
-versions of it that exist.
+folder is part of the address, so do not rename it once it is published. To add a language, add its words to
+`.vitepress/languages.ts` and `.vitepress/theme/texts.ts`. It is on the site as soon as its folder has an `index.md`. The build
+links each page to the versions of it that exist, and the sidebar shows the English page for one that is missing. The `notice`
+in `texts.ts` says that no native speaker has checked the pages; take it out when somebody has.
 
 ## UI framework
 
