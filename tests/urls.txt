@@ -2752,6 +2752,7 @@
 /manual/designers#if-the-design-view-is-empty
 /manual/designers#layout-area
 /manual/designers#live-design
+/manual/designers#net-framework-forms
 /manual/designers#place-a-control
 /manual/designers#raster
 /manual/designers#suggested-actions
@@ -4646,6 +4647,7 @@
 /zh-hans/manual/designers#if-the-design-view-is-empty
 /zh-hans/manual/designers#layout-area
 /zh-hans/manual/designers#live-design
+/zh-hans/manual/designers#net-framework-forms
 /zh-hans/manual/designers#place-a-control
 /zh-hans/manual/designers#raster
 /zh-hans/manual/designers#suggested-actions
@@ -5724,6 +5726,7 @@
 /zh-hant/manual/designers#if-the-design-view-is-empty
 /zh-hant/manual/designers#layout-area
 /zh-hant/manual/designers#live-design
+/zh-hant/manual/designers#net-framework-forms
 /zh-hant/manual/designers#place-a-control
 /zh-hant/manual/designers#raster
 /zh-hant/manual/designers#suggested-actions

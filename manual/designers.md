@@ -274,6 +274,16 @@ try settings, **From file...** or Visual Basic.
 I tried these in a test version of 6.0.0 on macOS with a C# form, through the IDE's automation: a button in a `Panel` and a check box in a `FlowLayoutPanel`, a copied panel with its button in another container,
 the two dialogs, and the warning for an `#if`. I did not try dragging with the mouse, the other containers, pasting into another form, or **(ApplicationSettings)**.
 
+### Forms made for .NET Framework {#net-framework-forms}
+
+.NET uses a larger default font than .NET Framework. A program therefore shows an older form larger than its code says, and the designer shows it in that size too. You see it in the code: `AutoScaleDimensions` is `6, 13` instead of `7, 15`.
+
+- Opening the form does not change the file.
+- Your first change writes the new sizes and positions of the whole form, and the status bar says so. Expect one large diff for each such form. One **Undo** takes everything back.
+- These forms keep their numbers: localizable forms, forms derived from another form, forms with a font of their own, and all forms of a project for .NET Framework or with `ApplicationDefaultFont`.
+
+This comes from the program code and its tests. I have not tried it in the IDE.
+
 ### Double-click a control {#double-click}
 
 A double-click on a control in the design makes the handler of its default event, or finds it, and opens the code. In a form, this also works for a component
