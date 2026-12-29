@@ -50,7 +50,7 @@ Markieren Sie diesen Schritt dann als erledigt.
 
 ## 5. In die Bibliothek springen {#step}
 
-Klicken Sie in den Rand links neben der Zeile mit Join, um einen Haltepunkt zu setzen, und drücken Sie F5. Wenn das Programm anhält, geht F11 in die Bibliothek hinein, und Umschalt+F11 kommt wieder heraus.
+Klicken Sie in den Rand links neben der Zeile mit Join, um einen Haltepunkt zu setzen, und drücken Sie F5. Wenn das Programm anhält, geht F11 in die Bibliothek hinein, und Umschalt+F11 kommt wieder heraus. Der erste Schritt in eine Bibliothek kann eine Minute oder länger dauern.
 
 ## 6. Eine beliebige .NET-Datei öffnen {#assembly}
 

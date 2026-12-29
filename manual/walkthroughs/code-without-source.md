@@ -50,7 +50,7 @@ Then mark this step as done.
 
 ## 5. Step into the library {#step}
 
-Click in the margin to the left of the line with Join to set a breakpoint and press F5. When the program stops, F11 goes into the library, and Shift+F11 comes back out.
+Click in the margin to the left of the line with Join to set a breakpoint and press F5. When the program stops, F11 goes into the library, and Shift+F11 comes back out. The first step into a library can take a minute or more.
 
 ## 6. Open any .NET file {#assembly}
 

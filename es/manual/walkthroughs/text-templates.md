@@ -12,7 +12,7 @@ Elija Archivo > Nuevo > Solución. En la ventana, elija «Aplicación de consola
 
 ## 2. Escribir la plantilla {#template}
 
-Haga clic con el botón derecho en el proyecto en el panel «Proyectos» y elija Agregar > Nuevo elemento. Elija «Text Template (.tt)», póngale el nombre Planets y sustituya el texto del archivo por estas líneas:
+Haga clic con el botón derecho en el proyecto en el panel «Proyectos» y elija Agregar > Nuevo elemento. Elija «Text Template (.tt)», póngale el nombre Planets.tt y sustituya el texto del archivo por estas líneas:
 
 ```text
 <#@ template language="C#" #>
@@ -27,7 +27,7 @@ static class Planets
 
 El texto entre \<# y #> es código de C# que se ejecuta. Todo lo demás pasa al resultado.
 
-Después marque este paso como hecho.
+Guarde el archivo y después marque este paso como hecho.
 
 ## 3. Ejecutar la plantilla {#process}
 

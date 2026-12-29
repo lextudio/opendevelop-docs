@@ -12,7 +12,7 @@ Choose File > New > Solution. In the window, choose Console App, enter a name an
 
 ## 2. Write the template {#template}
 
-Right-click the project in the Projects pad and choose Add > New Item. Select Text Template (.tt), name it Planets, and replace the text of the file with these lines:
+Right-click the project in the Projects pad and choose Add > New Item. Select Text Template (.tt), name it Planets.tt, and replace the text of the file with these lines:
 
 ```text
 <#@ template language="C#" #>
@@ -27,7 +27,7 @@ static class Planets
 
 Text between \<# and #> is C# code that runs. Everything else goes into the result.
 
-Then mark this step as done.
+Save the file, then mark this step as done.
 
 ## 3. Run the template {#process}
 

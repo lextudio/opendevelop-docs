@@ -12,7 +12,7 @@ Escolha "Arquivo > Novo > Solução". Na janela, escolha "Aplicativo do Console"
 
 ## 2. Escrever o modelo {#template}
 
-Clique com o botão direito no projeto, no painel "Projetos", e escolha "Adicionar > Novo Item". Escolha "Text Template (.tt)", dê a ele o nome Planets e substitua o texto do arquivo por estas linhas:
+Clique com o botão direito no projeto, no painel "Projetos", e escolha "Adicionar > Novo Item". Escolha "Text Template (.tt)", dê a ele o nome Planets.tt e substitua o texto do arquivo por estas linhas:
 
 ```text
 <#@ template language="C#" #>
@@ -27,7 +27,7 @@ static class Planets
 
 O texto entre \<# e #> é código C# que é executado. Todo o resto vai para o resultado.
 
-Depois marque esta etapa como concluída.
+Salve o arquivo e depois marque esta etapa como concluída.
 
 ## 3. Executar o modelo {#process}
 

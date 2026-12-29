@@ -38,7 +38,7 @@ Adicione estas linhas acima de \<Grid>:
 </Window.Resources>
 ```
 
-Um estilo sem nome vale para todos os TextBlock da janela. O modo de design mostra a alteração na hora.
+Um estilo sem nome vale para todos os TextBlock que você colocar na janela. A lista que você adicionará mais tarde tem um modelo próprio, que o estilo não alcança. O modo de design mostra a alteração na hora.
 
 Depois marque esta etapa como concluída.
 

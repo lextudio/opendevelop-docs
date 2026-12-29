@@ -38,7 +38,7 @@ Add these lines above \<Grid>:
 </Window.Resources>
 ```
 
-A style without a name counts for every TextBlock in the window. The design view shows the change at once.
+A style without a name counts for every TextBlock you put in the window. The list you add later has a template of its own, and the style does not reach into it. The design view shows the change at once.
 
 Then mark this step as done.
 

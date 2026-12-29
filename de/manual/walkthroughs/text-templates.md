@@ -12,7 +12,7 @@ Wählen Sie Datei > Neu > Projektmappe. Wählen Sie im Fenster „Konsolen-App�
 
 ## 2. Die Vorlage schreiben {#template}
 
-Klicken Sie im Bereich „Projekte“ mit der rechten Maustaste auf das Projekt und wählen Sie Hinzufügen > Neues Element. Wählen Sie „Text Template (.tt)“, geben Sie den Namen Planets ein und ersetzen Sie den Text der Datei durch diese Zeilen:
+Klicken Sie im Bereich „Projekte“ mit der rechten Maustaste auf das Projekt und wählen Sie Hinzufügen > Neues Element. Wählen Sie „Text Template (.tt)“, geben Sie den Namen Planets.tt ein und ersetzen Sie den Text der Datei durch diese Zeilen:
 
 ```text
 <#@ template language="C#" #>
@@ -27,7 +27,7 @@ static class Planets
 
 Text zwischen \<# und #> ist C#-Code, der ausgeführt wird. Alles andere kommt in das Ergebnis.
 
-Markieren Sie diesen Schritt dann als erledigt.
+Speichern Sie die Datei, und markieren Sie diesen Schritt dann als erledigt.
 
 ## 3. Die Vorlage ausführen {#process}
 

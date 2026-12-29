@@ -38,7 +38,7 @@ Ajoutez ces lignes au-dessus de \<Grid> :
 </Window.Resources>
 ```
 
-Un style sans nom s'applique à chaque TextBlock de la fenêtre. La vue de conception montre aussitôt la modification.
+Un style sans nom s'applique à chaque TextBlock que vous placez dans la fenêtre. La liste que vous ajouterez plus tard a son propre modèle, que le style n'atteint pas. La vue de conception montre aussitôt la modification.
 
 Marquez ensuite cette étape comme terminée.
 

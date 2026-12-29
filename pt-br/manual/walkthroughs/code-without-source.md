@@ -50,7 +50,7 @@ Depois marque esta etapa como concluída.
 
 ## 5. Entrar na biblioteca {#step}
 
-Clique na margem à esquerda da linha com Join para definir um ponto de interrupção e pressione F5. Quando o programa parar, F11 entra na biblioteca e Shift+F11 sai dela.
+Clique na margem à esquerda da linha com Join para definir um ponto de interrupção e pressione F5. Quando o programa parar, F11 entra na biblioteca e Shift+F11 sai dela. A primeira entrada em uma biblioteca pode demorar um minuto ou mais.
 
 ## 6. Abrir qualquer arquivo .NET {#assembly}
 

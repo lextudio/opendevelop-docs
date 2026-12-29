@@ -36,7 +36,7 @@ in its closing summary and the IDE read both lines; 6.0 lists it once. The first
 build stopped early with a NETSDK1100 warning, and I added `<EnableWindowsTargeting>true</EnableWindowsTargeting>` to the project
 to reach the compiler.
 
-Open the pad with **View > Errors**. Double-clicking an entry goes to the code, as in [Building](building.md#errors-and-output). In 6.0 a double-click on the error above opened `Tip.cs` with the caret
+Open the pad with **View > Error List**. Double-clicking an entry goes to the code, as in [Building](building.md#errors-and-output). In 6.0 a double-click on the error above opened `Tip.cs` with the caret
 on line 7, column 18; the first click only selected the row. In the Task List it worked too, as shown below.
 
 ## Task List {#task-list}

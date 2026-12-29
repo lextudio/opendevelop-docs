@@ -50,7 +50,7 @@ Marquez ensuite cette étape comme terminée.
 
 ## 5. Entrer dans la bibliothèque {#step}
 
-Cliquez dans la marge à gauche de la ligne contenant Join pour placer un point d'arrêt, puis appuyez sur F5. Quand le programme s'arrête, F11 entre dans la bibliothèque et Maj+F11 en ressort.
+Cliquez dans la marge à gauche de la ligne contenant Join pour placer un point d'arrêt, puis appuyez sur F5. Quand le programme s'arrête, F11 entre dans la bibliothèque et Maj+F11 en ressort. La première entrée dans une bibliothèque peut prendre une minute ou plus.
 
 ## 6. Ouvrir n'importe quel fichier .NET {#assembly}
 

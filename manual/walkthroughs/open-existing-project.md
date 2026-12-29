@@ -28,7 +28,7 @@ Button in the IDE: **Start Debugging**
 
 ## 5. Or open a folder {#folder}
 
-File > Open > Folder opens a folder without a solution, as other editors do. The Projects pad shows its files, and the programs in .vscode/launch.json can be started. Then mark this step as done.
+File > Open > Folder opens a folder without a solution, as other editors do. The Projects pad shows its files, and a Node.js program or a web page in .vscode/launch.json can be started. Then mark this step as done.
 
 ## 6. Go on {#more}
 

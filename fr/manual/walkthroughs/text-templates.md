@@ -12,7 +12,7 @@ Choisissez Fichier > Nouveau > Solution. Dans la fenêtre, choisissez « Applica
 
 ## 2. Écrire le modèle {#template}
 
-Cliquez avec le bouton droit sur le projet dans le volet « Projets » et choisissez Ajouter > Nouvel élément. Choisissez « Text Template (.tt) », nommez-le Planets et remplacez le texte du fichier par ces lignes :
+Cliquez avec le bouton droit sur le projet dans le volet « Projets » et choisissez Ajouter > Nouvel élément. Choisissez « Text Template (.tt) », nommez-le Planets.tt et remplacez le texte du fichier par ces lignes :
 
 ```text
 <#@ template language="C#" #>
@@ -27,7 +27,7 @@ static class Planets
 
 Le texte entre \<# et #> est du code C# qui s'exécute. Tout le reste va dans le résultat.
 
-Marquez ensuite cette étape comme terminée.
+Enregistrez le fichier, puis marquez cette étape comme terminée.
 
 ## 3. Exécuter le modèle {#process}
 

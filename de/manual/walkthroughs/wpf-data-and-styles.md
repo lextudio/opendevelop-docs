@@ -38,7 +38,7 @@ Fügen Sie diese Zeilen über \<Grid> ein:
 </Window.Resources>
 ```
 
-Ein Stil ohne Namen gilt für jeden TextBlock im Fenster. Die Entwurfsansicht zeigt die Änderung sofort.
+Ein Stil ohne Namen gilt für jeden TextBlock, den Sie in das Fenster setzen. Die Liste, die Sie später hinzufügen, hat eine eigene Vorlage; auf sie wirkt der Stil nicht. Die Entwurfsansicht zeigt die Änderung sofort.
 
 Markieren Sie diesen Schritt dann als erledigt.
 

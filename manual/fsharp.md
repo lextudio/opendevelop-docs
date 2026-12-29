@@ -42,6 +42,7 @@ F# compiles the files of a project in the order of the project file. A file can 
 
 - The **Projects** pad lists the files in this order.
 - To change it, right-click a file and choose **Move Up** or **Move Down**. A file moves past its neighbour, and past a whole folder if the neighbour is one. A file in a folder stays in it.
+- To make a file, right-click the project and choose **Add > New Item**, then **F# Source File (.fs)** or **F# Script (.fsx)**.
 - A new file goes above the other files of its folder. Move it down if it needs one of them.
 
 If a name from another file is "not defined", look at the order first. The editor follows the new order without a restart.
@@ -184,5 +185,5 @@ debugging and expression parts of this page, with a console app of three files a
 the names of tests, the way from F# to C# and Visual Basic files, the keys that take an entry of the completion list, and sending code to F# Interactive with .NET 10 and 11.
 
 In the IDE's window on Ubuntu, with keyboard and mouse: completion, hover, hints and error marks in a project and in a script, the `open` line from the light bulb, **Go To Definition** in F# and into a C# file, find references, rename,
-moving a file, the message about Fantomas, sending a line to F# Interactive, a breakpoint, local variables, the comparisons in **Watch**, stepping into C#, and a run of xUnit v3 tests. The other entries of the light bulb, the grey names,
+moving a file, the message about Fantomas, sending a line to F# Interactive, a breakpoint, local variables, the comparisons in **Watch**, stepping into C#, and a run of xUnit v3 tests. The other entries of the light bulb, the files from **Add > New Item**, the grey names,
 the extra step after Enter and `<-` are newer than the run on macOS and were not tried in the window. Tests cover the last two.

@@ -28,7 +28,7 @@ Schaltfläche in der IDE: **Debuggen starten**
 
 ## 5. Oder einen Ordner öffnen {#folder}
 
-Datei > Öffnen > Ordner öffnet einen Ordner ohne Projektmappe, wie es andere Editoren tun. Der Bereich „Projekte“ zeigt seine Dateien, und die Programme in .vscode/launch.json lassen sich starten. Markieren Sie diesen Schritt dann als erledigt.
+Datei > Öffnen > Ordner öffnet einen Ordner ohne Projektmappe, wie es andere Editoren tun. Der Bereich „Projekte“ zeigt seine Dateien, und ein Node.js-Programm oder eine Webseite in .vscode/launch.json lässt sich starten. Markieren Sie diesen Schritt dann als erledigt.
 
 ## 6. Wie es weitergeht {#more}
 
