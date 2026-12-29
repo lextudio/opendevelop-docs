@@ -43,6 +43,7 @@ pages list facts to look up.
 - [NuGet packages](packages.md): add, remove and restore the packages of a project.
 - [Text templates (T4)](text-templates.md): run `.tt` templates that write code or text.
 - [Visual designers](designers.md): the design view of XAML files and forms.
+- [F# projects](fsharp.md): what works in F#, the order of files, scripts, tests and debugging.
 - [Visual Basic and F# with WPF and Windows Forms](vb-fsharp-desktop.md): templates, the designer and a build limit.
 - [C++ projects](cpp-projects.md): what to install on Windows, and what the error messages mean.
 

@@ -41,6 +41,7 @@
 - [NuGet 套件](packages.md)：新增、移除和還原專案的套件。
 - [文字範本（T4）](text-templates.md)：執行會寫出程式碼或文字的 `.tt` 範本。
 - [視覺化設計工具](designers.md)：XAML 檔案和表單的設計檢視。
+- [F# 專案](fsharp.md)：F# 有哪些功能可用、檔案的順序、指令碼、測試和偵錯。
 - [搭配 WPF 和 Windows Forms 的 Visual Basic 與 F#](vb-fsharp-desktop.md)：範本、設計工具和一項建置限制。
 - [C++ 專案](cpp-projects.md)：在 Windows 上需要安裝什麼，以及錯誤訊息的意思。
 

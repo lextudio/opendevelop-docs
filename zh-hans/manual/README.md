@@ -41,6 +41,7 @@
 - [NuGet 包](packages.md)：添加、移除和还原项目的包。
 - [文本模板（T4）](text-templates.md)：运行生成代码或文本的 `.tt` 模板。
 - [可视化设计器](designers.md)：XAML 文件和窗体的设计视图。
+- [F# 项目](fsharp.md)：F# 有哪些功能可用、文件的顺序、脚本、测试和调试。
 - [在 WPF 和 Windows Forms 中使用 Visual Basic 和 F#](vb-fsharp-desktop.md)：模板、设计器和一项生成限制。
 - [C++ 项目](cpp-projects.md)：在 Windows 上需要安装什么，以及错误信息的含义。
 

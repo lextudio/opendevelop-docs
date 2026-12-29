@@ -1,6 +1,6 @@
 # 用 Visual Basic 和 F# 开发 WPF 与 Windows 窗体
 
-WPF 和 Windows 窗体程序也可以用 Visual Basic 或 F# 编写。使用 [OpenAvalon](../ui-framework/openavalon.md) 时，程序可以在 Windows、macOS 和 Linux 上运行。本页说明每种语言有哪些功能可用。
+WPF 和 Windows 窗体程序也可以用 Visual Basic 或 F# 编写。使用 [OpenAvalon](../ui-framework/openavalon.md) 时，程序可以在 Windows、macOS 和 Linux 上运行。本页说明每种语言有哪些功能可用。F# 的其他内容见 [F# 项目](fsharp.md)。
 
 ## 模板 {#templates}
 
