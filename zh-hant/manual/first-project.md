@@ -15,7 +15,7 @@ description: 在 OpenDevelop 中建立、建置並執行第一個 C# 主控台�
 ## 建立專案 {#create-the-project}
 
 1. 選擇**檔案 > 新增 > 方案**。「新專案」視窗會開啟。範本清單可能需要一點時間才會填滿。
-2. 在搜尋方塊中輸入 `console`，選取**主控台應用程式**（Console App），然後選擇**Next**。範本來自 .NET SDK，所以你用 `dotnet new install` 安裝的範本也會列在清單中。
+2. 在搜尋方塊中輸入 `console`，選取**主控台應用程式**（Console App），然後選擇**下一步**。範本來自 .NET SDK，所以你用 `dotnet new install` 安裝的範本也會列在清單中。
 3. 輸入專案名稱 `HelloWorld` 並選擇位置。除非你修改，否則方案會使用相同的名稱。
 4. 保持**建立方案的目錄**為選取狀態，然後選擇**建立**。
 

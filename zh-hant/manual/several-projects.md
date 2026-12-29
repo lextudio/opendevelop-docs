@@ -43,7 +43,7 @@ public static class Greeter
 Console.WriteLine(Lib.Greeter.Hello("OpenDevelop"));
 ```
 
-選擇**建置 > 建置方案**。因為 `App` 參考 `Lib`，建置會先建置 `Lib`，再建置 `App`。用**偵錯 > 執行**（不偵錯）執行 `App`。程式會印出 `Hello, OpenDevelop!`。
+選擇**建置 > 建置方案**。因為 `App` 參考 `Lib`，建置會先建置 `Lib`，再建置 `App`。用**偵錯 > 執行（不偵錯）**執行 `App`。程式會印出 `Hello, OpenDevelop!`。
 
 ## 哪個專案會啟動 {#which-project-starts}
 

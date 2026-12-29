@@ -11,10 +11,10 @@
 每個範本會列出圖示、說明，以及一行它的語言和標籤，例如 `C# · F# · VB · Common · Console`。清單下方那一行說明目前顯示多少個範本。
 
 - **搜尋方塊。** 輸入名稱、簡短名稱、說明或標籤的一部分，例如 `console` 或 `blazor`。方塊顯示捷徑 Ctrl+E，我沒有試過。輸入 `console` 時，該行顯示 "1 of 238 template(s) match."。IDE 使用其他語言時，如果 SDK 有譯名，其範本會顯示該語言的名稱。這時搜尋不到英文名稱，但仍可以用簡短名稱搜尋，例如 `console`、`classlib`、`xunit` 或 `webapi`。
-- **左側。** **Project type** 把清單縮小到某一組：**Console**、**Desktop**、**Web**、**Mobile**、**Library**、**Test**、**Cloud and services**、**AI** 或 **Other**。**Platform** 把清單縮小到 **Windows**、**macOS**、**Linux**、**Android**、**iOS**、**Mac Catalyst**、**Browser** 或 **Tizen** 的範本。**所有專案類型**顯示全部；在撰寫本頁所用的建置版本上是 55 個項目。建立過專案之後，最上方會出現 **Recent** 項目，列出你用過的範本。視窗也會記住你上次選擇的分組。
-- **語言方塊。** 搜尋欄旁的方塊依語言篩選，一開始是 **All languages**。我無法確認它提供哪些選項，因為測試工具讀不到它展開後的清單。
+- **左側。** **專案類型**把清單縮小到某一組：**主控台**、**桌面**、**Web**、**行動裝置**、**程式庫**、**測試**、**雲端和服務**、**AI** 或**其他**。**平台**把清單縮小到 **Windows**、**macOS**、**Linux**、**Android**、**iOS**、**Mac Catalyst**、**瀏覽器**或 **Tizen** 的範本。**所有專案類型**顯示全部；在撰寫本頁所用的建置版本上是 55 個項目。建立過專案之後，最上方會出現**最近使用**項目，列出你用過的範本。視窗也會記住你上次選擇的分組。
+- **語言方塊。** 搜尋欄旁的方塊依語言篩選，一開始是**所有語言**。我無法確認它提供哪些選項，因為測試工具讀不到它展開後的清單。
 
-選取範本後按 **Next**。
+選取範本後按**下一步**。
 
 ## 第 2 步：設定專案 {#step-2-set-up-the-project}
 
@@ -26,7 +26,7 @@
 2. 保持勾選**建立方案的目錄**，讓方案檔放在自己的資料夾中。
 3. **Language** 顯示範本的語言及 .NET 版本，例如 `C# (.NET 10)`。
 4. 視需要設定**範本選項**。它們是範本本身的選項。例如主控台應用程式提供 **Framework**、**Target framework override**、**Language version**、**Skip restore**、**Do not use top-level statements** 和 **Enable native AOT publish**。**其他範本選項（進階）** 接受任何其他選項，寫法就像你在 `dotnet new` 之後輸入的那樣。
-5. 按**建立**。專案名稱空白時按鈕是停用的。**Back** 回到第一步。
+5. 按**建立**。專案名稱空白時按鈕是停用的。**上一步**回到第一步。
 
 我按下**建立**時，OpenDevelop 寫出了 `HelloWorld.slnx` 和專案資料夾。在開啟方案之前，它詢問我是否信任該資料夾；請見[第一個專案](first-project.md#open-a-project-you-already-have)。
 

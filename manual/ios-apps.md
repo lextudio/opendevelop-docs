@@ -43,7 +43,7 @@ The app showed "Hello, iOS!".
 1. Choose **File > Open** and pick `IosApp.csproj`. OpenDevelop makes an `IosApp.sln` next to it.
 2. Under **Debug > iOS Simulator** the choices are **Automatic** and every simulator that `xcrun simctl` lists, each with its iOS
    version. The one that is booted has a dot. Pick one, or leave **Automatic**.
-3. Choose **Debug > Start Debugging** (F5). The **Debug** output shows the build, then "Installing on iPhone 17 (iOS 27.2)...", and the
+3. Choose **Debug > Run** (F5). The **Debug** output shows the build, then "Installing on iPhone 17 (iOS 27.2)...", and the
    app starts in the Simulator with the debugger attached.
 
 **Be patient the first time.** With **Automatic**, OpenDevelop picked an iPhone 17 on iOS 27.2 that had never been booted. The install
@@ -105,5 +105,5 @@ Xcode 27.2, on a development build.
 ## What was tried {#what-was-tried}
 
 On macOS (Apple silicon) with Xcode 27.2, the iOS workload 27.2, OpenDevelop 6.0 and the template above: the command-line build, install and
-launch on an iOS 26.5 simulator; and **Debug > Start Debugging** in the IDE, which built, installed on an iOS 27.2 simulator and
+launch on an iOS 26.5 simulator; and **Debug > Run** in the IDE, which built, installed on an iOS 27.2 simulator and
 reached "debugging" with the app running. **Not tried:** breakpoints in an iOS app in the Simulator, Hot Reload, making a signing identity or profile, release builds and the App Store, an Intel Mac, MAUI iOS apps (see [Designers](designers.md) for the MAUI designer).

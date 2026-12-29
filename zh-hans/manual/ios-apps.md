@@ -40,7 +40,7 @@ xcrun simctl launch booted com.companyname.IosApp
 
 1. 选择**文件 > 打开**，选取 `IosApp.csproj`。OpenDevelop 会在它旁边生成一个 `IosApp.sln`。
 2. 在**调试 > iOS 模拟器**下，选项有**自动**和 `xcrun simctl` 列出的每个模拟器，各带其 iOS 版本。已启动的那个有一个圆点。选一个，或保留**自动**。
-3. 选择**调试 > Start Debugging**（F5）。**调试**输出先显示生成过程，然后是 “Installing on iPhone 17 (iOS 27.2)...”，应用在模拟器中启动并已附加调试器。
+3. 选择**调试 > 运行**（F5）。**调试**输出先显示生成过程，然后是 “Installing on iPhone 17 (iOS 27.2)...”，应用在模拟器中启动并已附加调试器。
 
 **第一次请耐心等待。** 使用**自动**时，OpenDevelop 选了一个从未启动过的 iOS 27.2 上的 iPhone 17。安装步骤在应用出现前用了大约五分钟，期间**调试**输出没有任何新内容。之前启动过的模拟器和第二次运行快得多：仅生成用了七秒。如果你担心等待时间，可以在第一次运行前自己启动一次模拟器（`xcrun simctl boot ...` 和 `xcrun simctl bootstatus ... -b`）。
 
@@ -87,4 +87,4 @@ xcrun simctl launch booted com.companyname.IosApp
 
 ## 试过的内容 {#what-was-tried}
 
-在 macOS（Apple 芯片）上，使用 Xcode 27.2、iOS 工作负载 27.2、OpenDevelop 6.0 和上述模板：在 iOS 26.5 模拟器上进行命令行生成、安装和启动；以及在 IDE 中使用**调试 > Start Debugging**，它生成、安装到 iOS 27.2 模拟器上，进入“调试中”状态且应用在运行。**我没有试过：**模拟器里 iOS 应用中的断点、热重载、创建签名标识和预配描述文件、发布版生成和 App Store、Intel Mac、MAUI iOS 应用（MAUI 设计器参见[设计器](designers.md)）。
+在 macOS（Apple 芯片）上，使用 Xcode 27.2、iOS 工作负载 27.2、OpenDevelop 6.0 和上述模板：在 iOS 26.5 模拟器上进行命令行生成、安装和启动；以及在 IDE 中使用**调试 > 运行**，它生成、安装到 iOS 27.2 模拟器上，进入“调试中”状态且应用在运行。**我没有试过：**模拟器里 iOS 应用中的断点、热重载、创建签名标识和预配描述文件、发布版生成和 App Store、Intel Mac、MAUI iOS 应用（MAUI 设计器参见[设计器](designers.md)）。

@@ -125,9 +125,9 @@ OpenDevelop 會顯示檔案的 Git 狀態。它還為儲存庫提供兩個檢視
 
 | 選項 | 預設值 |
 |---|---|
-| **Automatically add new files to Git**（自動把新檔案加入 Git） | 開啟 |
-| **Automatically remove deleted files from Git**（自動從 Git 移除已刪除的檔案） | 開啟 |
-| **Path to git (empty: find it)**（git 的路徑，留空則自動尋找） | 空 |
+| **自動將新檔案加入 Git** | 開啟 |
+| **自動從 Git 移除已刪除的檔案** | 開啟 |
+| **git 的路徑（留空則自動尋找）** | 空 |
 | **Git Workbench: 每次載入的提交數** | 300 |
 | **Git Workbench: 開啟儲存庫時向遠端查詢標籤，以顯示哪些標籤已推送** | 開啟 |
 

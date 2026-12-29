@@ -32,7 +32,7 @@ git 历史始于 2005 年 1 月，当时代码在 Subversion 中。
 | 2.1 | 2007 年 3 月 | 面向多个框架、FxCop、WiX、资源工具包 |
 | 2.2 | 2007 年 6 月 | 更好的模板、SharpDevelop Reports 2.2 |
 | 3.0 | 2009 年 2 月 | C# 3.0 代码补全、F# 和 IronPython、重写的调试器、并行生成 |
-| 3.1 | 2009 年 9 月 | 探查器；面向 IronPython 的 Windows Forms 设计器 |
+| 3.1 | 2009 年 9 月 | 性能探查器；面向 IronPython 的 Windows Forms 设计器 |
 | 3.2 | 2010 年 5 月 | IronRuby 支持 |
 | 4.0 | 2011 年 1 月 | 基于 WPF 的新工作台和文本编辑器；.NET 4.0 支持；Git 插件 |
 | 4.1 | 2011 年 9 月 | NuGet、T4 模板、调试器可视化工具 |

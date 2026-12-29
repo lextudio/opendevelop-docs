@@ -38,7 +38,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | MewUI Designer | 设计 Aprillz.MewUI 窗口 | 打开 `.mxaml` 文件 | 可用 |
 | [GTK Designer](#gtk-designer) | 设计 GTK 4 窗口 | 打开 GTK 4 的 `.ui` 文件 | 在 Windows 上可用 |
 | 类图 | 绘制项目中的类型 | 项目右键菜单中的**类图** | 可用，有缺漏 |
-| 探查器 | 记录 CPU 和内存分配分析数据 | **分析 > 探查器** | 可用，有缺漏 |
+| 性能探查器 | 记录 CPU 和内存分配分析数据 | **分析 > 性能探查器** | 可用，有缺漏 |
 | 代码覆盖率 | 显示测试运行了哪些代码 | **分析 > 测试 > 运行所有代码覆盖率测试** | 可用，有缺漏 |
 | Container Manager | 列出容器和镜像 | **视图 > Containers** | 部分可用 |
 | [Google Cloud](google-cloud.md) | 显示 `gcloud`、Cloud Run 服务和日志，并部署到 Cloud Run | **工具 > Google Cloud...** | 能打开（尚未发布） |
@@ -152,11 +152,11 @@ OpenDevelop 的开发者在 macOS 上用 `v6.0.0-rc9` 版本打开过场景。�
 
 `record` 在主构造函数中声明的属性不显示，只出现记录体中的属性。
 
-### 探查器 {#profiler}
+### 性能探查器 {#profiler}
 
-**分析 > 探查器 > 分析当前项目（CPU）**启动启动项目并显示一个小窗口 "Collecting samples..."。使用程序后，选择**停止并显示报告**。报告以 `cpu.nettrace` 打开，带时间线和**调用树**。其文件保存在解决方案的 `.od/profiling` 文件夹中。
+**分析 > 性能探查器 > 分析当前项目（CPU）**启动启动项目并显示一个小窗口 "Collecting samples..."。使用程序后，选择**停止并显示报告**。报告以 `cpu.nettrace` 打开，带时间线和**调用树**。其文件保存在解决方案的 `.od/profiling` 文件夹中。
 
-对 ASP.NET Core 项目，调用树的大部分是 `dotnet run` 进程（`Microsoft.DotNet.Cli...`），而不是 Web 应用程序。探查器没有用控制台或桌面项目试过。
+对 ASP.NET Core 项目，调用树的大部分是 `dotnet run` 进程（`Microsoft.DotNet.Cli...`），而不是 Web 应用程序。性能探查器没有用控制台或桌面项目试过。
 
 ### 代码覆盖率 {#code-coverage}
 

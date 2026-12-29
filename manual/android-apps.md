@@ -50,12 +50,12 @@ showed "Hello, Android!".
 
 1. Choose **File > Open** and pick `AndroidApp.csproj`; OpenDevelop makes an `AndroidApp.sln` next to it.
 2. Start the emulator. The device choice for the project offers **Automatic** and each connected device or emulator (here `emulator-5554`).
-3. Choose **Debug > Start Debugging** (F5). The **Debug** output said "Connecting to Android debug adapter..." and then "Connected to Android debug
+3. Choose **Debug > Run** (F5). The **Debug** output said "Connecting to Android debug adapter..." and then "Connected to Android debug
    adapter", about a minute after the start, and the app was running in the emulator.
 
 ## What was tried {#what-was-tried}
 
 On macOS (Apple silicon) with the Android workload 37.2, an arm64 Android 15 emulator and OpenDevelop 6.0: the command-line build, install and
-launch, and **Debug > Start Debugging**, which connected the debug adapter and ran the app. The IDE run happened after the command-line
+launch, and **Debug > Run**, which connected the debug adapter and ran the app. The IDE run happened after the command-line
 build above, so the **Debug** pane showed no build output; whether the IDE builds with the same SDK setting by itself was **not** checked.
 **Not tried:** breakpoints in an Android app, Hot Reload, real devices, release builds and signing, Windows and Linux, MAUI Android apps.

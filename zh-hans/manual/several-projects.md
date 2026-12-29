@@ -43,7 +43,7 @@ public static class Greeter
 Console.WriteLine(Lib.Greeter.Hello("OpenDevelop"));
 ```
 
-选择**生成 > 生成解决方案**。由于 `App` 引用了 `Lib`，生成时先生成 `Lib`，再生成 `App`。用**调试 > 运行**（不调试）运行 `App`。程序打印 `Hello, OpenDevelop!`。
+选择**生成 > 生成解决方案**。由于 `App` 引用了 `Lib`，生成时先生成 `Lib`，再生成 `App`。用**调试 > 运行（不调试）**运行 `App`。程序打印 `Hello, OpenDevelop!`。
 
 ## 启动哪个项目 {#which-project-starts}
 

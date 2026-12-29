@@ -43,8 +43,8 @@ adb shell am start -n com.companyname.AndroidApp/crc64e75cd28e16296800.MainActiv
 
 1. 选择**文件 > 打开**，选取 `AndroidApp.csproj`；OpenDevelop 会在它旁边生成一个 `AndroidApp.sln`。
 2. 启动模拟器。项目的设备选择提供**自动**以及每个已连接的设备或模拟器（这里是 `emulator-5554`）。
-3. 选择**调试 > Start Debugging**（F5）。启动约一分钟后，**调试**输出显示 “Connecting to Android debug adapter...”，然后是 “Connected to Android debug adapter”，应用在模拟器中运行起来。
+3. 选择**调试 > 运行**（F5）。启动约一分钟后，**调试**输出显示 “Connecting to Android debug adapter...”，然后是 “Connected to Android debug adapter”，应用在模拟器中运行起来。
 
 ## 试过的内容 {#what-was-tried}
 
-在 macOS（Apple 芯片）上，使用 Android 工作负载 37.2、arm64 的 Android 15 模拟器和 OpenDevelop 6.0：命令行生成、安装和启动，以及**调试 > Start Debugging**，它连接了调试适配器并运行了应用。IDE 中的运行是在上述命令行生成之后进行的，所以**调试**窗格没有显示生成输出；IDE 是否会自行使用同样的 SDK 设置进行生成**没有**核实。**没有试过：** Android 应用中的断点、热重载、真机、发布版生成和签名、Windows 和 Linux、MAUI Android 应用。
+在 macOS（Apple 芯片）上，使用 Android 工作负载 37.2、arm64 的 Android 15 模拟器和 OpenDevelop 6.0：命令行生成、安装和启动，以及**调试 > 运行**，它连接了调试适配器并运行了应用。IDE 中的运行是在上述命令行生成之后进行的，所以**调试**窗格没有显示生成输出；IDE 是否会自行使用同样的 SDK 设置进行生成**没有**核实。**没有试过：** Android 应用中的断点、热重载、真机、发布版生成和签名、Windows 和 Linux、MAUI Android 应用。

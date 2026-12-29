@@ -17,7 +17,7 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 - 執行 ASP.NET Core 程式，或執行單元測試
 - 用熱重新載入在程式執行時修改程式碼
 - 發佈程式
-- 在 **Chat** 面板中使用程式設計代理程式，或安裝增益集
+- 在**聊天**面板中使用程式設計代理程式，或安裝增益集
 - 使用 GitHub 以外的 Git 伺服器
 
 [這張表](../features/mobile-and-web.md#at-a-glance)比較了所有版本，[下面的清單](#what-does-not-work)有詳細說明。
@@ -56,7 +56,7 @@ description: 不用安裝，直接在 Chrome 或 Edge 中使用免費的 OpenDev
 
 下面以主控台程式為例，步驟與[桌面版](first-project.md)不同。
 
-1. 選擇**檔案 > 新增 > 方案**，選取**主控台應用程式**，然後選擇 **Next**。如果清單很短，表示它只顯示你用過的範本，請選擇 **All project types**。
+1. 選擇**檔案 > 新增 > 方案**，選取**主控台應用程式**，然後選擇**下一步**。如果清單很短，表示它只顯示你用過的範本，請選擇**所有專案類型**。
 2. 輸入名稱 `HelloWorld`。位置可以保留 `/home/OpenDevelop Projects`，它在瀏覽器中；也可以填 `/folders` 下面你電腦上的資料夾，請見[下文](#open-a-folder-of-your-computer)。
 3. 保持**建立方案的目錄**為選取狀態，然後選擇**建立**。直接放在 `/home` 或 `/folders` 中的專案不能建置。
 4. 第一次建立專案時，網頁會下載 .NET SDK，並顯示 **Loading the .NET SDK…**。請等到專案出現在**專案**面板中，隨後會開啟它的主要原始程式檔。

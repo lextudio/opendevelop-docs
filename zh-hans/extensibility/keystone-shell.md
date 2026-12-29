@@ -66,7 +66,7 @@ OpenDevelop 的一部分功能不需要 IDE 也有用：管理容器、阅读已
 
 宿主只加载所列部分背后的插件和所列的扩展。宿主自己的三个插件按部分过滤。扩展添加什么，由扩展自己决定。
 
-扩展可能依赖一个属于产品省去的部分的插件。例如探查器的**分析选定的测试**命令依赖单元测试插件。这时宿主在没有该插件的情况下加载扩展，并去掉对它的引用。这称为豁免依赖。需要缺失部分的命令必须隐藏。
+扩展可能依赖一个属于产品省去的部分的插件。例如性能探查器的**分析选定的测试**命令依赖单元测试插件。这时宿主在没有该插件的情况下加载扩展，并去掉对它的引用。这称为豁免依赖。需要缺失部分的命令必须隐藏。
 
 ## 询问某个部分 {#asking-for-a-part}
 
@@ -89,7 +89,7 @@ public static CommandContribution ProfileTests => new(...) {
 |---|---|---|---|
 | OpenWharf | `terminal`、`options`、`themes`、`editor`、`folders` | 191 MB | 49 MB |
 | OpenDecompile | `decompiler`、`editor`、`options`、`themes` | 199 MB | 51 MB |
-| OpenProbe | `options`、`themes`，以及探查器 | 180 MB | 48 MB |
+| OpenProbe | `options`、`themes`，以及性能探查器 | 180 MB | 48 MB |
 
 这些是 Apple 芯片 macOS 上、由宿主的 Debug 构建得到的版本。节省的大部分来自从不加载的内容：.NET 只在编译用到某个程序集的方法时才加载它，所以没有项目的宿主不需要 Roslyn、MSBuild 或 NuGet，只要启动路径不碰它们。程序集内部没有被裁剪。宿主通过清单和 XAML 按名称查找类型，所以 IL 链接器和 Native AOT 都不适用。
 

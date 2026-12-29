@@ -125,9 +125,9 @@ OpenDevelop 会显示文件的 Git 状态。它还为仓库提供两个视图：
 
 | 选项 | 默认值 |
 |---|---|
-| **Automatically add new files to Git**（自动把新文件加入 Git） | 打开 |
-| **Automatically remove deleted files from Git**（自动从 Git 移除已删除的文件） | 打开 |
-| **Path to git (empty: find it)**（git 的路径，留空则自动查找） | 空 |
+| **自动将新文件添加到 Git** | 打开 |
+| **自动从 Git 中移除已删除的文件** | 打开 |
+| **git 的路径（留空则自动查找）** | 空 |
 | **Git Workbench: 每次加载的提交数** | 300 |
 | **Git Workbench: 打开仓库时向远程仓库查询标签，以显示哪些标签已推送** | 打开 |
 
