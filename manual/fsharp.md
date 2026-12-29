@@ -15,7 +15,7 @@ works and what does not.
 | [References to C# projects](#use-a-csharp-project) | Yes. The editor sees changes in the C# code after a build |
 | [Formatting](#format-code) | With Fantomas, which you install |
 | [F# Interactive](#interactive) | Yes |
-| [Scripts (`.fsx`)](#scripts) | Partly: colors and F# Interactive. No completion, no error marks, and F5 does not run them |
+| [Scripts (`.fsx`)](#scripts) | Partly: they are edited like other F# files and sent to F# Interactive. F5 does not run them |
 | [Unit tests](#test) | Yes, with Microsoft.Testing.Platform |
 | [Debugging](#debug) | Yes. Expressions are written in C# |
 | [WPF windows](vb-fsharp-desktop.md#events-in-an-f-window) | Yes, with the designer |
@@ -46,7 +46,7 @@ If a name from another file is "not defined", look at the order first. The edito
 
 | Works | Notes |
 |---|---|
-| Completion and parameter help | Also for types of C# projects and packages |
+| Completion and parameter help | Also for types of C# projects and packages. In a list that opened by itself, Space and Enter take nothing until you type a letter; Tab does |
 | Errors and warnings while you type | |
 | Hover | Type, documentation and assembly of a name |
 | Go to the definition, the type or the implementation | Also into FSharp.Core |
@@ -66,12 +66,10 @@ The editor's knowledge of F# comes from a language server, FsAutoComplete, which
 
 ## Use a C# project {#use-a-csharp-project}
 
-An F# project can refer to a C# project. In an F# file, completion, hover, parameter help and errors know the C# types. Two limits:
+An F# project can refer to a C# project. In an F# file, completion, hover, parameter help and errors know the C# types. **Go To Definition** on such a type or member opens the
+C# file of your solution, and the same works for a Visual Basic project. It does not work yet for a type inside another type. **Step into** goes from F# into the C# file too.
 
-- **Build after you change the C# code.** The editor reads the built library of the C# project. A new C# method is "not defined" in the F# file until you build.
-- **The definition of a C# type opens as decompiled code**, not as the file in your solution.
-
-The debugger has no such limit: **Step into** goes from F# into the C# file.
+**Build after you change the C# code.** The editor reads the built library of the C# project. A new C# method is "not defined" in the F# file until you build.
 
 ## Format code {#format-code}
 
@@ -101,8 +99,8 @@ F# Interactive does not know your project. Load what you need first:
 
 ## Scripts {#scripts}
 
-A `.fsx` file has colors, and Alt+Enter sends its lines to F# Interactive. There is no completion, no hover and no error mark in it, and F5 does not start it. To run the whole
-script, use the **Terminal** pad:
+A `.fsx` file has completion, hover and error marks, also outside a project, and Alt+Enter sends its lines to F# Interactive. F5 does not start it. To run the whole script, use the
+**Terminal** pad:
 
 ```bash
 dotnet fsi script.fsx
@@ -179,4 +177,4 @@ with it. A type provider runs code of the package while you edit. Open such a pr
 
 On macOS with Apple silicon and .NET SDK 11, with the language server and the debugger of a test version of 6.0.0, but outside the IDE's window: all of the editing, C# project, formatting,
 debugging and expression parts of this page, with a console app of three files and a C# library, and a run of an xUnit v3 test project. The project's own tests cover the order of the files,
-the names of tests, and sending code to F# Interactive with .NET 10 and 11.
+the names of tests, the way from F# to C# and Visual Basic files, the keys that take an entry of the completion list, and sending code to F# Interactive with .NET 10 and 11. Completion in scripts was not tried.
