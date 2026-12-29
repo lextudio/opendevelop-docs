@@ -166,7 +166,6 @@ Write everything else in C#:
 
 - In an `async` block, you see only the values that the rest of the block still uses. In a `task` block, look below `this` in **Local variables**, or enter the name in **Watch**.
 - The values at the end of each line, which C# has while the program is paused, are missing in F#.
-- **Step into** can take one press more than in C# before it enters a function.
 
 ## Analyzers {#analyzers}
 
@@ -185,5 +184,5 @@ debugging and expression parts of this page, with a console app of three files a
 the names of tests, the way from F# to C# and Visual Basic files, the keys that take an entry of the completion list, and sending code to F# Interactive with .NET 10 and 11.
 
 In the IDE's window on Ubuntu, with keyboard and mouse: completion, hover, hints and error marks in a project and in a script, the `open` line from the light bulb, **Go To Definition** in F# and into a C# file, find references, rename,
-moving a file, the message about Fantomas, sending a line to F# Interactive, a breakpoint, local variables, the comparisons in **Watch**, stepping into C#, and a run of xUnit v3 tests. The other entries of the light bulb, the files from **Add > New Item**, the grey names,
+moving a file, the message about Fantomas, sending a line to F# Interactive, a breakpoint, local variables, the comparisons in **Watch**, stepping into C#, and a run of xUnit v3 tests, also with the debugger. The other entries of the light bulb, the files from **Add > New Item**, the grey names,
 the extra step after Enter and `<-` are newer than the run on macOS and were not tried in the window. Tests cover the last two.

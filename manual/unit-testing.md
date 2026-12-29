@@ -55,7 +55,7 @@ A green circle is a test that passed and a red one a test that failed. The line 
 ## Debug a test {#debug-a-test}
 
 Right-click a test in the pad and choose **Run with debugger**. The debugger stops at the breakpoints you have set, as it
-does for a program. See [Debugging](debugging.md).
+does for a program, and at the line of the test where an assertion fails. See [Debugging](debugging.md).
 
 ## Go to a test {#go-to-a-test}
 
