@@ -9,7 +9,7 @@ nuget.org, so there is nothing else to set up. [OpenAvalon](openavalon.md) says 
 To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md).
 <!-- /walkthroughs -->
 
-## Create the project
+## Create the project {#create-the-project}
 
 1. Choose **File > New > Solution**.
 2. Type `openavalon` in the search box and select the C# **WPF Application** of OpenAvalon.
@@ -29,7 +29,7 @@ right-click the project in the **Projects** pad, choose **Edit Project File**, a
 The number after the slash is the version. [nuget.org](https://www.nuget.org/packages/OpenAvalon.Sdk) lists newer ones.
 [Migrating a program](migrating.md) has more about this.
 
-## Add some text
+## Add some text {#add-some-text}
 
 Open `MainWindow.xaml` and replace its last lines, from `Title` on, with these:
 
@@ -42,7 +42,7 @@ Open `MainWindow.xaml` and replace its last lines, from `Title` on, with these:
 </Window>
 ```
 
-## Build and run
+## Build and run {#build-and-run}
 
 1. Choose **Build > Build Solution**. The first build downloads the packages, which can take a few minutes.
 2. Select the **Design** tab of `MainWindow.xaml`. It shows the window with your text:
@@ -54,7 +54,7 @@ Open `MainWindow.xaml` and replace its last lines, from `Title` on, with these:
 Until the first build, the editor marks `InitializeComponent` and the WPF types as errors. The build downloads the packages
 and creates the missing code, and then the marks disappear.
 
-## Next steps
+## Next steps {#next-steps}
 
 - [Migrate a program you already have](migrating.md).
 - [Editing code](../manual/editor.md) and [Debugging](../manual/debugging.md) work as for every other project.

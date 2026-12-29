@@ -64,7 +64,7 @@ the line of the caret runs in the window. Press it again for the next line.
 When a file outgrows itself, choose **Build > Convert File-Based App to Project**. OpenDevelop writes a project into a folder beside the file and keeps the
 file.
 
-## Good to know
+## Good to know {#good-to-know}
 
 - C# Interactive does not know your project or its packages.
 - F# has the interactive window, but a single F# file does not start with F5.

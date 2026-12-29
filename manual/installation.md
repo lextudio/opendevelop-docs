@@ -7,7 +7,7 @@ description: Download and install OpenDevelop on Windows, macOS or Ubuntu, and c
 To try OpenDevelop without installing anything, open the [web version](web.md) in Chrome or Edge. It is a preview and
 not as stable as the version that you install.
 
-## What you need
+## What you need {#what-you-need}
 
 - A computer with Windows, macOS or Ubuntu. See [Supported systems](#supported-systems). Versions for [Android tablets](../features/mobile-and-web.md#on-an-android-tablet) and [iPad](../features/mobile-and-web.md#on-the-ipad) are coming soon.
 - The [.NET 11 runtime](https://dotnet.microsoft.com/download/dotnet/11.0), which runs OpenDevelop itself.
@@ -31,7 +31,7 @@ report a fault, but we do not promise a repair. If the fault also occurs on Ubun
 
 What this manual says about the IDE on Linux applies to Ubuntu.
 
-## Download and start
+## Download and start {#download-and-start}
 
 Download the file for your system from the [releases page](https://github.com/lextudio/OpenDevelop/releases), and read the
 known issues in the release notes.
@@ -58,7 +58,7 @@ the libraries it needs.
 The dialogs that open or save files and folders use `zenity` or `kdialog`. If neither is installed, no such dialog appears.
 On Ubuntu, install one with `sudo apt install zenity`.
 
-## Choose the .NET SDK
+## Choose the .NET SDK {#choose-the-net-sdk}
 
 OpenDevelop compiles, debugs and tests your projects with the SDK selected in **Tools > Options > General > .NET SDK**. The
 default is the SDK that is installed for the whole system.
@@ -66,7 +66,7 @@ default is the SDK that is installed for the whole system.
 The page lists the SDKs that OpenDevelop finds, up to .NET SDK 11. To use another one, such as a newer SDK or one that you
 extracted to a folder, choose **Add Custom Path...**.
 
-## Updates
+## Updates {#updates}
 
 **Help > Check for Updates** looks for a newer release. To update, download the new version and replace the old one. Your
 settings are kept in a folder of your user account, not in the program folder.
@@ -79,7 +79,7 @@ from the [releases page](https://github.com/lextudio/OpenDevelop/releases) yours
 If you installed OpenDevelop on Windows with `OpenDevelop-setup.exe`, run it again to update. You can remove OpenDevelop in
 **Settings > Apps** of Windows.
 
-## Language of the IDE
+## Language of the IDE {#language-of-the-ide}
 
 Choose the language of the menus and windows in **Tools > Options > General > UI Language**. Besides English there are 20:
 Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian,

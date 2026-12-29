@@ -9,7 +9,7 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上偵錯 .NET 程式。它的�
 
 ![程式停在中斷點，並顯示變數](../manual/images/debugging.png)
 
-## 可以做什麼
+## 可以做什麼 {#what-you-can-do}
 
 - 在某一行停下，或只在符合條件、達到指定次數時停下。中斷點也可以只輸出訊息而不停下。
 - 逐步執行、執行到游標處，以及設定下一個要執行的陳述式。
@@ -54,6 +54,6 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上偵錯 .NET 程式。它的�
 
 命令和快速鍵見手冊的[偵錯](../manual/debugging.md)。
 
-## 不支援
+## 不支援 {#not-supported}
 
 不支援偵錯 .NET Framework 程式。

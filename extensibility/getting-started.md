@@ -6,7 +6,7 @@ This guide creates an extension with one command, runs it and shows where to go 
 To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
 <!-- /walkthroughs -->
 
-## Before you start
+## Before you start {#before-you-start}
 
 You need:
 
@@ -15,7 +15,7 @@ You need:
 
 You do not need the OpenDevelop source code.
 
-## Create the project
+## Create the project {#create-the-project}
 
 In OpenDevelop, choose **File > New > Solution** and pick the **OpenDevelop Extension** template. It creates three files:
 
@@ -28,7 +28,7 @@ In OpenDevelop, choose **File > New > Solution** and pick the **OpenDevelop Exte
 You can also start from a copy of the [HelloCommand](samples/HelloCommand) sample. The samples keep their shared project
 settings in [Directory.Build.props](samples/Directory.Build.props), so copy that file too.
 
-## Look at the command
+## Look at the command {#look-at-the-command}
 
 ```csharp
 [Contribution]
@@ -53,7 +53,7 @@ public sealed class SayHelloCommand : Command
 
 There is no manifest to write. The build creates the `.addin` file from your `[Contribution]` classes.
 
-## Run and debug it
+## Run and debug it {#run-and-debug-it}
 
 Press **F5** in OpenDevelop. A second OpenDevelop starts with your extension loaded and a configuration of its own, so your
 normal settings are not affected. Choose **Tools > Say Hello**; the template's command has a similar name.
@@ -67,7 +67,7 @@ dotnet build
 
 Use the path of your own OpenDevelop on Windows and Linux.
 
-## If something does not work
+## If something does not work {#if-something-does-not-work}
 
 | Symptom | Cause |
 |---|---|
@@ -75,6 +75,6 @@ Use the path of your own OpenDevelop on Windows and Linux.
 | The build finds OpenDevelop, but not `OpenDevelop.Extensibility` | That OpenDevelop is too old. Install 6.0.0 or later. |
 | The command is missing from the menu | The class has no `[Contribution]` attribute, or its configuration has no placement. |
 
-## Next
+## Next {#next}
 
 Read [How extensions work](concepts.md), then the guide for the part you need.

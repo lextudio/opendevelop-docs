@@ -1,6 +1,6 @@
 # SharpDevelop, 2000 to 2019
 
-## An editor for a preview of .NET
+## An editor for a preview of .NET {#an-editor-for-a-preview-of-net}
 
 Mike Krüger started SharpDevelop, also written #develop, on 11 September 2000, while trying the first public preview of the
 .NET Framework 1.0. There was no IDE for it that people could get, so Mike wrote an editor that could run the compiler. The
@@ -42,7 +42,7 @@ Its 2023 roadmap planned a move from GTK 2 to GTK 3; that issue was still open i
 So there are two separate lines today: dotdevelop continues MonoDevelop, and [OpenDevelop](opendevelop.md) continues
 SharpDevelop. Their early history is shared, but each has developed on its own for many years.
 
-## Releases
+## Releases {#releases}
 
 The git history starts in January 2005, when the code was in Subversion.
 
@@ -70,7 +70,7 @@ Commits in the git history per year show how active the project was:
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 947 | 1250 | 509 | 945 | 1530 | 1897 | 2046 | 2608 | 1777 | 1304 | 224 | 25 |
 
-## What came out of it
+## What came out of it {#what-came-out-of-it}
 
 Several parts of SharpDevelop are used far beyond it:
 
@@ -87,13 +87,13 @@ Several parts of SharpDevelop are used far beyond it:
 Not everything in the workbench was made by the team. **AvalonDock**, the docking library of the WPF workbench, was created
 by Adolfo Marinucci, and SharpDevelop kept a copy of it under his license ([license][avalondock-license]).
 
-## The license
+## The license {#the-license}
 
 SharpDevelop was first under the GPL. It changed to the LGPL on 18 December 2005
 ([4b887e05f8](https://github.com/icsharpcode/SharpDevelop/commit/4b887e05f8)), and to the MIT License on 25 January 2014
 ([6d13efe414](https://github.com/icsharpcode/SharpDevelop/commit/6d13efe414)). OpenDevelop is under the MIT License as well.
 
-## The end of development
+## The end of development {#the-end-of-development}
 
 Version 5.1, in April 2016, was the last release. In September 2017, Daniel Grunwald [confirmed][end] that the project was no
 longer developed. Support for C# 7 and .NET Core would have taken at least two person-years, too much for a hobby project.
@@ -102,7 +102,7 @@ The source was tagged `v5.1-archival` in October 2019, and the [repository][repo
 The MIT License lets anyone change and publish the code, but it does not bring people who have time to maintain it. The
 parts that had their own users and maintainers, such as ILSpy and AvalonEdit, went on; the IDE as a whole stopped.
 
-## The team
+## The team {#the-team}
 
 The README of the final version names:
 

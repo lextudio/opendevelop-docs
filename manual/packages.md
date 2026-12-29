@@ -5,7 +5,7 @@ Packages** window and writes the result into the project file.
 
 These steps were tried on macOS with a Windows Forms project and the package source nuget.org.
 
-## Add a package
+## Add a package {#add-a-package}
 
 1. Select the project in the **Projects** pad.
 2. Choose **Project > Manage Packages...**. The window opens with the **Available** tab and a list of popular packages.
@@ -27,7 +27,7 @@ without building. Until then the **Installed** tab says "Not restored yet" for t
 **Restore Packages** uses the SDK that you chose in **Tools > Options > General > .NET SDK**. It does
 not run in [Restricted Mode](workspace-trust.md). I tried both on macOS.
 
-## Remove or update a package
+## Remove or update a package {#remove-or-update-a-package}
 
 The **Installed** tab lists the packages of the project. Press **Remove** on a row to take a package out; its line is removed from
 the project file. The **Updates** tab lists the packages that have a newer version. It was empty in the test, so updating was
@@ -35,7 +35,7 @@ not tried.
 
 The window has more tabs: **Recent**, **Dependencies**, **Consolidate** and **Central packages**. They were not tried.
 
-## Package sources
+## Package sources {#package-sources}
 
 The drop-down above the search box chooses where the search looks. The list is the one in **Tools > Options > Package
 Management > Package Sources**. Tick **Include Prerelease** to see preview versions; this was not tried.
@@ -46,7 +46,7 @@ NuGet checks the signature of a package before it installs it. When this check f
 tick **Do not check the signatures of NuGet packages** in **Tools > Options > Package Management > General**. Without the check, nobody notices a forged or changed package, so
 leave it on unless you need this. On Windows, NuGet always checks. I did not try this option.
 
-## The Package Manager Console
+## The Package Manager Console {#the-package-manager-console}
 
 **View > Package Management Console** opens a tab of the **Terminal** pad named "Package Manager Console" with the name of
 the project. It opened and showed an empty prompt. What it accepts was not tried.

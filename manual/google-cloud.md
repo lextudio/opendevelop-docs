@@ -7,7 +7,7 @@ or stores a password or a token.
 > **New and preview.** The AddIn is in the [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) repository and
 > is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-addins.md) describes.
 
-## What you need first
+## What you need first {#what-you-need-first}
 
 - The [Google Cloud CLI](https://cloud.google.com/sdk/docs/install). The AddIn looks for `gcloud` in `PATH` and in the usual
   install folders.
@@ -15,13 +15,13 @@ or stores a password or a token.
   stays inside the free quota.
 - For deploying, the **Cloud Run Admin API** enabled in that project, and a project you have opened as a trusted folder.
 
-## Tell OpenDevelop where gcloud is
+## Tell OpenDevelop where gcloud is {#tell-opendevelop-where-gcloud-is}
 
 If `gcloud` is installed somewhere the AddIn does not look, choose it under **Tools > Options > Tools > Google Cloud**. The
 page shows what the automatic search finds. Leave the box empty to use that. A file you choose is used alone: if it does not
 exist, the Google Cloud window says so instead of using another `gcloud`.
 
-## Look at your services
+## Look at your services {#look-at-your-services}
 
 1. Choose **Tools > Google Cloud...**. The window shows the `gcloud` version, the account, the project, the region and whether
    Application Default Credentials exist.
@@ -33,7 +33,7 @@ exist, the Google Cloud window says so instead of using another `gcloud`.
 When `gcloud` reports an error, such as a missing permission or an API that is not enabled, the window shows its message at
 the bottom.
 
-## Deploy a project
+## Deploy a project {#deploy-a-project}
 
 Select a project in the **Projects** pad and choose **Tools > Deploy to Cloud Run...**. The AddIn asks for a service name and a
 region, shows the exact `gcloud run deploy` command, and runs it in the **Terminal** pad after you confirm. Answer
@@ -42,7 +42,7 @@ region, shows the exact `gcloud run deploy` command, and runs it in the **Termin
 
 There is also a **Cloud Run Web** project template for an ASP.NET Core minimal API that listens on the port Cloud Run provides.
 
-## What was tried
+## What was tried {#what-was-tried}
 
 The window, the services list, the logs and the error line were tried in OpenDevelop 6.0 on macOS with a stand-in for
 `gcloud` that gives fixed answers. The parsing of `gcloud` 596.0.0's real output was checked against a real `gcloud`, signed

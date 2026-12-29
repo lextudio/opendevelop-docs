@@ -4,7 +4,7 @@ Extensions are published as `.odaddin` files on GitHub Releases. There is no reg
 
 Extensions need OpenDevelop 6.0.0 or later, so say that in your README and release notes.
 
-## Create the package
+## Create the package {#create-the-package}
 
 ```bash
 dotnet build -c Release -t:PackOdAddin \
@@ -17,7 +17,7 @@ The result is `bin/odaddin/<project name>.odaddin`. The version is written to th
 
 To test the package, choose **Install from archive...** in the AddIn Manager.
 
-## Publish it
+## Publish it {#publish-it}
 
 Create a release in a **public** GitHub repository. Its tag is `v` followed by the version of the package:
 
@@ -31,13 +31,13 @@ gh release create v1.2.3 bin/odaddin/MyExtension.odaddin
 - Mark test versions as pre-releases. A final release of OpenDevelop shows them only when **Show prereleases** is
   ticked in the AddIn Manager.
 
-## How users install it
+## How users install it {#how-users-install-it}
 
 Users add your repository, as `owner/repo`, under **Tools > Options > AddIns > Trusted repositories**. After that, the AddIn
 Manager offers your extensions and their updates. Tell users why they can trust you, because an extension runs with all of
 their rights, even in a process of its own.
 
-## Other ways to publish
+## Other ways to publish {#other-ways-to-publish}
 
 Useful extensions under the MIT License can be proposed for
 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins), which is trusted by default. Propose one with a

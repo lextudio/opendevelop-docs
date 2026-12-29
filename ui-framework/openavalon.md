@@ -8,7 +8,7 @@ OpenAvalon brings together the code of three open-source projects by Wiesław Š
 our own design work and patches. We are grateful for these projects: we take in their new work and offer our changes back to them.
 The packages are named `OpenAvalon.*` and fit each other, so your program refers only to them.
 
-## How text is drawn
+## How text is drawn {#how-text-is-drawn}
 
 Layout and glyph positions come from OpenAvalon's own graphics engine, so lines break at the same places in every mode. Only the pixels of the glyphs differ. They can come from
 the system's rasterizer, and then look like the text of other programs there, or from OpenAvalon's own (ProGPU), and then look the same on every system.
@@ -60,7 +60,7 @@ most 2, and OpenAvalon's own drawing by 13 to 36 on average.
 This section describes OpenAvalon 12.0.0-preview.227. I built a program with both settings on macOS, but did not compare the modes on each system. Font availability and input methods vary by platform.
 See [Fonts, colors and themes](/manual/appearance#editor-font) for OpenDevelop's text settings.
 
-## WPF and Windows Forms in one program
+## WPF and Windows Forms in one program {#wpf-and-windows-forms-in-one-program}
 
 A program can use both frameworks, and the repository has a sample of that (`WpfWinFormsHello`). They share some of the stack below
 them and not yet all of it:
@@ -79,7 +79,7 @@ them and not yet all of it:
 I read this from the repository's support matrix, and I did not run the samples for this page. "Rich text is shared" is the
 design of the text stack; I did not check it separately.
 
-## Used every day by a large program
+## Used every day by a large program {#used-every-day-by-a-large-program}
 
 OpenDevelop is a large WPF program: an IDE with docking, a code editor, designers, a terminal, a debugger and many tool windows.
 It runs on OpenAvalon on Windows, macOS and Linux, and its own tests start the real IDE and drive it: they run on Windows and
@@ -87,7 +87,7 @@ Linux in continuous integration, and on macOS on the developer's own Mac. A prob
 it is fixed in OpenAvalon. That is more use than a framework's own samples get. It does not replace testing your own program
 on each target.
 
-## What OpenAvalon provides
+## What OpenAvalon provides {#what-openavalon-provides}
 
 Besides running WPF and Windows Forms programs on the desktop, OpenAvalon provides:
 
@@ -108,11 +108,11 @@ Besides running WPF and Windows Forms programs on the desktop, OpenAvalon provid
 For current samples and their tested configurations, see the
 [OpenAvalon repository](https://github.com/lextudio/openavalon/tree/main/samples).
 
-## Get the packages
+## Get the packages {#get-the-packages}
 
 [Use the OpenAvalon packages](use-openavalon.md) explains the package source, SDK version and XAML source generator.
 
-## Report a problem
+## Report a problem {#report-a-problem}
 
 Open an issue in [OpenDevelop](https://github.com/lextudio/OpenDevelop/issues/new/choose). Include the package version,
 operating system and architecture, and a small program that reproduces the problem.

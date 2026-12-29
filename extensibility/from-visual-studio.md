@@ -7,7 +7,7 @@ compatibility, and a Visual Studio extension has to be ported and rebuilt.
 
 Extensions based on the older VSSDK (`AsyncPackage`, `.vsct` files, MEF editor components) have no direct counterpart here.
 
-## Names
+## Names {#names}
 
 | VisualStudio.Extensibility | OpenDevelop.Extensibility |
 |---|---|
@@ -27,7 +27,7 @@ Extensions based on the older VSSDK (`AsyncPackage`, `.vsct` files, MEF editor c
 | `LanguageServerProvider` | The same |
 | `DebuggerVisualizerProvider` | The same |
 
-## Differences
+## Differences {#differences}
 
 - **Editing:** a batch takes the snapshot directly: `batch.Replace(view.Document, range, text)`. There is no
   `AsEditable(batch)`.

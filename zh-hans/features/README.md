@@ -19,20 +19,20 @@ OpenDevelop 是免费开源的 C# 和 .NET 集成开发环境，[官方支持](.
 | [网页版、Android 平板版和 iPad 版](mobile-and-web.md) | 在网页里试用 IDE 的预览版；Android 平板版和 iPad 版即将推出 |
 | [从 SharpDevelop 迁移](sharpdevelop.md) | 哪些保留了，哪些变了 |
 
-## 其他自带功能
+## 其他自带功能 {#also-in-the-box}
 
 - **编辑：** 代码补全、导航、快速修复和重构。C# 和 Visual Basic 使用 Roslyn。见[编辑器](../manual/editor.md)。
 - **项目：** SDK 样式的项目、`.slnx` 解决方案和 [NuGet 包](../manual/packages.md)管理。
 - **Web：** [ASP.NET Core 和 Blazor 项目](../manual/web-projects.md)。
 - **测试：** 查找、运行和调试[单元测试](../manual/unit-testing.md)。
 - **工具：** [Git](../manual/git.md)、[终端](../manual/terminal.md)，以及[反编译器](../manual/assemblies.md)。
-- **界面语言：** 菜单和窗口提供[简体中文、繁体中文等 20 种译文](../manual/installation.md#界面语言)。
+- **界面语言：** 菜单和窗口提供[简体中文、繁体中文等 20 种译文](../manual/installation.md#language-of-the-ide)。
 
-## 需要另装的插件
+## 需要另装的插件 {#as-separate-add-ins}
 
 性能分析、代码覆盖率、类图和 HTTP 客户端等功能是[附加插件](../manual/extra-addins.md)。它们不如自带功能稳定，该页说明了各自的可用情况。
 
-## 使用前请了解
+## 使用前请了解 {#what-it-is-not}
 
 OpenDevelop 仍在积极开发，还不能在所有项目上取代 Visual Studio 或 Rider。详细说明见[用户手册](../manual/README.md)。
 

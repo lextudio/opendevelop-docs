@@ -6,7 +6,7 @@ go back to that project.
 - [SharpDevelop, 2000 to 2019](sharpdevelop.md): from an editor for a preview of .NET to the last release.
 - [OpenDevelop, since 2026](opendevelop.md): the restart, and how it became cross-platform.
 
-## At a glance
+## At a glance {#at-a-glance}
 
 | When | What |
 |---|---|

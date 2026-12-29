@@ -6,14 +6,14 @@ application on each target before planning a release.
 
 [Explore OpenAvalon](/openavalon/) for what it provides on each platform.
 
-## Start here
+## Start here {#start-here}
 
 1. [Your first OpenAvalon program](first-program.md): create a small program and run it on your system.
 2. [Migrating a WPF or Windows Forms program](migrating.md): change an existing project step by step.
 3. [OpenAvalon](openavalon.md): what it provides, including XAML compilation, mobile and browser hosts, accessibility and printing.
 4. [Use the OpenAvalon packages](use-openavalon.md): add the package source and turn on the XAML source generator.
 
-## What it is made of
+## What it is made of {#what-it-is-made-of}
 
 OpenAvalon runs WPF programs and Windows Forms programs on Windows, macOS and Linux, and WPF programs on iOS, Android and in the
 browser, in WebAssembly. A program can use WPF, Windows Forms or both. The graphics engine below them draws with Metal, Vulkan or
@@ -23,13 +23,13 @@ OpenAvalon is maintained by LeXtudio, like OpenDevelop. Its own code uses the [M
 [third-party notices](https://github.com/lextudio/openavalon/blob/main/THIRD-PARTY-NOTICES.md) list the projects it includes and
 their licenses.
 
-## Where it comes from
+## Where it comes from {#where-it-comes-from}
 
 OpenAvalon brings together the code of three open-source projects by Wiesław Šoltés: LibreWPF, LibreWinForms and ProGPU. They
 are MIT licensed, and we are grateful for them. LeXtudio adds its own design work and patches, takes in new work from these
 projects, offers its changes back to them, and publishes packages that fit each other.
 
-## Compared with Microsoft's WPF and Windows Forms
+## Compared with Microsoft's WPF and Windows Forms {#compared-with-microsofts-wpf-and-windows-forms}
 
 | | Microsoft | OpenAvalon |
 |---|---|---|
@@ -45,7 +45,7 @@ and the program can run on the other systems later. [Your first OpenAvalon progr
 Choose Microsoft's version if you need a supported product rather than a preview. The design view of a project that uses it is
 available on Windows only.
 
-## Getting help
+## Getting help {#getting-help}
 
 Questions, ideas and bug reports are all welcome as [GitHub issues in OpenDevelop](https://github.com/lextudio/OpenDevelop/issues),
 whether they are about the IDE or about OpenAvalon. Include the package version, the operating system and architecture, and a

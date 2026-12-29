@@ -10,7 +10,7 @@ written in C#. OpenDevelop uses [a fork](https://github.com/lextudio/sharpdbg) w
 
 ![A program stopped at a breakpoint, with its variables](../manual/images/debugging.png)
 
-## What you can do
+## What you can do {#what-you-can-do}
 
 - Stop on a line, only under a condition, or after a number of hits. A breakpoint can also write a message and not stop.
 - Step, run to the caret, and set the next line to run.
@@ -57,6 +57,6 @@ I tried most of these on test versions of 6.0.0 on macOS.
 
 [Debugging](../manual/debugging.md) in the manual has the commands and shortcuts.
 
-## Not supported
+## Not supported {#not-supported}
 
 Programs for .NET Framework.

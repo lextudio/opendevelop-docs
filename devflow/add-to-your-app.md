@@ -3,7 +3,7 @@
 This page adds the agent to an [OpenAvalon](../ui-framework/openavalon.md) program and calls it. The program is the TipCalculator sample of
 [Migrating a program](../ui-framework/migrating.md). The steps for other UI frameworks differ in the package and in one line of code; see the end of this page.
 
-## Add the package
+## Add the package {#add-the-package}
 
 In the folder of the project:
 
@@ -13,7 +13,7 @@ dotnet add package LeXtudio.DevFlow.Agent.Wpf.OpenAvalon
 
 For this page the command added version 0.4.1.
 
-## Start the agent
+## Start the agent {#start-the-agent}
 
 Register the agent when the application starts. In `App.xaml.cs`:
 
@@ -38,7 +38,7 @@ public partial class App : Application
 DevFlow project. Without options the agent listens on port 9223, the default in the source of the agent. Keep the registration in debug-only code if you do not want
 the server in a release build.
 
-## Run it and ask
+## Run it and ask {#run-it-and-ask}
 
 Build and run the program, then in another shell:
 
@@ -56,7 +56,7 @@ curl http://localhost:9500/api/v1/ui/tree
 The tree lists the windows and, below them, the controls with an `id`, a `type`, the text and the bounds. For the sample it
 showed `MainWindow` with its `TextBlock`, `TextBox` and `Button` controls. Use the `id` of a control in later requests.
 
-## Offer your own actions
+## Offer your own actions {#offer-your-own-actions}
 
 An **action** is a static method that you mark with `[DevFlowAction]`. The agent finds it and lists it. Put it in a class with
 `[DevFlowUIThread]` so that the call runs on the UI thread:
@@ -95,7 +95,7 @@ curl -o window.png http://localhost:9500/api/v1/ui/screenshot
 
 The answer is a PNG of the main window with its title bar.
 
-## Other UI frameworks
+## Other UI frameworks {#other-ui-frameworks}
 
 A Windows Forms program with OpenAvalon uses the package `LeXtudio.DevFlow.Agent.WinForms.OpenAvalon`. The agent starts with the application context, in the `Main` method of `Program.cs`:
 

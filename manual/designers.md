@@ -7,7 +7,7 @@ for Windows Forms.
 To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
-## The design view
+## The design view {#the-design-view}
 
 When you open a `.xaml` file, or the main file of a form, the editor shows two parts: the design above and the code below.
 The tabs under the design switch between the two views. A line above the tabs says which designer drew the picture, such as "Rendered by OpenAvalon design host".
@@ -21,19 +21,19 @@ The toolbar above the design has the zoom of the picture. Choose **Properties** 
 The design of a WPF window follows the XAML that you type below it, about half a second after the last key. While a tag is not finished, the last good picture stays, and the status line says what is
 wrong. A change in the design shows in the XAML at once. An open design also shows changed controls after a build. I have not tried this yet.
 
-## WPF programs
+## WPF programs {#wpf-programs}
 
 On Windows, a program that uses Microsoft WPF is drawn by Microsoft's own design host. On macOS and Linux that host does not
 exist, so the design view says that the project uses Microsoft WPF, which runs only on Windows. A program that uses OpenAvalon is
 drawn on every system. See [Migrating a WPF or Windows Forms program](../ui-framework/migrating.md) and
 [Your first OpenAvalon program](../ui-framework/first-program.md).
 
-## Windows Forms programs
+## Windows Forms programs {#windows-forms-programs}
 
 A form is drawn by the design host of OpenAvalon. The tabs are **Design** and **Source**. See
 [Migrating a WPF or Windows Forms program](../ui-framework/migrating.md#windows-forms) for a form that was made for Microsoft's Windows Forms.
 
-## Edit a window or a form
+## Edit a window or a form {#edit-a-window-or-a-form}
 
 OpenDevelop is itself an OpenAvalon program, and OpenAvalon is the designer that works on every system. These steps were tried
 with an OpenAvalon window; the Windows Forms differences follow. The designers of Microsoft WPF and Microsoft Windows Forms,
@@ -233,7 +233,7 @@ One **Undo** takes back either command. I tried both in an OpenAvalon window, wi
 IDE's automation. The templates were those of a button, a check box, an editable combo box and a slider, and the program still built. I did not
 try Microsoft WPF, and not the cases that the designer refuses for a template.
 
-### Windows Forms
+### Windows Forms {#windows-forms}
 
 The steps are the same with a form. For a form, the Toolbox pad has the groups that Visual Studio has for Windows Forms, such as **Common Controls** and **Containers**. When you drop
 a control of another project of the solution, the designer adds the project reference. I have not tried that. A dropped button becomes a
@@ -284,12 +284,12 @@ edited in place instead. Change the text of a button in the Properties pad.
 
 This comes from the source of the designers. I did not try it with the mouse.
 
-### What was tried
+### What was tried {#what-was-tried}
 
 In both designers the drag and the click that selects were done with real pointer input. The property change and the event
 were run through the IDE's automation actions, not with the mouse in the Properties pad.
 
-## If the design view is empty
+## If the design view is empty {#if-the-design-view-is-empty}
 
 Build the solution first. The designer loads the program that the build made, so a project that has never been built has
 nothing to show.

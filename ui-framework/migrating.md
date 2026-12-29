@@ -3,7 +3,7 @@
 For many programs the migration to [OpenAvalon](openavalon.md) is one line in the project file. This page does it in OpenDevelop with two small
 samples. The pictures are from macOS.
 
-## Before you start
+## Before you start {#before-you-start}
 
 - Use OpenDevelop 6.0.0 or newer.
 - Commit your work, so that you can go back.
@@ -12,11 +12,11 @@ samples. The pictures are from macOS.
   it still works.
 - Look for the parts in [What needs more work](#what-needs-more-work).
 
-## WPF
+## WPF {#wpf}
 
 The sample is [TipCalculator](samples/TipCalculator), a window with a text box, a slider and data binding.
 
-### 1. Open the project
+### 1. Open the project {#1-open-the-project}
 
 Choose **File > Open > Project/Solution** and select `TipCalculator.csproj`. On macOS and Linux, the design view of
 `MainWindow.xaml` says that it cannot show a project for Microsoft's WPF:
@@ -26,7 +26,7 @@ Choose **File > Open > Project/Solution** and select `TipCalculator.csproj`. On 
 **Build > Build Solution** fails there as well. The **Error List** pad says that a project that targets Windows cannot be
 built on this operating system. On Windows, both work.
 
-### 2. Change the SDK
+### 2. Change the SDK {#2-change-the-sdk}
 
 Right-click the project in the **Projects** pad and choose **Edit Project File**. Change the first line and nothing else:
 
@@ -40,18 +40,18 @@ Save the file. OpenDevelop loads the project again.
 
 The target framework stays `net10.0-windows`, and `UseWPF` stays too. The program still runs on every system.
 
-### 3. Build and look at the window
+### 3. Build and look at the window {#3-build-and-look-at-the-window}
 
 Choose **Build > Build Solution**. The first build downloads OpenAvalon. The design view of `MainWindow.xaml` then
 shows the window, and the line below it names OpenAvalon:
 
 ![The design view shows the window of the tip calculator](images/wpf-after.png)
 
-### 4. Run it
+### 4. Run it {#4-run-it}
 
 Choose **Debug > Run without debugger**. The XAML and the C# files are still the same as before.
 
-## Windows Forms
+## Windows Forms {#windows-forms}
 
 The sample is [Notes](samples/Notes), a form with a text box, a button and a list. The steps are the same, and it is the
 same line:
@@ -66,7 +66,7 @@ After the build, the design view shows the form:
 
 ![The design view shows the form of the notes program](images/winforms-after.png)
 
-## Solutions with several projects
+## Solutions with several projects {#solutions-with-several-projects}
 
 Write the version once, in a `global.json` file in the folder of the solution:
 
@@ -81,12 +81,12 @@ Write the version once, in a `global.json` file in the folder of the solution:
 The projects then use `Sdk="OpenAvalon.Sdk"` without a version. If you already have a `global.json`, add the `msbuild-sdks` part
 to it. Change every project that uses WPF or Windows Forms. Projects that use neither stay as they are.
 
-## If the editor still shows errors
+## If the editor still shows errors {#if-the-editor-still-shows-errors}
 
 Build the solution. The editor marks the types of the new SDK, and `InitializeComponent` in WPF projects, as errors until a
 build has downloaded the packages and created the missing code.
 
-## What needs more work
+## What needs more work {#what-needs-more-work}
 
 A program that builds is not finished. These parts depend on Windows, so look at them one by one:
 

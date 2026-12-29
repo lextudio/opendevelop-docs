@@ -7,7 +7,7 @@ nothing is deployed to Azure.
 > **New and preview.** The AddIn is in the [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) repository and
 > is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-addins.md) describes.
 
-## What you need first
+## What you need first {#what-you-need-first}
 
 - The [Azure Functions Core Tools](https://learn.microsoft.com/azure/azure-functions/functions-run-local), version 4. The
   AddIn creates projects for the isolated worker model with .NET 8, .NET 9 or .NET 10.
@@ -15,13 +15,13 @@ nothing is deployed to Azure.
 - To run timer, queue and blob functions, which need a storage connection, [Azurite](https://learn.microsoft.com/azure/storage/common/storage-use-azurite),
   for example from `npm install -g azurite`. HTTP functions do not need it.
 
-## Tell OpenDevelop where the tools are
+## Tell OpenDevelop where the tools are {#tell-opendevelop-where-the-tools-are}
 
 If `func` or Azurite is installed somewhere the AddIn does not look, choose it under **Tools > Options > Tools > Azure
 Functions**. Each box shows what the automatic search finds; leave it empty to use that. A file you choose is used alone: if it
 does not exist, the Azure Functions window says so.
 
-## Create a project
+## Create a project {#create-a-project}
 
 1. Choose **Tools > Azure Functions...**. The status line shows which of `func`, the .NET SDK and Azurite were found.
 2. Choose **New Project...** and fill in the form: the folder to create the project in (**Browse...** picks it), the project name,
@@ -32,7 +32,7 @@ does not exist, the Azure Functions window says so.
 
 **New Function...** adds a function to the project of the open solution that has a `host.json`.
 
-## Run it
+## Run it {#run-it}
 
 Choose **Run (func start)**. It starts `func start` in the **Terminal** pad, in the project's folder, and needs a trusted
 folder. The terminal lists the functions and their addresses; an HTTP function answers at
@@ -42,7 +42,7 @@ folder. The terminal lists the functions and their addresses; an HTTP function a
 **Use Azurite Storage** sets `AzureWebJobsStorage` to `UseDevelopmentStorage=true` in the project's `local.settings.json`. A
 project made by `func init` already has that value, so this is for projects that point somewhere else.
 
-## What was tried
+## What was tried {#what-was-tried}
 
 The whole way was followed in OpenDevelop 6.0 on macOS with Core Tools 4.17.0 and the .NET 11 SDK, by a test that drives the
 IDE: **New Project...** made a .NET 10 project with an HTTP function, the project was opened, **New Function...** added a timer

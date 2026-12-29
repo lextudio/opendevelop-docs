@@ -7,7 +7,7 @@ and how to run it. The steps are the same for all of them, so they come first.
 To follow the steps in the IDE, use a walkthrough: [Your first web page](walkthroughs/first-web-page.md).
 <!-- /walkthroughs -->
 
-## Create, run and stop
+## Create, run and stop {#create-run-and-stop}
 
 1. Choose **File > New > Solution**, search for the template (see [Project types and languages](templates.md)), enter a name,
    check the location, and choose **Create**.
@@ -43,7 +43,7 @@ In the `https` profile the value has two addresses, for example `"https://localh
 file before you run the project. The other projects on this page were run with ports that were set to fixed numbers in this
 way.
 
-## The project types
+## The project types {#the-project-types}
 
 | Template | What you get | Run it, then |
 |---|---|---|
@@ -58,30 +58,30 @@ way.
 
 Each of them builds and starts from OpenDevelop. A section for each follows, then the features that all of them share.
 
-### Web API
+### Web API {#web-api}
 
 `Program.cs` maps `GET /weatherforecast`, which returns a list of five forecasts as JSON. In the Development environment the
 template also serves an OpenAPI document at `/openapi/v1.json`. The project has a `.http` file with a sample request.
 
-### Razor Pages and MVC
+### Razor Pages and MVC {#razor-pages-and-mvc}
 
 Both produce pages on the server. A Razor Pages project keeps each page as a `.cshtml` file with a `.cshtml.cs` class beside it,
 and a shared layout in `Pages/Shared`. An MVC project has `HomeController` in `Controllers/` and one view for each action in
 `Views/Home`.
 
-### Blazor
+### Blazor {#blazor}
 
 A **Blazor Web App** renders its components, such as `Counter.razor`, on the server. A **Blazor WebAssembly Standalone App**
 has no server code of its own: the browser downloads the .NET runtime and runs the components. In both, a component is a
 `.razor` file with markup and a `@code` block. The editor treats `.razor` files as Razor, and `.razor.css` files as CSS.
 
-### gRPC
+### gRPC {#grpc}
 
 The service is described in `Protos/greet.proto`, and `Services/GreeterService.cs` implements it. A plain request from a
 browser to the service address gets the answer `400 Bad Request`, because the address speaks gRPC and not ordinary HTTP. Use a
 gRPC client to call it. No client was tried for this page.
 
-### Worker Service
+### Worker Service {#worker-service}
 
 A worker service is a program that runs in the background and has no web page. `Worker.cs` holds a loop that logs the time
 once a second, and `Program.cs` starts it. Run it with **Debug > Run without debugger**; the log lines appear in the console
@@ -104,12 +104,12 @@ another Chromium browser, set the variable `CHROME_PATH` to its program before y
 The browser starts with a new, empty profile, so you are not signed in to any site there. Edge opens as a guest, because it otherwise signs in with the work account of Windows and synchronizes your data. OpenDevelop deletes the profile when debugging ends.
 I read this in the code and have not tried it.
 
-## Editing the files of a web project
+## Editing the files of a web project {#editing-the-files-of-a-web-project}
 
 The editor colors `.razor` files as Razor, `.razor.css` files as CSS and `.cs` files as C#. Code completion inside `.razor` and `.cshtml` files and Hot Reload of a
 running web app were not tried for this page.
 
-## Publish
+## Publish {#publish}
 
 In the **Projects** pad, right-click the web project and choose **Publish to Folder...**. The command is there for ASP.NET Core
 projects. According to the code behind it, it asks for a profile, a configuration and an output folder (the default is
@@ -117,7 +117,7 @@ projects. According to the code behind it, it asks for a profile, a configuratio
 was not run for this page. For other targets, such as containers or cloud services, run `dotnet publish` with the options
 that the target needs in the [Terminal](terminal.md).
 
-## Not covered
+## Not covered {#not-covered}
 
 Other web templates in the New Project window, for example the ones with Microsoft identity, Angular or React, were not run for
 this page.

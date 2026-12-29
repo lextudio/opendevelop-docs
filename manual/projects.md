@@ -4,7 +4,7 @@ A **solution** groups the projects that belong together, and a **project** build
 pad shows both as a tree: the solution, its projects, and the files and dependencies of each project. If the pad is not
 visible, open it from the **View** menu.
 
-## Open a solution
+## Open a solution {#open-a-solution}
 
 Choose **File > Open > Project/Solution** (Ctrl+Shift+O) and select a solution file (`.sln` or `.slnx`) or a project file.
 A project file opens in a solution of its own. To create a new one, see [Your first project](first-project.md).
@@ -30,7 +30,7 @@ I have not tried the tool.
 
 C++ projects (`.vcxproj`) are the exception. They need an AddIn and work on Windows only: see [C++ projects](cpp-projects.md).
 
-## Open a folder
+## Open a folder {#open-a-folder}
 
 **File > Open > Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder
 View** of its files, without `node_modules`, and the pad's title says so. The **Switch Views** button of the pad moves
@@ -70,7 +70,7 @@ OpenDevelop also has Node projects (`.nodeproj`). In a folder with a `package.js
 
 A new project loads on macOS. I did not check Windows and Linux.
 
-## Add to a project
+## Add to a project {#add-to-a-project}
 
 The **Project** menu and the right-click menu of the **Projects** pad share the **Add** commands:
 
@@ -155,12 +155,12 @@ I tried **Delete** in the menu on macOS with Apple silicon, not on Windows or Li
 A project can name a file that is no longer on the disk. To take it out of the project, right-click it in the **Projects** pad and choose **Remove** or
 **Remove From Project**. I tried **Remove** on macOS.
 
-## References and packages
+## References and packages {#references-and-packages}
 
 **Project > Add Reference** adds another project or an assembly to the selected project. **Project > Manage Packages**
 installs NuGet packages; see [Building](building.md#packages).
 
-## The startup project
+## The startup project {#the-startup-project}
 
 Run and debug start the **startup project**. Right-click a project and choose **Set as StartUp Project** to change it. When
 a solution has more than one program, right-click the solution and choose **Configure Startup Projects**.
@@ -180,26 +180,26 @@ Android apps.
 The **Run Project** and **Run Project without Debugger** commands in the same menu start one project, whichever is the startup
 project.
 
-## Dockerfile and Containerfile
+## Dockerfile and Containerfile {#dockerfile-and-containerfile}
 
 A file named `Dockerfile` or `Containerfile` is one of the files of a project. Other files without an
 extension, such as `README` and `Makefile`, are not.
 
 A `Dockerfile` that I wrote into a console project's folder outside the IDE appeared by itself.
 
-## Shared projects
+## Shared projects {#shared-projects}
 
 A shared project (`.shproj`) holds source files that other projects compile as their own. It has no output of its own.
 OpenDevelop loads it: it appears in the **Projects** pad with its files, and a project that imports its
 `.projitems` file builds them. I tried this with a console project on macOS; the files were written by hand, not created in
 the IDE.
 
-## Edit the project file
+## Edit the project file {#edit-the-project-file}
 
 Right-click a project and choose **Edit Project File** to change its `.csproj` in the editor. **Project > Project Options**
 has the settings of the project in a window; see [Options of a project](building.md#project-options). Choose **Properties** to see the properties of the selected item.
 
-## Find the files on disk
+## Find the files on disk {#find-the-files-on-disk}
 
 Right-click a project or file for these commands:
 
@@ -210,7 +210,7 @@ Right-click a project or file for these commands:
 The first two commands use the file manager of your system.
 I have not tried them on macOS and Linux.
 
-## Rename
+## Rename {#rename}
 
 Right-click a file, a folder, a project or a solution folder in the **Projects** pad and choose **Rename**. F2 does the same for the
 selected item, and you can rename the solution too. Its settings file then gets the new name as well.

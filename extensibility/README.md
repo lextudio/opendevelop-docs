@@ -11,13 +11,13 @@ The API is available from OpenDevelop 6.0.0. That version also deprecates the Ad
 (`AbstractMenuCommand`, `IConditionEvaluator`, `IDoozer` and others). If you have such an add-in, read
 [Moving from the AddIn-tree API](from-addin-tree.md).
 
-## Guides
+## Guides {#guides}
 
-### Tutorial
+### Tutorial {#tutorial}
 
 - [Getting started](getting-started.md): create, run and debug your first extension.
 
-### How-to guides
+### How-to guides {#how-to-guides}
 
 - [Commands](commands.md): menus, toolbars, shortcuts and context.
 - [The solution and its projects](projects.md): read and change the solution, build and run.
@@ -28,16 +28,16 @@ The API is available from OpenDevelop 6.0.0. That version also deprecates the Ad
 - [Moving from the AddIn-tree API](from-addin-tree.md): port an existing SharpDevelop or OpenDevelop add-in.
 - [Coming from Visual Studio](from-visual-studio.md): names and differences.
 
-### Explanation
+### Explanation {#explanation}
 
 - [How extensions work](concepts.md): contributions, processes, snapshots and constraints.
 
-### Reference
+### Reference {#reference}
 
 The [API reference](reference/README.md) lists every public type. It also covers areas that have no guide yet, such as
 language servers, debugger visualizers, editor margins, code lenses, custom editors and project queries.
 
-## Samples
+## Samples {#samples}
 
 | Sample | Shows |
 |---|---|

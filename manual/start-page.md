@@ -5,7 +5,7 @@ The **Help** menu has the links to the project's web pages, the update check and
 
 These parts were tried on macOS (Apple silicon) with OpenDevelop 5.9.8 and a test version of 6.0.0.
 
-## The Start Page
+## The Start Page {#the-start-page}
 
 ![The Start Page with one recent solution](images/start-page.png)
 
@@ -18,12 +18,12 @@ The page is a tab in the document area. From top to bottom it shows:
 - The buttons **Open solution** and **New solution**, which run the IDE's Open Solution and New Solution commands.
 - At the bottom, the copyright notice and the statement that OpenDevelop is licensed under the MIT License.
 
-### Open the page again
+### Open the page again {#open-the-page-again}
 
 Choose **View > Show start page**. The page opens at startup only when nothing else is loaded. According to the program code, a solution or a file that
 you pass on the command line counts as loaded, and then there is no Start Page; I did not try this. I did not find a setting that turns the page off.
 
-### Open a recent solution
+### Open a recent solution {#open-a-recent-solution}
 
 Select the line and press Enter. The solution opens and the Start Page closes by itself. I tried this with the TipCalculator sample: the
 Projects pad showed the solution a few seconds later.
@@ -31,11 +31,11 @@ Projects pad showed the solution a few seconds later.
 A double-click on the line is also set up to open it. In the test the double-click only selected the line, so it is not confirmed. A
 right-click on a line opens a menu. I could not read or use the menu in the test, so it is not described here.
 
-### Not tried
+### Not tried {#not-tried}
 
 The **Open solution** and **New solution** buttons, the right-click menu of the list, and the page on Windows and Linux.
 
-## The Help menu
+## The Help menu {#the-help-menu}
 
 The menu has these entries:
 
@@ -49,13 +49,13 @@ The menu has these entries:
 
 OpenDevelop 5.9.8 has no help viewer of its own: the **Help Topics** entry opens a web page.
 
-### The Web submenu
+### The Web submenu {#the-web-submenu}
 
 The links are OpenDevelop on GitHub, Documentation, Downloads, Report an Issue, Contributing, Third-Party Notices and Sponsor OpenDevelop, and then
 the projects that OpenDevelop builds on: AvalonEdit, AvalonDock, ILSpy, LibreWPF and SharpDbg. The entries and their web addresses come
 from the menu definition. I did not open them.
 
-### The About window
+### The About window {#the-about-window}
 
 **Help > About...** opens **About OpenDevelop**. Its **About** tab says what OpenDevelop is and lists the version, the .NET version,
 the operating system, the culture, whether the process is 32 or 64 bit, and the memory used. The **Version Info** tab was not opened.

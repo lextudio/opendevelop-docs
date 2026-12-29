@@ -4,7 +4,7 @@ A translation project puts all files with texts into one work area. You see ever
 file it is in, and the same terms are used everywhere. OpenDevelop itself is translated with one. To edit a single file, see
 [Translate .resx files](translator.md).
 
-## Translate OpenDevelop
+## Translate OpenDevelop {#translate-opendevelop}
 
 1. Get the source code: clone `https://github.com/lextudio/OpenDevelop`.
 2. Choose **File > Open > Project/Solution** and open `translations/OpenDevelop.transproj` in it. You do not need to build
@@ -42,7 +42,7 @@ do not use Git, you can send the file instead:
 
 Send the file soon after you downloaded the source code. The longer you wait, the more texts have changed in the meantime.
 
-## Find what to work on
+## Find what to work on {#find-what-to-work-on}
 
 - **Start here** shows only the texts that users see most, such as the main menu and the Start Page. It is a good first round.
 - **Hide reviewed** leaves out what is done. It works together with the other filters.
@@ -68,7 +68,7 @@ and shows it again.
 Some texts have an access key, such as `&Open`, or a placeholder, such as `{0}`. Rest the mouse on the box of the original or of
 the translation to read what to do with it.
 
-## See who translated a text, and who checked it
+## See who translated a text, and who checked it {#see-who-translated-a-text-and-who-checked-it}
 
 The column **State** shows how far each text has come, and so what there is to do:
 
@@ -100,7 +100,7 @@ command or property, and the note of the selected text has the link to it.
 
 When the original text changes, its translation has to be checked again.
 
-## Work with the translation files
+## Work with the translation files {#work-with-the-translation-files}
 
 Translators work on one file for each language, such as `xliff/fr.xlf` in the folder of the project. It has the texts of all
 files of the program, and also what those files cannot hold: the origin, the review and notes. The program does not read it.
@@ -113,7 +113,7 @@ The translation files are XLIFF 2.1, a standard format, so a translation tool th
 The origin of a text changed that way is **Unknown**, and it
 counts as **Not reviewed** until somebody marks it in the Translator.
 
-## Use the same terms
+## Use the same terms {#use-the-same-terms}
 
 The terms are on the right. Each has a preferred translation, and may have others that are allowed, forms of the word, and
 translations that must not be used.
@@ -128,7 +128,7 @@ translations that must not be used.
 The terms are in a TBX file, a standard format that other translation tools read too. The import button takes over the
 terms of another TBX file that your texts use.
 
-## Make a project for your own app
+## Make a project for your own app {#make-a-project-for-your-own-app}
 
 Choose **File > New > Solution** and pick **Translation Project**. The `.transproj` file names the files to translate:
 

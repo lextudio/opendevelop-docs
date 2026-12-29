@@ -7,7 +7,7 @@ runs on Windows, macOS and Linux. This page says what works in each language. Fo
 To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
-## Templates
+## Templates {#templates}
 
 | Template | Short name | Languages |
 |---|---|---|
@@ -26,7 +26,7 @@ A Visual Basic project from a template of the .NET SDK needs one change, the fir
 
 [Migrating a program](../ui-framework/migrating.md) has more about this.
 
-## The designer
+## The designer {#the-designer}
 
 | | WPF | Windows Forms |
 |---|---|---|
@@ -43,7 +43,7 @@ End Sub
 In a Visual Basic form, the designer wrote the button, its text and its event to `Form1.Designer.vb`, and the empty method to `Form1.vb`.
 [Visual designers](designers.md#edit-a-window-or-a-form) has the steps.
 
-## Events in an F# window
+## Events in an F# window {#events-in-an-f-window}
 
 F# has no partial classes. The build makes the whole class `MainWindow` from `MainWindow.xaml`, so the event methods go in a class that inherits from it:
 

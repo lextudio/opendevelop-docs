@@ -61,7 +61,7 @@ features:
     link: /extensibility/
 ---
 
-## Documentation
+## Documentation {#documentation}
 
 - [User manual](manual/README.md): install the IDE, then edit, build and debug your programs.
 - [Extensibility](extensibility/README.md): guides, samples and the API reference for writing add-ins.

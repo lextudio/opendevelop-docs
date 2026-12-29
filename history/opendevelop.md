@@ -1,6 +1,6 @@
 # OpenDevelop, since 2026
 
-## The restart
+## The restart {#the-restart}
 
 LeXtudio forked SharpDevelop on 3 July 2026. The first commit, by Lex Li on the same day, moved the first projects to .NET 11
 and began to remove Windows Forms. The fork keeps the whole git history, so the work of the SharpDevelop team is still
@@ -31,7 +31,7 @@ back into UnoDevelop". That is how the services that find and run unit tests wit
 OpenDevelop, and other services without a user interface were shared the same way. That work stayed in OpenDevelop when
 UnoDevelop ended.
 
-## Becoming cross-platform
+## Becoming cross-platform {#becoming-cross-platform}
 
 SharpDevelop was a Windows program, because WPF runs only there. OpenDevelop runs on macOS and Linux with
 [LibreWPF](https://github.com/wieslawsoltes/LibreWPF) and [LibreWinForms](https://github.com/wieslawsoltes/LibreWinForms),
@@ -91,7 +91,7 @@ That openness answers a practical need. A team that depends on an IDE needs more
 
 Visual Studio, Rider and C# Dev Kit have their own product terms; C# Dev Kit is separate from the open-source VS Code source and Microsoft's C# extension ([C# Dev Kit FAQ](https://code.visualstudio.com/docs/csharp/cs-dev-kit-faq)). OpenDevelop exists because an openly maintainable .NET IDE, supported by an open debugger and UI foundation, remains a need across desktop, mobile and browser development.
 
-## Releases
+## Releases {#releases}
 
 | Version | Date | Main changes |
 |---|---|---|

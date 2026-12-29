@@ -106,7 +106,7 @@ translations are machine-made, and no native speaker has reviewed them.
 I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the display options in ILSpy's dialog, the
 buttons for assembly lists, and the metadata tables on Windows.
 
-## See also
+## See also {#see-also}
 
 - [Read an assembly without its source](assemblies.md)
 - [Debug code that has no source](debugging.md#decompiled-code)

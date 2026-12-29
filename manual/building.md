@@ -1,6 +1,6 @@
 # Building
 
-## Build commands
+## Build commands {#build-commands}
 
 | To do this | Command | Shortcut |
 |---|---|---|
@@ -16,13 +16,13 @@ When a project is selected, the **Build** menu also has commands for that projec
 The build uses MSBuild from the .NET SDK that is selected in **Tools > Options > General > .NET SDK**. If a project targets a
 version of .NET that this SDK does not support, select another one.
 
-## Configurations
+## Configurations {#configurations}
 
 A solution normally has a Debug configuration, which is best for finding mistakes, and a Release configuration, which is
 optimized. Choose one in **Build > Set configuration**, and the platform in **Build > Set platform**. To add or change them,
 choose **Build > Edit configurations/platforms**.
 
-## Errors and output
+## Errors and output {#errors-and-output}
 
 The **Error List** pad lists errors, warnings and messages. Double-click an entry to go to the code. The **Output** pad has
 the full text of the build; choose the **Build** category if it shows something else. If a pad is not visible, open it with
@@ -30,7 +30,7 @@ the full text of the build; choose the **Build** category if it shows something 
 
 ![The Error List pad shows an error in Program.cs](images/error-list.png)
 
-## Packages
+## Packages {#packages}
 
 **Project > Manage Packages** finds, installs, updates and removes NuGet packages. It also shows which packages are
 deprecated or have known vulnerabilities. **Project > Restore Packages** downloads the packages that the project already
@@ -38,7 +38,7 @@ refers to; a build does this too when it is needed.
 
 Where packages come from is set in **Tools > Options > Package Management > Package Sources**. See [NuGet packages](packages.md) for the steps.
 
-## Build options
+## Build options {#build-options}
 
 **Tools > Options > General > Projects and Solutions** sets
 
@@ -58,6 +58,6 @@ The options of a single project are in **Project > Project Options**. Two of its
 
 All pages show the values that the build really uses, also those from `Directory.Build.props`. Saving writes only what you changed. I have not tried these pages yet.
 
-## If a build does not start
+## If a build does not start {#if-a-build-does-not-start}
 
 A solution in Restricted Mode cannot be built. Choose **Tools > Workspace Trust** if you want to trust its folder.

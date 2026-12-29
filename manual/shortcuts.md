@@ -6,7 +6,7 @@ keeps some keys for itself. Change any shortcut in **Tools > Options > General >
 **Find base symbols** has the key Shift+F6. The older key Ctrl+F6 still works on Windows and Linux. macOS keeps
 Ctrl+F6 for itself.
 
-## Files
+## Files {#files}
 
 | To do this | Command | Shortcut |
 |---|---|---|
@@ -21,7 +21,7 @@ Ctrl+F6 for itself.
 | Load the file from disk again | **File > Reload file** | Ctrl+Shift+U |
 | Print | **File > Print** | Ctrl+P |
 
-## Editing
+## Editing {#editing}
 
 | To do this | Command | Shortcut |
 |---|---|---|
@@ -38,7 +38,7 @@ Ctrl+F6 for itself.
 | Collapse or expand all blocks | **Edit > Folding > Toggle all folds** | Ctrl+Shift+L |
 | Collapse the method bodies | **Edit > Folding > Show definitions only** | Ctrl+Shift+P |
 
-## Search and navigation
+## Search and navigation {#search-and-navigation}
 
 | To do this | Command | Shortcut |
 |---|---|---|
@@ -56,7 +56,7 @@ Ctrl+F6 for itself.
 | Set or remove a bookmark | **Search > Toggle Bookmark** | Ctrl+M |
 | Go to the next or previous bookmark | **Search > Next Bookmark**, **Prev Bookmark** | Ctrl+period, Ctrl+comma |
 
-## Building and debugging
+## Building and debugging {#building-and-debugging}
 
 | To do this | Command | Shortcut |
 |---|---|---|
@@ -73,7 +73,7 @@ Ctrl+F6 for itself.
 | Send code to [C# or F# Interactive](interactive.md) | **Edit > Send To C# Interactive**, **Send To F# Interactive** | Alt+Enter |
 | Watch an expression | **Debug > Add watch expression** | Ctrl+F7 |
 
-## Windows and pads
+## Windows and pads {#windows-and-pads}
 
 | To do this | Command | Shortcut |
 |---|---|---|

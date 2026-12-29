@@ -7,7 +7,7 @@ description: 在免費的 OpenDevelop 中設定字型、色彩、漸層、大小
 
 在設計檢視中選取元素後，OpenDevelop 的**屬性**面板會列出可以修改的內容。字型、色彩和版面配置在這裡有了專用的編輯器，WPF 視窗和 Windows Forms 表單使用相同的介面。
 
-## 可以做什麼
+## 可以做什麼 {#what-you-can-do}
 
 - **字型：** [在一處](../manual/designers.md#font-area)選擇字型、大小和樣式。
 - **色彩：** [在屬性下方](../manual/designers.md#brush-area)選取色彩或輸入數值，設計檢視會立即更新。
@@ -18,7 +18,7 @@ description: 在免費的 OpenDevelop 中設定字型、色彩、漸層、大小
 
 每次變更都可以用一次**復原**取消。
 
-## 程式碼會如何變化
+## 程式碼會如何變化 {#what-becomes-of-your-code}
 
 屬性面板沒有自己的專用格式。在 WPF 視窗中，變更會寫成 XAML 中的屬性或元素；在表單中，變更會寫成 `InitializeComponent` 中的一行程式碼，例如使用有名稱的色彩：
 
@@ -26,7 +26,7 @@ description: 在免費的 OpenDevelop 中設定字型、色彩、漸層、大小
 ok.BackColor = System.Drawing.SystemColors.Highlight;
 ```
 
-## 注意事項
+## 注意事項 {#good-to-know}
 
 - Windows Forms 的色彩只是單一色彩，所以這個編輯器不為它提供漸層和影像。
 - 使用微軟 WPF 或 Windows Forms 的專案，只有在 Windows 上才能顯示設計檢視。在 macOS 和 Linux 上，專案必須使用 [OpenAvalon](../ui-framework/migrating.md)。

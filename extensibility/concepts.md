@@ -2,7 +2,7 @@
 
 Five ideas explain most of the API.
 
-## 1. Contributions are declared, not registered
+## 1. Contributions are declared, not registered {#1-contributions-are-declared-not-registered}
 
 An extension consists of classes and static properties marked `[Contribution]`: commands, tool windows, settings and so on.
 Exactly one class derives from `Extension` and describes the extension as a whole:
@@ -24,7 +24,7 @@ The build reads the configurations and writes them to the `.addin` manifest. Ope
 without loading your code. This has one consequence: a configuration is evaluated at build time, so it must not depend on
 anything that is only known at run time.
 
-## 2. An extension runs in its own process
+## 2. An extension runs in its own process {#2-an-extension-runs-in-its-own-process}
 
 By default, OpenDevelop starts your extension in a separate process, when one of its contributions is first used. If the
 extension crashes, the IDE keeps running.
@@ -34,7 +34,7 @@ process alone, such as a project type or a designer view. You then give up that 
 
 The API is the same in both cases.
 
-## 3. Everything is asynchronous
+## 3. Everything is asynchronous {#3-everything-is-asynchronous}
 
 Every call to the IDE returns a `Task` and takes a `CancellationToken` as its last parameter. Your code runs on a background
 thread and never on the UI thread of the IDE.
@@ -42,7 +42,7 @@ thread and never on the UI thread of the IDE.
 - Pass on the token that you were given.
 - Do not block with `.Result` or `.Wait()`.
 
-## 4. You get snapshots, and you change things in batches
+## 4. You get snapshots, and you change things in batches {#4-you-get-snapshots-and-you-change-things-in-batches}
 
 The API never gives you a live object of the IDE. You read a *snapshot*, an unchanging copy of a document or a project at
 one moment. To change something, you send a *batch* that refers to the snapshot:
@@ -56,7 +56,7 @@ EditResponse response = await editor.EditAsync(
 If the user typed something after you took the snapshot, the batch fails as a whole and changes nothing. Check
 `response.Succeeded`, take a new snapshot and try again if that makes sense.
 
-## 5. Constraints are data
+## 5. Constraints are data {#5-constraints-are-data}
 
 `EnabledWhen` and `VisibleWhen` decide when a command is available. They are descriptions that the IDE evaluates itself, not
 code of yours, so your extension does not have to be loaded:
@@ -68,7 +68,7 @@ EnabledWhen = ActivationConstraint.ClientContext(ClientContextKey.Shell.ActiveEd
 
 Combine constraints with `&`, `|` and `!`. `ClientContextKey` lists the values you can test.
 
-## The areas of the API
+## The areas of the API {#the-areas-of-the-api}
 
 Inside a contribution, `Extensibility` leads to these areas:
 
@@ -83,7 +83,7 @@ Inside a contribution, `Extensibility` leads to these areas:
 | `Settings()` | Reading and writing settings |
 | `Configuration()` | Data that your extension stores for itself |
 
-## Your own services
+## Your own services {#your-own-services}
 
 Override `InitializeServices` in the `Extension` class to register services. Contributions receive them through their
 constructors:
@@ -93,7 +93,7 @@ protected override void InitializeServices(IServiceCollection serviceCollection)
 	=> serviceCollection.AddSingleton<Greeter>();
 ```
 
-## Versions
+## Versions {#versions}
 
 The API has a version of its own, the *contract version*, which is independent of the OpenDevelop version. A new minor
 version only adds to the API. A new major version may remove or change parts of it. An extension runs on every OpenDevelop
@@ -108,7 +108,7 @@ This promise does not cover:
 - names that you write as text: the paths of `CommandPlacement.AtPath`, and image resources such as `Icons.16x16.FindIcon`.
   Use `CommandPlacement.KnownPlacements` and `ImageMoniker.KnownValues` where you can.
 
-### Experimental API
+### Experimental API {#experimental-api}
 
 Some types are public only because the IDE consists of several assemblies. The compiler reports an error when you use them,
 and the [API reference](reference/README.md) leaves them out:

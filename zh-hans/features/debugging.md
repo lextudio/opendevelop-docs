@@ -9,7 +9,7 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上调试 .NET 程序。它的�
 
 ![程序停在断点处，并显示变量](../manual/images/debugging.png)
 
-## 可以做什么
+## 可以做什么 {#what-you-can-do}
 
 - 在某一行停下，或只在满足条件、达到命中次数时停下。断点也可以只写日志而不停下。
 - 单步执行、运行到光标处、设置下一条要执行的语句。
@@ -54,6 +54,6 @@ OpenDevelop 可以在 Windows、macOS 和 Linux 上调试 .NET 程序。它的�
 
 命令和快捷键见手册的[调试](../manual/debugging.md)。
 
-## 不支持
+## 不支持 {#not-supported}
 
 不支持调试 .NET Framework 程序。

@@ -8,7 +8,7 @@ things that OpenDevelop does not install:
 
 Razor files use the same server for their HTML parts. Their C# support works without it.
 
-## Install
+## Install {#install}
 
 Install Node.js, then run:
 
@@ -18,7 +18,7 @@ npm install --global vscode-langservers-extracted
 
 Restart OpenDevelop, which looks for both when it starts.
 
-## If it is not found
+## If it is not found {#if-it-is-not-found}
 
 A program that you start from the desktop may have a different `PATH` from your terminal. This happens with `nvm`, for
 example. Either start OpenDevelop from a terminal in which `node` works, or name the server yourself before you start it:

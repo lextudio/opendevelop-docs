@@ -8,12 +8,12 @@ description: OpenDevelop continues SharpDevelop on current .NET, on Windows, mac
 OpenDevelop is a fork of SharpDevelop, made in July 2026 with the whole history of the code. SharpDevelop itself is no longer
 developed. The version numbers continue: the first release of OpenDevelop was 5.2, after SharpDevelop 5.1.
 
-## What stayed
+## What stayed {#what-stayed}
 
 The workbench with its pads, the AvalonEdit editor, the WPF and Windows Forms designers, and a program that grows with
 add-ins. It is still free and open source.
 
-## What changed
+## What changed {#what-changed}
 
 | | SharpDevelop 5.1 | OpenDevelop |
 |---|---|---|
@@ -24,7 +24,7 @@ add-ins. It is still free and open source.
 | Designers | Inside the IDE | In processes of their own, so a fault does not stop the IDE |
 | Add-in API | The AddIn tree | [OpenDevelop.Extensibility](../extensibility/README.md); the AddIn tree is deprecated |
 
-## Before you switch
+## Before you switch {#before-you-switch}
 
 - Move a project of SharpDevelop to SDK style and to current .NET first. OpenDevelop supports only
   [SDK-style projects](../manual/projects.md#sdk-style), and it does not debug .NET Framework programs.

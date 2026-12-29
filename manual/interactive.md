@@ -62,7 +62,7 @@ F# Interactive is `dotnet fsi` of the SDK. `#help;;` lists its commands and `#qu
 
 To stop at breakpoints, debug the file instead: see [C# file-based apps](projects.md#file-based-apps).
 
-## What I tried
+## What I tried {#what-i-tried}
 
 On macOS with Apple silicon and .NET SDK 11, with a test version of 6.0.0: both windows, Alt+Enter by line in both languages, a C# error and an
 exception, `#help`, Ctrl+C in an endless loop, and starting F# Interactive again after `#quit;;`. I did not try `#r`, `#load`, `#reset`, completion, or

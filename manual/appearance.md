@@ -1,6 +1,6 @@
 # Fonts, colors and themes
 
-## Theme of the IDE
+## Theme of the IDE {#theme-of-the-ide}
 
 Choose the theme of the windows and menus in **Tools > Options > General > IDE theme**: Visual Studio Light, Dark or Blue.
 
@@ -17,7 +17,7 @@ window is translucent.
 The boxes with questions and warnings follow the theme. Press Y or N to answer a yes-or-no question, and Ctrl+C to copy the text, for example for a bug report. Escape cancels, but a question that has only **Yes** and **No**
 stays open. I have not tried this yet.
 
-## Editor font
+## Editor font {#editor-font}
 
 Choose the font and its size in **Tools > Options > Text Editor > General**. The same page turns ligatures on. The editor
 font does not change menus and pads.
@@ -40,7 +40,7 @@ Note that
 - On macOS, OpenDevelop uses Core Text for small text in the editor, menus and pads.
 - On Linux, OpenDevelop uses FreeType. If the system FreeType library is missing, OpenDevelop uses the built-in renderer.
 
-## Colors of the code
+## Colors of the code {#colors-of-the-code}
 
 **Tools > Options > Text Editor > Syntax Theme** chooses the colors of the code in every file that has colors, C# included.
 You choose one theme for the light IDE themes and one for the dark ones. The editor changes between them with the IDE, and a
@@ -53,7 +53,7 @@ new choice applies at once.
 
 The theme also colors the names that the language service knows, such as classes, methods, parameters and fields.
 
-### Your own syntax themes
+### Your own syntax themes {#your-own-syntax-themes}
 
 Custom syntax themes are new in 6.0.0. They are on the page **Tools > Options > Text Editor > Custom Syntax Themes**.
 Each theme has a name, and it is kept until you delete it. It appears under **Syntax Theme** as "*name* (custom)", on the
@@ -90,7 +90,7 @@ selection, line numbers, markers and the column ruler. Its import button takes t
 
 These settings only change colors. Completion, errors and navigation do not depend on them.
 
-## If a file has no colors
+## If a file has no colors {#if-a-file-has-no-colors}
 
 The language of a file is recognized by its extension, so check that first. A solution in Restricted Mode has only basic
 coloring; see [Your first project](first-project.md#open-a-project-you-already-have).

@@ -4,7 +4,7 @@ DevFlow lets a program or a script look at a running desktop application and ope
 a screenshot, click, type, and call functions that the application offers for this purpose. OpenDevelop uses it to test
 itself, and it can do the same for your own application.
 
-## How it works
+## How it works {#how-it-works}
 
 An application that includes a DevFlow **agent** starts a small web server on the local machine. The server answers
 HTTP requests with JSON. Anything that can send HTTP requests can then use it: a shell script, a test, or an AI coding
@@ -24,7 +24,7 @@ The parts are:
 The pages say for each request whether it was run for them. The command-line tools, the inspector and the broker were not
 tried at all.
 
-## The agents
+## The agents {#the-agents}
 
 There is one agent package for each UI framework. The sources are in the
 [ui-labs repository](https://github.com/lextudio/ui-labs).
@@ -41,7 +41,7 @@ There is one agent package for each UI framework. The sources are in the
 
 All of them answer the same requests, so a script that works with one works with the others.
 
-## Where to go next
+## Where to go next {#where-to-go-next}
 
 - [Add DevFlow to your application](add-to-your-app.md): the package, three lines of code, and a first request.
 - [The HTTP API](http-api.md): every request, and the lease that a caller needs before it changes anything.

@@ -5,7 +5,7 @@ A T4 template is a file with the extension `.tt` that writes another file: a cla
 
 These steps were tried on macOS (Apple silicon) with a Console App project in a test version of 6.0.0. I did not try 5.9.8.
 
-## Set up a template
+## Set up a template {#set-up-a-template}
 
 The command only runs templates whose project item names a generator. Visual Studio writes this into the project file, and so did I:
 
@@ -24,7 +24,7 @@ runs the template, and `TextTemplatingFilePreprocessor`, which writes a class (s
 I did not try the **Add > New File** window to see whether it adds the generator for a `.tt` file. In the test the `.tt` and `.ttinclude`
 files were not listed in the Projects pad, so open them with **File > Open**.
 
-## Run a template
+## Run a template {#run-a-template}
 
 The template `Hello.tt` was:
 
@@ -50,17 +50,17 @@ Notes from the test:
 - The text `$(ProjectName)` inside the body of the template was written as it is. According to the program code, the project and solution
   placeholders such as `$(ProjectDir)` are replaced in paths of directives; I only tried the text case.
 
-## Saving a template
+## Saving a template {#saving-a-template}
 
 I opened `Hello.tt`, changed `v1` to `v2` and saved the file. `Hello.txt` then held `v2` without my running the command again.
 
-## Generate a class that runs at run time
+## Generate a class that runs at run time {#generate-a-class-that-runs-at-run-time}
 
 With the generator `TextTemplatingFilePreprocessor` the output is not the text but a C# class. For a template `Pre.tt` it wrote
 `Pre.cs` with the namespace `T4Demo` and a class `Pre`, with a method `TransformText()` and a base class `PreBase`. I did not compile a
 program that calls it.
 
-## Errors in a template
+## Errors in a template {#errors-in-a-template}
 
 A template with a syntax error (`<# int x = ; #>` on line 2) writes no output file. Saving the template put an entry into
 the **Error List**: "Invalid expression term ';'", with the file `Broken.tt`, line 2 and column 10. The **Custom Tool** category of the
@@ -69,7 +69,7 @@ the **Error List**: "Invalid expression term ';'", with the file `Broken.tt`, li
 When the error was in an included file (`<#@ include file="Common.ttinclude" #>`), the entry named `Common.ttinclude` and the line in that
 file. After I fixed the error and saved the template again, the entry went away and the output file was written.
 
-## Not tried
+## Not tried {#not-tried}
 
 - Windows and Linux.
 - The **Add > New File** window for a `.tt` file, and the right-click commands of the Projects pad for a template.

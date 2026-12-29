@@ -79,7 +79,7 @@ right-click it and choose **Reload**.
 
 Clear **Decompile code without symbols while debugging** if you do not want decompiled code during a debugging session.
 
-## Tried and not tried
+## Tried and not tried {#tried-and-not-tried}
 
 I tried these steps on macOS and Linux with Newtonsoft.Json, Serilog, the libraries of .NET and programs of my own, mostly through the IDE's
 automation. On Windows the developers tried opening from the GAC and from a running process.

@@ -8,7 +8,7 @@ description: Set fonts, colors, gradients, sizes and margins in the free OpenDev
 The **Properties** pad of OpenDevelop shows what you can change about the element that you selected in a design. From 6.0.0,
 fonts, colors and layout have editors of their own there. They look the same for a WPF window and for a Windows Forms form.
 
-## What you can do
+## What you can do {#what-you-can-do}
 
 - **Font:** choose the family, the size and the styles [in one place](../manual/designers.md#font-area).
 - **Color:** pick a color, or type its numbers, [below the property](../manual/designers.md#brush-area). The design shows it at once.
@@ -19,7 +19,7 @@ fonts, colors and layout have editors of their own there. They look the same for
 
 One **Undo** takes back one change.
 
-## What becomes of your code
+## What becomes of your code {#what-becomes-of-your-code}
 
 The pad has no format of its own. A change in a WPF window is an attribute or an element in the XAML. A change in a form is a line in
 `InitializeComponent`, such as this one for a color with a name:
@@ -28,7 +28,7 @@ The pad has no format of its own. A change in a WPF window is an attribute or an
 ok.BackColor = System.Drawing.SystemColors.Highlight;
 ```
 
-## Good to know
+## Good to know {#good-to-know}
 
 - Windows Forms has no gradients or images in this editor, because its colors are plain colors.
 - For Microsoft's WPF and Windows Forms, the design view works only on Windows. On macOS and Linux, the project needs

@@ -10,7 +10,7 @@ format of its own.
 
 ![A form in the designer with a new button selected and its properties](../manual/images/designer-properties.png)
 
-## What you can do
+## What you can do {#what-you-can-do}
 
 - Drag controls from the **Toolbox** pad onto a form.
 - Change them in the **Properties** pad; each change becomes a line of code in `InitializeComponent`.
@@ -22,7 +22,7 @@ format of its own.
 
 [Visual designers](../manual/designers.md#windows-forms) in the manual has the steps, and says what was tried on which system.
 
-## On macOS and Linux
+## On macOS and Linux {#on-macos-and-linux}
 
 Microsoft's Windows Forms runs only on Windows. On macOS and Linux the designer needs a project that uses OpenAvalon, an
 open-source framework that runs Windows Forms there. For many programs that is one line in the project file. See
@@ -30,7 +30,7 @@ open-source framework that runs Windows Forms there. For many programs that is o
 
 ![The form of the sample program in the design view on macOS](../ui-framework/images/winforms-after.png)
 
-## Good to know
+## Good to know {#good-to-know}
 
 A change touches only its own statements, in the order that Visual Studio writes.
 Commit your work before you try it on an existing form.

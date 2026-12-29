@@ -9,13 +9,13 @@ This page walks through a small Android app, from the template to an Android emu
 To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
-## What you need first
+## What you need first {#what-you-need-first}
 
 - The .NET **Android workload**: `dotnet workload install android`.
 - The Android SDK (see [Android SDK and emulators](android.md)) with the platform the template targets, and an emulator (AVD).
 - A **JDK 17**. The build tools reject some other versions; the machine used here had JDK 8, 11, 17 and 25 installed, and 17 was used.
 
-## Create and build the app
+## Create and build the app {#create-and-build-the-app}
 
 ```
 dotnet new android -n AndroidApp
@@ -46,14 +46,14 @@ adb shell am start -n com.companyname.AndroidApp/crc64e75cd28e16296800.MainActiv
 The activity name has a generated hash; `adb shell cmd package resolve-activity --brief com.companyname.AndroidApp` prints yours. The app
 showed "Hello, Android!".
 
-## Run it from OpenDevelop
+## Run it from OpenDevelop {#run-it-from-opendevelop}
 
 1. Choose **File > Open** and pick `AndroidApp.csproj`; OpenDevelop makes an `AndroidApp.sln` next to it.
 2. Start the emulator. The device choice for the project offers **Automatic** and each connected device or emulator (here `emulator-5554`).
 3. Choose **Debug > Start Debugging** (F5). The **Debug** output said "Connecting to Android debug adapter..." and then "Connected to Android debug
    adapter", about a minute after the start, and the app was running in the emulator.
 
-## What was tried
+## What was tried {#what-was-tried}
 
 On macOS (Apple silicon) with the Android workload 37.2, an arm64 Android 15 emulator and OpenDevelop 6.0: the command-line build, install and
 launch, and **Debug > Start Debugging**, which connected the debug adapter and ran the app. The IDE run happened after the command-line

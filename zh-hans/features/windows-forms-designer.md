@@ -9,7 +9,7 @@ OpenDevelop 自带 Windows Forms 可视化设计器。它直接读写窗体的 `
 
 ![设计器里的窗体，选中了新按钮并显示其属性](../manual/images/designer-properties.png)
 
-## 可以做什么
+## 可以做什么 {#what-you-can-do}
 
 - 从**工具箱**把控件拖到窗体上。
 - 在**属性**面板里修改控件，每次修改都会成为 `InitializeComponent` 里的代码。
@@ -21,13 +21,13 @@ OpenDevelop 自带 Windows Forms 可视化设计器。它直接读写窗体的 `
 
 具体步骤，以及在哪个系统上试过什么，见手册的[可视化设计器](../manual/designers.md#windows-forms)。
 
-## 在 macOS 和 Linux 上使用
+## 在 macOS 和 Linux 上使用 {#on-macos-and-linux}
 
 微软的 Windows Forms 只能在 Windows 上运行。在 macOS 和 Linux 上，项目需要使用开源框架 OpenAvalon，它能在这些系统上运行 Windows Forms。很多程序只需修改项目文件里的一行，见[迁移 Windows Forms 程序](../ui-framework/migrating.md#windows-forms)，该页也列出了需要额外处理的部分。
 
 ![在 macOS 上显示的示例窗体](../ui-framework/images/winforms-after.png)
 
-## 注意
+## 注意 {#good-to-know}
 
 一次修改只会改动与它有关的语句，顺序与 Visual Studio 写出的相同。在已有窗体上试用前，请先提交代码。
 

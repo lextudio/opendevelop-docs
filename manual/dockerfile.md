@@ -5,7 +5,7 @@ This is part of the Container Manager AddIn, one of the [extra AddIns](extra-add
 OpenDevelop colors Dockerfiles with the AddIn alone. Completion, hover, problems, formatting and the outline need a language
 server, which OpenDevelop does not install. You do not need Docker.
 
-## Which files
+## Which files {#which-files}
 
 The AddIn takes these names, in any letter case:
 
@@ -15,7 +15,7 @@ The AddIn takes these names, in any letter case:
 
 A file whose extension belongs to another language stays with that language. `Dockerfile.cs` is a C# file.
 
-## What the language server gives you
+## What the language server gives you {#what-the-language-server-gives-you}
 
 With the language server, a Dockerfile has these:
 
@@ -32,7 +32,7 @@ With the language server, a Dockerfile has these:
 
 Find References is not available, because this server does not offer it.
 
-## Install the language server
+## Install the language server {#install-the-language-server}
 
 You need two things:
 
@@ -48,7 +48,7 @@ npm install --global dockerfile-language-server-nodejs
 
 After that, open any Dockerfile again. You do not have to restart OpenDevelop.
 
-## Where OpenDevelop looks
+## Where OpenDevelop looks {#where-opendevelop-looks}
 
 OpenDevelop looks for the server in this order and stops at the first place that has it:
 
@@ -61,7 +61,7 @@ OpenDevelop looks for the server in this order and stops at the first place that
 OpenDevelop runs the server with the `node` that it finds beside it. So `nvm` works, and you do not have to start OpenDevelop
 from a terminal.
 
-## If it is not found
+## If it is not found {#if-it-is-not-found}
 
 Opening a Dockerfile then adds a message, not an error, to the **Error List**. Its source is **Container Manager**, and it says
 whether Node.js or the npm package is missing. The coloring still works.
@@ -69,7 +69,7 @@ whether Node.js or the npm package is missing. The coloring still works.
 Choose **Open Help Link** in the context menu of the message to come to this page. Install what is missing, as above, and open a
 Dockerfile again.
 
-## What was tried
+## What was tried {#what-was-tried}
 
 On macOS with Apple silicon, with `dockerfile-language-server-nodejs` 0.15.0 found on the `PATH`, in the IDE: problems,
 completion, hover, Go to Definition, formatting, semantic coloring and the **Outline** pad worked, also in a file named

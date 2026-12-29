@@ -3,7 +3,7 @@
 This page explains where the colors in the editor come from. To change them, see
 [Fonts, colors and themes](appearance.md#colors-of-the-code).
 
-## Two layers
+## Two layers {#two-layers}
 
 The colors of a file come from two layers, one on top of the other.
 
@@ -18,7 +18,7 @@ which name is a class, a struct, a method or a field. It paints these names on t
 The language service needs the project and its references. In a solution in Restricted Mode it does not run, so only the
 grammar's colors are left; see [Why OpenDevelop asks whether you trust a folder](workspace-trust.md).
 
-## What each setting changes
+## What each setting changes {#what-each-setting-changes}
 
 | Setting | Changes |
 |---|---|
@@ -30,7 +30,7 @@ Both layers take their colors from the syntax theme. For a name such as a class 
 color it finds: the color set in a custom theme for that kind of name, then the theme's color for the matching kind of code,
 then a fixed color.
 
-## Coming from SharpDevelop
+## Coming from SharpDevelop {#coming-from-sharpdevelop}
 
 SharpDevelop colored code with its own `.xshd` definitions. OpenDevelop no longer uses them, and it does not read `.xshd`
 files. A language without a TextMate grammar has no colors.

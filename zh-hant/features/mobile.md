@@ -9,14 +9,14 @@ OpenDevelop 可以建置 Android 與 iOS 的 .NET 應用程式，在模擬器中
 
 ![Android 模擬器中的 .NET 應用程式](../../manual/images/android-hello.png)
 
-## 可以做什麼
+## 可以做什麼 {#what-you-can-do}
 
 - 選擇模擬器或已連接的裝置，然後按 F5。
 - 用 **Android SDK 管理員**安裝 Android 平台，用**裝置管理員**建立模擬器。
 - 在應用程式的中斷點停下。
 - 可以把應用程式和它的伺服器端設為[多個啟始專案](../manual/several-projects.md)，一起偵錯。
 
-## 需要準備什麼
+## 需要準備什麼 {#what-you-need}
 
 | 應用程式 | 系統 | 工具 |
 |---|---|---|

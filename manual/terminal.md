@@ -5,14 +5,14 @@ IDE. Open it with **View > Terminal** (Ctrl and the backtick key). **View > New 
 
 ![The Terminal pad below the editor, started in the project folder](images/git.png)
 
-## Start a terminal in a folder
+## Start a terminal in a folder {#start-a-terminal-in-a-folder}
 
 Right-click a solution, project or file in the **Projects** pad and choose **Open in Terminal**. The terminal starts in that
 folder.
 
 **Open command prompt here** in the context menu of a file tab opens the Terminal pad too. I have not tried it.
 
-## Work with several terminals
+## Work with several terminals {#work-with-several-terminals}
 
 The toolbar of the pad has
 
@@ -21,10 +21,10 @@ The toolbar of the pad has
 - **Kill Terminal**, which ends the current one;
 - **Clear**, **Find** (Ctrl+Shift+F) and **Copy**.
 
-## Send text to the terminal
+## Send text to the terminal {#send-text-to-the-terminal}
 
 Select text in the editor, right-click, and choose **Send to Terminal** to send it to the terminal.
 
-## Use the mouse in a terminal program
+## Use the mouse in a terminal program {#use-the-mouse-in-a-terminal-program}
 
 A program that uses the mouse also gets the right and the middle button, not only the left one and the wheel. Not tried.

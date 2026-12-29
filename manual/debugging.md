@@ -20,7 +20,7 @@ Console.WriteLine(total);
 To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn-csharp.md), [Your first console program](walkthroughs/first-console-program.md), [Advanced debugging](walkthroughs/advanced-debugging.md).
 <!-- /walkthroughs -->
 
-## Stop at a line
+## Stop at a line {#stop-at-a-line}
 
 1. Click in the margin at the left of `total += i;`, or put the caret on the line and press F7. A red mark shows the
    breakpoint.
@@ -31,7 +31,7 @@ To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn
 4. Press F10 to run the line. `total` becomes 1.
 5. Press F5 to continue until the breakpoint is reached again, or Shift+F5 to end the program.
 
-## Commands
+## Commands {#commands}
 
 | To do this | Command | Shortcut |
 |---|---|---|
@@ -48,7 +48,7 @@ To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn
 
 While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.
 
-## Breakpoints that do more
+## Breakpoints that do more {#breakpoints-that-do-more}
 
 Right-click a breakpoint to change when it stops:
 
@@ -58,7 +58,7 @@ Right-click a breakpoint to change when it stops:
 
 The **Breakpoints** pad lists all breakpoints. You can disable one there without losing it.
 
-## Look at the program
+## Look at the program {#look-at-the-program}
 
 These pads are in the **View > Debug** menu:
 
@@ -71,7 +71,7 @@ These pads are in the **View > Debug** menu:
 | **Console** | Evaluates an expression that you type |
 | **Loaded modules** | The assemblies that are loaded |
 
-## Choose what F5 starts
+## Choose what F5 starts {#choose-what-f5-starts}
 
 F5 starts the startup project, which you set with **Project > Set as StartUp Project**. The list on the Debug toolbar has the
 profiles from its `Properties/launchSettings.json`, which set arguments, environment variables and URLs. For a project that
@@ -81,7 +81,7 @@ A folder that you [open without a solution](projects.md#open-a-folder) can be de
 `.vscode/launch.json`. I tried one `node` configuration: the toolbar's **Run** button started the program with its `args`
 and stopped at a breakpoint. This needs Node.js. Other configuration types were not tried.
 
-## Debug something that already runs
+## Debug something that already runs {#debug-something-that-already-runs}
 
 **Debug > Attach to Process** connects the debugger to a running .NET program. **Debug > Debug executable** starts a program
 that is not part of the solution. You can also attach while you already debug a program.
@@ -99,7 +99,7 @@ console apps, not on Windows or Linux, and I did not try closing OpenDevelop.
 **Debug > Reattach to Process** attaches again to the last program, also when it was started again in the meantime. I tried it with a
 console app on macOS.
 
-## Debug several programs
+## Debug several programs {#debug-several-programs}
 
 The debugger can debug more than one program at a time, for example several [startup projects](projects.md#the-startup-project),
 the services of an [Aspire](aspire.md) app, or a process that you attach to while you debug. When one program stops, the others are paused as well, and **Continue** runs them all on. To let the others run, clear
@@ -115,7 +115,7 @@ I tried two startup projects and two services of an Aspire app on macOS with App
 both programs were listed, each could be chosen, and **Stop** ended them. I also attached to a second program: **Stop** ended the started one, and the attached one ran on. I did not try another program stopping while
 you look at one.
 
-## Step into a package
+## Step into a package {#step-into-a-package}
 
 The debugger can open the source of a NuGet package through SourceLink, when the package records where its
 source is. The source is downloaded when you step into the package or select one of its frames. I have not tried this.
@@ -191,7 +191,7 @@ The developers tried this in the IDE on Windows x64, with a test version of 6.0.
 
 To open and build the C++ library in OpenDevelop too, see [C++ projects](cpp-projects.md).
 
-## Change code while it runs
+## Change code while it runs {#change-code-while-it-runs}
 
 **Debug > Start Hot Reload** starts the program with Hot Reload, if the kind of project supports it. Edit the code, then
 choose **Debug > Apply Hot Reload Changes**. **Tools > Options > Debugging > General** can apply changes each time you save.
@@ -281,7 +281,7 @@ program crashed (`DOTNET_DbgEnableMiniDump=1`), and one that I saved at a breakp
 **Just My Code.** The option in **Tools > Options > Debugging** is on at first. With
 the option off, **Step Into** goes [into libraries](#decompiled-code).
 
-## If a breakpoint is not hit
+## If a breakpoint is not hit {#if-a-breakpoint-is-not-hit}
 
 - Build the Debug configuration. Release code is optimized, so a line may no longer exist on its own.
 - Build again if the code changed since the last build.

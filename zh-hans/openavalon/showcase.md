@@ -12,7 +12,7 @@ description: 用 OpenAvalon 构建的真实应用，包括一个 IDE 和一个�
 | [OpenDevelop](#opendevelop) | C# 和 .NET 的 IDE | SharpDevelop，只支持 Windows | Windows、macOS 和 Linux |
 | [Rehosted Workflow Designer](#rehosted-workflow-designer) | 工作流设计器 | .NET Framework 4.5.2，只支持 Windows | .NET 10，支持 Linux、macOS 和 Windows |
 
-## OpenDevelop
+## OpenDevelop {#opendevelop}
 
 [OpenDevelop](/zh-hans/) 是延续 SharpDevelop 的 IDE，由 LeXtudio 开发。SharpDevelop 只能在 Windows 上运行。有了 OpenAvalon，同样的 WPF 界面可以在 Windows、macOS 和 Linux 上运行，包括停靠窗口、代码编辑器、设计器、调试器、终端和许多工具窗口。
 
@@ -22,7 +22,7 @@ description: 用 OpenAvalon 构建的真实应用，包括一个 IDE 和一个�
 
 [功能](../features/README.md) · [源代码](https://github.com/lextudio/OpenDevelop)
 
-## Rehosted Workflow Designer
+## Rehosted Workflow Designer {#rehosted-workflow-designer}
 
 Andrei Oros 的 [Rehosted Workflow Designer](https://github.com/orosandrei/Rehosted-Workflow-Designer) 演示如何把 Windows Workflow Foundation 的设计器放进你自己的应用。2014 年的原版需要 .NET Framework 和 Windows。2026 年 12 月，作者把它移植到了 .NET 10 和 OpenAvalon，工作流运行时改用 [CoreWF](https://github.com/UiPath/CoreWF)。
 

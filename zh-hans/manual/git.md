@@ -71,7 +71,7 @@ OpenDevelop 会显示文件的 Git 状态。它还为仓库提供两个视图：
 
 不是 UTF-8 文本的文件只能整体暂存。
 
-## Git Workbench
+## Git Workbench {#git-workbench}
 
 打开**视图 > Git Workbench**。一个标签页会显示最新的 300 个提交，以及分支、标签和储藏条目。**加载更多**会显示更早的提交。
 

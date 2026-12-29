@@ -15,7 +15,7 @@ settings with it.
 | [OpenDecompile](opendecompile.md) | Open .NET assemblies and read them as C#, as in ILSpy |
 | [OpenProbe](openprobe.md) | Profile a .NET program, take heap snapshots and memory dumps, and open captures |
 
-## State of these apps
+## State of these apps {#state-of-these-apps}
 
 These apps are new, and I have only run them locally:
 
@@ -26,7 +26,7 @@ These apps are new, and I have only run them locally:
 The same features are in OpenDevelop 6.0, as add-ins. The pages [Dockerfile highlighting and completion](../manual/dockerfile.md),
 [Use OpenDevelop as an ILSpy replacement](../manual/ilspy.md) and [Extra AddIns](../manual/extra-addins.md) describe them there.
 
-## How they are made
+## How they are made {#how-they-are-made}
 
 An app of this kind is the OpenDevelop window and add-in loader with a product file, which names the app, its icon, and the parts of the
 IDE that it shows. The features come from the extension, the same one that the IDE loads. The design is in

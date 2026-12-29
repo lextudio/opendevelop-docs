@@ -61,7 +61,7 @@ features:
     link: /zh-hant/extensibility/
 ---
 
-## 文件
+## 文件 {#documentation}
 
 - [使用手冊](manual/README.md)：安裝 IDE，然後編輯、建置和偵錯你的程式。
 - [擴充開發](extensibility/README.md)：撰寫增益集的指南、範例和 API 參考（API 參考為英文）。

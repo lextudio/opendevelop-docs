@@ -20,7 +20,7 @@ For examples targeting desktop, iOS, Android and the browser, see the
 [OpenAvalon samples](https://github.com/lextudio/openavalon/tree/main/samples). Platform workloads and additional tools
 are required for mobile and browser targets.
 
-## Turn on the XAML source generator
+## Turn on the XAML source generator {#turn-on-the-xaml-source-generator}
 
 To compile XAML with the OpenAvalon source generator, add:
 
@@ -30,7 +30,7 @@ To compile XAML with the OpenAvalon source generator, add:
 </PropertyGroup>
 ```
 
-## Report a problem
+## Report a problem {#report-a-problem}
 
 Open an issue in [OpenDevelop](https://github.com/lextudio/OpenDevelop/issues/new/choose); see
 [OpenAvalon](openavalon.md#report-a-problem).

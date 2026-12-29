@@ -7,11 +7,11 @@ description: OpenDevelop 在現在的 .NET 上延續 SharpDevelop，支援 Windo
 
 OpenDevelop 是 SharpDevelop 的分支，建立於 2026 年 7 月，保留了完整的程式碼歷史。SharpDevelop 本身已停止開發。版本號碼也延續下來：SharpDevelop 5.1 之後，OpenDevelop 的第一個版本是 5.2。
 
-## 保留的部分
+## 保留的部分 {#what-stayed}
 
 有各種面板的工作環境、AvalonEdit 編輯器、WPF 與 Windows Forms 設計工具，以及可以用增益集擴充的架構。它依然免費且開放原始碼。
 
-## 改變的部分
+## 改變的部分 {#what-changed}
 
 | | SharpDevelop 5.1 | OpenDevelop |
 |---|---|---|
@@ -22,7 +22,7 @@ OpenDevelop 是 SharpDevelop 的分支，建立於 2026 年 7 月，保留了完
 | 設計工具 | 在 IDE 處理序內 | 在獨立的處理序中，發生錯誤也不會拖垮 IDE |
 | 增益集 API | AddIn 樹 | [OpenDevelop.Extensibility](../extensibility/README.md)，AddIn 樹已淘汰 |
 
-## 移轉之前
+## 移轉之前 {#before-you-switch}
 
 - 先把 SharpDevelop 的專案改成 SDK 樣式，並升級到現在的 .NET。OpenDevelop 只支援 [SDK 樣式的專案](../manual/projects.md#sdk-style)，也無法偵錯 .NET Framework 程式。
 - SharpDevelop 的增益集需要修改才能使用，請見[增益集移轉說明](../extensibility/from-addin-tree.md)。

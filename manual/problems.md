@@ -6,7 +6,7 @@ comments such as `TODO`. For the build itself, see [Building](building.md).
 These steps were tried on macOS in OpenDevelop 5.9.8 with the TipCalculator sample of
 [Your first OpenAvalon program](../ui-framework/first-program.md). Where the text says 6.0, I tried it again in a test version of 6.0.0.
 
-## Error List
+## Error List {#error-list}
 
 ![The Error List pad with its three buttons](images/error-list-pad.png)
 
@@ -39,7 +39,7 @@ to reach the compiler.
 Open the pad with **View > Errors**. Double-clicking an entry goes to the code, as in [Building](building.md#errors-and-output). In 6.0 a double-click on the error above opened `Tip.cs` with the caret
 on line 7, column 18; the first click only selected the row. In the Task List it worked too, as shown below.
 
-## Task List
+## Task List {#task-list}
 
 ![The Task List pad with a TODO and a HACK](images/task-list.png)
 
@@ -53,7 +53,7 @@ The **Task List** pad collects comments that start with a tag. I put these two l
 The pad listed both with their line (7 and 8), the text and the file. The columns are `!`, **Line**, **Description**, **File**
 and **Path**. A double-click on the `TODO` row put the caret on line 7, column 5, in the editor.
 
-### Tags
+### Tags {#tags}
 
 There is one button for each tag at the top of the pad: `TODO`, `HACK`, `FIXME`, `UNDONE` and `NOTE`. A pressed button shows the
 comments of that tag. With `TODO` switched off, the list kept only the `HACK` entry. **Tools > Options** has a **Task list**
@@ -62,7 +62,7 @@ the box **Name** and the buttons **Add**, **Change** and **Remove**. To add a ta
 I added `MYTAG`, and a `// MYTAG: three` comment appeared in the pad. I added it through the IDE's
 automation and did not restart the IDE to see that it stays.
 
-### Which comments are found
+### Which comments are found {#which-comments-are-found}
 
 In 6.0 I tried these comments in a C# file, in a file with the ending `.vb`, in a file with the ending `.txt` and in a XAML file. The pad was set to the current
 file:
@@ -87,7 +87,7 @@ file:
 So the tag must start the comment, in capital letters. In 5.9.8 the Visual Basic comments were not found and a line with `//` in
 a string before the comment was not listed; both work in 6.0. A tab before the tag was not tried again.
 
-### The list does not follow every edit
+### The list does not follow every edit {#the-list-does-not-follow-every-edit}
 
 When I typed `// TODO: live` and a final Enter into a file, the entry appeared at once. When I then undid the typing, the entry stayed in
 the list, and its text was wrong: it showed `TODO: liveusing System.ComponentModel;`, which joins the old comment with the line that
@@ -95,7 +95,7 @@ followed it. It went away when the files were scanned again, which I did with a 
 when you opened it, pressed Enter in it, and in a few other cases; I did not check which other cases still count in 6.0. Saving
 the file was not tried this time. If an entry is out of date, open the file again. In 5.9.8, pressing Enter in the file also worked.
 
-### Scope
+### Scope {#scope}
 
 The box at the left of the buttons says where the pad looks. It showed **Solution**. The pad knows these scopes: solution,
 project, all opened files, the current file, the namespace and the current class. Setting the scope to the current file kept

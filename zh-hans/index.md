@@ -61,7 +61,7 @@ features:
     link: /zh-hans/extensibility/
 ---
 
-## 文档
+## 文档 {#documentation}
 
 - [用户手册](manual/README.md)：安装 IDE，然后编辑、生成和调试你的程序。
 - [扩展开发](extensibility/README.md)：编写插件的指南、示例和 API 参考（API 参考为英文）。

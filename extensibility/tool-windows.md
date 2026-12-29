@@ -5,7 +5,7 @@ a data context. OpenDevelop renders the XAML and keeps the bindings up to date a
 
 The complete code for this guide is in the [WordCount](samples/WordCount) sample.
 
-## The tool window
+## The tool window {#the-tool-window}
 
 ```csharp
 [Contribution]
@@ -24,7 +24,7 @@ public sealed class WordCountToolWindow : ToolWindow
 `Placement` is where the window first appears: `Left`, `Right`, `Bottom`, `Floating`, or `Document` for a tab beside the open
 files. With `AllowAutoCreation = false` it stays closed until the user or your code shows it.
 
-## The XAML
+## The XAML {#the-xaml}
 
 ```xml
 <StackPanel xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" Margin="8">
@@ -39,7 +39,7 @@ The XAML has these limits:
 - It has no code-behind and no event handlers. Use bindings and commands.
 - To show an image that you ship, bind to its `file:///` URI, not to a plain path.
 
-## The data context
+## The data context {#the-data-context}
 
 Derive from `NotifyPropertyChangedObject`. Set properties through `SetProperty`, and use `AsyncCommand` for buttons:
 
@@ -67,13 +67,13 @@ Properties can be text, numbers, booleans, other such objects, and lists of them
 changes. If your process ends, the IDE creates the tool window again with a new data context, so store anything that must
 not be lost.
 
-## Show it
+## Show it {#show-it}
 
 ```csharp
 await Extensibility.Shell().ShowToolWindowAsync<WordCountToolWindow>(activate: true, cancellationToken);
 ```
 
-## Prompts and dialogs
+## Prompts and dialogs {#prompts-and-dialogs}
 
 For a question, you do not need any XAML:
 

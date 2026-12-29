@@ -52,11 +52,11 @@ features:
 
 [進一步了解這些應用程式](/zh-hant/openavalon/showcase)
 
-## 開始探索
+## 開始探索 {#start-exploring}
 
 OpenAvalon 開發套件以預覽版本發行於 nuget.org。功能與應用程式相容性因平台而異。閱讀[安裝指南](/zh-hant/ui-framework/use-openavalon)，查看[專案介紹](/zh-hant/openavalon/introducing)與[範例](https://github.com/lextudio/openavalon/tree/main/samples)。
 
-## 一個檢視，更多平台
+## 一個檢視，更多平台 {#one-view-many-places}
 
 ![OpenAvalon 健康展示程式執行於 macOS、iOS、Android 和 Web](/openavalon/poster-preview184.png)
 

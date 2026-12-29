@@ -10,7 +10,7 @@ a change in the XAML file.
 
 ![A WPF window in the designer, with the Toolbox pad next to it](../manual/images/designer-tools.png)
 
-## What you can do
+## What you can do {#what-you-can-do}
 
 - Drag controls from the **Toolbox** pad onto the window.
 - Type XAML, and see the design [follow while you type](../manual/designers.md#live-design).
@@ -20,7 +20,7 @@ a change in the XAML file.
 
 [Visual designers](../manual/designers.md) in the manual has the steps.
 
-## Which projects work where
+## Which projects work where {#which-projects-work-where}
 
 | Your project uses | Windows | macOS and Linux |
 |---|---|---|
@@ -33,13 +33,13 @@ more work.
 
 ![The same window in the design view on macOS after the change](../ui-framework/images/wpf-after.png)
 
-## Questions
+## Questions {#questions}
 
-### Is the designer free?
+### Is the designer free? {#is-the-designer-free}
 
 Yes. OpenDevelop has the MIT license, also for commercial work.
 
-### Can I design a WPF window on a Mac?
+### Can I design a WPF window on a Mac? {#can-i-design-a-wpf-window-on-a-mac}
 
 Yes, if the project uses OpenAvalon. [Your first OpenAvalon program](../ui-framework/first-program.md) starts from nothing.
 

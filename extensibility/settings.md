@@ -13,7 +13,7 @@ public static class HelloSettings
 The arguments are the id, the name that users see, and the default value. Start the id with the name of your extension, and
 do not change it later: the stored value belongs to the id.
 
-## Kinds of settings
+## Kinds of settings {#kinds-of-settings}
 
 | Method | Value |
 |---|---|
@@ -27,7 +27,7 @@ do not change it later: the stored value belongs to the id.
 `Setting.FormattedString` with `SettingStringFormat.Secret()` masks the text on the
 options page. The value is stored like any other setting and is **not encrypted**, so do not use it for passwords or tokens.
 
-## Read and write
+## Read and write {#read-and-write}
 
 ```csharp
 string greeting = await Extensibility.Settings().ReadEffectiveValueAsync(HelloSettings.Greeting, cancellationToken);
@@ -37,7 +37,7 @@ await Extensibility.Settings().WriteValueAsync(HelloSettings.Greeting, "Good mor
 `ReadEffectiveValueAsync` returns the default if the user has not chosen a value. To write several settings together, use
 `WriteAsync`. To be told about changes, use `SubscribeAsync` and dispose the result when you are done.
 
-## Arrange the page
+## Arrange the page {#arrange-the-page}
 
 Set `Description` to explain a setting, and `ParentCategory` to group settings under a heading. `EnabledWhen` and
 `VisibleWhen` make a setting depend on another one.

@@ -12,7 +12,7 @@ It is about the version that you install. The [web version](web.md) runs fewer t
 To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn-csharp.md), [Your first console program](walkthroughs/first-console-program.md).
 <!-- /walkthroughs -->
 
-## Create the project
+## Create the project {#create-the-project}
 
 1. Choose **File > New > Solution**. The New Project window opens. It can take a moment until the list of templates is
    filled.
@@ -29,14 +29,14 @@ OpenDevelop creates a solution file, `HelloWorld.slnx`, and a folder for the pro
 A template may have its own options, such as the framework to target. They are in the second step of the
 window, next to the name. [Project types and languages](templates.md) describes both steps.
 
-## Build and run
+## Build and run {#build-and-run}
 
 1. Choose **Build > Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the
    code, the **Error List** pad lists them; double-click one to go to it.
 2. Choose **Debug > Run without debugger**, or press Ctrl+F5. The program starts.
 3. Press F5 to run it in the debugger instead. [Debugging](debugging.md) shows what you can do there.
 
-## Open a project you already have
+## Open a project you already have {#open-a-project-you-already-have}
 
 Choose **File > Open > Project/Solution** and select a solution or a project file.
 The projects have to be [SDK-style](projects.md#sdk-style); convert older ones first.
@@ -49,7 +49,7 @@ analyzer can execute code from that folder, so choose **Trust Folder** only if y
 
 A solution that you create in OpenDevelop is trusted: I created a console project and built it at once.
 
-## Add to the solution
+## Add to the solution {#add-to-the-solution}
 
 - A new file or folder: right-click the project in the **Projects** pad and use its **Add** menu.
 - Another project: right-click the solution, and choose **Add**.

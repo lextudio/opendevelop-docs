@@ -5,7 +5,7 @@ A **layout** is an arrangement of them.
 
 Parts of this page come from reading the source of OpenDevelop and were not tried in the IDE. Those parts say so.
 
-## Show and hide a pad
+## Show and hide a pad {#show-and-hide-a-pad}
 
 The **View** menu lists the pads: Tools, Outline, Errors, Task List, Output, Properties (F4), Projects, Package Management
 Console and WPF Designer Thumbnail View. The **Tools** item under it holds more: Search Results, Bookmarks,
@@ -26,7 +26,7 @@ Reading the source, the title bar of a pad has three buttons:
 Drag a pad to another side of the window or let it float. The docking library supports this and nothing in OpenDevelop turns
 it off; it was not tried. There is no command that resets a single pad.
 
-## Layouts
+## Layouts {#layouts}
 
 A layout is the arrangement of the pads, saved under a name. The layouts are in the **Window** menu of OpenDevelop 6.0:
 
@@ -64,12 +64,12 @@ What I did not try: opening **Save Window Layout...** and **Manage Window Layout
 the IDE's automation, no window appeared, so I could not see what they look like. The menus themselves are pop-up windows that my
 test tool cannot click.
 
-## Full screen
+## Full screen {#full-screen}
 
 **View > Fullscreen** makes the window cover the whole primary screen without a frame. Choose it again to leave. It has no
 shortcut. This comes from the source; how it looks on macOS was not checked.
 
-## Where layouts are stored
+## Where layouts are stored {#where-layouts-are-stored}
 
 The saved layouts are files in the folder `layouts/saved` of the settings folder. One file, `Index.xml`, lists them, and each layout
 is a file with a generated name, such as `27bb7569974c484eadfeae97ace0019a.xml`. The built-in arrangement is `layouts/Default.xml`.

@@ -10,14 +10,14 @@ To use the IDE itself on a tablet, see [On Android tablets and in the browser](m
 
 ![A .NET app in the Android emulator](../manual/images/android-hello.png)
 
-## What you can do
+## What you can do {#what-you-can-do}
 
 - Choose an emulator, simulator or connected device, and press F5.
 - Install Android platforms with the **Android SDK Manager**, and create emulators with the **Device Manager**.
 - Stop at breakpoints in the app.
 - Debug the app and its server together as [several startup projects](../manual/several-projects.md).
 
-## What you need
+## What you need {#what-you-need}
 
 | App | System | Tools |
 |---|---|---|

@@ -9,13 +9,13 @@ This page walks through a small iOS app, from the template to the iOS Simulator,
 To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
-## What you need first
+## What you need first {#what-you-need-first}
 
 - A Mac with **Xcode** installed and opened once, so that it has accepted its license and installed the simulators.
 - The .NET **iOS workload**: `dotnet workload install ios`. Check with `dotnet workload list`.
 - OpenDevelop does not need a signing identity or an Apple account for the Simulator. A real device does: see [Debug on an iPhone or iPad](#debug-on-an-iphone-or-ipad).
 
-## Create and build the app
+## Create and build the app {#create-and-build-the-app}
 
 In a terminal:
 
@@ -38,7 +38,7 @@ xcrun simctl launch booted com.companyname.IosApp
 
 The app showed "Hello, iOS!".
 
-## Run it from OpenDevelop
+## Run it from OpenDevelop {#run-it-from-opendevelop}
 
 1. Choose **File > Open** and pick `IosApp.csproj`. OpenDevelop makes an `IosApp.sln` next to it.
 2. Under **Debug > iOS Simulator** the choices are **Automatic** and every simulator that `xcrun simctl` lists, each with its iOS
@@ -102,7 +102,7 @@ Xcode 27.2, on a development build.
 
 **Not tried:** an iPhone, newer versions of iOS, the Release configuration, conditions on breakpoints, and a device that is not connected.
 
-## What was tried
+## What was tried {#what-was-tried}
 
 On macOS (Apple silicon) with Xcode 27.2, the iOS workload 27.2, OpenDevelop 6.0 and the template above: the command-line build, install and
 launch on an iOS 26.5 simulator; and **Debug > Start Debugging** in the IDE, which built, installed on an iOS 27.2 simulator and

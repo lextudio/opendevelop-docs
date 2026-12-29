@@ -39,7 +39,7 @@ You need not take our word for it. Open the browser's developer tools and look a
 the package sources that you added, when you search or restore packages. Git's requests go to the site, at addresses that start with `/github/`. A program that you run can contact other servers itself. See the
 [privacy page](../privacy.md#opendevelop-in-the-browser).
 
-## What you need
+## What you need {#what-you-need}
 
 - A current Chrome or Edge on a computer, with graphics acceleration on. Firefox, Safari and phones do not work.
 - A screen of 1440 × 900 or more. For the designers, 1920 × 1080 is better. These are the sizes after the scaling of your system: a screen of 2880 × 1800 at 200 % counts as 1440 × 900.
@@ -90,7 +90,7 @@ a tunnel to another computer for running code. OpenDevelop builds, runs and debu
 
 Before you begin, know this: the first visit is [a large download](#what-you-need), and your programs are only in this browser until you [save them elsewhere](#where-your-files-are).
 
-## Try a sample
+## Try a sample {#try-a-sample}
 
 1. Choose **File > Open > Project/Solution**. The window starts in the folder `samples`.
 2. Open `Menu` and select `Menu.csproj`. OpenDevelop asks whether you trust the folder; choose **Trust Folder**.
@@ -232,7 +232,7 @@ program, and the program's window takes no input while the program is stopped. S
 
 In an F# project for WPF, an error in the XAML is only in the output of the build. The **Error List** pad just says that the build failed.
 
-## Open a folder of your computer
+## Open a folder of your computer {#open-a-folder-of-your-computer}
 
 1. Choose **File > Open > Project/Solution**, and then **Open a folder of this computer...**. You can also drop the folder on the page.
 2. The browser asks whether the page may see and change the files. Allow it.
@@ -245,7 +245,7 @@ more than ten files, it asks before it deletes them on the disk.
 - A folder can have up to 20,000 files and 1 GB. Files of more than 100 MB are left out.
 - At the next visit, the browser may ask for the permission again.
 
-## Where your files are
+## Where your files are {#where-your-files-are}
 
 | Files | Where | When they are gone |
 |---|---|---|
@@ -258,7 +258,7 @@ computer and copy the project in the **Terminal** pad, for example with `cp -r "
 
 Use one tab. A second one says that OpenDevelop is open in another tab, and does not keep your changes.
 
-## What works
+## What works {#what-works}
 
 - Edit C# and Visual Basic with completion and error marks. F# has colors only.
 - Build, run and debug console programs in C#, Visual Basic and F#, with conditional breakpoints, steps, the call stack, variables and exceptions.
@@ -306,28 +306,28 @@ To leave such a step out in the web version only, ask for the browser:
 On the desktop, the step runs as before. I checked the values above, this condition and the error on the public site on 26 December 2026, with the .NET SDK 11.0.101, and the condition also on
 macOS, where the step runs.
 
-## Only run code that you trust
+## Only run code that you trust {#only-run-code-that-you-trust}
 
 A program gets only the files of the open solution. But it runs at the same address as the IDE, and code in it that uses the browser's own functions can read and change everything that the browser keeps
 for that address: your other projects there and the settings. So look at a project from someone else before you run it, as you would on the
 desktop. See [Why OpenDevelop asks whether you trust a folder](workspace-trust.md).
 
-## If it stops
+## If it stops {#if-it-stops}
 
 - When OpenDevelop stops because of an error, the page starts again by itself. If that happens twice within three minutes, it offers **Start again** and **Start with nothing open**.
 - Saved files are kept. Text that you had not saved comes back too, also after you closed the tab. Text that could not be brought back is in a
   folder `/home/unsaved-` with the time in its name.
 - When there is a new version of the site, the page says so. **Load it now** keeps your files.
 
-## Use your own server
+## Use your own server {#use-your-own-server}
 
 You can [put the web version on your own server](web-server.md), for example to decide yourself when it changes.
 
-## Licenses and privacy
+## Licenses and privacy {#licenses-and-privacy}
 
 See the [licenses](https://ide.opendevelop.net/licenses/) of everything that the page sends. Git has a license of its own, the GPL 2, and [its source is public](https://github.com/lextudio/web-git) too. See also the [privacy page](../privacy.md#opendevelop-in-the-browser).
 
-## What was tried
+## What was tried {#what-was-tried}
 
 On 23 December 2026, I tried a development build in Chrome on macOS: the sample, building, running and breakpoints in the three languages, a folder of the computer, the decompiler,
 a package update, saved files after a reload, and the second tab. On 26 December 2026, I tried the public site on macOS, in a browser based on Chromium that is part of another program: the C# sample with a breakpoint and steps, a new console project, commands in the **Terminal** pad, and a new WPF project in C#. I changed its window in the XAML, saw the change in the designer, ran the program, and debugged it with a breakpoint in the click handler of a button. The files were still there after a reload. That browser cannot open folders of the computer and did not open the tab of the program by itself, so I did not try these two on the public site.

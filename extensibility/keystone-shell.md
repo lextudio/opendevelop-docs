@@ -12,7 +12,7 @@ The standard is a draft, and it is experimental during 6.x. Three products exist
 locally on macOS with Apple silicon. Nothing is downloadable, and Windows and Linux were not tried.
 :::
 
-## The idea
+## The idea {#the-idea}
 
 Some of what OpenDevelop does is useful without an IDE around it: managing containers, reading a compiled library, profiling a
 program. Instead of writing a second app for each, the extension that does the job is the same one that the IDE loads. The product
@@ -29,7 +29,7 @@ Four rules follow from that:
 - **No shared state.** A product has its own settings folder, its own single-instance identity, its own temporary folder and its own
   macOS bundle identifier. It never reads or writes the settings of OpenDevelop, so both can run side by side.
 
-## What a product is
+## What a product is {#what-a-product-is}
 
 A product is a folder with a `product.json` file in the application's root. The host reads it before anything else, the
 splash screen included. Without it, the host is OpenDevelop.
@@ -57,7 +57,7 @@ splash screen included. Without it, the host is OpenDevelop.
   `solution` yet.
 - `updates` is optional. Without it, the product never checks for updates, and it never uses the feed of OpenDevelop.
 
-## Parts
+## Parts {#parts}
 
 A part is a named piece of the host's own windows. A product names parts, never menu paths or class names, so the host may move
 its menus and pads freely. The first version has these:
@@ -79,7 +79,7 @@ A name that the host does not know stops the start with a message.
 A menu with no items is not shown. A menu that a listed extension adds items to is shown, even when it is a menu of the host that
 the product would not otherwise have, such as Analysis in OpenProbe.
 
-## What the host loads
+## What the host loads {#what-the-host-loads}
 
 The host loads only the add-ins behind the listed parts and the listed extensions. The three add-ins that belong to the host
 itself are filtered by part. What an extension adds is its own business.
@@ -88,7 +88,7 @@ An extension may depend on an add-in that belongs to a part that the product lea
 the unit testing add-in for its **Profile Selected Tests** command. The host then loads the extension without that add-in and
 leaves out the references to it. This is called a waived dependency. The commands that need the missing part have to be hidden.
 
-## Asking for a part
+## Asking for a part {#asking-for-a-part}
 
 An extension that uses a part that is absent gets an `ExtensibilityUnavailableException` that names the part. It is never a silent
 nothing. To hide a command in a product that lacks a part, use the activation constraint:
@@ -104,7 +104,7 @@ It reads the context value `Shell.AbsentParts`, which lists the parts a product 
 command shows as before. `ShellPart` is OpenDevelop's own API, with no counterpart in Visual Studio's extensibility model, so
 it is experimental and carries the diagnostic `ODEXT003`.
 
-## Why they are big
+## Why they are big {#why-they-are-big}
 
 A product built so far is 180 to 200 MB unpacked and about 50 MB packed. About 24 MB of that is the .NET runtime that the product
 carries. OpenDevelop itself is 922 MB.
@@ -120,7 +120,7 @@ an assembly only when a method that uses it is compiled, so a host without proje
 as no startup path touches them. Nothing inside an assembly is trimmed. The host finds types by name from manifests and XAML, so the
 IL linker and Native AOT do not apply.
 
-## What is not done
+## What is not done {#what-is-not-done}
 
 - Windows and Linux. The packing script is written for them and has not been run there.
 - An SDK for products: a project type with build checks, F5, packing and a conformance check. Today a product is packed with a
@@ -128,7 +128,7 @@ IL linker and Native AOT do not apply.
 - The parts that are only named in the standard.
 - No release builds a product, and the schema is not frozen. It will be after a second, different product has been built on it.
 
-## See also
+## See also {#see-also}
 
 - [How extensions work](concepts.md)
 - [Standalone tools](../tools/README.md): what the three products do.

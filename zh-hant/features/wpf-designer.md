@@ -9,7 +9,7 @@ OpenDevelop 內建 WPF 視窗的視覺化設計工具。設計畫面與 XAML 並
 
 ![設計工具中的 WPF 視窗，旁邊是工具箱](../manual/images/designer-tools.png)
 
-## 可以做什麼
+## 可以做什麼 {#what-you-can-do}
 
 - 從**工具箱**把控制項拖曳到視窗上。
 - 輸入 XAML 時，設計畫面會[隨著輸入更新](../manual/designers.md#live-design)。
@@ -19,7 +19,7 @@ OpenDevelop 內建 WPF 視窗的視覺化設計工具。設計畫面與 XAML 並
 
 操作步驟請見手冊的[視覺化設計工具](../manual/designers.md)。
 
-## 支援哪些專案
+## 支援哪些專案 {#which-projects-work-where}
 
 | 專案使用 | Windows | macOS 和 Linux |
 |---|---|---|
@@ -30,13 +30,13 @@ OpenAvalon 是開源架構，能在這三個系統上執行 WPF 程式。許多�
 
 ![改用 OpenAvalon 後，在 macOS 上顯示的同一個視窗](../ui-framework/images/wpf-after.png)
 
-## 常見問題
+## 常見問題 {#questions}
 
-### 設計工具免費嗎？
+### 設計工具免費嗎？ {#is-the-designer-free}
 
 免費。OpenDevelop 採用 MIT 授權，商業開發也可以使用。
 
-### 可以在 Mac 上設計 WPF 視窗嗎？
+### 可以在 Mac 上設計 WPF 視窗嗎？ {#can-i-design-a-wpf-window-on-a-mac}
 
 可以，前提是專案使用 OpenAvalon。從零開始的做法請見[第一個 OpenAvalon 程式](../ui-framework/first-program.md)。
 

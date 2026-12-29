@@ -2,7 +2,7 @@
 
 Find the symptom, then follow the link. Each entry describes something that happens in OpenDevelop as it is today.
 
-## The build does not start, or it fails at once
+## The build does not start, or it fails at once {#the-build-does-not-start-or-it-fails-at-once}
 
 - **The solution is in Restricted Mode.** A solution that OpenDevelop does not trust can be read and edited, but not built, run,
   debugged or tested. Choose **Tools > Workspace Trust** to trust its folder. See [Your first project](first-project.md#open-a-project-you-already-have).
@@ -12,18 +12,18 @@ Find the symptom, then follow the link. Each entry describes something that happ
 - **The project file is an old one.** OpenDevelop supports only SDK-style projects. See
   [how to recognize and convert an old project](projects.md#sdk-style).
 
-## The first build takes a long time
+## The first build takes a long time {#the-first-build-takes-a-long-time}
 
 The first build of a project downloads its NuGet packages, which can take a few minutes. A project that uses OpenAvalon
 downloads that too. Later builds are fast. See [Building](building.md#packages).
 
-## The editor marks errors that the build does not have
+## The editor marks errors that the build does not have {#the-editor-marks-errors-that-the-build-does-not-have}
 
 Before the first build, the editor marks types it cannot find yet, and `InitializeComponent` in WPF projects. The build
 downloads the packages and creates the missing code, and then the marks disappear. Build the solution. See
 [Your first OpenAvalon program](../ui-framework/first-program.md).
 
-## The design view is empty or says it cannot draw
+## The design view is empty or says it cannot draw {#the-design-view-is-empty-or-says-it-cannot-draw}
 
 - **A program that has never been built has nothing to show.** Build the solution first. See [Visual designers](designers.md).
 - **On macOS and Linux, a program that uses Microsoft WPF cannot be drawn.** The design view says so. Change the project to
@@ -32,24 +32,24 @@ downloads the packages and creates the missing code, and then the marks disappea
 - **A Windows form shows boxes instead of its controls.** On a slow computer, the first form that you open after the start of
   the IDE can stay a wire frame, in a project that uses OpenAvalon. The design draws the form by itself when its picture is ready. Your code is not affected.
 
-## The Unit Tests pad shows no tests, or cannot run them
+## The Unit Tests pad shows no tests, or cannot run them {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 The pad runs tests only through Microsoft.Testing.Platform. A project made from the .NET 10 xUnit, MSTest or NUnit template
 uses the older VSTest runner. See [Use Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).
 
-## A breakpoint is never hit
+## A breakpoint is never hit {#a-breakpoint-is-never-hit}
 
 Build the Debug configuration, and build again if the code changed since the last build. See
 [Debugging](debugging.md#if-a-breakpoint-is-not-hit).
 
-## No suggestions, or no colors, in a file
+## No suggestions, or no colors, in a file {#no-suggestions-or-no-colors-in-a-file}
 
 The language of a file is recognized by its extension. Check that first. A solution in Restricted Mode has only basic
 coloring. See [Fonts, colors and themes](appearance.md) and [HTML IntelliSense](html-intellisense.md).
 
 <a id="known-problems-in-60-rc2"></a>
 
-## Still stuck
+## Still stuck {#still-stuck}
 
 Open an issue on [GitHub](https://github.com/lextudio/OpenDevelop/issues). Say which version you use, from **Help > About**,
 which operating system, and what you did. Questions and ideas are welcome there as well.

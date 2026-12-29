@@ -44,7 +44,7 @@ If the debugger finds the original symbols and source of the library, it shows t
 ILSpy's search, metadata tables, resources and comparison of two assemblies are there too. If you know ILSpy, see
 [Use OpenDevelop as an ILSpy replacement](../manual/ilspy.md).
 
-## Good to know
+## Good to know {#good-to-know}
 
 - The code is made from the compiled file. It can look different from the original source, and a saved project may not build without changes.
 - A large library takes time when you debug it for the first time. The core library of .NET took 20 to 25 seconds on my computer.

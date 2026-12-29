@@ -7,7 +7,7 @@ Open it with **Tools > AddIn Manager**.
 
 ![The AddIn Manager](images/addin-manager.png)
 
-## The lists
+## The lists {#the-lists}
 
 The manager has three lists:
 
@@ -18,13 +18,13 @@ The manager has three lists:
 
 Type in the **Search** box to narrow a list.
 
-## Install an AddIn
+## Install an AddIn {#install-an-addin}
 
 Select an AddIn in **Available** and choose **Install**. To install an AddIn from a file, choose **Install from archive** and
 select its `.odaddin` or `.addin` file. When you open an `.odaddin` file with **File > Open > File**, OpenDevelop also asks whether to install it; I have not tried that. A change takes effect after you restart OpenDevelop. An AddIn is turned off with
 **Disable** and removed with **Uninstall**.
 
-## Where AddIns come from
+## Where AddIns come from {#where-addins-come-from}
 
 The manager lists the AddIns that are released on GitHub by repositories that you trust. OpenDevelop 6.0 trusts
 `lextudio/opendevelop-addins` at the start. Add others in **Tools > Options > AddIns > Trusted repositories**, as
@@ -35,12 +35,12 @@ know.
 
 An AddIn that does not support your system is refused when you install it, with a message that names the supported systems.
 
-## AddIns from the opendevelop-addins repository
+## AddIns from the opendevelop-addins repository {#addins-from-the-opendevelop-addins-repository}
 
 The repository `lextudio/opendevelop-addins` publishes the AddIns that do not ship in the OpenDevelop package, such as an HTTP
 client, a profiler, code coverage, C++ projects and the Workflow Designer. They are less stable and get less support than the AddIns that
 come with OpenDevelop. [Extra AddIns (preview)](extra-addins.md) lists them and what was seen when they were tried.
 
-## Write your own
+## Write your own {#write-your-own}
 
 See the [extensibility guide](../extensibility/README.md).

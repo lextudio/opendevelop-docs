@@ -11,7 +11,7 @@ Some other old types are gone. 6.0.0 removed 49 public types of the `ICSharpCode
 its own add-ins used, such as an unused NuGet engine and parts of the old class model. An add-in that uses one of them no longer
 compiles against 6.0.0. They have no direct replacement; look for the task in the table below.
 
-## What replaces what
+## What replaces what {#what-replaces-what}
 
 | AddIn-tree API | OpenDevelop.Extensibility |
 |---|---|
@@ -40,7 +40,7 @@ and has no `Extensibility` at hand can use the service objects of `SD`, which ar
 | `BuildProject`, `Build` and the other build commands | `Workspaces().BuildAsync`, `RebuildAsync` or `CleanAsync` | `SD.BuildService` |
 | `Execute`, `ExecuteWithoutDebugger` | `Workspaces().DebugAsync` or `RunAsync` | `SD.Debugger` |
 
-## Move in two steps
+## Move in two steps {#move-in-two-steps}
 
 You do not have to rewrite everything at once.
 
@@ -50,7 +50,7 @@ You do not have to rewrite everything at once.
 2. **Then leave the IDE process.** Replace the calls to IDE services with `Extensibility`, and remove
    `RequiresInProcessHosting`. Skip this step if you need something that only works in-process.
 
-## What to watch for
+## What to watch for {#what-to-watch-for}
 
 - **Threads:** `ExecuteCommandAsync` runs on a background thread. Old commands ran on the UI thread. In-process commands that
   work on the IDE's own objects can derive from `MainThreadCommand`.

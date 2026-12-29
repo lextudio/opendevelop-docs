@@ -7,7 +7,7 @@ This is not released yet. The AddIn is in the
 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) repository and is not listed in the AddIn Manager.
 It needs OpenDevelop 6.0.0 or newer.
 
-## What you need
+## What you need {#what-you-need}
 
 - The **Aspire CLI**. See [how to install it](https://aspire.dev/get-started/install-cli/). I used version 17.0.2.
 - The .NET SDK.
@@ -17,7 +17,7 @@ OpenDevelop looks for `aspire` in the path of **Tools > Options > Tools > Aspire
 then in `PATH` and the usual install folders. The CLI uses the .NET SDK that you chose in **Tools > Options > .NET SDK**.
 In a folder that you do not trust, **Add Aspire Support**, **Run** and **Add an Integration** do not run.
 
-## Start with Aspire
+## Start with Aspire {#start-with-aspire}
 
 **A new app.** Choose **File > New Aspire App...**, or the same button in the Aspire window. Give a folder and a name.
 OpenDevelop creates the Aspire starter solution (an AppHost, service defaults, a web front end and an API), opens it and
@@ -28,7 +28,7 @@ select the projects that Aspire starts. A new AppHost project is added to the so
 If the solution has an AppHost already, the projects are added to it. Your service projects are not changed. To connect
 one service to another, use `WithReference` in the AppHost's source yourself.
 
-## Run with F5
+## Run with F5 {#run-with-f5}
 
 With the AppHost as the startup project, **F5** starts the AppHost and its .NET services from the IDE, without the
 `aspire` command. Containers and other programs are still started by Aspire.
@@ -44,7 +44,7 @@ With the AppHost as the startup project, **F5** starts the AppHost and its .NET 
 - The AppHost's output is in the Output pad, category **Aspire**. If you debug the AppHost, the Debug output also has it,
   with the dashboard's login token. Remove the token before you share that output.
 
-## The Aspire window
+## The Aspire window {#the-aspire-window}
 
 Open it with **Tools > Aspire...**. The line under the tool bar shows the CLI version, the AppHost and whether it runs.
 
@@ -60,7 +60,7 @@ Open it with **Tools > Aspire...**. The line under the tool bar shows the CLI ve
 
 The context menu of a resource can also open it in the browser and start, stop, restart or rebuild it.
 
-## The HTTPS development certificate
+## The HTTPS development certificate {#the-https-development-certificate}
 
 **Run** never changes what your computer trusts. If the Terminal says that the HTTPS development certificate is not
 trusted and you want to trust it, run this yourself. Your system asks for your password.
@@ -69,12 +69,12 @@ trusted and you want to trust it, run this yourself. Your system asks for your p
 aspire certs trust
 ```
 
-## Secrets
+## Secrets {#secrets}
 
 The command `aspire describe` prints the whole environment of every resource, secrets included. Read its output before
 you copy it into a bug report.
 
-## What was tried
+## What was tried {#what-was-tried}
 
 On macOS with Apple silicon, a test version of 6.0.0 and Aspire CLI 17.0.2, without a container runtime, through the IDE's
 automation. The checks are in `tests/check-aspire.py`.

@@ -9,14 +9,14 @@ OpenDevelop 可以生成 Android 和 iOS 的 .NET 应用，在模拟器里启动
 
 ![Android 模拟器里的 .NET 应用](../../manual/images/android-hello.png)
 
-## 可以做什么
+## 可以做什么 {#what-you-can-do}
 
 - 选择模拟器或已连接的设备，然后按 F5。
 - 用 **Android SDK 管理器**安装 Android 平台，用**设备管理器**创建模拟器。
 - 在应用里命中断点。
 - 可以把应用和它的服务器端设为[多个启动项目](../manual/several-projects.md)，一起调试。
 
-## 需要准备什么
+## 需要准备什么 {#what-you-need}
 
 | 应用 | 系统 | 工具 |
 |---|---|---|

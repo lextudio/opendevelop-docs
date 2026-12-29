@@ -3,7 +3,7 @@
 When you open a solution from a folder that is new to it, OpenDevelop asks whether you trust that folder. This page explains
 why. How to answer is in [Your first project](first-project.md#open-a-project-you-already-have).
 
-## Opening a project can run its code
+## Opening a project can run its code {#opening-a-project-can-run-its-code}
 
 A solution is more than text. Several things that an IDE does with it execute code that came with the solution:
 
@@ -18,7 +18,7 @@ A solution is more than text. Several things that an IDE does with it execute co
 
 A folder from an unknown source can therefore do anything on your computer as soon as one of these starts.
 
-## Restricted Mode
+## Restricted Mode {#restricted-mode}
 
 If you do not trust the folder, OpenDevelop opens the solution in Restricted Mode. None of the work above runs: you can read
 and edit the files, with the colors of the grammar only, and nothing is built or started.

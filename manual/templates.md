@@ -7,7 +7,7 @@ add with `dotnet new install` appear too.
 The window has two steps: first you choose a template, then you name and set up the project. This page describes the window
 of OpenDevelop 6.0 on macOS. Older versions had a single page.
 
-## Step 1: choose a template
+## Step 1: choose a template {#step-1-choose-a-template}
 
 ![The first step of the New Project window, with the search narrowed to Console App](images/new-project.png)
 
@@ -26,7 +26,7 @@ Each template is listed with its icon, its description, and a line with its lang
 
 Select a template and choose **Next**.
 
-## Step 2: set up the project
+## Step 2: set up the project {#step-2-set-up-the-project}
 
 ![The second step of the New Project window for Console App](images/new-project-configure.png)
 
@@ -45,7 +45,7 @@ The title names the template and its language, for example "Configure your new p
 When I chose **Create**, OpenDevelop wrote `HelloWorld.slnx` and the project folder. Before it opened the solution, it asked
 whether I trust the folder; see [Your first project](first-project.md#open-a-project-you-already-have).
 
-## Which template for which job
+## Which template for which job {#which-template-for-which-job}
 
 | You want | Look for |
 |---|---|

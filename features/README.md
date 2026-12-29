@@ -20,7 +20,7 @@ Windows, macOS and Ubuntu. Other Linux distributions are best effort. These page
 | [In the browser, on Android tablets and iPad](mobile-and-web.md) | Try the IDE in a web page, as a preview; the versions for Android tablets and iPad are coming soon |
 | [Coming from SharpDevelop](sharpdevelop.md) | See what stayed and what changed |
 
-## Also in the box
+## Also in the box {#also-in-the-box}
 
 - **Editing:** completion, navigation, quick fixes and refactorings. C# and Visual Basic use Roslyn. See
   [the editor](../manual/editor.md).
@@ -31,12 +31,12 @@ Windows, macOS and Ubuntu. Other Linux distributions are best effort. These page
   [decompiler](../manual/assemblies.md).
 - **Languages:** menus and windows in [English and 20 more languages](../manual/installation.md#language-of-the-ide).
 
-## As separate add-ins
+## As separate add-ins {#as-separate-add-ins}
 
 A profiler, code coverage, class diagrams, an HTTP client and more are [extra AddIns](../manual/extra-addins.md). They are
 less stable than the parts in the box; that page says what works.
 
-## What it is not
+## What it is not {#what-it-is-not}
 
 OpenDevelop is under active development, and it does not replace Visual Studio or Rider for every project. The manual says
 what was tried and what was not. Next: [install OpenDevelop](../manual/installation.md).

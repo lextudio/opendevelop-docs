@@ -1,6 +1,6 @@
 # Editing code
 
-## Completion
+## Completion {#completion}
 
 In C# and Visual Basic files, and in other languages that have language support, a list of suggestions opens while you type.
 Keep typing to narrow it, use the arrow keys to move, and press Tab or Enter to insert the selected entry.
@@ -22,7 +22,7 @@ The list also tells you more, as in the picture:
 
 How much you see depends on the language. The picture is from Windows. I have not tried the buttons and the keys yet.
 
-## Hints while you read
+## Hints while you read {#hints-while-you-read}
 
 The editor shows more of what the language knows. This works in C# and in any language whose language server
 offers it.
@@ -42,12 +42,12 @@ offers it.
 Inlay hints can be turned off in **Tools > Options > Text Editor > Markers and Rulers**, with **Show inline parameter and type
 hints**. **Highlight symbols** on the same page turns the occurrences off.
 
-## Light bulb
+## Light bulb {#light-bulb}
 
 When OpenDevelop can fix or improve the code at the caret, it shows a light bulb. Click it to see the suggestions. They come
 from Roslyn and from the analyzers of your project.
 
-## Moving around
+## Moving around {#moving-around}
 
 | Go to | Command | Shortcut |
 |---|---|---|
@@ -81,18 +81,18 @@ You can use the mouse between OpenDevelop and other programs:
 
 This was tried on Windows, and so was copying text to Notepad and back. I did not try it on macOS and Linux.
 
-## Find and replace
+## Find and replace {#find-and-replace}
 
 **Search > Find** (Ctrl+Shift+F) and **Search > Replace** (Ctrl+H) search the selection, the current document, all open
 documents, the project or the solution. They accept plain text, wildcards and regular expressions. **Find all**
 lists every match in the **Search Results** pad. F3 goes to the next match.
 
-## Rename
+## Rename {#rename}
 
 Put the caret on a symbol and choose **Search > Rename**, or press Ctrl+R. This changes the symbol everywhere in the
 solution, unlike find and replace, which only compares text.
 
-## Formatting
+## Formatting {#formatting}
 
 The **Edit > Format** menu indents, reformats and comments out code, changes case, sorts lines, and converts between tabs and
 spaces. The context menu of the editor also has commands to comment out, indent and reformat the code.
@@ -106,7 +106,7 @@ The editor can do this when you save. In **Tools > Options > Text Editor > Behav
 choose **Format the document on Save and Save All**. The option beside it removes and sorts `using` directives on save.
 Both are off at first. I tried formatting with **File > Save** on a C# file; I did not try the `using` option.
 
-### EditorConfig
+### EditorConfig {#editorconfig}
 
 If the folder of a file, or one above it, has an `.editorconfig` file, the editor takes these settings from it:
 
@@ -117,33 +117,33 @@ A setting in the file wins over the same setting in **Tools > Options**. After y
 **Edit > Format > EditorConfig: Reload**. **Edit > Format > EditorConfig: Show Effective Settings** shows what applies to the
 open file.
 
-## Large files
+## Large files {#large-files}
 
 A file over 3,000,000 characters opens with a **Large File** notice. According to the notice, syntax
 coloring, search, editing and completion with Ctrl+Space still work, while semantic coloring, live diagnostics, OpenLens,
 inlay hints, folding and completion while you type are off for that file. I checked only that the notice appears and that
 the file has syntax coloring.
 
-## Typing Chinese, Japanese or Korean
+## Typing Chinese, Japanese or Korean {#typing-chinese-japanese-or-korean}
 
 Text that you compose with an input method on macOS or Linux is underlined until you accept it. One **Undo** then removes the whole text. I did not try this.
 
-## Unsaved files
+## Unsaved files {#unsaved-files}
 
 OpenDevelop asks about every changed file when you close it, also about one that belongs to no open solution. I tried it
 with two text files, through the IDE's automation on macOS: cancelling kept the IDE open, and saving wrote both files.
 
-## Folding
+## Folding {#folding}
 
 Click the marker at the left of a block to collapse it. Ctrl+Shift+M does the same for the block at the caret, and
 Ctrl+Shift+L for all blocks. **Edit > Folding > Show definitions only** collapses the method bodies.
 
-## Code templates
+## Code templates {#code-templates}
 
 A code template is a short word that stands for a piece of code. Type the word and press Tab to insert the code. You can
 change the templates and add your own in **Tools > Options > Coding > Code Templates**.
 
-## Display options
+## Display options {#display-options}
 
 **Tools > Options > Text Editor** has the pages for the editor:
 
@@ -154,7 +154,7 @@ change the templates and add your own in **Tools > Options > Coding > Code Templ
 
 For fonts and colors, see [Fonts, colors and themes](appearance.md).
 
-## What was tried
+## What was tried {#what-was-tried}
 
 In a test version of 6.0.0 on macOS with Apple silicon, through the IDE's automation. The checks are in `tests/check-features.py`.
 

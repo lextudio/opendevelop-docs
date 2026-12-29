@@ -11,14 +11,14 @@ They use the `git` of your computer, with your settings, your sign-in and your h
 To follow the steps in the IDE, use a walkthrough: [Keep versions with Git](walkthroughs/use-git.md), [Work with GitHub](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
-## What the Projects pad shows
+## What the Projects pad shows {#what-the-projects-pad-shows}
 
 When the folder of a solution is a Git repository, a file that you changed has a small mark on its icon in the **Projects**
 pad.
 
 ![A changed file marked in the Projects pad](images/git.png)
 
-## Changed lines in the editor
+## Changed lines in the editor {#changed-lines-in-the-editor}
 
 In a file that Git tracks, a bar in the margin left of the code marks the lines that differ from the last commit:
 
@@ -33,7 +33,7 @@ the open solution.
 
 Pointing at a bar is meant to show the committed version of those lines in a popup; this was not tried.
 
-## Commands
+## Commands {#commands}
 
 Right-click a solution, project, folder or file in the **Projects** pad. These commands are at the end of the menu:
 
@@ -44,7 +44,7 @@ Right-click a solution, project, folder or file in the **Projects** pad. These c
 | Read the history | **Git Show Log** | The log in the **Output** pad |
 | See the graph of the repository | **Show in Git Workbench** | **Git Workbench** |
 
-## Stage and commit
+## Stage and commit {#stage-and-commit}
 
 Open **View > Git Changes**. The pad is at the right.
 
@@ -60,7 +60,7 @@ The buttons at the top fetch, pull, push and stash. A number on **Pull** or **Pu
 
 A file appears in the list as soon as you save, create, delete or rename it in OpenDevelop.
 
-## Compare a file
+## Compare a file {#compare-a-file}
 
 Double-click a file in **Git Changes** or in the details of a commit. A tab shows the whole file before and after, side by side. Alt+Down and Alt+Up go to the next and the previous change.
 
@@ -73,7 +73,7 @@ For changes that are not committed, you need not take the whole file:
 
 A file that is not UTF-8 text can only be staged as a whole.
 
-## Git Workbench
+## Git Workbench {#git-workbench}
 
 Open **View > Git Workbench**. A tab shows the newest 300 commits with their branches, tags and stash entries. **Load More** gets older ones.
 
@@ -95,7 +95,7 @@ If an open file has text that you did not save, a checkout and a hard reset ask 
 
 If the repository has submodules, choose one of them in the list of repositories.
 
-### See which tags are pushed
+### See which tags are pushed {#see-which-tags-are-pushed}
 
 | The graph shows | The tag |
 |---|---|
@@ -106,7 +106,7 @@ If the repository has submodules, choose one of them in the list of repositories
 
 When you push a branch, OpenDevelop offers the tags that the remote does not have, but does not select them: a tag can start a release. To push or delete a single tag, right-click it.
 
-## Resolve conflicts
+## Resolve conflicts {#resolve-conflicts}
 
 When a merge, rebase, cherry-pick or revert stops at a conflict, **Git Changes** opens and shows **Continue** and **Abort**.
 
@@ -121,7 +121,7 @@ To take one side of a whole file, right-click it in **Git Changes** and choose *
 
 **Abort** goes back to the state before. The conflicts that you resolved are lost.
 
-## Options
+## Options {#options}
 
 In **Tools > Options > Git AddIn**:
 
@@ -133,7 +133,7 @@ In **Tools > Options > Git AddIn**:
 | **Git Workbench: commits to load at a time** | 300 |
 | **Git Workbench: ask the remotes for their tags when a repository is opened, to show which are pushed** | On |
 
-## Limits
+## Limits {#limits}
 
 - In a folder that you do not [trust](workspace-trust.md), you can look at the repository, but not change it: `git` can start programs that the repository names.
 - There is no interactive rebase, and you cannot add or edit remotes.
@@ -141,7 +141,7 @@ In **Tools > Options > Git AddIn**:
 
 The developers tried these views on Windows and macOS, and the tab that [resolves conflicts](#resolve-conflicts) only on Windows. I have not tried them.
 
-## Other Git work
+## Other Git work {#other-git-work}
 
 For everything else, open the **Terminal** pad and use `git` there. **Git Workbench** shows the result by itself. The terminal
 starts in the folder of the project you right-click with **Open in Terminal**.

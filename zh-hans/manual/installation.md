@@ -7,9 +7,7 @@ description: 在 Windows、macOS 和 Ubuntu 上下载并安装免费开源的 Op
 
 不想安装？可以先在 Chrome 或 Edge 里试用[网页版](web.md)。它是预览版，不如安装的版本稳定。
 
-<a id="what-you-need"></a>
-
-## 需要准备什么
+## 需要准备什么 {#what-you-need}
 
 - 一台运行 Windows、macOS 或 Ubuntu 的电脑，参见[支持的系统](#supported-systems)。[Android 平板版](../features/mobile-and-web.md#on-an-android-tablet)和 [iPad 版](../features/mobile-and-web.md#on-the-ipad)即将推出。
 - [.NET 11 运行时](https://dotnet.microsoft.com/download/dotnet/11.0)，用来运行 OpenDevelop。
@@ -31,9 +29,7 @@ description: 在 Windows、macOS 和 Ubuntu 上下载并安装免费开源的 Op
 
 本手册中关于 IDE 在 Linux 上的说明，以 Ubuntu 为准。
 
-<a id="download-and-start"></a>
-
-## 下载并启动
+## 下载并启动 {#download-and-start}
 
 从[发布页面](https://github.com/lextudio/OpenDevelop/releases)下载适合你系统的文件，并阅读发布说明里的已知问题。
 
@@ -51,17 +47,13 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 打开和保存文件、文件夹的对话框由 `zenity` 或 `kdialog` 提供。两个都没有安装时，对话框不会出现。在 Ubuntu 上可以运行 `sudo apt install zenity` 安装。
 
-<a id="choose-the-net-sdk"></a>
-
-## 选择 .NET SDK
+## 选择 .NET SDK {#choose-the-net-sdk}
 
 OpenDevelop 用**工具 > 选项 > 常规 > .NET SDK** 里选定的 SDK 来生成、调试和测试项目，默认是系统里安装的 SDK。
 
 该页列出 OpenDevelop 找到的 SDK，最高到 .NET SDK 11。要使用其他 SDK，例如更新的版本或自己解压的版本，请选择**添加自定义路径...**。
 
-<a id="updates"></a>
-
-## 更新
+## 更新 {#updates}
 
 用**帮助 > 检查更新**查看有没有新版本。更新时，下载新版本并替换旧版本即可。设置保存在你的用户文件夹里，不会丢失。
 
@@ -71,9 +63,7 @@ RC9 及以后的版本会在**检查更新**中提示 6.0.0。RC8 及更早的�
 
 如果是在 Windows 上用 `OpenDevelop-setup.exe` 安装的，再运行一次就能更新。要卸载，请打开 Windows 的**设置 > 应用**。
 
-<a id="language-of-the-ide"></a>
-
-## 界面语言
+## 界面语言 {#language-of-the-ide}
 
 在 **Tools > Options > General > UI Language** 里选择菜单和窗口的语言。界面已经是中文时，这一页叫**工具 > 选项 > 常规 > 用户界面语言(UI)**。除英文外共有 20 种语言，包括简体中文和繁体中文。
 

@@ -4,7 +4,7 @@ Every agent answers the same requests under `/api/v1`. The tables come from the 
 sentence says when a request was run for these pages. The examples use the port 9500 of
 [Add DevFlow to your application](add-to-your-app.md). Bodies are JSON with the header `Content-Type: application/json`.
 
-## Look
+## Look {#look}
 
 | Request | Answer |
 |---|---|
@@ -18,7 +18,7 @@ sentence says when a request was run for these pages. The examples use the port 
 Open popups, such as menus and drop-downs, are separate top-level nodes of type `PopupRoot` in the tree. A screenshot of a
 window does not include them; ask for the popup by its own `id`.
 
-## Act
+## Act {#act}
 
 | Request | Body |
 |---|---|
@@ -35,7 +35,7 @@ An `elementId` can also be the name of a control that has one, for example `Name
 documentation: `tap` and `fill` with an `elementId`, and the screenshot of a window by its `id`. Not run: `clear`, `focus`, `key`,
 `scroll`, the pointer actions, `batch`, the queries and `assert`, and the network list. Their bodies are in the agent README.
 
-## Custom actions
+## Custom actions {#custom-actions}
 
 | Request | What it does |
 |---|---|

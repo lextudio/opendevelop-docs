@@ -11,11 +11,11 @@ OpenDevelop 5.9.8 and a test version of 6.0.0, as noted below. Windows and Linux
 To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
-## Open the windows
+## Open the windows {#open-the-windows}
 
 Both entries are in the **Tools** menu: **Android SDK Manager...** and **Device Manager...**.
 
-## Which Android SDK is used
+## Which Android SDK is used {#which-android-sdk-is-used}
 
 Builds and debugging in the IDE use the same SDK. The IDE takes the first of these:
 
@@ -32,7 +32,7 @@ says so. A build on the command line does not read the choice in the SDK Manager
 On macOS with Apple silicon, a new Android app built in the IDE with no SDK setting, while `dotnet build` on the command line
 failed with XA5207 on the same machine. I did not try the order above, or debugging.
 
-## Android SDK Manager
+## Android SDK Manager {#android-sdk-manager}
 
 ![The Android SDK Manager window](images/android-sdk-manager.png)
 
@@ -51,7 +51,7 @@ preview. A filled square in the check box means that some, but not all, of the p
 On the test machine the tool listed 613 packages, 13 of them installed: three platforms, four Build-Tools versions, Platform-Tools, two
 Command-line Tools versions, the Emulator, one system image and one NDK. Reading the list takes a few seconds.
 
-### Install and remove packages
+### Install and remove packages {#install-and-remove-packages}
 
 Check the package, or uncheck an installed one, and press **Apply Changes**. The Status column showed "To be installed" while the install
 ran, and then "Installed". I did not see the text during a removal.
@@ -63,7 +63,7 @@ pipe"; I did not try this in 5.9.8. Larger packages and system images were not t
 
 Not tried: the **Tools** tab, the **...** button, choosing another SDK location, and the "Updates Available" button.
 
-## Device Manager
+## Device Manager {#device-manager}
 
 ![The Device Manager window](images/android-device-manager.png)
 
@@ -84,7 +84,7 @@ they are dimmed while nothing is selected. **Refresh** reads all sources again; 
 I could not select a line with the mouse in the test, so **Start**, **Stop**, **Edit...**, **Delete...** and **Hide from pickers** were
 not tried.
 
-### New Android emulator
+### New Android emulator {#new-android-emulator}
 
 ![The Create Android Virtual Device window](images/android-new-emulator.png)
 
@@ -101,7 +101,7 @@ In the test the boxes **Base Device** and **OS** were empty when the window open
 Mac has an arm64 processor and the installed system image is for arm64. The only installed image was `arm64-v8a`; I did not check
 whether the window offers it. I did not fill in the form, press **Save** or start an emulator.
 
-## What was not tried
+## What was not tried {#what-was-not-tried}
 
 - Creating, editing, starting, stopping and deleting a virtual device.
 - The Device Manager on Windows and Linux, and the Android SDK Manager on any system other than macOS.

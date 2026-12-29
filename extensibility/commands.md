@@ -19,7 +19,7 @@ public sealed class InsertGuidCommand : Command
 
 The complete code is in the [InsertGuid](samples/InsertGuid) sample.
 
-## Where a command appears
+## Where a command appears {#where-a-command-appears}
 
 `CommandPlacement.KnownPlacements` lists the menus, context menus and toolbars of the IDE. A command can have several
 placements.
@@ -31,13 +31,13 @@ placements.
 | Use a different order in one placement only | `placement.WithPriority(...)` or `placement.WithInsertPosition(...)` |
 | Create a submenu | `CommandPlacement.Submenu(...)`, or a `MenuConfiguration` with its children |
 
-## How it looks
+## How it looks {#how-it-looks}
 
 - `Icon` takes one of `ImageMoniker.KnownValues`, or the name of an image resource of the IDE.
 - `IconSettings` chooses between the icon alone and the icon with the text.
 - `TooltipText` is the tooltip.
 
-## Shortcuts
+## Shortcuts {#shortcuts}
 
 A `CommandShortcut` is one key with modifiers, or two in sequence for a chord such as `Ctrl+K, Ctrl+C`. Keys have the names
 of WPF's `Key` enumeration: `G`, `F8`, `D1`, `OemPlus`. Shortcuts are only defaults. Users change them under
@@ -46,7 +46,7 @@ of WPF's `Key` enumeration: `G`, `F8`, `D1`, `OemPlus`. Shortcuts are only defau
 Set a shortcut's `ActivationConstraint` when the key should run the command only in some places. While the constraint does not
 hold, other commands can use the key. A shortcut that the user chose always works.
 
-## When it is available
+## When it is available {#when-it-is-available}
 
 Use `EnabledWhen` and `VisibleWhen` for conditions the IDE can evaluate by itself;
 [How extensions work](concepts.md#5-constraints-are-data) describes them. If only your code knows the answer, call
@@ -54,7 +54,7 @@ Use `EnabledWhen` and `VisibleWhen` for conditions the IDE can evaluate by itsel
 
 Set `DisableDuringExecution` to ignore the command while it is still running.
 
-## What the user was looking at
+## What the user was looking at {#what-the-user-was-looking-at}
 
 The `IClientContext` describes the moment the user ran the command:
 
@@ -66,7 +66,7 @@ The `IClientContext` describes the moment the user ran the command:
 
 All of them return `null` if there is no such thing, so check for it.
 
-## Other kinds of commands
+## Other kinds of commands {#other-kinds-of-commands}
 
 - **Check box:** derive from `ToggleCommand` and set `IsChecked`.
 - **At every startup:** set `RunAtStartup`. It makes the IDE start your process every time, so use it sparingly.

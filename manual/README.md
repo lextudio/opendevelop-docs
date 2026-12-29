@@ -3,7 +3,7 @@
 This manual is for people who use OpenDevelop to write programs. It describes version 6.0.0 on
 Windows, macOS and Ubuntu, the [supported systems](installation.md#supported-systems). Other Linux distributions are best effort.
 
-## Start here
+## Start here {#start-here}
 
 1. [Installing OpenDevelop](installation.md): download it, start it and choose a .NET SDK.
 2. [Your first project](first-project.md): create, build and run a console app.
@@ -12,7 +12,7 @@ Windows, macOS and Ubuntu, the [supported systems](installation.md#supported-sys
 The pages below are grouped by what you need: tutorials teach by doing, how-to guides help with a task, and reference
 pages list facts to look up.
 
-## Tutorials
+## Tutorials {#tutorials}
 
 - [Your first project](first-project.md): create, build and run a console app.
 - [Several projects in one solution](several-projects.md): add a class library, reference it, and run.
@@ -32,7 +32,7 @@ pages list facts to look up.
 - [HTML IntelliSense](html-intellisense.md): install the language server for HTML files.
 - [Dockerfile highlighting and completion](dockerfile.md): color Dockerfiles and install their language server.
 
-### Write code
+### Write code {#write-code}
 
 - [Projects and solutions](projects.md): open a solution, add files and references, and choose the startup project.
 - [Editing code](editor.md): completion, navigation, search, refactoring and formatting.
@@ -48,7 +48,7 @@ pages list facts to look up.
 - [Visual Basic and F# with WPF and Windows Forms](vb-fsharp-desktop.md): templates, the designer and a build limit.
 - [C++ projects](cpp-projects.md): what to install on Windows, and what the error messages mean.
 
-### Build, run and test
+### Build, run and test {#build-run-and-test}
 
 - [Building](building.md): build commands, configurations, errors and packages.
 - [Errors and tasks](problems.md): the Error List and Task List pads.
@@ -61,7 +61,7 @@ pages list facts to look up.
 - [Read an assembly without its source](assemblies.md): open a .dll or .exe as a read-only project of C# files.
 - [Use OpenDevelop as an ILSpy replacement](ilspy.md): search, Analyze, metadata, IL, comparing and PDB files.
 
-### Other tools
+### Other tools {#other-tools}
 
 - [Git](git.md): see changed files and lines, commit, compare and read the history.
 - [GitHub](github.md): sign in, and clone and open a repository.
@@ -71,34 +71,34 @@ pages list facts to look up.
 - [AWS Lambda](aws-lambda.md): see Lambda functions and logs, and deploy to Lambda with `dotnet lambda` (preview AddIn).
 - [Azure Functions](azure-functions.md): create and run Azure Functions projects locally with Core Tools (preview AddIn).
 
-### Fix problems
+### Fix problems {#fix-problems}
 
 - [Troubleshooting](troubleshooting.md): what to do when a build, the designer, the tests or the editor do not work.
 
-## Reference
+## Reference {#reference}
 
 - [Project types and languages](templates.md): the New Project window and which template fits which job.
 - [Keyboard shortcuts](shortcuts.md): the shortcuts of the menus in one place.
 - [The Options window](options.md): what each page of Tools > Options is for, with links to the pages that explain them.
 - [Start Page and the Help menu](start-page.md): reopen recent solutions, the Web links and the About window.
 
-## Explanation
+## Explanation {#explanation}
 
 - [The .NET runtime and the .NET SDK](dotnet-sdks.md): which .NET runs the IDE and which one builds your projects.
 - [Why OpenDevelop asks whether you trust a folder](workspace-trust.md): what Restricted Mode stops, and why.
 - [How code gets its colors](coloring.md): the grammar, the language service and the settings for each.
 
-## Write a page
+## Write a page {#write-a-page}
 
 If a page is missing or wrong, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
-## Getting help
+## Getting help {#getting-help}
 
 Questions, ideas and bug reports are all welcome as
 [GitHub issues](https://github.com/lextudio/OpenDevelop/issues). Say which version you use, from **Help > About**, and which
 operating system.
 
-## Conventions
+## Conventions {#conventions}
 
 **Build > Build Solution** means: open the **Build** menu and choose **Build Solution**. **Tools > Options** opens the
 options window; the names after it are the category and the page in that window.

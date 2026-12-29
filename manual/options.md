@@ -7,7 +7,7 @@ open the window, select **Text Editor**, then **General**.
 Which pages you see depends on your system and on the [AddIns](addins.md) you have. **macOS Window**, for example, is only
 there on macOS.
 
-## General
+## General {#general}
 
 | Page | What it sets |
 |---|---|
@@ -29,35 +29,35 @@ keep the old language until you restart, such as the Restricted Mode message alr
 
 **macOS Window** and **Terminal** are described in [Fonts, colors and themes](appearance.md). The category also has **Preview Features**.
 
-## Coding
+## Coding {#coding}
 
 **Code Generation**, **Edit Standard Headers** and **Code Templates**. The templates are described in
 [Editing code](editor.md#code-templates).
 
-## Text Editor
+## Text Editor {#text-editor}
 
 **Code Completion**, **General**, **Markers and Rulers** and **Behavior** are described in [Editing code](editor.md#display-options).
 **Syntax Theme** and **Highlighting** are described in [Fonts, colors and themes](appearance.md). The category also has
 **Fonts and Colors**, **XML Options**, **XML Schemas** and **WPF Editor**.
 
-## Tools
+## Tools {#tools}
 
 **External Tools** lists programs that you start from OpenDevelop. **Service References** sets the path of the tool that
 creates service references. **Unit Tests** has the options of the [Unit Tests pad](unit-testing.md).
 
-## Package Management
+## Package Management {#package-management}
 
 **General** and **Package Sources**. See [Building](building.md#packages).
 
-## AddIns
+## AddIns {#addins}
 
 **General** and **Trusted repositories**. See [AddIns](addins.md).
 
-## Debugging
+## Debugging {#debugging}
 
 **General** can apply Hot Reload changes each time you save; see [Debugging](debugging.md#change-code-while-it-runs). The category also has **Symbols**.
 
-## Designers and version control
+## Designers and version control {#designers-and-version-control}
 
 **Windows Forms Designer** has the pages **General**, **Grid Options** and **Localization Model**. **Designer Canvas** has the
 options of the WPF designer, and **Git AddIn** those of the Git commands. See [Visual designers](designers.md) and [Git](git.md).

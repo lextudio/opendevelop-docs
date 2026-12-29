@@ -5,7 +5,7 @@ shows the matches in the **Search Results** pad. For renaming a symbol, see [Edi
 
 These steps were tried on macOS with the TipCalculator sample of [Your first OpenAvalon program](../ui-framework/first-program.md). The window and the options were tried again in a test version of 6.0.0, as noted below; earlier tests were done in 5.9.8.
 
-## The Find in Files window
+## The Find in Files window {#the-find-in-files-window}
 
 ![The Find in Files window](images/find-in-files.png)
 
@@ -36,7 +36,7 @@ solution was tried. The options were tried with a test command that runs the sam
   pad showed 6 matches for `*.cs`, 2 for `*.xaml`, 8 for `*.cs;*.xaml` and none for `*.txt`.
 
 
-## The Search Results pad
+## The Search Results pad {#the-search-results-pad}
 
 Press **Find All** and the **Search Results** pad opens at the bottom of the window.
 
@@ -49,7 +49,7 @@ bold, and the file. Without **Match case** the search for `Percent` also found `
 The **Tools** item of the Window menu lists the Search Results pad (not tried on this version). The two buttons with an arrow at the end of the toolbar of the pad
 expand and collapse all the groups. The two buttons with a search icon at the start were not tried.
 
-## Replace
+## Replace {#replace}
 
 **Search > Replace...** (Ctrl+H) is the same window for changing text. I tried the replacement with a test command, which does
 the same work on the open editor text and does not save the file:

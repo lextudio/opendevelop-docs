@@ -7,7 +7,7 @@ in the OpenDevelop package. Install them from the **AddIn Manager** when you nee
 > less support. Expect missing parts, untranslated labels and features that do not work on every platform. Report problems
 > in the [OpenDevelop issues](https://github.com/lextudio/OpenDevelop/issues).
 
-## Install them
+## Install them {#install-them}
 
 OpenDevelop 6.0 trusts `lextudio/opendevelop-addins` out of the box. Its AddIns are listed under **Available** in
 **Tools > AddIn Manager**. They come from that repository's GitHub releases as `.odaddin` files.
@@ -30,7 +30,7 @@ here: it supports only windows, and this is macos." **File Type Registerer** is 
 
 The 19 AddIns of `v6.0.0-rc12` are together a download of about 123 MB. Stride Game Studio alone is 70 MB of it.
 
-## The AddIns
+## The AddIns {#the-addins}
 
 The notes say what happened on macOS (Apple silicon) with an early test version of OpenDevelop 6.0, if they name nothing else. On Windows, the developers installed three AddIns of release
 `v6.0.0-rc12` with the AddIn Manager, in a late test version of 6.0.0: C++ Binding, Reporting and Workflow Designer. All three loaded. Slightly older builds of the others loaded there too. Nobody has tried Linux.
@@ -61,9 +61,9 @@ The notes say what happened on macOS (Apple silicon) with an early test version 
 | [Stride Game Studio](#stride-game-studio) | Hosts the Stride asset and scene editors | Open the `.sdpkg` file of a Stride game | Works, with gaps |
 | [C++ Binding](cpp-projects.md) | Opens and builds C++ projects | Open a `.vcxproj` file | Works on Windows, with gaps. Windows only |
 
-## Notes per AddIn
+## Notes per AddIn {#notes-per-addin}
 
-### HTTP Client
+### HTTP Client {#http-client}
 
 `.http` files get syntax colouring. Put the caret on a request and choose **Tools > HTTP Client > Send HTTP Request**, or
 the same command in the right-click menu. The response opens in a new document with the status line, the headers and the body.
@@ -82,11 +82,11 @@ The response document opens unchanged, so **Save All** and builds do not ask you
 A request that fails shows an error window with the reason, such as "Request failed: Connection refused (127.0.0.1:18766)".
 Choose **Continue** to close it.
 
-### Resource Editor
+### Resource Editor {#resource-editor}
 
 It shows the **Name**, **Type**, **Content** and **Comment** of each resource, with a **Filter** box.
 
-### Hex Editor
+### Hex Editor {#hex-editor}
 
 It shows the offset, the bytes and the text, 16 bytes a row, with column labels `0` to `F`. When the editor is narrow, a
 horizontal scroll bar moves the bytes and the text, and the offset column stays in place.
@@ -97,7 +97,7 @@ Drag across bytes in either column to select them. The selection is highlighted 
 Clicking a byte puts the caret on it, and a dotted box marks the same byte in the other column. Both work when the view is
 scrolled. Copying bytes was not tried.
 
-### Workflow Designer and MewUI Designer
+### Workflow Designer and MewUI Designer {#workflow-designer-and-mewui-designer}
 
 Both open with a **Design** and a source view side by side, and a toolbox.
 
@@ -148,7 +148,7 @@ What does not work yet:
 
 The developers tried this on Windows with their own builds of OpenDevelop and the AddIn. With release `v6.0.0-rc12`, they moved an item, saved the report and opened the right-click menu.
 
-### Stride Game Studio
+### Stride Game Studio {#stride-game-studio}
 
 The OpenDevelop developers opened scenes with release `v6.0.0-rc9` on macOS. Only one Stride game can be open at a time.
 
@@ -162,14 +162,14 @@ although the message says that you can close the file and open it again.
 
 I tried both answers with a small game without assets, in a test version of OpenDevelop 6.0.0 on macOS with Apple silicon.
 
-### Class Diagram
+### Class Diagram {#class-diagram}
 
 Choose **Class Diagram** in a project's context menu in the **Projects** pad. It creates `<project>.cd` and draws the
 project's types. The status line counts the types and their relations.
 
 Properties that a `record` declares in its primary constructor are not shown. Only the properties in the record's body appear.
 
-### Profiler
+### Profiler {#profiler}
 
 **Analysis > Profiler > Profile Current Project (CPU)** starts the startup project and shows a small window, "Collecting
 samples...". Use the program, then choose **Stop and Show Report**. The report opens as `cpu.nettrace`, with a timeline and a
@@ -178,7 +178,7 @@ samples...". Use the program, then choose **Stop and Show Report**. The report o
 For an ASP.NET Core project most of the call tree was the `dotnet run` process (`Microsoft.DotNet.Cli...`), not the web
 application. The profiler was not tried with a console or desktop project.
 
-### Code Coverage
+### Code Coverage {#code-coverage}
 
 **Analysis > Test > Run all tests with code coverage** builds the tests, runs them with AltCover and opens the **Code Coverage**
 pad.
@@ -187,7 +187,7 @@ With an xUnit project made from the `xunit` template, the pad listed the test fr
 `Microsoft.TestPlatform...`) and reported none of their code as visited. The template has no project under test. Coverage of
 a separate project under test was not tried.
 
-### Container Manager
+### Container Manager {#container-manager}
 
 The **Containers** pad found Apple's `container` command line tool and showed its version and a count, such as
 "1 containers (1 running), 8 images". The list itself stayed empty. **Tools > Container Manager...** was not tried.
@@ -213,18 +213,18 @@ The pad shows **Add connection...** and a **Databases** node. No connection was 
 
 [Chat](chat.md) is part of OpenDevelop and not an AddIn that you install.
 
-### Code Quality
+### Code Quality {#code-quality}
 
 It opens the **Code Quality Analyzer** with a **Dependency Matrix** tab, the buttons **Add Assembly** and **Add Current Project
 Assembly**, and "Please select an assembly". Loading an assembly was not tried.
 
-### Regular Expressions Toolkit
+### Regular Expressions Toolkit {#regular-expressions-toolkit}
 
 It opens as a document tab. Type a pattern in **Regex** and some text in the box below, then choose **Find**. The matches are
 listed with their **Value**, **Index**, **End**, **Length** and **Groups**. Only **Find** was
 tried.
 
-### AddIn Scout
+### AddIn Scout {#addin-scout}
 
 The tab opens with the tree on the left and details on the right, but on macOS the tree items and labels have no text, so it
 cannot be used.
@@ -239,6 +239,6 @@ The Source Analysis AddIn, which checked code with StyleCop, is no longer releas
 your C# project. When you build, the compiler reports the rules as warnings with numbers such as SA1300.
 I tried version 1.2.0-beta.556 of the package with a small console project on macOS and `dotnet build`, not in the IDE.
 
-## Remove an AddIn
+## Remove an AddIn {#remove-an-addin}
 
 Select it in **Installed** and choose **Uninstall** or **Disable**, then restart. See [AddIns](addins.md).

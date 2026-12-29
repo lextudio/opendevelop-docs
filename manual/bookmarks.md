@@ -6,7 +6,7 @@ to the next.
 These steps were tried on macOS in OpenDevelop 5.9.8 with the TipCalculator sample of
 [Your first OpenAvalon program](../ui-framework/first-program.md). Where the text says 6.0, I tried it again in a test version of 6.0.0.
 
-## Set a bookmark
+## Set a bookmark {#set-a-bookmark}
 
 Put the caret on a line and press Ctrl+M, or choose **Search > Toggle Bookmark**. A bookmark icon appears in the margin left of
 the line number. Press Ctrl+M again on the same line to remove it.
@@ -16,7 +16,7 @@ the line number. Press Ctrl+M again on the same line to remove it.
 In the test, bookmarks were set on lines 10 and 21 of `Tip.cs` with Ctrl+M. The icon showed on line 10 and the **Bookmarks** pad listed
 `Tip.cs @line 10` and `Tip.cs @line 21`.
 
-## The Bookmarks pad
+## The Bookmarks pad {#the-bookmarks-pad}
 
 The pad opens from the **Tools** item of the Window menu. Its toolbar has five buttons, from left to right:
 

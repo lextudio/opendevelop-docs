@@ -2,7 +2,7 @@
 
 `Extensibility.Workspaces()` reads the open solution, changes it, builds it and starts its projects. All paths are full paths.
 
-## Read
+## Read {#read}
 
 `GetSolutionAsync` returns a copy of the solution. It does not change when the solution does.
 
@@ -56,7 +56,7 @@ an imported one.
 `QueryProjectsAsync` runs a LINQ query over the projects. `TrackProjectsAsync` runs it again when projects, files, references or
 properties change, and tells you when the result is different.
 
-## Change
+## Change {#change}
 
 `UpdateAsync` takes a batch of changes. All of them are checked before the first one is made.
 
@@ -91,7 +91,7 @@ Each change is checked against the solution as it was before the batch. Use a se
 
 The packages are restored after the batch when a package or project reference changed.
 
-## Build and run
+## Build and run {#build-and-run}
 
 ```csharp
 var result = await Extensibility.Workspaces().BuildAsync([project.Path], cancellationToken);

@@ -5,7 +5,7 @@ documentation of OpenDevelop uses this to take its screenshots and to check that
 manual names exists. The scripts are in the `tests` folder of the
 [documentation repository](https://github.com/lextudio/opendevelop-docs).
 
-## Start the IDE for a script
+## Start the IDE for a script {#start-the-ide-for-a-script}
 
 Start the program with these settings:
 
@@ -19,7 +19,7 @@ Start the program with these settings:
 Pick a free port, wait until the agent answers `GET /api/v1/agent/status`, and wait a few seconds more: a request during
 start-up can block the IDE.
 
-## Actions of the IDE
+## Actions of the IDE {#actions-of-the-ide}
 
 The IDE offers more than 500 custom actions. `GET /api/v1/invoke/actions` lists them. Their names start with `od.`. Some of the
 ones that these pages used:
@@ -42,7 +42,7 @@ The window and control tree of the IDE is at `GET /api/v1/ui/tree`. Its bounds a
 Menus and other popups are separate nodes of type `PopupRoot`. `GET /api/v1/ui/screenshot?id=<id>` takes a picture of a window by
 its id. On macOS it only shows the windows of the program itself, and a locked screen gives blank pictures.
 
-## The lease in the IDE
+## The lease in the IDE {#the-lease-in-the-ide}
 
 The IDE requires the lease like any other agent: a changing request without a lease that you hold gets the answer
 "Another DevFlow session is driving this app", even when nobody else holds one. See [The HTTP API](http-api.md#lease). The IDE

@@ -38,7 +38,7 @@ features:
     details: OpenAvalon builds on Microsoft's open-source WPF and Windows Forms, and on LibreWPF, LibreWinForms and ProGPU. LeXtudio maintains it and adds its own design work and patches.
 ---
 
-## Showcase
+## Showcase {#showcase}
 
 **OpenDevelop** is a whole IDE for C# and .NET, with visual designers, a debugger and a terminal. It grew out of SharpDevelop, which ran only on Windows. With OpenAvalon it runs on Windows, macOS and Linux.
 
@@ -52,12 +52,12 @@ features:
 
 [More about these applications](/openavalon/showcase)
 
-## Start exploring
+## Start exploring {#start-exploring}
 
 OpenAvalon packages are preview releases on nuget.org. Capabilities and application compatibility vary by platform.
 Start with the [package guide](/ui-framework/use-openavalon), read the [introduction](/openavalon/introducing), browse the [samples](https://github.com/lextudio/openavalon/tree/main/samples), and see [platform details](/ui-framework/openavalon) before choosing a deployment target.
 
-## One view, many places
+## One view, many places {#one-view-many-places}
 
 OpenAvalon carries the WPF application model beyond a single desktop. Its SDK brings together the framework, native
 platform hosts and graphics components in a coordinated release. [Explore the sample applications](https://github.com/lextudio/openavalon/tree/main/samples).
