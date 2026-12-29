@@ -27,7 +27,7 @@ console.log(longest(words));
 名前の補完とエラーの表示には TypeScript の言語サーバーが必要です。インストールは一度だけです。ファイルを保存し、「ターミナル」パッドを開いて次の行を実行してから、OpenDevelop を再起動します。
 
 ```bash
-npm install -g @typescript/native-preview
+npm install -g typescript
 ```
 
 サーバーがない場合、エディターはテキストに色を付けるだけです。その場合は次のステップを省略してください。

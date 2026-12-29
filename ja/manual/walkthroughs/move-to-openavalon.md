@@ -15,7 +15,7 @@ Microsoft の WPF や Windows フォームのプログラムを OpenAvalon に�
 ソリューションを開きます。「プロジェクト」パッドでプロジェクトを右クリックし、「プロジェクト ファイルの編集」を選びます。最初の行を次の行に置き換え、ほかは変更せずにファイルを保存します:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.240">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.241">
 ```
 
 ## 3. ビルドする {#build}

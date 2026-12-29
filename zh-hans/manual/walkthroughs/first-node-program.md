@@ -27,7 +27,7 @@ console.log(longest(words));
 补全名称和标出错误由 TypeScript 语言服务器提供，只需安装一次。保存文件，打开“终端”面板，运行下面这一行，然后重新启动 OpenDevelop：
 
 ```bash
-npm install -g @typescript/native-preview
+npm install -g typescript
 ```
 
 没有这个服务器时，编辑器只给文本着色，请跳过下一步。

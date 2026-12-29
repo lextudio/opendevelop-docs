@@ -27,7 +27,7 @@ console.log(longest(words));
 補全名稱和標示錯誤由 TypeScript 語言伺服器提供，只需安裝一次。儲存檔案，開啟「終端機」面板，執行下面這一行，然後重新啟動 OpenDevelop：
 
 ```bash
-npm install -g @typescript/native-preview
+npm install -g typescript
 ```
 
 沒有這個伺服器時，編輯器只會為文字著色，請略過下一個步驟。

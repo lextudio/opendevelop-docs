@@ -15,7 +15,7 @@ Commit your work, so that you can go back. The project must be SDK-style and tar
 Open the solution. In the Projects pad, right-click the project and choose Edit Project File. Replace the first line with this one, change nothing else, and save the file:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.240">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.241">
 ```
 
 ## 3. Build it {#build}

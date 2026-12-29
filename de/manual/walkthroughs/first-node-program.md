@@ -27,7 +27,7 @@ console.log(longest(words));
 Die Vervollständigung von Namen und die Fehlermarkierungen kommen vom TypeScript-Sprachserver, den Sie einmal installieren. Speichern Sie die Datei, öffnen Sie den Bereich „Terminal“, führen Sie diese Zeile aus, und starten Sie OpenDevelop neu:
 
 ```bash
-npm install -g @typescript/native-preview
+npm install -g typescript
 ```
 
 Ohne den Server färbt der Editor den Text nur ein. Lassen Sie dann den nächsten Schritt aus.

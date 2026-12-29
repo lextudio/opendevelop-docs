@@ -27,7 +27,7 @@ console.log(longest(words));
 Completion of names and error marks come from the TypeScript language server, which you install once. Save the file, open the Terminal pad, run this line, and restart OpenDevelop:
 
 ```bash
-npm install -g @typescript/native-preview
+npm install -g typescript
 ```
 
 Without the server, the editor only colors the text. Then leave out the next step.

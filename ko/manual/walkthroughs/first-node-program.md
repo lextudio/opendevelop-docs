@@ -27,7 +27,7 @@ console.log(longest(words));
 이름 완성과 오류 표시는 TypeScript 언어 서버가 제공하며, 한 번만 설치하면 됩니다. 파일을 저장하고 "터미널" 패널을 열어 다음 줄을 실행한 다음 OpenDevelop을 다시 시작하세요.
 
 ```bash
-npm install -g @typescript/native-preview
+npm install -g typescript
 ```
 
 서버가 없으면 편집기는 텍스트에 색만 입힙니다. 이 경우 다음 단계는 건너뛰세요.
