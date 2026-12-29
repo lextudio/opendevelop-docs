@@ -86,7 +86,7 @@ dotnet tool install fantomas
 
 ## F# Interactive {#interactive}
 
-**查看 > F# Interactive** 会在**终端**面板中打开 `dotnet fsi`。在 F# 文件中选中代码，按 Alt+Enter 就会在那里运行。详细说明见 [C# 和 F# 交互窗口](interactive.md)。
+**视图 > F# Interactive** 会在**终端**面板中打开 `dotnet fsi`。在 F# 文件中选中代码，按 Alt+Enter 就会在那里运行。详细说明见 [C# 和 F# 交互窗口](interactive.md)。
 
 F# Interactive 不了解你的项目。请先加载需要的内容：
 

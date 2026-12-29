@@ -27,7 +27,7 @@ int broken = "text";
 
 输入时编辑器就用红色下划线标出它。在 6.0 中，生成后面板显示 “1 Errors, 0 Warnings, 0 Messages” 和一行记录："Cannot implicitly convert type 'string' to 'int' (CS0029)"，并带有行号和列号。在 5.9.8 中同一个错误列了两次，因为 `dotnet build` 在结束摘要中会把每条诊断再打印一遍，而 IDE 两行都读了；6.0 只列一次。第一次尝试用的是一个在 macOS 上面向 Windows 的项目；生成很早就以 NETSDK1100 警告停止，我在项目中添加了 `<EnableWindowsTargeting>true</EnableWindowsTargeting>` 才走到编译器。
 
-用**查看 > 错误**打开面板。双击条目会转到代码，参见[生成项目](building.md#errors-and-output)。在 6.0 中，双击上面的错误打开了 `Tip.cs`，插入点位于第 7 行第 18 列；第一次单击只是选中该行。任务列表中同样有效，见下文。
+用**视图 > 错误**打开面板。双击条目会转到代码，参见[生成项目](building.md#errors-and-output)。在 6.0 中，双击上面的错误打开了 `Tip.cs`，插入点位于第 7 行第 18 列；第一次单击只是选中该行。任务列表中同样有效，见下文。
 
 ## 任务列表 {#task-list}
 

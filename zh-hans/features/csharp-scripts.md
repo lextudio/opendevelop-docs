@@ -39,7 +39,7 @@ Console.WriteLine($"Hello, {name}!");
 
 ## 试几行代码 {#interactive}
 
-**查看 > C# Interactive** 和**查看 > F# Interactive** 打开一个窗口，输入的代码会立即运行。你也可以留在文件中：按 **Alt+Enter**，光标所在的行就会在窗口中运行。再按一次运行下一行。
+**视图 > C# Interactive** 和**视图 > F# Interactive** 打开一个窗口，输入的代码会立即运行。你也可以留在文件中：按 **Alt+Enter**，光标所在的行就会在窗口中运行。再按一次运行下一行。
 
 ```text
 > var a = 20;

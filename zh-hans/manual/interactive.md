@@ -6,7 +6,7 @@
 
 ## 打开交互窗口 {#open}
 
-选择**查看 > C# Interactive** 或**查看 > F# Interactive**。它使用在**工具 > 选项 > .NET SDK** 中选定的 .NET SDK，参见 [.NET SDK](dotnet-sdks.md)。工作文件夹是已打开的解决方案所在的文件夹，或已打开的文件夹。
+选择**视图 > C# Interactive** 或**视图 > F# Interactive**。它使用在**工具 > 选项 > .NET SDK** 中选定的 .NET SDK，参见 [.NET SDK](dotnet-sdks.md)。工作文件夹是已打开的解决方案所在的文件夹，或已打开的文件夹。
 
 交互窗口会运行代码，所以文件夹处于受限模式时不会启动。参见[工作区信任](workspace-trust.md)。
 

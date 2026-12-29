@@ -40,12 +40,12 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | 类图 | 绘制项目中的类型 | 项目右键菜单中的**类图** | 可用，有缺漏 |
 | 探查器 | 记录 CPU 和内存分配分析数据 | **分析 > 探查器** | 可用，有缺漏 |
 | 代码覆盖率 | 显示测试运行了哪些代码 | **分析 > 测试 > 运行所有代码覆盖率测试** | 可用，有缺漏 |
-| Container Manager | 列出容器和镜像 | **查看 > Containers** | 部分可用 |
+| Container Manager | 列出容器和镜像 | **视图 > Containers** | 部分可用 |
 | [Google Cloud](google-cloud.md) | 显示 `gcloud`、Cloud Run 服务和日志，并部署到 Cloud Run | **工具 > Google Cloud...** | 能打开（尚未发布） |
 | [AWS Lambda](aws-lambda.md) | 显示 `aws`、Lambda 函数和日志，并部署到 Lambda | **工具 > AWS Lambda...** | 能打开（尚未发布） |
 | [Azure Functions](azure-functions.md) | 在本地创建并运行 Azure Functions 项目 | **工具 > Azure Functions...** | 能打开（尚未发布） |
 | [Aspire](aspire.md) | 创建 Aspire 应用、运行 AppHost 并附加调试器 | **工具 > Aspire...** | 可用，有缺漏（尚未发布） |
-| 数据库资源管理器 | 浏览数据库连接 | **查看 > 数据库资源管理器** | 面板能打开 |
+| 数据库资源管理器 | 浏览数据库连接 | **视图 > 数据库资源管理器** | 面板能打开 |
 | Code Quality | 显示程序集的依赖项矩阵 | **分析 > 分析代码质量** | 能打开 |
 | Icon Editor | 编辑 `.ico` 文件 | 打开 `.ico` 文件 | 在 Windows 上可用 |
 | AddIn Scout | 浏览已加载的插件树 | **工具 > AddIn Scout** | 文字缺失 |

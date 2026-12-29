@@ -34,13 +34,13 @@ In OpenDevelop 6.0.0 and earlier, the pad does not see the change until you clos
 
 ![The Unit Tests pad after a successful run](images/unit-tests.png)
 
-Build the solution first, because the pad lists the tests of the last build. Then use the **Test** menu:
+Build the solution first, because the pad lists the tests of the last build. Then use the menu **Analysis > Test**:
 
 | To do this | Command |
 |---|---|
-| Run every test in the solution | **Test > Run all tests** |
-| Run the tests of one project | **Test > Run tests in current project** |
-| Stop a run | **Test > Stop tests** |
+| Run every test in the solution | **Analysis > Test > Run all tests** |
+| Run the tests of one project | **Analysis > Test > Run tests in current project** |
+| Stop a run | **Analysis > Test > Stop tests** |
 
 The same commands are in the toolbar of the pad. To run only some tests, right-click a project, class or test in the pad
 and choose **Run tests**.
