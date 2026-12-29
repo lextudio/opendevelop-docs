@@ -3,23 +3,21 @@
 The **Start Page** opens when OpenDevelop starts without a solution or file to open. It lists the solutions you opened before.
 The **Help** menu has the links to the project's web pages, the update check and the About window.
 
-These parts were tried on macOS (Apple silicon) with OpenDevelop 5.9.8 and a test version of 6.0.0.
+These parts were tried with test versions of 6.0.0 on Windows and on macOS (Apple silicon).
 
 ## The Start Page {#the-start-page}
 
-![The Start Page of an earlier version, with one recent solution](images/start-page.png)
+![The Start Page with four recent solutions](images/start-page.png)
 
-The picture shows an earlier version. In 6.0.0 the page is a tab in the document area with these parts:
+The page is a tab in the document area with these parts:
 
-- A banner with the logo and the product name and, at the right, the version.
+- A banner with the logo, the product name, the words **The .NET Workbench** and, at the right, the version.
 - The **Choose Project** box. It lists your recent solutions. Each entry shows the name, the date of the last change and the path. Solutions that no longer exist
   on the disk are left out.
 - The buttons **Open solution**, **New solution** and **Open GitHub Repository...** below the list. If you have signed in to [GitHub](github.md), your name is beside them.
-- The section **Learn**. It shows the first [walkthroughs](walkthroughs.md) that you have not finished, as many as the window has room for. Choose one to open its steps, or **All walkthroughs** for the
-  whole list. **Hide** removes the section.
+- The section **Learn**. It shows the first [walkthroughs](walkthroughs.md) that you have not finished, as many as the window has room for. Choose one to open its steps in the **Walkthroughs** pad, or **All walkthroughs** for the
+  whole list. **Hide** removes the section. To bring it back, choose **Help > Walkthroughs** and check **Show on the Start Page** at the foot of the pad.
 - At the bottom, the copyright notice and the statement that OpenDevelop is licensed under the MIT License.
-
-This list is from the program code. I have not seen the final page yet.
 
 ### Open the page again {#open-the-page-again}
 
@@ -28,8 +26,8 @@ you pass on the command line counts as loaded, and then there is no Start Page; 
 
 ### Open a recent solution {#open-a-recent-solution}
 
-Click the name of the solution, or select its entry and press Enter. The solution opens and the Start Page closes by itself. I tried Enter with the TipCalculator sample: the
-Projects pad showed the solution a few seconds later.
+Click the name of the solution, or select its entry and press Enter. The solution opens and the Start Page closes by itself. If you have not trusted the
+folder yet, OpenDevelop first asks whether you [trust its authors](workspace-trust.md).
 
 A right-click on an entry opens a menu with two commands:
 
@@ -38,7 +36,7 @@ A right-click on an entry opens a menu with two commands:
 
 ### Not tried {#not-tried}
 
-A click on the name of a solution, the buttons, the right-click menu of the list, the section **Learn**, and the page on Windows and Linux.
+**Open containing folder in Explorer**, the page after you sign in to GitHub, and the page on Linux.
 
 ## The Help menu {#the-help-menu}
 

@@ -3,23 +3,20 @@
 A **Página Inicial** é aberta quando o OpenDevelop inicia sem uma solução ou um arquivo para abrir. Ela lista as soluções que você abriu antes.
 O menu **Ajuda** tem os links para as páginas do projeto na Web, a verificação de atualizações e a janela Sobre.
 
-Estas partes foram testadas no macOS (Apple silicon) com o OpenDevelop 5.9.8 e uma versão de teste da 6.0.0.
+Estas partes foram testadas com versões de teste da 6.0.0 no Windows e no macOS (Apple silicon).
 
 ## A Página Inicial {#the-start-page}
 
-![A Página Inicial de uma versão anterior, com uma solução recente](../../manual/images/start-page.png)
+![A Página Inicial com quatro soluções recentes](../../manual/images/start-page.png)
 
-A imagem mostra uma versão anterior. Na 6.0.0, a página é uma guia na área de documentos com estas partes:
+A página é uma guia na área de documentos com estas partes:
 
-- Uma faixa com o logotipo e o nome do produto e, à direita, a versão.
+- Uma faixa com o logotipo, o nome do produto, as palavras **The .NET Workbench** e, à direita, a versão.
 - A caixa **Escolha o Projeto**. Ela lista suas soluções recentes. Cada entrada mostra o nome, a data da última alteração e o caminho. As soluções que não existem mais
   no disco são omitidas.
 - Os botões **Abrir solução**, **Nova solução** e **Abrir repositório do GitHub...** abaixo da lista. Se você entrou no [GitHub](../../manual/github.md), seu nome aparece ao lado deles.
-- A seção **Aprender**. Ela mostra os primeiros [guias passo a passo](walkthroughs.md) que você ainda não concluiu, tantos quantos couberem na janela. Escolha um para abrir as etapas dele, ou **Todos os guias** para ver a
-  lista completa. **Ocultar** remove a seção.
+- A seção **Aprender**. Ela mostra os primeiros [guias passo a passo](walkthroughs.md) que você ainda não concluiu, tantos quantos couberem na janela. Escolha um para abrir as etapas dele no painel **Guias passo a passo**, ou **Todos os guias** para ver a lista completa. **Ocultar** remove a seção. Para trazê-la de volta, escolha **Ajuda > Guias passo a passo** e marque **Mostrar na página inicial** na parte inferior do painel.
 - Na parte inferior, o aviso de direitos autorais e a declaração de que o OpenDevelop é licenciado sob a licença MIT.
-
-Esta lista vem do código do programa. Ainda não vi a página final.
 
 ### Abrir a página de novo {#open-the-page-again}
 
@@ -28,8 +25,7 @@ você passa na linha de comando conta como carregado, e então não há Página 
 
 ### Abrir uma solução recente {#open-a-recent-solution}
 
-Clique no nome da solução, ou selecione a entrada dela e pressione Enter. A solução é aberta e a Página Inicial se fecha sozinha. Testei o Enter com o exemplo TipCalculator: o
-painel Projetos mostrou a solução alguns segundos depois.
+Clique no nome da solução, ou selecione a entrada dela e pressione Enter. A solução é aberta e a Página Inicial se fecha sozinha. Se você ainda não confia na pasta, o OpenDevelop pergunta primeiro se você [confia nos autores dela](../../manual/workspace-trust.md).
 
 Um clique com o botão direito em uma entrada abre um menu com dois comandos:
 
@@ -38,7 +34,7 @@ Um clique com o botão direito em uma entrada abre um menu com dois comandos:
 
 ### Não testado {#not-tried}
 
-Um clique no nome de uma solução, os botões, o menu de contexto da lista, a seção **Aprender** e a página no Windows e no Linux.
+**Abrir pasta no Explorador de Arquivos**, a página depois de entrar no GitHub e a página no Linux.
 
 ## O menu Ajuda {#the-help-menu}
 

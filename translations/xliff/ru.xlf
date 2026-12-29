@@ -6460,7 +6460,7 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
     </unit>
     <unit id="u-f31467e9a4de" name="errors-and-output/bb79beee0038">
       <segment state="initial">
-        <source>The **Error List** pad lists errors, warnings and messages. Double-click an entry to go to the code. The **Output** pad has the full text of the build; choose the **Build** category if it shows something else. If a pad is not visible, open it with **View &gt; Errors** or **View &gt; Output**.</source>
+        <source>The **Error List** pad lists errors, warnings and messages. Double-click an entry to go to the code. The **Output** pad has the full text of the build; choose the **Build** category if it shows something else. If a pad is not visible, open it with **View &gt; Error List** or **View &gt; Output**.</source>
       </segment>
     </unit>
     <unit id="u-5f4bbafbdc25" name="errors-and-output/c48125a77361">
@@ -8300,6 +8300,36 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <source>I tried these in a test version of 6.0.0 on macOS with a C# form, through the IDE's automation: a button in a `Panel` and a check box in a `FlowLayoutPanel`, a copied panel with its button in another container, the two dialogs, and the warning for an `#if`. I did not try dragging with the mouse, the other containers, pasting into another form, or **(ApplicationSettings)**.</source>
       </segment>
     </unit>
+    <unit id="u-b7e47eca7b15" name="#net-framework-forms">
+      <segment state="initial">
+        <source>Forms made for .NET Framework</source>
+      </segment>
+    </unit>
+    <unit id="u-11ec9a8d9b34" name="net-framework-forms/adf329b12507">
+      <segment state="initial">
+        <source>.NET uses a larger default font than .NET Framework. A program therefore shows an older form larger than its code says, and the designer shows it in that size too. You see it in the code: `AutoScaleDimensions` is `6, 13` instead of `7, 15`.</source>
+      </segment>
+    </unit>
+    <unit id="u-7be5ce874a5c" name="net-framework-forms/2f815ea055dd">
+      <segment state="initial">
+        <source>Opening the form does not change the file.</source>
+      </segment>
+    </unit>
+    <unit id="u-f89edd8f7592" name="net-framework-forms/c2ee2f8aebc3">
+      <segment state="initial">
+        <source>Your first change writes the new sizes and positions of the whole form, and the status bar says so. Expect one large diff for each such form. One **Undo** takes everything back.</source>
+      </segment>
+    </unit>
+    <unit id="u-8526ee21e7a3" name="net-framework-forms/df2e051baf0f">
+      <segment state="initial">
+        <source>These forms keep their numbers: localizable forms, forms derived from another form, forms with a font of their own, and all forms of a project for .NET Framework or with `ApplicationDefaultFont`.</source>
+      </segment>
+    </unit>
+    <unit id="u-5fa36738536e" name="net-framework-forms/58110587398c">
+      <segment state="initial">
+        <source>This comes from the program code and its tests. I have not tried it in the IDE.</source>
+      </segment>
+    </unit>
     <unit id="u-e0b244d0fa3d" name="#double-click">
       <segment state="initial">
         <source>Double-click a control</source>
@@ -9879,7 +9909,7 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
     </unit>
     <unit id="u-eef67acf8354" name="f-projects/8bb389be4d29">
       <segment state="initial">
-        <source>| [Debugging](#debug) | Yes. Expressions are written in C# |</source>
+        <source>| [Debugging](#debug) | Yes. Expressions are written in C#, with [three operators of F#](#expressions) |</source>
       </segment>
     </unit>
     <unit id="u-61868b386eb9" name="f-projects/592cf013eb06">
@@ -9942,6 +9972,11 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <source>To change it, right-click a file and choose **Move Up** or **Move Down**. A file moves past its neighbour, and past a whole folder if the neighbour is one. A file in a folder stays in it.</source>
       </segment>
     </unit>
+    <unit id="u-9dc2ceda0881" name="file-order/42af34c5f1d1">
+      <segment state="initial">
+        <source>To make a file, right-click the project and choose **Add &gt; New Item**, then **F# Source File (.fs)** or **F# Script (.fsx)**.</source>
+      </segment>
+    </unit>
     <unit id="u-8a2fdd1a2a02" name="file-order/464da3c33b62">
       <segment state="initial">
         <source>A new file goes above the other files of its folder. Move it down if it needs one of them.</source>
@@ -10002,24 +10037,19 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <source>| Folding, and faded code that `#if` leaves out | |</source>
       </segment>
     </unit>
-    <unit id="u-4a3f9dc84e1e" name="edit-code/f0df3b8c2a60">
+    <unit id="u-04ff6148dda8" name="edit-code/131561137639">
       <segment state="initial">
-        <source>| Light bulb | Replaces an unknown name by a similar one, declares it, or removes unneeded parentheses |</source>
+        <source>| Unused `open` lines and unused names in grey | |</source>
       </segment>
     </unit>
-    <unit id="u-8bad6adb3a92" name="edit-code/5e65077f9ab6">
+    <unit id="u-69b0899689fb" name="edit-code/5c1c7cb69faf">
       <segment state="initial">
-        <source>What you may miss:</source>
+        <source>| Light bulb | Adds the `open` line for an unknown name, such as `open System.Text` for `StringBuilder`, or replaces the name by a similar one. Adds the missing cases of a `match`, the missing fields of a record and the members of an interface. Removes unneeded parentheses |</source>
       </segment>
     </unit>
-    <unit id="u-377f68e95a36" name="edit-code/0b9251f8e0ca">
+    <unit id="u-6873d4dfe828" name="edit-code/aad5dcd31ea8">
       <segment state="initial">
-        <source>The editor does not mark an unused `open` or an unused value.</source>
-      </segment>
-    </unit>
-    <unit id="u-3bc6fd7adbd0" name="edit-code/746430411cc2">
-      <segment state="initial">
-        <source>The light bulb does not add missing cases to a `match`, or missing fields to a record. The compiler does report both.</source>
+        <source>| Enter | After a line that ends in `=`, `-&gt;`, `then`, `do` or an opening bracket, the next line starts one step further right |</source>
       </segment>
     </unit>
     <unit id="u-362fb4f14b37" name="edit-code/fb8af31b071d">
@@ -10054,12 +10084,12 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
     </unit>
     <unit id="u-3df880d065d2" name="format-code/af05aac96413">
       <segment state="initial">
-        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+Shift+I) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes. Install it for a solution, in the folder of the solution:</source>
+        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+Shift+I) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
       </segment>
     </unit>
     <unit id="u-d59ef8ba8307" name="format-code/9a91ef185951">
       <segment state="initial">
-        <source>To have it in every solution, use `dotnet tool install --global fantomas` instead. I tried the first way, not the second.</source>
+        <source>To have it in every solution, use `dotnet tool install --global fantomas` instead. I tried the first way, but not the second, and not the buttons of the message.</source>
       </segment>
     </unit>
     <unit id="u-ce2d57b33355" name="#interactive">
@@ -10084,7 +10114,7 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
     </unit>
     <unit id="u-f5f34561675c" name="scripts/97df906747ad">
       <segment state="initial">
-        <source>A `.fsx` file has completion, hover and error marks, also outside a project, and Alt+Enter sends its lines to F# Interactive. F5 does not start it. To run the whole script, use the **Terminal** pad:</source>
+        <source>A `.fsx` file has completion, hover and error marks, also outside a project, and Alt+Enter sends its lines to F# Interactive. F5 does not start it: the **Error List** pad says that single files are not supported. To run the whole script, use the **Terminal** pad:</source>
       </segment>
     </unit>
     <unit id="u-37f4a537cbd4" name="scripts/ab982a27ce10">
@@ -10154,7 +10184,32 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
     </unit>
     <unit id="u-e649ddba3729" name="expressions/8b44b0086cf9">
       <segment state="initial">
-        <source>**Watch**, **QuickWatch**, **Console** and the conditions of breakpoints read C#, not F#:</source>
+        <source>**Watch**, **QuickWatch**, **Console** and the conditions of breakpoints read C#, not F#. Three operators are those of F# while the program is paused in F# code:</source>
+      </segment>
+    </unit>
+    <unit id="u-fa9852fb52dc" name="expressions/f0dc765533d7">
+      <segment state="initial">
+        <source>| Operator | Meaning |</source>
+      </segment>
+    </unit>
+    <unit id="u-589d8f9237de" name="expressions/5ea51739b362">
+      <segment state="initial">
+        <source>| `n = 2` | Compares, as in F#. `n == 2` works too |</source>
+      </segment>
+    </unit>
+    <unit id="u-05066d3c5917" name="expressions/781b0a7214eb">
+      <segment state="initial">
+        <source>| `n &lt;&gt; 2` | Not equal. `n != 2` works too |</source>
+      </segment>
+    </unit>
+    <unit id="u-77f860265fb6" name="expressions/9d7ea37874a0">
+      <segment state="initial">
+        <source>| `n &lt;- 2` | Gives `n` the value 2 |</source>
+      </segment>
+    </unit>
+    <unit id="u-12a238f6ddbf" name="expressions/e9b2d9a136e6">
+      <segment state="initial">
+        <source>Write everything else in C#:</source>
       </segment>
     </unit>
     <unit id="u-32f13ad61b2c" name="expressions/af91b41a7c5a">
@@ -10165,16 +10220,6 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
     <unit id="u-9be3033672a2" name="expressions/6ad95aa48631">
       <segment state="initial">
         <source>| `List.length list` or &lt;code&gt;list &amp;#124;&gt; List.length&lt;/code&gt; | `list.Length` |</source>
-      </segment>
-    </unit>
-    <unit id="u-3af0d10abe5e" name="expressions/e981ddae45d8">
-      <segment state="initial">
-        <source>Warning</source>
-      </segment>
-    </unit>
-    <unit id="u-f16cc7691a71" name="expressions/bcc27b44133d">
-      <segment state="initial">
-        <source>`n = 2` changes your program. In C# it is an assignment: a breakpoint with this condition sets `n` to 2 each time, and then stops with an error message. Write `n == 2`.</source>
       </segment>
     </unit>
     <unit id="u-8a38cc1a3334" name="#debug-limits">
@@ -10190,11 +10235,6 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
     <unit id="u-8708cb955067" name="debug-limits/2fc9da442d80">
       <segment state="initial">
         <source>The values at the end of each line, which C# has while the program is paused, are missing in F#.</source>
-      </segment>
-    </unit>
-    <unit id="u-693f997e4d42" name="debug-limits/57c4feac2d82">
-      <segment state="initial">
-        <source>**Step into** can take one press more than in C# before it enters a function.</source>
       </segment>
     </unit>
     <unit id="u-77c4a2474fde" name="#analyzers">
@@ -10224,7 +10264,12 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
     </unit>
     <unit id="u-663e8f9f6d83" name="what-was-tried/093f3f62f9c5">
       <segment state="initial">
-        <source>On macOS with Apple silicon and .NET SDK 11, with the language server and the debugger of a test version of 6.0.0, but outside the IDE's window: all of the editing, C# project, formatting, debugging and expression parts of this page, with a console app of three files and a C# library, and a run of an xUnit v3 test project. The project's own tests cover the order of the files, the names of tests, the way from F# to C# and Visual Basic files, the keys that take an entry of the completion list, and sending code to F# Interactive with .NET 10 and 11. Completion in scripts was not tried.</source>
+        <source>On macOS with Apple silicon and .NET SDK 11, with the language server and the debugger of a test version of 6.0.0, but outside the IDE's window: all of the editing, C# project, formatting, debugging and expression parts of this page, with a console app of three files and a C# library, and a run of an xUnit v3 test project. The project's own tests cover the order of the files, the names of tests, the way from F# to C# and Visual Basic files, the keys that take an entry of the completion list, and sending code to F# Interactive with .NET 10 and 11.</source>
+      </segment>
+    </unit>
+    <unit id="u-6860b4266825" name="what-was-tried/02d37a0205df">
+      <segment state="initial">
+        <source>In the IDE's window on Ubuntu, with keyboard and mouse: completion, hover, hints and error marks in a project and in a script, the `open` line from the light bulb, **Go To Definition** in F# and into a C# file, find references, rename, moving a file, the message about Fantomas, sending a line to F# Interactive, a breakpoint, local variables, the comparisons in **Watch**, stepping into C#, and a run of xUnit v3 tests, also with the debugger. The other entries of the light bulb, the files from **Add &gt; New Item**, the grey names, the extra step after Enter and `&lt;-` are newer than the run on macOS and were not tried in the window. Tests cover the last two.</source>
       </segment>
     </unit>
   </file>
@@ -12263,7 +12308,7 @@ OpenDevelop, спрашивает папку и устанавливает ег�
     </unit>
     <unit id="u-d275cb2464d0" name="error-list/9f6c976dfdac">
       <segment state="initial">
-        <source>Open the pad with **View &gt; Errors**. Double-clicking an entry goes to the code, as in [Building](building.md#errors-and-output). In 6.0 a double-click on the error above opened `Tip.cs` with the caret on line 7, column 18; the first click only selected the row. In the Task List it worked too, as shown below.</source>
+        <source>Open the pad with **View &gt; Error List**. Double-clicking an entry goes to the code, as in [Building](building.md#errors-and-output). In 6.0 a double-click on the error above opened `Tip.cs` with the caret on line 7, column 18; the first click only selected the row. In the Task List it worked too, as shown below.</source>
       </segment>
     </unit>
     <unit id="u-1b41b62d3a30" name="#task-list">
@@ -13639,10 +13684,10 @@ IDE.</target>
 В меню **Справка** находятся ссылки на веб-страницы проекта, проверка обновлений и окно «О программе».</target>
       </segment>
     </unit>
-    <unit id="u-8a197f082494" name="start-page-and-the-help-menu/85bc97363767" its:tool="Claude" lx:written="c9b0352694fa">
+    <unit id="u-8a197f082494" name="start-page-and-the-help-menu/85bc97363767" its:tool="Claude Opus 5.6" lx:written="639e288d5385">
       <segment state="translated">
-        <source>These parts were tried on macOS (Apple silicon) with OpenDevelop <mrk id="m1" translate="no">5.9.8</mrk> and a test version of <mrk id="m2" translate="no">6.0.0</mrk>.</source>
-        <target>Эти части проверены в macOS (Apple silicon) с OpenDevelop <mrk id="m1" translate="no">5.9.8</mrk> и тестовой версией <mrk id="m2" translate="no">6.0.0</mrk>.</target>
+        <source>These parts were tried with test versions of <mrk id="m1" translate="no">6.0.0</mrk> on Windows and on macOS (Apple silicon).</source>
+        <target>Эти части проверены с тестовыми версиями <mrk id="m1" translate="no">6.0.0</mrk> в Windows и в macOS (Apple silicon).</target>
       </segment>
     </unit>
     <unit id="u-96523f180ea4" name="#the-start-page" its:tool="Claude" lx:written="9e13be008e50">
@@ -13651,22 +13696,22 @@ IDE.</target>
         <target>Стартовая страница</target>
       </segment>
     </unit>
-    <unit id="u-626c94ded8e3" name="the-start-page/6b906a83bab1" its:tool="Claude" lx:written="89a02d5a566f">
+    <unit id="u-626c94ded8e3" name="the-start-page/6b906a83bab1" its:tool="Claude Opus 5.6" lx:written="2d77cf1739dc">
       <segment state="translated">
-        <source>![The Start Page of an earlier version, with one recent solution](<mrk id="m1" translate="no">images/start</mrk>-<mrk id="m2" translate="no">page.png</mrk>)</source>
-        <target>![Стартовая страница более ранней версии с одним недавним решением](<mrk id="m1" translate="no">images/start</mrk>-<mrk id="m2" translate="no">page.png</mrk>)</target>
+        <source>![The Start Page with four recent solutions](<mrk id="m1" translate="no">images/start</mrk>-<mrk id="m2" translate="no">page.png</mrk>)</source>
+        <target>![Стартовая страница с четырьмя недавними решениями](<mrk id="m1" translate="no">images/start</mrk>-<mrk id="m2" translate="no">page.png</mrk>)</target>
       </segment>
     </unit>
-    <unit id="u-56c4c53b973e" name="the-start-page/31a086dc6c13" its:tool="Claude" lx:written="2155b5785494">
+    <unit id="u-56c4c53b973e" name="the-start-page/31a086dc6c13" its:tool="Claude Opus 5.6" lx:written="115c51557435">
       <segment state="translated">
-        <source>The picture shows an earlier version. In <mrk id="m1" translate="no">6.0.0</mrk> the page is a tab in the document area with these parts:</source>
-        <target>На рисунке показана более ранняя версия. В <mrk id="m1" translate="no">6.0.0</mrk> это вкладка в области документов, которая состоит из следующих частей:</target>
+        <source>The page is a tab in the document area with these parts:</source>
+        <target>Это вкладка в области документов, которая состоит из следующих частей:</target>
       </segment>
     </unit>
-    <unit id="u-347dbe75a270" name="the-start-page/5574ae8ce698" its:tool="Claude" lx:written="101d09af4ed8">
+    <unit id="u-347dbe75a270" name="the-start-page/5574ae8ce698" its:tool="Claude Opus 5.6" lx:written="0f58d7c108ad">
       <segment state="translated">
-        <source>A banner with the logo and the product name and, at the right, the version.</source>
-        <target>Полоса с логотипом и названием продукта, а справа — версия.</target>
+        <source>A banner with the logo, the product name, the words **The <mrk id="m1" translate="no">.NET</mrk> Workbench** and, at the right, the version.</source>
+        <target>Полоса с логотипом, названием продукта и словами **The <mrk id="m1" translate="no">.NET</mrk> Workbench**, а справа — версия.</target>
       </segment>
     </unit>
     <unit id="u-1217d39c5c84" name="the-start-page/80f38e11980f" its:tool="Claude" lx:written="e76675eaf43a">
@@ -13682,23 +13727,16 @@ IDE.</target>
         <target>Кнопки **Открыть решение**, **Новое решение** и **Открыть репозиторий GitHub...** под списком. Если вы вошли в [GitHub](<mrk id="m1" translate="no">github.md</mrk>), рядом с ними указано ваше имя.</target>
       </segment>
     </unit>
-    <unit id="u-ff483e84b9c1" name="the-start-page/38f92a4abaf8" its:tool="Claude" lx:written="d0ee268c933c">
+    <unit id="u-ff483e84b9c1" name="the-start-page/38f92a4abaf8" its:tool="Claude Opus 5.6" lx:written="2b2acb0e3379">
       <segment state="translated">
-        <source>The section **Learn**. It shows the first [walkthroughs](<mrk id="m1" translate="no">walkthroughs.md</mrk>) that you have not finished, as many as the window has room for. Choose one to open its steps, or **All walkthroughs** for the whole list. **Hide** removes the section.</source>
-        <target>Раздел **Обучение**. В нём показаны первые [пошаговые руководства](<mrk id="m1" translate="no">walkthroughs.md</mrk>), которые вы ещё не прошли, — столько, сколько помещается в окне. Выберите одно из них, чтобы открыть его шаги, или **Все руководства**, чтобы увидеть
-весь список. Кнопка **Скрыть** убирает раздел.</target>
+        <source>The section **Learn**. It shows the first [walkthroughs](<mrk id="m1" translate="no">walkthroughs.md</mrk>) that you have not finished, as many as the window has room for. Choose one to open its steps in the **Walkthroughs** pad, or **All walkthroughs** for the whole list. **Hide** removes the section. To bring it back, choose **Help &gt; Walkthroughs** and check **Show on the Start Page** at the foot of the pad.</source>
+        <target>Раздел **Обучение**. В нём показаны первые [пошаговые руководства](<mrk id="m1" translate="no">walkthroughs.md</mrk>), которые вы ещё не прошли, — столько, сколько помещается в окне. Выберите одно из них, чтобы открыть его шаги на панели **Пошаговые руководства**, или **Все руководства**, чтобы увидеть весь список. Кнопка **Скрыть** убирает раздел. Чтобы вернуть его, выберите **Справка &gt; Пошаговые руководства** и установите флажок **Показывать на начальной странице** внизу панели.</target>
       </segment>
     </unit>
     <unit id="u-a11560d3d874" name="the-start-page/7c9639324e27" its:tool="Claude" lx:written="63545f773304">
       <segment state="translated">
         <source>At the bottom, the copyright notice and the statement that OpenDevelop is licensed under the MIT License.</source>
         <target>Внизу — уведомление об авторских правах и указание на то, что OpenDevelop распространяется по лицензии MIT.</target>
-      </segment>
-    </unit>
-    <unit id="u-f79d809498bb" name="the-start-page/e33eb5897e06" its:tool="Claude" lx:written="2853a9201e71">
-      <segment state="translated">
-        <source>This list is from the program code. I have not seen the final page yet.</source>
-        <target>Этот список составлен по коду программы. Окончательный вид страницы мне пока не встречался.</target>
       </segment>
     </unit>
     <unit id="u-78f210ed347b" name="#open-the-page-again" its:tool="Claude" lx:written="b5789db880a9">
@@ -13720,11 +13758,10 @@ IDE.</target>
         <target>Открытие недавнего решения</target>
       </segment>
     </unit>
-    <unit id="u-228c3cdf9b90" name="open-a-recent-solution/3b5e375516ce" its:tool="Claude" lx:written="631bec457ade">
+    <unit id="u-228c3cdf9b90" name="open-a-recent-solution/3b5e375516ce" its:tool="Claude Opus 5.6" lx:written="9f74672b17fc">
       <segment state="translated">
-        <source>Click the name of the solution, or select its entry and press Enter. The solution opens and the Start Page closes by itself. I tried Enter with the TipCalculator sample: the Projects pad showed the solution a few seconds later.</source>
-        <target>Щёлкните имя решения или выделите его и нажмите клавишу ВВОД. Решение откроется, а стартовая страница закроется сама. Клавиша ВВОД проверена мной на примере TipCalculator:
-через несколько секунд решение появилось на панели «Проекты».</target>
+        <source>Click the name of the solution, or select its entry and press Enter. The solution opens and the Start Page closes by itself. If you have not trusted the folder yet, OpenDevelop first asks whether you [trust its authors](workspace-<mrk id="m1" translate="no">trust.md</mrk>).</source>
+        <target>Щёлкните имя решения или выделите его и нажмите клавишу ВВОД. Решение откроется, а стартовая страница закроется сама. Если вы ещё не доверяете папке, OpenDevelop сначала спросит, [доверяете ли вы её авторам](workspace-<mrk id="m1" translate="no">trust.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-ee1373491328" name="open-a-recent-solution/bf63bc819dad" its:tool="Claude" lx:written="1ce4402b944e">
@@ -13751,10 +13788,10 @@ IDE.</target>
         <target>Не проверено</target>
       </segment>
     </unit>
-    <unit id="u-4101d85552f9" name="not-tried/1416813a60f8" its:tool="Claude" lx:written="f8aff0a9b5a8">
+    <unit id="u-d0c2ba091d7f" name="not-tried/25ada89a6a7b" its:tool="Claude Opus 5.6" lx:written="1253afe2cea5">
       <segment state="translated">
-        <source>A click on the name of a solution, the buttons, the right-click menu of the list, the section **Learn**, and the page on Windows and Linux.</source>
-        <target>Щелчок по имени решения, кнопки, контекстное меню списка, раздел **Обучение**, а также страница в Windows и Linux.</target>
+        <source>**Open containing folder in Explorer**, the page after you sign in to GitHub, and the page on Linux.</source>
+        <target>**Открыть папку в Проводнике**, страница после входа в GitHub, а также страница в Linux.</target>
       </segment>
     </unit>
     <unit id="u-2a1bf27bd047" name="#the-help-menu" its:tool="Claude" lx:written="6d5726a8ff5e">
@@ -14969,7 +15006,7 @@ IDE, может остаться каркасом, если проект исп�
     </unit>
     <unit id="u-7026cd273689" name="debug-a-test/10e91ee0389a">
       <segment state="initial">
-        <source>Right-click a test in the pad and choose **Run with debugger**. The debugger stops at the breakpoints you have set, as it does for a program. See [Debugging](debugging.md).</source>
+        <source>Right-click a test in the pad and choose **Run with debugger**. The debugger stops at the breakpoints you have set, as it does for a program, and at the line of the test where an assertion fails. See [Debugging](debugging.md).</source>
       </segment>
     </unit>
     <unit id="u-7018e0a580b8" name="#go-to-a-test">

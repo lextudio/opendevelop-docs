@@ -3,23 +3,20 @@
 La **Page de démarrage** s'ouvre quand OpenDevelop démarre sans solution ni fichier à ouvrir. Elle énumère les solutions que vous avez déjà ouvertes.
 Le menu **Aide** contient les liens vers les pages web du projet, la recherche de mises à jour et la fenêtre À propos.
 
-Ces parties ont été essayées sous macOS (puce Apple) avec OpenDevelop 5.9.8 et une version de test de 6.0.0.
+Ces parties ont été essayées avec des versions de test de 6.0.0 sous Windows et sous macOS (puce Apple).
 
 ## La Page de démarrage {#the-start-page}
 
-![La Page de démarrage d'une version antérieure, avec une solution récente](../../manual/images/start-page.png)
+![La Page de démarrage avec quatre solutions récentes](../../manual/images/start-page.png)
 
-L'image montre une version antérieure. Dans 6.0.0, la page est un onglet de la zone de documents, avec les parties suivantes :
+La page est un onglet de la zone de documents, avec les parties suivantes :
 
-- Une bannière avec le logo et le nom du produit et, à droite, la version.
+- Une bannière avec le logo, le nom du produit, les mots **The .NET Workbench** et, à droite, la version.
 - Le cadre **Choix du projet**. Il énumère vos solutions récentes. Chaque entrée montre le nom, la date de la dernière modification et le chemin. Les solutions qui n'existent plus
   sur le disque n'y figurent pas.
 - Les boutons **Ouvrir une solution**, **Nouvelle solution** et **Ouvrir un dépôt GitHub...** sous la liste. Si vous vous êtes connecté à [GitHub](../../manual/github.md), votre nom figure à côté.
-- La section **Apprendre**. Elle montre les premières [visites guidées](walkthroughs.md) que vous n'avez pas terminées, autant que la fenêtre peut en contenir. Choisissez-en une pour ouvrir ses étapes, ou **Toutes les visites guidées** pour la
-  liste complète. **Masquer** retire la section.
+- La section **Apprendre**. Elle montre les premières [visites guidées](walkthroughs.md) que vous n'avez pas terminées, autant que la fenêtre peut en contenir. Choisissez-en une pour ouvrir ses étapes dans le volet **Visites guidées**, ou **Toutes les visites guidées** pour la liste complète. **Masquer** retire la section. Pour la retrouver, choisissez **Aide > Visites guidées** et cochez **Afficher sur la page de démarrage** en bas du volet.
 - En bas, la mention de copyright et l'indication qu'OpenDevelop est sous licence MIT.
-
-Cette liste provient du code du programme. Je n'ai pas encore vu la page finale.
 
 ### Rouvrir la page {#open-the-page-again}
 
@@ -28,8 +25,7 @@ vous passez en ligne de commande compte comme chargé, et il n'y a alors pas de 
 
 ### Ouvrir une solution récente {#open-a-recent-solution}
 
-Cliquez sur le nom de la solution, ou sélectionnez son entrée et appuyez sur Entrée. La solution s'ouvre et la Page de démarrage se ferme d'elle-même. J'ai essayé Entrée avec l'exemple TipCalculator : le
-volet Projets a montré la solution quelques secondes plus tard.
+Cliquez sur le nom de la solution, ou sélectionnez son entrée et appuyez sur Entrée. La solution s'ouvre et la Page de démarrage se ferme d'elle-même. Si vous n'avez pas encore approuvé le dossier, OpenDevelop demande d'abord si vous [faites confiance à ses auteurs](../../manual/workspace-trust.md).
 
 Un clic droit sur une entrée ouvre un menu avec deux commandes :
 
@@ -38,7 +34,7 @@ Un clic droit sur une entrée ouvre un menu avec deux commandes :
 
 ### Non essayé {#not-tried}
 
-Un clic sur le nom d'une solution, les boutons, le menu contextuel de la liste, la section **Apprendre**, et la page sous Windows et Linux.
+**Ouvrir le dossier conteneur dans l'Explorateur**, la page après la connexion à GitHub, et la page sous Linux.
 
 ## Le menu Aide {#the-help-menu}
 

@@ -3,23 +3,20 @@
 Die **Startseite** wird geöffnet, wenn OpenDevelop ohne eine zu öffnende Projektmappe oder Datei startet. Sie listet die Projektmappen auf, die Sie früher geöffnet haben.
 Das Menü **Hilfe** enthält die Links zu den Webseiten des Projekts, die Suche nach Updates und das Infofenster.
 
-Diese Teile wurden unter macOS (Apple Silicon) mit OpenDevelop 5.9.8 und einer Testversion von 6.0.0 ausprobiert.
+Diese Teile wurden mit Testversionen von 6.0.0 unter Windows und unter macOS (Apple Silicon) ausprobiert.
 
 ## Die Startseite {#the-start-page}
 
-![Die Startseite einer früheren Version mit einer zuletzt verwendeten Projektmappe](../../manual/images/start-page.png)
+![Die Startseite mit vier zuletzt verwendeten Projektmappen](../../manual/images/start-page.png)
 
-Das Bild zeigt eine frühere Version. In 6.0.0 ist die Seite eine Registerkarte im Dokumentbereich mit diesen Teilen:
+Die Seite ist eine Registerkarte im Dokumentbereich mit diesen Teilen:
 
-- Ein Banner mit dem Logo, dem Produktnamen und rechts der Version.
+- Ein Banner mit dem Logo, dem Produktnamen, den Worten **The .NET Workbench** und rechts der Version.
 - Das Feld **Projekt auswählen**. Es listet Ihre zuletzt verwendeten Projektmappen auf. Jeder Eintrag zeigt den Namen, das Datum der letzten Änderung und den Pfad. Projektmappen, die auf dem
   Datenträger nicht mehr vorhanden sind, werden weggelassen.
 - Die Schaltflächen **Projektmappe öffnen**, **Neue Projektmappe** und **GitHub-Repository öffnen...** unter der Liste. Wenn Sie sich bei [GitHub](../../manual/github.md) angemeldet haben, steht Ihr Name daneben.
-- Der Abschnitt **Lernen**. Er zeigt die ersten [Einführungen](walkthroughs.md), die Sie noch nicht abgeschlossen haben, so viele, wie das Fenster Platz bietet. Wählen Sie eine aus, um ihre Schritte zu öffnen, oder **Alle Einführungen** für die
-  ganze Liste. **Ausblenden** entfernt den Abschnitt.
+- Der Abschnitt **Lernen**. Er zeigt die ersten [Einführungen](walkthroughs.md), die Sie noch nicht abgeschlossen haben, so viele, wie das Fenster Platz bietet. Wählen Sie eine aus, um ihre Schritte im Bereich **Einführungen** zu öffnen, oder **Alle Einführungen** für die ganze Liste. **Ausblenden** entfernt den Abschnitt. Um ihn zurückzuholen, wählen Sie **Hilfe > Einführungen**, und aktivieren Sie unten im Bereich **Auf der Startseite anzeigen**.
 - Unten der Copyrighthinweis und die Angabe, dass OpenDevelop unter der MIT-Lizenz steht.
-
-Diese Liste stammt aus dem Programmcode. Ich habe die endgültige Seite noch nicht gesehen.
 
 ### Die Seite erneut öffnen {#open-the-page-again}
 
@@ -28,8 +25,7 @@ Sie auf der Befehlszeile übergeben, als geladen, und dann gibt es keine Startse
 
 ### Eine zuletzt verwendete Projektmappe öffnen {#open-a-recent-solution}
 
-Klicken Sie auf den Namen der Projektmappe, oder wählen Sie den Eintrag aus und drücken Sie die Eingabetaste. Die Projektmappe wird geöffnet, und die Startseite schließt sich von selbst. Ich habe die Eingabetaste mit dem Beispiel TipCalculator ausprobiert: Der
-Bereich „Projekte“ zeigte die Projektmappe ein paar Sekunden später.
+Klicken Sie auf den Namen der Projektmappe, oder wählen Sie den Eintrag aus und drücken Sie die Eingabetaste. Die Projektmappe wird geöffnet, und die Startseite schließt sich von selbst. Wenn Sie dem Ordner noch nicht vertrauen, fragt OpenDevelop zuerst, ob Sie [seinen Autoren vertrauen](../../manual/workspace-trust.md).
 
 Ein Rechtsklick auf einen Eintrag öffnet ein Menü mit zwei Befehlen:
 
@@ -38,7 +34,7 @@ Ein Rechtsklick auf einen Eintrag öffnet ein Menü mit zwei Befehlen:
 
 ### Nicht ausprobiert {#not-tried}
 
-Ein Klick auf den Namen einer Projektmappe, die Schaltflächen, das Kontextmenü der Liste, der Abschnitt **Lernen** und die Seite unter Windows und Linux.
+**Enthaltenden Ordner im Explorer öffnen**, die Seite nach der Anmeldung bei GitHub und die Seite unter Linux.
 
 ## Das Menü „Hilfe“ {#the-help-menu}
 
