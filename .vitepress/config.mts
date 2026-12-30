@@ -230,6 +230,8 @@ export default defineConfig({
   description: 'A free, open-source IDE for C# and .NET on Windows, macOS and Linux',
   lang: 'en-US',
   cleanUrls: true,
+  // The list of all pages goes into one file that the browser keeps; without this, every page has its own copy.
+  metaChunk: true,
   head: [['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }]],
   sitemap: { hostname: site },
   transformPageData(pageData) {

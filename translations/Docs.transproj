@@ -4,7 +4,7 @@
 -->
 <Project Sdk="LeXtudio.Translation.Sdk/0.1.0-preview.20.1">
   <PropertyGroup>
-    <Languages>zh-hans;zh-hant;ja;ko;de;fr;es;pt-br;ru</Languages>
+    <Languages>zh-hans;zh-hant;ja;ko;de;fr;es;pt-br;ru;it;pt;es-mx;nl;sv;no;fi;pl;cs;hu;ro;tr</Languages>
     <TranslationRoot>..</TranslationRoot>
     <TranslationOutputPath>..</TranslationOutputPath>
   </PropertyGroup>

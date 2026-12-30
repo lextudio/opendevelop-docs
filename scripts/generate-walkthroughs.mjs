@@ -90,6 +90,90 @@ const languages = [
     intro: (help, menu, title) => `Это пошаговое руководство **${title}** из IDE. Там **${help} > ${menu}** показывает те же шаги и отмечает то, что вы уже сделали.`,
     desktop: 'В веб-версии его нет.', button: 'Кнопка в IDE:', more: 'Дополнительные сведения', separator: ', ', stop: '.', colon: ': ',
     article: 'Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство', name: 'Руководство', content: 'Что вы делаете'
+  },
+  {
+    folder: 'it/', xliff: 'it', space: ' ',
+    generated: 'Generato da OpenDevelop con scripts/generate-walkthroughs.mjs. Non modificare: cambia il testo nell’IDE.',
+    intro: (help, menu, title) => `Questa è la guida passo passo **${title}** dell’IDE. Lì **${help} > ${menu}** mostra gli stessi passaggi e segna quelli che hai già completato.`,
+    desktop: 'Non è disponibile nella versione web.', button: 'Pulsante nell’IDE:', more: 'Altre informazioni', separator: ', ', stop: '.', colon: ': ',
+    article: 'Per seguire i passaggi nell’IDE, usa una guida passo passo', name: 'Guida', content: 'Che cosa fai'
+  },
+  {
+    folder: 'pt/', xliff: 'pt', space: ' ',
+    generated: 'Gerado a partir do OpenDevelop por scripts/generate-walkthroughs.mjs. Não editar: altere o texto no IDE.',
+    intro: (help, menu, title) => `Este é o guia passo a passo **${title}** do IDE. Aí, **${help} > ${menu}** mostra os mesmos passos e assinala os que já concluiu.`,
+    desktop: 'Não está disponível na versão Web.', button: 'Botão no IDE:', more: 'Saber mais', separator: ', ', stop: '.', colon: ': ',
+    article: 'Para seguir os passos no IDE, utilize um guia passo a passo', name: 'Guia', content: 'O que vai fazer'
+  },
+  {
+    folder: 'es-mx/', xliff: 'es-mx', space: ' ',
+    generated: 'Generado a partir de OpenDevelop por scripts/generate-walkthroughs.mjs. No lo edite: cambie el texto en el IDE.',
+    intro: (help, menu, title) => `Esta es la guía paso a paso **${title}** del IDE. En él, **${help} > ${menu}** muestra los mismos pasos y marca lo que ya hizo.`,
+    desktop: 'No está en la versión web.', button: 'Botón en el IDE:', more: 'Más información', separator: ', ', stop: '.', colon: ': ',
+    article: 'Para seguir los pasos en el IDE, use una guía paso a paso', name: 'Guía', content: 'Lo que hará'
+  },
+  {
+    folder: 'nl/', xliff: 'nl', space: ' ',
+    generated: 'Gegenereerd uit OpenDevelop door scripts/generate-walkthroughs.mjs. Niet bewerken: wijzig de tekst in de IDE.',
+    intro: (help, menu, title) => `Dit is de rondleiding **${title}** van de IDE. Daar toont **${help} > ${menu}** dezelfde stappen en wordt aangevinkt wat u hebt gedaan.`,
+    desktop: 'In de webversie is deze er niet.', button: 'Knop in de IDE:', more: 'Meer lezen', separator: ', ', stop: '.', colon: ': ',
+    article: 'Gebruik een rondleiding om de stappen in de IDE te volgen', name: 'Rondleiding', content: 'Wat u doet'
+  },
+  {
+    folder: 'sv/', xliff: 'sv', space: ' ',
+    generated: 'Skapad från OpenDevelop av scripts/generate-walkthroughs.mjs. Redigera inte: ändra texten i IDE:n.',
+    intro: (help, menu, title) => `Det här är genomgången **${title}** i IDE:n. Där visar **${help} > ${menu}** samma steg och bockar av det du har gjort.`,
+    desktop: 'Den finns inte i webbversionen.', button: 'Knapp i IDE:n:', more: 'Läs mer', separator: ', ', stop: '.', colon: ': ',
+    article: 'Använd en genomgång för att följa stegen i IDE:n', name: 'Genomgång', content: 'Vad du gör'
+  },
+  {
+    folder: 'no/', xliff: 'no', space: ' ',
+    generated: 'Laget fra OpenDevelop av scripts/generate-walkthroughs.mjs. Ikke rediger: endre teksten i IDE-en.',
+    intro: (help, menu, title) => `Dette er gjennomgangen **${title}** i IDE-en. Der viser **${help} > ${menu}** de samme trinnene og krysser av det du har gjort.`,
+    desktop: 'Den finnes ikke i nettversjonen.', button: 'Knapp i IDE-en:', more: 'Les mer', separator: ', ', stop: '.', colon: ': ',
+    article: 'Bruk en gjennomgang for å følge trinnene i IDE-en', name: 'Gjennomgang', content: 'Hva du gjør'
+  },
+  {
+    folder: 'fi/', xliff: 'fi', space: ' ',
+    generated: 'Luotu OpenDevelopista skriptillä scripts/generate-walkthroughs.mjs. Älä muokkaa: muuta teksti IDE:ssä.',
+    intro: (help, menu, title) => `Tämä on IDE:n opastus **${title}**. IDE:ssä **${help} > ${menu}** näyttää samat vaiheet ja merkitsee tehdyt.`,
+    desktop: 'Sitä ei ole verkkoversiossa.', button: 'Painike IDE:ssä:', more: 'Lue lisää', separator: ', ', stop: '.', colon: ': ',
+    article: 'Jos haluat seurata vaiheita IDE:ssä, käytä opastusta', name: 'Opastus', content: 'Mitä teet'
+  },
+  {
+    folder: 'pl/', xliff: 'pl', space: ' ',
+    generated: 'Wygenerowano z OpenDevelop przez scripts/generate-walkthroughs.mjs. Nie edytuj: zmień tekst w środowisku IDE.',
+    intro: (help, menu, title) => `To jest przewodnik **${title}** ze środowiska IDE. Tam **${help} > ${menu}** pokazuje te same kroki i zaznacza te, które już wykonano.`,
+    desktop: 'Nie ma go w wersji internetowej.', button: 'Przycisk w środowisku IDE:', more: 'Więcej informacji', separator: ', ', stop: '.', colon: ': ',
+    article: 'Aby wykonywać kroki w środowisku IDE, użyj przewodnika', name: 'Przewodnik', content: 'Co zrobisz'
+  },
+  {
+    folder: 'cs/', xliff: 'cs', space: ' ',
+    generated: 'Vygenerováno z OpenDevelopu skriptem scripts/generate-walkthroughs.mjs. Neupravujte: změňte text v IDE.',
+    intro: (help, menu, title) => `Toto je průvodce **${title}** z IDE. Tam **${help} > ${menu}** zobrazí stejné kroky a označí, co jste už udělali.`,
+    desktop: 'Ve webové verzi není.', button: 'Tlačítko v IDE:', more: 'Další informace', separator: ', ', stop: '.', colon: ': ',
+    article: 'Chcete-li kroky provádět přímo v IDE, použijte průvodce', name: 'Průvodce', content: 'Co uděláte'
+  },
+  {
+    folder: 'hu/', xliff: 'hu', space: ' ',
+    generated: 'Az OpenDevelopból készítette a scripts/generate-walkthroughs.mjs. Ne szerkessze: a szöveget az IDE-ben módosítsa.',
+    intro: (help, menu, title) => `Ez az IDE **${title}** című útmutatója. Az IDE-ben a **${help} > ${menu}** ugyanezeket a lépéseket mutatja, és megjelöli, amit már elvégzett.`,
+    desktop: 'A webes verzióban nem érhető el.', button: 'Gomb az IDE-ben:', more: 'További információ', separator: ', ', stop: '.', colon: ': ',
+    article: 'Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót', name: 'Útmutató', content: 'Mit fog csinálni'
+  },
+  {
+    folder: 'ro/', xliff: 'ro', space: ' ',
+    generated: 'Generat din OpenDevelop de scripts/generate-walkthroughs.mjs. Nu editați: modificați textul în IDE.',
+    intro: (help, menu, title) => `Acesta este ghidul pas cu pas **${title}** din IDE. Acolo, **${help} > ${menu}** afișează aceiași pași și îi bifează pe cei făcuți.`,
+    desktop: 'Nu există în versiunea web.', button: 'Buton în IDE:', more: 'Mai multe informații', separator: ', ', stop: '.', colon: ': ',
+    article: 'Pentru a urma pașii în IDE, folosiți un ghid pas cu pas', name: 'Ghid', content: 'Ce faceți'
+  },
+  {
+    folder: 'tr/', xliff: 'tr', space: ' ',
+    generated: 'scripts/generate-walkthroughs.mjs tarafından OpenDevelop’tan oluşturuldu. Düzenlemeyin: metni IDE’de değiştirin.',
+    intro: (help, menu, title) => `Bu, IDE’deki **${title}** adım adım kılavuzudur. IDE’de **${help} > ${menu}** aynı adımları gösterir ve yaptıklarınızı işaretler.`,
+    desktop: 'Web sürümünde yoktur.', button: 'IDE’deki düğme:', more: 'Daha fazla bilgi', separator: ', ', stop: '.', colon: ': ',
+    article: 'Adımları IDE’de izlemek için adım adım kılavuz kullanın', name: 'Kılavuz', content: 'Ne yapacaksınız'
   }
 ]
 // The site has a language as soon as it has its first page.

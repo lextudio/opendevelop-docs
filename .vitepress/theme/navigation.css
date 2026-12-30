@@ -1,0 +1,17 @@
+/* The row at the top has more entries than the theme expects, and long ones in many languages. Without this it runs out of a
+   window that is narrower than 1440 pixels, with the menu for the language and the colors at its end. */
+@media (min-width: 768px) and (max-width: 1439px) {
+  .VPNavBar .VPNavBarMenuLink, .VPNavBar .VPNavBarMenuGroup .button { padding: 0 7px; }
+}
+@media (min-width: 768px) and (max-width: 1279px) {
+  /* The search box shows its icon only. */
+  .VPNavBar .DocSearch-Button-Placeholder, .VPNavBar .DocSearch-Button-Keys { display: none; }
+  .VPNavBar .DocSearch-Button { width: auto; }
+}
+@media (min-width: 768px) and (max-width: 1099px) {
+  /* The menu button of the narrow layout, with everything behind it. */
+  .VPNavBar .VPNavBarMenu, .VPNavBar .VPNavBarExtra { display: none; }
+  .VPNavBar .VPNavBarHamburger { display: flex; }
+  .VPNavBar .search { justify-content: flex-end; }
+  .Layout .VPNav .VPNavScreen { display: block; }
+}
