@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Bookshop/Bookshop.csproj" />
+  <Project Path="Bookshop.Desktop/Bookshop.Desktop.csproj" />
+  <Project Path="Bookshop.Tests/Bookshop.Tests.csproj" />
+</Solution>

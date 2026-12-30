@@ -1,0 +1,4 @@
+{
+  "msbuild-sdks": { "OpenAvalon.Sdk": "12.0.0-preview.242" },
+  "test": { "runner": "Microsoft.Testing.Platform" }
+}

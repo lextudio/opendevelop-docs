@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LayoutRoot OpenDevelopLayoutSchemaVersion="1">
+  <RootPanel Orientation="Horizontal">
+    <LayoutAnchorablePane DockWidth="250" Name="LeftPane">
+      <LayoutAnchorable Title="Tools" ContentId="ToolsPad" IsSelected="true" AutoHideMinWidth="100" AutoHideMinHeight="100" />
+      <LayoutAnchorable Title="Projects" ContentId="ProjectBrowser" AutoHideMinWidth="100" AutoHideMinHeight="100" />
+    </LayoutAnchorablePane>
+    <LayoutPanel Orientation="Vertical">
+      <LayoutDocumentPane />
+    </LayoutPanel>
+    <LayoutAnchorablePane DockWidth="340" Name="RightPane">
+      <LayoutAnchorable Title="Properties" ContentId="PropertyPad" IsSelected="true" AutoHideMinWidth="100" AutoHideMinHeight="100" />
+    </LayoutAnchorablePane>
+  </RootPanel>
+  <TopSide /><RightSide /><BottomSide /><LeftSide /><FloatingWindows /><Hidden />
+</LayoutRoot>
