@@ -7101,7 +7101,7 @@
     <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="f75eaaddb02b">
       <segment state="translated">
         <source>While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.</source>
-        <target>Program durmuşken düzenleyicinin bağlam menüsünde **İmlece kadar çalıştır** ve **Geçerli ifadeyi ayarla** komutları da bulunur.</target>
+        <target>Program durmuşken düzenleyicinin bağlam menüsünde **İmlece kadar çalıştır** ve **Geçerli deyimi ayarla** komutları da bulunur.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="b3d24dbe87b4">

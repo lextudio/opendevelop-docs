@@ -32,7 +32,7 @@ Kesme noktası koymak için total += Square(i) bulunan satırın solundaki kenar
 
 ## 4. İstediğiniz yere adımlayın {#step}
 
-F11 Square içine girer, Shift+F11 geri çıkar, F10 çağrının üzerinden geçer. Bir satıra sağ tıklayıp hemen oraya gitmek için "İmlece kadar çalıştır", aradaki satırları çalıştırmadan oradan devam etmek için "Geçerli ifadeyi ayarla" seçeneğini belirleyin.
+F11 Square içine girer, Shift+F11 geri çıkar, F10 çağrının üzerinden geçer. Bir satıra sağ tıklayıp hemen oraya gitmek için "İmlece kadar çalıştır", aradaki satırları çalıştırmadan oradan devam etmek için "Geçerli deyimi ayarla" seçeneğini belirleyin.
 
 ## 5. Durmak yerine çıktıya yazın {#log}
 

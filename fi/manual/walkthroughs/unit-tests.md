@@ -63,7 +63,7 @@ Vaihda AddTax-metodissa + merkiksi - ja aja testit uudelleen. AddsTheTax saa pun
 
 ## 5. Tutki testiä virheenkorjaimella {#debug}
 
-Aseta keskeytyskohta riville, jolla on price \* percent. Napsauta AddsTheTax-testiä paneelissa "Yksikkötestit" hiiren kakkospainikkeella ja valitse "Kattavuusanalyysi Debuggerilla". Ohjelma pysähtyy siihen, ja voit katsoa price- ja percent-arvoja.
+Aseta keskeytyskohta riville, jolla on price \* percent. Napsauta AddsTheTax-testiä paneelissa "Yksikkötestit" hiiren kakkospainikkeella ja valitse "Aja virheenkorjauksen kanssa". Ohjelma pysähtyy siihen, ja voit katsoa price- ja percent-arvoja.
 
 ## 6. Testaa monta arvoa kerralla {#values}
 

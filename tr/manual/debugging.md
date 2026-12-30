@@ -44,7 +44,7 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [C# öğrenin]
 | Programı sonlandırma | **Hata Ayıkla > İşlemi durdur** | Shift+F5 |
 | Hata ayıklamayı bitirip programı çalışır durumda bırakma | **Hata Ayıkla > Bırak** | |
 
-Program durmuşken düzenleyicinin bağlam menüsünde **İmlece kadar çalıştır** ve **Geçerli ifadeyi ayarla** komutları da bulunur.
+Program durmuşken düzenleyicinin bağlam menüsünde **İmlece kadar çalıştır** ve **Geçerli deyimi ayarla** komutları da bulunur.
 
 ## Daha fazlasını yapan kesme noktaları {#breakpoints-that-do-more}
 
