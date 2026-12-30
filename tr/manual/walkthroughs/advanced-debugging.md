@@ -1,0 +1,77 @@
+<!-- scripts/generate-walkthroughs.mjs tarafından OpenDevelop’tan oluşturuldu. Düzenlemeyin: metni IDE’de değiştirin. -->
+
+# İleri düzey hata ayıklama
+
+Koşullar, günlük noktaları, istisnalar, yürütme birimleri, Hot Reload ve daha fazlası.
+
+Bu, IDE’deki **İleri düzey hata ayıklama** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+
+## 1. Bir program hazırlayın {#prepare}
+
+Bir C# konsol programı oluşturun ve Program.cs dosyasının metnini şu satırlarla değiştirin:
+
+```csharp
+int total = 0;
+for (int i = 1; i <= 100; i++)
+    total += Square(i);
+Console.WriteLine(total);
+
+static int Square(int n)
+{
+    return n * n;
+}
+```
+
+## 2. Yalnızca gerektiğinde durun {#condition}
+
+Kesme noktası koymak için total += Square(i) bulunan satırın solundaki kenar boşluğuna tıklayın, sonra kesme noktasına sağ tıklayın. "Koşullu" seçeneğini belirleyin, i == 50 girin ve F5 tuşuna basın. Program yalnızca 50. turda durur.
+
+## 3. Değerleri inceleyin ve değiştirin {#inspect}
+
+İmleci total üzerine getirip Shift+F9 tuşlarına basın. "Hızlı İzleme" değerini gösterir ve total / i gibi ifadeleri de hesaplar. "Yerel değişkenler" panelinde (Görünüm > Hata Ayıklama > Yerel değişkenler) i için başka bir değer verebilirsiniz; program onunla devam eder.
+
+## 4. İstediğiniz yere adımlayın {#step}
+
+F11 Square içine girer, Shift+F11 geri çıkar, F10 çağrının üzerinden geçer. Bir satıra sağ tıklayıp hemen oraya gitmek için "İmleç çalıştır", aradaki satırları çalıştırmadan oradan devam etmek için "Geçerli ifadeyi ayarla" seçeneğini belirleyin.
+
+## 5. Durmak yerine çıktıya yazın {#log}
+
+Kesme noktasına sağ tıklayın, koşulu silin, "Günlük" seçeneğini belirleyin ve şu metni girin:
+
+```text
+{i}: {total}
+```
+
+F5 tuşuna basın. Program durmaz ve "Çıktı" paneli her turun değerlerini gösterir.
+
+## 6. İstisnalarda durun {#exceptions}
+
+Hata ayıklayıcı, hiçbir yerde yakalanmayan bir istisnada durur ve türünü ve iletisini gösteren bir kart açar. Yakalananlarda da durmak için "Araçlar > Seçenekler > Hata ayıklama" altında "Yakalanan istisnaları duraklat" seçeneğini açın. Hangileri olacağını "İstisnaları seçiniz" belirler.
+
+## 7. Yürütme birimlerine ve görevlere bakın {#threads}
+
+Program duraklatılmışken "Görünüm > Hata Ayıkla" altında bunun için paneller vardır: "Paralel yığınlar" tüm yürütme birimlerinin çağrılarını tek bir resimde çizer, "Görevler" bitmemiş zaman uyumsuz işleri listeler, "Yürütme birimleri" ise bir birime geçmenizi veya onu dondurmanızı sağlar.
+
+## 8. Çalışırken kodu değiştirin {#hot-reload}
+
+Programı durdurun ve Square üzerindeki satırları şunlarla değiştirin:
+
+```csharp
+while (true)
+{
+    Console.WriteLine(Square(3));
+    Thread.Sleep(1000);
+}
+```
+
+F5 tuşuna basın. Sonra n \* n ifadesini n + n yapın ve "Hata Ayıkla > Hot Reload Değişikliklerini Uygula" komutunu seçin. Çalışan program yeni sonucu yazdırır.
+
+## 9. Zaten çalışan bir programda hata ayıklayın {#attach}
+
+"Hata Ayıkla > İşleme Ekle" çalışan bir .NET programına bağlanır, "Bırak" ise onun çalışmaya devam etmesini sağlar. "Hata Ayıkla > Dökümü Farklı Kaydet" duraklatılmış programın durumunu bir dosyada saklar; bu dosyayı sonra "Bellek dökümünde hata ayıkla" açar.
+
+## 10. Devam edin {#more}
+
+El kitabı, hata ayıklayıcının tüm pencerelerini ve komutlarını açıklar.
+
+[El kitabını aç](../debugging.md)
