@@ -33,6 +33,10 @@ baixa os pacotes e cria o código que falta, e então as marcas desaparecem. Com
 - **Um formulário do Windows Forms mostra caixas em vez dos controles.** Em um computador lento, o primeiro formulário que você abre depois de iniciar
   o IDE pode ficar como um esboço de linhas, em um projeto que usa o OpenAvalon. O design desenha o formulário sozinho quando a imagem dele está pronta. Seu código não é afetado.
 
+## Uma caixa de mensagem fica na tela no Linux {#message-box-stays}
+
+Com X11, uma caixa de mensagem sobre uma caixa de diálogo pode continuar visível depois que você escolhe **OK**, até a próxima janela ser aberta. Ela não faz mais nada, e nada se perde. É uma limitação conhecida do OpenDevelop 6.0.1.
+
 ## O painel Testes de unidade não mostra testes ou não consegue executá-los {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 O painel executa testes somente por meio do Microsoft.Testing.Platform. Um projeto criado com o modelo do xUnit, do MSTest ou do NUnit do .NET 10

@@ -4,7 +4,7 @@ description: Leer OpenDevelop stap voor stap, met C#, desktop-, web- en mobiele 
 
 # Rondleidingen
 
-Een rondleiding is een handleiding van een paar stappen. U kunt deze hier lezen of in OpenDevelop 6.0.0 volgen: **Help > Rondleidingen** opent een venster met alle rondleidingen.
+Een rondleiding is een handleiding van een paar stappen. U kunt deze hier lezen of in OpenDevelop 6.0.0 of nieuwer volgen: **Help > Rondleidingen** opent een venster met alle rondleidingen.
 
 <!--@include: ./walkthroughs/_list.md-->
 

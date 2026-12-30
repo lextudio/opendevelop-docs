@@ -59,7 +59,7 @@ De pagina toont de SDK’s die OpenDevelop vindt, tot en met .NET SDK 11. Wilt u
 **Help > Controleren op updates** zoekt naar een nieuwere release. Als u wilt bijwerken, downloadt u de nieuwe versie en vervangt u de oude. Uw instellingen worden bewaard in een map van uw gebruikersaccount, niet in de programmamap.
 
 ::: tip Als u een releasekandidaat van 6.0.0 hebt
-In RC9 en later biedt **Controleren op updates** versie 6.0.0 aan. In RC8 en ouder wordt gemeld dat u de nieuwste versie hebt: download 6.0.0 dan zelf van de [pagina met releases](https://github.com/lextudio/OpenDevelop/releases).
+In RC9 en later biedt **Controleren op updates** de nieuwste versie aan. In RC8 en ouder wordt gemeld dat u de nieuwste versie hebt: download die dan zelf van de [pagina met releases](https://github.com/lextudio/OpenDevelop/releases).
 :::
 
 Als u OpenDevelop op Windows met `OpenDevelop-setup.exe` hebt geïnstalleerd, voer dat dan opnieuw uit om bij te werken. U kunt OpenDevelop verwijderen via **Instellingen > Apps** van Windows.

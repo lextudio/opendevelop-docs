@@ -23,6 +23,10 @@ Vóór de eerste build kan de editor typen en andere namen markeren die hij nog 
 - **Het project gebruikt een nieuwere OpenAvalon dan de IDE.** De ontwerpweergave vraagt u dan OpenDevelop bij te werken. Het programma bouwen en uitvoeren werkt nog wel. Zie [Updates](installation.md#updates).
 - **Een Windows-formulier toont vakken in plaats van de besturingselementen.** Op een trage computer kan het eerste formulier dat u na het starten van de IDE opent een draadmodel blijven, in een project dat OpenAvalon gebruikt. Het ontwerp tekent het formulier vanzelf wanneer de afbeelding klaar is. Uw code verandert hierdoor niet.
 
+## Een berichtvenster blijft op het scherm staan in Linux {#message-box-stays}
+
+Met X11 kan een berichtvenster boven een dialoogvenster zichtbaar blijven nadat u **OK** hebt gekozen, totdat het volgende venster opent. Het doet niets meer en er gaat niets verloren. Dit is een bekende beperking van OpenDevelop 6.0.1.
+
 ## Het venster Unittests toont geen tests of kan ze niet uitvoeren {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Het venster voert tests alleen uit via Microsoft.Testing.Platform. Een project dat met het xUnit-, MSTest- of NUnit-sjabloon van .NET 10 is gemaakt, gebruikt de oudere VSTest-runner. Zie [Microsoft.Testing.Platform gebruiken](../../manual/unit-testing.md#microsoft-testing-platform).

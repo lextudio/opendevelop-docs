@@ -4,7 +4,7 @@ description: Lär dig OpenDevelop steg för steg, med C#, skrivbords-, webb- och
 
 # Genomgångar
 
-En genomgång är en guide med några få steg. Du kan läsa den här, eller följa den i OpenDevelop 6.0.0: **Hjälp > Genomgångar** öppnar en panel med alla genomgångar.
+En genomgång är en guide med några få steg. Du kan läsa den här, eller följa den i OpenDevelop 6.0.0 eller senare: **Hjälp > Genomgångar** öppnar en panel med alla genomgångar.
 
 <!--@include: ./walkthroughs/_list.md-->
 

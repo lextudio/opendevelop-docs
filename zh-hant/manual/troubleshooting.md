@@ -23,6 +23,10 @@
 - **專案使用的 OpenAvalon 比 IDE 的新。** 這時設計檢視會請你更新 OpenDevelop。程式仍然可以建置和執行。請見[更新](installation.md#updates)。
 - **Windows 表單只顯示方框，不顯示控制項。** 在較慢的電腦上，對於使用 OpenAvalon 的專案，啟動 IDE 後開啟的第一個表單可能一直顯示為線框。程式碼不受影響。畫面準備好後，表單會自動繪製出來。
 
+## 在 Linux 上，訊息方塊留在螢幕上 {#message-box-stays}
+
+使用 X11 時，對話方塊上方的訊息方塊在你選擇**確定**之後可能仍然顯示，直到開啟下一個視窗。它已經沒有作用，也不會遺失任何內容。這是 OpenDevelop 6.0.1 的已知限制。
+
 ## 「單元測試」面板沒有顯示測試，或無法執行測試 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 該面板只透過 Microsoft.Testing.Platform 執行測試。用 .NET 10 的 xUnit、MSTest 或 NUnit 範本建立的專案使用較舊的 VSTest 執行器。請見[使用 Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform)。

@@ -23,6 +23,10 @@ Przed pierwszym budowaniem edytor może oznaczać typy i inne nazwy, których je
 - **Projekt używa nowszej wersji OpenAvalon niż środowisko IDE.** Widok projektanta prosi wtedy o zaktualizowanie OpenDevelop. Budowanie i uruchamianie programu nadal działa. Zobacz sekcję [Aktualizacje](installation.md#updates).
 - **Formularz Windows Forms pokazuje ramki zamiast kontrolek.** Na wolnym komputerze pierwszy formularz otwarty po uruchomieniu środowiska IDE może pozostać modelem szkieletowym, jeśli projekt używa OpenAvalon. Projektant sam narysuje formularz, gdy jego obraz będzie gotowy. Nie ma to wpływu na Twój kod.
 
+## Okno komunikatu pozostaje na ekranie w systemie Linux {#message-box-stays}
+
+W X11 okno komunikatu nad oknem dialogowym może pozostać widoczne po wybraniu **OK**, dopóki nie otworzy się następne okno. Nie pełni już żadnej funkcji i nic nie ginie. Jest to znane ograniczenie OpenDevelop 6.0.1.
+
 ## Panel Testy jednostkowe nie pokazuje testów lub nie może ich uruchomić {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Panel uruchamia testy tylko za pomocą Microsoft.Testing.Platform. Projekt utworzony z szablonu xUnit, MSTest lub NUnit z .NET 10 używa starszego modułu uruchamiającego VSTest. Zobacz sekcję [Używanie Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).

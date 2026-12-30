@@ -16,10 +16,24 @@ The tabs under the design switch between the two views. A line above the tabs sa
 
 The toolbar above the design has the zoom of the picture. Choose **Properties** in the **View** menu to see the properties of the selected element. **View > Outline** shows the elements as a tree.
 
+### Give one part more room {#split-bar}
+
+The bar with the tabs lies between the design and the code. Drag it to make one of the two parts larger. Its buttons swap the two parts, move the second one to a window of its own,
+put them side by side or above each other, and fold the second one away. I have not tried this yet.
+
 ### Type XAML beside the design {#live-design}
 
-The design of a WPF window follows the XAML that you type below it, about half a second after the last key. While a tag is not finished, the last good picture stays, and the status line says what is
-wrong. A change in the design shows in the XAML at once. An open design also shows changed controls after a build. I have not tried this yet.
+The design of a WPF window follows the XAML that you type below it, about half a second after the last key. A change in the design shows in the XAML at once.
+An open design also shows changed controls after a build.
+
+While the XAML has an error, the last complete design stays, and the status line says what is wrong. You cannot change anything in the design until the XAML is right again. The file
+keeps what you typed.
+
+I have not tried this yet.
+
+::: warning Update from 6.0.0
+In 6.0.0, text that you type after a click on the **Design** tab can be missing from the saved file. Version 6.0.1 repairs this. See [Updates](installation.md#updates).
+:::
 
 ## WPF programs {#wpf-programs}
 
@@ -44,6 +58,7 @@ which exist only on Windows, were not tried.
 2. Drag a control from the pad onto the design. The designer adds an element to the XAML and selects it. There are [other ways](#place-a-control).
 3. Click an element in the design to select it, or choose it in **View > Outline**. The **Properties** pad shows its
    properties. Change one, such as `Content` of a button, and the XAML changes with it.
+   A click on the title bar of the drawn window selects the window itself, and a click beside the design selects nothing.
 4. Press the lightning button in the Properties pad to list the events of the element. Double-click the name `Click`, and the designer adds
    `Click="Button_Click"` to the XAML and an empty `Button_Click` method to `MainWindow.xaml.cs`, and opens the method. To choose
    [the name yourself](#event-names), type it beside the event and press Enter.
@@ -69,7 +84,7 @@ a test version of 6.0.0 on macOS with Apple silicon, through the IDE's automatio
   attribute such as `RowDefinitions="40,*"`, you can only change them in the XAML. I did not try
   these two cases. This editor was checked only on macOS.
 
-**Undo and Redo** in the **Edit** menu and on the toolbar also work for the WPF designer.
+**The Edit menu.** **Cut**, **Copy**, **Paste**, **Delete**, **Undo** and **Redo** work in the design too, from the menu and with their keys.
 
 ### Name an event handler yourself {#event-names}
 

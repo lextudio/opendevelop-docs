@@ -23,6 +23,10 @@ Prima compilare a unui proiect descarcă pachetele lui NuGet, ceea ce poate dura
 - **Proiectul folosește un OpenAvalon mai nou decât IDE-ul.** Vizualizarea de design vă cere atunci să actualizați OpenDevelop. Compilarea și rularea programului funcționează în continuare. Consultați [Actualizări](installation.md#updates).
 - **Un formular Windows arată dreptunghiuri în locul controalelor sale.** Pe un computer lent, primul formular pe care îl deschideți după pornirea IDE-ului poate rămâne o schiță din contururi, într-un proiect care folosește OpenAvalon. Designul desenează singur formularul când imaginea lui este gata. Codul dumneavoastră nu este afectat.
 
+## O casetă de mesaj rămâne pe ecran în Linux {#message-box-stays}
+
+Cu X11, o casetă de mesaj aflată peste o casetă de dialog poate rămâne vizibilă după ce alegeți **OK**, până când se deschide următoarea fereastră. Nu mai are nicio funcție și nu se pierde nimic. Aceasta este o limitare cunoscută a OpenDevelop 6.0.1.
+
 ## Panoul Teste unitare nu arată niciun test sau nu le poate rula {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Panoul rulează teste numai prin Microsoft.Testing.Platform. Un proiect creat din șablonul .NET 10 pentru xUnit, MSTest sau NUnit folosește executorul de teste mai vechi, VSTest. Consultați [Folosiți Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).

@@ -4,7 +4,7 @@ description: 'Poznaj OpenDevelop krok po kroku: C#, programy klasyczne, internet
 
 # Przewodniki
 
-Przewodnik to instrukcja złożona z kilku kroków. Możesz przeczytać go tutaj albo wykonać w OpenDevelop 6.0.0: polecenie **Pomoc > Przewodniki** otwiera panel ze wszystkimi przewodnikami.
+Przewodnik to instrukcja złożona z kilku kroków. Możesz przeczytać go tutaj albo wykonać w OpenDevelop 6.0.0 lub nowszym: polecenie **Pomoc > Przewodniki** otwiera panel ze wszystkimi przewodnikami.
 
 <!--@include: ./walkthroughs/_list.md-->
 

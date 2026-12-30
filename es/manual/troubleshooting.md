@@ -33,6 +33,10 @@ descarga los paquetes y crea el código que falta, y entonces las marcas desapar
 - **Un formulario de Windows Forms muestra recuadros en lugar de sus controles.** En un equipo lento, el primer formulario que abre después de iniciar
   el IDE puede quedarse en un esquema de líneas, en un proyecto que usa OpenAvalon. El diseño dibuja el formulario por sí solo cuando su imagen está lista. Su código no se ve afectado.
 
+## Un cuadro de mensaje se queda en la pantalla en Linux {#message-box-stays}
+
+Con X11, un cuadro de mensaje sobre un diálogo puede seguir visible después de elegir **Aceptar**, hasta que se abra la siguiente ventana. Ya no hace nada y no se pierde nada. Es una limitación conocida de OpenDevelop 6.0.1.
+
 ## El panel Pruebas unitarias no muestra pruebas o no puede ejecutarlas {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 El panel solo ejecuta pruebas mediante Microsoft.Testing.Platform. Un proyecto creado con la plantilla de xUnit, MSTest o NUnit de .NET 10

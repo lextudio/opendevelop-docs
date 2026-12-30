@@ -23,6 +23,10 @@
 - **プロジェクトが IDE より新しい OpenAvalon を使っている。** この場合、デザイン ビューに OpenDevelop の更新を求めるメッセージが表示されます。プログラムのビルドと実行は引き続き行えます。[更新](installation.md#updates)をご覧ください。
 - **Windows フォームに、コントロールではなく枠だけが表示される。** 低速なコンピューターでは、OpenAvalon を使うプロジェクトで、IDE の起動後に最初に開いたフォームがワイヤー フレームのままになることがあります。画像の準備ができると、フォームは自動的に描画されます。コードに影響はありません。
 
+## Linux でメッセージ ボックスが画面に残る {#message-box-stays}
+
+X11 では、ダイアログの上のメッセージ ボックスが、**OK**を選択した後も、次のウィンドウが開くまで表示されたままになることがあります。もう何の機能もなく、失われるものもありません。これは OpenDevelop 6.0.1 の既知の制限です。
+
 ## [単体テスト] パッドにテストが表示されない、または実行できない {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 このパッドは、Microsoft.Testing.Platform を通してのみテストを実行します。.NET 10 の xUnit、MSTest、NUnit のテンプレートから作成したプロジェクトは、古い VSTest ランナーを使います。[Microsoft.Testing.Platform を使う](../../manual/unit-testing.md#microsoft-testing-platform)をご覧ください。

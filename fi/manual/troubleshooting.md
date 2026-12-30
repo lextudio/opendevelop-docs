@@ -23,6 +23,10 @@ Ennen ensimmäistä koontia editori voi merkitä tyyppejä ja muita nimiä, joit
 - **Projekti käyttää uudempaa OpenAvalonia kuin IDE.** Suunnittelunäkymä pyytää silloin päivittämään OpenDevelopin. Ohjelman koonti ja suoritus toimivat edelleen. Katso [Päivitykset](installation.md#updates).
 - **Windows-lomakkeessa näkyy ruutuja ohjausobjektien sijasta.** Hitaassa tietokoneessa ensimmäinen lomake, jonka avaat IDE:n käynnistyksen jälkeen, voi jäädä rautalankamalliksi, jos projekti käyttää OpenAvalonia. Suunnittelunäkymä piirtää lomakkeen itse, kun sen kuva on valmis. Tämä ei vaikuta koodiisi.
 
+## Viesti-ikkuna jää näytölle Linuxissa {#message-box-stays}
+
+X11:ssä valintaikkunan päällä oleva viesti-ikkuna voi jäädä näkyviin, kun olet valinnut **OK**, kunnes seuraava ikkuna avautuu. Se ei tee enää mitään, eikä mitään katoa. Tämä on OpenDevelop 6.0.1:n tunnettu rajoitus.
+
 ## Yksikkötestit-paneeli ei näytä testejä tai ei voi suorittaa niitä {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Paneeli suorittaa testejä vain Microsoft.Testing.Platformin kautta. .NET 10:n xUnit-, MSTest- tai NUnit-mallista tehty projekti käyttää vanhempaa VSTest-suoritusohjelmaa. Katso [Käytä Microsoft.Testing.Platformia](../../manual/unit-testing.md#microsoft-testing-platform).

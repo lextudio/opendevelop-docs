@@ -23,6 +23,10 @@ Düzenleyici, ilk derlemeden önce henüz bulamadığı türleri ve diğer adlar
 - **Proje, IDE'dekinden daha yeni bir OpenAvalon kullanıyor.** Tasarım görünümü bu durumda OpenDevelop'u güncelleştirmenizi ister. Programı derlemek ve çalıştırmak yine mümkündür. [Güncelleştirmeler](installation.md#updates) bölümüne bakın.
 - **Bir Windows formu, denetimleri yerine kutular gösteriyor.** Yavaş bir bilgisayarda, OpenAvalon kullanan bir projede IDE başladıktan sonra açtığınız ilk form tel çerçeve olarak kalabilir. Tasarım, görüntüsü hazır olduğunda formu kendiliğinden çizer. Kodunuz bundan etkilenmez.
 
+## Linux'ta bir ileti kutusu ekranda kalıyor {#message-box-stays}
+
+X11'de, bir iletişim kutusunun üzerindeki ileti kutusu, **Tamam** seçildikten sonra da bir sonraki pencere açılana kadar görünür kalabilir. Artık bir işlevi yoktur ve hiçbir şey kaybolmaz. Bu, OpenDevelop 6.0.1'in bilinen bir sınırlamasıdır.
+
 ## Birim Testleri paneli test göstermiyor veya testleri çalıştıramıyor {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Panel, testleri yalnızca Microsoft.Testing.Platform aracılığıyla çalıştırır. .NET 10 xUnit, MSTest veya NUnit şablonundan oluşturulan bir proje, daha eski olan VSTest çalıştırıcısını kullanır. [Microsoft.Testing.Platform kullanma](../../manual/unit-testing.md#microsoft-testing-platform) bölümüne bakın.

@@ -73,8 +73,7 @@ avez extrait dans un dossier, choisissez **Ajouter un chemin personnalisé...**.
 paramètres sont conservés dans un dossier de votre compte d'utilisateur, et non dans le dossier du programme.
 
 ::: tip Si vous avez une version candidate de 6.0.0
-**Rechercher des mises à jour** propose 6.0.0 dans la RC9 et les suivantes. Dans la RC8 et les précédentes, la commande indique que vous avez la dernière version : téléchargez vous-même 6.0.0
-depuis la [page des versions](https://github.com/lextudio/OpenDevelop/releases).
+**Rechercher des mises à jour** propose la dernière version dans la RC9 et les suivantes. Dans la RC8 et les précédentes, la commande indique que vous avez la dernière version : téléchargez-la vous-même depuis la [page des versions](https://github.com/lextudio/OpenDevelop/releases).
 :::
 
 Si vous avez installé OpenDevelop sous Windows avec `OpenDevelop-setup.exe`, exécutez-le de nouveau pour effectuer la mise à jour. Vous pouvez supprimer OpenDevelop dans

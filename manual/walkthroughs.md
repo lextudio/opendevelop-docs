@@ -4,7 +4,7 @@ description: Learn OpenDevelop step by step, with C#, desktop, web and mobile pr
 
 # Walkthroughs
 
-A walkthrough is a guide of a few steps. You can read it here, or follow it in OpenDevelop 6.0.0: **Help > Walkthroughs** opens a pad with all of them.
+A walkthrough is a guide of a few steps. You can read it here, or follow it in OpenDevelop 6.0.0 or newer: **Help > Walkthroughs** opens a pad with all of them.
 
 <!--@include: ./walkthroughs/_list.md-->
 

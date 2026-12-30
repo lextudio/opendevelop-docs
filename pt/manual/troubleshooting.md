@@ -23,6 +23,10 @@ Antes da primeira compilação, o editor pode marcar tipos e outros nomes que ai
 - **O projeto utiliza um OpenAvalon mais recente do que o IDE.** A vista de design pede-lhe então que atualize o OpenDevelop. Compilar e executar o programa continua a funcionar. Consulte [Atualizações](installation.md#updates).
 - **Um formulário Windows mostra caixas em vez dos seus controlos.** Num computador lento, o primeiro formulário que abre depois do arranque do IDE pode ficar apenas em contornos, num projeto que utiliza o OpenAvalon. O designer desenha o formulário por si só quando a respetiva imagem está pronta. O seu código não é afetado.
 
+## Uma caixa de mensagem fica no ecrã em Linux {#message-box-stays}
+
+Com X11, uma caixa de mensagem sobre uma caixa de diálogo pode continuar visível depois de escolher **OK**, até se abrir a janela seguinte. Já não faz nada e nada se perde. É uma limitação conhecida do OpenDevelop 6.0.1.
+
 ## O painel Testes de unidade não mostra testes ou não os consegue executar {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 O painel só executa testes através da Microsoft.Testing.Platform. Um projeto criado a partir do modelo xUnit, MSTest ou NUnit do .NET 10 utiliza o executor VSTest, mais antigo. Consulte [Utilizar a Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).

@@ -33,6 +33,11 @@ downloads the packages and creates the missing code, and then the marks disappea
 - **A Windows form shows boxes instead of its controls.** On a slow computer, the first form that you open after the start of
   the IDE can stay a wire frame, in a project that uses OpenAvalon. The design draws the form by itself when its picture is ready. Your code is not affected.
 
+## A message box stays on the screen on Linux {#message-box-stays}
+
+With X11, a message box over a dialog can stay visible after you choose **OK**, until the next window opens. It does nothing any more, and nothing is lost.
+This is a known limit of OpenDevelop 6.0.1.
+
 ## The Unit Tests pad shows no tests, or cannot run them {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 The pad runs tests only through Microsoft.Testing.Platform. A project made from the .NET 10 xUnit, MSTest or NUnit template

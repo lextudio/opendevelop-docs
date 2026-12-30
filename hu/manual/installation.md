@@ -59,7 +59,7 @@ A lap felsorolja az OpenDevelop által talált SDK-kat, legfeljebb a .NET SDK 11
 A **Súgó > Frissítések keresése** parancs újabb kiadást keres. A frissítéshez töltse le az új verziót, és cserélje le vele a régit. A beállításai a felhasználói fiókja egyik mappájában tárolódnak, nem a programmappában.
 
 ::: tip Ha a 6.0.0 egyik kiadásra jelölt verzióját használja
-A **Frissítések keresése** parancs az RC9-ben és az újabb verziókban felkínálja a 6.0.0-t. Az RC8-ban és a régebbiekben azt jelzi, hogy a legújabb verziót használja: ilyenkor saját maga töltse le a 6.0.0-t a [kiadások oldaláról](https://github.com/lextudio/OpenDevelop/releases).
+A **Frissítések keresése** parancs az RC9-ben és az újabb verziókban felkínálja a legújabb verziót. Az RC8-ban és a régebbiekben azt jelzi, hogy a legújabb verziót használja: ilyenkor saját maga töltse le a legújabbat a [kiadások oldaláról](https://github.com/lextudio/OpenDevelop/releases).
 :::
 
 Ha az OpenDevelopot Windowson az `OpenDevelop-setup.exe` fájllal telepítette, a frissítéshez futtassa újra. Az OpenDevelopot a Windows **Gépház > Alkalmazások** lapján távolíthatja el.

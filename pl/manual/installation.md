@@ -59,7 +59,7 @@ Strona zawiera listę zestawów SDK znalezionych przez OpenDevelop, do .NET SDK 
 Polecenie **Pomoc > Sprawdź aktualizacje** szuka nowszego wydania. Aby zaktualizować program, pobierz nową wersję i zastąp nią starą. Twoje ustawienia są przechowywane w folderze Twojego konta użytkownika, a nie w folderze programu.
 
 ::: tip Jeśli masz wersję kandydującą 6.0.0
-Polecenie **Sprawdź aktualizacje** oferuje wersję 6.0.0 w RC9 i nowszych. W RC8 i starszych informuje, że masz najnowszą wersję: pobierz wtedy 6.0.0 samodzielnie ze [strony wydań](https://github.com/lextudio/OpenDevelop/releases).
+Polecenie **Sprawdź aktualizacje** oferuje najnowszą wersję w RC9 i nowszych. W RC8 i starszych informuje, że masz najnowszą wersję: pobierz ją wtedy samodzielnie ze [strony wydań](https://github.com/lextudio/OpenDevelop/releases).
 :::
 
 Jeśli OpenDevelop zainstalowano w systemie Windows za pomocą pliku `OpenDevelop-setup.exe`, uruchom ten plik ponownie, aby zaktualizować program. OpenDevelop możesz usunąć na stronie **Ustawienia > Aplikacje** systemu Windows.

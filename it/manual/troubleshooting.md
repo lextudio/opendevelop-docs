@@ -23,6 +23,10 @@ Prima della prima compilazione, l'editor può segnalare tipi e altri nomi che no
 - **Il progetto usa una versione di OpenAvalon più recente di quella dell'IDE.** La visualizzazione di progettazione chiede allora di aggiornare OpenDevelop. La compilazione e l'esecuzione del programma continuano a funzionare. Vedi [Aggiornamenti](installation.md#updates).
 - **Un form Windows mostra rettangoli al posto dei suoi controlli.** Su un computer lento, in un progetto che usa OpenAvalon, il primo form che apri dopo l'avvio dell'IDE può restare uno schema a contorni. La progettazione disegna il form da sola quando la sua immagine è pronta. Il tuo codice non cambia.
 
+## Una finestra di messaggio resta sullo schermo in Linux {#message-box-stays}
+
+Con X11, una finestra di messaggio sopra una finestra di dialogo può restare visibile dopo aver scelto **OK**, finché non si apre la finestra successiva. Non fa più nulla e non si perde nulla. È un limite noto di OpenDevelop 6.0.1.
+
 ## Il riquadro Unit test non mostra test o non può eseguirli {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Il riquadro esegue i test solo tramite Microsoft.Testing.Platform. Un progetto creato dal modello xUnit, MSTest o NUnit di .NET 10 usa il vecchio strumento di esecuzione VSTest. Vedi [Usare Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).

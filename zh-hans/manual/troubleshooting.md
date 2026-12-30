@@ -23,6 +23,10 @@
 - **项目使用的 OpenAvalon 比 IDE 的新。** 这时设计视图会请你更新 OpenDevelop。程序仍然可以生成和运行。参见[更新](installation.md#updates)。
 - **Windows 窗体只显示方框，不显示控件。** 在较慢的计算机上，对于使用 OpenAvalon 的项目，启动 IDE 后打开的第一个窗体可能一直显示为线框。代码不受影响。画面准备好后，窗体会自动绘制出来。
 
+## 在 Linux 上，消息框留在屏幕上 {#message-box-stays}
+
+使用 X11 时，对话框上方的消息框在你选择**确定**之后可能仍然显示，直到打开下一个窗口。它已经不起作用，也不会丢失任何内容。这是 OpenDevelop 6.0.1 的已知限制。
+
 ## “单元测试”面板没有显示测试，或无法运行它们 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 该面板只通过 Microsoft.Testing.Platform 运行测试。用 .NET 10 的 xUnit、MSTest 或 NUnit 模板创建的项目使用较旧的 VSTest 运行器。参见[使用 Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform)。

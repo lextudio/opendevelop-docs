@@ -4,7 +4,7 @@ description: 'Ismerje meg az OpenDevelopot lépésről lépésre: C#, asztali, w
 
 # Útmutatók
 
-Az útmutató néhány lépésből álló segédlet. Itt is elolvashatja, vagy az OpenDevelop 6.0.0-s verziójában is követheti: a **Súgó > Útmutatók** parancs egy panelt nyit meg az összes útmutatóval.
+Az útmutató néhány lépésből álló segédlet. Itt is elolvashatja, vagy az OpenDevelop 6.0.0-s vagy újabb verziójában is követheti: a **Súgó > Útmutatók** parancs egy panelt nyit meg az összes útmutatóval.
 
 <!--@include: ./walkthroughs/_list.md-->
 

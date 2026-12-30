@@ -23,6 +23,10 @@ Före det första bygget kan redigeraren markera typer och andra namn som den in
 - **Projektet använder en nyare OpenAvalon än utvecklingsmiljön.** Designvyn ber dig då att uppdatera OpenDevelop. Det går fortfarande att bygga och köra programmet. Se [Uppdateringar](installation.md#updates).
 - **Ett Windows Forms-formulär visar rutor i stället för sina kontroller.** På en långsam dator kan det första formuläret som du öppnar efter att utvecklingsmiljön har startat förbli en trådmodell, i ett projekt som använder OpenAvalon. Designvyn ritar formuläret av sig själv när dess bild är klar. Din kod påverkas inte.
 
+## En meddelanderuta blir kvar på skärmen i Linux {#message-box-stays}
+
+Med X11 kan en meddelanderuta ovanpå en dialogruta förbli synlig när du har valt **OK**, tills nästa fönster öppnas. Den gör ingenting längre och inget går förlorat. Det är en känd begränsning i OpenDevelop 6.0.1.
+
 ## Panelen Enhetstester visar inga tester, eller kan inte köra dem {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Panelen kör tester endast med Microsoft.Testing.Platform. Ett projekt som har skapats från .NET 10-mallen för xUnit, MSTest eller NUnit använder den äldre testköraren VSTest. Se [Använd Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).

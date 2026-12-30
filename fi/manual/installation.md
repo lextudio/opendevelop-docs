@@ -59,7 +59,7 @@ Sivu luettelee SDK:t, jotka OpenDevelop löytää, .NET SDK 11:een asti. Jos hal
 **Ohje > Tarkista päivitykset** etsii uudempaa julkaisua. Päivitä lataamalla uusi versio ja korvaamalla vanha sillä. Asetuksesi säilyvät käyttäjätilisi kansiossa, eivät ohjelmakansiossa.
 
 ::: tip Jos sinulla on version 6.0.0 julkaisuehdokas
-**Tarkista päivitykset** tarjoaa versiota 6.0.0 RC9:ssä ja uudemmissa. RC8:ssa ja vanhemmissa se ilmoittaa, että sinulla on uusin versio: lataa 6.0.0 silloin itse [julkaisusivulta](https://github.com/lextudio/OpenDevelop/releases).
+**Tarkista päivitykset** tarjoaa uusinta versiota RC9:ssä ja uudemmissa. RC8:ssa ja vanhemmissa se ilmoittaa, että sinulla on uusin versio: lataa uusin silloin itse [julkaisusivulta](https://github.com/lextudio/OpenDevelop/releases).
 :::
 
 Jos asensit OpenDevelopin Windowsiin ohjelmalla `OpenDevelop-setup.exe`, päivitä suorittamalla se uudelleen. Voit poistaa OpenDevelopin Windowsin kohdassa **Asetukset > Sovellukset**.

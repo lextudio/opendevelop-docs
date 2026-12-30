@@ -4,7 +4,7 @@ description: Impara OpenDevelop passo passo, con C#, programmi desktop, web e pe
 
 # Guide passo passo
 
-Una guida passo passo è composta da pochi passaggi. Puoi leggerla qui oppure seguirla in OpenDevelop 6.0.0: **Aiuto > Guide passo passo** apre un riquadro con tutte le guide.
+Una guida passo passo è composta da pochi passaggi. Puoi leggerla qui oppure seguirla in OpenDevelop 6.0.0 o versioni successive: **Aiuto > Guide passo passo** apre un riquadro con tutte le guide.
 
 <!--@include: ./walkthroughs/_list.md-->
 

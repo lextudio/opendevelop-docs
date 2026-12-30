@@ -4,7 +4,7 @@ description: 'Lernen Sie OpenDevelop Schritt für Schritt kennen: C#, Desktop-, 
 
 # Einführungen
 
-Eine Einführung ist eine Anleitung aus wenigen Schritten. Sie können sie hier lesen oder ihr in OpenDevelop 6.0.0 folgen: **Hilfe > Einführungen** öffnet einen Bereich mit allen Einführungen.
+Eine Einführung ist eine Anleitung aus wenigen Schritten. Sie können sie hier lesen oder ihr in OpenDevelop 6.0.0 oder neuer folgen: **Hilfe > Einführungen** öffnet einen Bereich mit allen Einführungen.
 
 <!--@include: ./walkthroughs/_list.md-->
 

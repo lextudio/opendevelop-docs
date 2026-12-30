@@ -4,7 +4,7 @@ description: 'Naučte se OpenDevelop krok za krokem: C#, desktopové, webové a 
 
 # Průvodci
 
-Průvodce je návod o několika krocích. Můžete si ho přečíst zde nebo podle něj postupovat v OpenDevelopu 6.0.0: příkaz **Nápověda > Průvodci** otevře panel se všemi průvodci.
+Průvodce je návod o několika krocích. Můžete si ho přečíst zde nebo podle něj postupovat v OpenDevelopu 6.0.0 nebo novějším: příkaz **Nápověda > Průvodci** otevře panel se všemi průvodci.
 
 <!--@include: ./walkthroughs/_list.md-->
 

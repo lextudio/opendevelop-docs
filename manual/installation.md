@@ -74,7 +74,7 @@ extracted to a folder, choose **Add Custom Path...**.
 settings are kept in a folder of your user account, not in the program folder.
 
 ::: tip If you have a release candidate of 6.0.0
-**Check for Updates** offers 6.0.0 in RC9 and later. In RC8 and older, it says that you have the latest version: download 6.0.0
+**Check for Updates** offers the newest version in RC9 and later. In RC8 and older, it says that you have the latest version: download the newest one
 from the [releases page](https://github.com/lextudio/OpenDevelop/releases) yourself.
 :::
 

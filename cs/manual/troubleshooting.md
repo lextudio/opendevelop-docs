@@ -23,6 +23,10 @@ Před prvním sestavením může editor označit typy a další názvy, které z
 - **Projekt používá novější OpenAvalon než IDE.** Návrhové zobrazení vás potom požádá, abyste OpenDevelop aktualizovali. Sestavení a spuštění programu dál fungují. Viz [Aktualizace](installation.md#updates).
 - **Formulář Windows Forms zobrazuje místo ovládacích prvků rámečky.** Na pomalém počítači může první formulář, který otevřete po spuštění IDE, v projektu používajícím OpenAvalon zůstat jako drátový model. Návrh formulář sám vykreslí, jakmile bude jeho obraz připraven. Vašeho kódu se to netýká.
 
+## Okno se zprávou zůstává v Linuxu na obrazovce {#message-box-stays}
+
+V X11 může okno se zprávou nad dialogem zůstat viditelné i po volbě **OK**, dokud se neotevře další okno. Už nic nedělá a nic se neztratí. Je to známé omezení OpenDevelopu 6.0.1.
+
 ## Panel Testy jednotek nezobrazuje žádné testy nebo je nemůže spustit {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Panel spouští testy jen přes Microsoft.Testing.Platform. Projekt vytvořený ze šablony .NET 10 pro xUnit, MSTest nebo NUnit používá starší spouštěč VSTest. Viz [Použití platformy Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).

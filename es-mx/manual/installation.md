@@ -59,7 +59,7 @@ La página enumera los SDK que encuentra OpenDevelop, hasta el SDK de .NET 11. P
 **Ayuda > Buscar actualizaciones** busca una versión más reciente. Para actualizar, descargue la nueva versión y reemplace la anterior. Su configuración se guarda en una carpeta de su cuenta de usuario, no en la carpeta del programa.
 
 ::: tip Si tiene una versión candidata de la 6.0.0
-**Buscar actualizaciones** ofrece la 6.0.0 en la RC9 y posteriores. En la RC8 y anteriores dice que tiene la versión más reciente: descargue usted mismo la 6.0.0 desde la [página de versiones](https://github.com/lextudio/OpenDevelop/releases).
+**Buscar actualizaciones** ofrece la versión más reciente en la RC9 y posteriores. En la RC8 y anteriores dice que tiene la versión más reciente: descárguela usted mismo desde la [página de versiones](https://github.com/lextudio/OpenDevelop/releases).
 :::
 
 Si instaló OpenDevelop en Windows con `OpenDevelop-setup.exe`, ejecútelo de nuevo para actualizar. Puede quitar OpenDevelop en **Configuración > Aplicaciones** de Windows.

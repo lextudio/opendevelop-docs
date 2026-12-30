@@ -59,7 +59,7 @@ Stránka uvádí sady SDK, které OpenDevelop najde, až po .NET SDK 11. Chcete-
 Příkaz **Nápověda > Zkontrolovat aktualizace** hledá novější vydání. Chcete-li aktualizovat, stáhněte novou verzi a nahraďte jí starou. Vaše nastavení jsou uložena ve složce vašeho uživatelského účtu, ne ve složce programu.
 
 ::: tip Pokud máte kandidátskou verzi (RC) 6.0.0
-Příkaz **Zkontrolovat aktualizace** nabízí verzi 6.0.0 v RC9 a novějších. V RC8 a starších oznámí, že máte nejnovější verzi: stáhněte si 6.0.0 ze [stránky vydání](https://github.com/lextudio/OpenDevelop/releases) sami.
+Příkaz **Zkontrolovat aktualizace** nabízí nejnovější verzi v RC9 a novějších. V RC8 a starších oznámí, že máte nejnovější verzi: stáhněte si nejnovější ze [stránky vydání](https://github.com/lextudio/OpenDevelop/releases) sami.
 :::
 
 Pokud jste OpenDevelop ve Windows nainstalovali pomocí `OpenDevelop-setup.exe`, spusťte pro aktualizaci tento program znovu. Odebrat OpenDevelop můžete ve Windows v části **Nastavení > Aplikace**.

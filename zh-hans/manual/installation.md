@@ -59,7 +59,7 @@ OpenDevelop 用**工具 > 选项 > 常规 > .NET SDK** 里选定的 SDK 来生�
 用**帮助 > 检查更新**查看有没有新版本。更新时，下载新版本并替换旧版本即可。设置保存在你的用户文件夹里，不会丢失。
 
 ::: tip 如果你用的是 6.0.0 的候选版本
-RC9 及以后的版本会在**检查更新**中提示 6.0.0。RC8 及更早的版本会说已经是最新版本，请自己到[发布页面](https://github.com/lextudio/OpenDevelop/releases)下载 6.0.0。
+RC9 及以后的版本会在**检查更新**中提示最新版本。RC8 及更早的版本会说已经是最新版本，请自己到[发布页面](https://github.com/lextudio/OpenDevelop/releases)下载最新版本。
 :::
 
 如果是在 Windows 上用 `OpenDevelop-setup.exe` 安装的，再运行一次就能更新。要卸载，请打开 Windows 的**设置 > 应用**。

@@ -4,7 +4,7 @@ description: Aprenda OpenDevelop paso a paso, con C#, programas de escritorio, w
 
 # Guías paso a paso
 
-Una guía paso a paso consta de unos pocos pasos. Puede leerla aquí o seguirla en OpenDevelop 6.0.0: **Ayuda > Guías paso a paso** abre un panel con todas ellas.
+Una guía paso a paso consta de unos pocos pasos. Puede leerla aquí o seguirla en OpenDevelop 6.0.0 o posterior: **Ayuda > Guías paso a paso** abre un panel con todas ellas.
 
 <!--@include: ./walkthroughs/_list.md-->
 

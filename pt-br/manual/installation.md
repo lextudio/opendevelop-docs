@@ -73,8 +73,7 @@ extraiu em uma pasta, escolha **Adicionar Caminho Personalizado...**.
 configurações ficam em uma pasta da sua conta de usuário, não na pasta do programa.
 
 ::: tip Se você tem uma versão release candidate da 6.0.0
-**Verificar Atualizações** oferece a 6.0.0 na RC9 e posteriores. Na RC8 e anteriores, ele diz que você tem a versão mais recente: baixe a 6.0.0
-você mesmo na [página de lançamentos](https://github.com/lextudio/OpenDevelop/releases).
+**Verificar Atualizações** oferece a versão mais recente na RC9 e posteriores. Na RC8 e anteriores, ele diz que você tem a versão mais recente: baixe-a você mesmo na [página de lançamentos](https://github.com/lextudio/OpenDevelop/releases).
 :::
 
 Se você instalou o OpenDevelop no Windows com o `OpenDevelop-setup.exe`, execute-o de novo para atualizar. Você pode remover o OpenDevelop em

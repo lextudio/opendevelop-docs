@@ -99,6 +99,7 @@
 /cs/manual/troubleshooting
 /cs/manual/troubleshooting#a-breakpoint-is-never-hit
 /cs/manual/troubleshooting#known-problems-in-60-rc2
+/cs/manual/troubleshooting#message-box-stays
 /cs/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /cs/manual/troubleshooting#still-stuck
 /cs/manual/troubleshooting#the-build-does-not-start-or-it-fails-at-once
@@ -508,6 +509,7 @@
 /de/manual/troubleshooting
 /de/manual/troubleshooting#a-breakpoint-is-never-hit
 /de/manual/troubleshooting#known-problems-in-60-rc2
+/de/manual/troubleshooting#message-box-stays
 /de/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /de/manual/troubleshooting#problembehandlung
 /de/manual/troubleshooting#still-stuck
@@ -941,6 +943,7 @@
 /es-mx/manual/troubleshooting
 /es-mx/manual/troubleshooting#a-breakpoint-is-never-hit
 /es-mx/manual/troubleshooting#known-problems-in-60-rc2
+/es-mx/manual/troubleshooting#message-box-stays
 /es-mx/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /es-mx/manual/troubleshooting#solución-de-problemas
 /es-mx/manual/troubleshooting#still-stuck
@@ -1350,6 +1353,7 @@
 /es/manual/troubleshooting
 /es/manual/troubleshooting#a-breakpoint-is-never-hit
 /es/manual/troubleshooting#known-problems-in-60-rc2
+/es/manual/troubleshooting#message-box-stays
 /es/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /es/manual/troubleshooting#solución-de-problemas
 /es/manual/troubleshooting#still-stuck
@@ -2279,6 +2283,7 @@
 /fi/manual/troubleshooting
 /fi/manual/troubleshooting#a-breakpoint-is-never-hit
 /fi/manual/troubleshooting#known-problems-in-60-rc2
+/fi/manual/troubleshooting#message-box-stays
 /fi/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /fi/manual/troubleshooting#still-stuck
 /fi/manual/troubleshooting#the-build-does-not-start-or-it-fails-at-once
@@ -2688,6 +2693,7 @@
 /fr/manual/troubleshooting
 /fr/manual/troubleshooting#a-breakpoint-is-never-hit
 /fr/manual/troubleshooting#known-problems-in-60-rc2
+/fr/manual/troubleshooting#message-box-stays
 /fr/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /fr/manual/troubleshooting#résolution-des-problèmes
 /fr/manual/troubleshooting#still-stuck
@@ -3118,6 +3124,7 @@
 /hu/manual/troubleshooting#a-breakpoint-is-never-hit
 /hu/manual/troubleshooting#hibaelhárítás
 /hu/manual/troubleshooting#known-problems-in-60-rc2
+/hu/manual/troubleshooting#message-box-stays
 /hu/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /hu/manual/troubleshooting#still-stuck
 /hu/manual/troubleshooting#the-build-does-not-start-or-it-fails-at-once
@@ -3526,6 +3533,7 @@
 /it/manual/troubleshooting
 /it/manual/troubleshooting#a-breakpoint-is-never-hit
 /it/manual/troubleshooting#known-problems-in-60-rc2
+/it/manual/troubleshooting#message-box-stays
 /it/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /it/manual/troubleshooting#risoluzione-dei-problemi
 /it/manual/troubleshooting#still-stuck
@@ -3935,6 +3943,7 @@
 /ja/manual/troubleshooting
 /ja/manual/troubleshooting#a-breakpoint-is-never-hit
 /ja/manual/troubleshooting#known-problems-in-60-rc2
+/ja/manual/troubleshooting#message-box-stays
 /ja/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /ja/manual/troubleshooting#still-stuck
 /ja/manual/troubleshooting#the-build-does-not-start-or-it-fails-at-once
@@ -4344,6 +4353,7 @@
 /ko/manual/troubleshooting
 /ko/manual/troubleshooting#a-breakpoint-is-never-hit
 /ko/manual/troubleshooting#known-problems-in-60-rc2
+/ko/manual/troubleshooting#message-box-stays
 /ko/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /ko/manual/troubleshooting#still-stuck
 /ko/manual/troubleshooting#the-build-does-not-start-or-it-fails-at-once
@@ -4805,6 +4815,7 @@
 /manual/designers#net-framework-forms
 /manual/designers#place-a-control
 /manual/designers#raster
+/manual/designers#split-bar
 /manual/designers#suggested-actions
 /manual/designers#the-design-view
 /manual/designers#visual-designers
@@ -5080,6 +5091,7 @@
 /manual/troubleshooting
 /manual/troubleshooting#a-breakpoint-is-never-hit
 /manual/troubleshooting#known-problems-in-60-rc2
+/manual/troubleshooting#message-box-stays
 /manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /manual/troubleshooting#still-stuck
 /manual/troubleshooting#the-build-does-not-start-or-it-fails-at-once
@@ -5565,6 +5577,7 @@
 /nl/manual/troubleshooting
 /nl/manual/troubleshooting#a-breakpoint-is-never-hit
 /nl/manual/troubleshooting#known-problems-in-60-rc2
+/nl/manual/troubleshooting#message-box-stays
 /nl/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /nl/manual/troubleshooting#probleemoplossing
 /nl/manual/troubleshooting#still-stuck
@@ -5974,6 +5987,7 @@
 /no/manual/troubleshooting
 /no/manual/troubleshooting#a-breakpoint-is-never-hit
 /no/manual/troubleshooting#known-problems-in-60-rc2
+/no/manual/troubleshooting#message-box-stays
 /no/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /no/manual/troubleshooting#problemløsing
 /no/manual/troubleshooting#still-stuck
@@ -6397,6 +6411,7 @@
 /pl/manual/troubleshooting
 /pl/manual/troubleshooting#a-breakpoint-is-never-hit
 /pl/manual/troubleshooting#known-problems-in-60-rc2
+/pl/manual/troubleshooting#message-box-stays
 /pl/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /pl/manual/troubleshooting#rozwiązywanie-problemów
 /pl/manual/troubleshooting#still-stuck
@@ -6813,6 +6828,7 @@
 /pt-br/manual/troubleshooting
 /pt-br/manual/troubleshooting#a-breakpoint-is-never-hit
 /pt-br/manual/troubleshooting#known-problems-in-60-rc2
+/pt-br/manual/troubleshooting#message-box-stays
 /pt-br/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /pt-br/manual/troubleshooting#solução-de-problemas
 /pt-br/manual/troubleshooting#still-stuck
@@ -7222,6 +7238,7 @@
 /pt/manual/troubleshooting
 /pt/manual/troubleshooting#a-breakpoint-is-never-hit
 /pt/manual/troubleshooting#known-problems-in-60-rc2
+/pt/manual/troubleshooting#message-box-stays
 /pt/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /pt/manual/troubleshooting#resolução-de-problemas
 /pt/manual/troubleshooting#still-stuck
@@ -7632,6 +7649,7 @@
 /ro/manual/troubleshooting#a-breakpoint-is-never-hit
 /ro/manual/troubleshooting#depanarea-problemelor
 /ro/manual/troubleshooting#known-problems-in-60-rc2
+/ro/manual/troubleshooting#message-box-stays
 /ro/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /ro/manual/troubleshooting#still-stuck
 /ro/manual/troubleshooting#the-build-does-not-start-or-it-fails-at-once
@@ -8040,6 +8058,7 @@
 /ru/manual/troubleshooting
 /ru/manual/troubleshooting#a-breakpoint-is-never-hit
 /ru/manual/troubleshooting#known-problems-in-60-rc2
+/ru/manual/troubleshooting#message-box-stays
 /ru/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /ru/manual/troubleshooting#still-stuck
 /ru/manual/troubleshooting#the-build-does-not-start-or-it-fails-at-once
@@ -8449,6 +8468,7 @@
 /sv/manual/troubleshooting
 /sv/manual/troubleshooting#a-breakpoint-is-never-hit
 /sv/manual/troubleshooting#known-problems-in-60-rc2
+/sv/manual/troubleshooting#message-box-stays
 /sv/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /sv/manual/troubleshooting#problemlösning
 /sv/manual/troubleshooting#still-stuck
@@ -8879,6 +8899,7 @@
 /tr/manual/troubleshooting
 /tr/manual/troubleshooting#a-breakpoint-is-never-hit
 /tr/manual/troubleshooting#known-problems-in-60-rc2
+/tr/manual/troubleshooting#message-box-stays
 /tr/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /tr/manual/troubleshooting#sorun-giderme
 /tr/manual/troubleshooting#still-stuck
@@ -9579,6 +9600,7 @@
 /zh-hans/manual/designers#net-framework-forms
 /zh-hans/manual/designers#place-a-control
 /zh-hans/manual/designers#raster
+/zh-hans/manual/designers#split-bar
 /zh-hans/manual/designers#suggested-actions
 /zh-hans/manual/designers#the-design-view
 /zh-hans/manual/designers#what-was-tried
@@ -9854,6 +9876,7 @@
 /zh-hans/manual/troubleshooting
 /zh-hans/manual/troubleshooting#a-breakpoint-is-never-hit
 /zh-hans/manual/troubleshooting#known-problems-in-60-rc2
+/zh-hans/manual/troubleshooting#message-box-stays
 /zh-hans/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /zh-hans/manual/troubleshooting#still-stuck
 /zh-hans/manual/troubleshooting#the-build-does-not-start-or-it-fails-at-once
@@ -10672,6 +10695,7 @@
 /zh-hant/manual/designers#net-framework-forms
 /zh-hant/manual/designers#place-a-control
 /zh-hant/manual/designers#raster
+/zh-hant/manual/designers#split-bar
 /zh-hant/manual/designers#suggested-actions
 /zh-hant/manual/designers#the-design-view
 /zh-hant/manual/designers#what-was-tried
@@ -10947,6 +10971,7 @@
 /zh-hant/manual/troubleshooting
 /zh-hant/manual/troubleshooting#a-breakpoint-is-never-hit
 /zh-hant/manual/troubleshooting#known-problems-in-60-rc2
+/zh-hant/manual/troubleshooting#message-box-stays
 /zh-hant/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
 /zh-hant/manual/troubleshooting#still-stuck
 /zh-hant/manual/troubleshooting#the-build-does-not-start-or-it-fails-at-once

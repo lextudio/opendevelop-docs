@@ -23,6 +23,10 @@
 - **프로젝트가 IDE보다 새로운 OpenAvalon을 사용합니다.** 이때 디자인 뷰는 OpenDevelop을 업데이트하라고 요청합니다. 프로그램을 빌드하고 실행하는 것은 계속 됩니다. [업데이트](installation.md#updates)를 참조하세요.
 - **Windows 폼에 컨트롤 대신 상자가 표시됩니다.** 느린 컴퓨터에서는 OpenAvalon을 사용하는 프로젝트에서 IDE를 시작한 뒤 처음 여는 폼이 와이어프레임으로 남아 있을 수 있습니다. 그림이 준비되면 디자인이 폼을 저절로 그립니다. 코드에는 영향이 없습니다.
 
+## Linux에서 메시지 상자가 화면에 남아 있음 {#message-box-stays}
+
+X11에서는 대화 상자 위의 메시지 상자가 **확인**을 선택한 뒤에도 다음 창이 열릴 때까지 계속 보일 수 있습니다. 더 이상 아무 기능이 없으며, 잃는 것도 없습니다. 이는 OpenDevelop 6.0.1의 알려진 제한 사항입니다.
+
 ## 단위 테스트 패널에 테스트가 표시되지 않거나 실행되지 않음 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 이 패널은 Microsoft.Testing.Platform을 통해서만 테스트를 실행합니다. .NET 10의 xUnit, MSTest, NUnit 템플릿으로 만든 프로젝트는 이전 VSTest 실행기를 사용합니다. [Microsoft.Testing.Platform 사용](../../manual/unit-testing.md#microsoft-testing-platform)을 참조하세요.

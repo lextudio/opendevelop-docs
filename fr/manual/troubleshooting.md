@@ -33,6 +33,10 @@ télécharge les packages et crée le code manquant, puis ces marques disparaiss
 - **Un formulaire Windows montre des rectangles à la place de ses contrôles.** Sur un ordinateur lent, le premier formulaire que vous ouvrez après le démarrage de
   l'IDE peut rester à l'état d'ébauche filaire, dans un projet qui utilise OpenAvalon. Le concepteur dessine le formulaire de lui-même quand son image est prête. Votre code n'est pas affecté.
 
+## Une boîte de message reste à l’écran sous Linux {#message-box-stays}
+
+Avec X11, une boîte de message au-dessus d’une boîte de dialogue peut rester visible après avoir choisi **OK**, jusqu’à l’ouverture de la fenêtre suivante. Elle ne fait plus rien, et rien n’est perdu. C’est une limite connue d’OpenDevelop 6.0.1.
+
 ## Le volet Tests unitaires ne montre aucun test, ou ne peut pas les exécuter {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Le volet n'exécute les tests que par Microsoft.Testing.Platform. Un projet créé avec le modèle xUnit, MSTest ou NUnit de .NET 10

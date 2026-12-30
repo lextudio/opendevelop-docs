@@ -73,8 +73,7 @@ in einen Ordner entpackt haben, wählen Sie **Benutzerdefinierten Pfad hinzufüg
 Einstellungen liegen in einem Ordner Ihres Benutzerkontos, nicht im Programmordner.
 
 ::: tip Wenn Sie einen Release Candidate von 6.0.0 haben
-**Nach Updates suchen** bietet 6.0.0 ab RC9 an. In RC8 und älter meldet es, dass Sie die neueste Version haben: Laden Sie 6.0.0
-selbst von der [Seite mit den Releases](https://github.com/lextudio/OpenDevelop/releases) herunter.
+**Nach Updates suchen** bietet ab RC9 die neueste Version an. In RC8 und älter meldet es, dass Sie die neueste Version haben: Laden Sie die neueste selbst von der [Seite mit den Releases](https://github.com/lextudio/OpenDevelop/releases) herunter.
 :::
 
 Wenn Sie OpenDevelop unter Windows mit `OpenDevelop-setup.exe` installiert haben, führen Sie es zum Aktualisieren noch einmal aus. Entfernen können Sie OpenDevelop in

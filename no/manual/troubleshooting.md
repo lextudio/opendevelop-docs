@@ -23,6 +23,10 @@ Før den første byggingen kan redigeringsprogrammet markere typer og andre navn
 - **Prosjektet bruker en nyere OpenAvalon enn utviklingsmiljøet.** Designvisningen ber deg da om å oppdatere OpenDevelop. Du kan fortsatt bygge og kjøre programmet. Se [Oppdateringer](installation.md#updates).
 - **Et Windows-skjema viser bokser i stedet for kontrollene.** På en treg datamaskin kan det første skjemaet som du åpner etter at utviklingsmiljøet har startet, forbli en trådramme, i et prosjekt som bruker OpenAvalon. Designvisningen tegner skjemaet av seg selv når bildet er klart. Koden din påvirkes ikke.
 
+## En meldingsboks blir stående på skjermen i Linux {#message-box-stays}
+
+Med X11 kan en meldingsboks over en dialogboks bli stående synlig etter at du har valgt **OK**, til det neste vinduet åpnes. Den gjør ikke noe lenger, og ingenting går tapt. Dette er en kjent begrensning i OpenDevelop 6.0.1.
+
 ## Panelet Enhetstester viser ingen tester eller kan ikke kjøre dem {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Panelet kjører tester bare gjennom Microsoft.Testing.Platform. Et prosjekt laget fra malen for xUnit, MSTest eller NUnit i .NET 10 bruker den eldre VSTest-kjøreren. Se [Bruke Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).

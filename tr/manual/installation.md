@@ -59,7 +59,7 @@ Sayfa, OpenDevelop'un bulduğu SDK'ları .NET SDK 11'e kadar listeler. Daha yeni
 **Yardım > Güncelleştirmeleri Denetle** daha yeni bir sürüm arar. Güncelleştirmek için yeni sürümü indirin ve eskisinin yerine koyun. Ayarlarınız program klasöründe değil, kullanıcı hesabınızın bir klasöründe tutulur.
 
 ::: tip 6.0.0'ın bir sürüm adayını kullanıyorsanız
-**Güncelleştirmeleri Denetle**, RC9 ve sonrasında 6.0.0'ı önerir. RC8 ve öncesinde en son sürüme sahip olduğunuzu söyler: 6.0.0'ı [sürümler sayfasından](https://github.com/lextudio/OpenDevelop/releases) kendiniz indirin.
+**Güncelleştirmeleri Denetle**, RC9 ve sonrasında en son sürümü önerir. RC8 ve öncesinde en son sürüme sahip olduğunuzu söyler: en son sürümü [sürümler sayfasından](https://github.com/lextudio/OpenDevelop/releases) kendiniz indirin.
 :::
 
 OpenDevelop'u Windows'ta `OpenDevelop-setup.exe` ile yüklediyseniz güncelleştirmek için bu programı yeniden çalıştırın. OpenDevelop'u Windows'un **Ayarlar > Uygulamalar** bölümünde kaldırabilirsiniz.

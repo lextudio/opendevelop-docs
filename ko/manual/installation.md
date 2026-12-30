@@ -59,7 +59,7 @@ OpenDevelop은 **도구 > 옵션 > 일반 > .NET SDK**에서 선택한 SDK로 �
 **도움말 > 업데이트 확인**은 더 새로운 릴리스를 찾습니다. 업데이트하려면 새 버전을 다운로드하여 이전 버전을 바꿉니다. 설정은 프로그램 폴더가 아니라 사용자 계정의 폴더에 보관됩니다.
 
 ::: tip 6.0.0 릴리스 후보를 사용하고 있다면
-**업데이트 확인**은 RC9 이상에서 6.0.0을 제안합니다. RC8 이하에서는 최신 버전을 사용하고 있다고 표시하므로, [릴리스 페이지](https://github.com/lextudio/OpenDevelop/releases)에서 6.0.0을 직접 다운로드하세요.
+**업데이트 확인**은 RC9 이상에서 최신 버전을 제안합니다. RC8 이하에서는 최신 버전을 사용하고 있다고 표시하므로, [릴리스 페이지](https://github.com/lextudio/OpenDevelop/releases)에서 최신 버전을 직접 다운로드하세요.
 :::
 
 Windows에서 `OpenDevelop-setup.exe`로 OpenDevelop을 설치했다면 다시 실행하여 업데이트합니다. OpenDevelop은 Windows의 **설정 > 앱**에서 제거할 수 있습니다.

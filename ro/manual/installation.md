@@ -59,7 +59,7 @@ Pagina listează SDK-urile pe care le găsește OpenDevelop, până la SDK-ul .N
 **Ajutor > Verifică actualizările** caută o versiune lansată mai nouă. Pentru actualizare, descărcați versiunea nouă și înlocuiți-o pe cea veche. Setările dumneavoastră sunt păstrate într-un folder al contului de utilizator, nu în folderul programului.
 
 ::: tip Dacă aveți o versiune candidată a 6.0.0
-**Verifică actualizările** oferă 6.0.0 în RC9 și în versiunile ulterioare. În RC8 și în versiunile mai vechi spune că aveți cea mai recentă versiune: descărcați dumneavoastră 6.0.0 din [pagina cu versiuni lansate](https://github.com/lextudio/OpenDevelop/releases).
+**Verifică actualizările** oferă cea mai recentă versiune în RC9 și în versiunile ulterioare. În RC8 și în versiunile mai vechi spune că aveți cea mai recentă versiune: descărcați-o dumneavoastră din [pagina cu versiuni lansate](https://github.com/lextudio/OpenDevelop/releases).
 :::
 
 Dacă ați instalat OpenDevelop pe Windows cu `OpenDevelop-setup.exe`, rulați-l din nou pentru actualizare. Puteți elimina OpenDevelop din **Setări > Aplicații** în Windows.

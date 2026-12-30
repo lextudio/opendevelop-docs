@@ -4,7 +4,7 @@ description: 'Opi OpenDevelopia vaihe vaiheelta: C#, työpöytä-, verkko- ja mo
 
 # Opastukset
 
-Opastus on muutaman vaiheen opas. Voit lukea sen täällä tai seurata sitä OpenDevelop 6.0.0:ssa: **Ohje > Opastukset** avaa paneelin, jossa ne kaikki ovat.
+Opastus on muutaman vaiheen opas. Voit lukea sen täällä tai seurata sitä OpenDevelop 6.0.0:ssa tai uudemmassa: **Ohje > Opastukset** avaa paneelin, jossa ne kaikki ovat.
 
 <!--@include: ./walkthroughs/_list.md-->
 

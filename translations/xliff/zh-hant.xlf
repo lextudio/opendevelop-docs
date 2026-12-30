@@ -7386,7 +7386,7 @@
         <target>代理程式可以讀取 IDE 掌握的資訊：開啟的文件（包括尚未儲存的修改）、**錯誤清單**、方案、已暫停程式的呼叫堆疊和變數，以及最近一次的測試結果。它們不能透過這種方式啟動建置或測試。代理程式讀取的內容和你的訊息一樣，會傳送到該工具的服務。</target>
       </segment>
     </unit>
-    <unit id="u-c0f902b1bd3b" name="chat/0f0f741caba8" its:tool="Claude" lx:written="71c3d25d03ae">
+    <unit id="u-c0f902b1bd3b" name="chat/0f0f741caba8" its:tool="Claude" lx:written="010c1dcdc9af">
       <segment state="translated">
         <source>You can also give the agents your own MCP servers, once for all of them, in **Tools &gt; Options &gt; Tools &gt; MCP Servers**. A `<mrk id="m1" translate="no">.mcp.json</mrk>` file in the folder of the open solution adds its servers when you [trust the folder](workspace-<mrk id="m2" translate="no">trust.md</mrk>). I have not tried this.</source>
         <target>你也可以在**工具 &gt; 選項 &gt; 工具 &gt; MCP 伺服器**中加入自己的 MCP 伺服器，設定一次，所有代理程式都能使用。開啟的方案資料夾中的 `<mrk id="m1" translate="no">.mcp.json</mrk>` 檔案，在你[信任該資料夾](workspace-<mrk id="m2" translate="no">trust.md</mrk>)後會加入其中的伺服器。我沒有試過。</target>
@@ -8481,7 +8481,7 @@
         <target>**修改值。**在**區域變數**視窗中，可以給區域變數設定新值，也可以修改展開值的成員和陣列元素。在**監看**、**快速監看式**和工具提示中修改沒有試過。</target>
       </segment>
     </unit>
-    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude" lx:written="5c0056ba275d">
+    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude" lx:written="e1da96750be4">
       <segment state="translated">
         <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
         <target>**尋找值。** **區域變數**、**自動變數**和**監看**有一個搜尋列，可以依名稱、值或型別尋找，也會尋找展開的值內部。它平時是隱藏的：在面板中按 Ctrl+F，或在各列旁邊的空白處按右鍵並選擇**尋找**，就會開啟。按 Esc 會關閉它，並重新顯示所有值。值的快顯功能表中的**顯示十六進位值**會改變所有數字的顯示方式。</target>
@@ -8615,16 +8615,52 @@
         <target>設計畫面上方的工具列可以調整圖的縮放比例。在**檢視**功能表中選**屬性**可以查看所選元素的屬性。**檢視 &gt; 大綱**以樹狀結構顯示元素。</target>
       </segment>
     </unit>
+    <unit id="u-83c881b1a2c7" name="#split-bar" its:tool="Claude Opus 5.6" lx:written="24e1c65bc9e5">
+      <segment state="translated">
+        <source>Give one part more room</source>
+        <target>讓其中一部分更大</target>
+      </segment>
+    </unit>
+    <unit id="u-5e38043cb4a7" name="split-bar/917a99388a62" its:tool="Claude Opus 5.6" lx:written="710651b46908">
+      <segment state="translated">
+        <source>The bar with the tabs lies between the design and the code. Drag it to make one of the two parts larger. Its buttons swap the two parts, move the second one to a window of its own, put them side by side or above each other, and fold the second one away. I have not tried this yet.</source>
+        <target>帶有索引標籤的分隔列位於設計畫面和程式碼之間。拖曳它，可以讓其中一部分更大。分隔列上的按鈕可以交換兩個部分、把第二個部分移到單獨的視窗、改為左右並排或上下排列，以及摺疊第二個部分。這一點我還沒有試過。</target>
+      </segment>
+    </unit>
     <unit id="u-9df1e41041af" name="#live-design" its:tool="Claude" lx:written="9e9b7763969d">
       <segment state="translated">
         <source>Type XAML beside the design</source>
         <target>在設計畫面旁邊輸入 XAML</target>
       </segment>
     </unit>
-    <unit id="u-188b654bb2e7" name="live-design/3b2d4dd3a013" its:tool="Claude" lx:written="39866bffca5c">
+    <unit id="u-188b654bb2e7" name="live-design/3b2d4dd3a013" its:tool="Claude Opus 5.6" lx:written="7b57df89a706">
       <segment state="translated">
-        <source>The design of a WPF window follows the XAML that you type below it, about half a second after the last key. While a tag is not finished, the last good picture stays, and the status line says what is wrong. A change in the design shows in the XAML at once. An open design also shows changed controls after a build. I have not tried this yet.</source>
-        <target>WPF 視窗的設計畫面會跟隨你在下方輸入的 XAML，在最後一次按鍵約半秒後更新。標籤還沒寫完時，會保留上一次正確的畫面，狀態列會說明哪裡有錯。設計畫面中的修改會立即出現在 XAML 中。建置之後，開啟中的設計畫面也會顯示修改過的控制項。這一點我還沒有試過。</target>
+        <source>The design of a WPF window follows the XAML that you type below it, about half a second after the last key. A change in the design shows in the XAML at once. An open design also shows changed controls after a build.</source>
+        <target>WPF 視窗的設計畫面會跟隨你在下方輸入的 XAML，在最後一次按鍵約半秒後更新。設計畫面中的修改會立即出現在 XAML 中。建置之後，開啟中的設計畫面也會顯示修改過的控制項。</target>
+      </segment>
+    </unit>
+    <unit id="u-70e8411973f4" name="live-design/469d6de1f042" its:tool="Claude Opus 5.6" lx:written="f855e2eef520">
+      <segment state="translated">
+        <source>While the XAML has an error, the last complete design stays, and the status line says what is wrong. You cannot change anything in the design until the XAML is right again. The file keeps what you typed.</source>
+        <target>XAML 有錯誤時，會保留上一次完整的設計畫面，狀態列會說明哪裡有錯。在 XAML 改正之前，你不能在設計畫面中做任何修改。檔案會保留你輸入的內容。</target>
+      </segment>
+    </unit>
+    <unit id="u-6788052b6996" name="live-design/ad8f4571ecbb" its:tool="Claude Opus 5.6" lx:written="dfba8e0da9b0">
+      <segment state="translated">
+        <source>I have not tried this yet.</source>
+        <target>以上這些我還沒有試過。</target>
+      </segment>
+    </unit>
+    <unit id="u-5c0e10f6d640" name="live-design/c2b6682b9bac" its:tool="Claude Opus 5.6" lx:written="90ad4ee4ea88">
+      <segment state="translated">
+        <source>Update from <mrk id="m1" translate="no">6.0.0</mrk></source>
+        <target>請從 <mrk id="m1" translate="no">6.0.0</mrk> 更新</target>
+      </segment>
+    </unit>
+    <unit id="u-e104b619ea05" name="live-design/1fbcddf8442f" its:tool="Claude Opus 5.6" lx:written="33fceb81a152">
+      <segment state="translated">
+        <source>In <mrk id="m1" translate="no">6.0.0</mrk>, text that you type after a click on the **Design** tab can be missing from the saved file. Version <mrk id="m2" translate="no">6.0.1</mrk> repairs this. See [Updates](<mrk id="m3" translate="no">installation.md</mrk>#updates).</source>
+        <target>在 <mrk id="m1" translate="no">6.0.0</mrk> 中，按一下**設計**索引標籤後輸入的文字，儲存後可能不在檔案裡。<mrk id="m2" translate="no">6.0.1</mrk> 修復了這個問題。請參閱[更新](<mrk id="m3" translate="no">installation.md</mrk>#updates)。</target>
       </segment>
     </unit>
     <unit id="u-35a0d8dfada7" name="#wpf-programs" its:tool="Claude" lx:written="f5bc2b24767a">
@@ -8675,10 +8711,10 @@
         <target>把面板中的控制項拖曳到設計畫面上。設計工具會在 XAML 中加入一個元素並選取它。也有[其他方法](<mrk id="m1" translate="no">#place</mrk>-a-control)。</target>
       </segment>
     </unit>
-    <unit id="u-f449d681a839" name="edit-a-window-or-a-form/29399caf084e" its:tool="Claude" lx:written="a203171493e9">
+    <unit id="u-f449d681a839" name="edit-a-window-or-a-form/29399caf084e" its:tool="Claude Opus 5.6" lx:written="073d0a86c4ce">
       <segment state="translated">
-        <source>Click an element in the design to select it, or choose it in **View &gt; Outline**. The **Properties** pad shows its properties. Change one, such as `<mrk id="m1" translate="no">Content</mrk>` of a button, and the XAML changes with it.</source>
-        <target>在設計畫面中按一下元素選取它，或在**檢視 &gt; 大綱**中選擇。**屬性**面板顯示它的屬性。修改其中一項，例如按鈕的 `<mrk id="m1" translate="no">Content</mrk>`，XAML 也跟著改變。</target>
+        <source>Click an element in the design to select it, or choose it in **View &gt; Outline**. The **Properties** pad shows its properties. Change one, such as `<mrk id="m1" translate="no">Content</mrk>` of a button, and the XAML changes with it. A click on the title bar of the drawn window selects the window itself, and a click beside the design selects nothing.</source>
+        <target>在設計畫面中按一下元素選取它，或在**檢視 &gt; 大綱**中選擇。**屬性**面板顯示它的屬性。修改其中一項，例如按鈕的 `<mrk id="m1" translate="no">Content</mrk>`，XAML 也跟著改變。按一下所繪視窗的標題列會選取視窗本身，按一下設計畫面旁邊的空白處會取消選取。</target>
       </segment>
     </unit>
     <unit id="u-8d13ba341c7f" name="edit-a-window-or-a-form/f0341248033f" its:tool="Claude" lx:written="dab3bd3cf52c">
@@ -8735,10 +8771,10 @@
         <target>`Grid` 的 `RowDefinitions` 和 `ColumnDefinitions` 會以文字顯示各列或各欄的尺寸，例如 `40, *, Auto`，可以直接在那裡輸入。旁邊的按鈕會為每一列或每一欄展開一行編輯欄位，包括數值、單位和目前尺寸，以及插入和刪除按鈕。插入或刪除列、欄時，其他列、欄中的控制項會留在原來的列、欄裡。每次**復原**會取消一項修改。如果尺寸使用了資料繫結，或所有尺寸都寫在一個屬性裡（例如 `RowDefinitions="40,*"`），就只能在 XAML 中修改。這兩種情況我沒有試過。這個編輯器只在 macOS 上檢查過。</target>
       </segment>
     </unit>
-    <unit id="u-de96f0aa8ded" name="edit-a-window-or-a-form/4f3f48623793" its:tool="Claude" lx:written="0650ba5e5749">
+    <unit id="u-de96f0aa8ded" name="edit-a-window-or-a-form/4f3f48623793" its:tool="Claude Opus 5.6" lx:written="ed3406b10a2e">
       <segment state="translated">
-        <source>**Undo and Redo** in the **Edit** menu and on the toolbar also work for the WPF designer.</source>
-        <target>**編輯**功能表和工具列中的**復原**和**重做**也可用於 WPF 設計工具。</target>
+        <source>**The Edit menu.** **Cut**, **Copy**, **Paste**, **Delete**, **Undo** and **Redo** work in the design too, from the menu and with their keys.</source>
+        <target>**編輯功能表。** **剪下**、**複製**、**貼上**、**刪除**、**復原**和**重做**也可以在設計畫面中使用，功能表和快速鍵都可以。</target>
       </segment>
     </unit>
     <unit id="u-d3ff313a5b21" name="#event-names" its:tool="Claude" lx:written="20f4a580a3f4">
@@ -13061,10 +13097,10 @@
         <target>如果你使用 <mrk id="m1" translate="no">6.0.0</mrk> 的候選版本</target>
       </segment>
     </unit>
-    <unit id="u-a959bf3a0a1e" name="updates/8a8129869fa4" its:tool="Claude" lx:written="7a9530110bd0">
+    <unit id="u-a959bf3a0a1e" name="updates/8a8129869fa4" its:tool="Claude Opus 5.6" lx:written="88506b564300">
       <segment state="translated">
-        <source>**Check for Updates** offers <mrk id="m1" translate="no">6.0.0</mrk> in RC9 and later. In RC8 and older, it says that you have the latest version: download <mrk id="m2" translate="no">6.0.0</mrk> from the [releases page](<mrk id="m3" translate="no">https://github.com/lextudio/OpenDevelop/releases)</mrk> yourself.</source>
-        <target>RC9 及之後的版本會在**檢查更新**中提示 <mrk id="m1" translate="no">6.0.0</mrk>。RC8 及更早的版本會說已經是最新版本，請自行到[發行頁面](<mrk id="m3" translate="no">https://github.com/lextudio/OpenDevelop/releases)</mrk>下載 <mrk id="m2" translate="no">6.0.0</mrk>。</target>
+        <source>**Check for Updates** offers the newest version in RC9 and later. In RC8 and older, it says that you have the latest version: download the newest one from the [releases page](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/releases)</mrk> yourself.</source>
+        <target>RC9 及之後的版本會在**檢查更新**中提示最新版本。RC8 及更早的版本會說已經是最新版本，請自行到[發行頁面](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/releases)</mrk>下載最新版本。</target>
       </segment>
     </unit>
     <unit id="u-f566388c6898" name="updates/11b437154de9" its:tool="Claude" lx:written="50aa6b296ba4">
@@ -13709,7 +13745,7 @@
         <target>| **使用者介面語言(UI)** | 功能表和視窗的語言。 |</target>
       </segment>
     </unit>
-    <unit id="u-8b088231bce9" name="general/d61849e33e0d" its:tool="Claude" lx:written="6ccee8724ed1">
+    <unit id="u-8b088231bce9" name="general/d61849e33e0d" its:tool="Claude" lx:written="179bd90afafd">
       <segment state="translated">
         <source>| **Appearance** | The visual style, the status bar and toolbars, and where the document tabs are. |</source>
         <target>| **外觀** | 視覺樣式、狀態列和工具列，以及文件索引標籤的位置。 |</target>
@@ -14699,7 +14735,7 @@
         <target>在 Windows 上，按 Ctrl+F5 執行主控台程式後，視窗會一直開著，直到你按任意鍵。我沒有試過。</target>
       </segment>
     </unit>
-    <unit id="u-3beb402dd3e8" name="the-startup-project/c28127aff02f" its:tool="Claude" lx:written="7d23fd4366d6">
+    <unit id="u-3beb402dd3e8" name="the-startup-project/c28127aff02f" its:tool="Claude" lx:written="75403b334e4b">
       <segment state="translated">
         <source>F5 debugs every project that is set to **Start**, not only the first one. **Stop** ends all of them, and **Restart** builds and starts them all again. See [Debug several programs](debugging.md#debug-several-programs). Only one web page and one Android app are debugged in a run; the other pages open in your normal browser, and another Android app runs without the debugger. The Debug output names the page that is not debugged.</source>
         <target>F5 會偵錯所有設為**啟動**的專案，而不只是第一個。**停止**會結束全部，**重新啟動**會重新建置並啟動全部。請見[偵錯多個程式](debugging.md#debug-several-programs)。一次執行中只會偵錯一個網頁和一個 Android 應用程式；其他網頁在一般瀏覽器中開啟，另一個 Android 應用程式在沒有偵錯工具的情況下執行。偵錯輸出會指出未被偵錯的網頁。</target>
@@ -15351,7 +15387,7 @@
         <target>勾選**大小寫須相符**和**全字拼寫須相符**時，把 `<mrk id="m1" translate="no">Percent</mrk>` 取代為 `<mrk id="m2" translate="no">Q</mrk>` 只改了那一個獨立的 `<mrk id="m3" translate="no">Percent</mrk>`，沒有改 `<mrk id="m4" translate="no">percent</mrk>`、`<mrk id="m5" translate="no">PERCENT</mrk>`、`<mrk id="m6" translate="no">PercentX</mrk>` 或 `<mrk id="m7" translate="no">xPercent</mrk>`。</target>
       </segment>
     </unit>
-    <unit id="u-3c7f10ee8958" name="replace/7e7418c89470" its:tool="Claude" lx:written="32f5f800f349">
+    <unit id="u-3c7f10ee8958" name="replace/7e7418c89470" its:tool="Claude" lx:written="85d64e57ad99">
       <segment state="translated">
         <source>The window itself, with its **Replace** and **Replace All** buttons, was not opened for this page.</source>
         <target>視窗本身及其**取代**和**全部取代**按鈕，本頁沒有開啟過。</target>
@@ -17187,6 +17223,18 @@
         <target>**Windows 表單只顯示方框，不顯示控制項。** 在較慢的電腦上，對於使用 OpenAvalon 的專案，啟動 IDE 後開啟的第一個表單可能一直顯示為線框。程式碼不受影響。畫面準備好後，表單會自動繪製出來。</target>
       </segment>
     </unit>
+    <unit id="u-2af9d972c3a4" name="#message-box-stays" its:tool="Claude Opus 5.6" lx:written="9fbef145ed60">
+      <segment state="translated">
+        <source>A message box stays on the screen on Linux</source>
+        <target>在 Linux 上，訊息方塊留在螢幕上</target>
+      </segment>
+    </unit>
+    <unit id="u-189488fca358" name="message-box-stays/5b07c52947fc" its:tool="Claude Opus 5.6" lx:written="0768a8599d2d">
+      <segment state="translated">
+        <source>With X11, a message box over a dialog can stay visible after you choose **OK**, until the next window opens. It does nothing any more, and nothing is lost. This is a known limit of OpenDevelop <mrk id="m1" translate="no">6.0.1</mrk>.</source>
+        <target>使用 X11 時，對話方塊上方的訊息方塊在你選擇**確定**之後可能仍然顯示，直到開啟下一個視窗。它已經沒有作用，也不會遺失任何內容。這是 OpenDevelop <mrk id="m1" translate="no">6.0.1</mrk> 的已知限制。</target>
+      </segment>
+    </unit>
     <unit id="u-f9bf17e8c3fc" name="#the-unit-tests-pad-shows-no-tests-or-cannot-run-them" its:tool="Claude" lx:written="6e6a21db3c30">
       <segment state="translated">
         <source>The Unit Tests pad shows no tests, or cannot run them</source>
@@ -17613,10 +17661,10 @@
         <target>學習導覽</target>
       </segment>
     </unit>
-    <unit id="u-5bcf547cdcd3" name="walkthroughs/71e02fccc74a" its:tool="Claude" lx:written="922ca0f4d8ec">
+    <unit id="u-5bcf547cdcd3" name="walkthroughs/71e02fccc74a" its:tool="Claude Opus 5.6" lx:written="80494d5fb7eb">
       <segment state="translated">
-        <source>A walkthrough is a guide of a few steps. You can read it here, or follow it in OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk>: **Help &gt; Walkthroughs** opens a pad with all of them.</source>
-        <target>學習導覽是由幾個步驟組成的指南。你可以在這裡閱讀，也可以在 OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk> 中跟著操作：選擇**說明 &gt; 學習導覽**，會開啟列出全部導覽的面板。</target>
+        <source>A walkthrough is a guide of a few steps. You can read it here, or follow it in OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk> or newer: **Help &gt; Walkthroughs** opens a pad with all of them.</source>
+        <target>學習導覽是由幾個步驟組成的指南。你可以在這裡閱讀，也可以在 OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk> 或更新版本中跟著操作：選擇**說明 &gt; 學習導覽**，會開啟列出全部導覽的面板。</target>
       </segment>
     </unit>
     <unit id="u-9087f2889624" name="#in-the-ide" its:tool="Claude" lx:written="6d7c5e5e2780">
@@ -18987,7 +19035,7 @@
         <target>從 <mrk id="m1" translate="no">nuget.org</mrk> 還原 NuGet 套件。其他套件來源只有允許網頁讀取（CORS）時才能使用。</target>
       </segment>
     </unit>
-    <unit id="u-462936f0feb6" name="what-works/4bf3ddbff576" its:tool="Claude" lx:written="115cc2756bf7">
+    <unit id="u-462936f0feb6" name="what-works/4bf3ddbff576" its:tool="Claude" lx:written="3db34bec5ff3">
       <segment state="translated">
         <source>Look into assemblies with the [decompiler](<mrk id="m1" translate="no">assemblies.md</mrk>). To get the code, right-click the **Source** folder of the assembly and choose **Download Source (<mrk id="m2" translate="no">.zip</mrk>)**. The file has all C# files, but no project file and no resources, so you cannot build it as it is.</source>
         <target>用[反編譯器](<mrk id="m1" translate="no">assemblies.md</mrk>)查看組件。要取得程式碼，請在組件的**原始碼**資料夾上按右鍵，選擇**下載原始碼 (<mrk id="m2" translate="no">.zip</mrk>)**。檔案中有全部 C# 檔案，但沒有專案檔和資源，所以不能直接建置。</target>

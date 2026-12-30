@@ -4,7 +4,7 @@ description: 'Apprenez OpenDevelop étape par étape : programmes C#, de bureau
 
 # Visites guidées
 
-Une visite guidée est un guide de quelques étapes. Vous pouvez la lire ici ou la suivre dans OpenDevelop 6.0.0 : **Aide > Visites guidées** ouvre un volet qui les contient toutes.
+Une visite guidée est un guide de quelques étapes. Vous pouvez la lire ici ou la suivre dans OpenDevelop 6.0.0 ou version ultérieure : **Aide > Visites guidées** ouvre un volet qui les contient toutes.
 
 <!--@include: ./walkthroughs/_list.md-->
 

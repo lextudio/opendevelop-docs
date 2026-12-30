@@ -4,7 +4,7 @@ description: Lær OpenDevelop trinn for trinn, med C#, skrivebords-, web- og mob
 
 # Gjennomganger
 
-En gjennomgang er en veiledning med noen få trinn. Du kan lese den her eller følge den i OpenDevelop 6.0.0: **Hjelp > Gjennomganger** åpner et panel med alle.
+En gjennomgang er en veiledning med noen få trinn. Du kan lese den her eller følge den i OpenDevelop 6.0.0 eller nyere: **Hjelp > Gjennomganger** åpner et panel med alle.
 
 <!--@include: ./walkthroughs/_list.md-->
 

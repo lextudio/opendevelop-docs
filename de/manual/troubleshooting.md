@@ -33,6 +33,10 @@ lädt die Pakete herunter und erzeugt den fehlenden Code, und dann verschwinden 
 - **Ein Windows-Formular zeigt Kästen anstelle seiner Steuerelemente.** Auf einem langsamen Computer kann das erste Formular, das Sie nach dem Start der
   IDE öffnen, in einem Projekt mit OpenAvalon ein Drahtgitter bleiben. Der Designer zeichnet das Formular von selbst, sobald sein Bild fertig ist. Ihr Code ist nicht betroffen.
 
+## Ein Meldungsfenster bleibt unter Linux auf dem Bildschirm {#message-box-stays}
+
+Mit X11 kann ein Meldungsfenster über einem Dialog nach der Auswahl von **OK** sichtbar bleiben, bis sich das nächste Fenster öffnet. Es hat keine Funktion mehr, und nichts geht verloren. Das ist eine bekannte Einschränkung von OpenDevelop 6.0.1.
+
 ## Der Bereich „Unit-Tests“ zeigt keine Tests oder kann sie nicht ausführen {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Der Bereich führt Tests nur über Microsoft.Testing.Platform aus. Ein Projekt aus der xUnit-, MSTest- oder NUnit-Vorlage von .NET 10

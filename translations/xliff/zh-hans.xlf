@@ -6316,7 +6316,7 @@
         <target>以上步骤是在 macOS 上的 <mrk id="m1" translate="no">6.0.0</mrk> 测试版中通过 IDE 的自动化接口检查的，不是手工操作。**编辑颜色**窗口本身没有打开过。</target>
       </segment>
     </unit>
-    <unit id="u-b2d1d8b7c400" name="your-own-syntax-themes/2f99be25df8a" its:tool="Claude" lx:written="b11d82bd7ed5">
+    <unit id="u-b2d1d8b7c400" name="your-own-syntax-themes/2f99be25df8a" its:tool="Claude" lx:written="f683f98c95bf">
       <segment state="translated">
         <source>**Tools &gt; Options &gt; Text Editor &gt; Highlighting** changes the colors around the code: the background and normal text, the selection, line numbers, markers and the column ruler. Its import button takes these colors from a Visual Studio `<mrk id="m1" translate="no">.vssettings</mrk>` file and ignores the colors of the code. The import was not tried.</source>
         <target>**工具 &gt; 选项 &gt; 文本编辑器 &gt; 高亮**更改代码周围的颜色：背景和普通文字、选区、行号、标记和列标尺。它的导入按钮从 Visual Studio `<mrk id="m1" translate="no">.vssettings</mrk>` 文件读取这些颜色，并忽略代码颜色。该导入功能没有试过。</target>
@@ -7386,7 +7386,7 @@
         <target>代理可以读取 IDE 掌握的信息：打开的文档（包括未保存的修改）、**错误列表**、解决方案、已暂停程序的调用堆栈和变量，以及最近一次的测试结果。它们不能通过这种方式启动生成或测试。代理读取的内容和你的消息一样，会传给该工具的服务。</target>
       </segment>
     </unit>
-    <unit id="u-c0f902b1bd3b" name="chat/0f0f741caba8" its:tool="Claude" lx:written="5ef850c1c939">
+    <unit id="u-c0f902b1bd3b" name="chat/0f0f741caba8" its:tool="Claude" lx:written="fc979e96e725">
       <segment state="translated">
         <source>You can also give the agents your own MCP servers, once for all of them, in **Tools &gt; Options &gt; Tools &gt; MCP Servers**. A `<mrk id="m1" translate="no">.mcp.json</mrk>` file in the folder of the open solution adds its servers when you [trust the folder](workspace-<mrk id="m2" translate="no">trust.md</mrk>). I have not tried this.</source>
         <target>你还可以在**工具 &gt; 选项 &gt; 工具 &gt; MCP 服务器**中添加自己的 MCP 服务器，一次设置，所有代理都能使用。打开的解决方案文件夹中的 `<mrk id="m1" translate="no">.mcp.json</mrk>` 文件，在你[信任该文件夹](workspace-<mrk id="m2" translate="no">trust.md</mrk>)后会添加其中的服务器。我没有试过。</target>
@@ -7478,7 +7478,7 @@
         <target>| **文本编辑器 &gt; 语法主题** | 两层的颜色 |</target>
       </segment>
     </unit>
-    <unit id="u-a96e8e83ab06" name="what-each-setting-changes/13cb2a1d4d82" its:tool="Claude" lx:written="97fc8745c8b7">
+    <unit id="u-a96e8e83ab06" name="what-each-setting-changes/13cb2a1d4d82" its:tool="Claude" lx:written="8c209a04a9b0">
       <segment state="translated">
         <source>| **Text Editor &gt; Highlighting** | The colors around the code: background, normal text, selection, line numbers, markers |</source>
         <target>| **文本编辑器 &gt; 高亮** | 代码周围的颜色：背景、普通文本、选区、行号、标记 |</target>
@@ -8615,16 +8615,52 @@
         <target>设计图上方的工具栏可以缩放画面。在**视图**菜单中选择**属性**可以查看所选元素的属性。**视图 &gt; 大纲**以树形显示各个元素。</target>
       </segment>
     </unit>
+    <unit id="u-83c881b1a2c7" name="#split-bar" its:tool="Claude Opus 5.6" lx:written="fdc1645efc2c">
+      <segment state="translated">
+        <source>Give one part more room</source>
+        <target>让其中一部分更大</target>
+      </segment>
+    </unit>
+    <unit id="u-5e38043cb4a7" name="split-bar/917a99388a62" its:tool="Claude Opus 5.6" lx:written="c502600060b9">
+      <segment state="translated">
+        <source>The bar with the tabs lies between the design and the code. Drag it to make one of the two parts larger. Its buttons swap the two parts, move the second one to a window of its own, put them side by side or above each other, and fold the second one away. I have not tried this yet.</source>
+        <target>带标签的分隔条位于设计图和代码之间。拖动它，可以让其中一部分更大。分隔条上的按钮可以交换两个部分、把第二个部分移到单独的窗口、改为左右并排或上下排列，以及折叠第二个部分。这一点我还没有试过。</target>
+      </segment>
+    </unit>
     <unit id="u-9df1e41041af" name="#live-design" its:tool="Claude" lx:written="8bbacebbfbc8">
       <segment state="translated">
         <source>Type XAML beside the design</source>
         <target>在设计图旁边输入 XAML</target>
       </segment>
     </unit>
-    <unit id="u-188b654bb2e7" name="live-design/3b2d4dd3a013" its:tool="Claude" lx:written="cd56eab9bf9a">
+    <unit id="u-188b654bb2e7" name="live-design/3b2d4dd3a013" its:tool="Claude Opus 5.6" lx:written="ee39e217b09d">
       <segment state="translated">
-        <source>The design of a WPF window follows the XAML that you type below it, about half a second after the last key. While a tag is not finished, the last good picture stays, and the status line says what is wrong. A change in the design shows in the XAML at once. An open design also shows changed controls after a build. I have not tried this yet.</source>
-        <target>WPF 窗口的设计图会跟随你在下方输入的 XAML，在最后一次按键约半秒后更新。标签还没写完时，会保留上一次正确的画面，状态行会说明哪里有错。设计图中的修改会立即出现在 XAML 中。生成之后，打开着的设计图也会显示修改过的控件。这一点我还没有试过。</target>
+        <source>The design of a WPF window follows the XAML that you type below it, about half a second after the last key. A change in the design shows in the XAML at once. An open design also shows changed controls after a build.</source>
+        <target>WPF 窗口的设计图会跟随你在下方输入的 XAML，在最后一次按键约半秒后更新。设计图中的修改会立即出现在 XAML 中。生成之后，打开着的设计图也会显示修改过的控件。</target>
+      </segment>
+    </unit>
+    <unit id="u-70e8411973f4" name="live-design/469d6de1f042" its:tool="Claude Opus 5.6" lx:written="36ca464d8093">
+      <segment state="translated">
+        <source>While the XAML has an error, the last complete design stays, and the status line says what is wrong. You cannot change anything in the design until the XAML is right again. The file keeps what you typed.</source>
+        <target>XAML 有错误时，会保留上一次完整的设计图，状态行会说明哪里有错。在 XAML 改正之前，你不能在设计图中做任何修改。文件会保留你输入的内容。</target>
+      </segment>
+    </unit>
+    <unit id="u-6788052b6996" name="live-design/ad8f4571ecbb" its:tool="Claude Opus 5.6" lx:written="40b68a5bb65c">
+      <segment state="translated">
+        <source>I have not tried this yet.</source>
+        <target>以上这些我还没有试过。</target>
+      </segment>
+    </unit>
+    <unit id="u-5c0e10f6d640" name="live-design/c2b6682b9bac" its:tool="Claude Opus 5.6" lx:written="a57c900615e4">
+      <segment state="translated">
+        <source>Update from <mrk id="m1" translate="no">6.0.0</mrk></source>
+        <target>请从 <mrk id="m1" translate="no">6.0.0</mrk> 更新</target>
+      </segment>
+    </unit>
+    <unit id="u-e104b619ea05" name="live-design/1fbcddf8442f" its:tool="Claude Opus 5.6" lx:written="20a7aece2c1d">
+      <segment state="translated">
+        <source>In <mrk id="m1" translate="no">6.0.0</mrk>, text that you type after a click on the **Design** tab can be missing from the saved file. Version <mrk id="m2" translate="no">6.0.1</mrk> repairs this. See [Updates](<mrk id="m3" translate="no">installation.md</mrk>#updates).</source>
+        <target>在 <mrk id="m1" translate="no">6.0.0</mrk> 中，单击**设计**标签后输入的文字，保存后可能不在文件里。<mrk id="m2" translate="no">6.0.1</mrk> 修复了这个问题。请参阅[更新](<mrk id="m3" translate="no">installation.md</mrk>#updates)。</target>
       </segment>
     </unit>
     <unit id="u-35a0d8dfada7" name="#wpf-programs" its:tool="Claude" lx:written="993469486401">
@@ -8675,10 +8711,10 @@
         <target>把控件从面板拖到设计图上。设计器会在 XAML 中添加一个元素并选中它。也有[其他方法](<mrk id="m1" translate="no">#place</mrk>-a-control)。</target>
       </segment>
     </unit>
-    <unit id="u-f449d681a839" name="edit-a-window-or-a-form/29399caf084e" its:tool="Claude" lx:written="24d97606ac6e">
+    <unit id="u-f449d681a839" name="edit-a-window-or-a-form/29399caf084e" its:tool="Claude Opus 5.6" lx:written="a3c6f32691eb">
       <segment state="translated">
-        <source>Click an element in the design to select it, or choose it in **View &gt; Outline**. The **Properties** pad shows its properties. Change one, such as `<mrk id="m1" translate="no">Content</mrk>` of a button, and the XAML changes with it.</source>
-        <target>在设计图中单击元素将其选中，或者在**视图 &gt; 大纲**中选择它。**属性**面板显示它的属性。修改某个属性，例如按钮的 `<mrk id="m1" translate="no">Content</mrk>`，XAML 随之改变。</target>
+        <source>Click an element in the design to select it, or choose it in **View &gt; Outline**. The **Properties** pad shows its properties. Change one, such as `<mrk id="m1" translate="no">Content</mrk>` of a button, and the XAML changes with it. A click on the title bar of the drawn window selects the window itself, and a click beside the design selects nothing.</source>
+        <target>在设计图中单击元素将其选中，或者在**视图 &gt; 大纲**中选择它。**属性**面板显示它的属性。修改某个属性，例如按钮的 `<mrk id="m1" translate="no">Content</mrk>`，XAML 随之改变。单击所绘窗口的标题栏会选中窗口本身，单击设计图旁边的空白处会取消选择。</target>
       </segment>
     </unit>
     <unit id="u-8d13ba341c7f" name="edit-a-window-or-a-form/f0341248033f" its:tool="Claude" lx:written="91fae8d1e85c">
@@ -8735,10 +8771,10 @@
         <target>`Grid` 的 `RowDefinitions` 和 `ColumnDefinitions` 把各行或各列的尺寸显示为文本，例如 `40, *, Auto`，可以直接在那里输入。旁边的按钮会为每一行或每一列展开一行编辑框，包括数值、单位和当前尺寸，以及插入和删除按钮。插入或删除行、列时，其他行、列中的控件会留在原来的行、列里。每次**撤消**撤回一处修改。如果尺寸使用了数据绑定，或者所有尺寸写在一个特性里（例如 `RowDefinitions="40,*"`），就只能在 XAML 中修改。这两种情况我没有试过。这个编辑器只在 macOS 上检查过。</target>
       </segment>
     </unit>
-    <unit id="u-de96f0aa8ded" name="edit-a-window-or-a-form/4f3f48623793" its:tool="Claude" lx:written="2219194d41f8">
+    <unit id="u-de96f0aa8ded" name="edit-a-window-or-a-form/4f3f48623793" its:tool="Claude Opus 5.6" lx:written="6e646d3a3d0e">
       <segment state="translated">
-        <source>**Undo and Redo** in the **Edit** menu and on the toolbar also work for the WPF designer.</source>
-        <target>**编辑**菜单和工具栏中的**撤消**和**重做**也可用于 WPF 设计器。</target>
+        <source>**The Edit menu.** **Cut**, **Copy**, **Paste**, **Delete**, **Undo** and **Redo** work in the design too, from the menu and with their keys.</source>
+        <target>**编辑菜单。** **剪切**、**复制**、**粘贴**、**删除**、**撤消**和**重做**也可以在设计图中使用，菜单和快捷键都可以。</target>
       </segment>
     </unit>
     <unit id="u-d3ff313a5b21" name="#event-names" its:tool="Claude" lx:written="07073efcee90">
@@ -13061,10 +13097,10 @@
         <target>如果你用的是 <mrk id="m1" translate="no">6.0.0</mrk> 的候选版本</target>
       </segment>
     </unit>
-    <unit id="u-a959bf3a0a1e" name="updates/8a8129869fa4" its:tool="Claude" lx:written="d7cb42b17c85">
+    <unit id="u-a959bf3a0a1e" name="updates/8a8129869fa4" its:tool="Claude Opus 5.6" lx:written="7c250a1c9a14">
       <segment state="translated">
-        <source>**Check for Updates** offers <mrk id="m1" translate="no">6.0.0</mrk> in RC9 and later. In RC8 and older, it says that you have the latest version: download <mrk id="m2" translate="no">6.0.0</mrk> from the [releases page](<mrk id="m3" translate="no">https://github.com/lextudio/OpenDevelop/releases)</mrk> yourself.</source>
-        <target>RC9 及以后的版本会在**检查更新**中提示 <mrk id="m1" translate="no">6.0.0</mrk>。RC8 及更早的版本会说已经是最新版本，请自己到[发布页面](<mrk id="m3" translate="no">https://github.com/lextudio/OpenDevelop/releases)</mrk>下载 <mrk id="m2" translate="no">6.0.0</mrk>。</target>
+        <source>**Check for Updates** offers the newest version in RC9 and later. In RC8 and older, it says that you have the latest version: download the newest one from the [releases page](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/releases)</mrk> yourself.</source>
+        <target>RC9 及以后的版本会在**检查更新**中提示最新版本。RC8 及更早的版本会说已经是最新版本，请自己到[发布页面](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/releases)</mrk>下载最新版本。</target>
       </segment>
     </unit>
     <unit id="u-f566388c6898" name="updates/11b437154de9" its:tool="Claude" lx:written="159a39a7d3d5">
@@ -13509,7 +13545,7 @@
         <target>| 断点（包括应用运行时添加的）、函数断点，以及断点的日志消息 | 在**局部变量**窗口中设置新值 |</target>
       </segment>
     </unit>
-    <unit id="u-2e305d96c545" name="debug-on-an-iphone-or-ipad/3b51714d1d0f" its:tool="Claude" lx:written="230a5c5c2194">
+    <unit id="u-2e305d96c545" name="debug-on-an-iphone-or-ipad/3b51714d1d0f" its:tool="Claude" lx:written="febbdd0dd92d">
       <segment state="translated">
         <source>| Step over, into and out, and **Break** | Setting the next statement |</source>
         <target>| 逐过程、逐语句、跳出和**中断** | 设置下一条语句 |</target>
@@ -13793,7 +13829,7 @@
         <target>文本编辑器</target>
       </segment>
     </unit>
-    <unit id="u-5304e042c19f" name="text-editor/ff1b5af20acc" its:tool="Claude" lx:written="297bed5d615c">
+    <unit id="u-5304e042c19f" name="text-editor/ff1b5af20acc" its:tool="Claude" lx:written="e14b402d1c75">
       <segment state="translated">
         <source>**Code Completion**, **General**, **Markers and Rulers** and **Behavior** are described in [Editing code](<mrk id="m1" translate="no">editor.md</mrk>#display-options). **Syntax Theme** and **Highlighting** are described in [Fonts, colors and themes](<mrk id="m2" translate="no">appearance.md</mrk>). The category also has **Fonts and Colors**, **XML Options**, **XML Schemas** and **WPF Editor**.</source>
         <target>**代码补全**、**常规**、**标记和标尺**和**行为**见[编辑代码](<mrk id="m1" translate="no">editor.md</mrk>#display-options)。**语法主题**和**高亮**见[字体、颜色和主题](<mrk id="m2" translate="no">appearance.md</mrk>)。该类别还有**字体和颜色**、**XML选项**、**XML 架构**和 **WPF 编辑器**。</target>
@@ -14699,7 +14735,7 @@
         <target>在 Windows 上，按 Ctrl+F5 运行控制台程序后，窗口会一直打开，直到你按任意键。我没有试过。</target>
       </segment>
     </unit>
-    <unit id="u-3beb402dd3e8" name="the-startup-project/c28127aff02f" its:tool="Claude" lx:written="13d87fc4bb26">
+    <unit id="u-3beb402dd3e8" name="the-startup-project/c28127aff02f" its:tool="Claude" lx:written="b011aa76c69c">
       <segment state="translated">
         <source>F5 debugs every project that is set to **Start**, not only the first one. **Stop** ends all of them, and **Restart** builds and starts them all again. See [Debug several programs](debugging.md#debug-several-programs). Only one web page and one Android app are debugged in a run; the other pages open in your normal browser, and another Android app runs without the debugger. The Debug output names the page that is not debugged.</source>
         <target>F5 调试所有设为**启动**的项目，而不只是第一个。**停止**结束所有项目，**重新启动**则重新生成并启动全部。参见[同时调试多个程序](debugging.md#debug-several-programs)。一次运行中只调试一个网页和一个 Android 应用；其他页面在你的常规浏览器中打开，另一个 Android 应用不带调试器运行。“调试”输出会指明未被调试的页面。</target>
@@ -15351,7 +15387,7 @@
         <target>勾选**区分大小写**和**全字匹配**时，把 `<mrk id="m1" translate="no">Percent</mrk>` 替换为 `<mrk id="m2" translate="no">Q</mrk>` 只修改了唯一独立的那个 `<mrk id="m3" translate="no">Percent</mrk>`，没有改 `<mrk id="m4" translate="no">percent</mrk>`、`<mrk id="m5" translate="no">PERCENT</mrk>`、`<mrk id="m6" translate="no">PercentX</mrk>` 或 `<mrk id="m7" translate="no">xPercent</mrk>`。</target>
       </segment>
     </unit>
-    <unit id="u-3c7f10ee8958" name="replace/7e7418c89470" its:tool="Claude" lx:written="84e318707fc4">
+    <unit id="u-3c7f10ee8958" name="replace/7e7418c89470" its:tool="Claude" lx:written="2ee68efce662">
       <segment state="translated">
         <source>The window itself, with its **Replace** and **Replace All** buttons, was not opened for this page.</source>
         <target>带**替换**和**全部替换**按钮的窗口本身，在撰写本页时没有打开过。</target>
@@ -17187,6 +17223,18 @@
         <target>**Windows 窗体只显示方框，不显示控件。** 在较慢的计算机上，对于使用 OpenAvalon 的项目，启动 IDE 后打开的第一个窗体可能一直显示为线框。代码不受影响。画面准备好后，窗体会自动绘制出来。</target>
       </segment>
     </unit>
+    <unit id="u-2af9d972c3a4" name="#message-box-stays" its:tool="Claude Opus 5.6" lx:written="9191a50accca">
+      <segment state="translated">
+        <source>A message box stays on the screen on Linux</source>
+        <target>在 Linux 上，消息框留在屏幕上</target>
+      </segment>
+    </unit>
+    <unit id="u-189488fca358" name="message-box-stays/5b07c52947fc" its:tool="Claude Opus 5.6" lx:written="93a4665b0634">
+      <segment state="translated">
+        <source>With X11, a message box over a dialog can stay visible after you choose **OK**, until the next window opens. It does nothing any more, and nothing is lost. This is a known limit of OpenDevelop <mrk id="m1" translate="no">6.0.1</mrk>.</source>
+        <target>使用 X11 时，对话框上方的消息框在你选择**确定**之后可能仍然显示，直到打开下一个窗口。它已经不起作用，也不会丢失任何内容。这是 OpenDevelop <mrk id="m1" translate="no">6.0.1</mrk> 的已知限制。</target>
+      </segment>
+    </unit>
     <unit id="u-f9bf17e8c3fc" name="#the-unit-tests-pad-shows-no-tests-or-cannot-run-them" its:tool="Claude" lx:written="27060494d4f4">
       <segment state="translated">
         <source>The Unit Tests pad shows no tests, or cannot run them</source>
@@ -17613,10 +17661,10 @@
         <target>学习导览</target>
       </segment>
     </unit>
-    <unit id="u-5bcf547cdcd3" name="walkthroughs/71e02fccc74a" its:tool="Claude" lx:written="515848324068">
+    <unit id="u-5bcf547cdcd3" name="walkthroughs/71e02fccc74a" its:tool="Claude Opus 5.6" lx:written="d57ad74b2b65">
       <segment state="translated">
-        <source>A walkthrough is a guide of a few steps. You can read it here, or follow it in OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk>: **Help &gt; Walkthroughs** opens a pad with all of them.</source>
-        <target>学习导览是由几个步骤组成的指南。你可以在这里阅读，也可以在 OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk> 中跟着操作：选择**帮助 &gt; 学习导览**，会打开列出全部导览的面板。</target>
+        <source>A walkthrough is a guide of a few steps. You can read it here, or follow it in OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk> or newer: **Help &gt; Walkthroughs** opens a pad with all of them.</source>
+        <target>学习导览是由几个步骤组成的指南。你可以在这里阅读，也可以在 OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk> 或更高版本中跟着操作：选择**帮助 &gt; 学习导览**，会打开列出全部导览的面板。</target>
       </segment>
     </unit>
     <unit id="u-9087f2889624" name="#in-the-ide" its:tool="Claude" lx:written="6d7c5e5e2780">
