@@ -10,7 +10,7 @@ Det här är genomgången **Öppna ett projekt som du redan har** i IDE:n. Där 
 
 Välj en lösning (.sln eller .slnx) eller en projektfil. OpenDevelop arbetar med projekt i SDK-stil: deras första rad anger en Sdk. Äldre projekt måste konverteras först.
 
-Knapp i IDE:n: **Öppna projekt/samling**
+Knapp i IDE:n: **Öppna projekt/lösning**
 
 ## 2. Bestäm om du litar på det {#trust}
 

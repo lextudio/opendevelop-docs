@@ -5013,7 +5013,7 @@
     <unit id="u-c1dd922f920e" name="conventions/f519ff81c5a3" its:tool="Claude Opus 5.6" lx:written="296f972b815e">
       <segment state="translated">
         <source>**Build &gt; Build Solution** means: open the **Build** menu and choose **Build Solution**. **Tools &gt; Options** opens the options window; the names after it are the category and the page in that window.</source>
-        <target>**Generar &gt; Generar Solución** significa: abra el menú **Generar** y elija **Generar Solución**. **Herramientas &gt; Opciones** abre la ventana de opciones; los nombres que siguen son la categoría y la página en esa ventana.</target>
+        <target>**Compilar &gt; Compilar Solución** significa: abra el menú **Compilar** y elija **Compilar Solución**. **Herramientas &gt; Opciones** abre la ventana de opciones; los nombres que siguen son la categoría y la página en esa ventana.</target>
       </segment>
     </unit>
     <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Opus 5.6" lx:written="855068113dc2">
@@ -7221,7 +7221,7 @@
     <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="5567a05331ac">
       <segment state="translated">
         <source>**Debug &gt; Attach to Process** connects the debugger to a running <mrk id="m1" translate="no">.NET</mrk> program. **Debug &gt; Debug executable** starts a program that is not part of the solution. You can also attach while you already debug a program.</source>
-        <target>**Depurar &gt; Asociar al Proceso** conecta el depurador a un programa de <mrk id="m1" translate="no">.NET</mrk> en ejecución. **Depurar &gt; Depurar ejecutable** inicia un programa que no forma parte de la solución. También puede asociarse a un proceso mientras ya depura un programa.</target>
+        <target>**Depurar &gt; Asociar al proceso** conecta el depurador a un programa de <mrk id="m1" translate="no">.NET</mrk> en ejecución. **Depurar &gt; Depurar ejecutable** inicia un programa que no forma parte de la solución. También puede asociarse a un proceso mientras ya depura un programa.</target>
       </segment>
     </unit>
     <unit id="u-757e570f642b" name="debug-something-that-already-runs/53f8e666ebd1" its:tool="Claude Opus 5.6" lx:written="1698fe8501fb">
@@ -7443,7 +7443,7 @@
     <unit id="u-ad0a3e793c50" name="native-code/9ec3a3c6fef9" its:tool="Claude Opus 5.6" lx:written="ac917a9f8aec">
       <segment state="translated">
         <source>It is for programs that you start with F5, not for **Attach to Process**.</source>
-        <target>Es para programas que inicia con F5, no para **Asociar al Proceso**.</target>
+        <target>Es para programas que inicia con F5, no para **Asociar al proceso**.</target>
       </segment>
     </unit>
     <unit id="u-add6cc6e198e" name="native-code/b35a351c84bc" its:tool="Claude Opus 5.6" lx:written="6347ba917597">
@@ -7509,7 +7509,7 @@
     <unit id="u-d0fef8a3f5b8" name="change-code-while-it-runs/af1386487f18" its:tool="Claude Opus 5.6" lx:written="b47896af84a7">
       <segment state="translated">
         <source>C# Hot Reload also works after **Debug &gt; Attach to Process** if the program was started with the environment variable `DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. I tried it on macOS with a console app: a change that was not saved was applied. It has not run on Linux. When the program cannot take edits, for example because the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. For containers, see [Container Manager](extra-addins.md#container-manager).</source>
-        <target>Hot Reload de C# funciona también después de **Depurar &gt; Asociar al Proceso** si el programa se inició con la variable de entorno `DOTNET_MODIFIABLE_ASSEMBLIES=debug` y es la compilación que está en la carpeta de salida de su proyecto. Lo probé en macOS con una aplicación de consola: se aplicó un cambio sin guardar. No se ha ejecutado en Linux. Cuando el programa no puede aceptar cambios, por ejemplo porque falta la variable, la salida **Depurar** tiene una línea que empieza con “No Hot Reload:” y da el motivo. Para los contenedores, consulte [Container Manager](extra-addins.md#container-manager).</target>
+        <target>Hot Reload de C# funciona también después de **Depurar &gt; Asociar al proceso** si el programa se inició con la variable de entorno `DOTNET_MODIFIABLE_ASSEMBLIES=debug` y es la compilación que está en la carpeta de salida de su proyecto. Lo probé en macOS con una aplicación de consola: se aplicó un cambio sin guardar. No se ha ejecutado en Linux. Cuando el programa no puede aceptar cambios, por ejemplo porque falta la variable, la salida **Depurar** tiene una línea que empieza con “No Hot Reload:” y da el motivo. Para los contenedores, consulte [Container Manager](extra-addins.md#container-manager).</target>
       </segment>
     </unit>
     <unit id="u-ed0dbeebd446" name="#more-debugger-windows" its:tool="Claude Opus 5.6" lx:written="2ba06bf9497f">
@@ -9701,7 +9701,7 @@
     <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="98630534d6e3">
       <segment state="translated">
         <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Elija **Generar &gt; Generar Solución** o presione F8. El panel **Salida** muestra lo que hace la compilación. Si encuentra errores en el código, el panel **Lista de errores** los enumera; haga doble clic en uno para ir a él.</target>
+        <target>Elija **Compilar &gt; Compilar Solución** o presione F8. El panel **Salida** muestra lo que hace la compilación. Si encuentra errores en el código, el panel **Lista de errores** los enumera; haga doble clic en uno para ir a él.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="e0b5fe7df626">
@@ -9767,7 +9767,7 @@
     <unit id="u-84d5a14b5ede" name="add-to-the-solution/7e08a86da252" its:tool="Claude Opus 5.6" lx:written="02e3e211d0a1">
       <segment state="translated">
         <source>A NuGet package: choose **Project &gt; Manage Packages**.</source>
-        <target>Un paquete NuGet: elija **Proyecto &gt; Paquetes Administrados**.</target>
+        <target>Un paquete NuGet: elija **Proyecto &gt; Administrar paquetes**.</target>
       </segment>
     </unit>
     <unit id="u-8c960e39d82a" name="add-to-the-solution/6c2e7a5fff01" its:tool="Claude Opus 5.6" lx:written="b1f1ae817dd3">
@@ -12547,7 +12547,7 @@
     <unit id="u-4671c19f1e49" name="file-based-apps/c7eae80d5e23" its:tool="Claude Opus 5.6" lx:written="7ce6e985d9f7">
       <segment state="translated">
         <source>A single `<mrk id="m1" translate="no">.cs</mrk>` file with `<mrk id="m2" translate="no">#:</mrk>` directives, which `dotnet run` runs without a project, works in the IDE. Open its folder, then the file: the editor analyses it as such a program. **Build &gt; Build File-Based App** builds it, and **Build &gt; Convert File-Based App to Project** writes a project in a folder beside the file and keeps the file.</source>
-        <target>Un solo archivo `<mrk id="m1" translate="no">.cs</mrk>` con directivas `<mrk id="m2" translate="no">#:</mrk>`, que `dotnet run` ejecuta sin un proyecto, funciona en el IDE. Abra su carpeta y después el archivo: el editor lo analiza como un programa de este tipo. **Generar &gt; Generar aplicación basada en archivos** lo compila, y **Generar &gt; Convertir aplicación basada en archivos en proyecto** escribe un proyecto en una carpeta junto al archivo y conserva el archivo.</target>
+        <target>Un solo archivo `<mrk id="m1" translate="no">.cs</mrk>` con directivas `<mrk id="m2" translate="no">#:</mrk>`, que `dotnet run` ejecuta sin un proyecto, funciona en el IDE. Abra su carpeta y después el archivo: el editor lo analiza como un programa de este tipo. **Compilar &gt; Compilar aplicación basada en archivos** lo compila, y **Compilar &gt; Convertir aplicación basada en archivos en proyecto** escribe un proyecto en una carpeta junto al archivo y conserva el archivo.</target>
       </segment>
     </unit>
     <unit id="u-d9b6a194772e" name="file-based-apps/3995b7925191" its:tool="Claude Opus 5.6" lx:written="050458eee5ba">
@@ -12877,7 +12877,7 @@
     <unit id="u-48f12d6a34b8" name="references-and-packages/0332ac7f3f55" its:tool="Claude Opus 5.6" lx:written="018ad9221945">
       <segment state="translated">
         <source>**Project &gt; Add Reference** adds another project or an assembly to the selected project. **Project &gt; Manage Packages** installs NuGet packages; see [Building](building.md#packages).</source>
-        <target>**Proyecto &gt; Agregar referencia** agrega otro proyecto o un ensamblado al proyecto seleccionado. **Proyecto &gt; Paquetes Administrados** instala paquetes NuGet; consulte [Compilar](building.md#packages).</target>
+        <target>**Proyecto &gt; Agregar referencia** agrega otro proyecto o un ensamblado al proyecto seleccionado. **Proyecto &gt; Administrar paquetes** instala paquetes NuGet; consulte [Compilar](building.md#packages).</target>
       </segment>
     </unit>
     <unit id="u-9da79fabd061" name="#the-startup-project" its:tool="Claude Opus 5.6" lx:written="64af5139f2ed">

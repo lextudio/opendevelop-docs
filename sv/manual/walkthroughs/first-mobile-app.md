@@ -36,7 +36,7 @@ Knapp i IDE:n: **Enhetshanteraren**
 
 ## 4. Skapa appen {#create}
 
-Välj "Arkiv > Nytt > Samling" och sedan "Android Application" eller "iOS Application". Ange ett namn och skapa lösningen.
+Välj "Arkiv > Nytt > Lösning" och sedan "Android Application" eller "iOS Application". Ange ett namn och skapa lösningen.
 
 ## 5. Välj var den ska köras {#target}
 

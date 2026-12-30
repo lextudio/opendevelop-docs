@@ -14,7 +14,7 @@ Scegli File > Nuovo > Soluzione. Nella finestra, scegli "App console" (Console A
 
 Cerca Humanizer.Core nella scheda "Disponibili" e seleziona la riga "Humanizer Locale (en)". A destra vedi l'ID Humanizer.Core, chi ha scritto il pacchetto e la sua licenza. Scegli "Aggiungi" nella riga.
 
-Pulsante nell’IDE: **Gestisce i Pacchetti**
+Pulsante nell’IDE: **Gestisci pacchetti**
 
 ## 3. Guarda che cosa è cambiato {#look}
 
@@ -56,7 +56,7 @@ Premi F5. Il programma stampa "3 hours ago" e "5 cases".
 
 ## 6. Tienilo aggiornato {#update}
 
-"Gestisce i Pacchetti" elenca i pacchetti del progetto nella scheda "Installati", dove puoi rimuoverne uno. La scheda "Aggiornamenti" mostra le versioni più recenti.
+"Gestisci pacchetti" elenca i pacchetti del progetto nella scheda "Installati", dove puoi rimuoverne uno. La scheda "Aggiornamenti" mostra le versioni più recenti.
 
 Poi segna questo passaggio come completato.
 

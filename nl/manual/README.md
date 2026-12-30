@@ -97,6 +97,6 @@ Vragen, ideeën en foutmeldingen zijn allemaal welkom als [GitHub-issues](https:
 
 ## Conventies {#conventions}
 
-**Bouwen > Oplossing opbouwen** betekent: open het menu **Bouwen** en kies **Oplossing opbouwen**. **Extra > Opties** opent het optievenster; de namen erna zijn de categorie en de pagina in dat venster.
+**Bouwen > Oplossing bouwen** betekent: open het menu **Bouwen** en kies **Oplossing bouwen**. **Extra > Opties** opent het optievenster; de namen erna zijn de categorie en de pagina in dat venster.
 
 Sneltoetsen zijn geschreven voor Windows en Linux. Op macOS werkt Command in plaats van Ctrl, dus Ctrl+S is ook Command+S. macOS houdt sommige sneltoetsen voor zichzelf. U kunt elke sneltoets wijzigen in **Extra > Opties > Algemeen > Toetsenbord**.

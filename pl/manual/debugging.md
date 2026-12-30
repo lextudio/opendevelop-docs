@@ -35,7 +35,7 @@ Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Naucz się C#](walkt
 |---|---|---|
 | Uruchomić w debugerze | **Debugowanie > Uruchom** | F5 |
 | Uruchomić bez debugera | **Debugowanie > Uruchom bez debuggera** | Ctrl+F5 |
-| Ustawić lub usunąć punkt przerwania | **Debugowanie > Przełącz Pułapkę** | F7 |
+| Ustawić lub usunąć punkt przerwania | **Debugowanie > Przełącz punkt przerwania** | F7 |
 | Wykonać wiersz | **Debugowanie > Krok ponad** | F10 |
 | Wejść do wywoływanej metody | **Debugowanie > Krok do** | F11 |
 | Dokończyć metodę i zatrzymać się w metodzie wywołującej | **Debugowanie > Krok poza** | Shift+F11 |
@@ -44,7 +44,7 @@ Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Naucz się C#](walkt
 | Zakończyć program | **Debugowanie > Zatrzymaj proces** | Shift+F5 |
 | Zakończyć debugowanie, pozostawiając program uruchomiony | **Debugowanie > Odłącz** | |
 
-Gdy program jest zatrzymany, menu kontekstowe edytora zawiera także polecenia **Uruchom do kursora** i **Ustaw bieżącą deklarację**.
+Gdy program jest zatrzymany, menu kontekstowe edytora zawiera także polecenia **Uruchom do kursora** i **Ustaw bieżącą instrukcję**.
 
 ## Punkty przerwania o większych możliwościach {#breakpoints-that-do-more}
 
@@ -54,7 +54,7 @@ Kliknij punkt przerwania prawym przyciskiem myszy, aby zmienić, kiedy zatrzymuj
 - **Liczba trafień**: tylko wtedy, gdy wiersz został osiągnięty określoną liczbę razy. Wpisz `5`, `>=5` lub `%3`, aby zatrzymywać się co trzeci raz.
 - **Rejestruj**: nie zatrzymuj programu, tylko zapisz komunikat w danych wyjściowych.
 
-Panel **Pułapki** zawiera listę wszystkich punktów przerwania. Możesz tam wyłączyć punkt przerwania bez jego utraty.
+Panel **Punkty przerwania** zawiera listę wszystkich punktów przerwania. Możesz tam wyłączyć punkt przerwania bez jego utraty.
 
 ## Podgląd programu {#look-at-the-program}
 
@@ -77,7 +77,7 @@ Folder, który [otwierasz bez rozwiązania](projects.md#open-a-folder), można d
 
 ## Debugowanie programu, który już działa {#debug-something-that-already-runs}
 
-Polecenie **Debugowanie > Podepnij do procesu** łączy debuger z działającym programem .NET. Polecenie **Debugowanie > Debuguj plik wykonywalny** uruchamia program, który nie należy do rozwiązania. Do procesu możesz dołączyć także wtedy, gdy debugujesz już inny program.
+Polecenie **Debugowanie > Dołącz do procesu** łączy debuger z działającym programem .NET. Polecenie **Debugowanie > Debuguj plik wykonywalny** uruchamia program, który nie należy do rozwiązania. Do procesu możesz dołączyć także wtedy, gdy debugujesz już inny program.
 
 Aby zakończyć debugowanie, wybierz jedno z tych poleceń:
 
@@ -154,7 +154,7 @@ Ta opcja to właściwość `EnableUnmanagedDebugging` projektu. Aby włączyć j
 Ograniczenia:
 
 - Funkcja działa tylko w systemie Windows x64. W innych systemach debugowany jest tylko kod C#.
-- Jest przeznaczona dla programów uruchamianych klawiszem F5, a nie dla polecenia **Podepnij do procesu**.
+- Jest przeznaczona dla programów uruchamianych klawiszem F5, a nie dla polecenia **Dołącz do procesu**.
 - Wartości zmiennych C++ możesz oglądać, ale nie możesz ich zmieniać. Śledzone wyrażenie może zawierać tylko nazwy zmiennych, składowych i elementów, na przykład `a.b->c[1]`.
 - Punkt przerwania w kodzie C++ nie może mieć warunku.
 - Hot Reload jest wyłączony. Informują o tym dane wyjściowe **Debugowanie**.
@@ -171,7 +171,7 @@ Informacje o otwieraniu i budowaniu także biblioteki C++ w OpenDevelop zawiera 
 
 Polecenie **Debugowanie > Uruchom Hot Reload** uruchamia program z Hot Reload, jeśli ten rodzaj projektu to obsługuje. Edytuj kod, a potem wybierz polecenie **Debugowanie > Zastosuj zmiany Hot Reload**. Na stronie **Narzędzia > Opcje > Debugowanie > Ogólne** możesz włączyć stosowanie zmian przy każdym zapisie. Hot Reload jest wyłączony, gdy [debugujesz także kod C++](#native-code).
 
-Hot Reload dla C# działa także po użyciu polecenia **Debugowanie > Podepnij do procesu**, jeśli program uruchomiono ze zmienną środowiskową `DOTNET_MODIFIABLE_ASSEMBLIES=debug` i jest to kompilacja z folderu wyjściowego Twojego projektu. Wypróbowano to w systemie macOS z aplikacją konsolową: zastosowana została zmiana, której nie zapisano. W systemie Linux jeszcze tego nie uruchamiano. Gdy program nie może przyjąć zmian, na przykład dlatego, że brakuje tej zmiennej, dane wyjściowe **Debugowanie** zawierają wiersz, który zaczyna się od „No Hot Reload:” i podaje przyczynę. Informacje o kontenerach zawiera sekcja [Container Manager](../../manual/extra-addins.md#container-manager).
+Hot Reload dla C# działa także po użyciu polecenia **Debugowanie > Dołącz do procesu**, jeśli program uruchomiono ze zmienną środowiskową `DOTNET_MODIFIABLE_ASSEMBLIES=debug` i jest to kompilacja z folderu wyjściowego Twojego projektu. Wypróbowano to w systemie macOS z aplikacją konsolową: zastosowana została zmiana, której nie zapisano. W systemie Linux jeszcze tego nie uruchamiano. Gdy program nie może przyjąć zmian, na przykład dlatego, że brakuje tej zmiennej, dane wyjściowe **Debugowanie** zawierają wiersz, który zaczyna się od „No Hot Reload:” i podaje przyczynę. Informacje o kontenerach zawiera sekcja [Container Manager](../../manual/extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 
@@ -196,7 +196,7 @@ Okno **Rejestry** zawiera także rejestry wektorowe i rejestry sterujące operac
 
 **Kolekcje.** Wizualizator listy lub tablicy pokazuje jeden wiersz dla każdego elementu i jedną kolumnę dla każdej jego składowej. Wiersze możesz filtrować, sortować i eksportować do pliku CSV. Nie wypróbowano tego.
 
-**Punkty przerwania o większych możliwościach.** Kliknij punkt przerwania prawym przyciskiem myszy, aby ustawić go jako **Tymczasowy**, czyli usuwany po zatrzymaniu programu, ograniczyć go do wątku lub procesu za pomocą opcji **Filtr** albo za pomocą opcji **Czekaj na** uzależnić go od innego punktu przerwania. Nadaj punktom przerwania **Etykiety**, aby pogrupować je w oknie **Pułapki**. Pole wyboru grupy włącza lub wyłącza wszystkie jej punkty przerwania. Polecenia **Eksportuj punkty przerwania** i **Importuj punkty przerwania** zapisują je do pliku i odczytują z niego. Opcji **Filtr** i **Czekaj na** nie wypróbowano.
+**Punkty przerwania o większych możliwościach.** Kliknij punkt przerwania prawym przyciskiem myszy, aby ustawić go jako **Tymczasowy**, czyli usuwany po zatrzymaniu programu, ograniczyć go do wątku lub procesu za pomocą opcji **Filtr** albo za pomocą opcji **Czekaj na** uzależnić go od innego punktu przerwania. Nadaj punktom przerwania **Etykiety**, aby pogrupować je w oknie **Punkty przerwania**. Pole wyboru grupy włącza lub wyłącza wszystkie jej punkty przerwania. Polecenia **Eksportuj punkty przerwania** i **Importuj punkty przerwania** zapisują je do pliku i odczytują z niego. Opcji **Filtr** i **Czekaj na** nie wypróbowano.
 
 **Poruszanie się po programie.** Polecenie **Wymuś uruchomienie do kursora** przechodzi do wiersza z kursorem i ignoruje punkty przerwania po drodze. Polecenie **Pokaż następną instrukcję** wraca do instrukcji, która zostanie wykonana jako następna, gdy oglądasz inny kod. Pasek narzędzi **Debugowanie** zawiera listy wątków i ramek stosu, gdy program jest wstrzymany. Z tych trzech funkcji wypróbowano tylko pierwszą.
 

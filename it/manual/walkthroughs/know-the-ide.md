@@ -32,7 +32,7 @@ Poi segna questo passaggio come completato.
 
 ## 5. Imposta la lingua e il tema {#options}
 
-In "Generale", la pagina "Linguaggio IU" contiene la lingua dei menu e "Tema dell'IDE" offre chiaro, scuro e blu. Le altre pagine contengono le scelte rapide da tastiera, l'editor e .NET SDK.
+In "Generale", la pagina "Lingua dell'interfaccia utente" contiene la lingua dei menu e "Tema dell'IDE" offre chiaro, scuro e blu. Le altre pagine contengono le scelte rapide da tastiera, l'editor e .NET SDK.
 
 Pulsante nell’IDE: **Apri le opzioni**
 

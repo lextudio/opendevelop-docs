@@ -35,7 +35,7 @@ A Mappanézet követi azokat a fájlokat és mappákat, amelyeket más programok
 
 ## Fájlalapú C#-alkalmazások {#file-based-apps}
 
-Az IDE-ben működik az a `#:` direktívákat tartalmazó egyetlen `.cs` fájl, amelyet a `dotnet run` projekt nélkül futtat. Nyissa meg a mappáját, majd a fájlt: a szerkesztő ilyen programként elemzi. A **Szerkeszt > Fájlalapú alkalmazás összeszerkesztése** parancs összeállítja, a **Szerkeszt > Fájlalapú alkalmazás átalakítása projektté** parancs pedig projektet ír egy, a fájl melletti mappába, és megtartja a fájlt.
+Az IDE-ben működik az a `#:` direktívákat tartalmazó egyetlen `.cs` fájl, amelyet a `dotnet run` projekt nélkül futtat. Nyissa meg a mappáját, majd a fájlt: a szerkesztő ilyen programként elemzi. Az **Összeállítás > Fájlalapú alkalmazás összeállítása** parancs összeállítja, az **Összeállítás > Fájlalapú alkalmazás átalakítása projektté** parancs pedig projektet ír egy, a fájl melletti mappába, és megtartja a fájlt.
 
 A fájlhoz nem kell direktíva: a felső szintű utasításokat vagy statikus `Main` metódust tartalmazó `.cs` fájl is működik, kivéve, ha a mappájában vagy egy feljebb lévő mappában C#-projekt (`.csproj` vagy `.shproj`) található. Ekkor a fájl ahhoz a projekthez tartozik.
 
@@ -95,7 +95,7 @@ A panel követi azokat a fájlokat, amelyeket egy másik program hoz létre vagy
 
 Jelöljön ki egy fájlt a **Projektek** panelen. A **Tulajdonságok** panelen a fájl következő beállításai érhetők el:
 
-- A **Szerkesztési akció** adja meg, mit tegyen az összeállítás a fájllal, például `Compile`, `Content`, `Resource` vagy `None`. A lista a projektben elérhető műveleteket tartalmazza.
+- Az **Összeállítási művelet** adja meg, mit tegyen az összeállítás a fájllal, például `Compile`, `Content`, `Resource` vagy `None`. A lista a projektben elérhető műveleteket tartalmazza.
 - A **Másolja a kimeneti mappába** beállítás adja meg, hogy a fájl a program mellé másolódjon-e.
 - Az **Egyedi Eszköz** és az **Egyedi Eszköz Névtere** azt az eszközt nevezi meg, amely kódot készít a fájlból, mint a [szövegsablonok](../../manual/text-templates.md) esetén.
 

@@ -24,7 +24,7 @@ static int Square(int n)
 
 ## 2. Zastavujte jen tehdy, když na tom záleží {#condition}
 
-Kliknutím na okraj vlevo od řádku s total += Square(i) nastavte zarážku a potom na ni klikněte pravým tlačítkem. Vyberte „Podmíněný“, zadejte i == 50 a stiskněte F5. Program se zastaví jen v 50. kole.
+Kliknutím na okraj vlevo od řádku s total += Square(i) nastavte zarážku a potom na ni klikněte pravým tlačítkem. Vyberte „Podmíněná“, zadejte i == 50 a stiskněte F5. Program se zastaví jen v 50. kole.
 
 ## 3. Zkoumejte a měňte hodnoty {#inspect}
 

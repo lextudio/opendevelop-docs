@@ -50,7 +50,7 @@ El depurador se detiene en una excepción que nadie controla y muestra una tarje
 
 ## 7. Vea los subprocesos y las tareas {#threads}
 
-Mientras un programa está en pausa, Ver > Depurar tiene paneles para ello: "Pilas paralelas" dibuja las llamadas de todos los subprocesos en una sola imagen, "Tareas" enumera el trabajo asincrónico sin terminar y "Sub-Procesos" permite cambiar a un subproceso o congelarlo.
+Mientras un programa está en pausa, Ver > Depurar tiene paneles para ello: "Pilas paralelas" dibuja las llamadas de todos los subprocesos en una sola imagen, "Tareas" enumera el trabajo asincrónico sin terminar y "Subprocesos" permite cambiar a un subproceso o congelarlo.
 
 ## 8. Cambie el código mientras se ejecuta {#hot-reload}
 

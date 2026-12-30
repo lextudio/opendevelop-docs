@@ -18,7 +18,7 @@ Pagina este o filă în zona documentelor, cu aceste părți:
 
 ### Deschideți din nou pagina {#open-the-page-again}
 
-Alegeți **Vizualizare > Arata pagina de start**. Pagina se deschide la pornire numai când nu este încărcat nimic altceva. Potrivit codului programului, o soluție sau un fișier transmis în linia de comandă se consideră încărcat, iar atunci Pagina de Start nu apare; nu am încercat acest lucru. Nu am găsit o setare care să dezactiveze pagina.
+Alegeți **Vizualizare > Arată pagina de start**. Pagina se deschide la pornire numai când nu este încărcat nimic altceva. Potrivit codului programului, o soluție sau un fișier transmis în linia de comandă se consideră încărcat, iar atunci Pagina de Start nu apare; nu am încercat acest lucru. Nu am găsit o setare care să dezactiveze pagina.
 
 ### Deschideți o soluție recentă {#open-a-recent-solution}
 
@@ -26,12 +26,12 @@ Faceți clic pe numele soluției sau selectați intrarea ei și apăsați Enter.
 
 Un clic dreapta pe o intrare deschide un meniu cu două comenzi:
 
-- **Deschideți folderul care conține în Explorer** arată folderul soluției în managerul de fișiere al sistemului dumneavoastră.
+- **Deschideți în Explorer folderul care conține fișierul** arată folderul soluției în managerul de fișiere al sistemului dumneavoastră.
 - **Elimină din lista proiectelor recente** scoate intrarea din listă. Fișierele soluției rămân.
 
 ### Neîncercate {#not-tried}
 
-**Deschideți folderul care conține în Explorer**, pagina după conectarea la GitHub și pagina pe Linux.
+**Deschideți în Explorer folderul care conține fișierul**, pagina după conectarea la GitHub și pagina pe Linux.
 
 ## Meniul Asistență {#the-help-menu}
 
@@ -40,13 +40,13 @@ Meniul are aceste intrări:
 | Intrare | Ce face |
 |---|---|
 | Ajutor contextual (F1) | Estompată în test, când nu era nimic deschis. Neîncercată în alte situații. |
-| Conținut fișier Asistență (Alt+F1) | Deschide `https://github.com/lextudio/OpenDevelop/blob/master/README.md` în browserul dumneavoastră, potrivit definiției meniului. Nu am făcut clic pe ea. |
+| Subiecte de asistență (Alt+F1) | Deschide `https://github.com/lextudio/OpenDevelop/blob/master/README.md` în browserul dumneavoastră, potrivit definiției meniului. Nu am făcut clic pe ea. |
 | Ghiduri pas cu pas | Deschide panoul cu toate [ghidurile pas cu pas](walkthroughs.md). |
 | Web | O listă de linkuri, descrisă mai jos. |
 | Verifică actualizările… | Caută o versiune lansată mai nouă. Consultați [Instalarea](installation.md#updates). |
 | Despre… | Deschide fereastra Despre. |
 
-OpenDevelop nu are un vizualizator de ajutor propriu: intrarea **Conținut fișier Asistență** deschide o pagină web.
+OpenDevelop nu are un vizualizator de ajutor propriu: intrarea **Subiecte de asistență** deschide o pagină web.
 
 ### Submeniul Web {#the-web-submenu}
 

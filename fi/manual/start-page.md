@@ -1,6 +1,6 @@
 # Aloitussivu ja Ohje-valikko
 
-**Aloitus sivu** avautuu, kun OpenDevelop käynnistyy ilman avattavaa ratkaisua tai tiedostoa. Se luettelee aiemmin avaamasi ratkaisut. **Ohje**-valikossa ovat linkit projektin verkkosivuille, päivitysten tarkistus ja Tietoja-ikkuna.
+**Aloitussivu** avautuu, kun OpenDevelop käynnistyy ilman avattavaa ratkaisua tai tiedostoa. Se luettelee aiemmin avaamasi ratkaisut. **Ohje**-valikossa ovat linkit projektin verkkosivuille, päivitysten tarkistus ja Tietoja-ikkuna.
 
 Näitä osia on kokeiltu version 6.0.0 testiversioilla Windowsissa ja macOS:ssä (Apple-siru).
 
@@ -40,13 +40,13 @@ Valikossa on nämä kohdat:
 | Kohta | Mitä se tekee |
 |---|---|
 | Asiayhteysohje (F1) | Himmennetty testissä, jossa mitään ei ollut avoinna. Muuten ei kokeiltu. |
-| Aiheet Netissä (Alt+F1) | Avaa valikon määrityksen mukaan osoitteen `https://github.com/lextudio/OpenDevelop/blob/master/README.md` selaimessasi. En napsauttanut sitä. |
+| Ohjeaiheet (Alt+F1) | Avaa valikon määrityksen mukaan osoitteen `https://github.com/lextudio/OpenDevelop/blob/master/README.md` selaimessasi. En napsauttanut sitä. |
 | Opastukset | Avaa paneelin, jossa ovat kaikki [opastukset](walkthroughs.md). |
 | Verkko | Luettelo linkeistä, katso alla. |
 | Tarkista päivitykset… | Etsii uudempaa julkaisua. Katso [Asennus](installation.md#updates). |
 | Tietoja Ohjelmasta… | Avaa Tietoja-ikkunan. |
 
-OpenDevelopissa ei ole omaa ohjeiden katseluohjelmaa: kohta **Aiheet Netissä** avaa verkkosivun.
+OpenDevelopissa ei ole omaa ohjeiden katseluohjelmaa: kohta **Ohjeaiheet** avaa verkkosivun.
 
 ### Verkko-alivalikko {#the-web-submenu}
 

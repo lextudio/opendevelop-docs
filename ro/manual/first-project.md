@@ -27,7 +27,7 @@ Un șablon poate avea opțiuni proprii, de exemplu framework-ul vizat. Ele se af
 
 ## Compilați și rulați {#build-and-run}
 
-1. Alegeți **Construiește > Compilează soluția** sau apăsați F8. Panoul **Ieșire** arată ce face compilarea. Dacă aceasta găsește greșeli în cod, panoul **Lista erorilor** le listează; faceți dublu clic pe una pentru a merge la ea.
+1. Alegeți **Compilare > Compilează soluția** sau apăsați F8. Panoul **Ieșire** arată ce face compilarea. Dacă aceasta găsește greșeli în cod, panoul **Lista erorilor** le listează; faceți dublu clic pe una pentru a merge la ea.
 2. Alegeți **Depanare > Rulează fără depanator** sau apăsați Ctrl+F5. Programul pornește.
 3. Pentru a-l rula în depanator, apăsați în schimb F5. [Depanarea](debugging.md) arată ce puteți face acolo.
 

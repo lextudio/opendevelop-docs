@@ -7059,19 +7059,19 @@
     <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="3bf2b954a1c6">
       <segment state="translated">
         <source>| Run the line | **Debug &gt; Step over** | F10 |</source>
-        <target>| Executar a linha | **Depurar &gt; Saltar isto** | F10 |</target>
+        <target>| Executar a linha | **Depurar &gt; Passar por cima** | F10 |</target>
       </segment>
     </unit>
     <unit id="u-6446d9abf358" name="commands/d20253fde43e" its:tool="Claude Opus 5.6" lx:written="062b346e16fc">
       <segment state="translated">
         <source>| Go into the method it calls | **Debug &gt; Step into** | F11 |</source>
-        <target>| Entrar no método que a linha chama | **Depurar &gt; Entrar** | F11 |</target>
+        <target>| Entrar no método que a linha chama | **Depurar &gt; Entrar na função** | F11 |</target>
       </segment>
     </unit>
     <unit id="u-20a2f0f3d9b5" name="commands/a356ec82f98b" its:tool="Claude Opus 5.6" lx:written="dbd067580e0a">
       <segment state="translated">
         <source>| Finish the method and stop in its caller | **Debug &gt; Step out** | Shift+F11 |</source>
-        <target>| Terminar o método e parar em quem o chamou | **Depurar &gt; Sair** | Shift+F11 |</target>
+        <target>| Terminar o método e parar em quem o chamou | **Depurar &gt; Sair da função** | Shift+F11 |</target>
       </segment>
     </unit>
     <unit id="u-4ae368ccb789" name="commands/2c40b3942903" its:tool="Claude Opus 5.6" lx:written="4cef45fe8e8f">
@@ -7203,7 +7203,7 @@
     <unit id="u-6274b4c62bc2" name="choose-what-f5-starts/da62307b4826" its:tool="Claude Opus 5.6" lx:written="a4c153e0428d">
       <segment state="translated">
         <source>F5 starts the startup project, which you set with **Project &gt; Set as StartUp Project**. The list on the Debug toolbar has the profiles from its `<mrk id="m1" translate="no">Properties/launchSettings.json</mrk>`, which set arguments, environment variables and URLs. For a project that targets several platforms, it also decides which one runs.</source>
-        <target>F5 inicia o projeto de arranque, que define com **Projeto &gt; Indique como Projeto de Arranque**. A lista na barra de ferramentas Depurar tem os perfis do respetivo `<mrk id="m1" translate="no">Properties/launchSettings.json</mrk>`, que definem argumentos, variáveis de ambiente e URLs. Num projeto que tem várias plataformas de destino, a lista também decide qual é executada.</target>
+        <target>F5 inicia o projeto de arranque, que define com **Projeto &gt; Definir como projeto de arranque**. A lista na barra de ferramentas Depurar tem os perfis do respetivo `<mrk id="m1" translate="no">Properties/launchSettings.json</mrk>`, que definem argumentos, variáveis de ambiente e URLs. Num projeto que tem várias plataformas de destino, a lista também decide qual é executada.</target>
       </segment>
     </unit>
     <unit id="u-0bd497959341" name="choose-what-f5-starts/8750ea3ec8d3" its:tool="Claude Opus 5.6" lx:written="1fb79110ba59">
@@ -7353,7 +7353,7 @@
     <unit id="u-2531f09eceed" name="decompiled-code/3498aba784f4" its:tool="Claude Opus 5.6" lx:written="9bd5e55e4ad7">
       <segment state="translated">
         <source>**Step Into** goes into the code of a library only when **Use 'Just My Code' feature for stepping** is off in **Tools &gt; Options &gt; Debugging**. It is on by default, and then **Step Into** stays in your own code. With the option off, the debugger also stops in small helpers of .NET; **Step Out** brings you back.</source>
-        <target>**Entrar** só entra no código de uma biblioteca quando **Utilizar a funcionalidade 'Apenas o meu código' na execução passo a passo** está desativada em **Ferramentas &gt; Opções &gt; Depuração**. Está ativada por predefinição e, nesse caso, **Entrar** fica no seu próprio código. Com a opção desativada, o depurador também para em pequenos métodos auxiliares do .NET; **Sair** leva-o de volta.</target>
+        <target>**Entrar na função** só entra no código de uma biblioteca quando **Utilizar a funcionalidade 'Apenas o meu código' na execução passo a passo** está desativada em **Ferramentas &gt; Opções &gt; Depuração**. Está ativada por predefinição e, nesse caso, **Entrar na função** fica no seu próprio código. Com a opção desativada, o depurador também para em pequenos métodos auxiliares do .NET; **Sair da função** leva-o de volta.</target>
       </segment>
     </unit>
     <unit id="u-708e87b97888" name="decompiled-code/5f595a5899c8" its:tool="Claude Opus 5.6" lx:written="ced769b7dbb8">
@@ -7419,7 +7419,7 @@
     <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="902a26a39a11">
       <segment state="translated">
         <source>The **Callstack** window then shows the calls of both languages in one list. The local variables and parameters of C++ functions are shown with their structures, and **Step into**, **Step over** and **Step out** go from C# into C++ and back.</source>
-        <target>A janela **Pilha de chamadas** mostra então as chamadas de ambas as linguagens numa única lista. As variáveis locais e os parâmetros das funções C++ são mostrados com as suas estruturas, e **Entrar**, **Saltar isto** e **Sair** passam de C# para C++ e vice-versa.</target>
+        <target>A janela **Pilha de chamadas** mostra então as chamadas de ambas as linguagens numa única lista. As variáveis locais e os parâmetros das funções C++ são mostrados com as suas estruturas, e **Entrar na função**, **Passar por cima** e **Sair da função** passam de C# para C++ e vice-versa.</target>
       </segment>
     </unit>
     <unit id="u-b1b34e285d34" name="native-code/07720947922e" its:tool="Claude Opus 5.6" lx:written="a72d620c7e24">
@@ -7647,7 +7647,7 @@
     <unit id="u-94f430f4c77e" name="more-debugger-windows/8b6443342b27" its:tool="Claude Opus 5.6" lx:written="b29fffa3d824">
       <segment state="translated">
         <source>**Just My Code.** The option in **Tools &gt; Options &gt; Debugging** is on at first. With the option off, **Step Into** goes [into libraries](<mrk id="m1" translate="no">#decompiled</mrk>-code).</source>
-        <target>**Apenas o meu código.** A opção em **Ferramentas &gt; Opções &gt; Depuração** está inicialmente ativada. Com a opção desativada, **Entrar** entra [nas bibliotecas](<mrk id="m1" translate="no">#decompiled</mrk>-code).</target>
+        <target>**Apenas o meu código.** A opção em **Ferramentas &gt; Opções &gt; Depuração** está inicialmente ativada. Com a opção desativada, **Entrar na função** entra [nas bibliotecas](<mrk id="m1" translate="no">#decompiled</mrk>-code).</target>
       </segment>
     </unit>
     <unit id="u-9906222f3491" name="#if-a-breakpoint-is-not-hit" its:tool="Claude Opus 5.6" lx:written="0b364e751f07">
@@ -9773,7 +9773,7 @@
     <unit id="u-8c960e39d82a" name="add-to-the-solution/6c2e7a5fff01" its:tool="Claude Opus 5.6" lx:written="e4ceec08ccef">
       <segment state="translated">
         <source>If the solution has several projects that can run, select the one to start in the **Projects** pad and choose **Project &gt; Set as StartUp Project**.</source>
-        <target>Se a solução tiver vários projetos que podem ser executados, selecione no painel **Projetos** o que quer iniciar e escolha **Projeto &gt; Indique como Projeto de Arranque**.</target>
+        <target>Se a solução tiver vários projetos que podem ser executados, selecione no painel **Projetos** o que quer iniciar e escolha **Projeto &gt; Definir como projeto de arranque**.</target>
       </segment>
     </unit>
   </file>
@@ -12889,7 +12889,7 @@
     <unit id="u-a303b5b2a5e5" name="the-startup-project/b837fec424a5" its:tool="Claude Opus 5.6" lx:written="d9de1e72547c">
       <segment state="translated">
         <source>Run and debug start the **startup project**. Right-click a project and choose **Set as StartUp Project** to change it. When a solution has more than one program, right-click the solution and choose **Configure Startup Projects**.</source>
-        <target>A execução e a depuração iniciam o **projeto de arranque**. Para o mudar, clique com o botão direito num projeto e escolha **Indique como Projeto de Arranque**. Quando uma solução tem mais do que um programa, clique com o botão direito na solução e escolha **Configurar projetos de arranque**.</target>
+        <target>A execução e a depuração iniciam o **projeto de arranque**. Para o mudar, clique com o botão direito num projeto e escolha **Definir como projeto de arranque**. Quando uma solução tem mais do que um programa, clique com o botão direito na solução e escolha **Configurar projetos de arranque**.</target>
       </segment>
     </unit>
     <unit id="u-93e7681c6b98" name="the-startup-project/2e17018e02e9" its:tool="Claude Opus 5.6" lx:written="62c8e759a3ce">

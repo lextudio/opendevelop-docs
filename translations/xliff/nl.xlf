@@ -5013,7 +5013,7 @@
     <unit id="u-c1dd922f920e" name="conventions/f519ff81c5a3" its:tool="Claude Opus 5.6" lx:written="8f51f17ca00d">
       <segment state="translated">
         <source>**Build &gt; Build Solution** means: open the **Build** menu and choose **Build Solution**. **Tools &gt; Options** opens the options window; the names after it are the category and the page in that window.</source>
-        <target>**Bouwen &gt; Oplossing opbouwen** betekent: open het menu **Bouwen** en kies **Oplossing opbouwen**. **Extra &gt; Opties** opent het optievenster; de namen erna zijn de categorie en de pagina in dat venster.</target>
+        <target>**Bouwen &gt; Oplossing bouwen** betekent: open het menu **Bouwen** en kies **Oplossing bouwen**. **Extra &gt; Opties** opent het optievenster; de namen erna zijn de categorie en de pagina in dat venster.</target>
       </segment>
     </unit>
     <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Opus 5.6" lx:written="5861d7f2e968">
@@ -7053,7 +7053,7 @@
     <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="bac9cfd9c92b">
       <segment state="translated">
         <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
-        <target>| Een onderbrekingspunt instellen of verwijderen | **Foutopsporing &gt; Breekpunt aan/uit** | F7 |</target>
+        <target>| Een onderbrekingspunt instellen of verwijderen | **Foutopsporing &gt; Onderbrekingspunt aan/uit** | F7 |</target>
       </segment>
     </unit>
     <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="80e7c713a8f7">
@@ -7137,7 +7137,7 @@
     <unit id="u-df7a1295e9e7" name="breakpoints-that-do-more/cb6d143b1d26" its:tool="Claude Opus 5.6" lx:written="cda99be32490">
       <segment state="translated">
         <source>The **Breakpoints** pad lists all breakpoints. You can disable one there without losing it.</source>
-        <target>Het venster **Breekpunten** bevat alle onderbrekingspunten. U kunt er daar een uitschakelen zonder het kwijt te raken.</target>
+        <target>Het venster **Onderbrekingspunten** bevat alle onderbrekingspunten. U kunt er daar een uitschakelen zonder het kwijt te raken.</target>
       </segment>
     </unit>
     <unit id="u-6c660db63be3" name="#look-at-the-program" its:tool="Claude Opus 5.6" lx:written="597f78621349">
@@ -7221,7 +7221,7 @@
     <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="c426c89ddd60">
       <segment state="translated">
         <source>**Debug &gt; Attach to Process** connects the debugger to a running <mrk id="m1" translate="no">.NET</mrk> program. **Debug &gt; Debug executable** starts a program that is not part of the solution. You can also attach while you already debug a program.</source>
-        <target>**Foutopsporing &gt; Aan proces koppelen** verbindt de debugger met een actief <mrk id="m1" translate="no">.NET</mrk>-programma. **Foutopsporing &gt; Fout-opsporen in uitvoerend bestand** start een programma dat geen deel uitmaakt van de oplossing. U kunt ook koppelen terwijl u al een programma debugt.</target>
+        <target>**Foutopsporing &gt; Koppelen aan proces** verbindt de debugger met een actief <mrk id="m1" translate="no">.NET</mrk>-programma. **Foutopsporing &gt; Fouten opsporen in uitvoerbaar bestand** start een programma dat geen deel uitmaakt van de oplossing. U kunt ook koppelen terwijl u al een programma debugt.</target>
       </segment>
     </unit>
     <unit id="u-757e570f642b" name="debug-something-that-already-runs/53f8e666ebd1" its:tool="Claude Opus 5.6" lx:written="d260eaa2d002">
@@ -7443,7 +7443,7 @@
     <unit id="u-ad0a3e793c50" name="native-code/9ec3a3c6fef9" its:tool="Claude Opus 5.6" lx:written="3e359c2914e9">
       <segment state="translated">
         <source>It is for programs that you start with F5, not for **Attach to Process**.</source>
-        <target>Het is bedoeld voor programma’s die u met F5 start, niet voor **Aan proces koppelen**.</target>
+        <target>Het is bedoeld voor programma’s die u met F5 start, niet voor **Koppelen aan proces**.</target>
       </segment>
     </unit>
     <unit id="u-add6cc6e198e" name="native-code/b35a351c84bc" its:tool="Claude Opus 5.6" lx:written="68f798feef1d">
@@ -7509,7 +7509,7 @@
     <unit id="u-d0fef8a3f5b8" name="change-code-while-it-runs/af1386487f18" its:tool="Claude Opus 5.6" lx:written="555b486d1c06">
       <segment state="translated">
         <source>C# Hot Reload also works after **Debug &gt; Attach to Process** if the program was started with the environment variable `DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. I tried it on macOS with a console app: a change that was not saved was applied. It has not run on Linux. When the program cannot take edits, for example because the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. For containers, see [Container Manager](extra-addins.md#container-manager).</source>
-        <target>Hot Reload voor C# werkt ook na **Foutopsporing &gt; Aan proces koppelen**, als het programma is gestart met de omgevingsvariabele `DOTNET_MODIFIABLE_ASSEMBLIES=debug` en de build in de uitvoermap van uw project is. Ik heb dit op macOS geprobeerd met een console-app: een wijziging die niet was opgeslagen, werd toegepast. Op Linux is het niet uitgevoerd. Wanneer het programma geen wijzigingen kan overnemen, bijvoorbeeld omdat de variabele ontbreekt, bevat de uitvoer **Foutopsporing** een regel die begint met “No Hot Reload:” en de reden geeft. Zie voor containers [Container Manager](extra-addins.md#container-manager).</target>
+        <target>Hot Reload voor C# werkt ook na **Foutopsporing &gt; Koppelen aan proces**, als het programma is gestart met de omgevingsvariabele `DOTNET_MODIFIABLE_ASSEMBLIES=debug` en de build in de uitvoermap van uw project is. Ik heb dit op macOS geprobeerd met een console-app: een wijziging die niet was opgeslagen, werd toegepast. Op Linux is het niet uitgevoerd. Wanneer het programma geen wijzigingen kan overnemen, bijvoorbeeld omdat de variabele ontbreekt, bevat de uitvoer **Foutopsporing** een regel die begint met “No Hot Reload:” en de reden geeft. Zie voor containers [Container Manager](extra-addins.md#container-manager).</target>
       </segment>
     </unit>
     <unit id="u-ed0dbeebd446" name="#more-debugger-windows" its:tool="Claude Opus 5.6" lx:written="632ce0a6bfd3">
@@ -7575,7 +7575,7 @@
     <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="339c7b250263">
       <segment state="translated">
         <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
-        <target>**Een waarde zoeken.** **Lokale variabelen**, **Auto** en **Observeren** hebben een zoekbalk die naar een naam, een waarde of een type zoekt, ook in uitgevouwen waarden. De zoekbalk is verborgen totdat u deze nodig hebt: druk op Ctrl+F in het venster, of klik met de rechtermuisknop naast de rijen en kies **Zoeken** in het menu. Met Escape sluit u de zoekbalk en worden alle waarden weer getoond. **Waardes in hexadecimaal tonen** in het contextmenu van een waarde wijzigt hoe alle getallen worden weergegeven.</target>
+        <target>**Een waarde zoeken.** **Lokale variabelen**, **Auto** en **Observeren** hebben een zoekbalk die naar een naam, een waarde of een type zoekt, ook in uitgevouwen waarden. De zoekbalk is verborgen totdat u deze nodig hebt: druk op Ctrl+F in het venster, of klik met de rechtermuisknop naast de rijen en kies **Zoeken** in het menu. Met Escape sluit u de zoekbalk en worden alle waarden weer getoond. **Waarden hexadecimaal tonen** in het contextmenu van een waarde wijzigt hoe alle getallen worden weergegeven.</target>
       </segment>
     </unit>
     <unit id="u-f1549e0cc081" name="more-debugger-windows/b1e7c1b9ec39" its:tool="Claude Opus 5.6" lx:written="8c8d9ec59934">
@@ -7587,7 +7587,7 @@
     <unit id="u-51b3f98e2ee3" name="more-debugger-windows/b37dc6e736b9" its:tool="Claude Opus 5.6" lx:written="f4ab0b2dc5fd">
       <segment state="translated">
         <source>**Breakpoints that do more.** Right-click a breakpoint to make it **Temporary**, so that it is removed once it stops the program, to limit it to a thread or process with **Filter**, or to let it **Wait for** another breakpoint. Give breakpoints **Labels** to group them in the **Breakpoints** window. The check box of a group turns all of its breakpoints on or off. **Export Breakpoints** and **Import Breakpoints** save them to a file and read them back. I did not try **Filter** and **Wait for**.</source>
-        <target>**Onderbrekingspunten die meer doen.** Klik met de rechtermuisknop op een onderbrekingspunt om het **Tijdelijk** te maken, zodat het wordt verwijderd zodra het programma erop is gestopt, om het met **Filter** tot een thread of proces te beperken, of om het met **Wachten op** op een ander onderbrekingspunt te laten wachten. Geef onderbrekingspunten **Labels** om ze te groeperen in het venster **Breekpunten**. Met het selectievakje van een groep schakelt u alle onderbrekingspunten ervan in of uit. **Onderbrekingspunten exporteren** en **Onderbrekingspunten importeren** slaan ze op in een bestand en lezen ze weer in. **Filter** en **Wachten op** heb ik niet geprobeerd.</target>
+        <target>**Onderbrekingspunten die meer doen.** Klik met de rechtermuisknop op een onderbrekingspunt om het **Tijdelijk** te maken, zodat het wordt verwijderd zodra het programma erop is gestopt, om het met **Filter** tot een thread of proces te beperken, of om het met **Wachten op** op een ander onderbrekingspunt te laten wachten. Geef onderbrekingspunten **Labels** om ze te groeperen in het venster **Onderbrekingspunten**. Met het selectievakje van een groep schakelt u alle onderbrekingspunten ervan in of uit. **Onderbrekingspunten exporteren** en **Onderbrekingspunten importeren** slaan ze op in een bestand en lezen ze weer in. **Filter** en **Wachten op** heb ik niet geprobeerd.</target>
       </segment>
     </unit>
     <unit id="u-2ba88f082f75" name="more-debugger-windows/80ff17f2e1bd" its:tool="Claude Opus 5.6" lx:written="971339e1f796">
@@ -9701,7 +9701,7 @@
     <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="2c67f0dd3804">
       <segment state="translated">
         <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Kies **Bouwen &gt; Oplossing opbouwen** of druk op F8. Het venster **Uitvoer** toont wat de build doet. Als er fouten in de code worden gevonden, staan die in het venster **Foutenlijst**; dubbelklik op een fout om ernaartoe te gaan.</target>
+        <target>Kies **Bouwen &gt; Oplossing bouwen** of druk op F8. Het venster **Uitvoer** toont wat de build doet. Als er fouten in de code worden gevonden, staan die in het venster **Foutenlijst**; dubbelklik op een fout om ernaartoe te gaan.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="32f89184aa39">
@@ -12547,7 +12547,7 @@
     <unit id="u-4671c19f1e49" name="file-based-apps/c7eae80d5e23" its:tool="Claude Opus 5.6" lx:written="ef1b27ee8677">
       <segment state="translated">
         <source>A single `<mrk id="m1" translate="no">.cs</mrk>` file with `<mrk id="m2" translate="no">#:</mrk>` directives, which `dotnet run` runs without a project, works in the IDE. Open its folder, then the file: the editor analyses it as such a program. **Build &gt; Build File-Based App** builds it, and **Build &gt; Convert File-Based App to Project** writes a project in a folder beside the file and keeps the file.</source>
-        <target>Een enkel `<mrk id="m1" translate="no">.cs</mrk>`-bestand met `<mrk id="m2" translate="no">#:</mrk>`-instructies, dat `dotnet run` zonder project uitvoert, werkt in de IDE. Open de map ervan en daarna het bestand: de editor analyseert het als zo’n programma. **Bouwen &gt; Op bestanden gebaseerde app opbouwen** bouwt het. **Bouwen &gt; Op bestanden gebaseerde app naar project converteren** schrijft een project in een map naast het bestand en behoudt het bestand.</target>
+        <target>Een enkel `<mrk id="m1" translate="no">.cs</mrk>`-bestand met `<mrk id="m2" translate="no">#:</mrk>`-instructies, dat `dotnet run` zonder project uitvoert, werkt in de IDE. Open de map ervan en daarna het bestand: de editor analyseert het als zo’n programma. **Bouwen &gt; Op bestanden gebaseerde app bouwen** bouwt het. **Bouwen &gt; Op bestanden gebaseerde app naar project converteren** schrijft een project in een map naast het bestand en behoudt het bestand.</target>
       </segment>
     </unit>
     <unit id="u-d9b6a194772e" name="file-based-apps/3995b7925191" its:tool="Claude Opus 5.6" lx:written="9e6d0a62d371">
@@ -12745,7 +12745,7 @@
     <unit id="u-2cb09cead8c6" name="file-properties/83db027a872c" its:tool="Claude Opus 5.6" lx:written="d1f58d80adbe">
       <segment state="translated">
         <source>**Build Action** says what the build does with the file, such as `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` or `<mrk id="m4" translate="no">None</mrk>`. The list holds the actions of the project.</source>
-        <target>**Bouw actie** geeft aan wat de build met het bestand doet, zoals `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` of `<mrk id="m4" translate="no">None</mrk>`. De lijst bevat de acties van het project.</target>
+        <target>**Buildactie** geeft aan wat de build met het bestand doet, zoals `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` of `<mrk id="m4" translate="no">None</mrk>`. De lijst bevat de acties van het project.</target>
       </segment>
     </unit>
     <unit id="u-b70ee2ea3ab1" name="file-properties/6c48c4d1b4a8" its:tool="Claude Opus 5.6" lx:written="522b7b9a46ed">
@@ -12829,7 +12829,7 @@
     <unit id="u-e877ac7d32e9" name="delete/1a1bbe80f170" its:tool="Claude Opus 5.6" lx:written="cd5d7d97eae1">
       <segment state="translated">
         <source>OpenDevelop keeps your answer. To change it, use **Use recycle bin when deleting files** in **Tools &gt; Options &gt; General &gt; Load/Save**. If the recycle bin does not take a file, the file stays where it is.</source>
-        <target>OpenDevelop onthoudt uw antwoord. Wilt u het wijzigen, gebruik dan **Bestanden verwijderen via de de prullebak** in **Extra &gt; Opties &gt; Algemeen &gt; Laden/Opslaan**. Als de prullenbak een bestand niet accepteert, blijft het bestand waar het is.</target>
+        <target>OpenDevelop onthoudt uw antwoord. Wilt u het wijzigen, gebruik dan **Bestanden verwijderen via de prullenbak** in **Extra &gt; Opties &gt; Algemeen &gt; Laden/Opslaan**. Als de prullenbak een bestand niet accepteert, blijft het bestand waar het is.</target>
       </segment>
     </unit>
     <unit id="u-a22b277fdde8" name="delete/3c441fa944b9" its:tool="Claude Opus 5.6" lx:written="ff0abb5486ce">
@@ -12985,7 +12985,7 @@
     <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="8becff76115c">
       <segment state="translated">
         <source>**Open Output Folder** shows where the build writes the program.</source>
-        <target>**Open de doel map** toont waar de build het programma schrijft.</target>
+        <target>**Uitvoermap openen** toont waar de build het programma schrijft.</target>
       </segment>
     </unit>
     <unit id="u-78f57c753422" name="find-the-files-on-disk/97eeaf0583c4" its:tool="Claude Opus 5.6" lx:written="e9e7aefae82a">
@@ -14057,7 +14057,7 @@
     <unit id="u-825c3ee1ba1c" name="the-help-menu/12b4fce1e507" its:tool="Claude Opus 5.6" lx:written="e52fa5b581ce">
       <segment state="translated">
         <source>| Help Topics (Alt+F1) | Opens `<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/README.md`</mrk> in your browser, according to the menu definition. I did not click it. |</source>
-        <target>| Help onderwerpen (Alt+F1) | Opent `<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/README.md`</mrk> in uw browser, volgens de menudefinitie. Ik heb er niet op geklikt. |</target>
+        <target>| Help-onderwerpen (Alt+F1) | Opent `<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/README.md`</mrk> in uw browser, volgens de menudefinitie. Ik heb er niet op geklikt. |</target>
       </segment>
     </unit>
     <unit id="u-26bce648971a" name="the-help-menu/3b1b736eb6c0" its:tool="Claude Opus 5.6" lx:written="a06baae5c132">
@@ -14087,7 +14087,7 @@
     <unit id="u-271e41c32f95" name="the-help-menu/afa82e972653" its:tool="Claude Opus 5.6" lx:written="7230f4975854">
       <segment state="translated">
         <source>OpenDevelop has no help viewer of its own: the **Help Topics** entry opens a web page.</source>
-        <target>OpenDevelop heeft geen eigen helpviewer: het item **Help onderwerpen** opent een webpagina.</target>
+        <target>OpenDevelop heeft geen eigen helpviewer: het item **Help-onderwerpen** opent een webpagina.</target>
       </segment>
     </unit>
     <unit id="u-13ce6978f788" name="#the-web-submenu" its:tool="Claude Opus 5.6" lx:written="4250886f5916">

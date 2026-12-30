@@ -44,7 +44,7 @@ Använd en genomgång för att följa stegen i IDE:n: [Lär dig C#](walkthroughs
 | Avsluta programmet | **Felsök > Stoppa process** | Skift+F5 |
 | Avsluta felsökningen och låta programmet köra vidare | **Felsök > Koppla från** | |
 
-När programmet har stannat innehåller redigerarens snabbmeny också **Kör till cursor** och **Ange nuvarande påstående**.
+När programmet har stannat innehåller redigerarens snabbmeny också **Kör till markören** och **Ange aktuell instruktion**.
 
 ## Brytpunkter som gör mer {#breakpoints-that-do-more}
 
@@ -88,7 +88,7 @@ Välj något av följande för att avsluta felsökningen:
 
 Båda gäller alla program som du felsöker. Ett anslutet program körs också vidare när du stänger OpenDevelop. Jag provade de två kommandona på macOS med konsolappar, inte på Windows eller Linux, och jag provade inte att stänga OpenDevelop.
 
-**Felsök > Koppla till process igen** ansluter på nytt till det senaste programmet, även när det har startats om under tiden. Jag provade det med en konsolapp på macOS.
+**Felsök > Återanslut till process** ansluter på nytt till det senaste programmet, även när det har startats om under tiden. Jag provade det med en konsolapp på macOS.
 
 ## Felsök flera program {#debug-several-programs}
 

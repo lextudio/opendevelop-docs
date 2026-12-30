@@ -32,7 +32,7 @@ Ustaw kursor na total i naciśnij Shift+F9. „Szybki podgląd” pokazuje warto
 
 ## 4. Przechodź tam, gdzie chcesz {#step}
 
-F11 wchodzi do Square, Shift+F11 wychodzi z niej, F10 przechodzi przez wywołanie bez wchodzenia. Kliknij wiersz prawym przyciskiem myszy i wybierz „Uruchom do kursora”, aby od razu tam przejść, albo „Ustaw bieżącą deklarację”, aby kontynuować od tego miejsca bez wykonywania wierszy pomiędzy.
+F11 wchodzi do Square, Shift+F11 wychodzi z niej, F10 przechodzi przez wywołanie bez wchodzenia. Kliknij wiersz prawym przyciskiem myszy i wybierz „Uruchom do kursora”, aby od razu tam przejść, albo „Ustaw bieżącą instrukcję”, aby kontynuować od tego miejsca bez wykonywania wierszy pomiędzy.
 
 ## 5. Zapisuj w wynikach zamiast się zatrzymywać {#log}
 
@@ -42,7 +42,7 @@ Kliknij punkt przerwania prawym przyciskiem myszy, usuń warunek, wybierz „Rej
 {i}: {total}
 ```
 
-Naciśnij F5. Program się nie zatrzymuje, a panel „Wyniki” pokazuje wartości z każdego obiegu.
+Naciśnij F5. Program się nie zatrzymuje, a panel „Dane wyjściowe” pokazuje wartości z każdego obiegu.
 
 ## 6. Zatrzymuj się na wyjątkach {#exceptions}
 
@@ -64,11 +64,11 @@ while (true)
 }
 ```
 
-Naciśnij F5. Następnie zmień n \* n na n + n i wybierz Debug > Zastosuj zmiany Hot Reload. Działający program wypisze nowy wynik.
+Naciśnij F5. Następnie zmień n \* n na n + n i wybierz Debugowanie > Zastosuj zmiany Hot Reload. Działający program wypisze nowy wynik.
 
 ## 9. Debuguj program, który już działa {#attach}
 
-Debug > Dołącz do procesu łączy się z działającym programem .NET, a „Odłącz” pozwala mu działać dalej. Debug > Zapisz zrzut jako zachowuje stan wstrzymanego programu w pliku, który później otwiera „Debuguj zrzut pamięci”.
+Debugowanie > Dołącz do procesu łączy się z działającym programem .NET, a „Odłącz” pozwala mu działać dalej. Debugowanie > Zapisz zrzut jako zachowuje stan wstrzymanego programu w pliku, który później otwiera „Debuguj zrzut pamięci”.
 
 ## 10. Co dalej {#more}
 

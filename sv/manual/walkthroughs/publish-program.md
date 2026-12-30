@@ -8,7 +8,7 @@ Det här är genomgången **Publicera en OpenAvalon-app** i IDE:n. Där visar **
 
 ## 1. Öppna eller skapa programmet {#create}
 
-Öppna ditt OpenAvalon-projekt, eller välj "Arkiv > Nytt > Samling" och sedan "OpenAvalon WPF Application".
+Öppna ditt OpenAvalon-projekt, eller välj "Arkiv > Nytt > Lösning" och sedan "OpenAvalon WPF Application".
 
 ## 2. Se att det fungerar {#run}
 

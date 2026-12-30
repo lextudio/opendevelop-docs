@@ -77,7 +77,7 @@ Una carpeta que [abre sin una solución](projects.md#open-a-folder) se puede dep
 
 ## Depurar algo que ya está en ejecución {#debug-something-that-already-runs}
 
-**Depurar > Asociar al Proceso** conecta el depurador a un programa de .NET en ejecución. **Depurar > Depurar ejecutable** inicia un programa que no forma parte de la solución. También puede asociarse a un proceso mientras ya depura un programa.
+**Depurar > Asociar al proceso** conecta el depurador a un programa de .NET en ejecución. **Depurar > Depurar ejecutable** inicia un programa que no forma parte de la solución. También puede asociarse a un proceso mientras ya depura un programa.
 
 Para terminar la depuración, elija una de estas opciones:
 
@@ -154,7 +154,7 @@ La opción es la propiedad `EnableUnmanagedDebugging` del proyecto. Para activar
 Lo que no hace:
 
 - Solo funciona en Windows x64. En otros sistemas, solo se depura el código de C#.
-- Es para programas que inicia con F5, no para **Asociar al Proceso**.
+- Es para programas que inicia con F5, no para **Asociar al proceso**.
 - Puede ver los valores de las variables de C++, pero no modificarlos. Una inspección solo puede nombrar variables, miembros y elementos, como `a.b->c[1]`.
 - Un punto de interrupción en código de C++ no puede tener una condición.
 - Hot Reload está desactivado. La salida **Depurar** lo indica.
@@ -171,7 +171,7 @@ Para abrir y compilar también la biblioteca de C++ en OpenDevelop, consulte [Pr
 
 **Depurar > Iniciar Hot Reload** inicia el programa con Hot Reload, si el tipo de proyecto lo admite. Edite el código y después elija **Depurar > Aplicar cambios de Hot Reload**. En **Herramientas > Opciones > Depuración > General** se puede hacer que los cambios se apliquen cada vez que guarda. Hot Reload está desactivado mientras [depura también código de C++](#native-code).
 
-Hot Reload de C# funciona también después de **Depurar > Asociar al Proceso** si el programa se inició con la variable de entorno `DOTNET_MODIFIABLE_ASSEMBLIES=debug` y es la compilación que está en la carpeta de salida de su proyecto. Lo probé en macOS con una aplicación de consola: se aplicó un cambio sin guardar. No se ha ejecutado en Linux. Cuando el programa no puede aceptar cambios, por ejemplo porque falta la variable, la salida **Depurar** tiene una línea que empieza con “No Hot Reload:” y da el motivo. Para los contenedores, consulte [Container Manager](../../manual/extra-addins.md#container-manager).
+Hot Reload de C# funciona también después de **Depurar > Asociar al proceso** si el programa se inició con la variable de entorno `DOTNET_MODIFIABLE_ASSEMBLIES=debug` y es la compilación que está en la carpeta de salida de su proyecto. Lo probé en macOS con una aplicación de consola: se aplicó un cambio sin guardar. No se ha ejecutado en Linux. Cuando el programa no puede aceptar cambios, por ejemplo porque falta la variable, la salida **Depurar** tiene una línea que empieza con “No Hot Reload:” y da el motivo. Para los contenedores, consulte [Container Manager](../../manual/extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

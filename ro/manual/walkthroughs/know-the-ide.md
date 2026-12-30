@@ -32,7 +32,7 @@ Apoi marcați acest pas ca terminat.
 
 ## 5. Setați limba și tema {#options}
 
-La „General”, pagina „Limbaj UI” conține limba meniurilor, iar „Temă IDE” oferă tema deschisă, întunecată și albastră. Celelalte pagini conțin comenzile rapide, editorul și .NET SDK.
+La „General”, pagina „Limba interfeței” conține limba meniurilor, iar „Temă IDE” oferă tema deschisă, întunecată și albastră. Celelalte pagini conțin comenzile rapide, editorul și .NET SDK.
 
 Buton în IDE: **Deschide opțiunile**
 

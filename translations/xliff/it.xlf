@@ -4821,7 +4821,7 @@
     <unit id="u-d3f109622748" name="build-run-and-test/6c1451fd716a" its:tool="Claude Opus 5.6" lx:written="1de1d1d4450d">
       <segment state="translated">
         <source>[Unit testing](unit-<mrk id="m1" translate="no">testing.md</mrk>): find, run and debug tests with the Unit Tests pad.</source>
-        <target>[Unit test](unit-<mrk id="m1" translate="no">testing.md</mrk>): trova ed esegui i test e fanne il debug con il riquadro Unità di Test.</target>
+        <target>[Unit test](unit-<mrk id="m1" translate="no">testing.md</mrk>): trova ed esegui i test e fanne il debug con il riquadro Unit test.</target>
       </segment>
     </unit>
     <unit id="u-e299f4d7e18b" name="build-run-and-test/1b170694e64b" its:tool="Claude Opus 5.6" lx:written="38476a07810d">
@@ -5013,7 +5013,7 @@
     <unit id="u-c1dd922f920e" name="conventions/f519ff81c5a3" its:tool="Claude Opus 5.6" lx:written="26a6415a7e7c">
       <segment state="translated">
         <source>**Build &gt; Build Solution** means: open the **Build** menu and choose **Build Solution**. **Tools &gt; Options** opens the options window; the names after it are the category and the page in that window.</source>
-        <target>**Genera &gt; Genera Soluzione** significa: apri il menu **Genera** e scegli **Genera Soluzione**. **Strumenti &gt; Opzioni** apre la finestra delle opzioni; i nomi che seguono sono la categoria e la pagina in quella finestra.</target>
+        <target>**Compila &gt; Compila Soluzione** significa: apri il menu **Compila** e scegli **Compila Soluzione**. **Strumenti &gt; Opzioni** apre la finestra delle opzioni; i nomi che seguono sono la categoria e la pagina in quella finestra.</target>
       </segment>
     </unit>
     <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Opus 5.6" lx:written="77f5ec535a4b">
@@ -7047,7 +7047,7 @@
     <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="e373f968d97f">
       <segment state="translated">
         <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
-        <target>| Avviare senza il debugger | **Debug &gt; Esegue senza debugger** | Ctrl+F5 |</target>
+        <target>| Avviare senza il debugger | **Debug &gt; Esegui senza debugger** | Ctrl+F5 |</target>
       </segment>
     </unit>
     <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="382da18d687a">
@@ -7221,7 +7221,7 @@
     <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="92df9f214d8a">
       <segment state="translated">
         <source>**Debug &gt; Attach to Process** connects the debugger to a running <mrk id="m1" translate="no">.NET</mrk> program. **Debug &gt; Debug executable** starts a program that is not part of the solution. You can also attach while you already debug a program.</source>
-        <target>**Debug &gt; Collega al Processo** collega il debugger a un programma <mrk id="m1" translate="no">.NET</mrk> in esecuzione. **Debug &gt; Debug eseguibile** avvia un programma che non fa parte della soluzione. Puoi collegarti a un processo anche mentre stai già eseguendo il debug di un programma.</target>
+        <target>**Debug &gt; Collega al processo** collega il debugger a un programma <mrk id="m1" translate="no">.NET</mrk> in esecuzione. **Debug &gt; Debug eseguibile** avvia un programma che non fa parte della soluzione. Puoi collegarti a un processo anche mentre stai già eseguendo il debug di un programma.</target>
       </segment>
     </unit>
     <unit id="u-757e570f642b" name="debug-something-that-already-runs/53f8e666ebd1" its:tool="Claude Opus 5.6" lx:written="db4b51cab2de">
@@ -7257,7 +7257,7 @@
     <unit id="u-b46f0955bf44" name="debug-something-that-already-runs/99cd9d332674" its:tool="Claude Opus 5.6" lx:written="09802442a48b">
       <segment state="translated">
         <source>**Debug &gt; Reattach to Process** attaches again to the last program, also when it was started again in the meantime. I tried it with a console app on macOS.</source>
-        <target>**Debug &gt; Riconnetti al processo** si collega di nuovo all'ultimo programma, anche se nel frattempo è stato riavviato. L'ho provato con un'app console su macOS.</target>
+        <target>**Debug &gt; Ricollega al processo** si collega di nuovo all'ultimo programma, anche se nel frattempo è stato riavviato. L'ho provato con un'app console su macOS.</target>
       </segment>
     </unit>
     <unit id="u-7a592d162729" name="#debug-several-programs" its:tool="Claude Opus 5.6" lx:written="0b83960160f9">
@@ -7443,7 +7443,7 @@
     <unit id="u-ad0a3e793c50" name="native-code/9ec3a3c6fef9" its:tool="Claude Opus 5.6" lx:written="8a4418b48e93">
       <segment state="translated">
         <source>It is for programs that you start with F5, not for **Attach to Process**.</source>
-        <target>È destinata ai programmi che avvii con F5, non a **Collega al Processo**.</target>
+        <target>È destinata ai programmi che avvii con F5, non a **Collega al processo**.</target>
       </segment>
     </unit>
     <unit id="u-add6cc6e198e" name="native-code/b35a351c84bc" its:tool="Claude Opus 5.6" lx:written="3dec1e5c6284">
@@ -7509,7 +7509,7 @@
     <unit id="u-d0fef8a3f5b8" name="change-code-while-it-runs/af1386487f18" its:tool="Claude Opus 5.6" lx:written="5466068ab9a1">
       <segment state="translated">
         <source>C# Hot Reload also works after **Debug &gt; Attach to Process** if the program was started with the environment variable `DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. I tried it on macOS with a console app: a change that was not saved was applied. It has not run on Linux. When the program cannot take edits, for example because the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. For containers, see [Container Manager](extra-addins.md#container-manager).</source>
-        <target>Hot Reload per C# funziona anche dopo **Debug &gt; Collega al Processo**, se il programma è stato avviato con la variabile di ambiente `DOTNET_MODIFIABLE_ASSEMBLIES=debug` ed è la build che si trova nella cartella di output del progetto. L'ho provato su macOS con un'app console: è stata applicata una modifica non salvata. Non è stato eseguito su Linux. Quando il programma non può accettare modifiche, ad esempio perché la variabile manca, l'output **Debug** contiene una riga che inizia con «No Hot Reload:» e indica il motivo. Per i contenitori, vedi [Container Manager](extra-addins.md#container-manager).</target>
+        <target>Hot Reload per C# funziona anche dopo **Debug &gt; Collega al processo**, se il programma è stato avviato con la variabile di ambiente `DOTNET_MODIFIABLE_ASSEMBLIES=debug` ed è la build che si trova nella cartella di output del progetto. L'ho provato su macOS con un'app console: è stata applicata una modifica non salvata. Non è stato eseguito su Linux. Quando il programma non può accettare modifiche, ad esempio perché la variabile manca, l'output **Debug** contiene una riga che inizia con «No Hot Reload:» e indica il motivo. Per i contenitori, vedi [Container Manager](extra-addins.md#container-manager).</target>
       </segment>
     </unit>
     <unit id="u-ed0dbeebd446" name="#more-debugger-windows" its:tool="Claude Opus 5.6" lx:written="c123da18f0fa">
@@ -9701,13 +9701,13 @@
     <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="385ed69b082e">
       <segment state="translated">
         <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Scegli **Genera &gt; Genera Soluzione**, oppure premi F8. Il riquadro **Output** mostra che cosa fa la compilazione. Se trova errori nel codice, il riquadro **Elenco errori** li elenca; fai doppio clic su un errore per raggiungerlo.</target>
+        <target>Scegli **Compila &gt; Compila Soluzione**, oppure premi F8. Il riquadro **Output** mostra che cosa fa la compilazione. Se trova errori nel codice, il riquadro **Elenco errori** li elenca; fai doppio clic su un errore per raggiungerlo.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="b877dc63c971">
       <segment state="translated">
         <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5. The program starts.</source>
-        <target>Scegli **Debug &gt; Esegue senza debugger**, oppure premi Ctrl+F5. Il programma si avvia.</target>
+        <target>Scegli **Debug &gt; Esegui senza debugger**, oppure premi Ctrl+F5. Il programma si avvia.</target>
       </segment>
     </unit>
     <unit id="u-1e5163a8914e" name="build-and-run/8a26ad2cc7d9" its:tool="Claude Opus 5.6" lx:written="9512fa11316a">
@@ -9767,7 +9767,7 @@
     <unit id="u-84d5a14b5ede" name="add-to-the-solution/7e08a86da252" its:tool="Claude Opus 5.6" lx:written="c76ba39eacf7">
       <segment state="translated">
         <source>A NuGet package: choose **Project &gt; Manage Packages**.</source>
-        <target>Un pacchetto NuGet: scegli **Progetto &gt; Gestisce i Pacchetti**.</target>
+        <target>Un pacchetto NuGet: scegli **Progetto &gt; Gestisci pacchetti**.</target>
       </segment>
     </unit>
     <unit id="u-8c960e39d82a" name="add-to-the-solution/6c2e7a5fff01" its:tool="Claude Opus 5.6" lx:written="2e12b4a731eb">
@@ -11477,7 +11477,7 @@
     <unit id="u-b5542bb919d1" name="language-of-the-ide/4509fd50a374" its:tool="Claude Opus 5.6" lx:written="ae0803b65051">
       <segment state="translated">
         <source>Choose the language of the menus and windows in **Tools &gt; Options &gt; General &gt; UI Language**. Besides English there are 21: Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Portugal and Brazil), Romanian, Russian, Spanish (Spain and Mexico), Swedish and Turkish.</source>
-        <target>Scegli la lingua dei menu e delle finestre in **Strumenti &gt; Opzioni &gt; Generale &gt; Linguaggio IU**. Oltre all'inglese ce ne sono 21: ceco, cinese (semplificato e tradizionale), coreano, finlandese, francese, giapponese, italiano, norvegese, olandese, polacco, portoghese (Portogallo e Brasile), rumeno, russo, spagnolo (Spagna e Messico), svedese, tedesco, turco e ungherese.</target>
+        <target>Scegli la lingua dei menu e delle finestre in **Strumenti &gt; Opzioni &gt; Generale &gt; Lingua dell'interfaccia utente**. Oltre all'inglese ce ne sono 21: ceco, cinese (semplificato e tradizionale), coreano, finlandese, francese, giapponese, italiano, norvegese, olandese, polacco, portoghese (Portogallo e Brasile), rumeno, russo, spagnolo (Spagna e Messico), svedese, tedesco, turco e ungherese.</target>
       </segment>
     </unit>
     <unit id="u-2d59ca0a78e8" name="language-of-the-ide/9bb43a6da1db" its:tool="Claude Opus 5.6" lx:written="63c1f3c58950">
@@ -12547,7 +12547,7 @@
     <unit id="u-4671c19f1e49" name="file-based-apps/c7eae80d5e23" its:tool="Claude Opus 5.6" lx:written="ca4ca4372395">
       <segment state="translated">
         <source>A single `<mrk id="m1" translate="no">.cs</mrk>` file with `<mrk id="m2" translate="no">#:</mrk>` directives, which `dotnet run` runs without a project, works in the IDE. Open its folder, then the file: the editor analyses it as such a program. **Build &gt; Build File-Based App** builds it, and **Build &gt; Convert File-Based App to Project** writes a project in a folder beside the file and keeps the file.</source>
-        <target>Un singolo file `<mrk id="m1" translate="no">.cs</mrk>` con direttive `<mrk id="m2" translate="no">#:</mrk>`, che `dotnet run` esegue senza progetto, funziona nell'IDE. Apri la sua cartella, poi il file: l'editor lo analizza come un programma di questo tipo. **Genera &gt; Genera app basata su file** lo compila, e **Genera &gt; Converti app basata su file in progetto** scrive un progetto in una cartella accanto al file e conserva il file.</target>
+        <target>Un singolo file `<mrk id="m1" translate="no">.cs</mrk>` con direttive `<mrk id="m2" translate="no">#:</mrk>`, che `dotnet run` esegue senza progetto, funziona nell'IDE. Apri la sua cartella, poi il file: l'editor lo analizza come un programma di questo tipo. **Compila &gt; Compila app basata su file** lo compila, e **Compila &gt; Converti app basata su file in progetto** scrive un progetto in una cartella accanto al file e conserva il file.</target>
       </segment>
     </unit>
     <unit id="u-d9b6a194772e" name="file-based-apps/3995b7925191" its:tool="Claude Opus 5.6" lx:written="265654a502cf">
@@ -12745,7 +12745,7 @@
     <unit id="u-2cb09cead8c6" name="file-properties/83db027a872c" its:tool="Claude Opus 5.6" lx:written="627699f3da40">
       <segment state="translated">
         <source>**Build Action** says what the build does with the file, such as `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` or `<mrk id="m4" translate="no">None</mrk>`. The list holds the actions of the project.</source>
-        <target>**Azione di costruzione** indica che cosa fa la compilazione con il file, ad esempio `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` o `<mrk id="m4" translate="no">None</mrk>`. L'elenco contiene le azioni del progetto.</target>
+        <target>**Azione di compilazione** indica che cosa fa la compilazione con il file, ad esempio `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` o `<mrk id="m4" translate="no">None</mrk>`. L'elenco contiene le azioni del progetto.</target>
       </segment>
     </unit>
     <unit id="u-b70ee2ea3ab1" name="file-properties/6c48c4d1b4a8" its:tool="Claude Opus 5.6" lx:written="788253213809">
@@ -12757,7 +12757,7 @@
     <unit id="u-da3bb2037cba" name="file-properties/a8902bb8dfe2" its:tool="Claude Opus 5.6" lx:written="1f5ff3731665">
       <segment state="translated">
         <source>**Custom Tool** and **Custom Tool Namespace** name the tool that makes code from the file, as for [text templates](text-<mrk id="m1" translate="no">templates.md</mrk>).</source>
-        <target>**Strumenti Personali** e **Namespace dello strumento opzionale** indicano lo strumento che genera codice dal file, come per i [modelli di testo](text-<mrk id="m1" translate="no">templates.md</mrk>).</target>
+        <target>**Strumento personalizzato** e **Namespace dello strumento opzionale** indicano lo strumento che genera codice dal file, come per i [modelli di testo](text-<mrk id="m1" translate="no">templates.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-1144aed2abe4" name="file-properties/d65d9615f5af" its:tool="Claude Opus 5.6" lx:written="074ded25bcd4">
@@ -12829,7 +12829,7 @@
     <unit id="u-e877ac7d32e9" name="delete/1a1bbe80f170" its:tool="Claude Opus 5.6" lx:written="ce14262d3132">
       <segment state="translated">
         <source>OpenDevelop keeps your answer. To change it, use **Use recycle bin when deleting files** in **Tools &gt; Options &gt; General &gt; Load/Save**. If the recycle bin does not take a file, the file stays where it is.</source>
-        <target>OpenDevelop conserva la tua risposta. Per cambiarla, usa **Usa Cestino quando elimini files** in **Strumenti &gt; Opzioni &gt; Generale &gt; Carica/Salva**. Se il Cestino non accetta un file, il file resta dove si trova.</target>
+        <target>OpenDevelop conserva la tua risposta. Per cambiarla, usa **Usa Cestino quando elimini i file** in **Strumenti &gt; Opzioni &gt; Generale &gt; Carica/Salva**. Se il Cestino non accetta un file, il file resta dove si trova.</target>
       </segment>
     </unit>
     <unit id="u-a22b277fdde8" name="delete/3c441fa944b9" its:tool="Claude Opus 5.6" lx:written="441ddfc6ec61">
@@ -12877,7 +12877,7 @@
     <unit id="u-48f12d6a34b8" name="references-and-packages/0332ac7f3f55" its:tool="Claude Opus 5.6" lx:written="804041772e19">
       <segment state="translated">
         <source>**Project &gt; Add Reference** adds another project or an assembly to the selected project. **Project &gt; Manage Packages** installs NuGet packages; see [Building](building.md#packages).</source>
-        <target>**Progetto &gt; Aggiungi riferimento** aggiunge un altro progetto o un assembly al progetto selezionato. **Progetto &gt; Gestisce i Pacchetti** installa i pacchetti NuGet; vedi [Compilazione](building.md#packages).</target>
+        <target>**Progetto &gt; Aggiungi riferimento** aggiunge un altro progetto o un assembly al progetto selezionato. **Progetto &gt; Gestisci pacchetti** installa i pacchetti NuGet; vedi [Compilazione](building.md#packages).</target>
       </segment>
     </unit>
     <unit id="u-9da79fabd061" name="#the-startup-project" its:tool="Claude Opus 5.6" lx:written="a988706cdf95">
@@ -15059,7 +15059,7 @@
     <unit id="u-f9bf17e8c3fc" name="#the-unit-tests-pad-shows-no-tests-or-cannot-run-them" its:tool="Claude Opus 5.6" lx:written="52a4b8912ebf">
       <segment state="translated">
         <source>The Unit Tests pad shows no tests, or cannot run them</source>
-        <target>Il riquadro Unità di Test non mostra test o non può eseguirli</target>
+        <target>Il riquadro Unit test non mostra test o non può eseguirli</target>
       </segment>
     </unit>
     <unit id="u-f865aaeaefd0" name="the-unit-tests-pad-shows-no-tests-or-cannot-run-them/c338e949b7a2" its:tool="Claude Opus 5.6" lx:written="16bd22e9142d">

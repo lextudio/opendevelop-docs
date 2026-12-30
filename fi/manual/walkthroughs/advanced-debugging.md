@@ -28,11 +28,11 @@ Aseta keskeytyskohta napsauttamalla marginaalia total += Square(i) -rivin vasemm
 
 ## 3. Tarkastele ja muuta arvoja {#inspect}
 
-Vie kohdistin sanaan total ja paina Vaihto+F9. Pikavalvonta näyttää sen arvon ja laskee myös lausekkeita, kuten total / i. Paikalliset muuttujat -paneelissa (Näytä > Debug ikkuna > Paikalliset muuttujat) voit antaa i:lle toisen arvon, jolla ohjelma jatkaa.
+Vie kohdistin sanaan total ja paina Vaihto+F9. Pikavalvonta näyttää sen arvon ja laskee myös lausekkeita, kuten total / i. Paikalliset muuttujat -paneelissa (Näytä > Virheenkorjaus > Paikalliset muuttujat) voit antaa i:lle toisen arvon, jolla ohjelma jatkaa.
 
 ## 4. Astu sinne, minne haluat {#step}
 
-F11 siirtyy Square-metodiin, Vaihto+F11 palaa sieltä ja F10 ohittaa kutsun. Napsauta riviä hiiren kakkospainikkeella ja valitse "Aja kursorilla" päästäksesi sinne kerralla tai "Aseta nykytilanne" jatkaaksesi sieltä suorittamatta välissä olevia rivejä.
+F11 siirtyy Square-metodiin, Vaihto+F11 palaa sieltä ja F10 ohittaa kutsun. Napsauta riviä hiiren kakkospainikkeella ja valitse "Aja kohdistimeen asti" päästäksesi sinne kerralla tai "Aseta nykyinen lause" jatkaaksesi sieltä suorittamatta välissä olevia rivejä.
 
 ## 5. Kirjoita tulosteeseen pysähtymisen sijaan {#log}
 
@@ -42,7 +42,7 @@ Napsauta keskeytyskohtaa hiiren kakkospainikkeella, tyhjennä ehto, valitse "Lok
 {i}: {total}
 ```
 
-Paina F5. Ohjelma ei pysähdy, ja Ulostulo-paneeli näyttää jokaisen kierroksen arvot.
+Paina F5. Ohjelma ei pysähdy, ja Tuloste-paneeli näyttää jokaisen kierroksen arvot.
 
 ## 6. Pysähdy poikkeuksiin {#exceptions}
 
@@ -50,7 +50,7 @@ Virheenkorjain pysähtyy poikkeukseen, jota kukaan ei käsittele, ja näyttää 
 
 ## 7. Tarkastele säikeitä ja tehtäviä {#threads}
 
-Kun ohjelma on keskeytetty, Näytä > Aja Koodi sisältää paneelit tähän: Rinnakkaiset pinot piirtää kaikkien säikeiden kutsut yhteen kuvaan, Tehtävät luettelee keskeneräiset asynkroniset työt ja Kierteet antaa vaihtaa säikeeseen tai jäädyttää sen.
+Kun ohjelma on keskeytetty, Näytä > Virheenkorjaus sisältää paneelit tähän: Rinnakkaiset pinot piirtää kaikkien säikeiden kutsut yhteen kuvaan, Tehtävät luettelee keskeneräiset asynkroniset työt ja Säikeet antaa vaihtaa säikeeseen tai jäädyttää sen.
 
 ## 8. Muuta koodia ohjelman ollessa käynnissä {#hot-reload}
 
@@ -64,11 +64,11 @@ while (true)
 }
 ```
 
-Paina F5. Muuta sitten n \* n muotoon n + n ja valitse Aja Koodi > Ota Hot Reload -muutokset käyttöön. Käynnissä oleva ohjelma tulostaa uuden tuloksen.
+Paina F5. Muuta sitten n \* n muotoon n + n ja valitse Virheenkorjaus > Ota Hot Reload -muutokset käyttöön. Käynnissä oleva ohjelma tulostaa uuden tuloksen.
 
 ## 9. Virheenkorjaa jo käynnissä oleva ohjelma {#attach}
 
-Aja Koodi > Liity prosessiin yhdistää käynnissä olevaan .NET-ohjelmaan, ja "Irrota" antaa sen jatkaa. Aja Koodi > Tallenna vedos nimellä säilyttää keskeytetyn ohjelman tilan tiedostoon, jonka "Virheenkorjaa muistivedos" avaa myöhemmin.
+Virheenkorjaus > Liity prosessiin yhdistää käynnissä olevaan .NET-ohjelmaan, ja "Irrota" antaa sen jatkaa. Virheenkorjaus > Tallenna vedos nimellä säilyttää keskeytetyn ohjelman tilan tiedostoon, jonka "Virheenkorjaa muistivedos" avaa myöhemmin.
 
 ## 10. Jatka tästä {#more}
 

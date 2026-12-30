@@ -7173,7 +7173,7 @@
     <unit id="u-b1ea76b8829a" name="look-at-the-program/2c6fdde88241" its:tool="Claude Opus 5.6" lx:written="f8622f8e7c61">
       <segment state="translated">
         <source>| **Callstack** | The calls that led to the current line; double-click one to go to it |</source>
-        <target>| **Kall-stabel** | Kallene som førte til den gjeldende linjen; dobbeltklikk på et kall for å gå til det |</target>
+        <target>| **Kallstakk** | Kallene som førte til den gjeldende linjen; dobbeltklikk på et kall for å gå til det |</target>
       </segment>
     </unit>
     <unit id="u-0c3a3e2f2461" name="look-at-the-program/8e205ab000ee" its:tool="Claude Opus 5.6" lx:written="e618af62db4b">
@@ -7221,7 +7221,7 @@
     <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="5aa355cc4280">
       <segment state="translated">
         <source>**Debug &gt; Attach to Process** connects the debugger to a running <mrk id="m1" translate="no">.NET</mrk> program. **Debug &gt; Debug executable** starts a program that is not part of the solution. You can also attach while you already debug a program.</source>
-        <target>**Feilsøking &gt; Knytt til prosess** kobler feilsøkeren til et <mrk id="m1" translate="no">.NET</mrk>-program som kjører. **Feilsøking &gt; Feilsøk kjørbar fil** starter et program som ikke er en del av løsningen. Du kan også knytte feilsøkeren til et program mens du allerede feilsøker et annet.</target>
+        <target>**Feilsøking &gt; Koble til prosess** kobler feilsøkeren til et <mrk id="m1" translate="no">.NET</mrk>-program som kjører. **Feilsøking &gt; Feilsøk kjørbar fil** starter et program som ikke er en del av løsningen. Du kan også knytte feilsøkeren til et program mens du allerede feilsøker et annet.</target>
       </segment>
     </unit>
     <unit id="u-757e570f642b" name="debug-something-that-already-runs/53f8e666ebd1" its:tool="Claude Opus 5.6" lx:written="958ec6fde4ea">
@@ -7323,7 +7323,7 @@
     <unit id="u-3383a21b839e" name="decompiled-code/ac081794822a" its:tool="Claude Opus 5.6" lx:written="a5c7fd18f9d1">
       <segment state="translated">
         <source>The **Callstack** window leaves out the frames of libraries. Right-click in it and choose **Show External Code**. The decompiled frame in which the program stopped is always in the list.</source>
-        <target>Vinduet **Kall-stabel** utelater rammene fra biblioteker. Høyreklikk i det og velg **Vis ekstern kode**. Den dekompilerte rammen som programmet stoppet i, er alltid i listen.</target>
+        <target>Vinduet **Kallstakk** utelater rammene fra biblioteker. Høyreklikk i det og velg **Vis ekstern kode**. Den dekompilerte rammen som programmet stoppet i, er alltid i listen.</target>
       </segment>
     </unit>
     <unit id="u-2343e86584e6" name="decompiled-code/0f7534d11415" its:tool="Claude Opus 5.6" lx:written="8deecd197541">
@@ -7419,7 +7419,7 @@
     <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="ab9c1971c0ed">
       <segment state="translated">
         <source>The **Callstack** window then shows the calls of both languages in one list. The local variables and parameters of C++ functions are shown with their structures, and **Step into**, **Step over** and **Step out** go from C# into C++ and back.</source>
-        <target>Vinduet **Kall-stabel** viser da kallene i begge språkene i én liste. De lokale variablene og parameterne i C++-funksjoner vises med strukturene sine, og **Gå inn**, **Gå over** og **Gå ut** går fra C# inn i C++ og tilbake.</target>
+        <target>Vinduet **Kallstakk** viser da kallene i begge språkene i én liste. De lokale variablene og parameterne i C++-funksjoner vises med strukturene sine, og **Gå inn**, **Gå over** og **Gå ut** går fra C# inn i C++ og tilbake.</target>
       </segment>
     </unit>
     <unit id="u-b1b34e285d34" name="native-code/07720947922e" its:tool="Claude Opus 5.6" lx:written="03e519e631fb">
@@ -7443,7 +7443,7 @@
     <unit id="u-ad0a3e793c50" name="native-code/9ec3a3c6fef9" its:tool="Claude Opus 5.6" lx:written="e62b1957c575">
       <segment state="translated">
         <source>It is for programs that you start with F5, not for **Attach to Process**.</source>
-        <target>Det er for programmer som du starter med F5, ikke for **Knytt til prosess**.</target>
+        <target>Det er for programmer som du starter med F5, ikke for **Koble til prosess**.</target>
       </segment>
     </unit>
     <unit id="u-add6cc6e198e" name="native-code/b35a351c84bc" its:tool="Claude Opus 5.6" lx:written="11776fd3e596">
@@ -7509,7 +7509,7 @@
     <unit id="u-d0fef8a3f5b8" name="change-code-while-it-runs/af1386487f18" its:tool="Claude Opus 5.6" lx:written="42daba3e4ebb">
       <segment state="translated">
         <source>C# Hot Reload also works after **Debug &gt; Attach to Process** if the program was started with the environment variable `DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. I tried it on macOS with a console app: a change that was not saved was applied. It has not run on Linux. When the program cannot take edits, for example because the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. For containers, see [Container Manager](extra-addins.md#container-manager).</source>
-        <target>C# Hot Reload virker også etter **Feilsøking &gt; Knytt til prosess** hvis programmet ble startet med miljøvariabelen `DOTNET_MODIFIABLE_ASSEMBLIES=debug` og er versjonen som ligger i resultatmappen til prosjektet ditt. Jeg prøvde det på macOS med en konsollapp: En endring som ikke var lagret, ble tatt i bruk. Det har ikke vært kjørt på Linux. Når programmet ikke kan ta imot endringer, for eksempel fordi variabelen mangler, har utdataene **Feilsøking** en linje som begynner med «No Hot Reload:» og oppgir årsaken. For containere kan du se [Container Manager](extra-addins.md#container-manager).</target>
+        <target>C# Hot Reload virker også etter **Feilsøking &gt; Koble til prosess** hvis programmet ble startet med miljøvariabelen `DOTNET_MODIFIABLE_ASSEMBLIES=debug` og er versjonen som ligger i resultatmappen til prosjektet ditt. Jeg prøvde det på macOS med en konsollapp: En endring som ikke var lagret, ble tatt i bruk. Det har ikke vært kjørt på Linux. Når programmet ikke kan ta imot endringer, for eksempel fordi variabelen mangler, har utdataene **Feilsøking** en linje som begynner med «No Hot Reload:» og oppgir årsaken. For containere kan du se [Container Manager](extra-addins.md#container-manager).</target>
       </segment>
     </unit>
     <unit id="u-ed0dbeebd446" name="#more-debugger-windows" its:tool="Claude Opus 5.6" lx:written="e2d6ceadddad">
@@ -7527,7 +7527,7 @@
     <unit id="u-e827fdf68657" name="more-debugger-windows/3164f1121ab3" its:tool="Claude Opus 5.6" lx:written="e346238b9610">
       <segment state="translated">
         <source>**More windows.** **Autos**, **Parallel Stacks**, **Memory**, **Registers** and **Disassembly** are new. **QuickWatch** (Shift+F9) evaluates an expression and follows it while you step. In the **Threads** window you can freeze and switch threads, and flag the ones that you want to find again; I did not try flags.</source>
-        <target>**Flere vinduer.** **Auto**, **Parallelle stabler**, **Minne**, **Registre** og **Demontering** er nye. **Hurtigovervåking** (Shift+F9) evaluerer et uttrykk og følger det mens du kjører trinnvis. I vinduet **Tråder** kan du fryse og bytte tråder og flagge dem som du vil finne igjen; flagg prøvde jeg ikke.</target>
+        <target>**Flere vinduer.** **Auto**, **Parallelle stabler**, **Minne**, **Registre** og **Disassemblering** er nye. **Hurtigovervåking** (Shift+F9) evaluerer et uttrykk og følger det mens du kjører trinnvis. I vinduet **Tråder** kan du fryse og bytte tråder og flagge dem som du vil finne igjen; flagg prøvde jeg ikke.</target>
       </segment>
     </unit>
     <unit id="u-bb37b5292171" name="more-debugger-windows/16b476bd5b09" its:tool="Claude Opus 5.6" lx:written="e096f5143444">
@@ -7575,7 +7575,7 @@
     <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="50ea92cedc6c">
       <segment state="translated">
         <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
-        <target>**Finne en verdi.** **Lokale variabler**, **Auto** og **Overvåking** har et søkefelt som leter etter et navn, en verdi eller en type, også inne i utvidede verdier. Det er skjult til du trenger det: Trykk på Ctrl+F i panelet, eller høyreklikk ved siden av radene og velg **Finn** på menyen. Escape lukker det og viser alle verdiene igjen. **Vis verdier i hexadesimal** på hurtigmenyen for en verdi endrer hvordan alle tall vises.</target>
+        <target>**Finne en verdi.** **Lokale variabler**, **Auto** og **Overvåking** har et søkefelt som leter etter et navn, en verdi eller en type, også inne i utvidede verdier. Det er skjult til du trenger det: Trykk på Ctrl+F i panelet, eller høyreklikk ved siden av radene og velg **Finn** på menyen. Escape lukker det og viser alle verdiene igjen. **Vis verdier heksadesimalt** på hurtigmenyen for en verdi endrer hvordan alle tall vises.</target>
       </segment>
     </unit>
     <unit id="u-f1549e0cc081" name="more-debugger-windows/b1e7c1b9ec39" its:tool="Claude Opus 5.6" lx:written="7e6fd14ec409">
@@ -11477,7 +11477,7 @@
     <unit id="u-b5542bb919d1" name="language-of-the-ide/4509fd50a374" its:tool="Claude Opus 5.6" lx:written="bca044ce3ad0">
       <segment state="translated">
         <source>Choose the language of the menus and windows in **Tools &gt; Options &gt; General &gt; UI Language**. Besides English there are 21: Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Portugal and Brazil), Romanian, Russian, Spanish (Spain and Mexico), Swedish and Turkish.</source>
-        <target>Velg språket for menyene og vinduene i **Verktøy &gt; Alternativer &gt; Generelt &gt; UI språk**. I tillegg til engelsk er det 21: finsk, fransk, italiensk, japansk, kinesisk (forenklet og tradisjonell), koreansk, nederlandsk, norsk, polsk, portugisisk (Portugal og Brasil), rumensk, russisk, spansk (Spania og Mexico), svensk, tsjekkisk, tyrkisk, tysk og ungarsk.</target>
+        <target>Velg språket for menyene og vinduene i **Verktøy &gt; Alternativer &gt; Generelt &gt; UI-språk**. I tillegg til engelsk er det 21: finsk, fransk, italiensk, japansk, kinesisk (forenklet og tradisjonell), koreansk, nederlandsk, norsk, polsk, portugisisk (Portugal og Brasil), rumensk, russisk, spansk (Spania og Mexico), svensk, tsjekkisk, tyrkisk, tysk og ungarsk.</target>
       </segment>
     </unit>
     <unit id="u-2d59ca0a78e8" name="language-of-the-ide/9bb43a6da1db" its:tool="Claude Opus 5.6" lx:written="b879e4394df9">
@@ -12757,7 +12757,7 @@
     <unit id="u-da3bb2037cba" name="file-properties/a8902bb8dfe2" its:tool="Claude Opus 5.6" lx:written="438bdca85deb">
       <segment state="translated">
         <source>**Custom Tool** and **Custom Tool Namespace** name the tool that makes code from the file, as for [text templates](text-<mrk id="m1" translate="no">templates.md</mrk>).</source>
-        <target>**Egendefinert verktøy** og **Egendefinert verktøy navnerom** angir verktøyet som lager kode av filen, som for [tekstmaler](text-<mrk id="m1" translate="no">templates.md</mrk>).</target>
+        <target>**Egendefinert verktøy** og **Navnerom for egendefinert verktøy** angir verktøyet som lager kode av filen, som for [tekstmaler](text-<mrk id="m1" translate="no">templates.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-1144aed2abe4" name="file-properties/d65d9615f5af" its:tool="Claude Opus 5.6" lx:written="51b4583334c6">

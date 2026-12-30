@@ -35,7 +35,7 @@ Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Naučte se C#](w
 |---|---|---|
 | Spustit v ladicím programu | **Ladění > Spustit** | F5 |
 | Spustit bez ladicího programu | **Ladění > Spustit bez ladění** | Ctrl+F5 |
-| Nastavit nebo odebrat zarážku | **Ladění > Přepnout breakpoint** | F7 |
+| Nastavit nebo odebrat zarážku | **Ladění > Přepnout zarážku** | F7 |
 | Provést řádek | **Ladění > Krok bez vnořování** | F10 |
 | Vstoupit do metody, kterou řádek volá | **Ladění > Krok (s vnořováním)** | F11 |
 | Dokončit metodu a zastavit v metodě, která ji volala | **Ladění > Provést zbytek metody** | Shift+F11 |
@@ -50,11 +50,11 @@ Když je program zastavený, najdete v místní nabídce editoru také příkazy
 
 Klikněte pravým tlačítkem na zarážku a změňte, kdy se na ní program zastaví:
 
-- **Podmíněný**: jen když je splněn výraz, například `i == 2`.
+- **Podmíněná**: jen když je splněn výraz, například `i == 2`.
 - **Počet zásahů**: jen když program k řádku došel tolikrát, kolikrát určíte. Napište `5`, `>=5` nebo `%3` pro každý třetí průchod.
 - **Protokolovat**: nezastavovat, ale zapsat zprávu do výstupu.
 
-Panel **Breakpointy** uvádí všechny zarážky. Zarážku v něm můžete zakázat, aniž byste o ni přišli.
+Panel **Zarážky** uvádí všechny zarážky. Zarážku v něm můžete zakázat, aniž byste o ni přišli.
 
 ## Prohlížení programu {#look-at-the-program}
 
@@ -196,7 +196,7 @@ Okno **Registry** obsahuje také vektorové registry a řídicí registry pro pl
 
 **Kolekce.** Vizualizér seznamu nebo pole zobrazuje jeden řádek pro každou položku a jeden sloupec pro každý její člen. Řádky můžete filtrovat, řadit a exportovat do souboru CSV. Vyzkoušeno to nebylo.
 
-**Zarážky, které umí víc.** Kliknutím pravým tlačítkem na zarážku ji můžete nastavit jako **Dočasná**, aby se odebrala, jakmile se na ní program zastaví, omezit ji na vlákno nebo proces příkazem **Filtr** nebo ji příkazem **Čekat na** nechat čekat na jinou zarážku. Přidělte zarážkám **Popisky** a seskupte je tak v okně **Breakpointy**. Zaškrtávací políčko skupiny zapne nebo vypne všechny její zarážky. Příkazy **Exportovat zarážky** a **Importovat zarážky** je uloží do souboru a znovu z něj načtou. Příkazy **Filtr** a **Čekat na** vyzkoušeny nebyly.
+**Zarážky, které umí víc.** Kliknutím pravým tlačítkem na zarážku ji můžete nastavit jako **Dočasná**, aby se odebrala, jakmile se na ní program zastaví, omezit ji na vlákno nebo proces příkazem **Filtr** nebo ji příkazem **Čekat na** nechat čekat na jinou zarážku. Přidělte zarážkám **Popisky** a seskupte je tak v okně **Zarážky**. Zaškrtávací políčko skupiny zapne nebo vypne všechny její zarážky. Příkazy **Exportovat zarážky** a **Importovat zarážky** je uloží do souboru a znovu z něj načtou. Příkazy **Filtr** a **Čekat na** vyzkoušeny nebyly.
 
 **Pohyb v programu.** Příkaz **Vynutit spuštění ke kurzoru** dojde na řádek s kurzorem a cestou ignoruje zarážky. Příkaz **Zobrazit další příkaz** vás po prohlížení jiného kódu vrátí na příkaz, který se provede jako další. Panel nástrojů **Ladění** uvádí při pozastavení programu vlákna a rámce zásobníku. Z těchto tří věcí byla vyzkoušena jen první.
 

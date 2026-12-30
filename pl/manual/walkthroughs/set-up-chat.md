@@ -52,7 +52,7 @@ Otwórz rozwiązanie, wpisz pytanie, na przykład „Co robi ten projekt?”, i 
 
 ## 5. Pozwól uzupełniać Twój kod {#complete}
 
-W edytorze naciśnij Alt+\\, aby poprosić o sugestię, i Tab, aby ją przyjąć. Agenta i model do tego ustawisz w Narzędzia > Opcje > Edytor tekstu > Uzupełnianie AI.
+W edytorze naciśnij Alt+\\, aby poprosić o sugestię, i Tab, aby ją przyjąć. Agenta i model do tego ustawisz w Narzędzia > Opcje > Edytor Tekstu > Uzupełnianie AI.
 
 ## Więcej informacji {#read-more}
 

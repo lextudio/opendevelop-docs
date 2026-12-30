@@ -30,13 +30,13 @@ Knapp i IDE:n: **Kör filbaserad app**
 
 ## 4. Stanna vid en brytpunkt {#breakpoint}
 
-Klicka i marginalen till vänster om raden med Console.WriteLine för att sätta en brytpunkt och starta sedan felsökaren med den här knappen. När programmet stannar tittar du på i och name i panelen "Lokala variabler" (Visa > Debug > Lokala variabler). F10 går till nästa rad, F5 fortsätter.
+Klicka i marginalen till vänster om raden med Console.WriteLine för att sätta en brytpunkt och starta sedan felsökaren med den här knappen. När programmet stannar tittar du på i och name i panelen "Lokala variabler" (Visa > Felsök > Lokala variabler). F10 går till nästa rad, F5 fortsätter.
 
 Knapp i IDE:n: **Felsök filbaserad app**
 
 ## 5. Ge det ett argument {#arguments}
 
-Välj "Debug > Startinställningar för filbaserad app". Ange argumenten i filen som öppnas, spara den och kör programmet igen:
+Välj "Felsök > Startinställningar för filbaserad app". Ange argumenten i filen som öppnas, spara den och kör programmet igen:
 
 ```json
 "commandLineArgs": "Ada"

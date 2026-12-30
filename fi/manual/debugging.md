@@ -33,8 +33,8 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Opi C#](walkthroughs/l
 
 | Mitä haluat tehdä | Komento | Pikanäppäin |
 |---|---|---|
-| Käynnistä virheenkorjaimessa | **Virheenkorjaus > AJA** | F5 |
-| Käynnistä ilman virheenkorjainta | **Virheenkorjaus > Aja ilman kääntäjää** | Ctrl+F5 |
+| Käynnistä virheenkorjaimessa | **Virheenkorjaus > Aja** | F5 |
+| Käynnistä ilman virheenkorjainta | **Virheenkorjaus > Aja ilman virheenkorjausta** | Ctrl+F5 |
 | Aseta tai poista keskeytyskohta | **Virheenkorjaus > Vaihda keskeytyskohta** | F7 |
 | Suorita rivi | **Virheenkorjaus > Astu yli** | F10 |
 | Siirry metodiin, jota rivi kutsuu | **Virheenkorjaus > Astu sisään** | F11 |
@@ -44,7 +44,7 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Opi C#](walkthroughs/l
 | Lopeta ohjelma | **Virheenkorjaus > Pysäytä prosessi** | Vaihto+F5 |
 | Lopeta virheenkorjaus ja anna ohjelman jatkaa | **Virheenkorjaus > Irrota** | |
 
-Kun ohjelma on pysähtynyt, editorin pikavalikossa ovat myös komennot **Aja kursorilla** ja **Aseta nykytilanne**.
+Kun ohjelma on pysähtynyt, editorin pikavalikossa ovat myös komennot **Aja kohdistimeen asti** ja **Aseta nykyinen lause**.
 
 ## Keskeytyskohdat, jotka tekevät enemmän {#breakpoints-that-do-more}
 
@@ -73,7 +73,7 @@ Nämä paneelit ovat valikossa **Näytä > Virheenkorjaus**:
 
 F5 käynnistää käynnistysprojektin, jonka asetat valitsemalla **Projekti > Aseta käynnistysprojektiksi**. Virheenkorjauksen työkalurivin luettelossa ovat projektin tiedoston `Properties/launchSettings.json` profiilit, joissa asetetaan argumentit, ympäristömuuttujat ja URL-osoitteet. Jos projektilla on useita kohdealustoja, luettelo määrää myös, mikä niistä suoritetaan.
 
-Kansiolle, jonka [avaat ilman ratkaisua](projects.md#open-a-folder), voi tehdä virheenkorjauksen kansion tiedoston `.vscode/launch.json` avulla. Kokeilin yhtä `node`-määritystä: työkalurivin **AJA**-painike käynnisti ohjelman sen argumenteilla (`args`), ja ohjelma pysähtyi keskeytyskohtaan. Tämä vaatii Node.js:n. Muita määritystyyppejä ei ole kokeiltu.
+Kansiolle, jonka [avaat ilman ratkaisua](projects.md#open-a-folder), voi tehdä virheenkorjauksen kansion tiedoston `.vscode/launch.json` avulla. Kokeilin yhtä `node`-määritystä: työkalurivin **Aja**-painike käynnisti ohjelman sen argumenteilla (`args`), ja ohjelma pysähtyi keskeytyskohtaan. Tämä vaatii Node.js:n. Muita määritystyyppejä ei ole kokeiltu.
 
 ## Tee virheenkorjaus jo käynnissä olevalle ohjelmalle {#debug-something-that-already-runs}
 
@@ -88,7 +88,7 @@ Lopeta virheenkorjaus jollakin näistä:
 
 Molemmat vaikuttavat kaikkiin ohjelmiin, joille teet virheenkorjausta. Ohjelma, johon liityit, jatkaa myös, kun suljet OpenDevelopin. Kokeilin näitä kahta komentoa macOS:ssä konsolisovelluksilla, en Windowsissa tai Linuxissa, enkä kokeillut OpenDevelopin sulkemista.
 
-**Virheenkorjaus > Liitä uudelleen prosessiin** liittää virheenkorjaimen uudelleen viimeisimpään ohjelmaan, myös silloin, kun ohjelma on välillä käynnistetty uudelleen. Kokeilin tätä konsolisovelluksella macOS:ssä.
+**Virheenkorjaus > Liity uudelleen prosessiin** liittää virheenkorjaimen uudelleen viimeisimpään ohjelmaan, myös silloin, kun ohjelma on välillä käynnistetty uudelleen. Kokeilin tätä konsolisovelluksella macOS:ssä.
 
 ## Tee virheenkorjaus usealle ohjelmalle {#debug-several-programs}
 

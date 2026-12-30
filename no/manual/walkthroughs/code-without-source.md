@@ -50,7 +50,7 @@ Merk deretter trinnet som fullført.
 
 ## 5. Gå inn i biblioteket {#step}
 
-Klikk i margen til venstre for linjen med Join for å sette et bruddpunkt, og trykk på F5. Når programmet stopper, går F11 inn i biblioteket, og Shift+F11 går ut igjen. Det første steget inn i et bibliotek kan ta et minutt eller mer.
+Klikk i margen til venstre for linjen med Join for å sette et stoppunkt, og trykk på F5. Når programmet stopper, går F11 inn i biblioteket, og Shift+F11 går ut igjen. Det første steget inn i et bibliotek kan ta et minutt eller mer.
 
 ## 6. Åpne en hvilken som helst .NET-fil {#assembly}
 

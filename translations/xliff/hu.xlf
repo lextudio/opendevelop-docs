@@ -5013,7 +5013,7 @@
     <unit id="u-c1dd922f920e" name="conventions/f519ff81c5a3" its:tool="Claude Opus 5.6" lx:written="39c60ed3ff3b">
       <segment state="translated">
         <source>**Build &gt; Build Solution** means: open the **Build** menu and choose **Build Solution**. **Tools &gt; Options** opens the options window; the names after it are the category and the page in that window.</source>
-        <target>A **Szerkeszt &gt; Megoldás Összeszerkesztése** jelentése: nyissa meg a **Szerkeszt** menüt, és válassza a **Megoldás Összeszerkesztése** parancsot. Az **Eszközök &gt; Beállítások** parancs a beállítások ablakát nyitja meg; az utána álló nevek az ablakban lévő kategóriát és lapot jelölik.</target>
+        <target>Az **Összeállítás &gt; Megoldás összeállítása** jelentése: nyissa meg az **Összeállítás** menüt, és válassza a **Megoldás összeállítása** parancsot. Az **Eszközök &gt; Beállítások** parancs a beállítások ablakát nyitja meg; az utána álló nevek az ablakban lévő kategóriát és lapot jelölik.</target>
       </segment>
     </unit>
     <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Opus 5.6" lx:written="ae733af18444">
@@ -7089,7 +7089,7 @@
     <unit id="u-806332bca084" name="commands/814934debd2d" its:tool="Claude Opus 5.6" lx:written="92ce662d5270">
       <segment state="translated">
         <source>| End the program | **Debug &gt; Stop process** | Shift+F5 |</source>
-        <target>| A program befejezése | **Nyomkövetés &gt; Folyamat leállítás** | Shift+F5 |</target>
+        <target>| A program befejezése | **Nyomkövetés &gt; Folyamat leállítása** | Shift+F5 |</target>
       </segment>
     </unit>
     <unit id="u-1169098736ee" name="commands/74548dd724e7" its:tool="Claude Opus 5.6" lx:written="0fc0afd6d687">
@@ -7101,7 +7101,7 @@
     <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="d922b00ce39f">
       <segment state="translated">
         <source>While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.</source>
-        <target>Amíg a program áll, a szerkesztő helyi menüjében a **Futtatás a kurzorig** és a **Jelenlegi kifejezés beállítása** parancs is megtalálható.</target>
+        <target>Amíg a program áll, a szerkesztő helyi menüjében a **Futtatás a kurzorig** és a **Jelenlegi utasítás beállítása** parancs is megtalálható.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="27d27fae9e36">
@@ -7239,7 +7239,7 @@
     <unit id="u-05653e0602f7" name="debug-something-that-already-runs/3282fbc2872d" its:tool="Claude Opus 5.6" lx:written="14dd4be1ad4a">
       <segment state="translated">
         <source>| **Debug &gt; Stop process** | Runs on | Ends |</source>
-        <target>| **Nyomkövetés &gt; Folyamat leállítás** | Tovább fut | Befejeződik |</target>
+        <target>| **Nyomkövetés &gt; Folyamat leállítása** | Tovább fut | Befejeződik |</target>
       </segment>
     </unit>
     <unit id="u-7ca63c462c51" name="debug-something-that-already-runs/d85cfb741228" its:tool="Claude Opus 5.6" lx:written="c1931becbb4f">
@@ -7257,7 +7257,7 @@
     <unit id="u-b46f0955bf44" name="debug-something-that-already-runs/99cd9d332674" its:tool="Claude Opus 5.6" lx:written="7419b337e9a0">
       <segment state="translated">
         <source>**Debug &gt; Reattach to Process** attaches again to the last program, also when it was started again in the meantime. I tried it with a console app on macOS.</source>
-        <target>A **Nyomkövetés &gt; Újracsatolás a folyamathoz** parancs ismét a legutóbbi programhoz csatlakozik, akkor is, ha azt közben újraindították. macOS-en próbáltam ki egy konzolalkalmazással.</target>
+        <target>A **Nyomkövetés &gt; Újracsatlakozás a folyamathoz** parancs ismét a legutóbbi programhoz csatlakozik, akkor is, ha azt közben újraindították. macOS-en próbáltam ki egy konzolalkalmazással.</target>
       </segment>
     </unit>
     <unit id="u-7a592d162729" name="#debug-several-programs" its:tool="Claude Opus 5.6" lx:written="acff385cd584">
@@ -9701,7 +9701,7 @@
     <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="1bacc71c743e">
       <segment state="translated">
         <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Válassza a **Szerkeszt &gt; Megoldás Összeszerkesztése** parancsot, vagy nyomja le az F8 billentyűt. A **Kimenet** panel mutatja, mit csinál az összeállítás. Ha hibákat talál a kódban, a **Hibalista** panel felsorolja őket; duplán kattintva egy hibára odaugorhat.</target>
+        <target>Válassza az **Összeállítás &gt; Megoldás összeállítása** parancsot, vagy nyomja le az F8 billentyűt. A **Kimenet** panel mutatja, mit csinál az összeállítás. Ha hibákat talál a kódban, a **Hibalista** panel felsorolja őket; duplán kattintva egy hibára odaugorhat.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="0f53a4d7c1fa">
@@ -12547,7 +12547,7 @@
     <unit id="u-4671c19f1e49" name="file-based-apps/c7eae80d5e23" its:tool="Claude Opus 5.6" lx:written="13e7cea845ca">
       <segment state="translated">
         <source>A single `<mrk id="m1" translate="no">.cs</mrk>` file with `<mrk id="m2" translate="no">#:</mrk>` directives, which `dotnet run` runs without a project, works in the IDE. Open its folder, then the file: the editor analyses it as such a program. **Build &gt; Build File-Based App** builds it, and **Build &gt; Convert File-Based App to Project** writes a project in a folder beside the file and keeps the file.</source>
-        <target>Az IDE-ben működik az a `<mrk id="m2" translate="no">#:</mrk>` direktívákat tartalmazó egyetlen `<mrk id="m1" translate="no">.cs</mrk>` fájl, amelyet a `dotnet run` projekt nélkül futtat. Nyissa meg a mappáját, majd a fájlt: a szerkesztő ilyen programként elemzi. A **Szerkeszt &gt; Fájlalapú alkalmazás összeszerkesztése** parancs összeállítja, a **Szerkeszt &gt; Fájlalapú alkalmazás átalakítása projektté** parancs pedig projektet ír egy, a fájl melletti mappába, és megtartja a fájlt.</target>
+        <target>Az IDE-ben működik az a `<mrk id="m2" translate="no">#:</mrk>` direktívákat tartalmazó egyetlen `<mrk id="m1" translate="no">.cs</mrk>` fájl, amelyet a `dotnet run` projekt nélkül futtat. Nyissa meg a mappáját, majd a fájlt: a szerkesztő ilyen programként elemzi. Az **Összeállítás &gt; Fájlalapú alkalmazás összeállítása** parancs összeállítja, az **Összeállítás &gt; Fájlalapú alkalmazás átalakítása projektté** parancs pedig projektet ír egy, a fájl melletti mappába, és megtartja a fájlt.</target>
       </segment>
     </unit>
     <unit id="u-d9b6a194772e" name="file-based-apps/3995b7925191" its:tool="Claude Opus 5.6" lx:written="3cffe04e77ca">
@@ -12745,7 +12745,7 @@
     <unit id="u-2cb09cead8c6" name="file-properties/83db027a872c" its:tool="Claude Opus 5.6" lx:written="1d55bcdcaaad">
       <segment state="translated">
         <source>**Build Action** says what the build does with the file, such as `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` or `<mrk id="m4" translate="no">None</mrk>`. The list holds the actions of the project.</source>
-        <target>A **Szerkesztési akció** adja meg, mit tegyen az összeállítás a fájllal, például `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` vagy `<mrk id="m4" translate="no">None</mrk>`. A lista a projektben elérhető műveleteket tartalmazza.</target>
+        <target>Az **Összeállítási művelet** adja meg, mit tegyen az összeállítás a fájllal, például `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` vagy `<mrk id="m4" translate="no">None</mrk>`. A lista a projektben elérhető műveleteket tartalmazza.</target>
       </segment>
     </unit>
     <unit id="u-b70ee2ea3ab1" name="file-properties/6c48c4d1b4a8" its:tool="Claude Opus 5.6" lx:written="b8198e336e44">

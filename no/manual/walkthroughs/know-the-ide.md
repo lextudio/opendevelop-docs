@@ -32,7 +32,7 @@ Merk deretter trinnet som fullført.
 
 ## 5. Velg språk og tema {#options}
 
-Under "Generelt" velger du språket i menyene på siden "UI språk", og "IDE-tema" har lyst, mørkt og blått. De andre sidene har hurtigtastene, redigeringsprogrammet og .NET SDK.
+Under "Generelt" velger du språket i menyene på siden "UI-språk", og "IDE-tema" har lyst, mørkt og blått. De andre sidene har hurtigtastene, redigeringsprogrammet og .NET SDK.
 
 Knapp i IDE-en: **Åpne alternativene**
 

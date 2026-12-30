@@ -46,9 +46,9 @@ Listen ved siden av Kjør-knappen på verktøylinjen inneholder enhetene, emulat
 
 Trykk på F5. OpenDevelop bygger appen, installerer den på enheten og starter den. Første gang tar det noen minutter; panelet "Resultat" viser hvor langt det har kommet.
 
-## 7. Stopp ved et bruddpunkt {#breakpoint}
+## 7. Stopp ved et stoppunkt {#breakpoint}
 
-Sett et bruddpunkt i MainActivity.cs, i metoden OnCreate, eller for iOS i AppDelegate.cs, i metoden FinishedLaunching. Trykk på F5 igjen. Feilsøkeren virker som med et program på denne datamaskinen.
+Sett et stoppunkt i MainActivity.cs, i metoden OnCreate, eller for iOS i AppDelegate.cs, i metoden FinishedLaunching. Trykk på F5 igjen. Feilsøkeren virker som med et program på denne datamaskinen.
 
 ## 8. Endre appen {#change}
 

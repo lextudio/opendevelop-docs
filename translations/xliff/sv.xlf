@@ -5013,7 +5013,7 @@
     <unit id="u-c1dd922f920e" name="conventions/f519ff81c5a3" its:tool="Claude Opus 5.6" lx:written="175594735f2f">
       <segment state="translated">
         <source>**Build &gt; Build Solution** means: open the **Build** menu and choose **Build Solution**. **Tools &gt; Options** opens the options window; the names after it are the category and the page in that window.</source>
-        <target>**Bygg &gt; Bygg Samling** betyder: öppna menyn **Bygg** och välj **Bygg Samling**. **Verktyg &gt; Inställningar** öppnar inställningsfönstret; namnen efter det är kategorin och sidan i det fönstret.</target>
+        <target>**Bygg &gt; Bygg lösning** betyder: öppna menyn **Bygg** och välj **Bygg lösning**. **Verktyg &gt; Inställningar** öppnar inställningsfönstret; namnen efter det är kategorin och sidan i det fönstret.</target>
       </segment>
     </unit>
     <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Opus 5.6" lx:written="0ada90a4659c">
@@ -7101,7 +7101,7 @@
     <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="bdc53d67df77">
       <segment state="translated">
         <source>While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.</source>
-        <target>När programmet har stannat innehåller redigerarens snabbmeny också **Kör till cursor** och **Ange nuvarande påstående**.</target>
+        <target>När programmet har stannat innehåller redigerarens snabbmeny också **Kör till markören** och **Ange aktuell instruktion**.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="5bf7ac2501cc">
@@ -7257,7 +7257,7 @@
     <unit id="u-b46f0955bf44" name="debug-something-that-already-runs/99cd9d332674" its:tool="Claude Opus 5.6" lx:written="431018cbc389">
       <segment state="translated">
         <source>**Debug &gt; Reattach to Process** attaches again to the last program, also when it was started again in the meantime. I tried it with a console app on macOS.</source>
-        <target>**Felsök &gt; Koppla till process igen** ansluter på nytt till det senaste programmet, även när det har startats om under tiden. Jag provade det med en konsolapp på macOS.</target>
+        <target>**Felsök &gt; Återanslut till process** ansluter på nytt till det senaste programmet, även när det har startats om under tiden. Jag provade det med en konsolapp på macOS.</target>
       </segment>
     </unit>
     <unit id="u-7a592d162729" name="#debug-several-programs" its:tool="Claude Opus 5.6" lx:written="f53035eaa3e9">
@@ -9653,7 +9653,7 @@
     <unit id="u-c13c4fcd725f" name="create-the-project/45bd347f9d55" its:tool="Claude Opus 5.6" lx:written="6fcc7ff76a9b">
       <segment state="translated">
         <source>Choose **File &gt; New &gt; Solution**. The New Project window opens. It can take a moment until the list of templates is filled.</source>
-        <target>Välj **Arkiv &gt; Nytt &gt; Samling**. Fönstret Nytt projekt öppnas. Det kan ta en stund innan listan med mallar är fylld.</target>
+        <target>Välj **Arkiv &gt; Nytt &gt; Lösning**. Fönstret Nytt projekt öppnas. Det kan ta en stund innan listan med mallar är fylld.</target>
       </segment>
     </unit>
     <unit id="u-fb3df6c96b80" name="create-the-project/6d6fab1c0060" its:tool="Claude Opus 5.6" lx:written="b62b58de153e">
@@ -9671,7 +9671,7 @@
     <unit id="u-cb623d07d429" name="create-the-project/827d642c4b2c" its:tool="Claude Opus 5.6" lx:written="622ae3859690">
       <segment state="translated">
         <source>Leave **Create directory for solution** selected, and choose **Create**.</source>
-        <target>Låt **Skapa katalog för samlingen** vara markerat och välj **Skapa**.</target>
+        <target>Låt **Skapa katalog för lösningen** vara markerat och välj **Skapa**.</target>
       </segment>
     </unit>
     <unit id="u-ddbeae6a1ded" name="create-the-project/763263197aa2" its:tool="Claude Opus 5.6" lx:written="03a63ba68474">
@@ -9701,7 +9701,7 @@
     <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="4c1fb1d331e0">
       <segment state="translated">
         <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Välj **Bygg &gt; Bygg Samling** eller tryck på F8. Panelen **Utdata** visar vad bygget gör. Om det hittar fel i koden visas de i panelen **Fellista**; dubbelklicka på ett fel för att gå till det.</target>
+        <target>Välj **Bygg &gt; Bygg lösning** eller tryck på F8. Panelen **Utdata** visar vad bygget gör. Om det hittar fel i koden visas de i panelen **Fellista**; dubbelklicka på ett fel för att gå till det.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="42251147820a">
@@ -9725,7 +9725,7 @@
     <unit id="u-bf557c7b78d1" name="open-a-project-you-already-have/4fb8c69d7bf8" its:tool="Claude Opus 5.6" lx:written="42830a50a1e0">
       <segment state="translated">
         <source>Choose **File &gt; Open &gt; Project/Solution** and select a solution or a project file. The projects have to be [SDK-style](projects.md#sdk-style); convert older ones first.</source>
-        <target>Välj **Arkiv &gt; Öppna &gt; Projekt/Samling** och markera en lösning eller en projektfil. Projekten måste vara i [SDK-stil](projects.md#sdk-style); konvertera äldre projekt först.</target>
+        <target>Välj **Arkiv &gt; Öppna &gt; Projekt/lösning** och markera en lösning eller en projektfil. Projekten måste vara i [SDK-stil](projects.md#sdk-style); konvertera äldre projekt först.</target>
       </segment>
     </unit>
     <unit id="u-b8ed2614adec" name="open-a-project-you-already-have/85454e7c87f5" its:tool="Claude Opus 5.6" lx:written="ed0bb629ee69">
@@ -12475,7 +12475,7 @@
     <unit id="u-9f5bd8fdd95f" name="open-a-solution/7922b815db91" its:tool="Claude Opus 5.6" lx:written="44adad857c2f">
       <segment state="translated">
         <source>Choose **File &gt; Open &gt; Project/Solution** (Ctrl+Shift+O) and select a solution file (`<mrk id="m1" translate="no">.sln</mrk>` or `<mrk id="m2" translate="no">.slnx</mrk>`) or a project file. A project file opens in a solution of its own. To create a new one, see [Your first project](first-<mrk id="m3" translate="no">project.md</mrk>).</source>
-        <target>Välj **Arkiv &gt; Öppna &gt; Projekt/Samling** (Ctrl+Skift+O) och markera en lösningsfil (`<mrk id="m1" translate="no">.sln</mrk>` eller `<mrk id="m2" translate="no">.slnx</mrk>`) eller en projektfil. En projektfil öppnas i en egen lösning. Hur du skapar en ny beskrivs i [Ditt första projekt](first-<mrk id="m3" translate="no">project.md</mrk>).</target>
+        <target>Välj **Arkiv &gt; Öppna &gt; Projekt/lösning** (Ctrl+Skift+O) och markera en lösningsfil (`<mrk id="m1" translate="no">.sln</mrk>` eller `<mrk id="m2" translate="no">.slnx</mrk>`) eller en projektfil. En projektfil öppnas i en egen lösning. Hur du skapar en ny beskrivs i [Ditt första projekt](first-<mrk id="m3" translate="no">project.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-771967d8124c" name="#sdk-style" its:tool="Claude Opus 5.6" lx:written="c4eca5b15bc2">
@@ -12745,7 +12745,7 @@
     <unit id="u-2cb09cead8c6" name="file-properties/83db027a872c" its:tool="Claude Opus 5.6" lx:written="43d083372d5a">
       <segment state="translated">
         <source>**Build Action** says what the build does with the file, such as `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` or `<mrk id="m4" translate="no">None</mrk>`. The list holds the actions of the project.</source>
-        <target>**Bygg kommando** anger vad bygget gör med filen, till exempel `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` eller `<mrk id="m4" translate="no">None</mrk>`. Listan innehåller projektets åtgärder.</target>
+        <target>**Byggåtgärd** anger vad bygget gör med filen, till exempel `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` eller `<mrk id="m4" translate="no">None</mrk>`. Listan innehåller projektets åtgärder.</target>
       </segment>
     </unit>
     <unit id="u-b70ee2ea3ab1" name="file-properties/6c48c4d1b4a8" its:tool="Claude Opus 5.6" lx:written="419734dadde4">
@@ -13961,7 +13961,7 @@
     <unit id="u-a407a119e3ce" name="the-start-page/17510d78bce4" its:tool="Claude Opus 5.6" lx:written="8f193405393f">
       <segment state="translated">
         <source>The buttons **Open solution**, **New solution** and **Open GitHub Repository...** below the list. If you have signed in to [GitHub](<mrk id="m1" translate="no">github.md</mrk>), your name is beside them.</source>
-        <target>Knapparna **Öppna Samling**, **Ny Samling** och **Öppna GitHub-lagringsplats...** under listan. Om du har loggat in på [GitHub](<mrk id="m1" translate="no">github.md</mrk>) visas ditt namn bredvid dem.</target>
+        <target>Knapparna **Öppna lösning**, **Ny lösning** och **Öppna GitHub-lagringsplats...** under listan. Om du har loggat in på [GitHub](<mrk id="m1" translate="no">github.md</mrk>) visas ditt namn bredvid dem.</target>
       </segment>
     </unit>
     <unit id="u-ff483e84b9c1" name="the-start-page/38f92a4abaf8" its:tool="Claude Opus 5.6" lx:written="c240a627b774">

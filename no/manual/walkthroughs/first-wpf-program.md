@@ -38,9 +38,9 @@ Trykk på F5, og klikk på knappen din i vinduet som åpnes.
 
 Knapp i IDE-en: **Start feilsøking**
 
-## 5. Stopp ved et bruddpunkt {#breakpoint}
+## 5. Stopp ved et stoppunkt {#breakpoint}
 
-Klikk i margen til venstre for linjen med MessageBox.Show for å sette et bruddpunkt. Trykk på F5 og klikk på knappen igjen: programmet stopper på denne linjen. F5 fortsetter, F10 går til neste linje.
+Klikk i margen til venstre for linjen med MessageBox.Show for å sette et stoppunkt. Trykk på F5 og klikk på knappen igjen: programmet stopper på denne linjen. F5 fortsetter, F10 går til neste linje.
 
 ## Les mer {#read-more}
 

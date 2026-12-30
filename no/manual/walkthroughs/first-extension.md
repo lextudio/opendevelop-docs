@@ -28,7 +28,7 @@ Knapp i IDE-en: **Start feilsøking**
 
 ## 5. Feilsøk tillegget {#breakpoint}
 
-Klikk i margen til venstre for linjen som begynner med "string document" for å sette et bruddpunkt, og velg kommandoen din i det andre OpenDevelop igjen. Det første viser hvor det stoppet.
+Klikk i margen til venstre for linjen som begynner med "string document" for å sette et stoppunkt, og velg kommandoen din i det andre OpenDevelop igjen. Det første viser hvor det stoppet.
 
 ## 6. Gå videre {#more}
 

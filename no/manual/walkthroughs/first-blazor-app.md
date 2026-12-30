@@ -52,9 +52,9 @@ Trykk på F5, velg Greeting og skriv et navn. Teksten under endres for hvert tas
 
 Merk deretter trinnet som fullført.
 
-## 5. Stopp ved et bruddpunkt {#breakpoint}
+## 5. Stopp ved et stoppunkt {#breakpoint}
 
-I Counter.razor klikker du i margen til venstre for linjen med currentCount++ for å sette et bruddpunkt. Trykk på F5 og klikk på knappen på siden Counter: programmet stopper på denne linjen. F5 fortsetter.
+I Counter.razor klikker du i margen til venstre for linjen med currentCount++ for å sette et stoppunkt. Trykk på F5 og klikk på knappen på siden Counter: programmet stopper på denne linjen. F5 fortsetter.
 
 ## Les mer {#read-more}
 

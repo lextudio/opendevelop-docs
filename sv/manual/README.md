@@ -97,6 +97,6 @@ Frågor, idéer och felrapporter är alla välkomna som [GitHub-ärenden](https:
 
 ## Skrivsätt {#conventions}
 
-**Bygg > Bygg Samling** betyder: öppna menyn **Bygg** och välj **Bygg Samling**. **Verktyg > Inställningar** öppnar inställningsfönstret; namnen efter det är kategorin och sidan i det fönstret.
+**Bygg > Bygg lösning** betyder: öppna menyn **Bygg** och välj **Bygg lösning**. **Verktyg > Inställningar** öppnar inställningsfönstret; namnen efter det är kategorin och sidan i det fönstret.
 
 Kortkommandon skrivs för Windows och Linux. På macOS fungerar Kommando i stället för Ctrl, så Ctrl+S är också Kommando+S. macOS reserverar vissa kortkommandon för sig själv. Du kan ändra alla kortkommandon i **Verktyg > Inställningar > Allmänt > Tangentbord**.

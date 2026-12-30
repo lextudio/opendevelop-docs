@@ -52,7 +52,7 @@ Knapp i IDE-en: **Åpne Chat**
 
 ## 5. La den fullføre koden din {#complete}
 
-Trykk på Alt+\\ i et redigeringsvindu for å be om et forslag, og på Tab for å godta det. Agenten og modellen for dette finner du i Verktøy > Alternativer > Tekstredigering > AI-fullføring.
+Trykk på Alt+\\ i et redigeringsvindu for å be om et forslag, og på Tab for å godta det. Agenten og modellen for dette finner du i Verktøy > Alternativer > Tekstredigeringsprogram > AI-fullføring.
 
 ## Les mer {#read-more}
 

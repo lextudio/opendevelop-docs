@@ -34,7 +34,7 @@ Per seguire i passaggi nell’IDE, usa una guida passo passo: [Impara C#](walkth
 | Per fare questo | Comando | Scorciatoia |
 |---|---|---|
 | Avviare nel debugger | **Debug > Esegui** | F5 |
-| Avviare senza il debugger | **Debug > Esegue senza debugger** | Ctrl+F5 |
+| Avviare senza il debugger | **Debug > Esegui senza debugger** | Ctrl+F5 |
 | Impostare o rimuovere un punto di interruzione | **Debug > Attiva/Disattiva punto di interruzione** | F7 |
 | Eseguire la riga | **Debug > Salta routine** | F10 |
 | Entrare nel metodo che la riga chiama | **Debug > Esegui Routine** | F11 |
@@ -77,7 +77,7 @@ Puoi eseguire il debug di una cartella che [apri senza una soluzione](projects.m
 
 ## Eseguire il debug di un programma già in esecuzione {#debug-something-that-already-runs}
 
-**Debug > Collega al Processo** collega il debugger a un programma .NET in esecuzione. **Debug > Debug eseguibile** avvia un programma che non fa parte della soluzione. Puoi collegarti a un processo anche mentre stai già eseguendo il debug di un programma.
+**Debug > Collega al processo** collega il debugger a un programma .NET in esecuzione. **Debug > Debug eseguibile** avvia un programma che non fa parte della soluzione. Puoi collegarti a un processo anche mentre stai già eseguendo il debug di un programma.
 
 Per terminare il debug, scegli uno di questi comandi:
 
@@ -88,7 +88,7 @@ Per terminare il debug, scegli uno di questi comandi:
 
 Entrambi agiscono su tutti i programmi di cui esegui il debug. Un programma collegato resta in esecuzione anche quando chiudi OpenDevelop. Ho provato i due comandi su macOS con app console, non su Windows o Linux, e non ho provato a chiudere OpenDevelop.
 
-**Debug > Riconnetti al processo** si collega di nuovo all'ultimo programma, anche se nel frattempo è stato riavviato. L'ho provato con un'app console su macOS.
+**Debug > Ricollega al processo** si collega di nuovo all'ultimo programma, anche se nel frattempo è stato riavviato. L'ho provato con un'app console su macOS.
 
 ## Eseguire il debug di più programmi {#debug-several-programs}
 
@@ -154,7 +154,7 @@ L'opzione corrisponde alla proprietà `EnableUnmanagedDebugging` del progetto. P
 Che cosa non fa:
 
 - Funziona solo su Windows x64. Sugli altri sistemi il debug riguarda solo il codice C#.
-- È destinata ai programmi che avvii con F5, non a **Collega al Processo**.
+- È destinata ai programmi che avvii con F5, non a **Collega al processo**.
 - Puoi vedere i valori delle variabili C++, ma non modificarli. Un'espressione di controllo può indicare solo variabili, membri ed elementi, ad esempio `a.b->c[1]`.
 - Un punto di interruzione nel codice C++ non può avere una condizione.
 - Hot Reload è disattivato. L'output **Debug** lo segnala.
@@ -171,7 +171,7 @@ Per aprire e compilare in OpenDevelop anche la libreria C++, vedi [Progetti C++]
 
 **Debug > Avvia Hot Reload** avvia il programma con Hot Reload, se il tipo di progetto lo supporta. Modifica il codice, poi scegli **Debug > Applica modifiche Hot Reload**. In **Strumenti > Opzioni > Debug > Generale** puoi impostare l'applicazione delle modifiche a ogni salvataggio. Hot Reload è disattivato quando [esegui il debug anche del codice C++](#native-code).
 
-Hot Reload per C# funziona anche dopo **Debug > Collega al Processo**, se il programma è stato avviato con la variabile di ambiente `DOTNET_MODIFIABLE_ASSEMBLIES=debug` ed è la build che si trova nella cartella di output del progetto. L'ho provato su macOS con un'app console: è stata applicata una modifica non salvata. Non è stato eseguito su Linux. Quando il programma non può accettare modifiche, ad esempio perché la variabile manca, l'output **Debug** contiene una riga che inizia con «No Hot Reload:» e indica il motivo. Per i contenitori, vedi [Container Manager](../../manual/extra-addins.md#container-manager).
+Hot Reload per C# funziona anche dopo **Debug > Collega al processo**, se il programma è stato avviato con la variabile di ambiente `DOTNET_MODIFIABLE_ASSEMBLIES=debug` ed è la build che si trova nella cartella di output del progetto. L'ho provato su macOS con un'app console: è stata applicata una modifica non salvata. Non è stato eseguito su Linux. Quando il programma non può accettare modifiche, ad esempio perché la variabile manca, l'output **Debug** contiene una riga che inizia con «No Hot Reload:» e indica il motivo. Per i contenitori, vedi [Container Manager](../../manual/extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

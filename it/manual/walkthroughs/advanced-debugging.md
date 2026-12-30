@@ -42,15 +42,15 @@ Fai clic con il pulsante destro sul punto di interruzione, cancella la condizion
 {i}: {total}
 ```
 
-Premi F5. Il programma non si ferma e il riquadro "Uscita" mostra i valori di ogni giro.
+Premi F5. Il programma non si ferma e il riquadro "Output" mostra i valori di ogni giro.
 
 ## 6. Fermati alle eccezioni {#exceptions}
 
-Il debugger si ferma a un'eccezione che nessuno gestisce e mostra una scheda con il tipo e il messaggio. Per fermarti anche a quelle gestite, attiva "Fermati sulle Eccezioni gestite" in Strumenti > Opzioni > Debugging. "Scegli eccezioni" permette di selezionare quali.
+Il debugger si ferma a un'eccezione che nessuno gestisce e mostra una scheda con il tipo e il messaggio. Per fermarti anche a quelle gestite, attiva "Fermati sulle Eccezioni gestite" in Strumenti > Opzioni > Debug. "Scegli eccezioni" permette di selezionare quali.
 
 ## 7. Guarda thread e attività {#threads}
 
-Mentre un programma è in pausa, Visualizza > Debug offre dei riquadri apposta: "Stack in parallelo" disegna le chiamate di tutti i thread in un unico schema, "Attività" elenca il lavoro asincrono non terminato e "Threads" permette di passare a un thread o di bloccarlo.
+Mentre un programma è in pausa, Visualizza > Debug offre dei riquadri apposta: "Stack in parallelo" disegna le chiamate di tutti i thread in un unico schema, "Attività" elenca il lavoro asincrono non terminato e "Thread" permette di passare a un thread o di bloccarlo.
 
 ## 8. Cambia il codice durante l'esecuzione {#hot-reload}
 

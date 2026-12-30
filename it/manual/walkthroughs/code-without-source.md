@@ -38,7 +38,7 @@ Poi segna questo passaggio come completato.
 
 ## 3. Dai un'occhiata in giro {#browse}
 
-Il riquadro "Progetti" mostra la libreria come un progetto di sola lettura, con i suoi spazi dei nomi e i suoi tipi. "Vai alla definizione" e "Trova Riferimenti" vi funzionano come nel tuo codice. Fai clic con il pulsante destro su un metodo e scegli "Mostra IL" per vedere che cosa esegue il computer.
+Il riquadro "Progetti" mostra la libreria come un progetto di sola lettura, con i suoi spazi dei nomi e i suoi tipi. "Vai alla definizione" e "Trova riferimenti" vi funzionano come nel tuo codice. Fai clic con il pulsante destro su un metodo e scegli "Mostra IL" per vedere che cosa esegue il computer.
 
 Poi segna questo passaggio come completato.
 

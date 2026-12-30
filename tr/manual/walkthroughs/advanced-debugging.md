@@ -2,7 +2,7 @@
 
 # İleri düzey hata ayıklama
 
-Koşullar, günlük noktaları, istisnalar, yürütme birimleri, Hot Reload ve daha fazlası.
+Koşullar, günlük noktaları, istisnalar, iş parçacıkları, Hot Reload ve daha fazlası.
 
 Bu, IDE’deki **İleri düzey hata ayıklama** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
@@ -32,7 +32,7 @@ Kesme noktası koymak için total += Square(i) bulunan satırın solundaki kenar
 
 ## 4. İstediğiniz yere adımlayın {#step}
 
-F11 Square içine girer, Shift+F11 geri çıkar, F10 çağrının üzerinden geçer. Bir satıra sağ tıklayıp hemen oraya gitmek için "İmleç çalıştır", aradaki satırları çalıştırmadan oradan devam etmek için "Geçerli ifadeyi ayarla" seçeneğini belirleyin.
+F11 Square içine girer, Shift+F11 geri çıkar, F10 çağrının üzerinden geçer. Bir satıra sağ tıklayıp hemen oraya gitmek için "İmlece kadar çalıştır", aradaki satırları çalıştırmadan oradan devam etmek için "Geçerli ifadeyi ayarla" seçeneğini belirleyin.
 
 ## 5. Durmak yerine çıktıya yazın {#log}
 
@@ -48,9 +48,9 @@ F5 tuşuna basın. Program durmaz ve "Çıktı" paneli her turun değerlerini g�
 
 Hata ayıklayıcı, hiçbir yerde yakalanmayan bir istisnada durur ve türünü ve iletisini gösteren bir kart açar. Yakalananlarda da durmak için "Araçlar > Seçenekler > Hata ayıklama" altında "Yakalanan istisnaları duraklat" seçeneğini açın. Hangileri olacağını "İstisnaları seçiniz" belirler.
 
-## 7. Yürütme birimlerine ve görevlere bakın {#threads}
+## 7. İş parçacıklarına ve görevlere bakın {#threads}
 
-Program duraklatılmışken "Görünüm > Hata Ayıkla" altında bunun için paneller vardır: "Paralel yığınlar" tüm yürütme birimlerinin çağrılarını tek bir resimde çizer, "Görevler" bitmemiş zaman uyumsuz işleri listeler, "Yürütme birimleri" ise bir birime geçmenizi veya onu dondurmanızı sağlar.
+Program duraklatılmışken "Görünüm > Hata Ayıklama" altında bunun için paneller vardır: "Paralel Yığınlar" tüm iş parçacıklarının çağrılarını tek bir resimde çizer, "Görevler" bitmemiş zaman uyumsuz işleri listeler, "İş Parçacıkları" ise bir iş parçacığına geçmenizi veya onu dondurmanızı sağlar.
 
 ## 8. Çalışırken kodu değiştirin {#hot-reload}
 

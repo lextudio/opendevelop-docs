@@ -52,7 +52,7 @@ Open een oplossing, typ een vraag zoals "Wat doet dit project?" en druk op Ctrl+
 
 ## 5. Laat uw code aanvullen {#complete}
 
-Druk in een editor op Alt+\\ om een suggestie te vragen en op Tab om die over te nemen. De agent en het model hiervoor stelt u in bij Extra > Opties > Teksteditor > AI-aanvulling.
+Druk in een editor op Alt+\\ om een suggestie te vragen en op Tab om die over te nemen. De agent en het model hiervoor stelt u in bij Extra > Opties > Tekstbewerker > AI-aanvulling.
 
 ## Meer lezen {#read-more}
 

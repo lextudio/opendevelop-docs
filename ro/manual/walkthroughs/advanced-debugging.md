@@ -42,7 +42,7 @@ Faceți clic dreapta pe punctul de întrerupere, ștergeți condiția, alegeți 
 {i}: {total}
 ```
 
-Apăsați F5. Programul nu se oprește, iar panoul „Jurnal Ieșiri” arată valorile din fiecare rundă.
+Apăsați F5. Programul nu se oprește, iar panoul „Ieșire” arată valorile din fiecare rundă.
 
 ## 6. Opriți la excepții {#exceptions}
 

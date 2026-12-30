@@ -25,7 +25,7 @@ Poniższe strony są pogrupowane według potrzeb: samouczki uczą przez działan
 - [Umieszczanie wersji przeglądarkowej na własnym serwerze](../../manual/web-server.md): udostępniaj ją pod własnym adresem.
 - [Czcionki, kolory i motywy](../../manual/appearance.md): motyw środowiska IDE, czcionka edytora i kolory kodu.
 - [Okna, panele i układy](../../manual/windows.md): pokazuj i ukrywaj panele, zapisuj i stosuj układy i sprawdź, gdzie są przechowywane.
-- [Dodatki](../../manual/addins.md): instaluj, aktualizuj i usuwaj dodatki w oknie Menadżer Dodatków.
+- [Dodatki](../../manual/addins.md): instaluj, aktualizuj i usuwaj dodatki w oknie Menedżer Dodatków.
 - [Dodatki opcjonalne (wersja zapoznawcza)](../../manual/extra-addins.md): dodatki z repozytorium opendevelop-addins.
 - [HTML IntelliSense](../../manual/html-intellisense.md): zainstaluj serwer języka dla plików HTML.
 - [Wyróżnianie i uzupełnianie plików Dockerfile](../../manual/dockerfile.md): koloruj pliki Dockerfile i zainstaluj ich serwer języka.
@@ -53,7 +53,7 @@ Poniższe strony są pogrupowane według potrzeb: samouczki uczą przez działan
 - [Debugowanie](debugging.md): punkty przerwania, krokowanie, zmienne i profile uruchamiania.
 - [Testy jednostkowe](../../manual/unit-testing.md): znajduj, uruchamiaj i debuguj testy w panelu Testy jednostkowe.
 - [Projekty internetowe](../../manual/web-projects.md): twórz i uruchamiaj projekty ASP.NET Core: internetowy interfejs API, Razor Pages, MVC, Blazor, gRPC.
-- [Zestaw Android SDK i emulatory](../../manual/android.md): okna Menadżer Android SDK i Device Manager.
+- [Zestaw Android SDK i emulatory](../../manual/android.md): okna Menedżer Android SDK i Device Manager.
 - [Aplikacje dla Androida](../../manual/android-apps.md): zbuduj aplikację dla Androida i uruchom ją w emulatorze, z wiersza polecenia i z debugowaniem.
 - [Aplikacje dla systemu iOS](../../manual/ios-apps.md): zbuduj aplikację dla systemu iOS i uruchom ją w symulatorze, z wiersza polecenia i z debugowaniem.
 - [Publikowanie programu](../../manual/publishing.md): utwórz obraz dysku, pakiet, aplikację dla Androida lub folder dla serwera internetowego.

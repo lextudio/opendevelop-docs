@@ -170,7 +170,7 @@ Kliknij projekt prawym przyciskiem myszy i wybierz polecenie **Edytuj plik proje
 Kliknij projekt lub plik prawym przyciskiem myszy, aby użyć tych poleceń:
 
 - **Otwórz folder w Eksploratorze** pokazuje folder w Twoim menedżerze plików.
-- **Otwórz Folder Docelowy** pokazuje, gdzie podczas budowania zapisywany jest program.
+- **Otwórz folder wyjściowy** pokazuje, gdzie podczas budowania zapisywany jest program.
 - **Otwórz w terminalu** uruchamia terminal w tym folderze.
 
 Pierwsze dwa polecenia używają menedżera plików Twojego systemu. Nie wypróbowano ich w systemach macOS i Linux.

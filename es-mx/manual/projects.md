@@ -35,7 +35,7 @@ La vista de carpeta sigue los archivos y carpetas que otros programas crean, cam
 
 ## Aplicaciones de C# basadas en archivos {#file-based-apps}
 
-Un solo archivo `.cs` con directivas `#:`, que `dotnet run` ejecuta sin un proyecto, funciona en el IDE. Abra su carpeta y después el archivo: el editor lo analiza como un programa de este tipo. **Generar > Generar aplicación basada en archivos** lo compila, y **Generar > Convertir aplicación basada en archivos en proyecto** escribe un proyecto en una carpeta junto al archivo y conserva el archivo.
+Un solo archivo `.cs` con directivas `#:`, que `dotnet run` ejecuta sin un proyecto, funciona en el IDE. Abra su carpeta y después el archivo: el editor lo analiza como un programa de este tipo. **Compilar > Compilar aplicación basada en archivos** lo compila, y **Compilar > Convertir aplicación basada en archivos en proyecto** escribe un proyecto en una carpeta junto al archivo y conserva el archivo.
 
 El archivo no necesita ninguna directiva: también funciona un archivo `.cs` con instrucciones de nivel superior o con un método estático `Main`, salvo que su carpeta o una carpeta superior tenga un proyecto de C# (`.csproj` o `.shproj`). En ese caso, el archivo pertenece a ese proyecto.
 
@@ -135,7 +135,7 @@ Un proyecto puede nombrar un archivo que ya no está en el disco. Para sacarlo d
 
 ## Referencias y paquetes {#references-and-packages}
 
-**Proyecto > Agregar referencia** agrega otro proyecto o un ensamblado al proyecto seleccionado. **Proyecto > Paquetes Administrados** instala paquetes NuGet; consulte [Compilar](../../manual/building.md#packages).
+**Proyecto > Agregar referencia** agrega otro proyecto o un ensamblado al proyecto seleccionado. **Proyecto > Administrar paquetes** instala paquetes NuGet; consulte [Compilar](../../manual/building.md#packages).
 
 ## El proyecto de inicio {#the-startup-project}
 

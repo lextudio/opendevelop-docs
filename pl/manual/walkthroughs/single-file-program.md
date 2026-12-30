@@ -36,7 +36,7 @@ Przycisk w środowisku IDE: **Debuguj aplikację opartą na pliku**
 
 ## 5. Przekaż mu argument {#arguments}
 
-Wybierz Debug > Ustawienia uruchamiania aplikacji opartej na pliku. W pliku, który się otworzy, ustaw argumenty, zapisz go i ponownie uruchom program:
+Wybierz Debugowanie > Ustawienia uruchamiania aplikacji opartej na pliku. W pliku, który się otworzy, ustaw argumenty, zapisz go i ponownie uruchom program:
 
 ```json
 "commandLineArgs": "Ada"

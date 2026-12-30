@@ -41,10 +41,10 @@ Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [C# tan
 | A metódus befejezése és megállás a hívójában | **Nyomkövetés > Kilép** | Shift+F11 |
 | Futtatás a következő töréspontig | **Nyomkövetés > Nyomkövetés folytatása** | F5 |
 | A futó program megállítása ott, ahol éppen tart | **Nyomkövetés > Megszakítás** | |
-| A program befejezése | **Nyomkövetés > Folyamat leállítás** | Shift+F5 |
+| A program befejezése | **Nyomkövetés > Folyamat leállítása** | Shift+F5 |
 | A hibakeresés befejezése, miközben a program tovább fut | **Nyomkövetés > Leválasztás** | |
 
-Amíg a program áll, a szerkesztő helyi menüjében a **Futtatás a kurzorig** és a **Jelenlegi kifejezés beállítása** parancs is megtalálható.
+Amíg a program áll, a szerkesztő helyi menüjében a **Futtatás a kurzorig** és a **Jelenlegi utasítás beállítása** parancs is megtalálható.
 
 ## Többet tudó töréspontok {#breakpoints-that-do-more}
 
@@ -83,12 +83,12 @@ A hibakeresés befejezéséhez válasszon az alábbiak közül:
 
 | Parancs | Olyan program, amelyhez Ön csatlakozott | Olyan program, amelyet az OpenDevelop indított |
 |---|---|---|
-| **Nyomkövetés > Folyamat leállítás** | Tovább fut | Befejeződik |
+| **Nyomkövetés > Folyamat leállítása** | Tovább fut | Befejeződik |
 | **Nyomkövetés > Leválasztás** | Tovább fut | Tovább fut |
 
 Mindkettő az összes olyan programra hat, amelyben hibakeresést végez. A csatlakoztatott program akkor is tovább fut, ha bezárja az OpenDevelopot. A két parancsot macOS-en próbáltam ki konzolalkalmazásokkal, Windowson és Linuxon nem, és az OpenDevelop bezárását sem próbáltam ki.
 
-A **Nyomkövetés > Újracsatolás a folyamathoz** parancs ismét a legutóbbi programhoz csatlakozik, akkor is, ha azt közben újraindították. macOS-en próbáltam ki egy konzolalkalmazással.
+A **Nyomkövetés > Újracsatlakozás a folyamathoz** parancs ismét a legutóbbi programhoz csatlakozik, akkor is, ha azt közben újraindították. macOS-en próbáltam ki egy konzolalkalmazással.
 
 ## Hibakeresés több programban {#debug-several-programs}
 

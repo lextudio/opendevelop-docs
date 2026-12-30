@@ -44,7 +44,7 @@ Lista de lângă butonul de rulare din bara de instrumente conține dispozitivel
 
 ## 6. Rulați aplicația {#run}
 
-Apăsați F5. OpenDevelop compilează aplicația, o instalează pe dispozitiv și o pornește. Prima dată durează câteva minute; panoul „Jurnal Ieșiri” arată unde a ajuns.
+Apăsați F5. OpenDevelop compilează aplicația, o instalează pe dispozitiv și o pornește. Prima dată durează câteva minute; panoul „Ieșire” arată unde a ajuns.
 
 ## 7. Opriți la un punct de întrerupere {#breakpoint}
 

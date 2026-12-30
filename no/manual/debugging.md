@@ -64,7 +64,7 @@ Disse panelene er på menyen **Vis > Feilsøking**:
 |---|---|
 | **Lokale variabler** | Variablene i den gjeldende metoden |
 | **Overvåking** | Uttrykk som du skriver inn |
-| **Kall-stabel** | Kallene som førte til den gjeldende linjen; dobbeltklikk på et kall for å gå til det |
+| **Kallstakk** | Kallene som førte til den gjeldende linjen; dobbeltklikk på et kall for å gå til det |
 | **Tråder** | Trådene i programmet |
 | **Konsoll** | Evaluerer et uttrykk som du skriver |
 | **Innlastede moduler** | Assemblyene som er lastet inn |
@@ -77,7 +77,7 @@ En mappe som du [åpner uten en løsning](projects.md#open-a-folder), kan feils�
 
 ## Feilsøke noe som allerede kjører {#debug-something-that-already-runs}
 
-**Feilsøking > Knytt til prosess** kobler feilsøkeren til et .NET-program som kjører. **Feilsøking > Feilsøk kjørbar fil** starter et program som ikke er en del av løsningen. Du kan også knytte feilsøkeren til et program mens du allerede feilsøker et annet.
+**Feilsøking > Koble til prosess** kobler feilsøkeren til et .NET-program som kjører. **Feilsøking > Feilsøk kjørbar fil** starter et program som ikke er en del av løsningen. Du kan også knytte feilsøkeren til et program mens du allerede feilsøker et annet.
 
 Velg en av disse for å avslutte feilsøkingen:
 
@@ -109,7 +109,7 @@ Feilsøkeren kan åpne kildekoden til en NuGet-pakke gjennom SourceLink når pak
 Du kan feilsøke et bibliotek uten kildekoden. OpenDevelop dekompilerer det til C#.
 
 1. Sett programmet på pause, for eksempel ved et stoppunkt.
-2. Vinduet **Kall-stabel** utelater rammene fra biblioteker. Høyreklikk i det og velg **Vis ekstern kode**. Den dekompilerte rammen som programmet stoppet i, er alltid i listen.
+2. Vinduet **Kallstakk** utelater rammene fra biblioteker. Høyreklikk i det og velg **Vis ekstern kode**. Den dekompilerte rammen som programmet stoppet i, er alltid i listen.
 3. Dobbeltklikk på en ramme fra biblioteket. Den dekompilerte filen åpnes ved setningen som kjører.
 4. Sett stoppunkter i den filen, se på de lokale variablene, eller kjør trinnvis.
 
@@ -136,7 +136,7 @@ På Windows x64 kan én feilsøkingsøkt dekke et C#-program og C++-bibliotekene
 2. Åpne alternativene for C#-prosjektet med **Prosjekt > Prosjektalternativer**. Velg **Feilsøk også maskinkode (C++, på Windows x64)** på siden **Feilsøking**. Det er av som standard.
 3. Sett stoppunkter i `.cs`- og `.cpp`-filene, og trykk på F5.
 
-Vinduet **Kall-stabel** viser da kallene i begge språkene i én liste. De lokale variablene og parameterne i C++-funksjoner vises med strukturene sine, og **Gå inn**, **Gå over** og **Gå ut** går fra C# inn i C++ og tilbake.
+Vinduet **Kallstakk** viser da kallene i begge språkene i én liste. De lokale variablene og parameterne i C++-funksjoner vises med strukturene sine, og **Gå inn**, **Gå over** og **Gå ut** går fra C# inn i C++ og tilbake.
 
 Alternativet er egenskapen `EnableUnmanagedDebugging` i prosjektet. Hvis du vil slå det på for bare én startprofil, skriver du dette i `Properties/launchSettings.json`:
 
@@ -154,7 +154,7 @@ Alternativet er egenskapen `EnableUnmanagedDebugging` i prosjektet. Hvis du vil 
 Hva det ikke gjør:
 
 - Det virker bare på Windows x64. På andre systemer feilsøkes bare C#-koden.
-- Det er for programmer som du starter med F5, ikke for **Knytt til prosess**.
+- Det er for programmer som du starter med F5, ikke for **Koble til prosess**.
 - Du kan se på verdiene til C++-variabler, men ikke endre dem. En overvåking kan bare angi variabler, medlemmer og elementer, for eksempel `a.b->c[1]`.
 - Et stoppunkt i C++-kode kan ikke ha noen betingelse.
 - Hot Reload er av. Utdataene **Feilsøking** sier fra om det.
@@ -171,7 +171,7 @@ Se [C++-prosjekter](../../manual/cpp-projects.md) hvis du også vil åpne og byg
 
 **Feilsøking > Start Hot Reload** starter programmet med Hot Reload hvis prosjekttypen støtter det. Rediger koden, og velg deretter **Feilsøking > Bruk Hot Reload-endringer**. Under **Verktøy > Alternativer > Feilsøking > Generelt** kan du velge at endringer brukes hver gang du lagrer. Hot Reload er av mens du [også feilsøker C++-kode](#native-code).
 
-C# Hot Reload virker også etter **Feilsøking > Knytt til prosess** hvis programmet ble startet med miljøvariabelen `DOTNET_MODIFIABLE_ASSEMBLIES=debug` og er versjonen som ligger i resultatmappen til prosjektet ditt. Jeg prøvde det på macOS med en konsollapp: En endring som ikke var lagret, ble tatt i bruk. Det har ikke vært kjørt på Linux. Når programmet ikke kan ta imot endringer, for eksempel fordi variabelen mangler, har utdataene **Feilsøking** en linje som begynner med «No Hot Reload:» og oppgir årsaken. For containere kan du se [Container Manager](../../manual/extra-addins.md#container-manager).
+C# Hot Reload virker også etter **Feilsøking > Koble til prosess** hvis programmet ble startet med miljøvariabelen `DOTNET_MODIFIABLE_ASSEMBLIES=debug` og er versjonen som ligger i resultatmappen til prosjektet ditt. Jeg prøvde det på macOS med en konsollapp: En endring som ikke var lagret, ble tatt i bruk. Det har ikke vært kjørt på Linux. Når programmet ikke kan ta imot endringer, for eksempel fordi variabelen mangler, har utdataene **Feilsøking** en linje som begynner med «No Hot Reload:» og oppgir årsaken. For containere kan du se [Container Manager](../../manual/extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 
@@ -179,7 +179,7 @@ C# Hot Reload virker også etter **Feilsøking > Knytt til prosess** hvis progra
 
 Jeg prøvde denne delen på en testversjon av 6.0.0 på macOS med Apple silicon, med en liten konsollapp, gjennom automatiseringen i utviklingsmiljøet. Det jeg ikke prøvde, er merket. Prosjektets egne tester av disse funksjonene kjører på Windows og macOS. På Linux kontrolleres bare grunnleggende feilsøking.
 
-**Flere vinduer.** **Auto**, **Parallelle stabler**, **Minne**, **Registre** og **Demontering** er nye. **Hurtigovervåking** (Shift+F9) evaluerer et uttrykk og følger det mens du kjører trinnvis. I vinduet **Tråder** kan du fryse og bytte tråder og flagge dem som du vil finne igjen; flagg prøvde jeg ikke.
+**Flere vinduer.** **Auto**, **Parallelle stabler**, **Minne**, **Registre** og **Disassemblering** er nye. **Hurtigovervåking** (Shift+F9) evaluerer et uttrykk og følger det mens du kjører trinnvis. I vinduet **Tråder** kan du fryse og bytte tråder og flagge dem som du vil finne igjen; flagg prøvde jeg ikke.
 
 - **Oppgaver** viser de uferdige oppgavene i programmet: `async`-metodene som venter ved en `await`, og oppgavene som en tråd kjører. Listen øverst i **Parallelle stabler** bytter mellom tråder og oppgaver.
 - **Parallell overvåking** viser verdiene til uttrykkene dine i hvert kall av den gjeldende metoden, på alle tråder.
@@ -192,7 +192,7 @@ Vinduet **Registre** har også vektorregistrene og kontrollregistrene for flytta
 
 **Endre en verdi.** I vinduet **Lokale variabler** kan du gi en lokal variabel en ny verdi. Der kan du også endre medlemmene og matriseelementene i en utvidet verdi. Å endre dem i **Overvåking**, **Hurtigovervåking** og verktøytipset er ikke prøvd.
 
-**Finne en verdi.** **Lokale variabler**, **Auto** og **Overvåking** har et søkefelt som leter etter et navn, en verdi eller en type, også inne i utvidede verdier. Det er skjult til du trenger det: Trykk på Ctrl+F i panelet, eller høyreklikk ved siden av radene og velg **Finn** på menyen. Escape lukker det og viser alle verdiene igjen. **Vis verdier i hexadesimal** på hurtigmenyen for en verdi endrer hvordan alle tall vises.
+**Finne en verdi.** **Lokale variabler**, **Auto** og **Overvåking** har et søkefelt som leter etter et navn, en verdi eller en type, også inne i utvidede verdier. Det er skjult til du trenger det: Trykk på Ctrl+F i panelet, eller høyreklikk ved siden av radene og velg **Finn** på menyen. Escape lukker det og viser alle verdiene igjen. **Vis verdier heksadesimalt** på hurtigmenyen for en verdi endrer hvordan alle tall vises.
 
 **Samlinger.** Visualiseringen av en liste eller matrise viser én rad for hvert element og én kolonne for hvert av medlemmene. Du kan filtrere og sortere radene og eksportere dem til en CSV-fil. Jeg prøvde ikke dette.
 

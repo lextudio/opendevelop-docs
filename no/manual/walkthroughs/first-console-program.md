@@ -33,9 +33,9 @@ Trykk på F5. Programmet spør etter et tall i panelet "Terminal". Klikk der, sk
 
 Knapp i IDE-en: **Start feilsøking**
 
-## 4. Stopp ved et bruddpunkt {#breakpoint}
+## 4. Stopp ved et stoppunkt {#breakpoint}
 
-Klikk i margen til venstre for linjen med int.TryParse for å sette et bruddpunkt, og trykk på F5. Programmet stopper på denne linjen. Pek på secret, så vet du tallet før du gjetter. F5 fortsetter, F10 går til neste linje.
+Klikk i margen til venstre for linjen med int.TryParse for å sette et stoppunkt, og trykk på F5. Programmet stopper på denne linjen. Pek på secret, så vet du tallet før du gjetter. F5 fortsetter, F10 går til neste linje.
 
 ## Les mer {#read-more}
 

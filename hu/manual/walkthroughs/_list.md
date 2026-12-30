@@ -24,7 +24,7 @@
 | [Webalkalmazás írása Blazorral](walkthroughs/first-blazor-app.md) | Készítsen olyan oldalt, amely reagál a felhasználóra, C# nyelven és JavaScript nélkül. |
 | [Webes API írása](walkthroughs/first-web-api.md) | Válaszoljon JSON-nal más programok kéréseire, és keressen hibát egy kérésben. |
 | [TypeScript-program írása](walkthroughs/first-node-program.md) | Hozzon létre és futtasson egy Node.js-programot, és keressen benne hibát. A Node.js legyen telepítve. |
-| [Az első mobilalkalmazása](walkthroughs/first-mobile-app.md) | Állítsa be az Android vagy iOS eszközeit, majd fordítson, futtasson és hibakeressen egy alkalmazást. |
+| [Az első mobilalkalmazása](walkthroughs/first-mobile-app.md) | Állítsa be az Android vagy iOS eszközeit, majd állítson össze, futtasson és hibakeressen egy alkalmazást. |
 
 ## Nyelvek {#languages}
 

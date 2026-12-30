@@ -7053,7 +7053,7 @@
     <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="57107b4a76c9">
       <segment state="translated">
         <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
-        <target>| Nastavit nebo odebrat zarážku | **Ladění &gt; Přepnout breakpoint** | F7 |</target>
+        <target>| Nastavit nebo odebrat zarážku | **Ladění &gt; Přepnout zarážku** | F7 |</target>
       </segment>
     </unit>
     <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="67b01772015f">
@@ -7119,7 +7119,7 @@
     <unit id="u-ac47640c8829" name="breakpoints-that-do-more/b1eea7b8bb9f" its:tool="Claude Opus 5.6" lx:written="85352e5474d4">
       <segment state="translated">
         <source>**Conditional**: only if an expression is true, such as `i == 2`.</source>
-        <target>**Podmíněný**: jen když je splněn výraz, například `i == 2`.</target>
+        <target>**Podmíněná**: jen když je splněn výraz, například `i == 2`.</target>
       </segment>
     </unit>
     <unit id="u-110e685ee86e" name="breakpoints-that-do-more/f099481fee2c" its:tool="Claude Opus 5.6" lx:written="fb9652f128dc">
@@ -7137,7 +7137,7 @@
     <unit id="u-df7a1295e9e7" name="breakpoints-that-do-more/cb6d143b1d26" its:tool="Claude Opus 5.6" lx:written="05dcdfb231e1">
       <segment state="translated">
         <source>The **Breakpoints** pad lists all breakpoints. You can disable one there without losing it.</source>
-        <target>Panel **Breakpointy** uvádí všechny zarážky. Zarážku v něm můžete zakázat, aniž byste o ni přišli.</target>
+        <target>Panel **Zarážky** uvádí všechny zarážky. Zarážku v něm můžete zakázat, aniž byste o ni přišli.</target>
       </segment>
     </unit>
     <unit id="u-6c660db63be3" name="#look-at-the-program" its:tool="Claude Opus 5.6" lx:written="63c7864dad7a">
@@ -7587,7 +7587,7 @@
     <unit id="u-51b3f98e2ee3" name="more-debugger-windows/b37dc6e736b9" its:tool="Claude Opus 5.6" lx:written="c9f76a1b791f">
       <segment state="translated">
         <source>**Breakpoints that do more.** Right-click a breakpoint to make it **Temporary**, so that it is removed once it stops the program, to limit it to a thread or process with **Filter**, or to let it **Wait for** another breakpoint. Give breakpoints **Labels** to group them in the **Breakpoints** window. The check box of a group turns all of its breakpoints on or off. **Export Breakpoints** and **Import Breakpoints** save them to a file and read them back. I did not try **Filter** and **Wait for**.</source>
-        <target>**Zarážky, které umí víc.** Kliknutím pravým tlačítkem na zarážku ji můžete nastavit jako **Dočasná**, aby se odebrala, jakmile se na ní program zastaví, omezit ji na vlákno nebo proces příkazem **Filtr** nebo ji příkazem **Čekat na** nechat čekat na jinou zarážku. Přidělte zarážkám **Popisky** a seskupte je tak v okně **Breakpointy**. Zaškrtávací políčko skupiny zapne nebo vypne všechny její zarážky. Příkazy **Exportovat zarážky** a **Importovat zarážky** je uloží do souboru a znovu z něj načtou. Příkazy **Filtr** a **Čekat na** vyzkoušeny nebyly.</target>
+        <target>**Zarážky, které umí víc.** Kliknutím pravým tlačítkem na zarážku ji můžete nastavit jako **Dočasná**, aby se odebrala, jakmile se na ní program zastaví, omezit ji na vlákno nebo proces příkazem **Filtr** nebo ji příkazem **Čekat na** nechat čekat na jinou zarážku. Přidělte zarážkám **Popisky** a seskupte je tak v okně **Zarážky**. Zaškrtávací políčko skupiny zapne nebo vypne všechny její zarážky. Příkazy **Exportovat zarážky** a **Importovat zarážky** je uloží do souboru a znovu z něj načtou. Příkazy **Filtr** a **Čekat na** vyzkoušeny nebyly.</target>
       </segment>
     </unit>
     <unit id="u-2ba88f082f75" name="more-debugger-windows/80ff17f2e1bd" its:tool="Claude Opus 5.6" lx:written="546dce3be0f0">
@@ -14057,7 +14057,7 @@
     <unit id="u-825c3ee1ba1c" name="the-help-menu/12b4fce1e507" its:tool="Claude Opus 5.6" lx:written="2c710a65d22f">
       <segment state="translated">
         <source>| Help Topics (Alt+F1) | Opens `<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/README.md`</mrk> in your browser, according to the menu definition. I did not click it. |</source>
-        <target>| Témata (Alt+F1) | Podle definice nabídky otevře `<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/README.md`</mrk> ve vašem prohlížeči. Kliknutí na tuto položku vyzkoušeno nebylo. |</target>
+        <target>| Témata nápovědy (Alt+F1) | Podle definice nabídky otevře `<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/README.md`</mrk> ve vašem prohlížeči. Kliknutí na tuto položku vyzkoušeno nebylo. |</target>
       </segment>
     </unit>
     <unit id="u-26bce648971a" name="the-help-menu/3b1b736eb6c0" its:tool="Claude Opus 5.6" lx:written="77d694a384c5">
@@ -14087,7 +14087,7 @@
     <unit id="u-271e41c32f95" name="the-help-menu/afa82e972653" its:tool="Claude Opus 5.6" lx:written="24566a6c39b1">
       <segment state="translated">
         <source>OpenDevelop has no help viewer of its own: the **Help Topics** entry opens a web page.</source>
-        <target>OpenDevelop nemá vlastní prohlížeč nápovědy: položka **Témata** otevře webovou stránku.</target>
+        <target>OpenDevelop nemá vlastní prohlížeč nápovědy: položka **Témata nápovědy** otevře webovou stránku.</target>
       </segment>
     </unit>
     <unit id="u-13ce6978f788" name="#the-web-submenu" its:tool="Claude Opus 5.6" lx:written="93c42bf3445e">
@@ -14099,7 +14099,7 @@
     <unit id="u-a8a485edbddb" name="the-web-submenu/acfc6dbb5f3d" its:tool="Claude Opus 5.6" lx:written="50a3f4da360c">
       <segment state="translated">
         <source>The links are OpenDevelop on GitHub, Documentation, Downloads, Report an Issue, Contributing, Third-Party Notices and Sponsor OpenDevelop, and then the projects that OpenDevelop builds on: AvalonEdit, AvalonDock, ILSpy, LibreWPF and SharpDbg. The entries and their web addresses come from the menu definition. I did not open them.</source>
-        <target>Odkazy jsou OpenDevelop na GitHubu, Dokumentace, Stažené soubory, Nahlásit problém, Přispívání, Oznámení o softwaru třetích stran a Podpořit OpenDevelop a za nimi projekty, na kterých OpenDevelop staví: AvalonEdit, AvalonDock, ILSpy, LibreWPF a SharpDbg. Položky a jejich webové adresy pocházejí z definice nabídky. Při zkoušce otevřeny nebyly.</target>
+        <target>Odkazy jsou OpenDevelop na GitHubu, Dokumentace, Ke stažení, Nahlásit problém, Přispívání, Oznámení o softwaru třetích stran a Podpořit OpenDevelop a za nimi projekty, na kterých OpenDevelop staví: AvalonEdit, AvalonDock, ILSpy, LibreWPF a SharpDbg. Položky a jejich webové adresy pocházejí z definice nabídky. Při zkoušce otevřeny nebyly.</target>
       </segment>
     </unit>
     <unit id="u-30111c0acbb9" name="#the-about-window" its:tool="Claude Opus 5.6" lx:written="1447da6de87d">

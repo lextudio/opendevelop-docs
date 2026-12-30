@@ -66,7 +66,7 @@ Dacă ați instalat OpenDevelop pe Windows cu `OpenDevelop-setup.exe`, rulați-l
 
 ## Limba IDE-ului {#language-of-the-ide}
 
-Alegeți limba meniurilor și a ferestrelor în **Unelte > Opțiuni > General > Limbaj UI**. Pe lângă engleză, există 21 de limbi: chineză (simplificată și tradițională), cehă, neerlandeză, finlandeză, franceză, germană, maghiară, italiană, japoneză, coreeană, norvegiană, poloneză, portugheză (Portugalia și Brazilia), română, rusă, spaniolă (Spania și Mexic), suedeză și turcă.
+Alegeți limba meniurilor și a ferestrelor în **Unelte > Opțiuni > General > Limba interfeței**. Pe lângă engleză, există 21 de limbi: chineză (simplificată și tradițională), cehă, neerlandeză, finlandeză, franceză, germană, maghiară, italiană, japoneză, coreeană, norvegiană, poloneză, portugheză (Portugalia și Brazilia), română, rusă, spaniolă (Spania și Mexic), suedeză și turcă.
 
 Multe texte sunt traduceri făcute de AI, pe care încă nu le-a citit niciun vorbitor nativ. Spuneți-ne ce este greșit în [problema (issue) pentru limba dumneavoastră](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 

@@ -81,7 +81,7 @@ La prima riga di Program.fs diventa:
 open Shapes
 ```
 
-F# compila i file nell'ordine del riquadro "Progetti", quindi Shapes.fs deve stare sopra Program.fs. "Muove Su" e "Muove Giu", nel menu di scelta rapida di un file, cambiano l'ordine. Poi segna questo passaggio come completato.
+F# compila i file nell'ordine del riquadro "Progetti", quindi Shapes.fs deve stare sopra Program.fs. "Sposta su" e "Sposta giù", nel menu di scelta rapida di un file, cambiano l'ordine. Poi segna questo passaggio come completato.
 
 ## 8. Fermati a un punto di interruzione {#breakpoint}
 

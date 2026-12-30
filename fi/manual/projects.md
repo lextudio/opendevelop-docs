@@ -35,7 +35,7 @@ Kansionäkymä seuraa tiedostoja ja kansioita, joita muut ohjelmat luovat, nime�
 
 ## Tiedostopohjaiset C#-sovellukset {#file-based-apps}
 
-Yksittäinen `.cs`-tiedosto, jossa on `#:`-direktiivejä ja jonka `dotnet run` suorittaa ilman projektia, toimii IDE:ssä. Avaa tiedoston kansio ja sitten tiedosto: editori analysoi sen tällaisena ohjelmana. **Kehitä > Kehitä tiedostopohjainen sovellus** koostaa sen, ja **Kehitä > Muunna tiedostopohjainen sovellus projektiksi** kirjoittaa projektin tiedoston vieressä olevaan kansioon ja säilyttää tiedoston.
+Yksittäinen `.cs`-tiedosto, jossa on `#:`-direktiivejä ja jonka `dotnet run` suorittaa ilman projektia, toimii IDE:ssä. Avaa tiedoston kansio ja sitten tiedosto: editori analysoi sen tällaisena ohjelmana. **Koosta > Koosta tiedostopohjainen sovellus** koostaa sen, ja **Koosta > Muunna tiedostopohjainen sovellus projektiksi** kirjoittaa projektin tiedoston vieressä olevaan kansioon ja säilyttää tiedoston.
 
 Tiedosto ei tarvitse direktiiviä: myös `.cs`-tiedosto, jossa on ylätason lauseita tai staattinen `Main`-metodi, toimii, ellei sen kansiossa tai jossakin yläkansiossa ole C#-projektia (`.csproj` tai `.shproj`). Silloin tiedosto kuuluu kyseiseen projektiin.
 
@@ -95,9 +95,9 @@ Paneeli seuraa tiedostoja, joita toinen ohjelma luo projektikansioon tai poistaa
 
 Valitse tiedosto **Projektit**-paneelissa. **Ominaisuudet**-paneelissa on nämä tiedoston asetukset:
 
-- **Luo komento** kertoo, mitä koonti tekee tiedostolle, esimerkiksi `Compile`, `Content`, `Resource` tai `None`. Luettelossa ovat projektin toiminnot.
-- **Kopioi tuotos kansioon** kertoo, kopioidaanko tiedosto ohjelman viereen.
-- **Mukauta työkaluja** ja **Nimiavaruus räätälöidyille työkaluille** nimeävät työkalun, joka tekee tiedostosta koodia, kuten [tekstimalleissa](../../manual/text-templates.md).
+- **Koontitoiminto** kertoo, mitä koonti tekee tiedostolle, esimerkiksi `Compile`, `Content`, `Resource` tai `None`. Luettelossa ovat projektin toiminnot.
+- **Kopioi tulostekansioon** kertoo, kopioidaanko tiedosto ohjelman viereen.
+- **Mukautettu työkalu** ja **Mukautetun työkalun nimiavaruus** nimeävät työkalun, joka tekee tiedostosta koodia, kuten [tekstimalleissa](../../manual/text-templates.md).
 
 Muutos kirjoitetaan projektitiedostoon heti. Tämä ei koske C++-projekteja. En ole vielä kokeillut tätä.
 
@@ -170,7 +170,7 @@ Napsauta projektia hiiren kakkospainikkeella ja valitse **Muokkaa projektitiedos
 Napsauta projektia tai tiedostoa hiiren kakkospainikkeella, niin saat nämä komennot:
 
 - **Avaa kansio Resurssienhallinnassa** näyttää kansion tiedostonhallinnassasi.
-- **Avaa projektin ulostulokansio** näyttää, mihin koonti kirjoittaa ohjelman.
+- **Avaa projektin tulostekansio** näyttää, mihin koonti kirjoittaa ohjelman.
 - **Avaa terminaalissa** käynnistää terminaalin kyseisessä kansiossa.
 
 Kaksi ensimmäistä komentoa käyttävät järjestelmäsi tiedostonhallintaa. En ole kokeillut niitä macOS:ssä enkä Linuxissa.

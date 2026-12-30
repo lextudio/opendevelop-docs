@@ -22,7 +22,7 @@ Prima F8. Se algo estiver errado, aparece no painel "Lista de erros"; faça dupl
 
 ## 4. Executar {#run}
 
-Se a solução tiver vários programas, clique com o botão direito no que quer iniciar, no painel "Projetos", e escolha "Indique como Projeto de Arranque". Depois prima F5.
+Se a solução tiver vários programas, clique com o botão direito no que quer iniciar, no painel "Projetos", e escolha "Definir como projeto de arranque". Depois prima F5.
 
 Botão no IDE: **Iniciar depuração**
 

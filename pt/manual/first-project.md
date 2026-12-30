@@ -47,4 +47,4 @@ Uma solução que cria no OpenDevelop é de confiança: criei um projeto de cons
 - Outro projeto: clique com o botão direito na solução e escolha **Adicionar**.
 - Um pacote NuGet: escolha **Projeto > Gerir pacotes**.
 
-Se a solução tiver vários projetos que podem ser executados, selecione no painel **Projetos** o que quer iniciar e escolha **Projeto > Indique como Projeto de Arranque**.
+Se a solução tiver vários projetos que podem ser executados, selecione no painel **Projetos** o que quer iniciar e escolha **Projeto > Definir como projeto de arranque**.

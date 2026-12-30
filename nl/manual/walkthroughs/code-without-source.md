@@ -44,7 +44,7 @@ Markeer deze stap daarna als voltooid.
 
 ## 4. Stappen in bibliotheken toestaan {#justmycode}
 
-Open "Extra > Opties > Foutopsporing" en schakel "Stap naar 'Alleen mijn code' kenmerk" uit. Deze optie houdt de debugger in uw eigen code, dus schakel haar naderhand weer in.
+Open "Extra > Opties > Foutopsporing" en schakel "'Alleen mijn code' gebruiken bij het stappen" uit. Deze optie houdt de debugger in uw eigen code, dus schakel haar naderhand weer in.
 
 Markeer deze stap daarna als voltooid.
 

@@ -52,7 +52,7 @@ Apri una soluzione, scrivi una domanda come "Che cosa fa questo progetto?" e pre
 
 ## 5. Fagli completare il tuo codice {#complete}
 
-In un editor, premi Alt+\\ per chiedere un suggerimento e Tab per accettarlo. L'agente e il modello per questa funzione sono in Strumenti > Opzioni > Editor di testo > Completamento IA.
+In un editor, premi Alt+\\ per chiedere un suggerimento e Tab per accettarlo. L'agente e il modello per questa funzione sono in Strumenti > Opzioni > Editor del Testo > Completamento IA.
 
 ## Altre informazioni {#read-more}
 

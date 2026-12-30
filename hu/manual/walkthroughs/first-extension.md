@@ -14,7 +14,7 @@ Gomb az IDE-ben: **Új megoldás**
 
 ## 2. Nézze meg a parancsot {#look}
 
-Nyissa meg a HelloCommand.cs fájlt a „Projektek” panelről. A \[Contribution\] jelzi a fordításnak, hogy az osztály hozzáad valamit az IDE-hez. A CommandConfiguration tartalmazza a parancs nevét és menüjét. Az ExecuteCommandAsync akkor fut, amikor a felhasználó kiválasztja.
+Nyissa meg a HelloCommand.cs fájlt a „Projektek” panelről. A \[Contribution\] jelzi az összeállításnak, hogy az osztály hozzáad valamit az IDE-hez. A CommandConfiguration tartalmazza a parancs nevét és menüjét. Az ExecuteCommandAsync akkor fut, amikor a felhasználó kiválasztja.
 
 ## 3. Módosítsa az üzenetet {#change}
 

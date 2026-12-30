@@ -24,15 +24,15 @@ Jeśli polecenie wymaga uprawnień administratora, w systemach macOS i Linux pop
 
 ## 2. Zainstaluj narzędzia platformy {#tools}
 
-Android: zainstaluj JDK 17. Następnie wybierz Narzędzia > Menadżer Android SDK, zaznacz najnowszą platformę oraz Platform-Tools, Build-Tools i Emulator na karcie Tools i naciśnij „Zastosuj zmiany”.
+Android: zainstaluj JDK 17. Następnie wybierz Narzędzia > Menedżer Android SDK, zaznacz najnowszą platformę oraz Platform-Tools, Build-Tools i Emulator na karcie Tools i naciśnij „Zastosuj zmiany”.
 
 iOS: zainstaluj Xcode z App Store i otwórz go raz.
 
 ## 3. Przygotuj urządzenie {#device}
 
-Otwórz „Menadżer urządzeń”, utwórz emulator Androida lub symulator iOS i uruchom go. Pierwsze uruchomienie trwa kilka minut.
+Otwórz „Menedżer urządzeń”, utwórz emulator Androida lub symulator iOS i uruchom go. Pierwsze uruchomienie trwa kilka minut.
 
-Przycisk w środowisku IDE: **Menadżer urządzeń**
+Przycisk w środowisku IDE: **Menedżer urządzeń**
 
 ## 4. Utwórz aplikację {#create}
 
@@ -44,7 +44,7 @@ Lista obok przycisku uruchamiania na pasku narzędzi zawiera urządzenia, emulat
 
 ## 6. Uruchom aplikację {#run}
 
-Naciśnij F5. OpenDevelop buduje aplikację, instaluje ją na urządzeniu i uruchamia. Za pierwszym razem trwa to kilka minut; panel „Wyniki” pokazuje postęp.
+Naciśnij F5. OpenDevelop buduje aplikację, instaluje ją na urządzeniu i uruchamia. Za pierwszym razem trwa to kilka minut; panel „Dane wyjściowe” pokazuje postęp.
 
 ## 7. Zatrzymaj się na punkcie przerwania {#breakpoint}
 

@@ -40,11 +40,11 @@ Valitse Tiedosto > Uusi > Ratkaisu ja sitten "Android Application" tai "iOS Appl
 
 ## 5. Valitse, missä se suoritetaan {#target}
 
-Työkalurivin Suorita-painikkeen vieressä olevassa luettelossa ovat laitteet, emulaattorit ja simulaattorit. "Automaattinen" valitsee jonkin valmiina olevan.
+Työkalurivin Aja-painikkeen vieressä olevassa luettelossa ovat laitteet, emulaattorit ja simulaattorit. "Automaattinen" valitsee jonkin valmiina olevan.
 
 ## 6. Suorita sovellus {#run}
 
-Paina F5. OpenDevelop koostaa sovelluksen, asentaa sen laitteeseen ja käynnistää sen. Ensimmäinen kerta kestää muutaman minuutin; Ulostulo-paneeli näyttää, missä mennään.
+Paina F5. OpenDevelop koostaa sovelluksen, asentaa sen laitteeseen ja käynnistää sen. Ensimmäinen kerta kestää muutaman minuutin; Tuloste-paneeli näyttää, missä mennään.
 
 ## 7. Pysähdy keskeytyskohtaan {#breakpoint}
 
@@ -60,7 +60,7 @@ Android: ota puhelimen kehittäjäasetuksissa käyttöön USB-virheenkorjaus ja 
 
 iOS: muodosta iPhonen tai iPadin ja Macin välille laitepari. Projekti tarvitsee lisäksi allekirjoitusidentiteetin ja valmisteluprofiilin.
 
-Puhelin näkyy sitten Suorita-painikkeen viereisessä luettelossa.
+Puhelin näkyy sitten Aja-painikkeen viereisessä luettelossa.
 
 [Lisätietoja iOS-laitteista](../../../manual/ios-apps.md)
 

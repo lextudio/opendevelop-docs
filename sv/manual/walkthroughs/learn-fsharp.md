@@ -25,7 +25,7 @@ Svaren är 3 och 55. Två semikolon avslutar det du matar in, och \|> skickar et
 
 ## 3. Skapa ett F#-program {#create}
 
-Välj "Arkiv > Nytt > Samling". Välj "Console App" i fönstret, ställ in språket på F#, ange ett namn och skapa lösningen.
+Välj "Arkiv > Nytt > Lösning". Välj "Console App" i fönstret, ställ in språket på F#, ange ett namn och skapa lösningen.
 
 ## 4. Skriv programmet {#write}
 

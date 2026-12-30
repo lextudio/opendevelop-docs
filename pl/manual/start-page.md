@@ -26,12 +26,12 @@ Kliknij nazwę rozwiązania albo zaznacz jego pozycję i naciśnij Enter. Rozwi�
 
 Kliknięcie pozycji prawym przyciskiem myszy otwiera menu z dwoma poleceniami:
 
-- **Otwórz Folder Zawierający W Explorerze** pokazuje folder rozwiązania w menedżerze plików Twojego systemu.
+- **Otwórz folder zawierający w Eksploratorze** pokazuje folder rozwiązania w menedżerze plików Twojego systemu.
 - **Usuń z listy ostatnich projektów** usuwa pozycję z listy. Pliki rozwiązania pozostają.
 
 ### Czego nie wypróbowano {#not-tried}
 
-Polecenia **Otwórz Folder Zawierający W Explorerze**, strony po zalogowaniu się w GitHubie oraz strony w systemie Linux.
+Polecenia **Otwórz folder zawierający w Eksploratorze**, strony po zalogowaniu się w GitHubie oraz strony w systemie Linux.
 
 ## Menu Pomoc {#the-help-menu}
 

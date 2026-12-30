@@ -2,7 +2,7 @@
 
 # Lær F#
 
-Prøv en linje med en gang, og skriv så et lite program med en union, to filer og et bruddpunkt.
+Prøv en linje med en gang, og skriv så et lite program med en union, to filer og et stoppunkt.
 
 Dette er gjennomgangen **Lær F#** i IDE-en. Der viser **Hjelp > Gjennomganger** de samme trinnene og krysser av det du har gjort. Den finnes ikke i nettversjonen.
 
@@ -83,9 +83,9 @@ open Shapes
 
 F# kompilerer filene i samme rekkefølge som i panelet "Prosjekter", så Shapes.fs må stå over Program.fs. "Flytt opp" og "Flytt ned" i hurtigmenyen til en fil endrer rekkefølgen. Merk deretter trinnet som fullført.
 
-## 8. Stopp ved et bruddpunkt {#breakpoint}
+## 8. Stopp ved et stoppunkt {#breakpoint}
 
-Klikk i margen til venstre for linjen med \| Circle radius for å sette et bruddpunkt, og trykk på F5. Når programmet stopper, peker du på radius eller ser i panelet "Lokale variabler" ("Vis > Feilsøking > Lokale variabler"). F10 går til neste linje, F5 fortsetter.
+Klikk i margen til venstre for linjen med \| Circle radius for å sette et stoppunkt, og trykk på F5. Når programmet stopper, peker du på radius eller ser i panelet "Lokale variabler" ("Vis > Feilsøking > Lokale variabler"). F10 går til neste linje, F5 fortsetter.
 
 ## 9. Lær mer {#more}
 

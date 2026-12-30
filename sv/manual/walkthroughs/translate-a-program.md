@@ -8,7 +8,7 @@ Det här är genomgången **Översätt ett program** i IDE:n. Där visar **Hjäl
 
 ## 1. Skapa ett program {#create}
 
-Välj "Arkiv > Nytt > Samling". Välj "Console App" i fönstret, ange ett namn och skapa lösningen.
+Välj "Arkiv > Nytt > Lösning". Välj "Console App" i fönstret, ange ett namn och skapa lösningen.
 
 ## 2. Lägg texterna i en fil {#texts}
 

@@ -97,6 +97,6 @@ Las preguntas, las ideas y los reportes de errores son bienvenidos como [issues 
 
 ## Convenciones {#conventions}
 
-**Generar > Generar Solución** significa: abra el menú **Generar** y elija **Generar Solución**. **Herramientas > Opciones** abre la ventana de opciones; los nombres que siguen son la categoría y la página en esa ventana.
+**Compilar > Compilar Solución** significa: abra el menú **Compilar** y elija **Compilar Solución**. **Herramientas > Opciones** abre la ventana de opciones; los nombres que siguen son la categoría y la página en esa ventana.
 
 Los métodos abreviados están escritos para Windows y Linux. En macOS, Comando funciona en lugar de Ctrl, así que Ctrl+S es también Comando+S. macOS se reserva algunos métodos abreviados. Puede cambiar cualquiera en **Herramientas > Opciones > General > Teclado**.

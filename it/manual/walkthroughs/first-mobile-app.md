@@ -24,7 +24,7 @@ Se il comando richiede diritti di amministratore, anteponi sudo su macOS e Linux
 
 ## 2. Installa gli strumenti della piattaforma {#tools}
 
-Android: installa un JDK 17. Poi scegli Strumenti > Android SDK Manager, seleziona la piattaforma più recente e, nella scheda Tools, Platform-Tools, Build-Tools ed Emulator, quindi premi "Applica modifiche".
+Android: installa un JDK 17. Poi scegli Strumenti > Android SDK Manager, seleziona la piattaforma più recente e, nella scheda "Strumenti", Platform-Tools, Build-Tools ed Emulator, quindi premi "Applica modifiche".
 
 iOS: installa Xcode dall'App Store e aprilo una volta.
 
@@ -44,7 +44,7 @@ L'elenco accanto al pulsante Esegui sulla barra degli strumenti contiene disposi
 
 ## 6. Esegui l'app {#run}
 
-Premi F5. OpenDevelop compila l'app, la installa sul dispositivo e la avvia. La prima volta richiede alcuni minuti; il riquadro "Uscita" mostra a che punto è.
+Premi F5. OpenDevelop compila l'app, la installa sul dispositivo e la avvia. La prima volta richiede alcuni minuti; il riquadro "Output" mostra a che punto è.
 
 ## 7. Fermati a un punto di interruzione {#breakpoint}
 

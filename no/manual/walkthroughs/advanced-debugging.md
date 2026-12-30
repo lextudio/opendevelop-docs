@@ -24,11 +24,11 @@ static int Square(int n)
 
 ## 2. Stopp bare når det teller {#condition}
 
-Klikk i margen til venstre for linjen med total += Square(i) for å sette et bruddpunkt, og høyreklikk deretter på det. Velg "Betinget", skriv inn i == 50 og trykk på F5. Programmet stopper bare i runde 50.
+Klikk i margen til venstre for linjen med total += Square(i) for å sette et stoppunkt, og høyreklikk deretter på det. Velg "Betinget", skriv inn i == 50 og trykk på F5. Programmet stopper bare i runde 50.
 
 ## 3. Undersøk og endre verdier {#inspect}
 
-Sett markøren på total og trykk på Skift+F9. "Hurtigovervåking" viser verdien og beregner også uttrykk som total / i. I panelet "Lokale variabler" (Vis > Feilsøk > Lokale variabler) kan du gi i en annen verdi; programmet fortsetter med den.
+Sett markøren på total og trykk på Skift+F9. "Hurtigovervåking" viser verdien og beregner også uttrykk som total / i. I panelet "Lokale variabler" (Vis > Feilsøking > Lokale variabler) kan du gi i en annen verdi; programmet fortsetter med den.
 
 ## 4. Gå dit du vil {#step}
 
@@ -36,7 +36,7 @@ F11 går inn i Square, Skift+F11 går ut igjen, F10 går over et kall. Høyrekli
 
 ## 5. Skriv til resultatet i stedet for å stoppe {#log}
 
-Høyreklikk på bruddpunktet, fjern betingelsen, velg "Logg" og skriv inn denne teksten:
+Høyreklikk på stoppunktet, fjern betingelsen, velg "Logg" og skriv inn denne teksten:
 
 ```text
 {i}: {total}

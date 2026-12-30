@@ -32,7 +32,7 @@ Vigye a kurzort a total szóra, és nyomja le a Shift+F9 billentyűkombinációt
 
 ## 4. Lépjen oda, ahova szeretne {#step}
 
-Az F11 belép a Square metódusba, a Shift+F11 kilép belőle, az F10 átlép egy hívást. Kattintson a jobb gombbal egy sorra, és válassza a „Futtatás a kurzorig” parancsot, hogy egyből odajusson, vagy a „Jelenlegi kifejezés beállítása” parancsot, hogy onnan folytassa a köztes sorok futtatása nélkül.
+Az F11 belép a Square metódusba, a Shift+F11 kilép belőle, az F10 átlép egy hívást. Kattintson a jobb gombbal egy sorra, és válassza a „Futtatás a kurzorig” parancsot, hogy egyből odajusson, vagy a „Jelenlegi utasítás beállítása” parancsot, hogy onnan folytassa a köztes sorok futtatása nélkül.
 
 ## 5. Megállás helyett írjon a kimenetre {#log}
 

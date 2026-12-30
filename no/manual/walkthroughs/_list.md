@@ -31,7 +31,7 @@
 | Gjennomgang | Hva du gjør |
 |---|---|
 | [Lær Visual Basic](walkthroughs/learn-visual-basic.md) | Skriv et lite program, se det i arbeid og gi det neste et vindu. |
-| [Lær F#](walkthroughs/learn-fsharp.md) | Prøv en linje med en gang, og skriv så et lite program med en union, to filer og et bruddpunkt. |
+| [Lær F#](walkthroughs/learn-fsharp.md) | Prøv en linje med en gang, og skriv så et lite program med en union, to filer og et stoppunkt. |
 
 ## Feilsøking og tester {#debugging-and-tests}
 

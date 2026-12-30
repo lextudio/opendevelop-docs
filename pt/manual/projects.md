@@ -139,7 +139,7 @@ Um projeto pode indicar um ficheiro que já não está no disco. Para o retirar 
 
 ## O projeto de arranque {#the-startup-project}
 
-A execução e a depuração iniciam o **projeto de arranque**. Para o mudar, clique com o botão direito num projeto e escolha **Indique como Projeto de Arranque**. Quando uma solução tem mais do que um programa, clique com o botão direito na solução e escolha **Configurar projetos de arranque**.
+A execução e a depuração iniciam o **projeto de arranque**. Para o mudar, clique com o botão direito num projeto e escolha **Definir como projeto de arranque**. Quando uma solução tem mais do que um programa, clique com o botão direito na solução e escolha **Configurar projetos de arranque**.
 
 F5 (depurar) e Ctrl+F5 (executar sem o depurador) iniciam sempre o projeto de arranque, seja o que for que esteja selecionado no painel **Projetos**.
 

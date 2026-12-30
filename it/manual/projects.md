@@ -35,7 +35,7 @@ Visualizzazione cartella segue i file e le cartelle che altri programmi creano, 
 
 ## App C# basate su file {#file-based-apps}
 
-Un singolo file `.cs` con direttive `#:`, che `dotnet run` esegue senza progetto, funziona nell'IDE. Apri la sua cartella, poi il file: l'editor lo analizza come un programma di questo tipo. **Genera > Genera app basata su file** lo compila, e **Genera > Converti app basata su file in progetto** scrive un progetto in una cartella accanto al file e conserva il file.
+Un singolo file `.cs` con direttive `#:`, che `dotnet run` esegue senza progetto, funziona nell'IDE. Apri la sua cartella, poi il file: l'editor lo analizza come un programma di questo tipo. **Compila > Compila app basata su file** lo compila, e **Compila > Converti app basata su file in progetto** scrive un progetto in una cartella accanto al file e conserva il file.
 
 Il file non ha bisogno di direttive: funziona anche un file `.cs` con istruzioni di primo livello o un metodo statico `Main`, a meno che la sua cartella o una cartella superiore non contenga un progetto C# (`.csproj` o `.shproj`). In tal caso il file appartiene a quel progetto.
 
@@ -95,9 +95,9 @@ Il riquadro segue i file che un altro programma crea o elimina in una cartella d
 
 Seleziona un file nel riquadro **Progetti**. Il riquadro **Proprietà** contiene queste impostazioni del file:
 
-- **Azione di costruzione** indica che cosa fa la compilazione con il file, ad esempio `Compile`, `Content`, `Resource` o `None`. L'elenco contiene le azioni del progetto.
+- **Azione di compilazione** indica che cosa fa la compilazione con il file, ad esempio `Compile`, `Content`, `Resource` o `None`. L'elenco contiene le azioni del progetto.
 - **Copia nella cartella di uscita** indica se il file viene copiato accanto al programma.
-- **Strumenti Personali** e **Namespace dello strumento opzionale** indicano lo strumento che genera codice dal file, come per i [modelli di testo](../../manual/text-templates.md).
+- **Strumento personalizzato** e **Namespace dello strumento opzionale** indicano lo strumento che genera codice dal file, come per i [modelli di testo](../../manual/text-templates.md).
 
 Una modifica viene scritta subito nel file di progetto. Questo non vale per i progetti C++. Non l'ho ancora provato.
 
@@ -119,7 +119,7 @@ L'ho provato con classi, record, enumerazioni e interfacce in una versione di te
 
 Fai clic con il pulsante destro su un file o una cartella nel riquadro **Progetti** e scegli **Elimina**. La prima volta OpenDevelop chiede anche dove mettere i file eliminati: **Sposta nel Cestino** o **Elimina definitivamente**. **Annulla** non elimina nulla e la domanda ricompare la volta successiva. Su macOS e Linux si tratta del Cestino del sistema.
 
-OpenDevelop conserva la tua risposta. Per cambiarla, usa **Usa Cestino quando elimini files** in **Strumenti > Opzioni > Generale > Carica/Salva**. Se il Cestino non accetta un file, il file resta dove si trova.
+OpenDevelop conserva la tua risposta. Per cambiarla, usa **Usa Cestino quando elimini i file** in **Strumenti > Opzioni > Generale > Carica/Salva**. Se il Cestino non accetta un file, il file resta dove si trova.
 
 In Visualizzazione cartella, **Rinomina** ed **Elimina** funzionano per i file. Il menu di una cartella non li contiene.
 
@@ -135,7 +135,7 @@ Un progetto può indicare un file che non è più sul disco. Per toglierlo dal p
 
 ## Riferimenti e pacchetti {#references-and-packages}
 
-**Progetto > Aggiungi riferimento** aggiunge un altro progetto o un assembly al progetto selezionato. **Progetto > Gestisce i Pacchetti** installa i pacchetti NuGet; vedi [Compilazione](../../manual/building.md#packages).
+**Progetto > Aggiungi riferimento** aggiunge un altro progetto o un assembly al progetto selezionato. **Progetto > Gestisci pacchetti** installa i pacchetti NuGet; vedi [Compilazione](../../manual/building.md#packages).
 
 ## Il progetto di avvio {#the-startup-project}
 

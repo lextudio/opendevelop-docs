@@ -52,7 +52,7 @@ Knapp i IDE:n: **Öppna Chatt**
 
 ## 5. Låt den komplettera din kod {#complete}
 
-Tryck på Alt+\\ i en redigerare för att be om ett förslag och på Tabb för att godta det. Agenten och modellen för detta finns i "Verktyg > Inställningar > Textredigerare > AI-komplettering".
+Tryck på Alt+\\ i en redigerare för att be om ett förslag och på Tabb för att godta det. Agenten och modellen för detta finns i "Verktyg > Inställningar > Texteditor > AI-komplettering".
 
 ## Läs mer {#read-more}
 

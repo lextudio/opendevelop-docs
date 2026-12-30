@@ -44,7 +44,7 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [C# öğrenin]
 | Programı sonlandırma | **Hata Ayıkla > İşlemi durdur** | Shift+F5 |
 | Hata ayıklamayı bitirip programı çalışır durumda bırakma | **Hata Ayıkla > Bırak** | |
 
-Program durmuşken düzenleyicinin bağlam menüsünde **İmleç çalıştır** ve **Geçerli ifadeyi ayarla** komutları da bulunur.
+Program durmuşken düzenleyicinin bağlam menüsünde **İmlece kadar çalıştır** ve **Geçerli ifadeyi ayarla** komutları da bulunur.
 
 ## Daha fazlasını yapan kesme noktaları {#breakpoints-that-do-more}
 
@@ -64,7 +64,7 @@ Bu paneller **Görünüm > Hata Ayıklama** menüsündedir:
 |---|---|
 | **Yerel değişkenler** | Geçerli yöntemin değişkenleri |
 | **İzleme** | Girdiğiniz ifadeler |
-| **ÇağrıYığını** | Geçerli satıra götüren çağrılar; birine gitmek için ona çift tıklayın |
+| **Çağrı Yığını** | Geçerli satıra götüren çağrılar; birine gitmek için ona çift tıklayın |
 | **İş Parçacıkları** | Programın iş parçacıkları |
 | **Konsol** | Yazdığınız ifadeyi değerlendirir |
 | **Yüklü modüller** | Yüklenmiş bütünleştirilmiş kodlar |
@@ -77,7 +77,7 @@ F5, **Proje > Başlangıç Projesi olarak Ata** komutuyla ayarladığınız baş
 
 ## Zaten çalışan bir programda hata ayıklama {#debug-something-that-already-runs}
 
-**Hata Ayıkla > İşleme Ekle** komutu, hata ayıklayıcıyı çalışan bir .NET programına bağlar. **Hata Ayıkla > Çalıştırılabilir ayıkla** komutu, çözümün parçası olmayan bir programı başlatır. Bir programda zaten hata ayıklarken de bir işleme ekleyebilirsiniz.
+**Hata Ayıkla > İşleme Ekle** komutu, hata ayıklayıcıyı çalışan bir .NET programına bağlar. **Hata Ayıkla > Yürütülebilir dosyada hata ayıkla** komutu, çözümün parçası olmayan bir programı başlatır. Bir programda zaten hata ayıklarken de bir işleme ekleyebilirsiniz.
 
 Hata ayıklamayı bitirmek için bunlardan birini seçin:
 
@@ -109,7 +109,7 @@ Paket, kaynağının nerede olduğunu kaydediyorsa hata ayıklayıcı bir NuGet 
 Kaynak kodu olmayan bir kitaplıkta hata ayıklayabilirsiniz. OpenDevelop kitaplığı C# koduna dönüştürür.
 
 1. Programı duraklatın, örneğin bir kesme noktasında.
-2. **ÇağrıYığını** penceresi kitaplıkların çerçevelerini göstermez. Pencerede sağ tıklayın ve **Harici Kodu Göster** seçeneğini belirleyin. Programın durduğu, kaynak koda dönüştürülmüş çerçeve her zaman listededir.
+2. **Çağrı Yığını** penceresi kitaplıkların çerçevelerini göstermez. Pencerede sağ tıklayın ve **Harici Kodu Göster** seçeneğini belirleyin. Programın durduğu, kaynak koda dönüştürülmüş çerçeve her zaman listededir.
 3. Kitaplığın bir çerçevesine çift tıklayın. Kaynak koda dönüştürülmüş dosya, çalışan deyimde açılır.
 4. O dosyada kesme noktaları koyun, yerel değişkenlere bakın veya adımlayın.
 
@@ -136,7 +136,7 @@ Windows x64'te tek bir hata ayıklama oturumu, bir C# programını ve çağırd�
 2. C# projesinin seçeneklerini **Proje > Proje Seçenekleri** komutuyla açın. **Hata Ayıkla** sayfasında **Yerel kodda da hata ayıkla (C++, Windows x64)** seçeneğini işaretleyin. Bu seçenek varsayılan olarak kapalıdır.
 3. `.cs` ve `.cpp` dosyalarında kesme noktaları koyun ve F5 tuşuna basın.
 
-**ÇağrıYığını** penceresi artık iki dilin çağrılarını tek bir listede gösterir. C++ işlevlerinin yerel değişkenleri ve parametreleri yapılarıyla birlikte gösterilir; **İçeri gir**, **Üstünden Atla** ve **Dışarı çık** komutları C# kodundan C++ koduna geçer ve geri döner.
+**Çağrı Yığını** penceresi artık iki dilin çağrılarını tek bir listede gösterir. C++ işlevlerinin yerel değişkenleri ve parametreleri yapılarıyla birlikte gösterilir; **İçeri gir**, **Üstünden Atla** ve **Dışarı çık** komutları C# kodundan C++ koduna geçer ve geri döner.
 
 Bu seçenek, projenin `EnableUnmanagedDebugging` özelliğidir. Yalnızca bir başlatma profili için açmak istiyorsanız `Properties/launchSettings.json` dosyasına şunu yazın:
 
@@ -196,7 +196,7 @@ Bu bölümü 6.0.0'ın bir test sürümünde, Apple silicon işlemcili macOS'ta,
 
 **Koleksiyonlar.** Bir listenin veya dizinin görselleştiricisi, her öğe için bir satır ve öğelerin her üyesi için bir sütun gösterir. Satırları filtreleyip sıralayabilir ve bir CSV dosyasına aktarabilirsiniz. Bunu denemedim.
 
-**Daha fazlasını yapan kesme noktaları.** Bir kesme noktasına sağ tıklayarak onu **Geçici** yapabilirsiniz; böylece programı bir kez durdurduktan sonra kaldırılır. **Filtre** ile bir iş parçacığı veya işlemle sınırlayabilir, **Bekle** ile başka bir kesme noktasını beklemesini sağlayabilirsiniz. Kesme noktalarını **Kesme Noktaları** penceresinde gruplandırmak için onlara etiket verin (**Etiketler**). Bir grubun onay kutusu, gruptaki bütün kesme noktalarını açar veya kapatır. **Kesme Noktalarını Dışarı Aktar** ve **Kesme Noktalarını İçeri Aktar** komutları bunları bir dosyaya kaydeder ve geri okur. **Filtre** ve **Bekle** seçeneklerini denemedim.
+**Daha fazlasını yapan kesme noktaları.** Bir kesme noktasına sağ tıklayarak onu **Geçici** yapabilirsiniz; böylece programı bir kez durdurduktan sonra kaldırılır. **Filtre** ile bir iş parçacığı veya işlemle sınırlayabilir, **Şunu bekle** ile başka bir kesme noktasını beklemesini sağlayabilirsiniz. Kesme noktalarını **Kesme Noktaları** penceresinde gruplandırmak için onlara etiket verin (**Etiketler**). Bir grubun onay kutusu, gruptaki bütün kesme noktalarını açar veya kapatır. **Kesme Noktalarını Dışarı Aktar** ve **Kesme Noktalarını İçeri Aktar** komutları bunları bir dosyaya kaydeder ve geri okur. **Filtre** ve **Şunu bekle** seçeneklerini denemedim.
 
 **Programda ilerleme.** **İmlece Kadar Çalıştırmaya Zorla** komutu imlecin bulunduğu satıra gider ve yoldaki kesme noktalarını yok sayar. **Sonraki deyimi göster** komutu, başka kodlara baktıktan sonra sıradaki çalışacak deyime geri döner. **Hata Ayıkla** araç çubuğu, program duraklatılmışken iş parçacıklarını ve yığın çerçevelerini listeler. Bu üçünden yalnızca ilkini denedim.
 

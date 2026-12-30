@@ -75,7 +75,7 @@ Depois marque este passo como concluído.
 
 ## 6. Executar o programa {#run}
 
-Prima F5. O OpenDevelop compila primeiro Greetings, porque o programa faz referência a esse projeto, e depois inicia o programa. Para iniciar outro projeto, clique nele com o botão direito e escolha "Indique como Projeto de Arranque".
+Prima F5. O OpenDevelop compila primeiro Greetings, porque o programa faz referência a esse projeto, e depois inicia o programa. Para iniciar outro projeto, clique nele com o botão direito e escolha "Definir como projeto de arranque".
 
 Botão no IDE: **Iniciar depuração**
 

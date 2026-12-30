@@ -27,8 +27,8 @@ Un modello può avere opzioni proprie, come il framework di destinazione. Si tro
 
 ## Compilare ed eseguire {#build-and-run}
 
-1. Scegli **Genera > Genera Soluzione**, oppure premi F8. Il riquadro **Output** mostra che cosa fa la compilazione. Se trova errori nel codice, il riquadro **Elenco errori** li elenca; fai doppio clic su un errore per raggiungerlo.
-2. Scegli **Debug > Esegue senza debugger**, oppure premi Ctrl+F5. Il programma si avvia.
+1. Scegli **Compila > Compila Soluzione**, oppure premi F8. Il riquadro **Output** mostra che cosa fa la compilazione. Se trova errori nel codice, il riquadro **Elenco errori** li elenca; fai doppio clic su un errore per raggiungerlo.
+2. Scegli **Debug > Esegui senza debugger**, oppure premi Ctrl+F5. Il programma si avvia.
 3. Premi F5 per eseguirlo invece nel debugger. [Debug](debugging.md) mostra che cosa puoi fare lì.
 
 ## Aprire un progetto che hai già {#open-a-project-you-already-have}
@@ -45,6 +45,6 @@ Una soluzione che crei in OpenDevelop è attendibile: ho creato un progetto cons
 
 - Un nuovo file o una nuova cartella: fai clic con il pulsante destro sul progetto nel riquadro **Progetti** e usa il menu **Aggiungi**.
 - Un altro progetto: fai clic con il pulsante destro sulla soluzione e scegli **Aggiungi**.
-- Un pacchetto NuGet: scegli **Progetto > Gestisce i Pacchetti**.
+- Un pacchetto NuGet: scegli **Progetto > Gestisci pacchetti**.
 
 Se la soluzione contiene più progetti eseguibili, seleziona quello da avviare nel riquadro **Progetti** e scegli **Progetto > Imposta come Progetto Iniziale**.

@@ -40,17 +40,17 @@ Nabídka obsahuje tyto položky:
 | Položka | Co dělá |
 |---|---|
 | Kontextová nápověda (F1) | Při zkoušce, kdy nebylo nic otevřeno, byla neaktivní. Jinak nevyzkoušeno. |
-| Témata (Alt+F1) | Podle definice nabídky otevře `https://github.com/lextudio/OpenDevelop/blob/master/README.md` ve vašem prohlížeči. Kliknutí na tuto položku vyzkoušeno nebylo. |
+| Témata nápovědy (Alt+F1) | Podle definice nabídky otevře `https://github.com/lextudio/OpenDevelop/blob/master/README.md` ve vašem prohlížeči. Kliknutí na tuto položku vyzkoušeno nebylo. |
 | Průvodci | Otevře panel se všemi [průvodci](walkthroughs.md). |
 | Web | Seznam odkazů, viz níže. |
 | Zkontrolovat aktualizace… | Hledá novější vydání. Viz [Instalace](installation.md#updates). |
 | O aplikaci… | Otevře okno O aplikaci. |
 
-OpenDevelop nemá vlastní prohlížeč nápovědy: položka **Témata** otevře webovou stránku.
+OpenDevelop nemá vlastní prohlížeč nápovědy: položka **Témata nápovědy** otevře webovou stránku.
 
 ### Podnabídka Web {#the-web-submenu}
 
-Odkazy jsou OpenDevelop na GitHubu, Dokumentace, Stažené soubory, Nahlásit problém, Přispívání, Oznámení o softwaru třetích stran a Podpořit OpenDevelop a za nimi projekty, na kterých OpenDevelop staví: AvalonEdit, AvalonDock, ILSpy, LibreWPF a SharpDbg. Položky a jejich webové adresy pocházejí z definice nabídky. Při zkoušce otevřeny nebyly.
+Odkazy jsou OpenDevelop na GitHubu, Dokumentace, Ke stažení, Nahlásit problém, Přispívání, Oznámení o softwaru třetích stran a Podpořit OpenDevelop a za nimi projekty, na kterých OpenDevelop staví: AvalonEdit, AvalonDock, ILSpy, LibreWPF a SharpDbg. Položky a jejich webové adresy pocházejí z definice nabídky. Při zkoušce otevřeny nebyly.
 
 ### Okno O aplikaci {#the-about-window}
 

@@ -8,7 +8,7 @@ Använd en genomgång för att följa stegen i IDE:n: [Öppna ett projekt som du
 
 ## Öppna en lösning {#open-a-solution}
 
-Välj **Arkiv > Öppna > Projekt/Samling** (Ctrl+Skift+O) och markera en lösningsfil (`.sln` eller `.slnx`) eller en projektfil. En projektfil öppnas i en egen lösning. Hur du skapar en ny beskrivs i [Ditt första projekt](first-project.md).
+Välj **Arkiv > Öppna > Projekt/lösning** (Ctrl+Skift+O) och markera en lösningsfil (`.sln` eller `.slnx`) eller en projektfil. En projektfil öppnas i en egen lösning. Hur du skapar en ny beskrivs i [Ditt första projekt](first-project.md).
 
 ## Projekt måste vara i SDK-stil {#sdk-style}
 
@@ -95,7 +95,7 @@ Panelen följer filer som ett annat program skapar eller tar bort i en projektma
 
 Markera en fil i panelen **Projekt**. Panelen **Egenskaper** har de här inställningarna för filen:
 
-- **Bygg kommando** anger vad bygget gör med filen, till exempel `Compile`, `Content`, `Resource` eller `None`. Listan innehåller projektets åtgärder.
+- **Byggåtgärd** anger vad bygget gör med filen, till exempel `Compile`, `Content`, `Resource` eller `None`. Listan innehåller projektets åtgärder.
 - **Kopiera till utdatamapp** anger om filen kopieras till platsen bredvid programmet.
 - **Anpassningsverktyg** och **Namnrymd för anpassningsverktyget** anger verktyget som skapar kod från filen, till exempel för [textmallar](../../manual/text-templates.md).
 

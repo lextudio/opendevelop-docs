@@ -14,7 +14,7 @@ Elija Archivo > Nuevo > Solución. En la ventana, elija "Aplicación de consola"
 
 Busque Humanizer.Core en la pestaña "Disponibles" y seleccione la fila "Humanizer Locale (en)". A la derecha se ven el id. Humanizer.Core, quién escribió el paquete y su licencia. Elija "Agregar" en la fila.
 
-Botón en el IDE: **Paquetes Administrados**
+Botón en el IDE: **Administrar paquetes**
 
 ## 3. Ver qué ha cambiado {#look}
 
@@ -56,7 +56,7 @@ Presione F5. El programa muestra "3 hours ago" y "5 cases".
 
 ## 6. Mantenerlo al día {#update}
 
-"Paquetes Administrados" muestra los paquetes del proyecto en la pestaña "Instalados", donde puede quitar cualquiera. La pestaña "Actualizaciones" muestra versiones más recientes.
+"Administrar paquetes" muestra los paquetes del proyecto en la pestaña "Instalados", donde puede quitar cualquiera. La pestaña "Actualizaciones" muestra versiones más recientes.
 
 Después marque este paso como hecho.
 

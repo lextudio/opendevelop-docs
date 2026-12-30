@@ -35,7 +35,7 @@ Vizualizarea folderului urmărește fișierele și folderele pe care alte progra
 
 ## Aplicații C# bazate pe fișier {#file-based-apps}
 
-Un singur fișier `.cs` cu directive `#:`, pe care `dotnet run` îl rulează fără proiect, funcționează în IDE. Deschideți folderul lui, apoi fișierul: editorul îl analizează ca pe un astfel de program. **Construiește > Compilează aplicația bazată pe fișier** îl compilează, iar **Construiește > Convertește aplicația bazată pe fișier în proiect** scrie un proiect într-un folder de lângă fișier și păstrează fișierul.
+Un singur fișier `.cs` cu directive `#:`, pe care `dotnet run` îl rulează fără proiect, funcționează în IDE. Deschideți folderul lui, apoi fișierul: editorul îl analizează ca pe un astfel de program. **Compilare > Compilează aplicația bazată pe fișier** îl compilează, iar **Compilare > Convertește aplicația bazată pe fișier în proiect** scrie un proiect într-un folder de lângă fișier și păstrează fișierul.
 
 Fișierul nu are nevoie de nicio directivă: funcționează și un fișier `.cs` care are instrucțiuni de nivel superior sau o metodă statică `Main`, cu excepția cazului în care folderul lui sau un folder de deasupra conține un proiect C# (`.csproj` sau `.shproj`). Fișierul aparține atunci acelui proiect.
 

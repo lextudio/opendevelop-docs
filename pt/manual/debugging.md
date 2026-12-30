@@ -36,9 +36,9 @@ Para seguir os passos no IDE, utilize um guia passo a passo: [Aprender C#](walkt
 | Iniciar no depurador | **Depurar > Executar** | F5 |
 | Iniciar sem o depurador | **Depurar > Executar sem depurador** | Ctrl+F5 |
 | Definir ou remover um ponto de interrupção | **Depurar > Alternar ponto de interrupção** | F7 |
-| Executar a linha | **Depurar > Saltar isto** | F10 |
-| Entrar no método que a linha chama | **Depurar > Entrar** | F11 |
-| Terminar o método e parar em quem o chamou | **Depurar > Sair** | Shift+F11 |
+| Executar a linha | **Depurar > Passar por cima** | F10 |
+| Entrar no método que a linha chama | **Depurar > Entrar na função** | F11 |
+| Terminar o método e parar em quem o chamou | **Depurar > Sair da função** | Shift+F11 |
 | Executar até ao ponto de interrupção seguinte | **Depurar > Continuar depuração** | F5 |
 | Parar um programa em execução no ponto em que está | **Depurar > Interromper** | |
 | Terminar o programa | **Depurar > Parar processo** | Shift+F5 |
@@ -71,7 +71,7 @@ Estes painéis estão no menu **Ver > Depurar**:
 
 ## Escolher o que F5 inicia {#choose-what-f5-starts}
 
-F5 inicia o projeto de arranque, que define com **Projeto > Indique como Projeto de Arranque**. A lista na barra de ferramentas Depurar tem os perfis do respetivo `Properties/launchSettings.json`, que definem argumentos, variáveis de ambiente e URLs. Num projeto que tem várias plataformas de destino, a lista também decide qual é executada.
+F5 inicia o projeto de arranque, que define com **Projeto > Definir como projeto de arranque**. A lista na barra de ferramentas Depurar tem os perfis do respetivo `Properties/launchSettings.json`, que definem argumentos, variáveis de ambiente e URLs. Num projeto que tem várias plataformas de destino, a lista também decide qual é executada.
 
 Uma pasta que [abre sem uma solução](projects.md#open-a-folder) pode ser depurada através do respetivo `.vscode/launch.json`. Experimentei uma configuração `node`: o botão **Executar** da barra de ferramentas iniciou o programa com os seus `args`, e este parou num ponto de interrupção. Isto precisa do Node.js. Não foram experimentados outros tipos de configuração.
 
@@ -117,7 +117,7 @@ O separador tem um cadeado e **[descompilado]** a seguir ao nome, e a biblioteca
 
 Também pode clicar com o botão direito numa biblioteca na janela **Módulos carregados** e escolher **Abrir código descompilado**. Consulte [Ler uma assemblagem sem o código-fonte](../../manual/assemblies.md).
 
-**Entrar** só entra no código de uma biblioteca quando **Utilizar a funcionalidade 'Apenas o meu código' na execução passo a passo** está desativada em **Ferramentas > Opções > Depuração**. Está ativada por predefinição e, nesse caso, **Entrar** fica no seu próprio código. Com a opção desativada, o depurador também para em pequenos métodos auxiliares do .NET; **Sair** leva-o de volta.
+**Entrar na função** só entra no código de uma biblioteca quando **Utilizar a funcionalidade 'Apenas o meu código' na execução passo a passo** está desativada em **Ferramentas > Opções > Depuração**. Está ativada por predefinição e, nesse caso, **Entrar na função** fica no seu próprio código. Com a opção desativada, o depurador também para em pequenos métodos auxiliares do .NET; **Sair da função** leva-o de volta.
 
 Uma biblioteca grande demora na primeira utilização: a biblioteca principal do .NET demorou 20 a 25 segundos no meu computador e mais de dois minutos numa máquina virtual lenta. A barra de estado mostra o progresso, e **Cancelar** interrompe-o. O código fica então indisponível até iniciar a depuração de novo.
 
@@ -136,7 +136,7 @@ Em Windows x64, uma sessão de depuração pode abranger um programa C# e as bib
 2. Abra as opções do projeto C# com **Projeto > Opções do projeto**. Na página **Depurar**, selecione **Depurar também o código nativo (C++, no Windows x64)**. Está desativada por predefinição.
 3. Defina pontos de interrupção nos ficheiros `.cs` e `.cpp` e prima F5.
 
-A janela **Pilha de chamadas** mostra então as chamadas de ambas as linguagens numa única lista. As variáveis locais e os parâmetros das funções C++ são mostrados com as suas estruturas, e **Entrar**, **Saltar isto** e **Sair** passam de C# para C++ e vice-versa.
+A janela **Pilha de chamadas** mostra então as chamadas de ambas as linguagens numa única lista. As variáveis locais e os parâmetros das funções C++ são mostrados com as suas estruturas, e **Entrar na função**, **Passar por cima** e **Sair da função** passam de C# para C++ e vice-versa.
 
 A opção é a propriedade `EnableUnmanagedDebugging` do projeto. Para a ativar apenas num perfil de arranque, escreva o seguinte em `Properties/launchSettings.json`:
 
@@ -216,7 +216,7 @@ As PerfTips mostram quanto tempo demorou um passo, e uma sugestão de dados pode
 
 **Imagens de memória.** **Depurar > Depurar imagem de memória** abre um ficheiro de imagem, para que possa ler os respetivos threads, pilhas e variáveis. A imagem tem de vir do mesmo sistema operativo e da mesma arquitetura que o IDE. Abri uma imagem que o runtime .NET escreveu quando um programa falhou (`DOTNET_DbgEnableMiniDump=1`) e outra que guardei num ponto de interrupção com **Depurar > Guardar captura como**.
 
-**Apenas o meu código.** A opção em **Ferramentas > Opções > Depuração** está inicialmente ativada. Com a opção desativada, **Entrar** entra [nas bibliotecas](#decompiled-code).
+**Apenas o meu código.** A opção em **Ferramentas > Opções > Depuração** está inicialmente ativada. Com a opção desativada, **Entrar na função** entra [nas bibliotecas](#decompiled-code).
 
 ## Se um ponto de interrupção não for atingido {#if-a-breakpoint-is-not-hit}
 

@@ -2,7 +2,7 @@
 
 # Az első mobilalkalmazása
 
-Állítsa be az Android vagy iOS eszközeit, majd fordítson, futtasson és hibakeressen egy alkalmazást.
+Állítsa be az Android vagy iOS eszközeit, majd állítson össze, futtasson és hibakeressen egy alkalmazást.
 
 Ez az IDE **Az első mobilalkalmazása** című útmutatója. Az IDE-ben a **Súgó > Útmutatók** ugyanezeket a lépéseket mutatja, és megjelöli, amit már elvégzett. A webes verzióban nem érhető el.
 
@@ -44,7 +44,7 @@ Az eszköztár Futtatás gombja melletti lista tartalmazza az eszközöket, emul
 
 ## 6. Futtassa az alkalmazást {#run}
 
-Nyomja le az F5 billentyűt. Az OpenDevelop lefordítja az alkalmazást, telepíti az eszközre, és elindítja. Az első alkalom néhány percig tart; a „Kimenet” panel mutatja, hol tart.
+Nyomja le az F5 billentyűt. Az OpenDevelop összeállítja az alkalmazást, telepíti az eszközre, és elindítja. Az első alkalom néhány percig tart; a „Kimenet” panel mutatja, hol tart.
 
 ## 7. Álljon meg egy töréspontnál {#breakpoint}
 

@@ -36,12 +36,12 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Învățați C#](wa
 | Porniți în depanator | **Depanare > Execuție** | F5 |
 | Porniți fără depanator | **Depanare > Rulează fără depanator** | Ctrl+F5 |
 | Puneți sau eliminați un punct de întrerupere | **Depanare > Comută punctul de întrerupere** | F7 |
-| Rulați linia | **Depanare > Sări peste** | F10 |
-| Intrați în metoda pe care o apelează linia | **Depanare > Un pas înainte** | F11 |
-| Terminați metoda și opriți-vă în apelantul ei | **Depanare > Un pas înapoi** | Shift+F11 |
+| Rulați linia | **Depanare > Pas peste** | F10 |
+| Intrați în metoda pe care o apelează linia | **Depanare > Pas în interior** | F11 |
+| Terminați metoda și opriți-vă în apelantul ei | **Depanare > Pas în afară** | Shift+F11 |
 | Rulați până la următorul punct de întrerupere | **Depanare > Continuare depanare** | F5 |
 | Opriți un program care rulează acolo unde se află | **Depanare > Întrerupere** | |
-| Încheiați programul | **Depanare > Opreste procesul** | Shift+F5 |
+| Încheiați programul | **Depanare > Oprește procesul** | Shift+F5 |
 | Încheiați depanarea și lăsați programul să ruleze mai departe | **Depanare > Detașează** | |
 
 Cât timp programul este oprit, meniul contextual al editorului are și comenzile **Rulează până la cursor** și **Setează instrucțiunea curentă**.
@@ -54,7 +54,7 @@ Faceți clic dreapta pe un punct de întrerupere pentru a schimba când oprește
 - **Număr de atingeri**: numai după ce linia a fost atinsă de un anumit număr de ori. Scrieți `5`, `>=5` sau `%3` pentru fiecare a treia oară.
 - **Jurnal**: nu oprește programul, ci scrie un mesaj în ieșire.
 
-Panoul **Puncte de intrerupere** listează toate punctele de întrerupere. Acolo puteți dezactiva unul fără să îl pierdeți.
+Panoul **Puncte de întrerupere** listează toate punctele de întrerupere. Acolo puteți dezactiva unul fără să îl pierdeți.
 
 ## Examinați programul {#look-at-the-program}
 
@@ -83,7 +83,7 @@ Pentru a încheia depanarea, alegeți una dintre aceste comenzi:
 
 | Comandă | Un program la care v-ați atașat | Un program pornit de OpenDevelop |
 |---|---|---|
-| **Depanare > Opreste procesul** | Rulează mai departe | Se încheie |
+| **Depanare > Oprește procesul** | Rulează mai departe | Se încheie |
 | **Depanare > Detașează** | Rulează mai departe | Rulează mai departe |
 
 Ambele acționează asupra tuturor programelor pe care le depanați. Un program atașat rulează mai departe și când închideți OpenDevelop. Am încercat cele două comenzi pe macOS cu aplicații de consolă, nu pe Windows sau Linux, și nu am încercat închiderea OpenDevelop.
@@ -117,7 +117,7 @@ Fila are un lacăt și **[decompiled]** după nume, iar biblioteca apare în pan
 
 Puteți, de asemenea, să faceți clic dreapta pe o bibliotecă în fereastra **Module încărcate** și să alegeți **Deschide codul decompilat**. Consultați [Citirea unui ansamblu fără codul sursă](../../manual/assemblies.md).
 
-**Un pas înainte** intră în codul unei biblioteci numai când opțiunea **Folosește funcția „Just My Code” la pas cu pas** este dezactivată în **Unelte > Opțiuni > Depanare**. În mod implicit este activată, iar atunci **Un pas înainte** rămâne în codul dumneavoastră. Cu opțiunea dezactivată, depanatorul se oprește și în mici metode ajutătoare din .NET; **Un pas înapoi** vă aduce înapoi.
+**Pas în interior** intră în codul unei biblioteci numai când opțiunea **Folosește funcția „Just My Code” la pas cu pas** este dezactivată în **Unelte > Opțiuni > Depanare**. În mod implicit este activată, iar atunci **Pas în interior** rămâne în codul dumneavoastră. Cu opțiunea dezactivată, depanatorul se oprește și în mici metode ajutătoare din .NET; **Pas în afară** vă aduce înapoi.
 
 O bibliotecă mare are nevoie de timp la prima folosire: pentru biblioteca de bază a .NET au fost necesare între 20 și 25 de secunde pe computerul meu și peste două minute într-o mașină virtuală lentă. Bara de stare arată progresul, iar **Renunțare** oprește operația. În acest caz, codul nu este disponibil până când porniți din nou depanarea.
 
@@ -136,7 +136,7 @@ Pe Windows x64, o singură sesiune de depanare poate cuprinde un program C# și 
 2. Deschideți opțiunile proiectului C# cu **Proiect > Opțiuni proiect**. Pe pagina **Depanare**, selectați **Depanează și codul nativ (C++, pe Windows x64)**. Opțiunea este dezactivată în mod implicit.
 3. Puneți puncte de întrerupere în fișierele `.cs` și `.cpp` și apăsați F5.
 
-Fereastra **Stivă de apeluri** arată apoi apelurile ambelor limbaje într-o singură listă. Variabilele locale și parametrii funcțiilor C++ sunt afișați împreună cu structurile lor, iar **Un pas înainte**, **Sări peste** și **Un pas înapoi** trec din C# în C++ și înapoi.
+Fereastra **Stivă de apeluri** arată apoi apelurile ambelor limbaje într-o singură listă. Variabilele locale și parametrii funcțiilor C++ sunt afișați împreună cu structurile lor, iar **Pas în interior**, **Pas peste** și **Pas în afară** trec din C# în C++ și înapoi.
 
 Opțiunea este proprietatea `EnableUnmanagedDebugging` a proiectului. Pentru a o activa numai pentru un profil de lansare, scrieți aceasta în `Properties/launchSettings.json`:
 
@@ -179,7 +179,7 @@ Hot Reload pentru C# funcționează și după **Depanare > Atașează la proces*
 
 Am încercat această parte pe o versiune de test 6.0.0 pe macOS cu Apple silicon, cu o mică aplicație de consolă, prin automatizarea IDE-ului. Ce nu am încercat este marcat. Testele proprii ale proiectului pentru aceste funcții rulează pe Windows și macOS. Pe Linux se verifică numai depanarea de bază.
 
-**Mai multe ferestre.** **Automate**, **Stive paralele**, **Memorie**, **Registre** și **Dezasamblare** sunt noi. **Urmărire rapidă** (Shift+F9) evaluează o expresie și o urmărește în timp ce executați pas cu pas. În fereastra **Fire de execuție** puteți îngheța firele, puteți comuta între ele și le puteți marca pe cele pe care doriți să le regăsiți; nu am încercat marcajele.
+**Mai multe ferestre.** **Variabile automate**, **Stive paralele**, **Memorie**, **Registre** și **Dezasamblare** sunt noi. **Urmărire rapidă** (Shift+F9) evaluează o expresie și o urmărește în timp ce executați pas cu pas. În fereastra **Fire de execuție** puteți îngheța firele, puteți comuta între ele și le puteți marca pe cele pe care doriți să le regăsiți; nu am încercat marcajele.
 
 - **Activități** listează activitățile neterminate ale programului: metodele `async` care așteaptă la un `await` și activitățile pe care le rulează un fir de execuție. Lista din partea de sus a ferestrei **Stive paralele** comută între fire de execuție și activități.
 - **Urmărire paralelă** arată valorile expresiilor dumneavoastră în fiecare apel al metodei curente, pe toate firele de execuție.
@@ -192,11 +192,11 @@ Fereastra **Registre** conține și registrele vectoriale și registrele de cont
 
 **Modificați o valoare.** În fereastra **Variabile locale**, dați unei variabile locale o valoare nouă. Tot acolo puteți modifica și membrii și elementele de tablou ale unei valori extinse. Modificarea lor în **Urmărire**, în **Urmărire rapidă** și în sugestie nu a fost încercată.
 
-**Găsiți o valoare.** **Variabile locale**, **Automate** și **Urmărire** au o bară de căutare care caută un nume, o valoare sau un tip, inclusiv în interiorul valorilor extinse. Ea este ascunsă până când aveți nevoie de ea: apăsați Ctrl+F în panou sau alegeți **Căutare** în meniul care apare la clic dreapta lângă rânduri. Escape o închide și arată din nou toate valorile. **Arată valorile în hexazecimal** din meniul contextual al unei valori schimbă modul în care sunt afișate toate numerele.
+**Găsiți o valoare.** **Variabile locale**, **Variabile automate** și **Urmărire** au o bară de căutare care caută un nume, o valoare sau un tip, inclusiv în interiorul valorilor extinse. Ea este ascunsă până când aveți nevoie de ea: apăsați Ctrl+F în panou sau alegeți **Căutare** în meniul care apare la clic dreapta lângă rânduri. Escape o închide și arată din nou toate valorile. **Arată valorile în hexazecimal** din meniul contextual al unei valori schimbă modul în care sunt afișate toate numerele.
 
 **Colecții.** Vizualizatorul unei liste sau al unui tablou arată un rând pentru fiecare element și o coloană pentru fiecare membru al elementelor. Puteți filtra și sorta rândurile și le puteți exporta într-un fișier CSV. Nu am încercat acest lucru.
 
-**Puncte de întrerupere care fac mai mult.** Faceți clic dreapta pe un punct de întrerupere pentru a-l face **Temporar**, astfel încât să fie eliminat după ce oprește programul, pentru a-l limita la un fir de execuție sau la un proces cu **Filtru** ori pentru a-l pune să aștepte alt punct de întrerupere cu **Așteaptă**. Dați punctelor de întrerupere **Etichete** pentru a le grupa în fereastra **Puncte de intrerupere**. Caseta de selectare a unui grup activează sau dezactivează toate punctele lui de întrerupere. **Exportare puncte de întrerupere** și **Importare puncte de întrerupere** le salvează într-un fișier și le citesc înapoi. Nu am încercat **Filtru** și **Așteaptă**.
+**Puncte de întrerupere care fac mai mult.** Faceți clic dreapta pe un punct de întrerupere pentru a-l face **Temporar**, astfel încât să fie eliminat după ce oprește programul, pentru a-l limita la un fir de execuție sau la un proces cu **Filtru** ori pentru a-l pune să aștepte alt punct de întrerupere cu **Așteaptă**. Dați punctelor de întrerupere **Etichete** pentru a le grupa în fereastra **Puncte de întrerupere**. Caseta de selectare a unui grup activează sau dezactivează toate punctele lui de întrerupere. **Exportare puncte de întrerupere** și **Importare puncte de întrerupere** le salvează într-un fișier și le citesc înapoi. Nu am încercat **Filtru** și **Așteaptă**.
 
 **Deplasați-vă prin program.** **Forțare rulare până la cursor** merge la linia cursorului și ignoră punctele de întrerupere de pe drum. **Afișați instrucțiunea următoare** revine la instrucțiunea care rulează în continuare, după ce ați privit alt cod. Bara de instrumente **Depanare** listează firele de execuție și cadrele stivei cât timp programul este în pauză. Am încercat numai prima dintre acestea trei.
 
@@ -216,7 +216,7 @@ PerfTips arată cât a durat un pas, iar o sugestie cu date poate fi fixată la 
 
 **Imagini de memorie.** **Depanare > Depanează imaginea de memorie** deschide un fișier cu o imagine de memorie, ca să îi puteți citi firele de execuție, stivele și variabilele. Imaginea trebuie să provină de pe același sistem de operare și de pe aceeași arhitectură ca IDE-ul. Am deschis o imagine pe care runtime-ul .NET a scris-o la blocarea unui program (`DOTNET_DbgEnableMiniDump=1`) și una pe care am salvat-o la un punct de întrerupere cu **Depanare > Salvare imagine memorie ca**.
 
-**Just My Code.** Opțiunea din **Unelte > Opțiuni > Depanare** este activată la început. Cu opțiunea dezactivată, **Un pas înainte** intră [în biblioteci](#decompiled-code).
+**Just My Code.** Opțiunea din **Unelte > Opțiuni > Depanare** este activată la început. Cu opțiunea dezactivată, **Pas în interior** intră [în biblioteci](#decompiled-code).
 
 ## Dacă un punct de întrerupere nu este atins {#if-a-breakpoint-is-not-hit}
 

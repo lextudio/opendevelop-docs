@@ -28,9 +28,9 @@ Høyreklikk i redigeringsprogrammet og velg "Kjør filbasert app", eller bruk de
 
 Knapp i IDE-en: **Kjør filbasert app**
 
-## 4. Stopp ved et bruddpunkt {#breakpoint}
+## 4. Stopp ved et stoppunkt {#breakpoint}
 
-Klikk i margen til venstre for linjen med Console.WriteLine for å sette et bruddpunkt, og start feilsøkeren med denne knappen. Når programmet stopper, kan du se på i og name i panelet "Lokale variabler" (Vis > Feilsøk > Lokale variabler). F10 går til neste linje, F5 fortsetter.
+Klikk i margen til venstre for linjen med Console.WriteLine for å sette et stoppunkt, og start feilsøkeren med denne knappen. Når programmet stopper, kan du se på i og name i panelet "Lokale variabler" (Vis > Feilsøking > Lokale variabler). F10 går til neste linje, F5 fortsetter.
 
 Knapp i IDE-en: **Feilsøk filbasert app**
 

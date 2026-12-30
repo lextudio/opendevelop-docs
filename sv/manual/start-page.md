@@ -12,7 +12,7 @@ Sidan är en flik i dokumentområdet med följande delar:
 
 - En banderoll med logotypen, produktnamnet, orden **The .NET Workbench** och versionen till höger.
 - Rutan **Välj projekt**. Den visar dina senaste lösningar. Varje post visar namnet, datumet för den senaste ändringen och sökvägen. Lösningar som inte längre finns på disken utelämnas.
-- Knapparna **Öppna Samling**, **Ny Samling** och **Öppna GitHub-lagringsplats...** under listan. Om du har loggat in på [GitHub](../../manual/github.md) visas ditt namn bredvid dem.
+- Knapparna **Öppna lösning**, **Ny lösning** och **Öppna GitHub-lagringsplats...** under listan. Om du har loggat in på [GitHub](../../manual/github.md) visas ditt namn bredvid dem.
 - Avsnittet **Lär dig**. Det visar de första [genomgångarna](walkthroughs.md) som du inte har slutfört, så många som får plats i fönstret. Välj en för att öppna dess steg i panelen **Genomgångar**, eller **Alla genomgångar** för hela listan. **Dölj** tar bort avsnittet. Om du vill få tillbaka det väljer du **Hjälp > Genomgångar** och markerar **Visa på startsidan** längst ned i panelen.
 - Längst ned finns upphovsrättsmeddelandet och uppgiften att OpenDevelop är licensierat under MIT-licensen.
 

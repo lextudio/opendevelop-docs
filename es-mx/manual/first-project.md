@@ -27,7 +27,7 @@ Una plantilla puede tener opciones propias, como la plataforma de destino. Está
 
 ## Compilar y ejecutar {#build-and-run}
 
-1. Elija **Generar > Generar Solución** o presione F8. El panel **Salida** muestra lo que hace la compilación. Si encuentra errores en el código, el panel **Lista de errores** los enumera; haga doble clic en uno para ir a él.
+1. Elija **Compilar > Compilar Solución** o presione F8. El panel **Salida** muestra lo que hace la compilación. Si encuentra errores en el código, el panel **Lista de errores** los enumera; haga doble clic en uno para ir a él.
 2. Elija **Depurar > Ejecutar sin depurador** o presione Ctrl+F5. El programa se inicia.
 3. Para ejecutarlo en el depurador, presione F5 en su lugar. [Depuración](debugging.md) muestra lo que puede hacer ahí.
 
@@ -45,6 +45,6 @@ Una solución que crea en OpenDevelop es de confianza: creé un proyecto de cons
 
 - Un archivo o una carpeta nuevos: haga clic derecho en el proyecto en el panel **Proyectos** y use su menú **Agregar**.
 - Otro proyecto: haga clic derecho en la solución y elija **Agregar**.
-- Un paquete NuGet: elija **Proyecto > Paquetes Administrados**.
+- Un paquete NuGet: elija **Proyecto > Administrar paquetes**.
 
 Si la solución tiene varios proyectos que se pueden ejecutar, seleccione en el panel **Proyectos** el que quiera iniciar y elija **Proyecto > Establecer como Proyecto Inicial**.

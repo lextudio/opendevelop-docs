@@ -52,7 +52,7 @@ Deschideți o soluție, introduceți o întrebare precum „Ce face acest proiec
 
 ## 5. Lăsați-l să vă completeze codul {#complete}
 
-Într-un editor, apăsați Alt+\\ pentru a cere o sugestie și Tab pentru a o accepta. Agentul și modelul pentru aceasta se află în Unelte > Opțiuni > Editor de text > Completare AI.
+Într-un editor, apăsați Alt+\\ pentru a cere o sugestie și Tab pentru a o accepta. Agentul și modelul pentru aceasta se află în Unelte > Opțiuni > Editare Text > Completare AI.
 
 ## Mai multe informații {#read-more}
 

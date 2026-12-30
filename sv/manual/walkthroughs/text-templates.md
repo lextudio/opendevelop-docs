@@ -8,7 +8,7 @@ Det här är genomgången **Generera kod med en mall** i IDE:n. Där visar **Hj�
 
 ## 1. Skapa ett program {#create}
 
-Välj "Arkiv > Nytt > Samling". Välj "Console App" i fönstret, ange ett namn och skapa lösningen.
+Välj "Arkiv > Nytt > Lösning". Välj "Console App" i fönstret, ange ett namn och skapa lösningen.
 
 ## 2. Skriv mallen {#template}
 

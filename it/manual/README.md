@@ -51,7 +51,7 @@ Le pagine seguenti sono raggruppate in base a ciò che ti serve: le esercitazion
 - [Compilazione](../../manual/building.md): comandi di compilazione, configurazioni, errori e pacchetti.
 - [Errori e attività](../../manual/problems.md): i riquadri Elenco errori ed Elenco attività.
 - [Debug](debugging.md): punti di interruzione, esecuzione passo passo, variabili e profili di avvio.
-- [Unit test](../../manual/unit-testing.md): trova ed esegui i test e fanne il debug con il riquadro Unità di Test.
+- [Unit test](../../manual/unit-testing.md): trova ed esegui i test e fanne il debug con il riquadro Unit test.
 - [Progetti web](../../manual/web-projects.md): crea ed esegui progetti ASP.NET Core: API Web, Razor Pages, MVC, Blazor, gRPC.
 - [Android SDK ed emulatori](../../manual/android.md): Android SDK Manager e Gestione dispositivi.
 - [App Android](../../manual/android-apps.md): compila un'app Android ed eseguila nell'emulatore, dalla riga di comando e con Debug.
@@ -97,6 +97,6 @@ Domande, idee e segnalazioni di bug sono tutte benvenute come [issue di GitHub](
 
 ## Convenzioni {#conventions}
 
-**Genera > Genera Soluzione** significa: apri il menu **Genera** e scegli **Genera Soluzione**. **Strumenti > Opzioni** apre la finestra delle opzioni; i nomi che seguono sono la categoria e la pagina in quella finestra.
+**Compila > Compila Soluzione** significa: apri il menu **Compila** e scegli **Compila Soluzione**. **Strumenti > Opzioni** apre la finestra delle opzioni; i nomi che seguono sono la categoria e la pagina in quella finestra.
 
 Le scorciatoie sono scritte per Windows e Linux. Su macOS si usa Comando al posto di Ctrl, quindi Ctrl+S è anche Comando+S. macOS riserva per sé alcune scorciatoie. Puoi cambiare qualsiasi scorciatoia in **Strumenti > Opzioni > Generale > Tastiera**.

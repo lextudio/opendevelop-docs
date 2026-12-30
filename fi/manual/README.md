@@ -51,7 +51,7 @@ Alla olevat sivut on ryhmitelty tarpeen mukaan: opetusohjelmat opettavat tekemä
 - [Koostaminen](../../manual/building.md): koontikomennot, kokoonpanot, virheet ja paketit.
 - [Virheet ja tehtävät](../../manual/problems.md): Virheluettelo- ja Tehtäväluettelo-paneelit.
 - [Virheenkorjaus](debugging.md): keskeytyskohdat, askellus, muuttujat ja käynnistysprofiilit.
-- [Yksikkötestaus](../../manual/unit-testing.md): etsi ja suorita testejä ja tee niille virheenkorjaus Yksikkö Testi -paneelissa.
+- [Yksikkötestaus](../../manual/unit-testing.md): etsi ja suorita testejä ja tee niille virheenkorjaus Yksikkötestit-paneelissa.
 - [Verkkoprojektit](../../manual/web-projects.md): luo ja suorita ASP.NET Core -projekteja: Web API, Razor Pages, MVC, Blazor, gRPC.
 - [Android SDK ja emulaattorit](../../manual/android.md): Android SDK Manager ja Laitehallinta.
 - [Android-sovellukset](../../manual/android-apps.md): koosta Android-sovellus ja suorita se emulaattorissa komentoriviltä ja virheenkorjauksella.
@@ -97,6 +97,6 @@ Kysymykset, ideat ja virheilmoitukset ovat kaikki tervetulleita [GitHub-issueina
 
 ## Merkintätavat {#conventions}
 
-**Kehitä > Kehitä Ratkaisu** tarkoittaa: avaa **Kehitä**-valikko ja valitse **Kehitä Ratkaisu**. **Työkalut > Asetukset** avaa asetusikkunan; sen jälkeen tulevat nimet ovat ikkunan luokka ja sivu.
+**Koosta > Koosta ratkaisu** tarkoittaa: avaa **Koosta**-valikko ja valitse **Koosta ratkaisu**. **Työkalut > Asetukset** avaa asetusikkunan; sen jälkeen tulevat nimet ovat ikkunan luokka ja sivu.
 
 Pikanäppäimet on kirjoitettu Windowsin ja Linuxin mukaan. macOS:ssä Command toimii Ctrl-näppäimen sijasta, joten Ctrl+S on myös Command+S. macOS varaa jotkin pikanäppäimet itselleen. Voit muuttaa mitä tahansa pikanäppäintä kohdassa **Työkalut > Asetukset > Yleiset > Näppäimistö**.

@@ -97,7 +97,7 @@ Merk en fil i panelet **Prosjekter**. Panelet **Egenskaper** har disse innstilli
 
 - **Byggeaktivitet** angir hva byggingen gjør med filen, for eksempel `Compile`, `Content`, `Resource` eller `None`. Listen inneholder handlingene i prosjektet.
 - **Kopier til resultatkatalog** angir om filen kopieres til mappen med programmet.
-- **Egendefinert verktøy** og **Egendefinert verktøy navnerom** angir verktøyet som lager kode av filen, som for [tekstmaler](../../manual/text-templates.md).
+- **Egendefinert verktøy** og **Navnerom for egendefinert verktøy** angir verktøyet som lager kode av filen, som for [tekstmaler](../../manual/text-templates.md).
 
 En endring skrives til prosjektfilen med en gang. Dette gjelder ikke for C++-prosjekter. Jeg har ikke prøvd det ennå.
 

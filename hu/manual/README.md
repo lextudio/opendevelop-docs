@@ -97,6 +97,6 @@ Kérdéseket, ötleteket és hibajelentéseket egyaránt szívesen fogadunk [Git
 
 ## Jelölések {#conventions}
 
-A **Szerkeszt > Megoldás Összeszerkesztése** jelentése: nyissa meg a **Szerkeszt** menüt, és válassza a **Megoldás Összeszerkesztése** parancsot. Az **Eszközök > Beállítások** parancs a beállítások ablakát nyitja meg; az utána álló nevek az ablakban lévő kategóriát és lapot jelölik.
+Az **Összeállítás > Megoldás összeállítása** jelentése: nyissa meg az **Összeállítás** menüt, és válassza a **Megoldás összeállítása** parancsot. Az **Eszközök > Beállítások** parancs a beállítások ablakát nyitja meg; az utána álló nevek az ablakban lévő kategóriát és lapot jelölik.
 
 A billentyűparancsok a Windowsra és a Linuxra vonatkoznak. macOS-en a Command billentyű használható a Ctrl helyett, így a Ctrl+S egyben Command+S is. A macOS néhány billentyűparancsot magának tart fenn. Bármelyik billentyűparancsot módosíthatja az **Eszközök > Beállítások > Általános > Billentyűzet** lapon.

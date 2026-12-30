@@ -53,9 +53,9 @@ End Class
 
 ## 3. Esegui i test {#run}
 
-Scegli Analisi > Test > Esegui tutti i tests, oppure usa questo pulsante. OpenDevelop compila il progetto ed esegue i test. Il riquadro "Unità di Test" mostra un cerchio verde per ogni test superato.
+Scegli Analisi > Test > Esegui tutti i test, oppure usa questo pulsante. OpenDevelop compila il progetto ed esegue i test. Il riquadro "Unit test" mostra un cerchio verde per ogni test superato.
 
-Pulsante nell’IDE: **Esegui tutti i tests**
+Pulsante nell’IDE: **Esegui tutti i test**
 
 ## 4. Guarda un test fallire {#fail}
 
@@ -63,7 +63,7 @@ In AddTax, cambia il + in un - ed esegui di nuovo i test. AddsTheTax riceve un c
 
 ## 5. Esegui il debug di un test {#debug}
 
-Imposta un punto di interruzione nella riga con price \* percent. Nel riquadro "Unità di Test", fai clic con il pulsante destro su AddsTheTax e scegli "Esegui con Debugger". Il programma si ferma lì, e puoi guardare price e percent.
+Imposta un punto di interruzione nella riga con price \* percent. Nel riquadro "Unit test", fai clic con il pulsante destro su AddsTheTax e scegli "Esegui con Debugger". Il programma si ferma lì, e puoi guardare price e percent.
 
 ## 6. Testa molti valori in una volta {#values}
 

@@ -53,7 +53,7 @@ End Class
 
 ## 3. Aja testit {#run}
 
-Valitse Analyysi > Testi > Aja kaikki testit, tai käytä tätä painiketta. OpenDevelop koostaa projektin ja ajaa testit. Paneeli "Yksikkö Testi" näyttää vihreän ympyrän jokaisen läpäistyn testin kohdalla.
+Valitse Analyysi > Testi > Aja kaikki testit, tai käytä tätä painiketta. OpenDevelop koostaa projektin ja ajaa testit. Paneeli "Yksikkötestit" näyttää vihreän ympyrän jokaisen läpäistyn testin kohdalla.
 
 Painike IDE:ssä: **Aja kaikki testit**
 
@@ -63,7 +63,7 @@ Vaihda AddTax-metodissa + merkiksi - ja aja testit uudelleen. AddsTheTax saa pun
 
 ## 5. Tutki testiä virheenkorjaimella {#debug}
 
-Aseta keskeytyskohta riville, jolla on price \* percent. Napsauta AddsTheTax-testiä paneelissa "Yksikkö Testi" hiiren kakkospainikkeella ja valitse "Kattavuusanalyysi Debuggerilla". Ohjelma pysähtyy siihen, ja voit katsoa price- ja percent-arvoja.
+Aseta keskeytyskohta riville, jolla on price \* percent. Napsauta AddsTheTax-testiä paneelissa "Yksikkötestit" hiiren kakkospainikkeella ja valitse "Kattavuusanalyysi Debuggerilla". Ohjelma pysähtyy siihen, ja voit katsoa price- ja percent-arvoja.
 
 ## 6. Testaa monta arvoa kerralla {#values}
 

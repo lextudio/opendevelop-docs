@@ -26,12 +26,12 @@ Sayfa, belge alanında şu bölümleri olan bir sekmedir:
 
 Bir girdiye sağ tıklamak, iki komutlu bir menü açar:
 
-- **Explorer'da klasör içeriğini aç** çözümün klasörünü sisteminizin dosya yöneticisinde gösterir.
+- **İçeren klasörü Explorer'da aç** çözümün klasörünü sisteminizin dosya yöneticisinde gösterir.
 - **Son projeler listesinden kaldır** girdiyi listeden çıkarır. Çözümün dosyaları kalır.
 
 ### Denenmeyenler {#not-tried}
 
-**Explorer'da klasör içeriğini aç** komutu, GitHub'da oturum açtıktan sonraki sayfa ve Linux'taki sayfa.
+**İçeren klasörü Explorer'da aç** komutu, GitHub'da oturum açtıktan sonraki sayfa ve Linux'taki sayfa.
 
 ## Yardım menüsü {#the-help-menu}
 
@@ -39,7 +39,7 @@ Menüde şu girdiler bulunur:
 
 | Girdi | Ne yapar |
 |---|---|
-| Yardım içeriği (F1) | Hiçbir şeyin açık olmadığı testte soluktu. Başka bir durumda denenmedi. |
+| Bağlam yardımı (F1) | Hiçbir şeyin açık olmadığı testte soluktu. Başka bir durumda denenmedi. |
 | Yardım Konuları (Alt+F1) | Menü tanımına göre tarayıcınızda `https://github.com/lextudio/OpenDevelop/blob/master/README.md` adresini açar. Tıklamadım. |
 | Adım adım kılavuzlar | Bütün [adım adım kılavuzların](walkthroughs.md) bulunduğu paneli açar. |
 | Web | Bir bağlantı listesi; aşağıya bakın. |

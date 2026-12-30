@@ -4531,7 +4531,7 @@
     <unit id="u-f401d695af67" name="features.details/5b44d34d6b92" its:tool="Claude Opus 5.6" lx:written="666b6d88d000">
       <segment state="translated">
         <source>Write your own with a documented API, and install more from the AddIn Manager.</source>
-        <target>Napisz własne za pomocą udokumentowanego interfejsu API, a kolejne zainstaluj w oknie Menadżer Dodatków.</target>
+        <target>Napisz własne za pomocą udokumentowanego interfejsu API, a kolejne zainstaluj w oknie Menedżer Dodatków.</target>
       </segment>
     </unit>
     <unit id="u-63181a05d8e6" name="#documentation" its:tool="Claude Opus 5.6" lx:written="547f3d7810e8">
@@ -4689,7 +4689,7 @@
     <unit id="u-40545c161fc0" name="setting-up-the-ide/c7b9e001dcd6" its:tool="Claude Opus 5.6" lx:written="f0e6ded1310d">
       <segment state="translated">
         <source>[AddIns](<mrk id="m1" translate="no">addins.md</mrk>): install, update and remove AddIns with the AddIn Manager.</source>
-        <target>[Dodatki](<mrk id="m1" translate="no">addins.md</mrk>): instaluj, aktualizuj i usuwaj dodatki w oknie Menadżer Dodatków.</target>
+        <target>[Dodatki](<mrk id="m1" translate="no">addins.md</mrk>): instaluj, aktualizuj i usuwaj dodatki w oknie Menedżer Dodatków.</target>
       </segment>
     </unit>
     <unit id="u-a15a724ea9f2" name="setting-up-the-ide/3d919974d884" its:tool="Claude Opus 5.6" lx:written="fc9a53a505e9">
@@ -4833,7 +4833,7 @@
     <unit id="u-bdb1229408d7" name="build-run-and-test/55fb67e3facd" its:tool="Claude Opus 5.6" lx:written="426a8ac74ae9">
       <segment state="translated">
         <source>[Android SDK and emulators](<mrk id="m1" translate="no">android.md</mrk>): the Android SDK Manager and the Device Manager.</source>
-        <target>[Zestaw Android SDK i emulatory](<mrk id="m1" translate="no">android.md</mrk>): okna Menadżer Android SDK i Device Manager.</target>
+        <target>[Zestaw Android SDK i emulatory](<mrk id="m1" translate="no">android.md</mrk>): okna Menedżer Android SDK i Device Manager.</target>
       </segment>
     </unit>
     <unit id="u-fabdc89aa018" name="build-run-and-test/e9c5c3b85569" its:tool="Claude Opus 5.6" lx:written="8a6e4ef32ccc">
@@ -7053,7 +7053,7 @@
     <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="6f68bbe4931d">
       <segment state="translated">
         <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
-        <target>| Ustawić lub usunąć punkt przerwania | **Debugowanie &gt; Przełącz Pułapkę** | F7 |</target>
+        <target>| Ustawić lub usunąć punkt przerwania | **Debugowanie &gt; Przełącz punkt przerwania** | F7 |</target>
       </segment>
     </unit>
     <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="b7688f91fcc4">
@@ -7101,7 +7101,7 @@
     <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="2d6cbd27a545">
       <segment state="translated">
         <source>While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.</source>
-        <target>Gdy program jest zatrzymany, menu kontekstowe edytora zawiera także polecenia **Uruchom do kursora** i **Ustaw bieżącą deklarację**.</target>
+        <target>Gdy program jest zatrzymany, menu kontekstowe edytora zawiera także polecenia **Uruchom do kursora** i **Ustaw bieżącą instrukcję**.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="2eff560aa3db">
@@ -7137,7 +7137,7 @@
     <unit id="u-df7a1295e9e7" name="breakpoints-that-do-more/cb6d143b1d26" its:tool="Claude Opus 5.6" lx:written="211a90ce477e">
       <segment state="translated">
         <source>The **Breakpoints** pad lists all breakpoints. You can disable one there without losing it.</source>
-        <target>Panel **Pułapki** zawiera listę wszystkich punktów przerwania. Możesz tam wyłączyć punkt przerwania bez jego utraty.</target>
+        <target>Panel **Punkty przerwania** zawiera listę wszystkich punktów przerwania. Możesz tam wyłączyć punkt przerwania bez jego utraty.</target>
       </segment>
     </unit>
     <unit id="u-6c660db63be3" name="#look-at-the-program" its:tool="Claude Opus 5.6" lx:written="000960b95d95">
@@ -7221,7 +7221,7 @@
     <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="5e09fae31f1d">
       <segment state="translated">
         <source>**Debug &gt; Attach to Process** connects the debugger to a running <mrk id="m1" translate="no">.NET</mrk> program. **Debug &gt; Debug executable** starts a program that is not part of the solution. You can also attach while you already debug a program.</source>
-        <target>Polecenie **Debugowanie &gt; Podepnij do procesu** łączy debuger z działającym programem <mrk id="m1" translate="no">.NET</mrk>. Polecenie **Debugowanie &gt; Debuguj plik wykonywalny** uruchamia program, który nie należy do rozwiązania. Do procesu możesz dołączyć także wtedy, gdy debugujesz już inny program.</target>
+        <target>Polecenie **Debugowanie &gt; Dołącz do procesu** łączy debuger z działającym programem <mrk id="m1" translate="no">.NET</mrk>. Polecenie **Debugowanie &gt; Debuguj plik wykonywalny** uruchamia program, który nie należy do rozwiązania. Do procesu możesz dołączyć także wtedy, gdy debugujesz już inny program.</target>
       </segment>
     </unit>
     <unit id="u-757e570f642b" name="debug-something-that-already-runs/53f8e666ebd1" its:tool="Claude Opus 5.6" lx:written="5c3b61b3b5fd">
@@ -7443,7 +7443,7 @@
     <unit id="u-ad0a3e793c50" name="native-code/9ec3a3c6fef9" its:tool="Claude Opus 5.6" lx:written="166caf74b299">
       <segment state="translated">
         <source>It is for programs that you start with F5, not for **Attach to Process**.</source>
-        <target>Jest przeznaczona dla programów uruchamianych klawiszem F5, a nie dla polecenia **Podepnij do procesu**.</target>
+        <target>Jest przeznaczona dla programów uruchamianych klawiszem F5, a nie dla polecenia **Dołącz do procesu**.</target>
       </segment>
     </unit>
     <unit id="u-add6cc6e198e" name="native-code/b35a351c84bc" its:tool="Claude Opus 5.6" lx:written="82d36d0dd5ad">
@@ -7509,7 +7509,7 @@
     <unit id="u-d0fef8a3f5b8" name="change-code-while-it-runs/af1386487f18" its:tool="Claude Opus 5.6" lx:written="1aa5c472b764">
       <segment state="translated">
         <source>C# Hot Reload also works after **Debug &gt; Attach to Process** if the program was started with the environment variable `DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. I tried it on macOS with a console app: a change that was not saved was applied. It has not run on Linux. When the program cannot take edits, for example because the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. For containers, see [Container Manager](extra-addins.md#container-manager).</source>
-        <target>Hot Reload dla C# działa także po użyciu polecenia **Debugowanie &gt; Podepnij do procesu**, jeśli program uruchomiono ze zmienną środowiskową `DOTNET_MODIFIABLE_ASSEMBLIES=debug` i jest to kompilacja z folderu wyjściowego Twojego projektu. Wypróbowano to w systemie macOS z aplikacją konsolową: zastosowana została zmiana, której nie zapisano. W systemie Linux jeszcze tego nie uruchamiano. Gdy program nie może przyjąć zmian, na przykład dlatego, że brakuje tej zmiennej, dane wyjściowe **Debugowanie** zawierają wiersz, który zaczyna się od „No Hot Reload:” i podaje przyczynę. Informacje o kontenerach zawiera sekcja [Container Manager](extra-addins.md#container-manager).</target>
+        <target>Hot Reload dla C# działa także po użyciu polecenia **Debugowanie &gt; Dołącz do procesu**, jeśli program uruchomiono ze zmienną środowiskową `DOTNET_MODIFIABLE_ASSEMBLIES=debug` i jest to kompilacja z folderu wyjściowego Twojego projektu. Wypróbowano to w systemie macOS z aplikacją konsolową: zastosowana została zmiana, której nie zapisano. W systemie Linux jeszcze tego nie uruchamiano. Gdy program nie może przyjąć zmian, na przykład dlatego, że brakuje tej zmiennej, dane wyjściowe **Debugowanie** zawierają wiersz, który zaczyna się od „No Hot Reload:” i podaje przyczynę. Informacje o kontenerach zawiera sekcja [Container Manager](extra-addins.md#container-manager).</target>
       </segment>
     </unit>
     <unit id="u-ed0dbeebd446" name="#more-debugger-windows" its:tool="Claude Opus 5.6" lx:written="92707cf7da43">
@@ -7587,7 +7587,7 @@
     <unit id="u-51b3f98e2ee3" name="more-debugger-windows/b37dc6e736b9" its:tool="Claude Opus 5.6" lx:written="659fff30d2a1">
       <segment state="translated">
         <source>**Breakpoints that do more.** Right-click a breakpoint to make it **Temporary**, so that it is removed once it stops the program, to limit it to a thread or process with **Filter**, or to let it **Wait for** another breakpoint. Give breakpoints **Labels** to group them in the **Breakpoints** window. The check box of a group turns all of its breakpoints on or off. **Export Breakpoints** and **Import Breakpoints** save them to a file and read them back. I did not try **Filter** and **Wait for**.</source>
-        <target>**Punkty przerwania o większych możliwościach.** Kliknij punkt przerwania prawym przyciskiem myszy, aby ustawić go jako **Tymczasowy**, czyli usuwany po zatrzymaniu programu, ograniczyć go do wątku lub procesu za pomocą opcji **Filtr** albo za pomocą opcji **Czekaj na** uzależnić go od innego punktu przerwania. Nadaj punktom przerwania **Etykiety**, aby pogrupować je w oknie **Pułapki**. Pole wyboru grupy włącza lub wyłącza wszystkie jej punkty przerwania. Polecenia **Eksportuj punkty przerwania** i **Importuj punkty przerwania** zapisują je do pliku i odczytują z niego. Opcji **Filtr** i **Czekaj na** nie wypróbowano.</target>
+        <target>**Punkty przerwania o większych możliwościach.** Kliknij punkt przerwania prawym przyciskiem myszy, aby ustawić go jako **Tymczasowy**, czyli usuwany po zatrzymaniu programu, ograniczyć go do wątku lub procesu za pomocą opcji **Filtr** albo za pomocą opcji **Czekaj na** uzależnić go od innego punktu przerwania. Nadaj punktom przerwania **Etykiety**, aby pogrupować je w oknie **Punkty przerwania**. Pole wyboru grupy włącza lub wyłącza wszystkie jej punkty przerwania. Polecenia **Eksportuj punkty przerwania** i **Importuj punkty przerwania** zapisują je do pliku i odczytują z niego. Opcji **Filtr** i **Czekaj na** nie wypróbowano.</target>
       </segment>
     </unit>
     <unit id="u-2ba88f082f75" name="more-debugger-windows/80ff17f2e1bd" its:tool="Claude Opus 5.6" lx:written="6751ff3a9eeb">
@@ -12985,7 +12985,7 @@
     <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="fe663d522383">
       <segment state="translated">
         <source>**Open Output Folder** shows where the build writes the program.</source>
-        <target>**Otwórz Folder Docelowy** pokazuje, gdzie podczas budowania zapisywany jest program.</target>
+        <target>**Otwórz folder wyjściowy** pokazuje, gdzie podczas budowania zapisywany jest program.</target>
       </segment>
     </unit>
     <unit id="u-78f57c753422" name="find-the-files-on-disk/97eeaf0583c4" its:tool="Claude Opus 5.6" lx:written="a8d3ad6d5848">
@@ -14009,7 +14009,7 @@
     <unit id="u-bd201526b287" name="open-a-recent-solution/455a089de52a" its:tool="Claude Opus 5.6" lx:written="3c6dc515f176">
       <segment state="translated">
         <source>**Open containing folder in Explorer** shows the folder of the solution in the file manager of your system.</source>
-        <target>**Otwórz Folder Zawierający W Explorerze** pokazuje folder rozwiązania w menedżerze plików Twojego systemu.</target>
+        <target>**Otwórz folder zawierający w Eksploratorze** pokazuje folder rozwiązania w menedżerze plików Twojego systemu.</target>
       </segment>
     </unit>
     <unit id="u-e66d80e8583a" name="open-a-recent-solution/790e8627cfcb" its:tool="Claude Opus 5.6" lx:written="0b2e29bcc9a9">
@@ -14027,7 +14027,7 @@
     <unit id="u-d0c2ba091d7f" name="not-tried/25ada89a6a7b" its:tool="Claude Opus 5.6" lx:written="864aef5b7d0e">
       <segment state="translated">
         <source>**Open containing folder in Explorer**, the page after you sign in to GitHub, and the page on Linux.</source>
-        <target>Polecenia **Otwórz Folder Zawierający W Explorerze**, strony po zalogowaniu się w GitHubie oraz strony w systemie Linux.</target>
+        <target>Polecenia **Otwórz folder zawierający w Eksploratorze**, strony po zalogowaniu się w GitHubie oraz strony w systemie Linux.</target>
       </segment>
     </unit>
     <unit id="u-2a1bf27bd047" name="#the-help-menu" its:tool="Claude Opus 5.6" lx:written="9df7acb0b83f">

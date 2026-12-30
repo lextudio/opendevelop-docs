@@ -63,7 +63,7 @@ Endre + til - i AddTax og kjør testene igjen. AddsTheTax får en rød sirkel, o
 
 ## 5. Feilsøk en test {#debug}
 
-Sett et bruddpunkt på linjen med price \* percent. Høyreklikk på AddsTheTax i panelet "Enhetstester" og velg "Kjør med feilsøking". Programmet stopper der, og du kan se på price og percent.
+Sett et stoppunkt på linjen med price \* percent. Høyreklikk på AddsTheTax i panelet "Enhetstester" og velg "Kjør med feilsøking". Programmet stopper der, og du kan se på price og percent.
 
 ## 6. Test mange verdier på én gang {#values}
 

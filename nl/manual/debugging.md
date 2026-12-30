@@ -35,7 +35,7 @@ Gebruik een rondleiding om de stappen in de IDE te volgen: [C# leren](walkthroug
 |---|---|---|
 | Starten in de debugger | **Foutopsporing > Uitvoeren** | F5 |
 | Starten zonder de debugger | **Foutopsporing > Uitvoeren zonder foutopsporing** | Ctrl+F5 |
-| Een onderbrekingspunt instellen of verwijderen | **Foutopsporing > Breekpunt aan/uit** | F7 |
+| Een onderbrekingspunt instellen of verwijderen | **Foutopsporing > Onderbrekingspunt aan/uit** | F7 |
 | De regel uitvoeren | **Foutopsporing > Stap over** | F10 |
 | Naar de methode gaan die de regel aanroept | **Foutopsporing > Stap in** | F11 |
 | De methode afmaken en in de aanroeper stoppen | **Foutopsporing > Stap uit** | Shift+F11 |
@@ -54,7 +54,7 @@ Klik met de rechtermuisknop op een onderbrekingspunt om te wijzigen wanneer het 
 - **Aantal treffers**: alleen wanneer de regel een aantal keren is bereikt. Schrijf `5`, `>=5`, of `%3` voor elke derde keer.
 - **Logboek**: niet stoppen, maar een bericht naar de uitvoer schrijven.
 
-Het venster **Breekpunten** bevat alle onderbrekingspunten. U kunt er daar een uitschakelen zonder het kwijt te raken.
+Het venster **Onderbrekingspunten** bevat alle onderbrekingspunten. U kunt er daar een uitschakelen zonder het kwijt te raken.
 
 ## Het programma bekijken {#look-at-the-program}
 
@@ -77,7 +77,7 @@ Een map die u [zonder oplossing opent](projects.md#open-a-folder), kan worden ge
 
 ## Iets debuggen dat al wordt uitgevoerd {#debug-something-that-already-runs}
 
-**Foutopsporing > Aan proces koppelen** verbindt de debugger met een actief .NET-programma. **Foutopsporing > Fout-opsporen in uitvoerend bestand** start een programma dat geen deel uitmaakt van de oplossing. U kunt ook koppelen terwijl u al een programma debugt.
+**Foutopsporing > Koppelen aan proces** verbindt de debugger met een actief .NET-programma. **Foutopsporing > Fouten opsporen in uitvoerbaar bestand** start een programma dat geen deel uitmaakt van de oplossing. U kunt ook koppelen terwijl u al een programma debugt.
 
 Kies een van deze opdrachten om de foutopsporing te beëindigen:
 
@@ -154,7 +154,7 @@ De optie is de eigenschap `EnableUnmanagedDebugging` van het project. Wilt u dez
 Wat niet kan:
 
 - Het werkt alleen op Windows x64. Op andere systemen wordt alleen de C#-code gedebugd.
-- Het is bedoeld voor programma’s die u met F5 start, niet voor **Aan proces koppelen**.
+- Het is bedoeld voor programma’s die u met F5 start, niet voor **Koppelen aan proces**.
 - U kunt de waarden van C++-variabelen bekijken, maar niet wijzigen. Een controle-expressie kan alleen variabelen, leden en elementen noemen, zoals `a.b->c[1]`.
 - Een onderbrekingspunt in C++-code kan geen voorwaarde hebben.
 - Hot Reload is uitgeschakeld. De uitvoer **Foutopsporing** meldt dit.
@@ -171,7 +171,7 @@ Wilt u de C++-bibliotheek ook in OpenDevelop openen en bouwen, zie dan [C++-proj
 
 **Foutopsporing > Hot Reload starten** start het programma met Hot Reload, als het soort project dit ondersteunt. Bewerk de code en kies **Foutopsporing > Hot Reload-wijzigingen toepassen**. Via **Extra > Opties > Foutopsporing > Algemeen** kunnen wijzigingen ook bij elke keer opslaan worden toegepast. Hot Reload is uitgeschakeld wanneer u [ook C++-code debugt](#native-code).
 
-Hot Reload voor C# werkt ook na **Foutopsporing > Aan proces koppelen**, als het programma is gestart met de omgevingsvariabele `DOTNET_MODIFIABLE_ASSEMBLIES=debug` en de build in de uitvoermap van uw project is. Ik heb dit op macOS geprobeerd met een console-app: een wijziging die niet was opgeslagen, werd toegepast. Op Linux is het niet uitgevoerd. Wanneer het programma geen wijzigingen kan overnemen, bijvoorbeeld omdat de variabele ontbreekt, bevat de uitvoer **Foutopsporing** een regel die begint met “No Hot Reload:” en de reden geeft. Zie voor containers [Container Manager](../../manual/extra-addins.md#container-manager).
+Hot Reload voor C# werkt ook na **Foutopsporing > Koppelen aan proces**, als het programma is gestart met de omgevingsvariabele `DOTNET_MODIFIABLE_ASSEMBLIES=debug` en de build in de uitvoermap van uw project is. Ik heb dit op macOS geprobeerd met een console-app: een wijziging die niet was opgeslagen, werd toegepast. Op Linux is het niet uitgevoerd. Wanneer het programma geen wijzigingen kan overnemen, bijvoorbeeld omdat de variabele ontbreekt, bevat de uitvoer **Foutopsporing** een regel die begint met “No Hot Reload:” en de reden geeft. Zie voor containers [Container Manager](../../manual/extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 
@@ -192,11 +192,11 @@ Het venster **Registers** bevat ook de vectorregisters en de besturingsregisters
 
 **Een waarde wijzigen.** Geef in het venster **Lokale variabelen** een lokale variabele een nieuwe waarde. U kunt daar ook de leden en matrixelementen van een uitgevouwen waarde wijzigen. Het wijzigen in **Observeren**, **Snel controleren** en de knopinfo is niet geprobeerd.
 
-**Een waarde zoeken.** **Lokale variabelen**, **Auto** en **Observeren** hebben een zoekbalk die naar een naam, een waarde of een type zoekt, ook in uitgevouwen waarden. De zoekbalk is verborgen totdat u deze nodig hebt: druk op Ctrl+F in het venster, of klik met de rechtermuisknop naast de rijen en kies **Zoeken** in het menu. Met Escape sluit u de zoekbalk en worden alle waarden weer getoond. **Waardes in hexadecimaal tonen** in het contextmenu van een waarde wijzigt hoe alle getallen worden weergegeven.
+**Een waarde zoeken.** **Lokale variabelen**, **Auto** en **Observeren** hebben een zoekbalk die naar een naam, een waarde of een type zoekt, ook in uitgevouwen waarden. De zoekbalk is verborgen totdat u deze nodig hebt: druk op Ctrl+F in het venster, of klik met de rechtermuisknop naast de rijen en kies **Zoeken** in het menu. Met Escape sluit u de zoekbalk en worden alle waarden weer getoond. **Waarden hexadecimaal tonen** in het contextmenu van een waarde wijzigt hoe alle getallen worden weergegeven.
 
 **Verzamelingen.** De visualizer van een lijst of een matrix toont één rij voor elk item en één kolom voor elk van de leden ervan. U kunt de rijen filteren en sorteren en ze naar een CSV-bestand exporteren. Ik heb dit niet geprobeerd.
 
-**Onderbrekingspunten die meer doen.** Klik met de rechtermuisknop op een onderbrekingspunt om het **Tijdelijk** te maken, zodat het wordt verwijderd zodra het programma erop is gestopt, om het met **Filter** tot een thread of proces te beperken, of om het met **Wachten op** op een ander onderbrekingspunt te laten wachten. Geef onderbrekingspunten **Labels** om ze te groeperen in het venster **Breekpunten**. Met het selectievakje van een groep schakelt u alle onderbrekingspunten ervan in of uit. **Onderbrekingspunten exporteren** en **Onderbrekingspunten importeren** slaan ze op in een bestand en lezen ze weer in. **Filter** en **Wachten op** heb ik niet geprobeerd.
+**Onderbrekingspunten die meer doen.** Klik met de rechtermuisknop op een onderbrekingspunt om het **Tijdelijk** te maken, zodat het wordt verwijderd zodra het programma erop is gestopt, om het met **Filter** tot een thread of proces te beperken, of om het met **Wachten op** op een ander onderbrekingspunt te laten wachten. Geef onderbrekingspunten **Labels** om ze te groeperen in het venster **Onderbrekingspunten**. Met het selectievakje van een groep schakelt u alle onderbrekingspunten ervan in of uit. **Onderbrekingspunten exporteren** en **Onderbrekingspunten importeren** slaan ze op in een bestand en lezen ze weer in. **Filter** en **Wachten op** heb ik niet geprobeerd.
 
 **Door het programma gaan.** **Uitvoeren tot cursor afdwingen** gaat naar de regel met de cursor en negeert de onderbrekingspunten onderweg. **Volgende instructie weergeven** gaat terug naar de instructie die als volgende wordt uitgevoerd, nadat u andere code hebt bekeken. De werkbalk **Foutopsporing** toont de threads en de stackframes zolang het programma is onderbroken. Van deze drie heb ik alleen de eerste geprobeerd.
 

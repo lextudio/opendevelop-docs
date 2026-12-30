@@ -28,11 +28,11 @@ Klicka i marginalen till vänster om raden med total += Square(i) för att sätt
 
 ## 3. Granska och ändra värden {#inspect}
 
-Sätt markören på total och tryck på Skift+F9. Snabbövervakning visar värdet och beräknar även uttryck som total / i. I panelen "Lokala variabler" (Visa > Debug > Lokala variabler) kan du ge i ett annat värde; programmet fortsätter med det.
+Sätt markören på total och tryck på Skift+F9. Snabbövervakning visar värdet och beräknar även uttryck som total / i. I panelen "Lokala variabler" (Visa > Felsök > Lokala variabler) kan du ge i ett annat värde; programmet fortsätter med det.
 
 ## 4. Stega dit du vill {#step}
 
-F11 går in i Square, Skift+F11 går ut igen, F10 går förbi ett anrop. Högerklicka på en rad och välj "Kör till cursor" för att gå dit direkt, eller "Ange nuvarande påstående" för att fortsätta därifrån utan att köra raderna däremellan.
+F11 går in i Square, Skift+F11 går ut igen, F10 går förbi ett anrop. Högerklicka på en rad och välj "Kör till markören" för att gå dit direkt, eller "Ange aktuell instruktion" för att fortsätta därifrån utan att köra raderna däremellan.
 
 ## 5. Skriv till utdata i stället för att stanna {#log}
 
@@ -46,11 +46,11 @@ Tryck på F5. Programmet stannar inte, och panelen "Utdata" visar värdena för 
 
 ## 6. Stanna vid undantag {#exceptions}
 
-Felsökaren stannar vid ett undantag som ingen hanterar och visar ett kort med dess typ och meddelande. Om den även ska stanna vid hanterade undantag slår du på "Pausa vid hanterade undantag" i "Verktyg > Inställningar > Debugging". Med "Välj undantag" väljer du vilka.
+Felsökaren stannar vid ett undantag som ingen hanterar och visar ett kort med dess typ och meddelande. Om den även ska stanna vid hanterade undantag slår du på "Pausa vid hanterade undantag" i "Verktyg > Inställningar > Felsökning". Med "Välj undantag" väljer du vilka.
 
 ## 7. Titta på trådar och uppgifter {#threads}
 
-När ett program är pausat finns det paneler för detta under "Visa > Debug": "Parallella stackar" ritar alla trådars anrop i en bild, "Uppgifter" listar asynkront arbete som inte är klart och "Trådar" låter dig byta till en tråd eller frysa den.
+När ett program är pausat finns det paneler för detta under "Visa > Felsök": "Parallella stackar" ritar alla trådars anrop i en bild, "Uppgifter" listar asynkront arbete som inte är klart och "Trådar" låter dig byta till en tråd eller frysa den.
 
 ## 8. Ändra koden medan programmet körs {#hot-reload}
 
@@ -64,11 +64,11 @@ while (true)
 }
 ```
 
-Tryck på F5. Ändra sedan n \* n till n + n och välj "Debug > Tillämpa Hot Reload-ändringar". Programmet som körs skriver ut det nya resultatet.
+Tryck på F5. Ändra sedan n \* n till n + n och välj "Felsök > Tillämpa Hot Reload-ändringar". Programmet som körs skriver ut det nya resultatet.
 
 ## 9. Felsök ett program som redan körs {#attach}
 
-"Debug > Anslut till process" ansluter till ett .NET-program som körs, och "Koppla från" låter det köra vidare. "Debug > Spara dump som" sparar tillståndet för ett pausat program i en fil, som du senare öppnar med "Felsök minnesdump".
+"Felsök > Anslut till process" ansluter till ett .NET-program som körs, och "Koppla från" låter det köra vidare. "Felsök > Spara dump som" sparar tillståndet för ett pausat program i en fil, som du senare öppnar med "Felsök minnesdump".
 
 ## 10. Gå vidare {#more}
 

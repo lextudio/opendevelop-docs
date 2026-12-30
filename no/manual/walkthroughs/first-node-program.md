@@ -42,9 +42,9 @@ Merk deretter trinnet som fullført.
 
 Trykk på F5. Den første byggingen laster ned TypeScript-kompilatoren med npm, så den tar lengre tid. Programmet skriver ut apple.
 
-## 5. Stopp ved et bruddpunkt {#breakpoint}
+## 5. Stopp ved et stoppunkt {#breakpoint}
 
-Klikk i margen til venstre for linjen med return for å sette et bruddpunkt, og trykk på F5. Programmet stopper der, og panelet "Lokale variabler" ("Vis > Feilsøking > Lokale variabler") viser list. F5 fortsetter.
+Klikk i margen til venstre for linjen med return for å sette et stoppunkt, og trykk på F5. Programmet stopper der, og panelet "Lokale variabler" ("Vis > Feilsøking > Lokale variabler") viser list. F5 fortsetter.
 
 ## Les mer {#read-more}
 

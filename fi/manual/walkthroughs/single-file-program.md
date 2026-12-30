@@ -30,13 +30,13 @@ Painike IDE:ssä: **Suorita tiedostopohjainen sovellus**
 
 ## 4. Pysähdy keskeytyskohtaan {#breakpoint}
 
-Aseta keskeytyskohta napsauttamalla marginaalia Console.WriteLine-rivin vasemmalla puolella ja käynnistä sitten virheenkorjain tällä painikkeella. Kun ohjelma pysähtyy, katso i- ja name-muuttujia Paikalliset muuttujat -paneelista (Näytä > Debug ikkuna > Paikalliset muuttujat). F10 siirtyy seuraavalle riville, F5 jatkaa.
+Aseta keskeytyskohta napsauttamalla marginaalia Console.WriteLine-rivin vasemmalla puolella ja käynnistä sitten virheenkorjain tällä painikkeella. Kun ohjelma pysähtyy, katso i- ja name-muuttujia Paikalliset muuttujat -paneelista (Näytä > Virheenkorjaus > Paikalliset muuttujat). F10 siirtyy seuraavalle riville, F5 jatkaa.
 
 Painike IDE:ssä: **Virheenkorjaa tiedostopohjainen sovellus**
 
 ## 5. Anna sille argumentti {#arguments}
 
-Valitse Aja Koodi > Tiedostopohjaisen sovelluksen käynnistysasetukset. Aseta avautuvassa tiedostossa argumentit, tallenna se ja suorita ohjelma uudelleen:
+Valitse Virheenkorjaus > Tiedostopohjaisen sovelluksen käynnistysasetukset. Aseta avautuvassa tiedostossa argumentit, tallenna se ja suorita ohjelma uudelleen:
 
 ```json
 "commandLineArgs": "Ada"

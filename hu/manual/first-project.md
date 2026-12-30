@@ -27,7 +27,7 @@ Egy sablonnak saját beállításai is lehetnek, például a célkeretrendszer. 
 
 ## Összeállítás és futtatás {#build-and-run}
 
-1. Válassza a **Szerkeszt > Megoldás Összeszerkesztése** parancsot, vagy nyomja le az F8 billentyűt. A **Kimenet** panel mutatja, mit csinál az összeállítás. Ha hibákat talál a kódban, a **Hibalista** panel felsorolja őket; duplán kattintva egy hibára odaugorhat.
+1. Válassza az **Összeállítás > Megoldás összeállítása** parancsot, vagy nyomja le az F8 billentyűt. A **Kimenet** panel mutatja, mit csinál az összeállítás. Ha hibákat talál a kódban, a **Hibalista** panel felsorolja őket; duplán kattintva egy hibára odaugorhat.
 2. Válassza a **Nyomkövetés > Futtatás Nyomkövetés nélkül** parancsot, vagy nyomja le a Ctrl+F5 billentyűkombinációt. A program elindul.
 3. Ha inkább a hibakeresőben szeretné futtatni, nyomja le az F5 billentyűt. A [Hibakeresés](debugging.md) lap bemutatja, mit tehet ott.
 

@@ -40,13 +40,13 @@ Het menu bevat deze items:
 | Item | Wat het doet |
 |---|---|
 | Contexthelp (F1) | Grijs weergegeven in de test, waarin niets was geopend. Verder niet geprobeerd. |
-| Help onderwerpen (Alt+F1) | Opent `https://github.com/lextudio/OpenDevelop/blob/master/README.md` in uw browser, volgens de menudefinitie. Ik heb er niet op geklikt. |
+| Help-onderwerpen (Alt+F1) | Opent `https://github.com/lextudio/OpenDevelop/blob/master/README.md` in uw browser, volgens de menudefinitie. Ik heb er niet op geklikt. |
 | Rondleidingen | Opent het venster met alle [rondleidingen](walkthroughs.md). |
 | Web | Een lijst met koppelingen, zie hieronder. |
 | Controleren op updates… | Zoekt naar een nieuwere release. Zie [Installatie](installation.md#updates). |
 | Info… | Opent het infovenster. |
 
-OpenDevelop heeft geen eigen helpviewer: het item **Help onderwerpen** opent een webpagina.
+OpenDevelop heeft geen eigen helpviewer: het item **Help-onderwerpen** opent een webpagina.
 
 ### Het submenu Web {#the-web-submenu}
 

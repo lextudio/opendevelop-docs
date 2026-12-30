@@ -7101,7 +7101,7 @@
     <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="f75eaaddb02b">
       <segment state="translated">
         <source>While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.</source>
-        <target>Program durmuşken düzenleyicinin bağlam menüsünde **İmleç çalıştır** ve **Geçerli ifadeyi ayarla** komutları da bulunur.</target>
+        <target>Program durmuşken düzenleyicinin bağlam menüsünde **İmlece kadar çalıştır** ve **Geçerli ifadeyi ayarla** komutları da bulunur.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="b3d24dbe87b4">
@@ -7173,7 +7173,7 @@
     <unit id="u-b1ea76b8829a" name="look-at-the-program/2c6fdde88241" its:tool="Claude Opus 5.6" lx:written="eb476f51fe05">
       <segment state="translated">
         <source>| **Callstack** | The calls that led to the current line; double-click one to go to it |</source>
-        <target>| **ÇağrıYığını** | Geçerli satıra götüren çağrılar; birine gitmek için ona çift tıklayın |</target>
+        <target>| **Çağrı Yığını** | Geçerli satıra götüren çağrılar; birine gitmek için ona çift tıklayın |</target>
       </segment>
     </unit>
     <unit id="u-0c3a3e2f2461" name="look-at-the-program/8e205ab000ee" its:tool="Claude Opus 5.6" lx:written="1c40f0a95300">
@@ -7221,7 +7221,7 @@
     <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="d4059485cbd5">
       <segment state="translated">
         <source>**Debug &gt; Attach to Process** connects the debugger to a running <mrk id="m1" translate="no">.NET</mrk> program. **Debug &gt; Debug executable** starts a program that is not part of the solution. You can also attach while you already debug a program.</source>
-        <target>**Hata Ayıkla &gt; İşleme Ekle** komutu, hata ayıklayıcıyı çalışan bir <mrk id="m1" translate="no">.NET</mrk> programına bağlar. **Hata Ayıkla &gt; Çalıştırılabilir ayıkla** komutu, çözümün parçası olmayan bir programı başlatır. Bir programda zaten hata ayıklarken de bir işleme ekleyebilirsiniz.</target>
+        <target>**Hata Ayıkla &gt; İşleme Ekle** komutu, hata ayıklayıcıyı çalışan bir <mrk id="m1" translate="no">.NET</mrk> programına bağlar. **Hata Ayıkla &gt; Yürütülebilir dosyada hata ayıkla** komutu, çözümün parçası olmayan bir programı başlatır. Bir programda zaten hata ayıklarken de bir işleme ekleyebilirsiniz.</target>
       </segment>
     </unit>
     <unit id="u-757e570f642b" name="debug-something-that-already-runs/53f8e666ebd1" its:tool="Claude Opus 5.6" lx:written="f455275f48c7">
@@ -7323,7 +7323,7 @@
     <unit id="u-3383a21b839e" name="decompiled-code/ac081794822a" its:tool="Claude Opus 5.6" lx:written="453fc1b36b8f">
       <segment state="translated">
         <source>The **Callstack** window leaves out the frames of libraries. Right-click in it and choose **Show External Code**. The decompiled frame in which the program stopped is always in the list.</source>
-        <target>**ÇağrıYığını** penceresi kitaplıkların çerçevelerini göstermez. Pencerede sağ tıklayın ve **Harici Kodu Göster** seçeneğini belirleyin. Programın durduğu, kaynak koda dönüştürülmüş çerçeve her zaman listededir.</target>
+        <target>**Çağrı Yığını** penceresi kitaplıkların çerçevelerini göstermez. Pencerede sağ tıklayın ve **Harici Kodu Göster** seçeneğini belirleyin. Programın durduğu, kaynak koda dönüştürülmüş çerçeve her zaman listededir.</target>
       </segment>
     </unit>
     <unit id="u-2343e86584e6" name="decompiled-code/0f7534d11415" its:tool="Claude Opus 5.6" lx:written="d540825ba0e0">
@@ -7419,7 +7419,7 @@
     <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="e8307f2083d2">
       <segment state="translated">
         <source>The **Callstack** window then shows the calls of both languages in one list. The local variables and parameters of C++ functions are shown with their structures, and **Step into**, **Step over** and **Step out** go from C# into C++ and back.</source>
-        <target>**ÇağrıYığını** penceresi artık iki dilin çağrılarını tek bir listede gösterir. C++ işlevlerinin yerel değişkenleri ve parametreleri yapılarıyla birlikte gösterilir; **İçeri gir**, **Üstünden Atla** ve **Dışarı çık** komutları C# kodundan C++ koduna geçer ve geri döner.</target>
+        <target>**Çağrı Yığını** penceresi artık iki dilin çağrılarını tek bir listede gösterir. C++ işlevlerinin yerel değişkenleri ve parametreleri yapılarıyla birlikte gösterilir; **İçeri gir**, **Üstünden Atla** ve **Dışarı çık** komutları C# kodundan C++ koduna geçer ve geri döner.</target>
       </segment>
     </unit>
     <unit id="u-b1b34e285d34" name="native-code/07720947922e" its:tool="Claude Opus 5.6" lx:written="62c16bba6318">
@@ -7587,7 +7587,7 @@
     <unit id="u-51b3f98e2ee3" name="more-debugger-windows/b37dc6e736b9" its:tool="Claude Opus 5.6" lx:written="53f4f1f74180">
       <segment state="translated">
         <source>**Breakpoints that do more.** Right-click a breakpoint to make it **Temporary**, so that it is removed once it stops the program, to limit it to a thread or process with **Filter**, or to let it **Wait for** another breakpoint. Give breakpoints **Labels** to group them in the **Breakpoints** window. The check box of a group turns all of its breakpoints on or off. **Export Breakpoints** and **Import Breakpoints** save them to a file and read them back. I did not try **Filter** and **Wait for**.</source>
-        <target>**Daha fazlasını yapan kesme noktaları.** Bir kesme noktasına sağ tıklayarak onu **Geçici** yapabilirsiniz; böylece programı bir kez durdurduktan sonra kaldırılır. **Filtre** ile bir iş parçacığı veya işlemle sınırlayabilir, **Bekle** ile başka bir kesme noktasını beklemesini sağlayabilirsiniz. Kesme noktalarını **Kesme Noktaları** penceresinde gruplandırmak için onlara etiket verin (**Etiketler**). Bir grubun onay kutusu, gruptaki bütün kesme noktalarını açar veya kapatır. **Kesme Noktalarını Dışarı Aktar** ve **Kesme Noktalarını İçeri Aktar** komutları bunları bir dosyaya kaydeder ve geri okur. **Filtre** ve **Bekle** seçeneklerini denemedim.</target>
+        <target>**Daha fazlasını yapan kesme noktaları.** Bir kesme noktasına sağ tıklayarak onu **Geçici** yapabilirsiniz; böylece programı bir kez durdurduktan sonra kaldırılır. **Filtre** ile bir iş parçacığı veya işlemle sınırlayabilir, **Şunu bekle** ile başka bir kesme noktasını beklemesini sağlayabilirsiniz. Kesme noktalarını **Kesme Noktaları** penceresinde gruplandırmak için onlara etiket verin (**Etiketler**). Bir grubun onay kutusu, gruptaki bütün kesme noktalarını açar veya kapatır. **Kesme Noktalarını Dışarı Aktar** ve **Kesme Noktalarını İçeri Aktar** komutları bunları bir dosyaya kaydeder ve geri okur. **Filtre** ve **Şunu bekle** seçeneklerini denemedim.</target>
       </segment>
     </unit>
     <unit id="u-2ba88f082f75" name="more-debugger-windows/80ff17f2e1bd" its:tool="Claude Opus 5.6" lx:written="896f7b02c47d">
@@ -14009,7 +14009,7 @@
     <unit id="u-bd201526b287" name="open-a-recent-solution/455a089de52a" its:tool="Claude Opus 5.6" lx:written="2631f973a791">
       <segment state="translated">
         <source>**Open containing folder in Explorer** shows the folder of the solution in the file manager of your system.</source>
-        <target>**Explorer'da klasör içeriğini aç** çözümün klasörünü sisteminizin dosya yöneticisinde gösterir.</target>
+        <target>**İçeren klasörü Explorer'da aç** çözümün klasörünü sisteminizin dosya yöneticisinde gösterir.</target>
       </segment>
     </unit>
     <unit id="u-e66d80e8583a" name="open-a-recent-solution/790e8627cfcb" its:tool="Claude Opus 5.6" lx:written="1718f34e345f">
@@ -14027,7 +14027,7 @@
     <unit id="u-d0c2ba091d7f" name="not-tried/25ada89a6a7b" its:tool="Claude Opus 5.6" lx:written="22542e359e84">
       <segment state="translated">
         <source>**Open containing folder in Explorer**, the page after you sign in to GitHub, and the page on Linux.</source>
-        <target>**Explorer'da klasör içeriğini aç** komutu, GitHub'da oturum açtıktan sonraki sayfa ve Linux'taki sayfa.</target>
+        <target>**İçeren klasörü Explorer'da aç** komutu, GitHub'da oturum açtıktan sonraki sayfa ve Linux'taki sayfa.</target>
       </segment>
     </unit>
     <unit id="u-2a1bf27bd047" name="#the-help-menu" its:tool="Claude Opus 5.6" lx:written="2806e87541c6">
@@ -14051,7 +14051,7 @@
     <unit id="u-266aff122199" name="the-help-menu/4e5e1fe1ca32" its:tool="Claude Opus 5.6" lx:written="cc6461b33a33">
       <segment state="translated">
         <source>| Context help (F1) | Dimmed in the test, where nothing was open. Not tried otherwise. |</source>
-        <target>| Yardım içeriği (F1) | Hiçbir şeyin açık olmadığı testte soluktu. Başka bir durumda denenmedi. |</target>
+        <target>| Bağlam yardımı (F1) | Hiçbir şeyin açık olmadığı testte soluktu. Başka bir durumda denenmedi. |</target>
       </segment>
     </unit>
     <unit id="u-825c3ee1ba1c" name="the-help-menu/12b4fce1e507" its:tool="Claude Opus 5.6" lx:written="0c293ced94a0">

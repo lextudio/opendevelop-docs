@@ -35,7 +35,7 @@ De mapweergave volgt bestanden en mappen die andere programma’s maken, hernoem
 
 ## Op bestanden gebaseerde C#-apps {#file-based-apps}
 
-Een enkel `.cs`-bestand met `#:`-instructies, dat `dotnet run` zonder project uitvoert, werkt in de IDE. Open de map ervan en daarna het bestand: de editor analyseert het als zo’n programma. **Bouwen > Op bestanden gebaseerde app opbouwen** bouwt het. **Bouwen > Op bestanden gebaseerde app naar project converteren** schrijft een project in een map naast het bestand en behoudt het bestand.
+Een enkel `.cs`-bestand met `#:`-instructies, dat `dotnet run` zonder project uitvoert, werkt in de IDE. Open de map ervan en daarna het bestand: de editor analyseert het als zo’n programma. **Bouwen > Op bestanden gebaseerde app bouwen** bouwt het. **Bouwen > Op bestanden gebaseerde app naar project converteren** schrijft een project in een map naast het bestand en behoudt het bestand.
 
 Het bestand heeft geen instructie nodig: een `.cs`-bestand met instructies op het hoogste niveau of een statische `Main`-methode werkt ook, tenzij de map of een bovenliggende map een C#-project heeft (`.csproj` of `.shproj`). Het bestand hoort dan bij dat project.
 
@@ -95,7 +95,7 @@ Het venster volgt bestanden die een ander programma in een projectmap maakt of v
 
 Selecteer een bestand in het venster **Projecten**. Het venster **Eigenschappen** bevat deze instellingen van het bestand:
 
-- **Bouw actie** geeft aan wat de build met het bestand doet, zoals `Compile`, `Content`, `Resource` of `None`. De lijst bevat de acties van het project.
+- **Buildactie** geeft aan wat de build met het bestand doet, zoals `Compile`, `Content`, `Resource` of `None`. De lijst bevat de acties van het project.
 - **Kopieer naar uitgangsmap** geeft aan of het bestand naast het programma wordt gekopieerd.
 - **Aangepast gereedschap** en **Naamruimte van aangepaste tool** noemen het hulpprogramma dat code uit het bestand maakt, zoals bij [tekstsjablonen](../../manual/text-templates.md).
 
@@ -119,7 +119,7 @@ Ik heb dit geprobeerd met klassen, records, enums en interfaces in een testversi
 
 Klik met de rechtermuisknop op een bestand of map in het venster **Projecten** en kies **Verwijderen**. De eerste keer vraagt OpenDevelop ook waar verwijderde bestanden naartoe gaan: **Naar prullenbak** of **Definitief verwijderen**. Met **Annuleren** wordt niets verwijderd en komt de vraag de volgende keer terug. Op macOS en Linux is de prullenbak de prullenmand (Trash) van het systeem.
 
-OpenDevelop onthoudt uw antwoord. Wilt u het wijzigen, gebruik dan **Bestanden verwijderen via de de prullebak** in **Extra > Opties > Algemeen > Laden/Opslaan**. Als de prullenbak een bestand niet accepteert, blijft het bestand waar het is.
+OpenDevelop onthoudt uw antwoord. Wilt u het wijzigen, gebruik dan **Bestanden verwijderen via de prullenbak** in **Extra > Opties > Algemeen > Laden/Opslaan**. Als de prullenbak een bestand niet accepteert, blijft het bestand waar het is.
 
 In de mapweergave werken **Naam wijzigen** en **Verwijderen** voor bestanden. In het menu van een map staan ze niet.
 
@@ -170,7 +170,7 @@ Klik met de rechtermuisknop op een project en kies **Projectbestand bewerken** o
 Klik met de rechtermuisknop op een project of bestand voor deze opdrachten:
 
 - **Map openen in Verkenner** toont de map in uw bestandsbeheer.
-- **Open de doel map** toont waar de build het programma schrijft.
+- **Uitvoermap openen** toont waar de build het programma schrijft.
 - **Openen in terminal** start een terminal in die map.
 
 De eerste twee opdrachten gebruiken het bestandsbeheer van uw systeem. Ik heb ze niet op macOS en Linux geprobeerd.

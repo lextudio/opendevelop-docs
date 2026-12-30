@@ -23,7 +23,7 @@ Ennen ensimmäistä koontia editori voi merkitä tyyppejä ja muita nimiä, joit
 - **Projekti käyttää uudempaa OpenAvalonia kuin IDE.** Suunnittelunäkymä pyytää silloin päivittämään OpenDevelopin. Ohjelman koonti ja suoritus toimivat edelleen. Katso [Päivitykset](installation.md#updates).
 - **Windows-lomakkeessa näkyy ruutuja ohjausobjektien sijasta.** Hitaassa tietokoneessa ensimmäinen lomake, jonka avaat IDE:n käynnistyksen jälkeen, voi jäädä rautalankamalliksi, jos projekti käyttää OpenAvalonia. Suunnittelunäkymä piirtää lomakkeen itse, kun sen kuva on valmis. Tämä ei vaikuta koodiisi.
 
-## Yksikkö Testi -paneeli ei näytä testejä tai ei voi suorittaa niitä {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
+## Yksikkötestit-paneeli ei näytä testejä tai ei voi suorittaa niitä {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Paneeli suorittaa testejä vain Microsoft.Testing.Platformin kautta. .NET 10:n xUnit-, MSTest- tai NUnit-mallista tehty projekti käyttää vanhempaa VSTest-suoritusohjelmaa. Katso [Käytä Microsoft.Testing.Platformia](../../manual/unit-testing.md#microsoft-testing-platform).
 

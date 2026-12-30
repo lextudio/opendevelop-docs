@@ -8,7 +8,7 @@ Det här är genomgången **Skriv ett TypeScript-program** i IDE:n. Där visar *
 
 ## 1. Skapa ett program {#create}
 
-Välj "Arkiv > Nytt > Samling". Välj "Node Project" i fönstret, ställ in språket på TypeScript, ange ett namn och skapa lösningen.
+Välj "Arkiv > Nytt > Lösning". Välj "Node Project" i fönstret, ställ in språket på TypeScript, ange ett namn och skapa lösningen.
 
 ## 2. Skriv programmet {#write}
 

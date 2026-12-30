@@ -14,10 +14,10 @@ Använd en genomgång för att följa stegen i IDE:n: [Öppna ett projekt som du
 
 ## Skapa projektet {#create-the-project}
 
-1. Välj **Arkiv > Nytt > Samling**. Fönstret Nytt projekt öppnas. Det kan ta en stund innan listan med mallar är fylld.
+1. Välj **Arkiv > Nytt > Lösning**. Fönstret Nytt projekt öppnas. Det kan ta en stund innan listan med mallar är fylld.
 2. Skriv `console` i sökrutan, markera **Console App** och välj **Nästa**. Mallarna kommer från .NET SDK, så mallar som du har installerat med `dotnet new install` finns också i listan.
 3. Ange projektnamnet `HelloWorld` och välj en plats. Lösningen får samma namn om du inte ändrar det.
-4. Låt **Skapa katalog för samlingen** vara markerat och välj **Skapa**.
+4. Låt **Skapa katalog för lösningen** vara markerat och välj **Skapa**.
 
 OpenDevelop skapar en lösningsfil, `HelloWorld.slnx`, och en mapp för projektet, och öppnar lösningen. Panelen **Projekt** visar innehållet, och `Program.cs` öppnas i redigeraren. Om den inte gör det dubbelklickar du på den där; jag har inte provat det här steget i den slutliga versionen.
 
@@ -27,13 +27,13 @@ En mall kan ha egna alternativ, till exempel vilket ramverk som ska vara mål. D
 
 ## Bygg och kör {#build-and-run}
 
-1. Välj **Bygg > Bygg Samling** eller tryck på F8. Panelen **Utdata** visar vad bygget gör. Om det hittar fel i koden visas de i panelen **Fellista**; dubbelklicka på ett fel för att gå till det.
+1. Välj **Bygg > Bygg lösning** eller tryck på F8. Panelen **Utdata** visar vad bygget gör. Om det hittar fel i koden visas de i panelen **Fellista**; dubbelklicka på ett fel för att gå till det.
 2. Välj **Felsök > Kör utan debugger** eller tryck på Ctrl+F5. Programmet startar.
 3. Tryck på F5 för att i stället köra det i felsökaren. [Felsökning](debugging.md) visar vad du kan göra där.
 
 ## Öppna ett projekt som du redan har {#open-a-project-you-already-have}
 
-Välj **Arkiv > Öppna > Projekt/Samling** och markera en lösning eller en projektfil. Projekten måste vara i [SDK-stil](projects.md#sdk-style); konvertera äldre projekt först.
+Välj **Arkiv > Öppna > Projekt/lösning** och markera en lösning eller en projektfil. Projekten måste vara i [SDK-stil](projects.md#sdk-style); konvertera äldre projekt först.
 
 Om mappen är ny för OpenDevelop frågar programmet först om du litar på den. När du bygger ett projekt, öppnar en designer eller kör en analysator kan kod från mappen köras, så välj **Lita på mappen** endast om du vet var den kommer ifrån. Välj annars **Begränsat läge**: du kan läsa och redigera filerna, med enkel färgning, men inte bygga, köra, felsöka eller testa.
 

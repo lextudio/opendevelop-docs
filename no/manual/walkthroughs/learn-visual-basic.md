@@ -46,7 +46,7 @@ Endre 3 til et annet tall og se hva som skjer. Merk deretter trinnet som fullfø
 
 ## 5. Se programmet i arbeid {#breakpoint}
 
-Klikk i margen til venstre for linjen i løkken for å sette et bruddpunkt, og trykk på F5. Programmet stopper der. Pek på i eller name for å se verdien, og trykk på F5 for å fortsette.
+Klikk i margen til venstre for linjen i løkken for å sette et stoppunkt, og trykk på F5. Programmet stopper der. Pek på i eller name for å se verdien, og trykk på F5 for å fortsette.
 
 ## 6. Opprett et program med et vindu {#window}
 
