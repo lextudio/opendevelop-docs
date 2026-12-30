@@ -1,0 +1,71 @@
+---
+description: Download en installeer OpenDevelop op Windows, macOS of Ubuntu, en kies de .NET-runtime en de SDK die het nodig heeft.
+---
+
+# OpenDevelop installeren
+
+Wilt u OpenDevelop proberen zonder iets te installeren, open dan de [webversie](../../manual/web.md) in Chrome of Edge. Dat is een preview, die niet zo stabiel is als de versie die u installeert.
+
+## Wat u nodig hebt {#what-you-need}
+
+- Een computer met Windows, macOS of Ubuntu. Zie [Ondersteunde systemen](#supported-systems). Versies voor [Android-tablets](../features/mobile-and-web.md#on-an-android-tablet) en [iPad](../features/mobile-and-web.md#on-the-ipad) komen binnenkort.
+- De [.NET 11-runtime](https://dotnet.microsoft.com/download/dotnet/11.0), waarmee OpenDevelop zelf wordt uitgevoerd.
+- Een .NET SDK, die uw projecten bouwt. Het installatieprogramma van de SDK bevat de bijbehorende runtime, dus de .NET 11 SDK dekt beide. Nieuwe projecten krijgen .NET 10 als doel als de runtime daarvan ook is geïnstalleerd, en anders de nieuwste versie die u hebt.
+- Voor projecten die u al hebt: ze moeten [in SDK-stijl](projects.md#sdk-style) zijn. Oudere projectbestanden worden niet ondersteund.
+
+## Ondersteunde systemen {#supported-systems}
+
+| Systeem | Processor | Ondersteuning |
+|---|---|---|
+| Windows | x64, ARM64 | Officieel |
+| macOS | Apple silicon | Officieel |
+| Ubuntu 26.04 of nieuwer | x64, ARM64 | Officieel |
+| Andere Linux-distributies | x64, ARM64 | Naar beste vermogen |
+
+**Officieel** betekent dat we OpenDevelop voor dit systeem bouwen en testen, en werken aan de fouten die daar optreden.
+
+**Naar beste vermogen** betekent dat OpenDevelop daar misschien werkt, maar dat we het er niet testen. De distributie heeft glibc 2.43 of nieuwer nodig. U kunt een fout melden, maar we beloven geen oplossing. Vermeld het in de melding als de fout ook op Ubuntu optreedt.
+
+Wat deze handleiding over de IDE op Linux zegt, geldt voor Ubuntu.
+
+## Downloaden en starten {#download-and-start}
+
+Download het bestand voor uw systeem van de [pagina met releases](https://github.com/lextudio/OpenDevelop/releases) en lees de bekende problemen in de releaseopmerkingen.
+
+**Windows.** Pak `OpenDevelop-win.7z` uit. Windows 11 opent `.7z`-bestanden zelf; voor oudere versies is 7-Zip nodig. Voer `OpenDevelop.exe` uit, of `OpenDevelopARM64.exe` op een ARM64-machine.
+
+Bij de releases staat ook `OpenDevelop-setup.exe` voor Windows 11. Dit programma downloadt OpenDevelop, vraagt om een map en installeert het daar. Het neemt de nieuwste release. Voor een map in uw gebruikersprofiel zijn geen beheerdersrechten nodig. Het installatieprogramma installeert .NET niet: het waarschuwt wanneer de runtime ontbreekt. Zie [OpenDevelop starten op Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md) als de IDE niet start.
+
+**macOS.** Open `OpenDevelop-macos.dmg` en kopieer OpenDevelop naar de map Apps. Als macOS weigert het te openen, verwijder dan de quarantainemarkering en start het opnieuw:
+
+```bash
+xattr -d com.apple.quarantine /Applications/OpenDevelop.app
+```
+
+**Ubuntu en andere Linux-distributies.** Pak `OpenDevelop-linux-x64.tar.xz` of `OpenDevelop-linux-arm64.tar.xz` uit en voer het bestand `OpenDevelop` daarin uit. Start het niet, zie dan [OpenDevelop starten op Linux](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md) voor de bibliotheken die het nodig heeft.
+
+De dialoogvensters waarmee u bestanden en mappen opent of opslaat, gebruiken `zenity` of `kdialog`. Als geen van beide is geïnstalleerd, verschijnt zo’n dialoogvenster niet. Installeer er op Ubuntu een met `sudo apt install zenity`.
+
+## De .NET SDK kiezen {#choose-the-net-sdk}
+
+OpenDevelop compileert, debugt en test uw projecten met de SDK die is geselecteerd in **Extra > Opties > Algemeen > .NET SDK**. Standaard is dat de SDK die voor het hele systeem is geïnstalleerd.
+
+De pagina toont de SDK’s die OpenDevelop vindt, tot en met .NET SDK 11. Wilt u een andere gebruiken, zoals een nieuwere SDK of een SDK die u in een map hebt uitgepakt, kies dan **Aangepast pad toevoegen...**.
+
+## Updates {#updates}
+
+**Help > Controleren op updates** zoekt naar een nieuwere release. Als u wilt bijwerken, downloadt u de nieuwe versie en vervangt u de oude. Uw instellingen worden bewaard in een map van uw gebruikersaccount, niet in de programmamap.
+
+::: tip Als u een releasekandidaat van 6.0.0 hebt
+In RC9 en later biedt **Controleren op updates** versie 6.0.0 aan. In RC8 en ouder wordt gemeld dat u de nieuwste versie hebt: download 6.0.0 dan zelf van de [pagina met releases](https://github.com/lextudio/OpenDevelop/releases).
+:::
+
+Als u OpenDevelop op Windows met `OpenDevelop-setup.exe` hebt geïnstalleerd, voer dat dan opnieuw uit om bij te werken. U kunt OpenDevelop verwijderen via **Instellingen > Apps** van Windows.
+
+## Taal van de IDE {#language-of-the-ide}
+
+Kies de taal van de menu’s en vensters in **Extra > Opties > Algemeen > Taal UI**. Naast het Engels zijn er 20: Chinees (vereenvoudigd en traditioneel), Duits, Fins, Frans, Hongaars, Italiaans, Japans, Koreaans, Nederlands, Noors, Pools, Portugees (Portugal en Brazilië), Russisch, Spaans (Spanje en Mexico), Tsjechisch, Turks en Zweeds.
+
+Veel teksten zijn AI-vertalingen die nog door geen moedertaalspreker zijn gelezen. Vertel ons wat er niet klopt in de [issue van uw taal](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
+
+Volgende stap: [Uw eerste project](first-project.md).
