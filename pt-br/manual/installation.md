@@ -67,6 +67,22 @@ padrão é o SDK instalado para todo o sistema.
 A página lista os SDKs que o OpenDevelop encontra, até o SDK do .NET 11. Para usar outro, como um SDK mais recente ou um que você
 extraiu em uma pasta, escolha **Adicionar Caminho Personalizado...**.
 
+### Ferramentas de build no Windows {#build-tools}
+
+No Windows, a mesma página tem o grupo **Ferramentas de Build**. Ele indica qual programa compila seus projetos .NET:
+
+- **Compilar projetos .NET com a CLI do .NET**, o padrão.
+- **Compilar projetos .NET com o MSBuild do Visual Studio**. Restaurar, Compilar, Recompilar, Limpar e Publicar passam a ser executados com esse programa, com o SDK escolhido acima. A publicação não foi testada com essa opção.
+
+Abaixo, você escolhe o Visual Studio ou Build Tools a usar: **Automático**, que usa o mais recente, um da lista ou uma pasta que você selecionar. [Projetos C++](../../manual/cpp-projects.md), e projetos que referenciam um, sempre precisam dele, independentemente da escolha acima. Se o que você selecionou não existir mais, aparece uma mensagem. O OpenDevelop não usa outro no lugar. A mudança vale imediatamente, sem reiniciar.
+
+Com o MSBuild, observe o seguinte:
+
+- Projetos F# precisam do compilador F#, que você adiciona com o Visual Studio Installer. Sem ele, use a CLI do .NET.
+- Se o Visual Studio for antigo demais para o SDK escolhido, o OpenDevelop usa um SDK mais antigo da mesma pasta, se algum servir para seus projetos. Se nenhum servir, ou se o `global.json` fixar o SDK, uma mensagem informa isso.
+- Um projeto que usa o OpenAvalon precisa da versão do OpenAvalon que vem com o OpenDevelop 6.0.1, ou uma posterior. Versões mais antigas não compilam com o MSBuild.
+- Um projeto com recursos em um segundo idioma pode parar com `MSB3086`. Veja [Solução de problemas](troubleshooting.md#al-exe).
+
 ## Atualizações {#updates}
 
 **Ajuda > Verificar Atualizações** procura um lançamento mais recente. Para atualizar, baixe a nova versão e substitua a antiga. Suas

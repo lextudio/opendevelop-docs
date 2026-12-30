@@ -54,6 +54,22 @@ OpenDevelop 用**工具 > 选项 > 常规 > .NET SDK** 里选定的 SDK 来生�
 
 该页列出 OpenDevelop 找到的 SDK，最高到 .NET SDK 11。要使用其他 SDK，例如更新的版本或自己解压的版本，请选择**添加自定义路径...**。
 
+### Windows 上的生成工具 {#build-tools}
+
+在 Windows 上，同一页还有**生成工具**这一组，用来决定由哪个程序生成 .NET 项目：
+
+- **使用 .NET CLI 生成 .NET 项目**，这是默认值。
+- **使用 Visual Studio 的 MSBuild 生成 .NET 项目**。之后还原、生成、重新生成、清理和发布都用该程序运行，SDK 仍是上面所选的那个。发布在这个选项下还没有试过。
+
+下面选择要使用的 Visual Studio 或 Build Tools：**自动**（取最新的一个）、列表中的某一个，或你指定的文件夹。[C++ 项目](cpp-projects.md)以及引用了 C++ 项目的项目总是需要它，与上面的选择无关。如果你选中的那个已经不存在，会显示提示，OpenDevelop 不会改用别的。更改立即生效，不需要重启。
+
+使用 MSBuild 时请注意：
+
+- F# 项目需要 F# 编译器，用 Visual Studio 安装程序添加。没有它时请用 .NET CLI。
+- 如果该 Visual Studio 对所选 SDK 来说太旧，而同一文件夹里有适合你项目的较旧 SDK，OpenDevelop 会使用它。如果没有，或者 `global.json` 固定了 SDK，会显示相应的提示。
+- 使用 OpenAvalon 的项目需要 OpenDevelop 6.0.1 附带的 OpenAvalon 版本或更高版本。更早的版本无法用 MSBuild 生成。
+- 带有第二种语言资源的项目可能以 `MSB3086` 停止。见[故障排除](troubleshooting.md#al-exe)。
+
 ## 更新 {#updates}
 
 用**帮助 > 检查更新**查看有没有新版本。更新时，下载新版本并替换旧版本即可。设置保存在你的用户文件夹里，不会丢失。

@@ -12,6 +12,19 @@
 - **Файл проекта устарел.** OpenDevelop поддерживает только проекты в стиле SDK. См.
   [как распознать и преобразовать старый проект](projects.md#sdk-style).
 
+## Сборка останавливается с MSB3086 и al.exe {#al-exe}
+
+В Windows при сборке с [MSBuild из Visual Studio](installation.md#build-tools) проект с ресурсами на втором языке, например `Strings.de.resx`, может остановиться с ошибкой `MSB3086: Task could not find al.exe`. Инструмент `al.exe` входит в инструменты .NET Framework SDK. То же происходит с MSBuild и вне OpenDevelop. Сделайте одно из следующего:
+
+- Установите инструменты .NET Framework SDK через Visual Studio Installer.
+- Добавьте это в файл проекта. Тогда .NET SDK сам создаст эти файлы без `al.exe`:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## Первая сборка идёт долго {#the-first-build-takes-a-long-time}
 
 При первой сборке проекта загружаются его пакеты NuGet, и это может занять несколько минут. Для проекта, который использует OpenAvalon,

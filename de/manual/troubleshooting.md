@@ -12,6 +12,19 @@ Suchen Sie das Symptom und folgen Sie dann dem Link. Jeder Eintrag beschreibt et
 - **Die Projektdatei ist veraltet.** OpenDevelop unterstützt nur Projekte im SDK-Stil. Siehe
   [ein altes Projekt erkennen und konvertieren](projects.md#sdk-style).
 
+## Der Build bricht mit MSB3086 und al.exe ab {#al-exe}
+
+Unter Windows kann mit dem [MSBuild von Visual Studio](installation.md#build-tools) ein Projekt mit Ressourcen in einer zweiten Sprache, etwa `Strings.de.resx`, mit `MSB3086: Task could not find al.exe` abbrechen. Das Werkzeug `al.exe` gehört zu den .NET Framework SDK-Tools. Dasselbe passiert mit MSBuild außerhalb von OpenDevelop. Tun Sie eines der folgenden Dinge:
+
+- Installieren Sie die .NET Framework SDK-Tools mit dem Visual Studio Installer.
+- Fügen Sie Folgendes in die Projektdatei ein. Das .NET SDK schreibt diese Dateien dann selbst, ohne `al.exe`:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## Das erste Erstellen dauert lange {#the-first-build-takes-a-long-time}
 
 Beim ersten Erstellen eines Projekts werden seine NuGet-Pakete heruntergeladen, was einige Minuten dauern kann. Ein Projekt, das OpenAvalon verwendet,

@@ -8,6 +8,19 @@ Najděte příznak a potom použijte odkaz. Každá položka popisuje něco, co 
 - **Projekt potřebuje novější .NET.** Sestavení používá sadu SDK vybranou v části **Nástroje > Možnosti > Obecné > .NET SDK**. Pokud projekt cílí na verzi .NET, kterou tato sada SDK nepodporuje, vyberte jinou sadu SDK nebo zvolte **Přidat vlastní cestu** a určete sadu ve složce. Viz [Instalace OpenDevelopu](installation.md#choose-the-net-sdk) a [Sestavování](../../manual/building.md).
 - **Soubor projektu je starého typu.** OpenDevelop podporuje jen projekty ve stylu SDK. Viz [jak rozpoznat a převést starý projekt](projects.md#sdk-style).
 
+## Sestavení se zastaví s chybou MSB3086 a al.exe {#al-exe}
+
+Ve Windows se může při použití [MSBuild sady Visual Studio](installation.md#build-tools) projekt se zdroji ve druhém jazyce, například `Strings.de.resx`, zastavit s chybou `MSB3086: Task could not find al.exe`. Nástroj `al.exe` patří k nástrojům .NET Framework SDK. Totéž se stane s MSBuild mimo OpenDevelop. Udělejte jednu z těchto věcí:
+
+- Nainstalujte nástroje .NET Framework SDK pomocí instalačního programu Visual Studio.
+- Přidejte do souboru projektu následující. Sada .NET SDK pak tyto soubory zapíše sama, bez `al.exe`:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## První sestavení trvá dlouho {#the-first-build-takes-a-long-time}
 
 První sestavení projektu stáhne jeho balíčky NuGet, což může trvat několik minut. Projekt, který používá OpenAvalon, stáhne i ten. Další sestavení jsou rychlá. Viz [Sestavování](../../manual/building.md#packages).

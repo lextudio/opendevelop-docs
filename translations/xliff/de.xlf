@@ -6446,7 +6446,7 @@ behält sich einige Tastenkombinationen selbst vor. Sie können jede Tastenkombi
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a">
       <segment state="initial">
-        <source>The build uses MSBuild from the .NET SDK that is selected in **Tools &gt; Options &gt; General &gt; .NET SDK**. If a project targets a version of .NET that this SDK does not support, select another one.</source>
+        <source>The build uses MSBuild from the .NET SDK that is selected in **Tools &gt; Options &gt; General &gt; .NET SDK**. If a project targets a version of .NET that this SDK does not support, select another one. On Windows, you can build with the MSBuild of Visual Studio instead, see [Build Tools on Windows](installation.md#build-tools).</source>
       </segment>
     </unit>
     <unit id="u-a81088ca49e6" name="#configurations">
@@ -6777,7 +6777,7 @@ behält sich einige Tastenkombinationen selbst vor. Sie können jede Tastenkombi
     </unit>
     <unit id="u-1907c5946cb3" name="how-it-works/8aa36d0c76d9">
       <segment state="initial">
-        <source>| Every other .NET project, also in the same solution | The .NET SDK that you chose in **Tools &gt; Options &gt; .NET SDK** |</source>
+        <source>| Every other .NET project, also in the same solution | The .NET SDK that you chose in **Tools &gt; Options &gt; .NET SDK**, or the MSBuild of Visual Studio if you [chose that](installation.md#build-tools) |</source>
       </segment>
     </unit>
     <unit id="u-9287436c4b11" name="how-it-works/aebe52a1a2ce">
@@ -6787,7 +6787,7 @@ behält sich einige Tastenkombinationen selbst vor. Sie können jede Tastenkombi
     </unit>
     <unit id="u-a9b2822746aa" name="how-it-works/0aab654673aa">
       <segment state="initial">
-        <source>OpenDevelop asks `vswhere`, a program of the Visual Studio Installer, for the installations on your computer. It takes the newest one that has everything it needs, previews included. There is no option to choose a folder.</source>
+        <source>OpenDevelop asks `vswhere`, a program of the Visual Studio Installer, for the installations on your computer. By default, it takes the newest one that has everything it needs. A release comes before a preview. You can also select one, or a folder, in **Tools &gt; Options &gt; .NET SDK**, see [Build Tools on Windows](installation.md#build-tools).</source>
       </segment>
     </unit>
     <unit id="u-dc19ff61cb25" name="#find-the-fault">
@@ -6872,7 +6872,7 @@ behält sich einige Tastenkombinationen selbst vor. Sie können jede Tastenkombi
     </unit>
     <unit id="u-9adde5573a70" name="after-an-installation/97d273d5fa6c">
       <segment state="initial">
-        <source>Close the solution and open it again. If OpenDevelop had found no tools before, it looks for them again, so you need not restart it. If it had already found an installation, it keeps using that one: restart OpenDevelop to use a newer Visual Studio that you installed later.</source>
+        <source>Close the solution and open it again. If OpenDevelop had found no tools before, it looks for them again, so you need not restart it. If it had already found an installation, it keeps using that one: restart OpenDevelop to use a newer Visual Studio that you installed later, or [select it in the options](installation.md#build-tools).</source>
       </segment>
     </unit>
     <unit id="u-ac69c2db3772" name="#messages">
@@ -9176,7 +9176,7 @@ die Option aus, geht **Einzelschritt** [in Bibliotheken](<mrk id="m1" translate=
     </unit>
     <unit id="u-a7e8b18e9745" name="install-them/3e99ebc928fb">
       <segment state="initial">
-        <source>There is no release of the AddIns for 6.0.0 itself yet. Their newest release is `v6.0.0-rc12`, which is marked as a prerelease, and OpenDevelop 6.0.0 does not list prereleases at first. To see it, select **Show prereleases** in the manager. That these AddIns work in 6.0.0 has not been tried yet.</source>
+        <source>There is no release of the AddIns for 6.0.0. The next one is planned for 6.0.1, together with OpenDevelop 6.0.1. Until then, the newest release is `v6.0.0-rc12`, which is marked as a prerelease, and OpenDevelop 6.0.0 does not list prereleases at first. To see it, select **Show prereleases** in the manager. That these AddIns work in 6.0.0 has not been tried yet.</source>
       </segment>
     </unit>
     <unit id="u-d71f2152aa0c" name="install-them/51356b6eabe1">
@@ -11589,6 +11589,66 @@ Voreingestellt ist das SDK, das für das ganze System installiert ist.</target>
         <source>The page lists the SDKs that OpenDevelop finds, up to <mrk id="m1" translate="no">.NET</mrk> SDK 11. To use another one, such as a newer SDK or one that you extracted to a folder, choose **Add Custom Path...**.</source>
         <target>Die Seite listet die SDKs auf, die OpenDevelop findet, bis <mrk id="m1" translate="no">.NET</mrk> SDK 11. Um ein anderes zu verwenden, etwa ein neueres SDK oder eines, das Sie
 in einen Ordner entpackt haben, wählen Sie **Benutzerdefinierten Pfad hinzufügen...**.</target>
+      </segment>
+    </unit>
+    <unit id="u-828d9818e984" name="#build-tools" its:tool="Claude Sonnet 5.6" lx:written="affa606ea084">
+      <segment state="translated">
+        <source>Build Tools on Windows</source>
+        <target>Buildtools unter Windows</target>
+      </segment>
+    </unit>
+    <unit id="u-49439a9bd161" name="build-tools/b0252d62e5aa" its:tool="Claude Sonnet 5.6" lx:written="c8d0e70750a7">
+      <segment state="translated">
+        <source>On Windows, the same page has the group **Build Tools**. It says which program builds your <mrk id="m1" translate="no">.NET</mrk> projects:</source>
+        <target>Unter Windows hat dieselbe Seite die Gruppe **Buildtools**. Sie legt fest, welches Programm Ihre <mrk id="m1" translate="no">.NET</mrk>-Projekte erstellt:</target>
+      </segment>
+    </unit>
+    <unit id="u-8c14782fa0ad" name="build-tools/e08a8df6c2dd" its:tool="Claude Sonnet 5.6" lx:written="6c84d5ca2f62">
+      <segment state="translated">
+        <source>**Build <mrk id="m1" translate="no">.NET</mrk> projects with the <mrk id="m2" translate="no">.NET</mrk> CLI**, the default.</source>
+        <target>**<mrk id="m1" translate="no">.NET</mrk>-Projekte mit der <mrk id="m2" translate="no">.NET</mrk>-CLI erstellen**, die Voreinstellung.</target>
+      </segment>
+    </unit>
+    <unit id="u-d70edb4c0aa7" name="build-tools/e75bf44d7d60" its:tool="Claude Sonnet 5.6" lx:written="b21fc219b67f">
+      <segment state="translated">
+        <source>**Build <mrk id="m1" translate="no">.NET</mrk> projects with the MSBuild of Visual Studio**. Restore, Build, Rebuild, Clean and Publish then run with that program, with the SDK that you chose above. Publish has not been tried with this choice.</source>
+        <target>**<mrk id="m1" translate="no">.NET</mrk>-Projekte mit dem MSBuild von Visual Studio erstellen**. Wiederherstellen, Erstellen, Neu erstellen, Bereinigen und Veröffentlichen laufen dann mit diesem Programm, mit dem SDK, das Sie oben gewählt haben. Das Veröffentlichen wurde mit dieser Einstellung noch nicht ausprobiert.</target>
+      </segment>
+    </unit>
+    <unit id="u-69d184c98407" name="build-tools/77db19b4db92" its:tool="Claude Sonnet 5.6" lx:written="45a2cf8a6e45">
+      <segment state="translated">
+        <source>Below that, you choose the Visual Studio or Build Tools to use: **Automatic**, which takes the newest one, one from the list, or a folder that you select. [C++ projects](cpp-<mrk id="m1" translate="no">projects.md</mrk>), and projects that refer to one, always need it, whatever you chose above. If the one that you selected is no longer there, you get a message. OpenDevelop does not take another one instead. A change applies at once, without a restart.</source>
+        <target>Darunter wählen Sie das zu verwendende Visual Studio oder die Build Tools: **Automatisch**, was das neueste nimmt, einen Eintrag aus der Liste oder einen Ordner, den Sie auswählen. [C++-Projekte](cpp-<mrk id="m1" translate="no">projects.md</mrk>) und Projekte, die auf eines verweisen, benötigen es immer, unabhängig von der Wahl oben. Ist das ausgewählte nicht mehr vorhanden, erhalten Sie eine Meldung. OpenDevelop nimmt nicht stattdessen ein anderes. Eine Änderung gilt sofort, ohne Neustart.</target>
+      </segment>
+    </unit>
+    <unit id="u-1e5d2adf7dbd" name="build-tools/5665b42812ed" its:tool="Claude Sonnet 5.6" lx:written="7c9b2088bfb4">
+      <segment state="translated">
+        <source>With MSBuild, note the following:</source>
+        <target>Beachten Sie mit MSBuild Folgendes:</target>
+      </segment>
+    </unit>
+    <unit id="u-9348219bc3f5" name="build-tools/03aff3e0ae7d" its:tool="Claude Sonnet 5.6" lx:written="4a3526c505fe">
+      <segment state="translated">
+        <source>F# projects need the F# compiler, which you add with the Visual Studio Installer. Without it, use the <mrk id="m1" translate="no">.NET</mrk> CLI.</source>
+        <target>F#-Projekte benötigen den F#-Compiler, den Sie mit dem Visual Studio Installer hinzufügen. Ohne ihn verwenden Sie die <mrk id="m1" translate="no">.NET</mrk>-CLI.</target>
+      </segment>
+    </unit>
+    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="d74bda1d71db">
+      <segment state="translated">
+        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop uses an older SDK from the same folder if one fits your projects. If none does, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so.</source>
+        <target>Ist das Visual Studio für das gewählte SDK zu alt, verwendet OpenDevelop ein älteres SDK aus demselben Ordner, wenn eines zu Ihren Projekten passt. Passt keines, oder legt `<mrk id="m1" translate="no">global.json</mrk>` das SDK fest, erscheint eine Meldung.</target>
+      </segment>
+    </unit>
+    <unit id="u-cf8be90b9dfd" name="build-tools/fbfab657e32c" its:tool="Claude Sonnet 5.6" lx:written="a009207de1a6">
+      <segment state="translated">
+        <source>A project that uses OpenAvalon needs the OpenAvalon version that comes with OpenDevelop <mrk id="m1" translate="no">6.0.1</mrk>, or a later one. Older versions do not build with MSBuild.</source>
+        <target>Ein Projekt mit OpenAvalon benötigt die OpenAvalon-Version, die mit OpenDevelop <mrk id="m1" translate="no">6.0.1</mrk> kommt, oder eine neuere. Ältere Versionen lassen sich nicht mit MSBuild erstellen.</target>
+      </segment>
+    </unit>
+    <unit id="u-92e8d02c9b99" name="build-tools/0b79e29c85ba" its:tool="Claude Sonnet 5.6" lx:written="ed937892d4ba">
+      <segment state="translated">
+        <source>A project with resources in a second language can stop with `<mrk id="m1" translate="no">MSB3086</mrk>`. See [Troubleshooting](<mrk id="m2" translate="no">troubleshooting.md</mrk>#al-exe).</source>
+        <target>Ein Projekt mit Ressourcen in einer zweiten Sprache kann mit `<mrk id="m1" translate="no">MSB3086</mrk>` abbrechen. Siehe [Problembehandlung](<mrk id="m2" translate="no">troubleshooting.md</mrk>#al-exe).</target>
       </segment>
     </unit>
     <unit id="u-fb3cb39e425d" name="#updates" its:tool="Claude" lx:written="22e2bada8f1c">
@@ -15208,6 +15268,30 @@ Ordner. Siehe [OpenDevelop installieren](<mrk id="m4" translate="no">installatio
         <source>**The project file is an old one.** OpenDevelop supports only SDK-style projects. See [how to recognize and convert an old project](<mrk id="m1" translate="no">projects.md</mrk>#sdk-style).</source>
         <target>**Die Projektdatei ist veraltet.** OpenDevelop unterstützt nur Projekte im SDK-Stil. Siehe
 [ein altes Projekt erkennen und konvertieren](<mrk id="m1" translate="no">projects.md</mrk>#sdk-style).</target>
+      </segment>
+    </unit>
+    <unit id="u-c8f87a0c3db8" name="#al-exe" its:tool="Claude Sonnet 5.6" lx:written="67b477960b32">
+      <segment state="translated">
+        <source>The build stops with MSB3086 and <mrk id="m1" translate="no">al.exe</mrk></source>
+        <target>Der Build bricht mit MSB3086 und <mrk id="m1" translate="no">al.exe</mrk> ab</target>
+      </segment>
+    </unit>
+    <unit id="u-2b01f69d56ca" name="al-exe/b21030ed1470" its:tool="Claude Sonnet 5.6" lx:written="2e934d58cfc3">
+      <segment state="translated">
+        <source>On Windows, with the [MSBuild of Visual Studio](<mrk id="m1" translate="no">installation.md</mrk>#build-tools), a project with resources in a second language, such as `<mrk id="m2" translate="no">Strings.de.resx</mrk>`, can stop with `MSB3086: Task could not find <mrk id="m3" translate="no">al.exe</mrk>`. The tool `<mrk id="m4" translate="no">al.exe</mrk>` belongs to the <mrk id="m5" translate="no">.NET</mrk> Framework SDK tools. The same happens with MSBuild outside OpenDevelop. Do one of these:</source>
+        <target>Unter Windows kann mit dem [MSBuild von Visual Studio](<mrk id="m1" translate="no">installation.md</mrk>#build-tools) ein Projekt mit Ressourcen in einer zweiten Sprache, etwa `<mrk id="m2" translate="no">Strings.de.resx</mrk>`, mit `MSB3086: Task could not find <mrk id="m3" translate="no">al.exe</mrk>` abbrechen. Das Werkzeug `<mrk id="m4" translate="no">al.exe</mrk>` gehört zu den <mrk id="m5" translate="no">.NET</mrk> Framework SDK-Tools. Dasselbe passiert mit MSBuild außerhalb von OpenDevelop. Tun Sie eines der folgenden Dinge:</target>
+      </segment>
+    </unit>
+    <unit id="u-c0a7297a5639" name="al-exe/8b8d95a2dc5c" its:tool="Claude Sonnet 5.6" lx:written="21917d742e63">
+      <segment state="translated">
+        <source>Install the <mrk id="m1" translate="no">.NET</mrk> Framework SDK tools with the Visual Studio Installer.</source>
+        <target>Installieren Sie die <mrk id="m1" translate="no">.NET</mrk> Framework SDK-Tools mit dem Visual Studio Installer.</target>
+      </segment>
+    </unit>
+    <unit id="u-47711172f170" name="al-exe/af69b3a75e06" its:tool="Claude Sonnet 5.6" lx:written="558d2cceca63">
+      <segment state="translated">
+        <source>Add this to the project file. The <mrk id="m1" translate="no">.NET</mrk> SDK then writes these files itself, without `<mrk id="m2" translate="no">al.exe</mrk>`:</source>
+        <target>Fügen Sie Folgendes in die Projektdatei ein. Das <mrk id="m1" translate="no">.NET</mrk> SDK schreibt diese Dateien dann selbst, ohne `<mrk id="m2" translate="no">al.exe</mrk>`:</target>
       </segment>
     </unit>
     <unit id="u-cd902c524717" name="#the-first-build-takes-a-long-time" its:tool="Claude" lx:written="fd15c37404d1">

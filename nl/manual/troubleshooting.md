@@ -8,6 +8,19 @@ Zoek het symptoom en volg de koppeling. Elk item beschrijft iets wat in de huidi
 - **Het project heeft een nieuwere .NET nodig.** De build gebruikt de SDK die is geselecteerd in **Extra > Opties > Algemeen > .NET SDK**. Als het project een versie van .NET als doel heeft die deze SDK niet ondersteunt, selecteer dan een andere SDK, of kies **Aangepast pad toevoegen** voor een SDK in een map. Zie [OpenDevelop installeren](installation.md#choose-the-net-sdk) en [Bouwen](../../manual/building.md).
 - **Het projectbestand is oud.** OpenDevelop ondersteunt alleen projecten in SDK-stijl. Zie [hoe u een oud project herkent en converteert](projects.md#sdk-style).
 
+## De build stopt met MSB3086 en al.exe {#al-exe}
+
+Op Windows kan met de [MSBuild van Visual Studio](installation.md#build-tools) een project met resources in een tweede taal, zoals `Strings.de.resx`, stoppen met `MSB3086: Task could not find al.exe`. Het hulpprogramma `al.exe` hoort bij de .NET Framework SDK-hulpprogramma's. Met MSBuild buiten OpenDevelop gebeurt hetzelfde. Doe een van deze dingen:
+
+- Installeer de .NET Framework SDK-hulpprogramma's met de Visual Studio Installer.
+- Voeg dit toe aan het projectbestand. De .NET SDK schrijft deze bestanden dan zelf, zonder `al.exe`:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## De eerste build duurt lang {#the-first-build-takes-a-long-time}
 
 Bij de eerste build van een project worden de NuGet-pakketten ervan gedownload, wat een paar minuten kan duren. Bij een project dat OpenAvalon gebruikt, wordt ook dat gedownload. Latere builds zijn snel. Zie [Bouwen](../../manual/building.md#packages).

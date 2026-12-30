@@ -30,12 +30,12 @@ C 和 C++ 文件的着色由插件提供。如果还想要补全和键入时的�
 |---|---|
 | C++ 项目 | C++ 生成工具的 `MSBuild.exe` |
 | 直接或间接引用了 C++ 项目的 .NET 项目 | 同一个 `MSBuild.exe`，因为生成时也要读取那个 C++ 项目 |
-| 其他所有 .NET 项目，包括同一解决方案中的 | 在**工具 > 选项 > .NET SDK** 中选择的 .NET SDK |
+| 其他所有 .NET 项目，包括同一解决方案中的 | 在**工具 > 选项 > .NET SDK** 中选择的 .NET SDK；如果[选择了 Visual Studio 的 MSBuild](installation.md#build-tools)，则用它 |
 
 所以，引用了 C++ 项目的 C# 项目，不一定用选项中的 .NET SDK 生成。
 出于同样的原因，对它使用 `dotnet build` 会失败。
 
-OpenDevelop 通过 Visual Studio 安装程序自带的 `vswhere` 查找计算机上的安装，并使用内容齐全的最新一个，包括预览版。没有用来指定文件夹的选项。
+OpenDevelop 通过 Visual Studio 安装程序自带的 `vswhere` 查找计算机上的安装。默认使用内容齐全的最新一个，正式版优先于预览版。也可以在**工具 > 选项 > .NET SDK** 中指定其中一个或某个文件夹，见 [Windows 上的生成工具](installation.md#build-tools)。
 
 ## 查找原因 {#find-the-fault}
 
@@ -88,7 +88,7 @@ Get-ChildItem "$vs\VC\Tools\MSVC\*\lib\x64\msvcmrt.lib"
 
 ### 5. 安装之后 {#after-an-installation}
 
-关闭解决方案，再重新打开。如果之前没有找到这些工具，OpenDevelop 会重新查找，不需要重启。如果之前已经找到一个安装，它会继续使用那一个；后来又安装了更新的 Visual Studio 时，请重启 OpenDevelop。
+关闭解决方案，再重新打开。如果之前没有找到这些工具，OpenDevelop 会重新查找，不需要重启。如果之前已经找到一个安装，它会继续使用那一个；后来又安装了更新的 Visual Studio 时，请重启 OpenDevelop，或[在选项中选中它](installation.md#build-tools)。
 
 ## 错误信息 {#messages}
 

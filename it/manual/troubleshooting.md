@@ -8,6 +8,19 @@ Trova il sintomo, poi segui il collegamento. Ogni voce descrive qualcosa che acc
 - **Il progetto richiede un .NET più recente.** La compilazione usa l'SDK selezionato in **Strumenti > Opzioni > Generale > .NET SDK**. Se il progetto ha come destinazione una versione di .NET che questo SDK non supporta, seleziona un altro SDK, oppure scegli **Aggiungi percorso personalizzato** per un SDK in una cartella. Vedi [Installare OpenDevelop](installation.md#choose-the-net-sdk) e [Compilazione](../../manual/building.md).
 - **Il file di progetto è di vecchio tipo.** OpenDevelop supporta solo i progetti in stile SDK. Vedi [come riconoscere e convertire un vecchio progetto](projects.md#sdk-style).
 
+## La compilazione si ferma con MSB3086 e al.exe {#al-exe}
+
+In Windows, con [MSBuild di Visual Studio](installation.md#build-tools), un progetto con risorse in una seconda lingua, come `Strings.de.resx`, può fermarsi con `MSB3086: Task could not find al.exe`. Lo strumento `al.exe` fa parte degli strumenti di .NET Framework SDK. Succede lo stesso con MSBuild fuori da OpenDevelop. Fare una di queste cose:
+
+- Installare gli strumenti di .NET Framework SDK con Visual Studio Installer.
+- Aggiungere quanto segue al file di progetto. .NET SDK scrive quindi questi file da sé, senza `al.exe`:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## La prima compilazione richiede molto tempo {#the-first-build-takes-a-long-time}
 
 La prima compilazione di un progetto scarica i suoi pacchetti NuGet e può richiedere alcuni minuti. Un progetto che usa OpenAvalon scarica anche quello. Le compilazioni successive sono veloci. Vedi [Compilazione](../../manual/building.md#packages).

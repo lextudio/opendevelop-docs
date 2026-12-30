@@ -54,6 +54,22 @@ O OpenDevelop compila, depura e testa os seus projetos com o SDK selecionado em 
 
 A página lista os SDKs que o OpenDevelop encontra, até ao SDK .NET 11. Para utilizar outro, como um SDK mais recente ou um que extraiu para uma pasta, escolha **Adicionar caminho personalizado...**.
 
+### Ferramentas de compilação no Windows {#build-tools}
+
+No Windows, a mesma página tem o grupo **Ferramentas de compilação**. Indica que programa compila os seus projetos .NET:
+
+- **Compilar projetos .NET com a CLI .NET**, a predefinição.
+- **Compilar projetos .NET com o MSBuild do Visual Studio**. Restaurar, Compilar, Recompilar, Limpar e Publicar passam a ser executados com esse programa, com o SDK escolhido acima. A publicação não foi experimentada com esta opção.
+
+Abaixo, escolhe o Visual Studio ou as Build Tools a usar: **Automático**, que usa o mais recente, um da lista ou uma pasta que selecionar. Os [projetos C++](../../manual/cpp-projects.md), e os projetos que referenciam um, precisam sempre dele, independentemente da escolha acima. Se o que selecionou já não existir, aparece uma mensagem. O OpenDevelop não usa outro em substituição. A alteração aplica-se de imediato, sem reiniciar.
+
+Com o MSBuild, tenha em atenção o seguinte:
+
+- Os projetos F# precisam do compilador F#, que se adiciona com o Visual Studio Installer. Sem ele, use a CLI .NET.
+- Se o Visual Studio for demasiado antigo para o SDK escolhido, o OpenDevelop usa um SDK mais antigo da mesma pasta, se algum servir para os seus projetos. Se nenhum servir, ou se o `global.json` fixar o SDK, uma mensagem indica-o.
+- Um projeto que usa o OpenAvalon precisa da versão do OpenAvalon incluída no OpenDevelop 6.0.1, ou de uma posterior. As versões mais antigas não compilam com o MSBuild.
+- Um projeto com recursos num segundo idioma pode parar com `MSB3086`. Consulte [Resolução de problemas](troubleshooting.md#al-exe).
+
 ## Atualizações {#updates}
 
 **Ajuda > Procurar atualizações** procura uma versão mais recente. Para atualizar, transfira a nova versão e substitua a antiga. As suas definições são guardadas numa pasta da sua conta de utilizador e não na pasta do programa.

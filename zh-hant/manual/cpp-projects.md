@@ -30,12 +30,12 @@ C 和 C++ 檔案的上色由增益集提供。如果還想要程式碼完成和�
 |---|---|
 | C++ 專案 | C++ 建置工具的 `MSBuild.exe` |
 | 直接或間接參考了 C++ 專案的 .NET 專案 | 同一個 `MSBuild.exe`，因為建置時也要讀取那個 C++ 專案 |
-| 其他所有 .NET 專案，包括同一方案中的 | 在**工具 > 選項 > .NET SDK** 中選擇的 .NET SDK |
+| 其他所有 .NET 專案，包括同一方案中的 | 在**工具 > 選項 > .NET SDK** 中選擇的 .NET SDK；如果[選擇了 Visual Studio 的 MSBuild](installation.md#build-tools)，則用它 |
 
 所以，參考了 C++ 專案的 C# 專案，不一定用選項中的 .NET SDK 建置。
 基於同樣的原因，對它使用 `dotnet build` 會失敗。
 
-OpenDevelop 透過 Visual Studio 安裝程式內附的 `vswhere` 尋找電腦上的安裝，並使用內容齊全的最新一個，包括預覽版。沒有用來指定資料夾的選項。
+OpenDevelop 透過 Visual Studio 安裝程式附帶的 `vswhere` 尋找電腦上的安裝。預設使用內容齊全的最新一個，正式版優先於預覽版。也可以在**工具 > 選項 > .NET SDK** 中指定其中一個或某個資料夾，請見 [Windows 上的建置工具](installation.md#build-tools)。
 
 ## 找出原因 {#find-the-fault}
 
@@ -88,7 +88,7 @@ Get-ChildItem "$vs\VC\Tools\MSVC\*\lib\x64\msvcmrt.lib"
 
 ### 5. 安裝之後 {#after-an-installation}
 
-關閉方案，再重新開啟。如果之前沒有找到這些工具，OpenDevelop 會重新尋找，不需要重新啟動。如果之前已經找到一個安裝，它會繼續使用那一個；後來又安裝了更新的 Visual Studio 時，請重新啟動 OpenDevelop。
+關閉方案，再重新開啟。如果之前沒有找到這些工具，OpenDevelop 會重新尋找，不需要重新啟動。如果之前已經找到一個安裝，它會繼續使用那一個；後來又安裝了更新的 Visual Studio 時，請重新啟動 OpenDevelop，或[在選項中選取它](installation.md#build-tools)。
 
 ## 錯誤訊息 {#messages}
 

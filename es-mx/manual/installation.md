@@ -54,6 +54,22 @@ OpenDevelop compila, depura y prueba sus proyectos con el SDK seleccionado en **
 
 La página enumera los SDK que encuentra OpenDevelop, hasta el SDK de .NET 11. Para usar otro, como un SDK más reciente o uno que extrajo en una carpeta, elija **Agregar ruta personalizada...**.
 
+### Herramientas de compilación en Windows {#build-tools}
+
+En Windows, la misma página tiene el grupo **Herramientas de compilación**. Indica qué programa compila sus proyectos .NET:
+
+- **Compilar los proyectos .NET con la CLI de .NET**, la opción predeterminada.
+- **Compilar los proyectos .NET con el MSBuild de Visual Studio**. La restauración, la compilación, la recompilación, la limpieza y la publicación se ejecutan entonces con ese programa, con el SDK elegido arriba. La publicación no se ha probado con esta opción.
+
+Abajo se elige el Visual Studio o las Build Tools que se van a usar: **Automático**, que toma la más reciente, una de la lista o una carpeta que usted seleccione. Los [proyectos de C++](../../manual/cpp-projects.md), y los proyectos que hacen referencia a uno, siempre la necesitan, sin importar lo elegido arriba. Si la que seleccionó ya no existe, aparece un mensaje. OpenDevelop no usa otra en su lugar. El cambio se aplica de inmediato, sin reiniciar.
+
+Con MSBuild, tenga en cuenta lo siguiente:
+
+- Los proyectos de F# necesitan el compilador de F#, que se agrega con Visual Studio Installer. Sin él, use la CLI de .NET.
+- Si el Visual Studio es demasiado antiguo para el SDK elegido, OpenDevelop usa un SDK anterior de la misma carpeta si alguno sirve para sus proyectos. Si ninguno sirve, o si `global.json` fija el SDK, un mensaje lo indica.
+- Un proyecto que usa OpenAvalon necesita la versión de OpenAvalon que viene con OpenDevelop 6.0.1, o una posterior. Las versiones anteriores no se compilan con MSBuild.
+- Un proyecto con recursos en un segundo idioma puede detenerse con `MSB3086`. Consulte [Solución de problemas](troubleshooting.md#al-exe).
+
 ## Actualizaciones {#updates}
 
 **Ayuda > Buscar actualizaciones** busca una versión más reciente. Para actualizar, descargue la nueva versión y reemplace la anterior. Su configuración se guarda en una carpeta de su cuenta de usuario, no en la carpeta del programa.

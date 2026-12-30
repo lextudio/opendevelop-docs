@@ -8,6 +8,19 @@
 - **项目需要更新的 .NET。** 生成使用**工具 > 选项 > 常规 > .NET SDK** 里选定的 SDK。如果项目面向的 .NET 版本不受这个 SDK 支持，请换一个 SDK，或用**添加自定义路径**选择某个文件夹里的 SDK。参见[安装 OpenDevelop](installation.md#choose-the-net-sdk) 和[生成](building.md)。
 - **项目文件是旧格式。** OpenDevelop 只支持 SDK 样式的项目。参见[如何识别和转换旧项目](projects.md#sdk-style)。
 
+## 生成因 MSB3086 和 al.exe 停止 {#al-exe}
+
+在 Windows 上使用 [Visual Studio 的 MSBuild](installation.md#build-tools) 时，带有第二种语言资源（如 `Strings.de.resx`）的项目可能停止并报告 `MSB3086: Task could not find al.exe`。`al.exe` 属于 .NET Framework SDK 工具。在 OpenDevelop 之外用 MSBuild 也一样。任选一种办法：
+
+- 用 Visual Studio 安装程序安装 .NET Framework SDK 工具。
+- 在项目文件中加入下面的内容。这样 .NET SDK 会自己写出这些文件，不需要 `al.exe`：
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## 第一次生成耗时很长 {#the-first-build-takes-a-long-time}
 
 项目第一次生成时要下载 NuGet 包，可能需要几分钟。使用 OpenAvalon 的项目还要下载它的包。以后的生成会很快。参见[生成](building.md#packages)。

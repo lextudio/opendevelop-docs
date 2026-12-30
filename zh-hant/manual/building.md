@@ -13,7 +13,7 @@
 
 選取某個專案時，**建置**功能表還有只針對該專案的指令：F9 建置它，Alt+F9 重新建置它。
 
-建置使用**工具 > 選項 > 一般 > .NET SDK** 中所選 .NET SDK 的 MSBuild。如果專案的目標 .NET 版本這個 SDK 不支援，請改選其他 SDK。
+建置使用**工具 > 選項 > 一般 > .NET SDK** 中所選 .NET SDK 裡的 MSBuild。如果專案的目標 .NET 版本不受該 SDK 支援，請選擇另一個。在 Windows 上，也可以改用 Visual Studio 的 MSBuild 建置，請見 [Windows 上的建置工具](installation.md#build-tools)。
 
 ## 組態 {#configurations}
 

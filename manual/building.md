@@ -14,7 +14,8 @@
 When a project is selected, the **Build** menu also has commands for that project alone: F9 builds it and Alt+F9 rebuilds it.
 
 The build uses MSBuild from the .NET SDK that is selected in **Tools > Options > General > .NET SDK**. If a project targets a
-version of .NET that this SDK does not support, select another one.
+version of .NET that this SDK does not support, select another one. On Windows, you can build with the MSBuild of Visual Studio
+instead, see [Build Tools on Windows](installation.md#build-tools).
 
 ## Configurations {#configurations}
 

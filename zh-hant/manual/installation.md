@@ -54,6 +54,22 @@ OpenDevelop 使用**工具 > 選項 > 一般 > .NET SDK** 中選定的 SDK 來�
 
 該頁列出 OpenDevelop 找到的 SDK，最高到 .NET SDK 11。要使用其他 SDK，例如更新的版本或自行解壓縮的版本，請選擇**新增自訂路徑...**。
 
+### Windows 上的建置工具 {#build-tools}
+
+在 Windows 上，同一頁還有**建置工具**這一組，用來決定由哪個程式建置 .NET 專案：
+
+- **使用 .NET CLI 建置 .NET 專案**，這是預設值。
+- **使用 Visual Studio 的 MSBuild 建置 .NET 專案**。之後還原、建置、重建、清除和發佈都用該程式執行，SDK 仍是上面所選的那個。發佈在這個選項下還沒有試過。
+
+下面選擇要使用的 Visual Studio 或 Build Tools：**自動**（取最新的一個）、清單中的某一個，或你指定的資料夾。[C++ 專案](cpp-projects.md)以及參考了 C++ 專案的專案一律需要它，與上面的選擇無關。如果你選取的那個已經不存在，會顯示訊息，OpenDevelop 不會改用別的。變更立即生效，不需要重新啟動。
+
+使用 MSBuild 時請注意：
+
+- F# 專案需要 F# 編譯器，用 Visual Studio 安裝程式新增。沒有它時請用 .NET CLI。
+- 如果該 Visual Studio 對所選 SDK 來說太舊，而同一資料夾裡有適合你專案的較舊 SDK，OpenDevelop 會使用它。如果沒有，或者 `global.json` 固定了 SDK，會顯示相應的訊息。
+- 使用 OpenAvalon 的專案需要 OpenDevelop 6.0.1 附帶的 OpenAvalon 版本或更新版本。更早的版本無法用 MSBuild 建置。
+- 帶有第二種語言資源的專案可能以 `MSB3086` 停止。請見[疑難排解](troubleshooting.md#al-exe)。
+
 ## 更新 {#updates}
 
 用**說明 > 檢查更新**查看有沒有新版本。更新時，下載新版本並取代舊版本即可。設定存放在您的使用者資料夾中，不會遺失。

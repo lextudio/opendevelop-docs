@@ -8,6 +8,19 @@ Hitta symptomet och följ sedan länken. Varje post beskriver något som händer
 - **Projektet behöver en nyare .NET.** Bygget använder den SDK som är vald i **Verktyg > Inställningar > Allmänt > .NET SDK**. Om projektet har en .NET-version som mål som den här SDK:n inte stöder väljer du en annan SDK, eller väljer **Lägg till anpassad sökväg** för en som finns i en mapp. Se [Installera OpenDevelop](installation.md#choose-the-net-sdk) och [Bygga](../../manual/building.md).
 - **Projektfilen är gammal.** OpenDevelop stöder endast projekt i SDK-stil. Se [hur du känner igen och konverterar ett gammalt projekt](projects.md#sdk-style).
 
+## Bygget stannar med MSB3086 och al.exe {#al-exe}
+
+I Windows kan ett projekt med resurser på ett andra språk, till exempel `Strings.de.resx`, stanna med `MSB3086: Task could not find al.exe` när det byggs med [MSBuild i Visual Studio](installation.md#build-tools). Verktyget `al.exe` hör till .NET Framework SDK-verktygen. Samma sak händer med MSBuild utanför OpenDevelop. Gör något av följande:
+
+- Installera .NET Framework SDK-verktygen med Visual Studio Installer.
+- Lägg till detta i projektfilen. Då skriver .NET SDK filerna själv, utan `al.exe`:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## Det första bygget tar lång tid {#the-first-build-takes-a-long-time}
 
 Det första bygget av ett projekt laddar ned dess NuGet-paket, vilket kan ta några minuter. Ett projekt som använder OpenAvalon laddar ned även det. Senare byggen är snabba. Se [Bygga](../../manual/building.md#packages).

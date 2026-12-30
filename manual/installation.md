@@ -68,6 +68,28 @@ default is the SDK that is installed for the whole system.
 The page lists the SDKs that OpenDevelop finds, up to .NET SDK 11. To use another one, such as a newer SDK or one that you
 extracted to a folder, choose **Add Custom Path...**.
 
+### Build Tools on Windows {#build-tools}
+
+On Windows, the same page has the group **Build Tools**. It says which program builds your .NET projects:
+
+- **Build .NET projects with the .NET CLI**, the default.
+- **Build .NET projects with the MSBuild of Visual Studio**. Restore, Build, Rebuild, Clean and Publish then run with that
+  program, with the SDK that you chose above. Publish has not been tried with this choice.
+
+Below that, you choose the Visual Studio or Build Tools to use: **Automatic**, which takes the newest one, one from the list,
+or a folder that you select. [C++ projects](cpp-projects.md), and projects that refer to one, always need it, whatever you
+chose above. If the one that you selected is no longer there, you get a message. OpenDevelop does not take another one instead.
+A change applies at once, without a restart.
+
+With MSBuild, note the following:
+
+- F# projects need the F# compiler, which you add with the Visual Studio Installer. Without it, use the .NET CLI.
+- If the Visual Studio is too old for the selected SDK, OpenDevelop uses an older SDK from the same folder if one fits your
+  projects. If none does, or if `global.json` fixes the SDK, a message says so.
+- A project that uses OpenAvalon needs the OpenAvalon version that comes with OpenDevelop 6.0.1, or a later one. Older
+  versions do not build with MSBuild.
+- A project with resources in a second language can stop with `MSB3086`. See [Troubleshooting](troubleshooting.md#al-exe).
+
 ## Updates {#updates}
 
 **Help > Check for Updates** looks for a newer release. To update, download the new version and replace the old one. Your

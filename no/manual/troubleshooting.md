@@ -8,6 +8,19 @@ Finn symptomet, og følg lenken. Hver oppføring beskriver noe som skjer i OpenD
 - **Prosjektet trenger en nyere .NET.** Byggingen bruker SDK-en som er valgt i **Verktøy > Alternativer > Generelt > .NET SDK**. Hvis prosjektet har en .NET-versjon som mål som denne SDK-en ikke støtter, velger du en annen SDK, eller du velger **Legg til egendefinert bane** for en SDK i en mappe. Se [Installere OpenDevelop](installation.md#choose-the-net-sdk) og [Bygging](../../manual/building.md).
 - **Prosjektfilen er av den gamle typen.** OpenDevelop støtter bare prosjekter i SDK-stil. Se [hvordan du kjenner igjen og konverterer et gammelt prosjekt](projects.md#sdk-style).
 
+## Byggingen stopper med MSB3086 og al.exe {#al-exe}
+
+På Windows kan et prosjekt med ressurser på et andre språk, for eksempel `Strings.de.resx`, stoppe med `MSB3086: Task could not find al.exe` når det bygges med [MSBuild fra Visual Studio](installation.md#build-tools). Verktøyet `al.exe` hører til .NET Framework SDK-verktøyene. Det samme skjer med MSBuild utenfor OpenDevelop. Gjør ett av følgende:
+
+- Installer .NET Framework SDK-verktøyene med Visual Studio Installer.
+- Legg til dette i prosjektfilen. Da skriver .NET SDK disse filene selv, uten `al.exe`:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## Den første byggingen tar lang tid {#the-first-build-takes-a-long-time}
 
 Den første byggingen av et prosjekt laster ned NuGet-pakkene, noe som kan ta noen minutter. Et prosjekt som bruker OpenAvalon, laster også ned det. Senere bygginger er raske. Se [Bygging](../../manual/building.md#packages).

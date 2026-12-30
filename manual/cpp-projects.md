@@ -34,13 +34,13 @@ have not started a build.
 |---|---|
 | A C++ project | `MSBuild.exe` of the C++ build tools |
 | A .NET project that refers to a C++ project, directly or through others | The same `MSBuild.exe`, because the build reads the C++ project too |
-| Every other .NET project, also in the same solution | The .NET SDK that you chose in **Tools > Options > .NET SDK** |
+| Every other .NET project, also in the same solution | The .NET SDK that you chose in **Tools > Options > .NET SDK**, or the MSBuild of Visual Studio if you [chose that](installation.md#build-tools) |
 
 So a C# project that refers to a C++ project is not necessarily built with the .NET SDK from the options.
 For the same reason, `dotnet build` fails for it.
 
-OpenDevelop asks `vswhere`, a program of the Visual Studio Installer, for the installations on your computer. It takes the newest one that has everything it needs, previews included. There
-is no option to choose a folder.
+OpenDevelop asks `vswhere`, a program of the Visual Studio Installer, for the installations on your computer. By default, it takes the newest one that has everything it needs. A release comes before a preview. You can also select one, or a folder, in
+**Tools > Options > .NET SDK**, see [Build Tools on Windows](installation.md#build-tools).
 
 ## Find the fault {#find-the-fault}
 
@@ -95,7 +95,7 @@ The second line is for a C# project that refers to the C++ project.
 ### 5. After you installed something {#after-an-installation}
 
 Close the solution and open it again. If OpenDevelop had found no tools before, it looks for them again, so you need not restart it.
-If it had already found an installation, it keeps using that one: restart OpenDevelop to use a newer Visual Studio that you installed later.
+If it had already found an installation, it keeps using that one: restart OpenDevelop to use a newer Visual Studio that you installed later, or [select it in the options](installation.md#build-tools).
 
 ## Messages {#messages}
 

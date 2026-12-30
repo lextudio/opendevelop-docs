@@ -13,7 +13,7 @@
 
 选中某个项目时，**生成**菜单还有只针对该项目的命令：F9 生成它，Alt+F9 重新生成它。
 
-生成使用**工具 > 选项 > 常规 > .NET SDK** 中所选 .NET SDK 里的 MSBuild。如果项目面向的 .NET 版本不受该 SDK 支持，请选择另一个。
+生成使用**工具 > 选项 > 常规 > .NET SDK** 中所选 .NET SDK 里的 MSBuild。如果项目面向的 .NET 版本不受该 SDK 支持，请选择另一个。在 Windows 上，也可以改用 Visual Studio 的 MSBuild 生成，见 [Windows 上的生成工具](installation.md#build-tools)。
 
 ## 配置 {#configurations}
 

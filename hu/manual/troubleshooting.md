@@ -8,6 +8,19 @@ Keresse meg a tünetet, majd kövesse a hivatkozást. Minden bejegyzés olyan je
 - **A projekthez újabb .NET szükséges.** Az összeállítás az **Eszközök > Beállítások > Általános > .NET SDK** lapon kiválasztott SDK-t használja. Ha a projekt olyan .NET-verziót céloz, amelyet ez az SDK nem támogat, válasszon másik SDK-t, vagy mappában lévő SDK esetén válassza az **Egyéni útvonal hozzáadása** gombot. Lásd: [Az OpenDevelop telepítése](installation.md#choose-the-net-sdk) és [Összeállítás](../../manual/building.md).
 - **A projektfájl régi típusú.** Az OpenDevelop csak az SDK-stílusú projekteket támogatja. Lásd: [hogyan ismerhető fel és alakítható át egy régi projekt](projects.md#sdk-style).
 
+## A build MSB3086 és al.exe hibával leáll {#al-exe}
+
+Windows rendszeren a [Visual Studio MSBuild eszközével](installation.md#build-tools) a második nyelvű erőforrásokat (például `Strings.de.resx`) tartalmazó projekt `MSB3086: Task could not find al.exe` hibával leállhat. Az `al.exe` eszköz a .NET Framework SDK eszközei közé tartozik. Az OpenDevelopon kívül futtatott MSBuild esetén is ez történik. Tegye az alábbiak egyikét:
+
+- Telepítse a .NET Framework SDK eszközeit a Visual Studio Installerrel.
+- Adja hozzá a következőt a projektfájlhoz. A .NET SDK ekkor maga írja meg ezeket a fájlokat, `al.exe` nélkül:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## Az első összeállítás sokáig tart {#the-first-build-takes-a-long-time}
 
 Egy projekt első összeállítása letölti a NuGet-csomagjait, ami néhány percig tarthat. Az OpenAvalont használó projekt azt is letölti. A későbbi összeállítások gyorsak. Lásd: [Összeállítás](../../manual/building.md#packages).

@@ -67,6 +67,22 @@ défaut, c'est le SDK installé pour l'ensemble du système.
 La page énumère les SDK qu'OpenDevelop trouve, jusqu'au SDK .NET 11. Pour en utiliser un autre, par exemple un SDK plus récent ou un SDK que vous
 avez extrait dans un dossier, choisissez **Ajouter un chemin personnalisé...**.
 
+### Outils de génération sous Windows {#build-tools}
+
+Sous Windows, la même page comporte le groupe **Outils de génération**. Il indique quel programme génère vos projets .NET :
+
+- **Générer les projets .NET avec l'interface CLI .NET**, la valeur par défaut.
+- **Générer les projets .NET avec le MSBuild de Visual Studio**. La restauration, la génération, la régénération, le nettoyage et la publication s'exécutent alors avec ce programme, avec le SDK choisi ci-dessus. La publication n'a pas été essayée avec ce choix.
+
+En dessous, vous choisissez le Visual Studio ou les Build Tools à utiliser : **Automatique**, qui prend le plus récent, une entrée de la liste, ou un dossier que vous sélectionnez. Les [projets C++](../../manual/cpp-projects.md), et les projets qui en référencent un, en ont toujours besoin, quel que soit le choix fait plus haut. Si celui que vous avez sélectionné n'existe plus, un message s'affiche. OpenDevelop n'en prend pas un autre à la place. Un changement s'applique immédiatement, sans redémarrage.
+
+Avec MSBuild, notez ce qui suit :
+
+- Les projets F# ont besoin du compilateur F#, que vous ajoutez avec Visual Studio Installer. Sans lui, utilisez l'interface CLI .NET.
+- Si le Visual Studio est trop ancien pour le SDK choisi, OpenDevelop utilise un SDK plus ancien du même dossier s'il en existe un qui convient à vos projets. S'il n'y en a pas, ou si `global.json` fixe le SDK, un message le signale.
+- Un projet qui utilise OpenAvalon a besoin de la version d'OpenAvalon fournie avec OpenDevelop 6.0.1, ou d'une version ultérieure. Les versions plus anciennes ne se génèrent pas avec MSBuild.
+- Un projet avec des ressources dans une deuxième langue peut s'arrêter sur `MSB3086`. Voir [Dépannage](troubleshooting.md#al-exe).
+
 ## Mises à jour {#updates}
 
 **Aide > Rechercher des mises à jour** cherche une version plus récente. Pour effectuer la mise à jour, téléchargez la nouvelle version et remplacez l'ancienne. Vos

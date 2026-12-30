@@ -54,6 +54,22 @@ OpenDevelop, projelerinizi **Araçlar > Seçenekler > Genel > .NET SDK** sayfas�
 
 Sayfa, OpenDevelop'un bulduğu SDK'ları .NET SDK 11'e kadar listeler. Daha yeni bir SDK veya bir klasöre ayıkladığınız bir SDK gibi başka bir SDK kullanmak için **Özel Yol Ekle...** seçeneğini belirleyin.
 
+### Windows'ta derleme araçları {#build-tools}
+
+Windows'ta aynı sayfada **Derleme Araçları** grubu bulunur. .NET projelerinizi hangi programın derleyeceğini belirler:
+
+- **.NET projelerini .NET CLI ile derle**, varsayılan seçenektir.
+- **.NET projelerini Visual Studio MSBuild'i ile derle**. Geri yükleme, derleme, yeniden derleme, temizleme ve yayımlama bu durumda o programla, yukarıda seçtiğiniz SDK ile çalışır. Yayımlama bu seçenekle denenmedi.
+
+Altında kullanılacak Visual Studio veya Build Tools seçilir: en yenisini alan **Otomatik**, listeden biri veya seçtiğiniz bir klasör. [C++ projeleri](../../manual/cpp-projects.md) ve bunlara başvuran projeler, yukarıda ne seçerseniz seçin her zaman buna ihtiyaç duyar. Seçtiğiniz artık yoksa bir ileti görürsünüz. OpenDevelop onun yerine başkasını almaz. Değişiklik yeniden başlatmadan hemen uygulanır.
+
+MSBuild ile şunlara dikkat edin:
+
+- F# projeleri, Visual Studio Installer ile eklediğiniz F# derleyicisine ihtiyaç duyar. O yoksa .NET CLI kullanın.
+- Visual Studio seçilen SDK için çok eskiyse, aynı klasörde projelerinize uyan daha eski bir SDK varsa OpenDevelop onu kullanır. Yoksa veya `global.json` SDK'yı sabitliyorsa bir ileti bunu bildirir.
+- OpenAvalon kullanan bir proje, OpenDevelop 6.0.1 ile gelen OpenAvalon sürümüne veya daha yenisine ihtiyaç duyar. Daha eski sürümler MSBuild ile derlenmez.
+- İkinci bir dilde kaynakları olan proje `MSB3086` ile durabilir. Bkz. [Sorun giderme](troubleshooting.md#al-exe).
+
 ## Güncelleştirmeler {#updates}
 
 **Yardım > Güncelleştirmeleri Denetle** daha yeni bir sürüm arar. Güncelleştirmek için yeni sürümü indirin ve eskisinin yerine koyun. Ayarlarınız program klasöründe değil, kullanıcı hesabınızın bir klasöründe tutulur.

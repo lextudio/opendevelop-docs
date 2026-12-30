@@ -8,6 +8,19 @@
 - **專案需要更新的 .NET。** 建置使用**工具 > 選項 > 一般 > .NET SDK** 中選定的 SDK。如果專案的目標是這個 SDK 不支援的 .NET 版本，請選擇其他 SDK，或選擇**新增自訂路徑**指定某個資料夾中的 SDK。請見[安裝 OpenDevelop](installation.md#choose-the-net-sdk) 和[建置](building.md)。
 - **專案檔是舊格式。** OpenDevelop 只支援 SDK 樣式的專案。請見[如何辨識和轉換舊專案](projects.md#sdk-style)。
 
+## 建置因 MSB3086 和 al.exe 停止 {#al-exe}
+
+在 Windows 上使用 [Visual Studio 的 MSBuild](installation.md#build-tools) 時，帶有第二種語言資源（如 `Strings.de.resx`）的專案可能停止並回報 `MSB3086: Task could not find al.exe`。`al.exe` 屬於 .NET Framework SDK 工具。在 OpenDevelop 之外用 MSBuild 也一樣。任選一種方法：
+
+- 用 Visual Studio 安裝程式安裝 .NET Framework SDK 工具。
+- 在專案檔中加入下面的內容。這樣 .NET SDK 會自己寫出這些檔案，不需要 `al.exe`：
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## 第一次建置要花很久 {#the-first-build-takes-a-long-time}
 
 專案的第一次建置會下載它的 NuGet 套件，可能要幾分鐘。使用 OpenAvalon 的專案也會下載它的套件。之後的建置就很快。請見[建置](building.md#packages)。

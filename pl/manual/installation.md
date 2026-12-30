@@ -54,6 +54,22 @@ OpenDevelop kompiluje, debuguje i testuje Twoje projekty za pomocą zestawu SDK 
 
 Strona zawiera listę zestawów SDK znalezionych przez OpenDevelop, do .NET SDK 11 włącznie. Aby użyć innego, na przykład nowszego zestawu SDK lub zestawu wyodrębnionego do folderu, wybierz przycisk **Dodaj ścieżkę niestandardową...**.
 
+### Narzędzia kompilacji w systemie Windows {#build-tools}
+
+W systemie Windows ta sama strona ma grupę **Narzędzia kompilacji**. Określa ona, który program kompiluje projekty .NET:
+
+- **Kompiluj projekty .NET za pomocą interfejsu wiersza polecenia platformy .NET** — ustawienie domyślne.
+- **Kompiluj projekty .NET za pomocą programu MSBuild z Visual Studio**. Przywracanie, kompilacja, ponowna kompilacja, czyszczenie i publikowanie są wtedy wykonywane tym programem, z wybranym wyżej zestawem SDK. Publikowania z tym ustawieniem nie sprawdzano.
+
+Niżej wybiera się używany program Visual Studio lub Build Tools: **Automatycznie**, czyli najnowszy, jeden z listy albo wskazany folder. [Projekty C++](../../manual/cpp-projects.md) i projekty, które się do nich odwołują, zawsze go wymagają, niezależnie od wyboru powyżej. Jeśli wybranego już nie ma, pojawia się komunikat. OpenDevelop nie bierze zamiast niego innego. Zmiana działa od razu, bez ponownego uruchamiania.
+
+Przy użyciu MSBuild należy pamiętać, że:
+
+- Projekty F# wymagają kompilatora F#, który dodaje się w Visual Studio Installer. Bez niego należy używać interfejsu wiersza polecenia platformy .NET.
+- Jeśli program Visual Studio jest za stary dla wybranego zestawu SDK, OpenDevelop używa starszego zestawu SDK z tego samego folderu, o ile któryś pasuje do projektów. Jeśli żaden nie pasuje lub `global.json` ustala zestaw SDK, pojawia się komunikat.
+- Projekt korzystający z OpenAvalon wymaga wersji OpenAvalon dostarczanej z OpenDevelop 6.0.1 lub nowszej. Starszych wersji nie da się skompilować za pomocą MSBuild.
+- Projekt z zasobami w drugim języku może zatrzymać się z błędem `MSB3086`. Zobacz [Rozwiązywanie problemów](troubleshooting.md#al-exe).
+
 ## Aktualizacje {#updates}
 
 Polecenie **Pomoc > Sprawdź aktualizacje** szuka nowszego wydania. Aby zaktualizować program, pobierz nową wersję i zastąp nią starą. Twoje ustawienia są przechowywane w folderze Twojego konta użytkownika, a nie w folderze programu.

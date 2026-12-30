@@ -54,6 +54,22 @@ OpenDevelop kompilerer, feilsøker og tester prosjektene dine med SDK-en som er 
 
 Siden viser SDK-ene som OpenDevelop finner, til og med .NET SDK 11. Hvis du vil bruke en annen, for eksempel en nyere SDK eller en som du har pakket ut til en mappe, velger du **Legg til egendefinert bane...**.
 
+### Byggeverktøy på Windows {#build-tools}
+
+På Windows har den samme siden gruppen **Byggeverktøy**. Den angir hvilket program som bygger .NET-prosjektene dine:
+
+- **Bygg .NET-prosjekter med .NET CLI**, standardvalget.
+- **Bygg .NET-prosjekter med MSBuild fra Visual Studio**. Gjenoppretting, bygging, ombygging, rensing og publisering kjøres da med dette programmet, med SDK-en du valgte ovenfor. Publisering er ikke prøvd med dette valget.
+
+Under velger du hvilken Visual Studio eller Build Tools som skal brukes: **Automatisk**, som tar den nyeste, en fra listen eller en mappe du velger. [C++-prosjekter](../../manual/cpp-projects.md), og prosjekter som refererer til et, trenger den alltid, uansett hva du valgte ovenfor. Hvis den du valgte ikke finnes lenger, får du en melding. OpenDevelop bruker ikke en annen i stedet. En endring gjelder med en gang, uten omstart.
+
+Merk følgende med MSBuild:
+
+- F#-prosjekter trenger F#-kompilatoren, som du legger til med Visual Studio Installer. Bruk ellers .NET CLI.
+- Hvis Visual Studio er for gammel for den valgte SDK-en, bruker OpenDevelop en eldre SDK fra samme mappe hvis en passer til prosjektene dine. Hvis ingen gjør det, eller `global.json` låser SDK-en, vises en melding.
+- Et prosjekt som bruker OpenAvalon, trenger OpenAvalon-versjonen som følger med OpenDevelop 6.0.1, eller en nyere. Eldre versjoner kan ikke bygges med MSBuild.
+- Et prosjekt med ressurser på et andre språk kan stoppe med `MSB3086`. Se [Feilsøking](troubleshooting.md#al-exe).
+
 ## Oppdateringer {#updates}
 
 **Hjelp > Se etter oppdateringer** ser etter en nyere utgivelse. Når du vil oppdatere, laster du ned den nye versjonen og erstatter den gamle. Innstillingene dine ligger i en mappe i brukerkontoen din, ikke i programmappen.

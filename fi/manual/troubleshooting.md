@@ -8,6 +8,19 @@ Etsi oire ja seuraa linkkiä. Jokainen kohta kuvaa jotakin, mitä OpenDevelopiss
 - **Projekti tarvitsee uudemman .NETin.** Koonti käyttää SDK:ta, joka on valittu kohdassa **Työkalut > Asetukset > Yleiset > .NET SDK**. Jos projektin kohteena on .NET-versio, jota tämä SDK ei tue, valitse toinen SDK tai lisää kansiossa oleva SDK valitsemalla **Lisää mukautettu polku**. Katso [OpenDevelopin asentaminen](installation.md#choose-the-net-sdk) ja [Koostaminen](../../manual/building.md).
 - **Projektitiedosto on vanhanmallinen.** OpenDevelop tukee vain SDK-tyylisiä projekteja. Katso, [miten tunnistat ja muunnat vanhan projektin](projects.md#sdk-style).
 
+## Koonti pysähtyy virheeseen MSB3086 ja al.exe {#al-exe}
+
+Windowsissa [Visual Studion MSBuildilla](installation.md#build-tools) projekti, jossa on toisen kielen resursseja, kuten `Strings.de.resx`, voi pysähtyä virheeseen `MSB3086: Task could not find al.exe`. Työkalu `al.exe` kuuluu .NET Framework SDK -työkaluihin. Sama tapahtuu MSBuildilla OpenDevelopin ulkopuolella. Tee jompikumpi seuraavista:
+
+- Asenna .NET Framework SDK -työkalut Visual Studio Installerilla.
+- Lisää tämä projektitiedostoon. Silloin .NET SDK kirjoittaa nämä tiedostot itse, ilman `al.exe`:ä:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## Ensimmäinen koonti kestää kauan {#the-first-build-takes-a-long-time}
 
 Projektin ensimmäinen koonti lataa sen NuGet-paketit, mikä voi kestää muutaman minuutin. OpenAvalonia käyttävä projekti lataa myös sen. Myöhemmät koonnit ovat nopeita. Katso [Koostaminen](../../manual/building.md#packages).

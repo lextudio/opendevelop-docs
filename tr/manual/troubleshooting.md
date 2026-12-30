@@ -8,6 +8,19 @@ Belirtiyi bulun, ardından bağlantıyı izleyin. Her girdi, OpenDevelop'un bug�
 - **Proje daha yeni bir .NET gerektiriyor.** Derleme, **Araçlar > Seçenekler > Genel > .NET SDK** sayfasında seçili SDK'yı kullanır. Proje, bu SDK'nın desteklemediği bir .NET sürümünü hedefliyorsa başka bir SDK seçin veya bir klasördeki SDK için **Özel Yol Ekle** seçeneğini belirleyin. [OpenDevelop'u yükleme](installation.md#choose-the-net-sdk) ve [Derleme](../../manual/building.md) sayfalarına bakın.
 - **Proje dosyası eski türdedir.** OpenDevelop yalnızca SDK stilindeki projeleri destekler. [Eski bir projeyi tanıma ve dönüştürme](projects.md#sdk-style) bölümüne bakın.
 
+## Derleme MSB3086 ve al.exe hatasıyla duruyor {#al-exe}
+
+Windows'ta [Visual Studio MSBuild'i](installation.md#build-tools) ile, `Strings.de.resx` gibi ikinci bir dilde kaynakları olan proje `MSB3086: Task could not find al.exe` hatasıyla durabilir. `al.exe` aracı .NET Framework SDK araçlarındandır. OpenDevelop dışında MSBuild ile de aynısı olur. Şunlardan birini yapın:
+
+- .NET Framework SDK araçlarını Visual Studio Installer ile kurun.
+- Proje dosyasına şunu ekleyin. .NET SDK bu dosyaları `al.exe` olmadan kendisi yazar:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## İlk derleme uzun sürüyor {#the-first-build-takes-a-long-time}
 
 Bir projenin ilk derlemesi NuGet paketlerini indirir; bu birkaç dakika sürebilir. OpenAvalon kullanan bir proje onu da indirir. Sonraki derlemeler hızlıdır. [Derleme](../../manual/building.md#packages) sayfasına bakın.

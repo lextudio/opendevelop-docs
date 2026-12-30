@@ -54,6 +54,22 @@ OpenDevelop compilează, depanează și testează proiectele dumneavoastră cu S
 
 Pagina listează SDK-urile pe care le găsește OpenDevelop, până la SDK-ul .NET 11. Pentru a folosi altul, de exemplu un SDK mai nou sau unul pe care l-ați extras într-un folder, alegeți **Adaugă cale personalizată...**.
 
+### Instrumente de compilare în Windows {#build-tools}
+
+În Windows, aceeași pagină are grupul **Instrumente de compilare**. Acesta stabilește ce program compilează proiectele .NET:
+
+- **Compilează proiectele .NET cu .NET CLI**, opțiunea implicită.
+- **Compilează proiectele .NET cu MSBuild din Visual Studio**. Restaurarea, compilarea, recompilarea, curățarea și publicarea rulează atunci cu acel program, cu SDK-ul ales mai sus. Publicarea nu a fost încercată cu această opțiune.
+
+Dedesubt alegeți Visual Studio sau Build Tools de folosit: **Automată**, care ia cea mai nouă versiune, una din listă sau un folder pe care îl selectați. [Proiectele C++](../../manual/cpp-projects.md) și proiectele care fac referire la unul au nevoie întotdeauna de ea, indiferent de alegerea de mai sus. Dacă cea selectată nu mai există, primiți un mesaj. OpenDevelop nu folosește alta în loc. Modificarea se aplică imediat, fără repornire.
+
+Cu MSBuild, rețineți următoarele:
+
+- Proiectele F# au nevoie de compilatorul F#, pe care îl adăugați cu Visual Studio Installer. Fără el, folosiți .NET CLI.
+- Dacă Visual Studio este prea vechi pentru SDK-ul ales, OpenDevelop folosește un SDK mai vechi din același folder, dacă vreunul se potrivește proiectelor. Dacă niciunul nu se potrivește sau `global.json` fixează SDK-ul, un mesaj anunță acest lucru.
+- Un proiect care folosește OpenAvalon are nevoie de versiunea OpenAvalon livrată cu OpenDevelop 6.0.1 sau de una mai nouă. Versiunile mai vechi nu se compilează cu MSBuild.
+- Un proiect cu resurse într-o a doua limbă se poate opri cu `MSB3086`. Consultați [Depanare](troubleshooting.md#al-exe).
+
 ## Actualizări {#updates}
 
 **Ajutor > Verifică actualizările** caută o versiune lansată mai nouă. Pentru actualizare, descărcați versiunea nouă și înlocuiți-o pe cea veche. Setările dumneavoastră sunt păstrate într-un folder al contului de utilizator, nu în folderul programului.

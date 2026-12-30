@@ -54,6 +54,22 @@ OpenDevelop kääntää ja testaa projektisi ja tekee niiden virheenkorjauksen S
 
 Sivu luettelee SDK:t, jotka OpenDevelop löytää, .NET SDK 11:een asti. Jos haluat käyttää muuta, kuten uudempaa SDK:ta tai kansioon purkamaasi SDK:ta, valitse **Lisää mukautettu polku...**.
 
+### Koontityökalut Windowsissa {#build-tools}
+
+Windowsissa samalla sivulla on ryhmä **Koontityökalut**. Se määrää, mikä ohjelma koostaa .NET-projektisi:
+
+- **Koosta .NET-projektit .NET CLI:llä**, oletus.
+- **Koosta .NET-projektit Visual Studion MSBuildilla**. Palautus, koonti, uudelleenkoonti, puhdistus ja julkaisu suoritetaan tällöin tällä ohjelmalla, yllä valitulla SDK:lla. Julkaisua ei ole kokeiltu tällä valinnalla.
+
+Sen alla valitaan käytettävä Visual Studio tai Build Tools: **Automaattinen**, joka ottaa uusimman, jokin luettelosta tai valitsemasi kansio. [C++-projektit](../../manual/cpp-projects.md) ja niihin viittaavat projektit tarvitsevat sen aina, valitsit yllä mitä tahansa. Jos valitsemaasi ei enää ole, saat ilmoituksen. OpenDevelop ei ota toista sen tilalle. Muutos on voimassa heti ilman uudelleenkäynnistystä.
+
+Huomaa MSBuildin kanssa seuraavat:
+
+- F#-projektit tarvitsevat F#-kääntäjän, jonka lisäät Visual Studio Installerilla. Ilman sitä käytä .NET CLI:tä.
+- Jos Visual Studio on liian vanha valitulle SDK:lle, OpenDevelop käyttää saman kansion vanhempaa SDK:ta, jos jokin sopii projekteihisi. Jos mikään ei sovi tai `global.json` lukitsee SDK:n, siitä ilmoitetaan.
+- OpenAvalonia käyttävä projekti tarvitsee OpenDevelop 6.0.1:n mukana tulevan OpenAvalon-version tai uudemman. Vanhemmat versiot eivät koostu MSBuildilla.
+- Projekti, jossa on toisen kielen resursseja, voi pysähtyä virheeseen `MSB3086`. Katso [Vianmääritys](troubleshooting.md#al-exe).
+
 ## Päivitykset {#updates}
 
 **Ohje > Tarkista päivitykset** etsii uudempaa julkaisua. Päivitä lataamalla uusi versio ja korvaamalla vanha sillä. Asetuksesi säilyvät käyttäjätilisi kansiossa, eivät ohjelmakansiossa.

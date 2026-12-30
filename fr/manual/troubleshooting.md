@@ -12,6 +12,19 @@ Trouvez le symptôme, puis suivez le lien. Chaque entrée décrit quelque chose 
 - **Le fichier projet est d'un ancien type.** OpenDevelop ne prend en charge que les projets de type SDK. Consultez
   [comment reconnaître et convertir un ancien projet](projects.md#sdk-style).
 
+## La génération s'arrête sur MSB3086 et al.exe {#al-exe}
+
+Sous Windows, avec le [MSBuild de Visual Studio](installation.md#build-tools), un projet avec des ressources dans une deuxième langue, comme `Strings.de.resx`, peut s'arrêter sur `MSB3086: Task could not find al.exe`. L'outil `al.exe` fait partie des outils du SDK .NET Framework. Il en va de même avec MSBuild hors d'OpenDevelop. Faites l'une de ces choses :
+
+- Installez les outils du SDK .NET Framework avec Visual Studio Installer.
+- Ajoutez ceci au fichier projet. Le SDK .NET écrit alors lui-même ces fichiers, sans `al.exe` :
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## La première génération est longue {#the-first-build-takes-a-long-time}
 
 La première génération d'un projet télécharge ses packages NuGet, ce qui peut prendre quelques minutes. Un projet qui utilise OpenAvalon

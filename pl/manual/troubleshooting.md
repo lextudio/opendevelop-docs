@@ -8,6 +8,19 @@ Znajdź objaw, a potem skorzystaj z linku. Każda pozycja opisuje coś, co zdarz
 - **Projekt wymaga nowszej wersji .NET.** Do budowania używany jest zestaw SDK wybrany na stronie **Narzędzia > Opcje > Ogólne > .NET SDK**. Jeśli projekt jest przeznaczony dla wersji .NET, której ten zestaw SDK nie obsługuje, wybierz inny zestaw SDK albo użyj przycisku **Dodaj ścieżkę niestandardową**, aby wskazać zestaw w folderze. Zobacz strony [Instalowanie OpenDevelop](installation.md#choose-the-net-sdk) i [Budowanie](../../manual/building.md).
 - **Plik projektu jest stary.** OpenDevelop obsługuje tylko projekty w stylu SDK. Zobacz, [jak rozpoznać i przekonwertować stary projekt](projects.md#sdk-style).
 
+## Kompilacja zatrzymuje się z błędem MSB3086 i al.exe {#al-exe}
+
+W systemie Windows przy użyciu [programu MSBuild z Visual Studio](installation.md#build-tools) projekt z zasobami w drugim języku, takimi jak `Strings.de.resx`, może zatrzymać się z błędem `MSB3086: Task could not find al.exe`. Narzędzie `al.exe` należy do narzędzi zestawu .NET Framework SDK. To samo dzieje się z MSBuild poza OpenDevelop. Wykonaj jedną z tych czynności:
+
+- Zainstaluj narzędzia zestawu .NET Framework SDK za pomocą Visual Studio Installer.
+- Dodaj to do pliku projektu. Zestaw .NET SDK zapisze wtedy te pliki sam, bez `al.exe`:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## Pierwsze budowanie trwa długo {#the-first-build-takes-a-long-time}
 
 Pierwsze budowanie projektu pobiera jego pakiety NuGet, co może potrwać kilka minut. Projekt używający OpenAvalon pobiera także OpenAvalon. Kolejne budowania są szybkie. Zobacz stronę [Budowanie](../../manual/building.md#packages).

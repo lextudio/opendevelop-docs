@@ -8,6 +8,19 @@ Găsiți simptomul, apoi urmați linkul. Fiecare intrare descrie ceva ce se înt
 - **Proiectul are nevoie de un .NET mai nou.** Compilarea folosește SDK-ul selectat în **Instrumente > Opțiuni > General > .NET SDK**. Dacă proiectul vizează o versiune .NET pe care acest SDK nu o acceptă, selectați alt SDK sau alegeți **Adaugă cale personalizată** pentru unul dintr-un folder. Consultați [Instalarea OpenDevelop](installation.md#choose-the-net-sdk) și [Compilarea](../../manual/building.md).
 - **Fișierul de proiect este unul vechi.** OpenDevelop acceptă numai proiecte în stil SDK. Consultați [cum recunoașteți și convertiți un proiect vechi](projects.md#sdk-style).
 
+## Compilarea se oprește cu MSB3086 și al.exe {#al-exe}
+
+În Windows, cu [MSBuild din Visual Studio](installation.md#build-tools), un proiect cu resurse într-o a doua limbă, precum `Strings.de.resx`, se poate opri cu `MSB3086: Task could not find al.exe`. Instrumentul `al.exe` face parte din instrumentele .NET Framework SDK. La fel se întâmplă cu MSBuild în afara OpenDevelop. Faceți unul dintre următoarele lucruri:
+
+- Instalați instrumentele .NET Framework SDK cu Visual Studio Installer.
+- Adăugați aceasta în fișierul de proiect. .NET SDK scrie atunci singur aceste fișiere, fără `al.exe`:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## Prima compilare durează mult {#the-first-build-takes-a-long-time}
 
 Prima compilare a unui proiect descarcă pachetele lui NuGet, ceea ce poate dura câteva minute. Un proiect care folosește OpenAvalon îl descarcă și pe acesta. Compilările următoare sunt rapide. Consultați [Compilarea](../../manual/building.md#packages).

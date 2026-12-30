@@ -54,6 +54,22 @@ OpenDevelop compileert, debugt en test uw projecten met de SDK die is geselectee
 
 De pagina toont de SDK’s die OpenDevelop vindt, tot en met .NET SDK 11. Wilt u een andere gebruiken, zoals een nieuwere SDK of een SDK die u in een map hebt uitgepakt, kies dan **Aangepast pad toevoegen...**.
 
+### Buildtools op Windows {#build-tools}
+
+Op Windows heeft dezelfde pagina de groep **Buildtools**. Die bepaalt welk programma uw .NET-projecten bouwt:
+
+- **.NET-projecten bouwen met de .NET CLI**, de standaard.
+- **.NET-projecten bouwen met de MSBuild van Visual Studio**. Herstellen, Bouwen, Opnieuw bouwen, Opschonen en Publiceren worden dan met dat programma uitgevoerd, met de SDK die u hierboven hebt gekozen. Publiceren is met deze keuze nog niet geprobeerd.
+
+Daaronder kiest u de Visual Studio of Build Tools die u wilt gebruiken: **Automatisch**, die de nieuwste neemt, een uit de lijst of een map die u selecteert. [C++-projecten](../../manual/cpp-projects.md), en projecten die ernaar verwijzen, hebben die altijd nodig, wat u hierboven ook kiest. Is de geselecteerde er niet meer, dan krijgt u een melding. OpenDevelop neemt geen andere in de plaats. Een wijziging geldt direct, zonder herstart.
+
+Let bij MSBuild op het volgende:
+
+- F#-projecten hebben de F#-compiler nodig, die u met de Visual Studio Installer toevoegt. Gebruik zonder die compiler de .NET CLI.
+- Is de Visual Studio te oud voor de gekozen SDK, dan gebruikt OpenDevelop een oudere SDK uit dezelfde map als er een bij uw projecten past. Past er geen, of legt `global.json` de SDK vast, dan meldt een bericht dat.
+- Een project met OpenAvalon heeft de OpenAvalon-versie nodig die bij OpenDevelop 6.0.1 hoort, of een nieuwere. Oudere versies bouwen niet met MSBuild.
+- Een project met resources in een tweede taal kan stoppen met `MSB3086`. Zie [Problemen oplossen](troubleshooting.md#al-exe).
+
 ## Updates {#updates}
 
 **Help > Controleren op updates** zoekt naar een nieuwere release. Als u wilt bijwerken, downloadt u de nieuwe versie en vervangt u de oude. Uw instellingen worden bewaard in een map van uw gebruikersaccount, niet in de programmamap.

@@ -60,6 +60,7 @@
 /cs/manual/first-project#open-a-project-you-already-have
 /cs/manual/first-project#váš-první-projekt
 /cs/manual/installation
+/cs/manual/installation#build-tools
 /cs/manual/installation#choose-the-net-sdk
 /cs/manual/installation#download-and-start
 /cs/manual/installation#instalace-opendevelopu
@@ -98,6 +99,7 @@
 /cs/manual/start-page#úvodní-stránka-a-nabídka-nápověda
 /cs/manual/troubleshooting
 /cs/manual/troubleshooting#a-breakpoint-is-never-hit
+/cs/manual/troubleshooting#al-exe
 /cs/manual/troubleshooting#known-problems-in-60-rc2
 /cs/manual/troubleshooting#message-box-stays
 /cs/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -470,6 +472,7 @@
 /de/manual/first-project#ihr-erstes-projekt
 /de/manual/first-project#open-a-project-you-already-have
 /de/manual/installation
+/de/manual/installation#build-tools
 /de/manual/installation#choose-the-net-sdk
 /de/manual/installation#download-and-start
 /de/manual/installation#language-of-the-ide
@@ -508,6 +511,7 @@
 /de/manual/start-page#the-web-submenu
 /de/manual/troubleshooting
 /de/manual/troubleshooting#a-breakpoint-is-never-hit
+/de/manual/troubleshooting#al-exe
 /de/manual/troubleshooting#known-problems-in-60-rc2
 /de/manual/troubleshooting#message-box-stays
 /de/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -904,6 +908,7 @@
 /es-mx/manual/first-project#open-a-project-you-already-have
 /es-mx/manual/first-project#su-primer-proyecto
 /es-mx/manual/installation
+/es-mx/manual/installation#build-tools
 /es-mx/manual/installation#choose-the-net-sdk
 /es-mx/manual/installation#download-and-start
 /es-mx/manual/installation#instalar-opendevelop
@@ -942,6 +947,7 @@
 /es-mx/manual/start-page#the-web-submenu
 /es-mx/manual/troubleshooting
 /es-mx/manual/troubleshooting#a-breakpoint-is-never-hit
+/es-mx/manual/troubleshooting#al-exe
 /es-mx/manual/troubleshooting#known-problems-in-60-rc2
 /es-mx/manual/troubleshooting#message-box-stays
 /es-mx/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -1314,6 +1320,7 @@
 /es/manual/first-project#open-a-project-you-already-have
 /es/manual/first-project#su-primer-proyecto
 /es/manual/installation
+/es/manual/installation#build-tools
 /es/manual/installation#choose-the-net-sdk
 /es/manual/installation#download-and-start
 /es/manual/installation#instalar-opendevelop
@@ -1352,6 +1359,7 @@
 /es/manual/start-page#the-web-submenu
 /es/manual/troubleshooting
 /es/manual/troubleshooting#a-breakpoint-is-never-hit
+/es/manual/troubleshooting#al-exe
 /es/manual/troubleshooting#known-problems-in-60-rc2
 /es/manual/troubleshooting#message-box-stays
 /es/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -2244,6 +2252,7 @@
 /fi/manual/first-project#ensimmäinen-projektisi
 /fi/manual/first-project#open-a-project-you-already-have
 /fi/manual/installation
+/fi/manual/installation#build-tools
 /fi/manual/installation#choose-the-net-sdk
 /fi/manual/installation#download-and-start
 /fi/manual/installation#language-of-the-ide
@@ -2282,6 +2291,7 @@
 /fi/manual/start-page#the-web-submenu
 /fi/manual/troubleshooting
 /fi/manual/troubleshooting#a-breakpoint-is-never-hit
+/fi/manual/troubleshooting#al-exe
 /fi/manual/troubleshooting#known-problems-in-60-rc2
 /fi/manual/troubleshooting#message-box-stays
 /fi/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -2654,6 +2664,7 @@
 /fr/manual/first-project#open-a-project-you-already-have
 /fr/manual/first-project#votre-premier-projet
 /fr/manual/installation
+/fr/manual/installation#build-tools
 /fr/manual/installation#choose-the-net-sdk
 /fr/manual/installation#download-and-start
 /fr/manual/installation#installer-opendevelop
@@ -2692,6 +2703,7 @@
 /fr/manual/start-page#the-web-submenu
 /fr/manual/troubleshooting
 /fr/manual/troubleshooting#a-breakpoint-is-never-hit
+/fr/manual/troubleshooting#al-exe
 /fr/manual/troubleshooting#known-problems-in-60-rc2
 /fr/manual/troubleshooting#message-box-stays
 /fr/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -3085,6 +3097,7 @@
 /hu/manual/first-project#open-a-project-you-already-have
 /hu/manual/installation
 /hu/manual/installation#az-opendevelop-telepítése
+/hu/manual/installation#build-tools
 /hu/manual/installation#choose-the-net-sdk
 /hu/manual/installation#download-and-start
 /hu/manual/installation#language-of-the-ide
@@ -3122,6 +3135,7 @@
 /hu/manual/start-page#the-web-submenu
 /hu/manual/troubleshooting
 /hu/manual/troubleshooting#a-breakpoint-is-never-hit
+/hu/manual/troubleshooting#al-exe
 /hu/manual/troubleshooting#hibaelhárítás
 /hu/manual/troubleshooting#known-problems-in-60-rc2
 /hu/manual/troubleshooting#message-box-stays
@@ -3494,6 +3508,7 @@
 /it/manual/first-project#il-tuo-primo-progetto
 /it/manual/first-project#open-a-project-you-already-have
 /it/manual/installation
+/it/manual/installation#build-tools
 /it/manual/installation#choose-the-net-sdk
 /it/manual/installation#download-and-start
 /it/manual/installation#installare-opendevelop
@@ -3532,6 +3547,7 @@
 /it/manual/start-page#the-web-submenu
 /it/manual/troubleshooting
 /it/manual/troubleshooting#a-breakpoint-is-never-hit
+/it/manual/troubleshooting#al-exe
 /it/manual/troubleshooting#known-problems-in-60-rc2
 /it/manual/troubleshooting#message-box-stays
 /it/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -3904,6 +3920,7 @@
 /ja/manual/first-project#open-a-project-you-already-have
 /ja/manual/first-project#最初のプロジェクト
 /ja/manual/installation
+/ja/manual/installation#build-tools
 /ja/manual/installation#choose-the-net-sdk
 /ja/manual/installation#download-and-start
 /ja/manual/installation#language-of-the-ide
@@ -3942,6 +3959,7 @@
 /ja/manual/start-page#スタート-ページと-ヘルプ-メニュー
 /ja/manual/troubleshooting
 /ja/manual/troubleshooting#a-breakpoint-is-never-hit
+/ja/manual/troubleshooting#al-exe
 /ja/manual/troubleshooting#known-problems-in-60-rc2
 /ja/manual/troubleshooting#message-box-stays
 /ja/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -4314,6 +4332,7 @@
 /ko/manual/first-project#open-a-project-you-already-have
 /ko/manual/first-project#첫-번째-프로젝트
 /ko/manual/installation
+/ko/manual/installation#build-tools
 /ko/manual/installation#choose-the-net-sdk
 /ko/manual/installation#download-and-start
 /ko/manual/installation#language-of-the-ide
@@ -4352,6 +4371,7 @@
 /ko/manual/start-page#시작-페이지와-도움말-메뉴
 /ko/manual/troubleshooting
 /ko/manual/troubleshooting#a-breakpoint-is-never-hit
+/ko/manual/troubleshooting#al-exe
 /ko/manual/troubleshooting#known-problems-in-60-rc2
 /ko/manual/troubleshooting#message-box-stays
 /ko/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -4948,6 +4968,7 @@
 /manual/ilspy#toolbar
 /manual/ilspy#use-opendevelop-as-an-ilspy-replacement
 /manual/installation
+/manual/installation#build-tools
 /manual/installation#choose-the-net-sdk
 /manual/installation#download-and-start
 /manual/installation#installing-opendevelop
@@ -5090,6 +5111,7 @@
 /manual/translator#what-was-tried
 /manual/troubleshooting
 /manual/troubleshooting#a-breakpoint-is-never-hit
+/manual/troubleshooting#al-exe
 /manual/troubleshooting#known-problems-in-60-rc2
 /manual/troubleshooting#message-box-stays
 /manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -5538,6 +5560,7 @@
 /nl/manual/first-project#open-a-project-you-already-have
 /nl/manual/first-project#uw-eerste-project
 /nl/manual/installation
+/nl/manual/installation#build-tools
 /nl/manual/installation#choose-the-net-sdk
 /nl/manual/installation#download-and-start
 /nl/manual/installation#language-of-the-ide
@@ -5576,6 +5599,7 @@
 /nl/manual/start-page#the-web-submenu
 /nl/manual/troubleshooting
 /nl/manual/troubleshooting#a-breakpoint-is-never-hit
+/nl/manual/troubleshooting#al-exe
 /nl/manual/troubleshooting#known-problems-in-60-rc2
 /nl/manual/troubleshooting#message-box-stays
 /nl/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -5948,6 +5972,7 @@
 /no/manual/first-project#ditt-første-prosjekt
 /no/manual/first-project#open-a-project-you-already-have
 /no/manual/installation
+/no/manual/installation#build-tools
 /no/manual/installation#choose-the-net-sdk
 /no/manual/installation#download-and-start
 /no/manual/installation#installere-opendevelop
@@ -5986,6 +6011,7 @@
 /no/manual/start-page#the-web-submenu
 /no/manual/troubleshooting
 /no/manual/troubleshooting#a-breakpoint-is-never-hit
+/no/manual/troubleshooting#al-exe
 /no/manual/troubleshooting#known-problems-in-60-rc2
 /no/manual/troubleshooting#message-box-stays
 /no/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -6372,6 +6398,7 @@
 /pl/manual/first-project#open-a-project-you-already-have
 /pl/manual/first-project#twój-pierwszy-projekt
 /pl/manual/installation
+/pl/manual/installation#build-tools
 /pl/manual/installation#choose-the-net-sdk
 /pl/manual/installation#download-and-start
 /pl/manual/installation#instalowanie-opendevelop
@@ -6410,6 +6437,7 @@
 /pl/manual/start-page#the-web-submenu
 /pl/manual/troubleshooting
 /pl/manual/troubleshooting#a-breakpoint-is-never-hit
+/pl/manual/troubleshooting#al-exe
 /pl/manual/troubleshooting#known-problems-in-60-rc2
 /pl/manual/troubleshooting#message-box-stays
 /pl/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -6789,6 +6817,7 @@
 /pt-br/manual/first-project#open-a-project-you-already-have
 /pt-br/manual/first-project#seu-primeiro-projeto
 /pt-br/manual/installation
+/pt-br/manual/installation#build-tools
 /pt-br/manual/installation#choose-the-net-sdk
 /pt-br/manual/installation#download-and-start
 /pt-br/manual/installation#instalar-o-opendevelop
@@ -6827,6 +6856,7 @@
 /pt-br/manual/start-page#the-web-submenu
 /pt-br/manual/troubleshooting
 /pt-br/manual/troubleshooting#a-breakpoint-is-never-hit
+/pt-br/manual/troubleshooting#al-exe
 /pt-br/manual/troubleshooting#known-problems-in-60-rc2
 /pt-br/manual/troubleshooting#message-box-stays
 /pt-br/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -7199,6 +7229,7 @@
 /pt/manual/first-project#o-seu-primeiro-projeto
 /pt/manual/first-project#open-a-project-you-already-have
 /pt/manual/installation
+/pt/manual/installation#build-tools
 /pt/manual/installation#choose-the-net-sdk
 /pt/manual/installation#download-and-start
 /pt/manual/installation#instalar-o-opendevelop
@@ -7237,6 +7268,7 @@
 /pt/manual/start-page#the-web-submenu
 /pt/manual/troubleshooting
 /pt/manual/troubleshooting#a-breakpoint-is-never-hit
+/pt/manual/troubleshooting#al-exe
 /pt/manual/troubleshooting#known-problems-in-60-rc2
 /pt/manual/troubleshooting#message-box-stays
 /pt/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -7609,6 +7641,7 @@
 /ro/manual/first-project#open-a-project-you-already-have
 /ro/manual/first-project#primul-dumneavoastră-proiect
 /ro/manual/installation
+/ro/manual/installation#build-tools
 /ro/manual/installation#choose-the-net-sdk
 /ro/manual/installation#download-and-start
 /ro/manual/installation#instalarea-opendevelop
@@ -7647,6 +7680,7 @@
 /ro/manual/start-page#the-web-submenu
 /ro/manual/troubleshooting
 /ro/manual/troubleshooting#a-breakpoint-is-never-hit
+/ro/manual/troubleshooting#al-exe
 /ro/manual/troubleshooting#depanarea-problemelor
 /ro/manual/troubleshooting#known-problems-in-60-rc2
 /ro/manual/troubleshooting#message-box-stays
@@ -8019,6 +8053,7 @@
 /ru/manual/first-project#open-a-project-you-already-have
 /ru/manual/first-project#ваш-первый-проект
 /ru/manual/installation
+/ru/manual/installation#build-tools
 /ru/manual/installation#choose-the-net-sdk
 /ru/manual/installation#download-and-start
 /ru/manual/installation#language-of-the-ide
@@ -8057,6 +8092,7 @@
 /ru/manual/start-page#стартовая-страница-и-меню-справка
 /ru/manual/troubleshooting
 /ru/manual/troubleshooting#a-breakpoint-is-never-hit
+/ru/manual/troubleshooting#al-exe
 /ru/manual/troubleshooting#known-problems-in-60-rc2
 /ru/manual/troubleshooting#message-box-stays
 /ru/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -8429,6 +8465,7 @@
 /sv/manual/first-project#ditt-första-projekt
 /sv/manual/first-project#open-a-project-you-already-have
 /sv/manual/installation
+/sv/manual/installation#build-tools
 /sv/manual/installation#choose-the-net-sdk
 /sv/manual/installation#download-and-start
 /sv/manual/installation#installera-opendevelop
@@ -8467,6 +8504,7 @@
 /sv/manual/start-page#the-web-submenu
 /sv/manual/troubleshooting
 /sv/manual/troubleshooting#a-breakpoint-is-never-hit
+/sv/manual/troubleshooting#al-exe
 /sv/manual/troubleshooting#known-problems-in-60-rc2
 /sv/manual/troubleshooting#message-box-stays
 /sv/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -8860,6 +8898,7 @@
 /tr/manual/first-project#i̇lk-projeniz
 /tr/manual/first-project#open-a-project-you-already-have
 /tr/manual/installation
+/tr/manual/installation#build-tools
 /tr/manual/installation#choose-the-net-sdk
 /tr/manual/installation#download-and-start
 /tr/manual/installation#language-of-the-ide
@@ -8898,6 +8937,7 @@
 /tr/manual/start-page#the-web-submenu
 /tr/manual/troubleshooting
 /tr/manual/troubleshooting#a-breakpoint-is-never-hit
+/tr/manual/troubleshooting#al-exe
 /tr/manual/troubleshooting#known-problems-in-60-rc2
 /tr/manual/troubleshooting#message-box-stays
 /tr/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -9733,6 +9773,7 @@
 /zh-hans/manual/ilspy#toolbar
 /zh-hans/manual/ilspy#用-opendevelop-代替-ilspy
 /zh-hans/manual/installation
+/zh-hans/manual/installation#build-tools
 /zh-hans/manual/installation#choose-the-net-sdk
 /zh-hans/manual/installation#download-and-start
 /zh-hans/manual/installation#language-of-the-ide
@@ -9875,6 +9916,7 @@
 /zh-hans/manual/translator#翻译-resx-文件
 /zh-hans/manual/troubleshooting
 /zh-hans/manual/troubleshooting#a-breakpoint-is-never-hit
+/zh-hans/manual/troubleshooting#al-exe
 /zh-hans/manual/troubleshooting#known-problems-in-60-rc2
 /zh-hans/manual/troubleshooting#message-box-stays
 /zh-hans/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -10828,6 +10870,7 @@
 /zh-hant/manual/ilspy#toolbar
 /zh-hant/manual/ilspy#用-opendevelop-取代-ilspy
 /zh-hant/manual/installation
+/zh-hant/manual/installation#build-tools
 /zh-hant/manual/installation#choose-the-net-sdk
 /zh-hant/manual/installation#download-and-start
 /zh-hant/manual/installation#language-of-the-ide
@@ -10970,6 +11013,7 @@
 /zh-hant/manual/translator#翻譯-resx-檔案
 /zh-hant/manual/troubleshooting
 /zh-hant/manual/troubleshooting#a-breakpoint-is-never-hit
+/zh-hant/manual/troubleshooting#al-exe
 /zh-hant/manual/troubleshooting#known-problems-in-60-rc2
 /zh-hant/manual/troubleshooting#message-box-stays
 /zh-hant/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file

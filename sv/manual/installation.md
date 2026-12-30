@@ -54,6 +54,22 @@ OpenDevelop kompilerar, felsöker och testar dina projekt med den SDK som är va
 
 Sidan visar de SDK:er som OpenDevelop hittar, upp till .NET SDK 11. Om du vill använda en annan, till exempel en nyare SDK eller en som du har packat upp i en mapp, väljer du **Lägg till anpassad sökväg...**.
 
+### Byggverktyg i Windows {#build-tools}
+
+I Windows har samma sida gruppen **Byggverktyg**. Den anger vilket program som bygger dina .NET-projekt:
+
+- **Bygg .NET-projekt med .NET CLI**, standardvalet.
+- **Bygg .NET-projekt med MSBuild i Visual Studio**. Återställning, bygge, ombygge, rensning och publicering körs då med det programmet, med det SDK som du valde ovan. Publicering har inte provats med det här valet.
+
+Under det väljer du vilken Visual Studio eller Build Tools som ska användas: **Automatisk**, som tar den senaste, en i listan eller en mapp som du väljer. [C++-projekt](../../manual/cpp-projects.md), och projekt som refererar till ett, behöver den alltid, oavsett vad du valde ovan. Om den valda inte längre finns visas ett meddelande. OpenDevelop tar inte en annan i stället. En ändring gäller direkt, utan omstart.
+
+Tänk på följande med MSBuild:
+
+- F#-projekt behöver F#-kompilatorn, som du lägger till med Visual Studio Installer. Använd annars .NET CLI.
+- Om Visual Studio är för gammal för det valda SDK:t använder OpenDevelop ett äldre SDK från samma mapp, om något passar dina projekt. Om inget gör det, eller om `global.json` låser SDK:t, visas ett meddelande.
+- Ett projekt som använder OpenAvalon behöver den OpenAvalon-version som följer med OpenDevelop 6.0.1, eller en senare. Äldre versioner går inte att bygga med MSBuild.
+- Ett projekt med resurser på ett andra språk kan stanna med `MSB3086`. Se [Felsökning](troubleshooting.md#al-exe).
+
 ## Uppdateringar {#updates}
 
 **Hjälp > Sök efter uppdateringar** letar efter en nyare utgåva. Uppdatera genom att ladda ned den nya versionen och ersätta den gamla. Dina inställningar sparas i en mapp för ditt användarkonto, inte i programmappen.

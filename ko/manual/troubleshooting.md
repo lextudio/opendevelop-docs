@@ -8,6 +8,19 @@
 - **프로젝트에 더 새로운 .NET이 필요합니다.** 빌드는 **도구 > 옵션 > 일반 > .NET SDK**에서 선택한 SDK를 사용합니다. 프로젝트가 이 SDK에서 지원하지 않는 .NET 버전을 대상으로 하면 다른 SDK를 선택하거나, 폴더에 있는 SDK는 **사용자 지정 경로 추가**를 선택합니다. [OpenDevelop 설치](installation.md#choose-the-net-sdk)와 [빌드](../../manual/building.md)를 참조하세요.
 - **프로젝트 파일이 이전 형식입니다.** OpenDevelop은 SDK 스타일 프로젝트만 지원합니다. [이전 프로젝트를 알아보고 변환하는 방법](projects.md#sdk-style)을 참조하세요.
 
+## 빌드가 MSB3086과 al.exe 때문에 중단됨 {#al-exe}
+
+Windows에서 [Visual Studio의 MSBuild](installation.md#build-tools)를 사용하면, `Strings.de.resx`처럼 두 번째 언어의 리소스가 있는 프로젝트가 `MSB3086: Task could not find al.exe`로 중단될 수 있습니다. `al.exe`는 .NET Framework SDK 도구에 속합니다. OpenDevelop 밖에서 MSBuild를 써도 마찬가지입니다. 다음 중 하나를 하십시오.
+
+- Visual Studio 설치 관리자로 .NET Framework SDK 도구를 설치합니다.
+- 프로젝트 파일에 다음을 추가합니다. 그러면 .NET SDK가 `al.exe` 없이 이 파일들을 직접 씁니다.
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## 첫 빌드가 오래 걸림 {#the-first-build-takes-a-long-time}
 
 프로젝트를 처음 빌드하면 NuGet 패키지를 다운로드하므로 몇 분이 걸릴 수 있습니다. OpenAvalon을 사용하는 프로젝트는 그것도 다운로드합니다. 그다음 빌드는 빠릅니다. [빌드](../../manual/building.md#packages)를 참조하세요.

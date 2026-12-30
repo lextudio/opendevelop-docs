@@ -54,6 +54,22 @@ OpenDevelop kompiluje, ladí a testuje vaše projekty pomocí sady SDK vybrané 
 
 Stránka uvádí sady SDK, které OpenDevelop najde, až po .NET SDK 11. Chcete-li použít jinou, například novější sadu SDK nebo sadu, kterou jste rozbalili do složky, zvolte **Přidat vlastní cestu...**.
 
+### Nástroje sestavení ve Windows {#build-tools}
+
+Ve Windows má stejná stránka skupinu **Nástroje sestavení**. Určuje, který program sestavuje vaše projekty .NET:
+
+- **Sestavovat projekty .NET pomocí rozhraní příkazového řádku .NET**, výchozí volba.
+- **Sestavovat projekty .NET pomocí nástroje MSBuild sady Visual Studio**. Obnovení, sestavení, opětovné sestavení, vyčištění a publikování pak probíhají tímto programem se sadou SDK vybranou výše. Publikování s touto volbou nebylo vyzkoušeno.
+
+Pod tím vyberete, které Visual Studio nebo Build Tools použít: **Automaticky**, tedy nejnovější, jedno ze seznamu nebo složku, kterou zvolíte. [Projekty C++](../../manual/cpp-projects.md) a projekty, které se na ně odkazují, je potřebují vždy, ať je výše vybráno cokoli. Pokud vybrané už neexistuje, zobrazí se zpráva. OpenDevelop místo něj nepoužije jiné. Změna platí okamžitě, bez restartu.
+
+Při použití MSBuild mějte na paměti:
+
+- Projekty F# potřebují kompilátor F#, který přidáte v instalačním programu Visual Studio. Bez něj použijte rozhraní příkazového řádku .NET.
+- Pokud je Visual Studio pro vybranou sadu SDK příliš staré, OpenDevelop použije starší sadu SDK ze stejné složky, pokud některá vyhovuje vašim projektům. Pokud žádná nevyhovuje nebo sadu SDK určuje `global.json`, zobrazí se zpráva.
+- Projekt, který používá OpenAvalon, potřebuje verzi OpenAvalon dodávanou s OpenDevelop 6.0.1 nebo novější. Starší verze nelze sestavit pomocí MSBuild.
+- Projekt se zdroji ve druhém jazyce se může zastavit s chybou `MSB3086`. Viz [Řešení potíží](troubleshooting.md#al-exe).
+
 ## Aktualizace {#updates}
 
 Příkaz **Nápověda > Zkontrolovat aktualizace** hledá novější vydání. Chcete-li aktualizovat, stáhněte novou verzi a nahraďte jí starou. Vaše nastavení jsou uložena ve složce vašeho uživatelského účtu, ne ve složce programu.

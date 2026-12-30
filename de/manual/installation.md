@@ -67,6 +67,22 @@ Voreingestellt ist das SDK, das für das ganze System installiert ist.
 Die Seite listet die SDKs auf, die OpenDevelop findet, bis .NET SDK 11. Um ein anderes zu verwenden, etwa ein neueres SDK oder eines, das Sie
 in einen Ordner entpackt haben, wählen Sie **Benutzerdefinierten Pfad hinzufügen...**.
 
+### Buildtools unter Windows {#build-tools}
+
+Unter Windows hat dieselbe Seite die Gruppe **Buildtools**. Sie legt fest, welches Programm Ihre .NET-Projekte erstellt:
+
+- **.NET-Projekte mit der .NET-CLI erstellen**, die Voreinstellung.
+- **.NET-Projekte mit dem MSBuild von Visual Studio erstellen**. Wiederherstellen, Erstellen, Neu erstellen, Bereinigen und Veröffentlichen laufen dann mit diesem Programm, mit dem SDK, das Sie oben gewählt haben. Das Veröffentlichen wurde mit dieser Einstellung noch nicht ausprobiert.
+
+Darunter wählen Sie das zu verwendende Visual Studio oder die Build Tools: **Automatisch**, was das neueste nimmt, einen Eintrag aus der Liste oder einen Ordner, den Sie auswählen. [C++-Projekte](../../manual/cpp-projects.md) und Projekte, die auf eines verweisen, benötigen es immer, unabhängig von der Wahl oben. Ist das ausgewählte nicht mehr vorhanden, erhalten Sie eine Meldung. OpenDevelop nimmt nicht stattdessen ein anderes. Eine Änderung gilt sofort, ohne Neustart.
+
+Beachten Sie mit MSBuild Folgendes:
+
+- F#-Projekte benötigen den F#-Compiler, den Sie mit dem Visual Studio Installer hinzufügen. Ohne ihn verwenden Sie die .NET-CLI.
+- Ist das Visual Studio für das gewählte SDK zu alt, verwendet OpenDevelop ein älteres SDK aus demselben Ordner, wenn eines zu Ihren Projekten passt. Passt keines, oder legt `global.json` das SDK fest, erscheint eine Meldung.
+- Ein Projekt mit OpenAvalon benötigt die OpenAvalon-Version, die mit OpenDevelop 6.0.1 kommt, oder eine neuere. Ältere Versionen lassen sich nicht mit MSBuild erstellen.
+- Ein Projekt mit Ressourcen in einer zweiten Sprache kann mit `MSB3086` abbrechen. Siehe [Problembehandlung](troubleshooting.md#al-exe).
+
 ## Updates {#updates}
 
 **Hilfe > Nach Updates suchen** sucht nach einem neueren Release. Zum Aktualisieren laden Sie die neue Version herunter und ersetzen die alte. Ihre

@@ -12,6 +12,21 @@ Find the symptom, then follow the link. Each entry describes something that happ
 - **The project file is an old one.** OpenDevelop supports only SDK-style projects. See
   [how to recognize and convert an old project](projects.md#sdk-style).
 
+## The build stops with MSB3086 and al.exe {#al-exe}
+
+On Windows, with the [MSBuild of Visual Studio](installation.md#build-tools), a project with resources in a second language,
+such as `Strings.de.resx`, can stop with `MSB3086: Task could not find al.exe`. The tool `al.exe` belongs to the .NET Framework
+SDK tools. The same happens with MSBuild outside OpenDevelop. Do one of these:
+
+- Install the .NET Framework SDK tools with the Visual Studio Installer.
+- Add this to the project file. The .NET SDK then writes these files itself, without `al.exe`:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## The first build takes a long time {#the-first-build-takes-a-long-time}
 
 The first build of a project downloads its NuGet packages, which can take a few minutes. A project that uses OpenAvalon

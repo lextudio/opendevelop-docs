@@ -12,6 +12,19 @@ Busque el síntoma y siga el vínculo. Cada entrada describe algo que ocurre en 
 - **El archivo de proyecto es antiguo.** OpenDevelop solo admite proyectos de estilo SDK. Consulte
   [cómo reconocer y convertir un proyecto antiguo](projects.md#sdk-style).
 
+## La compilación se detiene con MSB3086 y al.exe {#al-exe}
+
+En Windows, con el [MSBuild de Visual Studio](installation.md#build-tools), un proyecto con recursos en un segundo idioma, como `Strings.de.resx`, puede detenerse con `MSB3086: Task could not find al.exe`. La herramienta `al.exe` forma parte de las herramientas del SDK de .NET Framework. Lo mismo ocurre con MSBuild fuera de OpenDevelop. Haga una de estas cosas:
+
+- Instale las herramientas del SDK de .NET Framework con Visual Studio Installer.
+- Añada esto al archivo de proyecto. El SDK de .NET escribe entonces esos archivos por sí mismo, sin `al.exe`:
+
+  ```xml
+  <PropertyGroup>
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+  </PropertyGroup>
+  ```
+
 ## La primera compilación tarda mucho {#the-first-build-takes-a-long-time}
 
 La primera compilación de un proyecto descarga sus paquetes NuGet, lo que puede tardar unos minutos. Un proyecto que usa OpenAvalon

@@ -54,6 +54,22 @@ Az OpenDevelop az **Eszközök > Beállítások > Általános > .NET SDK** lapon
 
 A lap felsorolja az OpenDevelop által talált SDK-kat, legfeljebb a .NET SDK 11-ig. Ha másikat szeretne használni, például egy újabb SDK-t vagy egy mappába kicsomagolt SDK-t, válassza az **Egyéni útvonal hozzáadása...** gombot.
 
+### Buildeszközök Windows rendszeren {#build-tools}
+
+Windows rendszeren ugyanazon a lapon található a **Buildeszközök** csoport. Ez adja meg, melyik program buildeli a .NET-projekteket:
+
+- **.NET-projektek buildelése a .NET CLI-vel** – ez az alapértelmezés.
+- **.NET-projektek buildelése a Visual Studio MSBuild eszközével**. A visszaállítás, a buildelés, az újraépítés, a tisztítás és a közzététel ekkor ezzel a programmal fut, a fent kiválasztott SDK-val. A közzétételt ezzel a beállítással még nem próbáltuk ki.
+
+Alatta választható ki a használandó Visual Studio vagy Build Tools: **Automatikus**, amely a legújabbat veszi, egy elem a listából vagy egy Ön által kijelölt mappa. A [C++-projekteknek](../../manual/cpp-projects.md) és a rájuk hivatkozó projekteknek mindig szükségük van rá, bármit választott is fent. Ha a kiválasztott már nincs meg, üzenet jelenik meg. Az OpenDevelop nem használ helyette másikat. A módosítás azonnal érvényes, újraindítás nélkül.
+
+MSBuild használatakor vegye figyelembe a következőket:
+
+- Az F#-projekteknek szükségük van az F#-fordítóra, amelyet a Visual Studio Installerrel lehet hozzáadni. Enélkül használja a .NET CLI-t.
+- Ha a Visual Studio túl régi a kiválasztott SDK-hoz, az OpenDevelop egy régebbi SDK-t használ ugyanabból a mappából, ha van a projektekhez illő. Ha nincs, vagy a `global.json` rögzíti az SDK-t, üzenet jelzi ezt.
+- Az OpenAvalont használó projekthez az OpenDevelop 6.0.1-gyel érkező OpenAvalon-verzió vagy újabb kell. A régebbi verziók nem buildelhetők MSBuilddel.
+- A második nyelvű erőforrásokat tartalmazó projekt `MSB3086` hibával leállhat. Lásd: [Hibaelhárítás](troubleshooting.md#al-exe).
+
 ## Frissítések {#updates}
 
 A **Súgó > Frissítések keresése** parancs újabb kiadást keres. A frissítéshez töltse le az új verziót, és cserélje le vele a régit. A beállításai a felhasználói fiókja egyik mappájában tárolódnak, nem a programmappában.
