@@ -36,7 +36,9 @@ description: Windows, macOS, Ubuntu에 OpenDevelop을 다운로드하여 설치�
 
 릴리스에는 Windows 11용 `OpenDevelop-setup.exe`도 있습니다. OpenDevelop을 다운로드하고, 폴더를 물어본 다음 그곳에 설치합니다. 최신 릴리스를 가져옵니다. 사용자 프로필의 폴더에 설치할 때는 관리자 권한이 필요 없습니다. 설치 프로그램은 .NET을 설치하지 않으며, 런타임이 없으면 경고합니다. IDE가 시작되지 않으면 [Windows에서 OpenDevelop 시작하기](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md)를 참조하세요.
 
-**macOS.** `OpenDevelop-macos.dmg`를 열고 OpenDevelop을 응용 프로그램 폴더로 복사합니다. macOS가 열기를 거부하면 격리 표시를 제거하고 다시 시작합니다.
+**macOS.** `OpenDevelop-macos.dmg`를 열고 OpenDevelop을 응용 프로그램 폴더로 복사합니다. 처음 시작하면 macOS가 인터넷에서 받은 프로그램을 열지 묻습니다. **열기**를 선택하세요. 6.0.0부터 OpenDevelop은 서명되어 있으며 Apple의 확인을 거쳤습니다.
+
+macOS가 이전 버전 열기를 거부하면 격리 표시를 제거하고 다시 시작합니다.
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

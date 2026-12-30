@@ -36,7 +36,9 @@ Sisteminize uygun dosyayı [sürümler sayfasından](https://github.com/lextudio
 
 Sürümlerde, Windows 11 için `OpenDevelop-setup.exe` de vardır. Bu program OpenDevelop'u indirir, bir klasör sorar ve oraya yükler. En son sürümü alır. Kullanıcı profilinizdeki bir klasör için yönetici hakları gerekmez. Kurulum programı .NET'i yüklemez: çalışma zamanı eksikse uyarır. IDE başlamazsa [Windows'ta OpenDevelop'u başlatma](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md) sayfasına bakın.
 
-**macOS.** `OpenDevelop-macos.dmg` dosyasını açın ve OpenDevelop'u Uygulamalar klasörüne kopyalayın. macOS açmayı reddederse karantina işaretini kaldırın ve yeniden başlatın:
+**macOS.** `OpenDevelop-macos.dmg` dosyasını açın ve OpenDevelop'u Uygulamalar klasörüne kopyalayın. macOS ilk seferde internetten indirilen programın açılıp açılmayacağını sorar: **Aç** seçeneğini seçin. OpenDevelop 6.0.0 sürümünden itibaren imzalıdır ve Apple tarafından denetlenmiştir.
+
+macOS daha eski bir sürümü açmayı reddederse karantina işaretini kaldırın ve yeniden başlatın:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

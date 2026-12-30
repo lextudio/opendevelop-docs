@@ -44,8 +44,9 @@ OpenDevelop, спрашивает папку и устанавливает ег�
 если среды выполнения нет. Если IDE не запускается, см.
 [Запуск OpenDevelop в Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md) (на английском).
 
-**macOS.** Откройте `OpenDevelop-macos.dmg` и скопируйте OpenDevelop в папку «Программы». Если macOS отказывается его открывать, снимите
-метку карантина и запустите его снова:
+**macOS.** Откройте `OpenDevelop-macos.dmg` и скопируйте OpenDevelop в папку «Программы». При первом запуске macOS спрашивает, открыть ли программу из интернета: выберите **Открыть**. Начиная с версии 6.0.0 программа OpenDevelop подписана и проверена компанией Apple.
+
+Если macOS отказывается открывать более старую версию, снимите метку карантина и запустите её снова:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

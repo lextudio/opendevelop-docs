@@ -36,7 +36,9 @@ Transfira o ficheiro para o seu sistema a partir da [página de versões](https:
 
 As versões também incluem `OpenDevelop-setup.exe` para o Windows 11. Este transfere o OpenDevelop, pede uma pasta e instala-o nela. Utiliza a versão mais recente. Uma pasta no seu perfil de utilizador não exige direitos de administrador. O programa de instalação não instala o .NET: avisa quando falta o runtime. Se o IDE não arrancar, consulte [Iniciar o OpenDevelop em Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md).
 
-**macOS.** Abra `OpenDevelop-macos.dmg` e copie o OpenDevelop para a pasta Aplicações. Se o macOS se recusar a abri-lo, remova a marca de quarentena e inicie-o de novo:
+**macOS.** Abra `OpenDevelop-macos.dmg` e copie o OpenDevelop para a pasta Aplicações. Da primeira vez, o macOS pergunta se deve abrir um programa da Internet: escolha **Abrir**. A partir da versão 6.0.0, o OpenDevelop está assinado e a Apple verificou-o.
+
+Se o macOS se recusar a abrir uma versão mais antiga, remova a marca de quarentena e inicie-a de novo:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

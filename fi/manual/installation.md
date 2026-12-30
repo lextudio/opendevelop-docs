@@ -36,7 +36,9 @@ Lataa järjestelmäsi tiedosto [julkaisusivulta](https://github.com/lextudio/Ope
 
 Julkaisuissa on myös `OpenDevelop-setup.exe` Windows 11:lle. Se lataa OpenDevelopin, kysyy kansiota ja asentaa ohjelman siihen. Se käyttää uusinta julkaisua. Käyttäjäprofiilissasi oleva kansio ei vaadi järjestelmänvalvojan oikeuksia. Asennusohjelma ei asenna .NETiä: se varoittaa, jos suoritusympäristö puuttuu. Jos IDE ei käynnisty, katso [OpenDevelopin käynnistäminen Windowsissa](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md).
 
-**macOS.** Avaa `OpenDevelop-macos.dmg` ja kopioi OpenDevelop Apit-kansioon. Jos macOS ei suostu avaamaan sitä, poista karanteenimerkintä ja käynnistä se uudelleen:
+**macOS.** Avaa `OpenDevelop-macos.dmg` ja kopioi OpenDevelop Apit-kansioon. Ensimmäisellä kerralla macOS kysyy, avataanko internetistä ladattu ohjelma: valitse **Avaa**. Versiosta 6.0.0 alkaen OpenDevelop on allekirjoitettu, ja Apple on tarkistanut sen.
+
+Jos macOS ei suostu avaamaan vanhempaa versiota, poista karanteenimerkintä ja käynnistä se uudelleen:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

@@ -36,7 +36,9 @@ description: 在 Windows、macOS 和 Ubuntu 上下載並安裝免費開源的 Op
 
 還會提供適用於 Windows 11 的安裝程式 `OpenDevelop-setup.exe`。它會下載 OpenDevelop，詢問安裝位置並完成安裝。它安裝最新發行的版本。安裝在自己的使用者資料夾中不需要系統管理員權限。安裝程式不會安裝 .NET，缺少執行階段時會提醒您。如果 IDE 無法啟動，請見[在 Windows 上啟動 OpenDevelop（英文）](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md)。
 
-**macOS：** 開啟 `OpenDevelop-macos.dmg`，把 OpenDevelop 複製到「應用程式」檔案夾。如果 macOS 拒絕開啟，請移除隔離標記後再啟動：
+**macOS：** 開啟 `OpenDevelop-macos.dmg`，把 OpenDevelop 複製到「應用程式」檔案夾。第一次啟動時，macOS 會詢問是否開啟從網際網路下載的程式：選擇**打開**。從 6.0.0 起，OpenDevelop 帶有簽章，並通過了 Apple 的檢查。
+
+如果 macOS 拒絕開啟更早的版本，請移除隔離標記後再啟動：
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

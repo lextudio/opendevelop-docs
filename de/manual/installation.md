@@ -44,8 +44,9 @@ OpenDevelop herunter, fragt nach einem Ordner und installiert es dort. Es nimmt 
 wenn die Laufzeit fehlt. Wenn die IDE nicht startet, siehe
 [OpenDevelop unter Windows starten (englisch)](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md).
 
-**macOS.** Öffnen Sie `OpenDevelop-macos.dmg` und kopieren Sie OpenDevelop in den Ordner „Programme“. Wenn macOS sich weigert, es zu öffnen, entfernen
-Sie die Quarantänemarkierung und starten es noch einmal:
+**macOS.** Öffnen Sie `OpenDevelop-macos.dmg` und kopieren Sie OpenDevelop in den Ordner „Programme“. Beim ersten Mal fragt macOS, ob ein Programm aus dem Internet geöffnet werden soll: Wählen Sie **Öffnen**. Ab Version 6.0.0 ist OpenDevelop signiert, und Apple hat es geprüft.
+
+Wenn macOS sich weigert, eine ältere Version zu öffnen, entfernen Sie die Quarantänemarkierung und starten sie noch einmal:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

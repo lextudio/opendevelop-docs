@@ -36,7 +36,9 @@ Pobierz plik dla swojego systemu ze [strony wydań](https://github.com/lextudio/
 
 W wydaniach jest także plik `OpenDevelop-setup.exe` dla systemu Windows 11. Pobiera on OpenDevelop, pyta o folder i instaluje w nim program. Używa najnowszego wydania. Folder w Twoim profilu użytkownika nie wymaga uprawnień administratora. Instalator nie instaluje .NET: ostrzega, gdy brakuje środowiska uruchomieniowego. Jeśli środowisko IDE się nie uruchamia, zobacz stronę [Uruchamianie OpenDevelop w systemie Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md).
 
-**macOS.** Otwórz plik `OpenDevelop-macos.dmg` i skopiuj OpenDevelop do folderu Aplikacje. Jeśli macOS odmówi otwarcia programu, usuń znacznik kwarantanny i uruchom go ponownie:
+**macOS.** Otwórz plik `OpenDevelop-macos.dmg` i skopiuj OpenDevelop do folderu Aplikacje. Za pierwszym razem macOS pyta, czy otworzyć program pobrany z internetu: wybierz **Otwórz**. Od wersji 6.0.0 program OpenDevelop jest podpisany i sprawdzony przez Apple.
+
+Jeśli macOS odmówi otwarcia starszej wersji, usuń znacznik kwarantanny i uruchom ją ponownie:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

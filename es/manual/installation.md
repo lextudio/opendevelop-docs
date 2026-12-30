@@ -44,8 +44,9 @@ OpenDevelop, pide una carpeta y lo instala en ella. Toma la versión más recien
 si falta el runtime. Consulte
 [Iniciar OpenDevelop en Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md) (en inglés) si el IDE no se inicia.
 
-**macOS.** Abra `OpenDevelop-macos.dmg` y copie OpenDevelop en la carpeta Aplicaciones. Si macOS se niega a abrirlo, quite
-la marca de cuarentena e inícielo de nuevo:
+**macOS.** Abra `OpenDevelop-macos.dmg` y copie OpenDevelop en la carpeta Aplicaciones. La primera vez, macOS pregunta si se debe abrir un programa de Internet: elija **Abrir**. Desde la versión 6.0.0, OpenDevelop está firmado y Apple lo ha comprobado.
+
+Si macOS se niega a abrir una versión anterior, quite la marca de cuarentena e iníciela de nuevo:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

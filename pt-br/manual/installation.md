@@ -44,8 +44,9 @@ OpenDevelop, pede uma pasta e o instala nela. Ele usa o lançamento mais recente
 quando o runtime está faltando. Consulte
 [Iniciar o OpenDevelop no Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md) (em inglês) se o IDE não iniciar.
 
-**macOS.** Abra `OpenDevelop-macos.dmg` e copie o OpenDevelop para a pasta Aplicativos. Se o macOS se recusar a abri-lo, remova
-a marca de quarentena e inicie-o de novo:
+**macOS.** Abra `OpenDevelop-macos.dmg` e copie o OpenDevelop para a pasta Aplicativos. Na primeira vez, o macOS pergunta se deve abrir um programa da Internet: escolha **Abrir**. A partir da versão 6.0.0, o OpenDevelop é assinado e a Apple o verificou.
+
+Se o macOS se recusar a abrir uma versão mais antiga, remova a marca de quarentena e inicie-a de novo:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

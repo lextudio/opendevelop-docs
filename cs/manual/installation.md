@@ -36,7 +36,9 @@ Stáhněte soubor pro svůj systém ze [stránky vydání](https://github.com/le
 
 Vydání obsahují také `OpenDevelop-setup.exe` pro Windows 11. Tento program stáhne OpenDevelop, zeptá se na složku a nainstaluje ho do ní. Použije nejnovější vydání. Složka ve vašem uživatelském profilu nevyžaduje práva správce. Instalační program neinstaluje .NET: pokud modul runtime chybí, upozorní na to. Pokud se IDE nespustí, přečtěte si stránku [Spuštění OpenDevelopu ve Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md).
 
-**macOS.** Otevřete `OpenDevelop-macos.dmg` a zkopírujte OpenDevelop do složky Aplikace. Pokud ho macOS odmítne otevřít, odeberte značku karantény a spusťte ho znovu:
+**macOS.** Otevřete `OpenDevelop-macos.dmg` a zkopírujte OpenDevelop do složky Aplikace. Při prvním spuštění se macOS zeptá, zda otevřít program stažený z internetu: zvolte **Otevřít**. Od verze 6.0.0 je OpenDevelop podepsaný a zkontrolovaný společností Apple.
+
+Pokud macOS odmítne otevřít starší verzi, odeberte značku karantény a spusťte ji znovu:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

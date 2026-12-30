@@ -44,8 +44,10 @@ OpenDevelop, asks for a folder and installs it there. It takes the latest releas
 when the runtime is missing. See
 [Launching OpenDevelop on Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md) if the IDE does not start.
 
-**macOS.** Open `OpenDevelop-macos.dmg` and copy OpenDevelop to the Applications folder. If macOS refuses to open it, remove
-the quarantine mark and start it again:
+**macOS.** Open `OpenDevelop-macos.dmg` and copy OpenDevelop to the Applications folder. The first time, macOS asks
+whether to open a program from the internet: choose **Open**. OpenDevelop is signed from 6.0.0 on, and Apple has checked it.
+
+If macOS refuses to open an older version, remove the quarantine mark and start it again:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

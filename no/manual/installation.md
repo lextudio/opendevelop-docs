@@ -36,7 +36,9 @@ Last ned filen for systemet ditt fra [siden med utgivelser](https://github.com/l
 
 Utgivelsene har også `OpenDevelop-setup.exe` for Windows 11. Programmet laster ned OpenDevelop, ber om en mappe og installerer det der. Det tar den nyeste utgivelsen. En mappe i brukerprofilen din krever ikke administratorrettigheter. Installasjonsprogrammet installerer ikke .NET: Det advarer når kjøretiden mangler. Se [Starte OpenDevelop på Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md) hvis utviklingsmiljøet ikke starter.
 
-**macOS.** Åpne `OpenDevelop-macos.dmg` og kopier OpenDevelop til Programmer-mappen. Hvis macOS nekter å åpne det, fjerner du karantenemerket og starter det på nytt:
+**macOS.** Åpne `OpenDevelop-macos.dmg` og kopier OpenDevelop til Programmer-mappen. Første gang spør macOS om et program fra internett skal åpnes: velg **Åpne**. Fra og med versjon 6.0.0 er OpenDevelop signert og kontrollert av Apple.
+
+Hvis macOS nekter å åpne en eldre versjon, fjerner du karantenemerket og starter den på nytt:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

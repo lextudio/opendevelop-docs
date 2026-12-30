@@ -36,7 +36,9 @@ description: OpenDevelop を Windows、macOS、Ubuntu にダウンロードし�
 
 リリースには Windows 11 用の `OpenDevelop-setup.exe` もあります。これは OpenDevelop をダウンロードし、フォルダーを尋ねて、そこにインストールします。インストールされるのは最新のリリースです。ユーザー プロファイル内のフォルダーであれば、管理者権限は必要ありません。セットアップは .NET をインストールしませんが、ランタイムがない場合は警告します。IDE が起動しない場合は、[Windows での OpenDevelop の起動](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md)をご覧ください。
 
-**macOS。** `OpenDevelop-macos.dmg` を開き、OpenDevelop を [アプリケーション] フォルダーにコピーします。macOS が開くことを拒否する場合は、隔離属性を削除してからもう一度起動します。
+**macOS。** `OpenDevelop-macos.dmg` を開き、OpenDevelop を [アプリケーション] フォルダーにコピーします。初めて起動すると、インターネットからダウンロードしたプログラムを開くかどうかを macOS が確認します。**開く**を選択してください。6.0.0 以降の OpenDevelop は署名されており、Apple の確認を受けています。
+
+macOS が以前のバージョンを開くことを拒否する場合は、隔離属性を削除してからもう一度起動します。
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

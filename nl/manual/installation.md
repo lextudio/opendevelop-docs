@@ -36,7 +36,9 @@ Download het bestand voor uw systeem van de [pagina met releases](https://github
 
 Bij de releases staat ook `OpenDevelop-setup.exe` voor Windows 11. Dit programma downloadt OpenDevelop, vraagt om een map en installeert het daar. Het neemt de nieuwste release. Voor een map in uw gebruikersprofiel zijn geen beheerdersrechten nodig. Het installatieprogramma installeert .NET niet: het waarschuwt wanneer de runtime ontbreekt. Zie [OpenDevelop starten op Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md) als de IDE niet start.
 
-**macOS.** Open `OpenDevelop-macos.dmg` en kopieer OpenDevelop naar de map Apps. Als macOS weigert het te openen, verwijder dan de quarantainemarkering en start het opnieuw:
+**macOS.** Open `OpenDevelop-macos.dmg` en kopieer OpenDevelop naar de map Apps. De eerste keer vraagt macOS of een programma van internet mag worden geopend: kies **Open**. Vanaf versie 6.0.0 is OpenDevelop ondertekend en door Apple gecontroleerd.
+
+Als macOS weigert een oudere versie te openen, verwijder dan de quarantainemarkering en start die opnieuw:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

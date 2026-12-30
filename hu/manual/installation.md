@@ -36,7 +36,9 @@ Töltse le a rendszeréhez való fájlt a [kiadások oldaláról](https://github
 
 A kiadásokban a Windows 11-hez készült `OpenDevelop-setup.exe` is megtalálható. Letölti az OpenDevelopot, bekér egy mappát, és oda telepíti. A legújabb kiadást használja. A felhasználói profilban lévő mappához nincs szükség rendszergazdai jogosultságra. A telepítő nem telepíti a .NET-et: figyelmeztet, ha a futtatókörnyezet hiányzik. Ha az IDE nem indul el, lásd: [Az OpenDevelop indítása Windowson](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md).
 
-**macOS.** Nyissa meg az `OpenDevelop-macos.dmg` fájlt, és másolja az OpenDevelopot az Alkalmazások mappába. Ha a macOS nem engedi megnyitni, távolítsa el a karanténjelölést, és indítsa el újra:
+**macOS.** Nyissa meg az `OpenDevelop-macos.dmg` fájlt, és másolja az OpenDevelopot az Alkalmazások mappába. Az első indításkor a macOS megkérdezi, hogy megnyitja-e az internetről letöltött programot: válassza a **Megnyitás** gombot. A 6.0.0-s verziótól az OpenDevelop alá van írva, és az Apple ellenőrizte.
+
+Ha a macOS nem enged megnyitni egy régebbi verziót, távolítsa el a karanténjelölést, és indítsa el újra:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app

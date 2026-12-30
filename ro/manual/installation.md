@@ -36,7 +36,9 @@ Descărcați fișierul pentru sistemul dumneavoastră din [pagina cu versiuni la
 
 Printre fișierele lansate se află și `OpenDevelop-setup.exe` pentru Windows 11. Acesta descarcă OpenDevelop, întreabă în ce folder să îl instaleze și îl instalează acolo. Ia cea mai recentă versiune lansată. Un folder din profilul dumneavoastră de utilizator nu necesită drepturi de administrator. Programul de instalare nu instalează .NET: vă avertizează când runtime-ul lipsește. Dacă IDE-ul nu pornește, consultați [Lansarea OpenDevelop pe Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md).
 
-**macOS.** Deschideți `OpenDevelop-macos.dmg` și copiați OpenDevelop în folderul Aplicații. Dacă macOS refuză să îl deschidă, eliminați marcajul de carantină și porniți-l din nou:
+**macOS.** Deschideți `OpenDevelop-macos.dmg` și copiați OpenDevelop în folderul Aplicații. Prima dată, macOS întreabă dacă să deschidă un program de pe internet: alegeți **Deschide**. Începând cu versiunea 6.0.0, OpenDevelop este semnat, iar Apple l-a verificat.
+
+Dacă macOS refuză să deschidă o versiune mai veche, eliminați marcajul de carantină și porniți-o din nou:
 
 ```bash
 xattr -d com.apple.quarantine /Applications/OpenDevelop.app
