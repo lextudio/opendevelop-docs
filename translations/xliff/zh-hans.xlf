@@ -6319,7 +6319,7 @@
     <unit id="u-b2d1d8b7c400" name="your-own-syntax-themes/2f99be25df8a" its:tool="Claude" lx:written="b11d82bd7ed5">
       <segment state="translated">
         <source>**Tools &gt; Options &gt; Text Editor &gt; Highlighting** changes the colors around the code: the background and normal text, the selection, line numbers, markers and the column ruler. Its import button takes these colors from a Visual Studio `<mrk id="m1" translate="no">.vssettings</mrk>` file and ignores the colors of the code. The import was not tried.</source>
-        <target>**工具 &gt; 选项 &gt; 文本编辑器 &gt; 高亮设置**更改代码周围的颜色：背景和普通文字、选区、行号、标记和列标尺。它的导入按钮从 Visual Studio `<mrk id="m1" translate="no">.vssettings</mrk>` 文件读取这些颜色，并忽略代码颜色。该导入功能没有试过。</target>
+        <target>**工具 &gt; 选项 &gt; 文本编辑器 &gt; 高亮**更改代码周围的颜色：背景和普通文字、选区、行号、标记和列标尺。它的导入按钮从 Visual Studio `<mrk id="m1" translate="no">.vssettings</mrk>` 文件读取这些颜色，并忽略代码颜色。该导入功能没有试过。</target>
       </segment>
     </unit>
     <unit id="u-95967ee159ca" name="your-own-syntax-themes/9029bf7c9bfa" its:tool="Claude" lx:written="5c1f5d690a37">
@@ -7389,7 +7389,7 @@
     <unit id="u-c0f902b1bd3b" name="chat/0f0f741caba8" its:tool="Claude" lx:written="5ef850c1c939">
       <segment state="translated">
         <source>You can also give the agents your own MCP servers, once for all of them, in **Tools &gt; Options &gt; Tools &gt; MCP Servers**. A `<mrk id="m1" translate="no">.mcp.json</mrk>` file in the folder of the open solution adds its servers when you [trust the folder](workspace-<mrk id="m2" translate="no">trust.md</mrk>). I have not tried this.</source>
-        <target>你还可以在**工具 &gt; 选项 &gt; 工具 &gt; MCP Servers** 中添加自己的 MCP 服务器，一次设置，所有代理都能使用。打开的解决方案文件夹中的 `<mrk id="m1" translate="no">.mcp.json</mrk>` 文件，在你[信任该文件夹](workspace-<mrk id="m2" translate="no">trust.md</mrk>)后会添加其中的服务器。我没有试过。</target>
+        <target>你还可以在**工具 &gt; 选项 &gt; 工具 &gt; MCP 服务器**中添加自己的 MCP 服务器，一次设置，所有代理都能使用。打开的解决方案文件夹中的 `<mrk id="m1" translate="no">.mcp.json</mrk>` 文件，在你[信任该文件夹](workspace-<mrk id="m2" translate="no">trust.md</mrk>)后会添加其中的服务器。我没有试过。</target>
       </segment>
     </unit>
     <unit id="u-54baf8ac661e" name="#ai-code-completion" its:tool="Claude" lx:written="c8466804d023">
@@ -7481,7 +7481,7 @@
     <unit id="u-a96e8e83ab06" name="what-each-setting-changes/13cb2a1d4d82" its:tool="Claude" lx:written="97fc8745c8b7">
       <segment state="translated">
         <source>| **Text Editor &gt; Highlighting** | The colors around the code: background, normal text, selection, line numbers, markers |</source>
-        <target>| **文本编辑器 &gt; 高亮设置** | 代码周围的颜色：背景、普通文本、选区、行号、标记 |</target>
+        <target>| **文本编辑器 &gt; 高亮** | 代码周围的颜色：背景、普通文本、选区、行号、标记 |</target>
       </segment>
     </unit>
     <unit id="u-f0280399b51f" name="what-each-setting-changes/08cf97f054e8" its:tool="Claude" lx:written="641a7945096d">
@@ -13512,7 +13512,7 @@
     <unit id="u-2e305d96c545" name="debug-on-an-iphone-or-ipad/3b51714d1d0f" its:tool="Claude" lx:written="230a5c5c2194">
       <segment state="translated">
         <source>| Step over, into and out, and **Break** | Setting the next statement |</source>
-        <target>| 逐过程、逐语句、跳出和**中断调试进程** | 设置下一条语句 |</target>
+        <target>| 逐过程、逐语句、跳出和**中断** | 设置下一条语句 |</target>
       </segment>
     </unit>
     <unit id="u-d14f0723e9f5" name="debug-on-an-iphone-or-ipad/dee1a0040941" its:tool="Claude" lx:written="6a6f5dce2e53">
@@ -13796,7 +13796,7 @@
     <unit id="u-5304e042c19f" name="text-editor/ff1b5af20acc" its:tool="Claude" lx:written="297bed5d615c">
       <segment state="translated">
         <source>**Code Completion**, **General**, **Markers and Rulers** and **Behavior** are described in [Editing code](<mrk id="m1" translate="no">editor.md</mrk>#display-options). **Syntax Theme** and **Highlighting** are described in [Fonts, colors and themes](<mrk id="m2" translate="no">appearance.md</mrk>). The category also has **Fonts and Colors**, **XML Options**, **XML Schemas** and **WPF Editor**.</source>
-        <target>**代码补全**、**常规**、**标记和标尺**和**行为**见[编辑代码](<mrk id="m1" translate="no">editor.md</mrk>#display-options)。**语法主题**和**高亮设置**见[字体、颜色和主题](<mrk id="m2" translate="no">appearance.md</mrk>)。该类别还有**字体和颜色**、**XML选项**、**XML 架构**和 **WPF 编辑器**。</target>
+        <target>**代码补全**、**常规**、**标记和标尺**和**行为**见[编辑代码](<mrk id="m1" translate="no">editor.md</mrk>#display-options)。**语法主题**和**高亮**见[字体、颜色和主题](<mrk id="m2" translate="no">appearance.md</mrk>)。该类别还有**字体和颜色**、**XML选项**、**XML 架构**和 **WPF 编辑器**。</target>
       </segment>
     </unit>
     <unit id="u-7c28027b2d21" name="#tools" its:tool="Claude" lx:written="5ca6730d4415">
@@ -14321,10 +14321,10 @@
         <target>打开文件夹</target>
       </segment>
     </unit>
-    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude" lx:written="0e713010e096">
+    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude Opus 5.6" lx:written="e5f2fd77f656">
       <segment state="translated">
-        <source>**File &gt; Open &gt; Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch Views** button of the pad moves between the folder and the solutions found in it.</source>
-        <target>**文件 &gt; 打开 &gt; 目录**打开不需要解决方案的文件夹。**项目**面板随后以**文件夹视图**显示其中的文件（不含 `<mrk id="m1" translate="no">node_modules</mrk>`），面板标题会注明。面板的**在解决方案和可用视图之间切换**按钮在文件夹与其中找到的解决方案之间切换。</target>
+        <source>**File &gt; Open &gt; Open Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch between solutions and available views** button of the pad moves between the folder and the solutions found in it.</source>
+        <target>**文件 &gt; 打开 &gt; 打开文件夹**打开不需要解决方案的文件夹。**项目**面板随后以**文件夹视图**显示其中的文件（不含 `<mrk id="m1" translate="no">node_modules</mrk>`），面板标题会注明。面板的**在解决方案和可用视图之间切换**按钮在文件夹与其中找到的解决方案之间切换。</target>
       </segment>
     </unit>
     <unit id="u-952358473f38" name="open-a-folder/261c6d30011d" its:tool="Claude" lx:written="fb2102636be6">
@@ -14399,9 +14399,9 @@
         <target>Node 项目</target>
       </segment>
     </unit>
-    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude" lx:written="524f5fb438d4">
+    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude Opus 5.6" lx:written="524f5fb438d4">
       <segment state="translated">
-        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch Views** offers to create one.</source>
+        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch between solutions and available views** offers to create one.</source>
         <target>OpenDevelop 还有 Node 项目（`<mrk id="m1" translate="no">.nodeproj</mrk>`）。在含有 `<mrk id="m2" translate="no">package.json</mrk>` 的文件夹中，**在解决方案和可用视图之间切换**按钮会提供创建此类项目的选项。</target>
       </segment>
     </unit>
@@ -14702,7 +14702,7 @@
     <unit id="u-3beb402dd3e8" name="the-startup-project/c28127aff02f" its:tool="Claude" lx:written="13d87fc4bb26">
       <segment state="translated">
         <source>F5 debugs every project that is set to **Start**, not only the first one. **Stop** ends all of them, and **Restart** builds and starts them all again. See [Debug several programs](debugging.md#debug-several-programs). Only one web page and one Android app are debugged in a run; the other pages open in your normal browser, and another Android app runs without the debugger. The Debug output names the page that is not debugged.</source>
-        <target>F5 调试所有设为 **Start** 的项目，而不只是第一个。**停止**结束所有项目，**重新启动**则重新生成并启动全部。参见[同时调试多个程序](debugging.md#debug-several-programs)。一次运行中只调试一个网页和一个 Android 应用；其他页面在你的常规浏览器中打开，另一个 Android 应用不带调试器运行。“调试”输出会指明未被调试的页面。</target>
+        <target>F5 调试所有设为**启动**的项目，而不只是第一个。**停止**结束所有项目，**重新启动**则重新生成并启动全部。参见[同时调试多个程序](debugging.md#debug-several-programs)。一次运行中只调试一个网页和一个 Android 应用；其他页面在你的常规浏览器中打开，另一个 Android 应用不带调试器运行。“调试”输出会指明未被调试的页面。</target>
       </segment>
     </unit>
     <unit id="u-6b2a8f000b13" name="the-startup-project/657ef6c05ebe" its:tool="Claude" lx:written="99ff815f8539">
@@ -15354,7 +15354,7 @@
     <unit id="u-3c7f10ee8958" name="replace/7e7418c89470" its:tool="Claude" lx:written="84e318707fc4">
       <segment state="translated">
         <source>The window itself, with its **Replace** and **Replace All** buttons, was not opened for this page.</source>
-        <target>带**替换**和**替换所有**按钮的窗口本身，在撰写本页时没有打开过。</target>
+        <target>带**替换**和**全部替换**按钮的窗口本身，在撰写本页时没有打开过。</target>
       </segment>
     </unit>
   </file>

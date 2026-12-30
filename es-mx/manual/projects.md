@@ -29,7 +29,7 @@ Los proyectos de C++ (`.vcxproj`) son la excepción. Necesitan un complemento y 
 
 ## Abrir una carpeta {#open-a-folder}
 
-**Archivo > Abrir > Carpeta** abre una carpeta que no necesita una solución. El panel **Proyectos** muestra entonces una **Vista de carpeta** de sus archivos, sin `node_modules`, y el título del panel lo indica. El botón **Cambiar entre soluciones y vistas disponibles** del panel cambia entre la carpeta y las soluciones que se encuentran en ella.
+**Archivo > Abrir > Abrir carpeta** abre una carpeta que no necesita una solución. El panel **Proyectos** muestra entonces una **Vista de carpeta** de sus archivos, sin `node_modules`, y el título del panel lo indica. El botón **Cambiar entre soluciones y vistas disponibles** del panel cambia entre la carpeta y las soluciones que se encuentran en ella.
 
 La vista de carpeta sigue los archivos y carpetas que otros programas crean, cambian de nombre o eliminan, así que no necesita **Actualizar**. Lo comprobé en macOS con Apple silicon, no en Windows ni en Linux.
 

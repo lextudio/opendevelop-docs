@@ -8867,6 +8867,16 @@ la opción desactivada, **Paso a paso por instrucciones** entra [en las bibliote
         <source>This was tried on Windows, and so was copying text to Notepad and back. I did not try it on macOS and Linux.</source>
       </segment>
     </unit>
+    <unit id="u-cc82e7bfca2a" name="#insert-and-overwrite">
+      <segment state="initial">
+        <source>Insert and overwrite</source>
+      </segment>
+    </unit>
+    <unit id="u-166726124293" name="insert-and-overwrite/0845325b3d2d">
+      <segment state="initial">
+        <source>The status bar shows **INS** while typing inserts text, and **OVR** while it overwrites the text after the caret. The Insert key switches between the two, as in Visual Studio. Mac keyboards have no Insert key. I have not tried this yet.</source>
+      </segment>
+    </unit>
     <unit id="u-4f8267679e0f" name="#find-and-replace">
       <segment state="initial">
         <source>Find and replace</source>
@@ -12653,12 +12663,10 @@ Assistant, más antiguo, está en desuso.</target>
         <target>Abrir una carpeta</target>
       </segment>
     </unit>
-    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude" lx:written="9000d6a81b87">
+    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude Opus 5.6" lx:written="2a4db44eb486">
       <segment state="translated">
-        <source>**File &gt; Open &gt; Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch Views** button of the pad moves between the folder and the solutions found in it.</source>
-        <target>**Archivo &gt; Abrir &gt; Carpeta** abre una carpeta que no necesita una solución. El panel **Proyectos** muestra entonces una **Vista de
-carpeta** de sus archivos, sin `<mrk id="m1" translate="no">node_modules</mrk>`, y el título del panel lo indica. El botón **Cambiar entre soluciones y vistas disponibles** del panel cambia
-entre la carpeta y las soluciones que contiene.</target>
+        <source>**File &gt; Open &gt; Open Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch between solutions and available views** button of the pad moves between the folder and the solutions found in it.</source>
+        <target>**Archivo &gt; Abrir &gt; Abrir carpeta** abre una carpeta que no necesita una solución. El panel **Proyectos** muestra entonces una **Vista de carpeta** de sus archivos, sin `<mrk id="m1" translate="no">node_modules</mrk>`, y el título del panel lo indica. El botón **Cambiar entre soluciones y vistas disponibles** del panel cambia entre la carpeta y las soluciones que contiene.</target>
       </segment>
     </unit>
     <unit id="u-952358473f38" name="open-a-folder/261c6d30011d" its:tool="Claude" lx:written="0fd8a2073233">
@@ -12740,9 +12748,9 @@ como el único archivo `<mrk id="m1" translate="no">.cs</mrk>` de este tipo en s
         <target>Proyectos de Node</target>
       </segment>
     </unit>
-    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude" lx:written="5598e3e0c857">
+    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude Opus 5.6" lx:written="5598e3e0c857">
       <segment state="translated">
-        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch Views** offers to create one.</source>
+        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch between solutions and available views** offers to create one.</source>
         <target>OpenDevelop también tiene proyectos de Node (`<mrk id="m1" translate="no">.nodeproj</mrk>`). En una carpeta con un `<mrk id="m2" translate="no">package.json</mrk>`, **Cambiar entre soluciones y vistas disponibles** ofrece crear uno.</target>
       </segment>
     </unit>

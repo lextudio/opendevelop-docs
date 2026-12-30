@@ -29,7 +29,7 @@ C++-projektit (`.vcxproj`) ovat poikkeus. Ne tarvitsevat apuohjelman ja toimivat
 
 ## Avaa kansio {#open-a-folder}
 
-**Tiedosto > Avaa > Kansio** avaa kansion, joka ei tarvitse ratkaisua. **Projektit**-paneelissa näkyy silloin kansion tiedostojen **Kansionäkymä** ilman kansiota `node_modules`, ja paneelin otsikko kertoo tämän. Paneelin **Switch Views** -painike vaihtaa kansion ja siitä löytyneiden ratkaisujen välillä.
+**Tiedosto > Avaa > Avaa kansio** avaa kansion, joka ei tarvitse ratkaisua. **Projektit**-paneelissa näkyy silloin kansion tiedostojen **Kansionäkymä** ilman kansiota `node_modules`, ja paneelin otsikko kertoo tämän. Paneelin **Vaihda ratkaisujen ja käytettävissä olevien näkymien välillä** -painike vaihtaa kansion ja siitä löytyneiden ratkaisujen välillä.
 
 Kansionäkymä seuraa tiedostoja ja kansioita, joita muut ohjelmat luovat, nimeävät uudelleen tai poistavat, joten et tarvitse komentoa **Päivitä**. Tarkistin tämän macOS:ssä Apple-sirulla, en Windowsissa tai Linuxissa.
 
@@ -54,7 +54,7 @@ Kokeilin tätä pienellä ohjelmalla version 6.0.0 testiversiossa macOS:ssä App
 
 ## Node-projektit {#node-projects}
 
-OpenDevelopissa on myös Node-projekteja (`.nodeproj`). Jos kansiossa on `package.json`, **Switch Views** tarjoaa sellaisen luomista.
+OpenDevelopissa on myös Node-projekteja (`.nodeproj`). Jos kansiossa on `package.json`, **Vaihda ratkaisujen ja käytettävissä olevien näkymien välillä** tarjoaa sellaisen luomista.
 
 Uusi projekti latautuu macOS:ssä. En tarkistanut Windowsia enkä Linuxia.
 

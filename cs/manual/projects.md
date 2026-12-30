@@ -29,7 +29,7 @@ Výjimkou jsou projekty C++ (`.vcxproj`). Potřebují doplněk a fungují jen ve
 
 ## Otevření složky {#open-a-folder}
 
-Příkaz **Soubor > Otevřít > Složka** otevře složku, která nepotřebuje řešení. Panel **Projekty** potom ukazuje **Zobrazení složky** s jejími soubory, bez `node_modules`, a uvádí to i název panelu. Tlačítko **Switch Views** v panelu přepíná mezi složkou a řešeními, která v ní byla nalezena.
+Příkaz **Soubor > Otevřít > Otevřít složku** otevře složku, která nepotřebuje řešení. Panel **Projekty** potom ukazuje **Zobrazení složky** s jejími soubory, bez `node_modules`, a uvádí to i název panelu. Tlačítko **Přepnout mezi řešeními a dostupnými zobrazeními** v panelu přepíná mezi složkou a řešeními, která v ní byla nalezena.
 
 Zobrazení složky sleduje soubory a složky, které vytvoří, přejmenují nebo odstraní jiné programy, takže nepotřebujete příkaz **Aktualizovat**. Ověřeno v macOS s čipem Apple, ne ve Windows ani v Linuxu.
 
@@ -54,7 +54,7 @@ Vyzkoušeno s malým programem v testovací verzi 6.0.0 v macOS s čipem Apple: 
 
 ## Projekty Node {#node-projects}
 
-OpenDevelop podporuje také projekty Node (`.nodeproj`). Ve složce se souborem `package.json` nabízí tlačítko **Switch Views** vytvoření takového projektu.
+OpenDevelop podporuje také projekty Node (`.nodeproj`). Ve složce se souborem `package.json` nabízí tlačítko **Přepnout mezi řešeními a dostupnými zobrazeními** vytvoření takového projektu.
 
 Nový projekt se v macOS načte. Ve Windows a Linuxu to ověřeno nebylo.
 

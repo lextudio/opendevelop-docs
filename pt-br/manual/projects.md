@@ -36,9 +36,7 @@ Os projetos C++ (`.vcxproj`) são a exceção. Eles precisam de um suplemento e 
 
 ## Abrir uma pasta {#open-a-folder}
 
-**Arquivo > Abrir > Pasta** abre uma pasta que não precisa de solução. O painel **Projetos** mostra então uma **Exibição de
-Pasta** dos arquivos dela, sem `node_modules`, e o título do painel informa isso. O botão **Alternar entre soluções e exibições disponíveis** do painel alterna
-entre a pasta e as soluções encontradas nela.
+**Arquivo > Abrir > Abrir Pasta** abre uma pasta que não precisa de solução. O painel **Projetos** mostra então uma **Exibição de Pasta** dos arquivos dela, sem `node_modules`, e o título do painel informa isso. O botão **Alternar entre soluções e exibições disponíveis** do painel alterna entre a pasta e as soluções encontradas nela.
 
 A Exibição de Pasta acompanha os arquivos e pastas que outros programas criam, renomeiam ou excluem, então você não precisa de
 **Atualizar**. Verifiquei isso no macOS com Apple silicon, não no Windows nem no

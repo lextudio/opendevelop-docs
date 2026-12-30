@@ -7389,7 +7389,7 @@
     <unit id="u-c0f902b1bd3b" name="chat/0f0f741caba8" its:tool="Claude" lx:written="71c3d25d03ae">
       <segment state="translated">
         <source>You can also give the agents your own MCP servers, once for all of them, in **Tools &gt; Options &gt; Tools &gt; MCP Servers**. A `<mrk id="m1" translate="no">.mcp.json</mrk>` file in the folder of the open solution adds its servers when you [trust the folder](workspace-<mrk id="m2" translate="no">trust.md</mrk>). I have not tried this.</source>
-        <target>你也可以在**工具 &gt; 選項 &gt; 工具 &gt; MCP Servers** 中加入自己的 MCP 伺服器，設定一次，所有代理程式都能使用。開啟的方案資料夾中的 `<mrk id="m1" translate="no">.mcp.json</mrk>` 檔案，在你[信任該資料夾](workspace-<mrk id="m2" translate="no">trust.md</mrk>)後會加入其中的伺服器。我沒有試過。</target>
+        <target>你也可以在**工具 &gt; 選項 &gt; 工具 &gt; MCP 伺服器**中加入自己的 MCP 伺服器，設定一次，所有代理程式都能使用。開啟的方案資料夾中的 `<mrk id="m1" translate="no">.mcp.json</mrk>` 檔案，在你[信任該資料夾](workspace-<mrk id="m2" translate="no">trust.md</mrk>)後會加入其中的伺服器。我沒有試過。</target>
       </segment>
     </unit>
     <unit id="u-54baf8ac661e" name="#ai-code-completion" its:tool="Claude" lx:written="07112850edf5">
@@ -8484,7 +8484,7 @@
     <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude" lx:written="5c0056ba275d">
       <segment state="translated">
         <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
-        <target>**尋找值。** **區域變數**、**自動變數**和**監看式**有一個搜尋列，可以依名稱、值或型別尋找，也會尋找展開的值內部。它平時是隱藏的：在面板中按 Ctrl+F，或在各列旁邊的空白處按右鍵並選擇**尋找**，就會開啟。按 Esc 會關閉它，並重新顯示所有值。值的快顯功能表中的**顯示十六進位值**會改變所有數字的顯示方式。</target>
+        <target>**尋找值。** **區域變數**、**自動變數**和**監看**有一個搜尋列，可以依名稱、值或型別尋找，也會尋找展開的值內部。它平時是隱藏的：在面板中按 Ctrl+F，或在各列旁邊的空白處按右鍵並選擇**尋找**，就會開啟。按 Esc 會關閉它，並重新顯示所有值。值的快顯功能表中的**顯示十六進位值**會改變所有數字的顯示方式。</target>
       </segment>
     </unit>
     <unit id="u-f1549e0cc081" name="more-debugger-windows/b1e7c1b9ec39" its:tool="Claude" lx:written="6b4bf1c1f387">
@@ -13712,7 +13712,7 @@
     <unit id="u-8b088231bce9" name="general/d61849e33e0d" its:tool="Claude" lx:written="6ccee8724ed1">
       <segment state="translated">
         <source>| **Appearance** | The visual style, the status bar and toolbars, and where the document tabs are. |</source>
-        <target>| **外觀效果** | 視覺樣式、狀態列和工具列，以及文件索引標籤的位置。 |</target>
+        <target>| **外觀** | 視覺樣式、狀態列和工具列，以及文件索引標籤的位置。 |</target>
       </segment>
     </unit>
     <unit id="u-35b241b79a70" name="general/353f0da5ff38" its:tool="Claude" lx:written="9e6f626ff066">
@@ -14321,10 +14321,10 @@
         <target>開啟資料夾</target>
       </segment>
     </unit>
-    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude" lx:written="4169481e0581">
+    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude Opus 5.6" lx:written="c9cb5793a616">
       <segment state="translated">
-        <source>**File &gt; Open &gt; Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch Views** button of the pad moves between the folder and the solutions found in it.</source>
-        <target>**檔案 &gt; 開啟 &gt; 目錄**可開啟不需要方案的資料夾。**專案**窗格接著顯示其檔案的**資料夾檢視**（不含 `<mrk id="m1" translate="no">node_modules</mrk>`），窗格標題也會標明。窗格的 **Switch Views** 按鈕在資料夾和其中找到的方案之間切換。</target>
+        <source>**File &gt; Open &gt; Open Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch between solutions and available views** button of the pad moves between the folder and the solutions found in it.</source>
+        <target>**檔案 &gt; 開啟 &gt; 開啟資料夾**可開啟不需要方案的資料夾。**專案**窗格接著顯示其檔案的**資料夾檢視**（不含 `<mrk id="m1" translate="no">node_modules</mrk>`），窗格標題也會標明。窗格的**在方案與可用檢視之間切換**按鈕在資料夾和其中找到的方案之間切換。</target>
       </segment>
     </unit>
     <unit id="u-952358473f38" name="open-a-folder/261c6d30011d" its:tool="Claude" lx:written="d043c731f973">
@@ -14399,10 +14399,10 @@
         <target>Node 專案</target>
       </segment>
     </unit>
-    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude" lx:written="fc69154e779a">
+    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude Opus 5.6" lx:written="04c3cd161dca">
       <segment state="translated">
-        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch Views** offers to create one.</source>
-        <target>OpenDevelop 還有 Node 專案（`<mrk id="m1" translate="no">.nodeproj</mrk>`）。在含有 `<mrk id="m2" translate="no">package.json</mrk>` 的資料夾中，**Switch Views** 會提議建立一個。</target>
+        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch between solutions and available views** offers to create one.</source>
+        <target>OpenDevelop 還有 Node 專案（`<mrk id="m1" translate="no">.nodeproj</mrk>`）。在含有 `<mrk id="m2" translate="no">package.json</mrk>` 的資料夾中，**在方案與可用檢視之間切換**會提議建立一個。</target>
       </segment>
     </unit>
     <unit id="u-983f0a23295f" name="node-projects/b41baea225f9" its:tool="Claude" lx:written="5559b37d6bdd">
@@ -14702,7 +14702,7 @@
     <unit id="u-3beb402dd3e8" name="the-startup-project/c28127aff02f" its:tool="Claude" lx:written="7d23fd4366d6">
       <segment state="translated">
         <source>F5 debugs every project that is set to **Start**, not only the first one. **Stop** ends all of them, and **Restart** builds and starts them all again. See [Debug several programs](debugging.md#debug-several-programs). Only one web page and one Android app are debugged in a run; the other pages open in your normal browser, and another Android app runs without the debugger. The Debug output names the page that is not debugged.</source>
-        <target>F5 會偵錯所有設為 **Start** 的專案，而不只是第一個。**停止**會結束全部，**重新啟動**會重新建置並啟動全部。請見[偵錯多個程式](debugging.md#debug-several-programs)。一次執行中只會偵錯一個網頁和一個 Android 應用程式；其他網頁在一般瀏覽器中開啟，另一個 Android 應用程式在沒有偵錯工具的情況下執行。偵錯輸出會指出未被偵錯的網頁。</target>
+        <target>F5 會偵錯所有設為**啟動**的專案，而不只是第一個。**停止**會結束全部，**重新啟動**會重新建置並啟動全部。請見[偵錯多個程式](debugging.md#debug-several-programs)。一次執行中只會偵錯一個網頁和一個 Android 應用程式；其他網頁在一般瀏覽器中開啟，另一個 Android 應用程式在沒有偵錯工具的情況下執行。偵錯輸出會指出未被偵錯的網頁。</target>
       </segment>
     </unit>
     <unit id="u-6b2a8f000b13" name="the-startup-project/657ef6c05ebe" its:tool="Claude" lx:written="7e032ed3979c">
@@ -15354,7 +15354,7 @@
     <unit id="u-3c7f10ee8958" name="replace/7e7418c89470" its:tool="Claude" lx:written="32f5f800f349">
       <segment state="translated">
         <source>The window itself, with its **Replace** and **Replace All** buttons, was not opened for this page.</source>
-        <target>視窗本身及其**取代**和**取代所有**按鈕，本頁沒有開啟過。</target>
+        <target>視窗本身及其**取代**和**全部取代**按鈕，本頁沒有開啟過。</target>
       </segment>
     </unit>
   </file>
@@ -18990,7 +18990,7 @@
     <unit id="u-462936f0feb6" name="what-works/4bf3ddbff576" its:tool="Claude" lx:written="115cc2756bf7">
       <segment state="translated">
         <source>Look into assemblies with the [decompiler](<mrk id="m1" translate="no">assemblies.md</mrk>). To get the code, right-click the **Source** folder of the assembly and choose **Download Source (<mrk id="m2" translate="no">.zip</mrk>)**. The file has all C# files, but no project file and no resources, so you cannot build it as it is.</source>
-        <target>用[反編譯器](<mrk id="m1" translate="no">assemblies.md</mrk>)查看組件。要取得程式碼，請在組件的**原始程式碼**資料夾上按右鍵，選擇**下載原始碼 (<mrk id="m2" translate="no">.zip</mrk>)**。檔案中有全部 C# 檔案，但沒有專案檔和資源，所以不能直接建置。</target>
+        <target>用[反編譯器](<mrk id="m1" translate="no">assemblies.md</mrk>)查看組件。要取得程式碼，請在組件的**原始碼**資料夾上按右鍵，選擇**下載原始碼 (<mrk id="m2" translate="no">.zip</mrk>)**。檔案中有全部 C# 檔案，但沒有專案檔和資源，所以不能直接建置。</target>
       </segment>
     </unit>
     <unit id="u-c6e004699bd0" name="what-works/87628c67e110" its:tool="Claude" lx:written="00e8a9510f81">

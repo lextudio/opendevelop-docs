@@ -29,7 +29,7 @@ C++-projekt (`.vcxproj`) är undantaget. De kräver ett tillägg och fungerar en
 
 ## Öppna en mapp {#open-a-folder}
 
-**Arkiv > Öppna > Mapp** öppnar en mapp som inte behöver någon lösning. Panelen **Projekt** visar då en **Mappvy** med dess filer, utan `node_modules`, och panelens rubrik anger det. Panelens knapp **Switch Views** växlar mellan mappen och de lösningar som hittades i den.
+**Arkiv > Öppna > Öppna mapp** öppnar en mapp som inte behöver någon lösning. Panelen **Projekt** visar då en **Mappvy** med dess filer, utan `node_modules`, och panelens rubrik anger det. Panelens knapp **Växla mellan lösningar och tillgängliga vyer** växlar mellan mappen och de lösningar som hittades i den.
 
 Mappvyn följer filer och mappar som andra program skapar, byter namn på eller tar bort, så du behöver inte använda **Uppdatera**. Jag kontrollerade detta på macOS med Apple Silicon, inte på Windows eller Linux.
 
@@ -54,7 +54,7 @@ Jag provade detta med ett litet program i en testversion av 6.0.0 på macOS med 
 
 ## Node-projekt {#node-projects}
 
-OpenDevelop har också Node-projekt (`.nodeproj`). I en mapp med en `package.json` erbjuder **Switch Views** att skapa ett.
+OpenDevelop har också Node-projekt (`.nodeproj`). I en mapp med en `package.json` erbjuder **Växla mellan lösningar och tillgängliga vyer** att skapa ett.
 
 Ett nytt projekt läses in på macOS. Jag kontrollerade inte Windows och Linux.
 

@@ -2317,7 +2317,7 @@
         <target>| [Hibakeresés](<mrk id="m1" translate="no">debugging.md</mrk>) | Annak kiderítése, hogy mit csinál egy vagy egyszerre több program |</target>
       </segment>
     </unit>
-    <unit id="u-bdb237370c55" name="features/2af3b92a9f8a" its:tool="Claude Opus 5.6" lx:written="961e869a77f5">
+    <unit id="u-bdb237370c55" name="features/2af3b92a9f8a" its:tool="Claude Opus 5.6" lx:written="49e9bc988c79">
       <segment state="translated">
         <source>| [Decompiler](<mrk id="m1" translate="no">decompiler.md</mrk>) | Open a DLL as a project, and debug it without its source |</source>
         <target>| [Visszafejtő](<mrk id="m1" translate="no">decompiler.md</mrk>) | DLL megnyitása projektként, és hibakeresés benne a forráskódja nélkül |</target>
@@ -2377,7 +2377,7 @@
         <target>**Tesztek:** [egységtesztek](../<mrk id="m1" translate="no">manual/unit</mrk>-<mrk id="m2" translate="no">testing.md</mrk>) keresése, futtatása és hibakeresése.</target>
       </segment>
     </unit>
-    <unit id="u-02ec19c5daf8" name="also-in-the-box/b8ad531ed1a4" its:tool="Claude Opus 5.6" lx:written="b1669f6f52f9">
+    <unit id="u-02ec19c5daf8" name="also-in-the-box/b8ad531ed1a4" its:tool="Claude Opus 5.6" lx:written="41212aa81cbb">
       <segment state="translated">
         <source>**Tools:** [Git](../<mrk id="m1" translate="no">manual/git.md</mrk>), a [terminal](../<mrk id="m2" translate="no">manual/terminal.md</mrk>) and a [decompiler](../<mrk id="m3" translate="no">manual/assemblies.md</mrk>).</source>
         <target>**Eszközök:** [Git](../<mrk id="m1" translate="no">manual/git.md</mrk>), [terminál](../<mrk id="m2" translate="no">manual/terminal.md</mrk>) és [visszafejtő](../<mrk id="m3" translate="no">manual/assemblies.md</mrk>).</target>
@@ -4360,7 +4360,7 @@
         <target>OpenDevelop: ingyenes C#- és <mrk id="m1" translate="no">.NET</mrk>-IDE Windowsra, macOS-re és Linuxra</target>
       </segment>
     </unit>
-    <unit id="u-c9046f7a37ad" name="description" its:tool="Claude Opus 5.6" lx:written="3b1959d5e916">
+    <unit id="u-c9046f7a37ad" name="description" its:tool="Claude Opus 5.6" lx:written="0a183be75be1">
       <segment state="translated">
         <source>A free, open-source C# and <mrk id="m1" translate="no">.NET</mrk> IDE for Windows, macOS and Linux, with visual designers for WPF and Windows Forms, a debugger, Git, NuGet and a decompiler.</source>
         <target>Ingyenes, nyílt forráskódú C#- és <mrk id="m1" translate="no">.NET</mrk>-IDE Windowsra, macOS-re és Linuxra, vizuális tervezőkkel WPF-hez és Windows Formshoz, hibakeresővel, Gittel, NuGettel és visszafejtővel.</target>
@@ -4806,7 +4806,7 @@
         <target>[Összeállítás](<mrk id="m1" translate="no">building.md</mrk>): összeállítási parancsok, konfigurációk, hibák és csomagok.</target>
       </segment>
     </unit>
-    <unit id="u-b3dcecb71904" name="build-run-and-test/8c92515b783f" its:tool="Claude Opus 5.6" lx:written="3fdeb83daf6b">
+    <unit id="u-b3dcecb71904" name="build-run-and-test/8c92515b783f" its:tool="Claude Opus 5.6" lx:written="2ae005c4261d">
       <segment state="translated">
         <source>[Errors and tasks](<mrk id="m1" translate="no">problems.md</mrk>): the Error List and Task List pads.</source>
         <target>[Hibák és tennivalók](<mrk id="m1" translate="no">problems.md</mrk>): a Hibalista és a Feladatlista panel.</target>
@@ -4818,7 +4818,7 @@
         <target>[Hibakeresés](<mrk id="m1" translate="no">debugging.md</mrk>): töréspontok, lépésenkénti végrehajtás, változók és indítási profilok.</target>
       </segment>
     </unit>
-    <unit id="u-d3f109622748" name="build-run-and-test/6c1451fd716a" its:tool="Claude Opus 5.6" lx:written="311e97ce1c74">
+    <unit id="u-d3f109622748" name="build-run-and-test/6c1451fd716a" its:tool="Claude Opus 5.6" lx:written="9a3496d31774">
       <segment state="translated">
         <source>[Unit testing](unit-<mrk id="m1" translate="no">testing.md</mrk>): find, run and debug tests with the Unit Tests pad.</source>
         <target>[Egységtesztelés](unit-<mrk id="m1" translate="no">testing.md</mrk>): tesztek keresése, futtatása és hibakeresése az Egységtesztek panelen.</target>
@@ -5010,7 +5010,7 @@
         <target>Jelölések</target>
       </segment>
     </unit>
-    <unit id="u-c1dd922f920e" name="conventions/f519ff81c5a3" its:tool="Claude Opus 5.6" lx:written="39c60ed3ff3b">
+    <unit id="u-c1dd922f920e" name="conventions/f519ff81c5a3" its:tool="Claude Opus 5.6" lx:written="dd120ecf4ff6">
       <segment state="translated">
         <source>**Build &gt; Build Solution** means: open the **Build** menu and choose **Build Solution**. **Tools &gt; Options** opens the options window; the names after it are the category and the page in that window.</source>
         <target>Az **Összeállítás &gt; Megoldás összeállítása** jelentése: nyissa meg az **Összeállítás** menüt, és válassza a **Megoldás összeállítása** parancsot. Az **Eszközök &gt; Beállítások** parancs a beállítások ablakát nyitja meg; az utána álló nevek az ablakban lévő kategóriát és lapot jelölik.</target>
@@ -7038,67 +7038,67 @@
         <target>| Művelet | Parancs | Billentyűparancs |</target>
       </segment>
     </unit>
-    <unit id="u-2bfde7f2efa3" name="commands/e3c9e62e610f" its:tool="Claude Opus 5.6" lx:written="6d47f2d360b0">
+    <unit id="u-2bfde7f2efa3" name="commands/e3c9e62e610f" its:tool="Claude Opus 5.6" lx:written="b64c37ebc2e3">
       <segment state="translated">
         <source>| Start in the debugger | **Debug &gt; Run** | F5 |</source>
         <target>| Indítás a hibakeresőben | **Hibakeresés &gt; Futtatás** | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="33b315aafeb1">
+    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="1e5a34b03cb1">
       <segment state="translated">
         <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
         <target>| Indítás a hibakereső nélkül | **Hibakeresés &gt; Futtatás hibakereső nélkül** | Ctrl+F5 |</target>
       </segment>
     </unit>
-    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="3af7f26837e6">
+    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="b582e501add5">
       <segment state="translated">
         <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
         <target>| Töréspont beállítása vagy eltávolítása | **Hibakeresés &gt; Töréspont elhelyezése/törlése** | F7 |</target>
       </segment>
     </unit>
-    <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="89c4160ab1ac">
+    <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="6e803af4f083">
       <segment state="translated">
         <source>| Run the line | **Debug &gt; Step over** | F10 |</source>
         <target>| A sor futtatása | **Hibakeresés &gt; Átlépés** | F10 |</target>
       </segment>
     </unit>
-    <unit id="u-6446d9abf358" name="commands/d20253fde43e" its:tool="Claude Opus 5.6" lx:written="049a8032fd2d">
+    <unit id="u-6446d9abf358" name="commands/d20253fde43e" its:tool="Claude Opus 5.6" lx:written="c80c95b4c161">
       <segment state="translated">
         <source>| Go into the method it calls | **Debug &gt; Step into** | F11 |</source>
         <target>| Belépés a sorban hívott metódusba | **Hibakeresés &gt; Belépés** | F11 |</target>
       </segment>
     </unit>
-    <unit id="u-20a2f0f3d9b5" name="commands/a356ec82f98b" its:tool="Claude Opus 5.6" lx:written="023632f5347e">
+    <unit id="u-20a2f0f3d9b5" name="commands/a356ec82f98b" its:tool="Claude Opus 5.6" lx:written="d9b0b51986fd">
       <segment state="translated">
         <source>| Finish the method and stop in its caller | **Debug &gt; Step out** | Shift+F11 |</source>
         <target>| A metódus befejezése és megállás a hívójában | **Hibakeresés &gt; Kilépés** | Shift+F11 |</target>
       </segment>
     </unit>
-    <unit id="u-4ae368ccb789" name="commands/2c40b3942903" its:tool="Claude Opus 5.6" lx:written="1bbb2c0bed18">
+    <unit id="u-4ae368ccb789" name="commands/2c40b3942903" its:tool="Claude Opus 5.6" lx:written="c1895760e6c8">
       <segment state="translated">
         <source>| Run to the next breakpoint | **Debug &gt; Continue debugging** | F5 |</source>
         <target>| Futtatás a következő töréspontig | **Hibakeresés &gt; Hibakeresés folytatása** | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-389da9451f9c" name="commands/c3b364387db9" its:tool="Claude Opus 5.6" lx:written="5091c74710cf">
+    <unit id="u-389da9451f9c" name="commands/c3b364387db9" its:tool="Claude Opus 5.6" lx:written="6a1a21fece30">
       <segment state="translated">
         <source>| Stop a running program where it is | **Debug &gt; Break** | |</source>
         <target>| A futó program megállítása ott, ahol éppen tart | **Hibakeresés &gt; Megszakítás** | |</target>
       </segment>
     </unit>
-    <unit id="u-806332bca084" name="commands/814934debd2d" its:tool="Claude Opus 5.6" lx:written="92ce662d5270">
+    <unit id="u-806332bca084" name="commands/814934debd2d" its:tool="Claude Opus 5.6" lx:written="9495f4013ceb">
       <segment state="translated">
         <source>| End the program | **Debug &gt; Stop process** | Shift+F5 |</source>
         <target>| A program befejezése | **Hibakeresés &gt; Folyamat leállítása** | Shift+F5 |</target>
       </segment>
     </unit>
-    <unit id="u-1169098736ee" name="commands/74548dd724e7" its:tool="Claude Opus 5.6" lx:written="0fc0afd6d687">
+    <unit id="u-1169098736ee" name="commands/74548dd724e7" its:tool="Claude Opus 5.6" lx:written="11303c120f5a">
       <segment state="translated">
         <source>| End debugging and let the program run on | **Debug &gt; Detach** | |</source>
         <target>| A hibakeresés befejezése, miközben a program tovább fut | **Hibakeresés &gt; Leválasztás** | |</target>
       </segment>
     </unit>
-    <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="d922b00ce39f">
+    <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="decfa56b423d">
       <segment state="translated">
         <source>While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.</source>
         <target>Amíg a program áll, a szerkesztő helyi menüjében a **Futtatás a kurzorig** és az **Aktuális utasítás beállítása** parancs is megtalálható.</target>
@@ -7146,7 +7146,7 @@
         <target>A program vizsgálata</target>
       </segment>
     </unit>
-    <unit id="u-559ceca8da42" name="look-at-the-program/e0d12bcc166b" its:tool="Claude Opus 5.6" lx:written="e788bf8082dc">
+    <unit id="u-559ceca8da42" name="look-at-the-program/e0d12bcc166b" its:tool="Claude Opus 5.6" lx:written="c1e78deb3127">
       <segment state="translated">
         <source>These pads are in the **View &gt; Debug** menu:</source>
         <target>Ezek a panelek a **Nézet &gt; Hibakeresés** menüben találhatók:</target>
@@ -7170,7 +7170,7 @@
         <target>| **Figyelő** | Az Ön által megadott kifejezések |</target>
       </segment>
     </unit>
-    <unit id="u-b1ea76b8829a" name="look-at-the-program/2c6fdde88241" its:tool="Claude Opus 5.6" lx:written="0afb3c45ad08">
+    <unit id="u-b1ea76b8829a" name="look-at-the-program/2c6fdde88241" its:tool="Claude Opus 5.6" lx:written="a2eed459501a">
       <segment state="translated">
         <source>| **Callstack** | The calls that led to the current line; double-click one to go to it |</source>
         <target>| **Hívási verem** | Az aktuális sorhoz vezető hívások; duplán kattintva egy hívásra odaugorhat |</target>
@@ -7200,7 +7200,7 @@
         <target>Mit indítson az F5</target>
       </segment>
     </unit>
-    <unit id="u-6274b4c62bc2" name="choose-what-f5-starts/da62307b4826" its:tool="Claude Opus 5.6" lx:written="237e5f61f2c8">
+    <unit id="u-6274b4c62bc2" name="choose-what-f5-starts/da62307b4826" its:tool="Claude Opus 5.6" lx:written="174100391381">
       <segment state="translated">
         <source>F5 starts the startup project, which you set with **Project &gt; Set as StartUp Project**. The list on the Debug toolbar has the profiles from its `<mrk id="m1" translate="no">Properties/launchSettings.json</mrk>`, which set arguments, environment variables and URLs. For a project that targets several platforms, it also decides which one runs.</source>
         <target>Az F5 az indítási projektet indítja el, amelyet a **Projekt &gt; Beállítás indítási projektként** paranccsal adhat meg. A Hibakeresés eszköztár listája a projekt `<mrk id="m1" translate="no">Properties/launchSettings.json</mrk>` fájljában lévő profilokat tartalmazza, amelyek argumentumokat, környezeti változókat és URL-címeket állítanak be. Ha a projekt több platformot céloz, a lista azt is eldönti, melyik fusson.</target>
@@ -7218,7 +7218,7 @@
         <target>Hibakeresés egy már futó programban</target>
       </segment>
     </unit>
-    <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="bbf6ce6d7d1c">
+    <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="7d20f2e1713c">
       <segment state="translated">
         <source>**Debug &gt; Attach to Process** connects the debugger to a running <mrk id="m1" translate="no">.NET</mrk> program. **Debug &gt; Debug executable** starts a program that is not part of the solution. You can also attach while you already debug a program.</source>
         <target>A **Hibakeresés &gt; Csatlakozás folyamathoz** parancs egy futó <mrk id="m1" translate="no">.NET</mrk>-programhoz csatlakoztatja a hibakeresőt. A **Hibakeresés &gt; Végrehajtható fájl hibakeresése** parancs olyan programot indít el, amely nem része a megoldásnak. Akkor is csatlakozhat, ha már hibakeresést végez egy másik programban.</target>
@@ -7236,13 +7236,13 @@
         <target>| Parancs | Olyan program, amelyhez Ön csatlakozott | Olyan program, amelyet az OpenDevelop indított |</target>
       </segment>
     </unit>
-    <unit id="u-05653e0602f7" name="debug-something-that-already-runs/3282fbc2872d" its:tool="Claude Opus 5.6" lx:written="14dd4be1ad4a">
+    <unit id="u-05653e0602f7" name="debug-something-that-already-runs/3282fbc2872d" its:tool="Claude Opus 5.6" lx:written="a739b008a84a">
       <segment state="translated">
         <source>| **Debug &gt; Stop process** | Runs on | Ends |</source>
         <target>| **Hibakeresés &gt; Folyamat leállítása** | Tovább fut | Befejeződik |</target>
       </segment>
     </unit>
-    <unit id="u-7ca63c462c51" name="debug-something-that-already-runs/d85cfb741228" its:tool="Claude Opus 5.6" lx:written="c1931becbb4f">
+    <unit id="u-7ca63c462c51" name="debug-something-that-already-runs/d85cfb741228" its:tool="Claude Opus 5.6" lx:written="547c462ad68e">
       <segment state="translated">
         <source>| **Debug &gt; Detach** | Runs on | Runs on |</source>
         <target>| **Hibakeresés &gt; Leválasztás** | Tovább fut | Tovább fut |</target>
@@ -7254,7 +7254,7 @@
         <target>Mindkettő az összes olyan programra hat, amelyben hibakeresést végez. A csatlakoztatott program akkor is tovább fut, ha bezárja az OpenDevelopot. A két parancsot macOS-en próbáltam ki konzolalkalmazásokkal, Windowson és Linuxon nem, és az OpenDevelop bezárását sem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-b46f0955bf44" name="debug-something-that-already-runs/99cd9d332674" its:tool="Claude Opus 5.6" lx:written="7419b337e9a0">
+    <unit id="u-b46f0955bf44" name="debug-something-that-already-runs/99cd9d332674" its:tool="Claude Opus 5.6" lx:written="0977cf140019">
       <segment state="translated">
         <source>**Debug &gt; Reattach to Process** attaches again to the last program, also when it was started again in the meantime. I tried it with a console app on macOS.</source>
         <target>A **Hibakeresés &gt; Újracsatlakozás a folyamathoz** parancs ismét a legutóbbi programhoz csatlakozik, akkor is, ha azt közben újraindították. macOS-en próbáltam ki egy konzolalkalmazással.</target>
@@ -7266,13 +7266,13 @@
         <target>Hibakeresés több programban</target>
       </segment>
     </unit>
-    <unit id="u-a4aacdff0a6b" name="debug-several-programs/696bac45329f" its:tool="Claude Opus 5.6" lx:written="14a055293c80">
+    <unit id="u-a4aacdff0a6b" name="debug-several-programs/696bac45329f" its:tool="Claude Opus 5.6" lx:written="013e9103bfff">
       <segment state="translated">
         <source>The debugger can debug more than one program at a time, for example several [startup projects](<mrk id="m1" translate="no">projects.md</mrk>#the-startup-project), the services of an [Aspire](<mrk id="m2" translate="no">aspire.md</mrk>) app, or a process that you attach to while you debug. When one program stops, the others are paused as well, and **Continue** runs them all on. To let the others run, clear **Break all programs when one of them stops** in **Tools &gt; Options &gt; Debugging**. I did not try this pause.</source>
         <target>A hibakereső egyszerre több programot is kezelhet, például több [indítási projektet](<mrk id="m1" translate="no">projects.md</mrk>#the-startup-project), egy [Aspire](<mrk id="m2" translate="no">aspire.md</mrk>)-alkalmazás szolgáltatásait vagy egy olyan folyamatot, amelyhez hibakeresés közben csatlakozik. Ha az egyik program megáll, a többi is szünetel, a **Folytatás** parancs pedig mindegyiket továbbfuttatja. Ha azt szeretné, hogy a többi tovább fusson, törölje a jelölést a **Minden program megállítása, ha az egyik megáll** jelölőnégyzetből az **Eszközök &gt; Beállítások &gt; Hibakeresés** lapon. Ezt a szüneteltetést nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-e33401bd143b" name="debug-several-programs/a986939adad4" its:tool="Claude Opus 5.6" lx:written="0227d59af9c0">
+    <unit id="u-e33401bd143b" name="debug-several-programs/a986939adad4" its:tool="Claude Opus 5.6" lx:written="f43be1e09b18">
       <segment state="translated">
         <source>The debugger pads, **Continue** and the step commands follow one program. To choose it, use the list of processes on the Debug toolbar, or double-click it in the **Processes** window. If another program stops while you look at a stopped one, the IDE shows it after you continue.</source>
         <target>A hibakereső paneljei, a **Folytatás** parancs és a léptetőparancsok egyetlen programot követnek. A programot a Hibakeresés eszköztáron lévő folyamatlistában választhatja ki, vagy a **Folyamatok** ablakban duplán rákattintva. Ha egy másik program akkor áll meg, amikor egy már megállított programot vizsgál, az IDE a folytatás után jeleníti meg.</target>
@@ -7320,7 +7320,7 @@
         <target>Szüneteltesse a programot, például egy töréspontnál.</target>
       </segment>
     </unit>
-    <unit id="u-3383a21b839e" name="decompiled-code/ac081794822a" its:tool="Claude Opus 5.6" lx:written="8fed213f2e4d">
+    <unit id="u-3383a21b839e" name="decompiled-code/ac081794822a" its:tool="Claude Opus 5.6" lx:written="0e4a103b67d3">
       <segment state="translated">
         <source>The **Callstack** window leaves out the frames of libraries. Right-click in it and choose **Show External Code**. The decompiled frame in which the program stopped is always in the list.</source>
         <target>A **Hívási verem** ablak kihagyja a kódtárak kereteit. Kattintson benne a jobb gombbal, és válassza a **Külső kód megjelenítése** parancsot. Az a visszafejtett keret, amelyben a program megállt, mindig szerepel a listában.</target>
@@ -7344,13 +7344,13 @@
         <target>A lapon egy lakat látható, a név után pedig a **[visszafejtett]** felirat, és a kódtár megjelenik a **Projektek** panelen. A kódot olvashatja, de nem módosíthatja. A töréspontok akkor is működnek, ha újra elindítja a programot. Ha a hibakereső megtalálja a kódtár eredeti szimbólumait és forráskódját, azokat jeleníti meg, és nem végez visszafejtést.</target>
       </segment>
     </unit>
-    <unit id="u-53bf1ba6f1ae" name="decompiled-code/6155731e4e8f" its:tool="Claude Opus 5.6" lx:written="5cea9b497114">
+    <unit id="u-53bf1ba6f1ae" name="decompiled-code/6155731e4e8f" its:tool="Claude Opus 5.6" lx:written="23bf3025e571">
       <segment state="translated">
         <source>You can also right-click a library in the **Loaded modules** window and choose **Open Decompiled Code**. See [Read an assembly without its source](<mrk id="m1" translate="no">assemblies.md</mrk>).</source>
         <target>A **Betöltött modulok** ablakban is kattinthat a jobb gombbal egy kódtárra, majd kiválaszthatja a **Visszafejtett kód megnyitása** parancsot. Lásd: [Szerelvény olvasása a forráskódja nélkül](<mrk id="m1" translate="no">assemblies.md</mrk>).</target>
       </segment>
     </unit>
-    <unit id="u-2531f09eceed" name="decompiled-code/3498aba784f4" its:tool="Claude Opus 5.6" lx:written="61d0adf8b34f">
+    <unit id="u-2531f09eceed" name="decompiled-code/3498aba784f4" its:tool="Claude Opus 5.6" lx:written="ce58178604a4">
       <segment state="translated">
         <source>**Step Into** goes into the code of a library only when **Use 'Just My Code' feature for stepping** is off in **Tools &gt; Options &gt; Debugging**. It is on by default, and then **Step Into** stays in your own code. With the option off, the debugger also stops in small helpers of .NET; **Step Out** brings you back.</source>
         <target>A **Belépés** parancs csak akkor lép be egy kódtár kódjába, ha **A „Csak a saját kód” funkció használata a lépésenkénti végrehajtáskor** beállítás ki van kapcsolva az **Eszközök &gt; Beállítások &gt; Hibakeresés** lapon. Alapértelmezés szerint be van kapcsolva, és ekkor a **Belépés** parancs a saját kódjában marad. Ha a beállítás ki van kapcsolva, a hibakereső a .NET kis segédmetódusaiban is megáll; a **Kilépés** paranccsal térhet vissza.</target>
@@ -7368,7 +7368,7 @@
         <target>Ha nem nyílik meg kód:</target>
       </segment>
     </unit>
-    <unit id="u-bb081540d602" name="decompiled-code/58cf5777d700" its:tool="Claude Opus 5.6" lx:written="30efceec520f">
+    <unit id="u-bb081540d602" name="decompiled-code/58cf5777d700" its:tool="Claude Opus 5.6" lx:written="a1d6ffff8ec9">
       <segment state="translated">
         <source>**Decompile code without symbols while debugging** may be off in **Tools &gt; Options &gt; Decompiler**. The status bar then says so.</source>
         <target>Lehet, hogy a **Szimbólumok nélküli kód visszafejtése hibakereséskor** beállítás ki van kapcsolva az **Eszközök &gt; Beállítások &gt; Visszafejtő** lapon. Ilyenkor az állapotsor jelzi ezt.</target>
@@ -7404,7 +7404,7 @@
         <target>Állítsa össze a C++-kódtárat hibakeresési információkkal, és tartsa meg a `<mrk id="m1" translate="no">.pdb</mrk>` fájlját.</target>
       </segment>
     </unit>
-    <unit id="u-30568f43d77c" name="native-code/9989f766d09b" its:tool="Claude Opus 5.6" lx:written="b7872fdeffb2">
+    <unit id="u-30568f43d77c" name="native-code/9989f766d09b" its:tool="Claude Opus 5.6" lx:written="cec1d266172b">
       <segment state="translated">
         <source>Open the options of the C# project with **Project &gt; Project Options**. On the **Debug** page, select **Debug native code too (C++, on Windows x64)**. It is off by default.</source>
         <target>Nyissa meg a C#-projekt beállításait a **Projekt &gt; Projektbeállítások** paranccsal. A **Hibakeresés** lapon jelölje be **A natív kód hibakeresése is (C++, Windows x64 rendszeren)** beállítást. Alapértelmezés szerint ki van kapcsolva.</target>
@@ -7416,7 +7416,7 @@
         <target>Állítson be töréspontokat a `<mrk id="m1" translate="no">.cs</mrk>` és a `<mrk id="m2" translate="no">.cpp</mrk>` fájlokban, és nyomja le az F5 billentyűt.</target>
       </segment>
     </unit>
-    <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="b2f8d116ad13">
+    <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="39395ae63f4b">
       <segment state="translated">
         <source>The **Callstack** window then shows the calls of both languages in one list. The local variables and parameters of C++ functions are shown with their structures, and **Step into**, **Step over** and **Step out** go from C# into C++ and back.</source>
         <target>A **Hívási verem** ablak ekkor egyetlen listában mutatja mindkét nyelv hívásait. A C++-függvények helyi változói és paraméterei a struktúrájukkal együtt jelennek meg, a **Belépés**, az **Átlépés** és a **Kilépés** parancs pedig a C#-ból a C++-ba és vissza is átlép.</target>
@@ -7458,7 +7458,7 @@
         <target>A C++-kódban lévő töréspontnak nem lehet feltétele.</target>
       </segment>
     </unit>
-    <unit id="u-e7a57ed932e6" name="native-code/92e7048fef40" its:tool="Claude Opus 5.6" lx:written="fd4e585692e8">
+    <unit id="u-e7a57ed932e6" name="native-code/92e7048fef40" its:tool="Claude Opus 5.6" lx:written="29be25b03e5c">
       <segment state="translated">
         <source>Hot Reload is off. The **Debug** output says so.</source>
         <target>A Hot Reload ki van kapcsolva. Ezt a **Hibakeresés** kimenet jelzi.</target>
@@ -7500,13 +7500,13 @@
         <target>A kód módosítása futás közben</target>
       </segment>
     </unit>
-    <unit id="u-84177807689d" name="change-code-while-it-runs/0d1166536f63" its:tool="Claude Opus 5.6" lx:written="6b2cb8ced829">
+    <unit id="u-84177807689d" name="change-code-while-it-runs/0d1166536f63" its:tool="Claude Opus 5.6" lx:written="5dc8dbd3b274">
       <segment state="translated">
         <source>**Debug &gt; Start Hot Reload** starts the program with Hot Reload, if the kind of project supports it. Edit the code, then choose **Debug &gt; Apply Hot Reload Changes**. **Tools &gt; Options &gt; Debugging &gt; General** can apply changes each time you save. Hot Reload is off while you [debug C++ code too](<mrk id="m1" translate="no">#native</mrk>-code).</source>
         <target>A **Hibakeresés &gt; Hot Reload indítása** parancs a Hot Reload funkcióval indítja el a programot, ha a projekt típusa támogatja. Szerkessze a kódot, majd válassza a **Hibakeresés &gt; Hot Reload-módosítások alkalmazása** parancsot. Az **Eszközök &gt; Beállítások &gt; Hibakeresés &gt; Általános** lapon beállíthatja, hogy a módosítások minden mentéskor érvénybe lépjenek. A Hot Reload ki van kapcsolva, amíg [C++-kódban is hibakeresést végez](<mrk id="m1" translate="no">#native</mrk>-code).</target>
       </segment>
     </unit>
-    <unit id="u-d0fef8a3f5b8" name="change-code-while-it-runs/af1386487f18" its:tool="Claude Opus 5.6" lx:written="ab314262e4a2">
+    <unit id="u-d0fef8a3f5b8" name="change-code-while-it-runs/af1386487f18" its:tool="Claude Opus 5.6" lx:written="3a6f6dd8dd19">
       <segment state="translated">
         <source>C# Hot Reload also works after **Debug &gt; Attach to Process** if the program was started with the environment variable `DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. I tried it on macOS with a console app: a change that was not saved was applied. It has not run on Linux. When the program cannot take edits, for example because the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. For containers, see [Container Manager](extra-addins.md#container-manager).</source>
         <target>A C# Hot Reload a **Hibakeresés &gt; Csatlakozás folyamathoz** parancs után is működik, ha a program a `DOTNET_MODIFIABLE_ASSEMBLIES=debug` környezeti változóval indult, és megegyezik a projekt kimeneti mappájában lévő builddel. macOS-en próbáltam ki egy konzolalkalmazással: egy nem mentett módosítás is érvénybe lépett. Linuxon még nem futott. Ha a program nem tud módosításokat fogadni, például mert hiányzik a változó, a **Hibakeresés** kimenetben megjelenik egy „No Hot Reload:” kezdetű sor, amely megadja az okot. A tárolókról lásd: [Container Manager](extra-addins.md#container-manager).</target>
@@ -7560,7 +7560,7 @@
         <target>A **Regiszterek** ablak a vektorregisztereket és a lebegőpontos vezérlőregisztereket is tartalmazza: ARM64-en a `V0`–`V31`, x64-en az `XMM0`–`XMM15` regisztereket. A 32 bites x86-programoknál nincsenek ilyenek. Csak akkor láthatók, ha a hívási verem legfelső kerete van kijelölve. A vektorregiszterek elemleírása double, float és egész értékként is megjeleníti a tartalmat. A `V0`–`V31` regisztereket Apple-chipes macOS-en láttam; az x64-et nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-bd62fe0ef333" name="more-debugger-windows/63fb898ec4a5" its:tool="Claude Opus 5.6" lx:written="3a436ae385a9">
+    <unit id="u-bd62fe0ef333" name="more-debugger-windows/63fb898ec4a5" its:tool="Claude Opus 5.6" lx:written="8c48f827a474">
       <segment state="translated">
         <source>**Console programs in the Terminal.** A console program that you debug runs in the **Terminal** pad, where you can type its input. The pad stays in front while you debug and after the program ends. To have the output in the **Debug** output instead, turn off **Run console programs in the Terminal window, which takes their input** in **Tools &gt; Options &gt; Debugging**. If the program could not be started, the **Debug** output comes to the front instead, with the reason. I did not try a program that cannot be started.</source>
         <target>**Konzolos programok a terminálban.** A hibakereséssel futtatott konzolos program a **Terminál** panelen fut, ahol beírhatja a bemenetét. A panel a hibakeresés közben és a program befejeződése után is elöl marad. Ha a kimenetet inkább a **Hibakeresés** kimenetben szeretné látni, kapcsolja ki a **Konzolos programok futtatása a Terminál ablakban, amely fogadja a bemenetüket** beállítást az **Eszközök &gt; Beállítások &gt; Hibakeresés** lapon. Ha a program nem indítható el, helyette a **Hibakeresés** kimenet kerül előtérbe, az okkal együtt. Olyan programot, amely nem indítható el, nem próbáltam ki.</target>
@@ -7572,7 +7572,7 @@
         <target>**Érték módosítása.** A **Helyi változók** ablakban új értéket adhat egy helyi változónak. Egy kibontott érték tagjait és tömbelemeit is módosíthatja ott. A **Figyelő** és a **Gyorsfigyelés** ablakban, valamint az elemleírásban végzett módosítást nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="8102442125ed">
+    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="ac5a614371aa">
       <segment state="translated">
         <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
         <target>**Érték keresése.** A **Helyi változók**, az **Automatikus** és a **Figyelő** ablakban keresősáv található, amely nevet, értéket vagy típust keres, a kibontott értékeken belül is. Alapesetben rejtve van: nyomja le a Ctrl+F billentyűkombinációt a panelen, vagy kattintson a jobb gombbal a sorok mellé, és válassza a **Keresés** parancsot. Az Escape billentyű bezárja, és újra megjelenít minden értéket. Az érték helyi menüjében lévő **Értékek megjelenítése hexadecimálisan** parancs az összes szám megjelenítését megváltoztatja.</target>
@@ -7590,13 +7590,13 @@
         <target>**Többet tudó töréspontok.** Kattintson a jobb gombbal egy töréspontra, ha azt szeretné, hogy **Ideiglenes** legyen, vagyis a program megállítása után törlődjön, ha a **Szűrő** paranccsal egy szálra vagy folyamatra szeretné korlátozni, vagy ha a **Várakozás erre** paranccsal egy másik törésponthoz szeretné kötni. A **Címkék** paranccsal címkéket adhat a töréspontoknak, hogy a **Töréspontok** ablakban csoportosítsa őket. A csoport jelölőnégyzete az összes töréspontját be- vagy kikapcsolja. A **Töréspontok exportálása** és a **Töréspontok importálása** parancs fájlba menti, illetve onnan visszaolvassa őket. A **Szűrő** és a **Várakozás erre** parancsot nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-2ba88f082f75" name="more-debugger-windows/80ff17f2e1bd" its:tool="Claude Opus 5.6" lx:written="b59c6bf17a9b">
+    <unit id="u-2ba88f082f75" name="more-debugger-windows/80ff17f2e1bd" its:tool="Claude Opus 5.6" lx:written="fc45a9fc041c">
       <segment state="translated">
         <source>**Move through the program.** **Force Run to Cursor** goes to the line of the caret and ignores breakpoints on the way. **Show Next Statement** goes back to the statement that runs next, after you looked at other code. The **Debug** toolbar lists the threads and the stack frames while the program is paused. I tried only the first of these three.</source>
         <target>**Mozgás a programban.** A **Futtatás kényszerítése a kurzorig** parancs a kurzor soráig futtatja a programot, és figyelmen kívül hagyja a közben elért töréspontokat. A **Következő utasítás megjelenítése** parancs visszavisz a következőként futó utasításhoz, miután más kódot nézett meg. A **Hibakeresés** eszköztár felsorolja a szálakat és a veremkereteket, amíg a program szünetel. A három közül csak az elsőt próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-7f33c53921b0" name="more-debugger-windows/6760fa21edde" its:tool="Claude Opus 5.6" lx:written="2f0f50b3d0d6">
+    <unit id="u-7f33c53921b0" name="more-debugger-windows/6760fa21edde" its:tool="Claude Opus 5.6" lx:written="d08c403bf1c2">
       <segment state="translated">
         <source>**A second instance.** **Debug &gt; Start New Instance** in the context menu of a project starts it again beside the programs that you already debug.</source>
         <target>**Második példány.** A projekt helyi menüjében a **Hibakeresés &gt; Új példány indítása** parancs újra elindítja a projektet azok mellett a programok mellett, amelyekben már hibakeresést végez.</target>
@@ -7608,13 +7608,13 @@
         <target>**Forrásgenerátorok.** A `<mrk id="m1" translate="no">DebugRoslynComponent</mrk>` indítási profillal rendelkező generátor- vagy elemzőprojekt az F5 billentyűvel indul, és a benne lévő töréspontok működnek. Ezt nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-2bad0534c944" name="more-debugger-windows/9dfcffa2ada4" its:tool="Claude Opus 5.6" lx:written="59aeaa6b8953">
+    <unit id="u-2bad0534c944" name="more-debugger-windows/9dfcffa2ada4" its:tool="Claude Opus 5.6" lx:written="d75c538ee478">
       <segment state="translated">
         <source>**Breakpoints and stepping.** A function breakpoint stops in a method by its name: **Debug &gt; New Function Breakpoint**. A snapshot point records the variables without stopping the program, in the **Snapshots** window. **Debug &gt; Step Into Specific** lists the calls on the line, and you choose the one to step into. **Run to Click** shows an arrow beside a line while the program is paused, and a click runs to it. The option that keeps the other threads suspended while you step was not tried.</source>
         <target>**Töréspontok és lépésenkénti végrehajtás.** A függvény-töréspont a neve alapján áll meg egy metódusban: **Hibakeresés &gt; Új függvény-töréspont**. A pillanatképpont a program megállítása nélkül rögzíti a változókat a **Pillanatképek** ablakban. A **Hibakeresés &gt; Belépés adott hívásba** parancs felsorolja a sorban lévő hívásokat, és kiválaszthatja, melyikbe lépjen be. A **Run to Click** funkció egy nyilat jelenít meg a sor mellett, amíg a program szünetel, és a nyílra kattintva a program odáig fut. Azt a beállítást, amely a lépésenkénti végrehajtás közben felfüggesztve tartja a többi szálat, nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-54dd2e1007fb" name="more-debugger-windows/ddafe671fe88" its:tool="Claude Opus 5.6" lx:written="8273a442ce02">
+    <unit id="u-54dd2e1007fb" name="more-debugger-windows/ddafe671fe88" its:tool="Claude Opus 5.6" lx:written="f6e928562757">
       <segment state="translated">
         <source>**In the editor.** While the program is paused, the values of the variables appear in small coloured bubbles after the lines that use them: blue-grey for a value, orange for one that changed since the last stop, and light green for the time a step took. A value that does not fit into the editor's width is shortened or left out, so a wider editor shows more. To turn the values off, clear **Show the variables' values at the end of each line while debugging** in **Tools &gt; Options &gt; Debugging**.</source>
         <target>**A szerkesztőben.** Amíg a program szünetel, a változók értéke kis színes buborékokban jelenik meg az őket használó sorok után: kékesszürke az érték, narancssárga az, amely a legutóbbi megállás óta megváltozott, és világoszöld egy lépés időtartama. A szerkesztő szélességébe nem férő érték rövidítve jelenik meg, vagy kimarad, ezért egy szélesebb szerkesztő többet mutat. Az értékek kikapcsolásához törölje a jelölést a **Változók értékének megjelenítése a sorok végén hibakereséskor** jelölőnégyzetből az **Eszközök &gt; Beállítások &gt; Hibakeresés** lapon.</target>
@@ -7638,13 +7638,13 @@
         <target>**Kódtárak.** A hibakereső a kódtár eredeti szimbólumait az Ön szimbólummappáiban, valamint – ha bekapcsolja – szimbólumkiszolgálókon keresi. Az eredeti forráskódot jeleníti meg, mielőtt [visszafejtéshez](#decompiled-code) folyamodna. Ezt a Newtonsoft.Json kódtárral próbáltam ki. A PDB-fájlba beágyazott forráskódot is megjeleníti; ezt nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-5fc6b0052c51" name="more-debugger-windows/7d896d0da4ea" its:tool="Claude Opus 5.6" lx:written="8bdd0b944d9b">
+    <unit id="u-5fc6b0052c51" name="more-debugger-windows/7d896d0da4ea" its:tool="Claude Opus 5.6" lx:written="bd895705d4c7">
       <segment state="translated">
         <source>**Memory dumps.** **Debug &gt; Debug Memory Dump** opens a dump file, so that you can read its threads, stacks and variables. The dump must come from the same operating system and architecture as the IDE. I opened a dump that the .NET runtime wrote when a program crashed (`DOTNET_DbgEnableMiniDump=1`), and one that I saved at a breakpoint with **Debug &gt; Save Dump As**.</source>
         <target>**Memóriaképek.** A **Hibakeresés &gt; Memóriakép hibakeresése** parancs megnyit egy memóriaképfájlt, így megtekintheti a szálait, a vermeit és a változóit. A memóriaképnek ugyanolyan operációs rendszerről és architektúráról kell származnia, mint az IDE-nek. Megnyitottam egy olyan memóriaképet, amelyet a .NET-futtatókörnyezet írt egy program összeomlásakor (`DOTNET_DbgEnableMiniDump=1`), és egy olyat, amelyet egy töréspontnál mentettem a **Hibakeresés &gt; Memóriakép mentése másként** paranccsal.</target>
       </segment>
     </unit>
-    <unit id="u-94f430f4c77e" name="more-debugger-windows/8b6443342b27" its:tool="Claude Opus 5.6" lx:written="6bdb09b5f165">
+    <unit id="u-94f430f4c77e" name="more-debugger-windows/8b6443342b27" its:tool="Claude Opus 5.6" lx:written="076ab8785abc">
       <segment state="translated">
         <source>**Just My Code.** The option in **Tools &gt; Options &gt; Debugging** is on at first. With the option off, **Step Into** goes [into libraries](<mrk id="m1" translate="no">#decompiled</mrk>-code).</source>
         <target>**Csak a saját kód.** Az **Eszközök &gt; Beállítások &gt; Hibakeresés** lapon lévő beállítás kezdetben be van kapcsolva. Ha kikapcsolja, a **Belépés** parancs [a kódtárakba](<mrk id="m1" translate="no">#decompiled</mrk>-code) is belép.</target>
@@ -8776,6 +8776,16 @@
         <source>This was tried on Windows, and so was copying text to Notepad and back. I did not try it on macOS and Linux.</source>
       </segment>
     </unit>
+    <unit id="u-cc82e7bfca2a" name="#insert-and-overwrite">
+      <segment state="initial">
+        <source>Insert and overwrite</source>
+      </segment>
+    </unit>
+    <unit id="u-166726124293" name="insert-and-overwrite/0845325b3d2d">
+      <segment state="initial">
+        <source>The status bar shows **INS** while typing inserts text, and **OVR** while it overwrites the text after the caret. The Insert key switches between the two, as in Visual Studio. Mac keyboards have no Insert key. I have not tried this yet.</source>
+      </segment>
+    </unit>
     <unit id="u-4f8267679e0f" name="#find-and-replace">
       <segment state="initial">
         <source>Find and replace</source>
@@ -9698,13 +9708,13 @@
         <target>Összeállítás és futtatás</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="1bacc71c743e">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="bf4dd3bcef74">
       <segment state="translated">
         <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
         <target>Válassza az **Összeállítás &gt; Megoldás összeállítása** parancsot, vagy nyomja le az F8 billentyűt. A **Kimenet** panel mutatja, mit csinál az összeállítás. Ha hibákat talál a kódban, a **Hibalista** panel felsorolja őket; duplán kattintva egy hibára odaugorhat.</target>
       </segment>
     </unit>
-    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="0f53a4d7c1fa">
+    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="652efd7fccb1">
       <segment state="translated">
         <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5. The program starts.</source>
         <target>Válassza a **Hibakeresés &gt; Futtatás hibakereső nélkül** parancsot, vagy nyomja le a Ctrl+F5 billentyűkombinációt. A program elindul.</target>
@@ -9722,7 +9732,7 @@
         <target>Meglévő projekt megnyitása</target>
       </segment>
     </unit>
-    <unit id="u-bf557c7b78d1" name="open-a-project-you-already-have/4fb8c69d7bf8" its:tool="Claude Opus 5.6" lx:written="d5be6021f93d">
+    <unit id="u-bf557c7b78d1" name="open-a-project-you-already-have/4fb8c69d7bf8" its:tool="Claude Opus 5.6" lx:written="6422c31f109b">
       <segment state="translated">
         <source>Choose **File &gt; Open &gt; Project/Solution** and select a solution or a project file. The projects have to be [SDK-style](projects.md#sdk-style); convert older ones first.</source>
         <target>Válassza a **Fájl &gt; Megnyitás &gt; Projekt/megoldás** parancsot, és jelöljön ki egy megoldást vagy projektfájlt. A projekteknek [SDK-stílusúnak](projects.md#sdk-style) kell lenniük; a régebbieket előbb alakítsa át.</target>
@@ -9770,7 +9780,7 @@
         <target>NuGet-csomag: válassza a **Projekt &gt; Csomagok kezelése** parancsot.</target>
       </segment>
     </unit>
-    <unit id="u-8c960e39d82a" name="add-to-the-solution/6c2e7a5fff01" its:tool="Claude Opus 5.6" lx:written="6cc039ea2d39">
+    <unit id="u-8c960e39d82a" name="add-to-the-solution/6c2e7a5fff01" its:tool="Claude Opus 5.6" lx:written="a9fc5af61782">
       <segment state="translated">
         <source>If the solution has several projects that can run, select the one to start in the **Projects** pad and choose **Project &gt; Set as StartUp Project**.</source>
         <target>Ha a megoldásban több futtatható projekt van, jelölje ki az indítandót a **Projektek** panelen, és válassza a **Projekt &gt; Beállítás indítási projektként** parancsot.</target>
@@ -11474,7 +11484,7 @@
         <target>Az IDE nyelve</target>
       </segment>
     </unit>
-    <unit id="u-b5542bb919d1" name="language-of-the-ide/4509fd50a374" its:tool="Claude Opus 5.6" lx:written="65ecd438a7a3">
+    <unit id="u-b5542bb919d1" name="language-of-the-ide/4509fd50a374" its:tool="Claude Opus 5.6" lx:written="ef9474b01463">
       <segment state="translated">
         <source>Choose the language of the menus and windows in **Tools &gt; Options &gt; General &gt; UI Language**. Besides English there are 21: Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Portugal and Brazil), Romanian, Russian, Spanish (Spain and Mexico), Swedish and Turkish.</source>
         <target>A menük és az ablakok nyelvét az **Eszközök &gt; Beállítások &gt; Általános &gt; Felhasználói felület nyelve** lapon választhatja ki. Az angolon kívül 21 nyelv közül választhat: kínai (egyszerűsített és hagyományos), cseh, holland, finn, francia, német, magyar, olasz, japán, koreai, norvég, lengyel, portugál (portugáliai és brazíliai), román, orosz, spanyol (spanyolországi és mexikói), svéd és török.</target>
@@ -12472,7 +12482,7 @@
         <target>Megoldás megnyitása</target>
       </segment>
     </unit>
-    <unit id="u-9f5bd8fdd95f" name="open-a-solution/7922b815db91" its:tool="Claude Opus 5.6" lx:written="0de9ad649788">
+    <unit id="u-9f5bd8fdd95f" name="open-a-solution/7922b815db91" its:tool="Claude Opus 5.6" lx:written="57ebedf45a46">
       <segment state="translated">
         <source>Choose **File &gt; Open &gt; Project/Solution** (Ctrl+Shift+O) and select a solution file (`<mrk id="m1" translate="no">.sln</mrk>` or `<mrk id="m2" translate="no">.slnx</mrk>`) or a project file. A project file opens in a solution of its own. To create a new one, see [Your first project](first-<mrk id="m3" translate="no">project.md</mrk>).</source>
         <target>Válassza a **Fájl &gt; Megnyitás &gt; Projekt/megoldás** parancsot (Ctrl+Shift+O), és jelöljön ki egy megoldásfájlt (`<mrk id="m1" translate="no">.sln</mrk>` vagy `<mrk id="m2" translate="no">.slnx</mrk>`) vagy egy projektfájlt. A projektfájl saját megoldásban nyílik meg. Új létrehozásáról lásd: [Az első projekt](first-<mrk id="m3" translate="no">project.md</mrk>).</target>
@@ -12526,10 +12536,10 @@
         <target>Mappa megnyitása</target>
       </segment>
     </unit>
-    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude Opus 5.6" lx:written="9d232b5bfd19">
+    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude Opus 5.6" lx:written="d3a088a8eed8">
       <segment state="translated">
-        <source>**File &gt; Open &gt; Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch Views** button of the pad moves between the folder and the solutions found in it.</source>
-        <target>A **Fájl &gt; Megnyitás &gt; Mappa** parancs olyan mappát nyit meg, amelyhez nincs szükség megoldásra. A **Projektek** panelen ekkor a mappa fájljainak **Mappanézet** nézete látható, a `<mrk id="m1" translate="no">node_modules</mrk>` nélkül, és ezt a panel címe is jelzi. A panel **Switch Views** gombja a mappa és a benne talált megoldások között vált.</target>
+        <source>**File &gt; Open &gt; Open Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch between solutions and available views** button of the pad moves between the folder and the solutions found in it.</source>
+        <target>A **Fájl &gt; Megnyitás &gt; Mappa megnyitása** parancs olyan mappát nyit meg, amelyhez nincs szükség megoldásra. A **Projektek** panelen ekkor a mappa fájljainak **Mappanézet** nézete látható, a `<mrk id="m1" translate="no">node_modules</mrk>` nélkül, és ezt a panel címe is jelzi. A panel **Váltás a megoldások és az elérhető nézetek között** gombja a mappa és a benne talált megoldások között vált.</target>
       </segment>
     </unit>
     <unit id="u-952358473f38" name="open-a-folder/261c6d30011d" its:tool="Claude Opus 5.6" lx:written="8596f93a4432">
@@ -12544,7 +12554,7 @@
         <target>Fájlalapú C#-alkalmazások</target>
       </segment>
     </unit>
-    <unit id="u-4671c19f1e49" name="file-based-apps/c7eae80d5e23" its:tool="Claude Opus 5.6" lx:written="13e7cea845ca">
+    <unit id="u-4671c19f1e49" name="file-based-apps/c7eae80d5e23" its:tool="Claude Opus 5.6" lx:written="388d2694a781">
       <segment state="translated">
         <source>A single `<mrk id="m1" translate="no">.cs</mrk>` file with `<mrk id="m2" translate="no">#:</mrk>` directives, which `dotnet run` runs without a project, works in the IDE. Open its folder, then the file: the editor analyses it as such a program. **Build &gt; Build File-Based App** builds it, and **Build &gt; Convert File-Based App to Project** writes a project in a folder beside the file and keeps the file.</source>
         <target>Az IDE-ben működik az a `<mrk id="m2" translate="no">#:</mrk>` direktívákat tartalmazó egyetlen `<mrk id="m1" translate="no">.cs</mrk>` fájl, amelyet a `dotnet run` projekt nélkül futtat. Nyissa meg a mappáját, majd a fájlt: a szerkesztő ilyen programként elemzi. Az **Összeállítás &gt; Fájlalapú alkalmazás összeállítása** parancs összeállítja, az **Összeállítás &gt; Fájlalapú alkalmazás átalakítása projektté** parancs pedig projektet ír egy, a fájl melletti mappába, és megtartja a fájlt.</target>
@@ -12586,7 +12596,7 @@
         <target>Megnyitott mappában az F5 és a Ctrl+F5 az aktív szerkesztőben lévő fájlt indítja el. Ha az a fájl önállóan nem futtatható, másik programot keresnek a mappában, például a legfelső szintjén lévő egyetlen ilyen `<mrk id="m1" translate="no">.cs</mrk>` fájlt. Ha több is van, az OpenDevelop arra kéri, hogy nyissa meg a futtatandót.</target>
       </segment>
     </unit>
-    <unit id="u-75bd7f5e9088" name="file-based-apps/683c5f18c688" its:tool="Claude Opus 5.6" lx:written="bb542996217d">
+    <unit id="u-75bd7f5e9088" name="file-based-apps/683c5f18c688" its:tool="Claude Opus 5.6" lx:written="9ce691fd788c">
       <segment state="translated">
         <source>To give the program arguments or environment variables, choose **Debug &gt; File-Based App Launch Settings**. It opens a file beside the program, such as `<mrk id="m1" translate="no">hello.run.json</mrk>` for `<mrk id="m2" translate="no">hello.cs</mrk>`. Set `<mrk id="m3" translate="no">commandLineArgs</mrk>` there. F5 and Ctrl+F5 use it.</source>
         <target>Ha argumentumokat vagy környezeti változókat szeretne adni a programnak, válassza a **Hibakeresés &gt; Fájlalapú alkalmazás indítási beállításai** parancsot. Ez megnyit egy fájlt a program mellett, például a `<mrk id="m2" translate="no">hello.cs</mrk>` esetén a `<mrk id="m1" translate="no">hello.run.json</mrk>` fájlt. Állítsa be benne a `<mrk id="m3" translate="no">commandLineArgs</mrk>` értékét. Az F5 és a Ctrl+F5 ezt használja.</target>
@@ -12604,10 +12614,10 @@
         <target>Node-projektek</target>
       </segment>
     </unit>
-    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude Opus 5.6" lx:written="1b6f9631fd80">
+    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude Opus 5.6" lx:written="242e5e025282">
       <segment state="translated">
-        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch Views** offers to create one.</source>
-        <target>Az OpenDevelopban Node-projektek (`<mrk id="m1" translate="no">.nodeproj</mrk>`) is vannak. A `<mrk id="m2" translate="no">package.json</mrk>` fájlt tartalmazó mappában a **Switch Views** gomb felkínálja egy ilyen projekt létrehozását.</target>
+        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch between solutions and available views** offers to create one.</source>
+        <target>Az OpenDevelopban Node-projektek (`<mrk id="m1" translate="no">.nodeproj</mrk>`) is vannak. A `<mrk id="m2" translate="no">package.json</mrk>` fájlt tartalmazó mappában a **Váltás a megoldások és az elérhető nézetek között** gomb felkínálja egy ilyen projekt létrehozását.</target>
       </segment>
     </unit>
     <unit id="u-983f0a23295f" name="node-projects/b41baea225f9" its:tool="Claude Opus 5.6" lx:written="acc4c4cd11a0">
@@ -12742,19 +12752,19 @@
         <target>Jelöljön ki egy fájlt a **Projektek** panelen. A **Tulajdonságok** panelen a fájl következő beállításai érhetők el:</target>
       </segment>
     </unit>
-    <unit id="u-2cb09cead8c6" name="file-properties/83db027a872c" its:tool="Claude Opus 5.6" lx:written="1d55bcdcaaad">
+    <unit id="u-2cb09cead8c6" name="file-properties/83db027a872c" its:tool="Claude Opus 5.6" lx:written="9cc077d7d335">
       <segment state="translated">
         <source>**Build Action** says what the build does with the file, such as `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` or `<mrk id="m4" translate="no">None</mrk>`. The list holds the actions of the project.</source>
         <target>Az **Összeállítási művelet** adja meg, mit tegyen az összeállítás a fájllal, például `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` vagy `<mrk id="m4" translate="no">None</mrk>`. A lista a projektben elérhető műveleteket tartalmazza.</target>
       </segment>
     </unit>
-    <unit id="u-b70ee2ea3ab1" name="file-properties/6c48c4d1b4a8" its:tool="Claude Opus 5.6" lx:written="b8198e336e44">
+    <unit id="u-b70ee2ea3ab1" name="file-properties/6c48c4d1b4a8" its:tool="Claude Opus 5.6" lx:written="32f4eac95b9b">
       <segment state="translated">
         <source>**Copy to Output Directory** says whether the file is copied beside the program.</source>
         <target>A **Másolás a kimeneti mappába** beállítás adja meg, hogy a fájl a program mellé másolódjon-e.</target>
       </segment>
     </unit>
-    <unit id="u-da3bb2037cba" name="file-properties/a8902bb8dfe2" its:tool="Claude Opus 5.6" lx:written="711ddcff3ea3">
+    <unit id="u-da3bb2037cba" name="file-properties/a8902bb8dfe2" its:tool="Claude Opus 5.6" lx:written="a1d49b147929">
       <segment state="translated">
         <source>**Custom Tool** and **Custom Tool Namespace** name the tool that makes code from the file, as for [text templates](text-<mrk id="m1" translate="no">templates.md</mrk>).</source>
         <target>Az **Egyéni eszköz** és az **Egyéni eszköz névtere** azt az eszközt nevezi meg, amely kódot készít a fájlból, mint a [szövegsablonok](text-<mrk id="m1" translate="no">templates.md</mrk>) esetén.</target>
@@ -12826,7 +12836,7 @@
         <target>Kattintson a jobb gombbal egy fájlra vagy mappára a **Projektek** panelen, és válassza a **Törlés** parancsot. Az első alkalommal az OpenDevelop azt is megkérdezi, hová kerüljenek a törölt fájlok: **Áthelyezés a Lomtárba** vagy **Végleges törlés**. A **Mégse** gomb semmit sem töröl, és a kérdés legközelebb újra megjelenik. macOS-en és Linuxon a Lomtár a rendszer Kukája.</target>
       </segment>
     </unit>
-    <unit id="u-e877ac7d32e9" name="delete/1a1bbe80f170" its:tool="Claude Opus 5.6" lx:written="d3401c22f69b">
+    <unit id="u-e877ac7d32e9" name="delete/1a1bbe80f170" its:tool="Claude Opus 5.6" lx:written="5ce981ac3582">
       <segment state="translated">
         <source>OpenDevelop keeps your answer. To change it, use **Use recycle bin when deleting files** in **Tools &gt; Options &gt; General &gt; Load/Save**. If the recycle bin does not take a file, the file stays where it is.</source>
         <target>Az OpenDevelop megjegyzi a válaszát. A módosításához használja a **Fájlok törlésekor a Lomtár használata** beállítást az **Eszközök &gt; Beállítások &gt; Általános &gt; Betöltés/mentés** lapon. Ha a Lomtár nem fogad be egy fájlt, a fájl a helyén marad.</target>
@@ -12886,7 +12896,7 @@
         <target>Az indítási projekt</target>
       </segment>
     </unit>
-    <unit id="u-a303b5b2a5e5" name="the-startup-project/b837fec424a5" its:tool="Claude Opus 5.6" lx:written="c6f0adb2088b">
+    <unit id="u-a303b5b2a5e5" name="the-startup-project/b837fec424a5" its:tool="Claude Opus 5.6" lx:written="10371260ef93">
       <segment state="translated">
         <source>Run and debug start the **startup project**. Right-click a project and choose **Set as StartUp Project** to change it. When a solution has more than one program, right-click the solution and choose **Configure Startup Projects**.</source>
         <target>A futtatás és a hibakeresés az **indítási projektet** indítja el. Ha módosítani szeretné, kattintson a jobb gombbal egy projektre, és válassza a **Beállítás indítási projektként** parancsot. Ha a megoldásban egynél több program van, kattintson a jobb gombbal a megoldásra, és válassza az **Indítási projektek beállítása** parancsot.</target>
@@ -12904,7 +12914,7 @@
         <target>Windowson a Ctrl+F5 nyitva tartja a konzolos program ablakát, amíg le nem nyom egy billentyűt. Ezt nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-3beb402dd3e8" name="the-startup-project/c28127aff02f" its:tool="Claude Opus 5.6" lx:written="dd1a41051210">
+    <unit id="u-3beb402dd3e8" name="the-startup-project/c28127aff02f" its:tool="Claude Opus 5.6" lx:written="09fae9958351">
       <segment state="translated">
         <source>F5 debugs every project that is set to **Start**, not only the first one. **Stop** ends all of them, and **Restart** builds and starts them all again. See [Debug several programs](debugging.md#debug-several-programs). Only one web page and one Android app are debugged in a run; the other pages open in your normal browser, and another Android app runs without the debugger. The Debug output names the page that is not debugged.</source>
         <target>Az F5 minden olyan projektben hibakeresést végez, amelynek a művelete **Indítás**, nem csak az elsőben. A **Leállítás** parancs mindegyiket befejezi, az **Újraindítás** parancs pedig összeállítja és újra elindítja mindet. Lásd: [Hibakeresés több programban](debugging.md#debug-several-programs). Egy futtatáskor csak egy weblapon és egy Android-alkalmazásban végezhető hibakeresés; a többi lap a szokásos böngészőjében nyílik meg, a további Android-alkalmazás pedig a hibakereső nélkül fut. A Hibakeresés kimenet megnevezi azt a lapot, amelyen nincs hibakeresés.</target>
@@ -12916,7 +12926,7 @@
         <target>Az F5 billentyűt és a **Leállítás** parancsot két konzolprojekttel próbáltam ki Apple-chipes macOS-en, az F5 és a Ctrl+F5 billentyűt pedig Windowson, kijelölt fájllal vagy megoldással, a <mrk id="m1" translate="no">6.0.0</mrk> tesztverzióival. Az **Újraindítás** parancsot, a weblapokat és az Android-alkalmazásokat nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-bafaf918694c" name="the-startup-project/ccebec804ae1" its:tool="Claude Opus 5.6" lx:written="ebf2f2171570">
+    <unit id="u-bafaf918694c" name="the-startup-project/ccebec804ae1" its:tool="Claude Opus 5.6" lx:written="51fca127634e">
       <segment state="translated">
         <source>The **Run Project** and **Run Project without Debugger** commands in the same menu start one project, whichever is the startup project.</source>
         <target>Ugyanennek a menünek a **Projekt futtatása** és a **Projekt futtatása hibakereső nélkül** parancsa egyetlen projektet indít el, bármelyik is az indítási projekt.</target>
@@ -13952,13 +13962,13 @@
         <target>Egy szalagcím az emblémával, a termék nevével, a **The <mrk id="m1" translate="no">.NET</mrk> Workbench** felirattal és a jobb oldalon a verzióval.</target>
       </segment>
     </unit>
-    <unit id="u-1217d39c5c84" name="the-start-page/80f38e11980f" its:tool="Claude Opus 5.6" lx:written="d255a67d4e70">
+    <unit id="u-1217d39c5c84" name="the-start-page/80f38e11980f" its:tool="Claude Opus 5.6" lx:written="40806eaf67bd">
       <segment state="translated">
         <source>The **Choose Project** box. It lists your recent solutions. Each entry shows the name, the date of the last change and the path. Solutions that no longer exist on the disk are left out.</source>
         <target>A **Projekt kiválasztása** mező. A legutóbbi megoldásait sorolja fel. Minden bejegyzés mutatja a nevet, az utolsó módosítás dátumát és az elérési utat. A lemezen már nem létező megoldások kimaradnak.</target>
       </segment>
     </unit>
-    <unit id="u-a407a119e3ce" name="the-start-page/17510d78bce4" its:tool="Claude Opus 5.6" lx:written="efdd5e4424f8">
+    <unit id="u-a407a119e3ce" name="the-start-page/17510d78bce4" its:tool="Claude Opus 5.6" lx:written="15a90b20e165">
       <segment state="translated">
         <source>The buttons **Open solution**, **New solution** and **Open GitHub Repository...** below the list. If you have signed in to [GitHub](<mrk id="m1" translate="no">github.md</mrk>), your name is beside them.</source>
         <target>A lista alatt a **Megoldás megnyitása**, az **Új megoldás** és a **GitHub-tárház megnyitása...** gomb. Ha bejelentkezett a [GitHubra](<mrk id="m1" translate="no">github.md</mrk>), a neve mellettük látható.</target>
@@ -13982,7 +13992,7 @@
         <target>A lap újbóli megnyitása</target>
       </segment>
     </unit>
-    <unit id="u-b7fb94b8c522" name="open-the-page-again/4a03922423fa" its:tool="Claude Opus 5.6" lx:written="988bf80de90a">
+    <unit id="u-b7fb94b8c522" name="open-the-page-again/4a03922423fa" its:tool="Claude Opus 5.6" lx:written="3213ea19b060">
       <segment state="translated">
         <source>Choose **View &gt; Show start page**. The page opens at startup only when nothing else is loaded. According to the program code, a solution or a file that you pass on the command line counts as loaded, and then there is no Start Page; I did not try this. I did not find a setting that turns the page off.</source>
         <target>Válassza a **Nézet &gt; Kezdőlap megjelenítése** parancsot. A lap indításkor csak akkor nyílik meg, ha semmi más nincs betöltve. A program kódja szerint a parancssorban megadott megoldás vagy fájl betöltöttnek számít, és ilyenkor nincs Kezdőlap; ezt nem próbáltam ki. Nem találtam olyan beállítást, amely kikapcsolja a lapot.</target>
@@ -14048,13 +14058,13 @@
         <target>| Elem | Mit tesz |</target>
       </segment>
     </unit>
-    <unit id="u-266aff122199" name="the-help-menu/4e5e1fe1ca32" its:tool="Claude Opus 5.6" lx:written="b0c76e700c8e">
+    <unit id="u-266aff122199" name="the-help-menu/4e5e1fe1ca32" its:tool="Claude Opus 5.6" lx:written="28d7d04b7962">
       <segment state="translated">
         <source>| Context help (F1) | Dimmed in the test, where nothing was open. Not tried otherwise. |</source>
         <target>| Környezetfüggő súgó (F1) | A teszt során, amikor semmi sem volt megnyitva, halványan jelent meg. Más esetben nincs kipróbálva. |</target>
       </segment>
     </unit>
-    <unit id="u-825c3ee1ba1c" name="the-help-menu/12b4fce1e507" its:tool="Claude Opus 5.6" lx:written="22a0b1acd9e0">
+    <unit id="u-825c3ee1ba1c" name="the-help-menu/12b4fce1e507" its:tool="Claude Opus 5.6" lx:written="9d0c81a57c18">
       <segment state="translated">
         <source>| Help Topics (Alt+F1) | Opens `<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/README.md`</mrk> in your browser, according to the menu definition. I did not click it. |</source>
         <target>| Súgótémakörök (Alt+F1) | A menüdefiníció szerint megnyitja a `<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/README.md`</mrk> címet a böngészőben. Nem kattintottam rá. |</target>
@@ -14084,7 +14094,7 @@
         <target>| Névjegy… | Megnyitja a Névjegy ablakot. |</target>
       </segment>
     </unit>
-    <unit id="u-271e41c32f95" name="the-help-menu/afa82e972653" its:tool="Claude Opus 5.6" lx:written="e80c94debce7">
+    <unit id="u-271e41c32f95" name="the-help-menu/afa82e972653" its:tool="Claude Opus 5.6" lx:written="8b1b9ecbb9e2">
       <segment state="translated">
         <source>OpenDevelop has no help viewer of its own: the **Help Topics** entry opens a web page.</source>
         <target>Az OpenDevelopnak nincs saját súgómegjelenítője: a **Súgótémakörök** menüelem egy weblapot nyit meg.</target>
@@ -15056,7 +15066,7 @@
         <target>**Egy Windows-űrlap a vezérlői helyett dobozokat mutat.** Lassú számítógépen az IDE indítása után elsőként megnyitott űrlap drótváz maradhat az OpenAvalont használó projektekben. A tervező magától megrajzolja az űrlapot, amint elkészült a képe. Ez nem érinti a kódját.</target>
       </segment>
     </unit>
-    <unit id="u-f9bf17e8c3fc" name="#the-unit-tests-pad-shows-no-tests-or-cannot-run-them" its:tool="Claude Opus 5.6" lx:written="2d7f6c5e8e9f">
+    <unit id="u-f9bf17e8c3fc" name="#the-unit-tests-pad-shows-no-tests-or-cannot-run-them" its:tool="Claude Opus 5.6" lx:written="23f7c9d98e6f">
       <segment state="translated">
         <source>The Unit Tests pad shows no tests, or cannot run them</source>
         <target>Az Egységtesztek panel nem mutat teszteket, vagy nem tudja futtatni őket</target>

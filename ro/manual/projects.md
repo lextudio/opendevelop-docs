@@ -29,7 +29,7 @@ Proiectele C++ (`.vcxproj`) sunt excepția. Ele au nevoie de un supliment și fu
 
 ## Deschideți un folder {#open-a-folder}
 
-**Fișier > Deschide > Folder** deschide un folder care nu are nevoie de o soluție. Panoul **Proiecte** arată apoi o **Vizualizare folder** a fișierelor lui, fără `node_modules`, iar titlul panoului indică acest lucru. Butonul **Switch Views** al panoului comută între folder și soluțiile găsite în el.
+**Fișier > Deschide > Deschide folderul** deschide un folder care nu are nevoie de o soluție. Panoul **Proiecte** arată apoi o **Vizualizare folder** a fișierelor lui, fără `node_modules`, iar titlul panoului indică acest lucru. Butonul **Comută între soluții și vizualizările disponibile** al panoului comută între folder și soluțiile găsite în el.
 
 Vizualizarea folderului urmărește fișierele și folderele pe care alte programe le creează, le redenumesc sau le șterg, așa că nu aveți nevoie de **Reîmprospătează**. Am verificat acest lucru pe macOS cu Apple silicon, nu pe Windows sau Linux.
 
@@ -54,7 +54,7 @@ Am încercat acest lucru cu un program mic într-o versiune de test 6.0.0 pe mac
 
 ## Proiecte Node {#node-projects}
 
-OpenDevelop are și proiecte Node (`.nodeproj`). Într-un folder cu un `package.json`, **Switch Views** vă oferă posibilitatea de a crea unul.
+OpenDevelop are și proiecte Node (`.nodeproj`). Într-un folder cu un `package.json`, **Comută între soluții și vizualizările disponibile** vă oferă posibilitatea de a crea unul.
 
 Un proiect nou se încarcă pe macOS. Nu am verificat Windows și Linux.
 

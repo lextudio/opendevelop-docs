@@ -8776,6 +8776,16 @@
         <source>This was tried on Windows, and so was copying text to Notepad and back. I did not try it on macOS and Linux.</source>
       </segment>
     </unit>
+    <unit id="u-cc82e7bfca2a" name="#insert-and-overwrite">
+      <segment state="initial">
+        <source>Insert and overwrite</source>
+      </segment>
+    </unit>
+    <unit id="u-166726124293" name="insert-and-overwrite/0845325b3d2d">
+      <segment state="initial">
+        <source>The status bar shows **INS** while typing inserts text, and **OVR** while it overwrites the text after the caret. The Insert key switches between the two, as in Visual Studio. Mac keyboards have no Insert key. I have not tried this yet.</source>
+      </segment>
+    </unit>
     <unit id="u-4f8267679e0f" name="#find-and-replace">
       <segment state="initial">
         <source>Find and replace</source>
@@ -12526,10 +12536,10 @@
         <target>폴더 열기</target>
       </segment>
     </unit>
-    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude" lx:written="46d2758865fa">
+    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude Opus 5.6" lx:written="72b79728f384">
       <segment state="translated">
-        <source>**File &gt; Open &gt; Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch Views** button of the pad moves between the folder and the solutions found in it.</source>
-        <target>**파일 &gt; 열기 &gt; 폴더**는 솔루션이 필요 없는 폴더를 엽니다. 그러면 **프로젝트** 패널에 `<mrk id="m1" translate="no">node_modules</mrk>`를 뺀 파일의 **폴더 보기**가 표시되고, 패널 제목에도 그렇게 나옵니다. 패널의 **솔루션과 사용 가능한 보기 간 전환** 단추는 폴더와 그 안에서 찾은 솔루션 사이를 전환합니다.</target>
+        <source>**File &gt; Open &gt; Open Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch between solutions and available views** button of the pad moves between the folder and the solutions found in it.</source>
+        <target>**파일 &gt; 열기 &gt; 폴더 열기**는 솔루션이 필요 없는 폴더를 엽니다. 그러면 **프로젝트** 패널에 `<mrk id="m1" translate="no">node_modules</mrk>`를 뺀 파일의 **폴더 보기**가 표시되고, 패널 제목에도 그렇게 나옵니다. 패널의 **솔루션과 사용 가능한 보기 간 전환** 단추는 폴더와 그 안에서 찾은 솔루션 사이를 전환합니다.</target>
       </segment>
     </unit>
     <unit id="u-952358473f38" name="open-a-folder/261c6d30011d" its:tool="Claude" lx:written="8173e8f7cfc1">
@@ -12604,9 +12614,9 @@
         <target>Node 프로젝트</target>
       </segment>
     </unit>
-    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude" lx:written="815e45682862">
+    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude Opus 5.6" lx:written="815e45682862">
       <segment state="translated">
-        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch Views** offers to create one.</source>
+        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch between solutions and available views** offers to create one.</source>
         <target>OpenDevelop에는 Node 프로젝트(`<mrk id="m1" translate="no">.nodeproj</mrk>`)도 있습니다. `<mrk id="m2" translate="no">package.json</mrk>`이 있는 폴더에서는 **솔루션과 사용 가능한 보기 간 전환**에서 프로젝트를 만들 수 있습니다.</target>
       </segment>
     </unit>

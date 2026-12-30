@@ -29,7 +29,7 @@ Os projetos C++ (`.vcxproj`) são a exceção. Precisam de um suplemento e só f
 
 ## Abrir uma pasta {#open-a-folder}
 
-**Ficheiro > Abrir > Pasta** abre uma pasta que não precisa de uma solução. O painel **Projetos** mostra então uma **Vista de pasta** dos ficheiros, sem `node_modules`, e o título do painel indica-o. O botão **Switch Views** do painel alterna entre a pasta e as soluções encontradas nela.
+**Ficheiro > Abrir > Abrir pasta** abre uma pasta que não precisa de uma solução. O painel **Projetos** mostra então uma **Vista de pasta** dos ficheiros, sem `node_modules`, e o título do painel indica-o. O botão **Alternar entre soluções e vistas disponíveis** do painel alterna entre a pasta e as soluções encontradas nela.
 
 A Vista de pasta acompanha os ficheiros e as pastas que outros programas criam, mudam de nome ou apagam, por isso não precisa de **Atualizar**. Verifiquei isto em macOS com Apple silicon, não em Windows nem em Linux.
 
@@ -54,7 +54,7 @@ Experimentei isto com um pequeno programa numa versão de teste da 6.0.0 em macO
 
 ## Projetos Node {#node-projects}
 
-O OpenDevelop também tem projetos Node (`.nodeproj`). Numa pasta com um `package.json`, **Switch Views** oferece a criação de um.
+O OpenDevelop também tem projetos Node (`.nodeproj`). Numa pasta com um `package.json`, **Alternar entre soluções e vistas disponíveis** oferece a criação de um.
 
 Um novo projeto é carregado em macOS. Não verifiquei Windows nem Linux.
 

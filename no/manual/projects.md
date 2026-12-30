@@ -29,7 +29,7 @@ C++-prosjekter (`.vcxproj`) er unntaket. De trenger et tillegg og virker bare p�
 
 ## Åpne en mappe {#open-a-folder}
 
-**Fil > Åpne > Mappe** åpner en mappe som ikke trenger noen løsning. Panelet **Prosjekter** viser da en **Mappevisning** av filene i den, uten `node_modules`, og det står i tittelen på panelet. Knappen **Switch Views** i panelet bytter mellom mappen og løsningene som finnes i den.
+**Fil > Åpne > Åpne mappe** åpner en mappe som ikke trenger noen løsning. Panelet **Prosjekter** viser da en **Mappevisning** av filene i den, uten `node_modules`, og det står i tittelen på panelet. Knappen **Bytt mellom løsninger og tilgjengelige visninger** i panelet bytter mellom mappen og løsningene som finnes i den.
 
 Mappevisningen følger filer og mapper som andre programmer oppretter, gir nytt navn eller sletter, så du trenger ikke **Oppdater**. Jeg kontrollerte dette på macOS med Apple silicon, ikke på Windows eller Linux.
 
@@ -54,7 +54,7 @@ Jeg prøvde dette med et lite program i en testversjon av 6.0.0 på macOS med Ap
 
 ## Node-prosjekter {#node-projects}
 
-OpenDevelop har også Node-prosjekter (`.nodeproj`). I en mappe med en `package.json` tilbyr **Switch Views** å opprette et.
+OpenDevelop har også Node-prosjekter (`.nodeproj`). I en mappe med en `package.json` tilbyr **Bytt mellom løsninger og tilgjengelige visninger** å opprette et.
 
 Et nytt prosjekt lastes inn på macOS. Jeg kontrollerte ikke Windows og Linux.
 

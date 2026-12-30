@@ -29,7 +29,7 @@ I progetti C++ (`.vcxproj`) sono l'eccezione. Richiedono un componente aggiuntiv
 
 ## Aprire una cartella {#open-a-folder}
 
-**File > Apri > Cartella** apre una cartella che non ha bisogno di una soluzione. Il riquadro **Progetti** mostra quindi una **Visualizzazione cartella** dei suoi file, senza `node_modules`, e lo indica nel titolo. Il pulsante **Switch Views** del riquadro passa dalla cartella alle soluzioni che contiene e viceversa.
+**File > Apri > Apri cartella** apre una cartella che non ha bisogno di una soluzione. Il riquadro **Progetti** mostra quindi una **Visualizzazione cartella** dei suoi file, senza `node_modules`, e lo indica nel titolo. Il pulsante **Passa tra le soluzioni e le visualizzazioni disponibili** del riquadro passa dalla cartella alle soluzioni che contiene e viceversa.
 
 Visualizzazione cartella segue i file e le cartelle che altri programmi creano, rinominano o eliminano, quindi non ti serve **Aggiorna**. L'ho verificato su macOS con Apple silicon, non su Windows o Linux.
 
@@ -54,7 +54,7 @@ L'ho provato con un piccolo programma in una versione di test della 6.0.0 su mac
 
 ## Progetti Node {#node-projects}
 
-OpenDevelop ha anche i progetti Node (`.nodeproj`). In una cartella con un `package.json`, **Switch Views** propone di crearne uno.
+OpenDevelop ha anche i progetti Node (`.nodeproj`). In una cartella con un `package.json`, **Passa tra le soluzioni e le visualizzazioni disponibili** propone di crearne uno.
 
 Un nuovo progetto si carica su macOS. Non ho verificato Windows e Linux.
 

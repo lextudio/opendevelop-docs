@@ -29,7 +29,7 @@ C++ projeleri (`.vcxproj`) istisnadır. Bir eklenti gerektirir ve yalnızca Wind
 
 ## Bir klasörü açma {#open-a-folder}
 
-**Dosya > Aç > Klasör** komutu, çözüm gerektirmeyen bir klasörü açar. **Projeler** paneli bu durumda dosyaları `node_modules` olmadan bir **Klasör Görünümü** içinde gösterir ve panelin başlığı bunu belirtir. Panelin **Switch Views** düğmesi, klasör ile içinde bulunan çözümler arasında geçiş yapar.
+**Dosya > Aç > Klasör Aç** komutu, çözüm gerektirmeyen bir klasörü açar. **Projeler** paneli bu durumda dosyaları `node_modules` olmadan bir **Klasör Görünümü** içinde gösterir ve panelin başlığı bunu belirtir. Panelin **Çözümler ve kullanılabilir görünümler arasında geçiş yap** düğmesi, klasör ile içinde bulunan çözümler arasında geçiş yapar.
 
 Klasör Görünümü, diğer programların oluşturduğu, yeniden adlandırdığı veya sildiği dosya ve klasörleri izler; bu yüzden **Yenile** komutuna gerek yoktur. Bunu Apple silicon işlemcili macOS'ta denetledim, Windows'ta veya Linux'ta denetlemedim.
 
@@ -54,7 +54,7 @@ Bunu Apple silicon işlemcili macOS'ta, 6.0.0'ın bir test sürümünde küçük
 
 ## Node projeleri {#node-projects}
 
-OpenDevelop'ta Node projeleri (`.nodeproj`) de vardır. `package.json` bulunan bir klasörde **Switch Views** böyle bir proje oluşturmayı önerir.
+OpenDevelop'ta Node projeleri (`.nodeproj`) de vardır. `package.json` bulunan bir klasörde **Çözümler ve kullanılabilir görünümler arasında geçiş yap** böyle bir proje oluşturmayı önerir.
 
 Yeni bir proje macOS'ta yüklenir. Windows'u ve Linux'u denetlemedim.
 

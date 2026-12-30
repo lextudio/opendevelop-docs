@@ -29,7 +29,7 @@ A C++-projektek (`.vcxproj`) kivételt képeznek. Kiegészítő szükséges hozz
 
 ## Mappa megnyitása {#open-a-folder}
 
-A **Fájl > Megnyitás > Mappa** parancs olyan mappát nyit meg, amelyhez nincs szükség megoldásra. A **Projektek** panelen ekkor a mappa fájljainak **Mappanézet** nézete látható, a `node_modules` nélkül, és ezt a panel címe is jelzi. A panel **Switch Views** gombja a mappa és a benne talált megoldások között vált.
+A **Fájl > Megnyitás > Mappa megnyitása** parancs olyan mappát nyit meg, amelyhez nincs szükség megoldásra. A **Projektek** panelen ekkor a mappa fájljainak **Mappanézet** nézete látható, a `node_modules` nélkül, és ezt a panel címe is jelzi. A panel **Váltás a megoldások és az elérhető nézetek között** gombja a mappa és a benne talált megoldások között vált.
 
 A Mappanézet követi azokat a fájlokat és mappákat, amelyeket más programok hoznak létre, neveznek át vagy törölnek, ezért nincs szükség a **Frissítés** parancsra. Ezt Apple-chipes macOS-en ellenőriztem, Windowson és Linuxon nem.
 
@@ -54,7 +54,7 @@ Ezt egy kis programmal próbáltam ki a 6.0.0 egyik tesztverziójában, Apple-ch
 
 ## Node-projektek {#node-projects}
 
-Az OpenDevelopban Node-projektek (`.nodeproj`) is vannak. A `package.json` fájlt tartalmazó mappában a **Switch Views** gomb felkínálja egy ilyen projekt létrehozását.
+Az OpenDevelopban Node-projektek (`.nodeproj`) is vannak. A `package.json` fájlt tartalmazó mappában a **Váltás a megoldások és az elérhető nézetek között** gomb felkínálja egy ilyen projekt létrehozását.
 
 Egy új projekt macOS-en betöltődik. Windowson és Linuxon nem ellenőriztem.
 

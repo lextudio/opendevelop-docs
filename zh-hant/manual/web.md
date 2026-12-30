@@ -242,7 +242,7 @@ git push
 - [設計 Windows Forms 表單](#design-a-form)，支援 C# 和 Visual Basic；用 C#、Visual Basic 和 F# 撰寫的程式都可以[執行和偵錯](#run-a-wpf-program)。專案需要使用 OpenAvalon。
 - [複製 GitHub 儲存庫](#open-a-repository)，並在 IDE 和**終端機**面板中[使用 Git](#git)。
 - 從 nuget.org 還原 NuGet 套件。其他套件來源只有允許網頁讀取（CORS）時才能使用。
-- 用[反編譯器](assemblies.md)查看組件。要取得程式碼，請在組件的**原始程式碼**資料夾上按右鍵，選擇**下載原始碼 (.zip)**。檔案中有全部 C# 檔案，但沒有專案檔和資源，所以不能直接建置。
+- 用[反編譯器](assemblies.md)查看組件。要取得程式碼，請在組件的**原始碼**資料夾上按右鍵，選擇**下載原始碼 (.zip)**。檔案中有全部 C# 檔案，但沒有專案檔和資源，所以不能直接建置。
 - 使用**終端機**面板中的一小組指令，包括 `dotnet build` 和 `dotnet run`。輸入 `help` 可以查看其他指令。
 
 ## 與桌面版相比缺少什麼 {#what-does-not-work}

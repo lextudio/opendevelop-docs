@@ -8867,6 +8867,16 @@ die Option aus, geht **Einzelschritt** [in Bibliotheken](<mrk id="m1" translate=
         <source>This was tried on Windows, and so was copying text to Notepad and back. I did not try it on macOS and Linux.</source>
       </segment>
     </unit>
+    <unit id="u-cc82e7bfca2a" name="#insert-and-overwrite">
+      <segment state="initial">
+        <source>Insert and overwrite</source>
+      </segment>
+    </unit>
+    <unit id="u-166726124293" name="insert-and-overwrite/0845325b3d2d">
+      <segment state="initial">
+        <source>The status bar shows **INS** while typing inserts text, and **OVR** while it overwrites the text after the caret. The Insert key switches between the two, as in Visual Studio. Mac keyboards have no Insert key. I have not tried this yet.</source>
+      </segment>
+    </unit>
     <unit id="u-4f8267679e0f" name="#find-and-replace">
       <segment state="initial">
         <source>Find and replace</source>
@@ -12653,12 +12663,10 @@ Assistant ist veraltet.</target>
         <target>Einen Ordner öffnen</target>
       </segment>
     </unit>
-    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude" lx:written="d337e3d8bd0d">
+    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude Opus 5.6" lx:written="3444f67c8dda">
       <segment state="translated">
-        <source>**File &gt; Open &gt; Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch Views** button of the pad moves between the folder and the solutions found in it.</source>
-        <target>**Datei &gt; Öffnen &gt; Ordner** öffnet einen Ordner, der keine Projektmappe braucht. Der Bereich **Projekte** zeigt dann eine
-**Ordneransicht** seiner Dateien, ohne `<mrk id="m1" translate="no">node_modules</mrk>`, und nennt sie im Titel. Die Schaltfläche **Zwischen Projektmappen und verfügbaren Ansichten wechseln** des Bereichs wechselt
-zwischen dem Ordner und den darin gefundenen Projektmappen.</target>
+        <source>**File &gt; Open &gt; Open Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch between solutions and available views** button of the pad moves between the folder and the solutions found in it.</source>
+        <target>**Datei &gt; Öffnen &gt; Ordner öffnen** öffnet einen Ordner, der keine Projektmappe braucht. Der Bereich **Projekte** zeigt dann eine **Ordneransicht** seiner Dateien, ohne `<mrk id="m1" translate="no">node_modules</mrk>`, und nennt sie im Titel. Die Schaltfläche **Zwischen Projektmappen und verfügbaren Ansichten wechseln** des Bereichs wechselt zwischen dem Ordner und den darin gefundenen Projektmappen.</target>
       </segment>
     </unit>
     <unit id="u-952358473f38" name="open-a-folder/261c6d30011d" its:tool="Claude" lx:written="62d683f81a2a">
@@ -12740,9 +12748,9 @@ etwa die einzige `<mrk id="m1" translate="no">.cs</mrk>`-Datei dieser Art auf se
         <target>Node-Projekte</target>
       </segment>
     </unit>
-    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude" lx:written="a15f994c631c">
+    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude Opus 5.6" lx:written="a15f994c631c">
       <segment state="translated">
-        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch Views** offers to create one.</source>
+        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch between solutions and available views** offers to create one.</source>
         <target>OpenDevelop kennt auch Node-Projekte (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In einem Ordner mit einer `<mrk id="m2" translate="no">package.json</mrk>` bietet **Zwischen Projektmappen und verfügbaren Ansichten wechseln** an, eines anzulegen.</target>
       </segment>
     </unit>

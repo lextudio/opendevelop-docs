@@ -29,7 +29,7 @@ Wyjątkiem są projekty C++ (`.vcxproj`). Wymagają dodatku i działają tylko w
 
 ## Otwieranie folderu {#open-a-folder}
 
-Polecenie **Plik > Otwórz > Folder** otwiera folder, który nie potrzebuje rozwiązania. Panel **Projekty** pokazuje wtedy **Widok folderu** z jego plikami, bez `node_modules`, o czym informuje tytuł panelu. Przycisk **Przełącz między rozwiązaniami a dostępnymi widokami** w panelu przechodzi między folderem a znalezionymi w nim rozwiązaniami.
+Polecenie **Plik > Otwórz > Otwórz folder** otwiera folder, który nie potrzebuje rozwiązania. Panel **Projekty** pokazuje wtedy **Widok folderu** z jego plikami, bez `node_modules`, o czym informuje tytuł panelu. Przycisk **Przełącz między rozwiązaniami a dostępnymi widokami** w panelu przechodzi między folderem a znalezionymi w nim rozwiązaniami.
 
 Widok folderu uwzględnia pliki i foldery tworzone, usuwane i zmieniające nazwę w innych programach, więc polecenie **Odśwież** nie jest potrzebne. Sprawdzono to w systemie macOS z procesorem Apple, ale nie w systemie Windows ani Linux.
 

@@ -36,8 +36,8 @@ C++ projects (`.vcxproj`) are the exception. They need an AddIn and work on Wind
 
 ## Open a folder {#open-a-folder}
 
-**File > Open > Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder
-View** of its files, without `node_modules`, and the pad's title says so. The **Switch Views** button of the pad moves
+**File > Open > Open Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder
+View** of its files, without `node_modules`, and the pad's title says so. The **Switch between solutions and available views** button of the pad moves
 between the folder and the solutions found in it.
 
 The Folder View follows files and folders that other programs create, rename or delete, so you do not need
@@ -70,7 +70,7 @@ I tried this with a small program in a test version of 6.0.0 on macOS with Apple
 
 ## Node projects {#node-projects}
 
-OpenDevelop also has Node projects (`.nodeproj`). In a folder with a `package.json`, **Switch Views** offers to create one.
+OpenDevelop also has Node projects (`.nodeproj`). In a folder with a `package.json`, **Switch between solutions and available views** offers to create one.
 
 A new project loads on macOS. I did not check Windows and Linux.
 

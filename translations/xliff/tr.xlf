@@ -7006,7 +7006,7 @@
         <target>F5 tuşuna basın. Program başlar ve o satırı çalıştırmadan önce durur.</target>
       </segment>
     </unit>
-    <unit id="u-191b5ce147db" name="stop-at-a-line/e3371c0f2904" its:tool="Claude Opus 5.6" lx:written="790346d57d14">
+    <unit id="u-191b5ce147db" name="stop-at-a-line/e3371c0f2904" its:tool="Claude Opus 5.6" lx:written="e1ba38e2a08a">
       <segment state="translated">
         <source>Look at the **Local variables** pad: `<mrk id="m1" translate="no">total</mrk>` is 0 and `<mrk id="m2" translate="no">i</mrk>` is 1.
 ![The program is stopped at the breakpoint, and the pad shows the variables](<mrk id="m3" translate="no">images/debugging.png</mrk>)</source>
@@ -7044,61 +7044,61 @@
         <target>| Hata ayıklayıcıda başlatma | **Hata Ayıkla &gt; Çalıştır** | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="a433172874a3">
+    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="ad2ec0a7eb30">
       <segment state="translated">
         <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
         <target>| Hata ayıklayıcı olmadan başlatma | **Hata Ayıkla &gt; Hata Ayıklayıcı Olmadan Çalıştır** | Ctrl+F5 |</target>
       </segment>
     </unit>
-    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="082834b1e17f">
+    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="e96ba0b6d3ba">
       <segment state="translated">
         <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
         <target>| Kesme noktası koyma veya kaldırma | **Hata Ayıkla &gt; Kesme Noktası Ekle/Kaldır** | F7 |</target>
       </segment>
     </unit>
-    <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="6f0667c38548">
+    <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="3d2d9fa3fb73">
       <segment state="translated">
         <source>| Run the line | **Debug &gt; Step over** | F10 |</source>
         <target>| Satırı çalıştırma | **Hata Ayıkla &gt; Üzerinden Adımla** | F10 |</target>
       </segment>
     </unit>
-    <unit id="u-6446d9abf358" name="commands/d20253fde43e" its:tool="Claude Opus 5.6" lx:written="2fa0f6ee5106">
+    <unit id="u-6446d9abf358" name="commands/d20253fde43e" its:tool="Claude Opus 5.6" lx:written="605d58746543">
       <segment state="translated">
         <source>| Go into the method it calls | **Debug &gt; Step into** | F11 |</source>
         <target>| Satırın çağırdığı yönteme girme | **Hata Ayıkla &gt; İçine Adımla** | F11 |</target>
       </segment>
     </unit>
-    <unit id="u-20a2f0f3d9b5" name="commands/a356ec82f98b" its:tool="Claude Opus 5.6" lx:written="d729fb0fbe09">
+    <unit id="u-20a2f0f3d9b5" name="commands/a356ec82f98b" its:tool="Claude Opus 5.6" lx:written="82af390e927d">
       <segment state="translated">
         <source>| Finish the method and stop in its caller | **Debug &gt; Step out** | Shift+F11 |</source>
         <target>| Yöntemi tamamlayıp çağıranında durma | **Hata Ayıkla &gt; Dışına Adımla** | Shift+F11 |</target>
       </segment>
     </unit>
-    <unit id="u-4ae368ccb789" name="commands/2c40b3942903" its:tool="Claude Opus 5.6" lx:written="61a4399611ea">
+    <unit id="u-4ae368ccb789" name="commands/2c40b3942903" its:tool="Claude Opus 5.6" lx:written="5ef680c61a59">
       <segment state="translated">
         <source>| Run to the next breakpoint | **Debug &gt; Continue debugging** | F5 |</source>
         <target>| Sonraki kesme noktasına kadar çalıştırma | **Hata Ayıkla &gt; Hata Ayıklamaya Devam Et** | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-389da9451f9c" name="commands/c3b364387db9" its:tool="Claude Opus 5.6" lx:written="32baceddc5cb">
+    <unit id="u-389da9451f9c" name="commands/c3b364387db9" its:tool="Claude Opus 5.6" lx:written="c2cb047a9ce2">
       <segment state="translated">
         <source>| Stop a running program where it is | **Debug &gt; Break** | |</source>
         <target>| Çalışan programı bulunduğu yerde durdurma | **Hata Ayıkla &gt; Duraklat** | |</target>
       </segment>
     </unit>
-    <unit id="u-806332bca084" name="commands/814934debd2d" its:tool="Claude Opus 5.6" lx:written="e52ed132a59e">
+    <unit id="u-806332bca084" name="commands/814934debd2d" its:tool="Claude Opus 5.6" lx:written="ac5afdffaa5d">
       <segment state="translated">
         <source>| End the program | **Debug &gt; Stop process** | Shift+F5 |</source>
         <target>| Programı sonlandırma | **Hata Ayıkla &gt; İşlemi Durdur** | Shift+F5 |</target>
       </segment>
     </unit>
-    <unit id="u-1169098736ee" name="commands/74548dd724e7" its:tool="Claude Opus 5.6" lx:written="7a3461e42dee">
+    <unit id="u-1169098736ee" name="commands/74548dd724e7" its:tool="Claude Opus 5.6" lx:written="f76e0602594a">
       <segment state="translated">
         <source>| End debugging and let the program run on | **Debug &gt; Detach** | |</source>
         <target>| Hata ayıklamayı bitirip programı çalışır durumda bırakma | **Hata Ayıkla &gt; Ayır** | |</target>
       </segment>
     </unit>
-    <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="f75eaaddb02b">
+    <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="8b44fb2099e0">
       <segment state="translated">
         <source>While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.</source>
         <target>Program durmuşken düzenleyicinin bağlam menüsünde **İmlece Kadar Çalıştır** ve **Geçerli Deyimi Ayarla** komutları da bulunur.</target>
@@ -7158,7 +7158,7 @@
         <target>| Panel | Gösterdikleri |</target>
       </segment>
     </unit>
-    <unit id="u-04c8a332ec4f" name="look-at-the-program/8793ca4265d3" its:tool="Claude Opus 5.6" lx:written="d8c00ada65ba">
+    <unit id="u-04c8a332ec4f" name="look-at-the-program/8793ca4265d3" its:tool="Claude Opus 5.6" lx:written="d870e8b0de1a">
       <segment state="translated">
         <source>| **Local variables** | The variables of the current method |</source>
         <target>| **Yerel Değişkenler** | Geçerli yöntemin değişkenleri |</target>
@@ -7170,7 +7170,7 @@
         <target>| **İzleme** | Girdiğiniz ifadeler |</target>
       </segment>
     </unit>
-    <unit id="u-b1ea76b8829a" name="look-at-the-program/2c6fdde88241" its:tool="Claude Opus 5.6" lx:written="eb476f51fe05">
+    <unit id="u-b1ea76b8829a" name="look-at-the-program/2c6fdde88241" its:tool="Claude Opus 5.6" lx:written="bae8548e4d57">
       <segment state="translated">
         <source>| **Callstack** | The calls that led to the current line; double-click one to go to it |</source>
         <target>| **Çağrı Yığını** | Geçerli satıra götüren çağrılar; birine gitmek için ona çift tıklayın |</target>
@@ -7188,7 +7188,7 @@
         <target>| **Konsol** | Yazdığınız ifadeyi değerlendirir |</target>
       </segment>
     </unit>
-    <unit id="u-2a5c26a05eca" name="look-at-the-program/93e1e13b0dfb" its:tool="Claude Opus 5.6" lx:written="4520b8f4c4ff">
+    <unit id="u-2a5c26a05eca" name="look-at-the-program/93e1e13b0dfb" its:tool="Claude Opus 5.6" lx:written="fd04406c7913">
       <segment state="translated">
         <source>| **Loaded modules** | The assemblies that are loaded |</source>
         <target>| **Yüklenen Modüller** | Yüklenmiş bütünleştirilmiş kodlar |</target>
@@ -7200,7 +7200,7 @@
         <target>F5'in neyi başlatacağını seçme</target>
       </segment>
     </unit>
-    <unit id="u-6274b4c62bc2" name="choose-what-f5-starts/da62307b4826" its:tool="Claude Opus 5.6" lx:written="6f079e1e336b">
+    <unit id="u-6274b4c62bc2" name="choose-what-f5-starts/da62307b4826" its:tool="Claude Opus 5.6" lx:written="2cc4a1c75774">
       <segment state="translated">
         <source>F5 starts the startup project, which you set with **Project &gt; Set as StartUp Project**. The list on the Debug toolbar has the profiles from its `<mrk id="m1" translate="no">Properties/launchSettings.json</mrk>`, which set arguments, environment variables and URLs. For a project that targets several platforms, it also decides which one runs.</source>
         <target>F5, **Proje &gt; Başlangıç Projesi Olarak Ata** komutuyla ayarladığınız başlangıç projesini başlatır. Hata Ayıkla araç çubuğundaki listede, projenin `<mrk id="m1" translate="no">Properties/launchSettings.json</mrk>` dosyasındaki profiller bulunur; bunlar argümanları, ortam değişkenlerini ve URL'leri ayarlar. Birkaç platformu hedefleyen bir projede hangi platformun çalışacağını da bu liste belirler.</target>
@@ -7218,7 +7218,7 @@
         <target>Zaten çalışan bir programda hata ayıklama</target>
       </segment>
     </unit>
-    <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="d4059485cbd5">
+    <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="8f3cbeccb085">
       <segment state="translated">
         <source>**Debug &gt; Attach to Process** connects the debugger to a running <mrk id="m1" translate="no">.NET</mrk> program. **Debug &gt; Debug executable** starts a program that is not part of the solution. You can also attach while you already debug a program.</source>
         <target>**Hata Ayıkla &gt; İşleme Ekle** komutu, hata ayıklayıcıyı çalışan bir <mrk id="m1" translate="no">.NET</mrk> programına bağlar. **Hata Ayıkla &gt; Yürütülebilir Dosyada Hata Ayıkla** komutu, çözümün parçası olmayan bir programı başlatır. Bir programda zaten hata ayıklarken de bir işleme ekleyebilirsiniz.</target>
@@ -7236,13 +7236,13 @@
         <target>| Komut | Eklendiğiniz program | OpenDevelop'un başlattığı program |</target>
       </segment>
     </unit>
-    <unit id="u-05653e0602f7" name="debug-something-that-already-runs/3282fbc2872d" its:tool="Claude Opus 5.6" lx:written="99d90fa4aeb0">
+    <unit id="u-05653e0602f7" name="debug-something-that-already-runs/3282fbc2872d" its:tool="Claude Opus 5.6" lx:written="ecd229e10efb">
       <segment state="translated">
         <source>| **Debug &gt; Stop process** | Runs on | Ends |</source>
         <target>| **Hata Ayıkla &gt; İşlemi Durdur** | Çalışmaya devam eder | Sona erer |</target>
       </segment>
     </unit>
-    <unit id="u-7ca63c462c51" name="debug-something-that-already-runs/d85cfb741228" its:tool="Claude Opus 5.6" lx:written="a42b013524e9">
+    <unit id="u-7ca63c462c51" name="debug-something-that-already-runs/d85cfb741228" its:tool="Claude Opus 5.6" lx:written="c75a1e405e13">
       <segment state="translated">
         <source>| **Debug &gt; Detach** | Runs on | Runs on |</source>
         <target>| **Hata Ayıkla &gt; Ayır** | Çalışmaya devam eder | Çalışmaya devam eder |</target>
@@ -7266,7 +7266,7 @@
         <target>Birkaç programda hata ayıklama</target>
       </segment>
     </unit>
-    <unit id="u-a4aacdff0a6b" name="debug-several-programs/696bac45329f" its:tool="Claude Opus 5.6" lx:written="8d4ad09cd6c4">
+    <unit id="u-a4aacdff0a6b" name="debug-several-programs/696bac45329f" its:tool="Claude Opus 5.6" lx:written="13db770830ab">
       <segment state="translated">
         <source>The debugger can debug more than one program at a time, for example several [startup projects](<mrk id="m1" translate="no">projects.md</mrk>#the-startup-project), the services of an [Aspire](<mrk id="m2" translate="no">aspire.md</mrk>) app, or a process that you attach to while you debug. When one program stops, the others are paused as well, and **Continue** runs them all on. To let the others run, clear **Break all programs when one of them stops** in **Tools &gt; Options &gt; Debugging**. I did not try this pause.</source>
         <target>Hata ayıklayıcı aynı anda birden çok programda hata ayıklayabilir: örneğin birkaç [başlangıç projesi](<mrk id="m1" translate="no">projects.md</mrk>#the-startup-project), bir [Aspire](<mrk id="m2" translate="no">aspire.md</mrk>) uygulamasının hizmetleri veya hata ayıklarken eklendiğiniz bir işlem. Bir program durduğunda diğerleri de duraklatılır ve **Devam** hepsini yeniden çalıştırır. Diğerlerinin çalışmaya devam etmesi için **Araçlar &gt; Seçenekler &gt; Hata Ayıklama** sayfasındaki **Programlardan biri durduğunda tümünü duraklat** seçeneğinin işaretini kaldırın. Bu duraklatmayı denemedim.</target>
@@ -7320,7 +7320,7 @@
         <target>Programı duraklatın, örneğin bir kesme noktasında.</target>
       </segment>
     </unit>
-    <unit id="u-3383a21b839e" name="decompiled-code/ac081794822a" its:tool="Claude Opus 5.6" lx:written="453fc1b36b8f">
+    <unit id="u-3383a21b839e" name="decompiled-code/ac081794822a" its:tool="Claude Opus 5.6" lx:written="da0d6646eaef">
       <segment state="translated">
         <source>The **Callstack** window leaves out the frames of libraries. Right-click in it and choose **Show External Code**. The decompiled frame in which the program stopped is always in the list.</source>
         <target>**Çağrı Yığını** penceresi kitaplıkların çerçevelerini göstermez. Pencerede sağ tıklayın ve **Harici Kodu Göster** seçeneğini belirleyin. Programın durduğu, kaynak koda dönüştürülmüş çerçeve her zaman listededir.</target>
@@ -7344,13 +7344,13 @@
         <target>Sekmede bir kilit ve addan sonra **[kaynağa dönüştürüldü]** ifadesi bulunur; kitaplık da **Projeler** panelinde görünür. Kodu okuyabilir, ancak değiştiremezsiniz. Programı yeniden başlattığınızda da kesme noktalarında durulur. Hata ayıklayıcı kitaplığın özgün sembollerini ve kaynağını bulursa onları gösterir ve kaynak koda dönüştürme yapmaz.</target>
       </segment>
     </unit>
-    <unit id="u-53bf1ba6f1ae" name="decompiled-code/6155731e4e8f" its:tool="Claude Opus 5.6" lx:written="609c6ac6cf6b">
+    <unit id="u-53bf1ba6f1ae" name="decompiled-code/6155731e4e8f" its:tool="Claude Opus 5.6" lx:written="697896c0ed7f">
       <segment state="translated">
         <source>You can also right-click a library in the **Loaded modules** window and choose **Open Decompiled Code**. See [Read an assembly without its source](<mrk id="m1" translate="no">assemblies.md</mrk>).</source>
         <target>**Yüklenen Modüller** penceresinde bir kitaplığa sağ tıklayıp **Kaynak Koda Dönüştürülmüş Kodu Aç** seçeneğini de belirleyebilirsiniz. [Bütünleştirilmiş kodu kaynağı olmadan okuma](<mrk id="m1" translate="no">assemblies.md</mrk>) sayfasına bakın.</target>
       </segment>
     </unit>
-    <unit id="u-2531f09eceed" name="decompiled-code/3498aba784f4" its:tool="Claude Opus 5.6" lx:written="1ec000be9414">
+    <unit id="u-2531f09eceed" name="decompiled-code/3498aba784f4" its:tool="Claude Opus 5.6" lx:written="62da7bd8bfd7">
       <segment state="translated">
         <source>**Step Into** goes into the code of a library only when **Use 'Just My Code' feature for stepping** is off in **Tools &gt; Options &gt; Debugging**. It is on by default, and then **Step Into** stays in your own code. With the option off, the debugger also stops in small helpers of .NET; **Step Out** brings you back.</source>
         <target>**İçine Adımla** komutu, yalnızca **Araçlar &gt; Seçenekler &gt; Hata Ayıklama** sayfasındaki **Adımlama için 'Just My Code' özelliğini kullan** seçeneği kapalıyken bir kitaplığın koduna girer. Bu seçenek varsayılan olarak açıktır ve o durumda **İçine Adımla** kendi kodunuzda kalır. Seçenek kapalıyken hata ayıklayıcı .NET'in küçük yardımcı yöntemlerinde de durur; **Dışına Adımla** sizi geri getirir.</target>
@@ -7368,7 +7368,7 @@
         <target>Kod açılmazsa:</target>
       </segment>
     </unit>
-    <unit id="u-bb081540d602" name="decompiled-code/58cf5777d700" its:tool="Claude Opus 5.6" lx:written="64fd19472b05">
+    <unit id="u-bb081540d602" name="decompiled-code/58cf5777d700" its:tool="Claude Opus 5.6" lx:written="a7055a7dd0ef">
       <segment state="translated">
         <source>**Decompile code without symbols while debugging** may be off in **Tools &gt; Options &gt; Decompiler**. The status bar then says so.</source>
         <target>**Araçlar &gt; Seçenekler &gt; Kaynak koda dönüştürücü** sayfasındaki **Hata ayıklarken sembolü olmayan kodu kaynak koda dönüştür** seçeneği kapalı olabilir. Durum çubuğu bunu bildirir.</target>
@@ -7416,7 +7416,7 @@
         <target>`<mrk id="m1" translate="no">.cs</mrk>` ve `<mrk id="m2" translate="no">.cpp</mrk>` dosyalarında kesme noktaları koyun ve F5 tuşuna basın.</target>
       </segment>
     </unit>
-    <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="e8307f2083d2">
+    <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="c2cd5102b706">
       <segment state="translated">
         <source>The **Callstack** window then shows the calls of both languages in one list. The local variables and parameters of C++ functions are shown with their structures, and **Step into**, **Step over** and **Step out** go from C# into C++ and back.</source>
         <target>**Çağrı Yığını** penceresi artık iki dilin çağrılarını tek bir listede gösterir. C++ işlevlerinin yerel değişkenleri ve parametreleri yapılarıyla birlikte gösterilir; **İçine Adımla**, **Üzerinden Adımla** ve **Dışına Adımla** komutları C# kodundan C++ koduna geçer ve geri döner.</target>
@@ -7500,7 +7500,7 @@
         <target>Kodu program çalışırken değiştirme</target>
       </segment>
     </unit>
-    <unit id="u-84177807689d" name="change-code-while-it-runs/0d1166536f63" its:tool="Claude Opus 5.6" lx:written="d1f56c4e8a2a">
+    <unit id="u-84177807689d" name="change-code-while-it-runs/0d1166536f63" its:tool="Claude Opus 5.6" lx:written="719d4cb9e609">
       <segment state="translated">
         <source>**Debug &gt; Start Hot Reload** starts the program with Hot Reload, if the kind of project supports it. Edit the code, then choose **Debug &gt; Apply Hot Reload Changes**. **Tools &gt; Options &gt; Debugging &gt; General** can apply changes each time you save. Hot Reload is off while you [debug C++ code too](<mrk id="m1" translate="no">#native</mrk>-code).</source>
         <target>Projenin türü destekliyorsa **Hata Ayıkla &gt; Hot Reload'u Başlat** komutu programı Hot Reload ile başlatır. Kodu düzenleyin, ardından **Hata Ayıkla &gt; Hot Reload Değişikliklerini Uygula** komutunu seçin. **Araçlar &gt; Seçenekler &gt; Hata Ayıklama &gt; Genel** sayfasında, değişikliklerin her kaydettiğinizde uygulanmasını sağlayabilirsiniz. [C++ kodunda da hata ayıklarken](<mrk id="m1" translate="no">#native</mrk>-code) Hot Reload kapalıdır.</target>
@@ -7560,19 +7560,19 @@
         <target>**Yazmaçlar** penceresinde vektör yazmaçları ve kayan nokta denetim yazmaçları da vardır: ARM64'te `V0` ile `V31` arası, x64'te `XMM0` ile `XMM15` arası. 32 bit x86 programında bunlar yoktur. Yalnızca çağrı yığınının en üst çerçevesi seçiliyken görünürler. Bir vektör yazmacının ipucu, yazmacı double, float ve tamsayı değerleri olarak okur. `V0` ile `V31` arasını Apple silicon işlemcili macOS'ta gördüm; x64 denenmedi.</target>
       </segment>
     </unit>
-    <unit id="u-bd62fe0ef333" name="more-debugger-windows/63fb898ec4a5" its:tool="Claude Opus 5.6" lx:written="bdae49acb962">
+    <unit id="u-bd62fe0ef333" name="more-debugger-windows/63fb898ec4a5" its:tool="Claude Opus 5.6" lx:written="49c9a934d2d3">
       <segment state="translated">
         <source>**Console programs in the Terminal.** A console program that you debug runs in the **Terminal** pad, where you can type its input. The pad stays in front while you debug and after the program ends. To have the output in the **Debug** output instead, turn off **Run console programs in the Terminal window, which takes their input** in **Tools &gt; Options &gt; Debugging**. If the program could not be started, the **Debug** output comes to the front instead, with the reason. I did not try a program that cannot be started.</source>
         <target>**Terminalde konsol programları.** Hata ayıkladığınız bir konsol programı, girdisini yazabileceğiniz **Terminal** panelinde çalışır. Panel, siz hata ayıklarken ve program sona erdikten sonra önde kalır. Çıktının bunun yerine **Hata Ayıkla** çıktısında görünmesi için **Araçlar &gt; Seçenekler &gt; Hata Ayıklama** sayfasında **Konsol programlarını girdilerini alan Terminal penceresinde çalıştır** seçeneğini kapatın. Program başlatılamadıysa bunun yerine **Hata Ayıkla** çıktısı, nedeniyle birlikte öne gelir. Başlatılamayan bir programı denemedim.</target>
       </segment>
     </unit>
-    <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="08e1adcdd376">
+    <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="523a540d6c94">
       <segment state="translated">
         <source>**Change a value.** In the **Local variables** window, give a local a new value. You can also change the members and array elements of an expanded value there. Changing them in **Watch**, **QuickWatch** and the tooltip was not tried.</source>
         <target>**Bir değeri değiştirme.** **Yerel Değişkenler** penceresinde bir yerel değişkene yeni bir değer verin. Genişletilmiş bir değerin üyelerini ve dizi öğelerini de orada değiştirebilirsiniz. Bunları **İzleme** ve **Hızlı İzleme** pencerelerinde ve ipucunda değiştirmek denenmedi.</target>
       </segment>
     </unit>
-    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="0f5fef233af6">
+    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="6ea8628b9e0a">
       <segment state="translated">
         <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
         <target>**Bir değeri bulma.** **Yerel Değişkenler**, **Otomatikler** ve **İzleme** pencerelerinde bir ad, değer veya tür arayan bir arama çubuğu vardır; genişletilmiş değerlerin içinde de arar. Çubuk, siz isteyene kadar gizlidir: panelde Ctrl+F tuşlarına basın veya satırların yanında sağ tıklayınca açılan menüde **Bul** komutunu seçin. Escape çubuğu kapatır ve bütün değerleri yeniden gösterir. Bir değerin bağlam menüsündeki **Değerleri Onaltılık Göster** seçeneği, bütün sayıların gösterimini değiştirir.</target>
@@ -7584,13 +7584,13 @@
         <target>**Koleksiyonlar.** Bir listenin veya dizinin görselleştiricisi, her öğe için bir satır ve öğelerin her üyesi için bir sütun gösterir. Satırları filtreleyip sıralayabilir ve bir CSV dosyasına aktarabilirsiniz. Bunu denemedim.</target>
       </segment>
     </unit>
-    <unit id="u-51b3f98e2ee3" name="more-debugger-windows/b37dc6e736b9" its:tool="Claude Opus 5.6" lx:written="53f4f1f74180">
+    <unit id="u-51b3f98e2ee3" name="more-debugger-windows/b37dc6e736b9" its:tool="Claude Opus 5.6" lx:written="c8ad8dbd6cee">
       <segment state="translated">
         <source>**Breakpoints that do more.** Right-click a breakpoint to make it **Temporary**, so that it is removed once it stops the program, to limit it to a thread or process with **Filter**, or to let it **Wait for** another breakpoint. Give breakpoints **Labels** to group them in the **Breakpoints** window. The check box of a group turns all of its breakpoints on or off. **Export Breakpoints** and **Import Breakpoints** save them to a file and read them back. I did not try **Filter** and **Wait for**.</source>
         <target>**Daha fazlasını yapan kesme noktaları.** Bir kesme noktasına sağ tıklayarak onu **Geçici** yapabilirsiniz; böylece programı bir kez durdurduktan sonra kaldırılır. **Filtre** ile bir iş parçacığı veya işlemle sınırlayabilir, **Şunu bekle** ile başka bir kesme noktasını beklemesini sağlayabilirsiniz. Kesme noktalarını **Kesme Noktaları** penceresinde gruplandırmak için onlara etiket verin (**Etiketler**). Bir grubun onay kutusu, gruptaki bütün kesme noktalarını açar veya kapatır. **Kesme Noktalarını Dışarı Aktar** ve **Kesme Noktalarını İçeri Aktar** komutları bunları bir dosyaya kaydeder ve geri okur. **Filtre** ve **Şunu bekle** seçeneklerini denemedim.</target>
       </segment>
     </unit>
-    <unit id="u-2ba88f082f75" name="more-debugger-windows/80ff17f2e1bd" its:tool="Claude Opus 5.6" lx:written="896f7b02c47d">
+    <unit id="u-2ba88f082f75" name="more-debugger-windows/80ff17f2e1bd" its:tool="Claude Opus 5.6" lx:written="2cfce71da0cf">
       <segment state="translated">
         <source>**Move through the program.** **Force Run to Cursor** goes to the line of the caret and ignores breakpoints on the way. **Show Next Statement** goes back to the statement that runs next, after you looked at other code. The **Debug** toolbar lists the threads and the stack frames while the program is paused. I tried only the first of these three.</source>
         <target>**Programda ilerleme.** **İmlece Kadar Çalıştırmaya Zorla** komutu imlecin bulunduğu satıra gider ve yoldaki kesme noktalarını yok sayar. **Sonraki Deyimi Göster** komutu, başka kodlara baktıktan sonra sıradaki çalışacak deyime geri döner. **Hata Ayıkla** araç çubuğu, program duraklatılmışken iş parçacıklarını ve yığın çerçevelerini listeler. Bu üçünden yalnızca ilkini denedim.</target>
@@ -7608,13 +7608,13 @@
         <target>**Kaynak üreteçleri.** `<mrk id="m1" translate="no">DebugRoslynComponent</mrk>` başlatma profili olan bir üreteç veya çözümleyici projesi F5 ile başlar ve içindeki kesme noktalarında durulur. Bunu denemedim.</target>
       </segment>
     </unit>
-    <unit id="u-2bad0534c944" name="more-debugger-windows/9dfcffa2ada4" its:tool="Claude Opus 5.6" lx:written="a9ff3aeb6efd">
+    <unit id="u-2bad0534c944" name="more-debugger-windows/9dfcffa2ada4" its:tool="Claude Opus 5.6" lx:written="d95e3a6a72a3">
       <segment state="translated">
         <source>**Breakpoints and stepping.** A function breakpoint stops in a method by its name: **Debug &gt; New Function Breakpoint**. A snapshot point records the variables without stopping the program, in the **Snapshots** window. **Debug &gt; Step Into Specific** lists the calls on the line, and you choose the one to step into. **Run to Click** shows an arrow beside a line while the program is paused, and a click runs to it. The option that keeps the other threads suspended while you step was not tried.</source>
         <target>**Kesme noktaları ve adımlama.** İşlev kesme noktası, bir yöntemde adına göre durur: **Hata Ayıkla &gt; Yeni İşlev Kesme Noktası**. Anlık görüntü noktası, değişkenleri programı durdurmadan **Anlık Görüntüler** penceresine kaydeder. **Hata Ayıkla &gt; Belirli Çağrının İçine Adımla** komutu satırdaki çağrıları listeler ve içine adımlanacak çağrıyı siz seçersiniz. **Run to Click**, program duraklatılmışken satırın yanında bir ok gösterir; oka tıkladığınızda program o satıra kadar çalışır. Adımlarken diğer iş parçacıklarını askıda tutan seçenek denenmedi.</target>
       </segment>
     </unit>
-    <unit id="u-54dd2e1007fb" name="more-debugger-windows/ddafe671fe88" its:tool="Claude Opus 5.6" lx:written="cfe7347e0d90">
+    <unit id="u-54dd2e1007fb" name="more-debugger-windows/ddafe671fe88" its:tool="Claude Opus 5.6" lx:written="13ca7c73f750">
       <segment state="translated">
         <source>**In the editor.** While the program is paused, the values of the variables appear in small coloured bubbles after the lines that use them: blue-grey for a value, orange for one that changed since the last stop, and light green for the time a step took. A value that does not fit into the editor's width is shortened or left out, so a wider editor shows more. To turn the values off, clear **Show the variables' values at the end of each line while debugging** in **Tools &gt; Options &gt; Debugging**.</source>
         <target>**Düzenleyicide.** Program duraklatılmışken değişkenlerin değerleri, onları kullanan satırların sonunda küçük renkli balonlarda görünür: mavi-gri bir değer, turuncu son duruştan bu yana değişmiş bir değer, açık yeşil ise bir adımın süresi içindir. Düzenleyicinin genişliğine sığmayan bir değer kısaltılır veya gösterilmez; bu yüzden daha geniş bir düzenleyici daha fazlasını gösterir. Değerleri kapatmak için **Araçlar &gt; Seçenekler &gt; Hata Ayıklama** sayfasında **Hata ayıklarken değişken değerlerini satır sonlarında göster** seçeneğinin işaretini kaldırın.</target>
@@ -7626,7 +7626,7 @@
         <target>PerfTips bir adımın ne kadar sürdüğünü gösterir; bir veri ipucu da satırına sabitlenebilir. JSON dizelerinin, onları ağaç olarak gösteren bir görselleştiricisi vardır. HTML ve resim görselleştiricileri denenmedi.</target>
       </segment>
     </unit>
-    <unit id="u-3c621d57d12b" name="more-debugger-windows/27f4a5e17631" its:tool="Claude Opus 5.6" lx:written="5f03f5c37603">
+    <unit id="u-3c621d57d12b" name="more-debugger-windows/27f4a5e17631" its:tool="Claude Opus 5.6" lx:written="08067c2f980a">
       <segment state="translated">
         <source>**Exceptions.** When an exception stops the program, a card under the line shows its type and message, instead of a prompt.</source>
         <target>**Özel Durumlar.** Bir istisna programı durdurduğunda, istem yerine satırın altındaki bir kart istisnanın türünü ve iletisini gösterir.</target>
@@ -7638,13 +7638,13 @@
         <target>**Kitaplıklar.** Hata ayıklayıcı, bir kitaplığın özgün sembollerini sembol klasörlerinizde ve, bunu açtığınızda, sembol sunucularında arar. [Kaynak koda dönüştürmeye](#decompiled-code) başvurmadan önce özgün kaynağı gösterir. Bunu Newtonsoft.Json ile denedim. Bir PDB dosyasına eklenmiş kaynak da gösterilir; bu denenmedi.</target>
       </segment>
     </unit>
-    <unit id="u-5fc6b0052c51" name="more-debugger-windows/7d896d0da4ea" its:tool="Claude Opus 5.6" lx:written="e17f32f42fa3">
+    <unit id="u-5fc6b0052c51" name="more-debugger-windows/7d896d0da4ea" its:tool="Claude Opus 5.6" lx:written="b4161c6462d0">
       <segment state="translated">
         <source>**Memory dumps.** **Debug &gt; Debug Memory Dump** opens a dump file, so that you can read its threads, stacks and variables. The dump must come from the same operating system and architecture as the IDE. I opened a dump that the .NET runtime wrote when a program crashed (`DOTNET_DbgEnableMiniDump=1`), and one that I saved at a breakpoint with **Debug &gt; Save Dump As**.</source>
         <target>**Bellek dökümleri.** **Hata Ayıkla &gt; Bellek Dökümünde Hata Ayıkla** komutu bir döküm dosyasını açar; böylece iş parçacıklarını, yığınlarını ve değişkenlerini okuyabilirsiniz. Döküm, IDE ile aynı işletim sisteminden ve mimariden gelmelidir. Bir program çöktüğünde .NET çalışma zamanının yazdığı bir dökümü (`DOTNET_DbgEnableMiniDump=1`) ve bir kesme noktasında **Hata Ayıkla &gt; Dökümü Farklı Kaydet** komutuyla kaydettiğim bir dökümü açtım.</target>
       </segment>
     </unit>
-    <unit id="u-94f430f4c77e" name="more-debugger-windows/8b6443342b27" its:tool="Claude Opus 5.6" lx:written="538e48271306">
+    <unit id="u-94f430f4c77e" name="more-debugger-windows/8b6443342b27" its:tool="Claude Opus 5.6" lx:written="d4f570ec1807">
       <segment state="translated">
         <source>**Just My Code.** The option in **Tools &gt; Options &gt; Debugging** is on at first. With the option off, **Step Into** goes [into libraries](<mrk id="m1" translate="no">#decompiled</mrk>-code).</source>
         <target>**Just My Code.** **Araçlar &gt; Seçenekler &gt; Hata Ayıklama** sayfasındaki bu seçenek başlangıçta açıktır. Seçenek kapalıyken **İçine Adımla** komutu [kitaplıkların içine](<mrk id="m1" translate="no">#decompiled</mrk>-code) girer.</target>
@@ -8776,6 +8776,16 @@
         <source>This was tried on Windows, and so was copying text to Notepad and back. I did not try it on macOS and Linux.</source>
       </segment>
     </unit>
+    <unit id="u-cc82e7bfca2a" name="#insert-and-overwrite">
+      <segment state="initial">
+        <source>Insert and overwrite</source>
+      </segment>
+    </unit>
+    <unit id="u-166726124293" name="insert-and-overwrite/0845325b3d2d">
+      <segment state="initial">
+        <source>The status bar shows **INS** while typing inserts text, and **OVR** while it overwrites the text after the caret. The Insert key switches between the two, as in Visual Studio. Mac keyboards have no Insert key. I have not tried this yet.</source>
+      </segment>
+    </unit>
     <unit id="u-4f8267679e0f" name="#find-and-replace">
       <segment state="initial">
         <source>Find and replace</source>
@@ -9704,7 +9714,7 @@
         <target>**Derle &gt; Çözümü Derle** komutunu seçin veya F8 tuşuna basın. **Çıktı** paneli derlemenin ne yaptığını gösterir. Derleme kodda hata bulursa **Hata Listesi** paneli bunları listeler; bir hataya gitmek için ona çift tıklayın.</target>
       </segment>
     </unit>
-    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="756c76f045f6">
+    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="90367aed784c">
       <segment state="translated">
         <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5. The program starts.</source>
         <target>**Hata Ayıkla &gt; Hata Ayıklayıcı Olmadan Çalıştır** komutunu seçin veya Ctrl+F5 tuşlarına basın. Program başlar.</target>
@@ -9764,13 +9774,13 @@
         <target>Başka bir proje: çözüme sağ tıklayın ve **Ekle** menüsünü seçin.</target>
       </segment>
     </unit>
-    <unit id="u-84d5a14b5ede" name="add-to-the-solution/7e08a86da252" its:tool="Claude Opus 5.6" lx:written="bd9378a5db11">
+    <unit id="u-84d5a14b5ede" name="add-to-the-solution/7e08a86da252" its:tool="Claude Opus 5.6" lx:written="bb1ac0473e17">
       <segment state="translated">
         <source>A NuGet package: choose **Project &gt; Manage Packages**.</source>
         <target>Bir NuGet paketi: **Proje &gt; Paketleri Yönet** komutunu seçin.</target>
       </segment>
     </unit>
-    <unit id="u-8c960e39d82a" name="add-to-the-solution/6c2e7a5fff01" its:tool="Claude Opus 5.6" lx:written="e88e7e432366">
+    <unit id="u-8c960e39d82a" name="add-to-the-solution/6c2e7a5fff01" its:tool="Claude Opus 5.6" lx:written="bb8b3e0e7998">
       <segment state="translated">
         <source>If the solution has several projects that can run, select the one to start in the **Projects** pad and choose **Project &gt; Set as StartUp Project**.</source>
         <target>Çözümde çalıştırılabilen birkaç proje varsa **Projeler** panelinde başlatılacak olanı seçin ve **Proje &gt; Başlangıç Projesi Olarak Ata** komutunu kullanın.</target>
@@ -12526,10 +12536,10 @@
         <target>Bir klasörü açma</target>
       </segment>
     </unit>
-    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude Opus 5.6" lx:written="b8a381e128eb">
+    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude Opus 5.6" lx:written="9fba8f44ea24">
       <segment state="translated">
-        <source>**File &gt; Open &gt; Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch Views** button of the pad moves between the folder and the solutions found in it.</source>
-        <target>**Dosya &gt; Aç &gt; Klasör** komutu, çözüm gerektirmeyen bir klasörü açar. **Projeler** paneli bu durumda dosyaları `<mrk id="m1" translate="no">node_modules</mrk>` olmadan bir **Klasör Görünümü** içinde gösterir ve panelin başlığı bunu belirtir. Panelin **Switch Views** düğmesi, klasör ile içinde bulunan çözümler arasında geçiş yapar.</target>
+        <source>**File &gt; Open &gt; Open Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch between solutions and available views** button of the pad moves between the folder and the solutions found in it.</source>
+        <target>**Dosya &gt; Aç &gt; Klasör Aç** komutu, çözüm gerektirmeyen bir klasörü açar. **Projeler** paneli bu durumda dosyaları `<mrk id="m1" translate="no">node_modules</mrk>` olmadan bir **Klasör Görünümü** içinde gösterir ve panelin başlığı bunu belirtir. Panelin **Çözümler ve kullanılabilir görünümler arasında geçiş yap** düğmesi, klasör ile içinde bulunan çözümler arasında geçiş yapar.</target>
       </segment>
     </unit>
     <unit id="u-952358473f38" name="open-a-folder/261c6d30011d" its:tool="Claude Opus 5.6" lx:written="de0f995aa5e3">
@@ -12604,10 +12614,10 @@
         <target>Node projeleri</target>
       </segment>
     </unit>
-    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude Opus 5.6" lx:written="b9f930e000a4">
+    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude Opus 5.6" lx:written="7ea794e96956">
       <segment state="translated">
-        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch Views** offers to create one.</source>
-        <target>OpenDevelop'ta Node projeleri (`<mrk id="m1" translate="no">.nodeproj</mrk>`) de vardır. `<mrk id="m2" translate="no">package.json</mrk>` bulunan bir klasörde **Switch Views** böyle bir proje oluşturmayı önerir.</target>
+        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch between solutions and available views** offers to create one.</source>
+        <target>OpenDevelop'ta Node projeleri (`<mrk id="m1" translate="no">.nodeproj</mrk>`) de vardır. `<mrk id="m2" translate="no">package.json</mrk>` bulunan bir klasörde **Çözümler ve kullanılabilir görünümler arasında geçiş yap** böyle bir proje oluşturmayı önerir.</target>
       </segment>
     </unit>
     <unit id="u-983f0a23295f" name="node-projects/b41baea225f9" its:tool="Claude Opus 5.6" lx:written="a8a8f53dc497">
@@ -12742,7 +12752,7 @@
         <target>**Projeler** panelinde bir dosya seçin. **Özellikler** panelinde dosyanın şu ayarları bulunur:</target>
       </segment>
     </unit>
-    <unit id="u-2cb09cead8c6" name="file-properties/83db027a872c" its:tool="Claude Opus 5.6" lx:written="77df91fce7bd">
+    <unit id="u-2cb09cead8c6" name="file-properties/83db027a872c" its:tool="Claude Opus 5.6" lx:written="154ae10416c6">
       <segment state="translated">
         <source>**Build Action** says what the build does with the file, such as `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` or `<mrk id="m4" translate="no">None</mrk>`. The list holds the actions of the project.</source>
         <target>**Derleme eylemi**, derlemenin dosyayla ne yapacağını belirtir; örneğin `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` veya `<mrk id="m4" translate="no">None</mrk>`. Listede projenin işlemleri bulunur.</target>
@@ -12826,7 +12836,7 @@
         <target>**Projeler** panelinde bir dosyaya veya klasöre sağ tıklayın ve **Sil** komutunu seçin. OpenDevelop ilk seferde silinen dosyaların nereye gideceğini de sorar: **Geri Dönüşüm Kutusuna Taşı** veya **Kalıcı Olarak Sil**. **İptal** hiçbir şeyi silmez ve soru bir sonraki sefer yeniden sorulur. macOS'ta ve Linux'ta geri dönüşüm kutusu Çöp Sepeti'dir.</target>
       </segment>
     </unit>
-    <unit id="u-e877ac7d32e9" name="delete/1a1bbe80f170" its:tool="Claude Opus 5.6" lx:written="bf26570f7a2b">
+    <unit id="u-e877ac7d32e9" name="delete/1a1bbe80f170" its:tool="Claude Opus 5.6" lx:written="011c3f4c489d">
       <segment state="translated">
         <source>OpenDevelop keeps your answer. To change it, use **Use recycle bin when deleting files** in **Tools &gt; Options &gt; General &gt; Load/Save**. If the recycle bin does not take a file, the file stays where it is.</source>
         <target>OpenDevelop yanıtınızı saklar. Değiştirmek için **Araçlar &gt; Seçenekler &gt; Genel &gt; Yükle/Kaydet** sayfasındaki **Dosyaları silerken Geri Dönüşüm Kutusu'nu kullan** seçeneğini kullanın. Geri dönüşüm kutusu bir dosyayı kabul etmezse dosya olduğu yerde kalır.</target>
@@ -12874,7 +12884,7 @@
         <target>Başvurular ve paketler</target>
       </segment>
     </unit>
-    <unit id="u-48f12d6a34b8" name="references-and-packages/0332ac7f3f55" its:tool="Claude Opus 5.6" lx:written="6214af0427e7">
+    <unit id="u-48f12d6a34b8" name="references-and-packages/0332ac7f3f55" its:tool="Claude Opus 5.6" lx:written="2719075992b2">
       <segment state="translated">
         <source>**Project &gt; Add Reference** adds another project or an assembly to the selected project. **Project &gt; Manage Packages** installs NuGet packages; see [Building](building.md#packages).</source>
         <target>**Proje &gt; Başvuru Ekle** komutu, seçili projeye başka bir proje veya bütünleştirilmiş kod ekler. **Proje &gt; Paketleri Yönet** komutu NuGet paketlerini yükler; [Derleme](building.md#packages) sayfasına bakın.</target>
@@ -12886,7 +12896,7 @@
         <target>Başlangıç projesi</target>
       </segment>
     </unit>
-    <unit id="u-a303b5b2a5e5" name="the-startup-project/b837fec424a5" its:tool="Claude Opus 5.6" lx:written="d1df1371863d">
+    <unit id="u-a303b5b2a5e5" name="the-startup-project/b837fec424a5" its:tool="Claude Opus 5.6" lx:written="553b6454aab2">
       <segment state="translated">
         <source>Run and debug start the **startup project**. Right-click a project and choose **Set as StartUp Project** to change it. When a solution has more than one program, right-click the solution and choose **Configure Startup Projects**.</source>
         <target>Çalıştırma ve hata ayıklama, **başlangıç projesini** başlatır. Değiştirmek için bir projeye sağ tıklayın ve **Başlangıç Projesi Olarak Ata** komutunu seçin. Bir çözümde birden çok program varsa çözüme sağ tıklayın ve **Başlangıç Projelerini Yapılandır** komutunu seçin.</target>
@@ -12976,13 +12986,13 @@
         <target>Şu komutlar için bir projeye veya dosyaya sağ tıklayın:</target>
       </segment>
     </unit>
-    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Opus 5.6" lx:written="82ae7d7d62d7">
+    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Opus 5.6" lx:written="89493f786bb5">
       <segment state="translated">
         <source>**Open Folder in Explorer** shows the folder in your file manager.</source>
         <target>**Klasörü Explorer'da Aç** klasörü dosya yöneticinizde gösterir.</target>
       </segment>
     </unit>
-    <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="53d7621a4baa">
+    <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="0df6970af634">
       <segment state="translated">
         <source>**Open Output Folder** shows where the build writes the program.</source>
         <target>**Çıktı Klasörünü Aç** derlemenin programı nereye yazdığını gösterir.</target>
@@ -13958,13 +13968,13 @@
         <target>**Proje Seç** kutusu. Son çözümlerinizi listeler. Her girdi adı, son değişikliğin tarihini ve yolu gösterir. Artık diskte olmayan çözümler gösterilmez.</target>
       </segment>
     </unit>
-    <unit id="u-a407a119e3ce" name="the-start-page/17510d78bce4" its:tool="Claude Opus 5.6" lx:written="bb19e2a127d6">
+    <unit id="u-a407a119e3ce" name="the-start-page/17510d78bce4" its:tool="Claude Opus 5.6" lx:written="d2d0a30a5c3c">
       <segment state="translated">
         <source>The buttons **Open solution**, **New solution** and **Open GitHub Repository...** below the list. If you have signed in to [GitHub](<mrk id="m1" translate="no">github.md</mrk>), your name is beside them.</source>
         <target>Listenin altındaki **Çözüm aç**, **Yeni Çözüm** ve **GitHub Deposu Aç...** düğmeleri. [GitHub](<mrk id="m1" translate="no">github.md</mrk>) hesabınızla oturum açtıysanız adınız bunların yanındadır.</target>
       </segment>
     </unit>
-    <unit id="u-ff483e84b9c1" name="the-start-page/38f92a4abaf8" its:tool="Claude Opus 5.6" lx:written="0b1222abad5c">
+    <unit id="u-ff483e84b9c1" name="the-start-page/38f92a4abaf8" its:tool="Claude Opus 5.6" lx:written="6d3bc4c7aa92">
       <segment state="translated">
         <source>The section **Learn**. It shows the first [walkthroughs](<mrk id="m1" translate="no">walkthroughs.md</mrk>) that you have not finished, as many as the window has room for. Choose one to open its steps in the **Walkthroughs** pad, or **All walkthroughs** for the whole list. **Hide** removes the section. To bring it back, choose **Help &gt; Walkthroughs** and check **Show on the Start Page** at the foot of the pad.</source>
         <target>**Öğrenin** bölümü. Tamamlamadığınız ilk [adım adım kılavuzları](<mrk id="m1" translate="no">walkthroughs.md</mrk>), pencerede yer olduğu kadar gösterir. Adımlarını **Adım Adım Kılavuzlar** panelinde açmak için birini, listenin tamamı için **Tüm kılavuzlar** seçeneğini belirleyin. **Gizle** bölümü kaldırır. Geri getirmek için **Yardım &gt; Adım Adım Kılavuzlar** komutunu seçin ve panelin altındaki **Başlangıç sayfasında göster** seçeneğini işaretleyin.</target>
@@ -13982,7 +13992,7 @@
         <target>Sayfayı yeniden açma</target>
       </segment>
     </unit>
-    <unit id="u-b7fb94b8c522" name="open-the-page-again/4a03922423fa" its:tool="Claude Opus 5.6" lx:written="9595cf7b8c95">
+    <unit id="u-b7fb94b8c522" name="open-the-page-again/4a03922423fa" its:tool="Claude Opus 5.6" lx:written="35d5d22cdce9">
       <segment state="translated">
         <source>Choose **View &gt; Show start page**. The page opens at startup only when nothing else is loaded. According to the program code, a solution or a file that you pass on the command line counts as loaded, and then there is no Start Page; I did not try this. I did not find a setting that turns the page off.</source>
         <target>**Görünüm &gt; Başlangıç Sayfasını Göster** komutunu seçin. Sayfa, başlangıçta yalnızca başka bir şey yüklenmediğinde açılır. Program koduna göre, komut satırında verdiğiniz bir çözüm veya dosya yüklenmiş sayılır ve o durumda Başlangıç Sayfası gösterilmez; bunu denemedim. Sayfayı kapatan bir ayar bulamadım.</target>
@@ -14006,7 +14016,7 @@
         <target>Bir girdiye sağ tıklamak, iki komutlu bir menü açar:</target>
       </segment>
     </unit>
-    <unit id="u-bd201526b287" name="open-a-recent-solution/455a089de52a" its:tool="Claude Opus 5.6" lx:written="2631f973a791">
+    <unit id="u-bd201526b287" name="open-a-recent-solution/455a089de52a" its:tool="Claude Opus 5.6" lx:written="e30697d94526">
       <segment state="translated">
         <source>**Open containing folder in Explorer** shows the folder of the solution in the file manager of your system.</source>
         <target>**İçeren Klasörü Explorer'da Aç** çözümün klasörünü sisteminizin dosya yöneticisinde gösterir.</target>
@@ -14024,7 +14034,7 @@
         <target>Denenmeyenler</target>
       </segment>
     </unit>
-    <unit id="u-d0c2ba091d7f" name="not-tried/25ada89a6a7b" its:tool="Claude Opus 5.6" lx:written="22542e359e84">
+    <unit id="u-d0c2ba091d7f" name="not-tried/25ada89a6a7b" its:tool="Claude Opus 5.6" lx:written="f415c244814a">
       <segment state="translated">
         <source>**Open containing folder in Explorer**, the page after you sign in to GitHub, and the page on Linux.</source>
         <target>**İçeren Klasörü Explorer'da Aç** komutu, GitHub'da oturum açtıktan sonraki sayfa ve Linux'taki sayfa.</target>
@@ -14048,7 +14058,7 @@
         <target>| Girdi | Ne yapar |</target>
       </segment>
     </unit>
-    <unit id="u-266aff122199" name="the-help-menu/4e5e1fe1ca32" its:tool="Claude Opus 5.6" lx:written="cc6461b33a33">
+    <unit id="u-266aff122199" name="the-help-menu/4e5e1fe1ca32" its:tool="Claude Opus 5.6" lx:written="c1af6078c70a">
       <segment state="translated">
         <source>| Context help (F1) | Dimmed in the test, where nothing was open. Not tried otherwise. |</source>
         <target>| Bağlamsal Yardım (F1) | Hiçbir şeyin açık olmadığı testte soluktu. Başka bir durumda denenmedi. |</target>
@@ -15422,7 +15432,7 @@
         <target>Adım adım kılavuzlar</target>
       </segment>
     </unit>
-    <unit id="u-5bcf547cdcd3" name="walkthroughs/71e02fccc74a" its:tool="Claude Opus 5.6" lx:written="d34b16050025">
+    <unit id="u-5bcf547cdcd3" name="walkthroughs/71e02fccc74a" its:tool="Claude Opus 5.6" lx:written="1f4a7479b16d">
       <segment state="translated">
         <source>A walkthrough is a guide of a few steps. You can read it here, or follow it in OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk>: **Help &gt; Walkthroughs** opens a pad with all of them.</source>
         <target>Adım adım kılavuz, birkaç adımdan oluşan bir kılavuzdur. Burada okuyabilir veya OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk>'da izleyebilirsiniz: **Yardım &gt; Adım Adım Kılavuzlar** komutu hepsinin bulunduğu bir panel açar.</target>

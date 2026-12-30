@@ -4528,7 +4528,7 @@
         <target>Suplimente</target>
       </segment>
     </unit>
-    <unit id="u-f401d695af67" name="features.details/5b44d34d6b92" its:tool="Claude Opus 5.6" lx:written="799040deaaf1">
+    <unit id="u-f401d695af67" name="features.details/5b44d34d6b92" its:tool="Claude Opus 5.6" lx:written="5e2540a92df5">
       <segment state="translated">
         <source>Write your own with a documented API, and install more from the AddIn Manager.</source>
         <target>Scrieți propriile suplimente cu un API documentat și instalați altele din Managerul de suplimente.</target>
@@ -4686,7 +4686,7 @@
         <target>[Ferestre, panouri și aspecte](<mrk id="m1" translate="no">windows.md</mrk>): afișați și ascundeți panouri, salvați și aplicați aspecte și aflați unde sunt stocate acestea.</target>
       </segment>
     </unit>
-    <unit id="u-40545c161fc0" name="setting-up-the-ide/c7b9e001dcd6" its:tool="Claude Opus 5.6" lx:written="d5a7e243032c">
+    <unit id="u-40545c161fc0" name="setting-up-the-ide/c7b9e001dcd6" its:tool="Claude Opus 5.6" lx:written="b739ae436d4c">
       <segment state="translated">
         <source>[AddIns](<mrk id="m1" translate="no">addins.md</mrk>): install, update and remove AddIns with the AddIn Manager.</source>
         <target>[Suplimente](<mrk id="m1" translate="no">addins.md</mrk>): instalați, actualizați și eliminați suplimente cu Managerul de suplimente.</target>
@@ -4806,7 +4806,7 @@
         <target>[Compilarea](<mrk id="m1" translate="no">building.md</mrk>): comenzi de compilare, configurații, erori și pachete.</target>
       </segment>
     </unit>
-    <unit id="u-b3dcecb71904" name="build-run-and-test/8c92515b783f" its:tool="Claude Opus 5.6" lx:written="d104ad842cf2">
+    <unit id="u-b3dcecb71904" name="build-run-and-test/8c92515b783f" its:tool="Claude Opus 5.6" lx:written="0a05e78bdebc">
       <segment state="translated">
         <source>[Errors and tasks](<mrk id="m1" translate="no">problems.md</mrk>): the Error List and Task List pads.</source>
         <target>[Erori și activități](<mrk id="m1" translate="no">problems.md</mrk>): panourile Lista erorilor și Listă de activități.</target>
@@ -4944,13 +4944,13 @@
         <target>[Comenzi rapide de la tastatură](<mrk id="m1" translate="no">shortcuts.md</mrk>): comenzile rapide ale meniurilor, într-un singur loc.</target>
       </segment>
     </unit>
-    <unit id="u-4da88709aa4c" name="reference/74bc409d6b0b" its:tool="Claude Opus 5.6" lx:written="6712b7240440">
+    <unit id="u-4da88709aa4c" name="reference/74bc409d6b0b" its:tool="Claude Opus 5.6" lx:written="3e645950bd72">
       <segment state="translated">
         <source>[The Options window](<mrk id="m1" translate="no">options.md</mrk>): what each page of Tools &gt; Options is for, with links to the pages that explain them.</source>
         <target>[Fereastra Opțiuni](<mrk id="m1" translate="no">options.md</mrk>): la ce folosește fiecare pagină din Instrumente &gt; Opțiuni, cu linkuri către paginile care le explică.</target>
       </segment>
     </unit>
-    <unit id="u-18a5e4b9395e" name="reference/91578fa4221f" its:tool="Claude Opus 5.6" lx:written="2e3f4ffc04dc">
+    <unit id="u-18a5e4b9395e" name="reference/91578fa4221f" its:tool="Claude Opus 5.6" lx:written="48b6846eafbc">
       <segment state="translated">
         <source>[Start Page and the Help menu](start-<mrk id="m1" translate="no">page.md</mrk>): reopen recent solutions, the Web links and the About window.</source>
         <target>[Pagina de start și meniul Ajutor](start-<mrk id="m1" translate="no">page.md</mrk>): redeschideți soluții recente, linkurile Web și fereastra Despre.</target>
@@ -4998,7 +4998,7 @@
         <target>Obțineți ajutor</target>
       </segment>
     </unit>
-    <unit id="u-775c4e4abb3a" name="getting-help/5ab02efed713" its:tool="Claude Opus 5.6" lx:written="bc81001db336">
+    <unit id="u-775c4e4abb3a" name="getting-help/5ab02efed713" its:tool="Claude Opus 5.6" lx:written="a825c707a245">
       <segment state="translated">
         <source>Questions, ideas and bug reports are all welcome as [GitHub issues](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/issues).</mrk> Say which version you use, from **Help &gt; About**, and which operating system.</source>
         <target>Întrebările, ideile și rapoartele de erori sunt toate binevenite ca [probleme (issues) pe GitHub](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/issues).</mrk> Spuneți ce versiune folosiți, din **Ajutor &gt; Despre**, și ce sistem de operare.</target>
@@ -5010,13 +5010,13 @@
         <target>Convenții</target>
       </segment>
     </unit>
-    <unit id="u-c1dd922f920e" name="conventions/f519ff81c5a3" its:tool="Claude Opus 5.6" lx:written="89b1883e9a1d">
+    <unit id="u-c1dd922f920e" name="conventions/f519ff81c5a3" its:tool="Claude Opus 5.6" lx:written="2e84f3e8a576">
       <segment state="translated">
         <source>**Build &gt; Build Solution** means: open the **Build** menu and choose **Build Solution**. **Tools &gt; Options** opens the options window; the names after it are the category and the page in that window.</source>
         <target>**Compilare &gt; Compilează soluția** înseamnă: deschideți meniul **Compilare** și alegeți **Compilează soluția**. **Instrumente &gt; Opțiuni** deschide fereastra de opțiuni; numele de după acestea sunt categoria și pagina din acea fereastră.</target>
       </segment>
     </unit>
-    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Opus 5.6" lx:written="9d4b761156e7">
+    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Opus 5.6" lx:written="3018ad9e132d">
       <segment state="translated">
         <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
         <target>Comenzile rapide sunt scrise pentru Windows și Linux. Pe macOS, Command funcționează în locul tastei Ctrl, deci Ctrl+S este și Command+S. macOS păstrează unele comenzi rapide pentru sine. Puteți schimba orice comandă rapidă în **Instrumente &gt; Opțiuni &gt; General &gt; Tastatură**.</target>
@@ -7038,7 +7038,7 @@
         <target>| Ce doriți să faceți | Comandă | Tastă rapidă |</target>
       </segment>
     </unit>
-    <unit id="u-2bfde7f2efa3" name="commands/e3c9e62e610f" its:tool="Claude Opus 5.6" lx:written="8da9448b8b19">
+    <unit id="u-2bfde7f2efa3" name="commands/e3c9e62e610f" its:tool="Claude Opus 5.6" lx:written="8aa0a59ccc7e">
       <segment state="translated">
         <source>| Start in the debugger | **Debug &gt; Run** | F5 |</source>
         <target>| Porniți în depanator | **Depanare &gt; Rulează** | F5 |</target>
@@ -7056,37 +7056,37 @@
         <target>| Puneți sau eliminați un punct de întrerupere | **Depanare &gt; Comută punctul de întrerupere** | F7 |</target>
       </segment>
     </unit>
-    <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="68a2a06a72cc">
+    <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="613ab0f0e462">
       <segment state="translated">
         <source>| Run the line | **Debug &gt; Step over** | F10 |</source>
         <target>| Rulați linia | **Depanare &gt; Pas peste** | F10 |</target>
       </segment>
     </unit>
-    <unit id="u-6446d9abf358" name="commands/d20253fde43e" its:tool="Claude Opus 5.6" lx:written="699440e12487">
+    <unit id="u-6446d9abf358" name="commands/d20253fde43e" its:tool="Claude Opus 5.6" lx:written="ad4515305569">
       <segment state="translated">
         <source>| Go into the method it calls | **Debug &gt; Step into** | F11 |</source>
         <target>| Intrați în metoda pe care o apelează linia | **Depanare &gt; Pas în interior** | F11 |</target>
       </segment>
     </unit>
-    <unit id="u-20a2f0f3d9b5" name="commands/a356ec82f98b" its:tool="Claude Opus 5.6" lx:written="a658085b64bd">
+    <unit id="u-20a2f0f3d9b5" name="commands/a356ec82f98b" its:tool="Claude Opus 5.6" lx:written="6013bff99acd">
       <segment state="translated">
         <source>| Finish the method and stop in its caller | **Debug &gt; Step out** | Shift+F11 |</source>
         <target>| Terminați metoda și opriți-vă în apelantul ei | **Depanare &gt; Pas în afară** | Shift+F11 |</target>
       </segment>
     </unit>
-    <unit id="u-4ae368ccb789" name="commands/2c40b3942903" its:tool="Claude Opus 5.6" lx:written="083868553fdc">
+    <unit id="u-4ae368ccb789" name="commands/2c40b3942903" its:tool="Claude Opus 5.6" lx:written="b4989896b0cb">
       <segment state="translated">
         <source>| Run to the next breakpoint | **Debug &gt; Continue debugging** | F5 |</source>
         <target>| Rulați până la următorul punct de întrerupere | **Depanare &gt; Continuă depanarea** | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-389da9451f9c" name="commands/c3b364387db9" its:tool="Claude Opus 5.6" lx:written="152ef28bb7ed">
+    <unit id="u-389da9451f9c" name="commands/c3b364387db9" its:tool="Claude Opus 5.6" lx:written="3a3390d8c1ee">
       <segment state="translated">
         <source>| Stop a running program where it is | **Debug &gt; Break** | |</source>
         <target>| Opriți un program care rulează acolo unde se află | **Depanare &gt; Întrerupe** | |</target>
       </segment>
     </unit>
-    <unit id="u-806332bca084" name="commands/814934debd2d" its:tool="Claude Opus 5.6" lx:written="dd967137a27e">
+    <unit id="u-806332bca084" name="commands/814934debd2d" its:tool="Claude Opus 5.6" lx:written="daba7fdc0d95">
       <segment state="translated">
         <source>| End the program | **Debug &gt; Stop process** | Shift+F5 |</source>
         <target>| Încheiați programul | **Depanare &gt; Oprește procesul** | Shift+F5 |</target>
@@ -7134,7 +7134,7 @@
         <target>**Jurnal**: nu oprește programul, ci scrie un mesaj în ieșire.</target>
       </segment>
     </unit>
-    <unit id="u-df7a1295e9e7" name="breakpoints-that-do-more/cb6d143b1d26" its:tool="Claude Opus 5.6" lx:written="e30665967cb9">
+    <unit id="u-df7a1295e9e7" name="breakpoints-that-do-more/cb6d143b1d26" its:tool="Claude Opus 5.6" lx:written="99ae9d0ce482">
       <segment state="translated">
         <source>The **Breakpoints** pad lists all breakpoints. You can disable one there without losing it.</source>
         <target>Panoul **Puncte de întrerupere** listează toate punctele de întrerupere. Acolo puteți dezactiva unul fără să îl pierdeți.</target>
@@ -7200,13 +7200,13 @@
         <target>Alegeți ce pornește F5</target>
       </segment>
     </unit>
-    <unit id="u-6274b4c62bc2" name="choose-what-f5-starts/da62307b4826" its:tool="Claude Opus 5.6" lx:written="a6a049a051c6">
+    <unit id="u-6274b4c62bc2" name="choose-what-f5-starts/da62307b4826" its:tool="Claude Opus 5.6" lx:written="d47bf181d130">
       <segment state="translated">
         <source>F5 starts the startup project, which you set with **Project &gt; Set as StartUp Project**. The list on the Debug toolbar has the profiles from its `<mrk id="m1" translate="no">Properties/launchSettings.json</mrk>`, which set arguments, environment variables and URLs. For a project that targets several platforms, it also decides which one runs.</source>
         <target>F5 pornește proiectul de pornire, pe care îl setați cu **Proiect &gt; Setează ca proiect de pornire**. Lista din bara de instrumente de depanare conține profilurile din fișierul `<mrk id="m1" translate="no">Properties/launchSettings.json</mrk>` al proiectului, care setează argumente, variabile de mediu și URL-uri. Pentru un proiect care vizează mai multe platforme, lista decide și care dintre ele rulează.</target>
       </segment>
     </unit>
-    <unit id="u-0bd497959341" name="choose-what-f5-starts/8750ea3ec8d3" its:tool="Claude Opus 5.6" lx:written="f68040e357d2">
+    <unit id="u-0bd497959341" name="choose-what-f5-starts/8750ea3ec8d3" its:tool="Claude Opus 5.6" lx:written="cf063cc3c7ed">
       <segment state="translated">
         <source>A folder that you [open without a solution](<mrk id="m1" translate="no">projects.md</mrk>#open-a-folder) can be debugged through its `<mrk id="m2" translate="no">.vscode/launch.json</mrk>`. I tried one `<mrk id="m3" translate="no">node</mrk>` configuration: the toolbar's **Run** button started the program with its `<mrk id="m4" translate="no">args</mrk>` and stopped at a breakpoint. This needs <mrk id="m5" translate="no">Node.js</mrk>. Other configuration types were not tried.</source>
         <target>Un folder pe care îl [deschideți fără soluție](<mrk id="m1" translate="no">projects.md</mrk>#open-a-folder) poate fi depanat prin fișierul lui `<mrk id="m2" translate="no">.vscode/launch.json</mrk>`. Am încercat o configurație `<mrk id="m3" translate="no">node</mrk>`: butonul **Rulează** din bara de instrumente a pornit programul cu valorile din `<mrk id="m4" translate="no">args</mrk>`, iar programul s-a oprit la un punct de întrerupere. Pentru aceasta este nevoie de <mrk id="m5" translate="no">Node.js</mrk>. Alte tipuri de configurații nu au fost încercate.</target>
@@ -7236,7 +7236,7 @@
         <target>| Comandă | Un program la care v-ați atașat | Un program pornit de OpenDevelop |</target>
       </segment>
     </unit>
-    <unit id="u-05653e0602f7" name="debug-something-that-already-runs/3282fbc2872d" its:tool="Claude Opus 5.6" lx:written="bc43c7393c8f">
+    <unit id="u-05653e0602f7" name="debug-something-that-already-runs/3282fbc2872d" its:tool="Claude Opus 5.6" lx:written="f2db87d4c122">
       <segment state="translated">
         <source>| **Debug &gt; Stop process** | Runs on | Ends |</source>
         <target>| **Depanare &gt; Oprește procesul** | Rulează mai departe | Se încheie |</target>
@@ -7254,7 +7254,7 @@
         <target>Ambele acționează asupra tuturor programelor pe care le depanați. Un program atașat rulează mai departe și când închideți OpenDevelop. Am încercat cele două comenzi pe macOS cu aplicații de consolă, nu pe Windows sau Linux, și nu am încercat închiderea OpenDevelop.</target>
       </segment>
     </unit>
-    <unit id="u-b46f0955bf44" name="debug-something-that-already-runs/99cd9d332674" its:tool="Claude Opus 5.6" lx:written="d0745be7e1f9">
+    <unit id="u-b46f0955bf44" name="debug-something-that-already-runs/99cd9d332674" its:tool="Claude Opus 5.6" lx:written="3107be547b62">
       <segment state="translated">
         <source>**Debug &gt; Reattach to Process** attaches again to the last program, also when it was started again in the meantime. I tried it with a console app on macOS.</source>
         <target>**Depanare &gt; Reatașează la proces** se atașează din nou la ultimul program, chiar dacă acesta a fost repornit între timp. Am încercat comanda cu o aplicație de consolă pe macOS.</target>
@@ -7266,7 +7266,7 @@
         <target>Depanați mai multe programe</target>
       </segment>
     </unit>
-    <unit id="u-a4aacdff0a6b" name="debug-several-programs/696bac45329f" its:tool="Claude Opus 5.6" lx:written="21d09061c6bc">
+    <unit id="u-a4aacdff0a6b" name="debug-several-programs/696bac45329f" its:tool="Claude Opus 5.6" lx:written="69bed5749307">
       <segment state="translated">
         <source>The debugger can debug more than one program at a time, for example several [startup projects](<mrk id="m1" translate="no">projects.md</mrk>#the-startup-project), the services of an [Aspire](<mrk id="m2" translate="no">aspire.md</mrk>) app, or a process that you attach to while you debug. When one program stops, the others are paused as well, and **Continue** runs them all on. To let the others run, clear **Break all programs when one of them stops** in **Tools &gt; Options &gt; Debugging**. I did not try this pause.</source>
         <target>Depanatorul poate depana mai multe programe în același timp, de exemplu mai multe [proiecte de pornire](<mrk id="m1" translate="no">projects.md</mrk>#the-startup-project), serviciile unei aplicații [Aspire](<mrk id="m2" translate="no">aspire.md</mrk>) sau un proces la care vă atașați în timpul depanării. Când un program se oprește, și celelalte sunt puse în pauză, iar **Continuă** le pornește din nou pe toate. Pentru a le lăsa pe celelalte să ruleze, debifați **Întrerupe toate programele când unul dintre ele se oprește** în **Instrumente &gt; Opțiuni &gt; Depanare**. Nu am încercat această punere în pauză.</target>
@@ -7350,13 +7350,13 @@
         <target>Puteți, de asemenea, să faceți clic dreapta pe o bibliotecă în fereastra **Module încărcate** și să alegeți **Deschide codul decompilat**. Consultați [Citirea unui ansamblu fără codul sursă](<mrk id="m1" translate="no">assemblies.md</mrk>).</target>
       </segment>
     </unit>
-    <unit id="u-2531f09eceed" name="decompiled-code/3498aba784f4" its:tool="Claude Opus 5.6" lx:written="5cd8549aef7d">
+    <unit id="u-2531f09eceed" name="decompiled-code/3498aba784f4" its:tool="Claude Opus 5.6" lx:written="e796ad6b280f">
       <segment state="translated">
         <source>**Step Into** goes into the code of a library only when **Use 'Just My Code' feature for stepping** is off in **Tools &gt; Options &gt; Debugging**. It is on by default, and then **Step Into** stays in your own code. With the option off, the debugger also stops in small helpers of .NET; **Step Out** brings you back.</source>
         <target>**Pas în interior** intră în codul unei biblioteci numai când opțiunea **Folosește funcția „Just My Code” la pas cu pas** este dezactivată în **Instrumente &gt; Opțiuni &gt; Depanare**. În mod implicit este activată, iar atunci **Pas în interior** rămâne în codul dumneavoastră. Cu opțiunea dezactivată, depanatorul se oprește și în mici metode ajutătoare din .NET; **Pas în afară** vă aduce înapoi.</target>
       </segment>
     </unit>
-    <unit id="u-708e87b97888" name="decompiled-code/5f595a5899c8" its:tool="Claude Opus 5.6" lx:written="a9f24e9ff7f2">
+    <unit id="u-708e87b97888" name="decompiled-code/5f595a5899c8" its:tool="Claude Opus 5.6" lx:written="03d5dc336230">
       <segment state="translated">
         <source>A large library takes time at the first use: the core library of <mrk id="m1" translate="no">.NET</mrk> took 20 to 25 seconds on my computer, and over two minutes in a slow virtual machine. The status bar shows the progress, and **Cancel** stops it. The code is then not available until you start debugging again.</source>
         <target>O bibliotecă mare are nevoie de timp la prima folosire: pentru biblioteca de bază a <mrk id="m1" translate="no">.NET</mrk> au fost necesare între 20 și 25 de secunde pe computerul meu și peste două minute într-o mașină virtuală lentă. Bara de stare arată progresul, iar **Anulează** oprește operația. În acest caz, codul nu este disponibil până când porniți din nou depanarea.</target>
@@ -7368,7 +7368,7 @@
         <target>Dacă nu se deschide niciun cod:</target>
       </segment>
     </unit>
-    <unit id="u-bb081540d602" name="decompiled-code/58cf5777d700" its:tool="Claude Opus 5.6" lx:written="4ec101ed2188">
+    <unit id="u-bb081540d602" name="decompiled-code/58cf5777d700" its:tool="Claude Opus 5.6" lx:written="6efbc8985915">
       <segment state="translated">
         <source>**Decompile code without symbols while debugging** may be off in **Tools &gt; Options &gt; Decompiler**. The status bar then says so.</source>
         <target>Este posibil ca opțiunea **Decompilează codul fără simboluri la depanare** să fie dezactivată în **Instrumente &gt; Opțiuni &gt; Decompilator**. În acest caz, bara de stare vă anunță.</target>
@@ -7416,7 +7416,7 @@
         <target>Puneți puncte de întrerupere în fișierele `<mrk id="m1" translate="no">.cs</mrk>` și `<mrk id="m2" translate="no">.cpp</mrk>` și apăsați F5.</target>
       </segment>
     </unit>
-    <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="13067bedfcd1">
+    <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="4409f2dc204a">
       <segment state="translated">
         <source>The **Callstack** window then shows the calls of both languages in one list. The local variables and parameters of C++ functions are shown with their structures, and **Step into**, **Step over** and **Step out** go from C# into C++ and back.</source>
         <target>Fereastra **Stivă de apeluri** arată apoi apelurile ambelor limbaje într-o singură listă. Variabilele locale și parametrii funcțiilor C++ sunt afișați împreună cu structurile lor, iar **Pas în interior**, **Pas peste** și **Pas în afară** trec din C# în C++ și înapoi.</target>
@@ -7500,7 +7500,7 @@
         <target>Modificați codul în timp ce rulează</target>
       </segment>
     </unit>
-    <unit id="u-84177807689d" name="change-code-while-it-runs/0d1166536f63" its:tool="Claude Opus 5.6" lx:written="0ae70fbf4758">
+    <unit id="u-84177807689d" name="change-code-while-it-runs/0d1166536f63" its:tool="Claude Opus 5.6" lx:written="6d92f4f8f01f">
       <segment state="translated">
         <source>**Debug &gt; Start Hot Reload** starts the program with Hot Reload, if the kind of project supports it. Edit the code, then choose **Debug &gt; Apply Hot Reload Changes**. **Tools &gt; Options &gt; Debugging &gt; General** can apply changes each time you save. Hot Reload is off while you [debug C++ code too](<mrk id="m1" translate="no">#native</mrk>-code).</source>
         <target>**Depanare &gt; Pornește Hot Reload** pornește programul cu Hot Reload, dacă tipul de proiect îl acceptă. Editați codul, apoi alegeți **Depanare &gt; Aplică modificările Hot Reload**. În **Instrumente &gt; Opțiuni &gt; Depanare &gt; General** puteți seta ca modificările să fie aplicate la fiecare salvare. Hot Reload este dezactivat cât timp [depanați și cod C++](<mrk id="m1" translate="no">#native</mrk>-code).</target>
@@ -7524,7 +7524,7 @@
         <target>Am încercat această parte pe o versiune de test <mrk id="m1" translate="no">6.0.0</mrk> pe macOS cu Apple silicon, cu o mică aplicație de consolă, prin automatizarea IDE-ului. Ce nu am încercat este marcat. Testele proprii ale proiectului pentru aceste funcții rulează pe Windows și macOS. Pe Linux se verifică numai depanarea de bază.</target>
       </segment>
     </unit>
-    <unit id="u-e827fdf68657" name="more-debugger-windows/3164f1121ab3" its:tool="Claude Opus 5.6" lx:written="aeffa4893ad3">
+    <unit id="u-e827fdf68657" name="more-debugger-windows/3164f1121ab3" its:tool="Claude Opus 5.6" lx:written="ac99b512b051">
       <segment state="translated">
         <source>**More windows.** **Autos**, **Parallel Stacks**, **Memory**, **Registers** and **Disassembly** are new. **QuickWatch** (Shift+F9) evaluates an expression and follows it while you step. In the **Threads** window you can freeze and switch threads, and flag the ones that you want to find again; I did not try flags.</source>
         <target>**Mai multe ferestre.** **Variabile automate**, **Stive paralele**, **Memorie**, **Registre** și **Dezasamblare** sunt noi. **Urmărire rapidă** (Shift+F9) evaluează o expresie și o urmărește în timp ce executați pas cu pas. În fereastra **Fire de execuție** puteți îngheța firele, puteți comuta între ele și le puteți marca pe cele pe care doriți să le regăsiți; nu am încercat marcajele.</target>
@@ -7548,7 +7548,7 @@
         <target>**Explorator de urmărire a stivei** primește o urmă a stivei pe care o lipiți, de exemplu dintr-un jurnal. Faceți dublu clic pe o linie pentru a merge la codul ei din soluția deschisă. O cale de pe un alt computer este potrivită după numele fișierului.</target>
       </segment>
     </unit>
-    <unit id="u-427d82eb7637" name="more-debugger-windows/e6b3340ef4ba" its:tool="Claude Opus 5.6" lx:written="9a1c709feb0d">
+    <unit id="u-427d82eb7637" name="more-debugger-windows/e6b3340ef4ba" its:tool="Claude Opus 5.6" lx:written="b07da20d56d7">
       <segment state="translated">
         <source>**Live Visual Tree** and **Live Property Explorer** show the elements of a running WPF program and their properties. Start the program with Hot Reload. **Select Element** lets you click an element in the program to find it in the tree, and you can change a local value there. While the program is paused, they show nothing new. I did not try these two.</source>
         <target>**Arbore vizual live** și **Explorator de proprietăți live** arată elementele unui program WPF care rulează și proprietățile lor. Porniți programul cu Hot Reload. Cu **Selectează un element** puteți face clic pe un element din program pentru a-l găsi în arbore, iar acolo puteți schimba o valoare locală. Cât timp programul este în pauză, ferestrele nu arată nimic nou. Nu le-am încercat pe acestea două.</target>
@@ -7560,7 +7560,7 @@
         <target>Fereastra **Registre** conține și registrele vectoriale și registrele de control pentru virgulă mobilă: `V0` până la `V31` pe ARM64 și `XMM0` până la `XMM15` pe x64. Un program x86 pe 32 de biți nu are niciunul. Ele apar numai cât timp este selectat cadrul de sus al stivei de apeluri. Sugestia unui registru vectorial îl interpretează ca valori double, float și întregi. Am văzut `V0` până la `V31` pe macOS cu Apple silicon; x64 nu a fost încercat.</target>
       </segment>
     </unit>
-    <unit id="u-bd62fe0ef333" name="more-debugger-windows/63fb898ec4a5" its:tool="Claude Opus 5.6" lx:written="054c47a7bfe3">
+    <unit id="u-bd62fe0ef333" name="more-debugger-windows/63fb898ec4a5" its:tool="Claude Opus 5.6" lx:written="072f4ae95915">
       <segment state="translated">
         <source>**Console programs in the Terminal.** A console program that you debug runs in the **Terminal** pad, where you can type its input. The pad stays in front while you debug and after the program ends. To have the output in the **Debug** output instead, turn off **Run console programs in the Terminal window, which takes their input** in **Tools &gt; Options &gt; Debugging**. If the program could not be started, the **Debug** output comes to the front instead, with the reason. I did not try a program that cannot be started.</source>
         <target>**Programe de consolă în terminal.** Un program de consolă pe care îl depanați rulează în panoul **Terminal**, unde puteți tasta datele lui de intrare. Panoul rămâne în față în timpul depanării și după încheierea programului. Pentru a avea rezultatul în ieșirea **Depanare**, dezactivați **Rulează programele de consolă în fereastra Terminal, care le preia intrarea** în **Instrumente &gt; Opțiuni &gt; Depanare**. Dacă programul nu a putut fi pornit, în față apare ieșirea **Depanare**, cu motivul. Nu am încercat un program care nu poate fi pornit.</target>
@@ -7572,7 +7572,7 @@
         <target>**Modificați o valoare.** În fereastra **Variabile locale**, dați unei variabile locale o valoare nouă. Tot acolo puteți modifica și membrii și elementele de tablou ale unei valori extinse. Modificarea lor în **Urmărire**, în **Urmărire rapidă** și în sugestie nu a fost încercată.</target>
       </segment>
     </unit>
-    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="ff373c9eb5de">
+    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="a53a41fd01ae">
       <segment state="translated">
         <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
         <target>**Găsiți o valoare.** **Variabile locale**, **Variabile automate** și **Urmărire** au o bară de căutare care caută un nume, o valoare sau un tip, inclusiv în interiorul valorilor extinse. Ea este ascunsă până când aveți nevoie de ea: apăsați Ctrl+F în panou sau alegeți **Caută** în meniul care apare la clic dreapta lângă rânduri. Escape o închide și arată din nou toate valorile. **Arată valorile în hexazecimal** din meniul contextual al unei valori schimbă modul în care sunt afișate toate numerele.</target>
@@ -7584,19 +7584,19 @@
         <target>**Colecții.** Vizualizatorul unei liste sau al unui tablou arată un rând pentru fiecare element și o coloană pentru fiecare membru al elementelor. Puteți filtra și sorta rândurile și le puteți exporta într-un fișier CSV. Nu am încercat acest lucru.</target>
       </segment>
     </unit>
-    <unit id="u-51b3f98e2ee3" name="more-debugger-windows/b37dc6e736b9" its:tool="Claude Opus 5.6" lx:written="524fc1196f20">
+    <unit id="u-51b3f98e2ee3" name="more-debugger-windows/b37dc6e736b9" its:tool="Claude Opus 5.6" lx:written="c8da0aa746b5">
       <segment state="translated">
         <source>**Breakpoints that do more.** Right-click a breakpoint to make it **Temporary**, so that it is removed once it stops the program, to limit it to a thread or process with **Filter**, or to let it **Wait for** another breakpoint. Give breakpoints **Labels** to group them in the **Breakpoints** window. The check box of a group turns all of its breakpoints on or off. **Export Breakpoints** and **Import Breakpoints** save them to a file and read them back. I did not try **Filter** and **Wait for**.</source>
         <target>**Puncte de întrerupere care fac mai mult.** Faceți clic dreapta pe un punct de întrerupere pentru a-l face **Temporar**, astfel încât să fie eliminat după ce oprește programul, pentru a-l limita la un fir de execuție sau la un proces cu **Filtru** ori pentru a-l pune să aștepte alt punct de întrerupere cu **Așteaptă**. Dați punctelor de întrerupere **Etichete** pentru a le grupa în fereastra **Puncte de întrerupere**. Caseta de selectare a unui grup activează sau dezactivează toate punctele lui de întrerupere. **Exportă punctele de întrerupere** și **Importă puncte de întrerupere** le salvează într-un fișier și le citesc înapoi. Nu am încercat **Filtru** și **Așteaptă**.</target>
       </segment>
     </unit>
-    <unit id="u-2ba88f082f75" name="more-debugger-windows/80ff17f2e1bd" its:tool="Claude Opus 5.6" lx:written="22a05aec0f4a">
+    <unit id="u-2ba88f082f75" name="more-debugger-windows/80ff17f2e1bd" its:tool="Claude Opus 5.6" lx:written="302dabfa7bc1">
       <segment state="translated">
         <source>**Move through the program.** **Force Run to Cursor** goes to the line of the caret and ignores breakpoints on the way. **Show Next Statement** goes back to the statement that runs next, after you looked at other code. The **Debug** toolbar lists the threads and the stack frames while the program is paused. I tried only the first of these three.</source>
         <target>**Deplasați-vă prin program.** **Forțează rularea până la cursor** merge la linia cursorului și ignoră punctele de întrerupere de pe drum. **Afișează instrucțiunea următoare** revine la instrucțiunea care rulează în continuare, după ce ați privit alt cod. Bara de instrumente **Depanare** listează firele de execuție și cadrele stivei cât timp programul este în pauză. Am încercat numai prima dintre acestea trei.</target>
       </segment>
     </unit>
-    <unit id="u-7f33c53921b0" name="more-debugger-windows/6760fa21edde" its:tool="Claude Opus 5.6" lx:written="f5d7a47ea205">
+    <unit id="u-7f33c53921b0" name="more-debugger-windows/6760fa21edde" its:tool="Claude Opus 5.6" lx:written="f5991e1f1613">
       <segment state="translated">
         <source>**A second instance.** **Debug &gt; Start New Instance** in the context menu of a project starts it again beside the programs that you already debug.</source>
         <target>**O a doua instanță.** **Depanare &gt; Pornește o instanță nouă** din meniul contextual al unui proiect îl pornește încă o dată, alături de programele pe care le depanați deja.</target>
@@ -7614,7 +7614,7 @@
         <target>**Puncte de întrerupere și execuție pas cu pas.** Un punct de întrerupere de funcție oprește programul într-o metodă, după numele ei: **Depanare &gt; Punct de întrerupere de funcție nou**. Un punct de instantaneu înregistrează variabilele fără să oprească programul, în fereastra **Instantanee**. **Depanare &gt; Pas în apelul specificat** listează apelurile de pe linie, iar dumneavoastră alegeți în care să intrați. **Run to Click** arată o săgeată lângă o linie cât timp programul este în pauză, iar un clic rulează programul până la ea. Opțiunea care ține suspendate celelalte fire de execuție în timpul execuției pas cu pas nu a fost încercată.</target>
       </segment>
     </unit>
-    <unit id="u-54dd2e1007fb" name="more-debugger-windows/ddafe671fe88" its:tool="Claude Opus 5.6" lx:written="6c3c2af6ae2e">
+    <unit id="u-54dd2e1007fb" name="more-debugger-windows/ddafe671fe88" its:tool="Claude Opus 5.6" lx:written="7e62016f33e1">
       <segment state="translated">
         <source>**In the editor.** While the program is paused, the values of the variables appear in small coloured bubbles after the lines that use them: blue-grey for a value, orange for one that changed since the last stop, and light green for the time a step took. A value that does not fit into the editor's width is shortened or left out, so a wider editor shows more. To turn the values off, clear **Show the variables' values at the end of each line while debugging** in **Tools &gt; Options &gt; Debugging**.</source>
         <target>**În editor.** Cât timp programul este în pauză, valorile variabilelor apar în mici bule colorate după liniile care le folosesc: albastru-cenușiu pentru o valoare, portocaliu pentru una care s-a schimbat de la ultima oprire și verde-deschis pentru timpul necesar unui pas. O valoare care nu încape în lățimea editorului este scurtată sau omisă, așa că un editor mai lat arată mai mult. Pentru a dezactiva valorile, debifați **Afișează valorile variabilelor la sfârșitul liniilor în timpul depanării** în **Instrumente &gt; Opțiuni &gt; Depanare**.</target>
@@ -7638,13 +7638,13 @@
         <target>**Biblioteci.** Depanatorul caută simbolurile originale ale unei biblioteci în folderele dumneavoastră de simboluri și, când activați această opțiune, pe servere de simboluri. El arată sursa originală înainte de a recurge la [decompilare](#decompiled-code). Am încercat acest lucru cu Newtonsoft.Json. Se arată și sursa încorporată într-un PDB; acest lucru nu a fost încercat.</target>
       </segment>
     </unit>
-    <unit id="u-5fc6b0052c51" name="more-debugger-windows/7d896d0da4ea" its:tool="Claude Opus 5.6" lx:written="98291ac7074b">
+    <unit id="u-5fc6b0052c51" name="more-debugger-windows/7d896d0da4ea" its:tool="Claude Opus 5.6" lx:written="749faf75b230">
       <segment state="translated">
         <source>**Memory dumps.** **Debug &gt; Debug Memory Dump** opens a dump file, so that you can read its threads, stacks and variables. The dump must come from the same operating system and architecture as the IDE. I opened a dump that the .NET runtime wrote when a program crashed (`DOTNET_DbgEnableMiniDump=1`), and one that I saved at a breakpoint with **Debug &gt; Save Dump As**.</source>
         <target>**Imagini de memorie.** **Depanare &gt; Depanează un dump de memorie** deschide un fișier cu o imagine de memorie, ca să îi puteți citi firele de execuție, stivele și variabilele. Imaginea trebuie să provină de pe același sistem de operare și de pe aceeași arhitectură ca IDE-ul. Am deschis o imagine pe care runtime-ul .NET a scris-o la blocarea unui program (`DOTNET_DbgEnableMiniDump=1`) și una pe care am salvat-o la un punct de întrerupere cu **Depanare &gt; Salvează dump-ul ca**.</target>
       </segment>
     </unit>
-    <unit id="u-94f430f4c77e" name="more-debugger-windows/8b6443342b27" its:tool="Claude Opus 5.6" lx:written="f0db941a81ba">
+    <unit id="u-94f430f4c77e" name="more-debugger-windows/8b6443342b27" its:tool="Claude Opus 5.6" lx:written="671ed3233b22">
       <segment state="translated">
         <source>**Just My Code.** The option in **Tools &gt; Options &gt; Debugging** is on at first. With the option off, **Step Into** goes [into libraries](<mrk id="m1" translate="no">#decompiled</mrk>-code).</source>
         <target>**Just My Code.** Opțiunea din **Instrumente &gt; Opțiuni &gt; Depanare** este activată la început. Cu opțiunea dezactivată, **Pas în interior** intră [în biblioteci](<mrk id="m1" translate="no">#decompiled</mrk>-code).</target>
@@ -8776,6 +8776,16 @@
         <source>This was tried on Windows, and so was copying text to Notepad and back. I did not try it on macOS and Linux.</source>
       </segment>
     </unit>
+    <unit id="u-cc82e7bfca2a" name="#insert-and-overwrite">
+      <segment state="initial">
+        <source>Insert and overwrite</source>
+      </segment>
+    </unit>
+    <unit id="u-166726124293" name="insert-and-overwrite/0845325b3d2d">
+      <segment state="initial">
+        <source>The status bar shows **INS** while typing inserts text, and **OVR** while it overwrites the text after the caret. The Insert key switches between the two, as in Visual Studio. Mac keyboards have no Insert key. I have not tried this yet.</source>
+      </segment>
+    </unit>
     <unit id="u-4f8267679e0f" name="#find-and-replace">
       <segment state="initial">
         <source>Find and replace</source>
@@ -9668,7 +9678,7 @@
         <target>Introduceți numele de proiect `<mrk id="m1" translate="no">HelloWorld</mrk>` și alegeți o locație. Soluția primește același nume, dacă nu îl schimbați.</target>
       </segment>
     </unit>
-    <unit id="u-cb623d07d429" name="create-the-project/827d642c4b2c" its:tool="Claude Opus 5.6" lx:written="74c20e6d7c99">
+    <unit id="u-cb623d07d429" name="create-the-project/827d642c4b2c" its:tool="Claude Opus 5.6" lx:written="c815240cd8de">
       <segment state="translated">
         <source>Leave **Create directory for solution** selected, and choose **Create**.</source>
         <target>Lăsați selectată opțiunea **Creează director pentru soluție** și alegeți **Creează**.</target>
@@ -9698,7 +9708,7 @@
         <target>Compilați și rulați</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="13c9be5fad22">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="06d51238a282">
       <segment state="translated">
         <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
         <target>Alegeți **Compilare &gt; Compilează soluția** sau apăsați F8. Panoul **Ieșire** arată ce face compilarea. Dacă aceasta găsește greșeli în cod, panoul **Lista erorilor** le listează; faceți dublu clic pe una pentru a merge la ea.</target>
@@ -9722,7 +9732,7 @@
         <target>Deschideți un proiect pe care îl aveți deja</target>
       </segment>
     </unit>
-    <unit id="u-bf557c7b78d1" name="open-a-project-you-already-have/4fb8c69d7bf8" its:tool="Claude Opus 5.6" lx:written="4c1b2ec22d7f">
+    <unit id="u-bf557c7b78d1" name="open-a-project-you-already-have/4fb8c69d7bf8" its:tool="Claude Opus 5.6" lx:written="4068859c01ac">
       <segment state="translated">
         <source>Choose **File &gt; Open &gt; Project/Solution** and select a solution or a project file. The projects have to be [SDK-style](projects.md#sdk-style); convert older ones first.</source>
         <target>Alegeți **Fișier &gt; Deschide &gt; Proiect/soluție** și selectați o soluție sau un fișier de proiect. Proiectele trebuie să fie [în stil SDK](projects.md#sdk-style); convertiți-le mai întâi pe cele mai vechi.</target>
@@ -9734,7 +9744,7 @@
         <target>Dacă folderul este nou pentru OpenDevelop, IDE-ul întreabă mai întâi dacă aveți încredere în el. Compilarea unui proiect, deschiderea unui designer sau rularea unui analizor poate executa cod din acel folder, așa că alegeți **Acordă încredere folderului** numai dacă știți de unde provine. Altfel, alegeți **Mod restricționat**: puteți citi și edita fișierele, cu colorare de bază, dar nu puteți compila, rula, depana sau testa.</target>
       </segment>
     </unit>
-    <unit id="u-840703ee0f55" name="open-a-project-you-already-have/29ad4e041e70" its:tool="Claude Opus 5.6" lx:written="5442fa9abe61">
+    <unit id="u-840703ee0f55" name="open-a-project-you-already-have/29ad4e041e70" its:tool="Claude Opus 5.6" lx:written="9a521014afe6">
       <segment state="translated">
         <source>**Tools &gt; Workspace Trust** shows the folders you trust, and lets you trust the open folder or take trust back.</source>
         <target>**Instrumente &gt; Încredere în spațiul de lucru** arată folderele în care aveți încredere și vă permite să acordați încredere folderului deschis sau să o retrageți.</target>
@@ -9752,13 +9762,13 @@
         <target>Adăugați elemente la soluție</target>
       </segment>
     </unit>
-    <unit id="u-9f6c9b036198" name="add-to-the-solution/84f7a2df76d8" its:tool="Claude Opus 5.6" lx:written="a71f2eae7829">
+    <unit id="u-9f6c9b036198" name="add-to-the-solution/84f7a2df76d8" its:tool="Claude Opus 5.6" lx:written="fffd96691c32">
       <segment state="translated">
         <source>A new file or folder: right-click the project in the **Projects** pad and use its **Add** menu.</source>
         <target>Un fișier sau un folder nou: faceți clic dreapta pe proiect în panoul **Proiecte** și folosiți meniul lui **Adaugă**.</target>
       </segment>
     </unit>
-    <unit id="u-1a2efd9f3e7d" name="add-to-the-solution/98ba24823251" its:tool="Claude Opus 5.6" lx:written="d5b491542908">
+    <unit id="u-1a2efd9f3e7d" name="add-to-the-solution/98ba24823251" its:tool="Claude Opus 5.6" lx:written="e80b75ccb4f3">
       <segment state="translated">
         <source>Another project: right-click the solution, and choose **Add**.</source>
         <target>Alt proiect: faceți clic dreapta pe soluție și alegeți **Adaugă**.</target>
@@ -9770,7 +9780,7 @@
         <target>Un pachet NuGet: alegeți **Proiect &gt; Gestionează pachetele**.</target>
       </segment>
     </unit>
-    <unit id="u-8c960e39d82a" name="add-to-the-solution/6c2e7a5fff01" its:tool="Claude Opus 5.6" lx:written="b14e88d18620">
+    <unit id="u-8c960e39d82a" name="add-to-the-solution/6c2e7a5fff01" its:tool="Claude Opus 5.6" lx:written="88df616923ad">
       <segment state="translated">
         <source>If the solution has several projects that can run, select the one to start in the **Projects** pad and choose **Project &gt; Set as StartUp Project**.</source>
         <target>Dacă soluția are mai multe proiecte care pot rula, selectați-l în panoul **Proiecte** pe cel care trebuie să pornească și alegeți **Proiect &gt; Setează ca proiect de pornire**.</target>
@@ -11426,7 +11436,7 @@
         <target>Alegeți SDK-ul <mrk id="m1" translate="no">.NET</mrk></target>
       </segment>
     </unit>
-    <unit id="u-5f6dec342ad7" name="choose-the-net-sdk/59b39af9521c" its:tool="Claude Opus 5.6" lx:written="266fb65adb27">
+    <unit id="u-5f6dec342ad7" name="choose-the-net-sdk/59b39af9521c" its:tool="Claude Opus 5.6" lx:written="7ab445a7b2f6">
       <segment state="translated">
         <source>OpenDevelop compiles, debugs and tests your projects with the SDK selected in **Tools &gt; Options &gt; General &gt; <mrk id="m1" translate="no">.NET</mrk> SDK**. The default is the SDK that is installed for the whole system.</source>
         <target>OpenDevelop compilează, depanează și testează proiectele dumneavoastră cu SDK-ul selectat în **Instrumente &gt; Opțiuni &gt; General &gt; <mrk id="m1" translate="no">.NET</mrk> SDK**. Implicit este SDK-ul instalat pentru întregul sistem.</target>
@@ -11444,7 +11454,7 @@
         <target>Actualizări</target>
       </segment>
     </unit>
-    <unit id="u-a856c3db6285" name="updates/01ec78cfeeff" its:tool="Claude Opus 5.6" lx:written="d8fc8d49a247">
+    <unit id="u-a856c3db6285" name="updates/01ec78cfeeff" its:tool="Claude Opus 5.6" lx:written="b7b035a62f7f">
       <segment state="translated">
         <source>**Help &gt; Check for Updates** looks for a newer release. To update, download the new version and replace the old one. Your settings are kept in a folder of your user account, not in the program folder.</source>
         <target>**Ajutor &gt; Verifică actualizările** caută o versiune lansată mai nouă. Pentru actualizare, descărcați versiunea nouă și înlocuiți-o pe cea veche. Setările dumneavoastră sunt păstrate într-un folder al contului de utilizator, nu în folderul programului.</target>
@@ -11474,7 +11484,7 @@
         <target>Limba IDE-ului</target>
       </segment>
     </unit>
-    <unit id="u-b5542bb919d1" name="language-of-the-ide/4509fd50a374" its:tool="Claude Opus 5.6" lx:written="59cc7dad2122">
+    <unit id="u-b5542bb919d1" name="language-of-the-ide/4509fd50a374" its:tool="Claude Opus 5.6" lx:written="82814006f640">
       <segment state="translated">
         <source>Choose the language of the menus and windows in **Tools &gt; Options &gt; General &gt; UI Language**. Besides English there are 21: Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Portugal and Brazil), Romanian, Russian, Spanish (Spain and Mexico), Swedish and Turkish.</source>
         <target>Alegeți limba meniurilor și a ferestrelor în **Instrumente &gt; Opțiuni &gt; General &gt; Limba interfeței**. Pe lângă engleză, există 21 de limbi: chineză (simplificată și tradițională), cehă, neerlandeză, finlandeză, franceză, germană, maghiară, italiană, japoneză, coreeană, norvegiană, poloneză, portugheză (Portugalia și Brazilia), română, rusă, spaniolă (Spania și Mexic), suedeză și turcă.</target>
@@ -12472,7 +12482,7 @@
         <target>Deschideți o soluție</target>
       </segment>
     </unit>
-    <unit id="u-9f5bd8fdd95f" name="open-a-solution/7922b815db91" its:tool="Claude Opus 5.6" lx:written="97f5667bfd49">
+    <unit id="u-9f5bd8fdd95f" name="open-a-solution/7922b815db91" its:tool="Claude Opus 5.6" lx:written="9416bc286217">
       <segment state="translated">
         <source>Choose **File &gt; Open &gt; Project/Solution** (Ctrl+Shift+O) and select a solution file (`<mrk id="m1" translate="no">.sln</mrk>` or `<mrk id="m2" translate="no">.slnx</mrk>`) or a project file. A project file opens in a solution of its own. To create a new one, see [Your first project](first-<mrk id="m3" translate="no">project.md</mrk>).</source>
         <target>Alegeți **Fișier &gt; Deschide &gt; Proiect/soluție** (Ctrl+Shift+O) și selectați un fișier de soluție (`<mrk id="m1" translate="no">.sln</mrk>` sau `<mrk id="m2" translate="no">.slnx</mrk>`) sau un fișier de proiect. Un fișier de proiect se deschide într-o soluție proprie. Pentru a crea o soluție nouă, consultați [Primul dumneavoastră proiect](first-<mrk id="m3" translate="no">project.md</mrk>).</target>
@@ -12526,13 +12536,13 @@
         <target>Deschideți un folder</target>
       </segment>
     </unit>
-    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude Opus 5.6" lx:written="3c8e930d3685">
+    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" lx:written="ddb9f790643d" its:tool="Claude Opus 5.6">
       <segment state="translated">
-        <source>**File &gt; Open &gt; Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch Views** button of the pad moves between the folder and the solutions found in it.</source>
-        <target>**Fișier &gt; Deschide &gt; Folder** deschide un folder care nu are nevoie de o soluție. Panoul **Proiecte** arată apoi o **Vizualizare folder** a fișierelor lui, fără `<mrk id="m1" translate="no">node_modules</mrk>`, iar titlul panoului indică acest lucru. Butonul **Switch Views** al panoului comută între folder și soluțiile găsite în el.</target>
+        <source>**File &gt; Open &gt; Open Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch between solutions and available views** button of the pad moves between the folder and the solutions found in it.</source>
+        <target>**Fișier &gt; Deschide &gt; Deschide folderul** deschide un folder care nu are nevoie de o soluție. Panoul **Proiecte** arată apoi o **Vizualizare folder** a fișierelor lui, fără `<mrk id="m1" translate="no">node_modules</mrk>`, iar titlul panoului indică acest lucru. Butonul **Comută între soluții și vizualizările disponibile** al panoului comută între folder și soluțiile găsite în el.</target>
       </segment>
     </unit>
-    <unit id="u-952358473f38" name="open-a-folder/261c6d30011d" its:tool="Claude Opus 5.6" lx:written="7d437aa78f28">
+    <unit id="u-952358473f38" name="open-a-folder/261c6d30011d" its:tool="Claude Opus 5.6" lx:written="db6240448403">
       <segment state="translated">
         <source>The Folder View follows files and folders that other programs create, rename or delete, so you do not need **Refresh**. I checked this on macOS with Apple silicon, not on Windows or Linux.</source>
         <target>Vizualizarea folderului urmărește fișierele și folderele pe care alte programe le creează, le redenumesc sau le șterg, așa că nu aveți nevoie de **Reîmprospătează**. Am verificat acest lucru pe macOS cu Apple silicon, nu pe Windows sau Linux.</target>
@@ -12544,7 +12554,7 @@
         <target>Aplicații C# bazate pe fișier</target>
       </segment>
     </unit>
-    <unit id="u-4671c19f1e49" name="file-based-apps/c7eae80d5e23" its:tool="Claude Opus 5.6" lx:written="2b6252bc3868">
+    <unit id="u-4671c19f1e49" name="file-based-apps/c7eae80d5e23" its:tool="Claude Opus 5.6" lx:written="acdffce39ac9">
       <segment state="translated">
         <source>A single `<mrk id="m1" translate="no">.cs</mrk>` file with `<mrk id="m2" translate="no">#:</mrk>` directives, which `dotnet run` runs without a project, works in the IDE. Open its folder, then the file: the editor analyses it as such a program. **Build &gt; Build File-Based App** builds it, and **Build &gt; Convert File-Based App to Project** writes a project in a folder beside the file and keeps the file.</source>
         <target>Un singur fișier `<mrk id="m1" translate="no">.cs</mrk>` cu directive `<mrk id="m2" translate="no">#:</mrk>`, pe care `dotnet run` îl rulează fără proiect, funcționează în IDE. Deschideți folderul lui, apoi fișierul: editorul îl analizează ca pe un astfel de program. **Compilare &gt; Compilează aplicația bazată pe fișier** îl compilează, iar **Compilare &gt; Convertește aplicația bazată pe fișier în proiect** scrie un proiect într-un folder de lângă fișier și păstrează fișierul.</target>
@@ -12604,10 +12614,10 @@
         <target>Proiecte Node</target>
       </segment>
     </unit>
-    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude Opus 5.6" lx:written="d8e3f0768e50">
+    <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude Opus 5.6" lx:written="4ce8f4511c34">
       <segment state="translated">
-        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch Views** offers to create one.</source>
-        <target>OpenDevelop are și proiecte Node (`<mrk id="m1" translate="no">.nodeproj</mrk>`). Într-un folder cu un `<mrk id="m2" translate="no">package.json</mrk>`, **Switch Views** vă oferă posibilitatea de a crea unul.</target>
+        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch between solutions and available views** offers to create one.</source>
+        <target>OpenDevelop are și proiecte Node (`<mrk id="m1" translate="no">.nodeproj</mrk>`). Într-un folder cu un `<mrk id="m2" translate="no">package.json</mrk>`, **Comută între soluții și vizualizările disponibile** vă oferă posibilitatea de a crea unul.</target>
       </segment>
     </unit>
     <unit id="u-983f0a23295f" name="node-projects/b41baea225f9" its:tool="Claude Opus 5.6" lx:written="4401f383418e">
@@ -12622,7 +12632,7 @@
         <target>Adăugați elemente la un proiect</target>
       </segment>
     </unit>
-    <unit id="u-ccecfb0c6f5a" name="add-to-a-project/15616015d15e" its:tool="Claude Opus 5.6" lx:written="19b69425167c">
+    <unit id="u-ccecfb0c6f5a" name="add-to-a-project/15616015d15e" its:tool="Claude Opus 5.6" lx:written="230ca35c0f97">
       <segment state="translated">
         <source>The **Project** menu and the right-click menu of the **Projects** pad share the **Add** commands:</source>
         <target>Meniul **Proiect** și meniul clic dreapta al panoului **Proiecte** au în comun comenzile **Adaugă**:</target>
@@ -12634,31 +12644,31 @@
         <target>| Ce doriți să faceți | Comandă |</target>
       </segment>
     </unit>
-    <unit id="u-68ba11f25d23" name="add-to-a-project/9df956be1e87" its:tool="Claude Opus 5.6" lx:written="17279c727727">
+    <unit id="u-68ba11f25d23" name="add-to-a-project/9df956be1e87" its:tool="Claude Opus 5.6" lx:written="478a83e95961">
       <segment state="translated">
         <source>| Create a project in the solution | **Add &gt; New Project** |</source>
         <target>| Creați un proiect în soluție | **Adaugă &gt; Proiect nou** |</target>
       </segment>
     </unit>
-    <unit id="u-9fcec1f46e62" name="add-to-a-project/7c31593c2f7b" its:tool="Claude Opus 5.6" lx:written="b24064fd86c6">
+    <unit id="u-9fcec1f46e62" name="add-to-a-project/7c31593c2f7b" its:tool="Claude Opus 5.6" lx:written="fb5a6b47b556">
       <segment state="translated">
         <source>| Create a file from a template, such as a class | **Add &gt; New Item** |</source>
         <target>| Creați un fișier dintr-un șablon, de exemplu o clasă | **Adaugă &gt; Element nou** |</target>
       </segment>
     </unit>
-    <unit id="u-23b7946dadc9" name="add-to-a-project/94b0be9a6e57" its:tool="Claude Opus 5.6" lx:written="e2d348d2b929">
+    <unit id="u-23b7946dadc9" name="add-to-a-project/94b0be9a6e57" its:tool="Claude Opus 5.6" lx:written="aeb951bc8c31">
       <segment state="translated">
         <source>| Create an empty file or folder | **Add &gt; New File**, **Add &gt; New Folder** |</source>
         <target>| Creați un fișier sau un folder gol | **Adaugă &gt; Fișier nou**, **Adaugă &gt; Folder nou** |</target>
       </segment>
     </unit>
-    <unit id="u-b581ad95d1c4" name="add-to-a-project/c9cbf02cb82a" its:tool="Claude Opus 5.6" lx:written="03f2c8062b31">
+    <unit id="u-b581ad95d1c4" name="add-to-a-project/c9cbf02cb82a" its:tool="Claude Opus 5.6" lx:written="1b7004fef050">
       <segment state="translated">
         <source>| Use a file or folder that already exists | **Add &gt; Add Existing File**, **Add &gt; Add Existing Folder** |</source>
         <target>| Folosiți un fișier sau un folder care există deja | **Adaugă &gt; Adaugă fișier existent**, **Adaugă &gt; Adaugă folder existent** |</target>
       </segment>
     </unit>
-    <unit id="u-19637acb052f" name="add-to-a-project/255be5dcd336" its:tool="Claude Opus 5.6" lx:written="c2f30b8c2888">
+    <unit id="u-19637acb052f" name="add-to-a-project/255be5dcd336" its:tool="Claude Opus 5.6" lx:written="c5d408b570cc">
       <segment state="translated">
         <source>Some commands appear only where they make sense. **Add &gt; New Project**, for example, is offered on a solution.</source>
         <target>Unele comenzi apar numai acolo unde au sens. **Adaugă &gt; Proiect nou**, de exemplu, este oferită pentru o soluție.</target>
@@ -12724,7 +12734,7 @@
         <target>Această secțiune provine din codul sursă și din notele de lansare. Nu am încercat aceste funcții.</target>
       </segment>
     </unit>
-    <unit id="u-a9792d2c8b18" name="drop-and-paste/624e8664bd15" its:tool="Claude Opus 5.6" lx:written="ac6438352811">
+    <unit id="u-a9792d2c8b18" name="drop-and-paste/624e8664bd15" its:tool="Claude Opus 5.6" lx:written="dcb86c6e7c98">
       <segment state="translated">
         <source>The pad follows files that another program creates or deletes in a project folder. You can also right-click in the pad and choose **Refresh** to load the tree from disk again.</source>
         <target>Panoul urmărește fișierele pe care alt program le creează sau le șterge într-un folder al proiectului. Puteți, de asemenea, să faceți clic dreapta în panou și să alegeți **Reîmprospătează** pentru a încărca din nou arborele de pe disc.</target>
@@ -12820,19 +12830,19 @@
         <target>Ștergeți fișiere</target>
       </segment>
     </unit>
-    <unit id="u-2210ad4f6fc4" name="delete/ac0c1982d591" its:tool="Claude Opus 5.6" lx:written="e600eb6327ba">
+    <unit id="u-2210ad4f6fc4" name="delete/ac0c1982d591" its:tool="Claude Opus 5.6" lx:written="db42b74927af">
       <segment state="translated">
         <source>Right-click a file or folder in the **Projects** pad and choose **Delete**. The first time, OpenDevelop also asks where deleted files go: **Move to Recycle Bin** or **Delete Permanently**. **Cancel** deletes nothing, and the question comes again next time. On macOS and Linux, the recycle bin is the Trash.</source>
         <target>Faceți clic dreapta pe un fișier sau folder în panoul **Proiecte** și alegeți **Șterge**. Prima dată, OpenDevelop întreabă și unde ajung fișierele șterse: **Mută în Coșul de reciclare** sau **Șterge definitiv**. **Anulează** nu șterge nimic, iar întrebarea apare din nou data viitoare. Pe macOS și Linux, coșul de reciclare este coșul de gunoi al sistemului.</target>
       </segment>
     </unit>
-    <unit id="u-e877ac7d32e9" name="delete/1a1bbe80f170" its:tool="Claude Opus 5.6" lx:written="b8e62223bfba">
+    <unit id="u-e877ac7d32e9" name="delete/1a1bbe80f170" its:tool="Claude Opus 5.6" lx:written="79fa2de5aacc">
       <segment state="translated">
         <source>OpenDevelop keeps your answer. To change it, use **Use recycle bin when deleting files** in **Tools &gt; Options &gt; General &gt; Load/Save**. If the recycle bin does not take a file, the file stays where it is.</source>
         <target>OpenDevelop reține răspunsul dumneavoastră. Pentru a-l schimba, folosiți **Folosește coșul de reciclare la ștergerea fișierelor** în **Instrumente &gt; Opțiuni &gt; General &gt; Încărcare/Salvare**. Dacă un fișier nu poate fi mutat în coșul de reciclare, fișierul rămâne unde este.</target>
       </segment>
     </unit>
-    <unit id="u-a22b277fdde8" name="delete/3c441fa944b9" its:tool="Claude Opus 5.6" lx:written="feb5bd2e644a">
+    <unit id="u-a22b277fdde8" name="delete/3c441fa944b9" its:tool="Claude Opus 5.6" lx:written="f8e9ebe60483">
       <segment state="translated">
         <source>In the Folder View, **Rename** and **Delete** work for files. The menu of a folder does not have them.</source>
         <target>În vizualizarea folderului, **Redenumește** și **Șterge** funcționează pentru fișiere. Meniul unui folder nu le are.</target>
@@ -12844,13 +12854,13 @@
         <target>Tasta Delete face același lucru cu ce ați selectat, inclusiv cu mai multe fișiere deodată. Pe un Mac este tasta marcată „<mrk id="m1" translate="no">delete</mrk>”. Un folder rămâne în panou și după ce ultimul lui fișier a fost șters.</target>
       </segment>
     </unit>
-    <unit id="u-3f810ed898f3" name="delete/cde099941c91" its:tool="Claude Opus 5.6" lx:written="679cd41d2ac0">
+    <unit id="u-3f810ed898f3" name="delete/cde099941c91" its:tool="Claude Opus 5.6" lx:written="dcbed8840706">
       <segment state="translated">
         <source>**Show All Files** in the toolbar of the pad also shows the files that do not belong to the project. To add one, right-click it and choose **Include In Project**. I tried the button, and the command of the Delete key with the last file of a folder, in a test version of <mrk id="m1" translate="no">6.0.0</mrk> on macOS through the IDE's automation. I did not try the key itself, several files, or **Include In Project**.</source>
         <target>**Arată toate fișierele** din bara de instrumente a panoului arată și fișierele care nu aparțin proiectului. Pentru a adăuga unul, faceți clic dreapta pe el și alegeți **Include în proiect**. Am încercat butonul, precum și comanda tastei Delete cu ultimul fișier dintr-un folder, într-o versiune de test <mrk id="m1" translate="no">6.0.0</mrk> pe macOS, prin automatizarea IDE-ului. Nu am încercat tasta însăși, mai multe fișiere sau **Include în proiect**.</target>
       </segment>
     </unit>
-    <unit id="u-f327d2868039" name="delete/42dcd3cb7336" its:tool="Claude Opus 5.6" lx:written="621f396bda1d">
+    <unit id="u-f327d2868039" name="delete/42dcd3cb7336" its:tool="Claude Opus 5.6" lx:written="40bfa14cf83a">
       <segment state="translated">
         <source>I tried **Delete** in the menu on macOS with Apple silicon, not on Windows or Linux.</source>
         <target>Am încercat **Șterge** din meniu pe macOS cu Apple silicon, nu pe Windows sau Linux.</target>
@@ -12886,7 +12896,7 @@
         <target>Proiectul de pornire</target>
       </segment>
     </unit>
-    <unit id="u-a303b5b2a5e5" name="the-startup-project/b837fec424a5" its:tool="Claude Opus 5.6" lx:written="dda7a9fd2719">
+    <unit id="u-a303b5b2a5e5" name="the-startup-project/b837fec424a5" its:tool="Claude Opus 5.6" lx:written="6f2d04642471">
       <segment state="translated">
         <source>Run and debug start the **startup project**. Right-click a project and choose **Set as StartUp Project** to change it. When a solution has more than one program, right-click the solution and choose **Configure Startup Projects**.</source>
         <target>Rularea și depanarea pornesc **proiectul de pornire**. Pentru a-l schimba, faceți clic dreapta pe un proiect și alegeți **Setează ca proiect de pornire**. Când o soluție are mai multe programe, faceți clic dreapta pe soluție și alegeți **Configurează proiectele de pornire**.</target>
@@ -12916,7 +12926,7 @@
         <target>Am încercat F5 și **Oprește** cu două proiecte de consolă pe macOS cu Apple silicon, precum și F5 și Ctrl+F5 cu un fișier sau cu soluția selectată pe Windows, cu versiuni de test <mrk id="m1" translate="no">6.0.0</mrk>. Nu am încercat **Repornește**, pagini web sau aplicații Android.</target>
       </segment>
     </unit>
-    <unit id="u-bafaf918694c" name="the-startup-project/ccebec804ae1" its:tool="Claude Opus 5.6" lx:written="42a96a7cd993">
+    <unit id="u-bafaf918694c" name="the-startup-project/ccebec804ae1" its:tool="Claude Opus 5.6" lx:written="963938ffb577">
       <segment state="translated">
         <source>The **Run Project** and **Run Project without Debugger** commands in the same menu start one project, whichever is the startup project.</source>
         <target>Comenzile **Rulează proiectul** și **Rulează proiectul fără depanator** din același meniu pornesc un singur proiect, oricare ar fi proiectul de pornire.</target>
@@ -12958,7 +12968,7 @@
         <target>Editați fișierul de proiect</target>
       </segment>
     </unit>
-    <unit id="u-8888907b50d2" name="edit-the-project-file/2e777f719e21" its:tool="Claude Opus 5.6" lx:written="29555ccd9a7b">
+    <unit id="u-8888907b50d2" name="edit-the-project-file/2e777f719e21" its:tool="Claude Opus 5.6" lx:written="2f7e7031a757">
       <segment state="translated">
         <source>Right-click a project and choose **Edit Project File** to change its `.csproj` in the editor. **Project &gt; Project Options** has the settings of the project in a window; see [Options of a project](building.md#project-options). Choose **Properties** to see the properties of the selected item.</source>
         <target>Faceți clic dreapta pe un proiect și alegeți **Editează fișierul de proiect** pentru a-i modifica fișierul `.csproj` în editor. **Proiect &gt; Opțiuni proiect** are setările proiectului într-o fereastră; consultați [Opțiunile unui proiect](building.md#project-options). Alegeți **Proprietăți** pentru a vedea proprietățile elementului selectat.</target>
@@ -12982,7 +12992,7 @@
         <target>**Deschide folderul în Explorer** arată folderul în managerul dumneavoastră de fișiere.</target>
       </segment>
     </unit>
-    <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="3b6d3b0ca0b6">
+    <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="f8ed25ba2ad0">
       <segment state="translated">
         <source>**Open Output Folder** shows where the build writes the program.</source>
         <target>**Deschide folderul de ieșire** arată unde scrie compilarea programul.</target>
@@ -13006,7 +13016,7 @@
         <target>Redenumiți</target>
       </segment>
     </unit>
-    <unit id="u-ff8b40b010d6" name="rename/4e306328a665" its:tool="Claude Opus 5.6" lx:written="6ed281636f3e">
+    <unit id="u-ff8b40b010d6" name="rename/4e306328a665" its:tool="Claude Opus 5.6" lx:written="c548550d93aa">
       <segment state="translated">
         <source>Right-click a file, a folder, a project or a solution folder in the **Projects** pad and choose **Rename**. F2 does the same for the selected item, and you can rename the solution too. Its settings file then gets the new name as well.</source>
         <target>Faceți clic dreapta pe un fișier, un folder, un proiect sau un folder de soluție în panoul **Proiecte** și alegeți **Redenumește**. F2 face același lucru pentru elementul selectat și puteți redenumi și soluția. În acest caz, și fișierul ei de setări primește noul nume.</target>
@@ -13910,13 +13920,13 @@
     </unit>
   </file>
   <file id="f-0f5ab0d12ec6" original="../../manual/start-page.md">
-    <unit id="u-9b73f1eb9bbd" name="#start-page-and-the-help-menu" its:tool="Claude Opus 5.6" lx:written="592109966b66">
+    <unit id="u-9b73f1eb9bbd" name="#start-page-and-the-help-menu" its:tool="Claude Opus 5.6" lx:written="1448048e67bc">
       <segment state="translated">
         <source>Start Page and the Help menu</source>
         <target>Pagina de start și meniul Ajutor</target>
       </segment>
     </unit>
-    <unit id="u-95418de61ab5" name="start-page-and-the-help-menu/3ba5268b9115" its:tool="Claude Opus 5.6" lx:written="62494d5a9a59">
+    <unit id="u-95418de61ab5" name="start-page-and-the-help-menu/3ba5268b9115" its:tool="Claude Opus 5.6" lx:written="b0f89e572c96">
       <segment state="translated">
         <source>The **Start Page** opens when OpenDevelop starts without a solution or file to open. It lists the solutions you opened before. The **Help** menu has the links to the project's web pages, the update check and the About window.</source>
         <target>**Pagina de start** se deschide când OpenDevelop pornește fără o soluție sau un fișier de deschis. Ea listează soluțiile pe care le-ați deschis anterior. Meniul **Ajutor** conține linkurile către paginile web ale proiectului, căutarea actualizărilor și fereastra Despre.</target>
@@ -13928,13 +13938,13 @@
         <target>Aceste părți au fost încercate cu versiuni de test <mrk id="m1" translate="no">6.0.0</mrk> pe Windows și pe macOS (Apple silicon).</target>
       </segment>
     </unit>
-    <unit id="u-96523f180ea4" name="#the-start-page" its:tool="Claude Opus 5.6" lx:written="834c139c8edb">
+    <unit id="u-96523f180ea4" name="#the-start-page" its:tool="Claude Opus 5.6" lx:written="195fe07af82c">
       <segment state="translated">
         <source>The Start Page</source>
         <target>Pagina de start</target>
       </segment>
     </unit>
-    <unit id="u-626c94ded8e3" name="the-start-page/6b906a83bab1" its:tool="Claude Opus 5.6" lx:written="7db4ec27ee22">
+    <unit id="u-626c94ded8e3" name="the-start-page/6b906a83bab1" its:tool="Claude Opus 5.6" lx:written="7a186e87b1a9">
       <segment state="translated">
         <source>![The Start Page with four recent solutions](<mrk id="m1" translate="no">images/start</mrk>-<mrk id="m2" translate="no">page.png</mrk>)</source>
         <target>![Pagina de start cu patru soluții recente](<mrk id="m1" translate="no">images/start</mrk>-<mrk id="m2" translate="no">page.png</mrk>)</target>
@@ -13952,19 +13962,19 @@
         <target>Un banner cu sigla, numele produsului, cuvintele **The <mrk id="m1" translate="no">.NET</mrk> Workbench** și, în dreapta, versiunea.</target>
       </segment>
     </unit>
-    <unit id="u-1217d39c5c84" name="the-start-page/80f38e11980f" its:tool="Claude Opus 5.6" lx:written="7a31c3e6bb7f">
+    <unit id="u-1217d39c5c84" name="the-start-page/80f38e11980f" its:tool="Claude Opus 5.6" lx:written="8e6c37d3e427">
       <segment state="translated">
         <source>The **Choose Project** box. It lists your recent solutions. Each entry shows the name, the date of the last change and the path. Solutions that no longer exist on the disk are left out.</source>
         <target>Caseta **Alegeți proiectul**. Ea listează soluțiile dumneavoastră recente. Fiecare intrare arată numele, data ultimei modificări și calea. Soluțiile care nu mai există pe disc nu apar.</target>
       </segment>
     </unit>
-    <unit id="u-a407a119e3ce" name="the-start-page/17510d78bce4" its:tool="Claude Opus 5.6" lx:written="8d99441b24f4">
+    <unit id="u-a407a119e3ce" name="the-start-page/17510d78bce4" its:tool="Claude Opus 5.6" lx:written="909c66edc1b2">
       <segment state="translated">
         <source>The buttons **Open solution**, **New solution** and **Open GitHub Repository...** below the list. If you have signed in to [GitHub](<mrk id="m1" translate="no">github.md</mrk>), your name is beside them.</source>
         <target>Butoanele **Deschide o soluție**, **Soluție nouă** și **Deschide depozit GitHub...** de sub listă. Dacă v-ați conectat la [GitHub](<mrk id="m1" translate="no">github.md</mrk>), numele dumneavoastră este lângă ele.</target>
       </segment>
     </unit>
-    <unit id="u-ff483e84b9c1" name="the-start-page/38f92a4abaf8" its:tool="Claude Opus 5.6" lx:written="10efe8e115a0">
+    <unit id="u-ff483e84b9c1" name="the-start-page/38f92a4abaf8" its:tool="Claude Opus 5.6" lx:written="dc2db64ee117">
       <segment state="translated">
         <source>The section **Learn**. It shows the first [walkthroughs](<mrk id="m1" translate="no">walkthroughs.md</mrk>) that you have not finished, as many as the window has room for. Choose one to open its steps in the **Walkthroughs** pad, or **All walkthroughs** for the whole list. **Hide** removes the section. To bring it back, choose **Help &gt; Walkthroughs** and check **Show on the Start Page** at the foot of the pad.</source>
         <target>Secțiunea **Învățați**. Ea arată primele [ghiduri pas cu pas](<mrk id="m1" translate="no">walkthroughs.md</mrk>) pe care nu le-ați terminat, atâtea câte încap în fereastră. Alegeți unul pentru a-i deschide pașii în panoul **Ghiduri pas cu pas** sau **Toate ghidurile** pentru întreaga listă. **Ascunde** elimină secțiunea. Pentru a o readuce, alegeți **Ajutor &gt; Ghiduri pas cu pas** și bifați **Afișează pe pagina de start** în partea de jos a panoului.</target>
@@ -13982,7 +13992,7 @@
         <target>Deschideți din nou pagina</target>
       </segment>
     </unit>
-    <unit id="u-b7fb94b8c522" name="open-the-page-again/4a03922423fa" its:tool="Claude Opus 5.6" lx:written="48d986260fb9">
+    <unit id="u-b7fb94b8c522" name="open-the-page-again/4a03922423fa" its:tool="Claude Opus 5.6" lx:written="323fb603f572">
       <segment state="translated">
         <source>Choose **View &gt; Show start page**. The page opens at startup only when nothing else is loaded. According to the program code, a solution or a file that you pass on the command line counts as loaded, and then there is no Start Page; I did not try this. I did not find a setting that turns the page off.</source>
         <target>Alegeți **Vizualizare &gt; Arată pagina de start**. Pagina se deschide la pornire numai când nu este încărcat nimic altceva. Potrivit codului programului, o soluție sau un fișier transmis în linia de comandă se consideră încărcat, iar atunci Pagina de start nu apare; nu am încercat acest lucru. Nu am găsit o setare care să dezactiveze pagina.</target>
@@ -13994,7 +14004,7 @@
         <target>Deschideți o soluție recentă</target>
       </segment>
     </unit>
-    <unit id="u-228c3cdf9b90" name="open-a-recent-solution/3b5e375516ce" its:tool="Claude Opus 5.6" lx:written="091beb54ec80">
+    <unit id="u-228c3cdf9b90" name="open-a-recent-solution/3b5e375516ce" its:tool="Claude Opus 5.6" lx:written="162b6e186817">
       <segment state="translated">
         <source>Click the name of the solution, or select its entry and press Enter. The solution opens and the Start Page closes by itself. If you have not trusted the folder yet, OpenDevelop first asks whether you [trust its authors](workspace-<mrk id="m1" translate="no">trust.md</mrk>).</source>
         <target>Faceți clic pe numele soluției sau selectați intrarea ei și apăsați Enter. Soluția se deschide, iar Pagina de start se închide singură. Dacă nu ați acordat încă încredere folderului, OpenDevelop vă întreabă mai întâi dacă [aveți încredere în autorii lui](workspace-<mrk id="m1" translate="no">trust.md</mrk>).</target>
@@ -14006,7 +14016,7 @@
         <target>Un clic dreapta pe o intrare deschide un meniu cu două comenzi:</target>
       </segment>
     </unit>
-    <unit id="u-bd201526b287" name="open-a-recent-solution/455a089de52a" its:tool="Claude Opus 5.6" lx:written="fc819997c398">
+    <unit id="u-bd201526b287" name="open-a-recent-solution/455a089de52a" its:tool="Claude Opus 5.6" lx:written="7a01ac505de6">
       <segment state="translated">
         <source>**Open containing folder in Explorer** shows the folder of the solution in the file manager of your system.</source>
         <target>**Deschide în Explorer folderul care conține fișierul** arată folderul soluției în managerul de fișiere al sistemului dumneavoastră.</target>
@@ -14024,13 +14034,13 @@
         <target>Neîncercate</target>
       </segment>
     </unit>
-    <unit id="u-d0c2ba091d7f" name="not-tried/25ada89a6a7b" its:tool="Claude Opus 5.6" lx:written="bb2f865f884f">
+    <unit id="u-d0c2ba091d7f" name="not-tried/25ada89a6a7b" its:tool="Claude Opus 5.6" lx:written="299502bd0878">
       <segment state="translated">
         <source>**Open containing folder in Explorer**, the page after you sign in to GitHub, and the page on Linux.</source>
         <target>**Deschide în Explorer folderul care conține fișierul**, pagina după conectarea la GitHub și pagina pe Linux.</target>
       </segment>
     </unit>
-    <unit id="u-2a1bf27bd047" name="#the-help-menu" its:tool="Claude Opus 5.6" lx:written="09943357bef8">
+    <unit id="u-2a1bf27bd047" name="#the-help-menu" its:tool="Claude Opus 5.6" lx:written="fc0d7a868a10">
       <segment state="translated">
         <source>The Help menu</source>
         <target>Meniul Ajutor</target>
@@ -14054,7 +14064,7 @@
         <target>| Ajutor contextual (F1) | Estompată în test, când nu era nimic deschis. Neîncercată în alte situații. |</target>
       </segment>
     </unit>
-    <unit id="u-825c3ee1ba1c" name="the-help-menu/12b4fce1e507" its:tool="Claude Opus 5.6" lx:written="30e0f09e10fd">
+    <unit id="u-825c3ee1ba1c" name="the-help-menu/12b4fce1e507" its:tool="Claude Opus 5.6" lx:written="cc7a64fe0aab">
       <segment state="translated">
         <source>| Help Topics (Alt+F1) | Opens `<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/README.md`</mrk> in your browser, according to the menu definition. I did not click it. |</source>
         <target>| Subiecte de asistență (Alt+F1) | Deschide `<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/README.md`</mrk> în browserul dumneavoastră, potrivit definiției meniului. Nu am făcut clic pe ea. |</target>
@@ -14084,7 +14094,7 @@
         <target>| Despre… | Deschide fereastra Despre. |</target>
       </segment>
     </unit>
-    <unit id="u-271e41c32f95" name="the-help-menu/afa82e972653" its:tool="Claude Opus 5.6" lx:written="ae969579b3a0">
+    <unit id="u-271e41c32f95" name="the-help-menu/afa82e972653" its:tool="Claude Opus 5.6" lx:written="82cd4019da33">
       <segment state="translated">
         <source>OpenDevelop has no help viewer of its own: the **Help Topics** entry opens a web page.</source>
         <target>OpenDevelop nu are un vizualizator de ajutor propriu: intrarea **Subiecte de asistență** deschide o pagină web.</target>
@@ -14108,7 +14118,7 @@
         <target>Fereastra Despre</target>
       </segment>
     </unit>
-    <unit id="u-f71be22c5ba7" name="the-about-window/6a537fbbe199" its:tool="Claude Opus 5.6" lx:written="6ec25285300c">
+    <unit id="u-f71be22c5ba7" name="the-about-window/6a537fbbe199" its:tool="Claude Opus 5.6" lx:written="30527eaab3d0">
       <segment state="translated">
         <source>**Help &gt; About…** opens **About OpenDevelop**. Its **About** tab says what OpenDevelop is and lists the version, the .NET version, the operating system, the culture, whether the process is 32 or 64 bit, and the memory used. The **Version Info** tab was not opened. Below the tabs it shows the version and the copyright. Quote this window when you report a problem; see [Troubleshooting](troubleshooting.md).</source>
         <target>**Ajutor &gt; Despre…** deschide **Despre OpenDevelop**. Fila ei **Despre** arată ce este OpenDevelop și listează versiunea, versiunea .NET, sistemul de operare, cultura, dacă procesul este pe 32 sau pe 64 de biți și memoria folosită. Fila **Informații despre versiune** nu a fost deschisă. Sub file, fereastra arată versiunea și drepturile de autor. Citați această fereastră când raportați o problemă; consultați [Depanarea problemelor](troubleshooting.md).</target>
@@ -14984,13 +14994,13 @@
         <target>Compilarea nu pornește sau eșuează imediat</target>
       </segment>
     </unit>
-    <unit id="u-6666982565d3" name="the-build-does-not-start-or-it-fails-at-once/a5649d0be42a" its:tool="Claude Opus 5.6" lx:written="4b6611080e93">
+    <unit id="u-6666982565d3" name="the-build-does-not-start-or-it-fails-at-once/a5649d0be42a" its:tool="Claude Opus 5.6" lx:written="75a6766b446e">
       <segment state="translated">
         <source>**The solution is in Restricted Mode.** A solution that OpenDevelop does not trust can be read and edited, but not built, run, debugged or tested. Choose **Tools &gt; Workspace Trust** to trust its folder. See [Your first project](first-<mrk id="m1" translate="no">project.md</mrk>#open-a-project-you-already-have).</source>
         <target>**Soluția este în Mod restricționat.** O soluție în care OpenDevelop nu are încredere poate fi citită și editată, dar nu poate fi compilată, rulată, depanată sau testată. Alegeți **Instrumente &gt; Încredere în spațiul de lucru** pentru a acorda încredere folderului ei. Consultați [Primul dumneavoastră proiect](first-<mrk id="m1" translate="no">project.md</mrk>#open-a-project-you-already-have).</target>
       </segment>
     </unit>
-    <unit id="u-3bd4322dec24" name="the-build-does-not-start-or-it-fails-at-once/acf9ac68176f" its:tool="Claude Opus 5.6" lx:written="8ca97f2583c7">
+    <unit id="u-3bd4322dec24" name="the-build-does-not-start-or-it-fails-at-once/acf9ac68176f" its:tool="Claude Opus 5.6" lx:written="1207bb4e52c5">
       <segment state="translated">
         <source>**The project needs a newer <mrk id="m1" translate="no">.NET</mrk>.** The build uses the SDK selected in **Tools &gt; Options &gt; General &gt; <mrk id="m2" translate="no">.NET</mrk> SDK**. If the project targets a version of <mrk id="m3" translate="no">.NET</mrk> that this SDK does not support, select another SDK, or choose **Add Custom Path** for one in a folder. See [Installing OpenDevelop](<mrk id="m4" translate="no">installation.md</mrk>#choose-the-net-sdk) and [Building](<mrk id="m5" translate="no">building.md</mrk>).</source>
         <target>**Proiectul are nevoie de un <mrk id="m1" translate="no">.NET</mrk> mai nou.** Compilarea folosește SDK-ul selectat în **Instrumente &gt; Opțiuni &gt; General &gt; <mrk id="m2" translate="no">.NET</mrk> SDK**. Dacă proiectul vizează o versiune <mrk id="m3" translate="no">.NET</mrk> pe care acest SDK nu o acceptă, selectați alt SDK sau alegeți **Adaugă cale personalizată** pentru unul dintr-un folder. Consultați [Instalarea OpenDevelop](<mrk id="m4" translate="no">installation.md</mrk>#choose-the-net-sdk) și [Compilarea](<mrk id="m5" translate="no">building.md</mrk>).</target>
@@ -15098,7 +15108,7 @@
         <target>Tot nu ați găsit soluția</target>
       </segment>
     </unit>
-    <unit id="u-5ab84d3ebe4d" name="still-stuck/d9d0bcad8591" its:tool="Claude Opus 5.6" lx:written="fae530ab357d">
+    <unit id="u-5ab84d3ebe4d" name="still-stuck/d9d0bcad8591" its:tool="Claude Opus 5.6" lx:written="1b55354e8ba3">
       <segment state="translated">
         <source>Open an issue on [GitHub](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/issues).</mrk> Say which version you use, from **Help &gt; About**, which operating system, and what you did. Questions and ideas are welcome there as well.</source>
         <target>Deschideți o problemă (issue) pe [GitHub](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/issues).</mrk> Spuneți ce versiune folosiți, din **Ajutor &gt; Despre**, ce sistem de operare și ce ați făcut. Întrebările și ideile sunt și ele binevenite acolo.</target>
@@ -15422,7 +15432,7 @@
         <target>Ghiduri pas cu pas</target>
       </segment>
     </unit>
-    <unit id="u-5bcf547cdcd3" name="walkthroughs/71e02fccc74a" its:tool="Claude Opus 5.6" lx:written="5957bb987897">
+    <unit id="u-5bcf547cdcd3" name="walkthroughs/71e02fccc74a" its:tool="Claude Opus 5.6" lx:written="063acd575e40">
       <segment state="translated">
         <source>A walkthrough is a guide of a few steps. You can read it here, or follow it in OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk>: **Help &gt; Walkthroughs** opens a pad with all of them.</source>
         <target>Un ghid pas cu pas are câțiva pași. Îl puteți citi aici sau îl puteți urma în OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk>: **Ajutor &gt; Ghiduri pas cu pas** deschide un panou cu toate ghidurile.</target>
@@ -15446,7 +15456,7 @@
         <target>Majoritatea pașilor sunt bifați când IDE-ul vede că i-ați făcut sau când ați apăsat butonul lor. Pe alții, de exemplu un commit, îi bifați dumneavoastră: faceți clic pe cercul pasului.</target>
       </segment>
     </unit>
-    <unit id="u-da8a7fd018f3" name="in-the-ide/7f90250a3347" its:tool="Claude Opus 5.6" lx:written="4dad6878ca1b">
+    <unit id="u-da8a7fd018f3" name="in-the-ide/7f90250a3347" its:tool="Claude Opus 5.6" lx:written="fbd6c1832c65">
       <segment state="translated">
         <source>The section **Learn** of the Start Page shows the first walkthroughs that you have not finished, as many as the window has room for. **Hide** removes the section, and **Show on the Start Page** in the pad brings it back.</source>
         <target>Secțiunea **Învățați** din Pagina de start arată primele ghiduri pas cu pas pe care nu le-ați terminat, atâtea câte încap în fereastră. **Ascunde** elimină secțiunea, iar **Afișează pe pagina de start** din panou o readuce.</target>

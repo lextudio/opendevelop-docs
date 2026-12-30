@@ -29,7 +29,7 @@ C++-projecten (`.vcxproj`) zijn de uitzondering. Ze hebben een invoegtoepassing 
 
 ## Een map openen {#open-a-folder}
 
-**Bestand > Openen > Map** opent een map waarvoor geen oplossing nodig is. Het venster **Projecten** toont dan een **Mapweergave** van de bestanden, zonder `node_modules`, en de titel van het venster geeft dit aan. Met de knop **Switch Views** van het venster wisselt u tussen de map en de oplossingen die erin zijn gevonden.
+**Bestand > Openen > Map openen** opent een map waarvoor geen oplossing nodig is. Het venster **Projecten** toont dan een **Mapweergave** van de bestanden, zonder `node_modules`, en de titel van het venster geeft dit aan. Met de knop **Schakelen tussen oplossingen en beschikbare weergaven** van het venster wisselt u tussen de map en de oplossingen die erin zijn gevonden.
 
 De mapweergave volgt bestanden en mappen die andere programma’s maken, hernoemen of verwijderen, dus u hebt **Vernieuwen** niet nodig. Ik heb dit gecontroleerd op macOS met Apple silicon, niet op Windows of Linux.
 
@@ -54,7 +54,7 @@ Ik heb dit geprobeerd met een klein programma in een testversie van 6.0.0 op mac
 
 ## Node-projecten {#node-projects}
 
-OpenDevelop heeft ook Node-projecten (`.nodeproj`). In een map met een `package.json` biedt **Switch Views** aan er een te maken.
+OpenDevelop heeft ook Node-projecten (`.nodeproj`). In een map met een `package.json` biedt **Schakelen tussen oplossingen en beschikbare weergaven** aan er een te maken.
 
 Een nieuw project wordt op macOS geladen. Windows en Linux heb ik niet gecontroleerd.
 

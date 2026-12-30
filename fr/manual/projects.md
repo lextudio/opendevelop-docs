@@ -36,9 +36,7 @@ Les projets C++ (`.vcxproj`) sont l'exception. Ils nécessitent un AddIn et ne f
 
 ## Ouvrir un dossier {#open-a-folder}
 
-**Fichier > Ouvrir > Dossier** ouvre un dossier qui n'a pas besoin de solution. Le volet **Projets** montre alors une **Vue
-Dossier** de ses fichiers, sans `node_modules`, et le titre du volet l'indique. Le bouton **Basculer entre les solutions et les vues disponibles** du volet permet de passer
-du dossier aux solutions qui s'y trouvent.
+**Fichier > Ouvrir > Ouvrir un dossier** ouvre un dossier qui n'a pas besoin de solution. Le volet **Projets** montre alors une **Vue Dossier** de ses fichiers, sans `node_modules`, et le titre du volet l'indique. Le bouton **Basculer entre les solutions et les vues disponibles** du volet permet de passer du dossier aux solutions qui s'y trouvent.
 
 La Vue Dossier suit les fichiers et les dossiers que d'autres programmes créent, renomment ou suppriment : vous n'avez donc pas besoin
 d'**Actualiser**. Je l'ai vérifié sous macOS avec une puce Apple, pas sous Windows ni

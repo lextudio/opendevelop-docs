@@ -36,9 +36,7 @@ C++-Projekte (`.vcxproj`) sind die Ausnahme. Sie brauchen ein Add-In und funktio
 
 ## Einen Ordner öffnen {#open-a-folder}
 
-**Datei > Öffnen > Ordner** öffnet einen Ordner, der keine Projektmappe braucht. Der Bereich **Projekte** zeigt dann eine
-**Ordneransicht** seiner Dateien, ohne `node_modules`, und nennt sie im Titel. Die Schaltfläche **Zwischen Projektmappen und verfügbaren Ansichten wechseln** des Bereichs wechselt
-zwischen dem Ordner und den darin gefundenen Projektmappen.
+**Datei > Öffnen > Ordner öffnen** öffnet einen Ordner, der keine Projektmappe braucht. Der Bereich **Projekte** zeigt dann eine **Ordneransicht** seiner Dateien, ohne `node_modules`, und nennt sie im Titel. Die Schaltfläche **Zwischen Projektmappen und verfügbaren Ansichten wechseln** des Bereichs wechselt zwischen dem Ordner und den darin gefundenen Projektmappen.
 
 Die Ordneransicht folgt Dateien und Ordnern, die andere Programme anlegen, umbenennen oder löschen, Sie brauchen also kein
 **Aktualisieren**. Ich habe das unter macOS mit Apple Silicon geprüft, nicht unter Windows oder

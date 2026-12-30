@@ -4528,7 +4528,7 @@
         <target>Dodatki</target>
       </segment>
     </unit>
-    <unit id="u-f401d695af67" name="features.details/5b44d34d6b92" its:tool="Claude Opus 5.6" lx:written="666b6d88d000">
+    <unit id="u-f401d695af67" name="features.details/5b44d34d6b92" its:tool="Claude Opus 5.6" lx:written="63c5ca0ba177">
       <segment state="translated">
         <source>Write your own with a documented API, and install more from the AddIn Manager.</source>
         <target>Napisz własne za pomocą udokumentowanego interfejsu API, a kolejne zainstaluj w oknie Menedżer dodatków.</target>
@@ -4686,7 +4686,7 @@
         <target>[Okna, panele i układy](<mrk id="m1" translate="no">windows.md</mrk>): pokazuj i ukrywaj panele, zapisuj i stosuj układy i sprawdź, gdzie są przechowywane.</target>
       </segment>
     </unit>
-    <unit id="u-40545c161fc0" name="setting-up-the-ide/c7b9e001dcd6" its:tool="Claude Opus 5.6" lx:written="f0e6ded1310d">
+    <unit id="u-40545c161fc0" name="setting-up-the-ide/c7b9e001dcd6" its:tool="Claude Opus 5.6" lx:written="5a458f1a08d7">
       <segment state="translated">
         <source>[AddIns](<mrk id="m1" translate="no">addins.md</mrk>): install, update and remove AddIns with the AddIn Manager.</source>
         <target>[Dodatki](<mrk id="m1" translate="no">addins.md</mrk>): instaluj, aktualizuj i usuwaj dodatki w oknie Menedżer dodatków.</target>
@@ -4830,7 +4830,7 @@
         <target>[Projekty internetowe](web-<mrk id="m1" translate="no">projects.md</mrk>): twórz i uruchamiaj projekty <mrk id="m2" translate="no">ASP.NET</mrk> Core: internetowy interfejs API, Razor Pages, MVC, Blazor, gRPC.</target>
       </segment>
     </unit>
-    <unit id="u-bdb1229408d7" name="build-run-and-test/55fb67e3facd" its:tool="Claude Opus 5.6" lx:written="426a8ac74ae9">
+    <unit id="u-bdb1229408d7" name="build-run-and-test/55fb67e3facd" its:tool="Claude Opus 5.6" lx:written="72fa1e81ac6a">
       <segment state="translated">
         <source>[Android SDK and emulators](<mrk id="m1" translate="no">android.md</mrk>): the Android SDK Manager and the Device Manager.</source>
         <target>[Zestaw Android SDK i emulatory](<mrk id="m1" translate="no">android.md</mrk>): okna Menedżer Android SDK i Device Manager.</target>
@@ -5010,7 +5010,7 @@
         <target>Konwencje</target>
       </segment>
     </unit>
-    <unit id="u-c1dd922f920e" name="conventions/f519ff81c5a3" its:tool="Claude Opus 5.6" lx:written="8a30104e1637">
+    <unit id="u-c1dd922f920e" name="conventions/f519ff81c5a3" its:tool="Claude Opus 5.6" lx:written="f49264f616a0">
       <segment state="translated">
         <source>**Build &gt; Build Solution** means: open the **Build** menu and choose **Build Solution**. **Tools &gt; Options** opens the options window; the names after it are the category and the page in that window.</source>
         <target>**Buduj &gt; Buduj rozwiązanie** oznacza: otwórz menu **Buduj** i wybierz polecenie **Buduj rozwiązanie**. **Narzędzia &gt; Opcje** otwiera okno opcji; następne nazwy to kategoria i strona w tym oknie.</target>
@@ -7044,31 +7044,31 @@
         <target>| Uruchomić w debugerze | **Debugowanie &gt; Uruchom** | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="82cbf306d86c">
+    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="576417d956d7">
       <segment state="translated">
         <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
         <target>| Uruchomić bez debugera | **Debugowanie &gt; Uruchom bez debugera** | Ctrl+F5 |</target>
       </segment>
     </unit>
-    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="6f68bbe4931d">
+    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="1a79062690d8">
       <segment state="translated">
         <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
         <target>| Ustawić lub usunąć punkt przerwania | **Debugowanie &gt; Przełącz punkt przerwania** | F7 |</target>
       </segment>
     </unit>
-    <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="b7688f91fcc4">
+    <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="96d7e94ad049">
       <segment state="translated">
         <source>| Run the line | **Debug &gt; Step over** | F10 |</source>
         <target>| Wykonać wiersz | **Debugowanie &gt; Przekrocz** | F10 |</target>
       </segment>
     </unit>
-    <unit id="u-6446d9abf358" name="commands/d20253fde43e" its:tool="Claude Opus 5.6" lx:written="58780ed4e45a">
+    <unit id="u-6446d9abf358" name="commands/d20253fde43e" its:tool="Claude Opus 5.6" lx:written="dbcff741c277">
       <segment state="translated">
         <source>| Go into the method it calls | **Debug &gt; Step into** | F11 |</source>
         <target>| Wejść do wywoływanej metody | **Debugowanie &gt; Wkrocz** | F11 |</target>
       </segment>
     </unit>
-    <unit id="u-20a2f0f3d9b5" name="commands/a356ec82f98b" its:tool="Claude Opus 5.6" lx:written="22fefcb34b3e">
+    <unit id="u-20a2f0f3d9b5" name="commands/a356ec82f98b" its:tool="Claude Opus 5.6" lx:written="100ca69dfbe0">
       <segment state="translated">
         <source>| Finish the method and stop in its caller | **Debug &gt; Step out** | Shift+F11 |</source>
         <target>| Dokończyć metodę i zatrzymać się w metodzie wywołującej | **Debugowanie &gt; Wyjdź** | Shift+F11 |</target>
@@ -7098,7 +7098,7 @@
         <target>| Zakończyć debugowanie, pozostawiając program uruchomiony | **Debugowanie &gt; Odłącz** | |</target>
       </segment>
     </unit>
-    <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="2d6cbd27a545">
+    <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="968c86dc60f9">
       <segment state="translated">
         <source>While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.</source>
         <target>Gdy program jest zatrzymany, menu kontekstowe edytora zawiera także polecenia **Uruchom do kursora** i **Ustaw bieżącą instrukcję**.</target>
@@ -7134,7 +7134,7 @@
         <target>**Rejestruj**: nie zatrzymuj programu, tylko zapisz komunikat w danych wyjściowych.</target>
       </segment>
     </unit>
-    <unit id="u-df7a1295e9e7" name="breakpoints-that-do-more/cb6d143b1d26" its:tool="Claude Opus 5.6" lx:written="211a90ce477e">
+    <unit id="u-df7a1295e9e7" name="breakpoints-that-do-more/cb6d143b1d26" its:tool="Claude Opus 5.6" lx:written="ead54a90e2f3">
       <segment state="translated">
         <source>The **Breakpoints** pad lists all breakpoints. You can disable one there without losing it.</source>
         <target>Panel **Punkty przerwania** zawiera listę wszystkich punktów przerwania. Możesz tam wyłączyć punkt przerwania bez jego utraty.</target>
@@ -7200,7 +7200,7 @@
         <target>Wybór tego, co uruchamia F5</target>
       </segment>
     </unit>
-    <unit id="u-6274b4c62bc2" name="choose-what-f5-starts/da62307b4826" its:tool="Claude Opus 5.6" lx:written="b9c8c796581e">
+    <unit id="u-6274b4c62bc2" name="choose-what-f5-starts/da62307b4826" its:tool="Claude Opus 5.6" lx:written="ea745c4546be">
       <segment state="translated">
         <source>F5 starts the startup project, which you set with **Project &gt; Set as StartUp Project**. The list on the Debug toolbar has the profiles from its `<mrk id="m1" translate="no">Properties/launchSettings.json</mrk>`, which set arguments, environment variables and URLs. For a project that targets several platforms, it also decides which one runs.</source>
         <target>F5 uruchamia projekt startowy, który ustawia się poleceniem **Projekt &gt; Ustaw jako projekt startowy**. Lista na pasku narzędzi debugowania zawiera profile z pliku `<mrk id="m1" translate="no">Properties/launchSettings.json</mrk>` tego projektu, które określają argumenty, zmienne środowiskowe i adresy URL. W projekcie przeznaczonym dla kilku platform lista decyduje także o tym, która z nich jest uruchamiana.</target>
@@ -7218,7 +7218,7 @@
         <target>Debugowanie programu, który już działa</target>
       </segment>
     </unit>
-    <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="5e09fae31f1d">
+    <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="ee507493ae5b">
       <segment state="translated">
         <source>**Debug &gt; Attach to Process** connects the debugger to a running <mrk id="m1" translate="no">.NET</mrk> program. **Debug &gt; Debug executable** starts a program that is not part of the solution. You can also attach while you already debug a program.</source>
         <target>Polecenie **Debugowanie &gt; Dołącz do procesu** łączy debuger z działającym programem <mrk id="m1" translate="no">.NET</mrk>. Polecenie **Debugowanie &gt; Debuguj plik wykonywalny** uruchamia program, który nie należy do rozwiązania. Do procesu możesz dołączyć także wtedy, gdy debugujesz już inny program.</target>
@@ -7350,7 +7350,7 @@
         <target>Możesz także kliknąć bibliotekę prawym przyciskiem myszy w oknie **Załadowane moduły** i wybrać polecenie **Otwórz zdekompilowany kod**. Zobacz stronę [Czytanie zestawu bez kodu źródłowego](<mrk id="m1" translate="no">assemblies.md</mrk>).</target>
       </segment>
     </unit>
-    <unit id="u-2531f09eceed" name="decompiled-code/3498aba784f4" its:tool="Claude Opus 5.6" lx:written="cad1d42e38ec">
+    <unit id="u-2531f09eceed" name="decompiled-code/3498aba784f4" its:tool="Claude Opus 5.6" lx:written="fa99110b0c09">
       <segment state="translated">
         <source>**Step Into** goes into the code of a library only when **Use 'Just My Code' feature for stepping** is off in **Tools &gt; Options &gt; Debugging**. It is on by default, and then **Step Into** stays in your own code. With the option off, the debugger also stops in small helpers of .NET; **Step Out** brings you back.</source>
         <target>Polecenie **Wkrocz** wchodzi do kodu biblioteki tylko wtedy, gdy opcja **Używaj funkcji "Tylko mój kod" podczas krokowania** na stronie **Narzędzia &gt; Opcje &gt; Debugowanie** jest wyłączona. Domyślnie jest włączona i wtedy polecenie **Wkrocz** pozostaje w Twoim kodzie. Gdy opcja jest wyłączona, debuger zatrzymuje się także w małych metodach pomocniczych .NET; polecenie **Wyjdź** pozwala z nich wrócić.</target>
@@ -7416,7 +7416,7 @@
         <target>Ustaw punkty przerwania w plikach `<mrk id="m1" translate="no">.cs</mrk>` i `<mrk id="m2" translate="no">.cpp</mrk>` i naciśnij F5.</target>
       </segment>
     </unit>
-    <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="aef80bba7c87">
+    <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="3a74300639a0">
       <segment state="translated">
         <source>The **Callstack** window then shows the calls of both languages in one list. The local variables and parameters of C++ functions are shown with their structures, and **Step into**, **Step over** and **Step out** go from C# into C++ and back.</source>
         <target>Okno **Stos wywołań** pokazuje wtedy wywołania obu języków na jednej liście. Zmienne lokalne i parametry funkcji C++ są pokazywane wraz ze swoimi strukturami, a polecenia **Wkrocz**, **Przekrocz** i **Wyjdź** przechodzą z C# do C++ i z powrotem.</target>
@@ -7440,7 +7440,7 @@
         <target>Funkcja działa tylko w systemie Windows x64. W innych systemach debugowany jest tylko kod C#.</target>
       </segment>
     </unit>
-    <unit id="u-ad0a3e793c50" name="native-code/9ec3a3c6fef9" its:tool="Claude Opus 5.6" lx:written="166caf74b299">
+    <unit id="u-ad0a3e793c50" name="native-code/9ec3a3c6fef9" its:tool="Claude Opus 5.6" lx:written="f3839a465366">
       <segment state="translated">
         <source>It is for programs that you start with F5, not for **Attach to Process**.</source>
         <target>Jest przeznaczona dla programów uruchamianych klawiszem F5, a nie dla polecenia **Dołącz do procesu**.</target>
@@ -7506,7 +7506,7 @@
         <target>Polecenie **Debugowanie &gt; Uruchom Hot Reload** uruchamia program z Hot Reload, jeśli ten rodzaj projektu to obsługuje. Edytuj kod, a potem wybierz polecenie **Debugowanie &gt; Zastosuj zmiany Hot Reload**. Na stronie **Narzędzia &gt; Opcje &gt; Debugowanie &gt; Ogólne** możesz włączyć stosowanie zmian przy każdym zapisie. Hot Reload jest wyłączony, gdy [debugujesz także kod C++](<mrk id="m1" translate="no">#native</mrk>-code).</target>
       </segment>
     </unit>
-    <unit id="u-d0fef8a3f5b8" name="change-code-while-it-runs/af1386487f18" its:tool="Claude Opus 5.6" lx:written="1aa5c472b764">
+    <unit id="u-d0fef8a3f5b8" name="change-code-while-it-runs/af1386487f18" its:tool="Claude Opus 5.6" lx:written="8ace465cb945">
       <segment state="translated">
         <source>C# Hot Reload also works after **Debug &gt; Attach to Process** if the program was started with the environment variable `DOTNET_MODIFIABLE_ASSEMBLIES=debug` and is the build in the output folder of your project. I tried it on macOS with a console app: a change that was not saved was applied. It has not run on Linux. When the program cannot take edits, for example because the variable is missing, the **Debug** output has a line that starts with "No Hot Reload:" and gives the reason. For containers, see [Container Manager](extra-addins.md#container-manager).</source>
         <target>Hot Reload dla C# działa także po użyciu polecenia **Debugowanie &gt; Dołącz do procesu**, jeśli program uruchomiono ze zmienną środowiskową `DOTNET_MODIFIABLE_ASSEMBLIES=debug` i jest to kompilacja z folderu wyjściowego Twojego projektu. Wypróbowano to w systemie macOS z aplikacją konsolową: zastosowana została zmiana, której nie zapisano. W systemie Linux jeszcze tego nie uruchamiano. Gdy program nie może przyjąć zmian, na przykład dlatego, że brakuje tej zmiennej, dane wyjściowe **Debugowanie** zawierają wiersz, który zaczyna się od „No Hot Reload:” i podaje przyczynę. Informacje o kontenerach zawiera sekcja [Container Manager](extra-addins.md#container-manager).</target>
@@ -7560,7 +7560,7 @@
         <target>Okno **Rejestry** zawiera także rejestry wektorowe i rejestry sterujące operacji zmiennoprzecinkowych: od `V0` do `V31` w architekturze ARM64 i od `XMM0` do `XMM15` w architekturze x64. Program 32-bitowy x86 ich nie ma. Są widoczne tylko wtedy, gdy zaznaczona jest górna ramka stosu wywołań. Etykietka narzędzia rejestru wektorowego odczytuje go jako wartości double, float i całkowite. W systemie macOS z procesorem Apple widoczne były rejestry od `V0` do `V31`; architektury x64 nie wypróbowano.</target>
       </segment>
     </unit>
-    <unit id="u-bd62fe0ef333" name="more-debugger-windows/63fb898ec4a5" its:tool="Claude Opus 5.6" lx:written="ff1030f0d9aa">
+    <unit id="u-bd62fe0ef333" name="more-debugger-windows/63fb898ec4a5" its:tool="Claude Opus 5.6" lx:written="f588fef35406">
       <segment state="translated">
         <source>**Console programs in the Terminal.** A console program that you debug runs in the **Terminal** pad, where you can type its input. The pad stays in front while you debug and after the program ends. To have the output in the **Debug** output instead, turn off **Run console programs in the Terminal window, which takes their input** in **Tools &gt; Options &gt; Debugging**. If the program could not be started, the **Debug** output comes to the front instead, with the reason. I did not try a program that cannot be started.</source>
         <target>**Programy konsolowe w terminalu.** Debugowany program konsolowy działa w panelu **Terminal**, gdzie możesz wpisywać jego dane wejściowe. Panel pozostaje na wierzchu podczas debugowania i po zakończeniu programu. Aby dane wyjściowe trafiały zamiast tego do danych wyjściowych **Debugowanie**, wyłącz opcję **Uruchamiaj programy konsolowe w oknie Terminal, które przyjmuje ich dane** na stronie **Narzędzia &gt; Opcje &gt; Debugowanie**. Jeśli programu nie udało się uruchomić, na wierzchu pojawiają się dane wyjściowe **Debugowanie** z podaną przyczyną. Programu, którego nie można uruchomić, nie wypróbowano.</target>
@@ -7584,7 +7584,7 @@
         <target>**Kolekcje.** Wizualizator listy lub tablicy pokazuje jeden wiersz dla każdego elementu i jedną kolumnę dla każdej jego składowej. Wiersze możesz filtrować, sortować i eksportować do pliku CSV. Nie wypróbowano tego.</target>
       </segment>
     </unit>
-    <unit id="u-51b3f98e2ee3" name="more-debugger-windows/b37dc6e736b9" its:tool="Claude Opus 5.6" lx:written="659fff30d2a1">
+    <unit id="u-51b3f98e2ee3" name="more-debugger-windows/b37dc6e736b9" its:tool="Claude Opus 5.6" lx:written="8f6ef510053f">
       <segment state="translated">
         <source>**Breakpoints that do more.** Right-click a breakpoint to make it **Temporary**, so that it is removed once it stops the program, to limit it to a thread or process with **Filter**, or to let it **Wait for** another breakpoint. Give breakpoints **Labels** to group them in the **Breakpoints** window. The check box of a group turns all of its breakpoints on or off. **Export Breakpoints** and **Import Breakpoints** save them to a file and read them back. I did not try **Filter** and **Wait for**.</source>
         <target>**Punkty przerwania o większych możliwościach.** Kliknij punkt przerwania prawym przyciskiem myszy, aby ustawić go jako **Tymczasowy**, czyli usuwany po zatrzymaniu programu, ograniczyć go do wątku lub procesu za pomocą opcji **Filtr** albo za pomocą opcji **Czekaj na** uzależnić go od innego punktu przerwania. Nadaj punktom przerwania **Etykiety**, aby pogrupować je w oknie **Punkty przerwania**. Pole wyboru grupy włącza lub wyłącza wszystkie jej punkty przerwania. Polecenia **Eksportuj punkty przerwania** i **Importuj punkty przerwania** zapisują je do pliku i odczytują z niego. Opcji **Filtr** i **Czekaj na** nie wypróbowano.</target>
@@ -7644,7 +7644,7 @@
         <target>**Zrzuty pamięci.** Polecenie **Debugowanie &gt; Debuguj zrzut pamięci** otwiera plik zrzutu, dzięki czemu możesz odczytać jego wątki, stosy i zmienne. Zrzut musi pochodzić z tego samego systemu operacyjnego i tej samej architektury co środowisko IDE. Otwarto zrzut, który środowisko uruchomieniowe .NET zapisało po awarii programu (`DOTNET_DbgEnableMiniDump=1`), i zrzut zapisany w punkcie przerwania poleceniem **Debugowanie &gt; Zapisz zrzut jako**.</target>
       </segment>
     </unit>
-    <unit id="u-94f430f4c77e" name="more-debugger-windows/8b6443342b27" its:tool="Claude Opus 5.6" lx:written="0804b4fc0d69">
+    <unit id="u-94f430f4c77e" name="more-debugger-windows/8b6443342b27" its:tool="Claude Opus 5.6" lx:written="8d9ac44d6609">
       <segment state="translated">
         <source>**Just My Code.** The option in **Tools &gt; Options &gt; Debugging** is on at first. With the option off, **Step Into** goes [into libraries](<mrk id="m1" translate="no">#decompiled</mrk>-code).</source>
         <target>**Tylko mój kod.** Opcja na stronie **Narzędzia &gt; Opcje &gt; Debugowanie** jest początkowo włączona. Gdy jest wyłączona, polecenie **Wkrocz** wchodzi [do bibliotek](<mrk id="m1" translate="no">#decompiled</mrk>-code).</target>
@@ -8776,6 +8776,16 @@
         <source>This was tried on Windows, and so was copying text to Notepad and back. I did not try it on macOS and Linux.</source>
       </segment>
     </unit>
+    <unit id="u-cc82e7bfca2a" name="#insert-and-overwrite">
+      <segment state="initial">
+        <source>Insert and overwrite</source>
+      </segment>
+    </unit>
+    <unit id="u-166726124293" name="insert-and-overwrite/0845325b3d2d">
+      <segment state="initial">
+        <source>The status bar shows **INS** while typing inserts text, and **OVR** while it overwrites the text after the caret. The Insert key switches between the two, as in Visual Studio. Mac keyboards have no Insert key. I have not tried this yet.</source>
+      </segment>
+    </unit>
     <unit id="u-4f8267679e0f" name="#find-and-replace">
       <segment state="initial">
         <source>Find and replace</source>
@@ -9698,13 +9708,13 @@
         <target>Budowanie i uruchamianie</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="a77638be3b12">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="0bace5a542a3">
       <segment state="translated">
         <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
         <target>Wybierz polecenie **Buduj &gt; Buduj rozwiązanie** albo naciśnij F8. Panel **Dane wyjściowe** pokazuje przebieg budowania. Jeśli w kodzie są błędy, zawiera je panel **Lista błędów**; kliknij błąd dwukrotnie, aby do niego przejść.</target>
       </segment>
     </unit>
-    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="869e92360f12">
+    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="530bcc1c844c">
       <segment state="translated">
         <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5. The program starts.</source>
         <target>Wybierz polecenie **Debugowanie &gt; Uruchom bez debugera** albo naciśnij Ctrl+F5. Program się uruchomi.</target>
@@ -9770,7 +9780,7 @@
         <target>Pakiet NuGet: wybierz polecenie **Projekt &gt; Zarządzaj pakietami**.</target>
       </segment>
     </unit>
-    <unit id="u-8c960e39d82a" name="add-to-the-solution/6c2e7a5fff01" its:tool="Claude Opus 5.6" lx:written="4ece8c869465">
+    <unit id="u-8c960e39d82a" name="add-to-the-solution/6c2e7a5fff01" its:tool="Claude Opus 5.6" lx:written="79e86a459a97">
       <segment state="translated">
         <source>If the solution has several projects that can run, select the one to start in the **Projects** pad and choose **Project &gt; Set as StartUp Project**.</source>
         <target>Jeśli rozwiązanie zawiera kilka projektów, które można uruchomić, zaznacz w panelu **Projekty** ten, który ma być uruchamiany, i wybierz polecenie **Projekt &gt; Ustaw jako projekt startowy**.</target>
@@ -12526,10 +12536,10 @@
         <target>Otwieranie folderu</target>
       </segment>
     </unit>
-    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude Opus 5.6" lx:written="e66228d46c1a">
+    <unit id="u-f02a68c38a47" name="open-a-folder/285decc4b740" its:tool="Claude Opus 5.6" lx:written="cc5ab2fb8d80">
       <segment state="translated">
-        <source>**File &gt; Open &gt; Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch Views** button of the pad moves between the folder and the solutions found in it.</source>
-        <target>Polecenie **Plik &gt; Otwórz &gt; Folder** otwiera folder, który nie potrzebuje rozwiązania. Panel **Projekty** pokazuje wtedy **Widok folderu** z jego plikami, bez `<mrk id="m1" translate="no">node_modules</mrk>`, o czym informuje tytuł panelu. Przycisk **Przełącz między rozwiązaniami a dostępnymi widokami** w panelu przechodzi między folderem a znalezionymi w nim rozwiązaniami.</target>
+        <source>**File &gt; Open &gt; Open Folder** opens a folder that needs no solution. The **Projects** pad then shows a **Folder View** of its files, without `<mrk id="m1" translate="no">node_modules</mrk>`, and the pad's title says so. The **Switch between solutions and available views** button of the pad moves between the folder and the solutions found in it.</source>
+        <target>Polecenie **Plik &gt; Otwórz &gt; Otwórz folder** otwiera folder, który nie potrzebuje rozwiązania. Panel **Projekty** pokazuje wtedy **Widok folderu** z jego plikami, bez `<mrk id="m1" translate="no">node_modules</mrk>`, o czym informuje tytuł panelu. Przycisk **Przełącz między rozwiązaniami a dostępnymi widokami** w panelu przechodzi między folderem a znalezionymi w nim rozwiązaniami.</target>
       </segment>
     </unit>
     <unit id="u-952358473f38" name="open-a-folder/261c6d30011d" its:tool="Claude Opus 5.6" lx:written="7f2a54b193e2">
@@ -12606,7 +12616,7 @@
     </unit>
     <unit id="u-4a23266c628a" name="node-projects/a96ff9affd94" its:tool="Claude Opus 5.6" lx:written="4cdb01237210">
       <segment state="translated">
-        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch Views** offers to create one.</source>
+        <source>OpenDevelop also has Node projects (`<mrk id="m1" translate="no">.nodeproj</mrk>`). In a folder with a `<mrk id="m2" translate="no">package.json</mrk>`, **Switch between solutions and available views** offers to create one.</source>
         <target>OpenDevelop ma także projekty Node (`<mrk id="m1" translate="no">.nodeproj</mrk>`). W folderze z plikiem `<mrk id="m2" translate="no">package.json</mrk>` przycisk **Przełącz między rozwiązaniami a dostępnymi widokami** proponuje utworzenie takiego projektu.</target>
       </segment>
     </unit>
@@ -12748,13 +12758,13 @@
         <target>**Akcja budowania** określa, co podczas budowania dzieje się z plikiem, na przykład `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` lub `<mrk id="m4" translate="no">None</mrk>`. Lista zawiera akcje projektu.</target>
       </segment>
     </unit>
-    <unit id="u-b70ee2ea3ab1" name="file-properties/6c48c4d1b4a8" its:tool="Claude Opus 5.6" lx:written="4f14b6e9ed59">
+    <unit id="u-b70ee2ea3ab1" name="file-properties/6c48c4d1b4a8" its:tool="Claude Opus 5.6" lx:written="c62ce29204fc">
       <segment state="translated">
         <source>**Copy to Output Directory** says whether the file is copied beside the program.</source>
         <target>**Kopiuj do katalogu wyjściowego** określa, czy plik jest kopiowany do folderu programu.</target>
       </segment>
     </unit>
-    <unit id="u-da3bb2037cba" name="file-properties/a8902bb8dfe2" its:tool="Claude Opus 5.6" lx:written="34a8e4dd1176">
+    <unit id="u-da3bb2037cba" name="file-properties/a8902bb8dfe2" its:tool="Claude Opus 5.6" lx:written="13fff0ecd917">
       <segment state="translated">
         <source>**Custom Tool** and **Custom Tool Namespace** name the tool that makes code from the file, as for [text templates](text-<mrk id="m1" translate="no">templates.md</mrk>).</source>
         <target>**Narzędzie niestandardowe** i **Przestrzeń nazw narzędzia niestandardowego** określają narzędzie, które tworzy kod z pliku, tak jak w przypadku [szablonów tekstowych](text-<mrk id="m1" translate="no">templates.md</mrk>).</target>
@@ -12886,7 +12896,7 @@
         <target>Projekt startowy</target>
       </segment>
     </unit>
-    <unit id="u-a303b5b2a5e5" name="the-startup-project/b837fec424a5" its:tool="Claude Opus 5.6" lx:written="f328456c575c">
+    <unit id="u-a303b5b2a5e5" name="the-startup-project/b837fec424a5" its:tool="Claude Opus 5.6" lx:written="9b089b4ab9f1">
       <segment state="translated">
         <source>Run and debug start the **startup project**. Right-click a project and choose **Set as StartUp Project** to change it. When a solution has more than one program, right-click the solution and choose **Configure Startup Projects**.</source>
         <target>Uruchamianie i debugowanie dotyczy **projektu startowego**. Aby go zmienić, kliknij projekt prawym przyciskiem myszy i wybierz polecenie **Ustaw jako projekt startowy**. Gdy rozwiązanie zawiera więcej niż jeden program, kliknij rozwiązanie prawym przyciskiem myszy i wybierz polecenie **Konfiguruj projekty startowe**.</target>
@@ -12916,7 +12926,7 @@
         <target>F5 i polecenie **Zatrzymaj** wypróbowano z dwoma projektami konsolowymi w systemie macOS z procesorem Apple, a F5 i Ctrl+F5 z zaznaczonym plikiem lub rozwiązaniem w systemie Windows, w testowych wersjach <mrk id="m1" translate="no">6.0.0</mrk>. Nie wypróbowano polecenia **Uruchom ponownie**, stron internetowych ani aplikacji dla Androida.</target>
       </segment>
     </unit>
-    <unit id="u-bafaf918694c" name="the-startup-project/ccebec804ae1" its:tool="Claude Opus 5.6" lx:written="17be847a12f0">
+    <unit id="u-bafaf918694c" name="the-startup-project/ccebec804ae1" its:tool="Claude Opus 5.6" lx:written="225377b12c2b">
       <segment state="translated">
         <source>The **Run Project** and **Run Project without Debugger** commands in the same menu start one project, whichever is the startup project.</source>
         <target>Polecenia **Uruchom projekt** i **Uruchom projekt bez debugera** w tym samym menu uruchamiają jeden projekt, niezależnie od tego, który jest projektem startowym.</target>
@@ -12982,7 +12992,7 @@
         <target>**Otwórz folder w Eksploratorze** pokazuje folder w Twoim menedżerze plików.</target>
       </segment>
     </unit>
-    <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="fe663d522383">
+    <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="480034fe37ab">
       <segment state="translated">
         <source>**Open Output Folder** shows where the build writes the program.</source>
         <target>**Otwórz folder wyjściowy** pokazuje, gdzie podczas budowania zapisywany jest program.</target>
@@ -13916,7 +13926,7 @@
         <target>Strona startowa i menu Pomoc</target>
       </segment>
     </unit>
-    <unit id="u-95418de61ab5" name="start-page-and-the-help-menu/3ba5268b9115" its:tool="Claude Opus 5.6" lx:written="211da6fc240a">
+    <unit id="u-95418de61ab5" name="start-page-and-the-help-menu/3ba5268b9115" its:tool="Claude Opus 5.6" lx:written="2ae0d840798e">
       <segment state="translated">
         <source>The **Start Page** opens when OpenDevelop starts without a solution or file to open. It lists the solutions you opened before. The **Help** menu has the links to the project's web pages, the update check and the About window.</source>
         <target>**Strona startowa** otwiera się, gdy OpenDevelop uruchamia się bez rozwiązania lub pliku do otwarcia. Zawiera listę wcześniej otwieranych rozwiązań. Menu **Pomoc** zawiera linki do stron internetowych projektu, sprawdzanie aktualizacji i okno O programie.</target>
@@ -13952,7 +13962,7 @@
         <target>Baner z logo, nazwą produktu, słowami **The <mrk id="m1" translate="no">.NET</mrk> Workbench** i, po prawej stronie, wersją.</target>
       </segment>
     </unit>
-    <unit id="u-1217d39c5c84" name="the-start-page/80f38e11980f" its:tool="Claude Opus 5.6" lx:written="b4f09db41439">
+    <unit id="u-1217d39c5c84" name="the-start-page/80f38e11980f" its:tool="Claude Opus 5.6" lx:written="ae4ae092cc61">
       <segment state="translated">
         <source>The **Choose Project** box. It lists your recent solutions. Each entry shows the name, the date of the last change and the path. Solutions that no longer exist on the disk are left out.</source>
         <target>Pole **Wybierz projekt**. Zawiera listę ostatnich rozwiązań. Każda pozycja pokazuje nazwę, datę ostatniej zmiany i ścieżkę. Rozwiązania, których nie ma już na dysku, są pomijane.</target>
@@ -14006,7 +14016,7 @@
         <target>Kliknięcie pozycji prawym przyciskiem myszy otwiera menu z dwoma poleceniami:</target>
       </segment>
     </unit>
-    <unit id="u-bd201526b287" name="open-a-recent-solution/455a089de52a" its:tool="Claude Opus 5.6" lx:written="3c6dc515f176">
+    <unit id="u-bd201526b287" name="open-a-recent-solution/455a089de52a" its:tool="Claude Opus 5.6" lx:written="d1cfab976558">
       <segment state="translated">
         <source>**Open containing folder in Explorer** shows the folder of the solution in the file manager of your system.</source>
         <target>**Otwórz folder zawierający w Eksploratorze** pokazuje folder rozwiązania w menedżerze plików Twojego systemu.</target>
@@ -14024,7 +14034,7 @@
         <target>Czego nie wypróbowano</target>
       </segment>
     </unit>
-    <unit id="u-d0c2ba091d7f" name="not-tried/25ada89a6a7b" its:tool="Claude Opus 5.6" lx:written="864aef5b7d0e">
+    <unit id="u-d0c2ba091d7f" name="not-tried/25ada89a6a7b" its:tool="Claude Opus 5.6" lx:written="1a29709497f0">
       <segment state="translated">
         <source>**Open containing folder in Explorer**, the page after you sign in to GitHub, and the page on Linux.</source>
         <target>Polecenia **Otwórz folder zawierający w Eksploratorze**, strony po zalogowaniu się w GitHubie oraz strony w systemie Linux.</target>
@@ -14054,7 +14064,7 @@
         <target>| Pomoc kontekstowa (F1) | Wyszarzona podczas testu, w którym nic nie było otwarte. W innych sytuacjach nie wypróbowano. |</target>
       </segment>
     </unit>
-    <unit id="u-825c3ee1ba1c" name="the-help-menu/12b4fce1e507" its:tool="Claude Opus 5.6" lx:written="b220376734fd">
+    <unit id="u-825c3ee1ba1c" name="the-help-menu/12b4fce1e507" its:tool="Claude Opus 5.6" lx:written="01011d87277d">
       <segment state="translated">
         <source>| Help Topics (Alt+F1) | Opens `<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/README.md`</mrk> in your browser, according to the menu definition. I did not click it. |</source>
         <target>| Tematy pomocy (Alt+F1) | Zgodnie z definicją menu otwiera w przeglądarce adres `<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/README.md`</mrk>. Tej pozycji nie kliknięto. |</target>
@@ -14084,7 +14094,7 @@
         <target>| O programie... | Otwiera okno O programie. |</target>
       </segment>
     </unit>
-    <unit id="u-271e41c32f95" name="the-help-menu/afa82e972653" its:tool="Claude Opus 5.6" lx:written="819ec7d0aa00">
+    <unit id="u-271e41c32f95" name="the-help-menu/afa82e972653" its:tool="Claude Opus 5.6" lx:written="8b9cc1ea393b">
       <segment state="translated">
         <source>OpenDevelop has no help viewer of its own: the **Help Topics** entry opens a web page.</source>
         <target>OpenDevelop nie ma własnej przeglądarki pomocy: pozycja **Tematy pomocy** otwiera stronę internetową.</target>
