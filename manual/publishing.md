@@ -105,4 +105,5 @@ The developers tried these before the release of 6.0.0:
 | `.dmg`, `.aab`, folder for a web server | Not tried |
 | Pages for Android and Windows keys | Adding, saving and removing an Android key, on Windows and Ubuntu |
 
-Nobody has tried a certificate of Apple's or Apple's check yet.
+Signing with a real certificate of Apple's was tried once in **Sign Mac Application**. The certificate worked, but macOS refused the application, because it had a folder
+with a dot in its name beside the program. Apple's check was not tried from this window or from **Publish…**.

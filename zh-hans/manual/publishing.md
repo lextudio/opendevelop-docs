@@ -92,4 +92,4 @@
 | `.dmg`、`.aab`、用于 Web 服务器的文件夹 | 没有试过 |
 | Android 和 Windows 密钥的页面 | 在 Windows 和 Ubuntu 上添加、保存和移除过 Android 密钥 |
 
-还没有人试过 Apple 的证书和 Apple 的检查。
+在**签名 Mac 应用程序**中用真实的 Apple 证书试过一次签名。证书可用，但 macOS 拒绝了该应用程序，因为程序旁边有名称带点的文件夹。没有试过从这个窗口或**发布…**进行 Apple 的检查。

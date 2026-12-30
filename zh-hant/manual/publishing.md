@@ -92,4 +92,4 @@
 | `.dmg`、`.aab`、用於 Web 伺服器的資料夾 | 沒有試過 |
 | Android 和 Windows 金鑰的頁面 | 在 Windows 和 Ubuntu 上新增、儲存和移除過 Android 金鑰 |
 
-還沒有人試過 Apple 的憑證和 Apple 的檢查。
+在**簽署 Mac 應用程式**中用真實的 Apple 憑證試過一次簽署。憑證可用，但 macOS 拒絕了該應用程式，因為程式旁邊有名稱帶點的資料夾。沒有試過從這個視窗或**發佈…**進行 Apple 的檢查。

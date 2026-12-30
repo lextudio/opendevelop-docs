@@ -15163,10 +15163,10 @@
         <target>| Android 和 Windows 金鑰的頁面 | 在 Windows 和 Ubuntu 上新增、儲存和移除過 Android 金鑰 |</target>
       </segment>
     </unit>
-    <unit id="u-ba84a7833cef" name="what-was-tried/ef0ff56a4b03" its:tool="Claude Opus 5.6" lx:written="72c76d6999c0">
+    <unit id="u-8129d5592530" name="what-was-tried/30b9d21d63ea" its:tool="Claude Opus 5.6" lx:written="e8ae2ef643a9">
       <segment state="translated">
-        <source>Nobody has tried a certificate of Apple's or Apple's check yet.</source>
-        <target>還沒有人試過 Apple 的憑證和 Apple 的檢查。</target>
+        <source>Signing with a real certificate of Apple's was tried once in **Sign Mac Application**. The certificate worked, but macOS refused the application, because it had a folder with a dot in its name beside the program. Apple's check was not tried from this window or from **Publish…**.</source>
+        <target>在**簽署 Mac 應用程式**中用真實的 Apple 憑證試過一次簽署。憑證可用，但 macOS 拒絕了該應用程式，因為程式旁邊有名稱帶點的資料夾。沒有試過從這個視窗或**發佈…**進行 Apple 的檢查。</target>
       </segment>
     </unit>
   </file>
