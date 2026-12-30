@@ -81,9 +81,9 @@ Si instaló OpenDevelop en Windows con `OpenDevelop-setup.exe`, ejecútelo de nu
 
 ## Idioma del IDE {#language-of-the-ide}
 
-Elija el idioma de los menús y las ventanas en **Herramientas > Opciones > General > Idioma de la interfaz**. Además del inglés hay 20:
+Elija el idioma de los menús y las ventanas en **Herramientas > Opciones > General > Idioma de la interfaz**. Además del inglés hay 21:
 chino (simplificado y tradicional), checo, neerlandés, finés, francés, alemán, húngaro, italiano, japonés, coreano, noruego,
-polaco, portugués (Portugal y Brasil), ruso, español (España y México), sueco y turco.
+polaco, portugués (Portugal y Brasil), rumano, ruso, español (España y México), sueco y turco.
 
 Muchos textos son traducciones hechas con IA que
 todavía no ha leído ningún hablante nativo. Díganos qué está mal en el

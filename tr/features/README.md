@@ -26,7 +26,7 @@ OpenDevelop, C# ve .NET için ücretsiz ve açık kaynaklı bir IDE'dir. [Resmî
 - **Web:** [ASP.NET Core ve Blazor projeleri](../../manual/web-projects.md).
 - **Testler:** [birim testlerini](../../manual/unit-testing.md) bulma, çalıştırma ve hatalarını ayıklama.
 - **Araçlar:** [Git](../../manual/git.md), bir [terminal](../../manual/terminal.md) ve bir [kaynak koda dönüştürücü](../../manual/assemblies.md).
-- **Diller:** menüler ve pencereler [İngilizce ve 20 dilde daha](../manual/installation.md#language-of-the-ide) kullanılabilir.
+- **Diller:** menüler ve pencereler [İngilizce ve 21 dilde daha](../manual/installation.md#language-of-the-ide) kullanılabilir.
 
 ## Ayrı eklentiler olarak {#as-separate-add-ins}
 

@@ -29,7 +29,7 @@ Windows, macOS and Ubuntu. Other Linux distributions are best effort. These page
 - **Tests:** find, run and debug [unit tests](../manual/unit-testing.md).
 - **Tools:** [Git](../manual/git.md), a [terminal](../manual/terminal.md) and a
   [decompiler](../manual/assemblies.md).
-- **Languages:** menus and windows in [English and 20 more languages](../manual/installation.md#language-of-the-ide).
+- **Languages:** menus and windows in [English and 21 more languages](../manual/installation.md#language-of-the-ide).
 
 ## As separate add-ins {#as-separate-add-ins}
 

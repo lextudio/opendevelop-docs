@@ -26,7 +26,7 @@ Az OpenDevelop ingyenes, nyílt forráskódú IDE C#-hoz és .NET-hez. [Hivatalo
 - **Web:** [ASP.NET Core- és Blazor-projektek](../../manual/web-projects.md).
 - **Tesztek:** [egységtesztek](../../manual/unit-testing.md) keresése, futtatása és hibakeresése.
 - **Eszközök:** [Git](../../manual/git.md), [terminál](../../manual/terminal.md) és [visszafordító](../../manual/assemblies.md).
-- **Nyelvek:** menük és ablakok [angolul és további 20 nyelven](../manual/installation.md#language-of-the-ide).
+- **Nyelvek:** menük és ablakok [angolul és további 21 nyelven](../manual/installation.md#language-of-the-ide).
 
 ## Külön kiegészítőként {#as-separate-add-ins}
 

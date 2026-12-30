@@ -26,7 +26,7 @@ OpenDevelop är en kostnadsfri utvecklingsmiljö med öppen källkod för C# och
 - **Webb:** [ASP.NET Core- och Blazor-projekt](../../manual/web-projects.md).
 - **Tester:** hitta, kör och felsök [enhetstester](../../manual/unit-testing.md).
 - **Verktyg:** [Git](../../manual/git.md), en [terminal](../../manual/terminal.md) och en [dekompilator](../../manual/assemblies.md).
-- **Språk:** menyer och fönster på [engelska och 20 andra språk](../manual/installation.md#language-of-the-ide).
+- **Språk:** menyer och fönster på [engelska och 21 andra språk](../manual/installation.md#language-of-the-ide).
 
 ## Som separata tillägg {#as-separate-add-ins}
 

@@ -64,7 +64,7 @@ Pokud jste OpenDevelop ve Windows nainstalovali pomocí `OpenDevelop-setup.exe`,
 
 ## Jazyk IDE {#language-of-the-ide}
 
-Jazyk nabídek a oken vyberte v části **Nástroje > Možnosti > Obecné > Jazyk UI**. Kromě angličtiny jich je 20: čeština, čínština (zjednodušená a tradiční), finština, francouzština, italština, japonština, korejština, maďarština, němčina, nizozemština, norština, polština, portugalština (Portugalsko a Brazílie), ruština, španělština (Španělsko a Mexiko), švédština a turečtina.
+Jazyk nabídek a oken vyberte v části **Nástroje > Možnosti > Obecné > Jazyk UI**. Kromě angličtiny jich je 21: čeština, čínština (zjednodušená a tradiční), finština, francouzština, italština, japonština, korejština, maďarština, němčina, nizozemština, norština, polština, portugalština (Portugalsko a Brazílie), rumunština, ruština, španělština (Španělsko a Mexiko), švédština a turečtina.
 
 Mnoho textů jsou překlady pořízené umělou inteligencí, které zatím žádný rodilý mluvčí nečetl. Napište nám, co je špatně, do [problému (issue) pro váš jazyk](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 

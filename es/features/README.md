@@ -29,7 +29,7 @@ Windows, macOS y Ubuntu. En otras distribuciones de Linux, el soporte es el mejo
 - **Pruebas:** buscar, ejecutar y depurar [pruebas unitarias](../../manual/unit-testing.md).
 - **Herramientas:** [Git](../../manual/git.md), un [terminal](../../manual/terminal.md) y un
   [descompilador](../../manual/assemblies.md).
-- **Idiomas:** menús y ventanas en [inglés y otros 20 idiomas](../manual/installation.md#language-of-the-ide).
+- **Idiomas:** menús y ventanas en [inglés y otros 21 idiomas](../manual/installation.md#language-of-the-ide).
 
 ## Como complementos aparte {#as-separate-add-ins}
 

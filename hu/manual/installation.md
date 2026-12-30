@@ -64,7 +64,7 @@ Ha az OpenDevelopot Windowson az `OpenDevelop-setup.exe` fájllal telepítette, 
 
 ## Az IDE nyelve {#language-of-the-ide}
 
-A menük és az ablakok nyelvét az **Eszközök > Beállítások > Általános > UI nyelv** lapon választhatja ki. Az angolon kívül 20 nyelv közül választhat: kínai (egyszerűsített és hagyományos), cseh, holland, finn, francia, német, magyar, olasz, japán, koreai, norvég, lengyel, portugál (portugáliai és brazíliai), orosz, spanyol (spanyolországi és mexikói), svéd és török.
+A menük és az ablakok nyelvét az **Eszközök > Beállítások > Általános > UI nyelv** lapon választhatja ki. Az angolon kívül 21 nyelv közül választhat: kínai (egyszerűsített és hagyományos), cseh, holland, finn, francia, német, magyar, olasz, japán, koreai, norvég, lengyel, portugál (portugáliai és brazíliai), román, orosz, spanyol (spanyolországi és mexikói), svéd és török.
 
 Sok szöveg mesterséges intelligenciával készült fordítás, amelyet még egyetlen anyanyelvi beszélő sem olvasott el. Írja meg nekünk, mi a hibás, [a saját nyelve hibajegyében](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 

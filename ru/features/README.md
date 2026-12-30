@@ -29,7 +29,7 @@ Windows, macOS и Ubuntu. Другие дистрибутивы Linux подде
 - **Тесты:** поиск, запуск и отладка [модульных тестов](../../manual/unit-testing.md).
 - **Инструменты:** [Git](../../manual/git.md), [терминал](../../manual/terminal.md) и
   [декомпилятор](../../manual/assemblies.md).
-- **Языки:** меню и окна на [английском и ещё 20 языках](../manual/installation.md#language-of-the-ide).
+- **Языки:** меню и окна на [английском и ещё 21 языке](../manual/installation.md#language-of-the-ide).
 
 ## Отдельные плагины {#as-separate-add-ins}
 

@@ -81,9 +81,9 @@ Windows unter **Einstellungen > Apps**.
 
 ## Sprache der IDE {#language-of-the-ide}
 
-Wählen Sie die Sprache der Menüs und Fenster unter **Extras > Optionen > Allgemein > Sprache der Benutzeroberfläche**. Neben Englisch gibt es 20 Sprachen:
+Wählen Sie die Sprache der Menüs und Fenster unter **Extras > Optionen > Allgemein > Sprache der Benutzeroberfläche**. Neben Englisch gibt es 21 Sprachen:
 Chinesisch (vereinfacht und traditionell), Deutsch, Finnisch, Französisch, Italienisch, Japanisch, Koreanisch, Niederländisch, Norwegisch,
-Polnisch, Portugiesisch (Portugal und Brasilien), Russisch, Schwedisch, Spanisch (Spanien und Mexiko), Tschechisch, Türkisch und Ungarisch.
+Polnisch, Portugiesisch (Portugal und Brasilien), Rumänisch, Russisch, Schwedisch, Spanisch (Spanien und Mexiko), Tschechisch, Türkisch und Ungarisch.
 
 Viele Texte sind KI-Übersetzungen, die noch
 kein Muttersprachler gelesen hat. Sagen Sie uns im

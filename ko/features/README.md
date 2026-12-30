@@ -26,7 +26,7 @@ OpenDevelop은 C#과 .NET을 위한 무료 오픈 소스 IDE입니다. [공식�
 - **웹:** [ASP.NET Core 및 Blazor 프로젝트](../../manual/web-projects.md).
 - **테스트:** [단위 테스트](../../manual/unit-testing.md)를 찾고 실행하고 디버그합니다.
 - **도구:** [Git](../../manual/git.md), [터미널](../../manual/terminal.md), [디컴파일러](../../manual/assemblies.md).
-- **언어:** [영어와 20개 언어](../manual/installation.md#language-of-the-ide)로 된 메뉴와 창.
+- **언어:** [영어와 21개 언어](../manual/installation.md#language-of-the-ide)로 된 메뉴와 창.
 
 ## 별도의 추가 기능 {#as-separate-add-ins}
 

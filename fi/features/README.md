@@ -26,7 +26,7 @@ OpenDevelop on ilmainen, avoimen lähdekoodin IDE C#:lle ja .NETille. [Virallise
 - **Verkko:** [ASP.NET Core- ja Blazor-projektit](../../manual/web-projects.md).
 - **Testit:** etsi ja suorita [yksikkötestejä](../../manual/unit-testing.md) ja tee niille virheenkorjaus.
 - **Työkalut:** [Git](../../manual/git.md), [terminaali](../../manual/terminal.md) ja [takaisinkääntäjä](../../manual/assemblies.md).
-- **Kielet:** valikot ja ikkunat [englanniksi ja 20 muulla kielellä](../manual/installation.md#language-of-the-ide).
+- **Kielet:** valikot ja ikkunat [englanniksi ja 21 muulla kielellä](../manual/installation.md#language-of-the-ide).
 
 ## Erillisinä lisäosina {#as-separate-add-ins}
 

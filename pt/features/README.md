@@ -26,7 +26,7 @@ O OpenDevelop é um IDE gratuito e de código aberto para C# e .NET. São [ofici
 - **Web:** [projetos ASP.NET Core e Blazor](../../manual/web-projects.md).
 - **Testes:** encontrar, executar e depurar [testes de unidade](../../manual/unit-testing.md).
 - **Ferramentas:** [Git](../../manual/git.md), um [terminal](../../manual/terminal.md) e um [descompilador](../../manual/assemblies.md).
-- **Línguas:** menus e janelas em [inglês e mais 20 línguas](../manual/installation.md#language-of-the-ide).
+- **Línguas:** menus e janelas em [inglês e mais 21 línguas](../manual/installation.md#language-of-the-ide).
 
 ## Como suplementos separados {#as-separate-add-ins}
 

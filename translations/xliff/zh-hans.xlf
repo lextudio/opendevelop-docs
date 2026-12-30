@@ -2829,10 +2829,10 @@
         <target>**工具：** [Git](../<mrk id="m1" translate="no">manual/git.md</mrk>)、[终端](../<mrk id="m2" translate="no">manual/terminal.md</mrk>)，以及[反编译器](../<mrk id="m3" translate="no">manual/assemblies.md</mrk>)。</target>
       </segment>
     </unit>
-    <unit id="u-599c375054bc" name="also-in-the-box/0f06fa67bd10" its:tool="Claude" lx:written="bb567d771d9a">
+    <unit id="u-599c375054bc" name="also-in-the-box/0f06fa67bd10" its:tool="Claude Opus 5.6" lx:written="41f41b743fef">
       <segment state="translated">
-        <source>**Languages:** menus and windows in [English and 20 more languages](../<mrk id="m1" translate="no">manual/installation.md</mrk>#language-of-the-ide).</source>
-        <target>**界面语言：** 菜单和窗口提供[简体中文、繁体中文等 20 种译文](../<mrk id="m1" translate="no">manual/installation.md</mrk>#language-of-the-ide)。</target>
+        <source>**Languages:** menus and windows in [English and 21 more languages](../<mrk id="m1" translate="no">manual/installation.md</mrk>#language-of-the-ide).</source>
+        <target>**界面语言：** 菜单和窗口提供[简体中文、繁体中文等 21 种译文](../<mrk id="m1" translate="no">manual/installation.md</mrk>#language-of-the-ide)。</target>
       </segment>
     </unit>
     <unit id="u-2e76ae7ac3ee" name="#as-separate-add-ins" its:tool="Claude" lx:written="6e9bcdd75bc7">
@@ -13061,10 +13061,10 @@
         <target>界面语言</target>
       </segment>
     </unit>
-    <unit id="u-b5542bb919d1" name="language-of-the-ide/4509fd50a374" its:tool="Claude" lx:written="110349423ba5">
+    <unit id="u-b5542bb919d1" name="language-of-the-ide/4509fd50a374" its:tool="Claude Opus 5.6" lx:written="e7e6c1144806">
       <segment state="translated">
-        <source>Choose the language of the menus and windows in **Tools &gt; Options &gt; General &gt; UI Language**. Besides English there are 20: Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Portugal and Brazil), Russian, Spanish (Spain and Mexico), Swedish and Turkish.</source>
-        <target>在 **Tools &gt; Options &gt; General &gt; UI Language** 里选择菜单和窗口的语言。界面已经是中文时，这一页叫**工具 &gt; 选项 &gt; 常规 &gt; 用户界面语言(UI)**。除英文外共有 20 种语言，包括简体中文和繁体中文。</target>
+        <source>Choose the language of the menus and windows in **Tools &gt; Options &gt; General &gt; UI Language**. Besides English there are 21: Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Portugal and Brazil), Romanian, Russian, Spanish (Spain and Mexico), Swedish and Turkish.</source>
+        <target>在 **Tools &gt; Options &gt; General &gt; UI Language** 里选择菜单和窗口的语言。界面已经是中文时，这一页叫**工具 &gt; 选项 &gt; 常规 &gt; 用户界面语言(UI)**。除英文外共有 21 种语言，包括简体中文和繁体中文。</target>
       </segment>
     </unit>
     <unit id="u-2d59ca0a78e8" name="language-of-the-ide/9bb43a6da1db" its:tool="Claude" lx:written="e766d6ef491a">

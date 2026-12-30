@@ -2386,10 +2386,10 @@ Windows, macOS et Ubuntu. Pour les autres distributions Linux, nous faisons au m
 [décompilateur](../<mrk id="m3" translate="no">manual/assemblies.md</mrk>).</target>
       </segment>
     </unit>
-    <unit id="u-599c375054bc" name="also-in-the-box/0f06fa67bd10" its:tool="Claude" lx:written="10a9bd8ea1e2">
+    <unit id="u-599c375054bc" name="also-in-the-box/0f06fa67bd10" its:tool="Claude Opus 5.6" lx:written="edf21d6abf21">
       <segment state="translated">
-        <source>**Languages:** menus and windows in [English and 20 more languages](../<mrk id="m1" translate="no">manual/installation.md</mrk>#language-of-the-ide).</source>
-        <target>**Langues :** menus et fenêtres en [anglais et dans 20 autres langues](../<mrk id="m1" translate="no">manual/installation.md</mrk>#language-of-the-ide).</target>
+        <source>**Languages:** menus and windows in [English and 21 more languages](../<mrk id="m1" translate="no">manual/installation.md</mrk>#language-of-the-ide).</source>
+        <target>**Langues :** menus et fenêtres en [anglais et dans 21 autres langues](../<mrk id="m1" translate="no">manual/installation.md</mrk>#language-of-the-ide).</target>
       </segment>
     </unit>
     <unit id="u-2e76ae7ac3ee" name="#as-separate-add-ins" its:tool="Claude" lx:written="980a8877b3a2">
@@ -11585,12 +11585,12 @@ depuis la [page des versions](<mrk id="m3" translate="no">https://github.com/lex
         <target>Langue de l'IDE</target>
       </segment>
     </unit>
-    <unit id="u-b5542bb919d1" name="language-of-the-ide/4509fd50a374" its:tool="Claude" lx:written="a1f6b0f8c4c2">
+    <unit id="u-b5542bb919d1" name="language-of-the-ide/4509fd50a374" its:tool="Claude Opus 5.6" lx:written="131ab9fb3a77">
       <segment state="translated">
-        <source>Choose the language of the menus and windows in **Tools &gt; Options &gt; General &gt; UI Language**. Besides English there are 20: Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Portugal and Brazil), Russian, Spanish (Spain and Mexico), Swedish and Turkish.</source>
-        <target>Choisissez la langue des menus et des fenêtres dans **Outils &gt; Options &gt; Général &gt; Langue de l'interface**. Outre l'anglais, il y en a 20 :
+        <source>Choose the language of the menus and windows in **Tools &gt; Options &gt; General &gt; UI Language**. Besides English there are 21: Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Portugal and Brazil), Romanian, Russian, Spanish (Spain and Mexico), Swedish and Turkish.</source>
+        <target>Choisissez la langue des menus et des fenêtres dans **Outils &gt; Options &gt; Général &gt; Langue de l'interface**. Outre l'anglais, il y en a 21 :
 chinois (simplifié et traditionnel), tchèque, néerlandais, finnois, français, allemand, hongrois, italien, japonais, coréen, norvégien,
-polonais, portugais (Portugal et Brésil), russe, espagnol (Espagne et Mexique), suédois et turc.</target>
+polonais, portugais (Portugal et Brésil), roumain, russe, espagnol (Espagne et Mexique), suédois et turc.</target>
       </segment>
     </unit>
     <unit id="u-2d59ca0a78e8" name="language-of-the-ide/9bb43a6da1db" its:tool="Claude" lx:written="442fd3d5d56a">
@@ -13486,9 +13486,9 @@ l'élément sélectionné, et vous pouvez aussi renommer la solution. Son fichie
         <source>| Pages for Android and Windows keys | Adding, saving and removing an Android key, on Windows and Ubuntu |</source>
       </segment>
     </unit>
-    <unit id="u-ba84a7833cef" name="what-was-tried/ef0ff56a4b03">
+    <unit id="u-8129d5592530" name="what-was-tried/30b9d21d63ea">
       <segment state="initial">
-        <source>Nobody has tried a certificate of Apple's or Apple's check yet.</source>
+        <source>Signing with a real certificate of Apple's was tried once in **Sign Mac Application**. The certificate worked, but macOS refused the application, because it had a folder with a dot in its name beside the program. Apple's check was not tried from this window or from **Publish…**.</source>
       </segment>
     </unit>
   </file>

@@ -64,7 +64,7 @@ Hvis du installerte OpenDevelop på Windows med `OpenDevelop-setup.exe`, kjører
 
 ## Språket i utviklingsmiljøet {#language-of-the-ide}
 
-Velg språket for menyene og vinduene i **Verktøy > Alternativer > Generelt > UI språk**. I tillegg til engelsk er det 20: finsk, fransk, italiensk, japansk, kinesisk (forenklet og tradisjonell), koreansk, nederlandsk, norsk, polsk, portugisisk (Portugal og Brasil), russisk, spansk (Spania og Mexico), svensk, tsjekkisk, tyrkisk, tysk og ungarsk.
+Velg språket for menyene og vinduene i **Verktøy > Alternativer > Generelt > UI språk**. I tillegg til engelsk er det 21: finsk, fransk, italiensk, japansk, kinesisk (forenklet og tradisjonell), koreansk, nederlandsk, norsk, polsk, portugisisk (Portugal og Brasil), rumensk, russisk, spansk (Spania og Mexico), svensk, tsjekkisk, tyrkisk, tysk og ungarsk.
 
 Mange tekster er KI-oversettelser som ingen med språket som morsmål har lest ennå. Fortell oss hva som er feil, i [saken for ditt språk](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 

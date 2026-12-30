@@ -29,7 +29,7 @@ Windows, macOS et Ubuntu. Pour les autres distributions Linux, nous faisons au m
 - **Tests :** trouver, exécuter et déboguer des [tests unitaires](../../manual/unit-testing.md).
 - **Outils :** [Git](../../manual/git.md), un [terminal](../../manual/terminal.md) et un
   [décompilateur](../../manual/assemblies.md).
-- **Langues :** menus et fenêtres en [anglais et dans 20 autres langues](../manual/installation.md#language-of-the-ide).
+- **Langues :** menus et fenêtres en [anglais et dans 21 autres langues](../manual/installation.md#language-of-the-ide).
 
 ## Sous forme d'add-ins séparés {#as-separate-add-ins}
 

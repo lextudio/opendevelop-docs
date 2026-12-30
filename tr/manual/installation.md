@@ -64,7 +64,7 @@ OpenDevelop'u Windows'ta `OpenDevelop-setup.exe` ile yüklediyseniz güncelleşt
 
 ## IDE'nin dili {#language-of-the-ide}
 
-Menülerin ve pencerelerin dilini **Araçlar > Seçenekler > Genel > Arabirim Dili** sayfasında seçin. İngilizcenin yanında 20 dil daha vardır: Çince (Basitleştirilmiş ve Geleneksel), Çekçe, Felemenkçe, Fince, Fransızca, Almanca, Macarca, İtalyanca, Japonca, Korece, Norveççe, Lehçe, Portekizce (Portekiz ve Brezilya), Rusça, İspanyolca (İspanya ve Meksika), İsveççe ve Türkçe.
+Menülerin ve pencerelerin dilini **Araçlar > Seçenekler > Genel > Arabirim Dili** sayfasında seçin. İngilizcenin yanında 21 dil daha vardır: Çince (Basitleştirilmiş ve Geleneksel), Çekçe, Felemenkçe, Fince, Fransızca, Almanca, Macarca, İtalyanca, Japonca, Korece, Norveççe, Lehçe, Portekizce (Portekiz ve Brezilya), Rumence, Rusça, İspanyolca (İspanya ve Meksika), İsveççe ve Türkçe.
 
 Birçok metin, henüz anadili konuşurlarının okumadığı yapay zekâ çevirisidir. Yanlış olanları [dilinizle ilgili sorun kaydında](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22) bize bildirin.
 

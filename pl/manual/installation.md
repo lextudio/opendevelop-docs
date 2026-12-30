@@ -64,7 +64,7 @@ Jeśli OpenDevelop zainstalowano w systemie Windows za pomocą pliku `OpenDevelo
 
 ## Język środowiska IDE {#language-of-the-ide}
 
-Język menu i okien wybierzesz na stronie **Narzędzia > Opcje > Ogólne > Wersja językowa**. Oprócz angielskiego dostępnych jest 20 języków: chiński (uproszczony i tradycyjny), czeski, niderlandzki, fiński, francuski, niemiecki, węgierski, włoski, japoński, koreański, norweski, polski, portugalski (Portugalia i Brazylia), rosyjski, hiszpański (Hiszpania i Meksyk), szwedzki i turecki.
+Język menu i okien wybierzesz na stronie **Narzędzia > Opcje > Ogólne > Wersja językowa**. Oprócz angielskiego dostępnych jest 21 języków: chiński (uproszczony i tradycyjny), czeski, niderlandzki, fiński, francuski, niemiecki, węgierski, włoski, japoński, koreański, norweski, polski, portugalski (Portugalia i Brazylia), rumuński, rosyjski, hiszpański (Hiszpania i Meksyk), szwedzki i turecki.
 
 Wiele tekstów to tłumaczenia wykonane przez sztuczną inteligencję, których nie przeczytał jeszcze żaden rodzimy użytkownik języka. Napisz nam, co jest nie tak, w [zgłoszeniu dotyczącym Twojego języka](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 

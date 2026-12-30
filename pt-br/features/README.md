@@ -29,7 +29,7 @@ Windows, o macOS e o Ubuntu. Em outras distribuições Linux, o suporte é o mel
 - **Testes:** localizar, executar e depurar [testes de unidade](../../manual/unit-testing.md).
 - **Ferramentas:** [Git](../../manual/git.md), um [terminal](../../manual/terminal.md) e um
   [descompilador](../../manual/assemblies.md).
-- **Idiomas:** menus e janelas em [inglês e mais 20 idiomas](../manual/installation.md#language-of-the-ide).
+- **Idiomas:** menus e janelas em [inglês e mais 21 idiomas](../manual/installation.md#language-of-the-ide).
 
 ## Como suplementos separados {#as-separate-add-ins}
 
