@@ -9905,6 +9905,18 @@
         <target>這些操作在 Windows 上試過，與記事本之間來回複製文字也試過。沒有在 macOS 和 Linux 上試過。</target>
       </segment>
     </unit>
+    <unit id="u-cc82e7bfca2a" name="#insert-and-overwrite" its:tool="Claude Opus 5.6" lx:written="4e4ab87ee3b6">
+      <segment state="translated">
+        <source>Insert and overwrite</source>
+        <target>插入和覆寫</target>
+      </segment>
+    </unit>
+    <unit id="u-166726124293" name="insert-and-overwrite/0845325b3d2d" its:tool="Claude Opus 5.6" lx:written="7b298df8f1df">
+      <segment state="translated">
+        <source>The status bar shows **INS** while typing inserts text, and **OVR** while it overwrites the text after the caret. The Insert key switches between the two, as in Visual Studio. Mac keyboards have no Insert key. I have not tried this yet.</source>
+        <target>輸入會插入文字時，狀態列顯示**插入**；輸入會覆寫游標後面的文字時，顯示**覆寫**。按 Insert 鍵在兩者之間切換，和 Visual Studio 一樣。Mac 鍵盤沒有 Insert 鍵。這項功能我還沒有試過。</target>
+      </segment>
+    </unit>
     <unit id="u-4f8267679e0f" name="#find-and-replace" its:tool="Claude" lx:written="2bf2092ce8ff">
       <segment state="translated">
         <source>Find and replace</source>

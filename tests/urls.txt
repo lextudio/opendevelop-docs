@@ -4836,6 +4836,7 @@
 /manual/editor#folding
 /manual/editor#formatting
 /manual/editor#hints-while-you-read
+/manual/editor#insert-and-overwrite
 /manual/editor#large-files
 /manual/editor#large-solutions
 /manual/editor#light-bulb
@@ -9608,6 +9609,7 @@
 /zh-hans/manual/editor#folding
 /zh-hans/manual/editor#formatting
 /zh-hans/manual/editor#hints-while-you-read
+/zh-hans/manual/editor#insert-and-overwrite
 /zh-hans/manual/editor#large-files
 /zh-hans/manual/editor#large-solutions
 /zh-hans/manual/editor#light-bulb
@@ -10700,6 +10702,7 @@
 /zh-hant/manual/editor#folding
 /zh-hant/manual/editor#formatting
 /zh-hant/manual/editor#hints-while-you-read
+/zh-hant/manual/editor#insert-and-overwrite
 /zh-hant/manual/editor#large-files
 /zh-hant/manual/editor#large-solutions
 /zh-hant/manual/editor#light-bulb

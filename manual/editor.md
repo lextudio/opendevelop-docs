@@ -93,6 +93,11 @@ You can use the mouse between OpenDevelop and other programs:
 
 This was tried on Windows, and so was copying text to Notepad and back. I did not try it on macOS and Linux.
 
+## Insert and overwrite {#insert-and-overwrite}
+
+The status bar shows **INS** while typing inserts text, and **OVR** while it overwrites the text after the caret. The Insert key
+switches between the two, as in Visual Studio. Mac keyboards have no Insert key. I have not tried this yet.
+
 ## Find and replace {#find-and-replace}
 
 **Search > Find** (Ctrl+Shift+F) and **Search > Replace** (Ctrl+H) search the selection, the current document, all open

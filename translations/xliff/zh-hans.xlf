@@ -9905,6 +9905,18 @@
         <target>这些操作在 Windows 上试过，与记事本之间来回复制文本也试过。没有在 macOS 和 Linux 上试过。</target>
       </segment>
     </unit>
+    <unit id="u-cc82e7bfca2a" name="#insert-and-overwrite" its:tool="Claude Opus 5.6" lx:written="edec87a29608">
+      <segment state="translated">
+        <source>Insert and overwrite</source>
+        <target>插入和覆盖</target>
+      </segment>
+    </unit>
+    <unit id="u-166726124293" name="insert-and-overwrite/0845325b3d2d" its:tool="Claude Opus 5.6" lx:written="caac48baedb9">
+      <segment state="translated">
+        <source>The status bar shows **INS** while typing inserts text, and **OVR** while it overwrites the text after the caret. The Insert key switches between the two, as in Visual Studio. Mac keyboards have no Insert key. I have not tried this yet.</source>
+        <target>输入会插入文字时，状态栏显示**插入**；输入会覆盖光标后面的文字时，显示**覆盖**。按 Insert 键在两者之间切换，和 Visual Studio 一样。Mac 键盘没有 Insert 键。这项功能我还没有试过。</target>
+      </segment>
+    </unit>
     <unit id="u-4f8267679e0f" name="#find-and-replace" its:tool="Claude" lx:written="644df97760a6">
       <segment state="translated">
         <source>Find and replace</source>
