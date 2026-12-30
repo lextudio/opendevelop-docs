@@ -1,0 +1,71 @@
+---
+description: Stáhněte a nainstalujte OpenDevelop ve Windows, macOS nebo Ubuntu a vyberte modul runtime .NET a sadu SDK, které potřebuje.
+---
+
+# Instalace OpenDevelopu
+
+Chcete-li OpenDevelop vyzkoušet bez instalace, otevřete [webovou verzi](../../manual/web.md) v prohlížeči Chrome nebo Edge. Je to verze Preview a není tak stabilní jako verze, kterou si nainstalujete.
+
+## Co potřebujete {#what-you-need}
+
+- Počítač s Windows, macOS nebo Ubuntu. Viz [Podporované systémy](#supported-systems). Verze pro [tablety s Androidem](../features/mobile-and-web.md#on-an-android-tablet) a [iPad](../features/mobile-and-web.md#on-the-ipad) budou k dispozici už brzy.
+- [Modul runtime .NET 11](https://dotnet.microsoft.com/download/dotnet/11.0), ve kterém běží samotný OpenDevelop.
+- Sadu .NET SDK, která sestavuje vaše projekty. Instalační program sady SDK obsahuje i odpovídající modul runtime, takže sada .NET 11 SDK pokrývá obojí. Nové projekty cílí na .NET 10, pokud máte nainstalovaný i jeho modul runtime, jinak na nejnovější verzi, kterou máte.
+- U projektů, které už máte: musí být [ve stylu SDK](projects.md#sdk-style). Starší soubory projektů nejsou podporovány.
+
+## Podporované systémy {#supported-systems}
+
+| Systém | Procesor | Podpora |
+|---|---|---|
+| Windows | x64, ARM64 | Oficiální |
+| macOS | Čip Apple | Oficiální |
+| Ubuntu 26.04 nebo novější | x64, ARM64 | Oficiální |
+| Ostatní distribuce Linuxu | x64, ARM64 | Podle možností |
+
+**Oficiální** znamená, že OpenDevelop pro tento systém sestavujeme a testujeme a zabýváme se chybami, které se v něm vyskytnou.
+
+**Podle možností** znamená, že tam OpenDevelop může fungovat, ale netestujeme ho. Distribuce musí mít glibc 2.43 nebo novější. Chybu můžete nahlásit, ale její opravu neslibujeme. Pokud se chyba vyskytuje i v Ubuntu, uveďte to v hlášení.
+
+Co tato příručka říká o IDE v Linuxu, platí pro Ubuntu.
+
+## Stažení a spuštění {#download-and-start}
+
+Stáhněte soubor pro svůj systém ze [stránky vydání](https://github.com/lextudio/OpenDevelop/releases) a přečtěte si známé problémy v poznámkách k vydání.
+
+**Windows.** Rozbalte `OpenDevelop-win.7z`. Windows 11 umí soubory `.7z` otevřít samy; starší verze potřebují 7-Zip. Spusťte `OpenDevelop.exe`, na počítači s ARM64 `OpenDevelopARM64.exe`.
+
+Vydání obsahují také `OpenDevelop-setup.exe` pro Windows 11. Tento program stáhne OpenDevelop, zeptá se na složku a nainstaluje ho do ní. Použije nejnovější vydání. Složka ve vašem uživatelském profilu nevyžaduje práva správce. Instalační program neinstaluje .NET: pokud modul runtime chybí, upozorní na to. Pokud se IDE nespustí, přečtěte si stránku [Spuštění OpenDevelopu ve Windows](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md).
+
+**macOS.** Otevřete `OpenDevelop-macos.dmg` a zkopírujte OpenDevelop do složky Aplikace. Pokud ho macOS odmítne otevřít, odeberte značku karantény a spusťte ho znovu:
+
+```bash
+xattr -d com.apple.quarantine /Applications/OpenDevelop.app
+```
+
+**Ubuntu a ostatní distribuce Linuxu.** Rozbalte `OpenDevelop-linux-x64.tar.xz` nebo `OpenDevelop-linux-arm64.tar.xz` a spusťte v něm soubor `OpenDevelop`. Pokud se nespustí, najdete potřebné knihovny na stránce [Spuštění OpenDevelopu v Linuxu](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md).
+
+Dialogová okna pro otevírání a ukládání souborů a složek používají `zenity` nebo `kdialog`. Pokud není nainstalován ani jeden z těchto programů, žádné takové okno se nezobrazí. V Ubuntu jeden z nich nainstalujete příkazem `sudo apt install zenity`.
+
+## Výběr sady .NET SDK {#choose-the-net-sdk}
+
+OpenDevelop kompiluje, ladí a testuje vaše projekty pomocí sady SDK vybrané v části **Nástroje > Možnosti > Obecné > .NET SDK**. Výchozí je sada SDK nainstalovaná pro celý systém.
+
+Stránka uvádí sady SDK, které OpenDevelop najde, až po .NET SDK 11. Chcete-li použít jinou, například novější sadu SDK nebo sadu, kterou jste rozbalili do složky, zvolte **Přidat vlastní cestu...**.
+
+## Aktualizace {#updates}
+
+Příkaz **Nápověda > Zkontrolovat aktualizace** hledá novější vydání. Chcete-li aktualizovat, stáhněte novou verzi a nahraďte jí starou. Vaše nastavení jsou uložena ve složce vašeho uživatelského účtu, ne ve složce programu.
+
+::: tip Pokud máte kandidátskou verzi (RC) 6.0.0
+Příkaz **Zkontrolovat aktualizace** nabízí verzi 6.0.0 v RC9 a novějších. V RC8 a starších oznámí, že máte nejnovější verzi: stáhněte si 6.0.0 ze [stránky vydání](https://github.com/lextudio/OpenDevelop/releases) sami.
+:::
+
+Pokud jste OpenDevelop ve Windows nainstalovali pomocí `OpenDevelop-setup.exe`, spusťte pro aktualizaci tento program znovu. Odebrat OpenDevelop můžete ve Windows v části **Nastavení > Aplikace**.
+
+## Jazyk IDE {#language-of-the-ide}
+
+Jazyk nabídek a oken vyberte v části **Nástroje > Možnosti > Obecné > Jazyk UI**. Kromě angličtiny jich je 20: čeština, čínština (zjednodušená a tradiční), finština, francouzština, italština, japonština, korejština, maďarština, němčina, nizozemština, norština, polština, portugalština (Portugalsko a Brazílie), ruština, španělština (Španělsko a Mexiko), švédština a turečtina.
+
+Mnoho textů jsou překlady pořízené umělou inteligencí, které zatím žádný rodilý mluvčí nečetl. Napište nám, co je špatně, do [problému (issue) pro váš jazyk](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
+
+Další stránka: [Váš první projekt](first-project.md).

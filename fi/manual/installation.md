@@ -1,0 +1,71 @@
+---
+description: Lataa ja asenna OpenDevelop Windowsiin, macOS:ään tai Ubuntuun ja valitse sen tarvitsemat .NET-suoritusympäristö ja SDK.
+---
+
+# OpenDevelopin asentaminen
+
+Jos haluat kokeilla OpenDevelopia asentamatta mitään, avaa [verkkoversio](../../manual/web.md) Chromessa tai Edgessä. Se on esiversio eikä yhtä vakaa kuin asennettava versio.
+
+## Mitä tarvitset {#what-you-need}
+
+- Tietokone, jossa on Windows, macOS tai Ubuntu. Katso [Tuetut järjestelmät](#supported-systems). Versiot [Android-tableteille](../features/mobile-and-web.md#on-an-android-tablet) ja [iPadille](../features/mobile-and-web.md#on-the-ipad) ovat tulossa pian.
+- [.NET 11 -suoritusympäristö](https://dotnet.microsoft.com/download/dotnet/11.0), jolla itse OpenDevelop toimii.
+- .NET SDK, joka koostaa projektisi. SDK:n asennusohjelma sisältää vastaavan suoritusympäristön, joten .NET 11 SDK kattaa molemmat. Uusien projektien kohteena on .NET 10, jos myös sen suoritusympäristö on asennettu, ja muuten uusin versio, joka sinulla on.
+- Jos sinulla on jo projekteja, niiden on oltava [SDK-tyylisiä](projects.md#sdk-style). Vanhempia projektitiedostoja ei tueta.
+
+## Tuetut järjestelmät {#supported-systems}
+
+| Järjestelmä | Suoritin | Tuki |
+|---|---|---|
+| Windows | x64, ARM64 | Virallinen |
+| macOS | Apple-siru | Virallinen |
+| Ubuntu 26.04 tai uudempi | x64, ARM64 | Virallinen |
+| Muut Linux-jakelut | x64, ARM64 | Parhaan kyvyn mukaan |
+
+**Virallinen** tarkoittaa, että koostamme ja testaamme OpenDevelopin tälle järjestelmälle ja korjaamme siinä esiintyviä vikoja.
+
+**Parhaan kyvyn mukaan** tarkoittaa, että OpenDevelop voi toimia järjestelmässä, mutta emme testaa sitä. Jakelussa on oltava glibc 2.43 tai uudempi. Voit ilmoittaa viasta, mutta emme lupaa korjausta. Jos vika esiintyy myös Ubuntussa, kerro se ilmoituksessa.
+
+Se, mitä tämä käyttöohje kertoo IDE:stä Linuxissa, koskee Ubuntua.
+
+## Lataa ja käynnistä {#download-and-start}
+
+Lataa järjestelmäsi tiedosto [julkaisusivulta](https://github.com/lextudio/OpenDevelop/releases) ja lue tunnetut ongelmat julkaisutiedoista.
+
+**Windows.** Pura `OpenDevelop-win.7z`. Windows 11 avaa `.7z`-tiedostot itse; vanhemmat versiot tarvitsevat 7-Zipin. Suorita `OpenDevelop.exe` tai ARM64-koneessa `OpenDevelopARM64.exe`.
+
+Julkaisuissa on myös `OpenDevelop-setup.exe` Windows 11:lle. Se lataa OpenDevelopin, kysyy kansiota ja asentaa ohjelman siihen. Se käyttää uusinta julkaisua. Käyttäjäprofiilissasi oleva kansio ei vaadi järjestelmänvalvojan oikeuksia. Asennusohjelma ei asenna .NETiä: se varoittaa, jos suoritusympäristö puuttuu. Jos IDE ei käynnisty, katso [OpenDevelopin käynnistäminen Windowsissa](https://github.com/lextudio/OpenDevelop/blob/master/WINDOWS.md).
+
+**macOS.** Avaa `OpenDevelop-macos.dmg` ja kopioi OpenDevelop Apit-kansioon. Jos macOS ei suostu avaamaan sitä, poista karanteenimerkintä ja käynnistä se uudelleen:
+
+```bash
+xattr -d com.apple.quarantine /Applications/OpenDevelop.app
+```
+
+**Ubuntu ja muut Linux-jakelut.** Pura `OpenDevelop-linux-x64.tar.xz` tai `OpenDevelop-linux-arm64.tar.xz` ja suorita siinä oleva `OpenDevelop`-tiedosto. Jos se ei käynnisty, katso tarvittavat kirjastot sivulta [OpenDevelopin käynnistäminen Linuxissa](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md).
+
+Valintaikkunat, joissa avataan tai tallennetaan tiedostoja ja kansioita, käyttävät ohjelmaa `zenity` tai `kdialog`. Jos kumpaakaan ei ole asennettu, valintaikkunaa ei tule näkyviin. Ubuntussa voit asentaa toisen niistä komennolla `sudo apt install zenity`.
+
+## Valitse .NET SDK {#choose-the-net-sdk}
+
+OpenDevelop kääntää ja testaa projektisi ja tekee niiden virheenkorjauksen SDK:lla, joka on valittu kohdassa **Työkalut > Asetukset > Yleiset > .NET SDK**. Oletus on koko järjestelmään asennettu SDK.
+
+Sivu luettelee SDK:t, jotka OpenDevelop löytää, .NET SDK 11:een asti. Jos haluat käyttää muuta, kuten uudempaa SDK:ta tai kansioon purkamaasi SDK:ta, valitse **Lisää mukautettu polku...**.
+
+## Päivitykset {#updates}
+
+**Ohje > Tarkista päivitykset** etsii uudempaa julkaisua. Päivitä lataamalla uusi versio ja korvaamalla vanha sillä. Asetuksesi säilyvät käyttäjätilisi kansiossa, eivät ohjelmakansiossa.
+
+::: tip Jos sinulla on version 6.0.0 julkaisuehdokas
+**Tarkista päivitykset** tarjoaa versiota 6.0.0 RC9:ssä ja uudemmissa. RC8:ssa ja vanhemmissa se ilmoittaa, että sinulla on uusin versio: lataa 6.0.0 silloin itse [julkaisusivulta](https://github.com/lextudio/OpenDevelop/releases).
+:::
+
+Jos asensit OpenDevelopin Windowsiin ohjelmalla `OpenDevelop-setup.exe`, päivitä suorittamalla se uudelleen. Voit poistaa OpenDevelopin Windowsin kohdassa **Asetukset > Sovellukset**.
+
+## IDE:n kieli {#language-of-the-ide}
+
+Valitse valikoiden ja ikkunoiden kieli kohdassa **Työkalut > Asetukset > Yleiset > UI-kieliasetukset**. Englannin lisäksi kieliä on 20: espanja (Espanja ja Meksiko), hollanti, italia, japani, kiina (yksinkertaistettu ja perinteinen), korea, norja, portugali (Portugali ja Brasilia), puola, ranska, ruotsi, saksa, suomi, tšekki, turkki, unkari ja venäjä.
+
+Monet tekstit ovat tekoälyn kääntämiä, eikä kukaan äidinkielinen puhuja ole vielä lukenut niitä. Kerro virheistä [oman kielesi palautesivulla](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
+
+Seuraavaksi: [Ensimmäinen projektisi](first-project.md).
