@@ -66,7 +66,7 @@ Sen alla valitaan käytettävä Visual Studio tai Build Tools: **Automaattinen**
 Huomaa MSBuildin kanssa seuraavat:
 
 - F#-projektit tarvitsevat F#-kääntäjän, jonka lisäät Visual Studio Installerilla. Ilman sitä käytä .NET CLI:tä.
-- Jos Visual Studio on liian vanha valitulle SDK:lle, OpenDevelop käyttää saman kansion vanhempaa SDK:ta, jos jokin sopii projekteihisi. Jos mikään ei sovi tai `global.json` lukitsee SDK:n, siitä ilmoitetaan.
+- Jos Visual Studio on liian vanha valitulle SDK:lle, OpenDevelop ottaa samasta kansiosta uusimman vanhemman SDK:n, jota kyseinen Visual Studio voi käyttää ja joka on projekteillesi riittävän uusi. Jos sellaista ei ole tai `global.json` lukitsee SDK:n, siitä ilmoitetaan. Tätä tapausta ei ole kokeiltu.
 - OpenAvalonia käyttävä projekti tarvitsee OpenDevelop 6.0.1:n mukana tulevan OpenAvalon-version tai uudemman. Vanhemmat versiot eivät koostu MSBuildilla.
 - Projekti, jossa on toisen kielen resursseja, voi pysähtyä virheeseen `MSB3086`. Katso [Vianmääritys](troubleshooting.md#al-exe).
 

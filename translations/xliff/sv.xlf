@@ -11520,10 +11520,10 @@
         <target>F#-projekt behöver F#-kompilatorn, som du lägger till med Visual Studio Installer. Använd annars <mrk id="m1" translate="no">.NET</mrk> CLI.</target>
       </segment>
     </unit>
-    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="2c5852c2381a">
+    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="2e1f425417db">
       <segment state="translated">
-        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop uses an older SDK from the same folder if one fits your projects. If none does, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so.</source>
-        <target>Om Visual Studio är för gammal för det valda SDK:t använder OpenDevelop ett äldre SDK från samma mapp, om något passar dina projekt. Om inget gör det, eller om `<mrk id="m1" translate="no">global.json</mrk>` låser SDK:t, visas ett meddelande.</target>
+        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop takes the newest older SDK in the same folder that this Visual Studio can use and that is new enough for your projects. If there is none, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so. This case has not been tried.</source>
+        <target>Om Visual Studio är för gammal för det valda SDK:t tar OpenDevelop det senaste äldre SDK i samma mapp som den Visual Studio kan använda och som är tillräckligt nytt för dina projekt. Om inget finns, eller om `<mrk id="m1" translate="no">global.json</mrk>` låser SDK:t, visas ett meddelande. Det här fallet har inte provats.</target>
       </segment>
     </unit>
     <unit id="u-cf8be90b9dfd" name="build-tools/fbfab657e32c" its:tool="Claude Sonnet 5.6" lx:written="11738b62bfb1">

@@ -11520,10 +11520,10 @@
         <target>F# 프로젝트에는 F# 컴파일러가 필요하며, Visual Studio 설치 관리자로 추가합니다. 없으면 <mrk id="m1" translate="no">.NET</mrk> CLI를 사용하십시오.</target>
       </segment>
     </unit>
-    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="bc9791997737">
+    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="1c0cd3793ce6">
       <segment state="translated">
-        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop uses an older SDK from the same folder if one fits your projects. If none does, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so.</source>
-        <target>Visual Studio가 선택한 SDK에 비해 너무 오래되었으면, 같은 폴더에 프로젝트에 맞는 이전 SDK가 있을 때 OpenDevelop은 그것을 사용합니다. 그런 SDK가 없거나 `<mrk id="m1" translate="no">global.json</mrk>`이 SDK를 고정한 경우에는 메시지가 표시됩니다.</target>
+        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop takes the newest older SDK in the same folder that this Visual Studio can use and that is new enough for your projects. If there is none, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so. This case has not been tried.</source>
+        <target>Visual Studio가 선택한 SDK에 비해 너무 오래되었으면, OpenDevelop은 같은 폴더의 이전 SDK 중에서 그 Visual Studio가 사용할 수 있고 프로젝트에 충분히 새로운 것 가운데 가장 최신 것을 사용합니다. 그런 SDK가 없거나 `<mrk id="m1" translate="no">global.json</mrk>`이 SDK를 고정한 경우에는 메시지가 표시됩니다. 이 경우는 아직 시험해 보지 않았습니다.</target>
       </segment>
     </unit>
     <unit id="u-cf8be90b9dfd" name="build-tools/fbfab657e32c" its:tool="Claude Sonnet 5.6" lx:written="c6787eb0ef4a">

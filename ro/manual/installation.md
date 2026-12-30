@@ -66,7 +66,7 @@ Dedesubt alegeți Visual Studio sau Build Tools de folosit: **Automată**, care 
 Cu MSBuild, rețineți următoarele:
 
 - Proiectele F# au nevoie de compilatorul F#, pe care îl adăugați cu Visual Studio Installer. Fără el, folosiți .NET CLI.
-- Dacă Visual Studio este prea vechi pentru SDK-ul ales, OpenDevelop folosește un SDK mai vechi din același folder, dacă vreunul se potrivește proiectelor. Dacă niciunul nu se potrivește sau `global.json` fixează SDK-ul, un mesaj anunță acest lucru.
+- Dacă Visual Studio este prea vechi pentru SDK-ul ales, OpenDevelop ia din același folder cel mai nou dintre SDK-urile mai vechi pe care acel Visual Studio îl poate folosi și care este suficient de nou pentru proiecte. Dacă nu există niciunul sau `global.json` fixează SDK-ul, un mesaj anunță acest lucru. Acest caz nu a fost încercat.
 - Un proiect care folosește OpenAvalon are nevoie de versiunea OpenAvalon livrată cu OpenDevelop 6.0.1 sau de una mai nouă. Versiunile mai vechi nu se compilează cu MSBuild.
 - Un proiect cu resurse într-o a doua limbă se poate opri cu `MSB3086`. Consultați [Depanare](troubleshooting.md#al-exe).
 

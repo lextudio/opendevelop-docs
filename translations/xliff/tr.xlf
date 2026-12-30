@@ -11520,10 +11520,10 @@
         <target>F# projeleri, Visual Studio Installer ile eklediğiniz F# derleyicisine ihtiyaç duyar. O yoksa <mrk id="m1" translate="no">.NET</mrk> CLI kullanın.</target>
       </segment>
     </unit>
-    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="a88324414963">
+    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="5b193d6bff62">
       <segment state="translated">
-        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop uses an older SDK from the same folder if one fits your projects. If none does, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so.</source>
-        <target>Visual Studio seçilen SDK için çok eskiyse, aynı klasörde projelerinize uyan daha eski bir SDK varsa OpenDevelop onu kullanır. Yoksa veya `<mrk id="m1" translate="no">global.json</mrk>` SDK'yı sabitliyorsa bir ileti bunu bildirir.</target>
+        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop takes the newest older SDK in the same folder that this Visual Studio can use and that is new enough for your projects. If there is none, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so. This case has not been tried.</source>
+        <target>Visual Studio seçilen SDK için çok eskiyse, OpenDevelop aynı klasörden bu Visual Studio'nun kullanabildiği ve projeleriniz için yeterince yeni olan en yeni eski SDK'yı alır. Böyle bir SDK yoksa veya `<mrk id="m1" translate="no">global.json</mrk>` SDK'yı sabitliyorsa bir ileti bunu bildirir. Bu durum denenmedi.</target>
       </segment>
     </unit>
     <unit id="u-cf8be90b9dfd" name="build-tools/fbfab657e32c" its:tool="Claude Sonnet 5.6" lx:written="c74a2c55d278">

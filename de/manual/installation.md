@@ -79,7 +79,7 @@ Darunter wählen Sie das zu verwendende Visual Studio oder die Build Tools: **Au
 Beachten Sie mit MSBuild Folgendes:
 
 - F#-Projekte benötigen den F#-Compiler, den Sie mit dem Visual Studio Installer hinzufügen. Ohne ihn verwenden Sie die .NET-CLI.
-- Ist das Visual Studio für das gewählte SDK zu alt, verwendet OpenDevelop ein älteres SDK aus demselben Ordner, wenn eines zu Ihren Projekten passt. Passt keines, oder legt `global.json` das SDK fest, erscheint eine Meldung.
+- Ist das Visual Studio für das gewählte SDK zu alt, nimmt OpenDevelop aus demselben Ordner das neueste ältere SDK, das dieses Visual Studio verwenden kann und das für Ihre Projekte neu genug ist. Gibt es keines, oder legt `global.json` das SDK fest, erscheint eine Meldung. Dieser Fall wurde noch nicht ausprobiert.
 - Ein Projekt mit OpenAvalon benötigt die OpenAvalon-Version, die mit OpenDevelop 6.0.1 kommt, oder eine neuere. Ältere Versionen lassen sich nicht mit MSBuild erstellen.
 - Ein Projekt mit Ressourcen in einer zweiten Sprache kann mit `MSB3086` abbrechen. Siehe [Problembehandlung](troubleshooting.md#al-exe).
 

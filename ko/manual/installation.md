@@ -66,7 +66,7 @@ Windows에서는 같은 페이지에 **빌드 도구** 그룹이 있습니다. .
 MSBuild를 사용할 때는 다음에 유의하십시오.
 
 - F# 프로젝트에는 F# 컴파일러가 필요하며, Visual Studio 설치 관리자로 추가합니다. 없으면 .NET CLI를 사용하십시오.
-- Visual Studio가 선택한 SDK에 비해 너무 오래되었으면, 같은 폴더에 프로젝트에 맞는 이전 SDK가 있을 때 OpenDevelop은 그것을 사용합니다. 그런 SDK가 없거나 `global.json`이 SDK를 고정한 경우에는 메시지가 표시됩니다.
+- Visual Studio가 선택한 SDK에 비해 너무 오래되었으면, OpenDevelop은 같은 폴더의 이전 SDK 중에서 그 Visual Studio가 사용할 수 있고 프로젝트에 충분히 새로운 것 가운데 가장 최신 것을 사용합니다. 그런 SDK가 없거나 `global.json`이 SDK를 고정한 경우에는 메시지가 표시됩니다. 이 경우는 아직 시험해 보지 않았습니다.
 - OpenAvalon을 사용하는 프로젝트에는 OpenDevelop 6.0.1과 함께 제공되는 OpenAvalon 버전 또는 그 이후 버전이 필요합니다. 이전 버전은 MSBuild로 빌드되지 않습니다.
 - 두 번째 언어의 리소스가 있는 프로젝트는 `MSB3086`으로 중단될 수 있습니다. [문제 해결](troubleshooting.md#al-exe)을 참조하십시오.
 

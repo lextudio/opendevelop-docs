@@ -11520,10 +11520,10 @@
         <target>F# プロジェクトには F# コンパイラが必要で、Visual Studio インストーラーで追加します。ない場合は <mrk id="m1" translate="no">.NET</mrk> CLI を使ってください。</target>
       </segment>
     </unit>
-    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="b1572cfa0b33">
+    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="0da5694cd7f6">
       <segment state="translated">
-        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop uses an older SDK from the same folder if one fits your projects. If none does, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so.</source>
-        <target>Visual Studio が選択した SDK に対して古すぎる場合、同じフォルダーにプロジェクトに合う古い SDK があれば、OpenDevelop はそれを使います。ない場合や、`<mrk id="m1" translate="no">global.json</mrk>` で SDK が固定されている場合は、その旨のメッセージが表示されます。</target>
+        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop takes the newest older SDK in the same folder that this Visual Studio can use and that is new enough for your projects. If there is none, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so. This case has not been tried.</source>
+        <target>Visual Studio が選択した SDK に対して古すぎる場合、OpenDevelop は同じフォルダーにある古い SDK のうち、その Visual Studio で使えて、プロジェクトに必要な新しさを満たす最新のものを使います。ない場合や、`<mrk id="m1" translate="no">global.json</mrk>` で SDK が固定されている場合は、その旨のメッセージが表示されます。このケースはまだ試していません。</target>
       </segment>
     </unit>
     <unit id="u-cf8be90b9dfd" name="build-tools/fbfab657e32c" its:tool="Claude Sonnet 5.6" lx:written="bf4edbb33219">

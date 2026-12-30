@@ -66,7 +66,7 @@ Alatta választható ki a használandó Visual Studio vagy Build Tools: **Automa
 MSBuild használatakor vegye figyelembe a következőket:
 
 - Az F#-projekteknek szükségük van az F#-fordítóra, amelyet a Visual Studio Installerrel lehet hozzáadni. Enélkül használja a .NET CLI-t.
-- Ha a Visual Studio túl régi a kiválasztott SDK-hoz, az OpenDevelop egy régebbi SDK-t használ ugyanabból a mappából, ha van a projektekhez illő. Ha nincs, vagy a `global.json` rögzíti az SDK-t, üzenet jelzi ezt.
+- Ha a Visual Studio túl régi a kiválasztott SDK-hoz, az OpenDevelop ugyanabból a mappából a legújabb olyan régebbi SDK-t veszi, amelyet ez a Visual Studio használni tud, és amely elég új a projektekhez. Ha nincs ilyen, vagy a `global.json` rögzíti az SDK-t, üzenet jelzi ezt. Ezt az esetet még nem próbáltuk ki.
 - Az OpenAvalont használó projekthez az OpenDevelop 6.0.1-gyel érkező OpenAvalon-verzió vagy újabb kell. A régebbi verziók nem buildelhetők MSBuilddel.
 - A második nyelvű erőforrásokat tartalmazó projekt `MSB3086` hibával leállhat. Lásd: [Hibaelhárítás](troubleshooting.md#al-exe).
 

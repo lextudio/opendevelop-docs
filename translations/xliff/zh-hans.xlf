@@ -13121,10 +13121,10 @@
         <target>F# 项目需要 F# 编译器，用 Visual Studio 安装程序添加。没有它时请用 <mrk id="m1" translate="no">.NET</mrk> CLI。</target>
       </segment>
     </unit>
-    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="4019af79281f">
+    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="60e02a29a913">
       <segment state="translated">
-        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop uses an older SDK from the same folder if one fits your projects. If none does, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so.</source>
-        <target>如果该 Visual Studio 对所选 SDK 来说太旧，而同一文件夹里有适合你项目的较旧 SDK，OpenDevelop 会使用它。如果没有，或者 `<mrk id="m1" translate="no">global.json</mrk>` 固定了 SDK，会显示相应的提示。</target>
+        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop takes the newest older SDK in the same folder that this Visual Studio can use and that is new enough for your projects. If there is none, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so. This case has not been tried.</source>
+        <target>如果该 Visual Studio 对所选 SDK 来说太旧，OpenDevelop 会在同一文件夹中取它能用、又能满足你项目的最新的较旧 SDK。如果没有，或者 `<mrk id="m1" translate="no">global.json</mrk>` 固定了 SDK，会显示相应的提示。这种情况还没有试过。</target>
       </segment>
     </unit>
     <unit id="u-cf8be90b9dfd" name="build-tools/fbfab657e32c" its:tool="Claude Sonnet 5.6" lx:written="ac7f934509af">

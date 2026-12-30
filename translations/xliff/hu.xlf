@@ -11520,10 +11520,10 @@
         <target>Az F#-projekteknek szükségük van az F#-fordítóra, amelyet a Visual Studio Installerrel lehet hozzáadni. Enélkül használja a <mrk id="m1" translate="no">.NET</mrk> CLI-t.</target>
       </segment>
     </unit>
-    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="f76e0f1cf558">
+    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="c02db2cf503d">
       <segment state="translated">
-        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop uses an older SDK from the same folder if one fits your projects. If none does, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so.</source>
-        <target>Ha a Visual Studio túl régi a kiválasztott SDK-hoz, az OpenDevelop egy régebbi SDK-t használ ugyanabból a mappából, ha van a projektekhez illő. Ha nincs, vagy a `<mrk id="m1" translate="no">global.json</mrk>` rögzíti az SDK-t, üzenet jelzi ezt.</target>
+        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop takes the newest older SDK in the same folder that this Visual Studio can use and that is new enough for your projects. If there is none, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so. This case has not been tried.</source>
+        <target>Ha a Visual Studio túl régi a kiválasztott SDK-hoz, az OpenDevelop ugyanabból a mappából a legújabb olyan régebbi SDK-t veszi, amelyet ez a Visual Studio használni tud, és amely elég új a projektekhez. Ha nincs ilyen, vagy a `<mrk id="m1" translate="no">global.json</mrk>` rögzíti az SDK-t, üzenet jelzi ezt. Ezt az esetet még nem próbáltuk ki.</target>
       </segment>
     </unit>
     <unit id="u-cf8be90b9dfd" name="build-tools/fbfab657e32c" its:tool="Claude Sonnet 5.6" lx:written="b88d4802f9db">

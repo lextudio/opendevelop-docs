@@ -66,7 +66,7 @@ Altında kullanılacak Visual Studio veya Build Tools seçilir: en yenisini alan
 MSBuild ile şunlara dikkat edin:
 
 - F# projeleri, Visual Studio Installer ile eklediğiniz F# derleyicisine ihtiyaç duyar. O yoksa .NET CLI kullanın.
-- Visual Studio seçilen SDK için çok eskiyse, aynı klasörde projelerinize uyan daha eski bir SDK varsa OpenDevelop onu kullanır. Yoksa veya `global.json` SDK'yı sabitliyorsa bir ileti bunu bildirir.
+- Visual Studio seçilen SDK için çok eskiyse, OpenDevelop aynı klasörden bu Visual Studio'nun kullanabildiği ve projeleriniz için yeterince yeni olan en yeni eski SDK'yı alır. Böyle bir SDK yoksa veya `global.json` SDK'yı sabitliyorsa bir ileti bunu bildirir. Bu durum denenmedi.
 - OpenAvalon kullanan bir proje, OpenDevelop 6.0.1 ile gelen OpenAvalon sürümüne veya daha yenisine ihtiyaç duyar. Daha eski sürümler MSBuild ile derlenmez.
 - İkinci bir dilde kaynakları olan proje `MSB3086` ile durabilir. Bkz. [Sorun giderme](troubleshooting.md#al-exe).
 

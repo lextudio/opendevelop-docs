@@ -11633,10 +11633,10 @@ OpenDevelop, спрашивает папку и устанавливает ег�
         <target>Проектам F# нужен компилятор F#, который добавляется через Visual Studio Installer. Без него используйте <mrk id="m1" translate="no">.NET</mrk> CLI.</target>
       </segment>
     </unit>
-    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="c54c558a76c5">
+    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="d70cd18cfb17">
       <segment state="translated">
-        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop uses an older SDK from the same folder if one fits your projects. If none does, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so.</source>
-        <target>Если Visual Studio слишком стара для выбранного SDK, OpenDevelop использует более старый SDK из той же папки, если какой-то подходит вашим проектам. Если такого нет или SDK закреплён в `<mrk id="m1" translate="no">global.json</mrk>`, появится сообщение.</target>
+        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop takes the newest older SDK in the same folder that this Visual Studio can use and that is new enough for your projects. If there is none, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so. This case has not been tried.</source>
+        <target>Если Visual Studio слишком стара для выбранного SDK, OpenDevelop берёт из той же папки самый новый из более старых SDK, который эта Visual Studio может использовать и который достаточно нов для ваших проектов. Если такого нет или SDK закреплён в `<mrk id="m1" translate="no">global.json</mrk>`, появится сообщение. Этот случай не проверялся.</target>
       </segment>
     </unit>
     <unit id="u-cf8be90b9dfd" name="build-tools/fbfab657e32c" its:tool="Claude Sonnet 5.6" lx:written="bb87f46ce09d">

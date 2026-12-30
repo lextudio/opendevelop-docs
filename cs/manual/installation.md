@@ -66,7 +66,7 @@ Pod tím vyberete, které Visual Studio nebo Build Tools použít: **Automaticky
 Při použití MSBuild mějte na paměti:
 
 - Projekty F# potřebují kompilátor F#, který přidáte v instalačním programu Visual Studio. Bez něj použijte rozhraní příkazového řádku .NET.
-- Pokud je Visual Studio pro vybranou sadu SDK příliš staré, OpenDevelop použije starší sadu SDK ze stejné složky, pokud některá vyhovuje vašim projektům. Pokud žádná nevyhovuje nebo sadu SDK určuje `global.json`, zobrazí se zpráva.
+- Pokud je Visual Studio pro vybranou sadu SDK příliš staré, OpenDevelop vezme ze stejné složky nejnovější starší sadu SDK, kterou toto Visual Studio umí použít a která je pro vaše projekty dost nová. Pokud žádná taková není nebo sadu SDK určuje `global.json`, zobrazí se zpráva. Tento případ nebyl vyzkoušen.
 - Projekt, který používá OpenAvalon, potřebuje verzi OpenAvalon dodávanou s OpenDevelop 6.0.1 nebo novější. Starší verze nelze sestavit pomocí MSBuild.
 - Projekt se zdroji ve druhém jazyce se může zastavit s chybou `MSB3086`. Viz [Řešení potíží](troubleshooting.md#al-exe).
 

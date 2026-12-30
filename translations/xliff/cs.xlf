@@ -11520,10 +11520,10 @@
         <target>Projekty F# potřebují kompilátor F#, který přidáte v instalačním programu Visual Studio. Bez něj použijte rozhraní příkazového řádku <mrk id="m1" translate="no">.NET</mrk>.</target>
       </segment>
     </unit>
-    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="916aad73922f">
+    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="1fc138cb9697">
       <segment state="translated">
-        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop uses an older SDK from the same folder if one fits your projects. If none does, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so.</source>
-        <target>Pokud je Visual Studio pro vybranou sadu SDK příliš staré, OpenDevelop použije starší sadu SDK ze stejné složky, pokud některá vyhovuje vašim projektům. Pokud žádná nevyhovuje nebo sadu SDK určuje `<mrk id="m1" translate="no">global.json</mrk>`, zobrazí se zpráva.</target>
+        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop takes the newest older SDK in the same folder that this Visual Studio can use and that is new enough for your projects. If there is none, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so. This case has not been tried.</source>
+        <target>Pokud je Visual Studio pro vybranou sadu SDK příliš staré, OpenDevelop vezme ze stejné složky nejnovější starší sadu SDK, kterou toto Visual Studio umí použít a která je pro vaše projekty dost nová. Pokud žádná taková není nebo sadu SDK určuje `<mrk id="m1" translate="no">global.json</mrk>`, zobrazí se zpráva. Tento případ nebyl vyzkoušen.</target>
       </segment>
     </unit>
     <unit id="u-cf8be90b9dfd" name="build-tools/fbfab657e32c" its:tool="Claude Sonnet 5.6" lx:written="5e3cddac1332">

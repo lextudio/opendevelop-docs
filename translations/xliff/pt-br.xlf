@@ -11633,10 +11633,10 @@ extraiu em uma pasta, escolha **Adicionar Caminho Personalizado...**.</target>
         <target>Projetos F# precisam do compilador F#, que você adiciona com o Visual Studio Installer. Sem ele, use a CLI do <mrk id="m1" translate="no">.NET</mrk>.</target>
       </segment>
     </unit>
-    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="610f9cebd2ad">
+    <unit id="u-59d288f23ec4" name="build-tools/4cd0d2d92e9e" its:tool="Claude Sonnet 5.6" lx:written="54cf7045c150">
       <segment state="translated">
-        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop uses an older SDK from the same folder if one fits your projects. If none does, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so.</source>
-        <target>Se o Visual Studio for antigo demais para o SDK escolhido, o OpenDevelop usa um SDK mais antigo da mesma pasta, se algum servir para seus projetos. Se nenhum servir, ou se o `<mrk id="m1" translate="no">global.json</mrk>` fixar o SDK, uma mensagem informa isso.</target>
+        <source>If the Visual Studio is too old for the selected SDK, OpenDevelop takes the newest older SDK in the same folder that this Visual Studio can use and that is new enough for your projects. If there is none, or if `<mrk id="m1" translate="no">global.json</mrk>` fixes the SDK, a message says so. This case has not been tried.</source>
+        <target>Se o Visual Studio for antigo demais para o SDK escolhido, o OpenDevelop usa, na mesma pasta, o SDK anterior mais recente que esse Visual Studio consiga usar e que seja novo o bastante para seus projetos. Se não houver nenhum, ou se o `<mrk id="m1" translate="no">global.json</mrk>` fixar o SDK, uma mensagem informa isso. Esse caso não foi testado.</target>
       </segment>
     </unit>
     <unit id="u-cf8be90b9dfd" name="build-tools/fbfab657e32c" its:tool="Claude Sonnet 5.6" lx:written="d285bab9f904">

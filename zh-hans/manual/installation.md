@@ -66,7 +66,7 @@ OpenDevelop 用**工具 > 选项 > 常规 > .NET SDK** 里选定的 SDK 来生�
 使用 MSBuild 时请注意：
 
 - F# 项目需要 F# 编译器，用 Visual Studio 安装程序添加。没有它时请用 .NET CLI。
-- 如果该 Visual Studio 对所选 SDK 来说太旧，而同一文件夹里有适合你项目的较旧 SDK，OpenDevelop 会使用它。如果没有，或者 `global.json` 固定了 SDK，会显示相应的提示。
+- 如果该 Visual Studio 对所选 SDK 来说太旧，OpenDevelop 会在同一文件夹中取它能用、又能满足你项目的最新的较旧 SDK。如果没有，或者 `global.json` 固定了 SDK，会显示相应的提示。这种情况还没有试过。
 - 使用 OpenAvalon 的项目需要 OpenDevelop 6.0.1 附带的 OpenAvalon 版本或更高版本。更早的版本无法用 MSBuild 生成。
 - 带有第二种语言资源的项目可能以 `MSB3086` 停止。见[故障排除](troubleshooting.md#al-exe)。
 
