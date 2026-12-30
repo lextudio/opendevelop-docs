@@ -58,6 +58,7 @@ de referência reúnem fatos para consulta.
 - [SDK do Android e emuladores](../../manual/android.md): o Gerenciador do SDK do Android e o Gerenciador de Dispositivos.
 - [Aplicativos para Android](../../manual/android-apps.md): compile um aplicativo para Android e execute-o no emulador, pela linha de comando e com Depurar.
 - [Aplicativos para iOS](../../manual/ios-apps.md): compile um aplicativo para iOS e execute-o no simulador, pela linha de comando e com Depurar.
+- [Publicar um programa](../../manual/publishing.md): criar uma imagem de disco, um pacote, um aplicativo Android ou uma pasta para um servidor web.
 - [Ler um assembly sem o código-fonte](../../manual/assemblies.md): abra um .dll ou .exe como um projeto somente leitura de arquivos C#.
 - [Usar o OpenDevelop no lugar do ILSpy](../../manual/ilspy.md): pesquisa, Analisar, metadados, IL, comparação e arquivos PDB.
 

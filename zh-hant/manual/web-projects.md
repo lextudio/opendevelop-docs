@@ -83,7 +83,7 @@ OpenDevelop 可以建立、建置和執行 .NET SDK 的 ASP.NET Core 專案類�
 
 ## 發佈 {#publish}
 
-在**專案**面板中對 Web 專案按右鍵，選擇**發佈至資料夾...**。ASP.NET Core 專案才有這個指令。依照背後的程式碼，它會詢問設定檔、組態和輸出資料夾（預設是 `bin/Release/publish`），執行 `dotnet publish`，成功後開啟資料夾。它能讀取 `.pubxml` 設定檔。本頁沒有實際執行過發佈。其他目標（例如容器或雲端服務），請在[終端機](terminal.md)中以該目標需要的選項執行 `dotnet publish`。
+在**專案**面板中對 Web 專案按右鍵，選擇**發佈至資料夾...**。ASP.NET Core 專案才有這個指令，其他程式使用[**發佈…**](publishing.md)。依照背後的程式碼，它會詢問設定檔、組態和輸出資料夾（預設是 `bin/Release/publish`），執行 `dotnet publish`，成功後開啟資料夾。它能讀取 `.pubxml` 設定檔。本頁沒有實際執行過發佈。其他目標（例如容器或雲端服務），請在[終端機](terminal.md)中以該目標需要的選項執行 `dotnet publish`。
 
 ## 未涵蓋的內容 {#not-covered}
 

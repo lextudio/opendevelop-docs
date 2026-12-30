@@ -35,3 +35,7 @@ La dernière page génère le package. « Afficher dans le dossier » mène au f
 ## 7. L'essayer sur un autre ordinateur {#try}
 
 Installez le package sur un ordinateur sans SDK .NET. Avant de publier à nouveau, augmentez la version.
+
+## En savoir plus {#read-more}
+
+- [Publish a program](../../../manual/publishing.md)

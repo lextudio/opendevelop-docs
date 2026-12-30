@@ -27,7 +27,7 @@ OpenDevelop은 **웹 페이지에서**도 실행됩니다. [ide.opendevelop.net]
 | ASP.NET Core 프로그램 실행과 디버그 | [예](../../manual/web-projects.md) | 아니요 | 예 | 예 |
 | Hot Reload | [예](../manual/debugging.md#change-code-while-it-runs) | 아니요 | 아니요 | 아니요 |
 | 단위 테스트 | [예](../../manual/unit-testing.md) | 아니요 | xUnit.net v3와 MSTest | 아니요 |
-| 프로그램 게시 | [예](../../manual/web-projects.md#publish) | 아니요 | 시도하지 않음 | 시도하지 않음 |
+| 프로그램 게시 | [예](../../manual/publishing.md) | 아니요 | 시도하지 않음 | 시도하지 않음 |
 | Git | 예, 컴퓨터의 Git으로 모든 서버와 | 예, Git 자체로 GitHub의 리포지토리와 | 예, Git 자체 | 예, 앱에 포함된 Git |
 | 코딩 에이전트와의 채팅 | [예](../../manual/chat.md) | 아니요 | 아니요 | 아니요 |
 | 터미널 | 예, 시스템의 셸 | 예, 소수의 명령 | 예, Android의 셸 | 예, 소수의 명령 |

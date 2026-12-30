@@ -27,7 +27,7 @@ OpenDevelop 也能直接在**網頁**中執行：[ide.opendevelop.net](https://i
 | 執行和偵錯 ASP.NET Core 程式 | [可以](../manual/web-projects.md) | 不可以 | 可以 | 可以 |
 | 熱重新載入 | [有](../manual/debugging.md#change-code-while-it-runs) | 沒有 | 沒有 | 沒有 |
 | 單元測試 | [有](../manual/unit-testing.md) | 沒有 | 支援 xUnit.net v3 和 MSTest | 沒有 |
-| 發佈程式 | [可以](../manual/web-projects.md#publish) | 不可以 | 沒有試過 | 沒有試過 |
+| 發佈程式 | [可以](../manual/publishing.md) | 不可以 | 沒有試過 | 沒有試過 |
 | Git | 有，使用電腦上的 Git，可以連接任何伺服器 | 有，就是 Git 本身，用於 GitHub 儲存庫 | 有，就是 Git 本身 | 有，使用 App 內建的 Git |
 | 與程式設計代理程式對話 | [有](../manual/chat.md) | 沒有 | 沒有 | 沒有 |
 | 終端機 | 有，使用系統內建的 shell | 有，提供一小組指令 | 有，使用 Android 內建的 shell | 有，提供一小組指令 |

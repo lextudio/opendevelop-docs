@@ -31,7 +31,7 @@
 在**项目**面板中右键单击项目，选择**编辑项目文件**。只改第一行，其他不动：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.227">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">
 ```
 
 保存文件。OpenDevelop 会重新加载项目。
@@ -55,7 +55,7 @@
 示例是 [Notes](../../ui-framework/samples/Notes)，一个带文本框、按钮和列表的窗体。步骤相同，改的也是同一行：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.227">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">
 ```
 
 `UseWindowsForms` 和目标框架保持不变。
@@ -71,7 +71,7 @@
 ```json
 {
   "msbuild-sdks": {
-    "OpenAvalon.Sdk": "12.0.0-preview.227"
+    "OpenAvalon.Sdk": "12.0.0-preview.242"
   }
 }
 ```
@@ -104,4 +104,4 @@
 
 如果某功能在微软版本上可用而在这里不行，请附上能复现问题的小程序[提交 issue](README.md#getting-help)。
 
-我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 的测试版，通过 IDE 的自动化功能试过两个示例：使用 .NET 11 时，可以生成、在设计器中打开并启动；使用 .NET 10 时，可以生成和启动。当时使用的是 12.0.0-preview.220；使用 12.0.0-preview.227 时，我只生成过它们。没有试过 Windows 和 Linux。
+我在搭载 Apple 芯片的 macOS 上，用 OpenDevelop 6.0.0 的测试版，通过 IDE 的自动化功能试过两个示例：使用 .NET 11 时，可以生成、在设计器中打开并启动；使用 .NET 10 时，可以生成和启动。当时使用的是 12.0.0-preview.220；使用 12.0.0-preview.242 时，我只生成过它们。没有试过 Windows 和 Linux。

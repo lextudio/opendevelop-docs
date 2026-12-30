@@ -27,7 +27,7 @@ OpenDevelop は **Web ページ**でも動作します。[ide.opendevelop.net](h
 | ASP.NET Core プログラムの実行とデバッグ | [はい](../../manual/web-projects.md) | いいえ | はい | はい |
 | ホット リロード | [はい](../manual/debugging.md#change-code-while-it-runs) | いいえ | いいえ | いいえ |
 | 単体テスト | [はい](../../manual/unit-testing.md) | いいえ | xUnit.net v3 と MSTest | いいえ |
-| プログラムの発行 | [はい](../../manual/web-projects.md#publish) | いいえ | 未確認 | 未確認 |
+| プログラムの発行 | [はい](../../manual/publishing.md) | いいえ | 未確認 | 未確認 |
 | Git | はい。コンピューターの Git を使い、どのサーバーにも対応 | はい。Git そのものを使い、GitHub のリポジトリに対応 | はい。Git そのもの | はい。アプリに組み込まれた Git |
 | コーディング エージェントとのチャット | [はい](../../manual/chat.md) | いいえ | いいえ | いいえ |
 | ターミナル | はい。システムのシェル | はい。少数のコマンド | はい。Android のシェル | はい。少数のコマンド |

@@ -30,7 +30,7 @@ publication.
 | Exécuter et déboguer des programmes ASP.NET Core | [Oui](../../manual/web-projects.md) | Non | Oui | Oui |
 | Hot Reload | [Oui](../manual/debugging.md#change-code-while-it-runs) | Non | Non | Non |
 | Tests unitaires | [Oui](../../manual/unit-testing.md) | Non | xUnit.net v3 et MSTest | Non |
-| Publier un programme | [Oui](../../manual/web-projects.md#publish) | Non | Non essayé | Non essayé |
+| Publier un programme | [Oui](../../manual/publishing.md) | Non | Non essayé | Non essayé |
 | Git | Oui, avec le Git de votre ordinateur et n'importe quel serveur | Oui, Git lui-même, avec des dépôts GitHub | Oui, Git lui-même | Oui, un Git qui fait partie de l'application |
 | Chat avec des agents de programmation | [Oui](../../manual/chat.md) | Non | Non | Non |
 | Terminal | Oui, avec le shell de votre système | Oui, avec un petit ensemble de commandes | Oui, avec le shell d'Android | Oui, avec un petit ensemble de commandes |

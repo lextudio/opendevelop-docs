@@ -37,6 +37,8 @@
 
 ## 工具 {#tools}
 
+**iOS 簽署**、**Android 簽署**和 **Windows 簽署**保存你的團隊、金鑰和憑證。請見[發佈程式](publishing.md#signing)和[簽署 iOS 應用程式](ios-apps.md#sign-the-app)。
+
 **外部工具**列出你從 OpenDevelop 啟動的程式。**服務參考**設定用來建立服務參考的工具路徑。**單元測試**包含[「單元測試」面板](unit-testing.md)的選項。
 
 ## 套件管理 {#package-management}

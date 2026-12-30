@@ -61,7 +61,7 @@ ProGpuWpfTextRendering.UseClearType = false;
 On Windows, the developers compared the modes with DirectWrite, with the font Inter at 12 to 24 pixels, on a scale from 0 to 255: ClearType differs by at most 4, grayscale by at
 most 2, and OpenAvalon's own drawing by 13 to 36 on average.
 
-This section describes OpenAvalon 12.0.0-preview.227. I built a program with both settings on macOS, but did not compare the modes on each system. Font availability and input methods vary by platform.
+This section describes OpenAvalon 12.0.0-preview.242. I built a program with both settings on macOS, but did not compare the modes on each system. Font availability and input methods vary by platform.
 See [Fonts, colors and themes](/manual/appearance#editor-font) for OpenDevelop's text settings.
 
 ## WPF and Windows Forms in one program {#wpf-and-windows-forms-in-one-program}

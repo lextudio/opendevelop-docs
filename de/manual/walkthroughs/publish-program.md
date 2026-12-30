@@ -35,3 +35,7 @@ Die letzte Seite erstellt das Paket. „Im Ordner anzeigen“ führt zur Datei. 
 ## 7. Auf einem anderen Computer testen {#try}
 
 Installieren Sie das Paket auf einem Computer ohne .NET SDK. Erhöhen Sie die Version, bevor Sie erneut veröffentlichen.
+
+## Mehr dazu {#read-more}
+
+- [Publish a program](../../../manual/publishing.md)

@@ -30,7 +30,7 @@ versión publicada.
 | Ejecutar y depurar programas de ASP.NET Core | [Sí](../../manual/web-projects.md) | No | Sí | Sí |
 | Hot Reload | [Sí](../manual/debugging.md#change-code-while-it-runs) | No | No | No |
 | Pruebas unitarias | [Sí](../../manual/unit-testing.md) | No | xUnit.net v3 y MSTest | No |
-| Publicar un programa | [Sí](../../manual/web-projects.md#publish) | No | Sin probar | Sin probar |
+| Publicar un programa | [Sí](../../manual/publishing.md) | No | Sin probar | Sin probar |
 | Git | Sí, con el Git de su equipo y cualquier servidor | Sí, el propio Git, con repositorios de GitHub | Sí, el propio Git | Sí, un Git que forma parte de la aplicación |
 | Chat con agentes de programación | [Sí](../../manual/chat.md) | No | No | No |
 | Terminal | Sí, con el shell de su sistema | Sí, con un conjunto pequeño de comandos | Sí, con el shell de Android | Sí, con un conjunto pequeño de comandos |

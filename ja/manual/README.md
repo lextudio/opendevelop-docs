@@ -56,6 +56,7 @@
 - [Android SDK とエミュレーター](../../manual/android.md): Android SDK マネージャーとデバイス マネージャーです。
 - [Android アプリ](../../manual/android-apps.md): Android アプリをビルドし、コマンド ラインと [デバッグ] からエミュレーターで実行します。
 - [iOS アプリ](../../manual/ios-apps.md): iOS アプリをビルドし、コマンド ラインと [デバッグ] からシミュレーターで実行します。
+- [プログラムを発行する](../../manual/publishing.md): ディスク イメージ、パッケージ、Android アプリ、または Web サーバー用のフォルダーを作成します。
 - [ソースのないアセンブリを読む](../../manual/assemblies.md): .dll または .exe を、C# ファイルからなる読み取り専用のプロジェクトとして開きます。
 - [OpenDevelop を ILSpy の代わりに使う](../../manual/ilspy.md): 検索、分析、メタデータ、IL、比較、PDB ファイルです。
 

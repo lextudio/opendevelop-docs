@@ -35,3 +35,7 @@ The last page builds the package. Show in Folder leads to the file. The page als
 ## 7. Try it on another computer {#try}
 
 Install the package on a computer that has no .NET SDK. Before you publish again, raise the version.
+
+## Read more {#read-more}
+
+- [Publish a program](../publishing.md)

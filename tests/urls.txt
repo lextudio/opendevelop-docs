@@ -309,6 +309,7 @@
 /de/manual/walkthroughs/publish-program#about
 /de/manual/walkthroughs/publish-program#create
 /de/manual/walkthroughs/publish-program#eine-openavalon-app-veröffentlichen
+/de/manual/walkthroughs/publish-program#read-more
 /de/manual/walkthroughs/publish-program#result
 /de/manual/walkthroughs/publish-program#run
 /de/manual/walkthroughs/publish-program#sign
@@ -741,6 +742,7 @@
 /es/manual/walkthroughs/publish-program#about
 /es/manual/walkthroughs/publish-program#create
 /es/manual/walkthroughs/publish-program#publique-una-aplicación-openavalon
+/es/manual/walkthroughs/publish-program#read-more
 /es/manual/walkthroughs/publish-program#result
 /es/manual/walkthroughs/publish-program#run
 /es/manual/walkthroughs/publish-program#sign
@@ -1669,6 +1671,7 @@
 /fr/manual/walkthroughs/publish-program#about
 /fr/manual/walkthroughs/publish-program#create
 /fr/manual/walkthroughs/publish-program#publier-une-application-openavalon
+/fr/manual/walkthroughs/publish-program#read-more
 /fr/manual/walkthroughs/publish-program#result
 /fr/manual/walkthroughs/publish-program#run
 /fr/manual/walkthroughs/publish-program#sign
@@ -2097,6 +2100,7 @@
 /ja/manual/walkthroughs/publish-program#about
 /ja/manual/walkthroughs/publish-program#create
 /ja/manual/walkthroughs/publish-program#openavalon-アプリを発行する
+/ja/manual/walkthroughs/publish-program#read-more
 /ja/manual/walkthroughs/publish-program#result
 /ja/manual/walkthroughs/publish-program#run
 /ja/manual/walkthroughs/publish-program#sign
@@ -2505,6 +2509,7 @@
 /ko/manual/walkthroughs/publish-program#about
 /ko/manual/walkthroughs/publish-program#create
 /ko/manual/walkthroughs/publish-program#openavalon-앱-게시
+/ko/manual/walkthroughs/publish-program#read-more
 /ko/manual/walkthroughs/publish-program#result
 /ko/manual/walkthroughs/publish-program#run
 /ko/manual/walkthroughs/publish-program#sign
@@ -2787,8 +2792,10 @@
 /manual/editor#formatting
 /manual/editor#hints-while-you-read
 /manual/editor#large-files
+/manual/editor#large-solutions
 /manual/editor#light-bulb
 /manual/editor#moving-around
+/manual/editor#openlens
 /manual/editor#rename
 /manual/editor#typing-chinese-japanese-or-korean
 /manual/editor#unsaved-files
@@ -2903,6 +2910,7 @@
 /manual/ios-apps#debug-on-an-iphone-or-ipad
 /manual/ios-apps#ios-apps-build-and-run-in-the-simulator
 /manual/ios-apps#run-it-from-opendevelop
+/manual/ios-apps#sign-the-app
 /manual/ios-apps#what-was-tried
 /manual/ios-apps#what-you-need-first
 /manual/options
@@ -2950,6 +2958,15 @@
 /manual/projects#shared-projects
 /manual/projects#the-startup-project
 /manual/projects#types-in-a-file
+/manual/publishing
+/manual/publishing#android
+/manual/publishing#formats
+/manual/publishing#macos
+/manual/publishing#publish
+/manual/publishing#publish-a-program
+/manual/publishing#signing
+/manual/publishing#what-was-tried
+/manual/publishing#windows
 /manual/search
 /manual/search#replace
 /manual/search#search
@@ -3242,6 +3259,7 @@
 /manual/walkthroughs/publish-program#about
 /manual/walkthroughs/publish-program#create
 /manual/walkthroughs/publish-program#publish-an-openavalon-app
+/manual/walkthroughs/publish-program#read-more
 /manual/walkthroughs/publish-program#result
 /manual/walkthroughs/publish-program#run
 /manual/walkthroughs/publish-program#sign
@@ -3732,6 +3750,7 @@
 /pt-br/manual/walkthroughs/publish-program#about
 /pt-br/manual/walkthroughs/publish-program#create
 /pt-br/manual/walkthroughs/publish-program#publique-um-aplicativo-openavalon
+/pt-br/manual/walkthroughs/publish-program#read-more
 /pt-br/manual/walkthroughs/publish-program#result
 /pt-br/manual/walkthroughs/publish-program#run
 /pt-br/manual/walkthroughs/publish-program#sign
@@ -4139,6 +4158,7 @@
 /ru/manual/walkthroughs/publish-program
 /ru/manual/walkthroughs/publish-program#about
 /ru/manual/walkthroughs/publish-program#create
+/ru/manual/walkthroughs/publish-program#read-more
 /ru/manual/walkthroughs/publish-program#result
 /ru/manual/walkthroughs/publish-program#run
 /ru/manual/walkthroughs/publish-program#sign
@@ -4681,8 +4701,10 @@
 /zh-hans/manual/editor#formatting
 /zh-hans/manual/editor#hints-while-you-read
 /zh-hans/manual/editor#large-files
+/zh-hans/manual/editor#large-solutions
 /zh-hans/manual/editor#light-bulb
 /zh-hans/manual/editor#moving-around
+/zh-hans/manual/editor#openlens
 /zh-hans/manual/editor#rename
 /zh-hans/manual/editor#typing-chinese-japanese-or-korean
 /zh-hans/manual/editor#unsaved-files
@@ -4798,6 +4820,7 @@
 /zh-hans/manual/ios-apps#debug-on-an-iphone-or-ipad
 /zh-hans/manual/ios-apps#ios-应用生成并在模拟器中运行
 /zh-hans/manual/ios-apps#run-it-from-opendevelop
+/zh-hans/manual/ios-apps#sign-the-app
 /zh-hans/manual/ios-apps#what-was-tried
 /zh-hans/manual/ios-apps#what-you-need-first
 /zh-hans/manual/options
@@ -4845,6 +4868,15 @@
 /zh-hans/manual/projects#the-startup-project
 /zh-hans/manual/projects#types-in-a-file
 /zh-hans/manual/projects#项目和解决方案
+/zh-hans/manual/publishing
+/zh-hans/manual/publishing#android
+/zh-hans/manual/publishing#formats
+/zh-hans/manual/publishing#macos
+/zh-hans/manual/publishing#publish
+/zh-hans/manual/publishing#signing
+/zh-hans/manual/publishing#what-was-tried
+/zh-hans/manual/publishing#windows
+/zh-hans/manual/publishing#发布程序
 /zh-hans/manual/search
 /zh-hans/manual/search#replace
 /zh-hans/manual/search#the-find-in-files-window
@@ -5136,6 +5168,7 @@
 /zh-hans/manual/walkthroughs/publish-program
 /zh-hans/manual/walkthroughs/publish-program#about
 /zh-hans/manual/walkthroughs/publish-program#create
+/zh-hans/manual/walkthroughs/publish-program#read-more
 /zh-hans/manual/walkthroughs/publish-program#result
 /zh-hans/manual/walkthroughs/publish-program#run
 /zh-hans/manual/walkthroughs/publish-program#sign
@@ -5760,8 +5793,10 @@
 /zh-hant/manual/editor#formatting
 /zh-hant/manual/editor#hints-while-you-read
 /zh-hant/manual/editor#large-files
+/zh-hant/manual/editor#large-solutions
 /zh-hant/manual/editor#light-bulb
 /zh-hant/manual/editor#moving-around
+/zh-hant/manual/editor#openlens
 /zh-hant/manual/editor#rename
 /zh-hant/manual/editor#typing-chinese-japanese-or-korean
 /zh-hant/manual/editor#unsaved-files
@@ -5877,6 +5912,7 @@
 /zh-hant/manual/ios-apps#debug-on-an-iphone-or-ipad
 /zh-hant/manual/ios-apps#ios-應用程式建置並在模擬器中執行
 /zh-hant/manual/ios-apps#run-it-from-opendevelop
+/zh-hant/manual/ios-apps#sign-the-app
 /zh-hant/manual/ios-apps#what-was-tried
 /zh-hant/manual/ios-apps#what-you-need-first
 /zh-hant/manual/options
@@ -5924,6 +5960,15 @@
 /zh-hant/manual/projects#the-startup-project
 /zh-hant/manual/projects#types-in-a-file
 /zh-hant/manual/projects#專案與方案
+/zh-hant/manual/publishing
+/zh-hant/manual/publishing#android
+/zh-hant/manual/publishing#formats
+/zh-hant/manual/publishing#macos
+/zh-hant/manual/publishing#publish
+/zh-hant/manual/publishing#signing
+/zh-hant/manual/publishing#what-was-tried
+/zh-hant/manual/publishing#windows
+/zh-hant/manual/publishing#發佈程式
 /zh-hant/manual/search
 /zh-hant/manual/search#replace
 /zh-hant/manual/search#the-find-in-files-window
@@ -6215,6 +6260,7 @@
 /zh-hant/manual/walkthroughs/publish-program
 /zh-hant/manual/walkthroughs/publish-program#about
 /zh-hant/manual/walkthroughs/publish-program#create
+/zh-hant/manual/walkthroughs/publish-program#read-more
 /zh-hant/manual/walkthroughs/publish-program#result
 /zh-hant/manual/walkthroughs/publish-program#run
 /zh-hant/manual/walkthroughs/publish-program#sign

@@ -20,7 +20,7 @@ WPF 和 Windows 窗体程序也可以用 Visual Basic 或 F# 编写。使用 [Op
 用 .NET SDK 模板创建的 Visual Basic 项目只需改一处，即项目文件的第一行：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.227">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">
 ```
 
 更多说明见[迁移程序](../ui-framework/migrating.md)。
@@ -72,7 +72,7 @@ let main _ =
 
 ## 用 OpenAvalon 生成 {#building-with-librewpf-and-librewinforms}
 
-在搭载 Apple 芯片的 macOS 上，使用 .NET 11 和 `OpenAvalon.Sdk` 12.0.0-preview.227，这些项目都能生成。使用 12.0.0-preview.220 时，我还启动过它们，并持续运行了十二秒：
+在搭载 Apple 芯片的 macOS 上，使用 .NET 11 和 `OpenAvalon.Sdk` 12.0.0-preview.242，这些项目都能生成。使用 12.0.0-preview.220 时，我还启动过它们，并持续运行了十二秒：
 
 | 项目 | 语言 |
 |---|---|

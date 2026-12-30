@@ -35,3 +35,7 @@ IDE의 단추: **게시**
 ## 7. 다른 컴퓨터에서 시험 {#try}
 
 .NET SDK가 없는 컴퓨터에 패키지를 설치합니다. 다시 게시하기 전에 버전을 올립니다.
+
+## 더 읽을거리 {#read-more}
+
+- [Publish a program](../../../manual/publishing.md)

@@ -58,6 +58,7 @@ pages de référence énumèrent des informations à consulter.
 - [SDK Android et émulateurs](../../manual/android.md) : le gestionnaire du SDK Android et le gestionnaire d'appareils.
 - [Applications Android](../../manual/android-apps.md) : générer une application Android et l'exécuter dans l'émulateur, depuis la ligne de commande et avec le débogage.
 - [Applications iOS](../../manual/ios-apps.md) : générer une application iOS et l'exécuter dans le simulateur, depuis la ligne de commande et avec le débogage.
+- [Publier un programme](../../manual/publishing.md) : créer une image disque, un paquet, une application Android ou un dossier pour un serveur web.
 - [Lire un assembly sans son code source](../../manual/assemblies.md) : ouvrir un fichier .dll ou .exe comme projet de fichiers C# en lecture seule.
 - [Utiliser OpenDevelop à la place d'ILSpy](../../manual/ilspy.md) : recherche, analyse, métadonnées, IL, comparaison et fichiers PDB.
 

@@ -83,7 +83,7 @@ OpenDevelop 可以创建、生成和运行 .NET SDK 的 ASP.NET Core 项目类�
 
 ## 发布 {#publish}
 
-在**项目**面板中右键单击 Web 项目，选择**发布到文件夹...**。ASP.NET Core 项目有这个命令。根据它背后的代码，它会询问配置文件、配置和输出文件夹（默认是 `bin/Release/publish`），运行 `dotnet publish`，成功后打开该文件夹。它可以读取 `.pubxml` 配置文件。本页没有实际运行过发布。对于其他目标，例如容器或云服务，请在[终端](terminal.md)中用目标所需的选项运行 `dotnet publish`。
+在**项目**面板中右键单击 Web 项目，选择**发布到文件夹...**。ASP.NET Core 项目有这个命令，其他程序使用[**发布…**](publishing.md)。根据它背后的代码，它会询问配置文件、配置和输出文件夹（默认是 `bin/Release/publish`），运行 `dotnet publish`，成功后打开该文件夹。它可以读取 `.pubxml` 配置文件。本页没有实际运行过发布。对于其他目标，例如容器或云服务，请在[终端](terminal.md)中用目标所需的选项运行 `dotnet publish`。
 
 ## 未涵盖的内容 {#not-covered}
 

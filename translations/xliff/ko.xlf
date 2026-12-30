@@ -3019,10 +3019,10 @@
         <target>| 단위 테스트 | [예](../<mrk id="m1" translate="no">manual/unit</mrk>-<mrk id="m2" translate="no">testing.md</mrk>) | 아니요 | <mrk id="m3" translate="no">xUnit.net</mrk> v3와 MSTest | 아니요 |</target>
       </segment>
     </unit>
-    <unit id="u-38b15e753f73" name="at-a-glance/b2ec8074cb5a" its:tool="Claude" lx:written="3a0db1134ec8">
+    <unit id="u-38b15e753f73" name="at-a-glance/b2ec8074cb5a" its:tool="Claude Opus 5.6" lx:written="0bb12038d9e0">
       <segment state="translated">
-        <source>| Publish a program | [Yes](../<mrk id="m1" translate="no">manual/web</mrk>-<mrk id="m2" translate="no">projects.md</mrk>#publish) | No | Not tried | Not tried |</source>
-        <target>| 프로그램 게시 | [예](../<mrk id="m1" translate="no">manual/web</mrk>-<mrk id="m2" translate="no">projects.md</mrk>#publish) | 아니요 | 시도하지 않음 | 시도하지 않음 |</target>
+        <source>| Publish a program | [Yes](../<mrk id="m1" translate="no">manual/publishing.md</mrk>) | No | Not tried | Not tried |</source>
+        <target>| 프로그램 게시 | [예](../<mrk id="m1" translate="no">manual/publishing.md</mrk>) | 아니요 | 시도하지 않음 | 시도하지 않음 |</target>
       </segment>
     </unit>
     <unit id="u-cf71aa0175f6" name="at-a-glance/8ee7680b3f80" its:tool="Claude" lx:written="9583843815da">
@@ -4846,6 +4846,12 @@
       <segment state="translated">
         <source>[iOS apps](ios-<mrk id="m1" translate="no">apps.md</mrk>): build an iOS app and run it in the Simulator, from the command line and with Debug.</source>
         <target>[iOS 앱](ios-<mrk id="m1" translate="no">apps.md</mrk>): iOS 앱을 빌드하고 명령줄과 디버그로 시뮬레이터에서 실행합니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-c5bec7cacbcc" name="build-run-and-test/66ede99443f8" its:tool="Claude Opus 5.6" lx:written="a674287e9e62">
+      <segment state="translated">
+        <source>[Publish a program](<mrk id="m1" translate="no">publishing.md</mrk>): make a disk image, a package, an Android app or a folder for a web server.</source>
+        <target>[프로그램 게시](<mrk id="m1" translate="no">publishing.md</mrk>): 디스크 이미지, 패키지, Android 앱 또는 웹 서버용 폴더를 만듭니다.</target>
       </segment>
     </unit>
     <unit id="u-b379d304b8d6" name="build-run-and-test/31c11bd346de" its:tool="Claude" lx:written="f76a89075465">
@@ -8720,6 +8726,21 @@
         <source>**Search &gt; Go To** (Ctrl+G) also lists the symbols of the solution, such as types and methods, a moment after you type. The callers and the called methods are shown in the **Search Results** pad. Go to Implementation and Go to Type Definition jump to the place. What they do when there are several places was not tried.</source>
       </segment>
     </unit>
+    <unit id="u-6422fc8e1c61" name="moving-around/3841ec108a33">
+      <segment state="initial">
+        <source>In a large solution, **Find References** can take a minute or more. The status bar shows that it runs, and the **Cancel** button there ends it.</source>
+      </segment>
+    </unit>
+    <unit id="u-db56920dd97e" name="#openlens">
+      <segment state="initial">
+        <source>How often something is used</source>
+      </segment>
+    </unit>
+    <unit id="u-807934402790" name="openlens/d4997ac42b1f">
+      <segment state="initial">
+        <source>In C# and Visual Basic, a line above each type and member says how often it is used, such as "3 references". This is OpenLens. Click it for the list of the places. A count ends at "99+ references", as in Visual Studio. The list still has all of them, but in a large solution it can take a minute or more to open; the status bar shows that the search runs.</source>
+      </segment>
+    </unit>
     <unit id="u-2987d28dc038" name="moving-around/641fae92445e">
       <segment state="initial">
         <source>The older key Ctrl+F6 of **Find base symbols** still works on Windows and Linux, but macOS keeps it for itself.</source>
@@ -8828,6 +8849,16 @@
     <unit id="u-295d1e7bc8b7" name="large-files/51425663ee61">
       <segment state="initial">
         <source>A file over 3,000,000 characters opens with a **Large File** notice. According to the notice, syntax coloring, search, editing and completion with Ctrl+Space still work, while semantic coloring, live diagnostics, OpenLens, inlay hints, folding and completion while you type are off for that file. I checked only that the notice appears and that the file has syntax coloring.</source>
+      </segment>
+    </unit>
+    <unit id="u-95f005f98b2a" name="#large-solutions">
+      <segment state="initial">
+        <source>Large solutions</source>
+      </segment>
+    </unit>
+    <unit id="u-653f24f41d47" name="large-solutions/7880698ccbb8">
+      <segment state="initial">
+        <source>After you open a solution with many projects, errors and reference counts take a while to appear, above all on a slow computer. Completion does not wait for them: OpenDevelop stops counting while it makes the list. The developers tried this with the solution of OpenDevelop itself on Ubuntu, on a computer with four processors: the completion list came after one to two seconds while the counting went on, and errors came and went within 20 seconds.</source>
       </segment>
     </unit>
     <unit id="u-e70d7440a454" name="#typing-chinese-japanese-or-korean">
@@ -11724,9 +11755,9 @@
         <source>Everything above, and the device paired with the Mac. Connect it with a USB cable, or have it in the same network as the Mac.</source>
       </segment>
     </unit>
-    <unit id="u-97c6aeb025c0" name="debug-on-an-iphone-or-ipad/6d62d1d60741">
+    <unit id="u-e83042c29482" name="debug-on-an-iphone-or-ipad/81b76ea046de">
       <segment state="initial">
-        <source>A working signing setup in the project: a developer identity and a provisioning profile that covers the app's bundle ID. If the device never ran an app of yours, run it once from Xcode, which makes the profile. OpenDevelop handles no certificate.</source>
+        <source>An Apple account with which Xcode is signed in. A free one is enough to try your app: see [Sign the app](#sign-the-app).</source>
       </segment>
     </unit>
     <unit id="u-261c93bc3f4f" name="debug-on-an-iphone-or-ipad/777cae6d7a35">
@@ -11736,7 +11767,7 @@
     </unit>
     <unit id="u-ec27c29a6b6c" name="debug-on-an-iphone-or-ipad/98bb544d4e41">
       <segment state="initial">
-        <source>Under **Debug &gt; iOS Device**, or in the drop-down beside **Run** on the toolbar, the paired devices that `devicectl` knows are listed beside the simulators. A dot marks one that can be reached, by cable or over Wi-Fi. Choose your device. The choice is stored with the project.</source>
+        <source>Under **Debug &gt; iOS Device**, or in the drop-down beside **Run** on the toolbar, the paired devices that `devicectl` knows are listed beside the simulators. A dot marks one that can be reached, by cable or over Wi-Fi. Choose your device. The choice is stored with the project. If the app has no valid provisioning profile for the device yet, OpenDevelop asks [how to sign it](#sign-the-app) when you press F5.</source>
       </segment>
     </unit>
     <unit id="u-b53cd3ebe810" name="debug-on-an-iphone-or-ipad/a06d66909d9e">
@@ -11844,6 +11875,86 @@
         <source>**Not tried:** an iPhone, newer versions of iOS, the Release configuration, conditions on breakpoints, and a device that is not connected.</source>
       </segment>
     </unit>
+    <unit id="u-a6166787f345" name="#sign-the-app">
+      <segment state="initial">
+        <source>Sign the app</source>
+      </segment>
+    </unit>
+    <unit id="u-30d520b12604" name="sign-the-app/d363d3439286">
+      <segment state="initial">
+        <source>Apple lets an app run on a device only when a team has signed it. The teams come from the accounts in Xcode, because Apple lets only Xcode sign in to an Apple account.</source>
+      </segment>
+    </unit>
+    <unit id="u-0a868f79173f" name="sign-the-app/c50de73ad04b">
+      <segment state="initial">
+        <source>**Tools &gt; Options &gt; Tools &gt; iOS Signing** lists the teams of Xcode. If yours is not there, click the button **Sign In with Xcode** beside **Teams**. The window leads you through the sign-in, and finishes when Xcode has a new team. You enter the password in Xcode; OpenDevelop does not see it. To remove a team, sign out in Xcode.</source>
+      </segment>
+    </unit>
+    <unit id="u-4c9c469c6487" name="sign-the-app/59716850d1c5">
+      <segment state="initial">
+        <source>| Account | Good to know |</source>
+      </segment>
+    </unit>
+    <unit id="u-37aa2c082409" name="sign-the-app/c9d02ccaeec7">
+      <segment state="initial">
+        <source>| Free | A profile is valid for 7 days, and at most 3 such apps can be on a device |</source>
+      </segment>
+    </unit>
+    <unit id="u-d197639201f4" name="sign-the-app/acffe88bb893">
+      <segment state="initial">
+        <source>| A team of the Apple Developer Program (paid) | OpenDevelop also creates a development certificate and registers the device, when they are missing |</source>
+      </segment>
+    </unit>
+    <unit id="u-0e65b57098a2" name="sign-the-app/27975ae8cdac">
+      <segment state="initial">
+        <source>When you start an app that has no valid profile for the device, the window **Sign for an iOS Device** opens:</source>
+      </segment>
+    </unit>
+    <unit id="u-ba55a0dbee3e" name="sign-the-app/d52d2ea4f0b6">
+      <segment state="initial">
+        <source>Choose the team.</source>
+      </segment>
+    </unit>
+    <unit id="u-41f5cee95366" name="sign-the-app/c90c90f9f824">
+      <segment state="initial">
+        <source>Check the **Application ID**, such as `com.example.app`. It must not belong to another team.</source>
+      </segment>
+    </unit>
+    <unit id="u-0a871fd4825a" name="sign-the-app/495b88de88d5">
+      <segment state="initial">
+        <source>Choose **Create and Continue**.</source>
+      </segment>
+    </unit>
+    <unit id="u-d80720cc49d1" name="sign-the-app/b58e107037c1">
+      <segment state="initial">
+        <source>This creates the application ID and a development profile in your Apple account. **Use a Simulator** starts the app there this time instead.</source>
+      </segment>
+    </unit>
+    <unit id="u-d4203422bc79" name="sign-the-app/55ff380beabe">
+      <segment state="initial">
+        <source>With **Renew automatically when it expires**, OpenDevelop makes a new profile at the next start after the old one has expired. To stop it from making profiles, choose **Only use existing ones** under **Provisioning profiles** in the options.</source>
+      </segment>
+    </unit>
+    <unit id="u-0c9ee4c7f13b" name="sign-the-app/3fffe25342b7">
+      <segment state="initial">
+        <source>OpenDevelop keeps the team and the application ID in your own settings of the project, not in the project file.</source>
+      </segment>
+    </unit>
+    <unit id="u-06d435b6faaa" name="sign-the-app/6c3474044dcf">
+      <segment state="initial">
+        <source>A project that names its own `CodesignKey` or `CodesignProvision` is left as it is.</source>
+      </segment>
+    </unit>
+    <unit id="u-05349a3a9777" name="sign-the-app/d1bbd896a0b1">
+      <segment state="initial">
+        <source>A key of App Store Connect is not needed here. It is only for [Mac applications](publishing.md#macos).</source>
+      </segment>
+    </unit>
+    <unit id="u-9821587011f6" name="sign-the-app/ffd8cc80ecf7">
+      <segment state="initial">
+        <source>The sign-in with Xcode was tried on a Mac. The developers also had a profile made for an app that then ran on an iPad. They did that with a command, not with F5 and the window **Sign for an iOS Device**, which was not tried.</source>
+      </segment>
+    </unit>
     <unit id="u-7bf21007612e" name="#what-was-tried">
       <segment state="initial">
         <source>What was tried</source>
@@ -11851,7 +11962,7 @@
     </unit>
     <unit id="u-4579d289e703" name="what-was-tried/ea5f43676f5f">
       <segment state="initial">
-        <source>On macOS (Apple silicon) with Xcode 27.2, the iOS workload 27.2, OpenDevelop 6.0 and the template above: the command-line build, install and launch on an iOS 26.5 simulator; and **Debug &gt; Run** in the IDE, which built, installed on an iOS 27.2 simulator and reached "debugging" with the app running. **Not tried:** breakpoints in an iOS app in the Simulator, Hot Reload, making a signing identity or profile, release builds and the App Store, an Intel Mac, MAUI iOS apps (see [Designers](designers.md) for the MAUI designer).</source>
+        <source>On macOS (Apple silicon) with Xcode 27.2, the iOS workload 27.2, OpenDevelop 6.0 and the template above: the command-line build, install and launch on an iOS 26.5 simulator; and **Debug &gt; Run** in the IDE, which built, installed on an iOS 27.2 simulator and reached "debugging" with the app running. **Not tried:** breakpoints in an iOS app in the Simulator, Hot Reload, release builds and the App Store, an Intel Mac, MAUI iOS apps (see [Designers](designers.md) for the MAUI designer).</source>
       </segment>
     </unit>
   </file>
@@ -11964,6 +12075,11 @@
     <unit id="u-7c28027b2d21" name="#tools">
       <segment state="initial">
         <source>Tools</source>
+      </segment>
+    </unit>
+    <unit id="u-4fa5db1f66f4" name="tools/7e13586acf01">
+      <segment state="initial">
+        <source>**iOS Signing**, **Android Signing** and **Windows Signing** keep your teams, keys and certificates. See [Publish a program](publishing.md#signing) and [Sign an iOS app](ios-apps.md#sign-the-app).</source>
       </segment>
     </unit>
     <unit id="u-b35f6af60632" name="tools/90f4fdb25302">
@@ -12936,6 +13052,283 @@
       <segment state="translated">
         <source>With test versions of <mrk id="m1" translate="no">6.0.0</mrk>, I renamed a solution, a file, an open file with unsaved changes and a folder on macOS with Apple silicon, through the IDE's automation. I did not try Linux.</source>
         <target><mrk id="m1" translate="no">6.0.0</mrk> 테스트 버전으로 Apple Silicon의 macOS에서 솔루션, 파일, 저장하지 않은 변경 내용이 있는 열린 파일, 폴더의 이름을 IDE의 자동화를 통해 바꾸어 보았습니다. Linux에서는 시도하지 않았습니다.</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-2ec87b95182f" original="../../manual/publishing.md">
+    <unit id="u-2e4fa7bbd227" name="#publish-a-program">
+      <segment state="initial">
+        <source>Publish a program</source>
+      </segment>
+    </unit>
+    <unit id="u-50732f51fea7" name="publish-a-program/6c0591f4e93a">
+      <segment state="initial">
+        <source>When your program is ready for others, OpenDevelop can make what they install: a disk image for macOS, a package for Windows or Linux, an Android app, or a folder for a web server.</source>
+      </segment>
+    </unit>
+    <unit id="u-7808d2d7676a" name="#formats">
+      <segment state="initial">
+        <source>What you can make</source>
+      </segment>
+    </unit>
+    <unit id="u-1a4adbec77f0" name="formats/002584d2f070">
+      <segment state="initial">
+        <source>| Result | For | Made on |</source>
+      </segment>
+    </unit>
+    <unit id="u-de13d4889874" name="formats/a42883d0f640">
+      <segment state="initial">
+        <source>| Disk image (`.dmg`) or application (`.app`, also as `.zip`) | macOS | macOS |</source>
+      </segment>
+    </unit>
+    <unit id="u-a365f67974eb" name="formats/cf32f7f0a22b">
+      <segment state="initial">
+        <source>| Package (`.msix`) | Windows, and the Microsoft Store | Windows |</source>
+      </segment>
+    </unit>
+    <unit id="u-992846f3ddf4" name="formats/972bf1dc6bcb">
+      <segment state="initial">
+        <source>| Package (`.deb`) | Debian and Ubuntu | Linux or macOS |</source>
+      </segment>
+    </unit>
+    <unit id="u-a13c113d004a" name="formats/8c5022339762">
+      <segment state="initial">
+        <source>| Bundle (`.aab`) or file for direct installation (`.apk`) | Android, and Google Play | Any system |</source>
+      </segment>
+    </unit>
+    <unit id="u-3d60b3a8a163" name="formats/fe4b363fb494">
+      <segment state="initial">
+        <source>| Folder for a web server | Browsers | Any system |</source>
+      </segment>
+    </unit>
+    <unit id="u-c1b632e34330" name="formats/fe5f027d2fe6">
+      <segment state="initial">
+        <source>The command is there for programs that use OpenAvalon, for Uno Platform programs for desktops, and for Android and browser projects. The packages for Windows and Linux need `OpenAvalon.Sdk` 12.0.0-preview.236 or newer.</source>
+      </segment>
+    </unit>
+    <unit id="u-11e3c46b63ce" name="formats/3c9d85a1b494">
+      <segment state="initial">
+        <source>Other programs with windows get only the formats for macOS, and only if they target a plain framework such as `net10.0`. A project for Microsoft's WPF or Windows Forms, with a target such as `net10.0-windows`, does not have the command: use `dotnet publish` in the [Terminal](terminal.md). An ASP.NET Core project has [**Publish to Folder...**](web-projects.md#publish).</source>
+      </segment>
+    </unit>
+    <unit id="u-80e5ea2acef7" name="#publish">
+      <segment state="initial">
+        <source>Publish</source>
+      </segment>
+    </unit>
+    <unit id="u-7a017d2cdff0" name="publish/5b78994887fc">
+      <segment state="initial">
+        <source>In the **Projects** pad, right-click the project and choose **Publish…**.</source>
+      </segment>
+    </unit>
+    <unit id="u-5e8cc9158c24" name="publish/a512cd1c0f99">
+      <segment state="initial">
+        <source>**What to make:** choose the result. What cannot be made on your computer is grey, with the reason.</source>
+      </segment>
+    </unit>
+    <unit id="u-c3717ebbfc36" name="publish/16746a6a2b2c">
+      <segment state="initial">
+        <source>**About the application:** enter the name, the application ID, such as `com.example.notes`, and the version. For a `.deb`, also enter the **Maintainer**, as `Name &lt;name@example.com&gt;`. Everybody who gets the package can read it. These values are saved in the project file.</source>
+      </segment>
+    </unit>
+    <unit id="u-a4bf03f58853" name="publish/253ca5ad6ac2">
+      <segment state="initial">
+        <source>**Options:** choose the processor and [the signature](#signing). These choices are yours and do not change the project.</source>
+      </segment>
+    </unit>
+    <unit id="u-096060a47423" name="publish/b13394b090de">
+      <segment state="initial">
+        <source>Choose the **Folder for the result**, and start. An older result in that folder is kept.</source>
+      </segment>
+    </unit>
+    <unit id="u-e8c34a033fc9" name="publish/1bf6ca1a5e0f">
+      <segment state="initial">
+        <source>The last page lists the steps, with a tick and the time of each. When it is done, **Show in Folder** opens the folder.</source>
+      </segment>
+    </unit>
+    <unit id="u-9b725cabbb79" name="publish/4f3023bd5269">
+      <segment state="initial">
+        <source>If it fails, the **Output** pad shows why.</source>
+      </segment>
+    </unit>
+    <unit id="u-5ef0f88ecb88" name="publish/b3586c76d31f">
+      <segment state="initial">
+        <source>The last page also shows the command: it is one `dotnet publish` with properties. Copy it to do the same in a script or in CI. Passwords are not in it.</source>
+      </segment>
+    </unit>
+    <unit id="u-c18682a06833" name="publish/6ffaef531ecf">
+      <segment state="initial">
+        <source>On macOS, **Customize…** makes files in the project, such as `Platforms/macOS/Info.plist`, in which you can add more information. They are used from then on.</source>
+      </segment>
+    </unit>
+    <unit id="u-dbb84221dba1" name="#signing">
+      <segment state="initial">
+        <source>Do you need a signature?</source>
+      </segment>
+    </unit>
+    <unit id="u-85d8793a97a2" name="signing/b6b8cfe999a5">
+      <segment state="initial">
+        <source>A signature tells the system who made the program. For a first test, you can do without one of your own:</source>
+      </segment>
+    </unit>
+    <unit id="u-0adcf487bcc3" name="signing/d7f08cf97bee">
+      <segment state="initial">
+        <source>| For | Without your own signature | With it |</source>
+      </segment>
+    </unit>
+    <unit id="u-001da12a555b" name="signing/c52e4f7d30a3">
+      <segment state="initial">
+        <source>| macOS | macOS blocks the download at first. Users allow it in **System Settings &gt; Privacy &amp; Security** | It opens normally, after Apple has checked it |</source>
+      </segment>
+    </unit>
+    <unit id="u-71c22c773302" name="signing/061edd83489e">
+      <segment state="initial">
+        <source>| Windows | The Microsoft Store takes the package and signs it itself. Outside the Store, Windows does not install it | Windows installs it where the certificate is trusted |</source>
+      </segment>
+    </unit>
+    <unit id="u-1f4cd4a8d2d2" name="signing/39967be29dfd">
+      <segment state="initial">
+        <source>| Linux | A `.deb` is not signed | |</source>
+      </segment>
+    </unit>
+    <unit id="u-6526b7d09acf" name="signing/deaf3a01eeb2">
+      <segment state="initial">
+        <source>| Android | A key for tests, for trials only | Google Play takes it |</source>
+      </segment>
+    </unit>
+    <unit id="u-4a64e16cd126" name="signing/4d6c597028d6">
+      <segment state="initial">
+        <source>Keys and certificates belong to you and not to the project. They are in **Tools &gt; Options &gt; Tools**, on a page for each kind. Passwords are kept in the store for secrets of your system. A Linux computer without such a store asks for the password each time.</source>
+      </segment>
+    </unit>
+    <unit id="u-8cded37503d6" name="#macos">
+      <segment state="initial">
+        <source>macOS</source>
+      </segment>
+    </unit>
+    <unit id="u-4369310ad6c6" name="macos/82e589f212d4">
+      <segment state="initial">
+        <source>You need a paid membership in the Apple Developer Program and a key of App Store Connect. Choose **Add Team** beside **Signature**, and follow the steps. The key needs the access **Admin**, and Apple offers its file only once, so keep it in a safe place. OpenDevelop keeps it in the keychain of the Mac. This is not the sign-in with Xcode that [iOS apps](ios-apps.md#sign-the-app) use.</source>
+      </segment>
+    </unit>
+    <unit id="u-25310af064b3" name="macos/838d175f26a6">
+      <segment state="initial">
+        <source>If your Mac has no certificate **Developer ID Application** yet, OpenDevelop leads you through the request. Then it signs the program, sends it to Apple for the check, and attaches the answer to the result.</source>
+      </segment>
+    </unit>
+    <unit id="u-77420c7cbec2" name="macos/f9dcd17b65af">
+      <segment state="initial">
+        <source>The steps on the last page are signing, making the disk image, sending it to Apple, waiting for Apple's check, and attaching the answer. While it signs, it counts the files, such as "60 / 87". Apple's check usually takes a few minutes, sometimes longer.</source>
+      </segment>
+    </unit>
+    <unit id="u-05c50a68b879" name="macos/57241432f8c3">
+      <segment state="initial">
+        <source>If macOS asks for the password of your keychain, select **Always Allow**. Otherwise it asks again for each file.</source>
+      </segment>
+    </unit>
+    <unit id="u-5a6694b70914" name="macos/cd4085c0aba3">
+      <segment state="initial">
+        <source>macOS cannot sign an application that has a folder with a dot in its name beside the program, in `Contents/MacOS`. OpenDevelop says so at the start. Such folders belong in `Contents/Resources`.</source>
+      </segment>
+    </unit>
+    <unit id="u-5fbb2d178963" name="macos/a911f12fdecb">
+      <segment state="initial">
+        <source>For an application that you have already built, use **Tools &gt; Sign Mac Application…**. It works on a copy and does not change the application itself.</source>
+      </segment>
+    </unit>
+    <unit id="u-d11774f8ea41" name="#windows">
+      <segment state="initial">
+        <source>Windows</source>
+      </segment>
+    </unit>
+    <unit id="u-070d2f6780a8" name="windows/0cb60ba78a46">
+      <segment state="initial">
+        <source>**Windows Signing** lists your certificates for code signing. If the key is on a signing token, a window of the token may ask for its PIN.</source>
+      </segment>
+    </unit>
+    <unit id="u-4ae75ab4d851" name="windows/39db33a8add5">
+      <segment state="initial">
+        <source>**Create Certificate for Tests…** makes a certificate that is valid for one year. OpenDevelop keeps it in a file, not in the certificate store of Windows. Windows installs a package signed with it only on computers where the certificate is trusted: choose **Save Certificate…**, take the file there and trust it yourself. OpenDevelop does not do that.</source>
+      </segment>
+    </unit>
+    <unit id="u-f01431d90b48" name="windows/75e030daf7fc">
+      <segment state="initial">
+        <source>For the Microsoft Store, choose **Not signed, for the Microsoft Store**, and enter the **Publisher** that Partner Center shows.</source>
+      </segment>
+    </unit>
+    <unit id="u-2be14a98296a" name="#android">
+      <segment state="initial">
+        <source>Android</source>
+      </segment>
+    </unit>
+    <unit id="u-91158d2e4f72" name="android/40512b1eef28">
+      <segment state="initial">
+        <source>**Android Signing** has your keys. **Add Android Key…** makes a new one or takes one from a file.</source>
+      </segment>
+    </unit>
+    <unit id="u-2e55458c2604" name="android/74b4205bcb3c">
+      <segment state="initial">
+        <source>Keep a copy of the key</source>
+      </segment>
+    </unit>
+    <unit id="u-2e6cfd3f7768" name="android/7dd42c19a689">
+      <segment state="initial">
+        <source>Every update of an app needs the same key as before. If you lose the key or its password, you may not be able to update the app. Use **Save a Copy…**.</source>
+      </segment>
+    </unit>
+    <unit id="u-a86d6813769f" name="android/7eb62c223009">
+      <segment state="initial">
+        <source>Removing a key from the list does not delete its file.</source>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried">
+      <segment state="initial">
+        <source>What was tried</source>
+      </segment>
+    </unit>
+    <unit id="u-eca59a9de076" name="what-was-tried/5f01a66333da">
+      <segment state="initial">
+        <source>The developers tried these before the release of 6.0.0:</source>
+      </segment>
+    </unit>
+    <unit id="u-f9b7d51e59cf" name="what-was-tried/334ed4339351">
+      <segment state="initial">
+        <source>| Result | What was tried |</source>
+      </segment>
+    </unit>
+    <unit id="u-091ef637ec7d" name="what-was-tried/1f10f4822605">
+      <segment state="initial">
+        <source>| `.msix` | Made with the wizard on Windows x64, not signed. The program in it starts; the package was not installed |</source>
+      </segment>
+    </unit>
+    <unit id="u-92991f46b82b" name="what-was-tried/9fe7872c6b9f">
+      <segment state="initial">
+        <source>| `.deb` | Made with the wizard on Ubuntu 26.04 on ARM64, and its content checked. The program starts. Installing it with `apt` was not tried |</source>
+      </segment>
+    </unit>
+    <unit id="u-c4b4c37c3e4b" name="what-was-tried/d458c1747033">
+      <segment state="initial">
+        <source>| `.app` and `.zip` | Made on macOS with the same command, without a certificate. The program was not started |</source>
+      </segment>
+    </unit>
+    <unit id="u-22505e8644e5" name="what-was-tried/19c0ebbff7d1">
+      <segment state="initial">
+        <source>| `.apk` | Signed with a key that OpenDevelop made, and checked with Google's `apksigner`. Not installed |</source>
+      </segment>
+    </unit>
+    <unit id="u-d3273bbd6a94" name="what-was-tried/6615254703dd">
+      <segment state="initial">
+        <source>| `.dmg`, `.aab`, folder for a web server | Not tried |</source>
+      </segment>
+    </unit>
+    <unit id="u-414c58ff3a58" name="what-was-tried/e553a7eed711">
+      <segment state="initial">
+        <source>| Pages for Android and Windows keys | Adding, saving and removing an Android key, on Windows and Ubuntu |</source>
+      </segment>
+    </unit>
+    <unit id="u-ba84a7833cef" name="what-was-tried/ef0ff56a4b03">
+      <segment state="initial">
+        <source>Nobody has tried a certificate of Apple's or Apple's check yet.</source>
       </segment>
     </unit>
   </file>
@@ -14976,7 +15369,7 @@
     </unit>
     <unit id="u-b4cac7083282" name="building-with-librewpf-and-librewinforms/19c3a7523032">
       <segment state="initial">
-        <source>These projects build on macOS with Apple silicon, .NET 11 and `OpenAvalon.Sdk` 12.0.0-preview.227. With 12.0.0-preview.220 I also started them, and they kept running for twelve seconds:</source>
+        <source>These projects build on macOS with Apple silicon, .NET 11 and `OpenAvalon.Sdk` 12.0.0-preview.242. With 12.0.0-preview.220 I also started them, and they kept running for twelve seconds:</source>
       </segment>
     </unit>
     <unit id="u-885094feb9d0" name="building-with-librewpf-and-librewinforms/9a5a0cd81747">
@@ -15279,7 +15672,7 @@
     </unit>
     <unit id="u-46a548c36694" name="publish/887ea3eac959">
       <segment state="initial">
-        <source>In the **Projects** pad, right-click the web project and choose **Publish to Folder...**. The command is there for ASP.NET Core projects. According to the code behind it, it asks for a profile, a configuration and an output folder (the default is `bin/Release/publish`), runs `dotnet publish`, and opens the folder when it succeeds. It can read `.pubxml` profiles. A publish was not run for this page. For other targets, such as containers or cloud services, run `dotnet publish` with the options that the target needs in the [Terminal](terminal.md).</source>
+        <source>In the **Projects** pad, right-click the web project and choose **Publish to Folder...**. The command is there for ASP.NET Core projects. Other programs have [**Publish…**](publishing.md) instead. According to the code behind it, it asks for a profile, a configuration and an output folder (the default is `bin/Release/publish`), runs `dotnet publish`, and opens the folder when it succeeds. It can read `.pubxml` profiles. A publish was not run for this page. For other targets, such as containers or cloud services, run `dotnet publish` with the options that the target needs in the [Terminal](terminal.md).</source>
       </segment>
     </unit>
     <unit id="u-2e13e38d2ac4" name="#not-covered">
@@ -17692,7 +18085,7 @@
     </unit>
     <unit id="u-a7a56f8b45b4" name="next-steps/fcf19f6802dd">
       <segment state="initial">
-        <source>I tried a project of this template in a test version of 6.0.0 on macOS with Apple silicon and .NET 11, through the IDE's automation: it opened in the designer and started. I made the project on the command line, not in the dialog. With OpenAvalon 12.0.0-preview.227 I only built it on macOS. On Windows, a new project was built and started with 12.0.0-preview.225. I did not try Linux.</source>
+        <source>I tried a project of this template in a test version of 6.0.0 on macOS with Apple silicon and .NET 11, through the IDE's automation: it opened in the designer and started. I made the project on the command line, not in the dialog. With OpenAvalon 12.0.0-preview.242 I only built it on macOS. On Windows, a new project was built and started with 12.0.0-preview.225. I did not try Linux.</source>
       </segment>
     </unit>
   </file>
@@ -17944,7 +18337,7 @@
     </unit>
     <unit id="u-72e58d0138a3" name="what-needs-more-work/d15df3688892">
       <segment state="initial">
-        <source>I tried both samples in a test version of 6.0.0 on macOS with Apple silicon, through the IDE's automation: with .NET 11 they built, opened in the designer and started. With .NET 10 they built and started. That was with 12.0.0-preview.220. With 12.0.0-preview.227 I only built them. I did not try Windows and Linux.</source>
+        <source>I tried both samples in a test version of 6.0.0 on macOS with Apple silicon, through the IDE's automation: with .NET 11 they built, opened in the designer and started. With .NET 10 they built and started. That was with 12.0.0-preview.220. With 12.0.0-preview.242 I only built them. I did not try Windows and Linux.</source>
       </segment>
     </unit>
   </file>
@@ -18081,7 +18474,7 @@
     </unit>
     <unit id="u-198bbfb069f2" name="when-another-mode-takes-over/d96da579a688">
       <segment state="initial">
-        <source>This section describes OpenAvalon 12.0.0-preview.227. I built a program with both settings on macOS, but did not compare the modes on each system. Font availability and input methods vary by platform. See [Fonts, colors and themes](/manual/appearance#editor-font) for OpenDevelop's text settings.</source>
+        <source>This section describes OpenAvalon 12.0.0-preview.242. I built a program with both settings on macOS, but did not compare the modes on each system. Font availability and input methods vary by platform. See [Fonts, colors and themes](/manual/appearance#editor-font) for OpenDevelop's text settings.</source>
       </segment>
     </unit>
     <unit id="u-8bf5d09e80f0" name="#wpf-and-windows-forms-in-one-program">
@@ -18258,7 +18651,7 @@
     </unit>
     <unit id="u-bfd0bde0e938" name="use-the-openavalon-packages/b9f54a2bdf79">
       <segment state="initial">
-        <source>OpenAvalon publishes version-aligned preview packages on [nuget.org](https://www.nuget.org/packages/OpenAvalon.Sdk/12.0.0-preview.227). Use the same version of `OpenAvalon.Sdk` and any `OpenAvalon.*` packages you reference directly.</source>
+        <source>OpenAvalon publishes version-aligned preview packages on [nuget.org](https://www.nuget.org/packages/OpenAvalon.Sdk/12.0.0-preview.242). Use the same version of `OpenAvalon.Sdk` and any `OpenAvalon.*` packages you reference directly.</source>
       </segment>
     </unit>
     <unit id="u-44f358948546" name="#add-the-package-source">

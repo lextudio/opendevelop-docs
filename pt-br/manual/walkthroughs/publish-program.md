@@ -35,3 +35,7 @@ A última página compila o pacote. "Mostrar na pasta" leva ao arquivo. A págin
 ## 7. Experimente em outro computador {#try}
 
 Instale o pacote em um computador sem o .NET SDK. Antes de publicar de novo, aumente a versão.
+
+## Saiba mais {#read-more}
+
+- [Publish a program](../../../manual/publishing.md)

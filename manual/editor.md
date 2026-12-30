@@ -71,6 +71,14 @@ from Roslyn and from the analyzers of your project.
 callers and the called methods are shown in the **Search Results** pad. Go to Implementation and Go to Type Definition jump
 to the place. What they do when there are several places was not tried.
 
+In a large solution, **Find References** can take a minute or more. The status bar shows that it runs, and the **Cancel** button there ends it.
+
+### How often something is used {#openlens}
+
+In C# and Visual Basic, a line above each type and member says how often it is used, such as "3 references". This is OpenLens. Click it for the list of the places.
+A count ends at "99+ references", as in Visual Studio. The list still has all of them, but in a large solution it can take a minute or more to
+open; the status bar shows that the search runs.
+
 The older key Ctrl+F6 of **Find base symbols** still works on Windows and Linux, but macOS keeps it for itself.
 
 A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and
@@ -127,6 +135,12 @@ A file over 3,000,000 characters opens with a **Large File** notice. According t
 coloring, search, editing and completion with Ctrl+Space still work, while semantic coloring, live diagnostics, OpenLens,
 inlay hints, folding and completion while you type are off for that file. I checked only that the notice appears and that
 the file has syntax coloring.
+
+## Large solutions {#large-solutions}
+
+After you open a solution with many projects, errors and reference counts take a while to appear, above all on a slow computer. Completion does not wait for them:
+OpenDevelop stops counting while it makes the list. The developers tried this with the solution of OpenDevelop itself on Ubuntu, on a computer with four processors:
+the completion list came after one to two seconds while the counting went on, and errors came and went within 20 seconds.
 
 ## Typing Chinese, Japanese or Korean {#typing-chinese-japanese-or-korean}
 

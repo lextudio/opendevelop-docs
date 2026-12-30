@@ -112,7 +112,7 @@ running web app were not tried for this page.
 ## Publish {#publish}
 
 In the **Projects** pad, right-click the web project and choose **Publish to Folder...**. The command is there for ASP.NET Core
-projects. According to the code behind it, it asks for a profile, a configuration and an output folder (the default is
+projects. Other programs have [**Publish…**](publishing.md) instead. According to the code behind it, it asks for a profile, a configuration and an output folder (the default is
 `bin/Release/publish`), runs `dotnet publish`, and opens the folder when it succeeds. It can read `.pubxml` profiles. A publish
 was not run for this page. For other targets, such as containers or cloud services, run `dotnet publish` with the options
 that the target needs in the [Terminal](terminal.md).

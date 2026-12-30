@@ -56,6 +56,7 @@
 - [Android SDK와 에뮬레이터](../../manual/android.md): Android SDK 관리자와 장치 관리자입니다.
 - [Android 앱](../../manual/android-apps.md): Android 앱을 빌드하고 명령줄과 디버그로 에뮬레이터에서 실행합니다.
 - [iOS 앱](../../manual/ios-apps.md): iOS 앱을 빌드하고 명령줄과 디버그로 시뮬레이터에서 실행합니다.
+- [프로그램 게시](../../manual/publishing.md): 디스크 이미지, 패키지, Android 앱 또는 웹 서버용 폴더를 만듭니다.
 - [소스 없이 어셈블리 읽기](../../manual/assemblies.md): .dll이나 .exe를 C# 파일로 된 읽기 전용 프로젝트로 엽니다.
 - [OpenDevelop을 ILSpy 대신 사용](../../manual/ilspy.md): 검색, 분석, 메타데이터, IL, 비교, PDB 파일입니다.
 

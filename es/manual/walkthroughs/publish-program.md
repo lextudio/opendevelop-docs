@@ -35,3 +35,7 @@ La última página crea el paquete. «Mostrar en la carpeta» lleva al archivo. 
 ## 7. Pruébelo en otro equipo {#try}
 
 Instale el paquete en un equipo que no tenga el SDK de .NET. Antes de volver a publicar, aumente la versión.
+
+## Más información {#read-more}
+
+- [Publish a program](../../../manual/publishing.md)

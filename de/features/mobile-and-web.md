@@ -30,7 +30,7 @@ Release noch ändern.
 | ASP.NET Core-Programme ausführen und debuggen | [Ja](../../manual/web-projects.md) | Nein | Ja | Ja |
 | Hot Reload | [Ja](../manual/debugging.md#change-code-while-it-runs) | Nein | Nein | Nein |
 | Unit-Tests | [Ja](../../manual/unit-testing.md) | Nein | xUnit.net v3 und MSTest | Nein |
-| Ein Programm veröffentlichen | [Ja](../../manual/web-projects.md#publish) | Nein | Nicht ausprobiert | Nicht ausprobiert |
+| Ein Programm veröffentlichen | [Ja](../../manual/publishing.md) | Nein | Nicht ausprobiert | Nicht ausprobiert |
 | Git | Ja, mit dem Git Ihres Computers und jedem Server | Ja, Git selbst, mit Repositorys von GitHub | Ja, Git selbst | Ja, mit einem Git, das Teil der App ist |
 | Chat mit Coding-Agenten | [Ja](../../manual/chat.md) | Nein | Nein | Nein |
 | Terminal | Ja, mit der Shell Ihres Systems | Ja, mit einer kleinen Auswahl an Befehlen | Ja, mit der Shell von Android | Ja, mit einer kleinen Auswahl an Befehlen |

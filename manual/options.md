@@ -46,6 +46,9 @@ keep the old language until you restart, such as the Restricted Mode message alr
 
 ## Tools {#tools}
 
+**iOS Signing**, **Android Signing** and **Windows Signing** keep your teams, keys and certificates. See [Publish a program](publishing.md#signing) and
+[Sign an iOS app](ios-apps.md#sign-the-app).
+
 **External Tools** lists programs that you start from OpenDevelop. **Service References** sets the path of the tool that
 creates service references. **Unit Tests** has the options of the [Unit Tests pad](unit-testing.md).
 

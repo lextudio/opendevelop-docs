@@ -21,7 +21,7 @@ Choose **File > New > Solution** and type `openavalon` in the search box to find
 A Visual Basic project from a template of the .NET SDK needs one change, the first line of the project file:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.227">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">
 ```
 
 [Migrating a program](../ui-framework/migrating.md) has more about this.
@@ -80,7 +80,7 @@ to `MainWindowCode`, and the program built and started.
 
 ## Building with OpenAvalon {#building-with-librewpf-and-librewinforms}
 
-These projects build on macOS with Apple silicon, .NET 11 and `OpenAvalon.Sdk` 12.0.0-preview.227. With 12.0.0-preview.220 I also started them, and they kept running for twelve seconds:
+These projects build on macOS with Apple silicon, .NET 11 and `OpenAvalon.Sdk` 12.0.0-preview.242. With 12.0.0-preview.220 I also started them, and they kept running for twelve seconds:
 
 | Project | Language |
 |---|---|

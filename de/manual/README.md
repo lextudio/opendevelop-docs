@@ -58,6 +58,7 @@ Referenzseiten enthalten Fakten zum Nachschlagen.
 - [Android SDK und Emulatoren](../../manual/android.md): der Android SDK Manager und der Device Manager.
 - [Android-Apps](../../manual/android-apps.md): eine Android-App erstellen und im Emulator ausführen, über die Befehlszeile und mit dem Debugger.
 - [iOS-Apps](../../manual/ios-apps.md): eine iOS-App erstellen und im Simulator ausführen, über die Befehlszeile und mit dem Debugger.
+- [Ein Programm veröffentlichen](../../manual/publishing.md): ein Disk-Image, ein Paket, eine Android-App oder einen Ordner für einen Webserver erstellen.
 - [Eine Assembly ohne ihren Quellcode lesen](../../manual/assemblies.md): eine .dll oder .exe als schreibgeschütztes Projekt aus C#-Dateien öffnen.
 - [OpenDevelop anstelle von ILSpy verwenden](../../manual/ilspy.md): Suche, Analyse, Metadaten, IL, Vergleichen und PDB-Dateien.
 

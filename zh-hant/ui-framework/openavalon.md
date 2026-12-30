@@ -55,7 +55,7 @@ ProGpuWpfTextRendering.UseClearType = false;
 
 在 Windows 上，開發者用 Inter 字型、12 到 24 像素，把各種方式與 DirectWrite 做了比較。以 0 到 255 計算，ClearType 最多相差 4，灰階最多相差 2，OpenAvalon 自己的方式平均相差 13 到 36。
 
-本節介紹的是 OpenAvalon 12.0.0-preview.227。我在 macOS 上建置過使用這兩個設定的程式，但沒有在每個系統上比較各種方式。字型和輸入法的可用性因平台而異。OpenDevelop 的文字設定請見[字型、色彩和佈景主題](/zh-hant/manual/appearance#editor-font)。
+本節介紹的是 OpenAvalon 12.0.0-preview.242。我在 macOS 上建置過使用這兩個設定的程式，但沒有在每個系統上比較各種方式。字型和輸入法的可用性因平台而異。OpenDevelop 的文字設定請見[字型、色彩和佈景主題](/zh-hant/manual/appearance#editor-font)。
 
 ## 在一個程式裡同時用 WPF 和 Windows Forms {#wpf-and-windows-forms-in-one-program}
 

@@ -37,6 +37,8 @@
 
 ## 工具 {#tools}
 
+**iOS 签名**、**Android 签名**和 **Windows 签名**保存你的团队、密钥和证书。参见[发布程序](publishing.md#signing)和[为 iOS 应用签名](ios-apps.md#sign-the-app)。
+
 **外部工具**列出你从 OpenDevelop 启动的程序。**服务引用**设置创建服务引用的工具路径。**单元测试**是[“单元测试”面板](unit-testing.md)的选项。
 
 ## 包管理 {#package-management}

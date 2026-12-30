@@ -58,6 +58,7 @@ pages list facts to look up.
 - [Android SDK and emulators](android.md): the Android SDK Manager and the Device Manager.
 - [Android apps](android-apps.md): build an Android app and run it in the emulator, from the command line and with Debug.
 - [iOS apps](ios-apps.md): build an iOS app and run it in the Simulator, from the command line and with Debug.
+- [Publish a program](publishing.md): make a disk image, a package, an Android app or a folder for a web server.
 - [Read an assembly without its source](assemblies.md): open a .dll or .exe as a read-only project of C# files.
 - [Use OpenDevelop as an ILSpy replacement](ilspy.md): search, Analyze, metadata, IL, comparing and PDB files.
 

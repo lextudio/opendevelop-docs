@@ -30,7 +30,7 @@ release.
 | Run and debug ASP.NET Core programs | [Yes](../manual/web-projects.md) | No | Yes | Yes |
 | Hot Reload | [Yes](../manual/debugging.md#change-code-while-it-runs) | No | No | No |
 | Unit tests | [Yes](../manual/unit-testing.md) | No | xUnit.net v3 and MSTest | No |
-| Publish a program | [Yes](../manual/web-projects.md#publish) | No | Not tried | Not tried |
+| Publish a program | [Yes](../manual/publishing.md) | No | Not tried | Not tried |
 | Git | Yes, with the Git of your computer and any server | Yes, Git itself, with repositories of GitHub | Yes, Git itself | Yes, a Git that is part of the app |
 | Chat with coding agents | [Yes](../manual/chat.md) | No | No | No |
 | Terminal | Yes, with the shell of your system | Yes, with a small set of commands | Yes, with the shell of Android | Yes, with a small set of commands |

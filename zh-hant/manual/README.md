@@ -56,6 +56,7 @@
 - [Android SDK 與模擬器](android.md)：Android SDK 管理員和裝置管理員。
 - [Android 應用程式](android-apps.md)：建置 Android 應用程式，並從命令列和用偵錯在模擬器中執行。
 - [iOS 應用程式](ios-apps.md)：建置 iOS 應用程式，並從命令列和用偵錯在模擬器中執行。
+- [發佈程式](publishing.md)：產生磁碟映像檔、安裝套件、Android 應用程式或用於 Web 伺服器的資料夾。
 - [閱讀沒有原始碼的組件](assemblies.md)：把 .dll 或 .exe 當成由 C# 檔案組成的唯讀專案開啟。
 - [用 OpenDevelop 取代 ILSpy](ilspy.md)：搜尋、分析、中繼資料、IL、比較和 PDB 檔案。
 

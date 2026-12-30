@@ -15,7 +15,7 @@ Committen Sie Ihre Arbeit, damit Sie zurückkehren können. Das Projekt muss im 
 Öffnen Sie die Projektmappe. Klicken Sie im Bereich „Projekte“ mit der rechten Maustaste auf das Projekt und wählen Sie „Projektdatei bearbeiten“. Ersetzen Sie die erste Zeile durch diese, ändern Sie sonst nichts und speichern Sie die Datei:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.241">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">
 ```
 
 ## 3. Das Programm erstellen {#build}

@@ -31,7 +31,7 @@
 在**專案**面板中以滑鼠右鍵按一下專案，選擇**編輯專案檔**。只改第一行，其他都不動：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.227">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">
 ```
 
 儲存檔案。OpenDevelop 會重新載入專案。
@@ -55,7 +55,7 @@
 範例是 [Notes](../../ui-framework/samples/Notes)，一個有文字方塊、按鈕和清單的表單。步驟相同，改的也是同一行：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.227">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">
 ```
 
 `UseWindowsForms` 和目標架構保持不變。
@@ -71,7 +71,7 @@
 ```json
 {
   "msbuild-sdks": {
-    "OpenAvalon.Sdk": "12.0.0-preview.227"
+    "OpenAvalon.Sdk": "12.0.0-preview.242"
   }
 }
 ```
@@ -104,4 +104,4 @@
 
 如果某項功能在微軟版本中可以運作、在這裡不行，請[開一個 issue](README.md#getting-help)，附上能重現問題的小程式。
 
-我在搭載 Apple 晶片的 macOS 上，用 OpenDevelop 6.0.0 的測試版，透過 IDE 的自動化功能試過兩個範例：使用 .NET 11 時，可以建置、在設計工具中開啟並啟動；使用 .NET 10 時，可以建置和啟動。當時使用的是 12.0.0-preview.220；使用 12.0.0-preview.227 時，我只建置過它們。沒有試過 Windows 和 Linux。
+我在搭載 Apple 晶片的 macOS 上，用 OpenDevelop 6.0.0 的測試版，透過 IDE 的自動化功能試過兩個範例：使用 .NET 11 時，可以建置、在設計工具中開啟並啟動；使用 .NET 10 時，可以建置和啟動。當時使用的是 12.0.0-preview.220；使用 12.0.0-preview.242 時，我只建置過它們。沒有試過 Windows 和 Linux。

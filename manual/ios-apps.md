@@ -59,13 +59,13 @@ The app is not a process of your Mac there, so the debugger cannot attach to it 
 **What you need.**
 
 - Everything above, and the device paired with the Mac. Connect it with a USB cable, or have it in the same network as the Mac.
-- A working signing setup in the project: a developer identity and a provisioning profile that covers the app's bundle ID. If the
-  device never ran an app of yours, run it once from Xcode, which makes the profile. OpenDevelop handles no certificate.
+- An Apple account with which Xcode is signed in. A free one is enough to try your app: see [Sign the app](#sign-the-app).
 
 **Steps.**
 
 1. Under **Debug > iOS Device**, or in the drop-down beside **Run** on the toolbar, the paired devices that `devicectl` knows
    are listed beside the simulators. A dot marks one that can be reached, by cable or over Wi-Fi. Choose your device. The choice is stored with the project.
+   If the app has no valid provisioning profile for the device yet, OpenDevelop asks [how to sign it](#sign-the-app) when you press F5.
 2. Press F5. OpenDevelop builds the app for `ios-arm64` with the agent inside, so that the iOS SDK signs both. It starts the app
    with `devicectl` and connects to the agent. With a cable plugged in, it uses the cable. The output of the app appears in the **Debug** pad.
 3. Set breakpoints, step, and look at variables. **Debug > Stop process** ends the app on the device.
@@ -102,8 +102,37 @@ Xcode 27.2, on a development build.
 
 **Not tried:** an iPhone, newer versions of iOS, the Release configuration, conditions on breakpoints, and a device that is not connected.
 
+## Sign the app {#sign-the-app}
+
+Apple lets an app run on a device only when a team has signed it. The teams come from the accounts in Xcode, because Apple lets only Xcode sign in to an Apple account.
+
+**Tools > Options > Tools > iOS Signing** lists the teams of Xcode. If yours is not there, click the button **Sign In with Xcode** beside **Teams**. The window leads you
+through the sign-in, and finishes when Xcode has a new team. You enter the password in Xcode; OpenDevelop does not see it. To remove a team, sign out in Xcode.
+
+| Account | Good to know |
+|---|---|
+| Free | A profile is valid for 7 days, and at most 3 such apps can be on a device |
+| A team of the Apple Developer Program (paid) | OpenDevelop also creates a development certificate and registers the device, when they are missing |
+
+When you start an app that has no valid profile for the device, the window **Sign for an iOS Device** opens:
+
+1. Choose the team.
+2. Check the **Application ID**, such as `com.example.app`. It must not belong to another team.
+3. Choose **Create and Continue**.
+
+This creates the application ID and a development profile in your Apple account. **Use a Simulator** starts the app there this time instead.
+
+- With **Renew automatically when it expires**, OpenDevelop makes a new profile at the next start after the old one has expired. To stop it from making profiles,
+  choose **Only use existing ones** under **Provisioning profiles** in the options.
+- OpenDevelop keeps the team and the application ID in your own settings of the project, not in the project file.
+- A project that names its own `CodesignKey` or `CodesignProvision` is left as it is.
+- A key of App Store Connect is not needed here. It is only for [Mac applications](publishing.md#macos).
+
+The sign-in with Xcode was tried on a Mac. The developers also had a profile made for an app that then ran on an iPad. They did that with a command, not with
+F5 and the window **Sign for an iOS Device**, which was not tried.
+
 ## What was tried {#what-was-tried}
 
 On macOS (Apple silicon) with Xcode 27.2, the iOS workload 27.2, OpenDevelop 6.0 and the template above: the command-line build, install and
 launch on an iOS 26.5 simulator; and **Debug > Run** in the IDE, which built, installed on an iOS 27.2 simulator and
-reached "debugging" with the app running. **Not tried:** breakpoints in an iOS app in the Simulator, Hot Reload, making a signing identity or profile, release builds and the App Store, an Intel Mac, MAUI iOS apps (see [Designers](designers.md) for the MAUI designer).
+reached "debugging" with the app running. **Not tried:** breakpoints in an iOS app in the Simulator, Hot Reload, release builds and the App Store, an Intel Mac, MAUI iOS apps (see [Designers](designers.md) for the MAUI designer).

@@ -30,7 +30,7 @@ lançamento.
 | Executar e depurar programas do ASP.NET Core | [Sim](../../manual/web-projects.md) | Não | Sim | Sim |
 | Hot Reload | [Sim](../manual/debugging.md#change-code-while-it-runs) | Não | Não | Não |
 | Testes de unidade | [Sim](../../manual/unit-testing.md) | Não | xUnit.net v3 e MSTest | Não |
-| Publicar um programa | [Sim](../../manual/web-projects.md#publish) | Não | Não testado | Não testado |
+| Publicar um programa | [Sim](../../manual/publishing.md) | Não | Não testado | Não testado |
 | Git | Sim, com o Git do seu computador e qualquer servidor | Sim, o próprio Git, com repositórios do GitHub | Sim, o próprio Git | Sim, um Git que faz parte do aplicativo |
 | Chat com agentes de programação | [Sim](../../manual/chat.md) | Não | Não | Não |
 | Terminal | Sim, com o shell do seu sistema | Sim, com um pequeno conjunto de comandos | Sim, com o shell do Android | Sim, com um pequeno conjunto de comandos |
