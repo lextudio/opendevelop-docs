@@ -4,7 +4,7 @@
 
 Küçük bir program yazın, onu çalışırken izleyin ve bir sonrakine pencere ekleyin.
 
-Bu, IDE’deki **Visual Basic öğrenin** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
+Bu, IDE’deki **Visual Basic öğrenin** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
 
 ## 1. Bir konsol programı oluşturun {#create}
 

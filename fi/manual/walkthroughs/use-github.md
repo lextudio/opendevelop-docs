@@ -2,19 +2,19 @@
 
 # Käytä GitHubia
 
-Avaa jokin repositoryistasi ja lähetä muutos takaisin.
+Avaa jokin säilöistäsi ja lähetä muutos takaisin.
 
 Tämä on IDE:n opastus **Käytä GitHubia**. IDE:ssä **Ohje > Opastukset** näyttää samat vaiheet ja merkitsee tehdyt.
 
 ## 1. Kirjaudu sisään {#sign-in}
 
-Kirjaudu sisään GitHub-tililläsi, jotta OpenDevelop voi luetella ja kloonata repositorysi.
+Kirjaudu sisään GitHub-tililläsi, jotta OpenDevelop voi luetella ja kloonata säilösi.
 
 Painike IDE:ssä: **Kirjaudu sisään**
 
-## 2. Avaa repository {#open}
+## 2. Avaa säilö {#open}
 
-Valitse jokin repositoryistasi tai kirjoita owner/name. OpenDevelop kloonaa sen ja avaa sen ratkaisun.
+Valitse jokin säilöistäsi tai kirjoita owner/name. OpenDevelop kloonaa sen ja avaa sen ratkaisun.
 
 Painike IDE:ssä: **Avaa GitHub-säilö**
 

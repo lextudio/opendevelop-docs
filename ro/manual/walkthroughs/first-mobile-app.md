@@ -4,7 +4,7 @@
 
 Pregătiți instrumentele pentru Android sau iOS, apoi compilați, rulați și depanați o aplicație.
 
-Acesta este ghidul pas cu pas **Prima dumneavoastră aplicație mobilă** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Prima dumneavoastră aplicație mobilă** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Instalați pachetul de lucru .NET {#workload}
 
@@ -24,7 +24,7 @@ Dacă comanda cere drepturi de administrator, puneți sudo înaintea ei pe macOS
 
 ## 2. Instalați instrumentele platformei {#tools}
 
-Android: instalați un JDK 17. Apoi alegeți Unelte > Manager SDK Android, bifați cea mai nouă platformă și, în fila Tools, Platform-Tools, Build-Tools și Emulator, apoi apăsați „Aplică modificările”.
+Android: instalați un JDK 17. Apoi alegeți Instrumente > Manager SDK Android, bifați cea mai nouă platformă și, în fila Tools, Platform-Tools, Build-Tools și Emulator, apoi apăsați „Aplică modificările”.
 
 iOS: instalați Xcode din App Store și deschideți-l o dată.
 

@@ -75,7 +75,7 @@ Potom tento krok označte jako hotový.
 
 ## 6. Spusťte program {#run}
 
-Stiskněte F5. OpenDevelop nejdřív sestaví Greetings, protože na něj program odkazuje, a potom program spustí. Chcete-li spustit jiný projekt, klikněte na něj pravým tlačítkem a vyberte „Nastavit jako Spouštěný projekt“.
+Stiskněte F5. OpenDevelop nejdřív sestaví Greetings, protože na něj program odkazuje, a potom program spustí. Chcete-li spustit jiný projekt, klikněte na něj pravým tlačítkem a vyberte „Nastavit jako spouštěný projekt“.
 
 Tlačítko v IDE: **Spustit ladění**
 

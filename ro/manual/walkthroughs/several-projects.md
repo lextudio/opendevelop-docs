@@ -4,7 +4,7 @@
 
 Puneți cod într-o bibliotecă separată și folosiți-l din programul dumneavoastră.
 
-Acesta este ghidul pas cu pas **Lucrați cu mai multe proiecte** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Lucrați cu mai multe proiecte** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Creează un program {#create}
 
@@ -14,7 +14,7 @@ Buton în IDE: **Soluție nouă**
 
 ## 2. Adăugați o bibliotecă de clase {#library}
 
-Faceți clic dreapta pe soluție în panoul „Proiecte” și alegeți „Adăugare > Proiect nou”. Alegeți „Class Library” și dați-i numele Greetings. Versiunea ei de .NET nu trebuie să fie mai nouă decât cea a programului.
+Faceți clic dreapta pe soluție în panoul „Proiecte” și alegeți „Adaugă > Proiect nou”. Alegeți „Class Library” și dați-i numele Greetings. Versiunea ei de .NET nu trebuie să fie mai nouă decât cea a programului.
 
 Apoi marcați acest pas ca terminat.
 
@@ -47,7 +47,7 @@ Apoi marcați acest pas ca terminat.
 
 ## 4. Adăugați o referință {#reference}
 
-Faceți clic dreapta pe proiectul programului și alegeți „Adaugă referință”. În fila „Proiecte”, bifați caseta de lângă Greetings și alegeți „Adăugare”.
+Faceți clic dreapta pe proiectul programului și alegeți „Adaugă referință”. În fila „Proiecte”, bifați caseta de lângă Greetings și alegeți „Adaugă”.
 
 Apoi marcați acest pas ca terminat.
 
@@ -75,7 +75,7 @@ Apoi marcați acest pas ca terminat.
 
 ## 6. Rulați programul {#run}
 
-Apăsați F5. OpenDevelop compilează întâi Greetings, pentru că programul are o referință la el, apoi pornește programul. Pentru a porni alt proiect, faceți clic dreapta pe el și alegeți „Stabilire ca proiect de pornire”.
+Apăsați F5. OpenDevelop compilează întâi Greetings, pentru că programul are o referință la el, apoi pornește programul. Pentru a porni alt proiect, faceți clic dreapta pe el și alegeți „Setează ca proiect de pornire”.
 
 Buton în IDE: **Pornește depanarea**
 

@@ -57,7 +57,7 @@ features:
     details: To samo środowisko pracy, przeniesione na aktualną platformę .NET i do trzech systemów.
     link: /pl/features/sharpdevelop
   - title: Dodatki
-    details: Napisz własne za pomocą udokumentowanego interfejsu API, a kolejne zainstaluj w oknie Menedżer Dodatków.
+    details: Napisz własne za pomocą udokumentowanego interfejsu API, a kolejne zainstaluj w oknie Menedżer dodatków.
     link: /extensibility/
 ---
 

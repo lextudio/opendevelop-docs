@@ -58,7 +58,7 @@ Następnie oznacz ten krok jako wykonany.
 
 ## 6. Uporządkuj kod {#format}
 
-Usuń kilka spacji na początku wierszy i naciśnij Ctrl+Shift+I. Edytor wstawi je z powrotem. W Narzędzia > Opcje > Edytor Tekstu > Zachowanie możesz ustawić, aby działo się to przy każdym zapisie.
+Usuń kilka spacji na początku wierszy i naciśnij Ctrl+Shift+I. Edytor wstawi je z powrotem. W Narzędzia > Opcje > Edytor tekstu > Zachowanie możesz ustawić, aby działo się to przy każdym zapisie.
 
 Następnie oznacz ten krok jako wykonany.
 

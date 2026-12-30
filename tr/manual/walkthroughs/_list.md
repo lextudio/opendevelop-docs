@@ -38,7 +38,7 @@
 | Kılavuz | Ne yapacaksınız |
 |---|---|
 | [Kodunuzu test edin](walkthroughs/unit-tests.md) | Testler yazın, çalıştırın, birinin başarısız olduğunu görün ve nedenini bulun. |
-| [İleri düzey hata ayıklama](walkthroughs/advanced-debugging.md) | Koşullar, günlük noktaları, istisnalar, iş parçacıkları, Hot Reload ve daha fazlası. |
+| [İleri düzey hata ayıklama](walkthroughs/advanced-debugging.md) | Koşullar, günlük noktaları, özel durumlar, iş parçacıkları, Hot Reload ve daha fazlası. |
 | [Kaynağı olmayan kodun içine bakın](walkthroughs/code-without-source.md) | Bir kitaplığın nasıl çalıştığını okuyun ve hata ayıklayıcıyla içine girin. |
 
 ## Git ve yayımlama {#git-and-publishing}

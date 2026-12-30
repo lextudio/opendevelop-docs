@@ -4,7 +4,7 @@
 
 Împachetați suplimentul, testați pachetul și permiteți altora să îl instaleze de pe GitHub.
 
-Acesta este ghidul pas cu pas **Publicați un supliment** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Publicați un supliment** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Deschideți suplimentul {#open}
 
@@ -24,7 +24,7 @@ Apoi marcați acest pas ca terminat.
 
 ## 3. Testați pachetul {#test}
 
-Deschideți „Unelte > Managerul de Module”, alegeți „Instalează din arhivă” și selectați fișierul. Reporniți OpenDevelop și încercați suplimentul așa cum îl vor folosi utilizatorii.
+Deschideți „Instrumente > Managerul de suplimente”, alegeți „Instalează din arhivă” și selectați fișierul. Reporniți OpenDevelop și încercați suplimentul așa cum îl vor folosi utilizatorii.
 
 Apoi marcați acest pas ca terminat.
 
@@ -42,7 +42,7 @@ Apoi marcați acest pas ca terminat.
 
 ## 5. Spuneți-le altora cum să îl instaleze {#users}
 
-Utilizatorii introduc depozitul dumneavoastră sub forma owner/name în „Unelte > Opțiuni > Suplimente > Depozite de încredere”. „Managerul de Module” oferă apoi suplimentul și actualizările lui. Un supliment are toate drepturile utilizatorului său, așa că spuneți cine sunteți.
+Utilizatorii introduc depozitul dumneavoastră sub forma owner/name în „Instrumente > Opțiuni > Suplimente > Depozite de încredere”. „Managerul de suplimente” oferă apoi suplimentul și actualizările lui. Un supliment are toate drepturile utilizatorului său, așa că spuneți cine sunteți.
 
 Apoi marcați acest pas ca terminat.
 

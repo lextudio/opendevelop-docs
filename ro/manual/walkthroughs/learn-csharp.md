@@ -4,7 +4,7 @@
 
 Scrieți un program mic, rulați-l și urmăriți-l pas cu pas.
 
-Acesta este ghidul pas cu pas **Învățați C#** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
+Acesta este ghidul pas cu pas **Învățați C#** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
 
 ## 1. Creați un program de consolă {#create}
 

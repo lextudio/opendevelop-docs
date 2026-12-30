@@ -35,7 +35,7 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [Lær C#](walkthroughs/lear
 |---|---|---|
 | Starte i feilsøkeren | **Feilsøking > Kjør** | F5 |
 | Starte uten feilsøkeren | **Feilsøking > Kjør uten feilsøker** | Ctrl+F5 |
-| Sette eller fjerne et stoppunkt | **Feilsøking > Slå av/på stoppunkt** | F7 |
+| Sette eller fjerne et stoppunkt | **Feilsøking > Sett/fjern stoppunkt** | F7 |
 | Kjøre linjen | **Feilsøking > Gå over** | F10 |
 | Gå inn i metoden som linjen kaller | **Feilsøking > Gå inn** | F11 |
 | Fullføre metoden og stoppe der den ble kalt | **Feilsøking > Gå ut** | Shift+F11 |
@@ -44,7 +44,7 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [Lær C#](walkthroughs/lear
 | Avslutte programmet | **Feilsøking > Stopp prosessen** | Shift+F5 |
 | Avslutte feilsøkingen og la programmet kjøre videre | **Feilsøking > Koble fra** | |
 
-Mens programmet er stoppet, har hurtigmenyen i redigeringsprogrammet også **Kjør til markør** og **Sett som aktiv linje**.
+Mens programmet er stoppet, har hurtigmenyen i redigeringsprogrammet også **Kjør til markør** og **Sett som gjeldende setning**.
 
 ## Stoppunkter som gjør mer {#breakpoints-that-do-more}
 
@@ -117,14 +117,14 @@ Fanen har en lås og **[dekompilert]** etter navnet, og biblioteket vises i pane
 
 Du kan også høyreklikke på et bibliotek i vinduet **Innlastede moduler** og velge **Åpne dekompilert kode**. Se [Lese en assembly uten kildekoden](../../manual/assemblies.md).
 
-**Gå inn** går inn i koden til et bibliotek bare når **Bruk 'Kun min kode' for stegvis gjennomgang** er av i **Verktøy > Alternativer > Feilsøking**. Det er på som standard, og da blir **Gå inn** i din egen kode. Når alternativet er av, stopper feilsøkeren også i små hjelpemetoder i .NET; **Gå ut** tar deg tilbake.
+**Gå inn** går inn i koden til et bibliotek bare når **Bruk 'Kun min kode' for trinnvis kjøring** er av i **Verktøy > Alternativer > Feilsøking**. Det er på som standard, og da blir **Gå inn** i din egen kode. Når alternativet er av, stopper feilsøkeren også i små hjelpemetoder i .NET; **Gå ut** tar deg tilbake.
 
 Et stort bibliotek tar tid ved første gangs bruk: Kjernebiblioteket i .NET tok 20 til 25 sekunder på datamaskinen min, og over to minutter i en treg virtuell maskin. Statuslinjen viser fremdriften, og **Avbryt** stopper den. Koden er da ikke tilgjengelig før du starter feilsøkingen på nytt.
 
 Hvis ingen kode åpnes:
 
 - **Dekompiler kode uten symboler under feilsøking** kan være av i **Verktøy > Alternativer > Dekompilator**. Statuslinjen sier da fra om det.
-- Noen biblioteker har ingen oppføring for feilsøkingskatalog (debug directory), og OpenDevelop kan ikke lage symboler for dem. Panelet **Resultat** sier fra om det.
+- Noen biblioteker har ingen oppføring for feilsøkingskatalog (debug directory), og OpenDevelop kan ikke lage symboler for dem. Panelet **Utdata** sier fra om det.
 
 Jeg prøvde dette på macOS og Linux, og utviklerne prøvde det på Windows, med biblioteker fra .NET og Newtonsoft.Json.
 
@@ -179,9 +179,9 @@ C# Hot Reload virker også etter **Feilsøking > Koble til prosess** hvis progra
 
 Jeg prøvde denne delen på en testversjon av 6.0.0 på macOS med Apple silicon, med en liten konsollapp, gjennom automatiseringen i utviklingsmiljøet. Det jeg ikke prøvde, er merket. Prosjektets egne tester av disse funksjonene kjører på Windows og macOS. På Linux kontrolleres bare grunnleggende feilsøking.
 
-**Flere vinduer.** **Auto**, **Parallelle stabler**, **Minne**, **Registre** og **Disassemblering** er nye. **Hurtigovervåking** (Shift+F9) evaluerer et uttrykk og følger det mens du kjører trinnvis. I vinduet **Tråder** kan du fryse og bytte tråder og flagge dem som du vil finne igjen; flagg prøvde jeg ikke.
+**Flere vinduer.** **Auto**, **Parallelle stakker**, **Minne**, **Registre** og **Disassemblering** er nye. **Hurtigovervåking** (Shift+F9) evaluerer et uttrykk og følger det mens du kjører trinnvis. I vinduet **Tråder** kan du fryse og bytte tråder og flagge dem som du vil finne igjen; flagg prøvde jeg ikke.
 
-- **Oppgaver** viser de uferdige oppgavene i programmet: `async`-metodene som venter ved en `await`, og oppgavene som en tråd kjører. Listen øverst i **Parallelle stabler** bytter mellom tråder og oppgaver.
+- **Oppgaver** viser de uferdige oppgavene i programmet: `async`-metodene som venter ved en `await`, og oppgavene som en tråd kjører. Listen øverst i **Parallelle stakker** bytter mellom tråder og oppgaver.
 - **Parallell overvåking** viser verdiene til uttrykkene dine i hvert kall av den gjeldende metoden, på alle tråder.
 - **Stakksporingsutforsker** tar imot en stakksporing som du limer inn, for eksempel fra en logg. Dobbeltklikk på en linje for å gå til koden i den åpne løsningen. En bane fra en annen datamaskin finnes igjen ved hjelp av filnavnet.
 - **Levende visuelt tre** og **Levende egenskapsutforsker** viser elementene i et WPF-program som kjører, og egenskapene deres. Start programmet med Hot Reload. Med **Velg element** kan du klikke på et element i programmet for å finne det i treet, og der kan du endre en lokal verdi. Mens programmet er satt på pause, viser de ikke noe nytt. Jeg prøvde ikke disse to.

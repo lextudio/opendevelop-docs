@@ -4,7 +4,7 @@
 
 Deschideți unul dintre depozitele dumneavoastră și trimiteți înapoi o modificare.
 
-Acesta este ghidul pas cu pas **Lucrați cu GitHub** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
+Acesta este ghidul pas cu pas **Lucrați cu GitHub** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
 
 ## 1. Conectați-vă {#sign-in}
 

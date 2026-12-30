@@ -42,9 +42,9 @@ Gebruik een rondleiding om de stappen in de IDE te volgen: [C# leren](walkthroug
 | Uitvoeren tot het volgende onderbrekingspunt | **Foutopsporing > Foutopsporing voortzetten** | F5 |
 | Een actief programma stoppen waar het is | **Foutopsporing > Onderbreken** | |
 | Het programma beëindigen | **Foutopsporing > Proces stoppen** | Shift+F5 |
-| De foutopsporing beëindigen en het programma laten doorgaan | **Foutopsporing > Ontkoppel** | |
+| De foutopsporing beëindigen en het programma laten doorgaan | **Foutopsporing > Loskoppelen** | |
 
-Zolang het programma is gestopt, bevat het contextmenu van de editor ook **Uitvoeren tot de cursor** en **Stel momentele instructie in**.
+Zolang het programma is gestopt, bevat het contextmenu van de editor ook **Uitvoeren tot de cursor** en **Huidige instructie instellen**.
 
 ## Onderbrekingspunten die meer doen {#breakpoints-that-do-more}
 
@@ -63,7 +63,7 @@ Deze vensters staan in het menu **Weergave > Foutopsporing**:
 | Venster | Toont |
 |---|---|
 | **Lokale variabelen** | De variabelen van de huidige methode |
-| **Observeren** | Expressies die u invoert |
+| **Controle** | Expressies die u invoert |
 | **Aanroepstack** | De aanroepen die naar de huidige regel hebben geleid; dubbelklik op een aanroep om ernaartoe te gaan |
 | **Threads** | De threads van het programma |
 | **Console** | Evalueert een expressie die u typt |
@@ -84,7 +84,7 @@ Kies een van deze opdrachten om de foutopsporing te beëindigen:
 | Opdracht | Een programma waaraan u hebt gekoppeld | Een programma dat OpenDevelop heeft gestart |
 |---|---|---|
 | **Foutopsporing > Proces stoppen** | Gaat door | Eindigt |
-| **Foutopsporing > Ontkoppel** | Gaat door | Gaat door |
+| **Foutopsporing > Loskoppelen** | Gaat door | Gaat door |
 
 Beide werken op alle programma’s die u debugt. Een gekoppeld programma gaat ook door wanneer u OpenDevelop sluit. Ik heb de twee opdrachten op macOS geprobeerd met console-apps, niet op Windows of Linux, en het sluiten van OpenDevelop heb ik niet geprobeerd.
 
@@ -190,9 +190,9 @@ Het venster **Registers** bevat ook de vectorregisters en de besturingsregisters
 
 **Consoleprogramma’s in de terminal.** Een consoleprogramma dat u debugt, wordt uitgevoerd in het venster **Terminal**, waar u de invoer kunt typen. Het venster blijft op de voorgrond tijdens de foutopsporing en nadat het programma is geëindigd. Wilt u de uitvoer in plaats daarvan in de uitvoer **Foutopsporing**, schakel dan **Consoleprogramma's uitvoeren in het venster Terminal, dat hun invoer ontvangt** uit in **Extra > Opties > Foutopsporing**. Als het programma niet kon worden gestart, komt in plaats daarvan de uitvoer **Foutopsporing** op de voorgrond, met de reden. Een programma dat niet kan worden gestart, heb ik niet geprobeerd.
 
-**Een waarde wijzigen.** Geef in het venster **Lokale variabelen** een lokale variabele een nieuwe waarde. U kunt daar ook de leden en matrixelementen van een uitgevouwen waarde wijzigen. Het wijzigen in **Observeren**, **Snel controleren** en de knopinfo is niet geprobeerd.
+**Een waarde wijzigen.** Geef in het venster **Lokale variabelen** een lokale variabele een nieuwe waarde. U kunt daar ook de leden en matrixelementen van een uitgevouwen waarde wijzigen. Het wijzigen in **Controle**, **Snel controleren** en de knopinfo is niet geprobeerd.
 
-**Een waarde zoeken.** **Lokale variabelen**, **Auto** en **Observeren** hebben een zoekbalk die naar een naam, een waarde of een type zoekt, ook in uitgevouwen waarden. De zoekbalk is verborgen totdat u deze nodig hebt: druk op Ctrl+F in het venster, of klik met de rechtermuisknop naast de rijen en kies **Zoeken** in het menu. Met Escape sluit u de zoekbalk en worden alle waarden weer getoond. **Waarden hexadecimaal tonen** in het contextmenu van een waarde wijzigt hoe alle getallen worden weergegeven.
+**Een waarde zoeken.** **Lokale variabelen**, **Auto** en **Controle** hebben een zoekbalk die naar een naam, een waarde of een type zoekt, ook in uitgevouwen waarden. De zoekbalk is verborgen totdat u deze nodig hebt: druk op Ctrl+F in het venster, of klik met de rechtermuisknop naast de rijen en kies **Zoeken** in het menu. Met Escape sluit u de zoekbalk en worden alle waarden weer getoond. **Waarden hexadecimaal tonen** in het contextmenu van een waarde wijzigt hoe alle getallen worden weergegeven.
 
 **Verzamelingen.** De visualizer van een lijst of een matrix toont één rij voor elk item en één kolom voor elk van de leden ervan. U kunt de rijen filteren en sorteren en ze naar een CSV-bestand exporteren. Ik heb dit niet geprobeerd.
 

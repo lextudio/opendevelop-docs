@@ -75,7 +75,7 @@ Poi segna questo passaggio come completato.
 
 ## 6. Esegui il programma {#run}
 
-Premi F5. OpenDevelop compila prima Greetings, perché il programma vi fa riferimento, e poi avvia il programma. Per avviare un altro progetto, fai clic con il pulsante destro su di esso e scegli "Imposta come Progetto Iniziale".
+Premi F5. OpenDevelop compila prima Greetings, perché il programma vi fa riferimento, e poi avvia il programma. Per avviare un altro progetto, fai clic con il pulsante destro su di esso e scegli "Imposta come progetto di avvio".
 
 Pulsante nell’IDE: **Avvia debug**
 

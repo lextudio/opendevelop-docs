@@ -1,4 +1,4 @@
-## Iniziare da qui {#start-here}
+## Inizia da qui {#start-here}
 
 | Guida | Che cosa fai |
 |---|---|

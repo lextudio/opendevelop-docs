@@ -4,7 +4,7 @@
 
 Eklentinizi paketleyin, paketi test edin ve başkalarının onu GitHub'dan yüklemesini sağlayın.
 
-Bu, IDE’deki **Bir eklenti yayımlayın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Bir eklenti yayımlayın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Eklentinizi açın {#open}
 
@@ -42,7 +42,7 @@ Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## 5. Başkalarına nasıl yükleneceğini anlatın {#users}
 
-Kullanıcılar deponuzu "Araçlar > Seçenekler > Eklenti > Güvenilen depolar" altına owner/name biçiminde girer. Eklenti Yöneticisi o zaman eklentinizi ve güncelleştirmelerini sunar. Bir eklenti, kullanıcısının bütün haklarına sahiptir; bu yüzden kim olduğunuzu belirtin.
+Kullanıcılar deponuzu "Araçlar > Seçenekler > Eklentiler > Güvenilen depolar" altına owner/name biçiminde girer. Eklenti Yöneticisi o zaman eklentinizi ve güncelleştirmelerini sunar. Bir eklenti, kullanıcısının bütün haklarına sahiptir; bu yüzden kim olduğunuzu belirtin.
 
 Ardından bu adımı tamamlandı olarak işaretleyin.
 

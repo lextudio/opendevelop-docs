@@ -32,7 +32,7 @@ class Cart
 }
 ```
 
-## 2. Ugrás a definícióhoz {#definition}
+## 2. Ugrás a definícióra {#definition}
 
 Tartsa lenyomva a Ctrl billentyűt, és kattintson a Sum szóra a Console szóval kezdődő sorban. A kurzor a metódushoz ugrik. A Ctrl+Enter ugyanezt teszi.
 

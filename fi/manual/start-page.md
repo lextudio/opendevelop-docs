@@ -44,7 +44,7 @@ Valikossa on nämä kohdat:
 | Opastukset | Avaa paneelin, jossa ovat kaikki [opastukset](walkthroughs.md). |
 | Verkko | Luettelo linkeistä, katso alla. |
 | Tarkista päivitykset… | Etsii uudempaa julkaisua. Katso [Asennus](installation.md#updates). |
-| Tietoja Ohjelmasta… | Avaa Tietoja-ikkunan. |
+| Tietoja ohjelmasta… | Avaa Tietoja-ikkunan. |
 
 OpenDevelopissa ei ole omaa ohjeiden katseluohjelmaa: kohta **Ohjeaiheet** avaa verkkosivun.
 
@@ -54,4 +54,4 @@ Linkit ovat OpenDevelop GitHubissa, Dokumentaatio, Lataukset, Ilmoita ongelmasta
 
 ### Tietoja-ikkuna {#the-about-window}
 
-**Ohje > Tietoja Ohjelmasta…** avaa ikkunan **Tietoja OpenDevelopista**. Sen **Tietoja**-välilehti kertoo, mikä OpenDevelop on, ja luettelee version, .NET-version, käyttöjärjestelmän, kulttuurin, prosessin bittisyyden (32 tai 64 bittiä) ja käytetyn muistin. Välilehteä **Versiotiedot** ei avattu. Välilehtien alla ikkuna näyttää version ja tekijänoikeustiedot. Liitä tämän ikkunan tiedot mukaan, kun ilmoitat ongelmasta; katso [Vianmääritys](troubleshooting.md).
+**Ohje > Tietoja ohjelmasta…** avaa ikkunan **Tietoja OpenDevelopista**. Sen **Tietoja**-välilehti kertoo, mikä OpenDevelop on, ja luettelee version, .NET-version, käyttöjärjestelmän, kulttuurin, prosessin bittisyyden (32 tai 64 bittiä) ja käytetyn muistin. Välilehteä **Versiotiedot** ei avattu. Välilehtien alla ikkuna näyttää version ja tekijänoikeustiedot. Liitä tämän ikkunan tiedot mukaan, kun ilmoitat ongelmasta; katso [Vianmääritys](troubleshooting.md).

@@ -2,9 +2,9 @@
 
 # Scrieți un supliment simplu
 
-Adăugați o comandă proprie în meniul „Unelte” din OpenDevelop.
+Adăugați o comandă proprie în meniul „Instrumente” din OpenDevelop.
 
-Acesta este ghidul pas cu pas **Scrieți un supliment simplu** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Scrieți un supliment simplu** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Creați proiectul suplimentului {#create}
 
@@ -22,7 +22,7 @@ Deschideți HelloCommand.cs din panoul „Proiecte”. \[Contribution\] îi spun
 
 ## 4. Încercați suplimentul {#run}
 
-Apăsați F5. Pornește un al doilea OpenDevelop, cu suplimentul dumneavoastră și cu setări proprii. Alegeți comanda din meniul lui „Unelte”.
+Apăsați F5. Pornește un al doilea OpenDevelop, cu suplimentul dumneavoastră și cu setări proprii. Alegeți comanda din meniul lui, „Instrumente”.
 
 Buton în IDE: **Pornește depanarea**
 

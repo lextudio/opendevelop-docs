@@ -4,7 +4,7 @@
 
 Conectați Codex, Claude Code sau OpenCode la fereastra Chat.
 
-Acesta este ghidul pas cu pas **Configurați Chat** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
+Acesta este ghidul pas cu pas **Configurați Chat** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
 
 ## 1. Instalați un instrument în linie de comandă {#install}
 
@@ -52,7 +52,7 @@ Deschideți o soluție, introduceți o întrebare precum „Ce face acest proiec
 
 ## 5. Lăsați-l să vă completeze codul {#complete}
 
-Într-un editor, apăsați Alt+\\ pentru a cere o sugestie și Tab pentru a o accepta. Agentul și modelul pentru aceasta se află în Unelte > Opțiuni > Editare Text > Completare AI.
+Într-un editor, apăsați Alt+\\ pentru a cere o sugestie și Tab pentru a o accepta. Agentul și modelul pentru aceasta se află în Instrumente > Opțiuni > Editor de text > Completare AI.
 
 ## Mai multe informații {#read-more}
 

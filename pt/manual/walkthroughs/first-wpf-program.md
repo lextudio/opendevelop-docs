@@ -14,7 +14,7 @@ Botão no IDE: **Nova solução**
 
 ## 2. Desenhar a janela {#design}
 
-Abra MainWindow.xaml. Arraste um Button do painel "Caixa de Ferramentas" para a janela e altere o seu Content no painel "Propriedades".
+Abra MainWindow.xaml. Arraste um Button do painel "Caixa de ferramentas" para a janela e altere o seu Content no painel "Propriedades".
 
 ## 3. Fazer o botão funcionar {#code}
 

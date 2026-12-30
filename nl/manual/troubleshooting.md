@@ -23,7 +23,7 @@ Vóór de eerste build kan de editor typen en andere namen markeren die hij nog 
 - **Het project gebruikt een nieuwere OpenAvalon dan de IDE.** De ontwerpweergave vraagt u dan OpenDevelop bij te werken. Het programma bouwen en uitvoeren werkt nog wel. Zie [Updates](installation.md#updates).
 - **Een Windows-formulier toont vakken in plaats van de besturingselementen.** Op een trage computer kan het eerste formulier dat u na het starten van de IDE opent een draadmodel blijven, in een project dat OpenAvalon gebruikt. Het ontwerp tekent het formulier vanzelf wanneer de afbeelding klaar is. Uw code verandert hierdoor niet.
 
-## Het venster Unittesten toont geen tests of kan ze niet uitvoeren {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
+## Het venster Unittests toont geen tests of kan ze niet uitvoeren {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Het venster voert tests alleen uit via Microsoft.Testing.Platform. Een project dat met het xUnit-, MSTest- of NUnit-sjabloon van .NET 10 is gemaakt, gebruikt de oudere VSTest-runner. Zie [Microsoft.Testing.Platform gebruiken](../../manual/unit-testing.md#microsoft-testing-platform).
 

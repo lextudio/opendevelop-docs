@@ -2,7 +2,7 @@
 
 # Katso koodia, jonka lähdettä sinulla ei ole
 
-Lue, miten kirjasto toimii, ja astu siihen virheenkorjaimella.
+Lue, miten kirjasto toimii, ja askella siihen virheenkorjaimella.
 
 Tämä on IDE:n opastus **Katso koodia, jonka lähdettä sinulla ei ole**. IDE:ssä **Ohje > Opastukset** näyttää samat vaiheet ja merkitsee tehdyt. Sitä ei ole verkkoversiossa.
 
@@ -38,7 +38,7 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 ## 3. Katsele kirjastoa {#browse}
 
-Projektit-paneeli näyttää kirjaston vain luku -muotoisena projektina nimiavaruuksineen ja tyyppeineen. "Siirry määritelmään" ja "Etsi viitteet" toimivat siinä kuten omassa koodissasi. Napsauta metodia hiiren kakkospainikkeella ja valitse "Näytä IL" nähdäksesi, mitä tietokone suorittaa.
+Projektit-paneeli näyttää kirjaston vain luku -muotoisena projektina nimitiloineen ja tyyppeineen. "Siirry määritelmään" ja "Etsi viittaukset" toimivat siinä kuten omassa koodissasi. Napsauta metodia hiiren kakkospainikkeella ja valitse "Näytä IL" nähdäksesi, mitä tietokone suorittaa.
 
 Merkitse sitten tämä vaihe tehdyksi.
 
@@ -48,7 +48,7 @@ Avaa Työkalut > Asetukset > Virheenkorjaus ja poista käytöstä "Käytä askel
 
 Merkitse sitten tämä vaihe tehdyksi.
 
-## 5. Astu kirjastoon {#step}
+## 5. Askella kirjastoon {#step}
 
 Aseta keskeytyskohta napsauttamalla marginaalia Join-rivin vasemmalla puolella ja paina F5. Kun ohjelma pysähtyy, F11 menee kirjastoon ja Vaihto+F11 palaa sieltä. Ensimmäinen siirtyminen kirjastoon voi kestää minuutin tai kauemmin.
 

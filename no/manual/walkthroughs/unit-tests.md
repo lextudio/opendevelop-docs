@@ -59,7 +59,7 @@ Knapp i IDE-en: **Kjør alle tester**
 
 ## 4. Se en test mislykkes {#fail}
 
-Endre + til - i AddTax og kjør testene igjen. AddsTheTax får en rød sirkel, og panelet "Resultat" melder at testen forventet 110 og fikk 90. Endre - tilbake til +. Merk deretter trinnet som fullført.
+Endre + til - i AddTax og kjør testene igjen. AddsTheTax får en rød sirkel, og panelet "Utdata" melder at testen forventet 110 og fikk 90. Endre - tilbake til +. Merk deretter trinnet som fullført.
 
 ## 5. Feilsøk en test {#debug}
 

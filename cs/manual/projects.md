@@ -8,7 +8,7 @@ Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Otevřete projek
 
 ## Otevření řešení {#open-a-solution}
 
-Zvolte **Soubor > Otevřít > Projekt/Řešení** (Ctrl+Shift+O) a vyberte soubor řešení (`.sln` nebo `.slnx`) nebo soubor projektu. Soubor projektu se otevře ve vlastním řešení. Jak vytvořit nový projekt, popisuje stránka [Váš první projekt](first-project.md).
+Zvolte **Soubor > Otevřít > Projekt/řešení** (Ctrl+Shift+O) a vyberte soubor řešení (`.sln` nebo `.slnx`) nebo soubor projektu. Soubor projektu se otevře ve vlastním řešení. Jak vytvořit nový projekt, popisuje stránka [Váš první projekt](first-project.md).
 
 ## Projekty musí být ve stylu SDK {#sdk-style}
 
@@ -95,7 +95,7 @@ Panel sleduje soubory, které ve složce projektu vytvoří nebo odstraní jiný
 
 Vyberte soubor v panelu **Projekty**. Panel **Vlastnosti** obsahuje tato nastavení souboru:
 
-- **Akce při sestavování** určuje, co sestavení se souborem udělá, například `Compile`, `Content`, `Resource` nebo `None`. Seznam obsahuje akce projektu.
+- **Akce sestavení** určuje, co sestavení se souborem udělá, například `Compile`, `Content`, `Resource` nebo `None`. Seznam obsahuje akce projektu.
 - **Kopírovat do výstupního adresáře** určuje, zda se soubor zkopíruje vedle programu.
 - **Vlastní nástroj** a **Obor názvů vlastního nástroje** určují nástroj, který ze souboru vytváří kód, například u [textových šablon](../../manual/text-templates.md).
 
@@ -119,7 +119,7 @@ Vyzkoušeno s třídami, záznamy, výčty a rozhraními v testovací verzi 6.0.
 
 Klikněte pravým tlačítkem na soubor nebo složku v panelu **Projekty** a zvolte **Odstranit**. Poprvé se OpenDevelop také zeptá, kam se mají odstraněné soubory ukládat: **Přesunout do koše** nebo **Trvale odstranit**. Volba **Zrušit** nic neodstraní a příště se dotaz zobrazí znovu. V macOS a Linuxu jde o systémový koš.
 
-OpenDevelop si vaši odpověď zapamatuje. Chcete-li ji změnit, použijte možnost **Mazat soubory do koše** v části **Nástroje > Možnosti > Obecné > Otevření/Uložení**. Pokud koš soubor nepřijme, zůstane soubor na svém místě.
+OpenDevelop si vaši odpověď zapamatuje. Chcete-li ji změnit, použijte možnost **Při odstraňování souborů používat koš** v části **Nástroje > Možnosti > Obecné > Otevření/uložení**. Pokud koš soubor nepřijme, zůstane soubor na svém místě.
 
 V zobrazení složky fungují příkazy **Přejmenovat** a **Odstranit** pro soubory. Nabídka složky je neobsahuje.
 
@@ -139,7 +139,7 @@ Příkaz **Projekt > Přidat odkaz** přidá do vybraného projektu odkaz na jin
 
 ## Spouštěný projekt {#the-startup-project}
 
-Příkazy pro spuštění a ladění spouštějí **spouštěný projekt**. Chcete-li ho změnit, klikněte pravým tlačítkem na projekt a zvolte **Nastavit jako Spouštěný projekt**. Pokud řešení obsahuje více programů, klikněte pravým tlačítkem na řešení a zvolte **Konfigurovat spouštěné projekty**.
+Příkazy pro spuštění a ladění spouštějí **spouštěný projekt**. Chcete-li ho změnit, klikněte pravým tlačítkem na projekt a zvolte **Nastavit jako spouštěný projekt**. Pokud řešení obsahuje více programů, klikněte pravým tlačítkem na řešení a zvolte **Konfigurovat spouštěné projekty**.
 
 F5 (ladění) a Ctrl+F5 (spuštění bez ladicího programu) vždy spustí spouštěný projekt bez ohledu na to, co je vybráno v panelu **Projekty**.
 
@@ -169,7 +169,7 @@ Klikněte pravým tlačítkem na projekt a zvolte **Upravit soubor projektu**, c
 
 Tyto příkazy najdete po kliknutí pravým tlačítkem na projekt nebo soubor:
 
-- **Otevřít složku v Průzkumníkovi** zobrazí složku ve vašem správci souborů.
+- **Otevřít složku v Průzkumníku** zobrazí složku ve vašem správci souborů.
 - **Otevřít výstupní složku** ukáže, kam sestavení zapisuje program.
 - **Otevřít v terminálu** spustí v této složce terminál.
 

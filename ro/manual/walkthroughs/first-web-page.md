@@ -4,7 +4,7 @@
 
 Scrieți un mic server web și deschideți pagina lui în browser.
 
-Acesta este ghidul pas cu pas **Prima dumneavoastră pagină web** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Prima dumneavoastră pagină web** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Creați un proiect web {#create}
 

@@ -4,7 +4,7 @@
 
 Bir programı Microsoft'un WPF veya Windows Forms'undan OpenAvalon'a taşıyın. Birçok program için tek bir satır yeterlidir.
 
-Bu, IDE’deki **Bir WPF veya Windows Forms programını her sistemde çalıştırın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Bir WPF veya Windows Forms programını her sistemde çalıştırın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Programı hazırlayın {#prepare}
 

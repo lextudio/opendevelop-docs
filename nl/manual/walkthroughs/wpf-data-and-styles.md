@@ -85,7 +85,7 @@ Voeg in MainWindow.xaml deze regels toe boven \</StackPanel>:
 </ListBox>
 ```
 
-Het sjabloon bepaalt hoe één item eruitziet. In de ontwerper is de lijst leeg, omdat het programma niet wordt uitgevoerd.
+Het sjabloon bepaalt hoe één item eruitziet. In de designer is de lijst leeg, omdat het programma niet wordt uitgevoerd.
 
 Markeer deze stap daarna als voltooid.
 

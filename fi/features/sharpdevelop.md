@@ -9,7 +9,7 @@ OpenDevelop on SharpDevelopin haarauma, joka tehtiin heinäkuussa 2026 koodin ko
 
 ## Mikä säilyi {#what-stayed}
 
-Työympäristö paneeleineen, AvalonEdit-editori, WPF- ja Windows Forms -suunnittelijat sekä ohjelma, joka laajenee lisäosilla. Se on edelleen ilmainen ja avointa lähdekoodia.
+Työympäristö paneeleineen, AvalonEdit-editori, WPF- ja Windows Forms -suunnittelijat sekä ohjelma, joka laajenee apuohjelmilla. Se on edelleen ilmainen ja avointa lähdekoodia.
 
 ## Mikä muuttui {#what-changed}
 
@@ -20,11 +20,11 @@ Työympäristö paneeleineen, AvalonEdit-editori, WPF- ja Windows Forms -suunnit
 | C# ja Visual Basic | NRefactory | Roslyn |
 | Virheenkorjain | Oma, .NET Frameworkille | SharpDbg, .NETille |
 | Suunnittelijat | IDE:n sisällä | Omissa prosesseissaan, joten vika ei pysäytä IDE:tä |
-| Lisäosien ohjelmointirajapinta | AddIn-puu | [OpenDevelop.Extensibility](../../extensibility/README.md); AddIn-puu on vanhentunut |
+| Apuohjelmien ohjelmointirajapinta | AddIn-puu | [OpenDevelop.Extensibility](../../extensibility/README.md); AddIn-puu on vanhentunut |
 
 ## Ennen kuin vaihdat {#before-you-switch}
 
 - Siirrä SharpDevelopin projekti ensin SDK-tyyliin ja nykyiselle .NETille. OpenDevelop tukee vain [SDK-tyylisiä projekteja](../manual/projects.md#sdk-style), eikä se tee virheenkorjausta .NET Framework -ohjelmille.
-- SharpDevelopin lisäosa vaatii muutoksia. Katso [Siirtyminen AddIn-puun rajapinnasta](../../extensibility/from-addin-tree.md).
+- SharpDevelopin apuohjelma vaatii muutoksia. Katso [Siirtyminen AddIn-puun rajapinnasta](../../extensibility/from-addin-tree.md).
 
 Sivu [Historia](../../history/README.md) kertoo koko tarinan. Seuraavaksi: [asenna OpenDevelop](../manual/installation.md).

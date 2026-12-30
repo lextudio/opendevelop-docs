@@ -4,7 +4,7 @@
 
 Construiți o pagină care reacționează la utilizator, în C# și fără JavaScript.
 
-Acesta este ghidul pas cu pas **Scrieți o aplicație web cu Blazor** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Scrieți o aplicație web cu Blazor** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Creați o aplicație Blazor {#create}
 

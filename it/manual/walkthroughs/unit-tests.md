@@ -63,7 +63,7 @@ In AddTax, cambia il + in un - ed esegui di nuovo i test. AddsTheTax riceve un c
 
 ## 5. Esegui il debug di un test {#debug}
 
-Imposta un punto di interruzione nella riga con price \* percent. Nel riquadro "Unit test", fai clic con il pulsante destro su AddsTheTax e scegli "Esegui con Debugger". Il programma si ferma lì, e puoi guardare price e percent.
+Imposta un punto di interruzione nella riga con price \* percent. Nel riquadro "Unit test", fai clic con il pulsante destro su AddsTheTax e scegli "Esegui con debugger". Il programma si ferma lì, e puoi guardare price e percent.
 
 ## 6. Testa molti valori in una volta {#values}
 

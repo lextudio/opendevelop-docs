@@ -27,13 +27,13 @@ Un modello può avere opzioni proprie, come il framework di destinazione. Si tro
 
 ## Compilare ed eseguire {#build-and-run}
 
-1. Scegli **Compila > Compila Soluzione**, oppure premi F8. Il riquadro **Output** mostra che cosa fa la compilazione. Se trova errori nel codice, il riquadro **Elenco errori** li elenca; fai doppio clic su un errore per raggiungerlo.
+1. Scegli **Compila > Compila soluzione**, oppure premi F8. Il riquadro **Output** mostra che cosa fa la compilazione. Se trova errori nel codice, il riquadro **Elenco errori** li elenca; fai doppio clic su un errore per raggiungerlo.
 2. Scegli **Debug > Esegui senza debugger**, oppure premi Ctrl+F5. Il programma si avvia.
 3. Premi F5 per eseguirlo invece nel debugger. [Debug](debugging.md) mostra che cosa puoi fare lì.
 
 ## Aprire un progetto che hai già {#open-a-project-you-already-have}
 
-Scegli **File > Apri > Progetto/Soluzione** e seleziona una soluzione o un file di progetto. I progetti devono essere [in stile SDK](projects.md#sdk-style); converti prima quelli più vecchi.
+Scegli **File > Apri > Progetto/soluzione** e seleziona una soluzione o un file di progetto. I progetti devono essere [in stile SDK](projects.md#sdk-style); converti prima quelli più vecchi.
 
 Se la cartella è nuova per OpenDevelop, l'IDE chiede prima se la consideri attendibile. Compilare un progetto, aprire un designer o eseguire un analizzatore può eseguire codice di quella cartella, quindi scegli **Considera attendibile la cartella** solo se sai da dove proviene. Altrimenti scegli **Modalità con restrizioni**: puoi leggere e modificare i file, con una colorazione di base, ma non compilare, eseguire, fare il debug o eseguire test.
 
@@ -47,4 +47,4 @@ Una soluzione che crei in OpenDevelop è attendibile: ho creato un progetto cons
 - Un altro progetto: fai clic con il pulsante destro sulla soluzione e scegli **Aggiungi**.
 - Un pacchetto NuGet: scegli **Progetto > Gestisci pacchetti**.
 
-Se la soluzione contiene più progetti eseguibili, seleziona quello da avviare nel riquadro **Progetti** e scegli **Progetto > Imposta come Progetto Iniziale**.
+Se la soluzione contiene più progetti eseguibili, seleziona quello da avviare nel riquadro **Progetti** e scegli **Progetto > Imposta come progetto di avvio**.

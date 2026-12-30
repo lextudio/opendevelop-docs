@@ -2272,7 +2272,7 @@
     <unit id="u-c9046f7a37ad" name="description" its:tool="Claude Opus 5.6" lx:written="58963fce78a3">
       <segment state="translated">
         <source>What the free and open-source OpenDevelop IDE does for C# and <mrk id="m1" translate="no">.NET</mrk> developers on Windows, macOS and Ubuntu, and what comes as a separate add-in.</source>
-        <target>Mitä ilmainen ja avoimen lähdekoodin OpenDevelop-IDE tarjoaa C#- ja <mrk id="m1" translate="no">.NET</mrk>-kehittäjille Windowsissa, macOS:ssä ja Ubuntussa, ja mitä on saatavana erillisenä lisäosana.</target>
+        <target>Mitä ilmainen ja avoimen lähdekoodin OpenDevelop-IDE tarjoaa C#- ja <mrk id="m1" translate="no">.NET</mrk>-kehittäjille Windowsissa, macOS:ssä ja Ubuntussa, ja mitä on saatavana erillisenä apuohjelmana.</target>
       </segment>
     </unit>
     <unit id="u-f670976e39ee" name="#features" its:tool="Claude Opus 5.6" lx:written="2d3f0ce9b1f4">
@@ -2392,13 +2392,13 @@
     <unit id="u-2e76ae7ac3ee" name="#as-separate-add-ins" its:tool="Claude Opus 5.6" lx:written="297d4241e7d1">
       <segment state="translated">
         <source>As separate add-ins</source>
-        <target>Erillisinä lisäosina</target>
+        <target>Erillisinä apuohjelmina</target>
       </segment>
     </unit>
     <unit id="u-9c3c21f9b3cc" name="as-separate-add-ins/80a9d9435637" its:tool="Claude Opus 5.6" lx:written="da3708bf7847">
       <segment state="translated">
         <source>A profiler, code coverage, class diagrams, an HTTP client and more are [extra AddIns](../manual/extra-addins.md). They are less stable than the parts in the box; that page says what works.</source>
-        <target>Profiloija, koodikattavuus, luokkakaaviot, HTTP-asiakas ja paljon muuta ovat [ylimääräisiä lisäosia](../manual/extra-addins.md). Ne eivät ole yhtä vakaita kuin mukana tulevat osat; sivu kertoo, mikä toimii.</target>
+        <target>Profiloija, koodikattavuus, luokkakaaviot, HTTP-asiakas ja paljon muuta ovat [ylimääräisiä apuohjelmia](../manual/extra-addins.md). Ne eivät ole yhtä vakaita kuin mukana tulevat osat; sivu kertoo, mikä toimii.</target>
       </segment>
     </unit>
     <unit id="u-0f564de4a5f9" name="#what-it-is-not" its:tool="Claude Opus 5.6" lx:written="16ffb1312a2c">
@@ -3208,7 +3208,7 @@
     <unit id="u-3d92e0b1ef54" name="on-the-ipad/d8019668865f" its:tool="Claude Opus 5.6" lx:written="ade815b4cad5">
       <segment state="translated">
         <source>On an iPad, everything has to run in one app. So there are no designers, no F# projects, no unit tests, no Hot Reload and no Chat, and you cannot install AddIns.</source>
-        <target>iPadissa kaiken on toimittava yhdessä sovelluksessa. Siksi suunnittelijoita, F#-projekteja, yksikkötestejä, Hot Reloadia ja Keskustelua ei ole, etkä voi asentaa lisäosia.</target>
+        <target>iPadissa kaiken on toimittava yhdessä sovelluksessa. Siksi suunnittelijoita, F#-projekteja, yksikkötestejä, Hot Reloadia ja Keskustelua ei ole, etkä voi asentaa apuohjelmia.</target>
       </segment>
     </unit>
     <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Opus 5.6" lx:written="201d9b338990">
@@ -3432,7 +3432,7 @@
     <unit id="u-64fe521d7c2f" name="what-stayed/ab62a9828a11" its:tool="Claude Opus 5.6" lx:written="1a5a9da88375">
       <segment state="translated">
         <source>The workbench with its pads, the AvalonEdit editor, the WPF and Windows Forms designers, and a program that grows with add-ins. It is still free and open source.</source>
-        <target>Työympäristö paneeleineen, AvalonEdit-editori, WPF- ja Windows Forms -suunnittelijat sekä ohjelma, joka laajenee lisäosilla. Se on edelleen ilmainen ja avointa lähdekoodia.</target>
+        <target>Työympäristö paneeleineen, AvalonEdit-editori, WPF- ja Windows Forms -suunnittelijat sekä ohjelma, joka laajenee apuohjelmilla. Se on edelleen ilmainen ja avointa lähdekoodia.</target>
       </segment>
     </unit>
     <unit id="u-20af1330ee88" name="#what-changed" its:tool="Claude Opus 5.6" lx:written="8cbec3c99162">
@@ -3480,7 +3480,7 @@
     <unit id="u-d3cf63c96c48" name="what-changed/3789b3a8416d" its:tool="Claude Opus 5.6" lx:written="56e445152828">
       <segment state="translated">
         <source>| Add-in API | The AddIn tree | [OpenDevelop.Extensibility](../extensibility/README.md); the AddIn tree is deprecated |</source>
-        <target>| Lisäosien ohjelmointirajapinta | AddIn-puu | [OpenDevelop.Extensibility](../extensibility/README.md); AddIn-puu on vanhentunut |</target>
+        <target>| Apuohjelmien ohjelmointirajapinta | AddIn-puu | [OpenDevelop.Extensibility](../extensibility/README.md); AddIn-puu on vanhentunut |</target>
       </segment>
     </unit>
     <unit id="u-2d2c328eae0b" name="#before-you-switch" its:tool="Claude Opus 5.6" lx:written="06b653286ef6">
@@ -3498,7 +3498,7 @@
     <unit id="u-25b2e121f047" name="before-you-switch/2339bb103b45" its:tool="Claude Opus 5.6" lx:written="7221b9409271">
       <segment state="translated">
         <source>An add-in for SharpDevelop needs changes. See [Moving from the AddIn-tree API](../<mrk id="m1" translate="no">extensibility/from</mrk>-addin-<mrk id="m2" translate="no">tree.md</mrk>).</source>
-        <target>SharpDevelopin lisäosa vaatii muutoksia. Katso [Siirtyminen AddIn-puun rajapinnasta](../<mrk id="m1" translate="no">extensibility/from</mrk>-addin-<mrk id="m2" translate="no">tree.md</mrk>).</target>
+        <target>SharpDevelopin apuohjelma vaatii muutoksia. Katso [Siirtyminen AddIn-puun rajapinnasta](../<mrk id="m1" translate="no">extensibility/from</mrk>-addin-<mrk id="m2" translate="no">tree.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-839ed60f14a3" name="before-you-switch/15f97b39990b" its:tool="Claude Opus 5.6" lx:written="3718129c6b97">
@@ -4525,13 +4525,13 @@
     <unit id="u-4cb0a3e55b27" name="features.title/379f16213ffd" its:tool="Claude Opus 5.6" lx:written="9bcfe12c992f">
       <segment state="translated">
         <source>Add-ins</source>
-        <target>Lisäosat</target>
+        <target>Apuohjelmat</target>
       </segment>
     </unit>
     <unit id="u-f401d695af67" name="features.details/5b44d34d6b92" its:tool="Claude Opus 5.6" lx:written="28887337345d">
       <segment state="translated">
         <source>Write your own with a documented API, and install more from the AddIn Manager.</source>
-        <target>Kirjoita omia lisäosia dokumentoidulla ohjelmointirajapinnalla ja asenna lisää Lisäosien hallinnasta.</target>
+        <target>Kirjoita omia apuohjelmia dokumentoidulla ohjelmointirajapinnalla ja asenna lisää Apuohjelmien hallinnasta.</target>
       </segment>
     </unit>
     <unit id="u-63181a05d8e6" name="#documentation" its:tool="Claude Opus 5.6" lx:written="0cb12fb4cd51">
@@ -4549,7 +4549,7 @@
     <unit id="u-e8c1684eebd6" name="documentation/c3a6e547f548" its:tool="Claude Opus 5.6" lx:written="e2394baabf31">
       <segment state="translated">
         <source>[Extensibility](<mrk id="m1" translate="no">extensibility/README.md</mrk>): guides, samples and the API reference for writing add-ins.</source>
-        <target>[Laajennettavuus](<mrk id="m1" translate="no">extensibility/README.md</mrk>): oppaita, esimerkkejä ja rajapintaviite lisäosien kirjoittamiseen.</target>
+        <target>[Laajennettavuus](<mrk id="m1" translate="no">extensibility/README.md</mrk>): oppaita, esimerkkejä ja rajapintaviite apuohjelmien kirjoittamiseen.</target>
       </segment>
     </unit>
     <unit id="u-0c710cc75061" name="documentation/6062352ec3d2" its:tool="Claude Opus 5.6" lx:written="0466c1f52793">
@@ -4641,7 +4641,7 @@
     <unit id="u-e943b918da58" name="tutorials/28f3b51274b1" its:tool="Claude Opus 5.6" lx:written="394dce5f0788">
       <segment state="translated">
         <source>[Walkthroughs](<mrk id="m1" translate="no">walkthroughs.md</mrk>): short guides for C#, desktop, web and mobile programs, debugging, Git, Chat and add-ins.</source>
-        <target>[Opastukset](<mrk id="m1" translate="no">walkthroughs.md</mrk>): lyhyitä oppaita C#:sta, työpöytä-, verkko- ja mobiiliohjelmista, virheenkorjauksesta, Gitistä, Keskustelusta ja lisäosista.</target>
+        <target>[Opastukset](<mrk id="m1" translate="no">walkthroughs.md</mrk>): lyhyitä oppaita C#:sta, työpöytä-, verkko- ja mobiiliohjelmista, virheenkorjauksesta, Gitistä, Keskustelusta ja apuohjelmista.</target>
       </segment>
     </unit>
     <unit id="u-5fc447f5dff0" name="#everyday-work" its:tool="Claude Opus 5.6" lx:written="3bccdbffea9c">
@@ -4689,13 +4689,13 @@
     <unit id="u-40545c161fc0" name="setting-up-the-ide/c7b9e001dcd6" its:tool="Claude Opus 5.6" lx:written="89d00244230e">
       <segment state="translated">
         <source>[AddIns](<mrk id="m1" translate="no">addins.md</mrk>): install, update and remove AddIns with the AddIn Manager.</source>
-        <target>[Lisäosat](<mrk id="m1" translate="no">addins.md</mrk>): asenna, päivitä ja poista lisäosia Lisäosien hallinnassa.</target>
+        <target>[Apuohjelmat](<mrk id="m1" translate="no">addins.md</mrk>): asenna, päivitä ja poista apuohjelmia Apuohjelmien hallinnassa.</target>
       </segment>
     </unit>
     <unit id="u-a15a724ea9f2" name="setting-up-the-ide/3d919974d884" its:tool="Claude Opus 5.6" lx:written="723901517da8">
       <segment state="translated">
         <source>[Extra AddIns (preview)](extra-<mrk id="m1" translate="no">addins.md</mrk>): the AddIns of the opendevelop-addins repository.</source>
-        <target>[Ylimääräiset lisäosat (esiversio)](extra-<mrk id="m1" translate="no">addins.md</mrk>): opendevelop-addins-säilön lisäosat.</target>
+        <target>[Ylimääräiset apuohjelmat (esiversio)](extra-<mrk id="m1" translate="no">addins.md</mrk>): opendevelop-addins-säilön apuohjelmat.</target>
       </segment>
     </unit>
     <unit id="u-95e2864caf99" name="setting-up-the-ide/d7ff6396a5f2" its:tool="Claude Opus 5.6" lx:written="0157e66df7cb">
@@ -4899,19 +4899,19 @@
     <unit id="u-603c44ac6d12" name="other-tools/66d5c6318fbc" its:tool="Claude Opus 5.6" lx:written="3b8d5841a445">
       <segment state="translated">
         <source>[Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>): see Cloud Run services and logs, and deploy to Cloud Run with `<mrk id="m2" translate="no">gcloud</mrk>` (preview AddIn).</source>
-        <target>[Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>): katso Cloud Runin palveluita ja lokeja ja ota sovelluksia käyttöön Cloud Runissa komennolla `<mrk id="m2" translate="no">gcloud</mrk>` (lisäosan esiversio).</target>
+        <target>[Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>): katso Cloud Runin palveluita ja lokeja ja ota sovelluksia käyttöön Cloud Runissa komennolla `<mrk id="m2" translate="no">gcloud</mrk>` (apuohjelman esiversio).</target>
       </segment>
     </unit>
     <unit id="u-0af396abdf17" name="other-tools/cbcae34af905" its:tool="Claude Opus 5.6" lx:written="6123aa2b58bb">
       <segment state="translated">
         <source>[AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>): see Lambda functions and logs, and deploy to Lambda with `dotnet lambda` (preview AddIn).</source>
-        <target>[AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>): katso Lambda-funktioita ja lokeja ja ota funktioita käyttöön Lambdassa komennolla `dotnet lambda` (lisäosan esiversio).</target>
+        <target>[AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>): katso Lambda-funktioita ja lokeja ja ota funktioita käyttöön Lambdassa komennolla `dotnet lambda` (apuohjelman esiversio).</target>
       </segment>
     </unit>
     <unit id="u-60995058c043" name="other-tools/0e5b6c5896dd" its:tool="Claude Opus 5.6" lx:written="286ff34ad615">
       <segment state="translated">
         <source>[Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>): create and run Azure Functions projects locally with Core Tools (preview AddIn).</source>
-        <target>[Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>): luo Azure Functions -projekteja ja suorita niitä paikallisesti Core Toolsilla (lisäosan esiversio).</target>
+        <target>[Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>): luo Azure Functions -projekteja ja suorita niitä paikallisesti Core Toolsilla (apuohjelman esiversio).</target>
       </segment>
     </unit>
     <unit id="u-4ff9a56a6f38" name="#fix-problems" its:tool="Claude Opus 5.6" lx:written="997daa30e800">
@@ -5001,7 +5001,7 @@
     <unit id="u-775c4e4abb3a" name="getting-help/5ab02efed713" its:tool="Claude Opus 5.6" lx:written="2a9bf907e041">
       <segment state="translated">
         <source>Questions, ideas and bug reports are all welcome as [GitHub issues](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/issues).</mrk> Say which version you use, from **Help &gt; About**, and which operating system.</source>
-        <target>Kysymykset, ideat ja virheilmoitukset ovat kaikki tervetulleita [GitHub-issueina](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/issues).</mrk> Kerro, mitä versiota käytät (katso **Ohje &gt; Tietoja Ohjelmasta**) ja mikä käyttöjärjestelmä sinulla on.</target>
+        <target>Kysymykset, ideat ja virheilmoitukset ovat kaikki tervetulleita [GitHub-issueina](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/issues).</mrk> Kerro, mitä versiota käytät (katso **Ohje &gt; Tietoja ohjelmasta**) ja mikä käyttöjärjestelmä sinulla on.</target>
       </segment>
     </unit>
     <unit id="u-ec96a9700afb" name="#conventions" its:tool="Claude Opus 5.6" lx:written="b6b9f3d0c4c2">
@@ -7041,43 +7041,43 @@
     <unit id="u-2bfde7f2efa3" name="commands/e3c9e62e610f" its:tool="Claude Opus 5.6" lx:written="9a063e426922">
       <segment state="translated">
         <source>| Start in the debugger | **Debug &gt; Run** | F5 |</source>
-        <target>| Käynnistä virheenkorjaimessa | **Virheenkorjaus &gt; Aja** | F5 |</target>
+        <target>| Käynnistä virheenkorjaimessa | **Virheenkorjaus &gt; Suorita** | F5 |</target>
       </segment>
     </unit>
     <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="3f741bb60a60">
       <segment state="translated">
         <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
-        <target>| Käynnistä ilman virheenkorjainta | **Virheenkorjaus &gt; Aja ilman virheenkorjausta** | Ctrl+F5 |</target>
+        <target>| Käynnistä ilman virheenkorjainta | **Virheenkorjaus &gt; Suorita ilman virheenkorjausta** | Ctrl+F5 |</target>
       </segment>
     </unit>
     <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="99a5ac9182b5">
       <segment state="translated">
         <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
-        <target>| Aseta tai poista keskeytyskohta | **Virheenkorjaus &gt; Vaihda keskeytyskohta** | F7 |</target>
+        <target>| Aseta tai poista keskeytyskohta | **Virheenkorjaus &gt; Lisää tai poista keskeytyskohta** | F7 |</target>
       </segment>
     </unit>
     <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="65284a95481e">
       <segment state="translated">
         <source>| Run the line | **Debug &gt; Step over** | F10 |</source>
-        <target>| Suorita rivi | **Virheenkorjaus &gt; Astu yli** | F10 |</target>
+        <target>| Suorita rivi | **Virheenkorjaus &gt; Askella yli** | F10 |</target>
       </segment>
     </unit>
     <unit id="u-6446d9abf358" name="commands/d20253fde43e" its:tool="Claude Opus 5.6" lx:written="8af50a01f7b0">
       <segment state="translated">
         <source>| Go into the method it calls | **Debug &gt; Step into** | F11 |</source>
-        <target>| Siirry metodiin, jota rivi kutsuu | **Virheenkorjaus &gt; Astu sisään** | F11 |</target>
+        <target>| Siirry metodiin, jota rivi kutsuu | **Virheenkorjaus &gt; Askella sisään** | F11 |</target>
       </segment>
     </unit>
     <unit id="u-20a2f0f3d9b5" name="commands/a356ec82f98b" its:tool="Claude Opus 5.6" lx:written="a89cb85722a1">
       <segment state="translated">
         <source>| Finish the method and stop in its caller | **Debug &gt; Step out** | Shift+F11 |</source>
-        <target>| Suorita metodi loppuun ja pysähdy sen kutsujaan | **Virheenkorjaus &gt; Astu ulos** | Vaihto+F11 |</target>
+        <target>| Suorita metodi loppuun ja pysähdy sen kutsujaan | **Virheenkorjaus &gt; Askella ulos** | Vaihto+F11 |</target>
       </segment>
     </unit>
     <unit id="u-4ae368ccb789" name="commands/2c40b3942903" its:tool="Claude Opus 5.6" lx:written="043944b1dc10">
       <segment state="translated">
         <source>| Run to the next breakpoint | **Debug &gt; Continue debugging** | F5 |</source>
-        <target>| Suorita seuraavaan keskeytyskohtaan | **Virheenkorjaus &gt; Jatka koodin ajoa** | F5 |</target>
+        <target>| Suorita seuraavaan keskeytyskohtaan | **Virheenkorjaus &gt; Jatka virheenkorjausta** | F5 |</target>
       </segment>
     </unit>
     <unit id="u-389da9451f9c" name="commands/c3b364387db9" its:tool="Claude Opus 5.6" lx:written="710381eedc0e">
@@ -7101,7 +7101,7 @@
     <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="7ef717e9b320">
       <segment state="translated">
         <source>While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.</source>
-        <target>Kun ohjelma on pysähtynyt, editorin pikavalikossa ovat myös komennot **Aja kohdistimeen asti** ja **Aseta nykyinen lause**.</target>
+        <target>Kun ohjelma on pysähtynyt, editorin pikavalikossa ovat myös komennot **Suorita kohdistimeen asti** ja **Aseta nykyinen lause**.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="24774dde4c25">
@@ -7191,7 +7191,7 @@
     <unit id="u-2a5c26a05eca" name="look-at-the-program/93e1e13b0dfb" its:tool="Claude Opus 5.6" lx:written="aec40cfa8d76">
       <segment state="translated">
         <source>| **Loaded modules** | The assemblies that are loaded |</source>
-        <target>| **Moduulit** | Ladatut kokoonpanot |</target>
+        <target>| **Ladatut moduulit** | Ladatut kokoonpanot |</target>
       </segment>
     </unit>
     <unit id="u-d802d387c636" name="#choose-what-f5-starts" its:tool="Claude Opus 5.6" lx:written="eadadbc6c43d">
@@ -7209,7 +7209,7 @@
     <unit id="u-0bd497959341" name="choose-what-f5-starts/8750ea3ec8d3" its:tool="Claude Opus 5.6" lx:written="dcb491c2a39a">
       <segment state="translated">
         <source>A folder that you [open without a solution](<mrk id="m1" translate="no">projects.md</mrk>#open-a-folder) can be debugged through its `<mrk id="m2" translate="no">.vscode/launch.json</mrk>`. I tried one `<mrk id="m3" translate="no">node</mrk>` configuration: the toolbar's **Run** button started the program with its `<mrk id="m4" translate="no">args</mrk>` and stopped at a breakpoint. This needs <mrk id="m5" translate="no">Node.js</mrk>. Other configuration types were not tried.</source>
-        <target>Kansiolle, jonka [avaat ilman ratkaisua](<mrk id="m1" translate="no">projects.md</mrk>#open-a-folder), voi tehdä virheenkorjauksen kansion tiedoston `<mrk id="m2" translate="no">.vscode/launch.json</mrk>` avulla. Kokeilin yhtä `<mrk id="m3" translate="no">node</mrk>`-määritystä: työkalurivin **Aja**-painike käynnisti ohjelman sen argumenteilla (`<mrk id="m4" translate="no">args</mrk>`), ja ohjelma pysähtyi keskeytyskohtaan. Tämä vaatii <mrk id="m5" translate="no">Node.js</mrk>:n. Muita määritystyyppejä ei ole kokeiltu.</target>
+        <target>Kansiolle, jonka [avaat ilman ratkaisua](<mrk id="m1" translate="no">projects.md</mrk>#open-a-folder), voi tehdä virheenkorjauksen kansion tiedoston `<mrk id="m2" translate="no">.vscode/launch.json</mrk>` avulla. Kokeilin yhtä `<mrk id="m3" translate="no">node</mrk>`-määritystä: työkalurivin **Suorita**-painike käynnisti ohjelman sen argumenteilla (`<mrk id="m4" translate="no">args</mrk>`), ja ohjelma pysähtyi keskeytyskohtaan. Tämä vaatii <mrk id="m5" translate="no">Node.js</mrk>:n. Muita määritystyyppejä ei ole kokeiltu.</target>
       </segment>
     </unit>
     <unit id="u-0ad9e2e5037e" name="#debug-something-that-already-runs" its:tool="Claude Opus 5.6" lx:written="65d6e15f5c7b">
@@ -7221,7 +7221,7 @@
     <unit id="u-df6209ffd538" name="debug-something-that-already-runs/952057c1309f" its:tool="Claude Opus 5.6" lx:written="84ee256aa3d7">
       <segment state="translated">
         <source>**Debug &gt; Attach to Process** connects the debugger to a running <mrk id="m1" translate="no">.NET</mrk> program. **Debug &gt; Debug executable** starts a program that is not part of the solution. You can also attach while you already debug a program.</source>
-        <target>**Virheenkorjaus &gt; Liity prosessiin** yhdistää virheenkorjaimen käynnissä olevaan <mrk id="m1" translate="no">.NET</mrk>-ohjelmaan. **Virheenkorjaus &gt; Debugaa suoritettavaa tiedostoa** käynnistää ohjelman, joka ei kuulu ratkaisuun. Voit liittyä prosessiin myös silloin, kun teet jo virheenkorjausta toiselle ohjelmalle.</target>
+        <target>**Virheenkorjaus &gt; Liity prosessiin** yhdistää virheenkorjaimen käynnissä olevaan <mrk id="m1" translate="no">.NET</mrk>-ohjelmaan. **Virheenkorjaus &gt; Suorita ohjelmatiedosto virheenkorjaimessa** käynnistää ohjelman, joka ei kuulu ratkaisuun. Voit liittyä prosessiin myös silloin, kun teet jo virheenkorjausta toiselle ohjelmalle.</target>
       </segment>
     </unit>
     <unit id="u-757e570f642b" name="debug-something-that-already-runs/53f8e666ebd1" its:tool="Claude Opus 5.6" lx:written="0f16bce8618f">
@@ -7347,13 +7347,13 @@
     <unit id="u-53bf1ba6f1ae" name="decompiled-code/6155731e4e8f" its:tool="Claude Opus 5.6" lx:written="265f31623ef8">
       <segment state="translated">
         <source>You can also right-click a library in the **Loaded modules** window and choose **Open Decompiled Code**. See [Read an assembly without its source](<mrk id="m1" translate="no">assemblies.md</mrk>).</source>
-        <target>Voit myös napsauttaa kirjastoa **Moduulit**-ikkunassa hiiren kakkospainikkeella ja valita **Avaa takaisinkäännetty koodi**. Katso [Lue kokoonpanoa ilman sen lähdekoodia](<mrk id="m1" translate="no">assemblies.md</mrk>).</target>
+        <target>Voit myös napsauttaa kirjastoa **Ladatut moduulit**-ikkunassa hiiren kakkospainikkeella ja valita **Avaa takaisinkäännetty koodi**. Katso [Lue kokoonpanoa ilman sen lähdekoodia](<mrk id="m1" translate="no">assemblies.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-2531f09eceed" name="decompiled-code/3498aba784f4" its:tool="Claude Opus 5.6" lx:written="15843af0abba">
       <segment state="translated">
         <source>**Step Into** goes into the code of a library only when **Use 'Just My Code' feature for stepping** is off in **Tools &gt; Options &gt; Debugging**. It is on by default, and then **Step Into** stays in your own code. With the option off, the debugger also stops in small helpers of .NET; **Step Out** brings you back.</source>
-        <target>**Astu sisään** siirtyy kirjaston koodiin vain, kun **Käytä askelluksessa Just My Code -ominaisuutta** on poissa käytöstä kohdassa **Työkalut &gt; Asetukset &gt; Virheenkorjaus**. Se on oletuksena käytössä, ja silloin **Astu sisään** pysyy omassa koodissasi. Kun asetus on poissa käytöstä, virheenkorjain pysähtyy myös .NETin pieniin apumetodeihin; **Astu ulos** tuo sinut takaisin.</target>
+        <target>**Askella sisään** siirtyy kirjaston koodiin vain, kun **Käytä askelluksessa Just My Code -ominaisuutta** on poissa käytöstä kohdassa **Työkalut &gt; Asetukset &gt; Virheenkorjaus**. Se on oletuksena käytössä, ja silloin **Askella sisään** pysyy omassa koodissasi. Kun asetus on poissa käytöstä, virheenkorjain pysähtyy myös .NETin pieniin apumetodeihin; **Askella ulos** tuo sinut takaisin.</target>
       </segment>
     </unit>
     <unit id="u-708e87b97888" name="decompiled-code/5f595a5899c8" its:tool="Claude Opus 5.6" lx:written="c9eb714b4a4b">
@@ -7419,7 +7419,7 @@
     <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="4625aeaf090b">
       <segment state="translated">
         <source>The **Callstack** window then shows the calls of both languages in one list. The local variables and parameters of C++ functions are shown with their structures, and **Step into**, **Step over** and **Step out** go from C# into C++ and back.</source>
-        <target>**Kutsupino**-ikkuna näyttää sitten molempien kielten kutsut yhdessä luettelossa. C++-funktioiden paikalliset muuttujat ja parametrit näkyvät rakenteineen, ja **Astu sisään**, **Astu yli** ja **Astu ulos** siirtyvät C#:sta C++:aan ja takaisin.</target>
+        <target>**Kutsupino**-ikkuna näyttää sitten molempien kielten kutsut yhdessä luettelossa. C++-funktioiden paikalliset muuttujat ja parametrit näkyvät rakenteineen, ja **Askella sisään**, **Askella yli** ja **Askella ulos** siirtyvät C#:sta C++:aan ja takaisin.</target>
       </segment>
     </unit>
     <unit id="u-b1b34e285d34" name="native-code/07720947922e" its:tool="Claude Opus 5.6" lx:written="c6979f0bcc89">
@@ -7527,7 +7527,7 @@
     <unit id="u-e827fdf68657" name="more-debugger-windows/3164f1121ab3" its:tool="Claude Opus 5.6" lx:written="d36559826248">
       <segment state="translated">
         <source>**More windows.** **Autos**, **Parallel Stacks**, **Memory**, **Registers** and **Disassembly** are new. **QuickWatch** (Shift+F9) evaluates an expression and follows it while you step. In the **Threads** window you can freeze and switch threads, and flag the ones that you want to find again; I did not try flags.</source>
-        <target>**Lisää ikkunoita.** **Automaattiset**, **Rinnakkaiset pinot**, **Muisti**, **Rekisterit** ja **Konekielinen koodi** ovat uusia. **Pikavalvonta** (Vaihto+F9) laskee lausekkeen arvon ja seuraa sitä askelluksen aikana. **Säikeet**-ikkunassa voit jäädyttää säikeitä, vaihtaa säiettä ja merkitä lipulla säikeet, jotka haluat löytää uudelleen; lippuja en kokeillut.</target>
+        <target>**Lisää ikkunoita.** **Automaattiset**, **Rinnakkaiset pinot**, **Muisti**, **Rekisterit** ja **Konekielinen koodi** ovat uusia. **Pikatarkkailu** (Vaihto+F9) laskee lausekkeen arvon ja seuraa sitä askelluksen aikana. **Säikeet**-ikkunassa voit jäädyttää säikeitä, vaihtaa säiettä ja merkitä lipulla säikeet, jotka haluat löytää uudelleen; lippuja en kokeillut.</target>
       </segment>
     </unit>
     <unit id="u-bb37b5292171" name="more-debugger-windows/16b476bd5b09" its:tool="Claude Opus 5.6" lx:written="12d96fc4e756">
@@ -7539,7 +7539,7 @@
     <unit id="u-a2642a6bda01" name="more-debugger-windows/27ec9e817ebc" its:tool="Claude Opus 5.6" lx:written="a260aee6d253">
       <segment state="translated">
         <source>**Parallel Watch** shows the values of your expressions in every call of the current method, on all threads.</source>
-        <target>**Rinnakkainen seuranta** näyttää lausekkeidesi arvot nykyisen metodin jokaisessa kutsussa kaikissa säikeissä.</target>
+        <target>**Rinnakkainen tarkkailu** näyttää lausekkeidesi arvot nykyisen metodin jokaisessa kutsussa kaikissa säikeissä.</target>
       </segment>
     </unit>
     <unit id="u-8f47cbec3ffd" name="more-debugger-windows/24645c26fd77" its:tool="Claude Opus 5.6" lx:written="932e130b4aa4">
@@ -7563,13 +7563,13 @@
     <unit id="u-bd62fe0ef333" name="more-debugger-windows/63fb898ec4a5" its:tool="Claude Opus 5.6" lx:written="194ca7898345">
       <segment state="translated">
         <source>**Console programs in the Terminal.** A console program that you debug runs in the **Terminal** pad, where you can type its input. The pad stays in front while you debug and after the program ends. To have the output in the **Debug** output instead, turn off **Run console programs in the Terminal window, which takes their input** in **Tools &gt; Options &gt; Debugging**. If the program could not be started, the **Debug** output comes to the front instead, with the reason. I did not try a program that cannot be started.</source>
-        <target>**Konsoliohjelmat terminaalissa.** Konsoliohjelma, jolle teet virheenkorjausta, suoritetaan **Terminaali**-paneelissa, jossa voit kirjoittaa sen syötteen. Paneeli pysyy edessä virheenkorjauksen ajan ja ohjelman päätyttyä. Jos haluat tulosteen sen sijaan **Virheenkorjaus**-tulosteeseen, poista käytöstä **Suorita konsoliohjelmat Pääte-ikkunassa, joka ottaa vastaan niiden syötteen** kohdassa **Työkalut &gt; Asetukset &gt; Virheenkorjaus**. Jos ohjelmaa ei voitu käynnistää, edessä näkyy **Virheenkorjaus**-tuloste, jossa kerrotaan syy. En kokeillut ohjelmaa, jota ei voi käynnistää.</target>
+        <target>**Konsoliohjelmat terminaalissa.** Konsoliohjelma, jolle teet virheenkorjausta, suoritetaan **Terminaali**-paneelissa, jossa voit kirjoittaa sen syötteen. Paneeli pysyy edessä virheenkorjauksen ajan ja ohjelman päätyttyä. Jos haluat tulosteen sen sijaan **Virheenkorjaus**-tulosteeseen, poista käytöstä **Suorita konsoliohjelmat Terminaali-ikkunassa, joka ottaa vastaan niiden syötteen** kohdassa **Työkalut &gt; Asetukset &gt; Virheenkorjaus**. Jos ohjelmaa ei voitu käynnistää, edessä näkyy **Virheenkorjaus**-tuloste, jossa kerrotaan syy. En kokeillut ohjelmaa, jota ei voi käynnistää.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="1772dd744d36">
       <segment state="translated">
         <source>**Change a value.** In the **Local variables** window, give a local a new value. You can also change the members and array elements of an expanded value there. Changing them in **Watch**, **QuickWatch** and the tooltip was not tried.</source>
-        <target>**Muuta arvoa.** Anna paikalliselle muuttujalle uusi arvo **Paikalliset muuttujat** -ikkunassa. Voit muuttaa siellä myös laajennetun arvon jäseniä ja taulukon alkioita. Niiden muuttamista **Tarkkailu**-ikkunassa, **Pikavalvonta**-ikkunassa ja työkaluvihjeessä ei ole kokeiltu.</target>
+        <target>**Muuta arvoa.** Anna paikalliselle muuttujalle uusi arvo **Paikalliset muuttujat** -ikkunassa. Voit muuttaa siellä myös laajennetun arvon jäseniä ja taulukon alkioita. Niiden muuttamista **Tarkkailu**-ikkunassa, **Pikatarkkailu**-ikkunassa ja työkaluvihjeessä ei ole kokeiltu.</target>
       </segment>
     </unit>
     <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="60326790030b">
@@ -7611,7 +7611,7 @@
     <unit id="u-2bad0534c944" name="more-debugger-windows/9dfcffa2ada4" its:tool="Claude Opus 5.6" lx:written="a25f603a0444">
       <segment state="translated">
         <source>**Breakpoints and stepping.** A function breakpoint stops in a method by its name: **Debug &gt; New Function Breakpoint**. A snapshot point records the variables without stopping the program, in the **Snapshots** window. **Debug &gt; Step Into Specific** lists the calls on the line, and you choose the one to step into. **Run to Click** shows an arrow beside a line while the program is paused, and a click runs to it. The option that keeps the other threads suspended while you step was not tried.</source>
-        <target>**Keskeytyskohdat ja askellus.** Funktion keskeytyskohta pysäyttää ohjelman metodiin sen nimen perusteella: **Virheenkorjaus &gt; Uusi funktion keskeytyskohta**. Tilannevedospiste tallentaa muuttujat **Tilannevedokset**-ikkunaan pysäyttämättä ohjelmaa. **Virheenkorjaus &gt; Askella tiettyyn kutsuun** luettelee rivin kutsut, ja valitset niistä sen, johon haluat astua. **Run to Click** näyttää rivin vieressä nuolen, kun ohjelma on keskeytetty, ja napsautus jatkaa suoritusta kyseiselle riville. Asetusta, joka pitää muut säikeet keskeytettyinä askelluksen aikana, ei ole kokeiltu.</target>
+        <target>**Keskeytyskohdat ja askellus.** Funktion keskeytyskohta pysäyttää ohjelman metodiin sen nimen perusteella: **Virheenkorjaus &gt; Uusi funktion keskeytyskohta**. Tilannevedospiste tallentaa muuttujat **Tilannekuvat**-ikkunaan pysäyttämättä ohjelmaa. **Virheenkorjaus &gt; Askella tiettyyn kutsuun** luettelee rivin kutsut, ja valitset niistä sen, johon haluat astua. **Run to Click** näyttää rivin vieressä nuolen, kun ohjelma on keskeytetty, ja napsautus jatkaa suoritusta kyseiselle riville. Asetusta, joka pitää muut säikeet keskeytettyinä askelluksen aikana, ei ole kokeiltu.</target>
       </segment>
     </unit>
     <unit id="u-54dd2e1007fb" name="more-debugger-windows/ddafe671fe88" its:tool="Claude Opus 5.6" lx:written="4ebdf71258e1">
@@ -7641,13 +7641,13 @@
     <unit id="u-5fc6b0052c51" name="more-debugger-windows/7d896d0da4ea" its:tool="Claude Opus 5.6" lx:written="366715e148f1">
       <segment state="translated">
         <source>**Memory dumps.** **Debug &gt; Debug Memory Dump** opens a dump file, so that you can read its threads, stacks and variables. The dump must come from the same operating system and architecture as the IDE. I opened a dump that the .NET runtime wrote when a program crashed (`DOTNET_DbgEnableMiniDump=1`), and one that I saved at a breakpoint with **Debug &gt; Save Dump As**.</source>
-        <target>**Muistivedokset.** **Virheenkorjaus &gt; Virheenkorjaa muistivedos** avaa vedostiedoston, josta voit lukea säikeet, pinot ja muuttujat. Vedoksen on oltava samasta käyttöjärjestelmästä ja arkkitehtuurista kuin IDE. Avasin vedoksen, jonka .NET-suoritusympäristö kirjoitti ohjelman kaatuessa (`DOTNET_DbgEnableMiniDump=1`), ja toisen, jonka tallensin keskeytyskohdassa valitsemalla **Virheenkorjaus &gt; Tallenna vedos nimellä**.</target>
+        <target>**Muistivedokset.** **Virheenkorjaus &gt; Avaa muistivedos virheenkorjaimessa** avaa vedostiedoston, josta voit lukea säikeet, pinot ja muuttujat. Vedoksen on oltava samasta käyttöjärjestelmästä ja arkkitehtuurista kuin IDE. Avasin vedoksen, jonka .NET-suoritusympäristö kirjoitti ohjelman kaatuessa (`DOTNET_DbgEnableMiniDump=1`), ja toisen, jonka tallensin keskeytyskohdassa valitsemalla **Virheenkorjaus &gt; Tallenna vedos nimellä**.</target>
       </segment>
     </unit>
     <unit id="u-94f430f4c77e" name="more-debugger-windows/8b6443342b27" its:tool="Claude Opus 5.6" lx:written="61cdcd006fb1">
       <segment state="translated">
         <source>**Just My Code.** The option in **Tools &gt; Options &gt; Debugging** is on at first. With the option off, **Step Into** goes [into libraries](<mrk id="m1" translate="no">#decompiled</mrk>-code).</source>
-        <target>**Just My Code.** Asetus kohdassa **Työkalut &gt; Asetukset &gt; Virheenkorjaus** on aluksi käytössä. Kun se on poissa käytöstä, **Astu sisään** siirtyy [kirjastoihin](<mrk id="m1" translate="no">#decompiled</mrk>-code).</target>
+        <target>**Just My Code.** Asetus kohdassa **Työkalut &gt; Asetukset &gt; Virheenkorjaus** on aluksi käytössä. Kun se on poissa käytöstä, **Askella sisään** siirtyy [kirjastoihin](<mrk id="m1" translate="no">#decompiled</mrk>-code).</target>
       </segment>
     </unit>
     <unit id="u-9906222f3491" name="#if-a-breakpoint-is-not-hit" its:tool="Claude Opus 5.6" lx:written="62d826fc6e59">
@@ -9671,7 +9671,7 @@
     <unit id="u-cb623d07d429" name="create-the-project/827d642c4b2c" its:tool="Claude Opus 5.6" lx:written="a4d556c47eff">
       <segment state="translated">
         <source>Leave **Create directory for solution** selected, and choose **Create**.</source>
-        <target>Pidä **Luo hakemisto ratkaisulle** valittuna ja valitse **Luo**.</target>
+        <target>Pidä **Luo ratkaisulle kansio** valittuna ja valitse **Luo**.</target>
       </segment>
     </unit>
     <unit id="u-ddbeae6a1ded" name="create-the-project/763263197aa2" its:tool="Claude Opus 5.6" lx:written="98c39091d00e">
@@ -9707,7 +9707,7 @@
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="ba12ef1e359a">
       <segment state="translated">
         <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5. The program starts.</source>
-        <target>Valitse **Virheenkorjaus &gt; Aja ilman virheenkorjausta** tai paina Ctrl+F5. Ohjelma käynnistyy.</target>
+        <target>Valitse **Virheenkorjaus &gt; Suorita ilman virheenkorjausta** tai paina Ctrl+F5. Ohjelma käynnistyy.</target>
       </segment>
     </unit>
     <unit id="u-1e5163a8914e" name="build-and-run/8a26ad2cc7d9" its:tool="Claude Opus 5.6" lx:written="145937a282f1">
@@ -9725,7 +9725,7 @@
     <unit id="u-bf557c7b78d1" name="open-a-project-you-already-have/4fb8c69d7bf8" its:tool="Claude Opus 5.6" lx:written="c01aef1b674c">
       <segment state="translated">
         <source>Choose **File &gt; Open &gt; Project/Solution** and select a solution or a project file. The projects have to be [SDK-style](projects.md#sdk-style); convert older ones first.</source>
-        <target>Valitse **Tiedosto &gt; Avaa &gt; Projekti / Ratkaisu** ja sitten ratkaisu- tai projektitiedosto. Projektien on oltava [SDK-tyylisiä](projects.md#sdk-style); muunna vanhemmat projektit ensin.</target>
+        <target>Valitse **Tiedosto &gt; Avaa &gt; Projekti/ratkaisu** ja sitten ratkaisu- tai projektitiedosto. Projektien on oltava [SDK-tyylisiä](projects.md#sdk-style); muunna vanhemmat projektit ensin.</target>
       </segment>
     </unit>
     <unit id="u-b8ed2614adec" name="open-a-project-you-already-have/85454e7c87f5" its:tool="Claude Opus 5.6" lx:written="a4a20118ca54">
@@ -11477,7 +11477,7 @@
     <unit id="u-b5542bb919d1" name="language-of-the-ide/4509fd50a374" its:tool="Claude Opus 5.6" lx:written="8ef7d77d2f78">
       <segment state="translated">
         <source>Choose the language of the menus and windows in **Tools &gt; Options &gt; General &gt; UI Language**. Besides English there are 21: Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Portugal and Brazil), Romanian, Russian, Spanish (Spain and Mexico), Swedish and Turkish.</source>
-        <target>Valitse valikoiden ja ikkunoiden kieli kohdassa **Työkalut &gt; Asetukset &gt; Yleiset &gt; UI-kieliasetukset**. Englannin lisäksi kieliä on 21: espanja (Espanja ja Meksiko), hollanti, italia, japani, kiina (yksinkertaistettu ja perinteinen), korea, norja, portugali (Portugali ja Brasilia), puola, ranska, romania, ruotsi, saksa, suomi, tšekki, turkki, unkari ja venäjä.</target>
+        <target>Valitse valikoiden ja ikkunoiden kieli kohdassa **Työkalut &gt; Asetukset &gt; Yleiset &gt; Käyttöliittymän kieli**. Englannin lisäksi kieliä on 21: espanja (Espanja ja Meksiko), hollanti, italia, japani, kiina (yksinkertaistettu ja perinteinen), korea, norja, portugali (Portugali ja Brasilia), puola, ranska, romania, ruotsi, saksa, suomi, tšekki, turkki, unkari ja venäjä.</target>
       </segment>
     </unit>
     <unit id="u-2d59ca0a78e8" name="language-of-the-ide/9bb43a6da1db" its:tool="Claude Opus 5.6" lx:written="d525acbb7ae9">
@@ -12475,7 +12475,7 @@
     <unit id="u-9f5bd8fdd95f" name="open-a-solution/7922b815db91" its:tool="Claude Opus 5.6" lx:written="ad241d57b311">
       <segment state="translated">
         <source>Choose **File &gt; Open &gt; Project/Solution** (Ctrl+Shift+O) and select a solution file (`<mrk id="m1" translate="no">.sln</mrk>` or `<mrk id="m2" translate="no">.slnx</mrk>`) or a project file. A project file opens in a solution of its own. To create a new one, see [Your first project](first-<mrk id="m3" translate="no">project.md</mrk>).</source>
-        <target>Valitse **Tiedosto &gt; Avaa &gt; Projekti / Ratkaisu** (Ctrl+Vaihto+O) ja sitten ratkaisutiedosto (`<mrk id="m1" translate="no">.sln</mrk>` tai `<mrk id="m2" translate="no">.slnx</mrk>`) tai projektitiedosto. Projektitiedosto avautuu omaan ratkaisuunsa. Uuden projektin luominen kuvataan sivulla [Ensimmäinen projektisi](first-<mrk id="m3" translate="no">project.md</mrk>).</target>
+        <target>Valitse **Tiedosto &gt; Avaa &gt; Projekti/ratkaisu** (Ctrl+Vaihto+O) ja sitten ratkaisutiedosto (`<mrk id="m1" translate="no">.sln</mrk>` tai `<mrk id="m2" translate="no">.slnx</mrk>`) tai projektitiedosto. Projektitiedosto avautuu omaan ratkaisuunsa. Uuden projektin luominen kuvataan sivulla [Ensimmäinen projektisi](first-<mrk id="m3" translate="no">project.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-771967d8124c" name="#sdk-style" its:tool="Claude Opus 5.6" lx:written="b474d4d55f6e">
@@ -12517,7 +12517,7 @@
     <unit id="u-95ce5a21f5e8" name="sdk-style/4c3966ef7042" its:tool="Claude Opus 5.6" lx:written="432f2d1a1325">
       <segment state="translated">
         <source>C++ projects (`<mrk id="m1" translate="no">.vcxproj</mrk>`) are the exception. They need an AddIn and work on Windows only: see [C++ projects](cpp-<mrk id="m2" translate="no">projects.md</mrk>).</source>
-        <target>C++-projektit (`<mrk id="m1" translate="no">.vcxproj</mrk>`) ovat poikkeus. Ne tarvitsevat lisäosan ja toimivat vain Windowsissa: katso [C++-projektit](cpp-<mrk id="m2" translate="no">projects.md</mrk>).</target>
+        <target>C++-projektit (`<mrk id="m1" translate="no">.vcxproj</mrk>`) ovat poikkeus. Ne tarvitsevat apuohjelman ja toimivat vain Windowsissa: katso [C++-projektit](cpp-<mrk id="m2" translate="no">projects.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-38f6ff031d02" name="#open-a-folder" its:tool="Claude Opus 5.6" lx:written="881f74e60b45">
@@ -12565,7 +12565,7 @@
     <unit id="u-946233cf62f8" name="file-based-apps/b44422959180" its:tool="Claude Opus 5.6" lx:written="da007e5ea938">
       <segment state="translated">
         <source>| Debug the file, with breakpoints | F5, or **Debug File-Based App** in the right-click menu of the editor |</source>
-        <target>| Tee tiedoston virheenkorjaus keskeytyskohtien avulla | F5 tai editorin pikavalikon **Virheenkorjaa tiedostopohjainen sovellus** |</target>
+        <target>| Tee tiedoston virheenkorjaus keskeytyskohtien avulla | F5 tai editorin pikavalikon **Suorita tiedostopohjainen sovellus virheenkorjaimessa** |</target>
       </segment>
     </unit>
     <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude Opus 5.6" lx:written="1427def178af">
@@ -12757,7 +12757,7 @@
     <unit id="u-da3bb2037cba" name="file-properties/a8902bb8dfe2" its:tool="Claude Opus 5.6" lx:written="1d3b2017b4fe">
       <segment state="translated">
         <source>**Custom Tool** and **Custom Tool Namespace** name the tool that makes code from the file, as for [text templates](text-<mrk id="m1" translate="no">templates.md</mrk>).</source>
-        <target>**Mukautettu työkalu** ja **Mukautetun työkalun nimiavaruus** nimeävät työkalun, joka tekee tiedostosta koodia, kuten [tekstimalleissa](text-<mrk id="m1" translate="no">templates.md</mrk>).</target>
+        <target>**Mukautettu työkalu** ja **Mukautetun työkalun nimitila** nimeävät työkalun, joka tekee tiedostosta koodia, kuten [tekstimalleissa](text-<mrk id="m1" translate="no">templates.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-1144aed2abe4" name="file-properties/d65d9615f5af" its:tool="Claude Opus 5.6" lx:written="8a10cb4453df">
@@ -12829,7 +12829,7 @@
     <unit id="u-e877ac7d32e9" name="delete/1a1bbe80f170" its:tool="Claude Opus 5.6" lx:written="e6f605349a36">
       <segment state="translated">
         <source>OpenDevelop keeps your answer. To change it, use **Use recycle bin when deleting files** in **Tools &gt; Options &gt; General &gt; Load/Save**. If the recycle bin does not take a file, the file stays where it is.</source>
-        <target>OpenDevelop muistaa vastauksesi. Voit muuttaa sitä asetuksella **Käytä roskakoria tiedostoja poistettaessa** kohdassa **Työkalut &gt; Asetukset &gt; Yleiset &gt; Lataa / Tallenna**. Jos roskakori ei ota tiedostoa vastaan, tiedosto pysyy paikallaan.</target>
+        <target>OpenDevelop muistaa vastauksesi. Voit muuttaa sitä asetuksella **Käytä roskakoria tiedostoja poistettaessa** kohdassa **Työkalut &gt; Asetukset &gt; Yleiset &gt; Lataus/tallennus**. Jos roskakori ei ota tiedostoa vastaan, tiedosto pysyy paikallaan.</target>
       </segment>
     </unit>
     <unit id="u-a22b277fdde8" name="delete/3c441fa944b9" its:tool="Claude Opus 5.6" lx:written="d52a2533ec6b">
@@ -12919,7 +12919,7 @@
     <unit id="u-bafaf918694c" name="the-startup-project/ccebec804ae1" its:tool="Claude Opus 5.6" lx:written="cc031647804a">
       <segment state="translated">
         <source>The **Run Project** and **Run Project without Debugger** commands in the same menu start one project, whichever is the startup project.</source>
-        <target>Saman valikon komennot **Aja projekti** ja **Suorita projekti ilman debuggeria** käynnistävät yhden projektin riippumatta siitä, mikä on käynnistysprojekti.</target>
+        <target>Saman valikon komennot **Suorita projekti** ja **Suorita projekti ilman virheenkorjausta** käynnistävät yhden projektin riippumatta siitä, mikä on käynnistysprojekti.</target>
       </segment>
     </unit>
     <unit id="u-c862ca2493d2" name="#dockerfile-and-containerfile" its:tool="Claude Opus 5.6" lx:written="facef3aa30ab">
@@ -12985,7 +12985,7 @@
     <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="5043bf1aaf3b">
       <segment state="translated">
         <source>**Open Output Folder** shows where the build writes the program.</source>
-        <target>**Avaa projektin tulostekansio** näyttää, mihin koonti kirjoittaa ohjelman.</target>
+        <target>**Avaa tulostekansio** näyttää, mihin koonti kirjoittaa ohjelman.</target>
       </segment>
     </unit>
     <unit id="u-78f57c753422" name="find-the-files-on-disk/97eeaf0583c4" its:tool="Claude Opus 5.6" lx:written="87e57507f940">
@@ -14081,7 +14081,7 @@
     <unit id="u-6f45eea51b25" name="the-help-menu/e615178ff4b6" its:tool="Claude Opus 5.6" lx:written="e1098a79d30d">
       <segment state="translated">
         <source>| About… | Opens the About window. |</source>
-        <target>| Tietoja Ohjelmasta… | Avaa Tietoja-ikkunan. |</target>
+        <target>| Tietoja ohjelmasta… | Avaa Tietoja-ikkunan. |</target>
       </segment>
     </unit>
     <unit id="u-271e41c32f95" name="the-help-menu/afa82e972653" its:tool="Claude Opus 5.6" lx:written="0d879a5a3459">
@@ -14111,7 +14111,7 @@
     <unit id="u-f71be22c5ba7" name="the-about-window/6a537fbbe199" its:tool="Claude Opus 5.6" lx:written="2df7ed562b7c">
       <segment state="translated">
         <source>**Help &gt; About…** opens **About OpenDevelop**. Its **About** tab says what OpenDevelop is and lists the version, the .NET version, the operating system, the culture, whether the process is 32 or 64 bit, and the memory used. The **Version Info** tab was not opened. Below the tabs it shows the version and the copyright. Quote this window when you report a problem; see [Troubleshooting](troubleshooting.md).</source>
-        <target>**Ohje &gt; Tietoja Ohjelmasta…** avaa ikkunan **Tietoja OpenDevelopista**. Sen **Tietoja**-välilehti kertoo, mikä OpenDevelop on, ja luettelee version, .NET-version, käyttöjärjestelmän, kulttuurin, prosessin bittisyyden (32 tai 64 bittiä) ja käytetyn muistin. Välilehteä **Versiotiedot** ei avattu. Välilehtien alla ikkuna näyttää version ja tekijänoikeustiedot. Liitä tämän ikkunan tiedot mukaan, kun ilmoitat ongelmasta; katso [Vianmääritys](troubleshooting.md).</target>
+        <target>**Ohje &gt; Tietoja ohjelmasta…** avaa ikkunan **Tietoja OpenDevelopista**. Sen **Tietoja**-välilehti kertoo, mikä OpenDevelop on, ja luettelee version, .NET-version, käyttöjärjestelmän, kulttuurin, prosessin bittisyyden (32 tai 64 bittiä) ja käytetyn muistin. Välilehteä **Versiotiedot** ei avattu. Välilehtien alla ikkuna näyttää version ja tekijänoikeustiedot. Liitä tämän ikkunan tiedot mukaan, kun ilmoitat ongelmasta; katso [Vianmääritys](troubleshooting.md).</target>
       </segment>
     </unit>
   </file>
@@ -15101,7 +15101,7 @@
     <unit id="u-5ab84d3ebe4d" name="still-stuck/d9d0bcad8591" its:tool="Claude Opus 5.6" lx:written="b3fa86d83bf3">
       <segment state="translated">
         <source>Open an issue on [GitHub](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/issues).</mrk> Say which version you use, from **Help &gt; About**, which operating system, and what you did. Questions and ideas are welcome there as well.</source>
-        <target>Avaa issue [GitHubissa](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/issues).</mrk> Kerro, mitä versiota käytät (katso **Ohje &gt; Tietoja Ohjelmasta**), mikä käyttöjärjestelmä sinulla on ja mitä teit. Myös kysymykset ja ideat ovat siellä tervetulleita.</target>
+        <target>Avaa issue [GitHubissa](<mrk id="m1" translate="no">https://github.com/lextudio/OpenDevelop/issues).</mrk> Kerro, mitä versiota käytät (katso **Ohje &gt; Tietoja ohjelmasta**), mikä käyttöjärjestelmä sinulla on ja mitä teit. Myös kysymykset ja ideat ovat siellä tervetulleita.</target>
       </segment>
     </unit>
   </file>
@@ -15413,7 +15413,7 @@
     <unit id="u-c9046f7a37ad" name="description" its:tool="Claude Opus 5.6" lx:written="98867ee36772">
       <segment state="translated">
         <source>Learn OpenDevelop step by step, with C#, desktop, web and mobile programs, debugging, Git, Chat and add-ins. The same steps are in the IDE.</source>
-        <target>Opi OpenDevelopia vaihe vaiheelta: C#, työpöytä-, verkko- ja mobiiliohjelmat, virheenkorjaus, Git, Keskustelu ja lisäosat. Samat vaiheet ovat myös IDE:ssä.</target>
+        <target>Opi OpenDevelopia vaihe vaiheelta: C#, työpöytä-, verkko- ja mobiiliohjelmat, virheenkorjaus, Git, Keskustelu ja apuohjelmat. Samat vaiheet ovat myös IDE:ssä.</target>
       </segment>
     </unit>
     <unit id="u-75ee04d2a3fa" name="#walkthroughs" its:tool="Claude Opus 5.6" lx:written="d2c39f867cd8">
@@ -15461,7 +15461,7 @@
     <unit id="u-e67ddaf58b0a" name="in-the-ide/d4ca7421b817" its:tool="Claude Opus 5.6" lx:written="691baf504394">
       <segment state="translated">
         <source>The walkthroughs for a console program, a single file and an add-in were tried on Ubuntu with a test version of <mrk id="m1" translate="no">6.0.0</mrk>. I have not followed the others from start to end.</source>
-        <target>Konsoliohjelman, yksittäisen tiedoston ja lisäosan opastuksia on kokeiltu Ubuntussa version <mrk id="m1" translate="no">6.0.0</mrk> testiversiolla. Muita en ole seurannut alusta loppuun.</target>
+        <target>Konsoliohjelman, yksittäisen tiedoston ja apuohjelman opastuksia on kokeiltu Ubuntussa version <mrk id="m1" translate="no">6.0.0</mrk> testiversiolla. Muita en ole seurannut alusta loppuun.</target>
       </segment>
     </unit>
   </file>

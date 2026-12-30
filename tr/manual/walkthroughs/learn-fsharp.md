@@ -4,7 +4,7 @@
 
 Hemen bir satır deneyin, sonra bir birleşim, iki dosya ve bir kesme noktası içeren küçük bir program yazın.
 
-Bu, IDE’deki **F# öğrenin** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **F# öğrenin** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. F# Interactive'i açın {#interactive}
 
@@ -85,7 +85,7 @@ F#, dosyaları "Projeler" panelindeki sırayla derler; bu yüzden Shapes.fs, Pro
 
 ## 8. Kesme noktasında durun {#breakpoint}
 
-Kesme noktası koymak için \| Circle radius bulunan satırın solundaki kenar boşluğuna tıklayın ve F5 tuşuna basın. Program durunca radius üzerine gelin veya "Yerel değişkenler" paneline (Görünüm > Hata Ayıklama > Yerel değişkenler) bakın. F10 sonraki satıra geçer, F5 devam eder.
+Kesme noktası koymak için \| Circle radius bulunan satırın solundaki kenar boşluğuna tıklayın ve F5 tuşuna basın. Program durunca radius üzerine gelin veya "Yerel Değişkenler" paneline (Görünüm > Hata Ayıklama > Yerel Değişkenler) bakın. F10 sonraki satıra geçer, F5 devam eder.
 
 ## 9. Öğrenmeye devam edin {#more}
 

@@ -4,7 +4,7 @@
 
 Tek tek C# satırlarını proje olmadan çalıştırın ve bir dosyadan kod gönderin.
 
-Bu, IDE’deki **C#'ı hemen deneyin** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **C#'ı hemen deneyin** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. C# Interactive'i açın {#open}
 

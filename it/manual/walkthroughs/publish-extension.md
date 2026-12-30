@@ -24,7 +24,7 @@ Poi segna questo passaggio come completato.
 
 ## 3. Testa il pacchetto {#test}
 
-Apri Strumenti > Gestore Componenti, scegli "Installa da archivio" e seleziona il file. Riavvia OpenDevelop e prova il tuo componente aggiuntivo come faranno i tuoi utenti.
+Apri Strumenti > Gestione componenti aggiuntivi, scegli "Installa da archivio" e seleziona il file. Riavvia OpenDevelop e prova il tuo componente aggiuntivo come faranno i tuoi utenti.
 
 Poi segna questo passaggio come completato.
 
@@ -42,7 +42,7 @@ Poi segna questo passaggio come completato.
 
 ## 5. Spiega agli altri come installarlo {#users}
 
-Gli utenti inseriscono il tuo repository come owner/name in Strumenti > Opzioni > Componenti > Repository attendibili. Il Gestore Componenti offre allora il tuo componente aggiuntivo e i suoi aggiornamenti. Un componente aggiuntivo ha tutti i diritti del suo utente, quindi di' chi sei.
+Gli utenti inseriscono il tuo repository come owner/name in Strumenti > Opzioni > Componenti aggiuntivi > Repository attendibili. Gestione componenti aggiuntivi offre allora il tuo componente aggiuntivo e i suoi aggiornamenti. Un componente aggiuntivo ha tutti i diritti del suo utente, quindi di' chi sei.
 
 Poi segna questo passaggio come completato.
 

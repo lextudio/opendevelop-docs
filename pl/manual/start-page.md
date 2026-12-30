@@ -1,6 +1,6 @@
 # Strona startowa i menu Pomoc
 
-**Strona Startowa** otwiera się, gdy OpenDevelop uruchamia się bez rozwiązania lub pliku do otwarcia. Zawiera listę wcześniej otwieranych rozwiązań. Menu **Pomoc** zawiera linki do stron internetowych projektu, sprawdzanie aktualizacji i okno O programie.
+**Strona startowa** otwiera się, gdy OpenDevelop uruchamia się bez rozwiązania lub pliku do otwarcia. Zawiera listę wcześniej otwieranych rozwiązań. Menu **Pomoc** zawiera linki do stron internetowych projektu, sprawdzanie aktualizacji i okno O programie.
 
 Te części wypróbowano w testowych wersjach 6.0.0 w systemach Windows i macOS (procesor Apple).
 
@@ -11,7 +11,7 @@ Te części wypróbowano w testowych wersjach 6.0.0 w systemach Windows i macOS 
 Strona jest kartą w obszarze dokumentów i składa się z następujących części:
 
 - Baner z logo, nazwą produktu, słowami **The .NET Workbench** i, po prawej stronie, wersją.
-- Pole **Wybierz Projekt**. Zawiera listę ostatnich rozwiązań. Każda pozycja pokazuje nazwę, datę ostatniej zmiany i ścieżkę. Rozwiązania, których nie ma już na dysku, są pomijane.
+- Pole **Wybierz projekt**. Zawiera listę ostatnich rozwiązań. Każda pozycja pokazuje nazwę, datę ostatniej zmiany i ścieżkę. Rozwiązania, których nie ma już na dysku, są pomijane.
 - Przyciski **Otwórz rozwiązanie**, **Nowe rozwiązanie** i **Otwórz repozytorium GitHub...** pod listą. Po zalogowaniu się w [GitHubie](../../manual/github.md) obok nich widać Twoją nazwę.
 - Sekcja **Nauka**. Pokazuje pierwsze nieukończone [przewodniki](walkthroughs.md), tyle, ile zmieści się w oknie. Wybierz przewodnik, aby otworzyć jego kroki w panelu **Przewodniki**, albo **Wszystkie przewodniki**, aby zobaczyć całą listę. Polecenie **Ukryj** usuwa tę sekcję. Aby ją przywrócić, wybierz polecenie **Pomoc > Przewodniki** i zaznacz opcję **Pokaż na stronie startowej** u dołu panelu.
 - U dołu informacja o prawach autorskich i o tym, że OpenDevelop jest udostępniany na licencji MIT.
@@ -40,13 +40,13 @@ Menu zawiera następujące pozycje:
 | Pozycja | Działanie |
 |---|---|
 | Pomoc kontekstowa (F1) | Wyszarzona podczas testu, w którym nic nie było otwarte. W innych sytuacjach nie wypróbowano. |
-| Tematy Pomocy (Alt+F1) | Zgodnie z definicją menu otwiera w przeglądarce adres `https://github.com/lextudio/OpenDevelop/blob/master/README.md`. Tej pozycji nie kliknięto. |
+| Tematy pomocy (Alt+F1) | Zgodnie z definicją menu otwiera w przeglądarce adres `https://github.com/lextudio/OpenDevelop/blob/master/README.md`. Tej pozycji nie kliknięto. |
 | Przewodniki | Otwiera panel ze wszystkimi [przewodnikami](walkthroughs.md). |
 | WWW | Lista linków, zobacz poniżej. |
 | Sprawdź aktualizacje… | Szuka nowszego wydania. Zobacz stronę [Instalacja](installation.md#updates). |
 | O programie... | Otwiera okno O programie. |
 
-OpenDevelop nie ma własnej przeglądarki pomocy: pozycja **Tematy Pomocy** otwiera stronę internetową.
+OpenDevelop nie ma własnej przeglądarki pomocy: pozycja **Tematy pomocy** otwiera stronę internetową.
 
 ### Podmenu WWW {#the-web-submenu}
 

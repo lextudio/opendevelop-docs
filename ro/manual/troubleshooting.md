@@ -4,8 +4,8 @@ Găsiți simptomul, apoi urmați linkul. Fiecare intrare descrie ceva ce se înt
 
 ## Compilarea nu pornește sau eșuează imediat {#the-build-does-not-start-or-it-fails-at-once}
 
-- **Soluția este în Mod restricționat.** O soluție în care OpenDevelop nu are încredere poate fi citită și editată, dar nu poate fi compilată, rulată, depanată sau testată. Alegeți **Unelte > Încredere în spațiul de lucru** pentru a acorda încredere folderului ei. Consultați [Primul dumneavoastră proiect](first-project.md#open-a-project-you-already-have).
-- **Proiectul are nevoie de un .NET mai nou.** Compilarea folosește SDK-ul selectat în **Unelte > Opțiuni > General > .NET SDK**. Dacă proiectul vizează o versiune .NET pe care acest SDK nu o acceptă, selectați alt SDK sau alegeți **Adaugă cale personalizată** pentru unul dintr-un folder. Consultați [Instalarea OpenDevelop](installation.md#choose-the-net-sdk) și [Compilarea](../../manual/building.md).
+- **Soluția este în Mod restricționat.** O soluție în care OpenDevelop nu are încredere poate fi citită și editată, dar nu poate fi compilată, rulată, depanată sau testată. Alegeți **Instrumente > Încredere în spațiul de lucru** pentru a acorda încredere folderului ei. Consultați [Primul dumneavoastră proiect](first-project.md#open-a-project-you-already-have).
+- **Proiectul are nevoie de un .NET mai nou.** Compilarea folosește SDK-ul selectat în **Instrumente > Opțiuni > General > .NET SDK**. Dacă proiectul vizează o versiune .NET pe care acest SDK nu o acceptă, selectați alt SDK sau alegeți **Adaugă cale personalizată** pentru unul dintr-un folder. Consultați [Instalarea OpenDevelop](installation.md#choose-the-net-sdk) și [Compilarea](../../manual/building.md).
 - **Fișierul de proiect este unul vechi.** OpenDevelop acceptă numai proiecte în stil SDK. Consultați [cum recunoașteți și convertiți un proiect vechi](projects.md#sdk-style).
 
 ## Prima compilare durează mult {#the-first-build-takes-a-long-time}
@@ -39,4 +39,4 @@ Limbajul unui fișier este recunoscut după extensie. Verificați-o mai întâi 
 
 ## Tot nu ați găsit soluția {#still-stuck}
 
-Deschideți o problemă (issue) pe [GitHub](https://github.com/lextudio/OpenDevelop/issues). Spuneți ce versiune folosiți, din **Asistență > Despre**, ce sistem de operare și ce ați făcut. Întrebările și ideile sunt și ele binevenite acolo.
+Deschideți o problemă (issue) pe [GitHub](https://github.com/lextudio/OpenDevelop/issues). Spuneți ce versiune folosiți, din **Ajutor > Despre**, ce sistem de operare și ce ați făcut. Întrebările și ideile sunt și ele binevenite acolo.

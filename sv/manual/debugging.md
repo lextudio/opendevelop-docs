@@ -34,13 +34,13 @@ Använd en genomgång för att följa stegen i IDE:n: [Lär dig C#](walkthroughs
 | För att göra detta | Kommando | Kortkommando |
 |---|---|---|
 | Starta i felsökaren | **Felsök > Kör** | F5 |
-| Starta utan felsökaren | **Felsök > Kör utan debugger** | Ctrl+F5 |
+| Starta utan felsökaren | **Felsök > Kör utan felsökare** | Ctrl+F5 |
 | Sätta eller ta bort en brytpunkt | **Felsök > Växla brytpunkt** | F7 |
 | Köra raden | **Felsök > Stega över** | F10 |
 | Gå in i metoden som raden anropar | **Felsök > Stega in** | F11 |
 | Slutföra metoden och stanna i anroparen | **Felsök > Stega ut** | Skift+F11 |
-| Köra till nästa brytpunkt | **Felsök > Fortsätt debuggning** | F5 |
-| Stoppa ett program som körs där det är | **Felsök > Avbryt** | |
+| Köra till nästa brytpunkt | **Felsök > Fortsätt felsökningen** | F5 |
+| Stoppa ett program som körs där det är | **Felsök > Bryt** | |
 | Avsluta programmet | **Felsök > Stoppa process** | Skift+F5 |
 | Avsluta felsökningen och låta programmet köra vidare | **Felsök > Koppla från** | |
 
@@ -64,10 +64,10 @@ De här panelerna finns på menyn **Visa > Felsök**:
 |---|---|
 | **Lokala variabler** | Variablerna i den aktuella metoden |
 | **Bevakning** | Uttryck som du anger |
-| **Anropsstacken** | Anropen som ledde till den aktuella raden; dubbelklicka på ett för att gå till det |
+| **Anropsstack** | Anropen som ledde till den aktuella raden; dubbelklicka på ett för att gå till det |
 | **Trådar** | Programmets trådar |
 | **Konsol** | Utvärderar ett uttryck som du skriver |
-| **Moduler** | Sammansättningarna som har lästs in |
+| **Inlästa moduler** | Sammansättningarna som har lästs in |
 
 ## Välj vad F5 startar {#choose-what-f5-starts}
 
@@ -109,13 +109,13 @@ Felsökaren kan öppna källkoden för ett NuGet-paket med SourceLink, när pake
 Du kan felsöka ett bibliotek utan dess källkod. OpenDevelop dekompilerar det till C#.
 
 1. Pausa programmet, till exempel vid en brytpunkt.
-2. Fönstret **Anropsstacken** utelämnar bibliotekens stackramar. Högerklicka i det och välj **Visa extern kod**. Den dekompilerade stackram där programmet stannade finns alltid i listan.
+2. Fönstret **Anropsstack** utelämnar bibliotekens stackramar. Högerklicka i det och välj **Visa extern kod**. Den dekompilerade stackram där programmet stannade finns alltid i listan.
 3. Dubbelklicka på en av bibliotekets stackramar. Den dekompilerade filen öppnas vid den instruktion som körs.
 4. Sätt brytpunkter i den filen, titta på de lokala variablerna eller stega.
 
 Fliken har ett lås och **[decompiled]** efter namnet, och biblioteket visas i panelen **Projekt**. Du kan läsa koden men inte ändra den. Brytpunkterna nås också när du startar programmet igen. När felsökaren hittar bibliotekets ursprungliga symboler och källkod visar den dem och dekompilerar inte.
 
-Du kan också högerklicka på ett bibliotek i fönstret **Moduler** och välja **Öppna dekompilerad kod**. Se [Läs en sammansättning utan dess källkod](../../manual/assemblies.md).
+Du kan också högerklicka på ett bibliotek i fönstret **Inlästa moduler** och välja **Öppna dekompilerad kod**. Se [Läs en sammansättning utan dess källkod](../../manual/assemblies.md).
 
 **Stega in** går in i ett biblioteks kod endast när **Använd funktionen "Just My Code" vid stegning** är avstängt i **Verktyg > Inställningar > Felsökning**. Det är på som standard, och då stannar **Stega in** i din egen kod. När alternativet är avstängt stannar felsökaren också i små hjälpfunktioner i .NET; **Stega ut** tar dig tillbaka.
 
@@ -136,7 +136,7 @@ På Windows x64 kan en felsökningssession omfatta ett C#-program och de C++-bib
 2. Öppna C#-projektets alternativ med **Projekt > Projektalternativ**. Markera **Felsök även maskinkod (C++, på Windows x64)** på sidan **Felsök**. Alternativet är avstängt som standard.
 3. Sätt brytpunkter i `.cs`- och `.cpp`-filerna och tryck på F5.
 
-Fönstret **Anropsstacken** visar då anropen från båda språken i en lista. De lokala variablerna och parametrarna i C++-funktioner visas med sina strukturer, och **Stega in**, **Stega över** och **Stega ut** går från C# till C++ och tillbaka.
+Fönstret **Anropsstack** visar då anropen från båda språken i en lista. De lokala variablerna och parametrarna i C++-funktioner visas med sina strukturer, och **Stega in**, **Stega över** och **Stega ut** går från C# till C++ och tillbaka.
 
 Alternativet är projektets egenskap `EnableUnmanagedDebugging`. Om du vill slå på det för endast en startprofil skriver du detta i `Properties/launchSettings.json`:
 

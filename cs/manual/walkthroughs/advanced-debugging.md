@@ -32,7 +32,7 @@ Umístěte kurzor na total a stiskněte Shift+F9. „Rychlé kukátko“ ukáže
 
 ## 4. Krokujte, kam chcete {#step}
 
-F11 vstoupí do Square, Shift+F11 se z něj vrátí a F10 volání přeskočí. Kliknutím pravým tlačítkem na řádek a volbou „Spustit po kurzor“ se tam dostanete najednou, volbou „Pokračuj od tohoto místa“ odtud budete pokračovat bez spuštění řádků mezi tím.
+F11 vstoupí do Square, Shift+F11 se z něj vrátí a F10 volání přeskočí. Kliknutím pravým tlačítkem na řádek a volbou „Spustit po kurzor“ se tam dostanete najednou, volbou „Nastavit aktuální příkaz“ budete pokračovat odtud bez spuštění řádků mezi tím.
 
 ## 5. Místo zastavení zapisujte do výstupu {#log}
 

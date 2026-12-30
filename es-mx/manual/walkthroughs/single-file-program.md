@@ -30,7 +30,7 @@ Botón en el IDE: **Ejecutar aplicación basada en archivos**
 
 ## 4. Deténgase en un punto de interrupción {#breakpoint}
 
-Haga clic en el margen a la izquierda de la línea con Console.WriteLine para poner un punto de interrupción y luego inicie el depurador con este botón. Cuando el programa se detenga, vea i y name en el panel "Variables Locales" (Ver > Depurar > Variables Locales). F10 pasa a la línea siguiente y F5 continúa.
+Haga clic en el margen a la izquierda de la línea con Console.WriteLine para poner un punto de interrupción y luego inicie el depurador con este botón. Cuando el programa se detenga, vea i y name en el panel "Variables locales" (Ver > Depurar > Variables locales). F10 pasa a la línea siguiente y F5 continúa.
 
 Botón en el IDE: **Depurar aplicación basada en archivos**
 

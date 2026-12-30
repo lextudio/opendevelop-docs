@@ -22,7 +22,7 @@ Naciśnij F8. Jeśli coś jest nie tak, zobaczysz to w panelu „Lista błędów
 
 ## 4. Uruchom go {#run}
 
-Jeśli rozwiązanie zawiera kilka programów, kliknij prawym przyciskiem myszy w panelu „Projekty” ten, który ma się uruchamiać, i wybierz „Ustaw jako Początkowy Projekt”. Potem naciśnij F5.
+Jeśli rozwiązanie zawiera kilka programów, kliknij prawym przyciskiem myszy w panelu „Projekty” ten, który ma się uruchamiać, i wybierz „Ustaw jako projekt startowy”. Potem naciśnij F5.
 
 Przycisk w środowisku IDE: **Rozpocznij debugowanie**
 

@@ -14,7 +14,7 @@ Botão no IDE: **Nova solução**
 
 ## 2. Desenhar a janela {#design}
 
-Abra Form1.cs. Arraste um Button do painel "Caixa de Ferramentas" para o formulário e altere o seu Text no painel "Propriedades".
+Abra Form1.cs. Arraste um Button do painel "Caixa de ferramentas" para o formulário e altere o seu Text no painel "Propriedades".
 
 ## 3. Fazer o botão funcionar {#code}
 

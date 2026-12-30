@@ -4,7 +4,7 @@
 
 Kodu ayrı bir kitaplığa koyun ve programınızda kullanın.
 
-Bu, IDE’deki **Birkaç projeyle çalışın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Birkaç projeyle çalışın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Bir program oluşturun {#create}
 
@@ -75,7 +75,7 @@ Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## 6. Programı çalıştırın {#run}
 
-F5 tuşuna basın. Program Greetings projesine başvurduğu için OpenDevelop önce onu derler, sonra programı başlatır. Başka bir projeyi başlatmak için ona sağ tıklayın ve "Başlangıç Projesi olarak Ata" seçeneğini belirleyin.
+F5 tuşuna basın. Program Greetings projesine başvurduğu için OpenDevelop önce onu derler, sonra programı başlatır. Başka bir projeyi başlatmak için ona sağ tıklayın ve "Başlangıç Projesi Olarak Ata" seçeneğini belirleyin.
 
 IDE’deki düğme: **Hata ayıklamayı başlat**
 

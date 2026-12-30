@@ -58,7 +58,7 @@ Merk deretter trinnet som fullført.
 
 ## 6. Rydd opp {#format}
 
-Fjern noen mellomrom i begynnelsen av linjer og trykk på Ctrl+Shift+I. Redigeringsprogrammet setter dem tilbake. "Verktøy > Alternativer > Tekstredigeringsprogram > Oppførsel" kan gjøre dette hver gang du lagrer.
+Fjern noen mellomrom i begynnelsen av linjer og trykk på Ctrl+Shift+I. Redigeringsprogrammet setter dem tilbake. "Verktøy > Alternativer > Tekstredigeringsprogram > Virkemåte" kan gjøre dette hver gang du lagrer.
 
 Merk deretter trinnet som fullført.
 

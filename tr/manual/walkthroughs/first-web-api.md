@@ -4,7 +4,7 @@
 
 Başka programların isteklerini JSON ile yanıtlayın ve bir istekte hata ayıklayın.
 
-Bu, IDE’deki **Bir web API'si yazın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Bir web API'si yazın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Bir web API'si oluşturun {#create}
 
@@ -30,7 +30,7 @@ IDE’deki düğme: **Hata ayıklamayı başlat**
 
 ## 4. Bir istekte hata ayıklayın {#breakpoint}
 
-Programı çalışır durumda bırakın. Kendi satırınızda new sözcüğüne tıklayın ve oraya bir kesme noktası koymak için F7 tuşuna basın. Adresi tarayıcıda yeniden yükleyin: program durur ve "Yerel değişkenler" paneli adı gösterir. F5 yanıtı gönderir.
+Programı çalışır durumda bırakın. Kendi satırınızda new sözcüğüne tıklayın ve oraya bir kesme noktası koymak için F7 tuşuna basın. Adresi tarayıcıda yeniden yükleyin: program durur ve "Yerel Değişkenler" paneli adı gösterir. F5 yanıtı gönderir.
 
 ## 5. API'yi başkalarına tanımlayın {#openapi}
 

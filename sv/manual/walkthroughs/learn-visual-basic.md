@@ -50,7 +50,7 @@ Klicka i marginalen till vänster om raden i loopen för att sätta en brytpunkt
 
 ## 6. Skapa ett program med ett fönster {#window}
 
-Stoppa programmet med Shift+F5. Skapa sedan en lösning till: välj "OpenAvalon Windows Forms App" och språket VB. Programmet fungerar på Windows, macOS och Linux.
+Stoppa programmet med Skift+F5. Skapa sedan en lösning till: välj "OpenAvalon Windows Forms App" och språket VB. Programmet fungerar på Windows, macOS och Linux.
 
 Knapp i IDE:n: **Ny lösning**
 

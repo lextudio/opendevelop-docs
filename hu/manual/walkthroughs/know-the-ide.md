@@ -32,7 +32,7 @@ Ezután jelölje késznek ezt a lépést.
 
 ## 5. A nyelv és a téma beállítása {#options}
 
-Az „Általános” részben az „UI nyelv” lapon van a menük nyelve, az „IDE-téma” pedig világos, sötét és kék lehet. A többi lapon a billentyűparancsok, a szerkesztő és a .NET SDK található.
+Az „Általános” részben a „Felhasználói felület nyelve” lapon van a menük nyelve, az „IDE-téma” pedig világos, sötét és kék lehet. A többi lapon a billentyűparancsok, a szerkesztő és a .NET SDK található.
 
 Gomb az IDE-ben: **Beállítások megnyitása**
 

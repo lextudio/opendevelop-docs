@@ -57,6 +57,6 @@
 | [Configurați Chat](walkthroughs/set-up-chat.md) | Conectați Codex, Claude Code sau OpenCode la fereastra Chat. |
 | [Folosiți terminalul](walkthroughs/use-the-terminal.md) | Rulați instrumente din linia de comandă lângă cod, în folderul potrivit. |
 | [Traduceți un program](walkthroughs/translate-a-program.md) | Păstrați textele unui program într-un fișier separat și traduceți-le în Traducător. |
-| [Scrieți un supliment simplu](walkthroughs/first-extension.md) | Adăugați o comandă proprie în meniul „Unelte” din OpenDevelop. |
+| [Scrieți un supliment simplu](walkthroughs/first-extension.md) | Adăugați o comandă proprie în meniul „Instrumente” din OpenDevelop. |
 | [Publicați un supliment](walkthroughs/publish-extension.md) | Împachetați suplimentul, testați pachetul și permiteți altora să îl instaleze de pe GitHub. |
 | [Generați cod cu un șablon](walkthroughs/text-templates.md) | Lăsați un șablon T4 să scrie codul pe care ar fi obositor să îl scrieți de mână. |

@@ -18,7 +18,7 @@ Open Form1.cs. Sleep een Button uit het venster "Werkset" naar het formulier en 
 
 ## 3. De knop iets laten doen {#code}
 
-Dubbelklik in de ontwerper op de knop. De editor opent de Click-handler. Schrijf deze regel erin:
+Dubbelklik in de designer op de knop. De editor opent de Click-handler. Schrijf deze regel erin:
 
 C#:
 

@@ -28,7 +28,7 @@ Clique na margem à esquerda da linha com total += Square(i) para definir um pon
 
 ## 3. Examinar e alterar valores {#inspect}
 
-Coloque o cursor em total e prima Shift+F9. A "Inspeção Rápida" mostra o valor e também avalia expressões como total / i. No painel "Variáveis locais" (Ver > Depurar > Variáveis locais) pode dar outro valor a i; o programa continua com ele.
+Coloque o cursor em total e prima Shift+F9. A "Inspeção rápida" mostra o valor e também avalia expressões como total / i. No painel "Variáveis locais" (Ver > Depurar > Variáveis locais) pode dar outro valor a i; o programa continua com ele.
 
 ## 4. Avançar para onde quiser {#step}
 
@@ -68,7 +68,7 @@ Prima F5. Depois altere n \* n para n + n e escolha Depurar > Aplicar alteraçõ
 
 ## 9. Depurar um programa já em execução {#attach}
 
-Depurar > Anexar ao processo liga-se a um programa .NET em execução, e "Desanexar" deixa-o continuar. Depurar > Guardar captura como conserva num ficheiro o estado de um programa em pausa, que "Depurar imagem de memória" abre mais tarde.
+Depurar > Anexar ao processo liga-se a um programa .NET em execução, e "Desanexar" deixa-o continuar. Depurar > Guardar despejo como conserva num ficheiro o estado de um programa em pausa, que "Depurar despejo de memória" abre mais tarde.
 
 ## 10. Continuar {#more}
 

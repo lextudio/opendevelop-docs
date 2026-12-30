@@ -46,7 +46,7 @@ Premi F5. Il programma non si ferma e il riquadro "Output" mostra i valori di og
 
 ## 6. Fermati alle eccezioni {#exceptions}
 
-Il debugger si ferma a un'eccezione che nessuno gestisce e mostra una scheda con il tipo e il messaggio. Per fermarti anche a quelle gestite, attiva "Fermati sulle Eccezioni gestite" in Strumenti > Opzioni > Debug. "Scegli eccezioni" permette di selezionare quali.
+Il debugger si ferma a un'eccezione che nessuno gestisce e mostra una scheda con il tipo e il messaggio. Per fermarti anche a quelle gestite, attiva "Interrompi sulle eccezioni gestite" in Strumenti > Opzioni > Debug. "Scegli eccezioni" permette di selezionare quali.
 
 ## 7. Guarda thread e attività {#threads}
 

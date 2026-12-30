@@ -30,7 +30,7 @@ Merk deretter trinnet som fullført.
 
 ## 4. Publiser tillegget på GitHub {#release}
 
-Legg koden i et offentlig GitHub-repository. Opprett en utgivelse der med taggen v1.0.0 og legg ved filen, på nettstedet eller med GitHub CLI:
+Legg koden i et offentlig GitHub-repositorium. Opprett en utgivelse der med taggen v1.0.0 og legg ved filen, på nettstedet eller med GitHub CLI:
 
 ```bash
 gh release create v1.0.0 bin/odaddin/MyExtension.odaddin
@@ -42,7 +42,7 @@ Merk deretter trinnet som fullført.
 
 ## 5. Fortell andre hvordan de installerer det {#users}
 
-Brukerne skriver inn ditt repository som owner/name i "Verktøy > Alternativer > Tillegg > Klarerte repositorier". Etterpå tilbyr "Tilleggsadministrasjon" tillegget ditt og oppdateringene av det. Et tillegg har alle rettighetene til brukeren, så fortell hvem du er.
+Brukerne skriver inn ditt repositorium som owner/name i "Verktøy > Alternativer > Tillegg > Klarerte repositorier". Etterpå tilbyr "Tilleggsadministrasjon" tillegget ditt og oppdateringene av det. Et tillegg har alle rettighetene til brukeren, så fortell hvem du er.
 
 Merk deretter trinnet som fullført.
 

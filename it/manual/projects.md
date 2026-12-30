@@ -8,7 +8,7 @@ Per seguire i passaggi nell’IDE, usa una guida passo passo: [Apri un progetto 
 
 ## Aprire una soluzione {#open-a-solution}
 
-Scegli **File > Apri > Progetto/Soluzione** (Ctrl+Maiusc+O) e seleziona un file di soluzione (`.sln` o `.slnx`) o un file di progetto. Un file di progetto si apre in una soluzione propria. Per crearne uno nuovo, vedi [Il tuo primo progetto](first-project.md).
+Scegli **File > Apri > Progetto/soluzione** (Ctrl+Maiusc+O) e seleziona un file di soluzione (`.sln` o `.slnx`) o un file di progetto. Un file di progetto si apre in una soluzione propria. Per crearne uno nuovo, vedi [Il tuo primo progetto](first-project.md).
 
 ## I progetti devono essere in stile SDK {#sdk-style}
 
@@ -96,8 +96,8 @@ Il riquadro segue i file che un altro programma crea o elimina in una cartella d
 Seleziona un file nel riquadro **Progetti**. Il riquadro **Proprietà** contiene queste impostazioni del file:
 
 - **Azione di compilazione** indica che cosa fa la compilazione con il file, ad esempio `Compile`, `Content`, `Resource` o `None`. L'elenco contiene le azioni del progetto.
-- **Copia nella cartella di uscita** indica se il file viene copiato accanto al programma.
-- **Strumento personalizzato** e **Namespace dello strumento opzionale** indicano lo strumento che genera codice dal file, come per i [modelli di testo](../../manual/text-templates.md).
+- **Copia nella directory di output** indica se il file viene copiato accanto al programma.
+- **Strumento personalizzato** e **Spazio dei nomi dello strumento personalizzato** indicano lo strumento che genera codice dal file, come per i [modelli di testo](../../manual/text-templates.md).
 
 Una modifica viene scritta subito nel file di progetto. Questo non vale per i progetti C++. Non l'ho ancora provato.
 
@@ -139,7 +139,7 @@ Un progetto può indicare un file che non è più sul disco. Per toglierlo dal p
 
 ## Il progetto di avvio {#the-startup-project}
 
-L'esecuzione e il debug avviano il **progetto di avvio**. Per cambiarlo, fai clic con il pulsante destro su un progetto e scegli **Imposta come Progetto Iniziale**. Quando una soluzione contiene più di un programma, fai clic con il pulsante destro sulla soluzione e scegli **Configura progetti di avvio**.
+L'esecuzione e il debug avviano il **progetto di avvio**. Per cambiarlo, fai clic con il pulsante destro su un progetto e scegli **Imposta come progetto di avvio**. Quando una soluzione contiene più di un programma, fai clic con il pulsante destro sulla soluzione e scegli **Configura progetti di avvio**.
 
 F5 (debug) e Ctrl+F5 (esecuzione senza il debugger) avviano sempre il progetto di avvio, indipendentemente da ciò che è selezionato nel riquadro **Progetti**.
 
@@ -149,7 +149,7 @@ F5 esegue il debug di ogni progetto impostato su **Avvia**, non solo del primo. 
 
 Ho provato F5 e **Arresta** con due progetti console su macOS con Apple silicon, e F5 e Ctrl+F5 con un file o la soluzione selezionati su Windows, con versioni di test della 6.0.0. Non ho provato **Riavvia**, le pagine web o le app Android.
 
-I comandi **Esegui Progetto** ed **Esegui Progetto senza Debugger** dello stesso menu avviano un solo progetto, qualunque sia il progetto di avvio.
+I comandi **Esegui progetto** ed **Esegui progetto senza debugger** dello stesso menu avviano un solo progetto, qualunque sia il progetto di avvio.
 
 ## Dockerfile e Containerfile {#dockerfile-and-containerfile}
 
@@ -169,8 +169,8 @@ Fai clic con il pulsante destro su un progetto e scegli **Modifica file di proge
 
 Fai clic con il pulsante destro su un progetto o un file per questi comandi:
 
-- **Apri Cartella in Explorer** mostra la cartella nel file manager.
-- **Apri Cartella Destinazione** mostra dove la compilazione scrive il programma.
+- **Apri cartella in Esplora file** mostra la cartella nel file manager.
+- **Apri cartella di output** mostra dove la compilazione scrive il programma.
 - **Apri nel terminale** avvia un terminale in quella cartella.
 
 I primi due comandi usano il file manager del sistema. Non li ho provati su macOS e Linux.

@@ -4,7 +4,7 @@
 
 Scrieți un joc în care se ghicește un număr, jucați-l și priviți în interiorul lui.
 
-Acesta este ghidul pas cu pas **Primul dumneavoastră program de consolă** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
+Acesta este ghidul pas cu pas **Primul dumneavoastră program de consolă** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
 
 ## 1. Creați un program de consolă {#create}
 

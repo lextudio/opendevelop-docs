@@ -7053,7 +7053,7 @@
     <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="9a6ee62b9894">
       <segment state="translated">
         <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
-        <target>| Sette eller fjerne et stoppunkt | **Feilsøking &gt; Slå av/på stoppunkt** | F7 |</target>
+        <target>| Sette eller fjerne et stoppunkt | **Feilsøking &gt; Sett/fjern stoppunkt** | F7 |</target>
       </segment>
     </unit>
     <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="f813ef5adea0">
@@ -7101,7 +7101,7 @@
     <unit id="u-d2dd0c8765c0" name="commands/f8cea8803dfe" its:tool="Claude Opus 5.6" lx:written="94acd83a9524">
       <segment state="translated">
         <source>While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.</source>
-        <target>Mens programmet er stoppet, har hurtigmenyen i redigeringsprogrammet også **Kjør til markør** og **Sett som aktiv linje**.</target>
+        <target>Mens programmet er stoppet, har hurtigmenyen i redigeringsprogrammet også **Kjør til markør** og **Sett som gjeldende setning**.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="73ca52e757ba">
@@ -7353,7 +7353,7 @@
     <unit id="u-2531f09eceed" name="decompiled-code/3498aba784f4" its:tool="Claude Opus 5.6" lx:written="87a8dcff0635">
       <segment state="translated">
         <source>**Step Into** goes into the code of a library only when **Use 'Just My Code' feature for stepping** is off in **Tools &gt; Options &gt; Debugging**. It is on by default, and then **Step Into** stays in your own code. With the option off, the debugger also stops in small helpers of .NET; **Step Out** brings you back.</source>
-        <target>**Gå inn** går inn i koden til et bibliotek bare når **Bruk 'Kun min kode' for stegvis gjennomgang** er av i **Verktøy &gt; Alternativer &gt; Feilsøking**. Det er på som standard, og da blir **Gå inn** i din egen kode. Når alternativet er av, stopper feilsøkeren også i små hjelpemetoder i .NET; **Gå ut** tar deg tilbake.</target>
+        <target>**Gå inn** går inn i koden til et bibliotek bare når **Bruk 'Kun min kode' for trinnvis kjøring** er av i **Verktøy &gt; Alternativer &gt; Feilsøking**. Det er på som standard, og da blir **Gå inn** i din egen kode. Når alternativet er av, stopper feilsøkeren også i små hjelpemetoder i .NET; **Gå ut** tar deg tilbake.</target>
       </segment>
     </unit>
     <unit id="u-708e87b97888" name="decompiled-code/5f595a5899c8" its:tool="Claude Opus 5.6" lx:written="110ce66e1425">
@@ -7377,7 +7377,7 @@
     <unit id="u-d29de56bb6ba" name="decompiled-code/5fee47f3448b" its:tool="Claude Opus 5.6" lx:written="acc0ffe6b08e">
       <segment state="translated">
         <source>Some libraries have no debug directory entry, and OpenDevelop cannot make symbols for them. The **Output** pad says so.</source>
-        <target>Noen biblioteker har ingen oppføring for feilsøkingskatalog (debug directory), og OpenDevelop kan ikke lage symboler for dem. Panelet **Resultat** sier fra om det.</target>
+        <target>Noen biblioteker har ingen oppføring for feilsøkingskatalog (debug directory), og OpenDevelop kan ikke lage symboler for dem. Panelet **Utdata** sier fra om det.</target>
       </segment>
     </unit>
     <unit id="u-24609dbf53f2" name="decompiled-code/51bbeb0650f4" its:tool="Claude Opus 5.6" lx:written="78c54aa11d15">
@@ -7527,13 +7527,13 @@
     <unit id="u-e827fdf68657" name="more-debugger-windows/3164f1121ab3" its:tool="Claude Opus 5.6" lx:written="e346238b9610">
       <segment state="translated">
         <source>**More windows.** **Autos**, **Parallel Stacks**, **Memory**, **Registers** and **Disassembly** are new. **QuickWatch** (Shift+F9) evaluates an expression and follows it while you step. In the **Threads** window you can freeze and switch threads, and flag the ones that you want to find again; I did not try flags.</source>
-        <target>**Flere vinduer.** **Auto**, **Parallelle stabler**, **Minne**, **Registre** og **Disassemblering** er nye. **Hurtigovervåking** (Shift+F9) evaluerer et uttrykk og følger det mens du kjører trinnvis. I vinduet **Tråder** kan du fryse og bytte tråder og flagge dem som du vil finne igjen; flagg prøvde jeg ikke.</target>
+        <target>**Flere vinduer.** **Auto**, **Parallelle stakker**, **Minne**, **Registre** og **Disassemblering** er nye. **Hurtigovervåking** (Shift+F9) evaluerer et uttrykk og følger det mens du kjører trinnvis. I vinduet **Tråder** kan du fryse og bytte tråder og flagge dem som du vil finne igjen; flagg prøvde jeg ikke.</target>
       </segment>
     </unit>
     <unit id="u-bb37b5292171" name="more-debugger-windows/16b476bd5b09" its:tool="Claude Opus 5.6" lx:written="e096f5143444">
       <segment state="translated">
         <source>**Tasks** lists the unfinished tasks of the program: the `<mrk id="m1" translate="no">async</mrk>` methods that wait at an `<mrk id="m2" translate="no">await</mrk>`, and the tasks that a thread runs. The list at the top of **Parallel Stacks** switches between threads and tasks.</source>
-        <target>**Oppgaver** viser de uferdige oppgavene i programmet: `<mrk id="m1" translate="no">async</mrk>`-metodene som venter ved en `<mrk id="m2" translate="no">await</mrk>`, og oppgavene som en tråd kjører. Listen øverst i **Parallelle stabler** bytter mellom tråder og oppgaver.</target>
+        <target>**Oppgaver** viser de uferdige oppgavene i programmet: `<mrk id="m1" translate="no">async</mrk>`-metodene som venter ved en `<mrk id="m2" translate="no">await</mrk>`, og oppgavene som en tråd kjører. Listen øverst i **Parallelle stakker** bytter mellom tråder og oppgaver.</target>
       </segment>
     </unit>
     <unit id="u-a2642a6bda01" name="more-debugger-windows/27ec9e817ebc" its:tool="Claude Opus 5.6" lx:written="5aac827c9763">
@@ -9701,7 +9701,7 @@
     <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="e167537a924c">
       <segment state="translated">
         <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Velg **Bygg &gt; Bygg løsning**, eller trykk på F8. Panelet **Resultat** viser hva byggingen gjør. Hvis den finner feil i koden, vises de i panelet **Feilliste**; dobbeltklikk på en feil for å gå til den.</target>
+        <target>Velg **Bygg &gt; Bygg løsning**, eller trykk på F8. Panelet **Utdata** viser hva byggingen gjør. Hvis den finner feil i koden, vises de i panelet **Feilliste**; dobbeltklikk på en feil for å gå til den.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="541aa106691e">
@@ -9725,7 +9725,7 @@
     <unit id="u-bf557c7b78d1" name="open-a-project-you-already-have/4fb8c69d7bf8" its:tool="Claude Opus 5.6" lx:written="07fbbdc9c6ce">
       <segment state="translated">
         <source>Choose **File &gt; Open &gt; Project/Solution** and select a solution or a project file. The projects have to be [SDK-style](projects.md#sdk-style); convert older ones first.</source>
-        <target>Velg **Fil &gt; Åpne &gt; Prosjekt/Løsning** og velg en løsning eller en prosjektfil. Prosjektene må være i [SDK-stil](projects.md#sdk-style); konverter eldre prosjekter først.</target>
+        <target>Velg **Fil &gt; Åpne &gt; Prosjekt/løsning** og velg en løsning eller en prosjektfil. Prosjektene må være i [SDK-stil](projects.md#sdk-style); konverter eldre prosjekter først.</target>
       </segment>
     </unit>
     <unit id="u-b8ed2614adec" name="open-a-project-you-already-have/85454e7c87f5" its:tool="Claude Opus 5.6" lx:written="086c83c4567d">
@@ -12475,7 +12475,7 @@
     <unit id="u-9f5bd8fdd95f" name="open-a-solution/7922b815db91" its:tool="Claude Opus 5.6" lx:written="deb511bb9827">
       <segment state="translated">
         <source>Choose **File &gt; Open &gt; Project/Solution** (Ctrl+Shift+O) and select a solution file (`<mrk id="m1" translate="no">.sln</mrk>` or `<mrk id="m2" translate="no">.slnx</mrk>`) or a project file. A project file opens in a solution of its own. To create a new one, see [Your first project](first-<mrk id="m3" translate="no">project.md</mrk>).</source>
-        <target>Velg **Fil &gt; Åpne &gt; Prosjekt/Løsning** (Ctrl+Shift+O) og velg en løsningsfil (`<mrk id="m1" translate="no">.sln</mrk>` eller `<mrk id="m2" translate="no">.slnx</mrk>`) eller en prosjektfil. En prosjektfil åpnes i en egen løsning. Se [Ditt første prosjekt](first-<mrk id="m3" translate="no">project.md</mrk>) hvis du vil opprette en ny.</target>
+        <target>Velg **Fil &gt; Åpne &gt; Prosjekt/løsning** (Ctrl+Shift+O) og velg en løsningsfil (`<mrk id="m1" translate="no">.sln</mrk>` eller `<mrk id="m2" translate="no">.slnx</mrk>`) eller en prosjektfil. En prosjektfil åpnes i en egen løsning. Se [Ditt første prosjekt](first-<mrk id="m3" translate="no">project.md</mrk>) hvis du vil opprette en ny.</target>
       </segment>
     </unit>
     <unit id="u-771967d8124c" name="#sdk-style" its:tool="Claude Opus 5.6" lx:written="f1a008c7a6b6">
@@ -12745,19 +12745,19 @@
     <unit id="u-2cb09cead8c6" name="file-properties/83db027a872c" its:tool="Claude Opus 5.6" lx:written="ca75fb110983">
       <segment state="translated">
         <source>**Build Action** says what the build does with the file, such as `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` or `<mrk id="m4" translate="no">None</mrk>`. The list holds the actions of the project.</source>
-        <target>**Byggeaktivitet** angir hva byggingen gjør med filen, for eksempel `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` eller `<mrk id="m4" translate="no">None</mrk>`. Listen inneholder handlingene i prosjektet.</target>
+        <target>**Bygghandling** angir hva byggingen gjør med filen, for eksempel `<mrk id="m1" translate="no">Compile</mrk>`, `<mrk id="m2" translate="no">Content</mrk>`, `<mrk id="m3" translate="no">Resource</mrk>` eller `<mrk id="m4" translate="no">None</mrk>`. Listen inneholder handlingene i prosjektet.</target>
       </segment>
     </unit>
     <unit id="u-b70ee2ea3ab1" name="file-properties/6c48c4d1b4a8" its:tool="Claude Opus 5.6" lx:written="25c2cf8ff393">
       <segment state="translated">
         <source>**Copy to Output Directory** says whether the file is copied beside the program.</source>
-        <target>**Kopier til resultatkatalog** angir om filen kopieres til mappen med programmet.</target>
+        <target>**Kopier til utdatakatalog** angir om filen kopieres til mappen med programmet.</target>
       </segment>
     </unit>
     <unit id="u-da3bb2037cba" name="file-properties/a8902bb8dfe2" its:tool="Claude Opus 5.6" lx:written="438bdca85deb">
       <segment state="translated">
         <source>**Custom Tool** and **Custom Tool Namespace** name the tool that makes code from the file, as for [text templates](text-<mrk id="m1" translate="no">templates.md</mrk>).</source>
-        <target>**Egendefinert verktøy** og **Navnerom for egendefinert verktøy** angir verktøyet som lager kode av filen, som for [tekstmaler](text-<mrk id="m1" translate="no">templates.md</mrk>).</target>
+        <target>**Egendefinert verktøy** og **Navneområde for egendefinert verktøy** angir verktøyet som lager kode av filen, som for [tekstmaler](text-<mrk id="m1" translate="no">templates.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-1144aed2abe4" name="file-properties/d65d9615f5af" its:tool="Claude Opus 5.6" lx:written="51b4583334c6">
@@ -12829,13 +12829,13 @@
     <unit id="u-e877ac7d32e9" name="delete/1a1bbe80f170" its:tool="Claude Opus 5.6" lx:written="1f6072f35967">
       <segment state="translated">
         <source>OpenDevelop keeps your answer. To change it, use **Use recycle bin when deleting files** in **Tools &gt; Options &gt; General &gt; Load/Save**. If the recycle bin does not take a file, the file stays where it is.</source>
-        <target>OpenDevelop husker svaret ditt. Du endrer det med **Send slettede filer til papirkurven** i **Verktøy &gt; Alternativer &gt; Generelt &gt; Åpne/Lagre**. Hvis papirkurven ikke tar imot en fil, blir filen liggende der den er.</target>
+        <target>OpenDevelop husker svaret ditt. Du endrer det med **Send slettede filer til papirkurven** i **Verktøy &gt; Alternativer &gt; Generelt &gt; Åpne/lagre**. Hvis papirkurven ikke tar imot en fil, blir filen liggende der den er.</target>
       </segment>
     </unit>
     <unit id="u-a22b277fdde8" name="delete/3c441fa944b9" its:tool="Claude Opus 5.6" lx:written="59b761f85a85">
       <segment state="translated">
         <source>In the Folder View, **Rename** and **Delete** work for files. The menu of a folder does not have them.</source>
-        <target>I mappevisningen virker **Endre navn** og **Slett** for filer. Menyen for en mappe har dem ikke.</target>
+        <target>I mappevisningen virker **Gi nytt navn** og **Slett** for filer. Menyen for en mappe har dem ikke.</target>
       </segment>
     </unit>
     <unit id="u-e54116374aa9" name="delete/d35f1264e6fd" its:tool="Claude Opus 5.6" lx:written="225280340ec2">
@@ -12985,7 +12985,7 @@
     <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="f2d346119196">
       <segment state="translated">
         <source>**Open Output Folder** shows where the build writes the program.</source>
-        <target>**Åpne resultatmappe** viser hvor byggingen skriver programmet.</target>
+        <target>**Åpne utdatamappe** viser hvor byggingen skriver programmet.</target>
       </segment>
     </unit>
     <unit id="u-78f57c753422" name="find-the-files-on-disk/97eeaf0583c4" its:tool="Claude Opus 5.6" lx:written="eb4a716e1685">
@@ -13009,7 +13009,7 @@
     <unit id="u-ff8b40b010d6" name="rename/4e306328a665" its:tool="Claude Opus 5.6" lx:written="dcd62d1505a8">
       <segment state="translated">
         <source>Right-click a file, a folder, a project or a solution folder in the **Projects** pad and choose **Rename**. F2 does the same for the selected item, and you can rename the solution too. Its settings file then gets the new name as well.</source>
-        <target>Høyreklikk på en fil, en mappe, et prosjekt eller en løsningsmappe i panelet **Prosjekter** og velg **Endre navn**. F2 gjør det samme for det merkede elementet, og du kan også gi løsningen nytt navn. Da får også innstillingsfilen til løsningen det nye navnet.</target>
+        <target>Høyreklikk på en fil, en mappe, et prosjekt eller en løsningsmappe i panelet **Prosjekter** og velg **Gi nytt navn**. F2 gjør det samme for det merkede elementet, og du kan også gi løsningen nytt navn. Da får også innstillingsfilen til løsningen det nye navnet.</target>
       </segment>
     </unit>
     <unit id="u-218248a7904c" name="rename/eb674cfd9d78" its:tool="Claude Opus 5.6" lx:written="51e8c64e5816">
@@ -14009,7 +14009,7 @@
     <unit id="u-bd201526b287" name="open-a-recent-solution/455a089de52a" its:tool="Claude Opus 5.6" lx:written="7f3e99be116b">
       <segment state="translated">
         <source>**Open containing folder in Explorer** shows the folder of the solution in the file manager of your system.</source>
-        <target>**Åpne gjeldende mappe i Utforsker** viser mappen til løsningen i filbehandleren i systemet ditt.</target>
+        <target>**Åpne filens mappe i Utforsker** viser mappen til løsningen i filbehandleren i systemet ditt.</target>
       </segment>
     </unit>
     <unit id="u-e66d80e8583a" name="open-a-recent-solution/790e8627cfcb" its:tool="Claude Opus 5.6" lx:written="337de8535555">
@@ -14027,7 +14027,7 @@
     <unit id="u-d0c2ba091d7f" name="not-tried/25ada89a6a7b" its:tool="Claude Opus 5.6" lx:written="f0550016ba89">
       <segment state="translated">
         <source>**Open containing folder in Explorer**, the page after you sign in to GitHub, and the page on Linux.</source>
-        <target>**Åpne gjeldende mappe i Utforsker**, siden etter at du har logget på GitHub, og siden på Linux.</target>
+        <target>**Åpne filens mappe i Utforsker**, siden etter at du har logget på GitHub, og siden på Linux.</target>
       </segment>
     </unit>
     <unit id="u-2a1bf27bd047" name="#the-help-menu" its:tool="Claude Opus 5.6" lx:written="8a2e5755a731">
@@ -14051,7 +14051,7 @@
     <unit id="u-266aff122199" name="the-help-menu/4e5e1fe1ca32" its:tool="Claude Opus 5.6" lx:written="ebb4124cffee">
       <segment state="translated">
         <source>| Context help (F1) | Dimmed in the test, where nothing was open. Not tried otherwise. |</source>
-        <target>| Konteksthjelp (F1) | Nedtonet i testen, der ingenting var åpent. Ellers ikke prøvd. |</target>
+        <target>| Kontekstavhengig hjelp (F1) | Nedtonet i testen, der ingenting var åpent. Ellers ikke prøvd. |</target>
       </segment>
     </unit>
     <unit id="u-825c3ee1ba1c" name="the-help-menu/12b4fce1e507" its:tool="Claude Opus 5.6" lx:written="6d4f655c6239">

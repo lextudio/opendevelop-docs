@@ -12,13 +12,13 @@ Sayfa, belge alanında şu bölümleri olan bir sekmedir:
 
 - Logoyu, ürün adını, **The .NET Workbench** sözcüklerini ve sağda sürümü gösteren bir başlık şeridi.
 - **Proje Seç** kutusu. Son çözümlerinizi listeler. Her girdi adı, son değişikliğin tarihini ve yolu gösterir. Artık diskte olmayan çözümler gösterilmez.
-- Listenin altındaki **Çözüm Aç**, **Yeni Çözüm** ve **GitHub deposu aç...** düğmeleri. [GitHub](../../manual/github.md) hesabınızla oturum açtıysanız adınız bunların yanındadır.
-- **Öğrenin** bölümü. Tamamlamadığınız ilk [adım adım kılavuzları](walkthroughs.md), pencerede yer olduğu kadar gösterir. Adımlarını **Adım adım kılavuzlar** panelinde açmak için birini, listenin tamamı için **Tüm kılavuzlar** seçeneğini belirleyin. **Gizle** bölümü kaldırır. Geri getirmek için **Yardım > Adım adım kılavuzlar** komutunu seçin ve panelin altındaki **Başlangıç sayfasında göster** seçeneğini işaretleyin.
+- Listenin altındaki **Çözüm aç**, **Yeni Çözüm** ve **GitHub Deposu Aç...** düğmeleri. [GitHub](../../manual/github.md) hesabınızla oturum açtıysanız adınız bunların yanındadır.
+- **Öğrenin** bölümü. Tamamlamadığınız ilk [adım adım kılavuzları](walkthroughs.md), pencerede yer olduğu kadar gösterir. Adımlarını **Adım Adım Kılavuzlar** panelinde açmak için birini, listenin tamamı için **Tüm kılavuzlar** seçeneğini belirleyin. **Gizle** bölümü kaldırır. Geri getirmek için **Yardım > Adım Adım Kılavuzlar** komutunu seçin ve panelin altındaki **Başlangıç sayfasında göster** seçeneğini işaretleyin.
 - En altta telif hakkı bildirimi ve OpenDevelop'un MIT Lisansı ile lisanslandığını belirten ifade.
 
 ### Sayfayı yeniden açma {#open-the-page-again}
 
-**Görünüm > Başlangıç sayfasını göster** komutunu seçin. Sayfa, başlangıçta yalnızca başka bir şey yüklenmediğinde açılır. Program koduna göre, komut satırında verdiğiniz bir çözüm veya dosya yüklenmiş sayılır ve o durumda Başlangıç Sayfası gösterilmez; bunu denemedim. Sayfayı kapatan bir ayar bulamadım.
+**Görünüm > Başlangıç Sayfasını Göster** komutunu seçin. Sayfa, başlangıçta yalnızca başka bir şey yüklenmediğinde açılır. Program koduna göre, komut satırında verdiğiniz bir çözüm veya dosya yüklenmiş sayılır ve o durumda Başlangıç Sayfası gösterilmez; bunu denemedim. Sayfayı kapatan bir ayar bulamadım.
 
 ### Son çözümlerden birini açma {#open-a-recent-solution}
 
@@ -26,12 +26,12 @@ Sayfa, belge alanında şu bölümleri olan bir sekmedir:
 
 Bir girdiye sağ tıklamak, iki komutlu bir menü açar:
 
-- **İçeren klasörü Explorer'da aç** çözümün klasörünü sisteminizin dosya yöneticisinde gösterir.
+- **İçeren Klasörü Explorer'da Aç** çözümün klasörünü sisteminizin dosya yöneticisinde gösterir.
 - **Son projeler listesinden kaldır** girdiyi listeden çıkarır. Çözümün dosyaları kalır.
 
 ### Denenmeyenler {#not-tried}
 
-**İçeren klasörü Explorer'da aç** komutu, GitHub'da oturum açtıktan sonraki sayfa ve Linux'taki sayfa.
+**İçeren Klasörü Explorer'da Aç** komutu, GitHub'da oturum açtıktan sonraki sayfa ve Linux'taki sayfa.
 
 ## Yardım menüsü {#the-help-menu}
 
@@ -39,7 +39,7 @@ Menüde şu girdiler bulunur:
 
 | Girdi | Ne yapar |
 |---|---|
-| Bağlam yardımı (F1) | Hiçbir şeyin açık olmadığı testte soluktu. Başka bir durumda denenmedi. |
+| Bağlamsal Yardım (F1) | Hiçbir şeyin açık olmadığı testte soluktu. Başka bir durumda denenmedi. |
 | Yardım Konuları (Alt+F1) | Menü tanımına göre tarayıcınızda `https://github.com/lextudio/OpenDevelop/blob/master/README.md` adresini açar. Tıklamadım. |
 | Adım adım kılavuzlar | Bütün [adım adım kılavuzların](walkthroughs.md) bulunduğu paneli açar. |
 | Web | Bir bağlantı listesi; aşağıya bakın. |

@@ -2,7 +2,7 @@
 
 | Guia | O que vai fazer |
 |---|---|
-| [Conhecer o OpenDevelop](walkthroughs/know-the-ide.md) | Oriente-se na janela, passe de um ficheiro para outro e defina a língua e as cores. |
+| [Conhecer o OpenDevelop](walkthroughs/know-the-ide.md) | Oriente-se na janela, passe de um ficheiro para outro e defina o idioma e as cores. |
 | [Abrir um projeto que já tem](walkthroughs/open-existing-project.md) | Traga uma solução ou uma pasta de outro editor; depois compile e execute. |
 | [Aprender C#](walkthroughs/learn-csharp.md) | Escreva um pequeno programa, execute-o e observe-o passo a passo. |
 | [O seu primeiro programa de consola](walkthroughs/first-console-program.md) | Escreva um jogo de adivinhar um número, jogue e veja-o por dentro. |
@@ -20,7 +20,7 @@
 | [Mostrar dados numa janela WPF](walkthroughs/wpf-data-and-styles.md) | Ligue controlos a dados, dê-lhes um aspeto comum e mostre uma lista. |
 | [O seu primeiro programa Windows Forms](walkthroughs/first-windows-forms-program.md) | Desenhe uma janela, faça um botão funcionar e depure-o. |
 | [Executar um programa WPF ou Windows Forms em todos os sistemas](walkthroughs/move-to-openavalon.md) | Passe um programa do WPF ou do Windows Forms da Microsoft para o OpenAvalon. Em muitos programas, basta uma linha. |
-| [A sua primeira página web](walkthroughs/first-web-page.md) | Escreva um pequeno servidor web e abra a sua página no navegador. |
+| [A sua primeira página web](walkthroughs/first-web-page.md) | Escreva um pequeno servidor web e abra a sua página no browser. |
 | [Escrever uma aplicação Web com Blazor](walkthroughs/first-blazor-app.md) | Crie uma página que reage ao utilizador, em C# e sem JavaScript. |
 | [Escrever uma API Web](walkthroughs/first-web-api.md) | Responda com JSON aos pedidos de outros programas e depure um pedido. |
 | [Escrever um programa em TypeScript](walkthroughs/first-node-program.md) | Crie, execute e depure um programa para o Node.js. O Node.js tem de estar instalado. |

@@ -14,7 +14,7 @@ Knapp i IDE-en: **Ny løsning**
 
 ## 2. Se på panelene {#pads}
 
-Redigeringsprogrammet er i midten, og panelene ligger rundt det. "Prosjekter" viser filene dine, "Feilliste" viser hva som er galt, "Resultat" viser hva en bygging melder, og "Terminal" er en kommandolinje. Lukk panelet "Prosjekter" med krysset på tittellinjen, og hent det tilbake med "Vis > Prosjekter".
+Redigeringsprogrammet er i midten, og panelene ligger rundt det. "Prosjekter" viser filene dine, "Feilliste" viser hva som er galt, "Utdata" viser hva en bygging melder, og "Terminal" er en kommandolinje. Lukk panelet "Prosjekter" med krysset på tittellinjen, og hent det tilbake med "Vis > Prosjekter".
 
 Merk deretter trinnet som fullført.
 

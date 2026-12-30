@@ -28,11 +28,11 @@ Aseta keskeytyskohta napsauttamalla marginaalia total += Square(i) -rivin vasemm
 
 ## 3. Tarkastele ja muuta arvoja {#inspect}
 
-Vie kohdistin sanaan total ja paina Vaihto+F9. Pikavalvonta näyttää sen arvon ja laskee myös lausekkeita, kuten total / i. Paikalliset muuttujat -paneelissa (Näytä > Virheenkorjaus > Paikalliset muuttujat) voit antaa i:lle toisen arvon, jolla ohjelma jatkaa.
+Vie kohdistin sanaan total ja paina Vaihto+F9. Pikatarkkailu näyttää sen arvon ja laskee myös lausekkeita, kuten total / i. Paikalliset muuttujat -paneelissa (Näytä > Virheenkorjaus > Paikalliset muuttujat) voit antaa i:lle toisen arvon, jolla ohjelma jatkaa.
 
-## 4. Astu sinne, minne haluat {#step}
+## 4. Askella sinne, minne haluat {#step}
 
-F11 siirtyy Square-metodiin, Vaihto+F11 palaa sieltä ja F10 ohittaa kutsun. Napsauta riviä hiiren kakkospainikkeella ja valitse "Aja kohdistimeen asti" päästäksesi sinne kerralla tai "Aseta nykyinen lause" jatkaaksesi sieltä suorittamatta välissä olevia rivejä.
+F11 siirtyy Square-metodiin, Vaihto+F11 palaa sieltä ja F10 ohittaa kutsun. Napsauta riviä hiiren kakkospainikkeella ja valitse "Suorita kohdistimeen asti" päästäksesi sinne kerralla tai "Aseta nykyinen lause" jatkaaksesi sieltä suorittamatta välissä olevia rivejä.
 
 ## 5. Kirjoita tulosteeseen pysähtymisen sijaan {#log}
 
@@ -66,9 +66,9 @@ while (true)
 
 Paina F5. Muuta sitten n \* n muotoon n + n ja valitse Virheenkorjaus > Ota Hot Reload -muutokset käyttöön. Käynnissä oleva ohjelma tulostaa uuden tuloksen.
 
-## 9. Virheenkorjaa jo käynnissä oleva ohjelma {#attach}
+## 9. Tutki jo käynnissä olevaa ohjelmaa virheenkorjaimella {#attach}
 
-Virheenkorjaus > Liity prosessiin yhdistää käynnissä olevaan .NET-ohjelmaan, ja "Irrota" antaa sen jatkaa. Virheenkorjaus > Tallenna vedos nimellä säilyttää keskeytetyn ohjelman tilan tiedostoon, jonka "Virheenkorjaa muistivedos" avaa myöhemmin.
+Virheenkorjaus > Liity prosessiin yhdistää käynnissä olevaan .NET-ohjelmaan, ja "Irrota" antaa sen jatkaa. Virheenkorjaus > Tallenna vedos nimellä säilyttää keskeytetyn ohjelman tilan tiedostoon, jonka "Avaa muistivedos virheenkorjaimessa" avaa myöhemmin.
 
 ## 10. Jatka tästä {#more}
 

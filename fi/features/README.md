@@ -1,6 +1,6 @@
 ---
 title: 'OpenDevelopin ominaisuudet: ilmainen IDE C#:lle ja .NETille'
-description: Mitä ilmainen ja avoimen lähdekoodin OpenDevelop-IDE tarjoaa C#- ja .NET-kehittäjille Windowsissa, macOS:ssä ja Ubuntussa, ja mitä on saatavana erillisenä lisäosana.
+description: Mitä ilmainen ja avoimen lähdekoodin OpenDevelop-IDE tarjoaa C#- ja .NET-kehittäjille Windowsissa, macOS:ssä ja Ubuntussa, ja mitä on saatavana erillisenä apuohjelmana.
 ---
 
 # Ominaisuudet
@@ -28,9 +28,9 @@ OpenDevelop on ilmainen, avoimen lähdekoodin IDE C#:lle ja .NETille. [Virallise
 - **Työkalut:** [Git](../../manual/git.md), [terminaali](../../manual/terminal.md) ja [takaisinkääntäjä](../../manual/assemblies.md).
 - **Kielet:** valikot ja ikkunat [englanniksi ja 21 muulla kielellä](../manual/installation.md#language-of-the-ide).
 
-## Erillisinä lisäosina {#as-separate-add-ins}
+## Erillisinä apuohjelmina {#as-separate-add-ins}
 
-Profiloija, koodikattavuus, luokkakaaviot, HTTP-asiakas ja paljon muuta ovat [ylimääräisiä lisäosia](../../manual/extra-addins.md). Ne eivät ole yhtä vakaita kuin mukana tulevat osat; sivu kertoo, mikä toimii.
+Profiloija, koodikattavuus, luokkakaaviot, HTTP-asiakas ja paljon muuta ovat [ylimääräisiä apuohjelmia](../../manual/extra-addins.md). Ne eivät ole yhtä vakaita kuin mukana tulevat osat; sivu kertoo, mikä toimii.
 
 ## Mitä se ei ole {#what-it-is-not}
 

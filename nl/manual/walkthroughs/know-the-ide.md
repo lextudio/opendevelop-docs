@@ -32,7 +32,7 @@ Markeer deze stap daarna als voltooid.
 
 ## 5. De taal en het thema instellen {#options}
 
-Onder "Algemeen" vindt u op de pagina "Taal UI" de taal van de menu's en bij "IDE-thema" een licht, een donker en een blauw thema. Op de andere pagina's staan de sneltoetsen, de editor en de .NET SDK.
+Onder "Algemeen" vindt u op de pagina "Taal van de gebruikersinterface" de taal van de menu's en bij "IDE-thema" een licht, een donker en een blauw thema. Op de andere pagina's staan de sneltoetsen, de editor en de .NET SDK.
 
 Knop in de IDE: **Opties openen**
 

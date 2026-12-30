@@ -81,7 +81,7 @@ Den första raden i Program.fs blir:
 open Shapes
 ```
 
-F# kompilerar filerna i samma ordning som i panelen "Projekt", så Shapes.fs måste ligga ovanför Program.fs. "Flytta Upp" och "Flytta Ner" på en fils snabbmeny ändrar ordningen. Markera sedan steget som klart.
+F# kompilerar filerna i samma ordning som i panelen "Projekt", så Shapes.fs måste ligga ovanför Program.fs. "Flytta upp" och "Flytta ned" på en fils snabbmeny ändrar ordningen. Markera sedan steget som klart.
 
 ## 8. Stanna vid en brytpunkt {#breakpoint}
 

@@ -34,7 +34,7 @@ class Cart
 
 ## 2. Gå till definitionen {#definition}
 
-Håll ned Ctrl och klicka på Sum på raden som börjar med Console. Markören går till metoden. Ctrl+Enter gör samma sak.
+Håll ned Ctrl och klicka på Sum på raden som börjar med Console. Markören går till metoden. Ctrl+Retur gör samma sak.
 
 Markera sedan steget som klart.
 
@@ -58,7 +58,7 @@ Markera sedan steget som klart.
 
 ## 6. Städa upp {#format}
 
-Ta bort några blanksteg i början av rader och tryck på Ctrl+Shift+I. Redigeraren sätter tillbaka dem. "Verktyg > Inställningar > Texteditor > Beteende" kan göra detta varje gång du sparar.
+Ta bort några blanksteg i början av rader och tryck på Ctrl+Skift+I. Redigeraren sätter tillbaka dem. "Verktyg > Inställningar > Textredigerare > Beteende" kan göra detta varje gång du sparar.
 
 Markera sedan steget som klart.
 

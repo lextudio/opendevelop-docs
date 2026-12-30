@@ -4,7 +4,7 @@
 
 Lăsați un șablon T4 să scrie codul pe care ar fi obositor să îl scrieți de mână.
 
-Acesta este ghidul pas cu pas **Generați cod cu un șablon** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Generați cod cu un șablon** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Creează un program {#create}
 
@@ -12,7 +12,7 @@ Alegeți „Fișier > Nou > Soluție”. În fereastră, alegeți „Console App
 
 ## 2. Scrieți șablonul {#template}
 
-Faceți clic dreapta pe proiect în panoul „Proiecte” și alegeți „Adăugare > Element nou”. Alegeți „Text Template (.tt)”, dați-i numele Planets.tt și înlocuiți textul fișierului cu aceste linii:
+Faceți clic dreapta pe proiect în panoul „Proiecte” și alegeți „Adaugă > Element nou”. Alegeți „Text Template (.tt)”, dați-i numele Planets.tt și înlocuiți textul fișierului cu aceste linii:
 
 ```text
 <#@ template language="C#" #>

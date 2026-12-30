@@ -85,7 +85,7 @@ Az F# a „Projektek” panel sorrendjében fordítja a fájlokat, ezért a Shap
 
 ## 8. Álljon meg egy töréspontnál {#breakpoint}
 
-Kattintson a margóra a \| Circle radius sorától balra, hogy töréspontot állítson be, és nyomja le az F5 billentyűt. Amikor a program megáll, mutasson a radius szóra, vagy nézze meg a „Helyi változók” panelt (Nézet > Nyomkövetés > Helyi változók). Az F10 a következő sorra lép, az F5 folytatja.
+Kattintson a margóra a \| Circle radius sorától balra, hogy töréspontot állítson be, és nyomja le az F5 billentyűt. Amikor a program megáll, mutasson a radius szóra, vagy nézze meg a „Helyi változók” panelt (Nézet > Hibakeresés > Helyi változók). Az F10 a következő sorra lép, az F5 folytatja.
 
 ## 9. További tanulás {#more}
 

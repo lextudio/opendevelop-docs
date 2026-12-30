@@ -13,7 +13,7 @@ Az OpenDevelop ingyenes, nyílt forráskódú IDE C#-hoz és .NET-hez. [Hivatalo
 | [Windows Forms-tervező](../../features/windows-forms-designer.md) | Űrlap tervezése, a kódja mellett |
 | [Tulajdonságszerkesztők](../../features/properties-pad.md) | Betűtípusok, színek és margók beállítása az értékek kézi beírása nélkül |
 | [Hibakeresés](../../features/debugging.md) | Annak kiderítése, hogy mit csinál egy vagy egyszerre több program |
-| [Visszafordító](../../features/decompiler.md) | DLL megnyitása projektként, és hibakeresés benne a forráskódja nélkül |
+| [Visszafejtő](../../features/decompiler.md) | DLL megnyitása projektként, és hibakeresés benne a forráskódja nélkül |
 | [C#-fájlok projekt nélkül](../../features/csharp-scripts.md) | Egyetlen fájl futtatása és hibakeresése, vagy néhány sor kipróbálása |
 | [Android- és iOS-alkalmazások](../../features/mobile.md) | Alkalmazás összeállítása és hibakeresése emulátorban vagy szimulátorban |
 | [Böngészőben, Android-táblagépen és iPaden](mobile-and-web.md) | Az IDE kipróbálása weblapon, előzetes verzióként; az Android-táblagépekre és az iPadre készülő verziók hamarosan megjelennek |
@@ -25,7 +25,7 @@ Az OpenDevelop ingyenes, nyílt forráskódú IDE C#-hoz és .NET-hez. [Hivatalo
 - **Projektek:** SDK-stílusú projektek, `.slnx`-megoldások és [NuGet-csomagok](../../manual/packages.md).
 - **Web:** [ASP.NET Core- és Blazor-projektek](../../manual/web-projects.md).
 - **Tesztek:** [egységtesztek](../../manual/unit-testing.md) keresése, futtatása és hibakeresése.
-- **Eszközök:** [Git](../../manual/git.md), [terminál](../../manual/terminal.md) és [visszafordító](../../manual/assemblies.md).
+- **Eszközök:** [Git](../../manual/git.md), [terminál](../../manual/terminal.md) és [visszafejtő](../../manual/assemblies.md).
 - **Nyelvek:** menük és ablakok [angolul és további 21 nyelven](../manual/installation.md#language-of-the-ide).
 
 ## Külön kiegészítőként {#as-separate-add-ins}

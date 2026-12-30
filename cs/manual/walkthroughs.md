@@ -12,7 +12,7 @@ Průvodce je návod o několika krocích. Můžete si ho přečíst zde nebo pod
 
 - Mnoho kroků má tlačítko, které otevře, co potřebujete.
 - Většina kroků se označí jako hotová, když IDE zjistí, že jste je provedli, nebo když stisknete jejich tlačítko. Jiné, například commit, označíte sami: klikněte na kroužek u daného kroku.
-- Část **Učit se** na uvítací stránce zobrazuje první průvodce, které jste ještě nedokončili, a to tolik, kolik se jich do okna vejde. Tlačítko **Skrýt** tuto část odebere a možnost **Zobrazit na úvodní stránce** v panelu ji vrátí.
+- Část **Učit se** na úvodní stránce zobrazuje první průvodce, které jste ještě nedokončili, a to tolik, kolik se jich do okna vejde. Tlačítko **Skrýt** tuto část odebere a možnost **Zobrazit na úvodní stránce** v panelu ji vrátí.
 
 Zdejší texty vznikají z textů v IDE, takže obojí říká totéž.
 

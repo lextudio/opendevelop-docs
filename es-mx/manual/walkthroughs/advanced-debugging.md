@@ -28,7 +28,7 @@ Haga clic en el margen a la izquierda de la línea con total += Square(i) para p
 
 ## 3. Examine y cambie valores {#inspect}
 
-Ponga el cursor en total y presione Mayús+F9. "Inspección rápida" muestra su valor y también evalúa expresiones como total / i. En el panel "Variables Locales" (Ver > Depurar > Variables Locales) puede dar otro valor a i; el programa continúa con él.
+Ponga el cursor en total y presione Mayús+F9. "Inspección rápida" muestra su valor y también evalúa expresiones como total / i. En el panel "Variables locales" (Ver > Depurar > Variables locales) puede dar otro valor a i; el programa continúa con él.
 
 ## 4. Avance hasta donde quiera {#step}
 

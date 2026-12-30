@@ -57,7 +57,7 @@ features:
     details: El mismo entorno de trabajo, llevado al .NET actual y a tres sistemas.
     link: /es-mx/features/sharpdevelop
   - title: Complementos
-    details: Escriba los suyos con una API documentada e instale más desde el Administrador de Complementos.
+    details: Escriba los suyos con una API documentada e instale más desde el Administrador de complementos.
     link: /extensibility/
 ---
 

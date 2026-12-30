@@ -26,12 +26,12 @@ Klikk på navnet på løsningen, eller merk oppføringen og trykk på Enter. Lø
 
 Et høyreklikk på en oppføring åpner en meny med to kommandoer:
 
-- **Åpne gjeldende mappe i Utforsker** viser mappen til løsningen i filbehandleren i systemet ditt.
+- **Åpne filens mappe i Utforsker** viser mappen til løsningen i filbehandleren i systemet ditt.
 - **Fjern fra listen over nylige prosjekter** tar oppføringen ut av listen. Filene i løsningen blir værende.
 
 ### Ikke prøvd {#not-tried}
 
-**Åpne gjeldende mappe i Utforsker**, siden etter at du har logget på GitHub, og siden på Linux.
+**Åpne filens mappe i Utforsker**, siden etter at du har logget på GitHub, og siden på Linux.
 
 ## Hjelp-menyen {#the-help-menu}
 
@@ -39,7 +39,7 @@ Menyen har disse oppføringene:
 
 | Oppføring | Hva den gjør |
 |---|---|
-| Konteksthjelp (F1) | Nedtonet i testen, der ingenting var åpent. Ellers ikke prøvd. |
+| Kontekstavhengig hjelp (F1) | Nedtonet i testen, der ingenting var åpent. Ellers ikke prøvd. |
 | Hjelpeemner (Alt+F1) | Åpner `https://github.com/lextudio/OpenDevelop/blob/master/README.md` i nettleseren din, ifølge menydefinisjonen. Jeg klikket ikke på den. |
 | Gjennomganger | Åpner panelet med alle [gjennomgangene](walkthroughs.md). |
 | Web | En liste over lenker, se nedenfor. |

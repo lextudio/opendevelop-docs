@@ -4,7 +4,7 @@
 
 Pencerede yolunuzu bulun, dosyalar arasında gezinin, dili ve renkleri ayarlayın.
 
-Bu, IDE’deki **OpenDevelop'u tanıyın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
+Bu, IDE’deki **OpenDevelop'u tanıyın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
 
 ## 1. Bakmak için bir şey açın {#open}
 
@@ -32,13 +32,13 @@ Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## 5. Dili ve temayı ayarlayın {#options}
 
-"Genel" altındaki "Arabirim Dili" sayfasında menülerin dili, "IDE teması" sayfasında açık, koyu ve mavi tema bulunur. Diğer sayfalarda kısayollar, düzenleyici ve .NET SDK vardır.
+"Genel" altındaki "Arabirim Dili" sayfasında menülerin dili, "IDE Teması" sayfasında açık, koyu ve mavi tema bulunur. Diğer sayfalarda kısayollar, düzenleyici ve .NET SDK vardır.
 
 IDE’deki düğme: **Seçenekleri aç**
 
 ## 6. Öğrenmeye devam edin {#more}
 
-Diğer kılavuzlar bir programın nasıl yazılacağını, hatalarının nasıl ayıklanacağını ve nasıl test edileceğini gösterir. Onları "Yardım > Adım adım kılavuzlar" altında bulabilirsiniz.
+Diğer kılavuzlar bir programın nasıl yazılacağını, hatalarının nasıl ayıklanacağını ve nasıl test edileceğini gösterir. Onları "Yardım > Adım Adım Kılavuzlar" altında bulabilirsiniz.
 
 [El kitabını aç](../README.md)
 

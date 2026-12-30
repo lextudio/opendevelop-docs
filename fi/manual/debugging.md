@@ -33,18 +33,18 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Opi C#](walkthroughs/l
 
 | Mitä haluat tehdä | Komento | Pikanäppäin |
 |---|---|---|
-| Käynnistä virheenkorjaimessa | **Virheenkorjaus > Aja** | F5 |
-| Käynnistä ilman virheenkorjainta | **Virheenkorjaus > Aja ilman virheenkorjausta** | Ctrl+F5 |
-| Aseta tai poista keskeytyskohta | **Virheenkorjaus > Vaihda keskeytyskohta** | F7 |
-| Suorita rivi | **Virheenkorjaus > Astu yli** | F10 |
-| Siirry metodiin, jota rivi kutsuu | **Virheenkorjaus > Astu sisään** | F11 |
-| Suorita metodi loppuun ja pysähdy sen kutsujaan | **Virheenkorjaus > Astu ulos** | Vaihto+F11 |
-| Suorita seuraavaan keskeytyskohtaan | **Virheenkorjaus > Jatka koodin ajoa** | F5 |
+| Käynnistä virheenkorjaimessa | **Virheenkorjaus > Suorita** | F5 |
+| Käynnistä ilman virheenkorjainta | **Virheenkorjaus > Suorita ilman virheenkorjausta** | Ctrl+F5 |
+| Aseta tai poista keskeytyskohta | **Virheenkorjaus > Lisää tai poista keskeytyskohta** | F7 |
+| Suorita rivi | **Virheenkorjaus > Askella yli** | F10 |
+| Siirry metodiin, jota rivi kutsuu | **Virheenkorjaus > Askella sisään** | F11 |
+| Suorita metodi loppuun ja pysähdy sen kutsujaan | **Virheenkorjaus > Askella ulos** | Vaihto+F11 |
+| Suorita seuraavaan keskeytyskohtaan | **Virheenkorjaus > Jatka virheenkorjausta** | F5 |
 | Pysäytä käynnissä oleva ohjelma siihen, missä se on | **Virheenkorjaus > Keskeytä** | |
 | Lopeta ohjelma | **Virheenkorjaus > Pysäytä prosessi** | Vaihto+F5 |
 | Lopeta virheenkorjaus ja anna ohjelman jatkaa | **Virheenkorjaus > Irrota** | |
 
-Kun ohjelma on pysähtynyt, editorin pikavalikossa ovat myös komennot **Aja kohdistimeen asti** ja **Aseta nykyinen lause**.
+Kun ohjelma on pysähtynyt, editorin pikavalikossa ovat myös komennot **Suorita kohdistimeen asti** ja **Aseta nykyinen lause**.
 
 ## Keskeytyskohdat, jotka tekevät enemmän {#breakpoints-that-do-more}
 
@@ -67,17 +67,17 @@ Nämä paneelit ovat valikossa **Näytä > Virheenkorjaus**:
 | **Kutsupino** | Kutsut, jotka johtivat nykyiselle riville; siirry kutsuun kaksoisnapsauttamalla sitä |
 | **Säikeet** | Ohjelman säikeet |
 | **Konsoli** | Laskee kirjoittamasi lausekkeen arvon |
-| **Moduulit** | Ladatut kokoonpanot |
+| **Ladatut moduulit** | Ladatut kokoonpanot |
 
 ## Valitse, mitä F5 käynnistää {#choose-what-f5-starts}
 
 F5 käynnistää käynnistysprojektin, jonka asetat valitsemalla **Projekti > Aseta käynnistysprojektiksi**. Virheenkorjauksen työkalurivin luettelossa ovat projektin tiedoston `Properties/launchSettings.json` profiilit, joissa asetetaan argumentit, ympäristömuuttujat ja URL-osoitteet. Jos projektilla on useita kohdealustoja, luettelo määrää myös, mikä niistä suoritetaan.
 
-Kansiolle, jonka [avaat ilman ratkaisua](projects.md#open-a-folder), voi tehdä virheenkorjauksen kansion tiedoston `.vscode/launch.json` avulla. Kokeilin yhtä `node`-määritystä: työkalurivin **Aja**-painike käynnisti ohjelman sen argumenteilla (`args`), ja ohjelma pysähtyi keskeytyskohtaan. Tämä vaatii Node.js:n. Muita määritystyyppejä ei ole kokeiltu.
+Kansiolle, jonka [avaat ilman ratkaisua](projects.md#open-a-folder), voi tehdä virheenkorjauksen kansion tiedoston `.vscode/launch.json` avulla. Kokeilin yhtä `node`-määritystä: työkalurivin **Suorita**-painike käynnisti ohjelman sen argumenteilla (`args`), ja ohjelma pysähtyi keskeytyskohtaan. Tämä vaatii Node.js:n. Muita määritystyyppejä ei ole kokeiltu.
 
 ## Tee virheenkorjaus jo käynnissä olevalle ohjelmalle {#debug-something-that-already-runs}
 
-**Virheenkorjaus > Liity prosessiin** yhdistää virheenkorjaimen käynnissä olevaan .NET-ohjelmaan. **Virheenkorjaus > Debugaa suoritettavaa tiedostoa** käynnistää ohjelman, joka ei kuulu ratkaisuun. Voit liittyä prosessiin myös silloin, kun teet jo virheenkorjausta toiselle ohjelmalle.
+**Virheenkorjaus > Liity prosessiin** yhdistää virheenkorjaimen käynnissä olevaan .NET-ohjelmaan. **Virheenkorjaus > Suorita ohjelmatiedosto virheenkorjaimessa** käynnistää ohjelman, joka ei kuulu ratkaisuun. Voit liittyä prosessiin myös silloin, kun teet jo virheenkorjausta toiselle ohjelmalle.
 
 Lopeta virheenkorjaus jollakin näistä:
 
@@ -115,9 +115,9 @@ Voit tehdä kirjastolle virheenkorjauksen ilman sen lähdekoodia. OpenDevelop ta
 
 Välilehdessä on lukko ja nimen perässä **[käänteiskäännetty]**, ja kirjasto ilmestyy **Projektit**-paneeliin. Voit lukea koodia mutta et muuttaa sitä. Ohjelma pysähtyy keskeytyskohtiin myös, kun käynnistät sen uudelleen. Jos virheenkorjain löytää kirjaston alkuperäiset symbolit ja lähdekoodin, se näyttää ne eikä takaisinkäännä.
 
-Voit myös napsauttaa kirjastoa **Moduulit**-ikkunassa hiiren kakkospainikkeella ja valita **Avaa takaisinkäännetty koodi**. Katso [Lue kokoonpanoa ilman sen lähdekoodia](../../manual/assemblies.md).
+Voit myös napsauttaa kirjastoa **Ladatut moduulit**-ikkunassa hiiren kakkospainikkeella ja valita **Avaa takaisinkäännetty koodi**. Katso [Lue kokoonpanoa ilman sen lähdekoodia](../../manual/assemblies.md).
 
-**Astu sisään** siirtyy kirjaston koodiin vain, kun **Käytä askelluksessa Just My Code -ominaisuutta** on poissa käytöstä kohdassa **Työkalut > Asetukset > Virheenkorjaus**. Se on oletuksena käytössä, ja silloin **Astu sisään** pysyy omassa koodissasi. Kun asetus on poissa käytöstä, virheenkorjain pysähtyy myös .NETin pieniin apumetodeihin; **Astu ulos** tuo sinut takaisin.
+**Askella sisään** siirtyy kirjaston koodiin vain, kun **Käytä askelluksessa Just My Code -ominaisuutta** on poissa käytöstä kohdassa **Työkalut > Asetukset > Virheenkorjaus**. Se on oletuksena käytössä, ja silloin **Askella sisään** pysyy omassa koodissasi. Kun asetus on poissa käytöstä, virheenkorjain pysähtyy myös .NETin pieniin apumetodeihin; **Askella ulos** tuo sinut takaisin.
 
 Suuren kirjaston ensimmäinen käyttö vie aikaa: .NETin ydinkirjastoon kului tietokoneessani 20–25 sekuntia ja hitaassa virtuaalikoneessa yli kaksi minuuttia. Tilarivi näyttää edistymisen, ja **Peruuta** lopettaa sen. Koodi ei silloin ole käytettävissä, ennen kuin aloitat virheenkorjauksen uudelleen.
 
@@ -136,7 +136,7 @@ Windows x64:ssä yksi virheenkorjausistunto voi kattaa C#-ohjelman ja sen kutsum
 2. Avaa C#-projektin asetukset valitsemalla **Projekti > Projektin asetukset**. Valitse **Virheenkorjaus**-sivulla **Tee virheenkorjaus myös natiivikoodille (C++, Windows x64)**. Asetus on oletuksena poissa käytöstä.
 3. Aseta keskeytyskohtia `.cs`- ja `.cpp`-tiedostoihin ja paina F5.
 
-**Kutsupino**-ikkuna näyttää sitten molempien kielten kutsut yhdessä luettelossa. C++-funktioiden paikalliset muuttujat ja parametrit näkyvät rakenteineen, ja **Astu sisään**, **Astu yli** ja **Astu ulos** siirtyvät C#:sta C++:aan ja takaisin.
+**Kutsupino**-ikkuna näyttää sitten molempien kielten kutsut yhdessä luettelossa. C++-funktioiden paikalliset muuttujat ja parametrit näkyvät rakenteineen, ja **Askella sisään**, **Askella yli** ja **Askella ulos** siirtyvät C#:sta C++:aan ja takaisin.
 
 Asetus on projektin ominaisuus `EnableUnmanagedDebugging`. Jos haluat ottaa sen käyttöön vain yhdessä käynnistysprofiilissa, kirjoita tämä tiedostoon `Properties/launchSettings.json`:
 
@@ -179,18 +179,18 @@ C#:n Hot Reload toimii myös komennon **Virheenkorjaus > Liity prosessiin** jäl
 
 Kokeilin tätä osaa version 6.0.0 testiversiolla macOS:ssä Apple-sirulla, pienellä konsolisovelluksella ja IDE:n automaation kautta. Se, mitä en kokeillut, on merkitty. Projektin omat testit näille ominaisuuksille suoritetaan Windowsissa ja macOS:ssä. Linuxissa tarkistetaan vain perusvirheenkorjaus.
 
-**Lisää ikkunoita.** **Automaattiset**, **Rinnakkaiset pinot**, **Muisti**, **Rekisterit** ja **Konekielinen koodi** ovat uusia. **Pikavalvonta** (Vaihto+F9) laskee lausekkeen arvon ja seuraa sitä askelluksen aikana. **Säikeet**-ikkunassa voit jäädyttää säikeitä, vaihtaa säiettä ja merkitä lipulla säikeet, jotka haluat löytää uudelleen; lippuja en kokeillut.
+**Lisää ikkunoita.** **Automaattiset**, **Rinnakkaiset pinot**, **Muisti**, **Rekisterit** ja **Konekielinen koodi** ovat uusia. **Pikatarkkailu** (Vaihto+F9) laskee lausekkeen arvon ja seuraa sitä askelluksen aikana. **Säikeet**-ikkunassa voit jäädyttää säikeitä, vaihtaa säiettä ja merkitä lipulla säikeet, jotka haluat löytää uudelleen; lippuja en kokeillut.
 
 - **Tehtävät** luettelee ohjelman keskeneräiset tehtävät: `async`-metodit, jotka odottavat `await`-kohdassa, ja tehtävät, joita jokin säie suorittaa. **Rinnakkaiset pinot** -ikkunan yläreunan luettelosta voit vaihtaa säikeiden ja tehtävien välillä.
-- **Rinnakkainen seuranta** näyttää lausekkeidesi arvot nykyisen metodin jokaisessa kutsussa kaikissa säikeissä.
+- **Rinnakkainen tarkkailu** näyttää lausekkeidesi arvot nykyisen metodin jokaisessa kutsussa kaikissa säikeissä.
 - **Pinojäljityksen selain** ottaa vastaan pinojäljityksen, jonka liität esimerkiksi lokista. Kaksoisnapsauta riviä, niin siirryt sen koodiin avoimessa ratkaisussa. Toisen tietokoneen polku yhdistetään tiedoston nimen perusteella.
 - **Live-visuaalipuu** ja **Live-ominaisuusselain** näyttävät käynnissä olevan WPF-ohjelman elementit ja niiden ominaisuudet. Käynnistä ohjelma Hot Reloadin kanssa. Kun valitset **Valitse elementti**, voit napsauttaa ohjelmassa elementtiä ja löytää sen puusta, ja voit muuttaa siellä paikallista arvoa. Kun ohjelma on keskeytetty, ikkunat eivät näytä mitään uutta. En kokeillut näitä kahta.
 
 **Rekisterit**-ikkunassa ovat myös vektorirekisterit ja liukulukujen ohjausrekisterit: `V0`–`V31` ARM64:ssä ja `XMM0`–`XMM15` x64:ssä. 32-bittisellä x86-ohjelmalla niitä ei ole. Ne näkyvät vain, kun kutsupinon ylin kehys on valittuna. Vektorirekisterin työkaluvihje näyttää sen arvon double-, float- ja kokonaislukuina. Näin rekisterit `V0`–`V31` macOS:ssä Apple-sirulla; x64:ää ei ole kokeiltu.
 
-**Konsoliohjelmat terminaalissa.** Konsoliohjelma, jolle teet virheenkorjausta, suoritetaan **Terminaali**-paneelissa, jossa voit kirjoittaa sen syötteen. Paneeli pysyy edessä virheenkorjauksen ajan ja ohjelman päätyttyä. Jos haluat tulosteen sen sijaan **Virheenkorjaus**-tulosteeseen, poista käytöstä **Suorita konsoliohjelmat Pääte-ikkunassa, joka ottaa vastaan niiden syötteen** kohdassa **Työkalut > Asetukset > Virheenkorjaus**. Jos ohjelmaa ei voitu käynnistää, edessä näkyy **Virheenkorjaus**-tuloste, jossa kerrotaan syy. En kokeillut ohjelmaa, jota ei voi käynnistää.
+**Konsoliohjelmat terminaalissa.** Konsoliohjelma, jolle teet virheenkorjausta, suoritetaan **Terminaali**-paneelissa, jossa voit kirjoittaa sen syötteen. Paneeli pysyy edessä virheenkorjauksen ajan ja ohjelman päätyttyä. Jos haluat tulosteen sen sijaan **Virheenkorjaus**-tulosteeseen, poista käytöstä **Suorita konsoliohjelmat Terminaali-ikkunassa, joka ottaa vastaan niiden syötteen** kohdassa **Työkalut > Asetukset > Virheenkorjaus**. Jos ohjelmaa ei voitu käynnistää, edessä näkyy **Virheenkorjaus**-tuloste, jossa kerrotaan syy. En kokeillut ohjelmaa, jota ei voi käynnistää.
 
-**Muuta arvoa.** Anna paikalliselle muuttujalle uusi arvo **Paikalliset muuttujat** -ikkunassa. Voit muuttaa siellä myös laajennetun arvon jäseniä ja taulukon alkioita. Niiden muuttamista **Tarkkailu**-ikkunassa, **Pikavalvonta**-ikkunassa ja työkaluvihjeessä ei ole kokeiltu.
+**Muuta arvoa.** Anna paikalliselle muuttujalle uusi arvo **Paikalliset muuttujat** -ikkunassa. Voit muuttaa siellä myös laajennetun arvon jäseniä ja taulukon alkioita. Niiden muuttamista **Tarkkailu**-ikkunassa, **Pikatarkkailu**-ikkunassa ja työkaluvihjeessä ei ole kokeiltu.
 
 **Etsi arvo.** Ikkunoissa **Paikalliset muuttujat**, **Automaattiset** ja **Tarkkailu** on hakupalkki, joka etsii nimeä, arvoa tai tyyppiä myös laajennettujen arvojen sisältä. Se on piilossa, kunnes tarvitset sitä: paina paneelissa Ctrl+F, tai napsauta rivien vierestä hiiren kakkospainikkeella ja valitse **Etsi**. Esc sulkee hakupalkin ja näyttää taas kaikki arvot. Arvon pikavalikon **Näytä arvot heksadesimaalina** muuttaa kaikkien lukujen esitystavan.
 
@@ -204,7 +204,7 @@ Kokeilin tätä osaa version 6.0.0 testiversiolla macOS:ssä Apple-sirulla, pien
 
 **Lähdegeneraattorit.** Generaattori- tai analysaattoriprojekti, jolla on `DebugRoslynComponent`-käynnistysprofiili, käynnistyy painamalla F5, ja sen keskeytyskohdat pysäyttävät ohjelman. En kokeillut tätä.
 
-**Keskeytyskohdat ja askellus.** Funktion keskeytyskohta pysäyttää ohjelman metodiin sen nimen perusteella: **Virheenkorjaus > Uusi funktion keskeytyskohta**. Tilannevedospiste tallentaa muuttujat **Tilannevedokset**-ikkunaan pysäyttämättä ohjelmaa. **Virheenkorjaus > Askella tiettyyn kutsuun** luettelee rivin kutsut, ja valitset niistä sen, johon haluat astua. **Run to Click** näyttää rivin vieressä nuolen, kun ohjelma on keskeytetty, ja napsautus jatkaa suoritusta kyseiselle riville. Asetusta, joka pitää muut säikeet keskeytettyinä askelluksen aikana, ei ole kokeiltu.
+**Keskeytyskohdat ja askellus.** Funktion keskeytyskohta pysäyttää ohjelman metodiin sen nimen perusteella: **Virheenkorjaus > Uusi funktion keskeytyskohta**. Tilannevedospiste tallentaa muuttujat **Tilannekuvat**-ikkunaan pysäyttämättä ohjelmaa. **Virheenkorjaus > Askella tiettyyn kutsuun** luettelee rivin kutsut, ja valitset niistä sen, johon haluat astua. **Run to Click** näyttää rivin vieressä nuolen, kun ohjelma on keskeytetty, ja napsautus jatkaa suoritusta kyseiselle riville. Asetusta, joka pitää muut säikeet keskeytettyinä askelluksen aikana, ei ole kokeiltu.
 
 **Editorissa.** Kun ohjelma on keskeytetty, muuttujien arvot näkyvät pienissä värillisissä kuplissa niitä käyttävien rivien perässä: siniharmaa on arvo, oranssi on arvo, joka on muuttunut edellisen pysähdyksen jälkeen, ja vaaleanvihreä on askeleeseen kulunut aika. Arvo, joka ei mahdu editorin leveyteen, lyhennetään tai jätetään pois, joten leveämpi editori näyttää enemmän. Jos et halua nähdä arvoja, poista valinta **Näytä muuttujien arvot rivien lopussa virheenkorjauksen aikana** kohdassa **Työkalut > Asetukset > Virheenkorjaus**.
 
@@ -214,9 +214,9 @@ PerfTips-vihjeet näyttävät, kuinka kauan askel kesti, ja tietovihjeen voi kii
 
 **Kirjastot.** Virheenkorjain etsii kirjaston alkuperäisiä symboleja symbolikansioistasi ja, kun otat sen käyttöön, symbolipalvelimilta. Se näyttää ensisijaisesti alkuperäisen lähdekoodin ja turvautuu vasta sitten [takaisinkääntämiseen](#decompiled-code). Kokeilin tätä Newtonsoft.Jsonilla. Myös PDB-tiedostoon upotettu lähdekoodi näytetään; sitä ei ole kokeiltu.
 
-**Muistivedokset.** **Virheenkorjaus > Virheenkorjaa muistivedos** avaa vedostiedoston, josta voit lukea säikeet, pinot ja muuttujat. Vedoksen on oltava samasta käyttöjärjestelmästä ja arkkitehtuurista kuin IDE. Avasin vedoksen, jonka .NET-suoritusympäristö kirjoitti ohjelman kaatuessa (`DOTNET_DbgEnableMiniDump=1`), ja toisen, jonka tallensin keskeytyskohdassa valitsemalla **Virheenkorjaus > Tallenna vedos nimellä**.
+**Muistivedokset.** **Virheenkorjaus > Avaa muistivedos virheenkorjaimessa** avaa vedostiedoston, josta voit lukea säikeet, pinot ja muuttujat. Vedoksen on oltava samasta käyttöjärjestelmästä ja arkkitehtuurista kuin IDE. Avasin vedoksen, jonka .NET-suoritusympäristö kirjoitti ohjelman kaatuessa (`DOTNET_DbgEnableMiniDump=1`), ja toisen, jonka tallensin keskeytyskohdassa valitsemalla **Virheenkorjaus > Tallenna vedos nimellä**.
 
-**Just My Code.** Asetus kohdassa **Työkalut > Asetukset > Virheenkorjaus** on aluksi käytössä. Kun se on poissa käytöstä, **Astu sisään** siirtyy [kirjastoihin](#decompiled-code).
+**Just My Code.** Asetus kohdassa **Työkalut > Asetukset > Virheenkorjaus** on aluksi käytössä. Kun se on poissa käytöstä, **Askella sisään** siirtyy [kirjastoihin](#decompiled-code).
 
 ## Jos ohjelma ei pysähdy keskeytyskohtaan {#if-a-breakpoint-is-not-hit}
 

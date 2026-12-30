@@ -57,7 +57,7 @@ features:
     details: Dezelfde werkomgeving, overgebracht naar het huidige .NET en naar drie systemen.
     link: /nl/features/sharpdevelop
   - title: Invoegtoepassingen
-    details: Schrijf er zelf een met een gedocumenteerde API en installeer er meer via Invoegtoepassing Beheer.
+    details: Schrijf er zelf een met een gedocumenteerde API en installeer er meer via Beheer van invoegtoepassingen.
     link: /extensibility/
 ---
 

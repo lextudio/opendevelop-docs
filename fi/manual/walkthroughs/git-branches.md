@@ -6,9 +6,9 @@ Työskentele kahdessa haarassa, yhdistä ne ja ratkaise konflikti.
 
 Tämä on IDE:n opastus **Yhdistä haaroja Gitissä**. IDE:ssä **Ohje > Opastukset** näyttää samat vaiheet ja merkitsee tehdyt. Sitä ei ole verkkoversiossa.
 
-## 1. Avaa repository harjoittelua varten {#open}
+## 1. Avaa säilö harjoittelua varten {#open}
 
-Avaa ratkaisu Git-repositoryssa, jossa voit kokeilla asioita ja jossa kaikki on commitoitu. Opastus "Säilytä versiot Gitillä" näyttää, miten sellainen tehdään.
+Avaa ratkaisu Git-säilössä, jossa voit kokeilla asioita ja jossa kaikki on commitoitu. Opastus "Säilytä versiot Gitillä" näyttää, miten sellainen tehdään.
 
 ## 2. Luo haara {#branch}
 

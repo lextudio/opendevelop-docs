@@ -6,9 +6,9 @@ Arbeta på två grenar, merga dem och lös en konflikt.
 
 Det här är genomgången **Merga grenar i Git** i IDE:n. Där visar **Hjälp > Genomgångar** samma steg och bockar av det du har gjort. Den finns inte i webbversionen.
 
-## 1. Öppna ett repository att öva i {#open}
+## 1. Öppna en lagringsplats att öva i {#open}
 
-Öppna en lösning i ett Git-repository där du kan prova saker och där allt är committat. Genomgången "Spara versioner med Git" visar hur man skapar ett.
+Öppna en lösning i en Git-lagringsplats där du kan prova saker och där allt är committat. Genomgången "Spara versioner med Git" visar hur man skapar en.
 
 ## 2. Skapa en gren {#branch}
 

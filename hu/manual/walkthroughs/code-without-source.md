@@ -38,13 +38,13 @@ Ezután jelölje késznek ezt a lépést.
 
 ## 3. Nézzen körül benne {#browse}
 
-A „Projektek” panel írásvédett projektként mutatja a könyvtárat a névtereivel és típusaival. Az „Ugrás a definícióhoz” és a „Hivatkozások keresése” úgy működik benne, mint a saját kódjában. Kattintson a jobb gombbal egy metódusra, és válassza az „IL megjelenítése” parancsot, hogy lássa, mit futtat a számítógép.
+A „Projektek” panel írásvédett projektként mutatja a könyvtárat a névtereivel és típusaival. Az „Ugrás a definícióra” és a „Hivatkozások keresése” úgy működik benne, mint a saját kódjában. Kattintson a jobb gombbal egy metódusra, és válassza az „IL megjelenítése” parancsot, hogy lássa, mit futtat a számítógép.
 
 Ezután jelölje késznek ezt a lépést.
 
 ## 4. Belépés engedélyezése a könyvtárakba {#justmycode}
 
-Nyissa meg az Eszközök > Beállítások > Nyomkövetés lapot, és kapcsolja ki ezt: „A „Csak a saját kód” funkció használata a lépésenkénti végrehajtáskor”. Ez a saját kódjában tartja a hibakeresőt, ezért utána kapcsolja be újra.
+Nyissa meg az Eszközök > Beállítások > Hibakeresés lapot, és kapcsolja ki ezt: „A „Csak a saját kód” funkció használata a lépésenkénti végrehajtáskor”. Ez a saját kódjában tartja a hibakeresőt, ezért utána kapcsolja be újra.
 
 Ezután jelölje késznek ezt a lépést.
 

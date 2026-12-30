@@ -20,7 +20,7 @@ Knapp i IDE:n: **Starta felsökning**
 
 ## 3. Lägg till en sida {#page}
 
-Stoppa programmet med Shift+F5. Skapa en tom fil med namnet Greeting.razor i mappen Components/Pages och skriv de här raderna i den:
+Stoppa programmet med Skift+F5. Skapa en tom fil med namnet Greeting.razor i mappen Components/Pages och skriv de här raderna i den:
 
 ```razor
 @page "/greeting"

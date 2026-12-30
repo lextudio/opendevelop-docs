@@ -4,7 +4,7 @@
 
 Projesi olmayan bir program yazın, çalıştırın ve hatalarını ayıklayın.
 
-Bu, IDE’deki **Tek dosyada C#** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Tek dosyada C#** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Dosyayı oluşturun {#create}
 
@@ -30,7 +30,7 @@ IDE’deki düğme: **Dosya Tabanlı Uygulamayı Çalıştır**
 
 ## 4. Kesme noktasında durun {#breakpoint}
 
-Kesme noktası koymak için Console.WriteLine bulunan satırın solundaki kenar boşluğuna tıklayın, ardından bu düğmeyle hata ayıklayıcıyı başlatın. Program durunca "Yerel değişkenler" panelinde (Görünüm > Hata Ayıklama > Yerel değişkenler) i ve name değerlerine bakın. F10 sonraki satıra geçer, F5 devam eder.
+Kesme noktası koymak için Console.WriteLine bulunan satırın solundaki kenar boşluğuna tıklayın, ardından bu düğmeyle hata ayıklayıcıyı başlatın. Program durunca "Yerel Değişkenler" panelinde (Görünüm > Hata Ayıklama > Yerel Değişkenler) i ve name değerlerine bakın. F10 sonraki satıra geçer, F5 devam eder.
 
 IDE’deki düğme: **Dosya Tabanlı Uygulamada Hata Ayıkla**
 

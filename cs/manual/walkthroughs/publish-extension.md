@@ -24,7 +24,7 @@ Potom tento krok označte jako hotový.
 
 ## 3. Otestujte balíček {#test}
 
-Otevřete Nástroje > Správce AddInů, zvolte „Instalovat z archivu“ a vyberte soubor. Restartujte OpenDevelop a vyzkoušejte doplněk tak, jak ho budou používat vaši uživatelé.
+Otevřete Nástroje > Správce doplňků, zvolte „Instalovat z archivu“ a vyberte soubor. Restartujte OpenDevelop a vyzkoušejte doplněk tak, jak ho budou používat vaši uživatelé.
 
 Potom tento krok označte jako hotový.
 
@@ -42,7 +42,7 @@ Potom tento krok označte jako hotový.
 
 ## 5. Řekněte ostatním, jak ho nainstalovat {#users}
 
-Uživatelé zadají váš repozitář jako owner/name v Nástroje > Možnosti > Doplňky > Důvěryhodné repozitáře. Správce AddInů potom nabídne váš doplněk a jeho aktualizace. Doplněk má všechna práva svého uživatele, proto uveďte, kdo jste.
+Uživatelé zadají váš repozitář jako owner/name v Nástroje > Možnosti > Doplňky > Důvěryhodné repozitáře. Správce doplňků potom nabídne váš doplněk a jeho aktualizace. Doplněk má všechna práva svého uživatele, proto uveďte, kdo jste.
 
 Potom tento krok označte jako hotový.
 

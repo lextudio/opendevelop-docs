@@ -95,7 +95,7 @@ Panel, başka bir programın proje klasöründe oluşturduğu veya sildiği dosy
 
 **Projeler** panelinde bir dosya seçin. **Özellikler** panelinde dosyanın şu ayarları bulunur:
 
-- **Derleme İşlemi**, derlemenin dosyayla ne yapacağını belirtir; örneğin `Compile`, `Content`, `Resource` veya `None`. Listede projenin işlemleri bulunur.
+- **Derleme eylemi**, derlemenin dosyayla ne yapacağını belirtir; örneğin `Compile`, `Content`, `Resource` veya `None`. Listede projenin işlemleri bulunur.
 - **Çıktı dizinine kopyala**, dosyanın programın yanına kopyalanıp kopyalanmayacağını belirtir.
 - **Özel Araç** ve **Özel Araç Ad Alanı**, [metin şablonlarında](../../manual/text-templates.md) olduğu gibi, dosyadan kod üreten aracı belirtir.
 
@@ -119,7 +119,7 @@ Bunu Apple silicon işlemcili macOS'ta, 6.0.0'ın bir test sürümünde sınıfl
 
 **Projeler** panelinde bir dosyaya veya klasöre sağ tıklayın ve **Sil** komutunu seçin. OpenDevelop ilk seferde silinen dosyaların nereye gideceğini de sorar: **Geri Dönüşüm Kutusuna Taşı** veya **Kalıcı Olarak Sil**. **İptal** hiçbir şeyi silmez ve soru bir sonraki sefer yeniden sorulur. macOS'ta ve Linux'ta geri dönüşüm kutusu Çöp Sepeti'dir.
 
-OpenDevelop yanıtınızı saklar. Değiştirmek için **Araçlar > Seçenekler > Genel > Yükle/Kaydet** sayfasındaki **Dosyaları silerken geri dönüşüm kutusu kullan** seçeneğini kullanın. Geri dönüşüm kutusu bir dosyayı kabul etmezse dosya olduğu yerde kalır.
+OpenDevelop yanıtınızı saklar. Değiştirmek için **Araçlar > Seçenekler > Genel > Yükle/Kaydet** sayfasındaki **Dosyaları silerken Geri Dönüşüm Kutusu'nu kullan** seçeneğini kullanın. Geri dönüşüm kutusu bir dosyayı kabul etmezse dosya olduğu yerde kalır.
 
 Klasör Görünümü'nde **Yeniden Adlandır** ve **Sil** komutları dosyalar için çalışır. Bir klasörün menüsünde bu komutlar yoktur.
 
@@ -135,11 +135,11 @@ Bir proje, artık diskte olmayan bir dosyanın adını içerebilir. Bu dosyayı 
 
 ## Başvurular ve paketler {#references-and-packages}
 
-**Proje > Başvuru Ekle** komutu, seçili projeye başka bir proje veya bütünleştirilmiş kod ekler. **Proje > Paketleri yönet** komutu NuGet paketlerini yükler; [Derleme](../../manual/building.md#packages) sayfasına bakın.
+**Proje > Başvuru Ekle** komutu, seçili projeye başka bir proje veya bütünleştirilmiş kod ekler. **Proje > Paketleri Yönet** komutu NuGet paketlerini yükler; [Derleme](../../manual/building.md#packages) sayfasına bakın.
 
 ## Başlangıç projesi {#the-startup-project}
 
-Çalıştırma ve hata ayıklama, **başlangıç projesini** başlatır. Değiştirmek için bir projeye sağ tıklayın ve **Başlangıç Projesi olarak Ata** komutunu seçin. Bir çözümde birden çok program varsa çözüme sağ tıklayın ve **Başlangıç Projelerini Yapılandır** komutunu seçin.
+Çalıştırma ve hata ayıklama, **başlangıç projesini** başlatır. Değiştirmek için bir projeye sağ tıklayın ve **Başlangıç Projesi Olarak Ata** komutunu seçin. Bir çözümde birden çok program varsa çözüme sağ tıklayın ve **Başlangıç Projelerini Yapılandır** komutunu seçin.
 
 **Projeler** panelinde ne seçili olursa olsun F5 (hata ayıklama) ve Ctrl+F5 (hata ayıklayıcı olmadan çalıştırma) her zaman başlangıç projesini başlatır.
 
@@ -169,8 +169,8 @@ Bir projenin `.csproj` dosyasını düzenleyicide değiştirmek için projeye sa
 
 Şu komutlar için bir projeye veya dosyaya sağ tıklayın:
 
-- **Explorer'da Klasör Aç** klasörü dosya yöneticinizde gösterir.
-- **Çıktı Klasörü Aç** derlemenin programı nereye yazdığını gösterir.
+- **Klasörü Explorer'da Aç** klasörü dosya yöneticinizde gösterir.
+- **Çıktı Klasörünü Aç** derlemenin programı nereye yazdığını gösterir.
 - **Terminalde Aç** o klasörde bir terminal başlatır.
 
 İlk iki komut sisteminizin dosya yöneticisini kullanır. Bunları macOS'ta ve Linux'ta denemedim.

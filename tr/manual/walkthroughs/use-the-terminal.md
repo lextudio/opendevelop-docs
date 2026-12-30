@@ -4,7 +4,7 @@
 
 Komut satırı araçlarını kodunuzun yanında, doğru klasörde çalıştırın.
 
-Bu, IDE’deki **Terminali kullanın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Terminali kullanın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Bir terminal açın {#open}
 

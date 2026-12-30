@@ -4,7 +4,7 @@
 
 Başkalarının yazdığı bir kitaplığı bulun, programınıza ekleyin ve kullanın.
 
-Bu, IDE’deki **Bir NuGet paketi kullanın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
+Bu, IDE’deki **Bir NuGet paketi kullanın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
 
 ## 1. Bir program oluşturun {#create}
 
@@ -56,7 +56,7 @@ F5 tuşuna basın. Program "3 hours ago" ve "5 cases" yazdırır.
 
 ## 6. Paketi güncel tutun {#update}
 
-"Paketleri yönet" penceresi projenin paketlerini "Yüklü" sekmesinde listeler; bir paketi orada kaldırabilirsiniz. "Güncelleştirmeler" sekmesi daha yeni sürümleri gösterir.
+"Paketleri Yönet" penceresi projenin paketlerini "Yüklü" sekmesinde listeler; bir paketi orada kaldırabilirsiniz. "Güncelleştirmeler" sekmesi daha yeni sürümleri gösterir.
 
 Ardından bu adımı tamamlandı olarak işaretleyin.
 

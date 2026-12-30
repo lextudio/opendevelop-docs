@@ -8,7 +8,7 @@ Para seguir los pasos en el IDE, use una guía paso a paso: [Abrir un proyecto q
 
 ## Abrir una solución {#open-a-solution}
 
-Elija **Archivo > Abrir > Proyecto/Solución** (Ctrl+Mayús+O) y seleccione un archivo de solución (`.sln` o `.slnx`) o un archivo de proyecto. Un archivo de proyecto se abre en una solución propia. Para crear una nueva, consulte [Su primer proyecto](first-project.md).
+Elija **Archivo > Abrir > Proyecto/solución** (Ctrl+Mayús+O) y seleccione un archivo de solución (`.sln` o `.slnx`) o un archivo de proyecto. Un archivo de proyecto se abre en una solución propia. Para crear una nueva, consulte [Su primer proyecto](first-project.md).
 
 ## Los proyectos deben ser de estilo SDK {#sdk-style}
 
@@ -96,8 +96,8 @@ El panel sigue los archivos que otro programa crea o elimina en una carpeta de p
 Seleccione un archivo en el panel **Proyectos**. El panel **Propiedades** tiene estas opciones del archivo:
 
 - **Acción de compilación** indica qué hace la compilación con el archivo, como `Compile`, `Content`, `Resource` o `None`. La lista contiene las acciones del proyecto.
-- **Copiar a la carpeta de salida** indica si el archivo se copia junto al programa.
-- **Herramienta Personalizada** y **Espacio de nombres de la herramienta personalizada** nombran la herramienta que crea código a partir del archivo, como en las [plantillas de texto](../../manual/text-templates.md).
+- **Copiar en el directorio de salida** indica si el archivo se copia junto al programa.
+- **Herramienta personalizada** y **Espacio de nombres de la herramienta personalizada** nombran la herramienta que crea código a partir del archivo, como en las [plantillas de texto](../../manual/text-templates.md).
 
 Un cambio se escribe de inmediato en el archivo de proyecto. Esto no se aplica a los proyectos de C++. Todavía no lo probé.
 
@@ -119,7 +119,7 @@ Lo probé con clases, registros, enumeraciones e interfaces en una versión de p
 
 Haga clic derecho en un archivo o una carpeta en el panel **Proyectos** y elija **Eliminar**. La primera vez, OpenDevelop también pregunta adónde van los archivos eliminados: **Mover a la papelera** o **Eliminar definitivamente**. **Cancelar** no elimina nada, y la pregunta vuelve a aparecer la próxima vez. En macOS y Linux, la papelera de reciclaje es la papelera del sistema.
 
-OpenDevelop conserva su respuesta. Para cambiarla, use **Utilizar la papelera de reciclaje al eliminar archivos** en **Herramientas > Opciones > General > Cargar/Guardar**. Si la papelera de reciclaje no acepta un archivo, el archivo se queda donde está.
+OpenDevelop conserva su respuesta. Para cambiarla, use **Usar la papelera de reciclaje al eliminar archivos** en **Herramientas > Opciones > General > Cargar/Guardar**. Si la papelera de reciclaje no acepta un archivo, el archivo se queda donde está.
 
 En la vista de carpeta, **Renombrar** y **Eliminar** funcionan con los archivos. El menú de una carpeta no los tiene.
 
@@ -139,7 +139,7 @@ Un proyecto puede nombrar un archivo que ya no está en el disco. Para sacarlo d
 
 ## El proyecto de inicio {#the-startup-project}
 
-Ejecutar y depurar inician el **proyecto de inicio**. Haga clic derecho en un proyecto y elija **Establecer como Proyecto Inicial** para cambiarlo. Cuando una solución tiene más de un programa, haga clic derecho en la solución y elija **Configurar proyectos de inicio**.
+Ejecutar y depurar inician el **proyecto de inicio**. Haga clic derecho en un proyecto y elija **Establecer como proyecto de inicio** para cambiarlo. Cuando una solución tiene más de un programa, haga clic derecho en la solución y elija **Configurar proyectos de inicio**.
 
 F5 (depurar) y Ctrl+F5 (ejecutar sin el depurador) siempre inician el proyecto de inicio, sin importar qué esté seleccionado en el panel **Proyectos**.
 
@@ -149,7 +149,7 @@ F5 depura todos los proyectos que están establecidos en **Iniciar**, no solo el
 
 Probé F5 y **Detener** con dos proyectos de consola en macOS con Apple silicon, y F5 y Ctrl+F5 con un archivo o la solución seleccionados en Windows, con versiones de prueba de la 6.0.0. No probé **Reiniciar**, las páginas web ni las aplicaciones Android.
 
-Los comandos **Ejecutar Proyecto** y **Ejecutar Proyecto sin Depurador** del mismo menú inician un solo proyecto, sea cual sea el proyecto de inicio.
+Los comandos **Ejecutar proyecto** y **Ejecutar proyecto sin depurador** del mismo menú inician un solo proyecto, sea cual sea el proyecto de inicio.
 
 ## Dockerfile y Containerfile {#dockerfile-and-containerfile}
 
@@ -169,8 +169,8 @@ Haga clic derecho en un proyecto y elija **Editar archivo de proyecto** para mod
 
 Haga clic derecho en un proyecto o un archivo para ver estos comandos:
 
-- **Abrir Carpeta en el Explorador** muestra la carpeta en su administrador de archivos.
-- **Abrir Carpeta de Salida** muestra dónde escribe la compilación el programa.
+- **Abrir carpeta en el Explorador** muestra la carpeta en su administrador de archivos.
+- **Abrir carpeta de salida** muestra dónde escribe la compilación el programa.
 - **Abrir en terminal** inicia un terminal en esa carpeta.
 
 Los dos primeros comandos usan el administrador de archivos de su sistema. No los probé en macOS ni en Linux.

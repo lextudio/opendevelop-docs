@@ -4,7 +4,7 @@
 
 Proiectați o fereastră, faceți un buton să acționeze și depanați programul.
 
-Acesta este ghidul pas cu pas **Primul dumneavoastră program WPF** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
+Acesta este ghidul pas cu pas **Primul dumneavoastră program WPF** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
 
 ## 1. Creați un proiect WPF {#create}
 

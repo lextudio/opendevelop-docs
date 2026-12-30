@@ -38,7 +38,7 @@ Markeer deze stap daarna als voltooid.
 
 ## 3. Erin rondkijken {#browse}
 
-Het venster "Projecten" toont de bibliotheek als een alleen-lezen project, met de naamruimten en typen. "Ga naar definitie" en "Vind referenties" werken er net als in uw eigen code. Klik met de rechtermuisknop op een methode en kies "IL weergeven" om te zien wat de computer uitvoert.
+Het venster "Projecten" toont de bibliotheek als een alleen-lezen project, met de naamruimten en typen. "Ga naar definitie" en "Verwijzingen zoeken" werken er net als in uw eigen code. Klik met de rechtermuisknop op een methode en kies "IL weergeven" om te zien wat de computer uitvoert.
 
 Markeer deze stap daarna als voltooid.
 

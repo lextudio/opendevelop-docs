@@ -4,7 +4,7 @@ description: Învățați OpenDevelop pas cu pas, cu C#, programe desktop, web �
 
 # Ghiduri pas cu pas
 
-Un ghid pas cu pas are câțiva pași. Îl puteți citi aici sau îl puteți urma în OpenDevelop 6.0.0: **Asistență > Ghiduri pas cu pas** deschide un panou cu toate ghidurile.
+Un ghid pas cu pas are câțiva pași. Îl puteți citi aici sau îl puteți urma în OpenDevelop 6.0.0: **Ajutor > Ghiduri pas cu pas** deschide un panou cu toate ghidurile.
 
 <!--@include: ./walkthroughs/_list.md-->
 
@@ -12,7 +12,7 @@ Un ghid pas cu pas are câțiva pași. Îl puteți citi aici sau îl puteți urm
 
 - Mulți pași au un buton care deschide ceea ce vă trebuie.
 - Majoritatea pașilor sunt bifați când IDE-ul vede că i-ați făcut sau când ați apăsat butonul lor. Pe alții, de exemplu un commit, îi bifați dumneavoastră: faceți clic pe cercul pasului.
-- Secțiunea **Învățați** din Pagina de Start arată primele ghiduri pas cu pas pe care nu le-ați terminat, atâtea câte încap în fereastră. **Ascunde** elimină secțiunea, iar **Afișează pe pagina de start** din panou o readuce.
+- Secțiunea **Învățați** din Pagina de start arată primele ghiduri pas cu pas pe care nu le-ați terminat, atâtea câte încap în fereastră. **Ascunde** elimină secțiunea, iar **Afișează pe pagina de start** din panou o readuce.
 
 Textele de aici sunt create din cele ale IDE-ului, așa că ambele variante spun același lucru.
 

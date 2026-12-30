@@ -44,7 +44,7 @@ Presione F5. La primera compilación descarga el compilador de TypeScript con np
 
 ## 5. Detenerse en un punto de interrupción {#breakpoint}
 
-Haga clic en el margen a la izquierda de la línea con return para poner un punto de interrupción y presione F5. El programa se detiene allí y el panel "Variables Locales" (Ver > Depurar > Variables Locales) muestra list. F5 continúa.
+Haga clic en el margen a la izquierda de la línea con return para poner un punto de interrupción y presione F5. El programa se detiene allí y el panel "Variables locales" (Ver > Depurar > Variables locales) muestra list. F5 continúa.
 
 ## Más información {#read-more}
 

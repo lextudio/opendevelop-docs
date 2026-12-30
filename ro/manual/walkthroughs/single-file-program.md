@@ -4,7 +4,7 @@
 
 Scrieți, rulați și depanați un program fără proiect.
 
-Acesta este ghidul pas cu pas **C# într-un singur fișier** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **C# într-un singur fișier** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Creați fișierul {#create}
 

@@ -6,9 +6,9 @@ Katso, mitä olet muuttanut, tee siitä commit ja löydä se uudelleen historias
 
 Tämä on IDE:n opastus **Säilytä versiot Gitillä**. IDE:ssä **Ohje > Opastukset** näyttää samat vaiheet ja merkitsee tehdyt.
 
-## 1. Avaa repository {#open}
+## 1. Avaa säilö {#open}
 
-Avaa ratkaisu, jonka kansio on Git-repository. Jos ratkaisu on uusi, suorita ensin nämä komennot Terminaali-paneelissa:
+Avaa ratkaisu, jonka kansio on Git-säilö. Jos ratkaisu on uusi, suorita ensin nämä komennot Terminaali-paneelissa:
 
 ```bash
 git init

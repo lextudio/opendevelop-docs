@@ -25,7 +25,7 @@ Paginile de mai jos sunt grupate după nevoile dumneavoastră: tutorialele vă �
 - [Puneți versiunea web pe propriul server](../../manual/web-server.md): oferiți-o de la o adresă proprie.
 - [Fonturi, culori și teme](../../manual/appearance.md): tema IDE-ului, fontul editorului și culorile codului.
 - [Ferestre, panouri și aspecte](../../manual/windows.md): afișați și ascundeți panouri, salvați și aplicați aspecte și aflați unde sunt stocate acestea.
-- [Suplimente](../../manual/addins.md): instalați, actualizați și eliminați suplimente cu Managerul de Module.
+- [Suplimente](../../manual/addins.md): instalați, actualizați și eliminați suplimente cu Managerul de suplimente.
 - [Suplimente adiționale (previzualizare)](../../manual/extra-addins.md): suplimentele din depozitul opendevelop-addins.
 - [HTML IntelliSense](../../manual/html-intellisense.md): instalați serverul de limbaj pentru fișiere HTML.
 - [Evidențiere și completare pentru Dockerfile](../../manual/dockerfile.md): colorați fișierele Dockerfile și instalați serverul lor de limbaj.
@@ -49,7 +49,7 @@ Paginile de mai jos sunt grupate după nevoile dumneavoastră: tutorialele vă �
 ### Compilați, rulați și testați {#build-run-and-test}
 
 - [Compilarea](../../manual/building.md): comenzi de compilare, configurații, erori și pachete.
-- [Erori și activități](../../manual/problems.md): panourile Lista erorilor și Listă Activități.
+- [Erori și activități](../../manual/problems.md): panourile Lista erorilor și Listă de activități.
 - [Depanarea](debugging.md): puncte de întrerupere, execuție pas cu pas, variabile și profiluri de lansare.
 - [Testarea unitară](../../manual/unit-testing.md): găsiți, rulați și depanați teste cu panoul Teste unitare.
 - [Proiecte web](../../manual/web-projects.md): creați și rulați proiecte ASP.NET Core: Web API, Razor Pages, MVC, Blazor, gRPC.
@@ -78,8 +78,8 @@ Paginile de mai jos sunt grupate după nevoile dumneavoastră: tutorialele vă �
 
 - [Tipuri de proiecte și limbaje](../../manual/templates.md): fereastra Proiect Nou și ce șablon se potrivește fiecărei sarcini.
 - [Comenzi rapide de la tastatură](../../manual/shortcuts.md): comenzile rapide ale meniurilor, într-un singur loc.
-- [Fereastra Opțiuni](../../manual/options.md): la ce folosește fiecare pagină din Unelte > Opțiuni, cu linkuri către paginile care le explică.
-- [Pagina de Start și meniul Asistență](start-page.md): redeschideți soluții recente, linkurile Web și fereastra Despre.
+- [Fereastra Opțiuni](../../manual/options.md): la ce folosește fiecare pagină din Instrumente > Opțiuni, cu linkuri către paginile care le explică.
+- [Pagina de start și meniul Ajutor](start-page.md): redeschideți soluții recente, linkurile Web și fereastra Despre.
 
 ## Explicații {#explanation}
 
@@ -93,10 +93,10 @@ Dacă o pagină lipsește sau este greșită, consultați [CONTRIBUTING.md](../.
 
 ## Obțineți ajutor {#getting-help}
 
-Întrebările, ideile și rapoartele de erori sunt toate binevenite ca [probleme (issues) pe GitHub](https://github.com/lextudio/OpenDevelop/issues). Spuneți ce versiune folosiți, din **Asistență > Despre**, și ce sistem de operare.
+Întrebările, ideile și rapoartele de erori sunt toate binevenite ca [probleme (issues) pe GitHub](https://github.com/lextudio/OpenDevelop/issues). Spuneți ce versiune folosiți, din **Ajutor > Despre**, și ce sistem de operare.
 
 ## Convenții {#conventions}
 
-**Compilare > Compilează soluția** înseamnă: deschideți meniul **Compilare** și alegeți **Compilează soluția**. **Unelte > Opțiuni** deschide fereastra de opțiuni; numele de după acestea sunt categoria și pagina din acea fereastră.
+**Compilare > Compilează soluția** înseamnă: deschideți meniul **Compilare** și alegeți **Compilează soluția**. **Instrumente > Opțiuni** deschide fereastra de opțiuni; numele de după acestea sunt categoria și pagina din acea fereastră.
 
-Comenzile rapide sunt scrise pentru Windows și Linux. Pe macOS, Command funcționează în locul tastei Ctrl, deci Ctrl+S este și Command+S. macOS păstrează unele comenzi rapide pentru sine. Puteți schimba orice comandă rapidă în **Unelte > Opțiuni > General > Tastatură**.
+Comenzile rapide sunt scrise pentru Windows și Linux. Pe macOS, Command funcționează în locul tastei Ctrl, deci Ctrl+S este și Command+S. macOS păstrează unele comenzi rapide pentru sine. Puteți schimba orice comandă rapidă în **Instrumente > Opțiuni > General > Tastatură**.

@@ -96,8 +96,8 @@ Panel uwzględnia pliki, które inny program tworzy lub usuwa w folderze projekt
 Zaznacz plik w panelu **Projekty**. Panel **Właściwości** zawiera następujące ustawienia pliku:
 
 - **Akcja budowania** określa, co podczas budowania dzieje się z plikiem, na przykład `Compile`, `Content`, `Resource` lub `None`. Lista zawiera akcje projektu.
-- **Kopiuj do katalogu wynikowego** określa, czy plik jest kopiowany do folderu programu.
-- **Indywidualne Narzędzie** i **Przestrzeń nazw Indywidualnego Narzędzia** określają narzędzie, które tworzy kod z pliku, tak jak w przypadku [szablonów tekstowych](../../manual/text-templates.md).
+- **Kopiuj do katalogu wyjściowego** określa, czy plik jest kopiowany do folderu programu.
+- **Narzędzie niestandardowe** i **Przestrzeń nazw narzędzia niestandardowego** określają narzędzie, które tworzy kod z pliku, tak jak w przypadku [szablonów tekstowych](../../manual/text-templates.md).
 
 Zmiana jest od razu zapisywana w pliku projektu. Nie dotyczy to projektów C++. Jeszcze tego nie wypróbowano.
 
@@ -139,7 +139,7 @@ Polecenie **Projekt > Dodaj odwołanie** dodaje inny projekt lub zestaw do zazna
 
 ## Projekt startowy {#the-startup-project}
 
-Uruchamianie i debugowanie dotyczy **projektu startowego**. Aby go zmienić, kliknij projekt prawym przyciskiem myszy i wybierz polecenie **Ustaw jako Początkowy Projekt**. Gdy rozwiązanie zawiera więcej niż jeden program, kliknij rozwiązanie prawym przyciskiem myszy i wybierz polecenie **Konfiguruj projekty startowe**.
+Uruchamianie i debugowanie dotyczy **projektu startowego**. Aby go zmienić, kliknij projekt prawym przyciskiem myszy i wybierz polecenie **Ustaw jako projekt startowy**. Gdy rozwiązanie zawiera więcej niż jeden program, kliknij rozwiązanie prawym przyciskiem myszy i wybierz polecenie **Konfiguruj projekty startowe**.
 
 F5 (debugowanie) i Ctrl+F5 (uruchamianie bez debugera) zawsze uruchamiają projekt startowy, niezależnie od tego, co jest zaznaczone w panelu **Projekty**.
 
@@ -149,7 +149,7 @@ F5 debuguje każdy projekt, dla którego ustawiono **Uruchom**, a nie tylko pier
 
 F5 i polecenie **Zatrzymaj** wypróbowano z dwoma projektami konsolowymi w systemie macOS z procesorem Apple, a F5 i Ctrl+F5 z zaznaczonym plikiem lub rozwiązaniem w systemie Windows, w testowych wersjach 6.0.0. Nie wypróbowano polecenia **Uruchom ponownie**, stron internetowych ani aplikacji dla Androida.
 
-Polecenia **Uruchom Projekt** i **Uruchom projekt bez debugera** w tym samym menu uruchamiają jeden projekt, niezależnie od tego, który jest projektem startowym.
+Polecenia **Uruchom projekt** i **Uruchom projekt bez debugera** w tym samym menu uruchamiają jeden projekt, niezależnie od tego, który jest projektem startowym.
 
 ## Dockerfile i Containerfile {#dockerfile-and-containerfile}
 

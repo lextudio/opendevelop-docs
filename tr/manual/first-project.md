@@ -28,7 +28,7 @@ Bir şablonun, hedeflenecek çerçeve gibi kendi seçenekleri olabilir. Bunlar p
 ## Derleme ve çalıştırma {#build-and-run}
 
 1. **Derle > Çözümü Derle** komutunu seçin veya F8 tuşuna basın. **Çıktı** paneli derlemenin ne yaptığını gösterir. Derleme kodda hata bulursa **Hata Listesi** paneli bunları listeler; bir hataya gitmek için ona çift tıklayın.
-2. **Hata Ayıkla > Hata ayıklayıcı olmadan çalıştır** komutunu seçin veya Ctrl+F5 tuşlarına basın. Program başlar.
+2. **Hata Ayıkla > Hata Ayıklayıcı Olmadan Çalıştır** komutunu seçin veya Ctrl+F5 tuşlarına basın. Program başlar.
 3. Programı bunun yerine hata ayıklayıcıda çalıştırmak için F5 tuşuna basın. [Hata ayıklama](debugging.md) sayfası orada neler yapabileceğinizi gösterir.
 
 ## Elinizdeki bir projeyi açma {#open-a-project-you-already-have}
@@ -45,6 +45,6 @@ OpenDevelop'ta oluşturduğunuz bir çözüme güvenilir: bir konsol projesi olu
 
 - Yeni bir dosya veya klasör: **Projeler** panelinde projeye sağ tıklayın ve **Ekle** menüsünü kullanın.
 - Başka bir proje: çözüme sağ tıklayın ve **Ekle** menüsünü seçin.
-- Bir NuGet paketi: **Proje > Paketleri yönet** komutunu seçin.
+- Bir NuGet paketi: **Proje > Paketleri Yönet** komutunu seçin.
 
-Çözümde çalıştırılabilen birkaç proje varsa **Projeler** panelinde başlatılacak olanı seçin ve **Proje > Başlangıç Projesi olarak Ata** komutunu kullanın.
+Çözümde çalıştırılabilen birkaç proje varsa **Projeler** panelinde başlatılacak olanı seçin ve **Proje > Başlangıç Projesi Olarak Ata** komutunu kullanın.

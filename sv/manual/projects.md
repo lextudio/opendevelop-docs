@@ -97,7 +97,7 @@ Markera en fil i panelen **Projekt**. Panelen **Egenskaper** har de här instäl
 
 - **Byggåtgärd** anger vad bygget gör med filen, till exempel `Compile`, `Content`, `Resource` eller `None`. Listan innehåller projektets åtgärder.
 - **Kopiera till utdatamapp** anger om filen kopieras till platsen bredvid programmet.
-- **Anpassningsverktyg** och **Namnrymd för anpassningsverktyget** anger verktyget som skapar kod från filen, till exempel för [textmallar](../../manual/text-templates.md).
+- **Anpassat verktyg** och **Namnrymd för anpassat verktyg** anger verktyget som skapar kod från filen, till exempel för [textmallar](../../manual/text-templates.md).
 
 En ändring skrivs direkt till projektfilen. Detta gäller inte C++-projekt. Jag har inte provat det än.
 
@@ -119,7 +119,7 @@ Jag provade detta med klasser, poster (records), uppräkningar och gränssnitt i
 
 Högerklicka på en fil eller mapp i panelen **Projekt** och välj **Ta bort**. Första gången frågar OpenDevelop också vart borttagna filer ska: **Flytta till Papperskorgen** eller **Ta bort permanent**. **Avbryt** tar inte bort något, och frågan visas igen nästa gång. På macOS och Linux är det systemets papperskorg.
 
-OpenDevelop kommer ihåg ditt svar. Om du vill ändra det använder du **Använd papperskorgen när filer raderas** i **Verktyg > Inställningar > Allmänt > Ladda/Spara**. Om Papperskorgen inte tar emot en fil ligger filen kvar där den är.
+OpenDevelop kommer ihåg ditt svar. Om du vill ändra det använder du **Använd Papperskorgen när filer tas bort** i **Verktyg > Inställningar > Allmänt > Läs in/spara**. Om Papperskorgen inte tar emot en fil ligger filen kvar där den är.
 
 I mappvyn fungerar **Byt namn** och **Ta bort** för filer. Menyn för en mapp har dem inte.
 
@@ -149,7 +149,7 @@ F5 felsöker varje projekt som är inställt på **Starta**, inte bara det förs
 
 Jag provade F5 och **Stoppa** med två konsolprojekt på macOS med Apple Silicon, och F5 och Ctrl+F5 med en fil eller lösningen markerad på Windows, med testversioner av 6.0.0. Jag provade inte **Starta om**, webbsidor eller Android-appar.
 
-Kommandona **Kör projekt** och **Kör projekt utan debugger** på samma meny startar ett projekt, oavsett vilket som är startprojektet.
+Kommandona **Kör projekt** och **Kör projekt utan felsökare** på samma meny startar ett projekt, oavsett vilket som är startprojektet.
 
 ## Dockerfile och Containerfile {#dockerfile-and-containerfile}
 
@@ -169,8 +169,8 @@ Högerklicka på ett projekt och välj **Redigera projektfil** för att ändra d
 
 Högerklicka på ett projekt eller en fil för de här kommandona:
 
-- **Öppna mapp i utforskaren** visar mappen i din filhanterare.
-- **Öppna målmapp** visar var bygget skriver programmet.
+- **Öppna mapp i Utforskaren** visar mappen i din filhanterare.
+- **Öppna utdatamapp** visar var bygget skriver programmet.
 - **Öppna i terminal** startar en terminal i den mappen.
 
 De två första kommandona använder systemets filhanterare. Jag har inte provat dem på macOS och Linux.

@@ -30,7 +30,7 @@ O OpenDevelop é um IDE gratuito e de código aberto para C# e .NET. São [ofici
 
 ## Como suplementos separados {#as-separate-add-ins}
 
-Um profiler, cobertura de código, diagramas de classes, um cliente HTTP e outros são [AddIns adicionais](../../manual/extra-addins.md). São menos estáveis do que as partes incluídas; essa página indica o que funciona.
+Um profiler, cobertura de código, diagramas de classes, um cliente HTTP e outros são [suplementos adicionais](../../manual/extra-addins.md). São menos estáveis do que as partes incluídas; essa página indica o que funciona.
 
 ## O que não é {#what-it-is-not}
 

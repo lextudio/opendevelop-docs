@@ -1,28 +1,28 @@
-# Uvítací stránka a nabídka Nápověda
+# Úvodní stránka a nabídka Nápověda
 
-**Uvítací stránka** se otevře, když se OpenDevelop spustí bez řešení nebo souboru k otevření. Uvádí řešení, která jste otevřeli dříve. Nabídka **Nápověda** obsahuje odkazy na webové stránky projektu, kontrolu aktualizací a okno O aplikaci.
+**Úvodní stránka** se otevře, když se OpenDevelop spustí bez řešení nebo souboru k otevření. Uvádí řešení, která jste otevřeli dříve. Nabídka **Nápověda** obsahuje odkazy na webové stránky projektu, kontrolu aktualizací a okno O aplikaci.
 
 Tyto části byly vyzkoušeny s testovacími verzemi 6.0.0 ve Windows a v macOS (čip Apple).
 
-## Uvítací stránka {#the-start-page}
+## Úvodní stránka {#the-start-page}
 
-![Uvítací stránka se čtyřmi posledními řešeními](../../manual/images/start-page.png)
+![Úvodní stránka se čtyřmi posledními řešeními](../../manual/images/start-page.png)
 
 Stránka je karta v oblasti dokumentů a má tyto části:
 
 - Záhlaví s logem, názvem produktu, slovy **The .NET Workbench** a vpravo s číslem verze.
-- Pole **Zvolte projekt**. Uvádí vaše poslední řešení. Každá položka zobrazuje název, datum poslední změny a cestu. Řešení, která už na disku neexistují, jsou vynechána.
+- Pole **Vyberte projekt**. Uvádí vaše poslední řešení. Každá položka zobrazuje název, datum poslední změny a cestu. Řešení, která už na disku neexistují, jsou vynechána.
 - Tlačítka **Otevřít řešení**, **Nové řešení** a **Otevřít repozitář GitHub...** pod seznamem. Pokud jste se přihlásili ke [GitHubu](../../manual/github.md), je vedle nich vaše jméno.
 - Část **Učit se**. Zobrazuje první [průvodce](walkthroughs.md), které jste ještě nedokončili, a to tolik, kolik se jich do okna vejde. Výběrem průvodce otevřete jeho kroky v panelu **Průvodci**, volbou **Všichni průvodci** celý seznam. Tlačítko **Skrýt** tuto část odebere. Chcete-li ji vrátit, zvolte **Nápověda > Průvodci** a dole v panelu zaškrtněte **Zobrazit na úvodní stránce**.
 - Dole je oznámení o autorských právech a sdělení, že OpenDevelop je licencován pod licencí MIT.
 
 ### Opětovné otevření stránky {#open-the-page-again}
 
-Zvolte **Zobrazení > Ukázat uvítací stránku**. Při spuštění se stránka otevře jen tehdy, když není načteno nic jiného. Podle kódu programu se za načtené považuje i řešení nebo soubor, které předáte na příkazovém řádku, a uvítací stránka se pak nezobrazí; to vyzkoušeno nebylo. Nastavení, které by stránku vypnulo, nalezeno nebylo.
+Zvolte **Zobrazení > Zobrazit úvodní stránku**. Při spuštění se stránka otevře jen tehdy, když není načteno nic jiného. Podle kódu programu se za načtené považuje i řešení nebo soubor, které předáte na příkazovém řádku, a úvodní stránka se pak nezobrazí; to vyzkoušeno nebylo. Nastavení, které by stránku vypnulo, nalezeno nebylo.
 
 ### Otevření posledního řešení {#open-a-recent-solution}
 
-Klikněte na název řešení nebo vyberte jeho položku a stiskněte Enter. Řešení se otevře a uvítací stránka se sama zavře. Pokud složce ještě nedůvěřujete, OpenDevelop se nejdřív zeptá, zda [důvěřujete jejím autorům](../../manual/workspace-trust.md).
+Klikněte na název řešení nebo vyberte jeho položku a stiskněte Enter. Řešení se otevře a úvodní stránka se sama zavře. Pokud složce ještě nedůvěřujete, OpenDevelop se nejdřív zeptá, zda [důvěřujete jejím autorům](../../manual/workspace-trust.md).
 
 Kliknutím pravým tlačítkem na položku otevřete nabídku se dvěma příkazy:
 

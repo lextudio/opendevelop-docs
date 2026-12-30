@@ -4,7 +4,7 @@
 
 Kodda yolunuzu bulun, bir yöntemi her yerde yeniden adlandırın ve kodu sizin yerinize düzenleyicinin değiştirmesini sağlayın.
 
-Bu, IDE’deki **Kodu okuyun ve iyileştirin** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
+Bu, IDE’deki **Kodu okuyun ve iyileştirin** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
 
 ## 1. Bir program oluşturun {#create}
 

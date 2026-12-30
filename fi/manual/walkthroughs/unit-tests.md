@@ -2,7 +2,7 @@
 
 # Testaa koodisi
 
-Kirjoita testejä, aja ne, katso yhden epäonnistuvan ja selvitä syy.
+Kirjoita testejä, suorita ne, katso yhden epäonnistuvan ja selvitä syy.
 
 Tämä on IDE:n opastus **Testaa koodisi**. IDE:ssä **Ohje > Opastukset** näyttää samat vaiheet ja merkitsee tehdyt. Sitä ei ole verkkoversiossa.
 
@@ -51,23 +51,23 @@ Public Class PriceTests
 End Class
 ```
 
-## 3. Aja testit {#run}
+## 3. Suorita testit {#run}
 
-Valitse Analyysi > Testi > Aja kaikki testit, tai käytä tätä painiketta. OpenDevelop koostaa projektin ja ajaa testit. Paneeli "Yksikkötestit" näyttää vihreän ympyrän jokaisen läpäistyn testin kohdalla.
+Valitse Analyysi > Testi > Suorita kaikki testit, tai käytä tätä painiketta. OpenDevelop koostaa projektin ja suorittaa testit. Paneeli "Yksikkötestit" näyttää vihreän ympyrän jokaisen läpäistyn testin kohdalla.
 
-Painike IDE:ssä: **Aja kaikki testit**
+Painike IDE:ssä: **Suorita kaikki testit**
 
 ## 4. Katso testin epäonnistuvan {#fail}
 
-Vaihda AddTax-metodissa + merkiksi - ja aja testit uudelleen. AddsTheTax saa punaisen ympyrän, ja Tuloste-paneeli kertoo, että odotettiin arvoa 110 ja saatiin 90. Vaihda - takaisin. Merkitse sitten tämä vaihe tehdyksi.
+Vaihda AddTax-metodissa + merkiksi - ja suorita testit uudelleen. AddsTheTax saa punaisen ympyrän, ja Tuloste-paneeli kertoo, että odotettiin arvoa 110 ja saatiin 90. Vaihda - takaisin. Merkitse sitten tämä vaihe tehdyksi.
 
 ## 5. Tutki testiä virheenkorjaimella {#debug}
 
-Aseta keskeytyskohta riville, jolla on price \* percent. Napsauta AddsTheTax-testiä paneelissa "Yksikkötestit" hiiren kakkospainikkeella ja valitse "Aja virheenkorjauksen kanssa". Ohjelma pysähtyy siihen, ja voit katsoa price- ja percent-arvoja.
+Aseta keskeytyskohta riville, jolla on price \* percent. Napsauta AddsTheTax-testiä paneelissa "Yksikkötestit" hiiren kakkospainikkeella ja valitse "Suorita virheenkorjaimessa". Ohjelma pysähtyy siihen, ja voit katsoa price- ja percent-arvoja.
 
 ## 6. Testaa monta arvoa kerralla {#values}
 
-Lisää nämä rivit luokan loppuun ja aja testit. Jokainen InlineData-rivi on oma testinsä.
+Lisää nämä rivit luokan loppuun ja suorita testit. Jokainen InlineData-rivi on oma testinsä.
 
 C#:
 

@@ -36,15 +36,15 @@ Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Naučte se C#](w
 | Spustit v ladicím programu | **Ladění > Spustit** | F5 |
 | Spustit bez ladicího programu | **Ladění > Spustit bez ladění** | Ctrl+F5 |
 | Nastavit nebo odebrat zarážku | **Ladění > Přepnout zarážku** | F7 |
-| Provést řádek | **Ladění > Krok bez vnořování** | F10 |
-| Vstoupit do metody, kterou řádek volá | **Ladění > Krok (s vnořováním)** | F11 |
-| Dokončit metodu a zastavit v metodě, která ji volala | **Ladění > Provést zbytek metody** | Shift+F11 |
+| Provést řádek | **Ladění > Krokovat bez vnoření** | F10 |
+| Vstoupit do metody, kterou řádek volá | **Ladění > Krokovat s vnořením** | F11 |
+| Dokončit metodu a zastavit v metodě, která ji volala | **Ladění > Krokovat s vystoupením** | Shift+F11 |
 | Pokračovat k další zarážce | **Ladění > Pokračovat v ladění** | F5 |
 | Zastavit běžící program tam, kde právě je | **Ladění > Přerušit** | |
 | Ukončit program | **Ladění > Ukončit program** | Shift+F5 |
 | Ukončit ladění a nechat program běžet dál | **Ladění > Odpojit** | |
 
-Když je program zastavený, najdete v místní nabídce editoru také příkazy **Spustit po kurzor** a **Pokračuj od tohoto místa**.
+Když je program zastavený, najdete v místní nabídce editoru také příkazy **Spustit po kurzor** a **Nastavit aktuální příkaz**.
 
 ## Zarážky, které umí víc {#breakpoints-that-do-more}
 
@@ -71,7 +71,7 @@ Tyto panely najdete v nabídce **Zobrazení > Ladění**:
 
 ## Volba toho, co spustí F5 {#choose-what-f5-starts}
 
-F5 spustí spouštěný projekt, který nastavíte příkazem **Projekt > Nastavit jako Spouštěný projekt**. Seznam na panelu nástrojů Ladění obsahuje profily z jeho souboru `Properties/launchSettings.json`, které nastavují argumenty, proměnné prostředí a adresy URL. U projektu, který cílí na několik platforem, seznam také určuje, která z nich se spustí.
+F5 spustí spouštěný projekt, který nastavíte příkazem **Projekt > Nastavit jako spouštěný projekt**. Seznam na panelu nástrojů Ladění obsahuje profily z jeho souboru `Properties/launchSettings.json`, které nastavují argumenty, proměnné prostředí a adresy URL. U projektu, který cílí na několik platforem, seznam také určuje, která z nich se spustí.
 
 Složku, kterou [otevřete bez řešení](projects.md#open-a-folder), lze ladit pomocí jejího souboru `.vscode/launch.json`. Vyzkoušena byla jedna konfigurace typu `node`: tlačítko **Spustit** na panelu nástrojů spustilo program s jeho `args` a program se zastavil na zarážce. K tomu je potřeba Node.js. Ostatní typy konfigurací vyzkoušeny nebyly.
 
@@ -117,7 +117,7 @@ Karta má symbol zámku a za názvem text **[dekompilováno]** a knihovna se obj
 
 Můžete také kliknout pravým tlačítkem na knihovnu v okně **Načtené moduly** a vybrat **Otevřít dekompilovaný kód**. Viz [Čtení sestavení bez zdrojového kódu](../../manual/assemblies.md).
 
-Příkaz **Krok (s vnořováním)** vstoupí do kódu knihovny jen tehdy, když je v části **Nástroje > Možnosti > Ladění** vypnutá možnost **Zapnout možnost 'Just My Code'**. Ve výchozím nastavení je zapnutá a příkaz **Krok (s vnořováním)** pak zůstává ve vašem vlastním kódu. Když je vypnutá, ladicí program se zastavuje i v malých pomocných metodách .NET; příkaz **Provést zbytek metody** vás vrátí zpět.
+Příkaz **Krokovat s vnořením** vstoupí do kódu knihovny jen tehdy, když je v části **Nástroje > Možnosti > Ladění** vypnutá možnost **Při krokování používat funkci Pouze můj kód**. Ve výchozím nastavení je zapnutá a příkaz **Krokovat s vnořením** pak zůstává ve vašem vlastním kódu. Když je vypnutá, ladicí program se zastavuje i v malých pomocných metodách .NET; příkaz **Krokovat s vystoupením** vás vrátí zpět.
 
 Velká knihovna potřebuje při prvním použití čas: základní knihovna .NET trvala na počítači autora 20 až 25 sekund a v pomalém virtuálním počítači přes dvě minuty. Průběh ukazuje stavový řádek a tlačítko **Zrušit** operaci zastaví. Kód pak není k dispozici, dokud nezačnete ladit znovu.
 
@@ -136,7 +136,7 @@ Ve Windows x64 může jedna relace ladění zahrnovat program v C# i knihovny C+
 2. Otevřete možnosti projektu C# příkazem **Projekt > Možnosti projektu**. Na stránce **Ladění** zaškrtněte **Ladit i nativní kód (C++, ve Windows x64)**. Ve výchozím nastavení je tato možnost vypnutá.
 3. Nastavte zarážky v souborech `.cs` a `.cpp` a stiskněte F5.
 
-Okno **Zásobník volání** potom zobrazuje volání obou jazyků v jednom seznamu. Lokální proměnné a parametry funkcí C++ se zobrazují i se svými strukturami a příkazy **Krok (s vnořováním)**, **Krok bez vnořování** a **Provést zbytek metody** přecházejí z C# do C++ a zpět.
+Okno **Zásobník volání** potom zobrazuje volání obou jazyků v jednom seznamu. Lokální proměnné a parametry funkcí C++ se zobrazují i se svými strukturami a příkazy **Krokovat s vnořením**, **Krokovat bez vnoření** a **Krokovat s vystoupením** přecházejí z C# do C++ a zpět.
 
 Tato možnost odpovídá vlastnosti projektu `EnableUnmanagedDebugging`. Chcete-li ji zapnout jen pro jeden spouštěcí profil, zapište do souboru `Properties/launchSettings.json` toto:
 
@@ -204,7 +204,7 @@ Okno **Registry** obsahuje také vektorové registry a řídicí registry pro pl
 
 **Generátory zdrojového kódu.** Projekt generátoru nebo analyzátoru se spouštěcím profilem `DebugRoslynComponent` se spustí klávesou F5 a zarážky v něm program zastaví. Vyzkoušeno to nebylo.
 
-**Zarážky a krokování.** Zarážka funkce zastaví program v metodě podle jejího názvu: **Ladění > Nová zarážka funkce**. Bod snímku zaznamená proměnné bez zastavení programu, a to v okně **Snímky**. Příkaz **Ladění > Krok s vnořením do konkrétní metody** uvede volání na řádku a vy vyberete to, do kterého chcete vstoupit. Funkce **Run to Click** zobrazí při pozastavení programu šipku vedle řádku a kliknutím na ni program doběhne až k němu. Možnost, která při krokování ponechá ostatní vlákna pozastavená, vyzkoušena nebyla.
+**Zarážky a krokování.** Zarážka funkce zastaví program v metodě podle jejího názvu: **Ladění > Nová zarážka funkce**. Bod snímku zaznamená proměnné bez zastavení programu, a to v okně **Snímky**. Příkaz **Ladění > Krokovat s vnořením do konkrétní metody** uvede volání na řádku a vy vyberete to, do kterého chcete vstoupit. Funkce **Run to Click** zobrazí při pozastavení programu šipku vedle řádku a kliknutím na ni program doběhne až k němu. Možnost, která při krokování ponechá ostatní vlákna pozastavená, vyzkoušena nebyla.
 
 **V editoru.** Když je program pozastavený, zobrazují se hodnoty proměnných v malých barevných bublinách za řádky, které je používají: modrošedá pro hodnotu, oranžová pro hodnotu, která se od posledního zastavení změnila, a světle zelená pro dobu trvání kroku. Hodnota, která se nevejde do šířky editoru, se zkrátí nebo vynechá, takže širší editor ukáže víc. Chcete-li hodnoty vypnout, zrušte zaškrtnutí možnosti **Při ladění zobrazovat hodnoty proměnných na konci řádků** v části **Nástroje > Možnosti > Ladění**.
 
@@ -216,7 +216,7 @@ Tipy PerfTip ukazují, jak dlouho krok trval, a popisek s daty lze připnout k j
 
 **Výpisy paměti.** Příkaz **Ladění > Ladit výpis paměti** otevře soubor výpisu, takže si můžete prohlédnout jeho vlákna, zásobníky a proměnné. Výpis musí pocházet ze stejného operačního systému a architektury jako IDE. Vyzkoušeno bylo otevření výpisu, který zapsal modul runtime .NET při pádu programu (`DOTNET_DbgEnableMiniDump=1`), a výpisu uloženého na zarážce příkazem **Ladění > Uložit výpis jako**.
 
-**Just My Code.** Možnost v části **Nástroje > Možnosti > Ladění** je zpočátku zapnutá. Když ji vypnete, vstupuje příkaz **Krok (s vnořováním)** [do knihoven](#decompiled-code).
+**Just My Code.** Možnost v části **Nástroje > Možnosti > Ladění** je zpočátku zapnutá. Když ji vypnete, vstupuje příkaz **Krokovat s vnořením** [do knihoven](#decompiled-code).
 
 ## Když se program na zarážce nezastaví {#if-a-breakpoint-is-not-hit}
 

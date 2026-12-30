@@ -57,7 +57,7 @@ features:
     details: Stejné pracovní prostředí, převedené na současný .NET a do tří systémů.
     link: /cs/features/sharpdevelop
   - title: Doplňky
-    details: Napište vlastní pomocí zdokumentovaného rozhraní API a další si nainstalujte ze Správce AddInů.
+    details: Napište vlastní pomocí zdokumentovaného rozhraní API a další si nainstalujte ze Správce doplňků.
     link: /extensibility/
 ---
 

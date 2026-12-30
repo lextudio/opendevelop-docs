@@ -4,7 +4,7 @@
 
 Testler yazın, çalıştırın, birinin başarısız olduğunu görün ve nedenini bulun.
 
-Bu, IDE’deki **Kodunuzu test edin** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Kodunuzu test edin** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Bir test projesi oluşturun {#create}
 
@@ -53,9 +53,9 @@ End Class
 
 ## 3. Testleri çalıştırın {#run}
 
-"Analiz > Test > Bütün testleri çalıştır" komutunu seçin veya bu düğmeyi kullanın. OpenDevelop projeyi derler ve testleri çalıştırır. "Birim Testleri" paneli, geçen her test için yeşil bir daire gösterir.
+"Analiz > Test > Tüm Testleri Çalıştır" komutunu seçin veya bu düğmeyi kullanın. OpenDevelop projeyi derler ve testleri çalıştırır. "Birim Testleri" paneli, geçen her test için yeşil bir daire gösterir.
 
-IDE’deki düğme: **Bütün testleri çalıştır**
+IDE’deki düğme: **Tüm testleri çalıştır**
 
 ## 4. Bir testin başarısız olduğunu görün {#fail}
 
@@ -63,7 +63,7 @@ AddTax içinde + işaretini - yapın ve testleri yeniden çalıştırın. AddsTh
 
 ## 5. Bir testte hata ayıklayın {#debug}
 
-price \* percent bulunan satıra bir kesme noktası koyun. "Birim Testleri" panelinde AddsTheTax testine sağ tıklayın ve "Hata ayıklayıcı ile çalıştır" seçeneğini belirleyin. Program orada durur; price ve percent değerlerine bakabilirsiniz.
+price \* percent bulunan satıra bir kesme noktası koyun. "Birim Testleri" panelinde AddsTheTax testine sağ tıklayın ve "Hata Ayıklayıcı ile Çalıştır" seçeneğini belirleyin. Program orada durur; price ve percent değerlerine bakabilirsiniz.
 
 ## 6. Birçok değeri tek seferde test edin {#values}
 

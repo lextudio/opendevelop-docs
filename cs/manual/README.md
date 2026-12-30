@@ -25,7 +25,7 @@ Stránky níže jsou seskupeny podle toho, co potřebujete: kurzy učí na prakt
 - [Umístění webové verze na vlastní server](../../manual/web-server.md): poskytujte ji z vlastní adresy.
 - [Písma, barvy a motivy](../../manual/appearance.md): motiv IDE, písmo editoru a barvy kódu.
 - [Okna, panely a rozložení](../../manual/windows.md): zobrazte a skryjte panely, uložte a použijte rozložení a zjistěte, kde jsou rozložení uložena.
-- [Doplňky](../../manual/addins.md): instalujte, aktualizujte a odebírejte doplňky ve Správci AddInů.
+- [Doplňky](../../manual/addins.md): instalujte, aktualizujte a odebírejte doplňky ve Správci doplňků.
 - [Další doplňky (Preview)](../../manual/extra-addins.md): doplňky z repozitáře opendevelop-addins.
 - [HTML IntelliSense](../../manual/html-intellisense.md): nainstalujte jazykový server pro soubory HTML.
 - [Zvýrazňování a doplňování v souborech Dockerfile](../../manual/dockerfile.md): obarvěte soubory Dockerfile a nainstalujte jejich jazykový server.
@@ -51,7 +51,7 @@ Stránky níže jsou seskupeny podle toho, co potřebujete: kurzy učí na prakt
 - [Sestavování](../../manual/building.md): příkazy pro sestavení, konfigurace, chyby a balíčky.
 - [Chyby a úkoly](../../manual/problems.md): panely Seznam chyb a Seznam úkolů.
 - [Ladění](debugging.md): zarážky, krokování, proměnné a spouštěcí profily.
-- [Testování jednotek](../../manual/unit-testing.md): hledejte, spouštějte a laďte testy v panelu Testování.
+- [Testování jednotek](../../manual/unit-testing.md): hledejte, spouštějte a laďte testy v panelu Testy jednotek.
 - [Webové projekty](../../manual/web-projects.md): vytvářejte a spouštějte projekty ASP.NET Core: webové rozhraní API, Razor Pages, MVC, Blazor, gRPC.
 - [Android SDK a emulátory](../../manual/android.md): správce sady Android SDK a správce zařízení.
 - [Aplikace pro Android](../../manual/android-apps.md): sestavte aplikaci pro Android a spusťte ji v emulátoru, z příkazového řádku i pomocí ladění.
@@ -79,7 +79,7 @@ Stránky níže jsou seskupeny podle toho, co potřebujete: kurzy učí na prakt
 - [Typy projektů a jazyky](../../manual/templates.md): okno Nový projekt a která šablona se k čemu hodí.
 - [Klávesové zkratky](../../manual/shortcuts.md): zkratky z nabídek na jednom místě.
 - [Okno Možnosti](../../manual/options.md): k čemu slouží jednotlivé stránky v části Nástroje > Možnosti, s odkazy na stránky, které je vysvětlují.
-- [Uvítací stránka a nabídka Nápověda](start-page.md): znovu otevřete poslední řešení a prohlédněte si webové odkazy a okno O aplikaci.
+- [Úvodní stránka a nabídka Nápověda](start-page.md): znovu otevřete poslední řešení a prohlédněte si webové odkazy a okno O aplikaci.
 
 ## Vysvětlení {#explanation}
 

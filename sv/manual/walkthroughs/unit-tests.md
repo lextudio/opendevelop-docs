@@ -63,7 +63,7 @@ Knapp i IDE:n: **Kör alla tester**
 
 ## 5. Felsök ett test {#debug}
 
-Sätt en brytpunkt på raden med price \* percent. Högerklicka på AddsTheTax i panelen "Enhetstester" och välj "Kör med debugger". Programmet stannar där och du kan titta på price och percent.
+Sätt en brytpunkt på raden med price \* percent. Högerklicka på AddsTheTax i panelen "Enhetstester" och välj "Kör med felsökare". Programmet stannar där och du kan titta på price och percent.
 
 ## 6. Testa många värden på en gång {#values}
 

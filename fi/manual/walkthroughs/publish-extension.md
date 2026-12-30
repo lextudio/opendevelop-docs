@@ -24,13 +24,13 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 ## 3. Testaa paketti {#test}
 
-Avaa Työkalut > Lisäosien hallinta, valitse "Asenna arkistosta" ja valitse tiedosto. Käynnistä OpenDevelop uudelleen ja kokeile apuohjelmaasi niin kuin käyttäjäsi tekevät.
+Avaa Työkalut > Apuohjelmien hallinta, valitse "Asenna arkistosta" ja valitse tiedosto. Käynnistä OpenDevelop uudelleen ja kokeile apuohjelmaasi niin kuin käyttäjäsi tekevät.
 
 Merkitse sitten tämä vaihe tehdyksi.
 
 ## 4. Julkaise se GitHubissa {#release}
 
-Vie koodi julkiseen GitHub-repositoryyn. Luo siellä julkaisu tagilla v1.0.0 ja liitä tiedosto verkkosivustolla tai GitHub CLI:llä:
+Vie koodi julkiseen GitHub-säilöön. Luo siellä julkaisu tagilla v1.0.0 ja liitä tiedosto verkkosivustolla tai GitHub CLI:llä:
 
 ```bash
 gh release create v1.0.0 bin/odaddin/MyExtension.odaddin
@@ -42,7 +42,7 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 ## 5. Kerro muille, miten se asennetaan {#users}
 
-Käyttäjät kirjoittavat repositorysi muodossa owner/name kohtaan Työkalut > Asetukset > AddInit > Luotetut tietovarastot. Lisäosien hallinta tarjoaa sitten apuohjelmasi ja sen päivitykset. Apuohjelmalla on kaikki käyttäjänsä oikeudet, joten kerro, kuka olet.
+Käyttäjät kirjoittavat säilönsä muodossa owner/name kohtaan Työkalut > Asetukset > Apuohjelmat > Luotetut säilöt. Apuohjelmien hallinta tarjoaa sitten apuohjelmasi ja sen päivitykset. Apuohjelmalla on kaikki käyttäjänsä oikeudet, joten kerro, kuka olet.
 
 Merkitse sitten tämä vaihe tehdyksi.
 

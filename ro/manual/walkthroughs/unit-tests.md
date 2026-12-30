@@ -4,7 +4,7 @@
 
 Scrieți teste, rulați-le, vedeți cum unul eșuează și aflați de ce.
 
-Acesta este ghidul pas cu pas **Testați codul** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Testați codul** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Creați un proiect de test {#create}
 

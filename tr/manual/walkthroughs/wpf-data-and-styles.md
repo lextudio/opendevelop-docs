@@ -4,7 +4,7 @@
 
 Denetimleri verilere bağlayın, onlara ortak bir görünüm verin ve bir liste gösterin.
 
-Bu, IDE’deki **Verileri bir WPF penceresinde gösterin** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Verileri bir WPF penceresinde gösterin** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Bir WPF projesi oluşturun {#create}
 

@@ -57,7 +57,7 @@ features:
     details: Lo stesso ambiente di lavoro, portato sul .NET attuale e su tre sistemi.
     link: /it/features/sharpdevelop
   - title: Componenti aggiuntivi
-    details: Scrivi i tuoi con un'API documentata e installane altri da Gestore Componenti.
+    details: Scrivi i tuoi con un'API documentata e installane altri da Gestione componenti aggiuntivi.
     link: /extensibility/
 ---
 

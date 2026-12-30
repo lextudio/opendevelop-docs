@@ -6,7 +6,7 @@
 | [Avaa projekti, joka sinulla jo on](walkthroughs/open-existing-project.md) | Tuo ratkaisu tai kansio toisesta editorista ja sitten koosta ja suorita ohjelma. |
 | [Opi C#](walkthroughs/learn-csharp.md) | Kirjoita pieni ohjelma, suorita se ja seuraa sitä vaihe vaiheelta. |
 | [Ensimmäinen konsoliohjelmasi](walkthroughs/first-console-program.md) | Kirjoita peli, jossa arvataan luku, pelaa sitä ja katso sen sisään. |
-| [C# yhdessä tiedostossa](walkthroughs/single-file-program.md) | Kirjoita, suorita ja virheenkorjaa ohjelma, jolla ei ole projektia. |
+| [C# yhdessä tiedostossa](walkthroughs/single-file-program.md) | Kirjoita ohjelma, jolla ei ole projektia, suorita se ja etsi siitä virheitä. |
 | [Kokeile C#:ää heti](walkthroughs/csharp-interactive.md) | Suorita yksittäisiä C#-rivejä ilman projektia ja lähetä koodia tiedostosta. |
 | [Työskentele usean projektin kanssa](walkthroughs/several-projects.md) | Siirrä koodia omaan kirjastoonsa ja käytä sitä ohjelmastasi. |
 | [Lue ja paranna koodia](walkthroughs/improve-code.md) | Opi liikkumaan koodissa, nimeä metodi uudelleen kaikkialla ja anna editorin muuttaa koodia puolestasi. |
@@ -24,7 +24,7 @@
 | [Kirjoita verkkosovellus Blazorilla](walkthroughs/first-blazor-app.md) | Tee sivu, joka reagoi käyttäjään, C#:lla ja ilman JavaScriptiä. |
 | [Kirjoita verkko-API](walkthroughs/first-web-api.md) | Vastaa muiden ohjelmien pyyntöihin JSON-muodossa ja etsi pyynnön virheitä virheenkorjaimella. |
 | [Kirjoita TypeScript-ohjelma](walkthroughs/first-node-program.md) | Luo ohjelma Node.js:lle, suorita se ja tutki sitä virheenkorjaimella. Node.js:n on oltava asennettuna. |
-| [Ensimmäinen mobiilisovelluksesi](walkthroughs/first-mobile-app.md) | Ota Android- tai iOS-työkalut käyttöön ja sitten koosta, suorita ja virheenkorjaa sovellus. |
+| [Ensimmäinen mobiilisovelluksesi](walkthroughs/first-mobile-app.md) | Ota Android- tai iOS-työkalut käyttöön ja sitten koosta sovellus, suorita se ja tutki sitä virheenkorjaimella. |
 
 ## Kielet {#languages}
 
@@ -37,9 +37,9 @@
 
 | Opastus | Mitä teet |
 |---|---|
-| [Testaa koodisi](walkthroughs/unit-tests.md) | Kirjoita testejä, aja ne, katso yhden epäonnistuvan ja selvitä syy. |
+| [Testaa koodisi](walkthroughs/unit-tests.md) | Kirjoita testejä, suorita ne, katso yhden epäonnistuvan ja selvitä syy. |
 | [Edistynyt virheenkorjaus](walkthroughs/advanced-debugging.md) | Ehdot, lokipisteet, poikkeukset, säikeet, Hot Reload ja muuta. |
-| [Katso koodia, jonka lähdettä sinulla ei ole](walkthroughs/code-without-source.md) | Lue, miten kirjasto toimii, ja astu siihen virheenkorjaimella. |
+| [Katso koodia, jonka lähdettä sinulla ei ole](walkthroughs/code-without-source.md) | Lue, miten kirjasto toimii, ja askella siihen virheenkorjaimella. |
 
 ## Git ja julkaiseminen {#git-and-publishing}
 
@@ -48,7 +48,7 @@
 | [Julkaise OpenAvalon-sovellus](walkthroughs/publish-program.md) | Tee ohjelmastasi paketti, jonka muut voivat asentaa. |
 | [Säilytä versiot Gitillä](walkthroughs/use-git.md) | Katso, mitä olet muuttanut, tee siitä commit ja löydä se uudelleen historiasta. |
 | [Yhdistä haaroja Gitissä](walkthroughs/git-branches.md) | Työskentele kahdessa haarassa, yhdistä ne ja ratkaise konflikti. |
-| [Käytä GitHubia](walkthroughs/use-github.md) | Avaa jokin repositoryistasi ja lähetä muutos takaisin. |
+| [Käytä GitHubia](walkthroughs/use-github.md) | Avaa jokin säilöistäsi ja lähetä muutos takaisin. |
 
 ## Työkalut ja laajennukset {#tools-and-extensions}
 

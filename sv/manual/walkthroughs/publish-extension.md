@@ -24,13 +24,13 @@ Markera sedan steget som klart.
 
 ## 3. Testa paketet {#test}
 
-Öppna "Verktyg > AddIn-hanteraren", välj "Installera från arkivfil" och välj filen. Starta om OpenDevelop och prova tillägget så som dina användare kommer att göra.
+Öppna "Verktyg > Tilläggshanteraren", välj "Installera från arkivfil" och välj filen. Starta om OpenDevelop och prova tillägget så som dina användare kommer att göra.
 
 Markera sedan steget som klart.
 
 ## 4. Publicera tillägget på GitHub {#release}
 
-Lägg koden i ett offentligt GitHub-repository. Skapa en release där med taggen v1.0.0 och bifoga filen, på webbplatsen eller med GitHub CLI:
+Lägg koden i en offentlig GitHub-lagringsplats. Skapa en release där med taggen v1.0.0 och bifoga filen, på webbplatsen eller med GitHub CLI:
 
 ```bash
 gh release create v1.0.0 bin/odaddin/MyExtension.odaddin
@@ -42,7 +42,7 @@ Markera sedan steget som klart.
 
 ## 5. Berätta för andra hur de installerar det {#users}
 
-Användarna anger ditt repository som owner/name i "Verktyg > Inställningar > Tillägg > Betrodda förråd". Sedan erbjuder AddIn-hanteraren ditt tillägg och dess uppdateringar. Ett tillägg har alla rättigheter som dess användare har, så berätta vem du är.
+Användarna anger din lagringsplats som owner/name i "Verktyg > Inställningar > Tillägg > Betrodda lagringsplatser". Sedan erbjuder Tilläggshanteraren ditt tillägg och dess uppdateringar. Ett tillägg har alla rättigheter som dess användare har, så berätta vem du är.
 
 Markera sedan steget som klart.
 

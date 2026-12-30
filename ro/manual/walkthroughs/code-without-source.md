@@ -4,7 +4,7 @@
 
 Citiți cum funcționează o bibliotecă și intrați în ea cu depanatorul.
 
-Acesta este ghidul pas cu pas **Priviți codul fără a avea sursa** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Priviți codul fără a avea sursa** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Creează un program {#create}
 
@@ -38,13 +38,13 @@ Apoi marcați acest pas ca terminat.
 
 ## 3. Explorați biblioteca {#browse}
 
-Panoul „Proiecte” arată biblioteca sub forma unui proiect numai pentru citire, cu spațiile ei de nume și tipurile ei. „Salt la Definiție” și „Căutare referințe” funcționează în ea ca în propriul cod. Faceți clic dreapta pe o metodă și alegeți „Afișare IL” pentru a vedea ce rulează calculatorul.
+Panoul „Proiecte” arată biblioteca sub forma unui proiect numai pentru citire, cu spațiile ei de nume și tipurile ei. „Mergi la definiție” și „Găsește referințele” funcționează în ea ca în propriul cod. Faceți clic dreapta pe o metodă și alegeți „Afișează IL” pentru a vedea ce rulează calculatorul.
 
 Apoi marcați acest pas ca terminat.
 
 ## 4. Permiteți intrarea în biblioteci {#justmycode}
 
-Deschideți „Unelte > Opțiuni > Depanare” și dezactivați „Folosește funcția „Just My Code” la pas cu pas”. Opțiunea ține depanatorul în propriul cod, așa că activați-o din nou la sfârșit.
+Deschideți „Instrumente > Opțiuni > Depanare” și dezactivați „Folosește funcția „Just My Code” la pas cu pas”. Opțiunea ține depanatorul în propriul cod, așa că activați-o din nou la sfârșit.
 
 Apoi marcați acest pas ca terminat.
 
@@ -54,7 +54,7 @@ Faceți clic pe marginea din stânga liniei cu Join pentru a pune un punct de î
 
 ## 6. Deschideți orice fișier .NET {#assembly}
 
-Alegeți un .dll, un .exe sau un pachet NuGet. Nu este nevoie de o soluție. „Salvare ca proiect C#”, din meniul contextual, scrie tot codul într-un folder.
+Alegeți un .dll, un .exe sau un pachet NuGet. Nu este nevoie de o soluție. „Salvează ca proiect C#”, din meniul contextual, scrie tot codul într-un folder.
 
 Buton în IDE: **Deschide un ansamblu**
 

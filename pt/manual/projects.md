@@ -25,7 +25,7 @@ Um ficheiro de projeto antigo tem um `ToolsVersion`, importa ele próprio fichei
 
 Não experimentei a ferramenta.
 
-Os projetos C++ (`.vcxproj`) são a exceção. Precisam de um AddIn e só funcionam em Windows: consulte [Projetos C++](../../manual/cpp-projects.md).
+Os projetos C++ (`.vcxproj`) são a exceção. Precisam de um suplemento e só funcionam em Windows: consulte [Projetos C++](../../manual/cpp-projects.md).
 
 ## Abrir uma pasta {#open-a-folder}
 
@@ -96,8 +96,8 @@ O painel acompanha os ficheiros que outro programa cria ou apaga numa pasta do p
 Selecione um ficheiro no painel **Projetos**. O painel **Propriedades** tem estas definições do ficheiro:
 
 - **Ação de compilação** indica o que a compilação faz com o ficheiro, por exemplo `Compile`, `Content`, `Resource` ou `None`. A lista contém as ações do projeto.
-- **Copiar para pasta de saída** indica se o ficheiro é copiado para junto do programa.
-- **Ferramenta à Medida** e **Espaço de Nomeação da Ferramenta à Medida** indicam a ferramenta que gera código a partir do ficheiro, como nos [modelos de texto](../../manual/text-templates.md).
+- **Copiar para a pasta de saída** indica se o ficheiro é copiado para junto do programa.
+- **Ferramenta personalizada** e **Espaço de nomes da ferramenta personalizada** indicam a ferramenta que gera código a partir do ficheiro, como nos [modelos de texto](../../manual/text-templates.md).
 
 Uma alteração é escrita de imediato no ficheiro de projeto. Isto não se aplica a projetos C++. Ainda não o experimentei.
 
@@ -117,17 +117,17 @@ Experimentei isto com classes, registos (record), enumerações e interfaces num
 
 ## Apagar ficheiros {#delete}
 
-Clique com o botão direito num ficheiro ou numa pasta do painel **Projetos** e escolha **Apagar**. Da primeira vez, o OpenDevelop também pergunta para onde vão os ficheiros apagados: **Mover para a Reciclagem** ou **Eliminar permanentemente**. **Cancelar** não apaga nada, e a pergunta volta a aparecer da próxima vez. Em macOS e Linux, a reciclagem é o Lixo.
+Clique com o botão direito num ficheiro ou numa pasta do painel **Projetos** e escolha **Eliminar**. Da primeira vez, o OpenDevelop também pergunta para onde vão os ficheiros apagados: **Mover para a Reciclagem** ou **Eliminar permanentemente**. **Cancelar** não apaga nada, e a pergunta volta a aparecer da próxima vez. Em macOS e Linux, a reciclagem é o Lixo.
 
-O OpenDevelop guarda a sua resposta. Para a alterar, utilize **Utilizar a reciclagem ao apagar ficheiros** em **Ferramentas > Opções > Geral > Abrir/Guardar**. Se a reciclagem não aceitar um ficheiro, este fica onde está.
+O OpenDevelop guarda a sua resposta. Para a alterar, utilize **Utilizar a reciclagem ao eliminar ficheiros** em **Ferramentas > Opções > Geral > Carregar/Guardar**. Se a reciclagem não aceitar um ficheiro, este fica onde está.
 
-Na Vista de pasta, **Renomear** e **Apagar** funcionam para ficheiros. O menu de uma pasta não os tem.
+Na Vista de pasta, **Renomear** e **Eliminar** funcionam para ficheiros. O menu de uma pasta não os tem.
 
 A tecla Delete faz o mesmo ao que selecionou, também com vários ficheiros de uma vez. Num Mac, é a tecla com a indicação “delete”. Uma pasta permanece no painel quando o seu último ficheiro é apagado.
 
 **Mostrar todos os ficheiros**, na barra de ferramentas do painel, mostra também os ficheiros que não pertencem ao projeto. Para adicionar um, clique nele com o botão direito e escolha **Incluir no projeto**. Experimentei o botão, e o comando da tecla Delete com o último ficheiro de uma pasta, numa versão de teste da 6.0.0 em macOS através da automatização do IDE. Não experimentei a própria tecla, vários ficheiros nem **Incluir no projeto**.
 
-Experimentei **Apagar** no menu em macOS com Apple silicon, não em Windows nem em Linux.
+Experimentei **Eliminar** no menu em macOS com Apple silicon, não em Windows nem em Linux.
 
 ## Remover um ficheiro em falta {#missing-files}
 

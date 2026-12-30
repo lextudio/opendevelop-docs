@@ -12,7 +12,7 @@ Kies "Bestand > Nieuw > Oplossing". Kies in het venster "Console App", voer een 
 
 ## 2. De teksten in een bestand zetten {#texts}
 
-Klik met de rechtermuisknop op het project, kies "Toevoegen > Nieuw item" en maak een leeg hulpbronbestand met de naam Text.resx. Open het als tekst en voeg deze regels toe boven \</root>:
+Klik met de rechtermuisknop op het project, kies "Toevoegen > Nieuw item" en maak een leeg resourcebestand met de naam Text.resx. Open het als tekst en voeg deze regels toe boven \</root>:
 
 ```xml
 <data name="Greeting" xml:space="preserve">
@@ -24,7 +24,7 @@ Markeer deze stap daarna als voltooid.
 
 ## 3. Een taal toevoegen {#language}
 
-Maak een tweede leeg hulpbronbestand met de naam Text.fr.resx. De letters voor .resx geven de taal aan; fr is Frans.
+Maak een tweede leeg resourcebestand met de naam Text.fr.resx. De letters voor .resx geven de taal aan; fr is Frans.
 
 Markeer deze stap daarna als voltooid.
 

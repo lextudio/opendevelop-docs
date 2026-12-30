@@ -4,7 +4,7 @@
 
 Orientați-vă în cod, redenumiți o metodă peste tot și lăsați editorul să modifice codul în locul dumneavoastră.
 
-Acesta este ghidul pas cu pas **Citiți și îmbunătățiți codul** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
+Acesta este ghidul pas cu pas **Citiți și îmbunătățiți codul** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
 
 ## 1. Creează un program {#create}
 
@@ -58,7 +58,7 @@ Apoi marcați acest pas ca terminat.
 
 ## 6. Faceți ordine {#format}
 
-Ștergeți câteva spații de la începutul liniilor și apăsați Ctrl+Shift+I. Editorul le pune la loc. Din „Unelte > Opțiuni > Editare Text > Comportament” puteți face ca acest lucru să se întâmple la fiecare salvare.
+Ștergeți câteva spații de la începutul liniilor și apăsați Ctrl+Shift+I. Editorul le pune la loc. Din „Instrumente > Opțiuni > Editor de text > Comportament” puteți face ca acest lucru să se întâmple la fiecare salvare.
 
 Apoi marcați acest pas ca terminat.
 

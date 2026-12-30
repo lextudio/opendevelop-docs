@@ -22,7 +22,7 @@ Premi F8. Se qualcosa non va, il riquadro "Elenco errori" lo elenca; fai doppio 
 
 ## 4. Eseguilo {#run}
 
-Se la soluzione contiene più programmi, fai clic con il pulsante destro su quello da avviare nel riquadro "Progetti" e scegli "Imposta come Progetto Iniziale". Poi premi F5.
+Se la soluzione contiene più programmi, fai clic con il pulsante destro su quello da avviare nel riquadro "Progetti" e scegli "Imposta come progetto di avvio". Poi premi F5.
 
 Pulsante nell’IDE: **Avvia debug**
 

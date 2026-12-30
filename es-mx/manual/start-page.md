@@ -1,6 +1,6 @@
 # La página de inicio y el menú Ayuda
 
-La **Página de Inicio** se abre cuando OpenDevelop se inicia sin una solución o un archivo que abrir. Enumera las soluciones que abrió antes. El menú **Ayuda** contiene los vínculos a las páginas web del proyecto, la búsqueda de actualizaciones y la ventana Acerca de.
+La **Página de inicio** se abre cuando OpenDevelop se inicia sin una solución o un archivo que abrir. Enumera las soluciones que abrió antes. El menú **Ayuda** contiene los vínculos a las páginas web del proyecto, la búsqueda de actualizaciones y la ventana Acerca de.
 
 Estas partes se probaron con versiones de prueba de la 6.0.0 en Windows y en macOS (Apple silicon).
 
@@ -11,7 +11,7 @@ Estas partes se probaron con versiones de prueba de la 6.0.0 en Windows y en mac
 La página es una pestaña del área de documentos con estas partes:
 
 - Una franja con el logotipo, el nombre del producto, las palabras **The .NET Workbench** y, a la derecha, la versión.
-- El cuadro **Seleccione Proyecto**. Enumera sus soluciones recientes. Cada entrada muestra el nombre, la fecha del último cambio y la ruta. Las soluciones que ya no existen en el disco no aparecen.
+- El cuadro **Elegir proyecto**. Enumera sus soluciones recientes. Cada entrada muestra el nombre, la fecha del último cambio y la ruta. Las soluciones que ya no existen en el disco no aparecen.
 - Los botones **Abrir solución**, **Nueva solución** y **Abrir repositorio de GitHub...** debajo de la lista. Si inició sesión en [GitHub](../../manual/github.md), su nombre está junto a ellos.
 - La sección **Aprender**. Muestra las primeras [guías paso a paso](walkthroughs.md) que no ha terminado, tantas como quepan en la ventana. Elija una para abrir sus pasos en el panel **Guías paso a paso**, o **Todas las guías** para ver la lista completa. **Ocultar** quita la sección. Para recuperarla, elija **Ayuda > Guías paso a paso** y active **Mostrar en la página de inicio** en la parte inferior del panel.
 - Abajo, el aviso de copyright y la indicación de que OpenDevelop se distribuye con la licencia MIT.
@@ -39,7 +39,7 @@ El menú tiene estas entradas:
 
 | Entrada | Qué hace |
 |---|---|
-| Ayuda Contextual (F1) | Atenuada en la prueba, en la que no había nada abierto. No se probó en otros casos. |
+| Ayuda contextual (F1) | Atenuada en la prueba, en la que no había nada abierto. No se probó en otros casos. |
 | Temas de ayuda (Alt+F1) | Abre `https://github.com/lextudio/OpenDevelop/blob/master/README.md` en su navegador, según la definición del menú. No hice clic en ella. |
 | Guías paso a paso | Abre el panel con todas las [guías paso a paso](walkthroughs.md). |
 | Web | Una lista de vínculos; vea más abajo. |

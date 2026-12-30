@@ -4531,7 +4531,7 @@
     <unit id="u-f401d695af67" name="features.details/5b44d34d6b92" its:tool="Claude Opus 5.6" lx:written="dc3c1b6b3540">
       <segment state="translated">
         <source>Write your own with a documented API, and install more from the AddIn Manager.</source>
-        <target>Skriv egna med ett dokumenterat API, och installera fler från AddIn-hanteraren.</target>
+        <target>Skriv egna med ett dokumenterat API, och installera fler från Tilläggshanteraren.</target>
       </segment>
     </unit>
     <unit id="u-63181a05d8e6" name="#documentation" its:tool="Claude Opus 5.6" lx:written="c2ec0b49f5bf">
@@ -4689,7 +4689,7 @@
     <unit id="u-40545c161fc0" name="setting-up-the-ide/c7b9e001dcd6" its:tool="Claude Opus 5.6" lx:written="33ef95533f17">
       <segment state="translated">
         <source>[AddIns](<mrk id="m1" translate="no">addins.md</mrk>): install, update and remove AddIns with the AddIn Manager.</source>
-        <target>[Tillägg](<mrk id="m1" translate="no">addins.md</mrk>): installera, uppdatera och ta bort tillägg med AddIn-hanteraren.</target>
+        <target>[Tillägg](<mrk id="m1" translate="no">addins.md</mrk>): installera, uppdatera och ta bort tillägg med Tilläggshanteraren.</target>
       </segment>
     </unit>
     <unit id="u-a15a724ea9f2" name="setting-up-the-ide/3d919974d884" its:tool="Claude Opus 5.6" lx:written="09c77cd436a4">
@@ -7047,7 +7047,7 @@
     <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="bcc65e06a47f">
       <segment state="translated">
         <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
-        <target>| Starta utan felsökaren | **Felsök &gt; Kör utan debugger** | Ctrl+F5 |</target>
+        <target>| Starta utan felsökaren | **Felsök &gt; Kör utan felsökare** | Ctrl+F5 |</target>
       </segment>
     </unit>
     <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="51e4ab179ba8">
@@ -7077,13 +7077,13 @@
     <unit id="u-4ae368ccb789" name="commands/2c40b3942903" its:tool="Claude Opus 5.6" lx:written="63b894597949">
       <segment state="translated">
         <source>| Run to the next breakpoint | **Debug &gt; Continue debugging** | F5 |</source>
-        <target>| Köra till nästa brytpunkt | **Felsök &gt; Fortsätt debuggning** | F5 |</target>
+        <target>| Köra till nästa brytpunkt | **Felsök &gt; Fortsätt felsökningen** | F5 |</target>
       </segment>
     </unit>
     <unit id="u-389da9451f9c" name="commands/c3b364387db9" its:tool="Claude Opus 5.6" lx:written="348686981188">
       <segment state="translated">
         <source>| Stop a running program where it is | **Debug &gt; Break** | |</source>
-        <target>| Stoppa ett program som körs där det är | **Felsök &gt; Avbryt** | |</target>
+        <target>| Stoppa ett program som körs där det är | **Felsök &gt; Bryt** | |</target>
       </segment>
     </unit>
     <unit id="u-806332bca084" name="commands/814934debd2d" its:tool="Claude Opus 5.6" lx:written="961d71e62ec9">
@@ -7173,7 +7173,7 @@
     <unit id="u-b1ea76b8829a" name="look-at-the-program/2c6fdde88241" its:tool="Claude Opus 5.6" lx:written="a397153b4d10">
       <segment state="translated">
         <source>| **Callstack** | The calls that led to the current line; double-click one to go to it |</source>
-        <target>| **Anropsstacken** | Anropen som ledde till den aktuella raden; dubbelklicka på ett för att gå till det |</target>
+        <target>| **Anropsstack** | Anropen som ledde till den aktuella raden; dubbelklicka på ett för att gå till det |</target>
       </segment>
     </unit>
     <unit id="u-0c3a3e2f2461" name="look-at-the-program/8e205ab000ee" its:tool="Claude Opus 5.6" lx:written="ae71de6699f9">
@@ -7191,7 +7191,7 @@
     <unit id="u-2a5c26a05eca" name="look-at-the-program/93e1e13b0dfb" its:tool="Claude Opus 5.6" lx:written="b0d2a43e537e">
       <segment state="translated">
         <source>| **Loaded modules** | The assemblies that are loaded |</source>
-        <target>| **Moduler** | Sammansättningarna som har lästs in |</target>
+        <target>| **Inlästa moduler** | Sammansättningarna som har lästs in |</target>
       </segment>
     </unit>
     <unit id="u-d802d387c636" name="#choose-what-f5-starts" its:tool="Claude Opus 5.6" lx:written="20a496a0baa8">
@@ -7323,7 +7323,7 @@
     <unit id="u-3383a21b839e" name="decompiled-code/ac081794822a" its:tool="Claude Opus 5.6" lx:written="13520bdcf883">
       <segment state="translated">
         <source>The **Callstack** window leaves out the frames of libraries. Right-click in it and choose **Show External Code**. The decompiled frame in which the program stopped is always in the list.</source>
-        <target>Fönstret **Anropsstacken** utelämnar bibliotekens stackramar. Högerklicka i det och välj **Visa extern kod**. Den dekompilerade stackram där programmet stannade finns alltid i listan.</target>
+        <target>Fönstret **Anropsstack** utelämnar bibliotekens stackramar. Högerklicka i det och välj **Visa extern kod**. Den dekompilerade stackram där programmet stannade finns alltid i listan.</target>
       </segment>
     </unit>
     <unit id="u-2343e86584e6" name="decompiled-code/0f7534d11415" its:tool="Claude Opus 5.6" lx:written="894b266736da">
@@ -7347,7 +7347,7 @@
     <unit id="u-53bf1ba6f1ae" name="decompiled-code/6155731e4e8f" its:tool="Claude Opus 5.6" lx:written="28f9ba751b86">
       <segment state="translated">
         <source>You can also right-click a library in the **Loaded modules** window and choose **Open Decompiled Code**. See [Read an assembly without its source](<mrk id="m1" translate="no">assemblies.md</mrk>).</source>
-        <target>Du kan också högerklicka på ett bibliotek i fönstret **Moduler** och välja **Öppna dekompilerad kod**. Se [Läs en sammansättning utan dess källkod](<mrk id="m1" translate="no">assemblies.md</mrk>).</target>
+        <target>Du kan också högerklicka på ett bibliotek i fönstret **Inlästa moduler** och välja **Öppna dekompilerad kod**. Se [Läs en sammansättning utan dess källkod](<mrk id="m1" translate="no">assemblies.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-2531f09eceed" name="decompiled-code/3498aba784f4" its:tool="Claude Opus 5.6" lx:written="5d52219c5757">
@@ -7419,7 +7419,7 @@
     <unit id="u-4b4e3a22f0fa" name="native-code/70331afdc21c" its:tool="Claude Opus 5.6" lx:written="917486b0ae17">
       <segment state="translated">
         <source>The **Callstack** window then shows the calls of both languages in one list. The local variables and parameters of C++ functions are shown with their structures, and **Step into**, **Step over** and **Step out** go from C# into C++ and back.</source>
-        <target>Fönstret **Anropsstacken** visar då anropen från båda språken i en lista. De lokala variablerna och parametrarna i C++-funktioner visas med sina strukturer, och **Stega in**, **Stega över** och **Stega ut** går från C# till C++ och tillbaka.</target>
+        <target>Fönstret **Anropsstack** visar då anropen från båda språken i en lista. De lokala variablerna och parametrarna i C++-funktioner visas med sina strukturer, och **Stega in**, **Stega över** och **Stega ut** går från C# till C++ och tillbaka.</target>
       </segment>
     </unit>
     <unit id="u-b1b34e285d34" name="native-code/07720947922e" its:tool="Claude Opus 5.6" lx:written="3c4a7652cf10">
@@ -9707,7 +9707,7 @@
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="42251147820a">
       <segment state="translated">
         <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5. The program starts.</source>
-        <target>Välj **Felsök &gt; Kör utan debugger** eller tryck på Ctrl+F5. Programmet startar.</target>
+        <target>Välj **Felsök &gt; Kör utan felsökare** eller tryck på Ctrl+F5. Programmet startar.</target>
       </segment>
     </unit>
     <unit id="u-1e5163a8914e" name="build-and-run/8a26ad2cc7d9" its:tool="Claude Opus 5.6" lx:written="24d03b69a6ed">
@@ -12757,7 +12757,7 @@
     <unit id="u-da3bb2037cba" name="file-properties/a8902bb8dfe2" its:tool="Claude Opus 5.6" lx:written="561b228e247d">
       <segment state="translated">
         <source>**Custom Tool** and **Custom Tool Namespace** name the tool that makes code from the file, as for [text templates](text-<mrk id="m1" translate="no">templates.md</mrk>).</source>
-        <target>**Anpassningsverktyg** och **Namnrymd för anpassningsverktyget** anger verktyget som skapar kod från filen, till exempel för [textmallar](text-<mrk id="m1" translate="no">templates.md</mrk>).</target>
+        <target>**Anpassat verktyg** och **Namnrymd för anpassat verktyg** anger verktyget som skapar kod från filen, till exempel för [textmallar](text-<mrk id="m1" translate="no">templates.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-1144aed2abe4" name="file-properties/d65d9615f5af" its:tool="Claude Opus 5.6" lx:written="2c25c7133a93">
@@ -12829,7 +12829,7 @@
     <unit id="u-e877ac7d32e9" name="delete/1a1bbe80f170" its:tool="Claude Opus 5.6" lx:written="1083b59df03e">
       <segment state="translated">
         <source>OpenDevelop keeps your answer. To change it, use **Use recycle bin when deleting files** in **Tools &gt; Options &gt; General &gt; Load/Save**. If the recycle bin does not take a file, the file stays where it is.</source>
-        <target>OpenDevelop kommer ihåg ditt svar. Om du vill ändra det använder du **Använd papperskorgen när filer raderas** i **Verktyg &gt; Inställningar &gt; Allmänt &gt; Ladda/Spara**. Om Papperskorgen inte tar emot en fil ligger filen kvar där den är.</target>
+        <target>OpenDevelop kommer ihåg ditt svar. Om du vill ändra det använder du **Använd Papperskorgen när filer tas bort** i **Verktyg &gt; Inställningar &gt; Allmänt &gt; Läs in/spara**. Om Papperskorgen inte tar emot en fil ligger filen kvar där den är.</target>
       </segment>
     </unit>
     <unit id="u-a22b277fdde8" name="delete/3c441fa944b9" its:tool="Claude Opus 5.6" lx:written="61ec8ac0fbaf">
@@ -12919,7 +12919,7 @@
     <unit id="u-bafaf918694c" name="the-startup-project/ccebec804ae1" its:tool="Claude Opus 5.6" lx:written="5aa1855d5f31">
       <segment state="translated">
         <source>The **Run Project** and **Run Project without Debugger** commands in the same menu start one project, whichever is the startup project.</source>
-        <target>Kommandona **Kör projekt** och **Kör projekt utan debugger** på samma meny startar ett projekt, oavsett vilket som är startprojektet.</target>
+        <target>Kommandona **Kör projekt** och **Kör projekt utan felsökare** på samma meny startar ett projekt, oavsett vilket som är startprojektet.</target>
       </segment>
     </unit>
     <unit id="u-c862ca2493d2" name="#dockerfile-and-containerfile" its:tool="Claude Opus 5.6" lx:written="e3afb54bf04e">
@@ -12979,13 +12979,13 @@
     <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Opus 5.6" lx:written="afbabd2bbe39">
       <segment state="translated">
         <source>**Open Folder in Explorer** shows the folder in your file manager.</source>
-        <target>**Öppna mapp i utforskaren** visar mappen i din filhanterare.</target>
+        <target>**Öppna mapp i Utforskaren** visar mappen i din filhanterare.</target>
       </segment>
     </unit>
     <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="719186df24bf">
       <segment state="translated">
         <source>**Open Output Folder** shows where the build writes the program.</source>
-        <target>**Öppna målmapp** visar var bygget skriver programmet.</target>
+        <target>**Öppna utdatamapp** visar var bygget skriver programmet.</target>
       </segment>
     </unit>
     <unit id="u-78f57c753422" name="find-the-files-on-disk/97eeaf0583c4" its:tool="Claude Opus 5.6" lx:written="603fd3b27fbe">

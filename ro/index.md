@@ -57,7 +57,7 @@ features:
     details: Același spațiu de lucru, adus la .NET actual și pe trei sisteme.
     link: /ro/features/sharpdevelop
   - title: Suplimente
-    details: Scrieți propriile suplimente cu un API documentat și instalați altele din Managerul de Module.
+    details: Scrieți propriile suplimente cu un API documentat și instalați altele din Managerul de suplimente.
     link: /extensibility/
 ---
 

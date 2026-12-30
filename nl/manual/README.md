@@ -25,7 +25,7 @@ De pagina’s hieronder zijn gegroepeerd op wat u nodig hebt: zelfstudies leren 
 - [De webversie op uw eigen server zetten](../../manual/web-server.md): de webversie vanaf een eigen adres aanbieden.
 - [Lettertypen, kleuren en thema’s](../../manual/appearance.md): het thema van de IDE, het lettertype van de editor en de kleuren van de code.
 - [Vensters, hulpvensters en indelingen](../../manual/windows.md): hulpvensters tonen en verbergen, indelingen opslaan en toepassen, en waar indelingen worden opgeslagen.
-- [Invoegtoepassingen](../../manual/addins.md): invoegtoepassingen installeren, bijwerken en verwijderen met Invoegtoepassing Beheer.
+- [Invoegtoepassingen](../../manual/addins.md): invoegtoepassingen installeren, bijwerken en verwijderen met Beheer van invoegtoepassingen.
 - [Extra invoegtoepassingen (preview)](../../manual/extra-addins.md): de invoegtoepassingen van de opslagplaats opendevelop-addins.
 - [HTML IntelliSense](../../manual/html-intellisense.md): de taalserver voor HTML-bestanden installeren.
 - [Dockerfile-kleuring en -voltooiing](../../manual/dockerfile.md): Dockerfiles kleuren en de taalserver ervoor installeren.
@@ -51,7 +51,7 @@ De pagina’s hieronder zijn gegroepeerd op wat u nodig hebt: zelfstudies leren 
 - [Bouwen](../../manual/building.md): bouwopdrachten, configuraties, fouten en pakketten.
 - [Fouten en taken](../../manual/problems.md): de vensters Foutenlijst en Takenlijst.
 - [Foutopsporing](debugging.md): onderbrekingspunten, stappen, variabelen en startprofielen.
-- [Unittests uitvoeren](../../manual/unit-testing.md): tests zoeken, uitvoeren en debuggen met het venster Unittesten.
+- [Unittests uitvoeren](../../manual/unit-testing.md): tests zoeken, uitvoeren en debuggen met het venster Unittests.
 - [Webprojecten](../../manual/web-projects.md): ASP.NET Core-projecten maken en uitvoeren: Web API, Razor Pages, MVC, Blazor, gRPC.
 - [Android SDK en emulators](../../manual/android.md): Android SDK Manager en Apparaatbeheer.
 - [Android-apps](../../manual/android-apps.md): een Android-app bouwen en in de emulator uitvoeren, vanaf de opdrachtregel en met Foutopsporing.

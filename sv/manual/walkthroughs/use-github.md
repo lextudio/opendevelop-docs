@@ -2,19 +2,19 @@
 
 # Arbeta med GitHub
 
-Öppna ett av dina repositories och skicka tillbaka en ändring.
+Öppna en av dina lagringsplatser och skicka tillbaka en ändring.
 
 Det här är genomgången **Arbeta med GitHub** i IDE:n. Där visar **Hjälp > Genomgångar** samma steg och bockar av det du har gjort.
 
 ## 1. Logga in {#sign-in}
 
-Logga in med ditt GitHub-konto så att OpenDevelop kan lista och klona dina repositories.
+Logga in med ditt GitHub-konto så att OpenDevelop kan lista och klona dina lagringsplatser.
 
 Knapp i IDE:n: **Logga in**
 
-## 2. Öppna ett repository {#open}
+## 2. Öppna en lagringsplats {#open}
 
-Välj ett av dina repositories eller ange owner/name. OpenDevelop klonar det och öppnar dess lösning.
+Välj en av dina lagringsplatser eller ange owner/name. OpenDevelop klonar den och öppnar dess lösning.
 
 Knapp i IDE:n: **Öppna GitHub-lagringsplats**
 

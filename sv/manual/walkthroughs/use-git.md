@@ -6,9 +6,9 @@ Se vad du har ändrat, committa det och hitta det igen i historiken.
 
 Det här är genomgången **Spara versioner med Git** i IDE:n. Där visar **Hjälp > Genomgångar** samma steg och bockar av det du har gjort.
 
-## 1. Öppna ett repository {#open}
+## 1. Öppna en lagringsplats {#open}
 
-Öppna en lösning vars mapp är ett Git-repository. För en ny lösning kör du först de här kommandona i panelen "Terminal":
+Öppna en lösning vars mapp är en Git-lagringsplats. För en ny lösning kör du först de här kommandona i panelen "Terminal":
 
 ```bash
 git init

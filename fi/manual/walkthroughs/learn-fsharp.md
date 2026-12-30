@@ -81,7 +81,7 @@ Program.fs-tiedoston ensimmäiseksi riviksi tulee:
 open Shapes
 ```
 
-F# kääntää tiedostot Projektit-paneelin järjestyksessä, joten Shapes.fs-tiedoston on oltava Program.fs-tiedoston yläpuolella. Tiedoston pikavalikon "Siirrä Ylös" ja "Siirrä Alas" muuttavat järjestystä. Merkitse sitten tämä vaihe tehdyksi.
+F# kääntää tiedostot Projektit-paneelin järjestyksessä, joten Shapes.fs-tiedoston on oltava Program.fs-tiedoston yläpuolella. Tiedoston pikavalikon "Siirrä ylös" ja "Siirrä alas" muuttavat järjestystä. Merkitse sitten tämä vaihe tehdyksi.
 
 ## 8. Pysähdy keskeytyskohtaan {#breakpoint}
 

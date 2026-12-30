@@ -4,7 +4,7 @@
 
 C# ile ve JavaScript olmadan, kullanıcıya tepki veren bir sayfa yapın.
 
-Bu, IDE’deki **Blazor ile bir web uygulaması yazın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Blazor ile bir web uygulaması yazın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Bir Blazor uygulaması oluşturun {#create}
 

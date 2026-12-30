@@ -66,7 +66,7 @@ Als u OpenDevelop op Windows met `OpenDevelop-setup.exe` hebt geïnstalleerd, vo
 
 ## Taal van de IDE {#language-of-the-ide}
 
-Kies de taal van de menu’s en vensters in **Extra > Opties > Algemeen > Taal UI**. Naast het Engels zijn er 21: Chinees (vereenvoudigd en traditioneel), Duits, Fins, Frans, Hongaars, Italiaans, Japans, Koreaans, Nederlands, Noors, Pools, Portugees (Portugal en Brazilië), Roemeens, Russisch, Spaans (Spanje en Mexico), Tsjechisch, Turks en Zweeds.
+Kies de taal van de menu’s en vensters in **Extra > Opties > Algemeen > Taal van de gebruikersinterface**. Naast het Engels zijn er 21: Chinees (vereenvoudigd en traditioneel), Duits, Fins, Frans, Hongaars, Italiaans, Japans, Koreaans, Nederlands, Noors, Pools, Portugees (Portugal en Brazilië), Roemeens, Russisch, Spaans (Spanje en Mexico), Tsjechisch, Turks en Zweeds.
 
 Veel teksten zijn AI-vertalingen die nog door geen moedertaalspreker zijn gelezen. Vertel ons wat er niet klopt in de [issue van uw taal](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 

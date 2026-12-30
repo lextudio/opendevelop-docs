@@ -4,7 +4,7 @@
 
 Bir kitaplığın nasıl çalıştığını okuyun ve hata ayıklayıcıyla içine girin.
 
-Bu, IDE’deki **Kaynağı olmayan kodun içine bakın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Kaynağı olmayan kodun içine bakın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Bir program oluşturun {#create}
 
@@ -38,13 +38,13 @@ Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## 3. Kitaplığın içinde gezinin {#browse}
 
-"Projeler" paneli kitaplığı, ad alanları ve türleriyle birlikte salt okunur bir proje olarak gösterir. "Tanıma Git" ve "Referansları bul" burada da kendi kodunuzdaki gibi çalışır. Bilgisayarın ne çalıştırdığını görmek için bir yönteme sağ tıklayın ve "IL’yi göster" seçeneğini belirleyin.
+"Projeler" paneli kitaplığı, ad alanları ve türleriyle birlikte salt okunur bir proje olarak gösterir. "Tanıma Git" ve "Başvuruları Bul" burada da kendi kodunuzdaki gibi çalışır. Bilgisayarın ne çalıştırdığını görmek için bir yönteme sağ tıklayın ve "IL’yi Göster" seçeneğini belirleyin.
 
 Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## 4. Kitaplıkların içine adımlamaya izin verin {#justmycode}
 
-"Araçlar > Seçenekler > Hata ayıklama" sayfasını açın ve "Adımlama için 'Just My Code' özelliğini kullan" seçeneğini kapatın. Bu seçenek hata ayıklayıcıyı kendi kodunuzda tutar; bu yüzden daha sonra yeniden açın.
+"Araçlar > Seçenekler > Hata Ayıklama" sayfasını açın ve "Adımlama için 'Just My Code' özelliğini kullan" seçeneğini kapatın. Bu seçenek hata ayıklayıcıyı kendi kodunuzda tutar; bu yüzden daha sonra yeniden açın.
 
 Ardından bu adımı tamamlandı olarak işaretleyin.
 
@@ -54,7 +54,7 @@ Kesme noktası koymak için Join bulunan satırın solundaki kenar boşluğuna t
 
 ## 6. Herhangi bir .NET dosyasını açın {#assembly}
 
-Bir .dll, .exe veya NuGet paketi seçin. Çözüm gerekmez. Bağlam menüsündeki "C# projesi olarak kaydet" bütün kodunu bir klasöre yazar.
+Bir .dll, .exe veya NuGet paketi seçin. Çözüm gerekmez. Bağlam menüsündeki "C# Projesi Olarak Kaydet" bütün kodunu bir klasöre yazar.
 
 IDE’deki düğme: **Bütünleştirilmiş kod aç**
 

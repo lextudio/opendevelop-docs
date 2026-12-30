@@ -24,13 +24,13 @@ Markeer deze stap daarna als voltooid.
 
 ## 3. Het pakket testen {#test}
 
-Open "Extra > Invoegtoepassing Beheer", kies "Installeer uit het archief" en selecteer het bestand. Start OpenDevelop opnieuw en probeer uw invoegtoepassing zoals uw gebruikers dat zullen doen.
+Open "Extra > Beheer van invoegtoepassingen", kies "Installeren vanuit archief" en selecteer het bestand. Start OpenDevelop opnieuw en probeer uw invoegtoepassing zoals uw gebruikers dat zullen doen.
 
 Markeer deze stap daarna als voltooid.
 
 ## 4. De invoegtoepassing op GitHub publiceren {#release}
 
-Zet de code in een openbare GitHub-repository. Maak daar een release met de tag v1.0.0 en voeg het bestand toe, op de website of met de GitHub CLI:
+Zet de code in een openbare GitHub-opslagplaats. Maak daar een release met de tag v1.0.0 en voeg het bestand toe, op de website of met de GitHub CLI:
 
 ```bash
 gh release create v1.0.0 bin/odaddin/MyExtension.odaddin
@@ -42,7 +42,7 @@ Markeer deze stap daarna als voltooid.
 
 ## 5. Anderen vertellen hoe ze de invoegtoepassing installeren {#users}
 
-Gebruikers voeren uw repository als owner/name in bij "Extra > Opties > AddIns > Vertrouwde repositories". Daarna biedt "Invoegtoepassing Beheer" uw invoegtoepassing en de updates ervan aan. Een invoegtoepassing heeft alle rechten van de gebruiker, dus vermeld wie u bent.
+Gebruikers voeren uw opslagplaats als owner/name in bij "Extra > Opties > Invoegtoepassingen > Vertrouwde opslagplaatsen". Daarna biedt "Beheer van invoegtoepassingen" uw invoegtoepassing en de updates ervan aan. Een invoegtoepassing heeft alle rechten van de gebruiker, dus vermeld wie u bent.
 
 Markeer deze stap daarna als voltooid.
 

@@ -1,5 +1,5 @@
 ---
-description: 'Opi OpenDevelopia vaihe vaiheelta: C#, työpöytä-, verkko- ja mobiiliohjelmat, virheenkorjaus, Git, Keskustelu ja lisäosat. Samat vaiheet ovat myös IDE:ssä.'
+description: 'Opi OpenDevelopia vaihe vaiheelta: C#, työpöytä-, verkko- ja mobiiliohjelmat, virheenkorjaus, Git, Keskustelu ja apuohjelmat. Samat vaiheet ovat myös IDE:ssä.'
 ---
 
 # Opastukset
@@ -16,4 +16,4 @@ Opastus on muutaman vaiheen opas. Voit lukea sen täällä tai seurata sitä Ope
 
 Tämän sivun tekstit on tehty IDE:n teksteistä, joten molemmissa lukee sama.
 
-Konsoliohjelman, yksittäisen tiedoston ja lisäosan opastuksia on kokeiltu Ubuntussa version 6.0.0 testiversiolla. Muita en ole seurannut alusta loppuun.
+Konsoliohjelman, yksittäisen tiedoston ja apuohjelman opastuksia on kokeiltu Ubuntussa version 6.0.0 testiversiolla. Muita en ole seurannut alusta loppuun.

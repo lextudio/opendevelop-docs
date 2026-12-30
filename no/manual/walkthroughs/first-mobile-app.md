@@ -44,7 +44,7 @@ Listen ved siden av Kjør-knappen på verktøylinjen inneholder enhetene, emulat
 
 ## 6. Kjør appen {#run}
 
-Trykk på F5. OpenDevelop bygger appen, installerer den på enheten og starter den. Første gang tar det noen minutter; panelet "Resultat" viser hvor langt det har kommet.
+Trykk på F5. OpenDevelop bygger appen, installerer den på enheten og starter den. Første gang tar det noen minutter; panelet "Utdata" viser hvor langt det har kommet.
 
 ## 7. Stopp ved et stoppunkt {#breakpoint}
 

@@ -49,9 +49,9 @@ Az alábbi lapok aszerint vannak csoportosítva, hogy mire van szüksége: az ok
 ### Összeállítás, futtatás és tesztelés {#build-run-and-test}
 
 - [Összeállítás](../../manual/building.md): összeállítási parancsok, konfigurációk, hibák és csomagok.
-- [Hibák és tennivalók](../../manual/problems.md): a Hibalista és a Tennivalók panel.
+- [Hibák és tennivalók](../../manual/problems.md): a Hibalista és a Feladatlista panel.
 - [Hibakeresés](debugging.md): töréspontok, lépésenkénti végrehajtás, változók és indítási profilok.
-- [Egységtesztelés](../../manual/unit-testing.md): tesztek keresése, futtatása és hibakeresése az Egység Tesztek panelen.
+- [Egységtesztelés](../../manual/unit-testing.md): tesztek keresése, futtatása és hibakeresése az Egységtesztek panelen.
 - [Webes projektek](../../manual/web-projects.md): ASP.NET Core-projektek létrehozása és futtatása: Web API, Razor Pages, MVC, Blazor, gRPC.
 - [Android SDK és emulátorok](../../manual/android.md): az Android SDK-kezelő és az Eszközkezelő.
 - [Android-alkalmazások](../../manual/android-apps.md): Android-alkalmazás összeállítása és futtatása az emulátorban, parancssorból és hibakereséssel.

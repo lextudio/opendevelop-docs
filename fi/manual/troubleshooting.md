@@ -39,4 +39,4 @@ Tiedoston kieli tunnistetaan sen tunnisteesta. Tarkista se ensin. Rajoitetussa t
 
 ## Ongelma ei ratkennut {#still-stuck}
 
-Avaa issue [GitHubissa](https://github.com/lextudio/OpenDevelop/issues). Kerro, mitä versiota käytät (katso **Ohje > Tietoja Ohjelmasta**), mikä käyttöjärjestelmä sinulla on ja mitä teit. Myös kysymykset ja ideat ovat siellä tervetulleita.
+Avaa issue [GitHubissa](https://github.com/lextudio/OpenDevelop/issues). Kerro, mitä versiota käytät (katso **Ohje > Tietoja ohjelmasta**), mikä käyttöjärjestelmä sinulla on ja mitä teit. Myös kysymykset ja ideat ovat siellä tervetulleita.

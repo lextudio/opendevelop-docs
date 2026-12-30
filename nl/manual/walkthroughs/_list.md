@@ -48,7 +48,7 @@
 | [Een OpenAvalon-app publiceren](walkthroughs/publish-program.md) | Maak een pakket van uw programma dat anderen kunnen installeren. |
 | [Versies bewaren met Git](walkthroughs/use-git.md) | Bekijk wat u hebt gewijzigd, commit het en vind het terug in de geschiedenis. |
 | [Branches mergen in Git](walkthroughs/git-branches.md) | Werk op twee branches, merge ze en los een conflict op. |
-| [Werken met GitHub](walkthroughs/use-github.md) | Open een van uw repository's en stuur een wijziging terug. |
+| [Werken met GitHub](walkthroughs/use-github.md) | Open een van uw opslagplaatsen en stuur een wijziging terug. |
 
 ## Hulpprogramma's en extensies {#tools-and-extensions}
 

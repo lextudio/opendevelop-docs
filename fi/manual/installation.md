@@ -66,7 +66,7 @@ Jos asensit OpenDevelopin Windowsiin ohjelmalla `OpenDevelop-setup.exe`, päivit
 
 ## IDE:n kieli {#language-of-the-ide}
 
-Valitse valikoiden ja ikkunoiden kieli kohdassa **Työkalut > Asetukset > Yleiset > UI-kieliasetukset**. Englannin lisäksi kieliä on 21: espanja (Espanja ja Meksiko), hollanti, italia, japani, kiina (yksinkertaistettu ja perinteinen), korea, norja, portugali (Portugali ja Brasilia), puola, ranska, romania, ruotsi, saksa, suomi, tšekki, turkki, unkari ja venäjä.
+Valitse valikoiden ja ikkunoiden kieli kohdassa **Työkalut > Asetukset > Yleiset > Käyttöliittymän kieli**. Englannin lisäksi kieliä on 21: espanja (Espanja ja Meksiko), hollanti, italia, japani, kiina (yksinkertaistettu ja perinteinen), korea, norja, portugali (Portugali ja Brasilia), puola, ranska, romania, ruotsi, saksa, suomi, tšekki, turkki, unkari ja venäjä.
 
 Monet tekstit ovat tekoälyn kääntämiä, eikä kukaan äidinkielinen puhuja ole vielä lukenut niitä. Kerro virheistä [oman kielesi palautesivulla](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 

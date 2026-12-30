@@ -179,20 +179,20 @@ O Hot Reload de C# também funciona depois de **Depurar > Anexar ao processo**, 
 
 Experimentei esta parte numa versão de teste da 6.0.0 em macOS com Apple silicon, com uma pequena aplicação de consola, através da automatização do IDE. O que não experimentei está assinalado. Os testes do próprio projeto para estas funcionalidades são executados em Windows e macOS. Em Linux só é verificada a depuração básica.
 
-**Mais janelas.** **Automáticas**, **Pilhas paralelas**, **Memória**, **Registos** e **Desassemblagem** são novas. **Inspeção Rápida** (Shift+F9) avalia uma expressão e acompanha-a durante a execução passo a passo. Na janela **Threads** pode congelar threads, mudar de thread e assinalar os que quer voltar a encontrar; não experimentei os sinais.
+**Mais janelas.** **Automáticas**, **Pilhas paralelas**, **Memória**, **Registos** e **Desassemblagem** são novas. **Inspeção rápida** (Shift+F9) avalia uma expressão e acompanha-a durante a execução passo a passo. Na janela **Threads** pode congelar threads, mudar de thread e assinalar os que quer voltar a encontrar; não experimentei os sinais.
 
 - **Tarefas** lista as tarefas não terminadas do programa: os métodos `async` que esperam num `await` e as tarefas que um thread está a executar. A lista na parte superior de **Pilhas paralelas** alterna entre threads e tarefas.
-- **Monitorização paralela** mostra os valores das suas expressões em cada chamada do método atual, em todos os threads.
+- **Inspeção paralela** mostra os valores das suas expressões em cada chamada do método atual, em todos os threads.
 - **Explorador de rastreio de pilha** recebe um rastreio de pilha que cola, por exemplo de um registo. Faça duplo clique numa linha para ir para o respetivo código na solução aberta. Um caminho de outro computador é associado pelo nome do ficheiro.
-- **Árvore Visual Dinâmica** e **Explorador de Propriedades Dinâmicas** mostram os elementos de um programa WPF em execução e as suas propriedades. Inicie o programa com Hot Reload. **Selecionar elemento** permite clicar num elemento do programa para o encontrar na árvore, e aí pode alterar um valor local. Enquanto o programa está em pausa, não mostram nada de novo. Não experimentei estas duas janelas.
+- **Árvore visual dinâmica** e **Explorador de propriedades dinâmicas** mostram os elementos de um programa WPF em execução e as suas propriedades. Inicie o programa com Hot Reload. **Selecionar elemento** permite clicar num elemento do programa para o encontrar na árvore, e aí pode alterar um valor local. Enquanto o programa está em pausa, não mostram nada de novo. Não experimentei estas duas janelas.
 
 A janela **Registos** também tem os registos vetoriais e os registos de controlo de vírgula flutuante: `V0` a `V31` em ARM64 e `XMM0` a `XMM15` em x64. Um programa x86 de 32 bits não tem nenhum. Só aparecem enquanto está selecionada a moldura superior da pilha de chamadas. A descrição de um registo vetorial interpreta-o como valores double, float e inteiros. Vi `V0` a `V31` em macOS com Apple silicon; x64 não foi experimentado.
 
 **Programas de consola no Terminal.** Um programa de consola que está a depurar é executado no painel **Terminal**, onde pode escrever a respetiva entrada. O painel fica à frente durante a depuração e depois de o programa terminar. Para ter a saída do programa na saída **Depurar**, desative **Executar programas de consola na janela Terminal, que recebe a entrada deles** em **Ferramentas > Opções > Depuração**. Se não tiver sido possível iniciar o programa, é a saída **Depurar** que passa para a frente, com o motivo. Não experimentei um programa que não pode ser iniciado.
 
-**Alterar um valor.** Na janela **Variáveis locais**, dê um novo valor a uma variável local. Aí também pode alterar os membros e os elementos de matriz de um valor expandido. Não foi experimentado alterá-los em **Inspeção**, em **Inspeção Rápida** e na descrição.
+**Alterar um valor.** Na janela **Variáveis locais**, dê um novo valor a uma variável local. Aí também pode alterar os membros e os elementos de matriz de um valor expandido. Não foi experimentado alterá-los em **Inspeção**, em **Inspeção rápida** e na descrição.
 
-**Procurar um valor.** **Variáveis locais**, **Automáticas** e **Inspeção** têm uma barra de pesquisa que procura um nome, um valor ou um tipo, também dentro de valores expandidos. Está oculta até a querer: prima Ctrl+F no painel, ou clique com o botão direito ao lado das linhas e escolha **Procurar** no menu. Escape fecha-a e volta a mostrar todos os valores. **Mostrar valores em hexadecimal**, no menu de contexto de um valor, altera a forma como todos os números são mostrados.
+**Procurar um valor.** **Variáveis locais**, **Automáticas** e **Inspeção** têm uma barra de pesquisa que procura um nome, um valor ou um tipo, também dentro de valores expandidos. Está oculta até a querer: prima Ctrl+F no painel, ou clique com o botão direito ao lado das linhas e escolha **Localizar** no menu. Escape fecha-a e volta a mostrar todos os valores. **Mostrar valores em hexadecimal**, no menu de contexto de um valor, altera a forma como todos os números são mostrados.
 
 **Coleções.** O visualizador de uma lista ou matriz mostra uma linha para cada item e uma coluna para cada um dos seus membros. Pode filtrar e ordenar as linhas e exportá-las para um ficheiro CSV. Não experimentei isto.
 
@@ -214,7 +214,7 @@ As PerfTips mostram quanto tempo demorou um passo, e uma sugestão de dados pode
 
 **Bibliotecas.** O depurador procura os símbolos originais de uma biblioteca nas suas pastas de símbolos e, se o ativar, em servidores de símbolos. Mostra o código-fonte original antes de recorrer à [descompilação](#decompiled-code). Experimentei isto com Newtonsoft.Json. O código-fonte incorporado num PDB também é mostrado; isso não foi experimentado.
 
-**Imagens de memória.** **Depurar > Depurar imagem de memória** abre um ficheiro de imagem, para que possa ler os respetivos threads, pilhas e variáveis. A imagem tem de vir do mesmo sistema operativo e da mesma arquitetura que o IDE. Abri uma imagem que o runtime .NET escreveu quando um programa falhou (`DOTNET_DbgEnableMiniDump=1`) e outra que guardei num ponto de interrupção com **Depurar > Guardar captura como**.
+**Imagens de memória.** **Depurar > Depurar despejo de memória** abre um ficheiro de imagem, para que possa ler os respetivos threads, pilhas e variáveis. A imagem tem de vir do mesmo sistema operativo e da mesma arquitetura que o IDE. Abri uma imagem que o runtime .NET escreveu quando um programa falhou (`DOTNET_DbgEnableMiniDump=1`) e outra que guardei num ponto de interrupção com **Depurar > Guardar despejo como**.
 
 **Apenas o meu código.** A opção em **Ferramentas > Opções > Depuração** está inicialmente ativada. Com a opção desativada, **Entrar na função** entra [nas bibliotecas](#decompiled-code).
 

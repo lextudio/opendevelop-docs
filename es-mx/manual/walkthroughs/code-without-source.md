@@ -38,13 +38,13 @@ Después marque este paso como hecho.
 
 ## 3. Echar un vistazo en ella {#browse}
 
-El panel "Proyectos" muestra la biblioteca como un proyecto de solo lectura, con sus espacios de nombres y tipos. "Ir a la definición" y "Buscar Referencias" funcionan en ella como en su propio código. Haga clic derecho en un método y elija "Mostrar IL" para ver lo que ejecuta el equipo.
+El panel "Proyectos" muestra la biblioteca como un proyecto de solo lectura, con sus espacios de nombres y tipos. "Ir a definición" y "Buscar referencias" funcionan en ella como en su propio código. Haga clic derecho en un método y elija "Mostrar IL" para ver lo que ejecuta el equipo.
 
 Después marque este paso como hecho.
 
 ## 4. Permitir entrar en las bibliotecas {#justmycode}
 
-Abra Herramientas > Opciones > Depuración y desactive "Usar 'Just My Code' al pasar por instrucciones". Esta opción mantiene el depurador en su propio código, así que vuelva a activarla después.
+Abra Herramientas > Opciones > Depuración y desactive "Usar 'Solo mi código' al ejecutar paso a paso". Esta opción mantiene el depurador en su propio código, así que vuelva a activarla después.
 
 Después marque este paso como hecho.
 

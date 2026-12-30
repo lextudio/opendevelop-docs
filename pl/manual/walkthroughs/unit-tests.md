@@ -63,7 +63,7 @@ W AddTax zmień + na - i ponownie uruchom testy. AddsTheTax dostanie czerwone k�
 
 ## 5. Debuguj test {#debug}
 
-Ustaw punkt przerwania w wierszu z price \* percent. W panelu „Testy jednostkowe” kliknij AddsTheTax prawym przyciskiem myszy i wybierz „Uruchom z debuggerem”. Program zatrzyma się w tym miejscu i możesz obejrzeć price i percent.
+Ustaw punkt przerwania w wierszu z price \* percent. W panelu „Testy jednostkowe” kliknij AddsTheTax prawym przyciskiem myszy i wybierz „Uruchom z debugerem”. Program zatrzyma się w tym miejscu i możesz obejrzeć price i percent.
 
 ## 6. Przetestuj wiele wartości naraz {#values}
 

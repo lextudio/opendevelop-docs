@@ -58,7 +58,7 @@ Potom tento krok označte jako hotový.
 
 ## 6. Ukliďte {#format}
 
-Odeberte několik mezer na začátku řádků a stiskněte Ctrl+Shift+I. Editor je vrátí. V Nástroje > Možnosti > Textový editor > Přizpůsobení můžete nastavit, aby se to dělo při každém uložení.
+Odeberte několik mezer na začátku řádků a stiskněte Ctrl+Shift+I. Editor je vrátí. V Nástroje > Možnosti > Textový editor > Chování můžete nastavit, aby se to dělo při každém uložení.
 
 Potom tento krok označte jako hotový.
 

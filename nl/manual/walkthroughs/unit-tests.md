@@ -53,9 +53,9 @@ End Class
 
 ## 3. De tests uitvoeren {#run}
 
-Kies "Analyseren > Testen > Alle testen uitvoeren" of gebruik deze knop. OpenDevelop bouwt het project en voert de tests uit. Het venster "Unittesten" toont een groene cirkel bij elke geslaagde test.
+Kies "Analyse > Testen > Alle tests uitvoeren" of gebruik deze knop. OpenDevelop bouwt het project en voert de tests uit. Het venster "Unittests" toont een groene cirkel bij elke geslaagde test.
 
-Knop in de IDE: **Alle testen uitvoeren**
+Knop in de IDE: **Alle tests uitvoeren**
 
 ## 4. Een test zien mislukken {#fail}
 
@@ -63,7 +63,7 @@ Verander in AddTax de + in een - en voer de tests opnieuw uit. AddsTheTax krijgt
 
 ## 5. Een test debuggen {#debug}
 
-Stel een onderbrekingspunt in op de regel met price \* percent. Klik in het venster "Unittesten" met de rechtermuisknop op AddsTheTax en kies "Uitvoeren met foutopsporing". Het programma stopt daar en u kunt price en percent bekijken.
+Stel een onderbrekingspunt in op de regel met price \* percent. Klik in het venster "Unittests" met de rechtermuisknop op AddsTheTax en kies "Uitvoeren met foutopsporing". Het programma stopt daar en u kunt price en percent bekijken.
 
 ## 6. Veel waarden tegelijk testen {#values}
 

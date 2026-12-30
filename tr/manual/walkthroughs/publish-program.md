@@ -4,7 +4,7 @@
 
 Programınızdan başkalarının yükleyebileceği bir paket yapın.
 
-Bu, IDE’deki **Bir OpenAvalon uygulaması yayımlayın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Bir OpenAvalon uygulaması yayımlayın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Programı açın veya oluşturun {#create}
 

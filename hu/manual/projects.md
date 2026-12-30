@@ -8,7 +8,7 @@ Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Meglé
 
 ## Megoldás megnyitása {#open-a-solution}
 
-Válassza a **Fájl > Megnyitás > Projekt/Megoldás** parancsot (Ctrl+Shift+O), és jelöljön ki egy megoldásfájlt (`.sln` vagy `.slnx`) vagy egy projektfájlt. A projektfájl saját megoldásban nyílik meg. Új létrehozásáról lásd: [Az első projekt](first-project.md).
+Válassza a **Fájl > Megnyitás > Projekt/megoldás** parancsot (Ctrl+Shift+O), és jelöljön ki egy megoldásfájlt (`.sln` vagy `.slnx`) vagy egy projektfájlt. A projektfájl saját megoldásban nyílik meg. Új létrehozásáról lásd: [Az első projekt](first-project.md).
 
 ## A projekteknek SDK-stílusúnak kell lenniük {#sdk-style}
 
@@ -48,7 +48,7 @@ A helyi menü két parancsa megnyitott mappa nélkül, illetve megnyitott megold
 
 Megnyitott mappában az F5 és a Ctrl+F5 az aktív szerkesztőben lévő fájlt indítja el. Ha az a fájl önállóan nem futtatható, másik programot keresnek a mappában, például a legfelső szintjén lévő egyetlen ilyen `.cs` fájlt. Ha több is van, az OpenDevelop arra kéri, hogy nyissa meg a futtatandót.
 
-Ha argumentumokat vagy környezeti változókat szeretne adni a programnak, válassza a **Nyomkövetés > Fájlalapú alkalmazás indítási beállításai** parancsot. Ez megnyit egy fájlt a program mellett, például a `hello.cs` esetén a `hello.run.json` fájlt. Állítsa be benne a `commandLineArgs` értékét. Az F5 és a Ctrl+F5 ezt használja.
+Ha argumentumokat vagy környezeti változókat szeretne adni a programnak, válassza a **Hibakeresés > Fájlalapú alkalmazás indítási beállításai** parancsot. Ez megnyit egy fájlt a program mellett, például a `hello.cs` esetén a `hello.run.json` fájlt. Állítsa be benne a `commandLineArgs` értékét. Az F5 és a Ctrl+F5 ezt használja.
 
 Ezt egy kis programmal próbáltam ki a 6.0.0 egyik tesztverziójában, Apple-chipes macOS-en: a töréspont, a változók és a kimenet működött. Az argumentumokat az IDE automatizálásán keresztül próbáltam ki. Windowson és Linuxon nem próbáltam ki.
 
@@ -96,8 +96,8 @@ A panel követi azokat a fájlokat, amelyeket egy másik program hoz létre vagy
 Jelöljön ki egy fájlt a **Projektek** panelen. A **Tulajdonságok** panelen a fájl következő beállításai érhetők el:
 
 - Az **Összeállítási művelet** adja meg, mit tegyen az összeállítás a fájllal, például `Compile`, `Content`, `Resource` vagy `None`. A lista a projektben elérhető műveleteket tartalmazza.
-- A **Másolja a kimeneti mappába** beállítás adja meg, hogy a fájl a program mellé másolódjon-e.
-- Az **Egyedi Eszköz** és az **Egyedi Eszköz Névtere** azt az eszközt nevezi meg, amely kódot készít a fájlból, mint a [szövegsablonok](../../manual/text-templates.md) esetén.
+- A **Másolás a kimeneti mappába** beállítás adja meg, hogy a fájl a program mellé másolódjon-e.
+- Az **Egyéni eszköz** és az **Egyéni eszköz névtere** azt az eszközt nevezi meg, amely kódot készít a fájlból, mint a [szövegsablonok](../../manual/text-templates.md) esetén.
 
 A módosítás azonnal bekerül a projektfájlba. Ez nem vonatkozik a C++-projektekre. Ezt még nem próbáltam ki.
 
@@ -119,7 +119,7 @@ Ezt osztályokkal, rekordokkal, enumokkal és interfészekkel próbáltam ki a 6
 
 Kattintson a jobb gombbal egy fájlra vagy mappára a **Projektek** panelen, és válassza a **Törlés** parancsot. Az első alkalommal az OpenDevelop azt is megkérdezi, hová kerüljenek a törölt fájlok: **Áthelyezés a Lomtárba** vagy **Végleges törlés**. A **Mégse** gomb semmit sem töröl, és a kérdés legközelebb újra megjelenik. macOS-en és Linuxon a Lomtár a rendszer Kukája.
 
-Az OpenDevelop megjegyzi a válaszát. A módosításához használja a **Fájlok törlésekor a Lomtár használata** beállítást az **Eszközök > Beállítások > Általános > Megnyitás/mentés** lapon. Ha a Lomtár nem fogad be egy fájlt, a fájl a helyén marad.
+Az OpenDevelop megjegyzi a válaszát. A módosításához használja a **Fájlok törlésekor a Lomtár használata** beállítást az **Eszközök > Beállítások > Általános > Betöltés/mentés** lapon. Ha a Lomtár nem fogad be egy fájlt, a fájl a helyén marad.
 
 A Mappanézetben az **Átnevezés** és a **Törlés** parancs fájlokra működik. A mappák menüjében nincsenek ott.
 
@@ -139,17 +139,17 @@ A **Projekt > Hivatkozás hozzáadása** parancs másik projektet vagy szerelvé
 
 ## Az indítási projekt {#the-startup-project}
 
-A futtatás és a hibakeresés az **indítási projektet** indítja el. Ha módosítani szeretné, kattintson a jobb gombbal egy projektre, és válassza az **Indító Projektnek beállít** parancsot. Ha a megoldásban egynél több program van, kattintson a jobb gombbal a megoldásra, és válassza az **Indítási projektek beállítása** parancsot.
+A futtatás és a hibakeresés az **indítási projektet** indítja el. Ha módosítani szeretné, kattintson a jobb gombbal egy projektre, és válassza a **Beállítás indítási projektként** parancsot. Ha a megoldásban egynél több program van, kattintson a jobb gombbal a megoldásra, és válassza az **Indítási projektek beállítása** parancsot.
 
 Az F5 (hibakeresés) és a Ctrl+F5 (futtatás a hibakereső nélkül) mindig az indítási projektet indítja el, függetlenül attól, mi van kijelölve a **Projektek** panelen.
 
 Windowson a Ctrl+F5 nyitva tartja a konzolos program ablakát, amíg le nem nyom egy billentyűt. Ezt nem próbáltam ki.
 
-Az F5 minden olyan projektben hibakeresést végez, amelynek a művelete **Indítás**, nem csak az elsőben. A **Leállítás** parancs mindegyiket befejezi, az **Újraindítás** parancs pedig összeállítja és újra elindítja mindet. Lásd: [Hibakeresés több programban](debugging.md#debug-several-programs). Egy futtatáskor csak egy weblapon és egy Android-alkalmazásban végezhető hibakeresés; a többi lap a szokásos böngészőjében nyílik meg, a további Android-alkalmazás pedig a hibakereső nélkül fut. A Nyomkövetés kimenet megnevezi azt a lapot, amelyen nincs hibakeresés.
+Az F5 minden olyan projektben hibakeresést végez, amelynek a művelete **Indítás**, nem csak az elsőben. A **Leállítás** parancs mindegyiket befejezi, az **Újraindítás** parancs pedig összeállítja és újra elindítja mindet. Lásd: [Hibakeresés több programban](debugging.md#debug-several-programs). Egy futtatáskor csak egy weblapon és egy Android-alkalmazásban végezhető hibakeresés; a többi lap a szokásos böngészőjében nyílik meg, a további Android-alkalmazás pedig a hibakereső nélkül fut. A Hibakeresés kimenet megnevezi azt a lapot, amelyen nincs hibakeresés.
 
 Az F5 billentyűt és a **Leállítás** parancsot két konzolprojekttel próbáltam ki Apple-chipes macOS-en, az F5 és a Ctrl+F5 billentyűt pedig Windowson, kijelölt fájllal vagy megoldással, a 6.0.0 tesztverzióival. Az **Újraindítás** parancsot, a weblapokat és az Android-alkalmazásokat nem próbáltam ki.
 
-Ugyanennek a menünek a **Projekt Futtatása** és a **Projekt futtatása nyomkövető nélkül** parancsa egyetlen projektet indít el, bármelyik is az indítási projekt.
+Ugyanennek a menünek a **Projekt futtatása** és a **Projekt futtatása hibakereső nélkül** parancsa egyetlen projektet indít el, bármelyik is az indítási projekt.
 
 ## Dockerfile és Containerfile {#dockerfile-and-containerfile}
 

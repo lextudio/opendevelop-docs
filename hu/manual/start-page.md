@@ -11,14 +11,14 @@ Ezeket a részeket a 6.0.0 tesztverzióival próbáltuk ki Windowson és Apple-c
 A lap a dokumentumterület egyik fülén jelenik meg, és a következő részekből áll:
 
 - Egy szalagcím az emblémával, a termék nevével, a **The .NET Workbench** felirattal és a jobb oldalon a verzióval.
-- A **Válasszon projektet** mező. A legutóbbi megoldásait sorolja fel. Minden bejegyzés mutatja a nevet, az utolsó módosítás dátumát és az elérési utat. A lemezen már nem létező megoldások kimaradnak.
-- A lista alatt a **Megoldás megnyitása**, az **Új Megoldás** és a **GitHub-tárház megnyitása...** gomb. Ha bejelentkezett a [GitHubra](../../manual/github.md), a neve mellettük látható.
+- A **Projekt kiválasztása** mező. A legutóbbi megoldásait sorolja fel. Minden bejegyzés mutatja a nevet, az utolsó módosítás dátumát és az elérési utat. A lemezen már nem létező megoldások kimaradnak.
+- A lista alatt a **Megoldás megnyitása**, az **Új megoldás** és a **GitHub-tárház megnyitása...** gomb. Ha bejelentkezett a [GitHubra](../../manual/github.md), a neve mellettük látható.
 - A **Tanulás** szakasz. Az első olyan [útmutatókat](walkthroughs.md) mutatja, amelyeket még nem fejezett be, annyit, amennyi az ablakban elfér. Válasszon egyet, ha a lépéseit az **Útmutatók** panelen szeretné megnyitni, vagy válassza a **Minden útmutató** hivatkozást a teljes listához. Az **Elrejtés** gomb eltávolítja a szakaszt. Ha vissza szeretné hozni, válassza a **Súgó > Útmutatók** parancsot, és jelölje be a panel alján a **Megjelenítés a kezdőlapon** jelölőnégyzetet.
 - Alul a szerzői jogi megjegyzés és az a közlés, hogy az OpenDevelop az MIT-licenc alatt érhető el.
 
 ### A lap újbóli megnyitása {#open-the-page-again}
 
-Válassza a **Nézet > Kezdőlap Megjelenítése** parancsot. A lap indításkor csak akkor nyílik meg, ha semmi más nincs betöltve. A program kódja szerint a parancssorban megadott megoldás vagy fájl betöltöttnek számít, és ilyenkor nincs Kezdőlap; ezt nem próbáltam ki. Nem találtam olyan beállítást, amely kikapcsolja a lapot.
+Válassza a **Nézet > Kezdőlap megjelenítése** parancsot. A lap indításkor csak akkor nyílik meg, ha semmi más nincs betöltve. A program kódja szerint a parancssorban megadott megoldás vagy fájl betöltöttnek számít, és ilyenkor nincs Kezdőlap; ezt nem próbáltam ki. Nem találtam olyan beállítást, amely kikapcsolja a lapot.
 
 ### Legutóbbi megoldás megnyitása {#open-a-recent-solution}
 
@@ -39,14 +39,14 @@ A menü a következő elemeket tartalmazza:
 
 | Elem | Mit tesz |
 |---|---|
-| Környezeti súgó (F1) | A teszt során, amikor semmi sem volt megnyitva, halványan jelent meg. Más esetben nincs kipróbálva. |
-| Súgó tartalom (Alt+F1) | A menüdefiníció szerint megnyitja a `https://github.com/lextudio/OpenDevelop/blob/master/README.md` címet a böngészőben. Nem kattintottam rá. |
+| Környezetfüggő súgó (F1) | A teszt során, amikor semmi sem volt megnyitva, halványan jelent meg. Más esetben nincs kipróbálva. |
+| Súgótémakörök (Alt+F1) | A menüdefiníció szerint megnyitja a `https://github.com/lextudio/OpenDevelop/blob/master/README.md` címet a böngészőben. Nem kattintottam rá. |
 | Útmutatók | Megnyitja az összes [útmutatót](walkthroughs.md) tartalmazó panelt. |
 | Web | Hivatkozások listája, lásd alább. |
 | Frissítések keresése… | Újabb kiadást keres. Lásd: [Telepítés](installation.md#updates). |
 | Névjegy… | Megnyitja a Névjegy ablakot. |
 
-Az OpenDevelopnak nincs saját súgómegjelenítője: a **Súgó tartalom** menüelem egy weblapot nyit meg.
+Az OpenDevelopnak nincs saját súgómegjelenítője: a **Súgótémakörök** menüelem egy weblapot nyit meg.
 
 ### A Web almenü {#the-web-submenu}
 

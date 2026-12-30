@@ -32,7 +32,7 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 ## 5. Aseta kieli ja teema {#options}
 
-Yleiset-kohdan sivulla "UI-kieliasetukset" on valikoiden kieli, ja "IDE-teema" tarjoaa vaalean, tumman ja sinisen. Muilla sivuilla ovat pikanäppäimet, editori ja .NET SDK.
+Yleiset-kohdan sivulla "Käyttöliittymän kieli" on valikoiden kieli, ja "IDE-teema" tarjoaa vaalean, tumman ja sinisen. Muilla sivuilla ovat pikanäppäimet, editori ja .NET SDK.
 
 Painike IDE:ssä: **Avaa asetukset**
 

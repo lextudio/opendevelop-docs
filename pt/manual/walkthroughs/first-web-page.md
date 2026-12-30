@@ -2,7 +2,7 @@
 
 # A sua primeira página web
 
-Escreva um pequeno servidor web e abra a sua página no navegador.
+Escreva um pequeno servidor web e abra a sua página no browser.
 
 Este é o guia passo a passo **A sua primeira página web** do IDE. Aí, **Ajuda > Guias passo a passo** mostra os mesmos passos e assinala os que já concluiu. Não está disponível na versão Web.
 
@@ -22,7 +22,7 @@ app.MapGet("/", () => Results.Content("<h1>Hello!</h1>", "text/html; charset=utf
 
 ## 3. Executar o programa {#run}
 
-Prima F5. O servidor web inicia e a sua página abre-se no navegador.
+Prima F5. O servidor web inicia e a sua página abre-se no browser.
 
 Botão no IDE: **Iniciar depuração**
 
@@ -34,7 +34,7 @@ Pare o programa com Shift+F5 e adicione esta linha acima de app.Run:
 app.MapGet("/time", () => DateTime.Now.ToString());
 ```
 
-Prima F5 outra vez e acrescente /time ao endereço no navegador. Sempre que carregar a página, ela mostra a nova hora. Depois marque este passo como concluído.
+Prima F5 outra vez e acrescente /time ao endereço no browser. Sempre que carregar a página, ela mostra a nova hora. Depois marque este passo como concluído.
 
 ## Saber mais {#read-more}
 

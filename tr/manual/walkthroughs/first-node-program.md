@@ -4,7 +4,7 @@
 
 Node.js için bir program oluşturun, çalıştırın ve hatalarını ayıklayın. Node.js yüklü olmalıdır.
 
-Bu, IDE’deki **Bir TypeScript programı yazın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Bir TypeScript programı yazın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Bir program oluşturun {#create}
 
@@ -44,7 +44,7 @@ F5 tuşuna basın. İlk derleme TypeScript derleyicisini npm ile indirdiği içi
 
 ## 5. Kesme noktasında durun {#breakpoint}
 
-Kesme noktası koymak için return bulunan satırın solundaki kenar boşluğuna tıklayın ve F5 tuşuna basın. Program orada durur ve "Yerel değişkenler" paneli (Görünüm > Hata Ayıklama > Yerel değişkenler) list değerini gösterir. F5 devam eder.
+Kesme noktası koymak için return bulunan satırın solundaki kenar boşluğuna tıklayın ve F5 tuşuna basın. Program orada durur ve "Yerel Değişkenler" paneli (Görünüm > Hata Ayıklama > Yerel Değişkenler) list değerini gösterir. F5 devam eder.
 
 ## Daha fazla bilgi {#read-more}
 

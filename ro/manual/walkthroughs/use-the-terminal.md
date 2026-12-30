@@ -4,7 +4,7 @@
 
 Rulați instrumente din linia de comandă lângă cod, în folderul potrivit.
 
-Acesta este ghidul pas cu pas **Folosiți terminalul** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Folosiți terminalul** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Deschideți un terminal {#open}
 

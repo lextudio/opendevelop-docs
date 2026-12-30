@@ -6,9 +6,9 @@ Werk op twee branches, merge ze en los een conflict op.
 
 Dit is de rondleiding **Branches mergen in Git** van de IDE. Daar toont **Help > Rondleidingen** dezelfde stappen en wordt aangevinkt wat u hebt gedaan. In de webversie is deze er niet.
 
-## 1. Een repository openen om te oefenen {#open}
+## 1. Een opslagplaats openen om te oefenen {#open}
 
-Open een oplossing in een Git-repository waarin u dingen kunt uitproberen en waarin alles is gecommit. De rondleiding "Versies bewaren met Git" laat zien hoe u er een maakt.
+Open een oplossing in een Git-opslagplaats waarin u dingen kunt uitproberen en waarin alles is gecommit. De rondleiding "Versies bewaren met Git" laat zien hoe u er een maakt.
 
 ## 2. Een branch maken {#branch}
 

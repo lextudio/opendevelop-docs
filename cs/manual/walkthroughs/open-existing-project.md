@@ -22,7 +22,7 @@ Stiskněte F8. Pokud je něco špatně, uvede to panel „Seznam chyb“; dvojit
 
 ## 4. Spusťte ho {#run}
 
-Pokud má řešení víc programů, klikněte v panelu „Projekty“ pravým tlačítkem na ten, který chcete spustit, a vyberte „Nastavit jako Spouštěný projekt“. Potom stiskněte F5.
+Pokud má řešení víc programů, klikněte v panelu „Projekty“ pravým tlačítkem na ten, který chcete spustit, a vyberte „Nastavit jako spouštěný projekt“. Potom stiskněte F5.
 
 Tlačítko v IDE: **Spustit ladění**
 

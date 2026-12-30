@@ -6,9 +6,9 @@ Arbeid på to grener, merge dem og løs en konflikt.
 
 Dette er gjennomgangen **Merge grener i Git** i IDE-en. Der viser **Hjelp > Gjennomganger** de samme trinnene og krysser av det du har gjort. Den finnes ikke i nettversjonen.
 
-## 1. Åpne et repository å øve i {#open}
+## 1. Åpne et repositorium å øve i {#open}
 
-Åpne en løsning i et Git-repository der du kan prøve ting, og der alt er committet. Gjennomgangen "Ta vare på versjoner med Git" viser hvordan du lager et.
+Åpne en løsning i et Git-repositorium der du kan prøve ting, og der alt er committet. Gjennomgangen "Ta vare på versjoner med Git" viser hvordan du lager et.
 
 ## 2. Opprett en gren {#branch}
 

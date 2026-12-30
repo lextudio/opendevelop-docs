@@ -38,7 +38,7 @@ Następnie oznacz ten krok jako wykonany.
 
 ## 3. Rozejrzyj się w niej {#browse}
 
-Panel „Projekty” pokazuje bibliotekę jako projekt tylko do odczytu, z jej przestrzeniami nazw i typami. „Przejdź do definicji” i „Znajdź referencje” działają w niej tak samo jak w Twoim kodzie. Kliknij metodę prawym przyciskiem myszy i wybierz „Pokaż IL”, aby zobaczyć, co wykonuje komputer.
+Panel „Projekty” pokazuje bibliotekę jako projekt tylko do odczytu, z jej przestrzeniami nazw i typami. „Przejdź do definicji” i „Znajdź odwołania” działają w niej tak samo jak w Twoim kodzie. Kliknij metodę prawym przyciskiem myszy i wybierz „Pokaż IL”, aby zobaczyć, co wykonuje komputer.
 
 Następnie oznacz ten krok jako wykonany.
 

@@ -23,7 +23,7 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [C# öğrenin]
 
 1. `total += i;` satırının solundaki kenar boşluğuna tıklayın veya imleci satıra getirip F7 tuşuna basın. Kırmızı bir işaret kesme noktasını gösterir.
 2. F5 tuşuna basın. Program başlar ve o satırı çalıştırmadan önce durur.
-3. **Yerel değişkenler** paneline bakın: `total` 0, `i` ise 1 değerindedir.
+3. **Yerel Değişkenler** paneline bakın: `total` 0, `i` ise 1 değerindedir.
    ![Program kesme noktasında durmuş, panel değişkenleri gösteriyor](../../manual/images/debugging.png)
 
 4. Satırı çalıştırmak için F10 tuşuna basın. `total` 1 olur.
@@ -34,17 +34,17 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [C# öğrenin]
 | Yapılacak iş | Komut | Kısayol |
 |---|---|---|
 | Hata ayıklayıcıda başlatma | **Hata Ayıkla > Çalıştır** | F5 |
-| Hata ayıklayıcı olmadan başlatma | **Hata Ayıkla > Hata ayıklayıcı olmadan çalıştır** | Ctrl+F5 |
-| Kesme noktası koyma veya kaldırma | **Hata Ayıkla > Kesme noktası İşareti** | F7 |
-| Satırı çalıştırma | **Hata Ayıkla > Üstünden Atla** | F10 |
-| Satırın çağırdığı yönteme girme | **Hata Ayıkla > İçeri gir** | F11 |
-| Yöntemi tamamlayıp çağıranında durma | **Hata Ayıkla > Dışarı çık** | Shift+F11 |
-| Sonraki kesme noktasına kadar çalıştırma | **Hata Ayıkla > Hata ayıklamaya devam et** | F5 |
-| Çalışan programı bulunduğu yerde durdurma | **Hata Ayıkla > Duraksat** | |
-| Programı sonlandırma | **Hata Ayıkla > İşlemi durdur** | Shift+F5 |
-| Hata ayıklamayı bitirip programı çalışır durumda bırakma | **Hata Ayıkla > Bırak** | |
+| Hata ayıklayıcı olmadan başlatma | **Hata Ayıkla > Hata Ayıklayıcı Olmadan Çalıştır** | Ctrl+F5 |
+| Kesme noktası koyma veya kaldırma | **Hata Ayıkla > Kesme Noktası Ekle/Kaldır** | F7 |
+| Satırı çalıştırma | **Hata Ayıkla > Üzerinden Adımla** | F10 |
+| Satırın çağırdığı yönteme girme | **Hata Ayıkla > İçine Adımla** | F11 |
+| Yöntemi tamamlayıp çağıranında durma | **Hata Ayıkla > Dışına Adımla** | Shift+F11 |
+| Sonraki kesme noktasına kadar çalıştırma | **Hata Ayıkla > Hata Ayıklamaya Devam Et** | F5 |
+| Çalışan programı bulunduğu yerde durdurma | **Hata Ayıkla > Duraklat** | |
+| Programı sonlandırma | **Hata Ayıkla > İşlemi Durdur** | Shift+F5 |
+| Hata ayıklamayı bitirip programı çalışır durumda bırakma | **Hata Ayıkla > Ayır** | |
 
-Program durmuşken düzenleyicinin bağlam menüsünde **İmlece kadar çalıştır** ve **Geçerli deyimi ayarla** komutları da bulunur.
+Program durmuşken düzenleyicinin bağlam menüsünde **İmlece Kadar Çalıştır** ve **Geçerli Deyimi Ayarla** komutları da bulunur.
 
 ## Daha fazlasını yapan kesme noktaları {#breakpoints-that-do-more}
 
@@ -62,29 +62,29 @@ Bu paneller **Görünüm > Hata Ayıklama** menüsündedir:
 
 | Panel | Gösterdikleri |
 |---|---|
-| **Yerel değişkenler** | Geçerli yöntemin değişkenleri |
+| **Yerel Değişkenler** | Geçerli yöntemin değişkenleri |
 | **İzleme** | Girdiğiniz ifadeler |
 | **Çağrı Yığını** | Geçerli satıra götüren çağrılar; birine gitmek için ona çift tıklayın |
 | **İş Parçacıkları** | Programın iş parçacıkları |
 | **Konsol** | Yazdığınız ifadeyi değerlendirir |
-| **Yüklü modüller** | Yüklenmiş bütünleştirilmiş kodlar |
+| **Yüklenen Modüller** | Yüklenmiş bütünleştirilmiş kodlar |
 
 ## F5'in neyi başlatacağını seçme {#choose-what-f5-starts}
 
-F5, **Proje > Başlangıç Projesi olarak Ata** komutuyla ayarladığınız başlangıç projesini başlatır. Hata Ayıkla araç çubuğundaki listede, projenin `Properties/launchSettings.json` dosyasındaki profiller bulunur; bunlar argümanları, ortam değişkenlerini ve URL'leri ayarlar. Birkaç platformu hedefleyen bir projede hangi platformun çalışacağını da bu liste belirler.
+F5, **Proje > Başlangıç Projesi Olarak Ata** komutuyla ayarladığınız başlangıç projesini başlatır. Hata Ayıkla araç çubuğundaki listede, projenin `Properties/launchSettings.json` dosyasındaki profiller bulunur; bunlar argümanları, ortam değişkenlerini ve URL'leri ayarlar. Birkaç platformu hedefleyen bir projede hangi platformun çalışacağını da bu liste belirler.
 
 [Çözüm olmadan açtığınız](projects.md#open-a-folder) bir klasörde, `.vscode/launch.json` dosyası aracılığıyla hata ayıklanabilir. Bir `node` yapılandırmasını denedim: araç çubuğundaki **Çalıştır** düğmesi programı `args` değerleriyle başlattı ve program bir kesme noktasında durdu. Bunun için Node.js gerekir. Diğer yapılandırma türleri denenmedi.
 
 ## Zaten çalışan bir programda hata ayıklama {#debug-something-that-already-runs}
 
-**Hata Ayıkla > İşleme Ekle** komutu, hata ayıklayıcıyı çalışan bir .NET programına bağlar. **Hata Ayıkla > Yürütülebilir dosyada hata ayıkla** komutu, çözümün parçası olmayan bir programı başlatır. Bir programda zaten hata ayıklarken de bir işleme ekleyebilirsiniz.
+**Hata Ayıkla > İşleme Ekle** komutu, hata ayıklayıcıyı çalışan bir .NET programına bağlar. **Hata Ayıkla > Yürütülebilir Dosyada Hata Ayıkla** komutu, çözümün parçası olmayan bir programı başlatır. Bir programda zaten hata ayıklarken de bir işleme ekleyebilirsiniz.
 
 Hata ayıklamayı bitirmek için bunlardan birini seçin:
 
 | Komut | Eklendiğiniz program | OpenDevelop'un başlattığı program |
 |---|---|---|
-| **Hata Ayıkla > İşlemi durdur** | Çalışmaya devam eder | Sona erer |
-| **Hata Ayıkla > Bırak** | Çalışmaya devam eder | Çalışmaya devam eder |
+| **Hata Ayıkla > İşlemi Durdur** | Çalışmaya devam eder | Sona erer |
+| **Hata Ayıkla > Ayır** | Çalışmaya devam eder | Çalışmaya devam eder |
 
 İkisi de hata ayıkladığınız bütün programlara uygulanır. Eklendiğiniz bir program, OpenDevelop'u kapattığınızda da çalışmaya devam eder. İki komutu macOS'ta konsol uygulamalarıyla denedim; Windows'ta veya Linux'ta denemedim. OpenDevelop'u kapatmayı da denemedim.
 
@@ -92,7 +92,7 @@ Hata ayıklamayı bitirmek için bunlardan birini seçin:
 
 ## Birkaç programda hata ayıklama {#debug-several-programs}
 
-Hata ayıklayıcı aynı anda birden çok programda hata ayıklayabilir: örneğin birkaç [başlangıç projesi](projects.md#the-startup-project), bir [Aspire](../../manual/aspire.md) uygulamasının hizmetleri veya hata ayıklarken eklendiğiniz bir işlem. Bir program durduğunda diğerleri de duraklatılır ve **Devam** hepsini yeniden çalıştırır. Diğerlerinin çalışmaya devam etmesi için **Araçlar > Seçenekler > Hata ayıklama** sayfasındaki **Programlardan biri durduğunda tümünü kes** seçeneğinin işaretini kaldırın. Bu duraklatmayı denemedim.
+Hata ayıklayıcı aynı anda birden çok programda hata ayıklayabilir: örneğin birkaç [başlangıç projesi](projects.md#the-startup-project), bir [Aspire](../../manual/aspire.md) uygulamasının hizmetleri veya hata ayıklarken eklendiğiniz bir işlem. Bir program durduğunda diğerleri de duraklatılır ve **Devam** hepsini yeniden çalıştırır. Diğerlerinin çalışmaya devam etmesi için **Araçlar > Seçenekler > Hata Ayıklama** sayfasındaki **Programlardan biri durduğunda tümünü duraklat** seçeneğinin işaretini kaldırın. Bu duraklatmayı denemedim.
 
 Hata ayıklayıcı panelleri, **Devam** ve adımlama komutları tek bir programı izler. Bu programı seçmek için Hata Ayıkla araç çubuğundaki işlem listesini kullanın veya **İşlemler** penceresinde programa çift tıklayın. Durmuş bir programa bakarken başka bir program durursa IDE, siz devam ettikten sonra onu gösterir.
 
@@ -115,15 +115,15 @@ Kaynak kodu olmayan bir kitaplıkta hata ayıklayabilirsiniz. OpenDevelop kitapl
 
 Sekmede bir kilit ve addan sonra **[kaynağa dönüştürüldü]** ifadesi bulunur; kitaplık da **Projeler** panelinde görünür. Kodu okuyabilir, ancak değiştiremezsiniz. Programı yeniden başlattığınızda da kesme noktalarında durulur. Hata ayıklayıcı kitaplığın özgün sembollerini ve kaynağını bulursa onları gösterir ve kaynak koda dönüştürme yapmaz.
 
-**Yüklü modüller** penceresinde bir kitaplığa sağ tıklayıp **Kaynak koda dönüştürülmüş kodu aç** seçeneğini de belirleyebilirsiniz. [Bütünleştirilmiş kodu kaynağı olmadan okuma](../../manual/assemblies.md) sayfasına bakın.
+**Yüklenen Modüller** penceresinde bir kitaplığa sağ tıklayıp **Kaynak Koda Dönüştürülmüş Kodu Aç** seçeneğini de belirleyebilirsiniz. [Bütünleştirilmiş kodu kaynağı olmadan okuma](../../manual/assemblies.md) sayfasına bakın.
 
-**İçeri gir** komutu, yalnızca **Araçlar > Seçenekler > Hata ayıklama** sayfasındaki **Adımlama için 'Just My Code' özelliğini kullan** seçeneği kapalıyken bir kitaplığın koduna girer. Bu seçenek varsayılan olarak açıktır ve o durumda **İçeri gir** kendi kodunuzda kalır. Seçenek kapalıyken hata ayıklayıcı .NET'in küçük yardımcı yöntemlerinde de durur; **Dışarı çık** sizi geri getirir.
+**İçine Adımla** komutu, yalnızca **Araçlar > Seçenekler > Hata Ayıklama** sayfasındaki **Adımlama için 'Just My Code' özelliğini kullan** seçeneği kapalıyken bir kitaplığın koduna girer. Bu seçenek varsayılan olarak açıktır ve o durumda **İçine Adımla** kendi kodunuzda kalır. Seçenek kapalıyken hata ayıklayıcı .NET'in küçük yardımcı yöntemlerinde de durur; **Dışına Adımla** sizi geri getirir.
 
 Büyük bir kitaplık ilk kullanımda zaman alır: .NET'in çekirdek kitaplığı benim bilgisayarımda 20-25 saniye, yavaş bir sanal makinede ise iki dakikadan uzun sürdü. Durum çubuğu ilerlemeyi gösterir ve **İptal** işlemi durdurur. Bu durumda kod, siz yeniden hata ayıklamaya başlayana kadar kullanılamaz.
 
 Kod açılmazsa:
 
-- **Araçlar > Seçenekler > Kaynak koda dönüştürücü** sayfasındaki **Hata ayıklarken simgesi olmayan kodu kaynak koda dönüştür** seçeneği kapalı olabilir. Durum çubuğu bunu bildirir.
+- **Araçlar > Seçenekler > Kaynak koda dönüştürücü** sayfasındaki **Hata ayıklarken sembolü olmayan kodu kaynak koda dönüştür** seçeneği kapalı olabilir. Durum çubuğu bunu bildirir.
 - Bazı kitaplıklarda hata ayıklama dizini girdisi yoktur ve OpenDevelop bunlar için sembol oluşturamaz. **Çıktı** paneli bunu bildirir.
 
 Bunu .NET kitaplıkları ve Newtonsoft.Json ile macOS'ta ve Linux'ta denedim; geliştiriciler de Windows'ta denedi.
@@ -136,7 +136,7 @@ Windows x64'te tek bir hata ayıklama oturumu, bir C# programını ve çağırd�
 2. C# projesinin seçeneklerini **Proje > Proje Seçenekleri** komutuyla açın. **Hata Ayıkla** sayfasında **Yerel kodda da hata ayıkla (C++, Windows x64)** seçeneğini işaretleyin. Bu seçenek varsayılan olarak kapalıdır.
 3. `.cs` ve `.cpp` dosyalarında kesme noktaları koyun ve F5 tuşuna basın.
 
-**Çağrı Yığını** penceresi artık iki dilin çağrılarını tek bir listede gösterir. C++ işlevlerinin yerel değişkenleri ve parametreleri yapılarıyla birlikte gösterilir; **İçeri gir**, **Üstünden Atla** ve **Dışarı çık** komutları C# kodundan C++ koduna geçer ve geri döner.
+**Çağrı Yığını** penceresi artık iki dilin çağrılarını tek bir listede gösterir. C++ işlevlerinin yerel değişkenleri ve parametreleri yapılarıyla birlikte gösterilir; **İçine Adımla**, **Üzerinden Adımla** ve **Dışına Adımla** komutları C# kodundan C++ koduna geçer ve geri döner.
 
 Bu seçenek, projenin `EnableUnmanagedDebugging` özelliğidir. Yalnızca bir başlatma profili için açmak istiyorsanız `Properties/launchSettings.json` dosyasına şunu yazın:
 
@@ -169,7 +169,7 @@ C++ kitaplığını OpenDevelop'ta açıp derlemek de istiyorsanız [C++ projele
 
 ## Kodu program çalışırken değiştirme {#change-code-while-it-runs}
 
-Projenin türü destekliyorsa **Hata Ayıkla > Hot Reload'u Başlat** komutu programı Hot Reload ile başlatır. Kodu düzenleyin, ardından **Hata Ayıkla > Hot Reload Değişikliklerini Uygula** komutunu seçin. **Araçlar > Seçenekler > Hata ayıklama > Genel** sayfasında, değişikliklerin her kaydettiğinizde uygulanmasını sağlayabilirsiniz. [C++ kodunda da hata ayıklarken](#native-code) Hot Reload kapalıdır.
+Projenin türü destekliyorsa **Hata Ayıkla > Hot Reload'u Başlat** komutu programı Hot Reload ile başlatır. Kodu düzenleyin, ardından **Hata Ayıkla > Hot Reload Değişikliklerini Uygula** komutunu seçin. **Araçlar > Seçenekler > Hata Ayıklama > Genel** sayfasında, değişikliklerin her kaydettiğinizde uygulanmasını sağlayabilirsiniz. [C++ kodunda da hata ayıklarken](#native-code) Hot Reload kapalıdır.
 
 Program `DOTNET_MODIFIABLE_ASSEMBLIES=debug` ortam değişkeniyle başlatıldıysa ve projenizin çıktı klasöründeki derlemeyse, C# Hot Reload **Hata Ayıkla > İşleme Ekle** komutundan sonra da çalışır. Bunu macOS'ta bir konsol uygulamasıyla denedim: kaydedilmemiş bir değişiklik uygulandı. Linux'ta çalıştırılmadı. Program düzenlemeleri kabul edemiyorsa, örneğin değişken eksik olduğu için, **Hata Ayıkla** çıktısında “No Hot Reload:” ile başlayan ve nedeni belirten bir satır bulunur. Kapsayıcılar için [Container Manager](../../manual/extra-addins.md#container-manager) bölümüne bakın.
 
@@ -188,35 +188,35 @@ Bu bölümü 6.0.0'ın bir test sürümünde, Apple silicon işlemcili macOS'ta,
 
 **Yazmaçlar** penceresinde vektör yazmaçları ve kayan nokta denetim yazmaçları da vardır: ARM64'te `V0` ile `V31` arası, x64'te `XMM0` ile `XMM15` arası. 32 bit x86 programında bunlar yoktur. Yalnızca çağrı yığınının en üst çerçevesi seçiliyken görünürler. Bir vektör yazmacının ipucu, yazmacı double, float ve tamsayı değerleri olarak okur. `V0` ile `V31` arasını Apple silicon işlemcili macOS'ta gördüm; x64 denenmedi.
 
-**Terminalde konsol programları.** Hata ayıkladığınız bir konsol programı, girdisini yazabileceğiniz **Terminal** panelinde çalışır. Panel, siz hata ayıklarken ve program sona erdikten sonra önde kalır. Çıktının bunun yerine **Hata Ayıkla** çıktısında görünmesi için **Araçlar > Seçenekler > Hata ayıklama** sayfasında **Konsol programlarını girdilerini alan Terminal penceresinde çalıştır** seçeneğini kapatın. Program başlatılamadıysa bunun yerine **Hata Ayıkla** çıktısı, nedeniyle birlikte öne gelir. Başlatılamayan bir programı denemedim.
+**Terminalde konsol programları.** Hata ayıkladığınız bir konsol programı, girdisini yazabileceğiniz **Terminal** panelinde çalışır. Panel, siz hata ayıklarken ve program sona erdikten sonra önde kalır. Çıktının bunun yerine **Hata Ayıkla** çıktısında görünmesi için **Araçlar > Seçenekler > Hata Ayıklama** sayfasında **Konsol programlarını girdilerini alan Terminal penceresinde çalıştır** seçeneğini kapatın. Program başlatılamadıysa bunun yerine **Hata Ayıkla** çıktısı, nedeniyle birlikte öne gelir. Başlatılamayan bir programı denemedim.
 
-**Bir değeri değiştirme.** **Yerel değişkenler** penceresinde bir yerel değişkene yeni bir değer verin. Genişletilmiş bir değerin üyelerini ve dizi öğelerini de orada değiştirebilirsiniz. Bunları **İzleme** ve **Hızlı İzleme** pencerelerinde ve ipucunda değiştirmek denenmedi.
+**Bir değeri değiştirme.** **Yerel Değişkenler** penceresinde bir yerel değişkene yeni bir değer verin. Genişletilmiş bir değerin üyelerini ve dizi öğelerini de orada değiştirebilirsiniz. Bunları **İzleme** ve **Hızlı İzleme** pencerelerinde ve ipucunda değiştirmek denenmedi.
 
-**Bir değeri bulma.** **Yerel değişkenler**, **Otomatikler** ve **İzleme** pencerelerinde bir ad, değer veya tür arayan bir arama çubuğu vardır; genişletilmiş değerlerin içinde de arar. Çubuk, siz isteyene kadar gizlidir: panelde Ctrl+F tuşlarına basın veya satırların yanında sağ tıklayınca açılan menüde **Bul** komutunu seçin. Escape çubuğu kapatır ve bütün değerleri yeniden gösterir. Bir değerin bağlam menüsündeki **Değerleri onaltılık göster** seçeneği, bütün sayıların gösterimini değiştirir.
+**Bir değeri bulma.** **Yerel Değişkenler**, **Otomatikler** ve **İzleme** pencerelerinde bir ad, değer veya tür arayan bir arama çubuğu vardır; genişletilmiş değerlerin içinde de arar. Çubuk, siz isteyene kadar gizlidir: panelde Ctrl+F tuşlarına basın veya satırların yanında sağ tıklayınca açılan menüde **Bul** komutunu seçin. Escape çubuğu kapatır ve bütün değerleri yeniden gösterir. Bir değerin bağlam menüsündeki **Değerleri Onaltılık Göster** seçeneği, bütün sayıların gösterimini değiştirir.
 
 **Koleksiyonlar.** Bir listenin veya dizinin görselleştiricisi, her öğe için bir satır ve öğelerin her üyesi için bir sütun gösterir. Satırları filtreleyip sıralayabilir ve bir CSV dosyasına aktarabilirsiniz. Bunu denemedim.
 
 **Daha fazlasını yapan kesme noktaları.** Bir kesme noktasına sağ tıklayarak onu **Geçici** yapabilirsiniz; böylece programı bir kez durdurduktan sonra kaldırılır. **Filtre** ile bir iş parçacığı veya işlemle sınırlayabilir, **Şunu bekle** ile başka bir kesme noktasını beklemesini sağlayabilirsiniz. Kesme noktalarını **Kesme Noktaları** penceresinde gruplandırmak için onlara etiket verin (**Etiketler**). Bir grubun onay kutusu, gruptaki bütün kesme noktalarını açar veya kapatır. **Kesme Noktalarını Dışarı Aktar** ve **Kesme Noktalarını İçeri Aktar** komutları bunları bir dosyaya kaydeder ve geri okur. **Filtre** ve **Şunu bekle** seçeneklerini denemedim.
 
-**Programda ilerleme.** **İmlece Kadar Çalıştırmaya Zorla** komutu imlecin bulunduğu satıra gider ve yoldaki kesme noktalarını yok sayar. **Sonraki deyimi göster** komutu, başka kodlara baktıktan sonra sıradaki çalışacak deyime geri döner. **Hata Ayıkla** araç çubuğu, program duraklatılmışken iş parçacıklarını ve yığın çerçevelerini listeler. Bu üçünden yalnızca ilkini denedim.
+**Programda ilerleme.** **İmlece Kadar Çalıştırmaya Zorla** komutu imlecin bulunduğu satıra gider ve yoldaki kesme noktalarını yok sayar. **Sonraki Deyimi Göster** komutu, başka kodlara baktıktan sonra sıradaki çalışacak deyime geri döner. **Hata Ayıkla** araç çubuğu, program duraklatılmışken iş parçacıklarını ve yığın çerçevelerini listeler. Bu üçünden yalnızca ilkini denedim.
 
 **İkinci bir örnek.** Bir projenin bağlam menüsündeki **Hata Ayıkla > Yeni Örnek Başlat** komutu, projeyi zaten hata ayıkladığınız programların yanında yeniden başlatır.
 
 **Kaynak üreteçleri.** `DebugRoslynComponent` başlatma profili olan bir üreteç veya çözümleyici projesi F5 ile başlar ve içindeki kesme noktalarında durulur. Bunu denemedim.
 
-**Kesme noktaları ve adımlama.** İşlev kesme noktası, bir yöntemde adına göre durur: **Hata Ayıkla > Yeni İşlev Kesme Noktası**. Anlık görüntü noktası, değişkenleri programı durdurmadan **Anlık Görüntüler** penceresine kaydeder. **Hata Ayıkla > Belirli çağrının içine adımla** komutu satırdaki çağrıları listeler ve içine adımlanacak çağrıyı siz seçersiniz. **Run to Click**, program duraklatılmışken satırın yanında bir ok gösterir; oka tıkladığınızda program o satıra kadar çalışır. Adımlarken diğer iş parçacıklarını askıda tutan seçenek denenmedi.
+**Kesme noktaları ve adımlama.** İşlev kesme noktası, bir yöntemde adına göre durur: **Hata Ayıkla > Yeni İşlev Kesme Noktası**. Anlık görüntü noktası, değişkenleri programı durdurmadan **Anlık Görüntüler** penceresine kaydeder. **Hata Ayıkla > Belirli Çağrının İçine Adımla** komutu satırdaki çağrıları listeler ve içine adımlanacak çağrıyı siz seçersiniz. **Run to Click**, program duraklatılmışken satırın yanında bir ok gösterir; oka tıkladığınızda program o satıra kadar çalışır. Adımlarken diğer iş parçacıklarını askıda tutan seçenek denenmedi.
 
-**Düzenleyicide.** Program duraklatılmışken değişkenlerin değerleri, onları kullanan satırların sonunda küçük renkli balonlarda görünür: mavi-gri bir değer, turuncu son duruştan bu yana değişmiş bir değer, açık yeşil ise bir adımın süresi içindir. Düzenleyicinin genişliğine sığmayan bir değer kısaltılır veya gösterilmez; bu yüzden daha geniş bir düzenleyici daha fazlasını gösterir. Değerleri kapatmak için **Araçlar > Seçenekler > Hata ayıklama** sayfasında **Hata ayıklarken değişken değerlerini satır sonlarında göster** seçeneğinin işaretini kaldırın.
+**Düzenleyicide.** Program duraklatılmışken değişkenlerin değerleri, onları kullanan satırların sonunda küçük renkli balonlarda görünür: mavi-gri bir değer, turuncu son duruştan bu yana değişmiş bir değer, açık yeşil ise bir adımın süresi içindir. Düzenleyicinin genişliğine sığmayan bir değer kısaltılır veya gösterilmez; bu yüzden daha geniş bir düzenleyici daha fazlasını gösterir. Değerleri kapatmak için **Araçlar > Seçenekler > Hata Ayıklama** sayfasında **Hata ayıklarken değişken değerlerini satır sonlarında göster** seçeneğinin işaretini kaldırın.
 
 PerfTips bir adımın ne kadar sürdüğünü gösterir; bir veri ipucu da satırına sabitlenebilir. JSON dizelerinin, onları ağaç olarak gösteren bir görselleştiricisi vardır. HTML ve resim görselleştiricileri denenmedi.
 
-**İstisnalar.** Bir istisna programı durdurduğunda, istem yerine satırın altındaki bir kart istisnanın türünü ve iletisini gösterir.
+**Özel Durumlar.** Bir istisna programı durdurduğunda, istem yerine satırın altındaki bir kart istisnanın türünü ve iletisini gösterir.
 
 **Kitaplıklar.** Hata ayıklayıcı, bir kitaplığın özgün sembollerini sembol klasörlerinizde ve, bunu açtığınızda, sembol sunucularında arar. [Kaynak koda dönüştürmeye](#decompiled-code) başvurmadan önce özgün kaynağı gösterir. Bunu Newtonsoft.Json ile denedim. Bir PDB dosyasına eklenmiş kaynak da gösterilir; bu denenmedi.
 
-**Bellek dökümleri.** **Hata Ayıkla > Bellek dökümünde hata ayıkla** komutu bir döküm dosyasını açar; böylece iş parçacıklarını, yığınlarını ve değişkenlerini okuyabilirsiniz. Döküm, IDE ile aynı işletim sisteminden ve mimariden gelmelidir. Bir program çöktüğünde .NET çalışma zamanının yazdığı bir dökümü (`DOTNET_DbgEnableMiniDump=1`) ve bir kesme noktasında **Hata Ayıkla > Dökümü Farklı Kaydet** komutuyla kaydettiğim bir dökümü açtım.
+**Bellek dökümleri.** **Hata Ayıkla > Bellek Dökümünde Hata Ayıkla** komutu bir döküm dosyasını açar; böylece iş parçacıklarını, yığınlarını ve değişkenlerini okuyabilirsiniz. Döküm, IDE ile aynı işletim sisteminden ve mimariden gelmelidir. Bir program çöktüğünde .NET çalışma zamanının yazdığı bir dökümü (`DOTNET_DbgEnableMiniDump=1`) ve bir kesme noktasında **Hata Ayıkla > Dökümü Farklı Kaydet** komutuyla kaydettiğim bir dökümü açtım.
 
-**Just My Code.** **Araçlar > Seçenekler > Hata ayıklama** sayfasındaki bu seçenek başlangıçta açıktır. Seçenek kapalıyken **İçeri gir** komutu [kitaplıkların içine](#decompiled-code) girer.
+**Just My Code.** **Araçlar > Seçenekler > Hata Ayıklama** sayfasındaki bu seçenek başlangıçta açıktır. Seçenek kapalıyken **İçine Adımla** komutu [kitaplıkların içine](#decompiled-code) girer.
 
 ## Bir kesme noktasında durulmuyorsa {#if-a-breakpoint-is-not-hit}
 

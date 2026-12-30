@@ -96,8 +96,8 @@ Het venster volgt bestanden die een ander programma in een projectmap maakt of v
 Selecteer een bestand in het venster **Projecten**. Het venster **Eigenschappen** bevat deze instellingen van het bestand:
 
 - **Buildactie** geeft aan wat de build met het bestand doet, zoals `Compile`, `Content`, `Resource` of `None`. De lijst bevat de acties van het project.
-- **Kopieer naar uitgangsmap** geeft aan of het bestand naast het programma wordt gekopieerd.
-- **Aangepast gereedschap** en **Naamruimte van aangepaste tool** noemen het hulpprogramma dat code uit het bestand maakt, zoals bij [tekstsjablonen](../../manual/text-templates.md).
+- **Naar uitvoermap kopiëren** geeft aan of het bestand naast het programma wordt gekopieerd.
+- **Aangepaste tool** en **Naamruimte van aangepaste tool** noemen het hulpprogramma dat code uit het bestand maakt, zoals bij [tekstsjablonen](../../manual/text-templates.md).
 
 Een wijziging wordt meteen in het projectbestand geschreven. Dit geldt niet voor C++-projecten. Ik heb dit nog niet geprobeerd.
 
@@ -119,7 +119,7 @@ Ik heb dit geprobeerd met klassen, records, enums en interfaces in een testversi
 
 Klik met de rechtermuisknop op een bestand of map in het venster **Projecten** en kies **Verwijderen**. De eerste keer vraagt OpenDevelop ook waar verwijderde bestanden naartoe gaan: **Naar prullenbak** of **Definitief verwijderen**. Met **Annuleren** wordt niets verwijderd en komt de vraag de volgende keer terug. Op macOS en Linux is de prullenbak de prullenmand (Trash) van het systeem.
 
-OpenDevelop onthoudt uw antwoord. Wilt u het wijzigen, gebruik dan **Bestanden verwijderen via de prullenbak** in **Extra > Opties > Algemeen > Laden/Opslaan**. Als de prullenbak een bestand niet accepteert, blijft het bestand waar het is.
+OpenDevelop onthoudt uw antwoord. Wilt u het wijzigen, gebruik dan **Bestanden verwijderen via de prullenbak** in **Extra > Opties > Algemeen > Laden/opslaan**. Als de prullenbak een bestand niet accepteert, blijft het bestand waar het is.
 
 In de mapweergave werken **Naam wijzigen** en **Verwijderen** voor bestanden. In het menu van een map staan ze niet.
 
@@ -149,7 +149,7 @@ F5 debugt elk project dat op **Starten** is ingesteld, niet alleen het eerste. *
 
 Ik heb F5 en **Stoppen** geprobeerd met twee consoleprojecten op macOS met Apple silicon, en F5 en Ctrl+F5 met een geselecteerd bestand of de geselecteerde oplossing op Windows, met testversies van 6.0.0. **Opnieuw starten**, webpagina’s en Android-apps heb ik niet geprobeerd.
 
-De opdrachten **Project starten** en **Project uitvoeren zonder foutopsporing** in hetzelfde menu starten één project, ongeacht welk project het startproject is.
+De opdrachten **Project uitvoeren** en **Project uitvoeren zonder foutopsporing** in hetzelfde menu starten één project, ongeacht welk project het startproject is.
 
 ## Dockerfile en Containerfile {#dockerfile-and-containerfile}
 

@@ -53,7 +53,7 @@ End Class
 
 ## 3. Spusťte testy {#run}
 
-Vyberte Analýza > Test > Spustit všechny testy, nebo použijte toto tlačítko. OpenDevelop sestaví projekt a spustí testy. Panel „Testování“ ukáže zelený kruh u každého testu, který prošel.
+Vyberte Analýza > Test > Spustit všechny testy, nebo použijte toto tlačítko. OpenDevelop sestaví projekt a spustí testy. Panel „Testy jednotek“ ukáže zelený kruh u každého testu, který prošel.
 
 Tlačítko v IDE: **Spustit všechny testy**
 
@@ -63,7 +63,7 @@ V AddTax změňte + na - a spusťte testy znovu. AddsTheTax dostane červený kr
 
 ## 5. Laďte test {#debug}
 
-Nastavte zarážku na řádek s price \* percent. V panelu „Testování“ klikněte pravým tlačítkem na AddsTheTax a vyberte „Spustit s laděním“. Program se tam zastaví a můžete si prohlédnout price a percent.
+Nastavte zarážku na řádek s price \* percent. V panelu „Testy jednotek“ klikněte pravým tlačítkem na AddsTheTax a vyberte „Spustit s laděním“. Program se tam zastaví a můžete si prohlédnout price a percent.
 
 ## 6. Otestujte mnoho hodnot najednou {#values}
 

@@ -23,7 +23,7 @@ Az első összeállítás előtt a szerkesztő megjelölhet olyan típusokat és
 - **A projekt újabb OpenAvalont használ, mint az IDE.** A tervezőnézet ekkor az OpenDevelop frissítését kéri. A program összeállítása és futtatása továbbra is működik. Lásd: [Frissítések](installation.md#updates).
 - **Egy Windows-űrlap a vezérlői helyett dobozokat mutat.** Lassú számítógépen az IDE indítása után elsőként megnyitott űrlap drótváz maradhat az OpenAvalont használó projektekben. A tervező magától megrajzolja az űrlapot, amint elkészült a képe. Ez nem érinti a kódját.
 
-## Az Egység Tesztek panel nem mutat teszteket, vagy nem tudja futtatni őket {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
+## Az Egységtesztek panel nem mutat teszteket, vagy nem tudja futtatni őket {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 A panel csak a Microsoft.Testing.Platformon keresztül futtat teszteket. A .NET 10 xUnit-, MSTest- vagy NUnit-sablonjából készült projekt a régebbi VSTest-futtatót használja. Lásd: [A Microsoft.Testing.Platform használata](../../manual/unit-testing.md#microsoft-testing-platform).
 

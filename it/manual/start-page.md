@@ -1,6 +1,6 @@
 # Pagina iniziale e menu Aiuto
 
-La **Pagina Iniziale** si apre quando OpenDevelop si avvia senza una soluzione o un file da aprire. Elenca le soluzioni che hai aperto in precedenza. Il menu **Aiuto** contiene i collegamenti alle pagine web del progetto, il controllo degli aggiornamenti e la finestra Informazioni su.
+La **Pagina iniziale** si apre quando OpenDevelop si avvia senza una soluzione o un file da aprire. Elenca le soluzioni che hai aperto in precedenza. Il menu **Aiuto** contiene i collegamenti alle pagine web del progetto, il controllo degli aggiornamenti e la finestra Informazioni su.
 
 Queste parti sono state provate con versioni di test della 6.0.0 su Windows e su macOS (Apple silicon).
 
@@ -11,7 +11,7 @@ Queste parti sono state provate con versioni di test della 6.0.0 su Windows e su
 La pagina è una scheda nell'area dei documenti, con queste parti:
 
 - Un banner con il logo, il nome del prodotto, le parole **The .NET Workbench** e, a destra, la versione.
-- La casella **Scelta Progetto**. Elenca le tue soluzioni recenti. Ogni voce mostra il nome, la data dell'ultima modifica e il percorso. Le soluzioni che non esistono più sul disco vengono omesse.
+- La casella **Scegli progetto**. Elenca le tue soluzioni recenti. Ogni voce mostra il nome, la data dell'ultima modifica e il percorso. Le soluzioni che non esistono più sul disco vengono omesse.
 - I pulsanti **Apri soluzione**, **Nuova soluzione** e **Apri repository GitHub...** sotto l'elenco. Se hai eseguito l'accesso a [GitHub](../../manual/github.md), accanto compare il tuo nome.
 - La sezione **Impara**. Mostra le prime [guide passo passo](walkthroughs.md) che non hai completato, tante quante ne entrano nella finestra. Scegline una per aprirne i passaggi nel riquadro **Guide passo passo**, oppure **Tutte le guide** per l'elenco completo. **Nascondi** rimuove la sezione. Per ripristinarla, scegli **Aiuto > Guide passo passo** e seleziona **Mostra nella pagina iniziale** in fondo al riquadro.
 - In fondo, l'avviso di copyright e l'indicazione che OpenDevelop è concesso con la licenza MIT.
@@ -26,12 +26,12 @@ Fai clic sul nome della soluzione, oppure seleziona la sua voce e premi Invio. L
 
 Un clic con il pulsante destro su una voce apre un menu con due comandi:
 
-- **Apri la cartella in Esplora risorse** mostra la cartella della soluzione nel file manager del sistema.
-- **Rimuovi dalla lista dei progetti recenti** toglie la voce dall'elenco. I file della soluzione restano.
+- **Apri la cartella del file in Esplora file** mostra la cartella della soluzione nel file manager del sistema.
+- **Rimuovi dall'elenco dei progetti recenti** toglie la voce dall'elenco. I file della soluzione restano.
 
 ### Non provato {#not-tried}
 
-**Apri la cartella in Esplora risorse**, la pagina dopo l'accesso a GitHub e la pagina su Linux.
+**Apri la cartella del file in Esplora file**, la pagina dopo l'accesso a GitHub e la pagina su Linux.
 
 ## Il menu Aiuto {#the-help-menu}
 

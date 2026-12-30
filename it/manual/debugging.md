@@ -35,13 +35,13 @@ Per seguire i passaggi nell’IDE, usa una guida passo passo: [Impara C#](walkth
 |---|---|---|
 | Avviare nel debugger | **Debug > Esegui** | F5 |
 | Avviare senza il debugger | **Debug > Esegui senza debugger** | Ctrl+F5 |
-| Impostare o rimuovere un punto di interruzione | **Debug > Attiva/Disattiva punto di interruzione** | F7 |
-| Eseguire la riga | **Debug > Salta routine** | F10 |
-| Entrare nel metodo che la riga chiama | **Debug > Esegui Routine** | F11 |
-| Completare il metodo e fermarsi nel chiamante | **Debug > Esci da Routine** | Maiusc+F11 |
+| Impostare o rimuovere un punto di interruzione | **Debug > Attiva/disattiva punto di interruzione** | F7 |
+| Eseguire la riga | **Debug > Esegui istruzione/routine** | F10 |
+| Entrare nel metodo che la riga chiama | **Debug > Esegui istruzione** | F11 |
+| Completare il metodo e fermarsi nel chiamante | **Debug > Esci da istruzione/routine** | Maiusc+F11 |
 | Eseguire fino al punto di interruzione successivo | **Debug > Continua il debug** | F5 |
 | Fermare un programma in esecuzione nel punto in cui si trova | **Debug > Interrompi** | |
-| Terminare il programma | **Debug > Ferma processo** | Maiusc+F5 |
+| Terminare il programma | **Debug > Arresta processo** | Maiusc+F5 |
 | Terminare il debug e lasciare il programma in esecuzione | **Debug > Scollega** | |
 
 Mentre il programma è fermo, il menu di scelta rapida dell'editor contiene anche **Esegui fino al cursore** e **Imposta istruzione corrente**.
@@ -63,27 +63,27 @@ Questi riquadri si trovano nel menu **Visualizza > Debug**:
 | Riquadro | Che cosa mostra |
 |---|---|
 | **Variabili locali** | Le variabili del metodo corrente |
-| **Osserva** | Le espressioni che inserisci |
-| **Stack delle chiamate** | Le chiamate che hanno portato alla riga corrente; fai doppio clic su una chiamata per raggiungerla |
+| **Espressioni di controllo** | Le espressioni che inserisci |
+| **Stack di chiamate** | Le chiamate che hanno portato alla riga corrente; fai doppio clic su una chiamata per raggiungerla |
 | **Thread** | I thread del programma |
 | **Console** | Valuta un'espressione che digiti |
 | **Moduli caricati** | Gli assembly caricati |
 
 ## Scegliere che cosa avvia F5 {#choose-what-f5-starts}
 
-F5 avvia il progetto di avvio, che imposti con **Progetto > Imposta come Progetto Iniziale**. L'elenco sulla barra degli strumenti Debug contiene i profili del suo file `Properties/launchSettings.json`, che impostano argomenti, variabili di ambiente e URL. Per un progetto destinato a più piattaforme, l'elenco determina anche quale viene eseguita.
+F5 avvia il progetto di avvio, che imposti con **Progetto > Imposta come progetto di avvio**. L'elenco sulla barra degli strumenti Debug contiene i profili del suo file `Properties/launchSettings.json`, che impostano argomenti, variabili di ambiente e URL. Per un progetto destinato a più piattaforme, l'elenco determina anche quale viene eseguita.
 
 Puoi eseguire il debug di una cartella che [apri senza una soluzione](projects.md#open-a-folder) tramite il suo file `.vscode/launch.json`. Ho provato una configurazione `node`: il pulsante **Esegui** della barra degli strumenti ha avviato il programma con i suoi `args`, e il programma si è fermato a un punto di interruzione. È necessario Node.js. Altri tipi di configurazione non sono stati provati.
 
 ## Eseguire il debug di un programma già in esecuzione {#debug-something-that-already-runs}
 
-**Debug > Collega al processo** collega il debugger a un programma .NET in esecuzione. **Debug > Debug eseguibile** avvia un programma che non fa parte della soluzione. Puoi collegarti a un processo anche mentre stai già eseguendo il debug di un programma.
+**Debug > Collega al processo** collega il debugger a un programma .NET in esecuzione. **Debug > Debug di un eseguibile** avvia un programma che non fa parte della soluzione. Puoi collegarti a un processo anche mentre stai già eseguendo il debug di un programma.
 
 Per terminare il debug, scegli uno di questi comandi:
 
 | Comando | Un programma a cui ti sei collegato | Un programma avviato da OpenDevelop |
 |---|---|---|
-| **Debug > Ferma processo** | Resta in esecuzione | Termina |
+| **Debug > Arresta processo** | Resta in esecuzione | Termina |
 | **Debug > Scollega** | Resta in esecuzione | Resta in esecuzione |
 
 Entrambi agiscono su tutti i programmi di cui esegui il debug. Un programma collegato resta in esecuzione anche quando chiudi OpenDevelop. Ho provato i due comandi su macOS con app console, non su Windows o Linux, e non ho provato a chiudere OpenDevelop.
@@ -109,7 +109,7 @@ Il debugger può aprire il codice sorgente di un pacchetto NuGet tramite SourceL
 Puoi eseguire il debug di una libreria senza il suo codice sorgente. OpenDevelop la decompila in C#.
 
 1. Metti in pausa il programma, ad esempio a un punto di interruzione.
-2. La finestra **Stack delle chiamate** omette i frame delle librerie. Fai clic con il pulsante destro al suo interno e scegli **Mostra codice esterno**. Il frame decompilato in cui il programma si è fermato è sempre nell'elenco.
+2. La finestra **Stack di chiamate** omette i frame delle librerie. Fai clic con il pulsante destro al suo interno e scegli **Mostra codice esterno**. Il frame decompilato in cui il programma si è fermato è sempre nell'elenco.
 3. Fai doppio clic su un frame della libreria. Il file decompilato si apre sull'istruzione in esecuzione.
 4. Imposta punti di interruzione in quel file, esamina le variabili locali o procedi passo passo.
 
@@ -117,7 +117,7 @@ La scheda ha un lucchetto e **[decompiled]** dopo il nome, e la libreria compare
 
 Puoi anche fare clic con il pulsante destro su una libreria nella finestra **Moduli caricati** e scegliere **Apri codice decompilato**. Vedi [Leggere un assembly senza il codice sorgente](../../manual/assemblies.md).
 
-**Esegui Routine** entra nel codice di una libreria solo quando **Usa 'Just My Code' per debug passo-passo** è disattivata in **Strumenti > Opzioni > Debug**. Per impostazione predefinita è attiva, e allora **Esegui Routine** resta nel tuo codice. Con l'opzione disattivata, il debugger si ferma anche in piccole funzioni di supporto di .NET; **Esci da Routine** ti riporta indietro.
+**Esegui istruzione** entra nel codice di una libreria solo quando **Usa 'Just My Code' per il debug passo passo** è disattivata in **Strumenti > Opzioni > Debug**. Per impostazione predefinita è attiva, e allora **Esegui istruzione** resta nel tuo codice. Con l'opzione disattivata, il debugger si ferma anche in piccole funzioni di supporto di .NET; **Esci da istruzione/routine** ti riporta indietro.
 
 Una libreria grande richiede tempo al primo utilizzo: per la libreria principale di .NET sono serviti da 20 a 25 secondi sul mio computer e più di due minuti in una macchina virtuale lenta. La barra di stato mostra l'avanzamento e **Annulla** interrompe l'operazione. In questo caso il codice non è disponibile finché non avvii di nuovo il debug.
 
@@ -136,7 +136,7 @@ Su Windows x64, una sola sessione di debug può comprendere un programma C# e le
 2. Apri le opzioni del progetto C# con **Progetto > Opzioni progetto**. Nella pagina **Debug**, seleziona **Esegui il debug anche del codice nativo (C++, in Windows x64)**. Per impostazione predefinita è disattivata.
 3. Imposta punti di interruzione nei file `.cs` e `.cpp` e premi F5.
 
-La finestra **Stack delle chiamate** mostra quindi le chiamate di entrambi i linguaggi in un unico elenco. Le variabili locali e i parametri delle funzioni C++ vengono mostrati con le loro strutture, e **Esegui Routine**, **Salta routine** ed **Esci da Routine** passano da C# a C++ e viceversa.
+La finestra **Stack di chiamate** mostra quindi le chiamate di entrambi i linguaggi in un unico elenco. Le variabili locali e i parametri delle funzioni C++ vengono mostrati con le loro strutture, e **Esegui istruzione**, **Esegui istruzione/routine** ed **Esci da istruzione/routine** passano da C# a C++ e viceversa.
 
 L'opzione corrisponde alla proprietà `EnableUnmanagedDebugging` del progetto. Per attivarla solo per un profilo di avvio, scrivi questo in `Properties/launchSettings.json`:
 
@@ -190,9 +190,9 @@ La finestra **Registri** contiene anche i registri vettoriali e i registri di co
 
 **Programmi console nel terminale.** Un programma console di cui esegui il debug viene eseguito nel riquadro **Terminale**, dove puoi digitarne l'input. Il riquadro resta in primo piano durante il debug e dopo la fine del programma. Per avere invece l'output del programma nell'output **Debug**, disattiva **Esegui i programmi console nella finestra Terminale, che ne riceve l'input** in **Strumenti > Opzioni > Debug**. Se non è stato possibile avviare il programma, passa in primo piano l'output **Debug**, con il motivo. Non ho provato un programma che non può essere avviato.
 
-**Modificare un valore.** Nella finestra **Variabili locali**, assegna un nuovo valore a una variabile locale. Lì puoi anche modificare i membri e gli elementi di matrice di un valore espanso. La modifica in **Osserva**, in **Controllo immediato** e nella descrizione comando non è stata provata.
+**Modificare un valore.** Nella finestra **Variabili locali**, assegna un nuovo valore a una variabile locale. Lì puoi anche modificare i membri e gli elementi di matrice di un valore espanso. La modifica in **Espressioni di controllo**, in **Controllo immediato** e nella descrizione comando non è stata provata.
 
-**Trovare un valore.** **Variabili locali**, **Auto** e **Osserva** hanno una barra di ricerca che cerca un nome, un valore o un tipo, anche all'interno dei valori espansi. Resta nascosta finché non ti serve: premi Ctrl+F nel riquadro, oppure fai clic con il pulsante destro accanto alle righe e scegli **Trova** nel menu. Esc la chiude e mostra di nuovo tutti i valori. **Mostra valori in esadecimale**, nel menu di scelta rapida di un valore, cambia la visualizzazione di tutti i numeri.
+**Trovare un valore.** **Variabili locali**, **Auto** e **Espressioni di controllo** hanno una barra di ricerca che cerca un nome, un valore o un tipo, anche all'interno dei valori espansi. Resta nascosta finché non ti serve: premi Ctrl+F nel riquadro, oppure fai clic con il pulsante destro accanto alle righe e scegli **Trova** nel menu. Esc la chiude e mostra di nuovo tutti i valori. **Mostra valori in esadecimale**, nel menu di scelta rapida di un valore, cambia la visualizzazione di tutti i numeri.
 
 **Raccolte.** Il visualizzatore di un elenco o di una matrice mostra una riga per ogni elemento e una colonna per ciascuno dei suoi membri. Puoi filtrare e ordinare le righe ed esportarle in un file CSV. Non l'ho provato.
 
@@ -216,7 +216,7 @@ I PerfTips mostrano quanto tempo ha richiesto un passaggio, e un suggerimento da
 
 **Dump di memoria.** **Debug > Debug di un dump di memoria** apre un file di dump, così puoi leggerne i thread, gli stack e le variabili. Il dump deve provenire dallo stesso sistema operativo e dalla stessa architettura dell'IDE. Ho aperto un dump scritto dal runtime .NET quando un programma si è arrestato in modo anomalo (`DOTNET_DbgEnableMiniDump=1`) e uno che ho salvato a un punto di interruzione con **Debug > Salva dump con nome**.
 
-**Just My Code.** All'inizio l'opzione in **Strumenti > Opzioni > Debug** è attiva. Con l'opzione disattivata, **Esegui Routine** entra [nelle librerie](#decompiled-code).
+**Just My Code.** All'inizio l'opzione in **Strumenti > Opzioni > Debug** è attiva. Con l'opzione disattivata, **Esegui istruzione** entra [nelle librerie](#decompiled-code).
 
 ## Se un punto di interruzione non viene raggiunto {#if-a-breakpoint-is-not-hit}
 

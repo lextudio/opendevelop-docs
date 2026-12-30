@@ -4,7 +4,7 @@
 
 Elle yazması sıkıcı olacak kodu bir T4 şablonuna yazdırın.
 
-Bu, IDE’deki **Bir şablonla kod üretin** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Bir şablonla kod üretin** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Bir program oluşturun {#create}
 

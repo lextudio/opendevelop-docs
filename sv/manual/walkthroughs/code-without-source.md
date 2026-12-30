@@ -50,13 +50,13 @@ Markera sedan steget som klart.
 
 ## 5. Stega in i biblioteket {#step}
 
-Klicka i marginalen till vänster om raden med Join för att sätta en brytpunkt och tryck på F5. När programmet stannar går F11 in i biblioteket och Shift+F11 går ut igen. Det första steget in i ett bibliotek kan ta en minut eller mer.
+Klicka i marginalen till vänster om raden med Join för att sätta en brytpunkt och tryck på F5. När programmet stannar går F11 in i biblioteket och Skift+F11 går ut igen. Det första steget in i ett bibliotek kan ta en minut eller mer.
 
 ## 6. Öppna valfri .NET-fil {#assembly}
 
 Välj en .dll, en .exe eller ett NuGet-paket. Ingen lösning behövs. "Spara som C#-projekt" på snabbmenyn skriver all kod till en mapp.
 
-Knapp i IDE:n: **Öppna en assembly**
+Knapp i IDE:n: **Öppna en sammansättning**
 
 ## Läs mer {#read-more}
 

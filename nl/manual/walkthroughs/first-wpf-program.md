@@ -18,7 +18,7 @@ Open MainWindow.xaml. Sleep een Button uit het venster "Werkset" naar uw venster
 
 ## 3. De knop iets laten doen {#code}
 
-Dubbelklik in de ontwerper op de knop. De editor opent de Click-handler. Schrijf deze regel erin:
+Dubbelklik in de designer op de knop. De editor opent de Click-handler. Schrijf deze regel erin:
 
 C#:
 

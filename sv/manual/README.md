@@ -25,7 +25,7 @@ Sidorna nedan är grupperade efter vad du behöver: självstudier lär ut genom 
 - [Lägg webbversionen på din egen server](../../manual/web-server.md): tillhandahåll den från en egen adress.
 - [Teckensnitt, färger och teman](../../manual/appearance.md): utvecklingsmiljöns tema, redigerarens teckensnitt och kodens färger.
 - [Fönster, paneler och layouter](../../manual/windows.md): visa och dölj paneler, spara och tillämpa layouter, och var layouter lagras.
-- [Tillägg](../../manual/addins.md): installera, uppdatera och ta bort tillägg med AddIn-hanteraren.
+- [Tillägg](../../manual/addins.md): installera, uppdatera och ta bort tillägg med Tilläggshanteraren.
 - [Extra tillägg (förhandsversion)](../../manual/extra-addins.md): tilläggen i lagringsplatsen opendevelop-addins.
 - [IntelliSense för HTML](../../manual/html-intellisense.md): installera språkservern för HTML-filer.
 - [Markering och komplettering för Dockerfile](../../manual/dockerfile.md): färglägg Dockerfile-filer och installera deras språkserver.

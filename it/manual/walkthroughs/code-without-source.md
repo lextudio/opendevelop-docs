@@ -44,7 +44,7 @@ Poi segna questo passaggio come completato.
 
 ## 4. Consenti i passaggi nelle librerie {#justmycode}
 
-Apri Strumenti > Opzioni > Debug e disattiva "Usa 'Just My Code' per debug passo-passo". Questa opzione mantiene il debugger nel tuo codice, quindi riattivala dopo.
+Apri Strumenti > Opzioni > Debug e disattiva "Usa 'Just My Code' per il debug passo passo". Questa opzione mantiene il debugger nel tuo codice, quindi riattivala dopo.
 
 Poi segna questo passaggio come completato.
 

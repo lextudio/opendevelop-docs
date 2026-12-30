@@ -27,13 +27,13 @@ En mal kan ha egne alternativer, for eksempel hvilket målrammeverk som skal bru
 
 ## Bygge og kjøre {#build-and-run}
 
-1. Velg **Bygg > Bygg løsning**, eller trykk på F8. Panelet **Resultat** viser hva byggingen gjør. Hvis den finner feil i koden, vises de i panelet **Feilliste**; dobbeltklikk på en feil for å gå til den.
+1. Velg **Bygg > Bygg løsning**, eller trykk på F8. Panelet **Utdata** viser hva byggingen gjør. Hvis den finner feil i koden, vises de i panelet **Feilliste**; dobbeltklikk på en feil for å gå til den.
 2. Velg **Feilsøking > Kjør uten feilsøker**, eller trykk på Ctrl+F5. Programmet starter.
 3. Trykk på F5 for å kjøre det i feilsøkeren i stedet. [Feilsøking](debugging.md) viser hva du kan gjøre der.
 
 ## Åpne et prosjekt som du allerede har {#open-a-project-you-already-have}
 
-Velg **Fil > Åpne > Prosjekt/Løsning** og velg en løsning eller en prosjektfil. Prosjektene må være i [SDK-stil](projects.md#sdk-style); konverter eldre prosjekter først.
+Velg **Fil > Åpne > Prosjekt/løsning** og velg en løsning eller en prosjektfil. Prosjektene må være i [SDK-stil](projects.md#sdk-style); konverter eldre prosjekter først.
 
 Hvis mappen er ny for OpenDevelop, får du først spørsmål om du stoler på den. Når du bygger et prosjekt, åpner en designer eller kjører en analysator, kan kode fra mappen bli kjørt. Velg derfor **Stol på mappen** bare hvis du vet hvor den kommer fra. Ellers velger du **Begrenset modus**: Du kan lese og redigere filene, med enkel fargelegging, men ikke bygge, kjøre, feilsøke eller teste.
 

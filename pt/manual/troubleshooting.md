@@ -39,4 +39,4 @@ A linguagem de um ficheiro é reconhecida pela extensão. Verifique-a primeiro. 
 
 ## O problema continua {#still-stuck}
 
-Abra uma issue no [GitHub](https://github.com/lextudio/OpenDevelop/issues). Indique que versão utiliza, que encontra em **Ajuda > Acerca**, que sistema operativo, e o que fez. As perguntas e as ideias também são bem-vindas aí.
+Abra uma issue no [GitHub](https://github.com/lextudio/OpenDevelop/issues). Indique que versão utiliza, que encontra em **Ajuda > Acerca de**, que sistema operativo, e o que fez. As perguntas e as ideias também são bem-vindas aí.

@@ -2,7 +2,7 @@
 
 # Conhecer o OpenDevelop
 
-Oriente-se na janela, passe de um ficheiro para outro e defina a língua e as cores.
+Oriente-se na janela, passe de um ficheiro para outro e defina o idioma e as cores.
 
 Este é o guia passo a passo **Conhecer o OpenDevelop** do IDE. Aí, **Ajuda > Guias passo a passo** mostra os mesmos passos e assinala os que já concluiu.
 
@@ -30,9 +30,9 @@ Prima Ctrl+G e escreva algumas letras de um ficheiro, de um tipo ou de um membro
 
 Depois marque este passo como concluído.
 
-## 5. Definir a língua e o tema {#options}
+## 5. Definir o idioma e o tema {#options}
 
-Em "Geral", a página "Língua da interface" tem a língua dos menus, e "Tema do IDE" oferece os temas claro, escuro e azul. As outras páginas têm os atalhos, o editor e o .NET SDK.
+Em "Geral", a página "Idioma da interface" tem o idioma dos menus, e "Tema do IDE" oferece os temas claro, escuro e azul. As outras páginas têm os atalhos, o editor e o .NET SDK.
 
 Botão no IDE: **Abrir as opções**
 

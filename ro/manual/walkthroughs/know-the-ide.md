@@ -4,7 +4,7 @@
 
 Orientați-vă în fereastră, treceți de la un fișier la altul și setați limba și culorile.
 
-Acesta este ghidul pas cu pas **Faceți cunoștință cu OpenDevelop** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
+Acesta este ghidul pas cu pas **Faceți cunoștință cu OpenDevelop** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
 
 ## 1. Deschideți ceva de explorat {#open}
 
@@ -38,7 +38,7 @@ Buton în IDE: **Deschide opțiunile**
 
 ## 6. Învățați mai departe {#more}
 
-Celelalte ghiduri arată cum să scrieți, să depanați și să testați un program. Le găsiți în „Asistență > Ghiduri pas cu pas”.
+Celelalte ghiduri arată cum să scrieți, să depanați și să testați un program. Le găsiți în „Ajutor > Ghiduri pas cu pas”.
 
 [Deschide manualul](../README.md)
 

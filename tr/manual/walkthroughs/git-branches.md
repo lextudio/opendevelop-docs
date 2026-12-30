@@ -4,7 +4,7 @@
 
 İki dalda çalışın, dalları birleştirin ve bir çakışmayı çözün.
 
-Bu, IDE’deki **Git'te dalları birleştirin** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Git'te dalları birleştirin** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Alıştırma için bir depo açın {#open}
 

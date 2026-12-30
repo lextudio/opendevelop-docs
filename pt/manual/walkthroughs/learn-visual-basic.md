@@ -56,7 +56,7 @@ Botão no IDE: **Nova solução**
 
 ## 7. Fazer um botão funcionar {#button}
 
-Abra Form1.vb e arraste um Button do painel "Caixa de Ferramentas" para o formulário. Faça duplo clique nele: o editor abre o método que responde ao clique. Escreva esta linha acima de End Sub, prima F5 e clique no seu botão:
+Abra Form1.vb e arraste um Button do painel "Caixa de ferramentas" para o formulário. Faça duplo clique nele: o editor abre o método que responde ao clique. Escreva esta linha acima de End Sub, prima F5 e clique no seu botão:
 
 ```vb
         MessageBox.Show("Hello!")

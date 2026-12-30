@@ -22,7 +22,7 @@ Presione F8. Si algo está mal, el panel "Lista de errores" lo muestra; haga dob
 
 ## 4. Ejecútelo {#run}
 
-Si la solución tiene varios programas, haga clic derecho en el que quiere iniciar en el panel "Proyectos" y elija "Establecer como Proyecto Inicial". Después presione F5.
+Si la solución tiene varios programas, haga clic derecho en el que quiere iniciar en el panel "Proyectos" y elija "Establecer como proyecto de inicio". Después presione F5.
 
 Botón en el IDE: **Iniciar depuración**
 

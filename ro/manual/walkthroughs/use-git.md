@@ -4,7 +4,7 @@
 
 Vedeți ce ați modificat, faceți un commit și regăsiți-l în istoric.
 
-Acesta este ghidul pas cu pas **Păstrați versiuni cu Git** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
+Acesta este ghidul pas cu pas **Păstrați versiuni cu Git** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
 
 ## 1. Deschideți un depozit {#open}
 

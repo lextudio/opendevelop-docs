@@ -58,7 +58,7 @@ Poi segna questo passaggio come completato.
 
 ## 6. Metti in ordine {#format}
 
-Togli alcuni spazi all'inizio delle righe e premi Ctrl+Maiusc+I. L'editor li rimette. Strumenti > Opzioni > Editor del Testo > Caratteristiche può farlo a ogni salvataggio.
+Togli alcuni spazi all'inizio delle righe e premi Ctrl+Maiusc+I. L'editor li rimette. Strumenti > Opzioni > Editor di testo > Comportamento può farlo a ogni salvataggio.
 
 Poi segna questo passaggio come completato.
 

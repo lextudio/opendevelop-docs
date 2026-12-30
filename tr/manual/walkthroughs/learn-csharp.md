@@ -4,7 +4,7 @@
 
 Küçük bir program yazın, çalıştırın ve adım adım izleyin.
 
-Bu, IDE’deki **C# öğrenin** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
+Bu, IDE’deki **C# öğrenin** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
 
 ## 1. Bir konsol programı oluşturun {#create}
 

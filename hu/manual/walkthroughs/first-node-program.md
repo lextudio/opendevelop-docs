@@ -44,7 +44,7 @@ Nyomja le az F5 billentyűt. Az első összeállítás az npm segítségével le
 
 ## 5. Álljon meg egy töréspontnál {#breakpoint}
 
-Kattintson a margóra a return sorától balra, hogy töréspontot állítson be, és nyomja le az F5 billentyűt. A program ott megáll, és a „Helyi változók” panel (Nézet > Nyomkövetés > Helyi változók) mutatja a list értékét. Az F5 folytatja.
+Kattintson a margóra a return sorától balra, hogy töréspontot állítson be, és nyomja le az F5 billentyűt. A program ott megáll, és a „Helyi változók” panel (Nézet > Hibakeresés > Helyi változók) mutatja a list értékét. Az F5 folytatja.
 
 ## További információ {#read-more}
 

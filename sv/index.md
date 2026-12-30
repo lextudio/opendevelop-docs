@@ -57,7 +57,7 @@ features:
     details: Samma arbetsmiljö, överförd till aktuell .NET och till tre system.
     link: /sv/features/sharpdevelop
   - title: Tillägg
-    details: Skriv egna med ett dokumenterat API, och installera fler från AddIn-hanteraren.
+    details: Skriv egna med ett dokumenterat API, och installera fler från Tilläggshanteraren.
     link: /extensibility/
 ---
 

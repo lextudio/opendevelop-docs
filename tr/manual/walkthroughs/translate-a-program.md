@@ -4,7 +4,7 @@
 
 Programın metinlerini ayrı bir dosyada tutun ve Çevirmen'de çevirin.
 
-Bu, IDE’deki **Bir programı çevirin** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Bir programı çevirin** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Bir program oluşturun {#create}
 

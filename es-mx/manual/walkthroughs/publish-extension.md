@@ -24,7 +24,7 @@ Después marque este paso como hecho.
 
 ## 3. Probar el paquete {#test}
 
-Abra Herramientas > Administrador de Complementos, elija "Instalar desde archivo" y seleccione el archivo. Reinicie OpenDevelop y pruebe su complemento como lo harán sus usuarios.
+Abra Herramientas > Administrador de complementos, elija "Instalar desde archivo" y seleccione el archivo. Reinicie OpenDevelop y pruebe su complemento como lo harán sus usuarios.
 
 Después marque este paso como hecho.
 
@@ -42,7 +42,7 @@ Después marque este paso como hecho.
 
 ## 5. Explicar a otros cómo instalarlo {#users}
 
-Los usuarios escriben su repositorio como owner/name en Herramientas > Opciones > Complementos > Repositorios de confianza. El Administrador de Complementos ofrece entonces su complemento y sus actualizaciones. Un complemento tiene todos los permisos de su usuario, así que diga quién es usted.
+Los usuarios escriben su repositorio como owner/name en Herramientas > Opciones > Complementos > Repositorios de confianza. El Administrador de complementos ofrece entonces su complemento y sus actualizaciones. Un complemento tiene todos los permisos de su usuario, así que diga quién es usted.
 
 Después marque este paso como hecho.
 

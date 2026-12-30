@@ -4,7 +4,7 @@
 
 Scrieți un program mic, urmăriți-l la lucru și dați-i următorului o fereastră.
 
-Acesta este ghidul pas cu pas **Învățați Visual Basic** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
+Acesta este ghidul pas cu pas **Învățați Visual Basic** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
 
 ## 1. Creați un program de consolă {#create}
 

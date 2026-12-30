@@ -4,7 +4,7 @@
 
 Bir pencere tasarlayın, bir düğmeye iş yaptırın ve hatalarını ayıklayın.
 
-Bu, IDE’deki **İlk Windows Forms programınız** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
+Bu, IDE’deki **İlk Windows Forms programınız** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
 
 ## 1. Bir Windows Forms projesi oluşturun {#create}
 

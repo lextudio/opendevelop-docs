@@ -8,7 +8,7 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Deschideți un proi
 
 ## Deschideți o soluție {#open-a-solution}
 
-Alegeți **Fișier > Deschidere > Proiect/Soluție** (Ctrl+Shift+O) și selectați un fișier de soluție (`.sln` sau `.slnx`) sau un fișier de proiect. Un fișier de proiect se deschide într-o soluție proprie. Pentru a crea o soluție nouă, consultați [Primul dumneavoastră proiect](first-project.md).
+Alegeți **Fișier > Deschide > Proiect/soluție** (Ctrl+Shift+O) și selectați un fișier de soluție (`.sln` sau `.slnx`) sau un fișier de proiect. Un fișier de proiect se deschide într-o soluție proprie. Pentru a crea o soluție nouă, consultați [Primul dumneavoastră proiect](first-project.md).
 
 ## Proiectele trebuie să fie în stil SDK {#sdk-style}
 
@@ -29,9 +29,9 @@ Proiectele C++ (`.vcxproj`) sunt excepția. Ele au nevoie de un supliment și fu
 
 ## Deschideți un folder {#open-a-folder}
 
-**Fișier > Deschidere > Folder** deschide un folder care nu are nevoie de o soluție. Panoul **Proiecte** arată apoi o **Vizualizare folder** a fișierelor lui, fără `node_modules`, iar titlul panoului indică acest lucru. Butonul **Switch Views** al panoului comută între folder și soluțiile găsite în el.
+**Fișier > Deschide > Folder** deschide un folder care nu are nevoie de o soluție. Panoul **Proiecte** arată apoi o **Vizualizare folder** a fișierelor lui, fără `node_modules`, iar titlul panoului indică acest lucru. Butonul **Switch Views** al panoului comută între folder și soluțiile găsite în el.
 
-Vizualizarea folderului urmărește fișierele și folderele pe care alte programe le creează, le redenumesc sau le șterg, așa că nu aveți nevoie de **Reîncărcare**. Am verificat acest lucru pe macOS cu Apple silicon, nu pe Windows sau Linux.
+Vizualizarea folderului urmărește fișierele și folderele pe care alte programe le creează, le redenumesc sau le șterg, așa că nu aveți nevoie de **Reîmprospătează**. Am verificat acest lucru pe macOS cu Apple silicon, nu pe Windows sau Linux.
 
 ## Aplicații C# bazate pe fișier {#file-based-apps}
 
@@ -60,16 +60,16 @@ Un proiect nou se încarcă pe macOS. Nu am verificat Windows și Linux.
 
 ## Adăugați elemente la un proiect {#add-to-a-project}
 
-Meniul **Proiect** și meniul clic dreapta al panoului **Proiecte** au în comun comenzile **Adăugare**:
+Meniul **Proiect** și meniul clic dreapta al panoului **Proiecte** au în comun comenzile **Adaugă**:
 
 | Ce doriți să faceți | Comandă |
 |---|---|
-| Creați un proiect în soluție | **Adăugare > Proiect nou** |
-| Creați un fișier dintr-un șablon, de exemplu o clasă | **Adăugare > Element nou** |
-| Creați un fișier sau un folder gol | **Adăugare > Fișier Nou**, **Adăugare > Folder nou** |
-| Folosiți un fișier sau un folder care există deja | **Adăugare > Adaugă fișier existent**, **Adăugare > Adaugă folder existent** |
+| Creați un proiect în soluție | **Adaugă > Proiect nou** |
+| Creați un fișier dintr-un șablon, de exemplu o clasă | **Adaugă > Element nou** |
+| Creați un fișier sau un folder gol | **Adaugă > Fișier nou**, **Adaugă > Folder nou** |
+| Folosiți un fișier sau un folder care există deja | **Adaugă > Adaugă fișier existent**, **Adaugă > Adaugă folder existent** |
 
-Unele comenzi apar numai acolo unde au sens. **Adăugare > Proiect nou**, de exemplu, este oferită pentru o soluție.
+Unele comenzi apar numai acolo unde au sens. **Adaugă > Proiect nou**, de exemplu, este oferită pentru o soluție.
 
 Un folder nou apare imediat în panou, iar numele îl tastați în rândul lui, la fel ca atunci când [redenumiți](#rename) ceva.
 
@@ -89,7 +89,7 @@ Panoul arată, de asemenea, toate fișierele unui proiect, de exemplu pagini Raz
 
 Această secțiune provine din codul sursă și din notele de lansare. Nu am încercat aceste funcții.
 
-Panoul urmărește fișierele pe care alt program le creează sau le șterge într-un folder al proiectului. Puteți, de asemenea, să faceți clic dreapta în panou și să alegeți **Reîncărcare** pentru a încărca din nou arborele de pe disc.
+Panoul urmărește fișierele pe care alt program le creează sau le șterge într-un folder al proiectului. Puteți, de asemenea, să faceți clic dreapta în panou și să alegeți **Reîmprospătează** pentru a încărca din nou arborele de pe disc.
 
 ### Setați cum este compilat un fișier {#file-properties}
 
@@ -117,17 +117,17 @@ Am încercat acest lucru cu clase, înregistrări (records), enumerări și inte
 
 ## Ștergeți fișiere {#delete}
 
-Faceți clic dreapta pe un fișier sau folder în panoul **Proiecte** și alegeți **Ștergere**. Prima dată, OpenDevelop întreabă și unde ajung fișierele șterse: **Mută în Coșul de reciclare** sau **Șterge definitiv**. **Renunțare** nu șterge nimic, iar întrebarea apare din nou data viitoare. Pe macOS și Linux, coșul de reciclare este coșul de gunoi al sistemului.
+Faceți clic dreapta pe un fișier sau folder în panoul **Proiecte** și alegeți **Șterge**. Prima dată, OpenDevelop întreabă și unde ajung fișierele șterse: **Mută în Coșul de reciclare** sau **Șterge definitiv**. **Anulează** nu șterge nimic, iar întrebarea apare din nou data viitoare. Pe macOS și Linux, coșul de reciclare este coșul de gunoi al sistemului.
 
-OpenDevelop reține răspunsul dumneavoastră. Pentru a-l schimba, folosiți **Folosește coșul de reciclare la ștergerea fișierelor** în **Unelte > Opțiuni > General > Încărcare/Salvare**. Dacă un fișier nu poate fi mutat în coșul de reciclare, fișierul rămâne unde este.
+OpenDevelop reține răspunsul dumneavoastră. Pentru a-l schimba, folosiți **Folosește coșul de reciclare la ștergerea fișierelor** în **Instrumente > Opțiuni > General > Încărcare/Salvare**. Dacă un fișier nu poate fi mutat în coșul de reciclare, fișierul rămâne unde este.
 
-În vizualizarea folderului, **Redenumire** și **Ștergere** funcționează pentru fișiere. Meniul unui folder nu le are.
+În vizualizarea folderului, **Redenumește** și **Șterge** funcționează pentru fișiere. Meniul unui folder nu le are.
 
 Tasta Delete face același lucru cu ce ați selectat, inclusiv cu mai multe fișiere deodată. Pe un Mac este tasta marcată „delete”. Un folder rămâne în panou și după ce ultimul lui fișier a fost șters.
 
-**Arată toate fișierele** din bara de instrumente a panoului arată și fișierele care nu aparțin proiectului. Pentru a adăuga unul, faceți clic dreapta pe el și alegeți **Includere în Proiect**. Am încercat butonul, precum și comanda tastei Delete cu ultimul fișier dintr-un folder, într-o versiune de test 6.0.0 pe macOS, prin automatizarea IDE-ului. Nu am încercat tasta însăși, mai multe fișiere sau **Includere în Proiect**.
+**Arată toate fișierele** din bara de instrumente a panoului arată și fișierele care nu aparțin proiectului. Pentru a adăuga unul, faceți clic dreapta pe el și alegeți **Include în proiect**. Am încercat butonul, precum și comanda tastei Delete cu ultimul fișier dintr-un folder, într-o versiune de test 6.0.0 pe macOS, prin automatizarea IDE-ului. Nu am încercat tasta însăși, mai multe fișiere sau **Include în proiect**.
 
-Am încercat **Ștergere** din meniu pe macOS cu Apple silicon, nu pe Windows sau Linux.
+Am încercat **Șterge** din meniu pe macOS cu Apple silicon, nu pe Windows sau Linux.
 
 ## Eliminați un fișier care lipsește {#missing-files}
 
@@ -139,7 +139,7 @@ Un proiect poate numi un fișier care nu mai există pe disc. Pentru a-l scoate 
 
 ## Proiectul de pornire {#the-startup-project}
 
-Rularea și depanarea pornesc **proiectul de pornire**. Pentru a-l schimba, faceți clic dreapta pe un proiect și alegeți **Stabilire ca proiect de pornire**. Când o soluție are mai multe programe, faceți clic dreapta pe soluție și alegeți **Configurează proiectele de pornire**.
+Rularea și depanarea pornesc **proiectul de pornire**. Pentru a-l schimba, faceți clic dreapta pe un proiect și alegeți **Setează ca proiect de pornire**. Când o soluție are mai multe programe, faceți clic dreapta pe soluție și alegeți **Configurează proiectele de pornire**.
 
 F5 (depanare) și Ctrl+F5 (rulare fără depanator) pornesc întotdeauna proiectul de pornire, orice ar fi selectat în panoul **Proiecte**.
 
@@ -149,7 +149,7 @@ F5 depanează fiecare proiect setat la **Pornește**, nu numai pe primul. **Opre
 
 Am încercat F5 și **Oprește** cu două proiecte de consolă pe macOS cu Apple silicon, precum și F5 și Ctrl+F5 cu un fișier sau cu soluția selectată pe Windows, cu versiuni de test 6.0.0. Nu am încercat **Repornește**, pagini web sau aplicații Android.
 
-Comenzile **Execuție Proiect** și **Rulați proiectul fără depanator** din același meniu pornesc un singur proiect, oricare ar fi proiectul de pornire.
+Comenzile **Rulează proiectul** și **Rulează proiectul fără depanator** din același meniu pornesc un singur proiect, oricare ar fi proiectul de pornire.
 
 ## Dockerfile și Containerfile {#dockerfile-and-containerfile}
 
@@ -163,21 +163,21 @@ Un proiect partajat (`.shproj`) conține fișiere sursă pe care alte proiecte l
 
 ## Editați fișierul de proiect {#edit-the-project-file}
 
-Faceți clic dreapta pe un proiect și alegeți **Editați fișierul de proiect** pentru a-i modifica fișierul `.csproj` în editor. **Proiect > Opțiuni proiect** are setările proiectului într-o fereastră; consultați [Opțiunile unui proiect](../../manual/building.md#project-options). Alegeți **Proprietăți** pentru a vedea proprietățile elementului selectat.
+Faceți clic dreapta pe un proiect și alegeți **Editează fișierul de proiect** pentru a-i modifica fișierul `.csproj` în editor. **Proiect > Opțiuni proiect** are setările proiectului într-o fereastră; consultați [Opțiunile unui proiect](../../manual/building.md#project-options). Alegeți **Proprietăți** pentru a vedea proprietățile elementului selectat.
 
 ## Găsiți fișierele pe disc {#find-the-files-on-disk}
 
 Faceți clic dreapta pe un proiect sau pe un fișier pentru aceste comenzi:
 
 - **Deschide folderul în Explorer** arată folderul în managerul dumneavoastră de fișiere.
-- **Deschideți folderul de ieșire** arată unde scrie compilarea programul.
+- **Deschide folderul de ieșire** arată unde scrie compilarea programul.
 - **Deschide în terminal** pornește un terminal în acel folder.
 
 Primele două comenzi folosesc managerul de fișiere al sistemului dumneavoastră. Nu le-am încercat pe macOS și Linux.
 
 ## Redenumiți {#rename}
 
-Faceți clic dreapta pe un fișier, un folder, un proiect sau un folder de soluție în panoul **Proiecte** și alegeți **Redenumire**. F2 face același lucru pentru elementul selectat și puteți redenumi și soluția. În acest caz, și fișierul ei de setări primește noul nume.
+Faceți clic dreapta pe un fișier, un folder, un proiect sau un folder de soluție în panoul **Proiecte** și alegeți **Redenumește**. F2 face același lucru pentru elementul selectat și puteți redenumi și soluția. În acest caz, și fișierul ei de setări primește noul nume.
 
 Numele nou îl tastați în rândul din arbore:
 

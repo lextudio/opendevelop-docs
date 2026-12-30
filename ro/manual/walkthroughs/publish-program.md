@@ -4,7 +4,7 @@
 
 Faceți un pachet al programului pe care alții îl pot instala.
 
-Acesta este ghidul pas cu pas **Publicați o aplicație OpenAvalon** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Publicați o aplicație OpenAvalon** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Deschideți sau creați programul {#create}
 

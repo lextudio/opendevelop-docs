@@ -81,7 +81,7 @@ První řádek Program.fs bude:
 open Shapes
 ```
 
-F# kompiluje soubory v pořadí panelu „Projekty“, takže Shapes.fs musí být nad Program.fs. Pořadí mění „Posunout nahoru“ a „Posunout dolu“ v místní nabídce souboru. Potom tento krok označte jako hotový.
+F# kompiluje soubory v pořadí panelu „Projekty“, takže Shapes.fs musí být nad Program.fs. Pořadí mění „Posunout nahoru“ a „Posunout dolů“ v místní nabídce souboru. Potom tento krok označte jako hotový.
 
 ## 8. Zastavte se na zarážce {#breakpoint}
 

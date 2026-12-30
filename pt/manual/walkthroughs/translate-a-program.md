@@ -22,9 +22,9 @@ Clique com o botão direito no projeto, escolha "Adicionar > Novo item" e crie u
 
 Depois marque este passo como concluído.
 
-## 3. Adicionar uma língua {#language}
+## 3. Adicionar um idioma {#language}
 
-Crie um segundo ficheiro de recursos vazio com o nome Text.fr.resx. As letras antes de .resx indicam a língua; fr é o francês.
+Crie um segundo ficheiro de recursos vazio com o nome Text.fr.resx. As letras antes de .resx indicam o idioma; fr é o francês.
 
 Depois marque este passo como concluído.
 
@@ -72,7 +72,7 @@ Module Program
 End Module
 ```
 
-Sem a linha com CurrentUICulture, um programa segue a língua do sistema.
+Sem a linha com CurrentUICulture, um programa segue o idioma do sistema.
 
 ## 6. Continuar a aprender {#more}
 

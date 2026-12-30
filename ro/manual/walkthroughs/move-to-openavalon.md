@@ -4,7 +4,7 @@
 
 Treceți un program de la WPF sau Windows Forms de la Microsoft la OpenAvalon. Pentru multe programe, este vorba de o singură linie.
 
-Acesta este ghidul pas cu pas **Rulați un program WPF sau Windows Forms pe orice sistem** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Rulați un program WPF sau Windows Forms pe orice sistem** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Pregătiți programul {#prepare}
 
@@ -12,7 +12,7 @@ Faceți un commit cu munca de până acum, ca să puteți reveni la ea. Proiectu
 
 ## 2. Schimbați o linie {#line}
 
-Deschideți soluția. În panoul „Proiecte”, faceți clic dreapta pe proiect și alegeți „Editați fișierul de proiect”. Înlocuiți prima linie cu aceasta, nu schimbați nimic altceva și salvați fișierul:
+Deschideți soluția. În panoul „Proiecte”, faceți clic dreapta pe proiect și alegeți „Editează fișierul de proiect”. Înlocuiți prima linie cu aceasta, nu schimbați nimic altceva și salvați fișierul:
 
 ```xml
 <Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">

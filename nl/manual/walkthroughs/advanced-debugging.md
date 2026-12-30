@@ -32,7 +32,7 @@ Zet de cursor op total en druk op Shift+F9. "Snel controleren" toont de waarde e
 
 ## 4. Stap waar u heen wilt {#step}
 
-F11 gaat Square in, Shift+F11 komt er weer uit, F10 stapt over een aanroep heen. Klik met de rechtermuisknop op een regel en kies "Uitvoeren tot de cursor" om er meteen heen te gaan, of "Stel momentele instructie in" om vanaf daar verder te gaan zonder de tussenliggende regels uit te voeren.
+F11 gaat Square in, Shift+F11 komt er weer uit, F10 stapt over een aanroep heen. Klik met de rechtermuisknop op een regel en kies "Uitvoeren tot de cursor" om er meteen heen te gaan, of "Huidige instructie instellen" om vanaf daar verder te gaan zonder de tussenliggende regels uit te voeren.
 
 ## 5. Naar de uitvoer schrijven in plaats van stoppen {#log}
 
@@ -46,7 +46,7 @@ Druk op F5. Het programma stopt niet en het venster "Uitvoer" toont de waarden v
 
 ## 6. Stoppen bij uitzonderingen {#exceptions}
 
-De debugger stopt bij een uitzondering die niemand afhandelt en toont een kaart met het type en het bericht. Wilt u ook bij afgehandelde uitzonderingen stoppen, zet dan "Wachten na afhandeling van uitzonderingen" aan in Extra > Opties > Foutopsporing. Met "Uitzonderingen kiezen" selecteert u welke.
+De debugger stopt bij een uitzondering die niemand afhandelt en toont een kaart met het type en het bericht. Wilt u ook bij verwerkte uitzonderingen stoppen, zet dan "Onderbreken bij verwerkte uitzonderingen" aan in Extra > Opties > Foutopsporing. Met "Uitzonderingen kiezen" selecteert u welke.
 
 ## 7. Threads en taken bekijken {#threads}
 
@@ -68,7 +68,7 @@ Druk op F5. Wijzig daarna n \* n in n + n en kies Foutopsporing > Hot Reload-wij
 
 ## 9. Een programma debuggen dat al draait {#attach}
 
-Foutopsporing > Koppelen aan proces maakt verbinding met een draaiend .NET-programma en "Ontkoppel" laat het verder lopen. Foutopsporing > Dump opslaan als bewaart de toestand van een onderbroken programma in een bestand, dat u later opent met "Geheugendump debuggen".
+Foutopsporing > Koppelen aan proces maakt verbinding met een draaiend .NET-programma en "Loskoppelen" laat het verder lopen. Foutopsporing > Dump opslaan als bewaart de toestand van een onderbroken programma in een bestand, dat u later opent met "Geheugendump debuggen".
 
 ## 10. Verder {#more}
 

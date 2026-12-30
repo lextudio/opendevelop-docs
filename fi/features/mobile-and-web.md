@@ -70,7 +70,7 @@ Tämä koskee IDE:tä tabletissa. Jos haluat tehdä sovelluksia **Androidille** 
 - **Avaa Tiedostot-sovelluksen kansioita** ja muuta niissä olevia tiedostoja.
 - **Muokkaa XAMLia** täydennyksen avulla.
 
-iPadissa kaiken on toimittava yhdessä sovelluksessa. Siksi suunnittelijoita, F#-projekteja, yksikkötestejä, Hot Reloadia ja Keskustelua ei ole, etkä voi asentaa lisäosia.
+iPadissa kaiken on toimittava yhdessä sovelluksessa. Siksi suunnittelijoita, F#-projekteja, yksikkötestejä, Hot Reloadia ja Keskustelua ei ole, etkä voi asentaa apuohjelmia.
 
 ## Mitä on kokeiltu {#what-was-tried}
 

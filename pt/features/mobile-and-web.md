@@ -70,7 +70,7 @@ Trata-se aqui do IDE num tablet. Para criar aplicações **para** Android com o 
 - **Abra pastas da aplicação Ficheiros** e altere os ficheiros aí.
 - **Edite XAML** com conclusão.
 
-Num iPad, tudo tem de ser executado numa única aplicação. Por isso não há designers, projetos F#, testes de unidade, Hot Reload nem Chat, e não é possível instalar AddIns.
+Num iPad, tudo tem de ser executado numa única aplicação. Por isso não há designers, projetos F#, testes de unidade, Hot Reload nem Chat, e não é possível instalar suplementos.
 
 ## O que foi experimentado {#what-was-tried}
 

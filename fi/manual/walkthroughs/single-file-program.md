@@ -2,7 +2,7 @@
 
 # C# yhdessä tiedostossa
 
-Kirjoita, suorita ja virheenkorjaa ohjelma, jolla ei ole projektia.
+Kirjoita ohjelma, jolla ei ole projektia, suorita se ja etsi siitä virheitä.
 
 Tämä on IDE:n opastus **C# yhdessä tiedostossa**. IDE:ssä **Ohje > Opastukset** näyttää samat vaiheet ja merkitsee tehdyt. Sitä ei ole verkkoversiossa.
 
@@ -32,7 +32,7 @@ Painike IDE:ssä: **Suorita tiedostopohjainen sovellus**
 
 Aseta keskeytyskohta napsauttamalla marginaalia Console.WriteLine-rivin vasemmalla puolella ja käynnistä sitten virheenkorjain tällä painikkeella. Kun ohjelma pysähtyy, katso i- ja name-muuttujia Paikalliset muuttujat -paneelista (Näytä > Virheenkorjaus > Paikalliset muuttujat). F10 siirtyy seuraavalle riville, F5 jatkaa.
 
-Painike IDE:ssä: **Virheenkorjaa tiedostopohjainen sovellus**
+Painike IDE:ssä: **Suorita tiedostopohjainen sovellus virheenkorjaimessa**
 
 ## 5. Anna sille argumentti {#arguments}
 

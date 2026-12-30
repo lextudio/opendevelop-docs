@@ -8,7 +8,7 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [Åpne et prosjekt du aller
 
 ## Åpne en løsning {#open-a-solution}
 
-Velg **Fil > Åpne > Prosjekt/Løsning** (Ctrl+Shift+O) og velg en løsningsfil (`.sln` eller `.slnx`) eller en prosjektfil. En prosjektfil åpnes i en egen løsning. Se [Ditt første prosjekt](first-project.md) hvis du vil opprette en ny.
+Velg **Fil > Åpne > Prosjekt/løsning** (Ctrl+Shift+O) og velg en løsningsfil (`.sln` eller `.slnx`) eller en prosjektfil. En prosjektfil åpnes i en egen løsning. Se [Ditt første prosjekt](first-project.md) hvis du vil opprette en ny.
 
 ## Prosjekter må være i SDK-stil {#sdk-style}
 
@@ -95,9 +95,9 @@ Panelet følger filer som et annet program oppretter eller sletter i en prosjekt
 
 Merk en fil i panelet **Prosjekter**. Panelet **Egenskaper** har disse innstillingene for filen:
 
-- **Byggeaktivitet** angir hva byggingen gjør med filen, for eksempel `Compile`, `Content`, `Resource` eller `None`. Listen inneholder handlingene i prosjektet.
-- **Kopier til resultatkatalog** angir om filen kopieres til mappen med programmet.
-- **Egendefinert verktøy** og **Navnerom for egendefinert verktøy** angir verktøyet som lager kode av filen, som for [tekstmaler](../../manual/text-templates.md).
+- **Bygghandling** angir hva byggingen gjør med filen, for eksempel `Compile`, `Content`, `Resource` eller `None`. Listen inneholder handlingene i prosjektet.
+- **Kopier til utdatakatalog** angir om filen kopieres til mappen med programmet.
+- **Egendefinert verktøy** og **Navneområde for egendefinert verktøy** angir verktøyet som lager kode av filen, som for [tekstmaler](../../manual/text-templates.md).
 
 En endring skrives til prosjektfilen med en gang. Dette gjelder ikke for C++-prosjekter. Jeg har ikke prøvd det ennå.
 
@@ -119,9 +119,9 @@ Jeg prøvde dette med klasser, poster (records), enumer og grensesnitt i en test
 
 Høyreklikk på en fil eller mappe i panelet **Prosjekter** og velg **Slett**. Første gang spør OpenDevelop også hvor slettede filer skal: **Flytt til papirkurven** eller **Slett permanent**. **Avbryt** sletter ingenting, og spørsmålet kommer igjen neste gang. På macOS og Linux er papirkurven systemets papirkurv (Trash).
 
-OpenDevelop husker svaret ditt. Du endrer det med **Send slettede filer til papirkurven** i **Verktøy > Alternativer > Generelt > Åpne/Lagre**. Hvis papirkurven ikke tar imot en fil, blir filen liggende der den er.
+OpenDevelop husker svaret ditt. Du endrer det med **Send slettede filer til papirkurven** i **Verktøy > Alternativer > Generelt > Åpne/lagre**. Hvis papirkurven ikke tar imot en fil, blir filen liggende der den er.
 
-I mappevisningen virker **Endre navn** og **Slett** for filer. Menyen for en mappe har dem ikke.
+I mappevisningen virker **Gi nytt navn** og **Slett** for filer. Menyen for en mappe har dem ikke.
 
 Delete-tasten gjør det samme med det du har merket, også med flere filer samtidig. På en Mac er dette tasten merket «delete». En mappe blir værende i panelet når den siste filen i den slettes.
 
@@ -170,14 +170,14 @@ Høyreklikk på et prosjekt og velg **Rediger prosjektfil** for å endre `.cspro
 Høyreklikk på et prosjekt eller en fil for å få disse kommandoene:
 
 - **Åpne mappe i Utforsker** viser mappen i filbehandleren.
-- **Åpne resultatmappe** viser hvor byggingen skriver programmet.
+- **Åpne utdatamappe** viser hvor byggingen skriver programmet.
 - **Åpne i terminal** starter en terminal i den mappen.
 
 De to første kommandoene bruker filbehandleren i systemet ditt. Jeg har ikke prøvd dem på macOS og Linux.
 
 ## Endre navn {#rename}
 
-Høyreklikk på en fil, en mappe, et prosjekt eller en løsningsmappe i panelet **Prosjekter** og velg **Endre navn**. F2 gjør det samme for det merkede elementet, og du kan også gi løsningen nytt navn. Da får også innstillingsfilen til løsningen det nye navnet.
+Høyreklikk på en fil, en mappe, et prosjekt eller en løsningsmappe i panelet **Prosjekter** og velg **Gi nytt navn**. F2 gjør det samme for det merkede elementet, og du kan også gi løsningen nytt navn. Da får også innstillingsfilen til løsningen det nye navnet.
 
 Du skriver det nye navnet i raden i treet:
 

@@ -2,7 +2,7 @@
 layout: home
 title: 'OpenDevelop: ingyenes C#- és .NET-IDE Windowsra, macOS-re és Linuxra'
 titleTemplate: false
-description: Ingyenes, nyílt forráskódú C#- és .NET-IDE Windowsra, macOS-re és Linuxra, vizuális tervezőkkel WPF-hez és Windows Formshoz, hibakeresővel, Gittel, NuGettel és visszafordítóval.
+description: Ingyenes, nyílt forráskódú C#- és .NET-IDE Windowsra, macOS-re és Linuxra, vizuális tervezőkkel WPF-hez és Windows Formshoz, hibakeresővel, Gittel, NuGettel és visszafejtővel.
 
 hero:
   name: OpenDevelop

@@ -57,7 +57,7 @@ features:
     details: A mesma área de trabalho, trazida para o .NET atual e para três sistemas.
     link: /pt/features/sharpdevelop
   - title: Suplementos
-    details: Escreva os seus com uma API documentada e instale mais a partir do Gestor de AddIn.
+    details: Escreva os seus com uma API documentada e instale mais a partir do Gestor de suplementos.
     link: /extensibility/
 ---
 

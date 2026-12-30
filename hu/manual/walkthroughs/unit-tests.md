@@ -53,7 +53,7 @@ End Class
 
 ## 3. A tesztek futtatása {#run}
 
-Válassza az Elemzés > Teszt > Az összes teszt futtatása parancsot, vagy használja ezt a gombot. Az OpenDevelop összeállítja a projektet, és futtatja a teszteket. Az „Egység Tesztek” panel zöld kört mutat minden sikeres tesztnél.
+Válassza az Elemzés > Teszt > Az összes teszt futtatása parancsot, vagy használja ezt a gombot. Az OpenDevelop összeállítja a projektet, és futtatja a teszteket. Az „Egységtesztek” panel zöld kört mutat minden sikeres tesztnél.
 
 Gomb az IDE-ben: **Az összes teszt futtatása**
 
@@ -63,7 +63,7 @@ Az AddTax metódusban írja át a + jelet - jelre, és futtassa újra a teszteke
 
 ## 5. Hibakeresés egy tesztben {#debug}
 
-Állítson be töréspontot a price \* percent sorában. Az „Egység Tesztek” panelen kattintson a jobb gombbal az AddsTheTax tesztre, és válassza a „Futtatás nyomkövetővel” parancsot. A program ott megáll, és megnézheti a price és a percent értékét.
+Állítson be töréspontot a price \* percent sorában. Az „Egységtesztek” panelen kattintson a jobb gombbal az AddsTheTax tesztre, és válassza a „Futtatás hibakeresővel” parancsot. A program ott megáll, és megnézheti a price és a percent értékét.
 
 ## 6. Sok érték tesztelése egyszerre {#values}
 

@@ -28,11 +28,11 @@ Kattintson a margóra a total += Square(i) sorától balra, hogy töréspontot �
 
 ## 3. Vizsgáljon és módosítson értékeket {#inspect}
 
-Vigye a kurzort a total szóra, és nyomja le a Shift+F9 billentyűkombinációt. A „Gyorsfigyelés” megmutatja az értékét, és olyan kifejezéseket is kiértékel, mint a total / i. A „Helyi változók” panelen (Nézet > Nyomkövetés > Helyi változók) más értéket adhat az i változónak; a program azzal folytatja.
+Vigye a kurzort a total szóra, és nyomja le a Shift+F9 billentyűkombinációt. A „Gyorsfigyelés” megmutatja az értékét, és olyan kifejezéseket is kiértékel, mint a total / i. A „Helyi változók” panelen (Nézet > Hibakeresés > Helyi változók) más értéket adhat az i változónak; a program azzal folytatja.
 
 ## 4. Lépjen oda, ahova szeretne {#step}
 
-Az F11 belép a Square metódusba, a Shift+F11 kilép belőle, az F10 átlép egy hívást. Kattintson a jobb gombbal egy sorra, és válassza a „Futtatás a kurzorig” parancsot, hogy egyből odajusson, vagy a „Jelenlegi utasítás beállítása” parancsot, hogy onnan folytassa a köztes sorok futtatása nélkül.
+Az F11 belép a Square metódusba, a Shift+F11 kilép belőle, az F10 átlép egy hívást. Kattintson a jobb gombbal egy sorra, és válassza a „Futtatás a kurzorig” parancsot, hogy egyből odajusson, vagy az „Aktuális utasítás beállítása” parancsot, hogy onnan folytassa a köztes sorok futtatása nélkül.
 
 ## 5. Megállás helyett írjon a kimenetre {#log}
 
@@ -46,11 +46,11 @@ Nyomja le az F5 billentyűt. A program nem áll meg, a „Kimenet” panel pedig
 
 ## 6. Álljon meg a kivételeknél {#exceptions}
 
-A hibakereső megáll a kezeletlen kivételnél, és egy kártyán mutatja a típusát és üzenetét. Ha a kezelteknél is meg szeretne állni, kapcsolja be a „Szüneteltetés kezelt kivételeknél” lehetőséget az Eszközök > Beállítások > Nyomkövetés helyen. A „Kivételek kiválasztása” határozza meg, melyeknél.
+A hibakereső megáll a kezeletlen kivételnél, és egy kártyán mutatja a típusát és üzenetét. Ha a kezelteknél is meg szeretne állni, kapcsolja be a „Szüneteltetés kezelt kivételeknél” lehetőséget az Eszközök > Beállítások > Hibakeresés helyen. A „Kivételek kiválasztása” határozza meg, melyeknél.
 
 ## 7. Nézze meg a szálakat és feladatokat {#threads}
 
-Amíg a program szünetel, a Nézet > Nyomkövetés menüben panelek vannak ehhez: a „Párhuzamos vermek” egy képen rajzolja ki az összes szál hívásait, a „Feladatok” a be nem fejezett aszinkron munkákat sorolja fel, a „Szálak” panelen pedig átválthat egy szálra, vagy befagyaszthatja.
+Amíg a program szünetel, a Nézet > Hibakeresés menüben panelek vannak ehhez: a „Párhuzamos vermek” egy képen rajzolja ki az összes szál hívásait, a „Feladatok” a be nem fejezett aszinkron munkákat sorolja fel, a „Szálak” panelen pedig átválthat egy szálra, vagy befagyaszthatja.
 
 ## 8. Módosítsa a kódot futás közben {#hot-reload}
 
@@ -64,11 +64,11 @@ while (true)
 }
 ```
 
-Nyomja le az F5 billentyűt. Ezután írja át az n \* n kifejezést n + n-re, és válassza a Nyomkövetés > Hot Reload-módosítások alkalmazása parancsot. A futó program kiírja az új eredményt.
+Nyomja le az F5 billentyűt. Ezután írja át az n \* n kifejezést n + n-re, és válassza a Hibakeresés > Hot Reload-módosítások alkalmazása parancsot. A futó program kiírja az új eredményt.
 
 ## 9. Hibakeresés egy már futó programban {#attach}
 
-A Nyomkövetés > Csatlakozás folyamathoz egy futó .NET-programhoz kapcsolódik, a „Leválasztás” pedig hagyja tovább futni. A Nyomkövetés > Memóriakép mentése másként egy fájlban őrzi meg a szüneteltetett program állapotát, amelyet később a „Memóriakép hibakeresése” nyit meg.
+A Hibakeresés > Csatlakozás folyamathoz egy futó .NET-programhoz kapcsolódik, a „Leválasztás” pedig hagyja tovább futni. A Hibakeresés > Memóriakép mentése másként egy fájlban őrzi meg a szüneteltetett program állapotát, amelyet később a „Memóriakép hibakeresése” nyit meg.
 
 ## 10. Hogyan tovább {#more}
 

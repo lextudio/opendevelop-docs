@@ -2,19 +2,19 @@
 
 # Arbeid med GitHub
 
-Åpne et av dine repositories og send en endring tilbake.
+Åpne et av dine repositorier og send en endring tilbake.
 
 Dette er gjennomgangen **Arbeid med GitHub** i IDE-en. Der viser **Hjelp > Gjennomganger** de samme trinnene og krysser av det du har gjort.
 
 ## 1. Logg på {#sign-in}
 
-Logg på med GitHub-kontoen din, slik at OpenDevelop kan vise og klone dine repositories.
+Logg på med GitHub-kontoen din, slik at OpenDevelop kan vise og klone dine repositorier.
 
 Knapp i IDE-en: **Logg på**
 
-## 2. Åpne et repository {#open}
+## 2. Åpne et repositorium {#open}
 
-Velg et av dine repositories, eller skriv owner/name. OpenDevelop kloner det og åpner løsningen.
+Velg et av dine repositorier, eller skriv owner/name. OpenDevelop kloner det og åpner løsningen.
 
 Knapp i IDE-en: **Åpne GitHub-repositorium**
 

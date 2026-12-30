@@ -14,7 +14,7 @@ Alla olevat sivut on ryhmitelty tarpeen mukaan: opetusohjelmat opettavat tekemä
 
 - [Ensimmäinen projektisi](first-project.md): luo, koosta ja suorita konsolisovellus.
 - [Useita projekteja yhdessä ratkaisussa](../../manual/several-projects.md): lisää luokkakirjasto, viittaa siihen ja suorita ohjelma.
-- [Opastukset](walkthroughs.md): lyhyitä oppaita C#:sta, työpöytä-, verkko- ja mobiiliohjelmista, virheenkorjauksesta, Gitistä, Keskustelusta ja lisäosista.
+- [Opastukset](walkthroughs.md): lyhyitä oppaita C#:sta, työpöytä-, verkko- ja mobiiliohjelmista, virheenkorjauksesta, Gitistä, Keskustelusta ja apuohjelmista.
 
 ## Ohjeet {#everyday-work}
 
@@ -25,8 +25,8 @@ Alla olevat sivut on ryhmitelty tarpeen mukaan: opetusohjelmat opettavat tekemä
 - [Vie verkkoversio omalle palvelimellesi](../../manual/web-server.md): tarjoa se omasta osoitteestasi.
 - [Fontit, värit ja teemat](../../manual/appearance.md): IDE:n teema, editorin fontti ja koodin värit.
 - [Ikkunat, paneelit ja asettelut](../../manual/windows.md): näytä ja piilota paneeleja, tallenna asetteluja ja ota niitä käyttöön, ja missä asetteluja säilytetään.
-- [Lisäosat](../../manual/addins.md): asenna, päivitä ja poista lisäosia Lisäosien hallinnassa.
-- [Ylimääräiset lisäosat (esiversio)](../../manual/extra-addins.md): opendevelop-addins-säilön lisäosat.
+- [Apuohjelmat](../../manual/addins.md): asenna, päivitä ja poista apuohjelmia Apuohjelmien hallinnassa.
+- [Ylimääräiset apuohjelmat (esiversio)](../../manual/extra-addins.md): opendevelop-addins-säilön apuohjelmat.
 - [HTML IntelliSense](../../manual/html-intellisense.md): asenna kielipalvelin HTML-tiedostoille.
 - [Dockerfile-tiedostojen korostus ja täydennys](../../manual/dockerfile.md): väritä Dockerfile-tiedostot ja asenna niiden kielipalvelin.
 
@@ -66,9 +66,9 @@ Alla olevat sivut on ryhmitelty tarpeen mukaan: opetusohjelmat opettavat tekemä
 - [GitHub](../../manual/github.md): kirjaudu sisään sekä kloonaa ja avaa säilö.
 - [Terminaali](../../manual/terminal.md): komentorivi IDE:n sisällä.
 - [C# Interactive ja F# Interactive](../../manual/interactive.md): suorita koodia sitä mukaa kuin kirjoitat sitä, ilman projektia.
-- [Google Cloud](../../manual/google-cloud.md): katso Cloud Runin palveluita ja lokeja ja ota sovelluksia käyttöön Cloud Runissa komennolla `gcloud` (lisäosan esiversio).
-- [AWS Lambda](../../manual/aws-lambda.md): katso Lambda-funktioita ja lokeja ja ota funktioita käyttöön Lambdassa komennolla `dotnet lambda` (lisäosan esiversio).
-- [Azure Functions](../../manual/azure-functions.md): luo Azure Functions -projekteja ja suorita niitä paikallisesti Core Toolsilla (lisäosan esiversio).
+- [Google Cloud](../../manual/google-cloud.md): katso Cloud Runin palveluita ja lokeja ja ota sovelluksia käyttöön Cloud Runissa komennolla `gcloud` (apuohjelman esiversio).
+- [AWS Lambda](../../manual/aws-lambda.md): katso Lambda-funktioita ja lokeja ja ota funktioita käyttöön Lambdassa komennolla `dotnet lambda` (apuohjelman esiversio).
+- [Azure Functions](../../manual/azure-functions.md): luo Azure Functions -projekteja ja suorita niitä paikallisesti Core Toolsilla (apuohjelman esiversio).
 
 ### Korjaa ongelmia {#fix-problems}
 
@@ -93,7 +93,7 @@ Jos sivu puuttuu tai siinä on virhe, katso [CONTRIBUTING.md](../../CONTRIBUTING
 
 ## Avun saaminen {#getting-help}
 
-Kysymykset, ideat ja virheilmoitukset ovat kaikki tervetulleita [GitHub-issueina](https://github.com/lextudio/OpenDevelop/issues). Kerro, mitä versiota käytät (katso **Ohje > Tietoja Ohjelmasta**) ja mikä käyttöjärjestelmä sinulla on.
+Kysymykset, ideat ja virheilmoitukset ovat kaikki tervetulleita [GitHub-issueina](https://github.com/lextudio/OpenDevelop/issues). Kerro, mitä versiota käytät (katso **Ohje > Tietoja ohjelmasta**) ja mikä käyttöjärjestelmä sinulla on.
 
 ## Merkintätavat {#conventions}
 

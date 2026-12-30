@@ -44,7 +44,7 @@ Potom tento krok označte jako hotový.
 
 ## 4. Povolte krokování do knihoven {#justmycode}
 
-Otevřete Nástroje > Možnosti > Ladění a vypněte „Zapnout možnost 'Just My Code'“. Tato možnost drží ladicí program ve vašem vlastním kódu, proto ji potom zase zapněte.
+Otevřete Nástroje > Možnosti > Ladění a vypněte „Při krokování používat funkci Pouze můj kód“. Tato možnost drží ladicí program ve vašem vlastním kódu, proto ji potom zase zapněte.
 
 Potom tento krok označte jako hotový.
 

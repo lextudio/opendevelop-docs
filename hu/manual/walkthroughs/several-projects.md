@@ -75,7 +75,7 @@ Ezután jelölje késznek ezt a lépést.
 
 ## 6. A program futtatása {#run}
 
-Nyomja le az F5 billentyűt. Az OpenDevelop előbb a Greetings projektet állítja össze, mert a program hivatkozik rá, majd elindítja a programot. Másik projekt indításához kattintson arra a jobb gombbal, és válassza az „Indító Projektnek beállít” parancsot.
+Nyomja le az F5 billentyűt. Az OpenDevelop előbb a Greetings projektet állítja össze, mert a program hivatkozik rá, majd elindítja a programot. Másik projekt indításához kattintson arra a jobb gombbal, és válassza a „Beállítás indítási projektként” parancsot.
 
 Gomb az IDE-ben: **Hibakeresés indítása**
 

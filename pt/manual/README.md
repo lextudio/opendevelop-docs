@@ -25,8 +25,8 @@ As páginas abaixo estão agrupadas pelo que precisa: os tutoriais ensinam pela 
 - [Colocar a versão Web no seu servidor](../../manual/web-server.md): disponibilize-a num endereço próprio.
 - [Tipos de letra, cores e temas](../../manual/appearance.md): o tema do IDE, o tipo de letra do editor e as cores do código.
 - [Janelas, painéis e disposições](../../manual/windows.md): mostre e oculte painéis, guarde e aplique disposições, e saiba onde são guardadas.
-- [AddIns](../../manual/addins.md): instale, atualize e remova AddIns com o Gestor de AddIn.
-- [AddIns adicionais (pré-visualização)](../../manual/extra-addins.md): os AddIns do repositório opendevelop-addins.
+- [Suplementos](../../manual/addins.md): instale, atualize e remova suplementos com o Gestor de suplementos.
+- [Suplementos adicionais (pré-visualização)](../../manual/extra-addins.md): os suplementos do repositório opendevelop-addins.
 - [IntelliSense de HTML](../../manual/html-intellisense.md): instale o servidor de linguagem para ficheiros HTML.
 - [Realce e conclusão em Dockerfiles](../../manual/dockerfile.md): dê cor aos Dockerfiles e instale o respetivo servidor de linguagem.
 
@@ -66,9 +66,9 @@ As páginas abaixo estão agrupadas pelo que precisa: os tutoriais ensinam pela 
 - [GitHub](../../manual/github.md): inicie sessão, e clone e abra um repositório.
 - [O terminal](../../manual/terminal.md): uma linha de comandos dentro do IDE.
 - [C# Interactive e F# Interactive](../../manual/interactive.md): execute código à medida que o introduz, sem um projeto.
-- [Google Cloud](../../manual/google-cloud.md): veja serviços e registos do Cloud Run, e implemente no Cloud Run com `gcloud` (AddIn em pré-visualização).
-- [AWS Lambda](../../manual/aws-lambda.md): veja funções e registos do Lambda, e implemente no Lambda com `dotnet lambda` (AddIn em pré-visualização).
-- [Azure Functions](../../manual/azure-functions.md): crie projetos Azure Functions e execute-os localmente com as Core Tools (AddIn em pré-visualização).
+- [Google Cloud](../../manual/google-cloud.md): veja serviços e registos do Cloud Run, e implemente no Cloud Run com `gcloud` (suplemento em pré-visualização).
+- [AWS Lambda](../../manual/aws-lambda.md): veja funções e registos do Lambda, e implemente no Lambda com `dotnet lambda` (suplemento em pré-visualização).
+- [Azure Functions](../../manual/azure-functions.md): crie projetos Azure Functions e execute-os localmente com as Core Tools (suplemento em pré-visualização).
 
 ### Resolver problemas {#fix-problems}
 
@@ -79,7 +79,7 @@ As páginas abaixo estão agrupadas pelo que precisa: os tutoriais ensinam pela 
 - [Tipos de projeto e linguagens](../../manual/templates.md): a janela Novo projeto e que modelo serve para cada trabalho.
 - [Atalhos de teclado](../../manual/shortcuts.md): os atalhos dos menus num só lugar.
 - [A janela Opções](../../manual/options.md): para que serve cada página de Ferramentas > Opções, com ligações para as páginas que as explicam.
-- [Página Inicial e o menu Ajuda](start-page.md): reabra soluções recentes, as ligações Web e a janela Acerca.
+- [Página inicial e o menu Ajuda](start-page.md): reabra soluções recentes, as ligações Web e a janela Acerca de.
 
 ## Explicação {#explanation}
 
@@ -93,10 +93,10 @@ Se faltar uma página ou se alguma estiver errada, consulte [CONTRIBUTING.md](..
 
 ## Obter ajuda {#getting-help}
 
-Perguntas, ideias e comunicações de erros são todas bem-vindas como [issues do GitHub](https://github.com/lextudio/OpenDevelop/issues). Indique que versão utiliza, que encontra em **Ajuda > Acerca**, e que sistema operativo.
+Perguntas, ideias e comunicações de erros são todas bem-vindas como [issues do GitHub](https://github.com/lextudio/OpenDevelop/issues). Indique que versão utiliza, que encontra em **Ajuda > Acerca de**, e que sistema operativo.
 
 ## Convenções {#conventions}
 
-**Compilar > Compilar Solução** significa: abra o menu **Compilar** e escolha **Compilar Solução**. **Ferramentas > Opções** abre a janela de opções; os nomes que se seguem são a categoria e a página nessa janela.
+**Compilar > Compilar solução** significa: abra o menu **Compilar** e escolha **Compilar solução**. **Ferramentas > Opções** abre a janela de opções; os nomes que se seguem são a categoria e a página nessa janela.
 
 Os atalhos estão escritos para Windows e Linux. Em macOS, Command funciona em vez de Ctrl, pelo que Ctrl+S é também Command+S. O macOS reserva alguns atalhos para si. Pode alterar qualquer atalho em **Ferramentas > Opções > Geral > Teclado**.

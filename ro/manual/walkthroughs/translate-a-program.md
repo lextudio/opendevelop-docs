@@ -4,7 +4,7 @@
 
 Păstrați textele unui program într-un fișier separat și traduceți-le în Traducător.
 
-Acesta este ghidul pas cu pas **Traduceți un program** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Traduceți un program** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Creează un program {#create}
 
@@ -12,7 +12,7 @@ Alegeți „Fișier > Nou > Soluție”. În fereastră, alegeți „Console App
 
 ## 2. Puneți textele într-un fișier {#texts}
 
-Faceți clic dreapta pe proiect, alegeți „Adăugare > Element nou” și creați un fișier de resurse gol cu numele Text.resx. Deschideți-l ca text și adăugați aceste linii deasupra lui \</root>:
+Faceți clic dreapta pe proiect, alegeți „Adaugă > Element nou” și creați un fișier de resurse gol cu numele Text.resx. Deschideți-l ca text și adăugați aceste linii deasupra lui \</root>:
 
 ```xml
 <data name="Greeting" xml:space="preserve">

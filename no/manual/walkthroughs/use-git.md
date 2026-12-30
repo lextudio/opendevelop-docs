@@ -6,9 +6,9 @@ Se hva du har endret, commit det og finn det igjen i historikken.
 
 Dette er gjennomgangen **Ta vare på versjoner med Git** i IDE-en. Der viser **Hjelp > Gjennomganger** de samme trinnene og krysser av det du har gjort.
 
-## 1. Åpne et repository {#open}
+## 1. Åpne et repositorium {#open}
 
-Åpne en løsning der mappen er et Git-repository. For en ny løsning kjører du først disse kommandoene i panelet "Terminal":
+Åpne en løsning der mappen er et Git-repositorium. For en ny løsning kjører du først disse kommandoene i panelet "Terminal":
 
 ```bash
 git init

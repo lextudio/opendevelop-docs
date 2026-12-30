@@ -24,7 +24,7 @@ Depois marque este passo como concluído.
 
 ## 3. Testar o pacote {#test}
 
-Abra "Ferramentas > Gestor de AddIn", escolha "Instalar a partir de arquivo" e selecione o ficheiro. Reinicie o OpenDevelop e experimente o suplemento tal como os seus utilizadores o farão.
+Abra "Ferramentas > Gestor de suplementos", escolha "Instalar a partir de arquivo" e selecione o ficheiro. Reinicie o OpenDevelop e experimente o suplemento tal como os seus utilizadores o farão.
 
 Depois marque este passo como concluído.
 
@@ -42,7 +42,7 @@ Depois marque este passo como concluído.
 
 ## 5. Explicar aos outros como o instalar {#users}
 
-Os utilizadores introduzem o seu repositório no formato owner/name em "Ferramentas > Opções > AddIns > Repositórios de confiança". O Gestor de AddIn passa então a oferecer o seu suplemento e as atualizações dele. Um suplemento tem todos os direitos do utilizador, por isso diga quem é.
+Os utilizadores introduzem o seu repositório no formato owner/name em "Ferramentas > Opções > Suplementos > Repositórios de confiança". O Gestor de suplementos passa então a oferecer o seu suplemento e as atualizações dele. Um suplemento tem todos os direitos do utilizador, por isso diga quem é.
 
 Depois marque este passo como concluído.
 

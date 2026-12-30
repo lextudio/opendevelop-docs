@@ -33,7 +33,7 @@ OpenDevelop vytvoří soubor řešení `HelloWorld.slnx` a složku projektu a ř
 
 ## Otevření projektu, který už máte {#open-a-project-you-already-have}
 
-Zvolte **Soubor > Otevřít > Projekt/Řešení** a vyberte soubor řešení nebo projektu. Projekty musí být [ve stylu SDK](projects.md#sdk-style); starší nejdřív převeďte.
+Zvolte **Soubor > Otevřít > Projekt/řešení** a vyberte soubor řešení nebo projektu. Projekty musí být [ve stylu SDK](projects.md#sdk-style); starší nejdřív převeďte.
 
 Pokud složku OpenDevelop ještě nezná, nejdřív se zeptá, zda jí důvěřujete. Sestavení projektu, otevření návrháře nebo spuštění analyzátoru může provést kód z této složky, proto zvolte **Důvěřovat složce** jen tehdy, když víte, odkud pochází. Jinak zvolte **Omezený režim**: soubory můžete číst a upravovat se základním obarvením, ale nemůžete je sestavit, spustit, ladit ani testovat.
 
@@ -47,4 +47,4 @@ Příkaz **Nástroje > Důvěryhodnost pracovního prostoru** zobrazí složky, 
 - Další projekt: klikněte pravým tlačítkem na řešení a zvolte **Přidat**.
 - Balíček NuGet: zvolte **Projekt > Spravovat balíčky**.
 
-Pokud řešení obsahuje několik projektů, které lze spustit, vyberte v panelu **Projekty** ten, který se má spouštět, a zvolte **Projekt > Nastavit jako Spouštěný projekt**.
+Pokud řešení obsahuje několik projektů, které lze spustit, vyberte v panelu **Projekty** ten, který se má spouštět, a zvolte **Projekt > Nastavit jako spouštěný projekt**.

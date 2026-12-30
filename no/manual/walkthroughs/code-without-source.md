@@ -38,13 +38,13 @@ Merk deretter trinnet som fullført.
 
 ## 3. Se deg rundt i det {#browse}
 
-Panelet "Prosjekter" viser biblioteket som et skrivebeskyttet prosjekt med navnerom og typer. "Gå til definisjon" og "Finn referanser" virker der som i din egen kode. Høyreklikk på en metode og velg "Vis IL" for å se hva datamaskinen kjører.
+Panelet "Prosjekter" viser biblioteket som et skrivebeskyttet prosjekt med navneområder og typer. "Gå til definisjon" og "Finn referanser" virker der som i din egen kode. Høyreklikk på en metode og velg "Vis IL" for å se hva datamaskinen kjører.
 
 Merk deretter trinnet som fullført.
 
 ## 4. Tillat steg inn i biblioteker {#justmycode}
 
-Åpne "Verktøy > Alternativer > Feilsøking" og slå av "Bruk 'Kun min kode' for stegvis gjennomgang". Dette valget holder feilsøkeren i din egen kode, så slå det på igjen etterpå.
+Åpne "Verktøy > Alternativer > Feilsøking" og slå av "Bruk 'Kun min kode' for trinnvis kjøring". Dette valget holder feilsøkeren i din egen kode, så slå det på igjen etterpå.
 
 Merk deretter trinnet som fullført.
 
@@ -56,7 +56,7 @@ Klikk i margen til venstre for linjen med Join for å sette et stoppunkt, og try
 
 Velg en .dll, en .exe eller en NuGet-pakke. Du trenger ingen løsning. "Lagre som C#-prosjekt" i hurtigmenyen skriver all koden til en mappe.
 
-Knapp i IDE-en: **Åpne en assembly**
+Knapp i IDE-en: **Åpne en samling**
 
 ## Les mer {#read-more}
 

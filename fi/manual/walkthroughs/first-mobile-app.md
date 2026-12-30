@@ -2,7 +2,7 @@
 
 # Ensimmäinen mobiilisovelluksesi
 
-Ota Android- tai iOS-työkalut käyttöön ja sitten koosta, suorita ja virheenkorjaa sovellus.
+Ota Android- tai iOS-työkalut käyttöön ja sitten koosta sovellus, suorita se ja tutki sitä virheenkorjaimella.
 
 Tämä on IDE:n opastus **Ensimmäinen mobiilisovelluksesi**. IDE:ssä **Ohje > Opastukset** näyttää samat vaiheet ja merkitsee tehdyt. Sitä ei ole verkkoversiossa.
 
@@ -40,7 +40,7 @@ Valitse Tiedosto > Uusi > Ratkaisu ja sitten "Android Application" tai "iOS Appl
 
 ## 5. Valitse, missä se suoritetaan {#target}
 
-Työkalurivin Aja-painikkeen vieressä olevassa luettelossa ovat laitteet, emulaattorit ja simulaattorit. "Automaattinen" valitsee jonkin valmiina olevan.
+Työkalurivin Suorita-painikkeen vieressä olevassa luettelossa ovat laitteet, emulaattorit ja simulaattorit. "Automaattinen" valitsee jonkin valmiina olevan.
 
 ## 6. Suorita sovellus {#run}
 
@@ -60,7 +60,7 @@ Android: ota puhelimen kehittäjäasetuksissa käyttöön USB-virheenkorjaus ja 
 
 iOS: muodosta iPhonen tai iPadin ja Macin välille laitepari. Projekti tarvitsee lisäksi allekirjoitusidentiteetin ja valmisteluprofiilin.
 
-Puhelin näkyy sitten Aja-painikkeen viereisessä luettelossa.
+Puhelin näkyy sitten Suorita-painikkeen viereisessä luettelossa.
 
 [Lisätietoja iOS-laitteista](../../../manual/ios-apps.md)
 

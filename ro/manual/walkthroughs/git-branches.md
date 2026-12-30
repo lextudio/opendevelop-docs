@@ -4,7 +4,7 @@
 
 Lucrați pe două ramuri, îmbinați-le și rezolvați un conflict.
 
-Acesta este ghidul pas cu pas **Îmbinați ramuri în Git** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Îmbinați ramuri în Git** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Deschideți un depozit pentru exersare {#open}
 

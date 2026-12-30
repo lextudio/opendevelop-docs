@@ -27,13 +27,13 @@ Una plantilla puede tener opciones propias, como la plataforma de destino. Está
 
 ## Compilar y ejecutar {#build-and-run}
 
-1. Elija **Compilar > Compilar Solución** o presione F8. El panel **Salida** muestra lo que hace la compilación. Si encuentra errores en el código, el panel **Lista de errores** los enumera; haga doble clic en uno para ir a él.
+1. Elija **Compilar > Compilar solución** o presione F8. El panel **Salida** muestra lo que hace la compilación. Si encuentra errores en el código, el panel **Lista de errores** los enumera; haga doble clic en uno para ir a él.
 2. Elija **Depurar > Ejecutar sin depurador** o presione Ctrl+F5. El programa se inicia.
 3. Para ejecutarlo en el depurador, presione F5 en su lugar. [Depuración](debugging.md) muestra lo que puede hacer ahí.
 
 ## Abrir un proyecto que ya tiene {#open-a-project-you-already-have}
 
-Elija **Archivo > Abrir > Proyecto/Solución** y seleccione una solución o un archivo de proyecto. Los proyectos deben ser [de estilo SDK](projects.md#sdk-style); convierta antes los más antiguos.
+Elija **Archivo > Abrir > Proyecto/solución** y seleccione una solución o un archivo de proyecto. Los proyectos deben ser [de estilo SDK](projects.md#sdk-style); convierta antes los más antiguos.
 
 Si la carpeta es nueva para OpenDevelop, primero pregunta si confía en ella. Compilar un proyecto, abrir un diseñador o ejecutar un analizador puede ejecutar código de esa carpeta, así que elija **Confiar en la carpeta** solo si sabe de dónde proviene. De lo contrario, elija **Modo restringido**: puede leer y editar los archivos, con colores básicos, pero no compilar, ejecutar, depurar ni probar.
 
@@ -47,4 +47,4 @@ Una solución que crea en OpenDevelop es de confianza: creé un proyecto de cons
 - Otro proyecto: haga clic derecho en la solución y elija **Agregar**.
 - Un paquete NuGet: elija **Proyecto > Administrar paquetes**.
 
-Si la solución tiene varios proyectos que se pueden ejecutar, seleccione en el panel **Proyectos** el que quiera iniciar y elija **Proyecto > Establecer como Proyecto Inicial**.
+Si la solución tiene varios proyectos que se pueden ejecutar, seleccione en el panel **Proyectos** el que quiera iniciar y elija **Proyecto > Establecer como proyecto de inicio**.

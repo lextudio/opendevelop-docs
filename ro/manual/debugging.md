@@ -33,14 +33,14 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Învățați C#](wa
 
 | Ce doriți să faceți | Comandă | Tastă rapidă |
 |---|---|---|
-| Porniți în depanator | **Depanare > Execuție** | F5 |
+| Porniți în depanator | **Depanare > Rulează** | F5 |
 | Porniți fără depanator | **Depanare > Rulează fără depanator** | Ctrl+F5 |
 | Puneți sau eliminați un punct de întrerupere | **Depanare > Comută punctul de întrerupere** | F7 |
 | Rulați linia | **Depanare > Pas peste** | F10 |
 | Intrați în metoda pe care o apelează linia | **Depanare > Pas în interior** | F11 |
 | Terminați metoda și opriți-vă în apelantul ei | **Depanare > Pas în afară** | Shift+F11 |
-| Rulați până la următorul punct de întrerupere | **Depanare > Continuare depanare** | F5 |
-| Opriți un program care rulează acolo unde se află | **Depanare > Întrerupere** | |
+| Rulați până la următorul punct de întrerupere | **Depanare > Continuă depanarea** | F5 |
+| Opriți un program care rulează acolo unde se află | **Depanare > Întrerupe** | |
 | Încheiați programul | **Depanare > Oprește procesul** | Shift+F5 |
 | Încheiați depanarea și lăsați programul să ruleze mai departe | **Depanare > Detașează** | |
 
@@ -71,9 +71,9 @@ Aceste panouri se află în meniul **Vizualizare > Depanare**:
 
 ## Alegeți ce pornește F5 {#choose-what-f5-starts}
 
-F5 pornește proiectul de pornire, pe care îl setați cu **Proiect > Stabilire ca proiect de pornire**. Lista din bara de instrumente de depanare conține profilurile din fișierul `Properties/launchSettings.json` al proiectului, care setează argumente, variabile de mediu și URL-uri. Pentru un proiect care vizează mai multe platforme, lista decide și care dintre ele rulează.
+F5 pornește proiectul de pornire, pe care îl setați cu **Proiect > Setează ca proiect de pornire**. Lista din bara de instrumente de depanare conține profilurile din fișierul `Properties/launchSettings.json` al proiectului, care setează argumente, variabile de mediu și URL-uri. Pentru un proiect care vizează mai multe platforme, lista decide și care dintre ele rulează.
 
-Un folder pe care îl [deschideți fără soluție](projects.md#open-a-folder) poate fi depanat prin fișierul lui `.vscode/launch.json`. Am încercat o configurație `node`: butonul **Execuție** din bara de instrumente a pornit programul cu valorile din `args`, iar programul s-a oprit la un punct de întrerupere. Pentru aceasta este nevoie de Node.js. Alte tipuri de configurații nu au fost încercate.
+Un folder pe care îl [deschideți fără soluție](projects.md#open-a-folder) poate fi depanat prin fișierul lui `.vscode/launch.json`. Am încercat o configurație `node`: butonul **Rulează** din bara de instrumente a pornit programul cu valorile din `args`, iar programul s-a oprit la un punct de întrerupere. Pentru aceasta este nevoie de Node.js. Alte tipuri de configurații nu au fost încercate.
 
 ## Depanați ceva care rulează deja {#debug-something-that-already-runs}
 
@@ -88,11 +88,11 @@ Pentru a încheia depanarea, alegeți una dintre aceste comenzi:
 
 Ambele acționează asupra tuturor programelor pe care le depanați. Un program atașat rulează mai departe și când închideți OpenDevelop. Am încercat cele două comenzi pe macOS cu aplicații de consolă, nu pe Windows sau Linux, și nu am încercat închiderea OpenDevelop.
 
-**Depanare > Reatașare la proces** se atașează din nou la ultimul program, chiar dacă acesta a fost repornit între timp. Am încercat comanda cu o aplicație de consolă pe macOS.
+**Depanare > Reatașează la proces** se atașează din nou la ultimul program, chiar dacă acesta a fost repornit între timp. Am încercat comanda cu o aplicație de consolă pe macOS.
 
 ## Depanați mai multe programe {#debug-several-programs}
 
-Depanatorul poate depana mai multe programe în același timp, de exemplu mai multe [proiecte de pornire](projects.md#the-startup-project), serviciile unei aplicații [Aspire](../../manual/aspire.md) sau un proces la care vă atașați în timpul depanării. Când un program se oprește, și celelalte sunt puse în pauză, iar **Continuă** le pornește din nou pe toate. Pentru a le lăsa pe celelalte să ruleze, debifați **Întrerupe toate programele când unul dintre ele se oprește** în **Unelte > Opțiuni > Depanare**. Nu am încercat această punere în pauză.
+Depanatorul poate depana mai multe programe în același timp, de exemplu mai multe [proiecte de pornire](projects.md#the-startup-project), serviciile unei aplicații [Aspire](../../manual/aspire.md) sau un proces la care vă atașați în timpul depanării. Când un program se oprește, și celelalte sunt puse în pauză, iar **Continuă** le pornește din nou pe toate. Pentru a le lăsa pe celelalte să ruleze, debifați **Întrerupe toate programele când unul dintre ele se oprește** în **Instrumente > Opțiuni > Depanare**. Nu am încercat această punere în pauză.
 
 Panourile de depanare, **Continuă** și comenzile de execuție pas cu pas urmează un singur program. Pentru a-l alege, folosiți lista de procese din bara de instrumente de depanare sau faceți dublu clic pe el în fereastra **Procese**. Dacă un alt program se oprește în timp ce examinați unul oprit, IDE-ul îl arată după ce continuați.
 
@@ -117,13 +117,13 @@ Fila are un lacăt și **[decompiled]** după nume, iar biblioteca apare în pan
 
 Puteți, de asemenea, să faceți clic dreapta pe o bibliotecă în fereastra **Module încărcate** și să alegeți **Deschide codul decompilat**. Consultați [Citirea unui ansamblu fără codul sursă](../../manual/assemblies.md).
 
-**Pas în interior** intră în codul unei biblioteci numai când opțiunea **Folosește funcția „Just My Code” la pas cu pas** este dezactivată în **Unelte > Opțiuni > Depanare**. În mod implicit este activată, iar atunci **Pas în interior** rămâne în codul dumneavoastră. Cu opțiunea dezactivată, depanatorul se oprește și în mici metode ajutătoare din .NET; **Pas în afară** vă aduce înapoi.
+**Pas în interior** intră în codul unei biblioteci numai când opțiunea **Folosește funcția „Just My Code” la pas cu pas** este dezactivată în **Instrumente > Opțiuni > Depanare**. În mod implicit este activată, iar atunci **Pas în interior** rămâne în codul dumneavoastră. Cu opțiunea dezactivată, depanatorul se oprește și în mici metode ajutătoare din .NET; **Pas în afară** vă aduce înapoi.
 
-O bibliotecă mare are nevoie de timp la prima folosire: pentru biblioteca de bază a .NET au fost necesare între 20 și 25 de secunde pe computerul meu și peste două minute într-o mașină virtuală lentă. Bara de stare arată progresul, iar **Renunțare** oprește operația. În acest caz, codul nu este disponibil până când porniți din nou depanarea.
+O bibliotecă mare are nevoie de timp la prima folosire: pentru biblioteca de bază a .NET au fost necesare între 20 și 25 de secunde pe computerul meu și peste două minute într-o mașină virtuală lentă. Bara de stare arată progresul, iar **Anulează** oprește operația. În acest caz, codul nu este disponibil până când porniți din nou depanarea.
 
 Dacă nu se deschide niciun cod:
 
-- Este posibil ca opțiunea **Decompilează codul fără simboluri la depanare** să fie dezactivată în **Unelte > Opțiuni > Decompilator**. În acest caz, bara de stare vă anunță.
+- Este posibil ca opțiunea **Decompilează codul fără simboluri la depanare** să fie dezactivată în **Instrumente > Opțiuni > Decompilator**. În acest caz, bara de stare vă anunță.
 - Unele biblioteci nu au nicio intrare în directorul de depanare, iar OpenDevelop nu poate crea simboluri pentru ele. Panoul **Ieșire** vă anunță.
 
 Am încercat acest lucru pe macOS și Linux, iar dezvoltatorii l-au încercat pe Windows, cu biblioteci din .NET și cu Newtonsoft.Json.
@@ -169,7 +169,7 @@ Pentru a deschide și a compila în OpenDevelop și biblioteca C++, consultați 
 
 ## Modificați codul în timp ce rulează {#change-code-while-it-runs}
 
-**Depanare > Pornește Hot Reload** pornește programul cu Hot Reload, dacă tipul de proiect îl acceptă. Editați codul, apoi alegeți **Depanare > Aplică modificările Hot Reload**. În **Unelte > Opțiuni > Depanare > General** puteți seta ca modificările să fie aplicate la fiecare salvare. Hot Reload este dezactivat cât timp [depanați și cod C++](#native-code).
+**Depanare > Pornește Hot Reload** pornește programul cu Hot Reload, dacă tipul de proiect îl acceptă. Editați codul, apoi alegeți **Depanare > Aplică modificările Hot Reload**. În **Instrumente > Opțiuni > Depanare > General** puteți seta ca modificările să fie aplicate la fiecare salvare. Hot Reload este dezactivat cât timp [depanați și cod C++](#native-code).
 
 Hot Reload pentru C# funcționează și după **Depanare > Atașează la proces**, dacă programul a fost pornit cu variabila de mediu `DOTNET_MODIFIABLE_ASSEMBLIES=debug` și este versiunea compilată din folderul de ieșire al proiectului dumneavoastră. Am încercat acest lucru pe macOS cu o aplicație de consolă: a fost aplicată o modificare care nu fusese salvată. Pe Linux nu a rulat încă. Când programul nu poate primi modificări, de exemplu pentru că variabila lipsește, ieșirea **Depanare** conține o linie care începe cu „No Hot Reload:” și arată motivul. Pentru containere, consultați [Container Manager](../../manual/extra-addins.md#container-manager).
 
@@ -184,29 +184,29 @@ Am încercat această parte pe o versiune de test 6.0.0 pe macOS cu Apple silico
 - **Activități** listează activitățile neterminate ale programului: metodele `async` care așteaptă la un `await` și activitățile pe care le rulează un fir de execuție. Lista din partea de sus a ferestrei **Stive paralele** comută între fire de execuție și activități.
 - **Urmărire paralelă** arată valorile expresiilor dumneavoastră în fiecare apel al metodei curente, pe toate firele de execuție.
 - **Explorator de urmărire a stivei** primește o urmă a stivei pe care o lipiți, de exemplu dintr-un jurnal. Faceți dublu clic pe o linie pentru a merge la codul ei din soluția deschisă. O cale de pe un alt computer este potrivită după numele fișierului.
-- **Arbore vizual live** și **Explorator de proprietăți live** arată elementele unui program WPF care rulează și proprietățile lor. Porniți programul cu Hot Reload. Cu **Selectare element** puteți face clic pe un element din program pentru a-l găsi în arbore, iar acolo puteți schimba o valoare locală. Cât timp programul este în pauză, ferestrele nu arată nimic nou. Nu le-am încercat pe acestea două.
+- **Arbore vizual live** și **Explorator de proprietăți live** arată elementele unui program WPF care rulează și proprietățile lor. Porniți programul cu Hot Reload. Cu **Selectează un element** puteți face clic pe un element din program pentru a-l găsi în arbore, iar acolo puteți schimba o valoare locală. Cât timp programul este în pauză, ferestrele nu arată nimic nou. Nu le-am încercat pe acestea două.
 
 Fereastra **Registre** conține și registrele vectoriale și registrele de control pentru virgulă mobilă: `V0` până la `V31` pe ARM64 și `XMM0` până la `XMM15` pe x64. Un program x86 pe 32 de biți nu are niciunul. Ele apar numai cât timp este selectat cadrul de sus al stivei de apeluri. Sugestia unui registru vectorial îl interpretează ca valori double, float și întregi. Am văzut `V0` până la `V31` pe macOS cu Apple silicon; x64 nu a fost încercat.
 
-**Programe de consolă în terminal.** Un program de consolă pe care îl depanați rulează în panoul **Terminal**, unde puteți tasta datele lui de intrare. Panoul rămâne în față în timpul depanării și după încheierea programului. Pentru a avea rezultatul în ieșirea **Depanare**, dezactivați **Rulează programele de consolă în fereastra Terminal, care le preia intrarea** în **Unelte > Opțiuni > Depanare**. Dacă programul nu a putut fi pornit, în față apare ieșirea **Depanare**, cu motivul. Nu am încercat un program care nu poate fi pornit.
+**Programe de consolă în terminal.** Un program de consolă pe care îl depanați rulează în panoul **Terminal**, unde puteți tasta datele lui de intrare. Panoul rămâne în față în timpul depanării și după încheierea programului. Pentru a avea rezultatul în ieșirea **Depanare**, dezactivați **Rulează programele de consolă în fereastra Terminal, care le preia intrarea** în **Instrumente > Opțiuni > Depanare**. Dacă programul nu a putut fi pornit, în față apare ieșirea **Depanare**, cu motivul. Nu am încercat un program care nu poate fi pornit.
 
 **Modificați o valoare.** În fereastra **Variabile locale**, dați unei variabile locale o valoare nouă. Tot acolo puteți modifica și membrii și elementele de tablou ale unei valori extinse. Modificarea lor în **Urmărire**, în **Urmărire rapidă** și în sugestie nu a fost încercată.
 
-**Găsiți o valoare.** **Variabile locale**, **Variabile automate** și **Urmărire** au o bară de căutare care caută un nume, o valoare sau un tip, inclusiv în interiorul valorilor extinse. Ea este ascunsă până când aveți nevoie de ea: apăsați Ctrl+F în panou sau alegeți **Căutare** în meniul care apare la clic dreapta lângă rânduri. Escape o închide și arată din nou toate valorile. **Arată valorile în hexazecimal** din meniul contextual al unei valori schimbă modul în care sunt afișate toate numerele.
+**Găsiți o valoare.** **Variabile locale**, **Variabile automate** și **Urmărire** au o bară de căutare care caută un nume, o valoare sau un tip, inclusiv în interiorul valorilor extinse. Ea este ascunsă până când aveți nevoie de ea: apăsați Ctrl+F în panou sau alegeți **Caută** în meniul care apare la clic dreapta lângă rânduri. Escape o închide și arată din nou toate valorile. **Arată valorile în hexazecimal** din meniul contextual al unei valori schimbă modul în care sunt afișate toate numerele.
 
 **Colecții.** Vizualizatorul unei liste sau al unui tablou arată un rând pentru fiecare element și o coloană pentru fiecare membru al elementelor. Puteți filtra și sorta rândurile și le puteți exporta într-un fișier CSV. Nu am încercat acest lucru.
 
-**Puncte de întrerupere care fac mai mult.** Faceți clic dreapta pe un punct de întrerupere pentru a-l face **Temporar**, astfel încât să fie eliminat după ce oprește programul, pentru a-l limita la un fir de execuție sau la un proces cu **Filtru** ori pentru a-l pune să aștepte alt punct de întrerupere cu **Așteaptă**. Dați punctelor de întrerupere **Etichete** pentru a le grupa în fereastra **Puncte de întrerupere**. Caseta de selectare a unui grup activează sau dezactivează toate punctele lui de întrerupere. **Exportare puncte de întrerupere** și **Importare puncte de întrerupere** le salvează într-un fișier și le citesc înapoi. Nu am încercat **Filtru** și **Așteaptă**.
+**Puncte de întrerupere care fac mai mult.** Faceți clic dreapta pe un punct de întrerupere pentru a-l face **Temporar**, astfel încât să fie eliminat după ce oprește programul, pentru a-l limita la un fir de execuție sau la un proces cu **Filtru** ori pentru a-l pune să aștepte alt punct de întrerupere cu **Așteaptă**. Dați punctelor de întrerupere **Etichete** pentru a le grupa în fereastra **Puncte de întrerupere**. Caseta de selectare a unui grup activează sau dezactivează toate punctele lui de întrerupere. **Exportă punctele de întrerupere** și **Importă puncte de întrerupere** le salvează într-un fișier și le citesc înapoi. Nu am încercat **Filtru** și **Așteaptă**.
 
-**Deplasați-vă prin program.** **Forțare rulare până la cursor** merge la linia cursorului și ignoră punctele de întrerupere de pe drum. **Afișați instrucțiunea următoare** revine la instrucțiunea care rulează în continuare, după ce ați privit alt cod. Bara de instrumente **Depanare** listează firele de execuție și cadrele stivei cât timp programul este în pauză. Am încercat numai prima dintre acestea trei.
+**Deplasați-vă prin program.** **Forțează rularea până la cursor** merge la linia cursorului și ignoră punctele de întrerupere de pe drum. **Afișează instrucțiunea următoare** revine la instrucțiunea care rulează în continuare, după ce ați privit alt cod. Bara de instrumente **Depanare** listează firele de execuție și cadrele stivei cât timp programul este în pauză. Am încercat numai prima dintre acestea trei.
 
-**O a doua instanță.** **Depanare > Pornire instanță nouă** din meniul contextual al unui proiect îl pornește încă o dată, alături de programele pe care le depanați deja.
+**O a doua instanță.** **Depanare > Pornește o instanță nouă** din meniul contextual al unui proiect îl pornește încă o dată, alături de programele pe care le depanați deja.
 
 **Generatoare de surse.** Un proiect de generator sau de analizor care are un profil de lansare `DebugRoslynComponent` pornește cu F5, iar punctele de întrerupere din el sunt atinse. Nu am încercat acest lucru.
 
 **Puncte de întrerupere și execuție pas cu pas.** Un punct de întrerupere de funcție oprește programul într-o metodă, după numele ei: **Depanare > Punct de întrerupere de funcție nou**. Un punct de instantaneu înregistrează variabilele fără să oprească programul, în fereastra **Instantanee**. **Depanare > Pas în apelul specificat** listează apelurile de pe linie, iar dumneavoastră alegeți în care să intrați. **Run to Click** arată o săgeată lângă o linie cât timp programul este în pauză, iar un clic rulează programul până la ea. Opțiunea care ține suspendate celelalte fire de execuție în timpul execuției pas cu pas nu a fost încercată.
 
-**În editor.** Cât timp programul este în pauză, valorile variabilelor apar în mici bule colorate după liniile care le folosesc: albastru-cenușiu pentru o valoare, portocaliu pentru una care s-a schimbat de la ultima oprire și verde-deschis pentru timpul necesar unui pas. O valoare care nu încape în lățimea editorului este scurtată sau omisă, așa că un editor mai lat arată mai mult. Pentru a dezactiva valorile, debifați **Afișează valorile variabilelor la sfârșitul liniilor în timpul depanării** în **Unelte > Opțiuni > Depanare**.
+**În editor.** Cât timp programul este în pauză, valorile variabilelor apar în mici bule colorate după liniile care le folosesc: albastru-cenușiu pentru o valoare, portocaliu pentru una care s-a schimbat de la ultima oprire și verde-deschis pentru timpul necesar unui pas. O valoare care nu încape în lățimea editorului este scurtată sau omisă, așa că un editor mai lat arată mai mult. Pentru a dezactiva valorile, debifați **Afișează valorile variabilelor la sfârșitul liniilor în timpul depanării** în **Instrumente > Opțiuni > Depanare**.
 
 PerfTips arată cât a durat un pas, iar o sugestie cu date poate fi fixată la linia ei. Șirurile JSON au un vizualizator care le arată ca arbore. Vizualizatoarele pentru HTML și imagini nu au fost încercate.
 
@@ -214,9 +214,9 @@ PerfTips arată cât a durat un pas, iar o sugestie cu date poate fi fixată la 
 
 **Biblioteci.** Depanatorul caută simbolurile originale ale unei biblioteci în folderele dumneavoastră de simboluri și, când activați această opțiune, pe servere de simboluri. El arată sursa originală înainte de a recurge la [decompilare](#decompiled-code). Am încercat acest lucru cu Newtonsoft.Json. Se arată și sursa încorporată într-un PDB; acest lucru nu a fost încercat.
 
-**Imagini de memorie.** **Depanare > Depanează imaginea de memorie** deschide un fișier cu o imagine de memorie, ca să îi puteți citi firele de execuție, stivele și variabilele. Imaginea trebuie să provină de pe același sistem de operare și de pe aceeași arhitectură ca IDE-ul. Am deschis o imagine pe care runtime-ul .NET a scris-o la blocarea unui program (`DOTNET_DbgEnableMiniDump=1`) și una pe care am salvat-o la un punct de întrerupere cu **Depanare > Salvare imagine memorie ca**.
+**Imagini de memorie.** **Depanare > Depanează un dump de memorie** deschide un fișier cu o imagine de memorie, ca să îi puteți citi firele de execuție, stivele și variabilele. Imaginea trebuie să provină de pe același sistem de operare și de pe aceeași arhitectură ca IDE-ul. Am deschis o imagine pe care runtime-ul .NET a scris-o la blocarea unui program (`DOTNET_DbgEnableMiniDump=1`) și una pe care am salvat-o la un punct de întrerupere cu **Depanare > Salvează dump-ul ca**.
 
-**Just My Code.** Opțiunea din **Unelte > Opțiuni > Depanare** este activată la început. Cu opțiunea dezactivată, **Pas în interior** intră [în biblioteci](#decompiled-code).
+**Just My Code.** Opțiunea din **Instrumente > Opțiuni > Depanare** este activată la început. Cu opțiunea dezactivată, **Pas în interior** intră [în biblioteci](#decompiled-code).
 
 ## Dacă un punct de întrerupere nu este atins {#if-a-breakpoint-is-not-hit}
 

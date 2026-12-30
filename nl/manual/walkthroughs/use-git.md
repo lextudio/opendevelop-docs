@@ -6,9 +6,9 @@ Bekijk wat u hebt gewijzigd, commit het en vind het terug in de geschiedenis.
 
 Dit is de rondleiding **Versies bewaren met Git** van de IDE. Daar toont **Help > Rondleidingen** dezelfde stappen en wordt aangevinkt wat u hebt gedaan.
 
-## 1. Een repository openen {#open}
+## 1. Een opslagplaats openen {#open}
 
-Open een oplossing waarvan de map een Git-repository is. Voer voor een nieuwe oplossing eerst deze opdrachten uit in het venster "Terminal":
+Open een oplossing waarvan de map een Git-opslagplaats is. Voer voor een nieuwe oplossing eerst deze opdrachten uit in het venster "Terminal":
 
 ```bash
 git init
@@ -27,7 +27,7 @@ Knop in de IDE: **Git-wijzigingen weergeven**
 
 ## 4. Committen {#commit}
 
-Stage in het venster "Git-wijzigingen" met de plusknop de bestanden die bij elkaar horen. Schrijf in een paar woorden wat u hebt gedaan en kies "Commit". Markeer deze stap daarna als voltooid.
+Stage in het venster "Git-wijzigingen" met de plusknop de bestanden die bij elkaar horen. Schrijf in een paar woorden wat u hebt gedaan en kies "Committen". Markeer deze stap daarna als voltooid.
 
 ## 5. De geschiedenis bekijken {#history}
 

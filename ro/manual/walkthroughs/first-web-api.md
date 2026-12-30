@@ -4,7 +4,7 @@
 
 Răspundeți cu JSON la cererile altor programe și depanați o cerere.
 
-Acesta este ghidul pas cu pas **Scrieți un API web** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Scrieți un API web** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Creați un API web {#create}
 

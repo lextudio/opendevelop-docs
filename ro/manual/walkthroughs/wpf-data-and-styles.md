@@ -4,7 +4,7 @@
 
 Legați controale de date, dați-le un aspect comun și afișați o listă.
 
-Acesta este ghidul pas cu pas **Afișați date într-o fereastră WPF** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Afișați date într-o fereastră WPF** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Creați un proiect WPF {#create}
 

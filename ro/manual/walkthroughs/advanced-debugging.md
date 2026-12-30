@@ -4,7 +4,7 @@
 
 Condiții, puncte de jurnalizare, excepții, fire de execuție, Hot Reload și altele.
 
-Acesta este ghidul pas cu pas **Depanare avansată** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Depanare avansată** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Pregătiți un program {#prepare}
 
@@ -34,7 +34,7 @@ Puneți cursorul pe total și apăsați Shift+F9. „Urmărire rapidă” arată
 
 F11 intră în Square, Shift+F11 iese din el, F10 trece peste un apel. Faceți clic dreapta pe o linie și alegeți „Rulează până la cursor” pentru a ajunge direct acolo sau „Setează instrucțiunea curentă” pentru a continua de acolo fără a rula liniile dintre ele.
 
-## 5. Scrieți în rezultate în loc să opriți {#log}
+## 5. Scrieți la ieșire în loc să opriți {#log}
 
 Faceți clic dreapta pe punctul de întrerupere, ștergeți condiția, alegeți „Jurnal” și introduceți acest text:
 
@@ -46,7 +46,7 @@ Apăsați F5. Programul nu se oprește, iar panoul „Ieșire” arată valorile
 
 ## 6. Opriți la excepții {#exceptions}
 
-Depanatorul se oprește la o excepție pe care nu o tratează nimeni și arată un card cu tipul și mesajul ei. Pentru a opri și la cele tratate, activați „Oprește la excepțiile tratate” în Unelte > Opțiuni > Depanare. „Alege excepțiile” stabilește care.
+Depanatorul se oprește la o excepție pe care nu o tratează nimeni și arată un card cu tipul și mesajul ei. Pentru a opri și la cele tratate, activați „Oprește la excepțiile tratate” în Instrumente > Opțiuni > Depanare. „Alege excepțiile” stabilește care.
 
 ## 7. Priviți firele de execuție și activitățile {#threads}
 
@@ -68,7 +68,7 @@ Apăsați F5. Apoi schimbați n \* n în n + n și alegeți Depanare > Aplică m
 
 ## 9. Depanați un program care rulează deja {#attach}
 
-Depanare > Atașează la proces se conectează la un program .NET care rulează, iar „Detașează” îl lasă să ruleze mai departe. Depanare > Salvare imagine memorie ca păstrează într-un fișier starea unui program în pauză, pe care „Depanează imaginea de memorie” o deschide mai târziu.
+Depanare > Atașează la proces se conectează la un program .NET care rulează, iar „Detașează” îl lasă să ruleze mai departe. „Depanare > Salvează dump-ul ca” păstrează într-un fișier starea unui program în pauză, pe care „Depanează un dump de memorie” îl deschide mai târziu.
 
 ## 10. Mergeți mai departe {#more}
 

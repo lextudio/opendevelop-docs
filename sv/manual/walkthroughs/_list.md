@@ -48,7 +48,7 @@
 | [Publicera en OpenAvalon-app](walkthroughs/publish-program.md) | Gör ett paket av ditt program som andra kan installera. |
 | [Spara versioner med Git](walkthroughs/use-git.md) | Se vad du har ändrat, committa det och hitta det igen i historiken. |
 | [Merga grenar i Git](walkthroughs/git-branches.md) | Arbeta på två grenar, merga dem och lös en konflikt. |
-| [Arbeta med GitHub](walkthroughs/use-github.md) | Öppna ett av dina repositories och skicka tillbaka en ändring. |
+| [Arbeta med GitHub](walkthroughs/use-github.md) | Öppna en av dina lagringsplatser och skicka tillbaka en ändring. |
 
 ## Verktyg och tillägg {#tools-and-extensions}
 

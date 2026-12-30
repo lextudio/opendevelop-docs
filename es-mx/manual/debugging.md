@@ -23,7 +23,7 @@ Para seguir los pasos en el IDE, use una guía paso a paso: [Aprender C#](walkth
 
 1. Haga clic en el margen a la izquierda de `total += i;`, o ponga el cursor en la línea y presione F7. Una marca roja muestra el punto de interrupción.
 2. Presione F5. El programa se inicia y se detiene antes de ejecutar esa línea.
-3. Mire el panel **Variables Locales**: `total` es 0 e `i` es 1.
+3. Mire el panel **Variables locales**: `total` es 0 e `i` es 1.
    ![El programa está detenido en el punto de interrupción y el panel muestra las variables](../../manual/images/debugging.png)
 
 4. Presione F10 para ejecutar la línea. `total` pasa a ser 1.
@@ -35,7 +35,7 @@ Para seguir los pasos en el IDE, use una guía paso a paso: [Aprender C#](walkth
 |---|---|---|
 | Iniciar en el depurador | **Depurar > Ejecutar** | F5 |
 | Iniciar sin el depurador | **Depurar > Ejecutar sin depurador** | Ctrl+F5 |
-| Poner o quitar un punto de interrupción | **Depurar > Alternar Punto de Interrupción** | F7 |
+| Poner o quitar un punto de interrupción | **Depurar > Alternar punto de interrupción** | F7 |
 | Ejecutar la línea | **Depurar > Paso a paso por procedimientos** | F10 |
 | Entrar en el método al que llama | **Depurar > Paso a paso por instrucciones** | F11 |
 | Terminar el método y detenerse en el que lo llamó | **Depurar > Paso a paso para salir** | Mayús+F11 |
@@ -62,7 +62,7 @@ Estos paneles están en el menú **Ver > Depurar**:
 
 | Panel | Muestra |
 |---|---|
-| **Variables Locales** | Las variables del método actual |
+| **Variables locales** | Las variables del método actual |
 | **Inspección** | Las expresiones que usted escribe |
 | **Pila de llamadas** | Las llamadas que condujeron a la línea actual; haga doble clic en una para ir a ella |
 | **Subprocesos** | Los subprocesos del programa |
@@ -71,7 +71,7 @@ Estos paneles están en el menú **Ver > Depurar**:
 
 ## Elegir qué inicia F5 {#choose-what-f5-starts}
 
-F5 inicia el proyecto de inicio, que se establece con **Proyecto > Establecer como Proyecto Inicial**. La lista de la barra de herramientas Depurar tiene los perfiles de su archivo `Properties/launchSettings.json`, que establecen argumentos, variables de entorno y direcciones URL. En un proyecto con varias plataformas de destino, también decide cuál se ejecuta.
+F5 inicia el proyecto de inicio, que se establece con **Proyecto > Establecer como proyecto de inicio**. La lista de la barra de herramientas Depurar tiene los perfiles de su archivo `Properties/launchSettings.json`, que establecen argumentos, variables de entorno y direcciones URL. En un proyecto con varias plataformas de destino, también decide cuál se ejecuta.
 
 Una carpeta que [abre sin una solución](projects.md#open-a-folder) se puede depurar mediante su archivo `.vscode/launch.json`. Probé una configuración `node`: el botón **Ejecutar** de la barra de herramientas inició el programa con sus `args` y se detuvo en un punto de interrupción. Esto necesita Node.js. No se probaron otros tipos de configuración.
 
@@ -117,7 +117,7 @@ La pestaña tiene un candado y **[descompilado]** después del nombre, y la bibl
 
 También puede hacer clic derecho en una biblioteca en la ventana **Módulos cargados** y elegir **Abrir código descompilado**. Consulte [Leer un ensamblado sin su código fuente](../../manual/assemblies.md).
 
-**Paso a paso por instrucciones** entra en el código de una biblioteca solo cuando **Usar 'Just My Code' al pasar por instrucciones** está desactivada en **Herramientas > Opciones > Depuración**. Está activada de forma predeterminada, y entonces **Paso a paso por instrucciones** se queda en su propio código. Con la opción desactivada, el depurador también se detiene en pequeñas funciones auxiliares de .NET; **Paso a paso para salir** lo lleva de vuelta.
+**Paso a paso por instrucciones** entra en el código de una biblioteca solo cuando **Usar 'Solo mi código' al ejecutar paso a paso** está desactivada en **Herramientas > Opciones > Depuración**. Está activada de forma predeterminada, y entonces **Paso a paso por instrucciones** se queda en su propio código. Con la opción desactivada, el depurador también se detiene en pequeñas funciones auxiliares de .NET; **Paso a paso para salir** lo lleva de vuelta.
 
 Una biblioteca grande tarda la primera vez que se usa: la biblioteca principal de .NET tardó entre 20 y 25 segundos en mi computadora, y más de dos minutos en una máquina virtual lenta. La barra de estado muestra el progreso, y **Cancelar** lo detiene. En ese caso, el código no está disponible hasta que inicie otra vez la depuración.
 
@@ -190,9 +190,9 @@ La ventana **Registros** tiene también los registros vectoriales y los de contr
 
 **Programas de consola en el terminal.** Un programa de consola que depura se ejecuta en el panel **Terminal**, donde puede escribir su entrada. El panel permanece al frente mientras depura y después de que termina el programa. Para tener la salida en la salida **Depurar**, desactive **Ejecutar los programas de consola en la ventana Terminal, que recibe su entrada** en **Herramientas > Opciones > Depuración**. Si el programa no se pudo iniciar, pasa al frente la salida **Depurar**, con el motivo. No probé un programa que no se pueda iniciar.
 
-**Cambiar un valor.** En la ventana **Variables Locales**, dé un nuevo valor a una variable local. Ahí también puede cambiar los miembros y los elementos de matriz de un valor expandido. No se probó cambiarlos en **Inspección**, en **Inspección rápida** ni en la información sobre herramientas.
+**Cambiar un valor.** En la ventana **Variables locales**, dé un nuevo valor a una variable local. Ahí también puede cambiar los miembros y los elementos de matriz de un valor expandido. No se probó cambiarlos en **Inspección**, en **Inspección rápida** ni en la información sobre herramientas.
 
-**Buscar un valor.** **Variables Locales**, **Automático** e **Inspección** tienen una barra de búsqueda que busca un nombre, un valor o un tipo, también dentro de los valores expandidos. Está oculta hasta que la necesite: presione Ctrl+F en el panel, o haga clic derecho junto a las filas y elija **Buscar** en el menú. Esc la cierra y vuelve a mostrar todos los valores. **Mostrar valores en hexadecimal**, en el menú contextual de un valor, cambia cómo se muestran todos los números.
+**Buscar un valor.** **Variables locales**, **Automático** e **Inspección** tienen una barra de búsqueda que busca un nombre, un valor o un tipo, también dentro de los valores expandidos. Está oculta hasta que la necesite: presione Ctrl+F en el panel, o haga clic derecho junto a las filas y elija **Buscar** en el menú. Esc la cierra y vuelve a mostrar todos los valores. **Mostrar valores en hexadecimal**, en el menú contextual de un valor, cambia cómo se muestran todos los números.
 
 **Colecciones.** El visualizador de una lista o una matriz muestra una fila por cada elemento y una columna por cada uno de sus miembros. Puede filtrar y ordenar las filas y exportarlas a un archivo CSV. No lo probé.
 

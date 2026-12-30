@@ -56,15 +56,15 @@ features:
   - title: SharpDevelopista
     details: Sama työympäristö, tuotuna nykyiselle .NETille ja kolmeen järjestelmään.
     link: /fi/features/sharpdevelop
-  - title: Lisäosat
-    details: Kirjoita omia lisäosia dokumentoidulla ohjelmointirajapinnalla ja asenna lisää Lisäosien hallinnasta.
+  - title: Apuohjelmat
+    details: Kirjoita omia apuohjelmia dokumentoidulla ohjelmointirajapinnalla ja asenna lisää Apuohjelmien hallinnasta.
     link: /extensibility/
 ---
 
 ## Dokumentaatio {#documentation}
 
 - [Käyttöohje](manual/README.md): asenna IDE ja sitten muokkaa ja koosta ohjelmiasi ja korjaa niiden virheet.
-- [Laajennettavuus](../extensibility/README.md): oppaita, esimerkkejä ja rajapintaviite lisäosien kirjoittamiseen.
+- [Laajennettavuus](../extensibility/README.md): oppaita, esimerkkejä ja rajapintaviite apuohjelmien kirjoittamiseen.
 - [OpenAvalon](/openavalon/): tutustu avoimen lähdekoodin käyttöliittymäkehykseen, johon OpenDevelop perustuu.
 - [Käyttöliittymäkehys](../ui-framework/README.md): oppaita WPF- ja Windows Forms -ohjelmille.
 - [DevFlow](../devflow/README.md): anna komentosarjan tarkastella käynnissä olevaa työpöytäsovellusta ja käyttää sitä testausta varten.

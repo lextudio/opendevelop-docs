@@ -8,7 +8,7 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Avaa projekti, joka si
 
 ## Avaa ratkaisu {#open-a-solution}
 
-Valitse **Tiedosto > Avaa > Projekti / Ratkaisu** (Ctrl+Vaihto+O) ja sitten ratkaisutiedosto (`.sln` tai `.slnx`) tai projektitiedosto. Projektitiedosto avautuu omaan ratkaisuunsa. Uuden projektin luominen kuvataan sivulla [Ensimmäinen projektisi](first-project.md).
+Valitse **Tiedosto > Avaa > Projekti/ratkaisu** (Ctrl+Vaihto+O) ja sitten ratkaisutiedosto (`.sln` tai `.slnx`) tai projektitiedosto. Projektitiedosto avautuu omaan ratkaisuunsa. Uuden projektin luominen kuvataan sivulla [Ensimmäinen projektisi](first-project.md).
 
 ## Projektien on oltava SDK-tyylisiä {#sdk-style}
 
@@ -25,7 +25,7 @@ Vanhassa projektitiedostossa on `ToolsVersion`, se tuo itse tiedostoja, kuten `M
 
 En ole kokeillut työkalua.
 
-C++-projektit (`.vcxproj`) ovat poikkeus. Ne tarvitsevat lisäosan ja toimivat vain Windowsissa: katso [C++-projektit](../../manual/cpp-projects.md).
+C++-projektit (`.vcxproj`) ovat poikkeus. Ne tarvitsevat apuohjelman ja toimivat vain Windowsissa: katso [C++-projektit](../../manual/cpp-projects.md).
 
 ## Avaa kansio {#open-a-folder}
 
@@ -41,7 +41,7 @@ Tiedosto ei tarvitse direktiiviä: myös `.cs`-tiedosto, jossa on ylätason laus
 
 | Mitä haluat tehdä | Komento |
 |---|---|
-| Tee tiedoston virheenkorjaus keskeytyskohtien avulla | F5 tai editorin pikavalikon **Virheenkorjaa tiedostopohjainen sovellus** |
+| Tee tiedoston virheenkorjaus keskeytyskohtien avulla | F5 tai editorin pikavalikon **Suorita tiedostopohjainen sovellus virheenkorjaimessa** |
 | Suorita se **Terminaali**-paneelissa | Ctrl+F5 tai editorin pikavalikon **Suorita tiedostopohjainen sovellus** |
 
 Nämä kaksi pikavalikon komentoa toimivat myös ilman avointa kansiota tai ratkaisun ollessa avoinna. Kun ratkaisu on avoinna, F5 käynnistää ratkaisun.
@@ -97,7 +97,7 @@ Valitse tiedosto **Projektit**-paneelissa. **Ominaisuudet**-paneelissa on nämä
 
 - **Koontitoiminto** kertoo, mitä koonti tekee tiedostolle, esimerkiksi `Compile`, `Content`, `Resource` tai `None`. Luettelossa ovat projektin toiminnot.
 - **Kopioi tulostekansioon** kertoo, kopioidaanko tiedosto ohjelman viereen.
-- **Mukautettu työkalu** ja **Mukautetun työkalun nimiavaruus** nimeävät työkalun, joka tekee tiedostosta koodia, kuten [tekstimalleissa](../../manual/text-templates.md).
+- **Mukautettu työkalu** ja **Mukautetun työkalun nimitila** nimeävät työkalun, joka tekee tiedostosta koodia, kuten [tekstimalleissa](../../manual/text-templates.md).
 
 Muutos kirjoitetaan projektitiedostoon heti. Tämä ei koske C++-projekteja. En ole vielä kokeillut tätä.
 
@@ -119,7 +119,7 @@ Kokeilin tätä luokilla, tietueilla, luetteloinneilla ja rajapinnoilla version 
 
 Napsauta tiedostoa tai kansiota **Projektit**-paneelissa hiiren kakkospainikkeella ja valitse **Poista**. Ensimmäisellä kerralla OpenDevelop kysyy myös, mihin poistetut tiedostot menevät: **Siirrä roskakoriin** tai **Poista pysyvästi**. **Peruuta** ei poista mitään, ja kysymys esitetään seuraavalla kerralla uudelleen. macOS:ssä ja Linuxissa roskakori on järjestelmän oma roskakori.
 
-OpenDevelop muistaa vastauksesi. Voit muuttaa sitä asetuksella **Käytä roskakoria tiedostoja poistettaessa** kohdassa **Työkalut > Asetukset > Yleiset > Lataa / Tallenna**. Jos roskakori ei ota tiedostoa vastaan, tiedosto pysyy paikallaan.
+OpenDevelop muistaa vastauksesi. Voit muuttaa sitä asetuksella **Käytä roskakoria tiedostoja poistettaessa** kohdassa **Työkalut > Asetukset > Yleiset > Lataus/tallennus**. Jos roskakori ei ota tiedostoa vastaan, tiedosto pysyy paikallaan.
 
 Kansionäkymässä **Nimeä uudelleen** ja **Poista** toimivat tiedostoille. Kansion valikossa niitä ei ole.
 
@@ -149,7 +149,7 @@ F5 aloittaa virheenkorjauksen jokaiselle projektille, jonka asetuksena on **Käy
 
 Kokeilin näppäintä F5 ja komentoa **Pysäytä** kahdella konsoliprojektilla macOS:ssä Apple-sirulla sekä näppäimiä F5 ja Ctrl+F5 Windowsissa, kun tiedosto tai ratkaisu oli valittuna, version 6.0.0 testiversioilla. En kokeillut komentoa **Käynnistä uudelleen**, verkkosivuja enkä Android-sovelluksia.
 
-Saman valikon komennot **Aja projekti** ja **Suorita projekti ilman debuggeria** käynnistävät yhden projektin riippumatta siitä, mikä on käynnistysprojekti.
+Saman valikon komennot **Suorita projekti** ja **Suorita projekti ilman virheenkorjausta** käynnistävät yhden projektin riippumatta siitä, mikä on käynnistysprojekti.
 
 ## Dockerfile ja Containerfile {#dockerfile-and-containerfile}
 
@@ -170,7 +170,7 @@ Napsauta projektia hiiren kakkospainikkeella ja valitse **Muokkaa projektitiedos
 Napsauta projektia tai tiedostoa hiiren kakkospainikkeella, niin saat nämä komennot:
 
 - **Avaa kansio Resurssienhallinnassa** näyttää kansion tiedostonhallinnassasi.
-- **Avaa projektin tulostekansio** näyttää, mihin koonti kirjoittaa ohjelman.
+- **Avaa tulostekansio** näyttää, mihin koonti kirjoittaa ohjelman.
 - **Avaa terminaalissa** käynnistää terminaalin kyseisessä kansiossa.
 
 Kaksi ensimmäistä komentoa käyttävät järjestelmäsi tiedostonhallintaa. En ole kokeillut niitä macOS:ssä enkä Linuxissa.

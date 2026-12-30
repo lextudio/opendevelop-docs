@@ -81,11 +81,11 @@ La primera línea de Program.fs pasa a ser:
 open Shapes
 ```
 
-F# compila los archivos en el orden del panel "Proyectos", así que Shapes.fs tiene que estar encima de Program.fs. "Mover Arriba" y "Mover Abajo", en el menú contextual de un archivo, cambian el orden. Después marque este paso como hecho.
+F# compila los archivos en el orden del panel "Proyectos", así que Shapes.fs tiene que estar encima de Program.fs. "Mover arriba" y "Mover abajo", en el menú contextual de un archivo, cambian el orden. Después marque este paso como hecho.
 
 ## 8. Detenerse en un punto de interrupción {#breakpoint}
 
-Haga clic en el margen a la izquierda de la línea con \| Circle radius para poner un punto de interrupción y presione F5. Cuando el programa se detenga, señale radius o mire en el panel "Variables Locales" (Ver > Depurar > Variables Locales). F10 pasa a la línea siguiente y F5 continúa.
+Haga clic en el margen a la izquierda de la línea con \| Circle radius para poner un punto de interrupción y presione F5. Cuando el programa se detenga, señale radius o mire en el panel "Variables locales" (Ver > Depurar > Variables locales). F10 pasa a la línea siguiente y F5 continúa.
 
 ## 9. Seguir aprendiendo {#more}
 

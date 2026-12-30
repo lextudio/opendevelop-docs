@@ -26,7 +26,7 @@ Paina F5. Toinen OpenDevelop käynnistyy apuohjelmasi ja omien asetustensa kanss
 
 Painike IDE:ssä: **Aloita virheenkorjaus**
 
-## 5. Virheenkorjaa apuohjelma {#breakpoint}
+## 5. Tutki apuohjelmaa virheenkorjaimella {#breakpoint}
 
 Aseta keskeytyskohta napsauttamalla marginaalia sen rivin vasemmalla puolella, joka alkaa "string document", ja valitse komentosi uudelleen toisessa OpenDevelopissa. Ensimmäinen näyttää, mihin se pysähtyi.
 

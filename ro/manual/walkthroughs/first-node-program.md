@@ -4,7 +4,7 @@
 
 Creați, rulați și depanați un program pentru Node.js. Node.js trebuie să fie instalat.
 
-Acesta este ghidul pas cu pas **Scrieți un program în TypeScript** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Scrieți un program în TypeScript** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Creează un program {#create}
 

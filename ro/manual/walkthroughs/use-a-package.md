@@ -4,7 +4,7 @@
 
 Găsiți o bibliotecă scrisă de alții, adăugați-o la program și folosiți-o.
 
-Acesta este ghidul pas cu pas **Folosiți un pachet NuGet** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
+Acesta este ghidul pas cu pas **Folosiți un pachet NuGet** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți.
 
 ## 1. Creează un program {#create}
 
@@ -12,13 +12,13 @@ Alegeți „Fișier > Nou > Soluție”. În fereastră, alegeți „Console App
 
 ## 2. Adăugați un pachet {#add}
 
-Căutați Humanizer.Core în fila „Disponibile” și selectați rândul „Humanizer Locale (en)”. Partea dreaptă arată ID-ul Humanizer.Core, cine a scris pachetul și licența lui. Alegeți „Adăugare” pe rând.
+Căutați Humanizer.Core în fila „Disponibile” și selectați rândul „Humanizer Locale (en)”. Partea dreaptă arată ID-ul Humanizer.Core, cine a scris pachetul și licența lui. Alegeți „Adaugă” pe rând.
 
 Buton în IDE: **Gestionează pachetele**
 
 ## 3. Vedeți ce s-a schimbat {#look}
 
-Faceți clic dreapta pe proiect și alegeți „Editați fișierul de proiect”. O linie cu PackageReference indică pachetul și versiunea lui. Toți cei care compilează proiectul primesc același pachet.
+Faceți clic dreapta pe proiect și alegeți „Editează fișierul de proiect”. O linie cu PackageReference indică pachetul și versiunea lui. Toți cei care compilează proiectul primesc același pachet.
 
 Apoi marcați acest pas ca terminat.
 

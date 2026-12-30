@@ -34,11 +34,11 @@ Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Naucz się C#](walkt
 | Aby to zrobić | Polecenie | Skrót |
 |---|---|---|
 | Uruchomić w debugerze | **Debugowanie > Uruchom** | F5 |
-| Uruchomić bez debugera | **Debugowanie > Uruchom bez debuggera** | Ctrl+F5 |
+| Uruchomić bez debugera | **Debugowanie > Uruchom bez debugera** | Ctrl+F5 |
 | Ustawić lub usunąć punkt przerwania | **Debugowanie > Przełącz punkt przerwania** | F7 |
-| Wykonać wiersz | **Debugowanie > Krok ponad** | F10 |
-| Wejść do wywoływanej metody | **Debugowanie > Krok do** | F11 |
-| Dokończyć metodę i zatrzymać się w metodzie wywołującej | **Debugowanie > Krok poza** | Shift+F11 |
+| Wykonać wiersz | **Debugowanie > Przekrocz** | F10 |
+| Wejść do wywoływanej metody | **Debugowanie > Wkrocz** | F11 |
+| Dokończyć metodę i zatrzymać się w metodzie wywołującej | **Debugowanie > Wyjdź** | Shift+F11 |
 | Wykonać program do następnego punktu przerwania | **Debugowanie > Kontynuuj debugowanie** | F5 |
 | Zatrzymać działający program w bieżącym miejscu | **Debugowanie > Przerwij** | |
 | Zakończyć program | **Debugowanie > Zatrzymaj proces** | Shift+F5 |
@@ -71,7 +71,7 @@ Te panele znajdują się w menu **Widok > Debugowanie**:
 
 ## Wybór tego, co uruchamia F5 {#choose-what-f5-starts}
 
-F5 uruchamia projekt startowy, który ustawia się poleceniem **Projekt > Ustaw jako Początkowy Projekt**. Lista na pasku narzędzi debugowania zawiera profile z pliku `Properties/launchSettings.json` tego projektu, które określają argumenty, zmienne środowiskowe i adresy URL. W projekcie przeznaczonym dla kilku platform lista decyduje także o tym, która z nich jest uruchamiana.
+F5 uruchamia projekt startowy, który ustawia się poleceniem **Projekt > Ustaw jako projekt startowy**. Lista na pasku narzędzi debugowania zawiera profile z pliku `Properties/launchSettings.json` tego projektu, które określają argumenty, zmienne środowiskowe i adresy URL. W projekcie przeznaczonym dla kilku platform lista decyduje także o tym, która z nich jest uruchamiana.
 
 Folder, który [otwierasz bez rozwiązania](projects.md#open-a-folder), można debugować za pomocą jego pliku `.vscode/launch.json`. Wypróbowano jedną konfigurację `node`: przycisk **Uruchom** na pasku narzędzi uruchomił program z jego argumentami `args`, a program zatrzymał się w punkcie przerwania. Wymaga to Node.js. Innych typów konfiguracji nie wypróbowano.
 
@@ -117,7 +117,7 @@ Karta ma kłódkę i napis **[zdekompilowane]** po nazwie, a biblioteka pojawia 
 
 Możesz także kliknąć bibliotekę prawym przyciskiem myszy w oknie **Załadowane moduły** i wybrać polecenie **Otwórz zdekompilowany kod**. Zobacz stronę [Czytanie zestawu bez kodu źródłowego](../../manual/assemblies.md).
 
-Polecenie **Krok do** wchodzi do kodu biblioteki tylko wtedy, gdy opcja **Używaj funkcji "Tylko mój kod" podczas krokowania** na stronie **Narzędzia > Opcje > Debugowanie** jest wyłączona. Domyślnie jest włączona i wtedy polecenie **Krok do** pozostaje w Twoim kodzie. Gdy opcja jest wyłączona, debuger zatrzymuje się także w małych metodach pomocniczych .NET; polecenie **Krok poza** pozwala z nich wrócić.
+Polecenie **Wkrocz** wchodzi do kodu biblioteki tylko wtedy, gdy opcja **Używaj funkcji "Tylko mój kod" podczas krokowania** na stronie **Narzędzia > Opcje > Debugowanie** jest wyłączona. Domyślnie jest włączona i wtedy polecenie **Wkrocz** pozostaje w Twoim kodzie. Gdy opcja jest wyłączona, debuger zatrzymuje się także w małych metodach pomocniczych .NET; polecenie **Wyjdź** pozwala z nich wrócić.
 
 Duża biblioteka wymaga czasu przy pierwszym użyciu: podstawowa biblioteka .NET potrzebowała od 20 do 25 sekund na komputerze użytym do testów i ponad dwóch minut na wolnej maszynie wirtualnej. Pasek stanu pokazuje postęp, a przycisk **Anuluj** przerywa pracę. Kod nie jest wtedy dostępny do czasu ponownego rozpoczęcia debugowania.
 
@@ -136,7 +136,7 @@ W systemie Windows x64 jedna sesja debugowania może obejmować program C# i wyw
 2. Otwórz opcje projektu C# poleceniem **Projekt > Opcje projektu**. Na stronie **Debugowanie** zaznacz opcję **Debuguj także kod natywny (C++, w systemie Windows x64)**. Domyślnie jest wyłączona.
 3. Ustaw punkty przerwania w plikach `.cs` i `.cpp` i naciśnij F5.
 
-Okno **Stos wywołań** pokazuje wtedy wywołania obu języków na jednej liście. Zmienne lokalne i parametry funkcji C++ są pokazywane wraz ze swoimi strukturami, a polecenia **Krok do**, **Krok ponad** i **Krok poza** przechodzą z C# do C++ i z powrotem.
+Okno **Stos wywołań** pokazuje wtedy wywołania obu języków na jednej liście. Zmienne lokalne i parametry funkcji C++ są pokazywane wraz ze swoimi strukturami, a polecenia **Wkrocz**, **Przekrocz** i **Wyjdź** przechodzą z C# do C++ i z powrotem.
 
 Ta opcja to właściwość `EnableUnmanagedDebugging` projektu. Aby włączyć ją tylko dla jednego profilu uruchamiania, wpisz w pliku `Properties/launchSettings.json`:
 
@@ -216,7 +216,7 @@ PerfTips pokazują, ile trwał krok, a etykietkę danych można przypiąć do je
 
 **Zrzuty pamięci.** Polecenie **Debugowanie > Debuguj zrzut pamięci** otwiera plik zrzutu, dzięki czemu możesz odczytać jego wątki, stosy i zmienne. Zrzut musi pochodzić z tego samego systemu operacyjnego i tej samej architektury co środowisko IDE. Otwarto zrzut, który środowisko uruchomieniowe .NET zapisało po awarii programu (`DOTNET_DbgEnableMiniDump=1`), i zrzut zapisany w punkcie przerwania poleceniem **Debugowanie > Zapisz zrzut jako**.
 
-**Tylko mój kod.** Opcja na stronie **Narzędzia > Opcje > Debugowanie** jest początkowo włączona. Gdy jest wyłączona, polecenie **Krok do** wchodzi [do bibliotek](#decompiled-code).
+**Tylko mój kod.** Opcja na stronie **Narzędzia > Opcje > Debugowanie** jest początkowo włączona. Gdy jest wyłączona, polecenie **Wkrocz** wchodzi [do bibliotek](#decompiled-code).
 
 ## Jeśli program nie zatrzymuje się w punkcie przerwania {#if-a-breakpoint-is-not-hit}
 

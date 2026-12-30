@@ -24,7 +24,7 @@ Następnie oznacz ten krok jako wykonany.
 
 ## 3. Przetestuj pakiet {#test}
 
-Otwórz Narzędzia > Menedżer Dodatków, wybierz „Zainstaluj z archiwum” i wskaż plik. Uruchom ponownie OpenDevelop i wypróbuj dodatek tak, jak zrobią to Twoi użytkownicy.
+Otwórz Narzędzia > Menedżer dodatków, wybierz „Zainstaluj z archiwum” i wskaż plik. Uruchom ponownie OpenDevelop i wypróbuj dodatek tak, jak zrobią to Twoi użytkownicy.
 
 Następnie oznacz ten krok jako wykonany.
 
@@ -42,7 +42,7 @@ Następnie oznacz ten krok jako wykonany.
 
 ## 5. Powiedz innym, jak go zainstalować {#users}
 
-Użytkownicy wpisują Twoje repozytorium w postaci owner/name w Narzędzia > Opcje > Dodatki > Zaufane repozytoria. Menedżer Dodatków zaproponuje wtedy Twój dodatek i jego aktualizacje. Dodatek ma wszystkie uprawnienia użytkownika, więc napisz, kim jesteś.
+Użytkownicy wpisują Twoje repozytorium w postaci owner/name w Narzędzia > Opcje > Dodatki > Zaufane repozytoria. Menedżer dodatków zaproponuje wtedy Twój dodatek i jego aktualizacje. Dodatek ma wszystkie uprawnienia użytkownika, więc napisz, kim jesteś.
 
 Następnie oznacz ten krok jako wykonany.
 

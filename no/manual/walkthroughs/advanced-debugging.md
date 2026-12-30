@@ -32,9 +32,9 @@ Sett markøren på total og trykk på Skift+F9. "Hurtigovervåking" viser verdie
 
 ## 4. Gå dit du vil {#step}
 
-F11 går inn i Square, Skift+F11 går ut igjen, F10 går over et kall. Høyreklikk på en linje og velg "Kjør til markør" for å komme dit med en gang, eller "Sett som aktiv linje" for å fortsette derfra uten å kjøre linjene imellom.
+F11 går inn i Square, Skift+F11 går ut igjen, F10 går over et kall. Høyreklikk på en linje og velg "Kjør til markør" for å komme dit med en gang, eller "Sett som gjeldende setning" for å fortsette derfra uten å kjøre linjene imellom.
 
-## 5. Skriv til resultatet i stedet for å stoppe {#log}
+## 5. Skriv til utdataene i stedet for å stoppe {#log}
 
 Høyreklikk på stoppunktet, fjern betingelsen, velg "Logg" og skriv inn denne teksten:
 
@@ -42,7 +42,7 @@ Høyreklikk på stoppunktet, fjern betingelsen, velg "Logg" og skriv inn denne t
 {i}: {total}
 ```
 
-Trykk på F5. Programmet stopper ikke, og panelet "Resultat" viser verdiene for hver runde.
+Trykk på F5. Programmet stopper ikke, og panelet "Utdata" viser verdiene for hver runde.
 
 ## 6. Stopp ved unntak {#exceptions}
 
@@ -50,7 +50,7 @@ Feilsøkeren stopper ved et unntak som ingen håndterer, og viser et kort med ty
 
 ## 7. Se på tråder og oppgaver {#threads}
 
-Mens et program er satt på pause, har Vis > Feilsøking paneler for dette: "Parallelle stabler" tegner kallene i alle tråder i ett bilde, "Oppgaver" viser asynkront arbeid som ikke er ferdig, og "Tråder" lar deg bytte til en tråd eller fryse den.
+Mens et program er satt på pause, har Vis > Feilsøking paneler for dette: "Parallelle stakker" tegner kallene i alle tråder i ett bilde, "Oppgaver" viser asynkront arbeid som ikke er ferdig, og "Tråder" lar deg bytte til en tråd eller fryse den.
 
 ## 8. Endre kode mens den kjører {#hot-reload}
 

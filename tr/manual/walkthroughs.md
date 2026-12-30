@@ -4,7 +4,7 @@ description: 'OpenDevelop''u adım adım öğrenin: C#, masaüstü, web ve mobil
 
 # Adım adım kılavuzlar
 
-Adım adım kılavuz, birkaç adımdan oluşan bir kılavuzdur. Burada okuyabilir veya OpenDevelop 6.0.0'da izleyebilirsiniz: **Yardım > Adım adım kılavuzlar** komutu hepsinin bulunduğu bir panel açar.
+Adım adım kılavuz, birkaç adımdan oluşan bir kılavuzdur. Burada okuyabilir veya OpenDevelop 6.0.0'da izleyebilirsiniz: **Yardım > Adım Adım Kılavuzlar** komutu hepsinin bulunduğu bir panel açar.
 
 <!--@include: ./walkthroughs/_list.md-->
 

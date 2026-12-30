@@ -4,7 +4,7 @@
 
 Başka bir düzenleyicide yaptığınız çözümü veya klasörü açın, ardından derleyip çalıştırın.
 
-Bu, IDE’deki **Var olan bir projenizi açın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
+Bu, IDE’deki **Var olan bir projenizi açın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler. Web sürümünde yoktur.
 
 ## 1. Projeyi açın {#open}
 
@@ -22,7 +22,7 @@ F8 tuşuna basın. Bir sorun varsa "Hata Listesi" panelinde görünür; ilgili y
 
 ## 4. Çalıştırın {#run}
 
-Çözümde birkaç program varsa "Projeler" panelinde başlatılacak olana sağ tıklayın ve "Başlangıç Projesi olarak Ata" seçeneğini belirleyin. Sonra F5 tuşuna basın.
+Çözümde birkaç program varsa "Projeler" panelinde başlatılacak olana sağ tıklayın ve "Başlangıç Projesi Olarak Ata" seçeneğini belirleyin. Sonra F5 tuşuna basın.
 
 IDE’deki düğme: **Hata ayıklamayı başlat**
 

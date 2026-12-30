@@ -4,7 +4,7 @@
 
 Depolarınızdan birini açın ve bir değişikliği geri gönderin.
 
-Bu, IDE’deki **GitHub ile çalışın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
+Bu, IDE’deki **GitHub ile çalışın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
 
 ## 1. Oturum açın {#sign-in}
 
@@ -16,7 +16,7 @@ IDE’deki düğme: **Oturum aç**
 
 Depolarınızdan birini seçin veya owner/name girin. OpenDevelop depoyu klonlar ve çözümünü açar.
 
-IDE’deki düğme: **GitHub deposu aç**
+IDE’deki düğme: **GitHub Deposu Aç**
 
 ## 3. Bir değişikliği commit edin {#commit}
 

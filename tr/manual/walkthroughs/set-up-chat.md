@@ -4,7 +4,7 @@
 
 Codex, Claude Code veya OpenCode'u "Sohbet" penceresine bağlayın.
 
-Bu, IDE’deki **Sohbeti ayarlayın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
+Bu, IDE’deki **Sohbeti ayarlayın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
 
 ## 1. Bir komut satırı aracı yükleyin {#install}
 
@@ -52,7 +52,7 @@ Bir çözüm açın, "Bu proje ne yapıyor?" gibi bir soru girin ve Ctrl+Enter t
 
 ## 5. Kodunuzu tamamlamasını isteyin {#complete}
 
-Bir düzenleyicide öneri istemek için Alt+\\ tuşlarına, kabul etmek için Tab tuşuna basın. Bunun ajanı ve modeli "Araçlar > Seçenekler > Metin Düzenleyici > Yapay Zekâ Tamamlama" altındadır.
+Bir düzenleyicide öneri istemek için Alt+\\ tuşlarına, kabul etmek için Tab tuşuna basın. Bunun ajanı ve modeli "Araçlar > Seçenekler > Metin Düzenleyicisi > Yapay Zekâ Tamamlama" altındadır.
 
 ## Daha fazla bilgi {#read-more}
 

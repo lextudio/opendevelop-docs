@@ -25,7 +25,7 @@ Poniższe strony są pogrupowane według potrzeb: samouczki uczą przez działan
 - [Umieszczanie wersji przeglądarkowej na własnym serwerze](../../manual/web-server.md): udostępniaj ją pod własnym adresem.
 - [Czcionki, kolory i motywy](../../manual/appearance.md): motyw środowiska IDE, czcionka edytora i kolory kodu.
 - [Okna, panele i układy](../../manual/windows.md): pokazuj i ukrywaj panele, zapisuj i stosuj układy i sprawdź, gdzie są przechowywane.
-- [Dodatki](../../manual/addins.md): instaluj, aktualizuj i usuwaj dodatki w oknie Menedżer Dodatków.
+- [Dodatki](../../manual/addins.md): instaluj, aktualizuj i usuwaj dodatki w oknie Menedżer dodatków.
 - [Dodatki opcjonalne (wersja zapoznawcza)](../../manual/extra-addins.md): dodatki z repozytorium opendevelop-addins.
 - [HTML IntelliSense](../../manual/html-intellisense.md): zainstaluj serwer języka dla plików HTML.
 - [Wyróżnianie i uzupełnianie plików Dockerfile](../../manual/dockerfile.md): koloruj pliki Dockerfile i zainstaluj ich serwer języka.
@@ -97,6 +97,6 @@ Pytania, pomysły i zgłoszenia błędów są mile widziane jako [zgłoszenia w 
 
 ## Konwencje {#conventions}
 
-**Buduj > Buduj Rozwiązanie** oznacza: otwórz menu **Buduj** i wybierz polecenie **Buduj Rozwiązanie**. **Narzędzia > Opcje** otwiera okno opcji; następne nazwy to kategoria i strona w tym oknie.
+**Buduj > Buduj rozwiązanie** oznacza: otwórz menu **Buduj** i wybierz polecenie **Buduj rozwiązanie**. **Narzędzia > Opcje** otwiera okno opcji; następne nazwy to kategoria i strona w tym oknie.
 
 Skróty są podane dla systemów Windows i Linux. W systemie macOS zamiast Ctrl działa klawisz Command, więc Ctrl+S to także Command+S. Niektóre skróty macOS zachowuje dla siebie. Każdy skrót możesz zmienić na stronie **Narzędzia > Opcje > Ogólne > Klawiatura**.

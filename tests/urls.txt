@@ -95,7 +95,7 @@
 /cs/manual/start-page#the-help-menu
 /cs/manual/start-page#the-start-page
 /cs/manual/start-page#the-web-submenu
-/cs/manual/start-page#uvítací-stránka-a-nabídka-nápověda
+/cs/manual/start-page#úvodní-stránka-a-nabídka-nápověda
 /cs/manual/troubleshooting
 /cs/manual/troubleshooting#a-breakpoint-is-never-hit
 /cs/manual/troubleshooting#known-problems-in-60-rc2
@@ -7622,7 +7622,7 @@
 /ro/manual/start-page#not-tried
 /ro/manual/start-page#open-a-recent-solution
 /ro/manual/start-page#open-the-page-again
-/ro/manual/start-page#pagina-de-start-și-meniul-asistență
+/ro/manual/start-page#pagina-de-start-și-meniul-ajutor
 /ro/manual/start-page#the-about-window
 /ro/manual/start-page#the-help-menu
 /ro/manual/start-page#the-start-page

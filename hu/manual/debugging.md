@@ -33,18 +33,18 @@ Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [C# tan
 
 | Művelet | Parancs | Billentyűparancs |
 |---|---|---|
-| Indítás a hibakeresőben | **Nyomkövetés > Futtatás** | F5 |
-| Indítás a hibakereső nélkül | **Nyomkövetés > Futtatás Nyomkövetés nélkül** | Ctrl+F5 |
-| Töréspont beállítása vagy eltávolítása | **Nyomkövetés > Töréspont átváltása** | F7 |
-| A sor futtatása | **Nyomkövetés > Átlép** | F10 |
-| Belépés a sorban hívott metódusba | **Nyomkövetés > Belép** | F11 |
-| A metódus befejezése és megállás a hívójában | **Nyomkövetés > Kilép** | Shift+F11 |
-| Futtatás a következő töréspontig | **Nyomkövetés > Nyomkövetés folytatása** | F5 |
-| A futó program megállítása ott, ahol éppen tart | **Nyomkövetés > Megszakítás** | |
-| A program befejezése | **Nyomkövetés > Folyamat leállítása** | Shift+F5 |
-| A hibakeresés befejezése, miközben a program tovább fut | **Nyomkövetés > Leválasztás** | |
+| Indítás a hibakeresőben | **Hibakeresés > Futtatás** | F5 |
+| Indítás a hibakereső nélkül | **Hibakeresés > Futtatás hibakereső nélkül** | Ctrl+F5 |
+| Töréspont beállítása vagy eltávolítása | **Hibakeresés > Töréspont elhelyezése/törlése** | F7 |
+| A sor futtatása | **Hibakeresés > Átlépés** | F10 |
+| Belépés a sorban hívott metódusba | **Hibakeresés > Belépés** | F11 |
+| A metódus befejezése és megállás a hívójában | **Hibakeresés > Kilépés** | Shift+F11 |
+| Futtatás a következő töréspontig | **Hibakeresés > Hibakeresés folytatása** | F5 |
+| A futó program megállítása ott, ahol éppen tart | **Hibakeresés > Megszakítás** | |
+| A program befejezése | **Hibakeresés > Folyamat leállítása** | Shift+F5 |
+| A hibakeresés befejezése, miközben a program tovább fut | **Hibakeresés > Leválasztás** | |
 
-Amíg a program áll, a szerkesztő helyi menüjében a **Futtatás a kurzorig** és a **Jelenlegi utasítás beállítása** parancs is megtalálható.
+Amíg a program áll, a szerkesztő helyi menüjében a **Futtatás a kurzorig** és az **Aktuális utasítás beállítása** parancs is megtalálható.
 
 ## Többet tudó töréspontok {#breakpoints-that-do-more}
 
@@ -58,43 +58,43 @@ A **Töréspontok** panel felsorolja az összes töréspontot. Itt letilthat egy
 
 ## A program vizsgálata {#look-at-the-program}
 
-Ezek a panelek a **Nézet > Nyomkövetés** menüben találhatók:
+Ezek a panelek a **Nézet > Hibakeresés** menüben találhatók:
 
 | Panel | Tartalom |
 |---|---|
 | **Helyi változók** | Az aktuális metódus változói |
 | **Figyelő** | Az Ön által megadott kifejezések |
-| **Hívásverem** | Az aktuális sorhoz vezető hívások; duplán kattintva egy hívásra odaugorhat |
+| **Hívási verem** | Az aktuális sorhoz vezető hívások; duplán kattintva egy hívásra odaugorhat |
 | **Szálak** | A program szálai |
 | **Konzol** | Kiértékeli a beírt kifejezést |
 | **Betöltött modulok** | A betöltött szerelvények |
 
 ## Mit indítson az F5 {#choose-what-f5-starts}
 
-Az F5 az indítási projektet indítja el, amelyet a **Projekt > Indító Projektnek beállít** paranccsal adhat meg. A Nyomkövetés eszköztár listája a projekt `Properties/launchSettings.json` fájljában lévő profilokat tartalmazza, amelyek argumentumokat, környezeti változókat és URL-címeket állítanak be. Ha a projekt több platformot céloz, a lista azt is eldönti, melyik fusson.
+Az F5 az indítási projektet indítja el, amelyet a **Projekt > Beállítás indítási projektként** paranccsal adhat meg. A Hibakeresés eszköztár listája a projekt `Properties/launchSettings.json` fájljában lévő profilokat tartalmazza, amelyek argumentumokat, környezeti változókat és URL-címeket állítanak be. Ha a projekt több platformot céloz, a lista azt is eldönti, melyik fusson.
 
 A [megoldás nélkül megnyitott](projects.md#open-a-folder) mappában a `.vscode/launch.json` fájlja alapján végezhet hibakeresést. Egyetlen `node` konfigurációt próbáltam ki: az eszköztár **Futtatás** gombja elindította a programot az `args` értékeivel, és a program megállt egy töréspontnál. Ehhez Node.js szükséges. A többi konfigurációtípust nem próbáltam ki.
 
 ## Hibakeresés egy már futó programban {#debug-something-that-already-runs}
 
-A **Nyomkövetés > Csatlakozás folyamathoz** parancs egy futó .NET-programhoz csatlakoztatja a hibakeresőt. A **Nyomkövetés > Végrehajtható fájl nyomkövetése** parancs olyan programot indít el, amely nem része a megoldásnak. Akkor is csatlakozhat, ha már hibakeresést végez egy másik programban.
+A **Hibakeresés > Csatlakozás folyamathoz** parancs egy futó .NET-programhoz csatlakoztatja a hibakeresőt. A **Hibakeresés > Végrehajtható fájl hibakeresése** parancs olyan programot indít el, amely nem része a megoldásnak. Akkor is csatlakozhat, ha már hibakeresést végez egy másik programban.
 
 A hibakeresés befejezéséhez válasszon az alábbiak közül:
 
 | Parancs | Olyan program, amelyhez Ön csatlakozott | Olyan program, amelyet az OpenDevelop indított |
 |---|---|---|
-| **Nyomkövetés > Folyamat leállítása** | Tovább fut | Befejeződik |
-| **Nyomkövetés > Leválasztás** | Tovább fut | Tovább fut |
+| **Hibakeresés > Folyamat leállítása** | Tovább fut | Befejeződik |
+| **Hibakeresés > Leválasztás** | Tovább fut | Tovább fut |
 
 Mindkettő az összes olyan programra hat, amelyben hibakeresést végez. A csatlakoztatott program akkor is tovább fut, ha bezárja az OpenDevelopot. A két parancsot macOS-en próbáltam ki konzolalkalmazásokkal, Windowson és Linuxon nem, és az OpenDevelop bezárását sem próbáltam ki.
 
-A **Nyomkövetés > Újracsatlakozás a folyamathoz** parancs ismét a legutóbbi programhoz csatlakozik, akkor is, ha azt közben újraindították. macOS-en próbáltam ki egy konzolalkalmazással.
+A **Hibakeresés > Újracsatlakozás a folyamathoz** parancs ismét a legutóbbi programhoz csatlakozik, akkor is, ha azt közben újraindították. macOS-en próbáltam ki egy konzolalkalmazással.
 
 ## Hibakeresés több programban {#debug-several-programs}
 
-A hibakereső egyszerre több programot is kezelhet, például több [indítási projektet](projects.md#the-startup-project), egy [Aspire](../../manual/aspire.md)-alkalmazás szolgáltatásait vagy egy olyan folyamatot, amelyhez hibakeresés közben csatlakozik. Ha az egyik program megáll, a többi is szünetel, a **Folytatás** parancs pedig mindegyiket továbbfuttatja. Ha azt szeretné, hogy a többi tovább fusson, törölje a jelölést a **Minden program megállítása, ha az egyik megáll** jelölőnégyzetből az **Eszközök > Beállítások > Nyomkövetés** lapon. Ezt a szüneteltetést nem próbáltam ki.
+A hibakereső egyszerre több programot is kezelhet, például több [indítási projektet](projects.md#the-startup-project), egy [Aspire](../../manual/aspire.md)-alkalmazás szolgáltatásait vagy egy olyan folyamatot, amelyhez hibakeresés közben csatlakozik. Ha az egyik program megáll, a többi is szünetel, a **Folytatás** parancs pedig mindegyiket továbbfuttatja. Ha azt szeretné, hogy a többi tovább fusson, törölje a jelölést a **Minden program megállítása, ha az egyik megáll** jelölőnégyzetből az **Eszközök > Beállítások > Hibakeresés** lapon. Ezt a szüneteltetést nem próbáltam ki.
 
-A hibakereső paneljei, a **Folytatás** parancs és a léptetőparancsok egyetlen programot követnek. A programot a Nyomkövetés eszköztáron lévő folyamatlistában választhatja ki, vagy a **Folyamatok** ablakban duplán rákattintva. Ha egy másik program akkor áll meg, amikor egy már megállított programot vizsgál, az IDE a folytatás után jeleníti meg.
+A hibakereső paneljei, a **Folytatás** parancs és a léptetőparancsok egyetlen programot követnek. A programot a Hibakeresés eszköztáron lévő folyamatlistában választhatja ki, vagy a **Folyamatok** ablakban duplán rákattintva. Ha egy másik program akkor áll meg, amikor egy már megállított programot vizsgál, az IDE a folytatás után jeleníti meg.
 
 A **Leállítás** parancs mindegyik program hibakeresését befejezi. Azok, amelyekhez Ön csatlakozott, tovább futnak.
 
@@ -109,21 +109,21 @@ A hibakereső a SourceLink segítségével meg tudja nyitni egy NuGet-csomag for
 Egy kódtárban a forráskódja nélkül is végezhet hibakeresést. Az OpenDevelop visszafejti C#-kódra.
 
 1. Szüneteltesse a programot, például egy töréspontnál.
-2. A **Hívásverem** ablak kihagyja a kódtárak kereteit. Kattintson benne a jobb gombbal, és válassza a **Külső kód megjelenítése** parancsot. Az a visszafejtett keret, amelyben a program megállt, mindig szerepel a listában.
+2. A **Hívási verem** ablak kihagyja a kódtárak kereteit. Kattintson benne a jobb gombbal, és válassza a **Külső kód megjelenítése** parancsot. Az a visszafejtett keret, amelyben a program megállt, mindig szerepel a listában.
 3. Kattintson duplán a kódtár egyik keretére. A visszafejtett fájl az éppen futó utasításnál nyílik meg.
 4. Állítson be töréspontokat ebben a fájlban, nézze meg a helyi változókat, vagy lépkedjen a kódban.
 
 A lapon egy lakat látható, a név után pedig a **[visszafejtett]** felirat, és a kódtár megjelenik a **Projektek** panelen. A kódot olvashatja, de nem módosíthatja. A töréspontok akkor is működnek, ha újra elindítja a programot. Ha a hibakereső megtalálja a kódtár eredeti szimbólumait és forráskódját, azokat jeleníti meg, és nem végez visszafejtést.
 
-A **Betöltött modulok** ablakban is kattinthat a jobb gombbal egy kódtárra, majd kiválaszthatja a **Visszafordított kód megnyitása** parancsot. Lásd: [Szerelvény olvasása a forráskódja nélkül](../../manual/assemblies.md).
+A **Betöltött modulok** ablakban is kattinthat a jobb gombbal egy kódtárra, majd kiválaszthatja a **Visszafejtett kód megnyitása** parancsot. Lásd: [Szerelvény olvasása a forráskódja nélkül](../../manual/assemblies.md).
 
-A **Belép** parancs csak akkor lép be egy kódtár kódjába, ha **A „Csak a saját kód” funkció használata a lépésenkénti végrehajtáskor** beállítás ki van kapcsolva az **Eszközök > Beállítások > Nyomkövetés** lapon. Alapértelmezés szerint be van kapcsolva, és ekkor a **Belép** parancs a saját kódjában marad. Ha a beállítás ki van kapcsolva, a hibakereső a .NET kis segédmetódusaiban is megáll; a **Kilép** paranccsal térhet vissza.
+A **Belépés** parancs csak akkor lép be egy kódtár kódjába, ha **A „Csak a saját kód” funkció használata a lépésenkénti végrehajtáskor** beállítás ki van kapcsolva az **Eszközök > Beállítások > Hibakeresés** lapon. Alapértelmezés szerint be van kapcsolva, és ekkor a **Belépés** parancs a saját kódjában marad. Ha a beállítás ki van kapcsolva, a hibakereső a .NET kis segédmetódusaiban is megáll; a **Kilépés** paranccsal térhet vissza.
 
 Egy nagy kódtár az első használatkor időbe telik: a .NET alapkódtára a számítógépemen 20–25 másodpercig, egy lassú virtuális gépen több mint két percig tartott. Az állapotsor mutatja az előrehaladást, a **Mégse** gomb pedig leállítja a műveletet. Ekkor a kód nem érhető el addig, amíg újra el nem indítja a hibakeresést.
 
 Ha nem nyílik meg kód:
 
-- Lehet, hogy a **Szimbólumok nélküli kód visszafejtése hibakereséskor** beállítás ki van kapcsolva az **Eszközök > Beállítások > Visszafordító** lapon. Ilyenkor az állapotsor jelzi ezt.
+- Lehet, hogy a **Szimbólumok nélküli kód visszafejtése hibakereséskor** beállítás ki van kapcsolva az **Eszközök > Beállítások > Visszafejtő** lapon. Ilyenkor az állapotsor jelzi ezt.
 - Egyes kódtárakban nincs hibakeresési címtárbejegyzés, ezért az OpenDevelop nem tud szimbólumokat készíteni hozzájuk. Ezt a **Kimenet** panel jelzi.
 
 Ezt macOS-en és Linuxon próbáltam ki, a fejlesztők pedig Windowson, a .NET kódtáraival és a Newtonsoft.Jsonnal.
@@ -133,10 +133,10 @@ Ezt macOS-en és Linuxon próbáltam ki, a fejlesztők pedig Windowson, a .NET k
 Windows x64 rendszeren egyetlen hibakeresési munkamenet lefedheti a C#-programot és az általa hívott C++-kódtárakat is.
 
 1. Állítsa össze a C++-kódtárat hibakeresési információkkal, és tartsa meg a `.pdb` fájlját.
-2. Nyissa meg a C#-projekt beállításait a **Projekt > Projektbeállítások** paranccsal. A **Nyomkövetés** lapon jelölje be **A natív kód hibakeresése is (C++, Windows x64 rendszeren)** beállítást. Alapértelmezés szerint ki van kapcsolva.
+2. Nyissa meg a C#-projekt beállításait a **Projekt > Projektbeállítások** paranccsal. A **Hibakeresés** lapon jelölje be **A natív kód hibakeresése is (C++, Windows x64 rendszeren)** beállítást. Alapértelmezés szerint ki van kapcsolva.
 3. Állítson be töréspontokat a `.cs` és a `.cpp` fájlokban, és nyomja le az F5 billentyűt.
 
-A **Hívásverem** ablak ekkor egyetlen listában mutatja mindkét nyelv hívásait. A C++-függvények helyi változói és paraméterei a struktúrájukkal együtt jelennek meg, a **Belép**, az **Átlép** és a **Kilép** parancs pedig a C#-ból a C++-ba és vissza is átlép.
+A **Hívási verem** ablak ekkor egyetlen listában mutatja mindkét nyelv hívásait. A C++-függvények helyi változói és paraméterei a struktúrájukkal együtt jelennek meg, a **Belépés**, az **Átlépés** és a **Kilépés** parancs pedig a C#-ból a C++-ba és vissza is átlép.
 
 A beállítás a projekt `EnableUnmanagedDebugging` tulajdonsága. Ha csak egy indítási profilban szeretné bekapcsolni, írja ezt a `Properties/launchSettings.json` fájlba:
 
@@ -157,7 +157,7 @@ Amire nem képes:
 - Az F5 billentyűvel indított programokhoz való, a **Csatlakozás folyamathoz** parancshoz nem.
 - A C++-változók értékét megnézheti, de nem módosíthatja. A figyelőkifejezés csak változókat, tagokat és elemeket nevezhet meg, például `a.b->c[1]`.
 - A C++-kódban lévő töréspontnak nem lehet feltétele.
-- A Hot Reload ki van kapcsolva. Ezt a **Nyomkövetés** kimenet jelzi.
+- A Hot Reload ki van kapcsolva. Ezt a **Hibakeresés** kimenet jelzi.
 - A program befejeződik, amikor leállítja a hibakeresést. Nem lehet leválasztani róla a hibakeresőt.
 - A szimbólumok nélküli C++-kódnak nincs olyan forráskódja, amelyben meg lehetne állni.
 
@@ -169,9 +169,9 @@ Ha a C++-kódtárat is az OpenDevelopban szeretné megnyitni és összeállítan
 
 ## A kód módosítása futás közben {#change-code-while-it-runs}
 
-A **Nyomkövetés > Hot Reload indítása** parancs a Hot Reload funkcióval indítja el a programot, ha a projekt típusa támogatja. Szerkessze a kódot, majd válassza a **Nyomkövetés > Hot Reload-módosítások alkalmazása** parancsot. Az **Eszközök > Beállítások > Nyomkövetés > Általános** lapon beállíthatja, hogy a módosítások minden mentéskor érvénybe lépjenek. A Hot Reload ki van kapcsolva, amíg [C++-kódban is hibakeresést végez](#native-code).
+A **Hibakeresés > Hot Reload indítása** parancs a Hot Reload funkcióval indítja el a programot, ha a projekt típusa támogatja. Szerkessze a kódot, majd válassza a **Hibakeresés > Hot Reload-módosítások alkalmazása** parancsot. Az **Eszközök > Beállítások > Hibakeresés > Általános** lapon beállíthatja, hogy a módosítások minden mentéskor érvénybe lépjenek. A Hot Reload ki van kapcsolva, amíg [C++-kódban is hibakeresést végez](#native-code).
 
-A C# Hot Reload a **Nyomkövetés > Csatlakozás folyamathoz** parancs után is működik, ha a program a `DOTNET_MODIFIABLE_ASSEMBLIES=debug` környezeti változóval indult, és megegyezik a projekt kimeneti mappájában lévő builddel. macOS-en próbáltam ki egy konzolalkalmazással: egy nem mentett módosítás is érvénybe lépett. Linuxon még nem futott. Ha a program nem tud módosításokat fogadni, például mert hiányzik a változó, a **Nyomkövetés** kimenetben megjelenik egy „No Hot Reload:” kezdetű sor, amely megadja az okot. A tárolókról lásd: [Container Manager](../../manual/extra-addins.md#container-manager).
+A C# Hot Reload a **Hibakeresés > Csatlakozás folyamathoz** parancs után is működik, ha a program a `DOTNET_MODIFIABLE_ASSEMBLIES=debug` környezeti változóval indult, és megegyezik a projekt kimeneti mappájában lévő builddel. macOS-en próbáltam ki egy konzolalkalmazással: egy nem mentett módosítás is érvénybe lépett. Linuxon még nem futott. Ha a program nem tud módosításokat fogadni, például mert hiányzik a változó, a **Hibakeresés** kimenetben megjelenik egy „No Hot Reload:” kezdetű sor, amely megadja az okot. A tárolókról lásd: [Container Manager](../../manual/extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 
@@ -188,25 +188,25 @@ Ezt a részt a 6.0.0 egyik tesztverzióján próbáltam ki Apple-chipes macOS-en
 
 A **Regiszterek** ablak a vektorregisztereket és a lebegőpontos vezérlőregisztereket is tartalmazza: ARM64-en a `V0`–`V31`, x64-en az `XMM0`–`XMM15` regisztereket. A 32 bites x86-programoknál nincsenek ilyenek. Csak akkor láthatók, ha a hívási verem legfelső kerete van kijelölve. A vektorregiszterek elemleírása double, float és egész értékként is megjeleníti a tartalmat. A `V0`–`V31` regisztereket Apple-chipes macOS-en láttam; az x64-et nem próbáltam ki.
 
-**Konzolos programok a terminálban.** A hibakereséssel futtatott konzolos program a **Terminál** panelen fut, ahol beírhatja a bemenetét. A panel a hibakeresés közben és a program befejeződése után is elöl marad. Ha a kimenetet inkább a **Nyomkövetés** kimenetben szeretné látni, kapcsolja ki a **Konzolos programok futtatása a Terminál ablakban, amely fogadja a bemenetüket** beállítást az **Eszközök > Beállítások > Nyomkövetés** lapon. Ha a program nem indítható el, helyette a **Nyomkövetés** kimenet kerül előtérbe, az okkal együtt. Olyan programot, amely nem indítható el, nem próbáltam ki.
+**Konzolos programok a terminálban.** A hibakereséssel futtatott konzolos program a **Terminál** panelen fut, ahol beírhatja a bemenetét. A panel a hibakeresés közben és a program befejeződése után is elöl marad. Ha a kimenetet inkább a **Hibakeresés** kimenetben szeretné látni, kapcsolja ki a **Konzolos programok futtatása a Terminál ablakban, amely fogadja a bemenetüket** beállítást az **Eszközök > Beállítások > Hibakeresés** lapon. Ha a program nem indítható el, helyette a **Hibakeresés** kimenet kerül előtérbe, az okkal együtt. Olyan programot, amely nem indítható el, nem próbáltam ki.
 
 **Érték módosítása.** A **Helyi változók** ablakban új értéket adhat egy helyi változónak. Egy kibontott érték tagjait és tömbelemeit is módosíthatja ott. A **Figyelő** és a **Gyorsfigyelés** ablakban, valamint az elemleírásban végzett módosítást nem próbáltam ki.
 
-**Érték keresése.** A **Helyi változók**, az **Automatikus** és a **Figyelő** ablakban keresősáv található, amely nevet, értéket vagy típust keres, a kibontott értékeken belül is. Alapesetben rejtve van: nyomja le a Ctrl+F billentyűkombinációt a panelen, vagy kattintson a jobb gombbal a sorok mellé, és válassza a **Keres** parancsot. Az Escape billentyű bezárja, és újra megjelenít minden értéket. Az érték helyi menüjében lévő **Értékek megjelenítése hexadecimálisan** parancs az összes szám megjelenítését megváltoztatja.
+**Érték keresése.** A **Helyi változók**, az **Automatikus** és a **Figyelő** ablakban keresősáv található, amely nevet, értéket vagy típust keres, a kibontott értékeken belül is. Alapesetben rejtve van: nyomja le a Ctrl+F billentyűkombinációt a panelen, vagy kattintson a jobb gombbal a sorok mellé, és válassza a **Keresés** parancsot. Az Escape billentyű bezárja, és újra megjelenít minden értéket. Az érték helyi menüjében lévő **Értékek megjelenítése hexadecimálisan** parancs az összes szám megjelenítését megváltoztatja.
 
 **Gyűjtemények.** A listák és a tömbök megjelenítője minden elemhez egy sort, az elemek minden tagjához pedig egy oszlopot jelenít meg. A sorokat szűrheti, rendezheti, és CSV-fájlba exportálhatja. Ezt nem próbáltam ki.
 
 **Többet tudó töréspontok.** Kattintson a jobb gombbal egy töréspontra, ha azt szeretné, hogy **Ideiglenes** legyen, vagyis a program megállítása után törlődjön, ha a **Szűrő** paranccsal egy szálra vagy folyamatra szeretné korlátozni, vagy ha a **Várakozás erre** paranccsal egy másik törésponthoz szeretné kötni. A **Címkék** paranccsal címkéket adhat a töréspontoknak, hogy a **Töréspontok** ablakban csoportosítsa őket. A csoport jelölőnégyzete az összes töréspontját be- vagy kikapcsolja. A **Töréspontok exportálása** és a **Töréspontok importálása** parancs fájlba menti, illetve onnan visszaolvassa őket. A **Szűrő** és a **Várakozás erre** parancsot nem próbáltam ki.
 
-**Mozgás a programban.** A **Futtatás kényszerítése a kurzorig** parancs a kurzor soráig futtatja a programot, és figyelmen kívül hagyja a közben elért töréspontokat. A **Következő utasítás megjelenítése** parancs visszavisz a következőként futó utasításhoz, miután más kódot nézett meg. A **Nyomkövetés** eszköztár felsorolja a szálakat és a veremkereteket, amíg a program szünetel. A három közül csak az elsőt próbáltam ki.
+**Mozgás a programban.** A **Futtatás kényszerítése a kurzorig** parancs a kurzor soráig futtatja a programot, és figyelmen kívül hagyja a közben elért töréspontokat. A **Következő utasítás megjelenítése** parancs visszavisz a következőként futó utasításhoz, miután más kódot nézett meg. A **Hibakeresés** eszköztár felsorolja a szálakat és a veremkereteket, amíg a program szünetel. A három közül csak az elsőt próbáltam ki.
 
-**Második példány.** A projekt helyi menüjében a **Nyomkövetés > Új példány indítása** parancs újra elindítja a projektet azok mellett a programok mellett, amelyekben már hibakeresést végez.
+**Második példány.** A projekt helyi menüjében a **Hibakeresés > Új példány indítása** parancs újra elindítja a projektet azok mellett a programok mellett, amelyekben már hibakeresést végez.
 
 **Forrásgenerátorok.** A `DebugRoslynComponent` indítási profillal rendelkező generátor- vagy elemzőprojekt az F5 billentyűvel indul, és a benne lévő töréspontok működnek. Ezt nem próbáltam ki.
 
-**Töréspontok és lépésenkénti végrehajtás.** A függvény-töréspont a neve alapján áll meg egy metódusban: **Nyomkövetés > Új függvény-töréspont**. A pillanatképpont a program megállítása nélkül rögzíti a változókat a **Pillanatképek** ablakban. A **Nyomkövetés > Belépés adott hívásba** parancs felsorolja a sorban lévő hívásokat, és kiválaszthatja, melyikbe lépjen be. A **Run to Click** funkció egy nyilat jelenít meg a sor mellett, amíg a program szünetel, és a nyílra kattintva a program odáig fut. Azt a beállítást, amely a lépésenkénti végrehajtás közben felfüggesztve tartja a többi szálat, nem próbáltam ki.
+**Töréspontok és lépésenkénti végrehajtás.** A függvény-töréspont a neve alapján áll meg egy metódusban: **Hibakeresés > Új függvény-töréspont**. A pillanatképpont a program megállítása nélkül rögzíti a változókat a **Pillanatképek** ablakban. A **Hibakeresés > Belépés adott hívásba** parancs felsorolja a sorban lévő hívásokat, és kiválaszthatja, melyikbe lépjen be. A **Run to Click** funkció egy nyilat jelenít meg a sor mellett, amíg a program szünetel, és a nyílra kattintva a program odáig fut. Azt a beállítást, amely a lépésenkénti végrehajtás közben felfüggesztve tartja a többi szálat, nem próbáltam ki.
 
-**A szerkesztőben.** Amíg a program szünetel, a változók értéke kis színes buborékokban jelenik meg az őket használó sorok után: kékesszürke az érték, narancssárga az, amely a legutóbbi megállás óta megváltozott, és világoszöld egy lépés időtartama. A szerkesztő szélességébe nem férő érték rövidítve jelenik meg, vagy kimarad, ezért egy szélesebb szerkesztő többet mutat. Az értékek kikapcsolásához törölje a jelölést a **Változók értékének megjelenítése a sorok végén hibakereséskor** jelölőnégyzetből az **Eszközök > Beállítások > Nyomkövetés** lapon.
+**A szerkesztőben.** Amíg a program szünetel, a változók értéke kis színes buborékokban jelenik meg az őket használó sorok után: kékesszürke az érték, narancssárga az, amely a legutóbbi megállás óta megváltozott, és világoszöld egy lépés időtartama. A szerkesztő szélességébe nem férő érték rövidítve jelenik meg, vagy kimarad, ezért egy szélesebb szerkesztő többet mutat. Az értékek kikapcsolásához törölje a jelölést a **Változók értékének megjelenítése a sorok végén hibakereséskor** jelölőnégyzetből az **Eszközök > Beállítások > Hibakeresés** lapon.
 
 A PerfTip-buborékok megmutatják, mennyi ideig tartott egy lépés, az adatbuborékok pedig rögzíthetők a sorukhoz. A JSON-karakterláncokhoz van olyan megjelenítő, amely faszerkezetben mutatja őket. A HTML- és a képmegjelenítőt nem próbáltam ki.
 
@@ -214,9 +214,9 @@ A PerfTip-buborékok megmutatják, mennyi ideig tartott egy lépés, az adatbubo
 
 **Kódtárak.** A hibakereső a kódtár eredeti szimbólumait az Ön szimbólummappáiban, valamint – ha bekapcsolja – szimbólumkiszolgálókon keresi. Az eredeti forráskódot jeleníti meg, mielőtt [visszafejtéshez](#decompiled-code) folyamodna. Ezt a Newtonsoft.Json kódtárral próbáltam ki. A PDB-fájlba beágyazott forráskódot is megjeleníti; ezt nem próbáltam ki.
 
-**Memóriaképek.** A **Nyomkövetés > Memóriakép hibakeresése** parancs megnyit egy memóriaképfájlt, így megtekintheti a szálait, a vermeit és a változóit. A memóriaképnek ugyanolyan operációs rendszerről és architektúráról kell származnia, mint az IDE-nek. Megnyitottam egy olyan memóriaképet, amelyet a .NET-futtatókörnyezet írt egy program összeomlásakor (`DOTNET_DbgEnableMiniDump=1`), és egy olyat, amelyet egy töréspontnál mentettem a **Nyomkövetés > Memóriakép mentése másként** paranccsal.
+**Memóriaképek.** A **Hibakeresés > Memóriakép hibakeresése** parancs megnyit egy memóriaképfájlt, így megtekintheti a szálait, a vermeit és a változóit. A memóriaképnek ugyanolyan operációs rendszerről és architektúráról kell származnia, mint az IDE-nek. Megnyitottam egy olyan memóriaképet, amelyet a .NET-futtatókörnyezet írt egy program összeomlásakor (`DOTNET_DbgEnableMiniDump=1`), és egy olyat, amelyet egy töréspontnál mentettem a **Hibakeresés > Memóriakép mentése másként** paranccsal.
 
-**Csak a saját kód.** Az **Eszközök > Beállítások > Nyomkövetés** lapon lévő beállítás kezdetben be van kapcsolva. Ha kikapcsolja, a **Belép** parancs [a kódtárakba](#decompiled-code) is belép.
+**Csak a saját kód.** Az **Eszközök > Beállítások > Hibakeresés** lapon lévő beállítás kezdetben be van kapcsolva. Ha kikapcsolja, a **Belépés** parancs [a kódtárakba](#decompiled-code) is belép.
 
 ## Ha a program nem áll meg egy töréspontnál {#if-a-breakpoint-is-not-hit}
 

@@ -4,7 +4,7 @@
 
 Încercați imediat o linie, apoi scrieți un program mic cu o uniune, două fișiere și un punct de întrerupere.
 
-Acesta este ghidul pas cu pas **Învățați F#** din IDE. Acolo, **Asistență > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
+Acesta este ghidul pas cu pas **Învățați F#** din IDE. Acolo, **Ajutor > Ghiduri pas cu pas** afișează aceiași pași și îi bifează pe cei făcuți. Nu există în versiunea web.
 
 ## 1. Deschideți F# Interactive {#interactive}
 
@@ -69,7 +69,7 @@ Apoi marcați acest pas ca terminat.
 
 ## 7. Folosiți două fișiere {#files}
 
-Faceți clic dreapta pe proiect, alegeți „Adăugare > Element nou” și creați un fișier gol cu numele Shapes.fs. Mutați în el tot ce se află deasupra liniei cu for și puneți această linie la început:
+Faceți clic dreapta pe proiect, alegeți „Adaugă > Element nou” și creați un fișier gol cu numele Shapes.fs. Mutați în el tot ce se află deasupra liniei cu for și puneți această linie la început:
 
 ```fsharp
 module Shapes

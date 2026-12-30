@@ -38,7 +38,7 @@ Depois marque este passo como concluído.
 
 ## 3. Explorar a biblioteca {#browse}
 
-O painel "Projetos" mostra a biblioteca como um projeto só de leitura, com os seus espaços de nomes e tipos. "Ir para a Definição" e "Encontrar referências" funcionam nela como no seu próprio código. Clique com o botão direito num método e escolha "Mostrar IL" para ver o que o computador executa.
+O painel "Projetos" mostra a biblioteca como um projeto só de leitura, com os seus espaços de nomes e tipos. "Ir para a definição" e "Localizar referências" funcionam nela como no seu próprio código. Clique com o botão direito num método e escolha "Mostrar IL" para ver o que o computador executa.
 
 Depois marque este passo como concluído.
 
@@ -56,7 +56,7 @@ Clique na margem à esquerda da linha com Join para definir um ponto de interrup
 
 Escolha um .dll, um .exe ou um pacote NuGet. Não é preciso uma solução. "Guardar como projeto C#", no menu de contexto, escreve todo o código numa pasta.
 
-Botão no IDE: **Abrir um assembly**
+Botão no IDE: **Abrir uma assemblagem**
 
 ## Saber mais {#read-more}
 

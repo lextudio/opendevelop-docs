@@ -30,13 +30,13 @@ Gomb az IDE-ben: **Fájlalapú alkalmazás futtatása**
 
 ## 4. Álljon meg egy töréspontnál {#breakpoint}
 
-Kattintson a margóra a Console.WriteLine sorától balra, hogy töréspontot állítson be, majd indítsa el a hibakeresőt ezzel a gombbal. Amikor a program megáll, nézze meg az i és a name változót a „Helyi változók” panelen (Nézet > Nyomkövetés > Helyi változók). Az F10 a következő sorra lép, az F5 folytatja.
+Kattintson a margóra a Console.WriteLine sorától balra, hogy töréspontot állítson be, majd indítsa el a hibakeresőt ezzel a gombbal. Amikor a program megáll, nézze meg az i és a name változót a „Helyi változók” panelen (Nézet > Hibakeresés > Helyi változók). Az F10 a következő sorra lép, az F5 folytatja.
 
 Gomb az IDE-ben: **Fájlalapú alkalmazás hibakeresése**
 
 ## 5. Adjon át neki egy argumentumot {#arguments}
 
-Válassza a Nyomkövetés > Fájlalapú alkalmazás indítási beállításai parancsot. A megnyíló fájlban állítsa be az argumentumokat, mentse, és futtassa újra a programot:
+Válassza a Hibakeresés > Fájlalapú alkalmazás indítási beállításai parancsot. A megnyíló fájlban állítsa be az argumentumokat, mentse, és futtassa újra a programot:
 
 ```json
 "commandLineArgs": "Ada"

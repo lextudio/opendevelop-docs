@@ -25,7 +25,7 @@ Le pagine seguenti sono raggruppate in base a ciò che ti serve: le esercitazion
 - [Mettere la versione web sul proprio server](../../manual/web-server.md): rendila disponibile a un tuo indirizzo.
 - [Tipi di carattere, colori e temi](../../manual/appearance.md): il tema dell'IDE, il tipo di carattere dell'editor e i colori del codice.
 - [Finestre, riquadri e layout](../../manual/windows.md): mostra e nascondi i riquadri, salva e applica i layout e scopri dove vengono memorizzati.
-- [Componenti aggiuntivi](../../manual/addins.md): installa, aggiorna e rimuovi i componenti aggiuntivi con Gestore Componenti.
+- [Componenti aggiuntivi](../../manual/addins.md): installa, aggiorna e rimuovi i componenti aggiuntivi con Gestione componenti aggiuntivi.
 - [Componenti aggiuntivi extra (anteprima)](../../manual/extra-addins.md): i componenti aggiuntivi del repository opendevelop-addins.
 - [IntelliSense per HTML](../../manual/html-intellisense.md): installa il server di linguaggio per i file HTML.
 - [Evidenziazione e completamento per Dockerfile](../../manual/dockerfile.md): colora i Dockerfile e installa il loro server di linguaggio.
@@ -97,6 +97,6 @@ Domande, idee e segnalazioni di bug sono tutte benvenute come [issue di GitHub](
 
 ## Convenzioni {#conventions}
 
-**Compila > Compila Soluzione** significa: apri il menu **Compila** e scegli **Compila Soluzione**. **Strumenti > Opzioni** apre la finestra delle opzioni; i nomi che seguono sono la categoria e la pagina in quella finestra.
+**Compila > Compila soluzione** significa: apri il menu **Compila** e scegli **Compila soluzione**. **Strumenti > Opzioni** apre la finestra delle opzioni; i nomi che seguono sono la categoria e la pagina in quella finestra.
 
 Le scorciatoie sono scritte per Windows e Linux. Su macOS si usa Comando al posto di Ctrl, quindi Ctrl+S è anche Comando+S. macOS riserva per sé alcune scorciatoie. Puoi cambiare qualsiasi scorciatoia in **Strumenti > Opzioni > Generale > Tastiera**.

@@ -4,7 +4,7 @@
 
 Neyi değiştirdiğinizi görün, commit edin ve geçmişte yeniden bulun.
 
-Bu, IDE’deki **Git ile sürümleri saklayın** adım adım kılavuzudur. IDE’de **Yardım > Adım adım kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
+Bu, IDE’deki **Git ile sürümleri saklayın** adım adım kılavuzudur. IDE’de **Yardım > Adım Adım Kılavuzlar** aynı adımları gösterir ve yaptıklarınızı işaretler.
 
 ## 1. Bir depo açın {#open}
 

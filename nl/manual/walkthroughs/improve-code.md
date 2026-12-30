@@ -58,7 +58,7 @@ Markeer deze stap daarna als voltooid.
 
 ## 6. Opruimen {#format}
 
-Verwijder enkele spaties aan het begin van regels en druk op Ctrl+Shift+I. De editor zet ze terug. Met "Extra > Opties > Tekstbewerker > Gedrag" kan dit elke keer gebeuren als u opslaat.
+Verwijder enkele spaties aan het begin van regels en druk op Ctrl+Shift+I. De editor zet ze terug. Met "Extra > Opties > Teksteditor > Gedrag" kan dit elke keer gebeuren als u opslaat.
 
 Markeer deze stap daarna als voltooid.
 

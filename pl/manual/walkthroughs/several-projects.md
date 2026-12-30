@@ -75,7 +75,7 @@ Następnie oznacz ten krok jako wykonany.
 
 ## 6. Uruchom program {#run}
 
-Naciśnij F5. OpenDevelop najpierw buduje Greetings, ponieważ program ma do niej odwołanie, a potem uruchamia program. Aby uruchamiać inny projekt, kliknij go prawym przyciskiem myszy i wybierz „Ustaw jako Początkowy Projekt”.
+Naciśnij F5. OpenDevelop najpierw buduje Greetings, ponieważ program ma do niej odwołanie, a potem uruchamia program. Aby uruchamiać inny projekt, kliknij go prawym przyciskiem myszy i wybierz „Ustaw jako projekt startowy”.
 
 Przycisk w środowisku IDE: **Rozpocznij debugowanie**
 

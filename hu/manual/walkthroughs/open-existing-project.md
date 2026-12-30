@@ -22,7 +22,7 @@ Nyomja le az F8 billentyűt. Ha valami nincs rendben, a „Hibalista” panel fe
 
 ## 4. Futtassa {#run}
 
-Ha a megoldásban több program van, kattintson a „Projektek” panelen a jobb gombbal az indítandóra, és válassza az „Indító Projektnek beállít” parancsot. Ezután nyomja le az F5 billentyűt.
+Ha a megoldásban több program van, kattintson a „Projektek” panelen a jobb gombbal az indítandóra, és válassza a „Beállítás indítási projektként” parancsot. Ezután nyomja le az F5 billentyűt.
 
 Gomb az IDE-ben: **Hibakeresés indítása**
 

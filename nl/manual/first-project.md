@@ -17,7 +17,7 @@ Gebruik een rondleiding om de stappen in de IDE te volgen: [Een project openen d
 1. Kies **Bestand > Nieuw > Oplossing**. Het venster voor een nieuw project wordt geopend. Het kan even duren voordat de lijst met sjablonen is gevuld.
 2. Typ `console` in het zoekvak, selecteer **Console App** en kies **Volgende**. De sjablonen komen uit de .NET SDK, dus sjablonen die u met `dotnet new install` hebt geïnstalleerd, staan ook in de lijst.
 3. Voer de projectnaam `HelloWorld` in en kies een locatie. De oplossing krijgt dezelfde naam, tenzij u die wijzigt.
-4. Laat **Maak map voor oplossing aan** geselecteerd en kies **Maken**.
+4. Laat **Map voor oplossing maken** geselecteerd en kies **Maken**.
 
 OpenDevelop maakt een oplossingsbestand, `HelloWorld.slnx`, en een map voor het project, en opent de oplossing. Het venster **Projecten** toont de inhoud en `Program.cs` wordt in de editor geopend. Gebeurt dat niet, dubbelklik dan daar op het bestand; ik heb deze stap niet in de definitieve versie geprobeerd.
 

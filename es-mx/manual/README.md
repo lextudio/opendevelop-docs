@@ -25,7 +25,7 @@ Las páginas siguientes están agrupadas según lo que necesite: los tutoriales 
 - [Poner la versión web en su propio servidor](../../manual/web-server.md): ofrézcala desde una dirección propia.
 - [Fuentes, colores y temas](../../manual/appearance.md): el tema del IDE, la fuente del editor y los colores del código.
 - [Ventanas, paneles y diseños](../../manual/windows.md): muestre y oculte paneles, guarde y aplique diseños, y sepa dónde se almacenan.
-- [Complementos](../../manual/addins.md): instale, actualice y quite complementos con el Administrador de Complementos.
+- [Complementos](../../manual/addins.md): instale, actualice y quite complementos con el Administrador de complementos.
 - [Complementos adicionales (vista previa)](../../manual/extra-addins.md): los complementos del repositorio opendevelop-addins.
 - [IntelliSense de HTML](../../manual/html-intellisense.md): instale el servidor de lenguaje para archivos HTML.
 - [Resaltado y finalización de código en Dockerfile](../../manual/dockerfile.md): dé color a los Dockerfile e instale su servidor de lenguaje.
@@ -97,6 +97,6 @@ Las preguntas, las ideas y los reportes de errores son bienvenidos como [issues 
 
 ## Convenciones {#conventions}
 
-**Compilar > Compilar Solución** significa: abra el menú **Compilar** y elija **Compilar Solución**. **Herramientas > Opciones** abre la ventana de opciones; los nombres que siguen son la categoría y la página en esa ventana.
+**Compilar > Compilar solución** significa: abra el menú **Compilar** y elija **Compilar solución**. **Herramientas > Opciones** abre la ventana de opciones; los nombres que siguen son la categoría y la página en esa ventana.
 
 Los métodos abreviados están escritos para Windows y Linux. En macOS, Comando funciona en lugar de Ctrl, así que Ctrl+S es también Comando+S. macOS se reserva algunos métodos abreviados. Puede cambiar cualquiera en **Herramientas > Opciones > General > Teclado**.

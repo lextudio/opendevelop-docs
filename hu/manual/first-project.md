@@ -28,12 +28,12 @@ Egy sablonnak saját beállításai is lehetnek, például a célkeretrendszer. 
 ## Összeállítás és futtatás {#build-and-run}
 
 1. Válassza az **Összeállítás > Megoldás összeállítása** parancsot, vagy nyomja le az F8 billentyűt. A **Kimenet** panel mutatja, mit csinál az összeállítás. Ha hibákat talál a kódban, a **Hibalista** panel felsorolja őket; duplán kattintva egy hibára odaugorhat.
-2. Válassza a **Nyomkövetés > Futtatás Nyomkövetés nélkül** parancsot, vagy nyomja le a Ctrl+F5 billentyűkombinációt. A program elindul.
+2. Válassza a **Hibakeresés > Futtatás hibakereső nélkül** parancsot, vagy nyomja le a Ctrl+F5 billentyűkombinációt. A program elindul.
 3. Ha inkább a hibakeresőben szeretné futtatni, nyomja le az F5 billentyűt. A [Hibakeresés](debugging.md) lap bemutatja, mit tehet ott.
 
 ## Meglévő projekt megnyitása {#open-a-project-you-already-have}
 
-Válassza a **Fájl > Megnyitás > Projekt/Megoldás** parancsot, és jelöljön ki egy megoldást vagy projektfájlt. A projekteknek [SDK-stílusúnak](projects.md#sdk-style) kell lenniük; a régebbieket előbb alakítsa át.
+Válassza a **Fájl > Megnyitás > Projekt/megoldás** parancsot, és jelöljön ki egy megoldást vagy projektfájlt. A projekteknek [SDK-stílusúnak](projects.md#sdk-style) kell lenniük; a régebbieket előbb alakítsa át.
 
 Ha a mappa új az OpenDevelop számára, először megkérdezi, megbízik-e benne. Egy projekt összeállítása, egy tervező megnyitása vagy egy elemző futtatása kódot hajthat végre ebből a mappából, ezért csak akkor válassza a **Megbízás a mappában** gombot, ha tudja, honnan származik. Egyébként válassza a **Korlátozott mód** gombot: a fájlokat alapvető színezéssel olvashatja és szerkesztheti, de nem állíthatja össze, nem futtathatja és nem tesztelheti, és hibakeresést sem végezhet bennük.
 
@@ -47,4 +47,4 @@ Az OpenDevelopban létrehozott megoldás megbízható: létrehoztam egy konzolpr
 - Másik projekt: kattintson a jobb gombbal a megoldásra, és válassza a **Hozzáadás** menüt.
 - NuGet-csomag: válassza a **Projekt > Csomagok kezelése** parancsot.
 
-Ha a megoldásban több futtatható projekt van, jelölje ki az indítandót a **Projektek** panelen, és válassza a **Projekt > Indító Projektnek beállít** parancsot.
+Ha a megoldásban több futtatható projekt van, jelölje ki az indítandót a **Projektek** panelen, és válassza a **Projekt > Beállítás indítási projektként** parancsot.
