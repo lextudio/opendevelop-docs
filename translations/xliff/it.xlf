@@ -16267,16 +16267,40 @@
         <target>Scorciatoie da tastiera</target>
       </segment>
     </unit>
-    <unit id="u-8873357af305" name="keyboard-shortcuts/06293b9ad47c" its:tool="Claude Sonnet 5.6" lx:written="8c84c58ece3d">
+    <unit id="u-b795bcf4ed49" name="keyboard-shortcuts/e85a6c882540" its:tool="Claude Sonnet 5.6" lx:written="97da3f3e53d3">
       <segment state="translated">
-        <source>These are the shortcuts of the menus, as written for Windows and Linux. On macOS, Command works in place of Ctrl, and macOS keeps some keys for itself. Change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
-        <target>Queste sono le scorciatoie dei menu, come scritte per Windows e Linux. Su macOS, Comando funziona al posto di Ctrl, e macOS riserva alcuni tasti a sé. Cambia qualsiasi scorciatoia in **Strumenti &gt; Opzioni &gt; Generale &gt; Tastiera**.</target>
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, you choose a key scheme in **Tools &gt; Options &gt; General &gt; Keyboard**, in **Scheme**:</source>
+        <target>Dalla <mrk id="m1" translate="no">6.0.1</mrk>, si sceglie uno schema di tasti in **Strumenti &gt; Opzioni &gt; Generale &gt; Tastiera**, in **Schema**:</target>
       </segment>
     </unit>
-    <unit id="u-a6e6441cb6e9" name="keyboard-shortcuts/b4a14a8b87b6" its:tool="Claude Sonnet 5.6" lx:written="fbcd9d98fc62">
+    <unit id="u-4d40e4ae29f7" name="keyboard-shortcuts/a1cba9c6b523" its:tool="Claude Sonnet 5.6" lx:written="0228e6001b95">
       <segment state="translated">
-        <source>**Find base symbols** has the key Shift+F6. The older key Ctrl+F6 still works on Windows and Linux. macOS keeps Ctrl+F6 for itself.</source>
-        <target>**Trova simboli di base** ha il tasto Shift+F6. Il vecchio tasto Ctrl+F6 funziona ancora su Windows e Linux. macOS riserva Ctrl+F6 a sé.</target>
+        <source>**Visual Studio** is the default, also after an update. Its keys are in the first tables, from [Files](<mrk id="m1" translate="no">#files</mrk>) on.</source>
+        <target>**Visual Studio** è lo schema predefinito, anche dopo un aggiornamento. I suoi tasti sono nelle prime tabelle, a partire da [File](<mrk id="m1" translate="no">#files</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-c4c874351e27" name="keyboard-shortcuts/97bd10ab7827" its:tool="Claude Sonnet 5.6" lx:written="af6109f10488">
+      <segment state="translated">
+        <source>**[SharpDevelop](<mrk id="m1" translate="no">#sharpdevelop</mrk>)** has the keys of <mrk id="m2" translate="no">6.0.0</mrk>. Choose it to get them back.</source>
+        <target>**[SharpDevelop](<mrk id="m1" translate="no">#sharpdevelop</mrk>)** ha i tasti della <mrk id="m2" translate="no">6.0.0</mrk>. Sceglierlo per riaverli.</target>
+      </segment>
+    </unit>
+    <unit id="u-edf6677d6ee0" name="keyboard-shortcuts/6a888e814bc0" its:tool="Claude Sonnet 5.6" lx:written="2823fcd9e419">
+      <segment state="translated">
+        <source>**[Rider](<mrk id="m1" translate="no">#rider</mrk>)** has the keys of that program.</source>
+        <target>**[Rider](<mrk id="m1" translate="no">#rider</mrk>)** ha i tasti di quel programma.</target>
+      </segment>
+    </unit>
+    <unit id="u-31b6926604e1" name="keyboard-shortcuts/60def3d15e66" its:tool="Claude Sonnet 5.6" lx:written="0f84a371a138">
+      <segment state="translated">
+        <source>Shortcuts that you changed yourself stay. You can change any shortcut on the same page, and save your keys as a scheme of your own.</source>
+        <target>Le scelte rapide modificate personalmente restano. È possibile modificare qualsiasi scelta rapida nella stessa pagina e salvare i propri tasti come schema personale.</target>
+      </segment>
+    </unit>
+    <unit id="u-cdf6a6488867" name="keyboard-shortcuts/a8ba78d14634" its:tool="Claude Sonnet 5.6" lx:written="71ee2cefb04c">
+      <segment state="translated">
+        <source>A comma means one key after the other, a semicolon separates two keys that do the same, and `<mrk id="m1" translate="no">/</mrk>` separates the commands of a row. A dash means that there is no key. Keyboards and desktops can take some keys: see [macOS](<mrk id="m2" translate="no">#macos</mrk>), [Linux](<mrk id="m3" translate="no">#linux</mrk>) and [Windows](<mrk id="m4" translate="no">#windows</mrk>).</source>
+        <target>Una virgola indica un tasto dopo l'altro, un punto e virgola separa due tasti che fanno la stessa cosa e `<mrk id="m1" translate="no">/</mrk>` separa i comandi di una riga. Un trattino indica che non c'è alcun tasto. Le tastiere e gli ambienti desktop possono intercettare alcuni tasti: vedere [macOS](<mrk id="m2" translate="no">#macos</mrk>), [Linux](<mrk id="m3" translate="no">#linux</mrk>) e [Windows](<mrk id="m4" translate="no">#windows</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-76d91e6265ae" name="#files" its:tool="Claude Sonnet 5.6" lx:written="50009ce1da4d">
@@ -16285,70 +16309,82 @@
         <target>File</target>
       </segment>
     </unit>
-    <unit id="u-91533064dc4b" name="files/68f07440091b" its:tool="Claude Sonnet 5.6" lx:written="559c9496643f">
+    <unit id="u-91533064dc4b" name="files/68f07440091b" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
       <segment state="translated">
-        <source>| To do this | Command | Shortcut |</source>
-        <target>| Per fare questo | Comando | Scorciatoia |</target>
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
       </segment>
     </unit>
-    <unit id="u-3f1e395b32cd" name="files/591a151aa0fc" its:tool="Claude Sonnet 5.6" lx:written="f7833248735c">
+    <unit id="u-3f1e395b32cd" name="files/591a151aa0fc" its:tool="Claude Sonnet 5.6" lx:written="1c6b0b38ee68">
       <segment state="translated">
-        <source>| Create a file | **File &gt; New &gt; File** | Ctrl+N |</source>
-        <target>| Creare un file | **File &gt; Nuovo &gt; File** | Ctrl+N |</target>
+        <source>| Create a file | **File &gt; New &gt; File** | Ctrl+N | Cmd+N |</source>
+        <target>| Creare un file | **File &gt; Nuovo &gt; File** | Ctrl+N | Cmd+N |</target>
       </segment>
     </unit>
-    <unit id="u-68657f572caf" name="files/c499c43cb491" its:tool="Claude Sonnet 5.6" lx:written="8938f0fe2368">
+    <unit id="u-68657f572caf" name="files/c499c43cb491" its:tool="Claude Sonnet 5.6" lx:written="a35520fcd328">
       <segment state="translated">
-        <source>| Create a solution | **File &gt; New &gt; Solution** | Ctrl+Shift+N |</source>
-        <target>| Creare una soluzione | **File &gt; Nuovo &gt; Soluzione** | Ctrl+Maiusc+N |</target>
+        <source>| Create a solution | **File &gt; New &gt; Solution** | Ctrl+Shift+N | Cmd+Shift+N |</source>
+        <target>| Creare una soluzione | **File &gt; Nuovo &gt; Soluzione** | Ctrl+Maiusc+N | Cmd+Maiusc+N |</target>
       </segment>
     </unit>
-    <unit id="u-1c43fd073e21" name="files/d2003bd2154a" its:tool="Claude Sonnet 5.6" lx:written="53e65742ce0a">
+    <unit id="u-555a68270ed7" name="files/7c038294e8ce" its:tool="Claude Sonnet 5.6" lx:written="fb8198230348">
       <segment state="translated">
-        <source>| Open a file | **File &gt; Open &gt; File** | Ctrl+O |</source>
-        <target>| Aprire un file | **File &gt; Apri &gt; File** | Ctrl+O |</target>
+        <source>| Add a new item to a project | **Add &gt; New Item** | Ctrl+Shift+A | Cmd+Shift+A |</source>
+        <target>| Aggiungere un nuovo elemento a un progetto | **Aggiungi &gt; Nuovo elemento** | Ctrl+Maiusc+A | Cmd+Maiusc+A |</target>
       </segment>
     </unit>
-    <unit id="u-3b755ca53a8f" name="files/6946c45e7586" its:tool="Claude Sonnet 5.6" lx:written="f4e793e6316c">
+    <unit id="u-38efcbb5763e" name="files/2c53bd4052b8" its:tool="Claude Sonnet 5.6" lx:written="c132c712033c">
       <segment state="translated">
-        <source>| Open a project or solution | **File &gt; Open &gt; Project/Solution** | Ctrl+Shift+O |</source>
-        <target>| Aprire un progetto o una soluzione | **File &gt; Apri &gt; Progetto/soluzione** | Ctrl+Maiusc+O |</target>
+        <source>| Add a file that exists to a project | **Add &gt; Existing Item** | Alt+Shift+A | Cmd+Option+A |</source>
+        <target>| Aggiungere a un progetto un file esistente | **Aggiungi &gt; Elemento esistente** | Alt+Maiusc+A | Cmd+Option+A |</target>
       </segment>
     </unit>
-    <unit id="u-c9f6c93efdae" name="files/fb176ef30ca8" its:tool="Claude Sonnet 5.6" lx:written="6f5fb93f3d17">
+    <unit id="u-1c43fd073e21" name="files/d2003bd2154a" its:tool="Claude Sonnet 5.6" lx:written="9d716a3d0036">
       <segment state="translated">
-        <source>| Save | **File &gt; Save** | Ctrl+S |</source>
-        <target>| Salvare | **File &gt; Salva** | Ctrl+S |</target>
+        <source>| Open a file | **File &gt; Open &gt; File** | Ctrl+O | Cmd+O |</source>
+        <target>| Aprire un file | **File &gt; Apri &gt; File** | Ctrl+O | Cmd+O |</target>
       </segment>
     </unit>
-    <unit id="u-336a42c61f5f" name="files/172c9bf274b9" its:tool="Claude Sonnet 5.6" lx:written="88d5a60cf211">
+    <unit id="u-3b755ca53a8f" name="files/6946c45e7586" its:tool="Claude Sonnet 5.6" lx:written="98628a470a59">
       <segment state="translated">
-        <source>| Save all | **File &gt; Save All** | Ctrl+Shift+S |</source>
-        <target>| Salvare tutto | **File &gt; Salva tutto** | Ctrl+Maiusc+S |</target>
+        <source>| Open a project or solution | **File &gt; Open &gt; Project/Solution** | Ctrl+Shift+O | Cmd+Shift+O |</source>
+        <target>| Aprire un progetto o una soluzione | **File &gt; Apri &gt; Progetto/soluzione** | Ctrl+Maiusc+O | Cmd+Maiusc+O |</target>
       </segment>
     </unit>
-    <unit id="u-38b4391128df" name="files/db66586ce744" its:tool="Claude Sonnet 5.6" lx:written="df3983a162eb">
+    <unit id="u-c9f6c93efdae" name="files/fb176ef30ca8" its:tool="Claude Sonnet 5.6" lx:written="08a843a64234">
       <segment state="translated">
-        <source>| Close the file | **File &gt; Close &gt; File** | Ctrl+F4 |</source>
-        <target>| Chiudere il file | **File &gt; Chiudi &gt; File** | Ctrl+F4 |</target>
+        <source>| Save | **File &gt; Save** | Ctrl+S | Cmd+S |</source>
+        <target>| Salvare | **File &gt; Salva** | Ctrl+S | Cmd+S |</target>
       </segment>
     </unit>
-    <unit id="u-b390d7a2ae1b" name="files/b5de91a5a869" its:tool="Claude Sonnet 5.6" lx:written="841339eb248e">
+    <unit id="u-336a42c61f5f" name="files/172c9bf274b9" its:tool="Claude Sonnet 5.6" lx:written="79e9b0c90f5d">
       <segment state="translated">
-        <source>| Close the solution | **File &gt; Close &gt; Solution** | Ctrl+Shift+F4 |</source>
-        <target>| Chiudere la soluzione | **File &gt; Chiudi &gt; Soluzione** | Ctrl+Maiusc+F4 |</target>
+        <source>| Save all | **File &gt; Save All** | Ctrl+Shift+S | Cmd+Shift+S |</source>
+        <target>| Salvare tutto | **File &gt; Salva tutto** | Ctrl+Maiusc+S | Cmd+Maiusc+S |</target>
       </segment>
     </unit>
-    <unit id="u-748b98ede40c" name="files/a32bf3ca157b" its:tool="Claude Sonnet 5.6" lx:written="573a35c6946c">
+    <unit id="u-38b4391128df" name="files/db66586ce744" its:tool="Claude Sonnet 5.6" lx:written="a8c85fbee989">
       <segment state="translated">
-        <source>| Load the file from disk again | **File &gt; Reload file** | Ctrl+Shift+U |</source>
-        <target>| Ricaricare il file dal disco | **File &gt; Ricarica file** | Ctrl+Maiusc+U |</target>
+        <source>| Close the file | **File &gt; Close &gt; File** | Ctrl+F4; Ctrl+W | Cmd+F4; Cmd+W |</source>
+        <target>| Chiudere il file | **File &gt; Chiudi &gt; File** | Ctrl+F4; Ctrl+W | Cmd+F4; Cmd+W |</target>
       </segment>
     </unit>
-    <unit id="u-ba1cb78dc122" name="files/1b51bd394670" its:tool="Claude Sonnet 5.6" lx:written="98ba94664bb5">
+    <unit id="u-b390d7a2ae1b" name="files/b5de91a5a869" its:tool="Claude Sonnet 5.6" lx:written="1d89b821fdeb">
       <segment state="translated">
-        <source>| Print | **File &gt; Print** | Ctrl+P |</source>
-        <target>| Stampare | **File &gt; Stampa** | Ctrl+P |</target>
+        <source>| Close the solution | **File &gt; Close &gt; Solution** | Ctrl+Shift+F4 | Cmd+Shift+F4 |</source>
+        <target>| Chiudere la soluzione | **File &gt; Chiudi &gt; Soluzione** | Ctrl+Maiusc+F4 | Cmd+Maiusc+F4 |</target>
+      </segment>
+    </unit>
+    <unit id="u-748b98ede40c" name="files/a32bf3ca157b" its:tool="Claude Sonnet 5.6" lx:written="f75f35f6d6d7">
+      <segment state="translated">
+        <source>| Load the file from disk again | **File &gt; Reload file** | – | – |</source>
+        <target>| Ricaricare il file dal disco | **File &gt; Ricarica file** | – | – |</target>
+      </segment>
+    </unit>
+    <unit id="u-ba1cb78dc122" name="files/1b51bd394670" its:tool="Claude Sonnet 5.6" lx:written="7ce4c6f2eb55">
+      <segment state="translated">
+        <source>| Print | **File &gt; Print** | Ctrl+P | Cmd+P |</source>
+        <target>| Stampare | **File &gt; Stampa** | Ctrl+P | Cmd+P |</target>
       </segment>
     </unit>
     <unit id="u-57cba59bd4fb" name="#editing" its:tool="Claude Sonnet 5.6" lx:written="49e493ba9d9c">
@@ -16357,82 +16393,100 @@
         <target>Modifica</target>
       </segment>
     </unit>
-    <unit id="u-a1561cd48a9a" name="editing/68f07440091b" its:tool="Claude Sonnet 5.6" lx:written="559c9496643f">
+    <unit id="u-a1561cd48a9a" name="editing/68f07440091b" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
       <segment state="translated">
-        <source>| To do this | Command | Shortcut |</source>
-        <target>| Per fare questo | Comando | Scorciatoia |</target>
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
       </segment>
     </unit>
-    <unit id="u-c9afc791959f" name="editing/27880c454103" its:tool="Claude Sonnet 5.6" lx:written="f7bf83bc419d">
+    <unit id="u-c9afc791959f" name="editing/27880c454103" its:tool="Claude Sonnet 5.6" lx:written="854fb455bbec">
       <segment state="translated">
-        <source>| Undo, redo | **Edit &gt; Undo**, **Edit &gt; Redo** | Ctrl+Z, Ctrl+Y |</source>
-        <target>| Annullare, ripristinare | **Modifica &gt; Annulla**, **Modifica &gt; Ripristina** | Ctrl+Z, Ctrl+Y |</target>
+        <source>| Undo, redo | **Edit &gt; Undo**, **Edit &gt; Redo** | Ctrl+Z / Ctrl+Y | Cmd+Z / Cmd+Y |</source>
+        <target>| Annullare, ripristinare | **Modifica &gt; Annulla**, **Modifica &gt; Ripristina** | Ctrl+Z / Ctrl+Y | Cmd+Z / Cmd+Y |</target>
       </segment>
     </unit>
-    <unit id="u-8de2eb9ba159" name="editing/2854b3153177" its:tool="Claude Sonnet 5.6" lx:written="35280069fc62">
+    <unit id="u-8de2eb9ba159" name="editing/2854b3153177" its:tool="Claude Sonnet 5.6" lx:written="13f8f68e139e">
       <segment state="translated">
-        <source>| Cut, copy, paste | **Edit &gt; Cut**, **Copy**, **Paste** | Ctrl+X, Ctrl+C, Ctrl+V |</source>
-        <target>| Tagliare, copiare, incollare | **Modifica &gt; Taglia**, **Copia**, **Incolla** | Ctrl+X, Ctrl+C, Ctrl+V |</target>
+        <source>| Cut, copy, paste | **Edit &gt; Cut**, **Copy**, **Paste** | Ctrl+X / Ctrl+C / Ctrl+V | Cmd+X / Cmd+C / Cmd+V |</source>
+        <target>| Tagliare, copiare, incollare | **Modifica &gt; Taglia**, **Copia**, **Incolla** | Ctrl+X / Ctrl+C / Ctrl+V | Cmd+X / Cmd+C / Cmd+V |</target>
       </segment>
     </unit>
-    <unit id="u-755c9321ceb8" name="editing/26305497991b" its:tool="Claude Sonnet 5.6" lx:written="488124712034">
+    <unit id="u-755c9321ceb8" name="editing/26305497991b" its:tool="Claude Sonnet 5.6" lx:written="4cd9a347a567">
       <segment state="translated">
-        <source>| Paste from the clipboard history | **Edit &gt; Insert &gt; Paste from clipboard ring** | Ctrl+Shift+V |</source>
-        <target>| Incollare dalla cronologia degli Appunti | **Modifica &gt; Inserisci &gt; Incolla dalla cronologia degli Appunti** | Ctrl+Maiusc+V |</target>
+        <source>| Paste from the clipboard history | **Edit &gt; Insert &gt; Paste from clipboard ring** | Ctrl+Shift+V | Cmd+Shift+V |</source>
+        <target>| Incollare dalla cronologia degli Appunti | **Modifica &gt; Inserisci &gt; Incolla dalla cronologia degli Appunti** | Ctrl+Maiusc+V | Cmd+Maiusc+V |</target>
       </segment>
     </unit>
-    <unit id="u-09b17b3b28f1" name="editing/7b7ddf5c8836" its:tool="Claude Sonnet 5.6" lx:written="76727bc60dd4">
+    <unit id="u-09b17b3b28f1" name="editing/7b7ddf5c8836" its:tool="Claude Sonnet 5.6" lx:written="d7ccfe619462">
       <segment state="translated">
-        <source>| Insert a new GUID | **Edit &gt; Insert &gt; Insert new GUID** | Ctrl+Shift+G |</source>
-        <target>| Inserire un nuovo GUID | **Modifica &gt; Inserisci &gt; Inserisci nuovo GUID** | Ctrl+Maiusc+G |</target>
+        <source>| Insert a new GUID | **Edit &gt; Insert &gt; Insert new GUID** | Ctrl+Shift+G | Cmd+Shift+G |</source>
+        <target>| Inserire un nuovo GUID | **Modifica &gt; Inserisci &gt; Inserisci nuovo GUID** | Ctrl+Maiusc+G | Cmd+Maiusc+G |</target>
       </segment>
     </unit>
-    <unit id="u-a3cfb8b0c9d9" name="editing/dbb95bac472f" its:tool="Claude Sonnet 5.6" lx:written="c929afeb0ae3">
+    <unit id="u-a3cfb8b0c9d9" name="editing/dbb95bac472f" its:tool="Claude Sonnet 5.6" lx:written="3db9a5190d03">
       <segment state="translated">
-        <source>| Select everything | **Edit &gt; Select All** | Ctrl+A |</source>
-        <target>| Selezionare tutto | **Modifica &gt; Seleziona tutto** | Ctrl+A |</target>
+        <source>| Select everything | **Edit &gt; Select All** | Ctrl+A | Cmd+A |</source>
+        <target>| Selezionare tutto | **Modifica &gt; Seleziona tutto** | Ctrl+A | Cmd+A |</target>
       </segment>
     </unit>
-    <unit id="u-fcc13361b7ee" name="editing/570ad3cc7503" its:tool="Claude Sonnet 5.6" lx:written="22ba5d262a52">
+    <unit id="u-d6765e8633d5" name="editing/d06899678da6" its:tool="Claude Sonnet 5.6" lx:written="fcbebe751ad5">
       <segment state="translated">
-        <source>| Surround the selection with code | **Edit &gt; Format &gt; Surround with** | Ctrl+J |</source>
-        <target>| Racchiudere la selezione con codice | **Modifica &gt; Formato &gt; Racchiudi con** | Ctrl+J |</target>
+        <source>| Delete the line | **Delete Line** | Ctrl+Shift+L | Cmd+Shift+L |</source>
+        <target>| Eliminare la riga | **Elimina la riga** | Ctrl+Maiusc+L | Cmd+Maiusc+L |</target>
       </segment>
     </unit>
-    <unit id="u-08b715aafd4b" name="editing/e5b3553f6eae" its:tool="Claude Sonnet 5.6" lx:written="4aa58a5a7a1c">
+    <unit id="u-fcc13361b7ee" name="editing/570ad3cc7503" its:tool="Claude Sonnet 5.6" lx:written="83297dafd057">
       <segment state="translated">
-        <source>| Comment out the selection | **Edit &gt; Format &gt; Comment region** | Ctrl+/ |</source>
-        <target>| Commentare la selezione | **Modifica &gt; Formato &gt; Commenta area** | Ctrl+/ |</target>
+        <source>| Surround the selection with code | **Edit &gt; Format &gt; Surround with** | Ctrl+K, Ctrl+S | Cmd+K, Cmd+S |</source>
+        <target>| Racchiudere la selezione con codice | **Modifica &gt; Formato &gt; Racchiudi con** | Ctrl+K, Ctrl+S | Cmd+K, Cmd+S |</target>
       </segment>
     </unit>
-    <unit id="u-27448a9e8290" name="editing/14f16569b1b2" its:tool="Claude Sonnet 5.6" lx:written="2f455d8eac00">
+    <unit id="u-08b715aafd4b" name="editing/e5b3553f6eae" its:tool="Claude Sonnet 5.6" lx:written="9ea246c50914">
       <segment state="translated">
-        <source>| Indent | **Edit &gt; Format &gt; Indent** | Ctrl+I |</source>
-        <target>| Applicare il rientro | **Modifica &gt; Formato &gt; Applica rientro** | Ctrl+I |</target>
+        <source>| Comment out the selection | **Edit &gt; Format &gt; Comment region** | Ctrl+K, Ctrl+C; Ctrl+K, Ctrl+U; Ctrl+/ | Cmd+K, Cmd+C; Cmd+K, Cmd+U; Cmd+/ |</source>
+        <target>| Commentare la selezione | **Modifica &gt; Formato &gt; Commenta area** | Ctrl+K, Ctrl+C; Ctrl+K, Ctrl+U; Ctrl+/ | Cmd+K, Cmd+C; Cmd+K, Cmd+U; Cmd+/ |</target>
       </segment>
     </unit>
-    <unit id="u-da89a3d971bd" name="editing/13f28cb17b88" its:tool="Claude Sonnet 5.6" lx:written="2eab5ffb7bc4">
+    <unit id="u-27448a9e8290" name="editing/14f16569b1b2" its:tool="Claude Sonnet 5.6" lx:written="6d175674f760">
       <segment state="translated">
-        <source>| Reformat | **Edit &gt; Format &gt; Reformat** | Ctrl+Shift+I |</source>
-        <target>| Riformattare | **Modifica &gt; Formato &gt; Riformatta** | Ctrl+Maiusc+I |</target>
+        <source>| Indent | **Edit &gt; Format &gt; Indent** | Ctrl+I | Cmd+I |</source>
+        <target>| Applicare il rientro | **Modifica &gt; Formato &gt; Applica rientro** | Ctrl+I | Cmd+I |</target>
       </segment>
     </unit>
-    <unit id="u-0cbd37f431c8" name="editing/8c4c71ace0b1" its:tool="Claude Sonnet 5.6" lx:written="25253b36079d">
+    <unit id="u-9bd181f29eeb" name="editing/ae16d23bcc9f" its:tool="Claude Sonnet 5.6" lx:written="b21682237490">
       <segment state="translated">
-        <source>| Collapse or expand the block at the caret | **Edit &gt; Folding &gt; Toggle fold** | Ctrl+Shift+M |</source>
-        <target>| Comprimere o espandere il blocco in corrispondenza del cursore | **Modifica &gt; Riduzione del codice &gt; Comprimi/espandi blocco** | Ctrl+Maiusc+M |</target>
+        <source>| Reformat | **Edit &gt; Format &gt; Reformat** | Ctrl+K, Ctrl+D; Ctrl+K, Ctrl+F | Cmd+K, Cmd+D; Cmd+K, Cmd+F |</source>
+        <target>| Riformattare | **Modifica &gt; Formato &gt; Riformatta** | Ctrl+K, Ctrl+D; Ctrl+K, Ctrl+F | Cmd+K, Cmd+D; Cmd+K, Cmd+F |</target>
       </segment>
     </unit>
-    <unit id="u-dfed8b885bed" name="editing/8c562925d8d5" its:tool="Claude Sonnet 5.6" lx:written="7c993bc3982a">
+    <unit id="u-064c1ca5743d" name="editing/851a797cfc29" its:tool="Claude Sonnet 5.6" lx:written="2d8c9abdbd75">
       <segment state="translated">
-        <source>| Collapse or expand all blocks | **Edit &gt; Folding &gt; Toggle all folds** | Ctrl+Shift+L |</source>
-        <target>| Comprimere o espandere tutti i blocchi | **Modifica &gt; Riduzione del codice &gt; Comprimi/espandi tutti i blocchi** | Ctrl+Maiusc+L |</target>
+        <source>| Remove and sort the usings | **Remove and Sort Usings** | Ctrl+R, Ctrl+G | Cmd+R, Cmd+G |</source>
+        <target>| Rimuovere e ordinare le direttive using | **Rimuovi e ordina le direttive using** | Ctrl+R, Ctrl+G | Cmd+R, Cmd+G |</target>
       </segment>
     </unit>
-    <unit id="u-c94c24a823bb" name="editing/5b329ff4c3ab" its:tool="Claude Sonnet 5.6" lx:written="be2ecb8b9b37">
+    <unit id="u-0921a989072d" name="editing/f438226acef3" its:tool="Claude Sonnet 5.6" lx:written="61cc7fa9cb86">
       <segment state="translated">
-        <source>| Collapse the method bodies | **Edit &gt; Folding &gt; Show definitions only** | Ctrl+Shift+P |</source>
-        <target>| Comprimere i corpi dei metodi | **Modifica &gt; Riduzione del codice &gt; Mostra solo le definizioni** | Ctrl+Maiusc+P |</target>
+        <source>| Show quick fixes | The light bulb | Ctrl+.; Ctrl+T | Cmd+.; Cmd+T |</source>
+        <target>| Mostrare le correzioni rapide | La lampadina | Ctrl+.; Ctrl+T | Cmd+.; Cmd+T |</target>
+      </segment>
+    </unit>
+    <unit id="u-0cbd37f431c8" name="editing/8c4c71ace0b1" its:tool="Claude Sonnet 5.6" lx:written="1d48776c67ff">
+      <segment state="translated">
+        <source>| Collapse or expand the block at the caret | **Edit &gt; Folding &gt; Toggle fold** | Ctrl+M, Ctrl+M | Cmd+Shift+M |</source>
+        <target>| Comprimere o espandere il blocco in corrispondenza del cursore | **Modifica &gt; Riduzione del codice &gt; Comprimi/espandi blocco** | Ctrl+M, Ctrl+M | Cmd+Maiusc+M |</target>
+      </segment>
+    </unit>
+    <unit id="u-dfed8b885bed" name="editing/8c562925d8d5" its:tool="Claude Sonnet 5.6" lx:written="16ca210b2511">
+      <segment state="translated">
+        <source>| Collapse or expand all blocks | **Edit &gt; Folding &gt; Toggle all folds** | Ctrl+M, Ctrl+L | Cmd+K, Cmd+0 |</source>
+        <target>| Comprimere o espandere tutti i blocchi | **Modifica &gt; Riduzione del codice &gt; Comprimi/espandi tutti i blocchi** | Ctrl+M, Ctrl+L | Cmd+K, Cmd+0 |</target>
+      </segment>
+    </unit>
+    <unit id="u-c94c24a823bb" name="editing/5b329ff4c3ab" its:tool="Claude Sonnet 5.6" lx:written="e4776be099e2">
+      <segment state="translated">
+        <source>| Collapse the method bodies | **Edit &gt; Folding &gt; Show definitions only** | Ctrl+M, Ctrl+O | Cmd+Shift+P |</source>
+        <target>| Comprimere i corpi dei metodi | **Modifica &gt; Riduzione del codice &gt; Mostra solo le definizioni** | Ctrl+M, Ctrl+O | Cmd+Maiusc+P |</target>
       </segment>
     </unit>
     <unit id="u-1cf30753afc6" name="#search-and-navigation" its:tool="Claude Sonnet 5.6" lx:written="6b55a1b27cc1">
@@ -16441,88 +16495,112 @@
         <target>Ricerca e spostamento</target>
       </segment>
     </unit>
-    <unit id="u-375796c21c91" name="search-and-navigation/68f07440091b" its:tool="Claude Sonnet 5.6" lx:written="559c9496643f">
+    <unit id="u-375796c21c91" name="search-and-navigation/68f07440091b" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
       <segment state="translated">
-        <source>| To do this | Command | Shortcut |</source>
-        <target>| Per fare questo | Comando | Scorciatoia |</target>
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
       </segment>
     </unit>
-    <unit id="u-11762cbbf9ac" name="search-and-navigation/c44b63c98013" its:tool="Claude Sonnet 5.6" lx:written="00ab98291d93">
+    <unit id="u-11762cbbf9ac" name="search-and-navigation/c44b63c98013" its:tool="Claude Sonnet 5.6" lx:written="32d907140f43">
       <segment state="translated">
-        <source>| Find | **Search &gt; Find** | Ctrl+Shift+F |</source>
-        <target>| Trovare | **Cerca &gt; Trova** | Ctrl+Maiusc+F |</target>
+        <source>| Find | **Search &gt; Find** | Ctrl+Shift+F | Cmd+Shift+F |</source>
+        <target>| Trovare | **Cerca &gt; Trova** | Ctrl+Maiusc+F | Cmd+Maiusc+F |</target>
       </segment>
     </unit>
-    <unit id="u-f98ea068ba3d" name="search-and-navigation/4d491af58045" its:tool="Claude Sonnet 5.6" lx:written="81c3bb9373d3">
+    <unit id="u-f98ea068ba3d" name="search-and-navigation/4d491af58045" its:tool="Claude Sonnet 5.6" lx:written="842ef0c98efd">
       <segment state="translated">
-        <source>| Find the next match | **Search &gt; Find Next** | F3 |</source>
-        <target>| Trovare la corrispondenza successiva | **Cerca &gt; Trova successivo** | F3 |</target>
+        <source>| Find the next match | **Search &gt; Find Next** | F3 | F3 |</source>
+        <target>| Trovare la corrispondenza successiva | **Cerca &gt; Trova successivo** | F3 | F3 |</target>
       </segment>
     </unit>
-    <unit id="u-b438f3df8b96" name="search-and-navigation/23279fd7495f" its:tool="Claude Sonnet 5.6" lx:written="0be7937c0eea">
+    <unit id="u-b438f3df8b96" name="search-and-navigation/23279fd7495f" its:tool="Claude Sonnet 5.6" lx:written="e40d3e0b31ab">
       <segment state="translated">
-        <source>| Replace | **Search &gt; Replace** | Ctrl+H |</source>
-        <target>| Sostituire | **Cerca &gt; Sostituisci** | Ctrl+H |</target>
+        <source>| Replace | **Search &gt; Replace** | Ctrl+H; Ctrl+Shift+H | Cmd+Shift+H |</source>
+        <target>| Sostituire | **Cerca &gt; Sostituisci** | Ctrl+H; Ctrl+Maiusc+H | Cmd+Maiusc+H |</target>
       </segment>
     </unit>
-    <unit id="u-90469a98c0ac" name="search-and-navigation/db2534a553ea" its:tool="Claude Sonnet 5.6" lx:written="a378d13c9364">
+    <unit id="u-90469a98c0ac" name="search-and-navigation/db2534a553ea" its:tool="Claude Sonnet 5.6" lx:written="aca784feac27">
       <segment state="translated">
-        <source>| Go to a line, type or file | **Search &gt; Go To** | Ctrl+G |</source>
-        <target>| Andare a una riga, un tipo o un file | **Cerca &gt; Vai a** | Ctrl+G |</target>
+        <source>| Go to a line, type or file | **Search &gt; Go To** | Ctrl+G; Ctrl+, | Cmd+G; Cmd+, |</source>
+        <target>| Andare a una riga, un tipo o un file | **Cerca &gt; Vai a** | Ctrl+G; Ctrl+, | Cmd+G; Cmd+, |</target>
       </segment>
     </unit>
-    <unit id="u-24a2abf86c0d" name="search-and-navigation/e38fd36062b0" its:tool="Claude Sonnet 5.6" lx:written="ad079ef4e201">
+    <unit id="u-24a2abf86c0d" name="search-and-navigation/e38fd36062b0" its:tool="Claude Sonnet 5.6" lx:written="5c770d487dcc">
       <segment state="translated">
-        <source>| Go to the definition | **Search &gt; Goto Definition** | Ctrl+Enter |</source>
-        <target>| Andare alla definizione | **Cerca &gt; Vai alla definizione** | Ctrl+Invio |</target>
+        <source>| Go to the definition | **Search &gt; Goto Definition** | F12 | F12 |</source>
+        <target>| Andare alla definizione | **Cerca &gt; Vai alla definizione** | F12 | F12 |</target>
       </segment>
     </unit>
-    <unit id="u-bd4c69e8218c" name="search-and-navigation/0aca0aad6533" its:tool="Claude Sonnet 5.6" lx:written="124c7d1825c5">
+    <unit id="u-ee2c5f19e9d2" name="search-and-navigation/4563b0de20b6" its:tool="Claude Sonnet 5.6" lx:written="7c0b6b67f45b">
       <segment state="translated">
-        <source>| Find all uses | **Search &gt; Find references** | F12 |</source>
-        <target>| Trovare tutti gli usi | **Cerca &gt; Trova riferimenti** | F12 |</target>
+        <source>| Go to the definition of the type | **Go to Type Definition** | – | – |</source>
+        <target>| Andare alla definizione del tipo | **Vai alla definizione del tipo** | – | – |</target>
       </segment>
     </unit>
-    <unit id="u-8024bf670b44" name="search-and-navigation/a12f26fbdfca" its:tool="Claude Sonnet 5.6" lx:written="0339829f7c19">
+    <unit id="u-bd4c69e8218c" name="search-and-navigation/0aca0aad6533" its:tool="Claude Sonnet 5.6" lx:written="f1296b72a680">
       <segment state="translated">
-        <source>| Go to the implementation | **Search &gt; Go to Implementation** | Ctrl+F12 |</source>
-        <target>| Andare all'implementazione | **Cerca &gt; Vai all'implementazione** | Ctrl+F12 |</target>
+        <source>| Find all uses | **Search &gt; Find references** | Shift+F12 | Shift+F12 |</source>
+        <target>| Trovare tutti gli usi | **Cerca &gt; Trova riferimenti** | Maiusc+F12 | Maiusc+F12 |</target>
       </segment>
     </unit>
-    <unit id="u-00ae64752bf5" name="search-and-navigation/5a0c95051896" its:tool="Claude Sonnet 5.6" lx:written="489ba8d7ea1c">
+    <unit id="u-1df62f1d775d" name="search-and-navigation/cbe6e9acc232" its:tool="Claude Sonnet 5.6" lx:written="7101e5caf8dd">
       <segment state="translated">
-        <source>| Find derived symbols | **Search &gt; Find derived symbols** | F6 |</source>
-        <target>| Trovare i simboli derivati | **Cerca &gt; Trova simboli derivati** | F6 |</target>
+        <source>| Find the callers | **Find Callers** | Ctrl+K, Ctrl+T | Cmd+K, Cmd+T |</source>
+        <target>| Trovare i chiamanti | **Trova chiamanti** | Ctrl+K, Ctrl+T | Cmd+K, Cmd+T |</target>
       </segment>
     </unit>
-    <unit id="u-a1d75ca6a079" name="search-and-navigation/1b0ff809dd42" its:tool="Claude Sonnet 5.6" lx:written="df19a32bb2fa">
+    <unit id="u-8024bf670b44" name="search-and-navigation/a12f26fbdfca" its:tool="Claude Sonnet 5.6" lx:written="dcffb56343e3">
       <segment state="translated">
-        <source>| Find base symbols | **Search &gt; Find base symbols** | Shift+F6 |</source>
-        <target>| Trovare i simboli di base | **Cerca &gt; Trova simboli di base** | Shift+F6 |</target>
+        <source>| Go to the implementation | **Search &gt; Go to Implementation** | Ctrl+F12 | Cmd+F12 |</source>
+        <target>| Andare all'implementazione | **Cerca &gt; Vai all'implementazione** | Ctrl+F12 | Cmd+F12 |</target>
       </segment>
     </unit>
-    <unit id="u-93bf6a8c5cec" name="search-and-navigation/3059c3bf84ed" its:tool="Claude Sonnet 5.6" lx:written="9755ae24fcbf">
+    <unit id="u-00ae64752bf5" name="search-and-navigation/5a0c95051896" its:tool="Claude Sonnet 5.6" lx:written="14998410377b">
       <segment state="translated">
-        <source>| Go to the matching brace | **Search &gt; Goto Matching Brace** | Ctrl+B |</source>
-        <target>| Andare alla parentesi graffa corrispondente | **Cerca &gt; Vai alla parentesi graffa corrispondente** | Ctrl+B |</target>
+        <source>| Find derived symbols | **Search &gt; Find derived symbols** | F6 | F6 |</source>
+        <target>| Trovare i simboli derivati | **Cerca &gt; Trova simboli derivati** | F6 | F6 |</target>
       </segment>
     </unit>
-    <unit id="u-fe44a7e2d52c" name="search-and-navigation/cae7176c2ec5" its:tool="Claude Sonnet 5.6" lx:written="fe457d81e136">
+    <unit id="u-a1d75ca6a079" name="search-and-navigation/1b0ff809dd42" its:tool="Claude Sonnet 5.6" lx:written="5d6bbcedf3c9">
       <segment state="translated">
-        <source>| Rename a symbol | **Search &gt; Rename** | Ctrl+R |</source>
-        <target>| Rinominare un simbolo | **Cerca &gt; Rinomina** | Ctrl+R |</target>
+        <source>| Find base symbols | **Search &gt; Find base symbols** | Alt+Home | Option+Home |</source>
+        <target>| Trovare i simboli di base | **Cerca &gt; Trova simboli di base** | Alt+Home | Option+Home |</target>
       </segment>
     </unit>
-    <unit id="u-43cd5c89c820" name="search-and-navigation/623cc10e0eef" its:tool="Claude Sonnet 5.6" lx:written="d98bd49234f2">
+    <unit id="u-93bf6a8c5cec" name="search-and-navigation/3059c3bf84ed" its:tool="Claude Sonnet 5.6" lx:written="61b51e555ca6">
       <segment state="translated">
-        <source>| Set or remove a bookmark | **Search &gt; Toggle Bookmark** | Ctrl+M |</source>
-        <target>| Impostare o rimuovere un segnalibro | **Cerca &gt; Attiva/disattiva segnalibro** | Ctrl+M |</target>
+        <source>| Go to the matching brace | **Search &gt; Goto Matching Brace** | Ctrl+] | Cmd+] |</source>
+        <target>| Andare alla parentesi graffa corrispondente | **Cerca &gt; Vai alla parentesi graffa corrispondente** | Ctrl+] | Cmd+] |</target>
       </segment>
     </unit>
-    <unit id="u-268e06c6e9d7" name="search-and-navigation/4986106afffd" its:tool="Claude Sonnet 5.6" lx:written="8e3e060644e2">
+    <unit id="u-c21267dd9ed7" name="search-and-navigation/d61f3eec3ddf" its:tool="Claude Sonnet 5.6" lx:written="df428bccf950">
       <segment state="translated">
-        <source>| Go to the next or previous bookmark | **Search &gt; Next Bookmark**, **Prev Bookmark** | Ctrl+period, Ctrl+comma |</source>
-        <target>| Andare al segnalibro successivo o precedente | **Cerca &gt; Segnalibro successivo**, **Segnalibro precedente** | Ctrl+punto, Ctrl+virgola |</target>
+        <source>| Go back, go forward | **Navigate Back**, **Navigate Forward** | Ctrl+- / Ctrl+Shift+- | Cmd+- / Cmd+Shift+- |</source>
+        <target>| Andare indietro, andare avanti | **Vai al precedente**, **Vai al successivo** | Ctrl+- / Ctrl+Maiusc+- | Cmd+- / Cmd+Maiusc+- |</target>
+      </segment>
+    </unit>
+    <unit id="u-fe44a7e2d52c" name="search-and-navigation/cae7176c2ec5" its:tool="Claude Sonnet 5.6" lx:written="ff5f2645da30">
+      <segment state="translated">
+        <source>| Rename a symbol | **Search &gt; Rename** | Ctrl+R, Ctrl+R | Cmd+R, Cmd+R |</source>
+        <target>| Rinominare un simbolo | **Cerca &gt; Rinomina** | Ctrl+R, Ctrl+R | Cmd+R, Cmd+R |</target>
+      </segment>
+    </unit>
+    <unit id="u-43cd5c89c820" name="search-and-navigation/623cc10e0eef" its:tool="Claude Sonnet 5.6" lx:written="ffa87b83ceee">
+      <segment state="translated">
+        <source>| Set or remove a bookmark | **Search &gt; Toggle Bookmark** | Ctrl+K, Ctrl+K | Cmd+K, Cmd+K |</source>
+        <target>| Impostare o rimuovere un segnalibro | **Cerca &gt; Attiva/disattiva segnalibro** | Ctrl+K, Ctrl+K | Cmd+K, Cmd+K |</target>
+      </segment>
+    </unit>
+    <unit id="u-268e06c6e9d7" name="search-and-navigation/4986106afffd" its:tool="Claude Sonnet 5.6" lx:written="481e4e3d84ea">
+      <segment state="translated">
+        <source>| Go to the next or previous bookmark | **Search &gt; Next Bookmark**, **Prev Bookmark** | Ctrl+K, Ctrl+N / Ctrl+K, Ctrl+P | Cmd+K, Cmd+N / Cmd+K, Cmd+P |</source>
+        <target>| Andare al segnalibro successivo o precedente | **Cerca &gt; Segnalibro successivo**, **Segnalibro precedente** | Ctrl+K, Ctrl+N / Ctrl+K, Ctrl+P | Cmd+K, Cmd+N / Cmd+K, Cmd+P |</target>
+      </segment>
+    </unit>
+    <unit id="u-3c9c4bce1ab6" name="search-and-navigation/284c01d10a65" its:tool="Claude Sonnet 5.6" lx:written="df5b884d12bd">
+      <segment state="translated">
+        <source>| Remove all bookmarks | **Search &gt; Clear All Bookmarks** | Ctrl+K, Ctrl+L | Cmd+K, Cmd+L |</source>
+        <target>| Rimuovere tutti i segnalibri | **Cerca &gt; Elimina tutti i segnalibri** | Ctrl+K, Ctrl+L | Cmd+K, Cmd+L |</target>
       </segment>
     </unit>
     <unit id="u-af0b7ef233b7" name="#building-and-debugging" its:tool="Claude Sonnet 5.6" lx:written="b87d20fffe43">
@@ -16531,88 +16609,136 @@
         <target>Compilazione e debug</target>
       </segment>
     </unit>
-    <unit id="u-d478c4fd2f1f" name="building-and-debugging/68f07440091b" its:tool="Claude Sonnet 5.6" lx:written="559c9496643f">
+    <unit id="u-d478c4fd2f1f" name="building-and-debugging/68f07440091b" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
       <segment state="translated">
-        <source>| To do this | Command | Shortcut |</source>
-        <target>| Per fare questo | Comando | Scorciatoia |</target>
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
       </segment>
     </unit>
-    <unit id="u-4e113233509a" name="building-and-debugging/25d7624e1a7b" its:tool="Claude Sonnet 5.6" lx:written="33e78aff5ee0">
+    <unit id="u-4e113233509a" name="building-and-debugging/25d7624e1a7b" its:tool="Claude Sonnet 5.6" lx:written="a456a732081e">
       <segment state="translated">
-        <source>| Build the solution | **Build &gt; Build Solution** | F8 |</source>
-        <target>| Compilare la soluzione | **Compila &gt; Compila soluzione** | F8 |</target>
+        <source>| Build the solution | **Build &gt; Build Solution** | Ctrl+Shift+B | Cmd+Shift+B |</source>
+        <target>| Compilare la soluzione | **Compila &gt; Compila soluzione** | Ctrl+Maiusc+B | Cmd+Maiusc+B |</target>
       </segment>
     </unit>
-    <unit id="u-2998e489f97d" name="building-and-debugging/31166317cb99" its:tool="Claude Sonnet 5.6" lx:written="e68f8c12fa14">
+    <unit id="u-2998e489f97d" name="building-and-debugging/31166317cb99" its:tool="Claude Sonnet 5.6" lx:written="c59d407777e7">
       <segment state="translated">
-        <source>| Rebuild the solution | **Build &gt; Rebuild Solution** | Alt+F8 |</source>
-        <target>| Ricompilare la soluzione | **Compila &gt; Ricompila soluzione** | Alt+F8 |</target>
+        <source>| Rebuild the solution | **Build &gt; Rebuild Solution** | Alt+F8 | Option+F8 |</source>
+        <target>| Ricompilare la soluzione | **Compila &gt; Ricompila soluzione** | Alt+F8 | Option+F8 |</target>
       </segment>
     </unit>
-    <unit id="u-fabed268fc01" name="building-and-debugging/67745eef18cc" its:tool="Claude Sonnet 5.6" lx:written="73bde559932b">
+    <unit id="u-fabed268fc01" name="building-and-debugging/67745eef18cc" its:tool="Claude Sonnet 5.6" lx:written="3585119d611b">
       <segment state="translated">
-        <source>| Build or rebuild the selected project | The commands for the project in the **Build** menu | F9, Alt+F9 |</source>
-        <target>| Compilare o ricompilare il progetto selezionato | I comandi per il progetto nel menu **Compila** | F9, Alt+F9 |</target>
+        <source>| Build or rebuild the selected project | The commands for the project in the **Build** menu | Ctrl+B / Alt+F9 | Cmd+B / Option+F9 |</source>
+        <target>| Compilare o ricompilare il progetto selezionato | I comandi per il progetto nel menu **Compila** | Ctrl+B / Alt+F9 | Cmd+B / Option+F9 |</target>
       </segment>
     </unit>
-    <unit id="u-bd72bd0f5755" name="building-and-debugging/33e6fdec812e" its:tool="Claude Sonnet 5.6" lx:written="7e786c05ddaf">
+    <unit id="u-bd72bd0f5755" name="building-and-debugging/33e6fdec812e" its:tool="Claude Sonnet 5.6" lx:written="1bf7ef9ab025">
       <segment state="translated">
-        <source>| Stop a running build | **Build &gt; Abort build** | Pause |</source>
-        <target>| Arrestare una compilazione in corso | **Compila &gt; Annulla compilazione** | Pause |</target>
+        <source>| Stop a running build | **Build &gt; Abort build** | Ctrl+Break; Pause | Cmd+Break; Pause |</source>
+        <target>| Arrestare una compilazione in corso | **Compila &gt; Annulla compilazione** | Ctrl+Break; Pause | Cmd+Break; Pause |</target>
       </segment>
     </unit>
-    <unit id="u-293ae3eface2" name="building-and-debugging/84f88744f999" its:tool="Claude Sonnet 5.6" lx:written="03aeb6f003ba">
+    <unit id="u-293ae3eface2" name="building-and-debugging/84f88744f999" its:tool="Claude Sonnet 5.6" lx:written="87f29dccb3c5">
       <segment state="translated">
-        <source>| Run, or continue after a stop | **Debug &gt; Run**, **Continue debugging** | F5 |</source>
-        <target>| Eseguire, o continuare dopo un'interruzione | **Debug &gt; Esegui**, **Continua il debug** | F5 |</target>
+        <source>| Run, or continue after a stop | **Debug &gt; Run**, **Continue debugging** | F5 / F5 | F5 / F5 |</source>
+        <target>| Eseguire, o continuare dopo un'interruzione | **Debug &gt; Esegui**, **Continua il debug** | F5 / F5 | F5 / F5 |</target>
       </segment>
     </unit>
-    <unit id="u-c24934a7a7f1" name="building-and-debugging/52f03cd599e0" its:tool="Claude Sonnet 5.6" lx:written="dd28106bc82a">
+    <unit id="u-c24934a7a7f1" name="building-and-debugging/52f03cd599e0" its:tool="Claude Sonnet 5.6" lx:written="79f76b008bc1">
       <segment state="translated">
-        <source>| Run without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
-        <target>| Eseguire senza il debugger | **Debug &gt; Esegui senza debugger** | Ctrl+F5 |</target>
+        <source>| Run without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 | Option+F5 |</source>
+        <target>| Eseguire senza il debugger | **Debug &gt; Esegui senza debugger** | Ctrl+F5 | Option+F5 |</target>
       </segment>
     </unit>
-    <unit id="u-f2b6a8e2a7d3" name="building-and-debugging/f6fb600d5c3d" its:tool="Claude Sonnet 5.6" lx:written="34aa2d4ad88c">
+    <unit id="u-f2b6a8e2a7d3" name="building-and-debugging/f6fb600d5c3d" its:tool="Claude Sonnet 5.6" lx:written="59dd6fcdca08">
       <segment state="translated">
-        <source>| Run the last build | **Debug &gt; Run last build** | Ctrl+Shift+F5 |</source>
-        <target>| Eseguire l'ultima compilazione | **Debug &gt; Esegui l'ultima compilazione** | Ctrl+Maiusc+F5 |</target>
+        <source>| Run the last build | **Debug &gt; Run last build** | Ctrl+Shift+F5 | Cmd+Shift+F5 |</source>
+        <target>| Eseguire l'ultima compilazione | **Debug &gt; Esegui l'ultima compilazione** | Ctrl+Maiusc+F5 | Cmd+Maiusc+F5 |</target>
       </segment>
     </unit>
-    <unit id="u-29f9442aa855" name="building-and-debugging/19f7c3c0855d" its:tool="Claude Sonnet 5.6" lx:written="195da3da6f48">
+    <unit id="u-29f9442aa855" name="building-and-debugging/19f7c3c0855d" its:tool="Claude Sonnet 5.6" lx:written="27860779f968">
       <segment state="translated">
-        <source>| Stop the program | **Debug &gt; Stop process** | Shift+F5 |</source>
-        <target>| Arrestare il programma | **Debug &gt; Arresta processo** | Shift+F5 |</target>
+        <source>| Stop the program | **Debug &gt; Stop process** | Shift+F5 | Shift+F5 |</source>
+        <target>| Arrestare il programma | **Debug &gt; Arresta processo** | Maiusc+F5 | Maiusc+F5 |</target>
       </segment>
     </unit>
-    <unit id="u-7bf0a743a056" name="building-and-debugging/e83a792dfd05" its:tool="Claude Sonnet 5.6" lx:written="5b1d26156d8f">
+    <unit id="u-922715c3d2a1" name="building-and-debugging/4f06cf150148" its:tool="Claude Sonnet 5.6" lx:written="6aeb91b0a282">
       <segment state="translated">
-        <source>| Step over, into, out | **Debug &gt; Step over**, **Step into**, **Step out** | F10, F11, Shift+F11 |</source>
-        <target>| Eseguire passo passo: istruzione/routine, istruzione, uscita | **Debug &gt; Esegui istruzione/routine**, **Esegui istruzione**, **Esci da istruzione/routine** | F10, F11, Shift+F11 |</target>
+        <source>| Pause the program | **Debug &gt; Break** | Ctrl+Alt+Break | Cmd+Option+Break |</source>
+        <target>| Sospendere il programma | **Debug &gt; Interrompi** | Ctrl+Alt+Break | Cmd+Option+Break |</target>
       </segment>
     </unit>
-    <unit id="u-e7edfef9ab6c" name="building-and-debugging/d028ed8f6ea6" its:tool="Claude Sonnet 5.6" lx:written="c88440aad3df">
+    <unit id="u-b2dc61894164" name="building-and-debugging/da2e873f70b3" its:tool="Claude Sonnet 5.6" lx:written="0f434951ded1">
       <segment state="translated">
-        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
-        <target>| Impostare o rimuovere un punto di interruzione | **Debug &gt; Attiva/disattiva punto di interruzione** | F7 |</target>
+        <source>| Attach to a running program | **Debug &gt; Attach to Process** | Ctrl+Alt+P | Cmd+Option+P |</source>
+        <target>| Collegarsi a un programma in esecuzione | **Debug &gt; Collega al processo** | Ctrl+Alt+P | Cmd+Option+P |</target>
       </segment>
     </unit>
-    <unit id="u-f3cb4d44bbbc" name="building-and-debugging/8b1158ce7e40" its:tool="Claude Sonnet 5.6" lx:written="512ee5b1c4d9">
+    <unit id="u-a377df785e77" name="building-and-debugging/5d4429d1363b" its:tool="Claude Sonnet 5.6" lx:written="ba7ab3c0ed38">
       <segment state="translated">
-        <source>| Run to the line of the caret while debugging (from <mrk id="m1" translate="no">6.0.1</mrk>) | **Run to cursor** | Ctrl+F10 |</source>
-        <target>| Eseguire fino alla riga del cursore durante il debug (dalla <mrk id="m1" translate="no">6.0.1</mrk>) | **Esegui fino al cursore** | Ctrl+F10 |</target>
+        <source>| Apply code changes to the running program | **Apply Hot Reload Changes** | Alt+F10 | Option+F10 |</source>
+        <target>| Applicare le modifiche al codice al programma in esecuzione | **Applica modifiche Hot Reload** | Alt+F10 | Option+F10 |</target>
       </segment>
     </unit>
-    <unit id="u-5fbc9e247dcb" name="building-and-debugging/cf4a9567a8aa" its:tool="Claude Sonnet 5.6" lx:written="81f614f54238">
+    <unit id="u-7bf0a743a056" name="building-and-debugging/e83a792dfd05" its:tool="Claude Sonnet 5.6" lx:written="4788a84d8e40">
       <segment state="translated">
-        <source>| Send code to [C# or F# Interactive](<mrk id="m1" translate="no">interactive.md</mrk>) | **Edit &gt; Send To C# Interactive**, **Send To F# Interactive** | Alt+Enter |</source>
-        <target>| Inviare codice a [C# o F# Interactive](<mrk id="m1" translate="no">interactive.md</mrk>) | **Modifica &gt; Invia a C# Interactive**, **Invia a F# Interactive** | Alt+Enter |</target>
+        <source>| Step over, into, out | **Debug &gt; Step over**, **Step into**, **Step out** | F10 / F11 / Shift+F11 | F10 / F11 / Shift+F11 |</source>
+        <target>| Eseguire passo passo: istruzione/routine, istruzione, uscita | **Debug &gt; Esegui istruzione/routine**, **Esegui istruzione**, **Esci da istruzione/routine** | F10 / F11 / Maiusc+F11 | F10 / F11 / Maiusc+F11 |</target>
       </segment>
     </unit>
-    <unit id="u-6470f3627e73" name="building-and-debugging/51a94dc331cb" its:tool="Claude Sonnet 5.6" lx:written="dce300767860">
+    <unit id="u-75cfb13bb3b5" name="building-and-debugging/82fdc4a5d57e" its:tool="Claude Sonnet 5.6" lx:written="ede5dfd5d571">
       <segment state="translated">
-        <source>| Watch an expression | **Debug &gt; Add watch expression** | Ctrl+F7 |</source>
-        <target>| Controllare un'espressione | **Debug &gt; Aggiungi espressione di controllo** | Ctrl+F7 |</target>
+        <source>| Step into one call of the line | **Step Into Specific** | Shift+Alt+F11 | Shift+Option+F11 |</source>
+        <target>| Entrare in una sola chiamata della riga | **Esegui istruzione specifica** | Maiusc+Alt+F11 | Maiusc+Option+F11 |</target>
+      </segment>
+    </unit>
+    <unit id="u-e7edfef9ab6c" name="building-and-debugging/d028ed8f6ea6" its:tool="Claude Sonnet 5.6" lx:written="5e1e10424a31">
+      <segment state="translated">
+        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F9 | F9 |</source>
+        <target>| Impostare o rimuovere un punto di interruzione | **Debug &gt; Attiva/disattiva punto di interruzione** | F9 | F9 |</target>
+      </segment>
+    </unit>
+    <unit id="u-f3cb4d44bbbc" name="building-and-debugging/8b1158ce7e40" its:tool="Claude Sonnet 5.6" lx:written="628f1bfa4677">
+      <segment state="translated">
+        <source>| Run to the line of the caret while debugging (from <mrk id="m1" translate="no">6.0.1</mrk>) | **Run to cursor** | Ctrl+F10 | Cmd+F10 |</source>
+        <target>| Eseguire fino alla riga del cursore durante il debug (dalla <mrk id="m1" translate="no">6.0.1</mrk>) | **Esegui fino al cursore** | Ctrl+F10 | Cmd+F10 |</target>
+      </segment>
+    </unit>
+    <unit id="u-dd4d9c49da00" name="building-and-debugging/cb92a468bf31" its:tool="Claude Sonnet 5.6" lx:written="5be06c936eb7">
+      <segment state="translated">
+        <source>| Run to the line of the caret and ignore breakpoints | **Force Run to Cursor** | Ctrl+Alt+F10 | Cmd+Option+F10 |</source>
+        <target>| Eseguire fino alla riga del cursore ignorando i punti di interruzione | **Forza esecuzione fino al cursore** | Ctrl+Alt+F10 | Cmd+Option+F10 |</target>
+      </segment>
+    </unit>
+    <unit id="u-3e824b2fe11b" name="building-and-debugging/772d4c4c2821" its:tool="Claude Sonnet 5.6" lx:written="01042b209dca">
+      <segment state="translated">
+        <source>| Run the statement of another line next | **Set current statement** | Ctrl+Shift+F10 | Cmd+Shift+F10 |</source>
+        <target>| Eseguire come successiva l'istruzione di un'altra riga | **Imposta istruzione corrente** | Ctrl+Maiusc+F10 | Cmd+Maiusc+F10 |</target>
+      </segment>
+    </unit>
+    <unit id="u-495647df7a43" name="building-and-debugging/b613d230ad68" its:tool="Claude Sonnet 5.6" lx:written="93a698dfbc25">
+      <segment state="translated">
+        <source>| Go back to the line that runs next | **Show Next Statement** | Alt+Num * | Option+Num * |</source>
+        <target>| Tornare alla riga che verrà eseguita successivamente | **Mostra istruzione successiva** | Alt+Num * | Option+Num * |</target>
+      </segment>
+    </unit>
+    <unit id="u-920151ed7b8d" name="building-and-debugging/fe012ab351db" its:tool="Claude Sonnet 5.6" lx:written="fd8e4618fb48">
+      <segment state="translated">
+        <source>| Look at a value while the program is stopped | **Quick Watch** | Shift+F9 | Shift+F9 |</source>
+        <target>| Esaminare un valore mentre il programma è fermo | **Controllo immediato** | Maiusc+F9 | Maiusc+F9 |</target>
+      </segment>
+    </unit>
+    <unit id="u-5fbc9e247dcb" name="building-and-debugging/cf4a9567a8aa" its:tool="Claude Sonnet 5.6" lx:written="cc26a5b1845d">
+      <segment state="translated">
+        <source>| Send code to [C# or F# Interactive](<mrk id="m1" translate="no">interactive.md</mrk>) | **Edit &gt; Send To C# Interactive**, **Send To F# Interactive** | Alt+Enter | Option+Enter |</source>
+        <target>| Inviare codice a [C# o F# Interactive](<mrk id="m1" translate="no">interactive.md</mrk>) | **Modifica &gt; Invia a C# Interactive**, **Invia a F# Interactive** | Alt+Enter | Option+Enter |</target>
+      </segment>
+    </unit>
+    <unit id="u-6470f3627e73" name="building-and-debugging/51a94dc331cb" its:tool="Claude Sonnet 5.6" lx:written="96c6065a3ad4">
+      <segment state="translated">
+        <source>| Watch an expression | **Debug &gt; Add watch expression** | Ctrl+F7 | Cmd+F7 |</source>
+        <target>| Controllare un'espressione | **Debug &gt; Aggiungi espressione di controllo** | Ctrl+F7 | Cmd+F7 |</target>
       </segment>
     </unit>
     <unit id="u-095521f352dc" name="building-and-debugging/06b9b809cc24" its:tool="Claude Sonnet 5.6" lx:written="262adbfa6570">
@@ -16627,52 +16753,1120 @@
         <target>Finestre e riquadri</target>
       </segment>
     </unit>
-    <unit id="u-24d4f42eb830" name="windows-and-pads/68f07440091b" its:tool="Claude Sonnet 5.6" lx:written="559c9496643f">
+    <unit id="u-24d4f42eb830" name="windows-and-pads/68f07440091b" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
       <segment state="translated">
-        <source>| To do this | Command | Shortcut |</source>
-        <target>| Per fare questo | Comando | Scorciatoia |</target>
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
       </segment>
     </unit>
-    <unit id="u-1969048be4bc" name="windows-and-pads/05ab7dd04c5e" its:tool="Claude Sonnet 5.6" lx:written="612ff34d1214">
+    <unit id="u-1969048be4bc" name="windows-and-pads/05ab7dd04c5e" its:tool="Claude Sonnet 5.6" lx:written="1685fd72c147">
       <segment state="translated">
-        <source>| Show the Properties pad | **View &gt; Properties** | F4 |</source>
-        <target>| Mostrare il riquadro Proprietà | **Visualizza &gt; Proprietà** | F4 |</target>
+        <source>| Show the Properties pad | **View &gt; Properties** | F4 | F4 |</source>
+        <target>| Mostrare il riquadro Proprietà | **Visualizza &gt; Proprietà** | F4 | F4 |</target>
       </segment>
     </unit>
-    <unit id="u-2e8595c2b2f0" name="windows-and-pads/dc26e3c91c1c" its:tool="Claude Sonnet 5.6" lx:written="b2e91287c14d">
+    <unit id="u-a741208a653d" name="windows-and-pads/f8f9627446ee" its:tool="Claude Sonnet 5.6" lx:written="40c0a6a6260e">
       <segment state="translated">
-        <source>| Show the terminal | **View &gt; Terminal** | Ctrl and the backtick key |</source>
-        <target>| Mostrare il terminale | **Visualizza &gt; Terminale** | Ctrl e il tasto accento grave |</target>
+        <source>| Show the Projects pad | **View &gt; Projects** | Ctrl+Alt+L | Cmd+Option+L |</source>
+        <target>| Mostrare il riquadro Progetti | **Visualizza &gt; Progetti** | Ctrl+Alt+L | Cmd+Option+L |</target>
       </segment>
     </unit>
-    <unit id="u-2e662dff739c" name="windows-and-pads/6a18b612a2ea" its:tool="Claude Sonnet 5.6" lx:written="f0d1786ed945">
+    <unit id="u-2a10bd770c55" name="windows-and-pads/d7ff777392d7" its:tool="Claude Sonnet 5.6" lx:written="bc45ea9d7b27">
       <segment state="translated">
-        <source>| Start another terminal | **View &gt; New Terminal** | Ctrl+Shift and the backtick key |</source>
-        <target>| Avviare un altro terminale | **Visualizza &gt; Nuovo terminale** | Ctrl+Maiusc e il tasto accento grave |</target>
+        <source>| Show the Tools pad | **View &gt; Tools** | Ctrl+Alt+X | Cmd+Option+X |</source>
+        <target>| Mostrare il riquadro Strumenti | **Visualizza &gt; Strumenti** | Ctrl+Alt+X | Cmd+Option+X |</target>
       </segment>
     </unit>
-    <unit id="u-70f9773d3f49" name="windows-and-pads/c919336e50cd" its:tool="Claude Sonnet 5.6" lx:written="c7980bddb1e7">
+    <unit id="u-3f66537ed526" name="windows-and-pads/13ee447b5c55" its:tool="Claude Sonnet 5.6" lx:written="930c0ac21779">
       <segment state="translated">
-        <source>| Go to the next or previous tab | **Window &gt; Next Window**, **Prev Window** | Ctrl+Tab, Ctrl+Shift+Tab |</source>
-        <target>| Andare alla scheda successiva o precedente | **Finestra &gt; Finestra successiva**, **Finestra precedente** | Ctrl+Tab, Ctrl+Maiusc+Tab |</target>
+        <source>| Show the Output pad | **View &gt; Output** | Ctrl+Alt+O | Cmd+Option+O |</source>
+        <target>| Mostrare il riquadro Output | **Visualizza &gt; Output** | Ctrl+Alt+O | Cmd+Option+O |</target>
       </segment>
     </unit>
-    <unit id="u-a0aeb7c753aa" name="windows-and-pads/9739dda0bd2f" its:tool="Claude Sonnet 5.6" lx:written="7731073fece3">
+    <unit id="u-bc9a7a86c657" name="windows-and-pads/a66cd2f109bf" its:tool="Claude Sonnet 5.6" lx:written="f9b5c6f839dd">
       <segment state="translated">
-        <source>| Keep a preview tab open | **Window &gt; Keep Tab Open** | Ctrl+Alt+Home |</source>
-        <target>| Mantenere aperta una scheda di anteprima | **Finestra &gt; Mantieni scheda aperta** | Ctrl+Alt+Home |</target>
+        <source>| Show the Outline pad | **View &gt; Outline** | Ctrl+Alt+T | Cmd+Option+T |</source>
+        <target>| Mostrare il riquadro Struttura | **Visualizza &gt; Struttura** | Ctrl+Alt+T | Cmd+Option+T |</target>
       </segment>
     </unit>
-    <unit id="u-f7741c183d56" name="windows-and-pads/53c20ff8a0cd" its:tool="Claude Sonnet 5.6" lx:written="98b33c79cae9">
+    <unit id="u-7076ddc3c582" name="windows-and-pads/1895a06dcda9" its:tool="Claude Sonnet 5.6" lx:written="86291221d040">
       <segment state="translated">
-        <source>| Context help | **Help &gt; Context help** | F1 |</source>
-        <target>| Aiuto contestuale | **Aiuto &gt; Aiuto contestuale** | F1 |</target>
+        <source>| Show the Error List | **View &gt; Error List** | Ctrl+\\, Ctrl+E | Cmd+\\, Cmd+E |</source>
+        <target>| Mostrare l'Elenco errori | **Visualizza &gt; Elenco errori** | Ctrl+\\, Ctrl+E | Cmd+\\, Cmd+E |</target>
       </segment>
     </unit>
-    <unit id="u-70ef2164f2af" name="windows-and-pads/9413328245bc" its:tool="Claude Sonnet 5.6" lx:written="0a77c91b66e2">
+    <unit id="u-71bdcab9ad80" name="windows-and-pads/0821ecc8bbd7" its:tool="Claude Sonnet 5.6" lx:written="f218aadc134f">
       <segment state="translated">
-        <source>| Help topics | **Help &gt; Help Topics** | Alt+F1 |</source>
-        <target>| Argomenti della guida | **Aiuto &gt; Argomenti d'aiuto** | Alt+F1 |</target>
+        <source>| Show the Task List | **View &gt; Task List** | Ctrl+\\, Ctrl+T | Cmd+\\, Cmd+T |</source>
+        <target>| Mostrare l'Elenco attività | **Visualizza &gt; Elenco attività** | Ctrl+\\, Ctrl+T | Cmd+\\, Cmd+T |</target>
+      </segment>
+    </unit>
+    <unit id="u-7c1d1c03c567" name="windows-and-pads/c0d0ca4f5ce1" its:tool="Claude Sonnet 5.6" lx:written="dcc89c2ac668">
+      <segment state="translated">
+        <source>| Show the Search Results pad | **View &gt; Tools &gt; Search Results** | – | – |</source>
+        <target>| Mostrare il riquadro Risultati della ricerca | **Visualizza &gt; Strumenti &gt; Risultati della ricerca** | – | – |</target>
+      </segment>
+    </unit>
+    <unit id="u-87d616379d63" name="windows-and-pads/b6299157e2d6" its:tool="Claude Sonnet 5.6" lx:written="96ea59d12601">
+      <segment state="translated">
+        <source>| Show the Bookmarks pad | **View &gt; Tools &gt; Bookmarks** | Ctrl+K, Ctrl+W | Cmd+K, Cmd+W |</source>
+        <target>| Mostrare il riquadro Segnalibri | **Visualizza &gt; Strumenti &gt; Segnalibri** | Ctrl+K, Ctrl+W | Cmd+K, Cmd+W |</target>
+      </segment>
+    </unit>
+    <unit id="u-45025cbb58a0" name="windows-and-pads/11f27713b0f1" its:tool="Claude Sonnet 5.6" lx:written="3d1b3a53faf2">
+      <segment state="translated">
+        <source>| Show the Unit Tests pad | **View &gt; Tools &gt; Unit Tests** | – | – |</source>
+        <target>| Mostrare il riquadro Unit test | **Visualizza &gt; Strumenti &gt; Unit test** | – | – |</target>
+      </segment>
+    </unit>
+    <unit id="u-2122774469ab" name="windows-and-pads/33bf088ac836" its:tool="Claude Sonnet 5.6" lx:written="b67e8744c51c">
+      <segment state="translated">
+        <source>| Show the Git Changes pad | **View &gt; Git Changes** | Ctrl+0, Ctrl+G | Cmd+0, Cmd+G |</source>
+        <target>| Mostrare il riquadro Modifiche Git | **Visualizza &gt; Modifiche Git** | Ctrl+0, Ctrl+G | Cmd+0, Cmd+G |</target>
+      </segment>
+    </unit>
+    <unit id="u-5d424bb3a47c" name="windows-and-pads/1b52c5d7b2fc" its:tool="Claude Sonnet 5.6" lx:written="679216bec757">
+      <segment state="translated">
+        <source>| Open the Git Workbench | **Git Workbench** | – | – |</source>
+        <target>| Aprire Git Workbench | **Git Workbench** | – | – |</target>
+      </segment>
+    </unit>
+    <unit id="u-100478a5cf23" name="windows-and-pads/f65ac657d12a" its:tool="Claude Sonnet 5.6" lx:written="a6c3797e26b3">
+      <segment state="translated">
+        <source>| Show the debugger pads: Breakpoints, Callstack, Threads | **View &gt; Debug** | Ctrl+Alt+B / Ctrl+Alt+C / Ctrl+Alt+H | Cmd+Option+B / Cmd+Option+C / – |</source>
+        <target>| Mostrare i riquadri del debugger: Punti di interruzione, Stack di chiamate, Thread | **Visualizza &gt; Debug** | Ctrl+Alt+B / Ctrl+Alt+C / Ctrl+Alt+H | Cmd+Option+B / Cmd+Option+C / – |</target>
+      </segment>
+    </unit>
+    <unit id="u-06116b707773" name="windows-and-pads/0ab94efb5a84" its:tool="Claude Sonnet 5.6" lx:written="34742c54ae40">
+      <segment state="translated">
+        <source>| Show the debugger pads: Loaded modules, Registers, Disassembly | **View &gt; Debug** | Ctrl+Alt+U / Ctrl+Alt+G / Ctrl+Alt+D | Cmd+Option+U / Cmd+Option+G / – |</source>
+        <target>| Mostrare i riquadri del debugger: Moduli caricati, Registri, Disassembly | **Visualizza &gt; Debug** | Ctrl+Alt+U / Ctrl+Alt+G / Ctrl+Alt+D | Cmd+Option+U / Cmd+Option+G / – |</target>
+      </segment>
+    </unit>
+    <unit id="u-80372721b25b" name="windows-and-pads/b796ec4d72d5" its:tool="Claude Sonnet 5.6" lx:written="c6cfb0341c41">
+      <segment state="translated">
+        <source>| Show the debugger pads: Processes, Console | **View &gt; Debug** | Ctrl+Alt+Z / Ctrl+Alt+I | Cmd+Option+Z / Cmd+Option+I |</source>
+        <target>| Mostrare i riquadri del debugger: Processi, Console | **Visualizza &gt; Debug** | Ctrl+Alt+Z / Ctrl+Alt+I | Cmd+Option+Z / Cmd+Option+I |</target>
+      </segment>
+    </unit>
+    <unit id="u-2e8595c2b2f0" name="windows-and-pads/dc26e3c91c1c" its:tool="Claude Sonnet 5.6" lx:written="6dda6dd17a67">
+      <segment state="translated">
+        <source>| Show the terminal | **View &gt; Terminal** | `` Ctrl+` `` | `` Control+` `` |</source>
+        <target>| Mostrare il terminale | **Visualizza &gt; Terminale** | `` Ctrl+` `` | `` Control+` `` |</target>
+      </segment>
+    </unit>
+    <unit id="u-2e662dff739c" name="windows-and-pads/6a18b612a2ea" its:tool="Claude Sonnet 5.6" lx:written="a7eb4828bc2c">
+      <segment state="translated">
+        <source>| Start another terminal | **View &gt; New Terminal** | `` Ctrl+Shift+` `` | `` Control+Shift+` `` |</source>
+        <target>| Avviare un altro terminale | **Visualizza &gt; Nuovo terminale** | `` Ctrl+Shift+` `` | `` Control+Shift+` `` |</target>
+      </segment>
+    </unit>
+    <unit id="u-70f9773d3f49" name="windows-and-pads/c919336e50cd" its:tool="Claude Sonnet 5.6" lx:written="541430b57e07">
+      <segment state="translated">
+        <source>| Go to the next or previous tab | **Window &gt; Next Window**, **Prev Window** | Ctrl+Tab; Ctrl+F6 / Ctrl+Shift+Tab; Ctrl+Shift+F6 | Control+Tab; Cmd+F6 / Control+Shift+Tab; Cmd+Shift+F6 |</source>
+        <target>| Andare alla scheda successiva o precedente | **Finestra &gt; Finestra successiva**, **Finestra precedente** | Ctrl+Tab; Ctrl+F6 / Ctrl+Maiusc+Tab; Ctrl+Maiusc+F6 | Control+Tab; Cmd+F6 / Control+Maiusc+Tab; Cmd+Maiusc+F6 |</target>
+      </segment>
+    </unit>
+    <unit id="u-a0aeb7c753aa" name="windows-and-pads/9739dda0bd2f" its:tool="Claude Sonnet 5.6" lx:written="8ea34ba5ca8b">
+      <segment state="translated">
+        <source>| Keep a preview tab open | **Window &gt; Keep Tab Open** | Ctrl+Alt+Home | Cmd+Option+Home |</source>
+        <target>| Mantenere aperta una scheda di anteprima | **Finestra &gt; Mantieni scheda aperta** | Ctrl+Alt+Home | Cmd+Option+Home |</target>
+      </segment>
+    </unit>
+    <unit id="u-c02bfe5d74cf" name="windows-and-pads/d65563b2e71f" its:tool="Claude Sonnet 5.6" lx:written="fa70d2347e39">
+      <segment state="translated">
+        <source>| Full screen | **Fullscreen** | Alt+Shift+Enter | Option+Shift+Enter |</source>
+        <target>| Schermo intero | **Schermo intero** | Alt+Maiusc+Enter | Option+Maiusc+Enter |</target>
+      </segment>
+    </unit>
+    <unit id="u-15f355069592" name="windows-and-pads/a0a14d781f7a" its:tool="Claude Sonnet 5.6" lx:written="296e2133583b">
+      <segment state="translated">
+        <source>| Show the code of a Windows Forms design | **View Code** | F7 | F7 |</source>
+        <target>| Mostrare il codice di una finestra di progettazione Windows Forms | **Visualizza codice** | F7 | F7 |</target>
+      </segment>
+    </unit>
+    <unit id="u-7be3f4f0860b" name="windows-and-pads/0a15ba9c871b" its:tool="Claude Sonnet 5.6" lx:written="d0d7eca4acf0">
+      <segment state="translated">
+        <source>| Open the options | **Tools &gt; Options** | – | – |</source>
+        <target>| Aprire le opzioni | **Strumenti &gt; Opzioni** | – | – |</target>
+      </segment>
+    </unit>
+    <unit id="u-f7741c183d56" name="windows-and-pads/53c20ff8a0cd" its:tool="Claude Sonnet 5.6" lx:written="61fe8dabda03">
+      <segment state="translated">
+        <source>| Context help | **Help &gt; Context help** | F1 | F1 |</source>
+        <target>| Aiuto contestuale | **Aiuto &gt; Aiuto contestuale** | F1 | F1 |</target>
+      </segment>
+    </unit>
+    <unit id="u-70ef2164f2af" name="windows-and-pads/9413328245bc" its:tool="Claude Sonnet 5.6" lx:written="11d1bace1d9a">
+      <segment state="translated">
+        <source>| Help topics | **Help &gt; Help Topics** | Alt+F1 | Option+F1 |</source>
+        <target>| Argomenti della guida | **Aiuto &gt; Argomenti d'aiuto** | Alt+F1 | Option+F1 |</target>
+      </segment>
+    </unit>
+    <unit id="u-d6dd61177f3f" name="#sharpdevelop" its:tool="Claude Sonnet 5.6" lx:written="6852cc5e4037">
+      <segment state="translated">
+        <source>SharpDevelop scheme</source>
+        <target>Schema SharpDevelop</target>
+      </segment>
+    </unit>
+    <unit id="u-21d41309b84c" name="sharpdevelop/a97f61a70f5e" its:tool="Claude Sonnet 5.6" lx:written="a62517894984">
+      <segment state="translated">
+        <source>These are the keys of <mrk id="m1" translate="no">6.0.0</mrk>.</source>
+        <target>Questi sono i tasti della <mrk id="m1" translate="no">6.0.0</mrk>.</target>
+      </segment>
+    </unit>
+    <unit id="u-0a3aadae1d56" name="#sd-files" its:tool="Claude Sonnet 5.6" lx:written="50009ce1da4d">
+      <segment state="translated">
+        <source>Files</source>
+        <target>File</target>
+      </segment>
+    </unit>
+    <unit id="u-cdc823474d83" name="sd-files/dfaece87f441" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
+      <segment state="translated">
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
+      </segment>
+    </unit>
+    <unit id="u-8ffc7b9738f8" name="sd-files/50d6455d79a2" its:tool="Claude Sonnet 5.6" lx:written="1c6b0b38ee68">
+      <segment state="translated">
+        <source>| Create a file | **File &gt; New &gt; File** | Ctrl+N | Cmd+N |</source>
+        <target>| Creare un file | **File &gt; Nuovo &gt; File** | Ctrl+N | Cmd+N |</target>
+      </segment>
+    </unit>
+    <unit id="u-853851d5581a" name="sd-files/2d427401cfa7" its:tool="Claude Sonnet 5.6" lx:written="a35520fcd328">
+      <segment state="translated">
+        <source>| Create a solution | **File &gt; New &gt; Solution** | Ctrl+Shift+N | Cmd+Shift+N |</source>
+        <target>| Creare una soluzione | **File &gt; Nuovo &gt; Soluzione** | Ctrl+Maiusc+N | Cmd+Maiusc+N |</target>
+      </segment>
+    </unit>
+    <unit id="u-0b793afe6c11" name="sd-files/6cd67174a562" its:tool="Claude Sonnet 5.6" lx:written="9d716a3d0036">
+      <segment state="translated">
+        <source>| Open a file | **File &gt; Open &gt; File** | Ctrl+O | Cmd+O |</source>
+        <target>| Aprire un file | **File &gt; Apri &gt; File** | Ctrl+O | Cmd+O |</target>
+      </segment>
+    </unit>
+    <unit id="u-83c88d212fa6" name="sd-files/114ac7c27eea" its:tool="Claude Sonnet 5.6" lx:written="98628a470a59">
+      <segment state="translated">
+        <source>| Open a project or solution | **File &gt; Open &gt; Project/Solution** | Ctrl+Shift+O | Cmd+Shift+O |</source>
+        <target>| Aprire un progetto o una soluzione | **File &gt; Apri &gt; Progetto/soluzione** | Ctrl+Maiusc+O | Cmd+Maiusc+O |</target>
+      </segment>
+    </unit>
+    <unit id="u-3cfb0119a5e6" name="sd-files/52a2ea2fb5cd" its:tool="Claude Sonnet 5.6" lx:written="08a843a64234">
+      <segment state="translated">
+        <source>| Save | **File &gt; Save** | Ctrl+S | Cmd+S |</source>
+        <target>| Salvare | **File &gt; Salva** | Ctrl+S | Cmd+S |</target>
+      </segment>
+    </unit>
+    <unit id="u-1ca2fa9e5d0f" name="sd-files/d007663ce1f5" its:tool="Claude Sonnet 5.6" lx:written="79e9b0c90f5d">
+      <segment state="translated">
+        <source>| Save all | **File &gt; Save All** | Ctrl+Shift+S | Cmd+Shift+S |</source>
+        <target>| Salvare tutto | **File &gt; Salva tutto** | Ctrl+Maiusc+S | Cmd+Maiusc+S |</target>
+      </segment>
+    </unit>
+    <unit id="u-0ae85668e178" name="sd-files/de7b3cd60e25" its:tool="Claude Sonnet 5.6" lx:written="0858b0d07816">
+      <segment state="translated">
+        <source>| Close the file | **File &gt; Close &gt; File** | Ctrl+F4 | Cmd+F4 |</source>
+        <target>| Chiudere il file | **File &gt; Chiudi &gt; File** | Ctrl+F4 | Cmd+F4 |</target>
+      </segment>
+    </unit>
+    <unit id="u-0cd39c946a88" name="sd-files/95a2d00d01a8" its:tool="Claude Sonnet 5.6" lx:written="1d89b821fdeb">
+      <segment state="translated">
+        <source>| Close the solution | **File &gt; Close &gt; Solution** | Ctrl+Shift+F4 | Cmd+Shift+F4 |</source>
+        <target>| Chiudere la soluzione | **File &gt; Chiudi &gt; Soluzione** | Ctrl+Maiusc+F4 | Cmd+Maiusc+F4 |</target>
+      </segment>
+    </unit>
+    <unit id="u-e302568913f1" name="sd-files/a1cd1264f83e" its:tool="Claude Sonnet 5.6" lx:written="d99839b4e349">
+      <segment state="translated">
+        <source>| Load the file from disk again | **File &gt; Reload file** | Ctrl+Shift+U | Cmd+Shift+U |</source>
+        <target>| Ricaricare il file dal disco | **File &gt; Ricarica file** | Ctrl+Maiusc+U | Cmd+Maiusc+U |</target>
+      </segment>
+    </unit>
+    <unit id="u-48e2fa210437" name="sd-files/b5b929cdc4a5" its:tool="Claude Sonnet 5.6" lx:written="7ce4c6f2eb55">
+      <segment state="translated">
+        <source>| Print | **File &gt; Print** | Ctrl+P | Cmd+P |</source>
+        <target>| Stampare | **File &gt; Stampa** | Ctrl+P | Cmd+P |</target>
+      </segment>
+    </unit>
+    <unit id="u-ca1b5f05f300" name="#sd-editing" its:tool="Claude Sonnet 5.6" lx:written="2bdedbad089d">
+      <segment state="translated">
+        <source>Editing</source>
+        <target>Modifica del testo</target>
+      </segment>
+    </unit>
+    <unit id="u-66d07206d614" name="sd-editing/dfaece87f441" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
+      <segment state="translated">
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
+      </segment>
+    </unit>
+    <unit id="u-55b047c0c665" name="sd-editing/416aee3b924a" its:tool="Claude Sonnet 5.6" lx:written="854fb455bbec">
+      <segment state="translated">
+        <source>| Undo, redo | **Edit &gt; Undo**, **Edit &gt; Redo** | Ctrl+Z / Ctrl+Y | Cmd+Z / Cmd+Y |</source>
+        <target>| Annullare, ripristinare | **Modifica &gt; Annulla**, **Modifica &gt; Ripristina** | Ctrl+Z / Ctrl+Y | Cmd+Z / Cmd+Y |</target>
+      </segment>
+    </unit>
+    <unit id="u-8b2a4fdeb85e" name="sd-editing/afcd077ad33c" its:tool="Claude Sonnet 5.6" lx:written="13f8f68e139e">
+      <segment state="translated">
+        <source>| Cut, copy, paste | **Edit &gt; Cut**, **Copy**, **Paste** | Ctrl+X / Ctrl+C / Ctrl+V | Cmd+X / Cmd+C / Cmd+V |</source>
+        <target>| Tagliare, copiare, incollare | **Modifica &gt; Taglia**, **Copia**, **Incolla** | Ctrl+X / Ctrl+C / Ctrl+V | Cmd+X / Cmd+C / Cmd+V |</target>
+      </segment>
+    </unit>
+    <unit id="u-516f2d252374" name="sd-editing/1ff59757ba0e" its:tool="Claude Sonnet 5.6" lx:written="4cd9a347a567">
+      <segment state="translated">
+        <source>| Paste from the clipboard history | **Edit &gt; Insert &gt; Paste from clipboard ring** | Ctrl+Shift+V | Cmd+Shift+V |</source>
+        <target>| Incollare dalla cronologia degli Appunti | **Modifica &gt; Inserisci &gt; Incolla dalla cronologia degli Appunti** | Ctrl+Maiusc+V | Cmd+Maiusc+V |</target>
+      </segment>
+    </unit>
+    <unit id="u-004c1ea64e9c" name="sd-editing/29c1775b33bf" its:tool="Claude Sonnet 5.6" lx:written="d7ccfe619462">
+      <segment state="translated">
+        <source>| Insert a new GUID | **Edit &gt; Insert &gt; Insert new GUID** | Ctrl+Shift+G | Cmd+Shift+G |</source>
+        <target>| Inserire un nuovo GUID | **Modifica &gt; Inserisci &gt; Inserisci nuovo GUID** | Ctrl+Maiusc+G | Cmd+Maiusc+G |</target>
+      </segment>
+    </unit>
+    <unit id="u-8d8c8179b56c" name="sd-editing/fdd14ebab02f" its:tool="Claude Sonnet 5.6" lx:written="3db9a5190d03">
+      <segment state="translated">
+        <source>| Select everything | **Edit &gt; Select All** | Ctrl+A | Cmd+A |</source>
+        <target>| Selezionare tutto | **Modifica &gt; Seleziona tutto** | Ctrl+A | Cmd+A |</target>
+      </segment>
+    </unit>
+    <unit id="u-d0ed8d4b75c1" name="sd-editing/edffca19904e" its:tool="Claude Sonnet 5.6" lx:written="d520e15c08ee">
+      <segment state="translated">
+        <source>| Delete the line | **Delete Line** | Ctrl+D | Cmd+D |</source>
+        <target>| Eliminare la riga | **Elimina la riga** | Ctrl+D | Cmd+D |</target>
+      </segment>
+    </unit>
+    <unit id="u-317ae21fee93" name="sd-editing/255fcc227310" its:tool="Claude Sonnet 5.6" lx:written="6b9f7ae4903c">
+      <segment state="translated">
+        <source>| Surround the selection with code | **Edit &gt; Format &gt; Surround with** | Ctrl+J | Cmd+J |</source>
+        <target>| Racchiudere la selezione con codice | **Modifica &gt; Formato &gt; Racchiudi con** | Ctrl+J | Cmd+J |</target>
+      </segment>
+    </unit>
+    <unit id="u-2b4700daf257" name="sd-editing/3e63884379c6" its:tool="Claude Sonnet 5.6" lx:written="cc32c9fd5a8e">
+      <segment state="translated">
+        <source>| Comment out the selection | **Edit &gt; Format &gt; Comment region** | Ctrl+/ | Cmd+/ |</source>
+        <target>| Commentare la selezione | **Modifica &gt; Formato &gt; Commenta area** | Ctrl+/ | Cmd+/ |</target>
+      </segment>
+    </unit>
+    <unit id="u-72e0fb477a7f" name="sd-editing/8136e8d29111" its:tool="Claude Sonnet 5.6" lx:written="6d175674f760">
+      <segment state="translated">
+        <source>| Indent | **Edit &gt; Format &gt; Indent** | Ctrl+I | Cmd+I |</source>
+        <target>| Applicare il rientro | **Modifica &gt; Formato &gt; Applica rientro** | Ctrl+I | Cmd+I |</target>
+      </segment>
+    </unit>
+    <unit id="u-261cee9e3041" name="sd-editing/e5e727dd4c13" its:tool="Claude Sonnet 5.6" lx:written="09f60cd68d2e">
+      <segment state="translated">
+        <source>| Reformat | **Edit &gt; Format &gt; Reformat** | Ctrl+Shift+I | Cmd+Shift+I |</source>
+        <target>| Riformattare | **Modifica &gt; Formato &gt; Riformatta** | Ctrl+Maiusc+I | Cmd+Maiusc+I |</target>
+      </segment>
+    </unit>
+    <unit id="u-a5fac946f315" name="sd-editing/64b1dee2817e" its:tool="Claude Sonnet 5.6" lx:written="f90e9794e1ba">
+      <segment state="translated">
+        <source>| Show quick fixes | The light bulb | Ctrl+T | Cmd+T |</source>
+        <target>| Mostrare le correzioni rapide | La lampadina | Ctrl+T | Cmd+T |</target>
+      </segment>
+    </unit>
+    <unit id="u-883f09962b99" name="sd-editing/0c2c47b1d444" its:tool="Claude Sonnet 5.6" lx:written="3b17f877c1dd">
+      <segment state="translated">
+        <source>| Collapse or expand the block at the caret | **Edit &gt; Folding &gt; Toggle fold** | Ctrl+Shift+M | Cmd+Shift+M |</source>
+        <target>| Comprimere o espandere il blocco in corrispondenza del cursore | **Modifica &gt; Riduzione del codice &gt; Comprimi/espandi blocco** | Ctrl+Maiusc+M | Cmd+Maiusc+M |</target>
+      </segment>
+    </unit>
+    <unit id="u-fc706c23c444" name="sd-editing/722d22fb9acc" its:tool="Claude Sonnet 5.6" lx:written="700d6d651423">
+      <segment state="translated">
+        <source>| Collapse or expand all blocks | **Edit &gt; Folding &gt; Toggle all folds** | Ctrl+Shift+L | Cmd+Shift+L |</source>
+        <target>| Comprimere o espandere tutti i blocchi | **Modifica &gt; Riduzione del codice &gt; Comprimi/espandi tutti i blocchi** | Ctrl+Maiusc+L | Cmd+Maiusc+L |</target>
+      </segment>
+    </unit>
+    <unit id="u-3dd62eaafddd" name="sd-editing/26ae2ea0c814" its:tool="Claude Sonnet 5.6" lx:written="c5c30311d731">
+      <segment state="translated">
+        <source>| Collapse the method bodies | **Edit &gt; Folding &gt; Show definitions only** | Ctrl+Shift+P | Cmd+Shift+P |</source>
+        <target>| Comprimere i corpi dei metodi | **Modifica &gt; Riduzione del codice &gt; Mostra solo le definizioni** | Ctrl+Maiusc+P | Cmd+Maiusc+P |</target>
+      </segment>
+    </unit>
+    <unit id="u-aac0b6d98c58" name="#sd-search-and-navigation" its:tool="Claude Sonnet 5.6" lx:written="868720091bd3">
+      <segment state="translated">
+        <source>Search and navigation</source>
+        <target>Ricerca e navigazione</target>
+      </segment>
+    </unit>
+    <unit id="u-ff89ebed3b58" name="sd-search-and-navigation/dfaece87f441" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
+      <segment state="translated">
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
+      </segment>
+    </unit>
+    <unit id="u-a777d08917c3" name="sd-search-and-navigation/58c71114796f" its:tool="Claude Sonnet 5.6" lx:written="32d907140f43">
+      <segment state="translated">
+        <source>| Find | **Search &gt; Find** | Ctrl+Shift+F | Cmd+Shift+F |</source>
+        <target>| Trovare | **Cerca &gt; Trova** | Ctrl+Maiusc+F | Cmd+Maiusc+F |</target>
+      </segment>
+    </unit>
+    <unit id="u-c672353d2ac9" name="sd-search-and-navigation/9d7d9ea7302b" its:tool="Claude Sonnet 5.6" lx:written="842ef0c98efd">
+      <segment state="translated">
+        <source>| Find the next match | **Search &gt; Find Next** | F3 | F3 |</source>
+        <target>| Trovare la corrispondenza successiva | **Cerca &gt; Trova successivo** | F3 | F3 |</target>
+      </segment>
+    </unit>
+    <unit id="u-5e63a8dc8e46" name="sd-search-and-navigation/8c6685db8a87" its:tool="Claude Sonnet 5.6" lx:written="81c9c22ad88e">
+      <segment state="translated">
+        <source>| Replace | **Search &gt; Replace** | Ctrl+H | Control+H |</source>
+        <target>| Sostituire | **Cerca &gt; Sostituisci** | Ctrl+H | Control+H |</target>
+      </segment>
+    </unit>
+    <unit id="u-0dde9903ab60" name="sd-search-and-navigation/04296641df5f" its:tool="Claude Sonnet 5.6" lx:written="fee20b1c56dd">
+      <segment state="translated">
+        <source>| Go to a line, type or file | **Search &gt; Go To** | Ctrl+G | Cmd+G |</source>
+        <target>| Andare a una riga, un tipo o un file | **Cerca &gt; Vai a** | Ctrl+G | Cmd+G |</target>
+      </segment>
+    </unit>
+    <unit id="u-5e491e246b94" name="sd-search-and-navigation/c3bb332ca843" its:tool="Claude Sonnet 5.6" lx:written="6e705c1856e1">
+      <segment state="translated">
+        <source>| Go to the definition | **Search &gt; Goto Definition** | Ctrl+Enter | Cmd+Enter |</source>
+        <target>| Andare alla definizione | **Cerca &gt; Vai alla definizione** | Ctrl+Enter | Cmd+Enter |</target>
+      </segment>
+    </unit>
+    <unit id="u-352ed1975867" name="sd-search-and-navigation/382ec2b4a066" its:tool="Claude Sonnet 5.6" lx:written="87f5c7e00710">
+      <segment state="translated">
+        <source>| Find all uses | **Search &gt; Find references** | F12 | F12 |</source>
+        <target>| Trovare tutti gli usi | **Cerca &gt; Trova riferimenti** | F12 | F12 |</target>
+      </segment>
+    </unit>
+    <unit id="u-dcc050e7ef74" name="sd-search-and-navigation/709e7af2afc6" its:tool="Claude Sonnet 5.6" lx:written="dcffb56343e3">
+      <segment state="translated">
+        <source>| Go to the implementation | **Search &gt; Go to Implementation** | Ctrl+F12 | Cmd+F12 |</source>
+        <target>| Andare all'implementazione | **Cerca &gt; Vai all'implementazione** | Ctrl+F12 | Cmd+F12 |</target>
+      </segment>
+    </unit>
+    <unit id="u-9e29bd07e4c0" name="sd-search-and-navigation/8f0c43e2ec8f" its:tool="Claude Sonnet 5.6" lx:written="14998410377b">
+      <segment state="translated">
+        <source>| Find derived symbols | **Search &gt; Find derived symbols** | F6 | F6 |</source>
+        <target>| Trovare i simboli derivati | **Cerca &gt; Trova simboli derivati** | F6 | F6 |</target>
+      </segment>
+    </unit>
+    <unit id="u-d1555e34ae05" name="sd-search-and-navigation/6c9073459ac3" its:tool="Claude Sonnet 5.6" lx:written="954a12fc0c4f">
+      <segment state="translated">
+        <source>| Find base symbols | **Search &gt; Find base symbols** | Shift+F6; Ctrl+F6 | Shift+F6; Cmd+F6 |</source>
+        <target>| Trovare i simboli di base | **Cerca &gt; Trova simboli di base** | Maiusc+F6; Ctrl+F6 | Maiusc+F6; Cmd+F6 |</target>
+      </segment>
+    </unit>
+    <unit id="u-1090eaeb53ea" name="sd-search-and-navigation/142bc39b3e10" its:tool="Claude Sonnet 5.6" lx:written="4bd9bde96088">
+      <segment state="translated">
+        <source>| Go to the matching brace | **Search &gt; Goto Matching Brace** | Ctrl+B | Cmd+B |</source>
+        <target>| Andare alla parentesi graffa corrispondente | **Cerca &gt; Vai alla parentesi graffa corrispondente** | Ctrl+B | Cmd+B |</target>
+      </segment>
+    </unit>
+    <unit id="u-6113427b0b5b" name="sd-search-and-navigation/d0f5ac976ec8" its:tool="Claude Sonnet 5.6" lx:written="f94a42200f51">
+      <segment state="translated">
+        <source>| Rename a symbol | **Search &gt; Rename** | Ctrl+R | Cmd+R |</source>
+        <target>| Rinominare un simbolo | **Cerca &gt; Rinomina** | Ctrl+R | Cmd+R |</target>
+      </segment>
+    </unit>
+    <unit id="u-9024fa6911f0" name="sd-search-and-navigation/297d8cc73a4c" its:tool="Claude Sonnet 5.6" lx:written="214d41b481cb">
+      <segment state="translated">
+        <source>| Set or remove a bookmark | **Search &gt; Toggle Bookmark** | Ctrl+M | Control+M |</source>
+        <target>| Impostare o rimuovere un segnalibro | **Cerca &gt; Attiva/disattiva segnalibro** | Ctrl+M | Control+M |</target>
+      </segment>
+    </unit>
+    <unit id="u-4f118253684e" name="sd-search-and-navigation/dea81e5b268a" its:tool="Claude Sonnet 5.6" lx:written="2b3599ce61be">
+      <segment state="translated">
+        <source>| Go to the next or previous bookmark | **Search &gt; Next Bookmark**, **Prev Bookmark** | Ctrl+. / Ctrl+, | Cmd+. / Cmd+, |</source>
+        <target>| Andare al segnalibro successivo o precedente | **Cerca &gt; Segnalibro successivo**, **Segnalibro precedente** | Ctrl+. / Ctrl+, | Cmd+. / Cmd+, |</target>
+      </segment>
+    </unit>
+    <unit id="u-147c8c6df9e5" name="#sd-building-and-debugging" its:tool="Claude Sonnet 5.6" lx:written="b87d20fffe43">
+      <segment state="translated">
+        <source>Building and debugging</source>
+        <target>Compilazione e debug</target>
+      </segment>
+    </unit>
+    <unit id="u-7c356bc66f0a" name="sd-building-and-debugging/dfaece87f441" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
+      <segment state="translated">
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
+      </segment>
+    </unit>
+    <unit id="u-d70eaa58df4d" name="sd-building-and-debugging/323c55e9eb80" its:tool="Claude Sonnet 5.6" lx:written="4e0326cce8f8">
+      <segment state="translated">
+        <source>| Build the solution | **Build &gt; Build Solution** | F8 | F8 |</source>
+        <target>| Compilare la soluzione | **Compila &gt; Compila soluzione** | F8 | F8 |</target>
+      </segment>
+    </unit>
+    <unit id="u-ac1a731fa803" name="sd-building-and-debugging/d95800eb988f" its:tool="Claude Sonnet 5.6" lx:written="c59d407777e7">
+      <segment state="translated">
+        <source>| Rebuild the solution | **Build &gt; Rebuild Solution** | Alt+F8 | Option+F8 |</source>
+        <target>| Ricompilare la soluzione | **Compila &gt; Ricompila soluzione** | Alt+F8 | Option+F8 |</target>
+      </segment>
+    </unit>
+    <unit id="u-534dc8604b7a" name="sd-building-and-debugging/2f83f977cc64" its:tool="Claude Sonnet 5.6" lx:written="9b732fb61ade">
+      <segment state="translated">
+        <source>| Build or rebuild the selected project | The commands for the project in the **Build** menu | F9 / Alt+F9 | F9 / Option+F9 |</source>
+        <target>| Compilare o ricompilare il progetto selezionato | I comandi per il progetto nel menu **Compila** | F9 / Alt+F9 | F9 / Option+F9 |</target>
+      </segment>
+    </unit>
+    <unit id="u-ee010c8651cb" name="sd-building-and-debugging/cefe48971347" its:tool="Claude Sonnet 5.6" lx:written="830cd96f7e4b">
+      <segment state="translated">
+        <source>| Stop a running build | **Build &gt; Abort build** | Pause | Pause |</source>
+        <target>| Arrestare una compilazione in corso | **Compila &gt; Annulla compilazione** | Pause | Pause |</target>
+      </segment>
+    </unit>
+    <unit id="u-2e30a3da73b3" name="sd-building-and-debugging/34d899d008e3" its:tool="Claude Sonnet 5.6" lx:written="87f29dccb3c5">
+      <segment state="translated">
+        <source>| Run, or continue after a stop | **Debug &gt; Run**, **Continue debugging** | F5 / F5 | F5 / F5 |</source>
+        <target>| Eseguire, o continuare dopo un'interruzione | **Debug &gt; Esegui**, **Continua il debug** | F5 / F5 | F5 / F5 |</target>
+      </segment>
+    </unit>
+    <unit id="u-dfe5a7d503b6" name="sd-building-and-debugging/f0d92824c022" its:tool="Claude Sonnet 5.6" lx:written="3487796e151a">
+      <segment state="translated">
+        <source>| Run without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 | Control+F5 |</source>
+        <target>| Eseguire senza il debugger | **Debug &gt; Esegui senza debugger** | Ctrl+F5 | Control+F5 |</target>
+      </segment>
+    </unit>
+    <unit id="u-f9a5e5d61358" name="sd-building-and-debugging/3539a79fbf58" its:tool="Claude Sonnet 5.6" lx:written="59dd6fcdca08">
+      <segment state="translated">
+        <source>| Run the last build | **Debug &gt; Run last build** | Ctrl+Shift+F5 | Cmd+Shift+F5 |</source>
+        <target>| Eseguire l'ultima compilazione | **Debug &gt; Esegui l'ultima compilazione** | Ctrl+Maiusc+F5 | Cmd+Maiusc+F5 |</target>
+      </segment>
+    </unit>
+    <unit id="u-a5acd3a87572" name="sd-building-and-debugging/30ac242a61b3" its:tool="Claude Sonnet 5.6" lx:written="27860779f968">
+      <segment state="translated">
+        <source>| Stop the program | **Debug &gt; Stop process** | Shift+F5 | Shift+F5 |</source>
+        <target>| Arrestare il programma | **Debug &gt; Arresta processo** | Maiusc+F5 | Maiusc+F5 |</target>
+      </segment>
+    </unit>
+    <unit id="u-ec2cb4dd1c9a" name="sd-building-and-debugging/f1a86f93477b" its:tool="Claude Sonnet 5.6" lx:written="4788a84d8e40">
+      <segment state="translated">
+        <source>| Step over, into, out | **Debug &gt; Step over**, **Step into**, **Step out** | F10 / F11 / Shift+F11 | F10 / F11 / Shift+F11 |</source>
+        <target>| Eseguire passo passo: istruzione/routine, istruzione, uscita | **Debug &gt; Esegui istruzione/routine**, **Esegui istruzione**, **Esci da istruzione/routine** | F10 / F11 / Maiusc+F11 | F10 / F11 / Maiusc+F11 |</target>
+      </segment>
+    </unit>
+    <unit id="u-89fee4d2562d" name="sd-building-and-debugging/82fdc4a5d57e" its:tool="Claude Sonnet 5.6" lx:written="ede5dfd5d571">
+      <segment state="translated">
+        <source>| Step into one call of the line | **Step Into Specific** | Shift+Alt+F11 | Shift+Option+F11 |</source>
+        <target>| Entrare in una sola chiamata della riga | **Esegui istruzione specifica** | Maiusc+Alt+F11 | Maiusc+Option+F11 |</target>
+      </segment>
+    </unit>
+    <unit id="u-e427c8190711" name="sd-building-and-debugging/b2a2436a3534" its:tool="Claude Sonnet 5.6" lx:written="b58bfe2abb50">
+      <segment state="translated">
+        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 | F7 |</source>
+        <target>| Impostare o rimuovere un punto di interruzione | **Debug &gt; Attiva/disattiva punto di interruzione** | F7 | F7 |</target>
+      </segment>
+    </unit>
+    <unit id="u-a026e6861393" name="sd-building-and-debugging/a82718c9b232" its:tool="Claude Sonnet 5.6" lx:written="628f1bfa4677">
+      <segment state="translated">
+        <source>| Run to the line of the caret while debugging (from <mrk id="m1" translate="no">6.0.1</mrk>) | **Run to cursor** | Ctrl+F10 | Cmd+F10 |</source>
+        <target>| Eseguire fino alla riga del cursore durante il debug (dalla <mrk id="m1" translate="no">6.0.1</mrk>) | **Esegui fino al cursore** | Ctrl+F10 | Cmd+F10 |</target>
+      </segment>
+    </unit>
+    <unit id="u-db2cd28f3080" name="sd-building-and-debugging/cb92a468bf31" its:tool="Claude Sonnet 5.6" lx:written="5be06c936eb7">
+      <segment state="translated">
+        <source>| Run to the line of the caret and ignore breakpoints | **Force Run to Cursor** | Ctrl+Alt+F10 | Cmd+Option+F10 |</source>
+        <target>| Eseguire fino alla riga del cursore ignorando i punti di interruzione | **Forza esecuzione fino al cursore** | Ctrl+Alt+F10 | Cmd+Option+F10 |</target>
+      </segment>
+    </unit>
+    <unit id="u-fd5ae7ff192a" name="sd-building-and-debugging/fe012ab351db" its:tool="Claude Sonnet 5.6" lx:written="fd8e4618fb48">
+      <segment state="translated">
+        <source>| Look at a value while the program is stopped | **Quick Watch** | Shift+F9 | Shift+F9 |</source>
+        <target>| Esaminare un valore mentre il programma è fermo | **Controllo immediato** | Maiusc+F9 | Maiusc+F9 |</target>
+      </segment>
+    </unit>
+    <unit id="u-111d331cf111" name="sd-building-and-debugging/0475b6ac0f30" its:tool="Claude Sonnet 5.6" lx:written="cc26a5b1845d">
+      <segment state="translated">
+        <source>| Send code to [C# or F# Interactive](<mrk id="m1" translate="no">interactive.md</mrk>) | **Edit &gt; Send To C# Interactive**, **Send To F# Interactive** | Alt+Enter | Option+Enter |</source>
+        <target>| Inviare codice a [C# o F# Interactive](<mrk id="m1" translate="no">interactive.md</mrk>) | **Modifica &gt; Invia a C# Interactive**, **Invia a F# Interactive** | Alt+Enter | Option+Enter |</target>
+      </segment>
+    </unit>
+    <unit id="u-e45e0bc97c93" name="sd-building-and-debugging/6a39b2d56014" its:tool="Claude Sonnet 5.6" lx:written="96c6065a3ad4">
+      <segment state="translated">
+        <source>| Watch an expression | **Debug &gt; Add watch expression** | Ctrl+F7 | Cmd+F7 |</source>
+        <target>| Controllare un'espressione | **Debug &gt; Aggiungi espressione di controllo** | Ctrl+F7 | Cmd+F7 |</target>
+      </segment>
+    </unit>
+    <unit id="u-a9479c178d13" name="#sd-windows-and-pads" its:tool="Claude Sonnet 5.6" lx:written="7af946d8c241">
+      <segment state="translated">
+        <source>Windows and pads</source>
+        <target>Finestre e riquadri</target>
+      </segment>
+    </unit>
+    <unit id="u-d1b888b2f039" name="sd-windows-and-pads/dfaece87f441" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
+      <segment state="translated">
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
+      </segment>
+    </unit>
+    <unit id="u-5dbce59482df" name="sd-windows-and-pads/08ca634b18b9" its:tool="Claude Sonnet 5.6" lx:written="1685fd72c147">
+      <segment state="translated">
+        <source>| Show the Properties pad | **View &gt; Properties** | F4 | F4 |</source>
+        <target>| Mostrare il riquadro Proprietà | **Visualizza &gt; Proprietà** | F4 | F4 |</target>
+      </segment>
+    </unit>
+    <unit id="u-157ce86b406b" name="sd-windows-and-pads/9310c535e665" its:tool="Claude Sonnet 5.6" lx:written="6dda6dd17a67">
+      <segment state="translated">
+        <source>| Show the terminal | **View &gt; Terminal** | `` Ctrl+` `` | `` Control+` `` |</source>
+        <target>| Mostrare il terminale | **Visualizza &gt; Terminale** | `` Ctrl+` `` | `` Control+` `` |</target>
+      </segment>
+    </unit>
+    <unit id="u-554c96c487bd" name="sd-windows-and-pads/8538936a3c95" its:tool="Claude Sonnet 5.6" lx:written="a7eb4828bc2c">
+      <segment state="translated">
+        <source>| Start another terminal | **View &gt; New Terminal** | `` Ctrl+Shift+` `` | `` Control+Shift+` `` |</source>
+        <target>| Avviare un altro terminale | **Visualizza &gt; Nuovo terminale** | `` Ctrl+Shift+` `` | `` Control+Shift+` `` |</target>
+      </segment>
+    </unit>
+    <unit id="u-e7acba8197d1" name="sd-windows-and-pads/be9dabc7e482" its:tool="Claude Sonnet 5.6" lx:written="2c38658fdca7">
+      <segment state="translated">
+        <source>| Go to the next or previous tab | **Window &gt; Next Window**, **Prev Window** | Ctrl+Tab / Ctrl+Shift+Tab | Control+Tab / Control+Shift+Tab |</source>
+        <target>| Andare alla scheda successiva o precedente | **Finestra &gt; Finestra successiva**, **Finestra precedente** | Ctrl+Tab / Ctrl+Maiusc+Tab | Control+Tab / Control+Maiusc+Tab |</target>
+      </segment>
+    </unit>
+    <unit id="u-f7ef87e14ae2" name="sd-windows-and-pads/cef7e3b054ce" its:tool="Claude Sonnet 5.6" lx:written="8ea34ba5ca8b">
+      <segment state="translated">
+        <source>| Keep a preview tab open | **Window &gt; Keep Tab Open** | Ctrl+Alt+Home | Cmd+Option+Home |</source>
+        <target>| Mantenere aperta una scheda di anteprima | **Finestra &gt; Mantieni scheda aperta** | Ctrl+Alt+Home | Cmd+Option+Home |</target>
+      </segment>
+    </unit>
+    <unit id="u-fc1f53950f01" name="sd-windows-and-pads/5da9533109bd" its:tool="Claude Sonnet 5.6" lx:written="61fe8dabda03">
+      <segment state="translated">
+        <source>| Context help | **Help &gt; Context help** | F1 | F1 |</source>
+        <target>| Aiuto contestuale | **Aiuto &gt; Aiuto contestuale** | F1 | F1 |</target>
+      </segment>
+    </unit>
+    <unit id="u-01e90e31d8a7" name="sd-windows-and-pads/bcb8f4aa782a" its:tool="Claude Sonnet 5.6" lx:written="11d1bace1d9a">
+      <segment state="translated">
+        <source>| Help topics | **Help &gt; Help Topics** | Alt+F1 | Option+F1 |</source>
+        <target>| Argomenti della guida | **Aiuto &gt; Argomenti d'aiuto** | Alt+F1 | Option+F1 |</target>
+      </segment>
+    </unit>
+    <unit id="u-0d572fb2ee71" name="#rider" its:tool="Claude Sonnet 5.6" lx:written="3ab0819ffc65">
+      <segment state="translated">
+        <source>Rider scheme</source>
+        <target>Schema Rider</target>
+      </segment>
+    </unit>
+    <unit id="u-fa25fed94961" name="rider/dc670371452f" its:tool="Claude Sonnet 5.6" lx:written="930fd11c2b04">
+      <segment state="translated">
+        <source>Only the commands that have a key in this scheme are listed.</source>
+        <target>Sono elencati solo i comandi che hanno un tasto in questo schema.</target>
+      </segment>
+    </unit>
+    <unit id="u-ab2ad1f52dc2" name="#rider-files" its:tool="Claude Sonnet 5.6" lx:written="50009ce1da4d">
+      <segment state="translated">
+        <source>Files</source>
+        <target>File</target>
+      </segment>
+    </unit>
+    <unit id="u-afd40033076a" name="rider-files/dfaece87f441" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
+      <segment state="translated">
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
+      </segment>
+    </unit>
+    <unit id="u-96523629f0e2" name="rider-files/984a2e8f6171" its:tool="Claude Sonnet 5.6" lx:written="ad1bb9cff4a7">
+      <segment state="translated">
+        <source>| Create a file | **File &gt; New &gt; File** | Ctrl+Alt+Insert | Cmd+Option+Insert |</source>
+        <target>| Creare un file | **File &gt; Nuovo &gt; File** | Ctrl+Alt+Insert | Cmd+Option+Insert |</target>
+      </segment>
+    </unit>
+    <unit id="u-261af7a76719" name="rider-files/6cd67174a562" its:tool="Claude Sonnet 5.6" lx:written="9d716a3d0036">
+      <segment state="translated">
+        <source>| Open a file | **File &gt; Open &gt; File** | Ctrl+O | Cmd+O |</source>
+        <target>| Aprire un file | **File &gt; Apri &gt; File** | Ctrl+O | Cmd+O |</target>
+      </segment>
+    </unit>
+    <unit id="u-c38e5394ee76" name="rider-files/114ac7c27eea" its:tool="Claude Sonnet 5.6" lx:written="98628a470a59">
+      <segment state="translated">
+        <source>| Open a project or solution | **File &gt; Open &gt; Project/Solution** | Ctrl+Shift+O | Cmd+Shift+O |</source>
+        <target>| Aprire un progetto o una soluzione | **File &gt; Apri &gt; Progetto/soluzione** | Ctrl+Maiusc+O | Cmd+Maiusc+O |</target>
+      </segment>
+    </unit>
+    <unit id="u-9734df20c195" name="rider-files/52a2ea2fb5cd" its:tool="Claude Sonnet 5.6" lx:written="08a843a64234">
+      <segment state="translated">
+        <source>| Save | **File &gt; Save** | Ctrl+S | Cmd+S |</source>
+        <target>| Salvare | **File &gt; Salva** | Ctrl+S | Cmd+S |</target>
+      </segment>
+    </unit>
+    <unit id="u-9d0f675427f0" name="rider-files/d007663ce1f5" its:tool="Claude Sonnet 5.6" lx:written="79e9b0c90f5d">
+      <segment state="translated">
+        <source>| Save all | **File &gt; Save All** | Ctrl+Shift+S | Cmd+Shift+S |</source>
+        <target>| Salvare tutto | **File &gt; Salva tutto** | Ctrl+Maiusc+S | Cmd+Maiusc+S |</target>
+      </segment>
+    </unit>
+    <unit id="u-c20daa5b8492" name="rider-files/de7b3cd60e25" its:tool="Claude Sonnet 5.6" lx:written="0858b0d07816">
+      <segment state="translated">
+        <source>| Close the file | **File &gt; Close &gt; File** | Ctrl+F4 | Cmd+F4 |</source>
+        <target>| Chiudere il file | **File &gt; Chiudi &gt; File** | Ctrl+F4 | Cmd+F4 |</target>
+      </segment>
+    </unit>
+    <unit id="u-9ffb7a0869ed" name="rider-files/95a2d00d01a8" its:tool="Claude Sonnet 5.6" lx:written="1d89b821fdeb">
+      <segment state="translated">
+        <source>| Close the solution | **File &gt; Close &gt; Solution** | Ctrl+Shift+F4 | Cmd+Shift+F4 |</source>
+        <target>| Chiudere la soluzione | **File &gt; Chiudi &gt; Soluzione** | Ctrl+Maiusc+F4 | Cmd+Maiusc+F4 |</target>
+      </segment>
+    </unit>
+    <unit id="u-f7ed047459f5" name="rider-files/b5b929cdc4a5" its:tool="Claude Sonnet 5.6" lx:written="7ce4c6f2eb55">
+      <segment state="translated">
+        <source>| Print | **File &gt; Print** | Ctrl+P | Cmd+P |</source>
+        <target>| Stampare | **File &gt; Stampa** | Ctrl+P | Cmd+P |</target>
+      </segment>
+    </unit>
+    <unit id="u-09921af1c018" name="#rider-editing" its:tool="Claude Sonnet 5.6" lx:written="2bdedbad089d">
+      <segment state="translated">
+        <source>Editing</source>
+        <target>Modifica del testo</target>
+      </segment>
+    </unit>
+    <unit id="u-94feb626c41f" name="rider-editing/dfaece87f441" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
+      <segment state="translated">
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
+      </segment>
+    </unit>
+    <unit id="u-34d6e279de79" name="rider-editing/416aee3b924a" its:tool="Claude Sonnet 5.6" lx:written="854fb455bbec">
+      <segment state="translated">
+        <source>| Undo, redo | **Edit &gt; Undo**, **Edit &gt; Redo** | Ctrl+Z / Ctrl+Y | Cmd+Z / Cmd+Y |</source>
+        <target>| Annullare, ripristinare | **Modifica &gt; Annulla**, **Modifica &gt; Ripristina** | Ctrl+Z / Ctrl+Y | Cmd+Z / Cmd+Y |</target>
+      </segment>
+    </unit>
+    <unit id="u-8b177e3bf62a" name="rider-editing/afcd077ad33c" its:tool="Claude Sonnet 5.6" lx:written="13f8f68e139e">
+      <segment state="translated">
+        <source>| Cut, copy, paste | **Edit &gt; Cut**, **Copy**, **Paste** | Ctrl+X / Ctrl+C / Ctrl+V | Cmd+X / Cmd+C / Cmd+V |</source>
+        <target>| Tagliare, copiare, incollare | **Modifica &gt; Taglia**, **Copia**, **Incolla** | Ctrl+X / Ctrl+C / Ctrl+V | Cmd+X / Cmd+C / Cmd+V |</target>
+      </segment>
+    </unit>
+    <unit id="u-1508e7042a6c" name="rider-editing/1ff59757ba0e" its:tool="Claude Sonnet 5.6" lx:written="4cd9a347a567">
+      <segment state="translated">
+        <source>| Paste from the clipboard history | **Edit &gt; Insert &gt; Paste from clipboard ring** | Ctrl+Shift+V | Cmd+Shift+V |</source>
+        <target>| Incollare dalla cronologia degli Appunti | **Modifica &gt; Inserisci &gt; Incolla dalla cronologia degli Appunti** | Ctrl+Maiusc+V | Cmd+Maiusc+V |</target>
+      </segment>
+    </unit>
+    <unit id="u-ba5005719d26" name="rider-editing/29c1775b33bf" its:tool="Claude Sonnet 5.6" lx:written="d7ccfe619462">
+      <segment state="translated">
+        <source>| Insert a new GUID | **Edit &gt; Insert &gt; Insert new GUID** | Ctrl+Shift+G | Cmd+Shift+G |</source>
+        <target>| Inserire un nuovo GUID | **Modifica &gt; Inserisci &gt; Inserisci nuovo GUID** | Ctrl+Maiusc+G | Cmd+Maiusc+G |</target>
+      </segment>
+    </unit>
+    <unit id="u-657eeff19fd3" name="rider-editing/fdd14ebab02f" its:tool="Claude Sonnet 5.6" lx:written="3db9a5190d03">
+      <segment state="translated">
+        <source>| Select everything | **Edit &gt; Select All** | Ctrl+A | Cmd+A |</source>
+        <target>| Selezionare tutto | **Modifica &gt; Seleziona tutto** | Ctrl+A | Cmd+A |</target>
+      </segment>
+    </unit>
+    <unit id="u-8b00dcdc70f5" name="rider-editing/6bdda47659df" its:tool="Claude Sonnet 5.6" lx:written="c7c1e389c2d2">
+      <segment state="translated">
+        <source>| Surround the selection with code | **Edit &gt; Format &gt; Surround with** | Ctrl+Alt+T | Cmd+Option+T |</source>
+        <target>| Racchiudere la selezione con codice | **Modifica &gt; Formato &gt; Racchiudi con** | Ctrl+Alt+T | Cmd+Option+T |</target>
+      </segment>
+    </unit>
+    <unit id="u-715b8243cb46" name="rider-editing/3e63884379c6" its:tool="Claude Sonnet 5.6" lx:written="cc32c9fd5a8e">
+      <segment state="translated">
+        <source>| Comment out the selection | **Edit &gt; Format &gt; Comment region** | Ctrl+/ | Cmd+/ |</source>
+        <target>| Commentare la selezione | **Modifica &gt; Formato &gt; Commenta area** | Ctrl+/ | Cmd+/ |</target>
+      </segment>
+    </unit>
+    <unit id="u-59e39eaa0eb8" name="rider-editing/635055c164c9" its:tool="Claude Sonnet 5.6" lx:written="4eae1608d845">
+      <segment state="translated">
+        <source>| Indent | **Edit &gt; Format &gt; Indent** | Ctrl+Alt+I | Cmd+Option+I |</source>
+        <target>| Applicare il rientro | **Modifica &gt; Formato &gt; Applica rientro** | Ctrl+Alt+I | Cmd+Option+I |</target>
+      </segment>
+    </unit>
+    <unit id="u-681b90803899" name="rider-editing/17de8157a268" its:tool="Claude Sonnet 5.6" lx:written="6a5d96cedc15">
+      <segment state="translated">
+        <source>| Reformat | **Edit &gt; Format &gt; Reformat** | Ctrl+Alt+L | Cmd+Option+L |</source>
+        <target>| Riformattare | **Modifica &gt; Formato &gt; Riformatta** | Ctrl+Alt+L | Cmd+Option+L |</target>
+      </segment>
+    </unit>
+    <unit id="u-9038d37eb4bf" name="rider-editing/f556591c617b" its:tool="Claude Sonnet 5.6" lx:written="80d75d3c469a">
+      <segment state="translated">
+        <source>| Show quick fixes | The light bulb | Alt+Enter | Option+Enter |</source>
+        <target>| Mostrare le correzioni rapide | La lampadina | Alt+Enter | Option+Enter |</target>
+      </segment>
+    </unit>
+    <unit id="u-1e260b3d93ab" name="rider-editing/31ec419d8ace" its:tool="Claude Sonnet 5.6" lx:written="89951317f81e">
+      <segment state="translated">
+        <source>| Collapse or expand the block at the caret | **Edit &gt; Folding &gt; Toggle fold** | Ctrl+. | Cmd+. |</source>
+        <target>| Comprimere o espandere il blocco in corrispondenza del cursore | **Modifica &gt; Riduzione del codice &gt; Comprimi/espandi blocco** | Ctrl+. | Cmd+. |</target>
+      </segment>
+    </unit>
+    <unit id="u-cf6f7d562c36" name="rider-editing/75bf3e6e8df5" its:tool="Claude Sonnet 5.6" lx:written="e5c09ecb3fd1">
+      <segment state="translated">
+        <source>| Collapse or expand all blocks | **Edit &gt; Folding &gt; Toggle all folds** | Ctrl+Shift+Num - | Cmd+Shift+Num - |</source>
+        <target>| Comprimere o espandere tutti i blocchi | **Modifica &gt; Riduzione del codice &gt; Comprimi/espandi tutti i blocchi** | Ctrl+Maiusc+Num - | Cmd+Maiusc+Num - |</target>
+      </segment>
+    </unit>
+    <unit id="u-47c61be2377c" name="rider-editing/26ae2ea0c814" its:tool="Claude Sonnet 5.6" lx:written="c5c30311d731">
+      <segment state="translated">
+        <source>| Collapse the method bodies | **Edit &gt; Folding &gt; Show definitions only** | Ctrl+Shift+P | Cmd+Shift+P |</source>
+        <target>| Comprimere i corpi dei metodi | **Modifica &gt; Riduzione del codice &gt; Mostra solo le definizioni** | Ctrl+Maiusc+P | Cmd+Maiusc+P |</target>
+      </segment>
+    </unit>
+    <unit id="u-633d244376e6" name="#rider-search-and-navigation" its:tool="Claude Sonnet 5.6" lx:written="868720091bd3">
+      <segment state="translated">
+        <source>Search and navigation</source>
+        <target>Ricerca e navigazione</target>
+      </segment>
+    </unit>
+    <unit id="u-331c4263959e" name="rider-search-and-navigation/dfaece87f441" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
+      <segment state="translated">
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
+      </segment>
+    </unit>
+    <unit id="u-1fc92779d2db" name="rider-search-and-navigation/58c71114796f" its:tool="Claude Sonnet 5.6" lx:written="32d907140f43">
+      <segment state="translated">
+        <source>| Find | **Search &gt; Find** | Ctrl+Shift+F | Cmd+Shift+F |</source>
+        <target>| Trovare | **Cerca &gt; Trova** | Ctrl+Maiusc+F | Cmd+Maiusc+F |</target>
+      </segment>
+    </unit>
+    <unit id="u-d540f6e46bf0" name="rider-search-and-navigation/9d7d9ea7302b" its:tool="Claude Sonnet 5.6" lx:written="842ef0c98efd">
+      <segment state="translated">
+        <source>| Find the next match | **Search &gt; Find Next** | F3 | F3 |</source>
+        <target>| Trovare la corrispondenza successiva | **Cerca &gt; Trova successivo** | F3 | F3 |</target>
+      </segment>
+    </unit>
+    <unit id="u-052c82d95557" name="rider-search-and-navigation/904851984dda" its:tool="Claude Sonnet 5.6" lx:written="6695c06f6ef9">
+      <segment state="translated">
+        <source>| Replace | **Search &gt; Replace** | Ctrl+R; Ctrl+Shift+R | Cmd+R; Cmd+Shift+R |</source>
+        <target>| Sostituire | **Cerca &gt; Sostituisci** | Ctrl+R; Ctrl+Maiusc+R | Cmd+R; Cmd+Maiusc+R |</target>
+      </segment>
+    </unit>
+    <unit id="u-0154d776f1d8" name="rider-search-and-navigation/bf574219ae6e" its:tool="Claude Sonnet 5.6" lx:written="0f055dbdc270">
+      <segment state="translated">
+        <source>| Go to a line, type or file | **Search &gt; Go To** | Ctrl+G; Ctrl+N; Ctrl+Shift+N | Cmd+G; Cmd+N; Cmd+Shift+N |</source>
+        <target>| Andare a una riga, un tipo o un file | **Cerca &gt; Vai a** | Ctrl+G; Ctrl+N; Ctrl+Maiusc+N | Cmd+G; Cmd+N; Cmd+Maiusc+N |</target>
+      </segment>
+    </unit>
+    <unit id="u-96978e640262" name="rider-search-and-navigation/8b6fdddf4a31" its:tool="Claude Sonnet 5.6" lx:written="4571b1f3ccba">
+      <segment state="translated">
+        <source>| Go to the definition | **Search &gt; Goto Definition** | Ctrl+B | Cmd+B |</source>
+        <target>| Andare alla definizione | **Cerca &gt; Vai alla definizione** | Ctrl+B | Cmd+B |</target>
+      </segment>
+    </unit>
+    <unit id="u-0f7f4b174e58" name="rider-search-and-navigation/eddc752257cf" its:tool="Claude Sonnet 5.6" lx:written="7e21fb801354">
+      <segment state="translated">
+        <source>| Go to the definition of the type | **Go to Type Definition** | Ctrl+Shift+B | Cmd+Shift+B |</source>
+        <target>| Andare alla definizione del tipo | **Vai alla definizione del tipo** | Ctrl+Maiusc+B | Cmd+Maiusc+B |</target>
+      </segment>
+    </unit>
+    <unit id="u-0a7740a5b21b" name="rider-search-and-navigation/9dc3389051de" its:tool="Claude Sonnet 5.6" lx:written="56b0ec0e7d66">
+      <segment state="translated">
+        <source>| Find all uses | **Search &gt; Find references** | Alt+F7 | Option+F7 |</source>
+        <target>| Trovare tutti gli usi | **Cerca &gt; Trova riferimenti** | Alt+F7 | Option+F7 |</target>
+      </segment>
+    </unit>
+    <unit id="u-2d96b4336279" name="rider-search-and-navigation/1c1cd02c843c" its:tool="Claude Sonnet 5.6" lx:written="663093ea8828">
+      <segment state="translated">
+        <source>| Go to the implementation | **Search &gt; Go to Implementation** | Ctrl+Alt+B | Cmd+Option+B |</source>
+        <target>| Andare all'implementazione | **Cerca &gt; Vai all'implementazione** | Ctrl+Alt+B | Cmd+Option+B |</target>
+      </segment>
+    </unit>
+    <unit id="u-0fc15308d60a" name="rider-search-and-navigation/8f0c43e2ec8f" its:tool="Claude Sonnet 5.6" lx:written="14998410377b">
+      <segment state="translated">
+        <source>| Find derived symbols | **Search &gt; Find derived symbols** | F6 | F6 |</source>
+        <target>| Trovare i simboli derivati | **Cerca &gt; Trova simboli derivati** | F6 | F6 |</target>
+      </segment>
+    </unit>
+    <unit id="u-d7e2746ffcce" name="rider-search-and-navigation/096d0b83762a" its:tool="Claude Sonnet 5.6" lx:written="8d27ceb496b3">
+      <segment state="translated">
+        <source>| Find base symbols | **Search &gt; Find base symbols** | Ctrl+U | Cmd+U |</source>
+        <target>| Trovare i simboli di base | **Cerca &gt; Trova simboli di base** | Ctrl+U | Cmd+U |</target>
+      </segment>
+    </unit>
+    <unit id="u-a7c3c734e2f0" name="rider-search-and-navigation/03d755214375" its:tool="Claude Sonnet 5.6" lx:written="540be75b0ef7">
+      <segment state="translated">
+        <source>| Go to the matching brace | **Search &gt; Goto Matching Brace** | Ctrl+Shift+M | Cmd+Shift+M |</source>
+        <target>| Andare alla parentesi graffa corrispondente | **Cerca &gt; Vai alla parentesi graffa corrispondente** | Ctrl+Maiusc+M | Cmd+Maiusc+M |</target>
+      </segment>
+    </unit>
+    <unit id="u-9f5743f56bd6" name="rider-search-and-navigation/bc5302bf57ee" its:tool="Claude Sonnet 5.6" lx:written="724ec21960e5">
+      <segment state="translated">
+        <source>| Go back, go forward | **Navigate Back**, **Navigate Forward** | Ctrl+Alt+Left / Ctrl+Alt+Right | Cmd+Option+Left / Cmd+Option+Right |</source>
+        <target>| Andare indietro, andare avanti | **Vai al precedente**, **Vai al successivo** | Ctrl+Alt+Left / Ctrl+Alt+Right | Cmd+Option+Left / Cmd+Option+Right |</target>
+      </segment>
+    </unit>
+    <unit id="u-4a0c1a33fe64" name="rider-search-and-navigation/2962ba2c3f96" its:tool="Claude Sonnet 5.6" lx:written="431a50de58b9">
+      <segment state="translated">
+        <source>| Rename a symbol | **Search &gt; Rename** | Shift+F6 | Shift+F6 |</source>
+        <target>| Rinominare un simbolo | **Cerca &gt; Rinomina** | Maiusc+F6 | Maiusc+F6 |</target>
+      </segment>
+    </unit>
+    <unit id="u-35b7bad4d394" name="rider-search-and-navigation/fc97dd8ba7bf" its:tool="Claude Sonnet 5.6" lx:written="6210c46583aa">
+      <segment state="translated">
+        <source>| Set or remove a bookmark | **Search &gt; Toggle Bookmark** | F11 | F11 |</source>
+        <target>| Impostare o rimuovere un segnalibro | **Cerca &gt; Attiva/disattiva segnalibro** | F11 | F11 |</target>
+      </segment>
+    </unit>
+    <unit id="u-ba6f3f192cfa" name="#rider-building-and-debugging" its:tool="Claude Sonnet 5.6" lx:written="b87d20fffe43">
+      <segment state="translated">
+        <source>Building and debugging</source>
+        <target>Compilazione e debug</target>
+      </segment>
+    </unit>
+    <unit id="u-7e4b1d06f19e" name="rider-building-and-debugging/dfaece87f441" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
+      <segment state="translated">
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
+      </segment>
+    </unit>
+    <unit id="u-1f064cba3ce5" name="rider-building-and-debugging/434255ade973" its:tool="Claude Sonnet 5.6" lx:written="d235ba40dbf4">
+      <segment state="translated">
+        <source>| Build the solution | **Build &gt; Build Solution** | Ctrl+F9 | Cmd+F9 |</source>
+        <target>| Compilare la soluzione | **Compila &gt; Compila soluzione** | Ctrl+F9 | Cmd+F9 |</target>
+      </segment>
+    </unit>
+    <unit id="u-07132fb43ea4" name="rider-building-and-debugging/cefe48971347" its:tool="Claude Sonnet 5.6" lx:written="830cd96f7e4b">
+      <segment state="translated">
+        <source>| Stop a running build | **Build &gt; Abort build** | Pause | Pause |</source>
+        <target>| Arrestare una compilazione in corso | **Compila &gt; Annulla compilazione** | Pause | Pause |</target>
+      </segment>
+    </unit>
+    <unit id="u-6d1b6dcb7647" name="rider-building-and-debugging/e8e80087761d" its:tool="Claude Sonnet 5.6" lx:written="5893020b257a">
+      <segment state="translated">
+        <source>| Run, or continue after a stop | **Debug &gt; Run**, **Continue debugging** | Shift+F9 / F9 | Shift+F9 / F9 |</source>
+        <target>| Eseguire, o continuare dopo un'interruzione | **Debug &gt; Esegui**, **Continua il debug** | Maiusc+F9 / F9 | Maiusc+F9 / F9 |</target>
+      </segment>
+    </unit>
+    <unit id="u-cd9279875411" name="rider-building-and-debugging/a0455a5912ab" its:tool="Claude Sonnet 5.6" lx:written="31fa2d34d4ff">
+      <segment state="translated">
+        <source>| Run without the debugger | **Debug &gt; Run without debugger** | Shift+F10 | Shift+F10 |</source>
+        <target>| Eseguire senza il debugger | **Debug &gt; Esegui senza debugger** | Maiusc+F10 | Maiusc+F10 |</target>
+      </segment>
+    </unit>
+    <unit id="u-b8ac10cd165a" name="rider-building-and-debugging/3539a79fbf58" its:tool="Claude Sonnet 5.6" lx:written="59dd6fcdca08">
+      <segment state="translated">
+        <source>| Run the last build | **Debug &gt; Run last build** | Ctrl+Shift+F5 | Cmd+Shift+F5 |</source>
+        <target>| Eseguire l'ultima compilazione | **Debug &gt; Esegui l'ultima compilazione** | Ctrl+Maiusc+F5 | Cmd+Maiusc+F5 |</target>
+      </segment>
+    </unit>
+    <unit id="u-f73bdcb5c5a8" name="rider-building-and-debugging/18c5d84df339" its:tool="Claude Sonnet 5.6" lx:written="5a3afdcefaf5">
+      <segment state="translated">
+        <source>| Stop the program | **Debug &gt; Stop process** | Ctrl+F2 | Cmd+F2 |</source>
+        <target>| Arrestare il programma | **Debug &gt; Arresta processo** | Ctrl+F2 | Cmd+F2 |</target>
+      </segment>
+    </unit>
+    <unit id="u-cf2416fe26b5" name="rider-building-and-debugging/eba137fe3342" its:tool="Claude Sonnet 5.6" lx:written="9456bd6105a7">
+      <segment state="translated">
+        <source>| Attach to a running program | **Debug &gt; Attach to Process** | Ctrl+Alt+F5 | – |</source>
+        <target>| Collegarsi a un programma in esecuzione | **Debug &gt; Collega al processo** | Ctrl+Alt+F5 | – |</target>
+      </segment>
+    </unit>
+    <unit id="u-912ab51437bb" name="rider-building-and-debugging/5289ae1cb6a8" its:tool="Claude Sonnet 5.6" lx:written="76d5b405a1f8">
+      <segment state="translated">
+        <source>| Step over, into, out | **Debug &gt; Step over**, **Step into**, **Step out** | F8 / F7 / Shift+F8 | F8 / F7 / Shift+F8 |</source>
+        <target>| Eseguire passo passo: istruzione/routine, istruzione, uscita | **Debug &gt; Esegui istruzione/routine**, **Esegui istruzione**, **Esci da istruzione/routine** | F8 / F7 / Maiusc+F8 | F8 / F7 / Maiusc+F8 |</target>
+      </segment>
+    </unit>
+    <unit id="u-1be85b0d1593" name="rider-building-and-debugging/0e2157e1bd2f" its:tool="Claude Sonnet 5.6" lx:written="29f29a3e7f99">
+      <segment state="translated">
+        <source>| Step into one call of the line | **Step Into Specific** | Shift+F7 | Shift+F7 |</source>
+        <target>| Entrare in una sola chiamata della riga | **Esegui istruzione specifica** | Maiusc+F7 | Maiusc+F7 |</target>
+      </segment>
+    </unit>
+    <unit id="u-c05c3de3706f" name="rider-building-and-debugging/c878d0434c72" its:tool="Claude Sonnet 5.6" lx:written="e25b1218147b">
+      <segment state="translated">
+        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | Ctrl+F8 | Cmd+F8 |</source>
+        <target>| Impostare o rimuovere un punto di interruzione | **Debug &gt; Attiva/disattiva punto di interruzione** | Ctrl+F8 | Cmd+F8 |</target>
+      </segment>
+    </unit>
+    <unit id="u-3ae61da280fe" name="rider-building-and-debugging/bbfad0ba5baa" its:tool="Claude Sonnet 5.6" lx:written="7f03735004a0">
+      <segment state="translated">
+        <source>| Run to the line of the caret while debugging (from <mrk id="m1" translate="no">6.0.1</mrk>) | **Run to cursor** | Alt+F9 | Option+F9 |</source>
+        <target>| Eseguire fino alla riga del cursore durante il debug (dalla <mrk id="m1" translate="no">6.0.1</mrk>) | **Esegui fino al cursore** | Alt+F9 | Option+F9 |</target>
+      </segment>
+    </unit>
+    <unit id="u-dff4fb04d7e8" name="rider-building-and-debugging/578c6ea08b6d" its:tool="Claude Sonnet 5.6" lx:written="e6ee7996e189">
+      <segment state="translated">
+        <source>| Run to the line of the caret and ignore breakpoints | **Force Run to Cursor** | Ctrl+Alt+F9 | Cmd+Option+F9 |</source>
+        <target>| Eseguire fino alla riga del cursore ignorando i punti di interruzione | **Forza esecuzione fino al cursore** | Ctrl+Alt+F9 | Cmd+Option+F9 |</target>
+      </segment>
+    </unit>
+    <unit id="u-d239e92a53d1" name="rider-building-and-debugging/3662d0d5b281" its:tool="Claude Sonnet 5.6" lx:written="ba20dfec80a1">
+      <segment state="translated">
+        <source>| Look at a value while the program is stopped | **Quick Watch** | Alt+F8; Ctrl+Alt+F8 | Option+F8; Cmd+Option+F8 |</source>
+        <target>| Esaminare un valore mentre il programma è fermo | **Controllo immediato** | Alt+F8; Ctrl+Alt+F8 | Option+F8; Cmd+Option+F8 |</target>
+      </segment>
+    </unit>
+    <unit id="u-335803856268" name="rider-building-and-debugging/d50a79b6259a" its:tool="Claude Sonnet 5.6" lx:written="9e60f22473dd">
+      <segment state="translated">
+        <source>| Send code to [C# or F# Interactive](<mrk id="m1" translate="no">interactive.md</mrk>) | **Edit &gt; Send To C# Interactive**, **Send To F# Interactive** | Ctrl+\\ | Cmd+\\ |</source>
+        <target>| Inviare codice a [C# o F# Interactive](<mrk id="m1" translate="no">interactive.md</mrk>) | **Modifica &gt; Invia a C# Interactive**, **Invia a F# Interactive** | Ctrl+\\ | Cmd+\\ |</target>
+      </segment>
+    </unit>
+    <unit id="u-a37d175a31b0" name="rider-building-and-debugging/6a39b2d56014" its:tool="Claude Sonnet 5.6" lx:written="96c6065a3ad4">
+      <segment state="translated">
+        <source>| Watch an expression | **Debug &gt; Add watch expression** | Ctrl+F7 | Cmd+F7 |</source>
+        <target>| Controllare un'espressione | **Debug &gt; Aggiungi espressione di controllo** | Ctrl+F7 | Cmd+F7 |</target>
+      </segment>
+    </unit>
+    <unit id="u-c4b50cf40d28" name="#rider-windows-and-pads" its:tool="Claude Sonnet 5.6" lx:written="7af946d8c241">
+      <segment state="translated">
+        <source>Windows and pads</source>
+        <target>Finestre e riquadri</target>
+      </segment>
+    </unit>
+    <unit id="u-ba483a9658fb" name="rider-windows-and-pads/dfaece87f441" its:tool="Claude Sonnet 5.6" lx:written="6ae65404436a">
+      <segment state="translated">
+        <source>| To do this | Command | Windows, Linux | macOS |</source>
+        <target>| Per fare questo | Comando | Windows, Linux | macOS |</target>
+      </segment>
+    </unit>
+    <unit id="u-5eef763dbdd4" name="rider-windows-and-pads/08ca634b18b9" its:tool="Claude Sonnet 5.6" lx:written="1685fd72c147">
+      <segment state="translated">
+        <source>| Show the Properties pad | **View &gt; Properties** | F4 | F4 |</source>
+        <target>| Mostrare il riquadro Proprietà | **Visualizza &gt; Proprietà** | F4 | F4 |</target>
+      </segment>
+    </unit>
+    <unit id="u-6b4960df4c9b" name="rider-windows-and-pads/20ccb1f6b692" its:tool="Claude Sonnet 5.6" lx:written="f92c27bc03b8">
+      <segment state="translated">
+        <source>| Show the Projects pad | **View &gt; Projects** | Alt+1 | Cmd+1 |</source>
+        <target>| Mostrare il riquadro Progetti | **Visualizza &gt; Progetti** | Alt+1 | Cmd+1 |</target>
+      </segment>
+    </unit>
+    <unit id="u-98b09738d8f1" name="rider-windows-and-pads/469c9086853c" its:tool="Claude Sonnet 5.6" lx:written="23cdb756b3fe">
+      <segment state="translated">
+        <source>| Show the Output pad | **View &gt; Output** | Alt+4 | Cmd+4 |</source>
+        <target>| Mostrare il riquadro Output | **Visualizza &gt; Output** | Alt+4 | Cmd+4 |</target>
+      </segment>
+    </unit>
+    <unit id="u-948cfafd5f5a" name="rider-windows-and-pads/331b4176549d" its:tool="Claude Sonnet 5.6" lx:written="130870a4f36c">
+      <segment state="translated">
+        <source>| Show the Outline pad | **View &gt; Outline** | Alt+7 | Cmd+7 |</source>
+        <target>| Mostrare il riquadro Struttura | **Visualizza &gt; Struttura** | Alt+7 | Cmd+7 |</target>
+      </segment>
+    </unit>
+    <unit id="u-86b3298eba71" name="rider-windows-and-pads/55a086e81cb1" its:tool="Claude Sonnet 5.6" lx:written="2c716ae59d6f">
+      <segment state="translated">
+        <source>| Show the Error List | **View &gt; Error List** | Alt+6 | Cmd+6 |</source>
+        <target>| Mostrare l'Elenco errori | **Visualizza &gt; Elenco errori** | Alt+6 | Cmd+6 |</target>
+      </segment>
+    </unit>
+    <unit id="u-317d395def10" name="rider-windows-and-pads/0eb70aba3584" its:tool="Claude Sonnet 5.6" lx:written="bdf6d97501ce">
+      <segment state="translated">
+        <source>| Show the Search Results pad | **View &gt; Tools &gt; Search Results** | Alt+3 | Cmd+3 |</source>
+        <target>| Mostrare il riquadro Risultati della ricerca | **Visualizza &gt; Strumenti &gt; Risultati della ricerca** | Alt+3 | Cmd+3 |</target>
+      </segment>
+    </unit>
+    <unit id="u-794a05e8067d" name="rider-windows-and-pads/773415c74a5a" its:tool="Claude Sonnet 5.6" lx:written="a0fcd8f95e78">
+      <segment state="translated">
+        <source>| Show the Bookmarks pad | **View &gt; Tools &gt; Bookmarks** | Shift+F11 | Shift+F11 |</source>
+        <target>| Mostrare il riquadro Segnalibri | **Visualizza &gt; Strumenti &gt; Segnalibri** | Maiusc+F11 | Maiusc+F11 |</target>
+      </segment>
+    </unit>
+    <unit id="u-599c95bb6762" name="rider-windows-and-pads/10c935ec20bb" its:tool="Claude Sonnet 5.6" lx:written="1698456ceb1d">
+      <segment state="translated">
+        <source>| Show the Unit Tests pad | **View &gt; Tools &gt; Unit Tests** | Alt+Shift+8 | Cmd+Shift+8 |</source>
+        <target>| Mostrare il riquadro Unit test | **Visualizza &gt; Strumenti &gt; Unit test** | Alt+Maiusc+8 | Cmd+Maiusc+8 |</target>
+      </segment>
+    </unit>
+    <unit id="u-f74c0a246af9" name="rider-windows-and-pads/5b5a49ec7b09" its:tool="Claude Sonnet 5.6" lx:written="04f388b0e68c">
+      <segment state="translated">
+        <source>| Show the Git Changes pad | **View &gt; Git Changes** | Alt+0 | Cmd+0 |</source>
+        <target>| Mostrare il riquadro Modifiche Git | **Visualizza &gt; Modifiche Git** | Alt+0 | Cmd+0 |</target>
+      </segment>
+    </unit>
+    <unit id="u-4556c7b1c597" name="rider-windows-and-pads/677804a396c8" its:tool="Claude Sonnet 5.6" lx:written="bf07acc2560e">
+      <segment state="translated">
+        <source>| Open the Git Workbench | **Git Workbench** | Alt+9 | Cmd+9 |</source>
+        <target>| Aprire Git Workbench | **Git Workbench** | Alt+9 | Cmd+9 |</target>
+      </segment>
+    </unit>
+    <unit id="u-40938b7b7a3f" name="rider-windows-and-pads/4e187691c2dd" its:tool="Claude Sonnet 5.6" lx:written="18aea333cd96">
+      <segment state="translated">
+        <source>| Show the debugger pads: Breakpoints, Callstack, Threads | **View &gt; Debug** | Ctrl+Shift+F8 / – / – | Cmd+Shift+F8 / – / – |</source>
+        <target>| Mostrare i riquadri del debugger: Punti di interruzione, Stack di chiamate, Thread | **Visualizza &gt; Debug** | Ctrl+Maiusc+F8 / – / – | Cmd+Maiusc+F8 / – / – |</target>
+      </segment>
+    </unit>
+    <unit id="u-570a2a3ac3e1" name="rider-windows-and-pads/b294e7827400" its:tool="Claude Sonnet 5.6" lx:written="5c6716e01ca5">
+      <segment state="translated">
+        <source>| Show the terminal | **View &gt; Terminal** | Alt+F12 | Option+F12 |</source>
+        <target>| Mostrare il terminale | **Visualizza &gt; Terminale** | Alt+F12 | Option+F12 |</target>
+      </segment>
+    </unit>
+    <unit id="u-adbe20aa1af5" name="rider-windows-and-pads/8538936a3c95" its:tool="Claude Sonnet 5.6" lx:written="a7eb4828bc2c">
+      <segment state="translated">
+        <source>| Start another terminal | **View &gt; New Terminal** | `` Ctrl+Shift+` `` | `` Control+Shift+` `` |</source>
+        <target>| Avviare un altro terminale | **Visualizza &gt; Nuovo terminale** | `` Ctrl+Shift+` `` | `` Control+Shift+` `` |</target>
+      </segment>
+    </unit>
+    <unit id="u-5d1fa1f94557" name="rider-windows-and-pads/8a039b3d20ba" its:tool="Claude Sonnet 5.6" lx:written="d175c7930cd5">
+      <segment state="translated">
+        <source>| Go to the next or previous tab | **Window &gt; Next Window**, **Prev Window** | Alt+Right; Ctrl+Tab / Alt+Left; Ctrl+Shift+Tab | Option+Right; Control+Tab / Option+Left; Control+Shift+Tab |</source>
+        <target>| Andare alla scheda successiva o precedente | **Finestra &gt; Finestra successiva**, **Finestra precedente** | Alt+Right; Ctrl+Tab / Alt+Left; Ctrl+Maiusc+Tab | Option+Right; Control+Tab / Option+Left; Control+Maiusc+Tab |</target>
+      </segment>
+    </unit>
+    <unit id="u-d8fb68a5d0ea" name="rider-windows-and-pads/cef7e3b054ce" its:tool="Claude Sonnet 5.6" lx:written="8ea34ba5ca8b">
+      <segment state="translated">
+        <source>| Keep a preview tab open | **Window &gt; Keep Tab Open** | Ctrl+Alt+Home | Cmd+Option+Home |</source>
+        <target>| Mantenere aperta una scheda di anteprima | **Finestra &gt; Mantieni scheda aperta** | Ctrl+Alt+Home | Cmd+Option+Home |</target>
+      </segment>
+    </unit>
+    <unit id="u-d5dada3e0316" name="rider-windows-and-pads/3455d64ca9e3" its:tool="Claude Sonnet 5.6" lx:written="f7e7594df7e5">
+      <segment state="translated">
+        <source>| Open the options | **Tools &gt; Options** | Ctrl+Alt+S | Cmd+Option+S |</source>
+        <target>| Aprire le opzioni | **Strumenti &gt; Opzioni** | Ctrl+Alt+S | Cmd+Option+S |</target>
+      </segment>
+    </unit>
+    <unit id="u-0c4a11958be8" name="rider-windows-and-pads/5da9533109bd" its:tool="Claude Sonnet 5.6" lx:written="61fe8dabda03">
+      <segment state="translated">
+        <source>| Context help | **Help &gt; Context help** | F1 | F1 |</source>
+        <target>| Aiuto contestuale | **Aiuto &gt; Aiuto contestuale** | F1 | F1 |</target>
+      </segment>
+    </unit>
+    <unit id="u-82e3a823f309" name="rider-windows-and-pads/bcb8f4aa782a" its:tool="Claude Sonnet 5.6" lx:written="11d1bace1d9a">
+      <segment state="translated">
+        <source>| Help topics | **Help &gt; Help Topics** | Alt+F1 | Option+F1 |</source>
+        <target>| Argomenti della guida | **Aiuto &gt; Argomenti d'aiuto** | Alt+F1 | Option+F1 |</target>
+      </segment>
+    </unit>
+    <unit id="u-8cded37503d6" name="#macos" its:tool="Claude Sonnet 5.6" lx:written="aed6b7aa2a05">
+      <segment state="translated">
+        <source>macOS</source>
+        <target>macOS</target>
+      </segment>
+    </unit>
+    <unit id="u-085970019121" name="macos/25f293be1ada" its:tool="Claude Sonnet 5.6" lx:written="8aaaac5e7d59">
+      <segment state="translated">
+        <source>In the tables, the macOS column has the keys as a Mac names them. The Control key works where Command does, so a key that macOS keeps for Command is written with Control.</source>
+        <target>Nelle tabelle, la colonna macOS indica i tasti con i nomi usati su un Mac. Il tasto Control funziona dove funziona Command, perciò un tasto la cui combinazione con Command è riservata a macOS è scritto con Control.</target>
+      </segment>
+    </unit>
+    <unit id="u-18b103bca145" name="macos/cfaac847d995" its:tool="Claude Sonnet 5.6" lx:written="6e57692a73e6">
+      <segment state="translated">
+        <source>The F keys control the Mac until you hold Fn, or switch on **Use F1, F2, etc. keys as standard function keys** in the keyboard settings of macOS.</source>
+        <target>I tasti F controllano il Mac finché non tieni premuto Fn o non attivi **Usa i tasti F1, F2, ecc. come tasti funzione standard** nelle impostazioni della tastiera di macOS.</target>
+      </segment>
+    </unit>
+    <unit id="u-3faa89b8dc68" name="macos/a6d46c1e210e" its:tool="Claude Sonnet 5.6" lx:written="e04e69d21ada">
+      <segment state="translated">
+        <source>macOS shows the desktop on F11. Change that key in the keyboard settings, or give the command another key.</source>
+        <target>macOS mostra la scrivania con F11. Cambia quel tasto nelle impostazioni della tastiera o assegna un altro tasto al comando.</target>
+      </segment>
+    </unit>
+    <unit id="u-b932af3cd2d5" name="macos/6915413e98d2" its:tool="Claude Sonnet 5.6" lx:written="e3305d34716f">
+      <segment state="translated">
+        <source>A Mac keyboard has no Pause or Break key.</source>
+        <target>La tastiera di un Mac non ha i tasti Pausa e Interr.</target>
+      </segment>
+    </unit>
+    <unit id="u-02c74eda5d8e" name="#linux" its:tool="Claude Sonnet 5.6" lx:written="4828e60247c1">
+      <segment state="translated">
+        <source>Linux</source>
+        <target>Linux</target>
+      </segment>
+    </unit>
+    <unit id="u-794aac4e68fd" name="linux/26a3c4c22546" its:tool="Claude Sonnet 5.6" lx:written="879a75b6f20a">
+      <segment state="translated">
+        <source>Linux has the same keys as Windows. A desktop can take a key before OpenDevelop sees it. For example, on Ubuntu Ctrl+Alt+T opens a terminal, Ctrl+Alt+L can lock the screen, Ctrl+Alt+F10 does not arrive, Ctrl+Alt+Left and Ctrl+Alt+Right can switch the workspace, and Alt+F7, Alt+F8 and Alt+F10 move, resize and maximize windows. Give the command another key in **Tools &gt; Options &gt; General &gt; Keyboard**, or change the key of the desktop.</source>
+        <target>Linux ha gli stessi tasti di Windows. L’ambiente desktop può intercettare un tasto prima che OpenDevelop lo riceva. Per esempio, su Ubuntu Ctrl+Alt+T apre un terminale, Ctrl+Alt+L può bloccare lo schermo, Ctrl+Alt+F10 non arriva, Ctrl+Alt+Left e Ctrl+Alt+Right possono cambiare area di lavoro, e Alt+F7, Alt+F8 e Alt+F10 spostano, ridimensionano e ingrandiscono le finestre. Assegna un altro tasto al comando in **Strumenti &gt; Opzioni &gt; Generale &gt; Tastiera**, oppure cambia il tasto del desktop.</target>
+      </segment>
+    </unit>
+    <unit id="u-d11774f8ea41" name="#windows" its:tool="Claude Sonnet 5.6" lx:written="d598026a9cbc">
+      <segment state="translated">
+        <source>Windows</source>
+        <target>Windows</target>
+      </segment>
+    </unit>
+    <unit id="u-f0c64a8e0893" name="windows/a80211557680" its:tool="Claude Sonnet 5.6" lx:written="ed4818485a80">
+      <segment state="translated">
+        <source>AltGr with a letter always types its character. For a shortcut with Ctrl+Alt, use the Alt key on the left.</source>
+        <target>AltGr con una lettera digita sempre il relativo carattere. Per una scorciatoia con Ctrl+Alt usa il tasto Alt di sinistra.</target>
       </segment>
     </unit>
   </file>
