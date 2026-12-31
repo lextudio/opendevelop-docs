@@ -7591,10 +7591,10 @@
         <target>**Konzolos programok a terminálban.** A hibakereséssel futtatott konzolos program a **Terminál** panelen fut, ahol beírhatja a bemenetét. A panel a hibakeresés közben és a program befejeződése után is elöl marad. Ha a kimenetet inkább a **Hibakeresés** kimenetben szeretné látni, kapcsolja ki a **Konzolos programok futtatása a Terminál ablakban, amely fogadja a bemenetüket** beállítást az **Eszközök &gt; Beállítások &gt; Hibakeresés** lapon. Ha a program nem indítható el, helyette a **Hibakeresés** kimenet kerül előtérbe, az okkal együtt. Olyan programot, amely nem indítható el, nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="fa27513d99dc">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="c8a77417c6a3">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>macOS és Linux rendszeren a hibakereső nélkül indított (Ctrl+F5) konzolos program is a **Terminál** panelen fut, ugyanennek a beállításnak megfelelően. Windows rendszeren megtartja a saját konzolablakát. Ezt nem próbáltam ki.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>macOS és Linux rendszeren a hibakereső nélkül indított (Ctrl+F5) konzolos program is a **Terminál** panelen fut, ugyanennek a beállításnak megfelelően. Windows rendszeren megtartja a saját konzolablakát. Az ilyen programnál a **Folyamat leállítása** (Shift+F5) nem érhető el: nyomja meg a Ctrl+C billentyűt a lapján, vagy zárja be a lapot.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="cf68d7fa6aa2">
@@ -11361,7 +11361,7 @@
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">

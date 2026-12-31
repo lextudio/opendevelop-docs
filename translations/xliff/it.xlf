@@ -7591,10 +7591,10 @@
         <target>**Programmi console nel terminale.** Un programma console di cui esegui il debug viene eseguito nel riquadro **Terminale**, dove puoi digitarne l'input. Il riquadro resta in primo piano durante il debug e dopo la fine del programma. Per avere invece l'output del programma nell'output **Debug**, disattiva **Esegui i programmi console nella finestra Terminale, che ne riceve l'input** in **Strumenti &gt; Opzioni &gt; Debug**. Se non è stato possibile avviare il programma, passa in primo piano l'output **Debug**, con il motivo. Non ho provato un programma che non può essere avviato.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="555f9aa2a44b">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="f512545cbf9c">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>In macOS e Linux anche un programma console avviato senza il debugger (Ctrl+F5) viene eseguito nel riquadro **Terminale**, in base alla stessa opzione. In Windows mantiene una propria finestra della console. Non l'ho provato.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>In macOS e Linux anche un programma console avviato senza il debugger (Ctrl+F5) viene eseguito nel riquadro **Terminale**, in base alla stessa opzione. In Windows mantiene una propria finestra della console. **Arresta processo** (Maiusc+F5) non è disponibile per un programma di questo tipo: premi Ctrl+C nella sua scheda o chiudi la scheda.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="123db1b16731">
@@ -11361,7 +11361,7 @@
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">

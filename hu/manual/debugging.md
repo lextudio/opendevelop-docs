@@ -190,7 +190,7 @@ A **Regiszterek** ablak a vektorregisztereket és a lebegőpontos vezérlőregis
 
 **Konzolos programok a terminálban.** A hibakereséssel futtatott konzolos program a **Terminál** panelen fut, ahol beírhatja a bemenetét. A panel a hibakeresés közben és a program befejeződése után is elöl marad. Ha a kimenetet inkább a **Hibakeresés** kimenetben szeretné látni, kapcsolja ki a **Konzolos programok futtatása a Terminál ablakban, amely fogadja a bemenetüket** beállítást az **Eszközök > Beállítások > Hibakeresés** lapon. Ha a program nem indítható el, helyette a **Hibakeresés** kimenet kerül előtérbe, az okkal együtt. Olyan programot, amely nem indítható el, nem próbáltam ki.
 
-macOS és Linux rendszeren a hibakereső nélkül indított (Ctrl+F5) konzolos program is a **Terminál** panelen fut, ugyanennek a beállításnak megfelelően. Windows rendszeren megtartja a saját konzolablakát. Ezt nem próbáltam ki.
+macOS és Linux rendszeren a hibakereső nélkül indított (Ctrl+F5) konzolos program is a **Terminál** panelen fut, ugyanennek a beállításnak megfelelően. Windows rendszeren megtartja a saját konzolablakát. Az ilyen programnál a **Folyamat leállítása** (Shift+F5) nem érhető el: nyomja meg a Ctrl+C billentyűt a lapján, vagy zárja be a lapot.
 
 **Érték módosítása.** A **Helyi változók** ablakban új értéket adhat egy helyi változónak. Egy kibontott érték tagjait és tömbelemeit is módosíthatja ott. A **Figyelő** és a **Gyorsfigyelés** ablakban, valamint az elemleírásban végzett módosítást nem próbáltam ki.
 

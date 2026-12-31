@@ -190,7 +190,7 @@ Bu bölümü 6.0.0'ın bir test sürümünde, Apple silicon işlemcili macOS'ta,
 
 **Terminalde konsol programları.** Hata ayıkladığınız bir konsol programı, girdisini yazabileceğiniz **Terminal** panelinde çalışır. Panel, siz hata ayıklarken ve program sona erdikten sonra önde kalır. Çıktının bunun yerine **Hata Ayıkla** çıktısında görünmesi için **Araçlar > Seçenekler > Hata Ayıklama** sayfasında **Konsol programlarını girdilerini alan Terminal penceresinde çalıştır** seçeneğini kapatın. Program başlatılamadıysa bunun yerine **Hata Ayıkla** çıktısı, nedeniyle birlikte öne gelir. Başlatılamayan bir programı denemedim.
 
-macOS ve Linux'ta hata ayıklayıcı olmadan başlattığınız (Ctrl+F5) bir konsol programı da aynı seçeneğe göre **Terminal** panelinde çalışır. Windows'ta kendi konsol penceresini korur. Bunu denemedim.
+macOS ve Linux'ta hata ayıklayıcı olmadan başlattığınız (Ctrl+F5) bir konsol programı da aynı seçeneğe göre **Terminal** panelinde çalışır. Windows'ta kendi konsol penceresini korur. Böyle bir program için **İşlemi Durdur** (Shift+F5) kullanılamaz: sekmesinde Ctrl+C tuşlarına basın veya sekmeyi kapatın.
 
 **Bir değeri değiştirme.** **Yerel Değişkenler** penceresinde bir yerel değişkene yeni bir değer verin. Genişletilmiş bir değerin üyelerini ve dizi öğelerini de orada değiştirebilirsiniz. Bunları **İzleme** ve **Hızlı İzleme** pencerelerinde ve ipucunda değiştirmek denenmedi.
 

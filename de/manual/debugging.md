@@ -233,7 +233,7 @@ Eingabe entgegennimmt** unter **Extras > Optionen > Debugger** aus. Konnte das P
 nicht gestartet werden, kommt stattdessen die Ausgabe **Debuggen** nach vorn, mit dem Grund. Ein Programm,
 das nicht gestartet werden kann, habe ich nicht ausprobiert.
 
-Unter macOS und Linux läuft auch ein Konsolenprogramm, das Sie ohne Debugger starten (Ctrl+F5), im Bereich **Terminal**, gesteuert von derselben Option. Unter Windows behält es sein eigenes Konsolenfenster. Ich habe das nicht ausprobiert.
+Unter macOS und Linux läuft auch ein Konsolenprogramm, das Sie ohne Debugger starten (Ctrl+F5), im Bereich **Terminal**, gesteuert von derselben Option. Unter Windows behält es sein eigenes Konsolenfenster. **Prozess beenden** (Umschalt+F5) steht für ein solches Programm nicht zur Verfügung: Drücken Sie Ctrl+C in seiner Registerkarte oder schließen Sie die Registerkarte.
 
 **Einen Wert ändern.** Im Fenster **Lokale Variablen** können Sie einer lokalen Variablen einen neuen Wert geben. Dort können Sie auch die Member und Arrayelemente
 eines aufgeklappten Werts ändern. Das Ändern in **Überwachen**, in **Schnellüberwachung** und in der QuickInfo wurde nicht ausprobiert.

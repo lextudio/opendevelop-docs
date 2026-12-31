@@ -7591,10 +7591,10 @@
         <target>**Consoleprogramma’s in de terminal.** Een consoleprogramma dat u debugt, wordt uitgevoerd in het venster **Terminal**, waar u de invoer kunt typen. Het venster blijft op de voorgrond tijdens de foutopsporing en nadat het programma is geëindigd. Wilt u de uitvoer in plaats daarvan in de uitvoer **Foutopsporing**, schakel dan **Consoleprogramma's uitvoeren in het venster Terminal, dat hun invoer ontvangt** uit in **Extra &gt; Opties &gt; Foutopsporing**. Als het programma niet kon worden gestart, komt in plaats daarvan de uitvoer **Foutopsporing** op de voorgrond, met de reden. Een programma dat niet kan worden gestart, heb ik niet geprobeerd.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="47f8ca7926ee">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="412a82c98ed1">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>Op macOS en Linux draait ook een consoleprogramma dat u zonder foutopsporing start (Ctrl+F5) in het deelvenster **Terminal**, volgens dezelfde optie. Op Windows houdt het een eigen consolevenster. Dit heb ik niet geprobeerd.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>Op macOS en Linux draait ook een consoleprogramma dat u zonder foutopsporing start (Ctrl+F5) in het deelvenster **Terminal**, volgens dezelfde optie. Op Windows houdt het een eigen consolevenster. **Proces stoppen** (Shift+F5) is niet beschikbaar voor zo'n programma: druk op Ctrl+C in het tabblad ervan of sluit het tabblad.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="acc3f6b2b907">
@@ -11361,7 +11361,7 @@
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">

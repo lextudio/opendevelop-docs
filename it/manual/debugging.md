@@ -190,7 +190,7 @@ La finestra **Registri** contiene anche i registri vettoriali e i registri di co
 
 **Programmi console nel terminale.** Un programma console di cui esegui il debug viene eseguito nel riquadro **Terminale**, dove puoi digitarne l'input. Il riquadro resta in primo piano durante il debug e dopo la fine del programma. Per avere invece l'output del programma nell'output **Debug**, disattiva **Esegui i programmi console nella finestra Terminale, che ne riceve l'input** in **Strumenti > Opzioni > Debug**. Se non è stato possibile avviare il programma, passa in primo piano l'output **Debug**, con il motivo. Non ho provato un programma che non può essere avviato.
 
-In macOS e Linux anche un programma console avviato senza il debugger (Ctrl+F5) viene eseguito nel riquadro **Terminale**, in base alla stessa opzione. In Windows mantiene una propria finestra della console. Non l'ho provato.
+In macOS e Linux anche un programma console avviato senza il debugger (Ctrl+F5) viene eseguito nel riquadro **Terminale**, in base alla stessa opzione. In Windows mantiene una propria finestra della console. **Arresta processo** (Maiusc+F5) non è disponibile per un programma di questo tipo: premi Ctrl+C nella sua scheda o chiudi la scheda.
 
 **Modificare un valore.** Nella finestra **Variabili locali**, assegna un nuovo valore a una variabile locale. Lì puoi anche modificare i membri e gli elementi di matrice di un valore espanso. La modifica in **Espressioni di controllo**, in **Controllo immediato** e nella descrizione comando non è stata provata.
 

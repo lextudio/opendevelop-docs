@@ -7591,10 +7591,10 @@
         <target>**Programy konsolowe w terminalu.** Debugowany program konsolowy działa w panelu **Terminal**, gdzie możesz wpisywać jego dane wejściowe. Panel pozostaje na wierzchu podczas debugowania i po zakończeniu programu. Aby dane wyjściowe trafiały zamiast tego do danych wyjściowych **Debugowanie**, wyłącz opcję **Uruchamiaj programy konsolowe w oknie Terminal, które przyjmuje ich dane** na stronie **Narzędzia &gt; Opcje &gt; Debugowanie**. Jeśli programu nie udało się uruchomić, na wierzchu pojawiają się dane wyjściowe **Debugowanie** z podaną przyczyną. Programu, którego nie można uruchomić, nie wypróbowano.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="33412eba7caf">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="aad1d7bc6f5f">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>W systemach macOS i Linux program konsolowy uruchomiony bez debugera (Ctrl+F5) również działa w panelu **Terminal**, zgodnie z tą samą opcją. W systemie Windows zachowuje własne okno konsoli. Nie zostało to przeze mnie sprawdzone.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>W systemach macOS i Linux program konsolowy uruchomiony bez debugera (Ctrl+F5) również działa w panelu **Terminal**, zgodnie z tą samą opcją. W systemie Windows zachowuje własne okno konsoli. Polecenie **Zatrzymaj proces** (Shift+F5) nie jest dostępne dla takiego programu: naciśnij Ctrl+C na jego karcie lub zamknij kartę.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="84c17caf0790">
@@ -11361,7 +11361,7 @@
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">

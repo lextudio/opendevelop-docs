@@ -7591,10 +7591,10 @@
         <target>**Konsollprogrammer i terminalen.** Et konsollprogram som du feilsøker, kjører i panelet **Terminal**, der du kan skrive inndata til det. Panelet blir liggende øverst mens du feilsøker og etter at programmet er avsluttet. Hvis du heller vil se det programmet skriver, i utdataene **Feilsøking**, slår du av **Kjør konsollprogrammer i Terminal-vinduet, som tar imot inndataene deres** i **Verktøy &gt; Alternativer &gt; Feilsøking**. Hvis programmet ikke kunne startes, vises i stedet utdataene **Feilsøking** øverst, med årsaken. Jeg prøvde ikke et program som ikke kan startes.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="4639666bf65a">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="72793e78412b">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>På macOS og Linux kjører også et konsollprogram som du starter uten feilsøkeren (Ctrl+F5), i panelet **Terminal**, etter det samme alternativet. I Windows beholder det sitt eget konsollvindu. Dette har jeg ikke prøvd.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>På macOS og Linux kjører også et konsollprogram som du starter uten feilsøkeren (Ctrl+F5), i panelet **Terminal**, etter det samme alternativet. I Windows beholder det sitt eget konsollvindu. **Stopp prosessen** (Shift+F5) er ikke tilgjengelig for et slikt program: trykk Ctrl+C i fanen til programmet, eller lukk fanen.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="810f17ad82cf">
@@ -11361,7 +11361,7 @@
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">

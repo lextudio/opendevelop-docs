@@ -123,7 +123,7 @@ translations are machine-made, and no native speaker has reviewed them.
 
 ## Not tried {#not-tried}
 
-I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the
+I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the
 buttons for assembly lists, and the metadata tables on Windows.
 
 ## See also {#see-also}

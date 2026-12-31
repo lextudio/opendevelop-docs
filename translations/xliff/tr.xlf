@@ -7591,10 +7591,10 @@
         <target>**Terminalde konsol programları.** Hata ayıkladığınız bir konsol programı, girdisini yazabileceğiniz **Terminal** panelinde çalışır. Panel, siz hata ayıklarken ve program sona erdikten sonra önde kalır. Çıktının bunun yerine **Hata Ayıkla** çıktısında görünmesi için **Araçlar &gt; Seçenekler &gt; Hata Ayıklama** sayfasında **Konsol programlarını girdilerini alan Terminal penceresinde çalıştır** seçeneğini kapatın. Program başlatılamadıysa bunun yerine **Hata Ayıkla** çıktısı, nedeniyle birlikte öne gelir. Başlatılamayan bir programı denemedim.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="c0d5eb86188f">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="3cab09b4cb7d">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>macOS ve Linux'ta hata ayıklayıcı olmadan başlattığınız (Ctrl+F5) bir konsol programı da aynı seçeneğe göre **Terminal** panelinde çalışır. Windows'ta kendi konsol penceresini korur. Bunu denemedim.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>macOS ve Linux'ta hata ayıklayıcı olmadan başlattığınız (Ctrl+F5) bir konsol programı da aynı seçeneğe göre **Terminal** panelinde çalışır. Windows'ta kendi konsol penceresini korur. Böyle bir program için **İşlemi Durdur** (Shift+F5) kullanılamaz: sekmesinde Ctrl+C tuşlarına basın veya sekmeyi kapatın.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="523a540d6c94">
@@ -11361,7 +11361,7 @@
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">

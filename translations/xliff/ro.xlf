@@ -7591,10 +7591,10 @@
         <target>**Programe de consolă în terminal.** Un program de consolă pe care îl depanați rulează în panoul **Terminal**, unde puteți tasta datele lui de intrare. Panoul rămâne în față în timpul depanării și după încheierea programului. Pentru a avea rezultatul în ieșirea **Depanare**, dezactivați **Rulează programele de consolă în fereastra Terminal, care le preia intrarea** în **Instrumente &gt; Opțiuni &gt; Depanare**. Dacă programul nu a putut fi pornit, în față apare ieșirea **Depanare**, cu motivul. Nu am încercat un program care nu poate fi pornit.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="6b74e8c79855">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="31c221b5f60d">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>Pe macOS și Linux, și un program de consolă pornit fără depanator (Ctrl+F5) rulează în panoul **Terminal**, conform aceleiași opțiuni. Pe Windows își păstrează propria fereastră de consolă. Nu am încercat acest lucru.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>Pe macOS și Linux, și un program de consolă pornit fără depanator (Ctrl+F5) rulează în panoul **Terminal**, conform aceleiași opțiuni. Pe Windows își păstrează propria fereastră de consolă. **Oprește procesul** (Shift+F5) nu este disponibil pentru un astfel de program: apăsați Ctrl+C în fila sa sau închideți fila.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="8f8bf64c6278">
@@ -11361,7 +11361,7 @@
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">

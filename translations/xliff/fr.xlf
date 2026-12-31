@@ -7661,10 +7661,10 @@ n'a pas pu être démarré, c'est la sortie **Déboguer** qui passe au premier p
 qui ne peut pas être démarré.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="3d2c3bce0bac">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="936714505bda">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>Sur macOS et Linux, un programme console que vous démarrez sans le débogueur (Ctrl+F5) s'exécute aussi dans le volet **Terminal**, selon la même option. Sous Windows, il garde sa propre fenêtre de console. Je ne l'ai pas essayé.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>Sur macOS et Linux, un programme console que vous démarrez sans le débogueur (Ctrl+F5) s'exécute aussi dans le volet **Terminal**, selon la même option. Sous Windows, il garde sa propre fenêtre de console. **Arrêter le processus** (Maj+F5) n'est pas disponible pour un tel programme : appuyez sur Ctrl+C dans son onglet, ou fermez l'onglet.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude" lx:written="8a4919d5c59a">
@@ -11461,7 +11461,7 @@ analyseur peut exécuter du code de ce dossier : ne choisissez donc **Approuver
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">

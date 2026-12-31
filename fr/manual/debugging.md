@@ -233,7 +233,7 @@ reçoit leurs entrées** dans **Outils > Options > Débogage**. Si le programme
 n'a pas pu être démarré, c'est la sortie **Déboguer** qui passe au premier plan, avec la raison. Je n'ai pas essayé un programme
 qui ne peut pas être démarré.
 
-Sur macOS et Linux, un programme console que vous démarrez sans le débogueur (Ctrl+F5) s'exécute aussi dans le volet **Terminal**, selon la même option. Sous Windows, il garde sa propre fenêtre de console. Je ne l'ai pas essayé.
+Sur macOS et Linux, un programme console que vous démarrez sans le débogueur (Ctrl+F5) s'exécute aussi dans le volet **Terminal**, selon la même option. Sous Windows, il garde sa propre fenêtre de console. **Arrêter le processus** (Maj+F5) n'est pas disponible pour un tel programme : appuyez sur Ctrl+C dans son onglet, ou fermez l'onglet.
 
 **Modifier une valeur.** Dans la fenêtre **Variables locales**, donnez une nouvelle valeur à une variable locale. Vous pouvez aussi y modifier les membres et les éléments
 de tableau d'une valeur développée. Les modifier dans **Espions**, **Espion express** et l'info-bulle n'a pas été essayé.

@@ -233,7 +233,7 @@ su entrada** en **Herramientas > Opciones > Depuración**. Si el programa
 no se pudo iniciar, pasa delante la salida **Depurar**, con el motivo. No probé un programa
 que no se pueda iniciar.
 
-En macOS y Linux, un programa de consola que inicia sin el depurador (Ctrl+F5) también se ejecuta en el panel **Terminal**, según la misma opción. En Windows conserva su propia ventana de consola. No lo he probado.
+En macOS y Linux, un programa de consola que inicia sin el depurador (Ctrl+F5) también se ejecuta en el panel **Terminal**, según la misma opción. En Windows conserva su propia ventana de consola. **Detener el proceso** (Mayús+F5) no está disponible para un programa así: pulse Ctrl+C en su pestaña o cierre la pestaña.
 
 **Cambiar un valor.** En la ventana **Variables locales**, dé un nuevo valor a una variable local. Ahí también puede cambiar los miembros y los elementos
 de matriz de un valor expandido. No se probó a cambiarlos en **Inspección**, **Inspección rápida** ni en la información sobre herramientas.

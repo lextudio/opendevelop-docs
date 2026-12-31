@@ -190,7 +190,7 @@ Fereastra **Registre** conține și registrele vectoriale și registrele de cont
 
 **Programe de consolă în terminal.** Un program de consolă pe care îl depanați rulează în panoul **Terminal**, unde puteți tasta datele lui de intrare. Panoul rămâne în față în timpul depanării și după încheierea programului. Pentru a avea rezultatul în ieșirea **Depanare**, dezactivați **Rulează programele de consolă în fereastra Terminal, care le preia intrarea** în **Instrumente > Opțiuni > Depanare**. Dacă programul nu a putut fi pornit, în față apare ieșirea **Depanare**, cu motivul. Nu am încercat un program care nu poate fi pornit.
 
-Pe macOS și Linux, și un program de consolă pornit fără depanator (Ctrl+F5) rulează în panoul **Terminal**, conform aceleiași opțiuni. Pe Windows își păstrează propria fereastră de consolă. Nu am încercat acest lucru.
+Pe macOS și Linux, și un program de consolă pornit fără depanator (Ctrl+F5) rulează în panoul **Terminal**, conform aceleiași opțiuni. Pe Windows își păstrează propria fereastră de consolă. **Oprește procesul** (Shift+F5) nu este disponibil pentru un astfel de program: apăsați Ctrl+C în fila sa sau închideți fila.
 
 **Modificați o valoare.** În fereastra **Variabile locale**, dați unei variabile locale o valoare nouă. Tot acolo puteți modifica și membrii și elementele de tablou ale unei valori extinse. Modificarea lor în **Urmărire**, în **Urmărire rapidă** și în sugestie nu a fost încercată.
 

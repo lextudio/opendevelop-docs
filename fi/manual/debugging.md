@@ -190,7 +190,7 @@ Kokeilin tätä osaa version 6.0.0 testiversiolla macOS:ssä Apple-sirulla, pien
 
 **Konsoliohjelmat terminaalissa.** Konsoliohjelma, jolle teet virheenkorjausta, suoritetaan **Terminaali**-paneelissa, jossa voit kirjoittaa sen syötteen. Paneeli pysyy edessä virheenkorjauksen ajan ja ohjelman päätyttyä. Jos haluat tulosteen sen sijaan **Virheenkorjaus**-tulosteeseen, poista käytöstä **Suorita konsoliohjelmat Terminaali-ikkunassa, joka ottaa vastaan niiden syötteen** kohdassa **Työkalut > Asetukset > Virheenkorjaus**. Jos ohjelmaa ei voitu käynnistää, edessä näkyy **Virheenkorjaus**-tuloste, jossa kerrotaan syy. En kokeillut ohjelmaa, jota ei voi käynnistää.
 
-macOS- ja Linux-järjestelmissä myös ilman virheenkorjausta (Ctrl+F5) käynnistetty konsoliohjelma suoritetaan **Terminaali**-paneelissa saman asetuksen mukaan. Windowsissa sillä on edelleen oma konsoli-ikkuna. En ole kokeillut tätä.
+macOS- ja Linux-järjestelmissä myös ilman virheenkorjausta (Ctrl+F5) käynnistetty konsoliohjelma suoritetaan **Terminaali**-paneelissa saman asetuksen mukaan. Windowsissa sillä on edelleen oma konsoli-ikkuna. **Pysäytä prosessi** (Vaihto+F5) ei ole käytettävissä tällaiselle ohjelmalle: paina Ctrl+C sen välilehdessä tai sulje välilehti.
 
 **Muuta arvoa.** Anna paikalliselle muuttujalle uusi arvo **Paikalliset muuttujat** -ikkunassa. Voit muuttaa siellä myös laajennetun arvon jäseniä ja taulukon alkioita. Niiden muuttamista **Tarkkailu**-ikkunassa, **Pikatarkkailu**-ikkunassa ja työkaluvihjeessä ei ole kokeiltu.
 

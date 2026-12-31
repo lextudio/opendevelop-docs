@@ -7661,10 +7661,10 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
 которую нельзя запустить, мной не проверена.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="c0dee02cc63d">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="1027b9707d55">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>В macOS и Linux консольная программа, запущенная без отладчика (Ctrl+F5), тоже выполняется на панели **Терминал** в соответствии с тем же параметром. В Windows у неё остаётся собственное консольное окно. Это мной не проверено.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>В macOS и Linux консольная программа, запущенная без отладчика (Ctrl+F5), тоже выполняется на панели **Терминал** в соответствии с тем же параметром. В Windows у неё остаётся собственное консольное окно. Для такой программы команда **Остановить процесс** (Shift+F5) недоступна: нажмите Ctrl+C на её вкладке или закройте вкладку.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude" lx:written="b559038a9380">
@@ -11461,7 +11461,7 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">

@@ -234,7 +234,8 @@ could not be started, the **Debug** output comes to the front instead, with the 
 that cannot be started.
 
 On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same
-option. On Windows it keeps a console window of its own. I have not tried this.
+option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a
+program: press Ctrl+C in its tab, or close the tab.
 
 **Change a value.** In the **Local variables** window, give a local a new value. You can also change the members and array
 elements of an expanded value there. Changing them in **Watch**, **QuickWatch** and the tooltip was not tried.

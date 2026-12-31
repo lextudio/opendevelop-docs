@@ -7591,10 +7591,10 @@
         <target>**터미널의 콘솔 프로그램.** 디버그하는 콘솔 프로그램은 **터미널** 패널에서 실행되며, 거기서 입력할 수 있습니다. 이 패널은 디버그하는 동안과 프로그램이 끝난 뒤에도 앞에 남아 있습니다. 대신 **디버그** 출력에서 출력을 보려면 **도구 &gt; 옵션 &gt; 디버깅**에서 **입력을 받는 터미널 창에서 콘솔 프로그램 실행**을 끕니다. 프로그램을 시작할 수 없었으면 대신 **디버그** 출력이 이유와 함께 앞으로 나옵니다. 시작할 수 없는 프로그램은 시도하지 않았습니다.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="90981625eacd">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="345b97977de5">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>macOS와 Linux에서는 디버깅 없이 시작한(Ctrl+F5) 콘솔 프로그램도 같은 옵션에 따라 **터미널** 패널에서 실행됩니다. Windows에서는 별도의 콘솔 창이 열립니다. 직접 시험해 보지는 않았습니다.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>macOS와 Linux에서는 디버깅 없이 시작한(Ctrl+F5) 콘솔 프로그램도 같은 옵션에 따라 **터미널** 패널에서 실행됩니다. Windows에서는 별도의 콘솔 창이 열립니다. 이렇게 시작한 프로그램에는 **프로세스 종료** (Shift+F5)를 사용할 수 없습니다. 해당 탭에서 Ctrl+C를 누르거나 탭을 닫습니다.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude" lx:written="340881a392a0">
@@ -11361,7 +11361,7 @@
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">

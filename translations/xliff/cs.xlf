@@ -7591,10 +7591,10 @@
         <target>**Konzolové programy v terminálu.** Konzolový program, který ladíte, běží v panelu **Terminál**, kde můžete psát jeho vstup. Panel zůstává vpředu během ladění i po skončení programu. Chcete-li mít výstup raději ve výstupu **Ladění**, vypněte možnost **Spouštět konzolové programy v okně Terminál, které přijímá jejich vstup** v části **Nástroje &gt; Možnosti &gt; Ladění**. Pokud program nebylo možné spustit, přejde dopředu místo toho výstup **Ladění** s uvedením důvodu. Program, který nelze spustit, vyzkoušen nebyl.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="e8382ec0d2c5">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="c9c458aa2a9b">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>V systémech macOS a Linux běží v panelu **Terminál** také konzolový program spuštěný bez ladicího programu (Ctrl+F5), a to podle stejné možnosti. Ve Windows si ponechává vlastní okno konzoly. Toto vyzkoušeno nebylo.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>V systémech macOS a Linux běží v panelu **Terminál** také konzolový program spuštěný bez ladicího programu (Ctrl+F5), a to podle stejné možnosti. Ve Windows si ponechává vlastní okno konzoly. Příkaz **Ukončit program** (Shift+F5) pro takový program není dostupný: stiskněte Ctrl+C na jeho kartě nebo kartu zavřete.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="195b9590d269">
@@ -11361,7 +11361,7 @@
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">

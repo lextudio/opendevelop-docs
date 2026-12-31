@@ -8505,10 +8505,10 @@
         <target>**在終端機中執行的主控台程式。**偵錯主控台程式時，它在**終端機**面板中執行，你可以在那裡輸入內容。該面板在偵錯期間和程式結束後一直留在前面。如果想改為在**偵錯**輸出中查看程式的輸出，請在**工具 &gt; 選項 &gt; 偵錯**中取消勾選**在終端機視窗中執行主控台程式，由它接收程式的輸入**。如果程式無法啟動，則會改為顯示**偵錯**輸出，裡面有原因。我沒有試過程式無法啟動的情況。</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="9fe2909d3688">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="3f179350b7a7">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>在 macOS 和 Linux 上，不偵錯啟動（Ctrl+F5）的主控台程式也在**終端機**面板中執行，由同一個選項控制。在 Windows 上，它仍有自己的主控台視窗。我沒有試過。</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>在 macOS 和 Linux 上，不偵錯啟動（Ctrl+F5）的主控台程式也在**終端機**面板中執行，由同一個選項控制。在 Windows 上，它仍有自己的主控台視窗。這樣啟動的程式不能用**終止處理序**（Shift+F5）結束：請在它的索引標籤中按 Ctrl+C，或關閉該索引標籤。</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude" lx:written="28a93b485c0a">
@@ -12969,10 +12969,10 @@
         <target>沒有試過的部分</target>
       </segment>
     </unit>
-    <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5" its:tool="Claude Sonnet 5.6" lx:written="2aff7899a42e">
+    <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5" its:tool="Claude Sonnet 5.6" lx:written="eac05971e8c6">
       <segment state="translated">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
-        <target>我在 macOS 和 Linux 上試過這些功能，大多是透過 IDE 的自動化功能。沒有試過的有：在視窗中使用這兩個選項頁面、管理組件清單的按鈕，以及 Windows 上的中繼資料表。</target>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <target>我在 macOS 和 Linux 上試過這些功能，大多是透過 IDE 的自動化功能。沒有試過的有：管理組件清單的按鈕，以及 Windows 上的中繼資料表。</target>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also" its:tool="Claude" lx:written="c1fdecbb4874">

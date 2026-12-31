@@ -190,7 +190,7 @@ La ventana **Registros** tiene también los registros vectoriales y los de contr
 
 **Programas de consola en el terminal.** Un programa de consola que depura se ejecuta en el panel **Terminal**, donde puede escribir su entrada. El panel permanece al frente mientras depura y después de que termina el programa. Para tener la salida en la salida **Depurar**, desactive **Ejecutar los programas de consola en la ventana Terminal, que recibe su entrada** en **Herramientas > Opciones > Depuración**. Si el programa no se pudo iniciar, pasa al frente la salida **Depurar**, con el motivo. No probé un programa que no se pueda iniciar.
 
-En macOS y Linux, un programa de consola que inicia sin el depurador (Ctrl+F5) también se ejecuta en el panel **Terminal**, según la misma opción. En Windows conserva su propia ventana de consola. No lo he probado.
+En macOS y Linux, un programa de consola que inicia sin el depurador (Ctrl+F5) también se ejecuta en el panel **Terminal**, según la misma opción. En Windows conserva su propia ventana de consola. **Detener el proceso** (Mayús+F5) no está disponible para un programa así: presione Ctrl+C en su pestaña o cierre la pestaña.
 
 **Cambiar un valor.** En la ventana **Variables locales**, dé un nuevo valor a una variable local. Ahí también puede cambiar los miembros y los elementos de matriz de un valor expandido. No se probó cambiarlos en **Inspección**, en **Inspección rápida** ni en la información sobre herramientas.
 

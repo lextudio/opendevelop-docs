@@ -7591,10 +7591,10 @@
         <target>**ターミナルでのコンソール プログラム。** デバッグするコンソール プログラムは**ターミナル** パッドで実行され、そこで入力できます。このパッドは、デバッグ中もプログラムの終了後も前面に表示されます。代わりに**デバッグ**の出力に表示するには、**ツール &gt; オプション &gt; デバッグ**の**コンソール プログラムを [ターミナル] ウィンドウで実行し、そこで入力を受け付ける**をオフにします。プログラムを起動できなかった場合は、代わりに**デバッグ**の出力が前面に表示され、理由が示されます。起動できないプログラムは試していません。</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="4a78abccae97">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="86a3bec05ec8">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
-        <target>macOS と Linux では、デバッグなしで起動した (Ctrl+F5) コンソール プログラムも、同じオプションに従って**ターミナル** パッドで実行されます。Windows では、専用のコンソール ウィンドウが使われます。これは試していません。</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>macOS と Linux では、デバッグなしで起動した (Ctrl+F5) コンソール プログラムも、同じオプションに従って**ターミナル** パッドで実行されます。Windows では、専用のコンソール ウィンドウが使われます。この方法で起動したプログラムには**プロセスを停止**（Shift+F5）を使えません。そのタブで Ctrl+C を押すか、タブを閉じます。</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude" lx:written="b38a49e9946b">
@@ -11361,7 +11361,7 @@
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">
