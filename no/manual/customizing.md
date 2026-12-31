@@ -1,6 +1,6 @@
 # Menyer og verktøylinjer
 
-Du kan vise og skjule verktøylinjene, lage dine egne og endre det som står i menyene og på verktøylinjene. Dette er nytt i OpenDevelop 6.0.1. Det gjelder skrivebordsversjonen; web-, Android- og iPad-versjonen har det ikke.
+Du kan vise og skjule verktøylinjene, lage dine egne og endre det som står i menyene, på verktøylinjene og i hurtigmenyene. Dette er nytt i OpenDevelop 6.0.1. Det gjelder skrivebordsversjonen; web-, Android- og iPad-versjonen har det ikke.
 
 ## Åpne Tilpass-vinduet {#open}
 
@@ -9,6 +9,8 @@ Det er tre måter:
 - Velg **Verktøy > Tilpass**.
 - Høyreklikk på en verktøylinje eller menyraden og velg **Tilpass**.
 - Klikk på pilen i enden av en verktøylinje i hovedvinduet, velg **Legg til eller fjern knapper** og deretter **Tilpass**.
+
+Med tastaturet trykker du Alt for å gå til menylinjen, og deretter Shift+F10 eller hurtigmenytasten. Da åpnes listen over verktøylinjene.
 
 En endring utføres med en gang, så det finnes ikke noe **Avbryt**. Lukk vinduet med **Lukk**.
 
@@ -24,7 +26,7 @@ Verktøylinjene i panelene er ikke i denne listen, og du kan ikke endre dem.
 
 ## Endre menyer og verktøylinjer {#commands}
 
-På fanen **Kommandoer** velger du hva du vil endre: **Menylinje** med menylinjen eller en av undermenyene i den, eller **Verktøylinje** med en verktøylinje. Listen viser hva den inneholder.
+På fanen **Kommandoer** velger du hva du vil endre: **Menylinje** med menylinjen eller en av undermenyene i den, **Verktøylinje** med en verktøylinje, eller **Hurtigmeny** med en hurtigmeny. Listen viser hva den inneholder.
 
 | Knapp | Hva den gjør |
 |---|---|
@@ -32,13 +34,32 @@ På fanen **Kommandoer** velger du hva du vil endre: **Menylinje** med menylinje
 | **Slett** | Tar bort den merkede oppføringen. |
 | **Flytt opp**, **Flytt ned** | Flytter den merkede oppføringen. |
 | **Start en gruppe** | Setter en skillelinje foran den merkede oppføringen, eller tar den bort. |
+| **Endre utvalg** | Endrer navnet eller utseendet til den merkede oppføringen. Se [nedenfor](#modify). |
 | **Tilbakestill alle** | Henter tilbake alle menyer og verktøylinjer og sletter dine egne verktøylinjer. Den spør først. |
 
 Delete-tasten tar også bort den merkede oppføringen, og Alt sammen med pil opp eller pil ned flytter den.
 
-Du kan legge til kommandoene fra hovedmenyen, fra verktøylinjene i hovedvinduet og fra verktøyvinduene. Kommandoene i hurtigmenyer tilbys ikke.
+Du kan legge til kommandoene fra hovedmenyen, fra verktøylinjene i hovedvinduet og fra verktøyvinduene. En kommando som bare finnes i en hurtigmeny, kan bare legges til i den menyen.
+
+En undermeny eller en liste som du tar bort, får du bare tilbake med **Tilbakestill alle**.
 
 En kommando som du tar bort fra en meny eller verktøylinje, beholder hurtigtasten sin. For å endre hurtigtaster velger du **Tastatur**, som åpner **Verktøy > Alternativer > Tastatur**. Se [Hurtigtaster](shortcuts.md).
+
+### Hurtigmenyer {#context-menus}
+
+Listen over hurtigmenyer inneholder menyene til tekstredigereren, til fanene for dokumentene, til typene oppføringer i panelet **Prosjekter**, til panelet **Utdata**, **Feilliste** og andre paneler, med undermenyene deres. Du kan legge til, fjerne, flytte og gruppere oppføringer på samme måte som i menylinjen. Hurtigmenyene til panelet **Tråder**, til verktøytipsene i feilsøkeren og til Windows Forms-designeren er ikke i listen.
+
+Et annet vindu i IDE-en som er åpent, viser en endring etter en omstart, eller når du neste gang endrer noe der.
+
+### Navn og utseende {#modify}
+
+Merk en oppføring og trykk på **Endre utvalg**:
+
+- **Navn...** gir oppføringen et annet navn. Et `&` i navnet markerer bokstaven som er tilgangstasten.
+- **Standardstil**, **Bare tekst (alltid)**, **Bare tekst (i menyer)** og **Bilde og tekst** velger hva som vises. En meny har bare et navn.
+- **Tilbakestill** henter tilbake navnet og utseendet.
+
+Du kan ikke endre bildet til en oppføring.
 
 ## Knappene på én verktøylinje {#add-or-remove-buttons}
 

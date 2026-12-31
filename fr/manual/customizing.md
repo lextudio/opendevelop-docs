@@ -1,6 +1,6 @@
 # Menus et barres d'outils
 
-Vous pouvez afficher et masquer les barres d'outils, créer les vôtres et changer ce qui se trouve dans les menus et sur les barres d'outils. C'est nouveau dans OpenDevelop 6.0.1. Cela concerne la version de bureau ; les versions web, Android et iPad ne l'ont pas.
+Vous pouvez afficher et masquer les barres d'outils, créer les vôtres et changer ce qui se trouve dans les menus, sur les barres d'outils et dans les menus contextuels. C'est nouveau dans OpenDevelop 6.0.1. Cela concerne la version de bureau ; les versions web, Android et iPad ne l'ont pas.
 
 ## Ouvrir la fenêtre Personnaliser {#open}
 
@@ -9,6 +9,8 @@ Il y a trois façons :
 - Choisissez **Outils > Personnaliser...**.
 - Faites un clic droit sur une barre d'outils ou sur la ligne de menus et choisissez **Personnaliser...**.
 - Cliquez sur la flèche à l'extrémité d'une barre d'outils de la fenêtre principale, choisissez **Ajouter ou supprimer des boutons**, puis **Personnaliser...**.
+
+Au clavier, appuyez sur Alt pour aller à la barre de menus, puis sur Maj+F10 ou sur la touche de menu contextuel. La liste des barres d'outils s'ouvre.
 
 Une modification est appliquée immédiatement ; il n'y a donc pas de **Annuler**. Fermez la fenêtre avec **Fermer**.
 
@@ -24,7 +26,7 @@ Les barres d'outils des volets ne figurent pas dans cette liste, et vous ne pouv
 
 ## Modifier les menus et les barres d'outils {#commands}
 
-Dans l'onglet **Commandes**, choisissez ce que vous voulez modifier : **Barre de menus** avec la barre de menus ou l'un de ses sous-menus, ou **Barre d'outils** avec une barre d'outils. La liste montre ce qu'elle contient.
+Dans l'onglet **Commandes**, choisissez ce que vous voulez modifier : **Barre de menus** avec la barre de menus ou l'un de ses sous-menus, **Barre d'outils** avec une barre d'outils, ou **Menu contextuel** avec un menu contextuel. La liste montre ce qu'il contient.
 
 | Bouton | Ce qu'il fait |
 |---|---|
@@ -32,13 +34,32 @@ Dans l'onglet **Commandes**, choisissez ce que vous voulez modifier : **Barre de
 | **Supprimer** | Retire l'entrée sélectionnée. |
 | **Monter**, **Descendre** | Déplace l'entrée sélectionnée. |
 | **Commencer un groupe** | Place une ligne de séparation devant l'entrée sélectionnée, ou la retire. |
+| **Modifier la sélection** | Change le nom ou l'aspect de l'entrée sélectionnée. Voir [ci-dessous](#modify). |
 | **Tout réinitialiser** | Rétablit tous les menus et toutes les barres d'outils et supprime vos propres barres d'outils. Une confirmation est d'abord demandée. |
 
 La touche Suppr retire aussi l'entrée sélectionnée, et Alt avec la touche de direction Haut ou Bas la déplace.
 
-Vous pouvez ajouter les commandes du menu principal, des barres d'outils de la fenêtre principale et des fenêtres Outil. Les commandes des menus contextuels ne sont pas proposées.
+Vous pouvez ajouter les commandes du menu principal, des barres d'outils de la fenêtre principale et des fenêtres Outil. Une commande qui n'existe que dans un menu contextuel ne peut être ajoutée qu'à ce menu.
+
+Un sous-menu ou une liste que vous retirez ne revient qu'avec **Tout réinitialiser**.
 
 Une commande que vous retirez d'un menu ou d'une barre d'outils conserve son raccourci clavier. Pour changer les raccourcis, choisissez **Clavier...**, qui ouvre **Outils > Options > Clavier**. Voir [Raccourcis clavier](shortcuts.md).
+
+### Menus contextuels {#context-menus}
+
+La liste des menus contextuels comprend ceux de l'éditeur de texte, des onglets des documents, des types d'entrées du volet **Projets**, du volet **Sortie**, de la **Liste d'erreurs** et d'autres volets, avec leurs sous-menus. Vous pouvez ajouter, retirer, déplacer et grouper des entrées comme dans la barre de menus. Les menus contextuels du volet **Threads**, des info-bulles du débogueur et du concepteur Windows Forms ne figurent pas dans la liste.
+
+Une autre fenêtre de l'IDE qui est ouverte affiche une modification après un redémarrage, ou après que vous y avez de nouveau changé quelque chose.
+
+### Noms et aspect {#modify}
+
+Sélectionnez une entrée et appuyez sur **Modifier la sélection** :
+
+- **Nom...** donne un autre nom à l'entrée. Un `&` dans le nom marque la lettre qui est sa touche d'accès.
+- **Style par défaut**, **Texte seul (toujours)**, **Texte seul (dans les menus)** et **Image et texte** déterminent ce qui est affiché. Un menu n'a qu'un nom.
+- **Réinitialiser** rétablit le nom et l'aspect.
+
+Vous ne pouvez pas changer l'image d'une entrée.
 
 ## Boutons d'une barre d'outils {#add-or-remove-buttons}
 

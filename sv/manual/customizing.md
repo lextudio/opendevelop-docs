@@ -1,6 +1,6 @@
 # Menyer och verktygsfält
 
-Du kan visa och dölja verktygsfälten, skapa egna och ändra vad som finns på menyerna och verktygsfälten. Detta är nytt i OpenDevelop 6.0.1. Det gäller datorversionen; webb-, Android- och iPad-versionerna har det inte.
+Du kan visa och dölja verktygsfälten, skapa egna och ändra vad som finns på menyerna, verktygsfälten och i snabbmenyerna. Detta är nytt i OpenDevelop 6.0.1. Det gäller datorversionen; webb-, Android- och iPad-versionerna har det inte.
 
 ## Öppna fönstret Anpassa {#open}
 
@@ -9,6 +9,8 @@ Det finns tre sätt:
 - Välj **Verktyg > Anpassa...**.
 - Högerklicka på ett verktygsfält eller menyraden och välj **Anpassa...**.
 - Klicka på pilen i slutet av ett verktygsfält i huvudfönstret, välj **Lägg till eller ta bort knappar** och sedan **Anpassa...**.
+
+Med tangentbordet trycker du på Alt för att gå till menyraden och sedan på Shift+F10 eller snabbmenytangenten. Då öppnas listan över verktygsfälten.
 
 En ändring görs direkt, så det finns ingen **Avbryt**. Stäng fönstret med **Stäng**.
 
@@ -24,7 +26,7 @@ Verktygsfälten i panelerna finns inte i den här listan, och du kan inte ändra
 
 ## Ändra menyer och verktygsfält {#commands}
 
-På fliken **Kommandon** väljer du vad du vill ändra: **Menyrad** med menyraden eller en av dess undermenyer, eller **Verktygsfält** med ett verktygsfält. Listan visar vad som finns i det.
+På fliken **Kommandon** väljer du vad du vill ändra: **Menyrad** med menyraden eller en av dess undermenyer, **Verktygsfält** med ett verktygsfält, eller **Snabbmeny** med en snabbmeny. Listan visar vad som finns i den.
 
 | Knapp | Vad den gör |
 |---|---|
@@ -32,13 +34,32 @@ På fliken **Kommandon** väljer du vad du vill ändra: **Menyrad** med menyrade
 | **Ta bort** | Tar bort den markerade posten. |
 | **Flytta upp**, **Flytta ned** | Flyttar den markerade posten. |
 | **Börja en grupp** | Lägger en avgränsningslinje framför den markerade posten, eller tar bort den. |
+| **Ändra markering** | Ändrar namnet eller utseendet på den markerade posten. Se [nedan](#modify). |
 | **Återställ alla** | Tar tillbaka alla menyer och verktygsfält och tar bort dina egna verktygsfält. Det frågar först. |
 
 Tangenten Delete tar också bort den markerade posten, och Alt med upp- eller nedpilen flyttar den.
 
-Du kan lägga till kommandona från huvudmenyn, från huvudfönstrets verktygsfält och från verktygsfönstren. Snabbmenyernas kommandon erbjuds inte.
+Du kan lägga till kommandona från huvudmenyn, från huvudfönstrets verktygsfält och från verktygsfönstren. Ett kommando som bara finns i en snabbmeny kan bara läggas till i den menyn.
+
+En undermeny eller en lista som du tar bort kommer bara tillbaka med **Återställ alla**.
 
 Ett kommando som du tar bort från en meny eller ett verktygsfält behåller sitt kortkommando. För att ändra kortkommandon väljer du **Tangentbord...**, som öppnar **Verktyg > Inställningar > Tangentbord**. Se [Kortkommandon](shortcuts.md).
+
+### Snabbmenyer {#context-menus}
+
+Listan över snabbmenyer innehåller de för textredigeraren, för dokumentens flikar, för de olika slagen av poster i panelen **Projekt**, för panelen **Utdata**, **Fellista** och andra paneler, med deras undermenyer. Du kan lägga till, ta bort, flytta och gruppera poster som på menyraden. Snabbmenyerna för panelen **Trådar**, för felsökarens knappbeskrivningar och för Windows Forms-designern finns inte i listan.
+
+Ett annat fönster i utvecklingsmiljön som är öppet visar en ändring efter en omstart, eller efter att du nästa gång ändrar något där.
+
+### Namn och utseende {#modify}
+
+Markera en post och tryck på **Ändra markering**:
+
+- **Namn...** ger posten ett annat namn. Ett `&` i namnet markerar bokstaven som är dess åtkomsttangent.
+- **Standardformat**, **Endast text (alltid)**, **Endast text (i menyer)** och **Bild och text** bestämmer vad som visas. En meny har bara ett namn.
+- **Återställ** tar tillbaka namnet och utseendet.
+
+Du kan inte ändra bilden för en post.
 
 ## Knapparna på ett verktygsfält {#add-or-remove-buttons}
 

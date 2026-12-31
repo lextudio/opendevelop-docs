@@ -8135,10 +8135,10 @@
         <target>Menüler ve araç çubukları</target>
       </segment>
     </unit>
-    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="157acf56dabe">
+    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="92dc299a07fe">
       <segment state="translated">
-        <source>You can show and hide the tool bars, make your own, and change what is in the menus and on the tool bars. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
-        <target>Araç çubuklarını gösterip gizleyebilir, kendinizinkini oluşturabilir ve menülerde ve araç çubuklarında ne olduğunu değiştirebilirsiniz. Bu, OpenDevelop 6.0.1'de yenidir. Masaüstü sürümü içindir; web, Android ve iPad sürümlerinde yoktur.</target>
+        <source>You can show and hide the tool bars, make your own, and change what is in the menus, on the tool bars and in the context menus. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
+        <target>Araç çubuklarını gösterip gizleyebilir, kendinizinkini oluşturabilir ve menülerde, araç çubuklarında ve bağlam menülerinde ne olduğunu değiştirebilirsiniz. Bu, OpenDevelop 6.0.1'de yenidir. Masaüstü sürümü içindir; web, Android ve iPad sürümlerinde yoktur.</target>
       </segment>
     </unit>
     <unit id="u-99d2280c6349" name="#open" its:tool="Claude Sonnet 5.6" lx:written="eaca4dc53d2e">
@@ -8169,6 +8169,12 @@
       <segment state="translated">
         <source>Click the arrow at the end of a tool bar of the main window, choose **Add or Remove Buttons**, and then **Customize...**.</source>
         <target>Ana pencerenin bir araç çubuğunun sonundaki oka tıklayın, **Düğme Ekle veya Kaldır**, ardından **Özelleştir...** komutunu seçin.</target>
+      </segment>
+    </unit>
+    <unit id="u-2b7ae3c5d713" name="open/3852555ee187" its:tool="Claude Sonnet 5.6" lx:written="3ed509b809dc">
+      <segment state="translated">
+        <source>With the keyboard, press Alt to go to the menu bar, then Shift+F10 or the context menu key. This opens the list of the tool bars.</source>
+        <target>Klavyeyle, menü çubuğuna gitmek için Alt tuşuna, ardından Shift+F10 veya bağlam menüsü tuşuna basın. Bu, araç çubuklarının listesini açar.</target>
       </segment>
     </unit>
     <unit id="u-97560f3b8bfc" name="open/13c79623c471" its:tool="Claude Sonnet 5.6" lx:written="04212b0bae04">
@@ -8219,10 +8225,10 @@
         <target>Menüleri ve araç çubuklarını değiştirme</target>
       </segment>
     </unit>
-    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="e475edb1167c">
+    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="6f9d622279dd">
       <segment state="translated">
-        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, or **Toolbar** with a tool bar. The list shows what is in it.</source>
-        <target>**Komutlar** sekmesinde neyi değiştireceğinizi seçin: menü çubuğu veya alt menülerinden biri için **Menü çubuğu**, bir araç çubuğu için **Toolbar**. Liste içindekileri gösterir.</target>
+        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, **Toolbar** with a tool bar, or **Context menu** with a context menu. The list shows what is in it.</source>
+        <target>**Komutlar** sekmesinde neyi değiştireceğinizi seçin: menü çubuğu veya alt menülerinden biri için **Menü çubuğu**, bir araç çubuğu için **Araç çubuğu**, bir bağlam menüsü için **Bağlam menüsü**. Liste içindekileri gösterir.</target>
       </segment>
     </unit>
     <unit id="u-cf076d171b76" name="commands/519cf5e49b96" its:tool="Claude Sonnet 5.6" lx:written="3184a262f87a">
@@ -8255,6 +8261,12 @@
         <target>| **Grup Başlat** | Seçili girdinin önüne bir ayırıcı çizgi koyar veya onu kaldırır. |</target>
       </segment>
     </unit>
+    <unit id="u-9ac181753785" name="commands/9e1c970a6e21" its:tool="Claude Sonnet 5.6" lx:written="74321d12e4d5">
+      <segment state="translated">
+        <source>| **Modify Selection** | Changes the name or the look of the selected entry. See [below](<mrk id="m1" translate="no">#modify</mrk>). |</source>
+        <target>| **Seçimi Değiştir** | Seçili girdinin adını veya görünümünü değiştirir. [Aşağıya](<mrk id="m1" translate="no">#modify</mrk>) bakın. |</target>
+      </segment>
+    </unit>
     <unit id="u-435ae89ae54b" name="commands/0c8246a00e91" its:tool="Claude Sonnet 5.6" lx:written="98af8e1c3d89">
       <segment state="translated">
         <source>| **Reset all** | Brings back all menus and tool bars and deletes your own tool bars. It asks first. |</source>
@@ -8267,16 +8279,76 @@
         <target>Delete tuşu da seçili girdiyi çıkarır; Alt ile yukarı veya aşağı ok tuşu onu taşır.</target>
       </segment>
     </unit>
-    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="3b2cdc2ea605">
+    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="31824e71e3ab">
       <segment state="translated">
-        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. The commands of context menus are not offered.</source>
-        <target>Ana menünün, ana pencerenin araç çubuklarının ve araç pencerelerinin komutlarını ekleyebilirsiniz. Bağlam menülerinin komutları sunulmaz.</target>
+        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. A command that exists only in a context menu can be added to that menu only.</source>
+        <target>Ana menünün, ana pencerenin araç çubuklarının ve araç pencerelerinin komutlarını ekleyebilirsiniz. Yalnızca bir bağlam menüsünde bulunan bir komut yalnızca o menüye eklenebilir.</target>
+      </segment>
+    </unit>
+    <unit id="u-67b91d65a907" name="commands/f910fd8f8386" its:tool="Claude Sonnet 5.6" lx:written="78b6b781a7ee">
+      <segment state="translated">
+        <source>A submenu or a list that you take out comes back only with **Reset all**.</source>
+        <target>Çıkardığınız bir alt menü veya liste yalnızca **Tümünü sıfırla** ile geri gelir.</target>
       </segment>
     </unit>
     <unit id="u-9744ed0fb211" name="commands/f3d7623ed281" its:tool="Claude Sonnet 5.6" lx:written="8f9c6dab3b86">
       <segment state="translated">
         <source>A command that you take out of a menu or tool bar keeps its keyboard shortcut. To change shortcuts, choose **Keyboard...**, which opens **Tools &gt; Options &gt; Keyboard**. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>).</source>
         <target>Bir menüden veya araç çubuğundan çıkardığınız komut klavye kısayolunu korur. Kısayolları değiştirmek için **Araçlar &gt; Seçenekler &gt; Klavye** sayfasını açan **Klavye...** komutunu seçin. [Klavye kısayolları](<mrk id="m1" translate="no">shortcuts.md</mrk>) sayfasına bakın.</target>
+      </segment>
+    </unit>
+    <unit id="u-92cb0c3c0e82" name="#context-menus" its:tool="Claude Sonnet 5.6" lx:written="b99c194e9aed">
+      <segment state="translated">
+        <source>Context menus</source>
+        <target>Bağlam menüleri</target>
+      </segment>
+    </unit>
+    <unit id="u-855b0deeb25e" name="context-menus/61e4e8124d86" its:tool="Claude Sonnet 5.6" lx:written="fc32d5b345cd">
+      <segment state="translated">
+        <source>The list of context menus has the ones of the text editor, of the tabs of the documents, of the kinds of entries in the **Projects** pad, of the **Output** pad, the **Error List** and other pads, with their submenus. You can add, remove, move and group entries as in the menu bar. The context menus of the **Threads** pad, of the debugger's tooltips and of the Windows Forms designer are not in the list.</source>
+        <target>Bağlam menüleri listesinde metin düzenleyicisinin, belge sekmelerinin, **Projeler** panelindeki girdi türlerinin, **Çıktı** panelinin, **Hata Listesi** panelinin ve diğer panellerin menüleri alt menüleriyle birlikte bulunur. Menü çubuğunda olduğu gibi girdi ekleyebilir, kaldırabilir, taşıyabilir ve gruplandırabilirsiniz. **İş Parçacıkları** panelinin, hata ayıklayıcının araç ipuçlarının ve Windows Forms tasarımcısının bağlam menüleri listede yoktur.</target>
+      </segment>
+    </unit>
+    <unit id="u-5d72870c4f4d" name="context-menus/bf92024eedd7" its:tool="Claude Sonnet 5.6" lx:written="04e627da95ea">
+      <segment state="translated">
+        <source>Another window of the IDE that is open shows a change after a restart, or after you next change something there.</source>
+        <target>IDE'nin açık olan başka bir penceresi, değişikliği yeniden başlatmadan sonra veya orada bir sonraki değişikliğinizden sonra gösterir.</target>
+      </segment>
+    </unit>
+    <unit id="u-cfd5c212c4d2" name="#modify" its:tool="Claude Sonnet 5.6" lx:written="f90492a07488">
+      <segment state="translated">
+        <source>Names and looks</source>
+        <target>Adlar ve görünümler</target>
+      </segment>
+    </unit>
+    <unit id="u-27d2432e878d" name="modify/edf4a7db6ef6" its:tool="Claude Sonnet 5.6" lx:written="e2a86049255d">
+      <segment state="translated">
+        <source>Select an entry and press **Modify Selection**:</source>
+        <target>Bir girdi seçin ve **Seçimi Değiştir** düğmesine basın:</target>
+      </segment>
+    </unit>
+    <unit id="u-170abd0e33ea" name="modify/c8527f5849e9" its:tool="Claude Sonnet 5.6" lx:written="10780034408a">
+      <segment state="translated">
+        <source>**Name...** gives the entry another name. An `&amp;` in the name marks the letter that is its access key.</source>
+        <target>**Ad...** girdiye başka bir ad verir. Addaki `&amp;`, erişim tuşu olan harfi belirtir.</target>
+      </segment>
+    </unit>
+    <unit id="u-564d246b2fd8" name="modify/03c49178f884" its:tool="Claude Sonnet 5.6" lx:written="1763c6805877">
+      <segment state="translated">
+        <source>**Default Style**, **Text Only (Always)**, **Text Only (in Menus)** and **Image and Text** choose what is shown. A menu has a name only.</source>
+        <target>**Varsayılan Stil**, **Yalnızca Metin (Her Zaman)**, **Yalnızca Metin (Menülerde)** ve **Resim ve Metin** neyin gösterileceğini belirler. Bir menünün yalnızca adı vardır.</target>
+      </segment>
+    </unit>
+    <unit id="u-d9bf5d2da540" name="modify/d884f8f0f695" its:tool="Claude Sonnet 5.6" lx:written="136ab989ad24">
+      <segment state="translated">
+        <source>**Reset** brings back the name and the look.</source>
+        <target>**Sıfırla** adı ve görünümü geri getirir.</target>
+      </segment>
+    </unit>
+    <unit id="u-d79e18df7846" name="modify/69b7ca4c761f" its:tool="Claude Sonnet 5.6" lx:written="7d3b6161edfa">
+      <segment state="translated">
+        <source>You cannot change the picture of an entry.</source>
+        <target>Bir girdinin resmini değiştiremezsiniz.</target>
       </segment>
     </unit>
     <unit id="u-be52df8f48a4" name="#add-or-remove-buttons" its:tool="Claude Sonnet 5.6" lx:written="89e256d75a08">

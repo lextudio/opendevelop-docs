@@ -8135,10 +8135,10 @@
         <target>メニューとツール バー</target>
       </segment>
     </unit>
-    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="47fca2340317">
+    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="d55fac817d8c">
       <segment state="translated">
-        <source>You can show and hide the tool bars, make your own, and change what is in the menus and on the tool bars. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
-        <target>ツール バーの表示と非表示、独自のツール バーの作成、メニューやツール バーの内容の変更ができます。これは OpenDevelop 6.0.1 の新機能です。デスクトップ版の機能で、Web 版、Android 版、iPad 版にはありません。</target>
+        <source>You can show and hide the tool bars, make your own, and change what is in the menus, on the tool bars and in the context menus. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
+        <target>ツール バーの表示と非表示、独自のツール バーの作成、メニュー、ツール バー、コンテキスト メニューの内容の変更ができます。これは OpenDevelop 6.0.1 の新機能です。デスクトップ版の機能で、Web 版、Android 版、iPad 版にはありません。</target>
       </segment>
     </unit>
     <unit id="u-99d2280c6349" name="#open" its:tool="Claude Sonnet 5.6" lx:written="a6abac10ea29">
@@ -8169,6 +8169,12 @@
       <segment state="translated">
         <source>Click the arrow at the end of a tool bar of the main window, choose **Add or Remove Buttons**, and then **Customize...**.</source>
         <target>メイン ウィンドウのツール バーの末尾の矢印をクリックし、**[ボタンの追加または削除]**、次に **[カスタマイズ...]** を選ぶ。</target>
+      </segment>
+    </unit>
+    <unit id="u-2b7ae3c5d713" name="open/3852555ee187" its:tool="Claude Sonnet 5.6" lx:written="fda2fe6890f0">
+      <segment state="translated">
+        <source>With the keyboard, press Alt to go to the menu bar, then Shift+F10 or the context menu key. This opens the list of the tool bars.</source>
+        <target>キーボードでは、Alt キーを押してメニュー バーに移動し、次に Shift+F10 かコンテキスト メニュー キーを押します。ツール バーの一覧が開きます。</target>
       </segment>
     </unit>
     <unit id="u-97560f3b8bfc" name="open/13c79623c471" its:tool="Claude Sonnet 5.6" lx:written="8713990e9428">
@@ -8219,10 +8225,10 @@
         <target>メニューとツール バーを変更する</target>
       </segment>
     </unit>
-    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="e9c5f5c630ce">
+    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="12a5a34c3ab7">
       <segment state="translated">
-        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, or **Toolbar** with a tool bar. The list shows what is in it.</source>
-        <target>**[コマンド]** タブで、変更する対象を選びます。**[メニュー バー]** ではメニュー バーかそのサブメニューを、**[ツール バー]** ではツール バーを指定します。一覧にはその中身が表示されます。</target>
+        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, **Toolbar** with a tool bar, or **Context menu** with a context menu. The list shows what is in it.</source>
+        <target>**[コマンド]** タブで、変更する対象を選びます。**[メニュー バー]** ではメニュー バーかそのサブメニューを、**[ツール バー]** ではツール バーを、**[コンテキスト メニュー]** ではコンテキスト メニューを指定します。一覧にはその中身が表示されます。</target>
       </segment>
     </unit>
     <unit id="u-cf076d171b76" name="commands/519cf5e49b96" its:tool="Claude Sonnet 5.6" lx:written="a0cd7f18c588">
@@ -8255,6 +8261,12 @@
         <target>| **グループの始まり** | 選択した項目の前に区切り線を入れるか、取り除きます。 |</target>
       </segment>
     </unit>
+    <unit id="u-9ac181753785" name="commands/9e1c970a6e21" its:tool="Claude Sonnet 5.6" lx:written="19490e251daf">
+      <segment state="translated">
+        <source>| **Modify Selection** | Changes the name or the look of the selected entry. See [below](<mrk id="m1" translate="no">#modify</mrk>). |</source>
+        <target>| **選択したボタンの編集** | 選択した項目の名前や外観を変更します。[下記](<mrk id="m1" translate="no">#modify</mrk>)を参照してください。 |</target>
+      </segment>
+    </unit>
     <unit id="u-435ae89ae54b" name="commands/0c8246a00e91" its:tool="Claude Sonnet 5.6" lx:written="50ed811676ce">
       <segment state="translated">
         <source>| **Reset all** | Brings back all menus and tool bars and deletes your own tool bars. It asks first. |</source>
@@ -8267,16 +8279,76 @@
         <target>Delete キーでも選択した項目を取り除けます。Alt と上下の矢印キーで移動できます。</target>
       </segment>
     </unit>
-    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="3257fd561604">
+    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="e0f60a3428fe">
       <segment state="translated">
-        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. The commands of context menus are not offered.</source>
-        <target>メイン メニュー、メイン ウィンドウのツール バー、ツール ウィンドウのコマンドを追加できます。コンテキスト メニューのコマンドは表示されません。</target>
+        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. A command that exists only in a context menu can be added to that menu only.</source>
+        <target>メイン メニュー、メイン ウィンドウのツール バー、ツール ウィンドウのコマンドを追加できます。コンテキスト メニューにしかないコマンドは、そのメニューにだけ追加できます。</target>
+      </segment>
+    </unit>
+    <unit id="u-67b91d65a907" name="commands/f910fd8f8386" its:tool="Claude Sonnet 5.6" lx:written="fb36b87ed2cd">
+      <segment state="translated">
+        <source>A submenu or a list that you take out comes back only with **Reset all**.</source>
+        <target>取り除いたサブメニューや一覧は、**[すべてリセット]** でのみ元に戻ります。</target>
       </segment>
     </unit>
     <unit id="u-9744ed0fb211" name="commands/f3d7623ed281" its:tool="Claude Sonnet 5.6" lx:written="990b92af62f6">
       <segment state="translated">
         <source>A command that you take out of a menu or tool bar keeps its keyboard shortcut. To change shortcuts, choose **Keyboard...**, which opens **Tools &gt; Options &gt; Keyboard**. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>).</source>
         <target>メニューやツール バーから取り除いたコマンドは、キーボード ショートカットを保持します。ショートカットを変更するには、**[キーボード...]** を選ぶと **[ツール] &gt; [オプション] &gt; [キーボード]** が開きます。[キーボード ショートカット](<mrk id="m1" translate="no">shortcuts.md</mrk>)を参照してください。</target>
+      </segment>
+    </unit>
+    <unit id="u-92cb0c3c0e82" name="#context-menus" its:tool="Claude Sonnet 5.6" lx:written="a0b07cb1c6d6">
+      <segment state="translated">
+        <source>Context menus</source>
+        <target>コンテキスト メニュー</target>
+      </segment>
+    </unit>
+    <unit id="u-855b0deeb25e" name="context-menus/61e4e8124d86" its:tool="Claude Sonnet 5.6" lx:written="b2479b68b079">
+      <segment state="translated">
+        <source>The list of context menus has the ones of the text editor, of the tabs of the documents, of the kinds of entries in the **Projects** pad, of the **Output** pad, the **Error List** and other pads, with their submenus. You can add, remove, move and group entries as in the menu bar. The context menus of the **Threads** pad, of the debugger's tooltips and of the Windows Forms designer are not in the list.</source>
+        <target>コンテキスト メニューの一覧には、テキスト エディター、ドキュメントのタブ、**[プロジェクト]** パッドの各種類の項目、**[出力]** パッド、**[エラー一覧]** などのパッドのメニューと、そのサブメニューがあります。メニュー バーと同じように、項目の追加、削除、移動、グループ化ができます。**[スレッド]** パッド、デバッガーのツールヒント、Windows フォーム デザイナーのコンテキスト メニューは一覧にありません。</target>
+      </segment>
+    </unit>
+    <unit id="u-5d72870c4f4d" name="context-menus/bf92024eedd7" its:tool="Claude Sonnet 5.6" lx:written="ccad9e7dcdcd">
+      <segment state="translated">
+        <source>Another window of the IDE that is open shows a change after a restart, or after you next change something there.</source>
+        <target>IDE で開いている別のウィンドウには、再起動後か、そこで次に何かを変更した後に変更が反映されます。</target>
+      </segment>
+    </unit>
+    <unit id="u-cfd5c212c4d2" name="#modify" its:tool="Claude Sonnet 5.6" lx:written="de07e84a5ee5">
+      <segment state="translated">
+        <source>Names and looks</source>
+        <target>名前と外観</target>
+      </segment>
+    </unit>
+    <unit id="u-27d2432e878d" name="modify/edf4a7db6ef6" its:tool="Claude Sonnet 5.6" lx:written="6a729e160243">
+      <segment state="translated">
+        <source>Select an entry and press **Modify Selection**:</source>
+        <target>項目を選択して **[選択したボタンの編集]** を押します。</target>
+      </segment>
+    </unit>
+    <unit id="u-170abd0e33ea" name="modify/c8527f5849e9" its:tool="Claude Sonnet 5.6" lx:written="44f9d5922a6e">
+      <segment state="translated">
+        <source>**Name...** gives the entry another name. An `&amp;` in the name marks the letter that is its access key.</source>
+        <target>**[名前...]** は、項目の名前を変更します。名前の中の `&amp;` は、アクセス キーになる文字を示します。</target>
+      </segment>
+    </unit>
+    <unit id="u-564d246b2fd8" name="modify/03c49178f884" its:tool="Claude Sonnet 5.6" lx:written="489cf70d2e48">
+      <segment state="translated">
+        <source>**Default Style**, **Text Only (Always)**, **Text Only (in Menus)** and **Image and Text** choose what is shown. A menu has a name only.</source>
+        <target>**[既定のスタイル]**、**[テキストのみ (常に)]**、**[テキストのみ (メニュー内)]**、**[イメージとテキスト]** で、表示するものを選びます。メニューには名前だけがあります。</target>
+      </segment>
+    </unit>
+    <unit id="u-d9bf5d2da540" name="modify/d884f8f0f695" its:tool="Claude Sonnet 5.6" lx:written="e2ffefb75248">
+      <segment state="translated">
+        <source>**Reset** brings back the name and the look.</source>
+        <target>**[リセット]** は、名前と外観を元に戻します。</target>
+      </segment>
+    </unit>
+    <unit id="u-d79e18df7846" name="modify/69b7ca4c761f" its:tool="Claude Sonnet 5.6" lx:written="e88393de8137">
+      <segment state="translated">
+        <source>You cannot change the picture of an entry.</source>
+        <target>項目の画像は変更できません。</target>
       </segment>
     </unit>
     <unit id="u-be52df8f48a4" name="#add-or-remove-buttons" its:tool="Claude Sonnet 5.6" lx:written="dd7c808dc93a">

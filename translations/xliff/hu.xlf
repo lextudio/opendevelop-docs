@@ -8135,10 +8135,10 @@
         <target>Menük és eszköztárak</target>
       </segment>
     </unit>
-    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="2fa24b37cafe">
+    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="3eb7946fbe6f">
       <segment state="translated">
-        <source>You can show and hide the tool bars, make your own, and change what is in the menus and on the tool bars. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
-        <target>Megjelenítheti és elrejtheti az eszköztárakat, létrehozhat sajátokat, és módosíthatja, mi van a menükben és az eszköztárakon. Ez az OpenDevelop 6.0.1 újdonsága. Az asztali verzióra vonatkozik; a webes, az Android- és az iPad-verzióban nincs meg.</target>
+        <source>You can show and hide the tool bars, make your own, and change what is in the menus, on the tool bars and in the context menus. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
+        <target>Megjelenítheti és elrejtheti az eszköztárakat, létrehozhat sajátokat, és módosíthatja, mi van a menükben, az eszköztárakon és a helyi menükben. Ez az OpenDevelop 6.0.1 újdonsága. Az asztali verzióra vonatkozik; a webes, az Android- és az iPad-verzióban nincs meg.</target>
       </segment>
     </unit>
     <unit id="u-99d2280c6349" name="#open" its:tool="Claude Sonnet 5.6" lx:written="9dd5fe6c5442">
@@ -8169,6 +8169,12 @@
       <segment state="translated">
         <source>Click the arrow at the end of a tool bar of the main window, choose **Add or Remove Buttons**, and then **Customize...**.</source>
         <target>Kattintson a főablak egyik eszköztára végén lévő nyílra, válassza a **Gombok hozzáadása vagy eltávolítása** parancsot, majd a **Testreszabás** parancsot.</target>
+      </segment>
+    </unit>
+    <unit id="u-2b7ae3c5d713" name="open/3852555ee187" its:tool="Claude Sonnet 5.6" lx:written="a775d55621a4">
+      <segment state="translated">
+        <source>With the keyboard, press Alt to go to the menu bar, then Shift+F10 or the context menu key. This opens the list of the tool bars.</source>
+        <target>Billentyűzettel az Alt billentyűvel lépjen a menüsorra, majd nyomja le a Shift+F10 billentyűkombinációt vagy a helyi menü billentyűt. Ez megnyitja az eszköztárak listáját.</target>
       </segment>
     </unit>
     <unit id="u-97560f3b8bfc" name="open/13c79623c471" its:tool="Claude Sonnet 5.6" lx:written="a5ac438e0194">
@@ -8219,10 +8225,10 @@
         <target>Menük és eszköztárak módosítása</target>
       </segment>
     </unit>
-    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="bf8d363cafae">
+    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="6aa553a4b65c">
       <segment state="translated">
-        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, or **Toolbar** with a tool bar. The list shows what is in it.</source>
-        <target>A **Parancsok** lapon válassza ki, mit módosít: a **Menüsor** lehetőséggel a menüsort vagy egyik almenüjét, az **Eszköztár** lehetőséggel egy eszköztárat. A lista mutatja, mi van benne.</target>
+        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, **Toolbar** with a tool bar, or **Context menu** with a context menu. The list shows what is in it.</source>
+        <target>A **Parancsok** lapon válassza ki, mit módosít: a **Menüsor** lehetőséggel a menüsort vagy egyik almenüjét, az **Eszköztár** lehetőséggel egy eszköztárat, a **Helyi menü** lehetőséggel egy helyi menüt. A lista mutatja, mi van benne.</target>
       </segment>
     </unit>
     <unit id="u-cf076d171b76" name="commands/519cf5e49b96" its:tool="Claude Sonnet 5.6" lx:written="446d74451d68">
@@ -8255,6 +8261,12 @@
         <target>| **Csoport kezdete** | Elválasztó vonalat tesz a kijelölt bejegyzés elé, vagy eltávolítja. |</target>
       </segment>
     </unit>
+    <unit id="u-9ac181753785" name="commands/9e1c970a6e21" its:tool="Claude Sonnet 5.6" lx:written="7b7cf53a48cc">
+      <segment state="translated">
+        <source>| **Modify Selection** | Changes the name or the look of the selected entry. See [below](<mrk id="m1" translate="no">#modify</mrk>). |</source>
+        <target>| **Kijelölés módosítása** | Módosítja a kijelölt bejegyzés nevét vagy megjelenését. Lásd [alább](<mrk id="m1" translate="no">#modify</mrk>). |</target>
+      </segment>
+    </unit>
     <unit id="u-435ae89ae54b" name="commands/0c8246a00e91" its:tool="Claude Sonnet 5.6" lx:written="fd883cc287af">
       <segment state="translated">
         <source>| **Reset all** | Brings back all menus and tool bars and deletes your own tool bars. It asks first. |</source>
@@ -8267,16 +8279,76 @@
         <target>A Delete billentyű is kiveszi a kijelölt bejegyzést, az Alt a fel vagy le nyílbillentyűvel pedig áthelyezi.</target>
       </segment>
     </unit>
-    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="b2c117434b69">
+    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="34d06bc71c16">
       <segment state="translated">
-        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. The commands of context menus are not offered.</source>
-        <target>Hozzáadhatja a főmenü, a főablak eszköztárai és az eszközablakok parancsait. A helyi menük parancsait nem kínálja fel.</target>
+        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. A command that exists only in a context menu can be added to that menu only.</source>
+        <target>Hozzáadhatja a főmenü, a főablak eszköztárai és az eszközablakok parancsait. Az a parancs, amely csak egy helyi menüben létezik, csak abba a menübe adható hozzá.</target>
+      </segment>
+    </unit>
+    <unit id="u-67b91d65a907" name="commands/f910fd8f8386" its:tool="Claude Sonnet 5.6" lx:written="500205860abc">
+      <segment state="translated">
+        <source>A submenu or a list that you take out comes back only with **Reset all**.</source>
+        <target>A kivett almenü vagy lista csak az **Összes visszaállítása** gombbal hozható vissza.</target>
       </segment>
     </unit>
     <unit id="u-9744ed0fb211" name="commands/f3d7623ed281" its:tool="Claude Sonnet 5.6" lx:written="3bb52c01c839">
       <segment state="translated">
         <source>A command that you take out of a menu or tool bar keeps its keyboard shortcut. To change shortcuts, choose **Keyboard...**, which opens **Tools &gt; Options &gt; Keyboard**. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>).</source>
         <target>A menüből vagy eszköztárból kivett parancs megtartja a billentyűparancsát. A billentyűparancsok módosításához válassza a **Billentyűzet** gombot, amely az **Eszközök &gt; Beállítások &gt; Billentyűzet** lapot nyitja meg. Lásd: [Billentyűparancsok](<mrk id="m1" translate="no">shortcuts.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-92cb0c3c0e82" name="#context-menus" its:tool="Claude Sonnet 5.6" lx:written="db4e4139aa5d">
+      <segment state="translated">
+        <source>Context menus</source>
+        <target>Helyi menük</target>
+      </segment>
+    </unit>
+    <unit id="u-855b0deeb25e" name="context-menus/61e4e8124d86" its:tool="Claude Sonnet 5.6" lx:written="733c78d78fe7">
+      <segment state="translated">
+        <source>The list of context menus has the ones of the text editor, of the tabs of the documents, of the kinds of entries in the **Projects** pad, of the **Output** pad, the **Error List** and other pads, with their submenus. You can add, remove, move and group entries as in the menu bar. The context menus of the **Threads** pad, of the debugger's tooltips and of the Windows Forms designer are not in the list.</source>
+        <target>A helyi menük listájában a szövegszerkesztő, a dokumentumok lapfülei, a **Projektek** panel bejegyzésfajtái, a **Kimenet** panel, a **Hibalista** és más panelek helyi menüi szerepelnek az almenüikkel együtt. A bejegyzéseket ugyanúgy adhatja hozzá, távolíthatja el, helyezheti át és csoportosíthatja, mint a menüsorban. A **Szálak** panel, a hibakereső elemleírásai és a Windows Forms-tervező helyi menüi nem szerepelnek a listában.</target>
+      </segment>
+    </unit>
+    <unit id="u-5d72870c4f4d" name="context-menus/bf92024eedd7" its:tool="Claude Sonnet 5.6" lx:written="2fd1dbbfb12d">
+      <segment state="translated">
+        <source>Another window of the IDE that is open shows a change after a restart, or after you next change something there.</source>
+        <target>Az IDE egy másik nyitott ablaka újraindítás után, vagy az ott végzett következő módosítás után mutatja a változást.</target>
+      </segment>
+    </unit>
+    <unit id="u-cfd5c212c4d2" name="#modify" its:tool="Claude Sonnet 5.6" lx:written="a5c3007b911d">
+      <segment state="translated">
+        <source>Names and looks</source>
+        <target>Nevek és megjelenés</target>
+      </segment>
+    </unit>
+    <unit id="u-27d2432e878d" name="modify/edf4a7db6ef6" its:tool="Claude Sonnet 5.6" lx:written="65c45c95e350">
+      <segment state="translated">
+        <source>Select an entry and press **Modify Selection**:</source>
+        <target>Jelöljön ki egy bejegyzést, és nyomja meg a **Kijelölés módosítása** gombot:</target>
+      </segment>
+    </unit>
+    <unit id="u-170abd0e33ea" name="modify/c8527f5849e9" its:tool="Claude Sonnet 5.6" lx:written="b37251e30373">
+      <segment state="translated">
+        <source>**Name...** gives the entry another name. An `&amp;` in the name marks the letter that is its access key.</source>
+        <target>A **Név...** más nevet ad a bejegyzésnek. A névben lévő `&amp;` jelöli azt a betűt, amely a hozzáférési billentyű.</target>
+      </segment>
+    </unit>
+    <unit id="u-564d246b2fd8" name="modify/03c49178f884" its:tool="Claude Sonnet 5.6" lx:written="97369847179f">
+      <segment state="translated">
+        <source>**Default Style**, **Text Only (Always)**, **Text Only (in Menus)** and **Image and Text** choose what is shown. A menu has a name only.</source>
+        <target>Az **Alapértelmezett stílus**, a **Csak szöveg (mindig)**, a **Csak szöveg (menükben)** és a **Kép és szöveg** lehetőség határozza meg, mi látható. A menünek csak neve van.</target>
+      </segment>
+    </unit>
+    <unit id="u-d9bf5d2da540" name="modify/d884f8f0f695" its:tool="Claude Sonnet 5.6" lx:written="e2d52a5f28f7">
+      <segment state="translated">
+        <source>**Reset** brings back the name and the look.</source>
+        <target>A **Visszaállítás** visszaállítja a nevet és a megjelenést.</target>
+      </segment>
+    </unit>
+    <unit id="u-d79e18df7846" name="modify/69b7ca4c761f" its:tool="Claude Sonnet 5.6" lx:written="3029165e428f">
+      <segment state="translated">
+        <source>You cannot change the picture of an entry.</source>
+        <target>A bejegyzés képe nem módosítható.</target>
       </segment>
     </unit>
     <unit id="u-be52df8f48a4" name="#add-or-remove-buttons" its:tool="Claude Sonnet 5.6" lx:written="207db2aeffa8">

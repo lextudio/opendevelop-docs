@@ -8135,10 +8135,10 @@
         <target>메뉴와 도구 모음</target>
       </segment>
     </unit>
-    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="2e17ccb0906d">
+    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="72d580aa21d7">
       <segment state="translated">
-        <source>You can show and hide the tool bars, make your own, and change what is in the menus and on the tool bars. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
-        <target>도구 모음을 표시하고 숨기고, 직접 만들고, 메뉴와 도구 모음의 내용을 바꿀 수 있습니다. OpenDevelop 6.0.1의 새 기능입니다. 데스크톱 버전용이며, 웹, Android, iPad 버전에는 없습니다.</target>
+        <source>You can show and hide the tool bars, make your own, and change what is in the menus, on the tool bars and in the context menus. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
+        <target>도구 모음을 표시하고 숨기고, 직접 만들고, 메뉴, 도구 모음, 상황에 맞는 메뉴의 내용을 바꿀 수 있습니다. OpenDevelop 6.0.1의 새 기능입니다. 데스크톱 버전용이며, 웹, Android, iPad 버전에는 없습니다.</target>
       </segment>
     </unit>
     <unit id="u-99d2280c6349" name="#open" its:tool="Claude Sonnet 5.6" lx:written="7af32621af81">
@@ -8169,6 +8169,12 @@
       <segment state="translated">
         <source>Click the arrow at the end of a tool bar of the main window, choose **Add or Remove Buttons**, and then **Customize...**.</source>
         <target>주 창의 도구 모음 끝에 있는 화살표를 클릭하고 **단추 추가/제거**를 선택한 다음 **사용자 지정...**을 선택합니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-2b7ae3c5d713" name="open/3852555ee187" its:tool="Claude Sonnet 5.6" lx:written="095890e34b6e">
+      <segment state="translated">
+        <source>With the keyboard, press Alt to go to the menu bar, then Shift+F10 or the context menu key. This opens the list of the tool bars.</source>
+        <target>키보드를 사용할 때는 Alt 키를 눌러 메뉴 모음으로 이동한 다음 Shift+F10 또는 상황에 맞는 메뉴 키를 누릅니다. 그러면 도구 모음 목록이 열립니다.</target>
       </segment>
     </unit>
     <unit id="u-97560f3b8bfc" name="open/13c79623c471" its:tool="Claude Sonnet 5.6" lx:written="5c742a762fee">
@@ -8219,10 +8225,10 @@
         <target>메뉴와 도구 모음 바꾸기</target>
       </segment>
     </unit>
-    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="e1c508b0e7a6">
+    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="a861d105b390">
       <segment state="translated">
-        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, or **Toolbar** with a tool bar. The list shows what is in it.</source>
-        <target>**명령** 탭에서 바꿀 대상을 선택합니다. 메뉴 모음 또는 그 하위 메뉴 하나가 있는 **메뉴 모음**, 또는 도구 모음이 있는 **Toolbar**입니다. 목록에는 그 안의 내용이 표시됩니다.</target>
+        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, **Toolbar** with a tool bar, or **Context menu** with a context menu. The list shows what is in it.</source>
+        <target>**명령** 탭에서 바꿀 대상을 선택합니다. **메뉴 모음**은 메뉴 모음 또는 그 하위 메뉴 하나, **도구 모음**은 도구 모음, **상황에 맞는 메뉴**는 상황에 맞는 메뉴입니다. 목록에는 그 안의 내용이 표시됩니다.</target>
       </segment>
     </unit>
     <unit id="u-cf076d171b76" name="commands/519cf5e49b96" its:tool="Claude Sonnet 5.6" lx:written="9e4b92756c76">
@@ -8255,6 +8261,12 @@
         <target>| **그룹 시작** | 선택한 항목 앞에 구분선을 넣거나 없앱니다. |</target>
       </segment>
     </unit>
+    <unit id="u-9ac181753785" name="commands/9e1c970a6e21" its:tool="Claude Sonnet 5.6" lx:written="05fff989657a">
+      <segment state="translated">
+        <source>| **Modify Selection** | Changes the name or the look of the selected entry. See [below](<mrk id="m1" translate="no">#modify</mrk>). |</source>
+        <target>| **선택 사항 수정** | 선택한 항목의 이름이나 모양을 바꿉니다. [아래](<mrk id="m1" translate="no">#modify</mrk>)를 참조하세요. |</target>
+      </segment>
+    </unit>
     <unit id="u-435ae89ae54b" name="commands/0c8246a00e91" its:tool="Claude Sonnet 5.6" lx:written="4f88da6331ed">
       <segment state="translated">
         <source>| **Reset all** | Brings back all menus and tool bars and deletes your own tool bars. It asks first. |</source>
@@ -8267,16 +8279,76 @@
         <target>Delete 키로도 선택한 항목을 제거하고, Alt와 위쪽 또는 아래쪽 화살표 키로 옮깁니다.</target>
       </segment>
     </unit>
-    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="58d0910f3d41">
+    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="c83de38c3929">
       <segment state="translated">
-        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. The commands of context menus are not offered.</source>
-        <target>주 메뉴, 주 창의 도구 모음, 도구 창의 명령을 추가할 수 있습니다. 상황에 맞는 메뉴의 명령은 제공되지 않습니다.</target>
+        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. A command that exists only in a context menu can be added to that menu only.</source>
+        <target>주 메뉴, 주 창의 도구 모음, 도구 창의 명령을 추가할 수 있습니다. 상황에 맞는 메뉴에만 있는 명령은 그 메뉴에만 추가할 수 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-67b91d65a907" name="commands/f910fd8f8386" its:tool="Claude Sonnet 5.6" lx:written="3f29a56140f1">
+      <segment state="translated">
+        <source>A submenu or a list that you take out comes back only with **Reset all**.</source>
+        <target>제거한 하위 메뉴나 목록은 **모두 재설정**으로만 되돌릴 수 있습니다.</target>
       </segment>
     </unit>
     <unit id="u-9744ed0fb211" name="commands/f3d7623ed281" its:tool="Claude Sonnet 5.6" lx:written="35b4bc5960c2">
       <segment state="translated">
         <source>A command that you take out of a menu or tool bar keeps its keyboard shortcut. To change shortcuts, choose **Keyboard...**, which opens **Tools &gt; Options &gt; Keyboard**. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>).</source>
         <target>메뉴나 도구 모음에서 제거한 명령은 바로 가기 키를 유지합니다. 바로 가기 키를 바꾸려면 **도구 &gt; 옵션 &gt; 키보드**를 여는 **키보드...**를 선택합니다. [바로 가기 키](<mrk id="m1" translate="no">shortcuts.md</mrk>)를 참조하세요.</target>
+      </segment>
+    </unit>
+    <unit id="u-92cb0c3c0e82" name="#context-menus" its:tool="Claude Sonnet 5.6" lx:written="0286bdd05f17">
+      <segment state="translated">
+        <source>Context menus</source>
+        <target>상황에 맞는 메뉴</target>
+      </segment>
+    </unit>
+    <unit id="u-855b0deeb25e" name="context-menus/61e4e8124d86" its:tool="Claude Sonnet 5.6" lx:written="069603137117">
+      <segment state="translated">
+        <source>The list of context menus has the ones of the text editor, of the tabs of the documents, of the kinds of entries in the **Projects** pad, of the **Output** pad, the **Error List** and other pads, with their submenus. You can add, remove, move and group entries as in the menu bar. The context menus of the **Threads** pad, of the debugger's tooltips and of the Windows Forms designer are not in the list.</source>
+        <target>상황에 맞는 메뉴 목록에는 텍스트 편집기, 문서 탭, **프로젝트** 패널의 각 항목 종류, **출력** 패널, **오류 목록** 및 기타 패널의 메뉴와 그 하위 메뉴가 있습니다. 메뉴 모음에서처럼 항목을 추가, 제거, 이동, 그룹화할 수 있습니다. **스레드** 패널, 디버거의 도구 설명, Windows Forms 디자이너의 상황에 맞는 메뉴는 목록에 없습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-5d72870c4f4d" name="context-menus/bf92024eedd7" its:tool="Claude Sonnet 5.6" lx:written="cb9b2a6d465e">
+      <segment state="translated">
+        <source>Another window of the IDE that is open shows a change after a restart, or after you next change something there.</source>
+        <target>IDE에 열려 있는 다른 창에는 다시 시작한 후나 그 창에서 다음에 무언가를 바꾼 후에 변경 사항이 표시됩니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-cfd5c212c4d2" name="#modify" its:tool="Claude Sonnet 5.6" lx:written="c7583d78c045">
+      <segment state="translated">
+        <source>Names and looks</source>
+        <target>이름과 모양</target>
+      </segment>
+    </unit>
+    <unit id="u-27d2432e878d" name="modify/edf4a7db6ef6" its:tool="Claude Sonnet 5.6" lx:written="0c9a2d844e31">
+      <segment state="translated">
+        <source>Select an entry and press **Modify Selection**:</source>
+        <target>항목을 선택하고 **선택 사항 수정**을 누릅니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-170abd0e33ea" name="modify/c8527f5849e9" its:tool="Claude Sonnet 5.6" lx:written="5fb2884283e7">
+      <segment state="translated">
+        <source>**Name...** gives the entry another name. An `&amp;` in the name marks the letter that is its access key.</source>
+        <target>**이름...**은 항목에 다른 이름을 붙입니다. 이름의 `&amp;`는 액세스 키가 되는 글자를 표시합니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-564d246b2fd8" name="modify/03c49178f884" its:tool="Claude Sonnet 5.6" lx:written="95e33d07b22c">
+      <segment state="translated">
+        <source>**Default Style**, **Text Only (Always)**, **Text Only (in Menus)** and **Image and Text** choose what is shown. A menu has a name only.</source>
+        <target>**기본 스타일**, **텍스트만(항상)**, **텍스트만(메뉴에서)**, **이미지 및 텍스트**로 표시할 내용을 선택합니다. 메뉴에는 이름만 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-d9bf5d2da540" name="modify/d884f8f0f695" its:tool="Claude Sonnet 5.6" lx:written="d04334147935">
+      <segment state="translated">
+        <source>**Reset** brings back the name and the look.</source>
+        <target>**재설정**은 이름과 모양을 되돌립니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-d79e18df7846" name="modify/69b7ca4c761f" its:tool="Claude Sonnet 5.6" lx:written="30ec5aa58bd5">
+      <segment state="translated">
+        <source>You cannot change the picture of an entry.</source>
+        <target>항목의 그림은 바꿀 수 없습니다.</target>
       </segment>
     </unit>
     <unit id="u-be52df8f48a4" name="#add-or-remove-buttons" its:tool="Claude Sonnet 5.6" lx:written="8d2dee2cb07f">

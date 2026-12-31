@@ -7915,10 +7915,10 @@
         <target>功能表和工具列</target>
       </segment>
     </unit>
-    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="9af7094fb65a">
+    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="6077b53e9214">
       <segment state="translated">
-        <source>You can show and hide the tool bars, make your own, and change what is in the menus and on the tool bars. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
-        <target>你可以顯示和隱藏工具列、建立自己的工具列，並變更功能表和工具列上的內容。這是 OpenDevelop 6.0.1 的新功能，用於桌面版；網頁版、Android 版和 iPad 版沒有它。</target>
+        <source>You can show and hide the tool bars, make your own, and change what is in the menus, on the tool bars and in the context menus. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
+        <target>你可以顯示和隱藏工具列、建立自己的工具列，並變更功能表、工具列和右鍵功能表中的內容。這是 OpenDevelop 6.0.1 的新功能，用於桌面版；網頁版、Android 版和 iPad 版沒有它。</target>
       </segment>
     </unit>
     <unit id="u-99d2280c6349" name="#open" its:tool="Claude Sonnet 5.6" lx:written="3f868a568f95">
@@ -7949,6 +7949,12 @@
       <segment state="translated">
         <source>Click the arrow at the end of a tool bar of the main window, choose **Add or Remove Buttons**, and then **Customize...**.</source>
         <target>按一下主視窗某個工具列末端的箭頭，選擇**新增或移除按鈕**，再選擇**自訂**。</target>
+      </segment>
+    </unit>
+    <unit id="u-2b7ae3c5d713" name="open/3852555ee187" its:tool="Claude Sonnet 5.6" lx:written="a80139e4285d">
+      <segment state="translated">
+        <source>With the keyboard, press Alt to go to the menu bar, then Shift+F10 or the context menu key. This opens the list of the tool bars.</source>
+        <target>使用鍵盤時，按 Alt 移到功能表列，然後按 Shift+F10 或操作功能表鍵。這會開啟工具列清單。</target>
       </segment>
     </unit>
     <unit id="u-97560f3b8bfc" name="open/13c79623c471" its:tool="Claude Sonnet 5.6" lx:written="d4a97000a90c">
@@ -7999,10 +8005,10 @@
         <target>變更功能表和工具列</target>
       </segment>
     </unit>
-    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="69cd5ba63e25">
+    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="b3a96dea9e8b">
       <segment state="translated">
-        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, or **Toolbar** with a tool bar. The list shows what is in it.</source>
-        <target>在**命令**索引標籤上選擇要變更的對象：**功能表列**用於功能表列或它的某個子功能表，**工具列**用於某個工具列。下面的清單顯示其中的內容。</target>
+        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, **Toolbar** with a tool bar, or **Context menu** with a context menu. The list shows what is in it.</source>
+        <target>在**命令**索引標籤上選擇要變更的對象：**功能表列**用於功能表列或它的某個子功能表，**工具列**用於某個工具列，**操作功能表**用於某個右鍵功能表。清單顯示其中的內容。</target>
       </segment>
     </unit>
     <unit id="u-cf076d171b76" name="commands/519cf5e49b96" its:tool="Claude Sonnet 5.6" lx:written="d2756efdd491">
@@ -8035,6 +8041,12 @@
         <target>| **開始群組** | 在所選項目前面加入分隔線，或拿掉它。 |</target>
       </segment>
     </unit>
+    <unit id="u-9ac181753785" name="commands/9e1c970a6e21" its:tool="Claude Sonnet 5.6" lx:written="5920800ff311">
+      <segment state="translated">
+        <source>| **Modify Selection** | Changes the name or the look of the selected entry. See [below](<mrk id="m1" translate="no">#modify</mrk>). |</source>
+        <target>| **修改選取範圍** | 變更所選項目的名稱或外觀。請參閱[下文](<mrk id="m1" translate="no">#modify</mrk>)。 |</target>
+      </segment>
+    </unit>
     <unit id="u-435ae89ae54b" name="commands/0c8246a00e91" its:tool="Claude Sonnet 5.6" lx:written="f82f9de55ca2">
       <segment state="translated">
         <source>| **Reset all** | Brings back all menus and tool bars and deletes your own tool bars. It asks first. |</source>
@@ -8047,16 +8059,76 @@
         <target>按 Delete 鍵同樣可以移除所選項目，按 Alt 加向上鍵或向下鍵可以移動它。</target>
       </segment>
     </unit>
-    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="abe95a302022">
+    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="554dab7572f7">
       <segment state="translated">
-        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. The commands of context menus are not offered.</source>
-        <target>可以加入主功能表、主視窗工具列和工具視窗中的命令。右鍵功能表中的命令不提供。</target>
+        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. A command that exists only in a context menu can be added to that menu only.</source>
+        <target>可以加入主功能表、主視窗工具列和工具視窗中的命令。只存在於某個右鍵功能表中的命令，只能加入到該功能表。</target>
+      </segment>
+    </unit>
+    <unit id="u-67b91d65a907" name="commands/f910fd8f8386" its:tool="Claude Sonnet 5.6" lx:written="b29a0b132db3">
+      <segment state="translated">
+        <source>A submenu or a list that you take out comes back only with **Reset all**.</source>
+        <target>移除的子功能表或清單只能用**全部重設**復原。</target>
       </segment>
     </unit>
     <unit id="u-9744ed0fb211" name="commands/f3d7623ed281" its:tool="Claude Sonnet 5.6" lx:written="7d2de6331637">
       <segment state="translated">
         <source>A command that you take out of a menu or tool bar keeps its keyboard shortcut. To change shortcuts, choose **Keyboard...**, which opens **Tools &gt; Options &gt; Keyboard**. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>).</source>
         <target>從功能表或工具列中移除的命令仍保留它的鍵盤快速鍵。要變更快速鍵，請選擇**鍵盤**，它會開啟**工具 &gt; 選項 &gt; 鍵盤**。請參閱[鍵盤快速鍵](<mrk id="m1" translate="no">shortcuts.md</mrk>)。</target>
+      </segment>
+    </unit>
+    <unit id="u-92cb0c3c0e82" name="#context-menus" its:tool="Claude Sonnet 5.6" lx:written="ce637d7c8af4">
+      <segment state="translated">
+        <source>Context menus</source>
+        <target>右鍵功能表</target>
+      </segment>
+    </unit>
+    <unit id="u-855b0deeb25e" name="context-menus/61e4e8124d86" its:tool="Claude Sonnet 5.6" lx:written="bf2a681b4b9e">
+      <segment state="translated">
+        <source>The list of context menus has the ones of the text editor, of the tabs of the documents, of the kinds of entries in the **Projects** pad, of the **Output** pad, the **Error List** and other pads, with their submenus. You can add, remove, move and group entries as in the menu bar. The context menus of the **Threads** pad, of the debugger's tooltips and of the Windows Forms designer are not in the list.</source>
+        <target>右鍵功能表清單包含文字編輯器、文件索引標籤、**專案**面板中各類項目、**輸出**面板、**錯誤清單**和其他面板的右鍵功能表及其子功能表。可以像在功能表列中一樣加入、移除、移動和分組項目。**執行緒**面板、偵錯工具的工具提示和 Windows Forms 設計工具的右鍵功能表不在清單中。</target>
+      </segment>
+    </unit>
+    <unit id="u-5d72870c4f4d" name="context-menus/bf92024eedd7" its:tool="Claude Sonnet 5.6" lx:written="feeb2077a9ce">
+      <segment state="translated">
+        <source>Another window of the IDE that is open shows a change after a restart, or after you next change something there.</source>
+        <target>IDE 中已開啟的其他視窗會在重新啟動後顯示變更，或在你下次變更其中內容後顯示。</target>
+      </segment>
+    </unit>
+    <unit id="u-cfd5c212c4d2" name="#modify" its:tool="Claude Sonnet 5.6" lx:written="020f50bc3a0b">
+      <segment state="translated">
+        <source>Names and looks</source>
+        <target>名稱和外觀</target>
+      </segment>
+    </unit>
+    <unit id="u-27d2432e878d" name="modify/edf4a7db6ef6" its:tool="Claude Sonnet 5.6" lx:written="94f817ff8310">
+      <segment state="translated">
+        <source>Select an entry and press **Modify Selection**:</source>
+        <target>選取一個項目，然後按**修改選取範圍**：</target>
+      </segment>
+    </unit>
+    <unit id="u-170abd0e33ea" name="modify/c8527f5849e9" its:tool="Claude Sonnet 5.6" lx:written="cb16894df35a">
+      <segment state="translated">
+        <source>**Name...** gives the entry another name. An `&amp;` in the name marks the letter that is its access key.</source>
+        <target>**名稱...** 為項目換一個名稱。名稱中的 `&amp;` 標示作為便捷鍵的字母。</target>
+      </segment>
+    </unit>
+    <unit id="u-564d246b2fd8" name="modify/03c49178f884" its:tool="Claude Sonnet 5.6" lx:written="8f3877938c04">
+      <segment state="translated">
+        <source>**Default Style**, **Text Only (Always)**, **Text Only (in Menus)** and **Image and Text** choose what is shown. A menu has a name only.</source>
+        <target>**預設樣式**、**僅文字 (永遠)**、**僅文字 (在功能表中)** 和**影像和文字**決定顯示什麼。功能表只有名稱。</target>
+      </segment>
+    </unit>
+    <unit id="u-d9bf5d2da540" name="modify/d884f8f0f695" its:tool="Claude Sonnet 5.6" lx:written="0a1da5934055">
+      <segment state="translated">
+        <source>**Reset** brings back the name and the look.</source>
+        <target>**重設**恢復原來的名稱和外觀。</target>
+      </segment>
+    </unit>
+    <unit id="u-d79e18df7846" name="modify/69b7ca4c761f" its:tool="Claude Sonnet 5.6" lx:written="098935439cdf">
+      <segment state="translated">
+        <source>You cannot change the picture of an entry.</source>
+        <target>無法變更項目的圖片。</target>
       </segment>
     </unit>
     <unit id="u-be52df8f48a4" name="#add-or-remove-buttons" its:tool="Claude Sonnet 5.6" lx:written="02d319c71982">

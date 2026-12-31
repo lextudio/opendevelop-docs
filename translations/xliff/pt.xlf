@@ -8135,10 +8135,10 @@
         <target>Menus e barras de ferramentas</target>
       </segment>
     </unit>
-    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="456e93daedb0">
+    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="c503a6a9d2e0">
       <segment state="translated">
-        <source>You can show and hide the tool bars, make your own, and change what is in the menus and on the tool bars. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
-        <target>Pode mostrar e ocultar as barras de ferramentas, criar as suas e alterar o que está nos menus e nas barras de ferramentas. Isto é novo no OpenDevelop 6.0.1. Destina-se à versão de ambiente de trabalho; as versões Web, Android e iPad não o têm.</target>
+        <source>You can show and hide the tool bars, make your own, and change what is in the menus, on the tool bars and in the context menus. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
+        <target>Pode mostrar e ocultar as barras de ferramentas, criar as suas e alterar o que está nos menus, nas barras de ferramentas e nos menus de contexto. Isto é novo no OpenDevelop 6.0.1. Destina-se à versão de ambiente de trabalho; as versões Web, Android e iPad não o têm.</target>
       </segment>
     </unit>
     <unit id="u-99d2280c6349" name="#open" its:tool="Claude Sonnet 5.6" lx:written="c0ad0ff090b0">
@@ -8169,6 +8169,12 @@
       <segment state="translated">
         <source>Click the arrow at the end of a tool bar of the main window, choose **Add or Remove Buttons**, and then **Customize...**.</source>
         <target>Clique na seta no fim de uma barra de ferramentas da janela principal, escolha **Adicionar ou remover botões** e depois **Personalizar**.</target>
+      </segment>
+    </unit>
+    <unit id="u-2b7ae3c5d713" name="open/3852555ee187" its:tool="Claude Sonnet 5.6" lx:written="49051b11d415">
+      <segment state="translated">
+        <source>With the keyboard, press Alt to go to the menu bar, then Shift+F10 or the context menu key. This opens the list of the tool bars.</source>
+        <target>Com o teclado, prima Alt para ir para a barra de menus e depois Shift+F10 ou a tecla de menu de contexto. Isto abre a lista das barras de ferramentas.</target>
       </segment>
     </unit>
     <unit id="u-97560f3b8bfc" name="open/13c79623c471" its:tool="Claude Sonnet 5.6" lx:written="91d34f9472f6">
@@ -8219,10 +8225,10 @@
         <target>Alterar menus e barras de ferramentas</target>
       </segment>
     </unit>
-    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="874ee739cba6">
+    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="7fd822003362">
       <segment state="translated">
-        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, or **Toolbar** with a tool bar. The list shows what is in it.</source>
-        <target>No separador **Comandos**, escolha o que alterar: **Barra de menus**, com a barra de menus ou um dos respetivos submenus, ou **Barra de ferramentas**, com uma barra de ferramentas. A lista mostra o que contém.</target>
+        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, **Toolbar** with a tool bar, or **Context menu** with a context menu. The list shows what is in it.</source>
+        <target>No separador **Comandos**, escolha o que alterar: **Barra de menus**, com a barra de menus ou um dos respetivos submenus, **Barra de ferramentas**, com uma barra de ferramentas, ou **Menu de contexto**, com um menu de contexto. A lista mostra o que contém.</target>
       </segment>
     </unit>
     <unit id="u-cf076d171b76" name="commands/519cf5e49b96" its:tool="Claude Sonnet 5.6" lx:written="315c81bcef93">
@@ -8255,6 +8261,12 @@
         <target>| **Iniciar um grupo** | Coloca uma linha separadora antes da entrada selecionada, ou retira-a. |</target>
       </segment>
     </unit>
+    <unit id="u-9ac181753785" name="commands/9e1c970a6e21" its:tool="Claude Sonnet 5.6" lx:written="e6c6bec821ca">
+      <segment state="translated">
+        <source>| **Modify Selection** | Changes the name or the look of the selected entry. See [below](<mrk id="m1" translate="no">#modify</mrk>). |</source>
+        <target>| **Modificar seleção** | Altera o nome ou o aspeto da entrada selecionada. Consulte [abaixo](<mrk id="m1" translate="no">#modify</mrk>). |</target>
+      </segment>
+    </unit>
     <unit id="u-435ae89ae54b" name="commands/0c8246a00e91" its:tool="Claude Sonnet 5.6" lx:written="ac258872bb65">
       <segment state="translated">
         <source>| **Reset all** | Brings back all menus and tool bars and deletes your own tool bars. It asks first. |</source>
@@ -8267,16 +8279,76 @@
         <target>A tecla Delete também retira a entrada selecionada, e Alt com a tecla de seta para cima ou para baixo move-a.</target>
       </segment>
     </unit>
-    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="4e2c159d86bb">
+    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="d1b09b947d88">
       <segment state="translated">
-        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. The commands of context menus are not offered.</source>
-        <target>Pode adicionar os comandos do menu principal, das barras de ferramentas da janela principal e das janelas de ferramentas. Os comandos dos menus de contexto não são oferecidos.</target>
+        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. A command that exists only in a context menu can be added to that menu only.</source>
+        <target>Pode adicionar os comandos do menu principal, das barras de ferramentas da janela principal e das janelas de ferramentas. Um comando que existe apenas num menu de contexto só pode ser adicionado a esse menu.</target>
+      </segment>
+    </unit>
+    <unit id="u-67b91d65a907" name="commands/f910fd8f8386" its:tool="Claude Sonnet 5.6" lx:written="d030c92af407">
+      <segment state="translated">
+        <source>A submenu or a list that you take out comes back only with **Reset all**.</source>
+        <target>Um submenu ou uma lista que retire só volta com **Repor tudo**.</target>
       </segment>
     </unit>
     <unit id="u-9744ed0fb211" name="commands/f3d7623ed281" its:tool="Claude Sonnet 5.6" lx:written="bb9885988fa5">
       <segment state="translated">
         <source>A command that you take out of a menu or tool bar keeps its keyboard shortcut. To change shortcuts, choose **Keyboard...**, which opens **Tools &gt; Options &gt; Keyboard**. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>).</source>
         <target>Um comando que retire de um menu ou barra de ferramentas mantém o seu atalho de teclado. Para alterar atalhos, escolha **Teclado**, que abre **Ferramentas &gt; Opções &gt; Teclado**. Consulte [Atalhos de teclado](<mrk id="m1" translate="no">shortcuts.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-92cb0c3c0e82" name="#context-menus" its:tool="Claude Sonnet 5.6" lx:written="df991b4304cf">
+      <segment state="translated">
+        <source>Context menus</source>
+        <target>Menus de contexto</target>
+      </segment>
+    </unit>
+    <unit id="u-855b0deeb25e" name="context-menus/61e4e8124d86" its:tool="Claude Sonnet 5.6" lx:written="640932105c53">
+      <segment state="translated">
+        <source>The list of context menus has the ones of the text editor, of the tabs of the documents, of the kinds of entries in the **Projects** pad, of the **Output** pad, the **Error List** and other pads, with their submenus. You can add, remove, move and group entries as in the menu bar. The context menus of the **Threads** pad, of the debugger's tooltips and of the Windows Forms designer are not in the list.</source>
+        <target>A lista de menus de contexto inclui os do editor de texto, os dos separadores dos documentos, os dos tipos de entradas no painel **Projetos**, os do painel **Saída**, da **Lista de erros** e de outros painéis, com os respetivos submenus. Pode adicionar, remover, mover e agrupar entradas como na barra de menus. Os menus de contexto do painel **Threads**, das descrições do depurador e do estruturador do Windows Forms não estão na lista.</target>
+      </segment>
+    </unit>
+    <unit id="u-5d72870c4f4d" name="context-menus/bf92024eedd7" its:tool="Claude Sonnet 5.6" lx:written="34b43cd162d9">
+      <segment state="translated">
+        <source>Another window of the IDE that is open shows a change after a restart, or after you next change something there.</source>
+        <target>Outra janela do IDE que esteja aberta mostra uma alteração após um reinício, ou depois de alterar em seguida algo nela.</target>
+      </segment>
+    </unit>
+    <unit id="u-cfd5c212c4d2" name="#modify" its:tool="Claude Sonnet 5.6" lx:written="e7d9e0ca0baf">
+      <segment state="translated">
+        <source>Names and looks</source>
+        <target>Nomes e aspeto</target>
+      </segment>
+    </unit>
+    <unit id="u-27d2432e878d" name="modify/edf4a7db6ef6" its:tool="Claude Sonnet 5.6" lx:written="0a7beb2b4a9e">
+      <segment state="translated">
+        <source>Select an entry and press **Modify Selection**:</source>
+        <target>Selecione uma entrada e prima **Modificar seleção**:</target>
+      </segment>
+    </unit>
+    <unit id="u-170abd0e33ea" name="modify/c8527f5849e9" its:tool="Claude Sonnet 5.6" lx:written="ce86ea6ed446">
+      <segment state="translated">
+        <source>**Name...** gives the entry another name. An `&amp;` in the name marks the letter that is its access key.</source>
+        <target>**Nome...** dá outro nome à entrada. Um `&amp;` no nome marca a letra que é a respetiva tecla de acesso.</target>
+      </segment>
+    </unit>
+    <unit id="u-564d246b2fd8" name="modify/03c49178f884" its:tool="Claude Sonnet 5.6" lx:written="37b6a04ffbaa">
+      <segment state="translated">
+        <source>**Default Style**, **Text Only (Always)**, **Text Only (in Menus)** and **Image and Text** choose what is shown. A menu has a name only.</source>
+        <target>**Estilo predefinido**, **Só texto (sempre)**, **Só texto (em menus)** e **Imagem e texto** escolhem o que é mostrado. Um menu tem apenas um nome.</target>
+      </segment>
+    </unit>
+    <unit id="u-d9bf5d2da540" name="modify/d884f8f0f695" its:tool="Claude Sonnet 5.6" lx:written="e569efb7c601">
+      <segment state="translated">
+        <source>**Reset** brings back the name and the look.</source>
+        <target>**Repor** restaura o nome e o aspeto.</target>
+      </segment>
+    </unit>
+    <unit id="u-d79e18df7846" name="modify/69b7ca4c761f" its:tool="Claude Sonnet 5.6" lx:written="c48e2eb7ed7c">
+      <segment state="translated">
+        <source>You cannot change the picture of an entry.</source>
+        <target>Não pode alterar a imagem de uma entrada.</target>
       </segment>
     </unit>
     <unit id="u-be52df8f48a4" name="#add-or-remove-buttons" its:tool="Claude Sonnet 5.6" lx:written="b0122e2963f7">

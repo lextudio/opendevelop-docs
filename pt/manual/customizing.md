@@ -1,6 +1,6 @@
 # Menus e barras de ferramentas
 
-Pode mostrar e ocultar as barras de ferramentas, criar as suas e alterar o que está nos menus e nas barras de ferramentas. Isto é novo no OpenDevelop 6.0.1. Destina-se à versão de ambiente de trabalho; as versões Web, Android e iPad não o têm.
+Pode mostrar e ocultar as barras de ferramentas, criar as suas e alterar o que está nos menus, nas barras de ferramentas e nos menus de contexto. Isto é novo no OpenDevelop 6.0.1. Destina-se à versão de ambiente de trabalho; as versões Web, Android e iPad não o têm.
 
 ## Abrir a janela Personalizar {#open}
 
@@ -9,6 +9,8 @@ Há três formas:
 - Escolha **Ferramentas > Personalizar**.
 - Clique com o botão direito numa barra de ferramentas ou na linha do menu e escolha **Personalizar**.
 - Clique na seta no fim de uma barra de ferramentas da janela principal, escolha **Adicionar ou remover botões** e depois **Personalizar**.
+
+Com o teclado, prima Alt para ir para a barra de menus e depois Shift+F10 ou a tecla de menu de contexto. Isto abre a lista das barras de ferramentas.
 
 Uma alteração é feita de imediato, pelo que não há **Cancelar**. Feche a janela com **Fechar**.
 
@@ -24,7 +26,7 @@ As barras de ferramentas dos painéis não estão nesta lista e não as pode alt
 
 ## Alterar menus e barras de ferramentas {#commands}
 
-No separador **Comandos**, escolha o que alterar: **Barra de menus**, com a barra de menus ou um dos respetivos submenus, ou **Barra de ferramentas**, com uma barra de ferramentas. A lista mostra o que contém.
+No separador **Comandos**, escolha o que alterar: **Barra de menus**, com a barra de menus ou um dos respetivos submenus, **Barra de ferramentas**, com uma barra de ferramentas, ou **Menu de contexto**, com um menu de contexto. A lista mostra o que contém.
 
 | Botão | O que faz |
 |---|---|
@@ -32,13 +34,32 @@ No separador **Comandos**, escolha o que alterar: **Barra de menus**, com a barr
 | **Eliminar** | Retira a entrada selecionada. |
 | **Subir**, **Descer** | Move a entrada selecionada. |
 | **Iniciar um grupo** | Coloca uma linha separadora antes da entrada selecionada, ou retira-a. |
+| **Modificar seleção** | Altera o nome ou o aspeto da entrada selecionada. Consulte [abaixo](#modify). |
 | **Repor tudo** | Restaura todos os menus e barras de ferramentas e elimina as suas próprias barras. Pergunta primeiro. |
 
 A tecla Delete também retira a entrada selecionada, e Alt com a tecla de seta para cima ou para baixo move-a.
 
-Pode adicionar os comandos do menu principal, das barras de ferramentas da janela principal e das janelas de ferramentas. Os comandos dos menus de contexto não são oferecidos.
+Pode adicionar os comandos do menu principal, das barras de ferramentas da janela principal e das janelas de ferramentas. Um comando que existe apenas num menu de contexto só pode ser adicionado a esse menu.
+
+Um submenu ou uma lista que retire só volta com **Repor tudo**.
 
 Um comando que retire de um menu ou barra de ferramentas mantém o seu atalho de teclado. Para alterar atalhos, escolha **Teclado**, que abre **Ferramentas > Opções > Teclado**. Consulte [Atalhos de teclado](shortcuts.md).
+
+### Menus de contexto {#context-menus}
+
+A lista de menus de contexto inclui os do editor de texto, os dos separadores dos documentos, os dos tipos de entradas no painel **Projetos**, os do painel **Saída**, da **Lista de erros** e de outros painéis, com os respetivos submenus. Pode adicionar, remover, mover e agrupar entradas como na barra de menus. Os menus de contexto do painel **Threads**, das descrições do depurador e do estruturador do Windows Forms não estão na lista.
+
+Outra janela do IDE que esteja aberta mostra uma alteração após um reinício, ou depois de alterar em seguida algo nela.
+
+### Nomes e aspeto {#modify}
+
+Selecione uma entrada e prima **Modificar seleção**:
+
+- **Nome...** dá outro nome à entrada. Um `&` no nome marca a letra que é a respetiva tecla de acesso.
+- **Estilo predefinido**, **Só texto (sempre)**, **Só texto (em menus)** e **Imagem e texto** escolhem o que é mostrado. Um menu tem apenas um nome.
+- **Repor** restaura o nome e o aspeto.
+
+Não pode alterar a imagem de uma entrada.
 
 ## Botões de uma barra de ferramentas {#add-or-remove-buttons}
 

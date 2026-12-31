@@ -8162,10 +8162,10 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>Меню и панели инструментов</target>
       </segment>
     </unit>
-    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="adda945f9829">
+    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="7c4e0ad9bbfd">
       <segment state="translated">
-        <source>You can show and hide the tool bars, make your own, and change what is in the menus and on the tool bars. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
-        <target>Можно показывать и скрывать панели инструментов, создавать собственные и менять содержимое меню и панелей инструментов. Это новое в OpenDevelop 6.0.1. Это доступно в настольной версии; в веб-версии и версиях для Android и iPad этого нет.</target>
+        <source>You can show and hide the tool bars, make your own, and change what is in the menus, on the tool bars and in the context menus. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
+        <target>Можно показывать и скрывать панели инструментов, создавать собственные и менять содержимое меню, панелей инструментов и контекстных меню. Это новое в OpenDevelop 6.0.1. Это доступно в настольной версии; в веб-версии и версиях для Android и iPad этого нет.</target>
       </segment>
     </unit>
     <unit id="u-99d2280c6349" name="#open" its:tool="Claude Sonnet 5.6" lx:written="cf0244ff5c7c">
@@ -8196,6 +8196,12 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
       <segment state="translated">
         <source>Click the arrow at the end of a tool bar of the main window, choose **Add or Remove Buttons**, and then **Customize...**.</source>
         <target>Щёлкните стрелку в конце панели инструментов главного окна, выберите **Добавить или удалить кнопки**, а затем **Настройка**.</target>
+      </segment>
+    </unit>
+    <unit id="u-2b7ae3c5d713" name="open/3852555ee187" its:tool="Claude Sonnet 5.6" lx:written="ae72e7619324">
+      <segment state="translated">
+        <source>With the keyboard, press Alt to go to the menu bar, then Shift+F10 or the context menu key. This opens the list of the tool bars.</source>
+        <target>С клавиатуры нажмите Alt, чтобы перейти в строку меню, а затем Shift+F10 или клавишу контекстного меню. Откроется список панелей инструментов.</target>
       </segment>
     </unit>
     <unit id="u-97560f3b8bfc" name="open/13c79623c471" its:tool="Claude Sonnet 5.6" lx:written="99de7909d109">
@@ -8246,10 +8252,10 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>Изменение меню и панелей инструментов</target>
       </segment>
     </unit>
-    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="9d1d79ef4499">
+    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="7e419baa8af6">
       <segment state="translated">
-        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, or **Toolbar** with a tool bar. The list shows what is in it.</source>
-        <target>На вкладке **Команды** выберите, что менять: **Строка меню** — строку меню или одно из её подменю, либо **Панель инструментов** — одну из панелей инструментов. Список показывает её содержимое.</target>
+        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, **Toolbar** with a tool bar, or **Context menu** with a context menu. The list shows what is in it.</source>
+        <target>На вкладке **Команды** выберите, что менять: **Строка меню** — строку меню или одно из её подменю, **Панель инструментов** — одну из панелей инструментов, либо **Контекстное меню** — одно из контекстных меню. Список показывает его содержимое.</target>
       </segment>
     </unit>
     <unit id="u-cf076d171b76" name="commands/519cf5e49b96" its:tool="Claude Sonnet 5.6" lx:written="f667d851df92">
@@ -8282,6 +8288,12 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>| **Начать группу** | Ставит разделитель перед выделенной записью или убирает его. |</target>
       </segment>
     </unit>
+    <unit id="u-9ac181753785" name="commands/9e1c970a6e21" its:tool="Claude Sonnet 5.6" lx:written="8ec0507e244e">
+      <segment state="translated">
+        <source>| **Modify Selection** | Changes the name or the look of the selected entry. See [below](<mrk id="m1" translate="no">#modify</mrk>). |</source>
+        <target>| **Изменить выделение** | Меняет имя или вид выделенной записи. См. [ниже](<mrk id="m1" translate="no">#modify</mrk>). |</target>
+      </segment>
+    </unit>
     <unit id="u-435ae89ae54b" name="commands/0c8246a00e91" its:tool="Claude Sonnet 5.6" lx:written="19bb7ad3dc99">
       <segment state="translated">
         <source>| **Reset all** | Brings back all menus and tool bars and deletes your own tool bars. It asks first. |</source>
@@ -8294,16 +8306,76 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>Клавиша Delete тоже убирает выделенную запись, а Alt со стрелкой вверх или вниз перемещает её.</target>
       </segment>
     </unit>
-    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="0b3c8267f44f">
+    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="77316ce920eb">
       <segment state="translated">
-        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. The commands of context menus are not offered.</source>
-        <target>Можно добавлять команды главного меню, панелей инструментов главного окна и окон инструментов. Команды контекстных меню не предлагаются.</target>
+        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. A command that exists only in a context menu can be added to that menu only.</source>
+        <target>Можно добавлять команды главного меню, панелей инструментов главного окна и окон инструментов. Команду, которая есть только в контекстном меню, можно добавить только в это меню.</target>
+      </segment>
+    </unit>
+    <unit id="u-67b91d65a907" name="commands/f910fd8f8386" its:tool="Claude Sonnet 5.6" lx:written="610d450854c1">
+      <segment state="translated">
+        <source>A submenu or a list that you take out comes back only with **Reset all**.</source>
+        <target>Убранное подменю или список возвращается только с помощью **Сбросить все**.</target>
       </segment>
     </unit>
     <unit id="u-9744ed0fb211" name="commands/f3d7623ed281" its:tool="Claude Sonnet 5.6" lx:written="29267a91f3d6">
       <segment state="translated">
         <source>A command that you take out of a menu or tool bar keeps its keyboard shortcut. To change shortcuts, choose **Keyboard...**, which opens **Tools &gt; Options &gt; Keyboard**. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>).</source>
         <target>Команда, убранная из меню или панели инструментов, сохраняет своё сочетание клавиш. Чтобы изменить сочетания, выберите **Клавиатура**, что открывает **Инструменты &gt; Параметры &gt; Клавиатура**. См. [Сочетания клавиш](<mrk id="m1" translate="no">shortcuts.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-92cb0c3c0e82" name="#context-menus" its:tool="Claude Sonnet 5.6" lx:written="4702377a5091">
+      <segment state="translated">
+        <source>Context menus</source>
+        <target>Контекстные меню</target>
+      </segment>
+    </unit>
+    <unit id="u-855b0deeb25e" name="context-menus/61e4e8124d86" its:tool="Claude Sonnet 5.6" lx:written="e1e4305729bb">
+      <segment state="translated">
+        <source>The list of context menus has the ones of the text editor, of the tabs of the documents, of the kinds of entries in the **Projects** pad, of the **Output** pad, the **Error List** and other pads, with their submenus. You can add, remove, move and group entries as in the menu bar. The context menus of the **Threads** pad, of the debugger's tooltips and of the Windows Forms designer are not in the list.</source>
+        <target>В списке контекстных меню есть меню текстового редактора, вкладок документов, видов записей на панели **Проекты**, панели **Вывод**, панели **Список ошибок** и других панелей вместе с их подменю. Добавлять, удалять, перемещать и группировать записи можно так же, как в строке меню. Контекстных меню панели **Потоки**, всплывающих подсказок отладчика и конструктора Windows Forms в списке нет.</target>
+      </segment>
+    </unit>
+    <unit id="u-5d72870c4f4d" name="context-menus/bf92024eedd7" its:tool="Claude Sonnet 5.6" lx:written="34a39d419f23">
+      <segment state="translated">
+        <source>Another window of the IDE that is open shows a change after a restart, or after you next change something there.</source>
+        <target>В другом открытом окне IDE изменение появится после перезапуска или после того, как вы в следующий раз что-нибудь там измените.</target>
+      </segment>
+    </unit>
+    <unit id="u-cfd5c212c4d2" name="#modify" its:tool="Claude Sonnet 5.6" lx:written="df787956d04a">
+      <segment state="translated">
+        <source>Names and looks</source>
+        <target>Имена и вид</target>
+      </segment>
+    </unit>
+    <unit id="u-27d2432e878d" name="modify/edf4a7db6ef6" its:tool="Claude Sonnet 5.6" lx:written="68ded8cdc903">
+      <segment state="translated">
+        <source>Select an entry and press **Modify Selection**:</source>
+        <target>Выделите запись и нажмите **Изменить выделение**:</target>
+      </segment>
+    </unit>
+    <unit id="u-170abd0e33ea" name="modify/c8527f5849e9" its:tool="Claude Sonnet 5.6" lx:written="fb0829e14443">
+      <segment state="translated">
+        <source>**Name...** gives the entry another name. An `&amp;` in the name marks the letter that is its access key.</source>
+        <target>**Имя...** даёт записи другое имя. Знак `&amp;` в имени отмечает букву, которая служит клавишей доступа.</target>
+      </segment>
+    </unit>
+    <unit id="u-564d246b2fd8" name="modify/03c49178f884" its:tool="Claude Sonnet 5.6" lx:written="945d5d0bf2ce">
+      <segment state="translated">
+        <source>**Default Style**, **Text Only (Always)**, **Text Only (in Menus)** and **Image and Text** choose what is shown. A menu has a name only.</source>
+        <target>**Стиль по умолчанию**, **Только текст (всегда)**, **Только текст (в меню)** и **Рисунок и текст** задают, что показывается. У меню есть только имя.</target>
+      </segment>
+    </unit>
+    <unit id="u-d9bf5d2da540" name="modify/d884f8f0f695" its:tool="Claude Sonnet 5.6" lx:written="56ba9a4f51c5">
+      <segment state="translated">
+        <source>**Reset** brings back the name and the look.</source>
+        <target>**Сбросить** возвращает имя и вид.</target>
+      </segment>
+    </unit>
+    <unit id="u-d79e18df7846" name="modify/69b7ca4c761f" its:tool="Claude Sonnet 5.6" lx:written="e273855a81ae">
+      <segment state="translated">
+        <source>You cannot change the picture of an entry.</source>
+        <target>Изменить значок записи нельзя.</target>
       </segment>
     </unit>
     <unit id="u-be52df8f48a4" name="#add-or-remove-buttons" its:tool="Claude Sonnet 5.6" lx:written="bfba9f5c669a">

@@ -8135,10 +8135,10 @@
         <target>Meniuri și bare de instrumente</target>
       </segment>
     </unit>
-    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="c03d0e830131">
+    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="a705bfb3acaf">
       <segment state="translated">
-        <source>You can show and hide the tool bars, make your own, and change what is in the menus and on the tool bars. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
-        <target>Puteți afișa și ascunde barele de instrumente, vă puteți crea propriile bare și puteți modifica ce se află în meniuri și pe barele de instrumente. Aceasta este o noutate în OpenDevelop 6.0.1. Este pentru versiunea desktop; versiunile web, Android și iPad nu o au.</target>
+        <source>You can show and hide the tool bars, make your own, and change what is in the menus, on the tool bars and in the context menus. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
+        <target>Puteți afișa și ascunde barele de instrumente, vă puteți crea propriile bare și puteți modifica ce se află în meniuri, pe barele de instrumente și în meniurile contextuale. Aceasta este o noutate în OpenDevelop 6.0.1. Este pentru versiunea desktop; versiunile web, Android și iPad nu o au.</target>
       </segment>
     </unit>
     <unit id="u-99d2280c6349" name="#open" its:tool="Claude Sonnet 5.6" lx:written="854cf6056b83">
@@ -8169,6 +8169,12 @@
       <segment state="translated">
         <source>Click the arrow at the end of a tool bar of the main window, choose **Add or Remove Buttons**, and then **Customize...**.</source>
         <target>Faceți clic pe săgeata de la capătul unei bare de instrumente a ferestrei principale, alegeți **Adaugă sau elimină butoane**, apoi **Personalizează**.</target>
+      </segment>
+    </unit>
+    <unit id="u-2b7ae3c5d713" name="open/3852555ee187" its:tool="Claude Sonnet 5.6" lx:written="3b4ac5661025">
+      <segment state="translated">
+        <source>With the keyboard, press Alt to go to the menu bar, then Shift+F10 or the context menu key. This opens the list of the tool bars.</source>
+        <target>Cu tastatura, apăsați Alt pentru a merge la bara de meniuri, apoi Shift+F10 sau tasta meniului contextual. Se deschide lista barelor de instrumente.</target>
       </segment>
     </unit>
     <unit id="u-97560f3b8bfc" name="open/13c79623c471" its:tool="Claude Sonnet 5.6" lx:written="590b2c4f45e1">
@@ -8219,10 +8225,10 @@
         <target>Modificați meniurile și barele de instrumente</target>
       </segment>
     </unit>
-    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="fc948e4922d2">
+    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="08ba9c6e3b4d">
       <segment state="translated">
-        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, or **Toolbar** with a tool bar. The list shows what is in it.</source>
-        <target>În fila **Comenzi**, alegeți ce modificați: **Bară de meniuri**, cu bara de meniuri sau unul dintre submeniurile ei, sau **Toolbar**, cu o bară de instrumente. Lista arată ce se află în ea.</target>
+        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, **Toolbar** with a tool bar, or **Context menu** with a context menu. The list shows what is in it.</source>
+        <target>În fila **Comenzi**, alegeți ce modificați: **Bară de meniuri**, cu bara de meniuri sau unul dintre submeniurile ei, **Bară de instrumente**, cu o bară de instrumente, sau **Meniu contextual**, cu un meniu contextual. Lista arată ce se află în ea.</target>
       </segment>
     </unit>
     <unit id="u-cf076d171b76" name="commands/519cf5e49b96" its:tool="Claude Sonnet 5.6" lx:written="4d3d1b7790f3">
@@ -8255,6 +8261,12 @@
         <target>| **Începe un grup** | Pune o linie de separare în fața intrării selectate sau o elimină. |</target>
       </segment>
     </unit>
+    <unit id="u-9ac181753785" name="commands/9e1c970a6e21" its:tool="Claude Sonnet 5.6" lx:written="ccd7860abc1c">
+      <segment state="translated">
+        <source>| **Modify Selection** | Changes the name or the look of the selected entry. See [below](<mrk id="m1" translate="no">#modify</mrk>). |</source>
+        <target>| **Modificare selecție** | Schimbă numele sau aspectul intrării selectate. Consultați [mai jos](<mrk id="m1" translate="no">#modify</mrk>). |</target>
+      </segment>
+    </unit>
     <unit id="u-435ae89ae54b" name="commands/0c8246a00e91" its:tool="Claude Sonnet 5.6" lx:written="602edc002350">
       <segment state="translated">
         <source>| **Reset all** | Brings back all menus and tool bars and deletes your own tool bars. It asks first. |</source>
@@ -8267,16 +8279,76 @@
         <target>Și tasta Delete scoate intrarea selectată, iar Alt împreună cu săgeata sus sau jos o mută.</target>
       </segment>
     </unit>
-    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="b1768dc98697">
+    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="ef80248ef09b">
       <segment state="translated">
-        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. The commands of context menus are not offered.</source>
-        <target>Puteți adăuga comenzile meniului principal, ale barelor de instrumente ale ferestrei principale și ale ferestrelor de instrumente. Comenzile din meniurile contextuale nu sunt oferite.</target>
+        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. A command that exists only in a context menu can be added to that menu only.</source>
+        <target>Puteți adăuga comenzile meniului principal, ale barelor de instrumente ale ferestrei principale și ale ferestrelor de instrumente. O comandă care există numai într-un meniu contextual poate fi adăugată numai în acel meniu.</target>
+      </segment>
+    </unit>
+    <unit id="u-67b91d65a907" name="commands/f910fd8f8386" its:tool="Claude Sonnet 5.6" lx:written="36fa1e582886">
+      <segment state="translated">
+        <source>A submenu or a list that you take out comes back only with **Reset all**.</source>
+        <target>Un submeniu sau o listă pe care o scoateți revine numai cu **Resetează tot**.</target>
       </segment>
     </unit>
     <unit id="u-9744ed0fb211" name="commands/f3d7623ed281" its:tool="Claude Sonnet 5.6" lx:written="b8961f7d0254">
       <segment state="translated">
         <source>A command that you take out of a menu or tool bar keeps its keyboard shortcut. To change shortcuts, choose **Keyboard...**, which opens **Tools &gt; Options &gt; Keyboard**. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>).</source>
         <target>O comandă pe care o scoateți dintr-un meniu sau dintr-o bară de instrumente își păstrează comanda rapidă de la tastatură. Pentru a modifica comenzile rapide, alegeți **Tastatură**, care deschide **Instrumente &gt; Opțiuni &gt; Tastatură**. Consultați [Comenzi rapide de la tastatură](<mrk id="m1" translate="no">shortcuts.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-92cb0c3c0e82" name="#context-menus" its:tool="Claude Sonnet 5.6" lx:written="9af0f8e287bd">
+      <segment state="translated">
+        <source>Context menus</source>
+        <target>Meniuri contextuale</target>
+      </segment>
+    </unit>
+    <unit id="u-855b0deeb25e" name="context-menus/61e4e8124d86" its:tool="Claude Sonnet 5.6" lx:written="7d2340553ea0">
+      <segment state="translated">
+        <source>The list of context menus has the ones of the text editor, of the tabs of the documents, of the kinds of entries in the **Projects** pad, of the **Output** pad, the **Error List** and other pads, with their submenus. You can add, remove, move and group entries as in the menu bar. The context menus of the **Threads** pad, of the debugger's tooltips and of the Windows Forms designer are not in the list.</source>
+        <target>Lista meniurilor contextuale le conține pe cele ale editorului de text, ale filelor documentelor, ale tipurilor de intrări din panoul **Proiecte**, ale panoului **Ieșire**, ale panoului **Lista erorilor** și ale altor panouri, cu submeniurile lor. Puteți adăuga, elimina, muta și grupa intrări ca în bara de meniuri. Meniurile contextuale ale panoului **Fire de execuție**, ale sfaturilor de instrumente ale depanatorului și ale proiectantului Windows Forms nu sunt în listă.</target>
+      </segment>
+    </unit>
+    <unit id="u-5d72870c4f4d" name="context-menus/bf92024eedd7" its:tool="Claude Sonnet 5.6" lx:written="5d5a17caca26">
+      <segment state="translated">
+        <source>Another window of the IDE that is open shows a change after a restart, or after you next change something there.</source>
+        <target>O altă fereastră deschisă a IDE-ului arată o modificare după o repornire sau după ce modificați din nou ceva acolo.</target>
+      </segment>
+    </unit>
+    <unit id="u-cfd5c212c4d2" name="#modify" its:tool="Claude Sonnet 5.6" lx:written="dcf9be4be9af">
+      <segment state="translated">
+        <source>Names and looks</source>
+        <target>Nume și aspect</target>
+      </segment>
+    </unit>
+    <unit id="u-27d2432e878d" name="modify/edf4a7db6ef6" its:tool="Claude Sonnet 5.6" lx:written="9f40587d8094">
+      <segment state="translated">
+        <source>Select an entry and press **Modify Selection**:</source>
+        <target>Selectați o intrare și apăsați **Modificare selecție**:</target>
+      </segment>
+    </unit>
+    <unit id="u-170abd0e33ea" name="modify/c8527f5849e9" its:tool="Claude Sonnet 5.6" lx:written="0c1d29a84a10">
+      <segment state="translated">
+        <source>**Name...** gives the entry another name. An `&amp;` in the name marks the letter that is its access key.</source>
+        <target>**Nume...** dă intrării alt nume. Un `&amp;` în nume marchează litera care este tasta ei de acces.</target>
+      </segment>
+    </unit>
+    <unit id="u-564d246b2fd8" name="modify/03c49178f884" its:tool="Claude Sonnet 5.6" lx:written="0c80294a537f">
+      <segment state="translated">
+        <source>**Default Style**, **Text Only (Always)**, **Text Only (in Menus)** and **Image and Text** choose what is shown. A menu has a name only.</source>
+        <target>**Stil implicit**, **Doar text (întotdeauna)**, **Doar text (în meniuri)** și **Imagine și text** stabilesc ce se afișează. Un meniu are numai un nume.</target>
+      </segment>
+    </unit>
+    <unit id="u-d9bf5d2da540" name="modify/d884f8f0f695" its:tool="Claude Sonnet 5.6" lx:written="2702e03ffdae">
+      <segment state="translated">
+        <source>**Reset** brings back the name and the look.</source>
+        <target>**Resetează** readuce numele și aspectul.</target>
+      </segment>
+    </unit>
+    <unit id="u-d79e18df7846" name="modify/69b7ca4c761f" its:tool="Claude Sonnet 5.6" lx:written="5e9a21aed4b2">
+      <segment state="translated">
+        <source>You cannot change the picture of an entry.</source>
+        <target>Nu puteți schimba imaginea unei intrări.</target>
       </segment>
     </unit>
     <unit id="u-be52df8f48a4" name="#add-or-remove-buttons" its:tool="Claude Sonnet 5.6" lx:written="4c9afe403045">

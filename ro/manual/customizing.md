@@ -1,6 +1,6 @@
 # Meniuri și bare de instrumente
 
-Puteți afișa și ascunde barele de instrumente, vă puteți crea propriile bare și puteți modifica ce se află în meniuri și pe barele de instrumente. Aceasta este o noutate în OpenDevelop 6.0.1. Este pentru versiunea desktop; versiunile web, Android și iPad nu o au.
+Puteți afișa și ascunde barele de instrumente, vă puteți crea propriile bare și puteți modifica ce se află în meniuri, pe barele de instrumente și în meniurile contextuale. Aceasta este o noutate în OpenDevelop 6.0.1. Este pentru versiunea desktop; versiunile web, Android și iPad nu o au.
 
 ## Deschideți fereastra Personalizează {#open}
 
@@ -9,6 +9,8 @@ Există trei moduri:
 - Alegeți **Instrumente > Personalizează**.
 - Faceți clic dreapta pe o bară de instrumente sau pe rândul meniurilor și alegeți **Personalizează**.
 - Faceți clic pe săgeata de la capătul unei bare de instrumente a ferestrei principale, alegeți **Adaugă sau elimină butoane**, apoi **Personalizează**.
+
+Cu tastatura, apăsați Alt pentru a merge la bara de meniuri, apoi Shift+F10 sau tasta meniului contextual. Se deschide lista barelor de instrumente.
 
 O modificare se face imediat, așa că nu există **Anulează**. Închideți fereastra cu **Închide**.
 
@@ -24,7 +26,7 @@ Barele de instrumente din panouri nu sunt în această listă și nu le puteți 
 
 ## Modificați meniurile și barele de instrumente {#commands}
 
-În fila **Comenzi**, alegeți ce modificați: **Bară de meniuri**, cu bara de meniuri sau unul dintre submeniurile ei, sau **Toolbar**, cu o bară de instrumente. Lista arată ce se află în ea.
+În fila **Comenzi**, alegeți ce modificați: **Bară de meniuri**, cu bara de meniuri sau unul dintre submeniurile ei, **Bară de instrumente**, cu o bară de instrumente, sau **Meniu contextual**, cu un meniu contextual. Lista arată ce se află în ea.
 
 | Buton | Ce face |
 |---|---|
@@ -32,13 +34,32 @@ Barele de instrumente din panouri nu sunt în această listă și nu le puteți 
 | **Șterge** | Scoate intrarea selectată. |
 | **Mută în sus**, **Mută în jos** | Mută intrarea selectată. |
 | **Începe un grup** | Pune o linie de separare în fața intrării selectate sau o elimină. |
+| **Modificare selecție** | Schimbă numele sau aspectul intrării selectate. Consultați [mai jos](#modify). |
 | **Resetează tot** | Readuce toate meniurile și barele de instrumente și șterge barele proprii. Cere mai întâi confirmarea. |
 
 Și tasta Delete scoate intrarea selectată, iar Alt împreună cu săgeata sus sau jos o mută.
 
-Puteți adăuga comenzile meniului principal, ale barelor de instrumente ale ferestrei principale și ale ferestrelor de instrumente. Comenzile din meniurile contextuale nu sunt oferite.
+Puteți adăuga comenzile meniului principal, ale barelor de instrumente ale ferestrei principale și ale ferestrelor de instrumente. O comandă care există numai într-un meniu contextual poate fi adăugată numai în acel meniu.
+
+Un submeniu sau o listă pe care o scoateți revine numai cu **Resetează tot**.
 
 O comandă pe care o scoateți dintr-un meniu sau dintr-o bară de instrumente își păstrează comanda rapidă de la tastatură. Pentru a modifica comenzile rapide, alegeți **Tastatură**, care deschide **Instrumente > Opțiuni > Tastatură**. Consultați [Comenzi rapide de la tastatură](shortcuts.md).
+
+### Meniuri contextuale {#context-menus}
+
+Lista meniurilor contextuale le conține pe cele ale editorului de text, ale filelor documentelor, ale tipurilor de intrări din panoul **Proiecte**, ale panoului **Ieșire**, ale panoului **Lista erorilor** și ale altor panouri, cu submeniurile lor. Puteți adăuga, elimina, muta și grupa intrări ca în bara de meniuri. Meniurile contextuale ale panoului **Fire de execuție**, ale sfaturilor de instrumente ale depanatorului și ale proiectantului Windows Forms nu sunt în listă.
+
+O altă fereastră deschisă a IDE-ului arată o modificare după o repornire sau după ce modificați din nou ceva acolo.
+
+### Nume și aspect {#modify}
+
+Selectați o intrare și apăsați **Modificare selecție**:
+
+- **Nume...** dă intrării alt nume. Un `&` în nume marchează litera care este tasta ei de acces.
+- **Stil implicit**, **Doar text (întotdeauna)**, **Doar text (în meniuri)** și **Imagine și text** stabilesc ce se afișează. Un meniu are numai un nume.
+- **Resetează** readuce numele și aspectul.
+
+Nu puteți schimba imaginea unei intrări.
 
 ## Butoanele unei bare de instrumente {#add-or-remove-buttons}
 

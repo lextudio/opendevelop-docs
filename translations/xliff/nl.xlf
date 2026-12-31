@@ -8135,10 +8135,10 @@
         <target>Menu’s en werkbalken</target>
       </segment>
     </unit>
-    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="2a727b7a6270">
+    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="05ffa5f845be">
       <segment state="translated">
-        <source>You can show and hide the tool bars, make your own, and change what is in the menus and on the tool bars. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
-        <target>U kunt de werkbalken tonen en verbergen, eigen werkbalken maken en wijzigen wat er in de menu’s en op de werkbalken staat. Dit is nieuw in OpenDevelop 6.0.1. Het geldt voor de desktopversie; de web-, Android- en iPad-versies hebben het niet.</target>
+        <source>You can show and hide the tool bars, make your own, and change what is in the menus, on the tool bars and in the context menus. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
+        <target>U kunt de werkbalken tonen en verbergen, eigen werkbalken maken en wijzigen wat er in de menu’s, op de werkbalken en in de contextmenu’s staat. Dit is nieuw in OpenDevelop 6.0.1. Het geldt voor de desktopversie; de web-, Android- en iPad-versies hebben het niet.</target>
       </segment>
     </unit>
     <unit id="u-99d2280c6349" name="#open" its:tool="Claude Sonnet 5.6" lx:written="850d0cb29308">
@@ -8169,6 +8169,12 @@
       <segment state="translated">
         <source>Click the arrow at the end of a tool bar of the main window, choose **Add or Remove Buttons**, and then **Customize...**.</source>
         <target>Klik op de pijl aan het einde van een werkbalk van het hoofdvenster, kies **Knoppen toevoegen of verwijderen** en daarna **Aanpassen...**.</target>
+      </segment>
+    </unit>
+    <unit id="u-2b7ae3c5d713" name="open/3852555ee187" its:tool="Claude Sonnet 5.6" lx:written="6486d9aabf03">
+      <segment state="translated">
+        <source>With the keyboard, press Alt to go to the menu bar, then Shift+F10 or the context menu key. This opens the list of the tool bars.</source>
+        <target>Druk met het toetsenbord op Alt om naar de menubalk te gaan en daarna op Shift+F10 of de contextmenutoets. Hiermee opent u de lijst met werkbalken.</target>
       </segment>
     </unit>
     <unit id="u-97560f3b8bfc" name="open/13c79623c471" its:tool="Claude Sonnet 5.6" lx:written="aa5945635fe5">
@@ -8219,10 +8225,10 @@
         <target>Menu’s en werkbalken wijzigen</target>
       </segment>
     </unit>
-    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="0b5dcc7f82bd">
+    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="17e9067ae436">
       <segment state="translated">
-        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, or **Toolbar** with a tool bar. The list shows what is in it.</source>
-        <target>Kies op het tabblad **Opdrachten** wat u wilt wijzigen: **Menubalk** met de menubalk of een van de submenu’s, of **Werkbalk** met een werkbalk. De lijst toont wat erin zit.</target>
+        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, **Toolbar** with a tool bar, or **Context menu** with a context menu. The list shows what is in it.</source>
+        <target>Kies op het tabblad **Opdrachten** wat u wilt wijzigen: **Menubalk** met de menubalk of een van de submenu’s, **Werkbalk** met een werkbalk, of **Contextmenu** met een contextmenu. De lijst toont wat erin zit.</target>
       </segment>
     </unit>
     <unit id="u-cf076d171b76" name="commands/519cf5e49b96" its:tool="Claude Sonnet 5.6" lx:written="0b0455febdf7">
@@ -8255,6 +8261,12 @@
         <target>| **Een groep beginnen** | Zet een scheidingslijn vóór de geselecteerde vermelding, of haalt deze weg. |</target>
       </segment>
     </unit>
+    <unit id="u-9ac181753785" name="commands/9e1c970a6e21" its:tool="Claude Sonnet 5.6" lx:written="aa9fcff0f3cc">
+      <segment state="translated">
+        <source>| **Modify Selection** | Changes the name or the look of the selected entry. See [below](<mrk id="m1" translate="no">#modify</mrk>). |</source>
+        <target>| **Selectie wijzigen** | Wijzigt de naam of het uiterlijk van de geselecteerde vermelding. Zie [hieronder](<mrk id="m1" translate="no">#modify</mrk>). |</target>
+      </segment>
+    </unit>
     <unit id="u-435ae89ae54b" name="commands/0c8246a00e91" its:tool="Claude Sonnet 5.6" lx:written="d25ebecf311d">
       <segment state="translated">
         <source>| **Reset all** | Brings back all menus and tool bars and deletes your own tool bars. It asks first. |</source>
@@ -8267,16 +8279,76 @@
         <target>De toets Delete haalt de geselecteerde vermelding ook weg, en Alt met de pijltoets omhoog of omlaag verplaatst haar.</target>
       </segment>
     </unit>
-    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="2dea88cb1890">
+    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="7c278deb25e8">
       <segment state="translated">
-        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. The commands of context menus are not offered.</source>
-        <target>U kunt de opdrachten van het hoofdmenu, van de werkbalken van het hoofdvenster en van de hulpvensters toevoegen. De opdrachten van contextmenu’s worden niet aangeboden.</target>
+        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. A command that exists only in a context menu can be added to that menu only.</source>
+        <target>U kunt de opdrachten van het hoofdmenu, van de werkbalken van het hoofdvenster en van de hulpvensters toevoegen. Een opdracht die alleen in een contextmenu bestaat, kan alleen aan dat menu worden toegevoegd.</target>
+      </segment>
+    </unit>
+    <unit id="u-67b91d65a907" name="commands/f910fd8f8386" its:tool="Claude Sonnet 5.6" lx:written="3a13f16dcee2">
+      <segment state="translated">
+        <source>A submenu or a list that you take out comes back only with **Reset all**.</source>
+        <target>Een submenu of een lijst die u weghaalt, komt alleen terug met **Alles opnieuw instellen**.</target>
       </segment>
     </unit>
     <unit id="u-9744ed0fb211" name="commands/f3d7623ed281" its:tool="Claude Sonnet 5.6" lx:written="647352a992d7">
       <segment state="translated">
         <source>A command that you take out of a menu or tool bar keeps its keyboard shortcut. To change shortcuts, choose **Keyboard...**, which opens **Tools &gt; Options &gt; Keyboard**. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>).</source>
         <target>Een opdracht die u uit een menu of werkbalk haalt, behoudt de sneltoets. Kies **Toetsenbord...** om sneltoetsen te wijzigen; dit opent **Extra &gt; Opties &gt; Toetsenbord**. Zie [Sneltoetsen](<mrk id="m1" translate="no">shortcuts.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-92cb0c3c0e82" name="#context-menus" its:tool="Claude Sonnet 5.6" lx:written="62e3b43c11f8">
+      <segment state="translated">
+        <source>Context menus</source>
+        <target>Contextmenu’s</target>
+      </segment>
+    </unit>
+    <unit id="u-855b0deeb25e" name="context-menus/61e4e8124d86" its:tool="Claude Sonnet 5.6" lx:written="3417cfcb8db4">
+      <segment state="translated">
+        <source>The list of context menus has the ones of the text editor, of the tabs of the documents, of the kinds of entries in the **Projects** pad, of the **Output** pad, the **Error List** and other pads, with their submenus. You can add, remove, move and group entries as in the menu bar. The context menus of the **Threads** pad, of the debugger's tooltips and of the Windows Forms designer are not in the list.</source>
+        <target>De lijst met contextmenu’s bevat die van de teksteditor, van de tabbladen van de documenten, van de soorten vermeldingen in het venster **Projecten**, van het venster **Uitvoer**, de **Foutenlijst** en andere vensters, met hun submenu’s. U kunt vermeldingen toevoegen, verwijderen, verplaatsen en groeperen zoals in de menubalk. De contextmenu’s van het venster **Threads**, van de knopinfo van het foutopsporingsprogramma en van de Windows Forms-ontwerpfunctie staan niet in de lijst.</target>
+      </segment>
+    </unit>
+    <unit id="u-5d72870c4f4d" name="context-menus/bf92024eedd7" its:tool="Claude Sonnet 5.6" lx:written="33b10d27e89d">
+      <segment state="translated">
+        <source>Another window of the IDE that is open shows a change after a restart, or after you next change something there.</source>
+        <target>Een ander venster van de IDE dat open is, toont een wijziging na opnieuw opstarten, of nadat u daar de volgende keer iets wijzigt.</target>
+      </segment>
+    </unit>
+    <unit id="u-cfd5c212c4d2" name="#modify" its:tool="Claude Sonnet 5.6" lx:written="bc45111092c6">
+      <segment state="translated">
+        <source>Names and looks</source>
+        <target>Namen en uiterlijk</target>
+      </segment>
+    </unit>
+    <unit id="u-27d2432e878d" name="modify/edf4a7db6ef6" its:tool="Claude Sonnet 5.6" lx:written="97c4b8e10ed8">
+      <segment state="translated">
+        <source>Select an entry and press **Modify Selection**:</source>
+        <target>Selecteer een vermelding en druk op **Selectie wijzigen**:</target>
+      </segment>
+    </unit>
+    <unit id="u-170abd0e33ea" name="modify/c8527f5849e9" its:tool="Claude Sonnet 5.6" lx:written="3a34c39706de">
+      <segment state="translated">
+        <source>**Name...** gives the entry another name. An `&amp;` in the name marks the letter that is its access key.</source>
+        <target>**Naam...** geeft de vermelding een andere naam. Een `&amp;` in de naam markeert de letter die de toegangstoets is.</target>
+      </segment>
+    </unit>
+    <unit id="u-564d246b2fd8" name="modify/03c49178f884" its:tool="Claude Sonnet 5.6" lx:written="972b9016d0a3">
+      <segment state="translated">
+        <source>**Default Style**, **Text Only (Always)**, **Text Only (in Menus)** and **Image and Text** choose what is shown. A menu has a name only.</source>
+        <target>**Standaardstijl**, **Alleen tekst (altijd)**, **Alleen tekst (in menu's)** en **Afbeelding en tekst** bepalen wat wordt getoond. Een menu heeft alleen een naam.</target>
+      </segment>
+    </unit>
+    <unit id="u-d9bf5d2da540" name="modify/d884f8f0f695" its:tool="Claude Sonnet 5.6" lx:written="6c5ad213665b">
+      <segment state="translated">
+        <source>**Reset** brings back the name and the look.</source>
+        <target>**Opnieuw instellen** herstelt de naam en het uiterlijk.</target>
+      </segment>
+    </unit>
+    <unit id="u-d79e18df7846" name="modify/69b7ca4c761f" its:tool="Claude Sonnet 5.6" lx:written="242c173d6111">
+      <segment state="translated">
+        <source>You cannot change the picture of an entry.</source>
+        <target>U kunt de afbeelding van een vermelding niet wijzigen.</target>
       </segment>
     </unit>
     <unit id="u-be52df8f48a4" name="#add-or-remove-buttons" its:tool="Claude Sonnet 5.6" lx:written="37dd24a6b467">
