@@ -18,7 +18,7 @@ Building a project can run code from its folder, so OpenDevelop asks first. Choo
 
 ## 3. Build it {#build}
 
-Press F8. If something is wrong, the Error List pad lists it; double-click an entry to go to the place. If the .NET SDK is missing or the wrong one, choose another in Tools > Options > .NET SDK. Then mark this step as done.
+Press Ctrl+Shift+B. If something is wrong, the Error List pad lists it; double-click an entry to go to the place. If the .NET SDK is missing or the wrong one, choose another in Tools > Options > .NET SDK. Then mark this step as done.
 
 ## 4. Run it {#run}
 

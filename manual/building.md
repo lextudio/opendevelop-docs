@@ -4,14 +4,14 @@
 
 | To do this | Command | Shortcut |
 |---|---|---|
-| Compile what changed | **Build > Build Solution** | F8 |
+| Compile what changed | **Build > Build Solution** | Ctrl+Shift+B |
 | Compile everything again | **Build > Rebuild Solution** | Alt+F8 |
 | Delete the build output | **Build > Clean Solution** | |
 | Stop a running build | **Build > Abort build** | |
 
 **Abort build** ends `dotnet build` and everything that it started. I have not tried the command for this page.
 
-When a project is selected, the **Build** menu also has commands for that project alone: F9 builds it and Alt+F9 rebuilds it.
+When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.
 
 The build uses MSBuild from the .NET SDK that is selected in **Tools > Options > General > .NET SDK**. If a project targets a
 version of .NET that this SDK does not support, select another one. On Windows, you can build with the MSBuild of Visual Studio

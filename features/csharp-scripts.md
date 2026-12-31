@@ -26,7 +26,7 @@ Open the folder of the file, then the file.
 | To do this | Press |
 |---|---|
 | Debug the file, with breakpoints and variables | F5 |
-| Run it in the **Terminal** pad | Ctrl+F5 |
+| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS) |
 
 The file needs top-level statements or a static `Main` method, and no C# project in its folder or a folder above. It runs the way `dotnet run` runs a file,
 so you need the .NET SDK 10 or later.

@@ -48,6 +48,10 @@ Right-click a solution, project, folder or file in the **Projects** pad. These c
 
 Open **View > Git Changes**. The pad is at the right.
 
+From 6.0.1, if the solution or the open folder is not in a Git repository, choose **Create Git Repository** in the pad. It makes
+the repository in that folder, adds a `.gitignore` for .NET if there is none, and commits nothing. The first branch is named as
+your Git setting `init.defaultBranch` says. The workspace must be [trusted](first-project.md#open-a-project-you-already-have).
+
 1. Point at a file in **Not staged** and choose **Stage**, or **Stage All** above the list.
 2. Write the commit message.
 3. Choose **Commit**, or press Ctrl+Enter in the message.
@@ -57,6 +61,9 @@ To correct the last commit, select **Amend** first. If the message is empty, Ope
 **Discard Changes** throws away what is not staged. OpenDevelop asks you twice. New files are deleted. You cannot undo this.
 
 The buttons at the top fetch, pull, push and stash. A number on **Pull** or **Push** says how many commits wait.
+
+From 6.0.1, after a commit the pad shows its hash and subject. In a repository without a remote, **Fetch**, **Pull** and **Push**
+are gray.
 
 A file appears in the list as soon as you save, create, delete or rename it in OpenDevelop.
 

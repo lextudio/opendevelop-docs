@@ -62,7 +62,7 @@ folder above has a C# project (`.csproj` or `.shproj`). The file then belongs to
 | To do this | Command |
 |---|---|
 | Debug the file, with breakpoints | F5, or **Debug File-Based App** in the right-click menu of the editor |
-| Run it in the **Terminal** pad | Ctrl+F5, or **Run File-Based App** in the right-click menu of the editor |
+| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS), or **Run File-Based App** in the right-click menu of the editor |
 
 The two commands of the right-click menu also work without an open folder, or while a solution is open. With a solution open, F5 starts the solution.
 
@@ -219,7 +219,7 @@ from outside, **Detect external changes to files** in **Tools > Options > Genera
 
 Right-click a project or file for these commands:
 
-- **Open Folder in Explorer** shows the folder in your file manager.
+- **Open Folder in Explorer** shows the folder in your file manager. From 6.0.1, on macOS it is called **Open Folder in Finder**, and on Linux **Open Folder in File Manager**.
 - **Open Output Folder** shows where the build writes the program.
 - **Open in Terminal** starts a terminal in that folder.
 

@@ -181,11 +181,18 @@ const written = languages.filter(({ folder }) => existsSync(resolve(root, folder
 // ${Key:Build} in a text is the key of a command. The pages name the key of the default scheme, Visual Studio (KeyBindingSchemes.cs
 // of the IDE; the names are in ShortcutTagProvider.cs). StartWithoutDebugging is left out on purpose: its key differs on macOS.
 const shortcuts = {
-  Build: 'Ctrl+Shift+B', Breakpoint: 'F9', Start: 'F5', Continue: 'F5', Stop: 'Shift+F5', StepOver: 'F10', StepInto: 'F11', GoTo: 'Ctrl+G'
+  Build: 'Ctrl+Shift+B', Breakpoint: 'F9', Start: 'F5', Continue: 'F5', Stop: 'Shift+F5', StepOver: 'F10', StepInto: 'F11', GoTo: 'Ctrl+G',
+  GoToDefinition: 'F12', FindReferences: 'Shift+F12', Rename: 'Ctrl+R, Ctrl+R', Format: 'Ctrl+K, Ctrl+D', QuickWatch: 'Shift+F9',
+  StepOut: 'Shift+F11', SendToCSharpInteractive: 'Alt+Enter'
 }
-const shortcut = name => {
+// The pages of these languages call some keys by the names on their keyboards, as their other articles do.
+const keyNames = {
+  de: { Ctrl: 'Strg', Shift: 'Umschalt' }, fr: { Shift: 'Maj' }, es: { Shift: 'Mayús' }, 'es-mx': { Shift: 'Mayús' },
+  it: { Shift: 'Maiusc' }, fi: { Shift: 'Vaihto' }, sv: { Shift: 'Skift' }
+}
+const shortcut = (name, language) => {
   if (!Object.hasOwn(shortcuts, name)) throw new Error(`No key for \${Key:${name}} in scripts/generate-walkthroughs.mjs`)
-  return shortcuts[name]
+  return shortcuts[name].replace(/Ctrl|Shift/g, key => keyNames[language]?.[key] ?? key)
 }
 
 const git = (...command) => execFileSync('git', ['-C', checkout, ...command], { encoding: 'utf8', maxBuffer: 1 << 28 })
@@ -280,7 +287,7 @@ for (const language of written) {
     return english.get(key)
   }
   // The key can have another kind of text around it, such as "\n\n" between two.
-  const fill = (text, resolveKey) => text.replace(/\\n/g, '\n').replace(keys, (_, resource, percent) => resolveKey(resource ?? percent)).replaceAll('${OpenAvalonVersion}', openAvalon).replace(/\$\{Key:(\w+)\}/g, (_, name) => shortcut(name))
+  const fill = (text, resolveKey) => text.replace(/\\n/g, '\n').replace(keys, (_, resource, percent) => resolveKey(resource ?? percent)).replaceAll('${OpenAvalonVersion}', openAvalon).replace(/\$\{Key:(\w+)\}/g, (_, name) => shortcut(name, language.xliff))
   const localize = text => fill(text, translate)
   const [help, menu] = [label(translate('XML.MainMenu.HelpMenu')), label(translate('Walkthrough.Title'))]
 

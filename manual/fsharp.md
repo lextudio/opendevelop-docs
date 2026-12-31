@@ -76,7 +76,7 @@ C# file of your solution, and the same works for a Visual Basic project. **Step 
 
 ## Format code {#format-code}
 
-**Edit > Format > Reformat** (Ctrl+Shift+I) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the
+**Edit > Format > Reformat** (Ctrl+K, Ctrl+D) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the
 folder of the solution:
 
 ```bash

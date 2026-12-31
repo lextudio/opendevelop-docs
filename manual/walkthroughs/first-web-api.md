@@ -30,7 +30,7 @@ Button in the IDE: **Start Debugging**
 
 ## 4. Debug a request {#breakpoint}
 
-Leave the program running. Click new in your line and press F7 to set a breakpoint there. Load the address in the browser again: the program stops, and the Local variables pad shows the name. F5 sends the answer.
+Leave the program running. Click new in your line and press F9 to set a breakpoint there. Load the address in the browser again: the program stops, and the Local variables pad shows the name. F5 sends the answer.
 
 ## 5. Describe the API to others {#openapi}
 

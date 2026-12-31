@@ -8,12 +8,7 @@ This is the walkthrough **Keep versions with Git** of the IDE. There, **Help > W
 
 ## 1. Open a repository {#open}
 
-Open a solution whose folder is a Git repository. For a new solution, run these commands in the Terminal pad first:
-
-```bash
-git init
-dotnet new gitignore
-```
+Open a solution whose folder is a Git repository. For a new solution, choose Create Git Repository in the Git Changes pad.
 
 ## 2. Change a file {#change}
 

@@ -31,7 +31,8 @@ Drag a pad to another side of the window or let it float. The docking library su
 it off; it was not tried. There is no command that resets a single pad.
 
 On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again,
-also into another floating window. With Wayland on Linux, a program cannot choose where its windows are.
+also into another floating window. With Wayland on Linux, a program cannot choose where its windows are. So a floating pad opens again at a place that the system
+chooses; its size, docking and auto-hide are kept.
 
 When you close the last tab of a group or window, the document that you used before becomes active, so the commands of the **Window** menu
 stay available.
@@ -46,6 +47,9 @@ A layout is the arrangement of the pads, saved under a name. The layouts are in 
 | **Apply Window Layout** | A submenu. It lists **Default layout**, **Decompiler layout** and **Documents only**, and then the layouts that you saved. |
 | **Manage Window Layouts...** | Opens a window for your saved layouts. |
 | **Reset Window Layout** | Goes back to the standard arrangement. |
+
+From 6.0.1, to get your own arrangement back after **Documents only** or a saved layout, choose the ticked layout again. Changes
+that you made to the pads in between are lost.
 
 The older toolbar list that said **Default layout**, and the **&lt;Edit&gt;** entry with its **Edit layouts** window, are not in this
 version.

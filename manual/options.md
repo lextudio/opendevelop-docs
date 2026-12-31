@@ -15,10 +15,10 @@ To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](wal
 
 | Page | What it sets |
 |---|---|
-| **UI Language** | The language of the menus and windows. |
+| **UI Language** | The language of the menus and windows. From 6.0.1, each language has its own name in the list. |
 | **Appearance** | The visual style, the status bar and toolbars, and where the document tabs are. |
 | **IDE theme** | The light, dark or blue theme of the windows. See [Fonts, colors and themes](appearance.md). |
-| **Keyboard** | The shortcuts. See [Keyboard shortcuts](shortcuts.md). |
+| **Keyboard** | The shortcuts, and from 6.0.1 the key scheme. See [Keyboard shortcuts](shortcuts.md). |
 | **Projects and Solutions** | How projects are built. See [Building](building.md#build-options). |
 | **.NET SDK** | The SDK that builds, debugs and tests your projects. See [Installing OpenDevelop](installation.md#choose-the-net-sdk). |
 | **Load/Save** | Loading of user data, detecting changes made outside the IDE, the default file encoding, and whether deleted files go to the [recycle bin](projects.md#delete). |

@@ -56,15 +56,15 @@ from Roslyn and from the analyzers of your project.
 | Go to | Command | Shortcut |
 |---|---|---|
 | A line, a type or a file | **Search > Go To** | Ctrl+G |
-| The definition of a symbol | **Search > Goto Definition** | Ctrl+Enter, or Ctrl+click |
+| The definition of a symbol | **Search > Goto Definition** | F12, or Ctrl+click |
 | The implementation of an interface member | **Search > Go to Implementation** | Ctrl+F12 |
 | The type of a variable or member | **Search > Go to Type Definition** | |
-| All uses of a symbol | **Search > Find References** | F12 |
+| All uses of a symbol | **Search > Find References** | Shift+F12 |
 | The places that call a method | **Search > Find Callers** | |
 | The methods that a method calls | **Search > Find Called Functions** | |
 | Derived types and overrides | **Search > Find derived symbols** | F6 |
-| Base types and members | **Search > Find base symbols** | Shift+F6 |
-| The matching brace | **Search > Goto Matching Brace** | Ctrl+B |
+| Base types and members | **Search > Find base symbols** | Alt+Home |
+| The matching brace | **Search > Goto Matching Brace** | Ctrl+] |
 | The next tab | **Window > Next Window** | Ctrl+Tab |
 
 **Search > Go To** (Ctrl+G) also lists the symbols of the solution, such as types and methods, a moment after you type. The
@@ -79,9 +79,7 @@ In C# and Visual Basic, a line above each type and member says how often it is u
 A count ends at "99+ references", as in Visual Studio. The list still has all of them, but in a large solution it can take a minute or more to
 open; the status bar shows that the search runs.
 
-The older key Ctrl+F6 of **Find base symbols** still works on Windows and Linux, but macOS keeps it for itself.
-
-A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and
+A bookmark marks a line that you want to come back to. Ctrl+K, Ctrl+K sets or removes one, and Ctrl+K, Ctrl+N and Ctrl+K, Ctrl+P go to the next and
 the previous one. The **Bookmarks** pad lists them all.
 
 ## Drag and drop {#drag-and-drop}
@@ -106,7 +104,7 @@ lists every match in the **Search Results** pad. F3 goes to the next match.
 
 ## Rename {#rename}
 
-Put the caret on a symbol and choose **Search > Rename**, or press Ctrl+R. This changes the symbol everywhere in the
+Put the caret on a symbol and choose **Search > Rename**, or press Ctrl+R, Ctrl+R. This changes the symbol everywhere in the
 solution, unlike find and replace, which only compares text.
 
 ## Formatting {#formatting}
@@ -114,7 +112,7 @@ solution, unlike find and replace, which only compares text.
 The **Edit > Format** menu indents, reformats and comments out code, changes case, sorts lines, and converts between tabs and
 spaces. The context menu of the editor also has commands to comment out, indent and reformat the code.
 
-**Reformat** (Ctrl+Shift+I) also works in project files and other XML files. It formats the selection, or
+**Reformat** (Ctrl+K, Ctrl+D) also works in project files and other XML files. It formats the selection, or
 the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed
 XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `.xml` file, on
 macOS with Apple silicon, but not a selection, a project file or the shortcut.
@@ -158,8 +156,8 @@ with two text files, through the IDE's automation on macOS: cancelling kept the 
 
 ## Folding {#folding}
 
-Click the marker at the left of a block to collapse it. Ctrl+Shift+M does the same for the block at the caret, and
-Ctrl+Shift+L for all blocks. **Edit > Folding > Show definitions only** collapses the method bodies.
+Click the marker at the left of a block to collapse it. Ctrl+M, Ctrl+M does the same for the block at the caret, and
+Ctrl+M, Ctrl+L for all blocks. **Edit > Folding > Show definitions only** collapses the method bodies.
 
 ## Code templates {#code-templates}
 

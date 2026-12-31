@@ -105,4 +105,7 @@ operating system.
 options window; the names after it are the category and the page in that window.
 
 Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS
-keeps some shortcuts for itself. You can change any shortcut in **Tools > Options > General > Keyboard**.
+keeps some shortcuts for itself, so a few commands have another key there: **Run without debugger** is Alt+F5. You can change any
+shortcut in **Tools > Options > General > Keyboard**.
+
+From 6.0.1, the keys are those of Visual Studio, unless you choose another [key scheme](shortcuts.md).

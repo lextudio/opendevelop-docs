@@ -20,7 +20,7 @@ Open the solution. In the Projects pad, right-click the project and choose Edit 
 
 ## 3. Build it {#build}
 
-Press F8. The first build downloads OpenAvalon. Your XAML and code stay as they are. If the build reports an error, look it up in the guide of the last step. Then mark this step as done.
+Press Ctrl+Shift+B. The first build downloads OpenAvalon. Your XAML and code stay as they are. If the build reports an error, look it up in the guide of the last step. Then mark this step as done.
 
 ## 4. Look at the design {#design}
 

@@ -59,4 +59,8 @@ whether I trust the folder; see [Your first project](first-project.md#open-a-pro
 | Tests | **xUnit**, **MSTest** or **NUnit** test projects; see [Unit testing](unit-testing.md) |
 | A phone or cross-platform app | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+From 6.0.1, on macOS and Linux the templates of Microsoft's WPF and Windows Forms stand last in the list, are marked
+**Windows only**, and name the OpenAvalon template that runs everywhere. When you create such a project there, OpenDevelop asks
+whether to add `EnableWindowsTargeting`, which the project needs to build outside Windows. **Cancel** goes back to the window.
+
 The designers for WPF and Windows Forms are described in [Visual designers](designers.md).

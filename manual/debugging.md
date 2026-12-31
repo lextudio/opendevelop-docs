@@ -22,7 +22,7 @@ To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn
 
 ## Stop at a line {#stop-at-a-line}
 
-1. Click in the margin at the left of `total += i;`, or put the caret on the line and press F7. A red mark shows the
+1. Click in the margin at the left of `total += i;`, or put the caret on the line and press F9. A red mark shows the
    breakpoint.
 2. Press F5. The program starts and stops before it runs that line.
 3. Look at the **Local variables** pad: `total` is 0 and `i` is 1.
@@ -36,8 +36,8 @@ To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn
 | To do this | Command | Shortcut |
 |---|---|---|
 | Start in the debugger | **Debug > Run** | F5 |
-| Start without the debugger | **Debug > Run without debugger** | Ctrl+F5 |
-| Set or remove a breakpoint | **Debug > Toggle Breakpoint** | F7 |
+| Start without the debugger | **Debug > Run without debugger** | Ctrl+F5 (Alt+F5 on macOS) |
+| Set or remove a breakpoint | **Debug > Toggle Breakpoint** | F9 |
 | Run the line | **Debug > Step over** | F10 |
 | Go into the method it calls | **Debug > Step into** | F11 |
 | Finish the method and stop in its caller | **Debug > Step out** | Shift+F11 |
@@ -226,6 +226,9 @@ threads, and flag the ones that you want to find again; I did not try flags.
   Hot Reload. **Select Element** lets you click an element in the program to find it in the tree, and you can change a local value there. While the
   program is paused, they show nothing new. I did not try these two.
 
+  From 6.0.1, when you point at the Hot Reload badge in the title bar of the running program, it shows two buttons for them.
+  **Live Visual Tree** brings the IDE to the front with that window, and **Select Element** starts or ends picking an element.
+
 The **Registers** window also has the vector and floating point control registers: `V0` to `V31` on ARM64, and `XMM0` to `XMM15` on
 x64. A 32-bit x86 program has none. They show only while the top frame of the call stack is selected. The tooltip of a vector register reads it as
 doubles, floats and integers. I saw `V0` to `V31` on macOS with Apple silicon; x64 was not tried.
@@ -236,7 +239,7 @@ takes their input** in **Tools > Options > Debugging**. If the program
 could not be started, the **Debug** output comes to the front instead, with the reason. I did not try a program
 that cannot be started.
 
-On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same
+On macOS and Linux, a console program that you start without the debugger (Ctrl+F5, on macOS Alt+F5) runs in the **Terminal** pad too, under the same
 option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a
 program: press Ctrl+C in its tab, or close the tab.
 
