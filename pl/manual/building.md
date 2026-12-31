@@ -4,14 +4,14 @@
 
 | Aby to zrobić | Polecenie | Skrót |
 |---|---|---|
-| Skompilować to, co się zmieniło | **Buduj > Buduj rozwiązanie** | Ctrl+Shift+B |
-| Skompilować wszystko od nowa | **Buduj > Przebuduj rozwiązanie** | Alt+F8 |
+| Skompilować to, co się zmieniło | **Buduj > Buduj rozwiązanie** | Ctrl+Shift+B (Cmd+Shift+B w systemie macOS) |
+| Skompilować wszystko od nowa | **Buduj > Przebuduj rozwiązanie** | Alt+F8 (Option+F8 w systemie macOS) |
 | Usunąć dane wyjściowe budowania | **Buduj > Czyść rozwiązanie** | |
 | Zatrzymać trwające budowanie | **Buduj > Przerwij budowanie** | |
 
 **Przerwij budowanie** kończy `dotnet build` i wszystko, co zostało przez nie uruchomione. Nie wypróbowałem tego polecenia na potrzeby tej strony.
 
-Gdy zaznaczony jest projekt, menu **Buduj** ma też polecenia tylko dla niego: Ctrl+B buduje go, a Alt+F9 przebudowuje.
+Gdy zaznaczony jest projekt, menu **Buduj** ma też polecenia tylko dla niego: Ctrl+B (Cmd+B w systemie macOS) buduje go, a Alt+F9 (Option+F9 w systemie macOS) przebudowuje.
 
 Budowanie używa MSBuild z zestawu .NET SDK wybranego w **Narzędzia > Opcje > Ogólne > .NET SDK**. Jeśli projekt jest przeznaczony dla wersji .NET, której ten zestaw SDK nie obsługuje, wybierz inny. W Windows można zamiast tego budować za pomocą MSBuild z Visual Studio, zobacz [Build Tools w systemie Windows](installation.md#build-tools).
 

@@ -4,14 +4,14 @@
 
 | Mitä haluat tehdä | Komento | Pikanäppäin |
 |---|---|---|
-| Käännä muuttunut | **Koosta > Koosta ratkaisu** | Ctrl+Vaihto+B |
-| Käännä kaikki uudelleen | **Koosta > Koosta ratkaisu uudelleen** | Alt+F8 |
+| Käännä muuttunut | **Koosta > Koosta ratkaisu** | Ctrl+Vaihto+B (macOS:ssä Cmd+Vaihto+B) |
+| Käännä kaikki uudelleen | **Koosta > Koosta ratkaisu uudelleen** | Alt+F8 (macOS:ssä Option+F8) |
 | Poista koontituloste | **Koosta > Tyhjennä ratkaisu** | |
 | Pysäytä käynnissä oleva koonti | **Koosta > Keskeytä koonti** | |
 
 **Keskeytä koonti** lopettaa `dotnet build` -komennon ja kaiken, mitä se käynnisti. En ole kokeillut komentoa tätä sivua varten.
 
-Kun projekti on valittuna, **Koosta**-valikossa on myös vain kyseistä projektia koskevat komennot: Ctrl+B koostaa sen ja Alt+F9 koostaa sen uudelleen.
+Kun projekti on valittuna, **Koosta**-valikossa on myös vain kyseistä projektia koskevat komennot: Ctrl+B (macOS:ssä Cmd+B) koostaa sen ja Alt+F9 (macOS:ssä Option+F9) koostaa sen uudelleen.
 
 Koonti käyttää MSBuildia .NET SDK:sta, joka on valittu kohdassa **Työkalut > Asetukset > Yleiset > .NET SDK**. Jos projektin kohteena on .NET-versio, jota tämä SDK ei tue, valitse toinen. Windowsissa voit sen sijaan koostaa Visual Studion MSBuildilla; katso [Build Tools Windowsissa](installation.md#build-tools).
 

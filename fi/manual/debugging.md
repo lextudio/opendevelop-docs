@@ -46,7 +46,7 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Opi C#](walkthroughs/l
 
 Kun ohjelma on pysähtynyt, editorin pikavalikossa ovat myös komennot **Suorita kohdistimeen asti** ja **Aseta nykyinen lause**.
 
-Versiosta 6.0.1 alkaen Ctrl+F10 suorittaa ohjelman kohdistimen riville virheenkorjauksen aikana. Versiosta 6.0.1 alkaen myös omissa ikkunoissaan olevat asiakirjat ja välilehtiryhmät pysyvät paikoillaan, kun virheenkorjaus alkaa tai päättyy, ja näppäimistö palaa asiakirjaan.
+Versiosta 6.0.1 alkaen Ctrl+F10 (macOS:ssä Cmd+F10) suorittaa ohjelman kohdistimen riville virheenkorjauksen aikana. Versiosta 6.0.1 alkaen myös omissa ikkunoissaan olevat asiakirjat ja välilehtiryhmät pysyvät paikoillaan, kun virheenkorjaus alkaa tai päättyy, ja näppäimistö palaa asiakirjaan.
 
 ## Keskeytyskohdat, jotka tekevät enemmän {#breakpoints-that-do-more}
 
@@ -198,7 +198,7 @@ macOS- ja Linux-järjestelmissä myös ilman virheenkorjausta (Ctrl+F5, macOS:ss
 
 **Muuta arvoa.** Anna paikalliselle muuttujalle uusi arvo **Paikalliset muuttujat** -ikkunassa. Voit muuttaa siellä myös laajennetun arvon jäseniä ja taulukon alkioita. Niiden muuttamista **Tarkkailu**-ikkunassa, **Pikatarkkailu**-ikkunassa ja työkaluvihjeessä ei ole kokeiltu.
 
-**Etsi arvo.** Ikkunoissa **Paikalliset muuttujat**, **Automaattiset** ja **Tarkkailu** on hakupalkki, joka etsii nimeä, arvoa tai tyyppiä myös laajennettujen arvojen sisältä. Se on piilossa, kunnes tarvitset sitä: paina paneelissa Ctrl+F, tai napsauta rivien vierestä hiiren kakkospainikkeella ja valitse **Etsi**. Esc sulkee hakupalkin ja näyttää taas kaikki arvot. Arvon pikavalikon **Näytä arvot heksadesimaalina** muuttaa kaikkien lukujen esitystavan.
+**Etsi arvo.** Ikkunoissa **Paikalliset muuttujat**, **Automaattiset** ja **Tarkkailu** on hakupalkki, joka etsii nimeä, arvoa tai tyyppiä myös laajennettujen arvojen sisältä. Se on piilossa, kunnes tarvitset sitä: paina paneelissa Ctrl+F (macOS:ssä Cmd+F), tai napsauta rivien vierestä hiiren kakkospainikkeella ja valitse **Etsi**. Esc sulkee hakupalkin ja näyttää taas kaikki arvot. Arvon pikavalikon **Näytä arvot heksadesimaalina** muuttaa kaikkien lukujen esitystavan.
 
 **Kokoelmat.** Luettelon tai taulukon visualisoija näyttää jokaisen kohteen omalla rivillään ja jokaisen jäsenen omassa sarakkeessaan. Voit suodattaa ja lajitella rivejä ja viedä ne CSV-tiedostoon. En kokeillut tätä.
 

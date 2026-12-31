@@ -27,7 +27,7 @@ Mallilla voi olla omia asetuksia, kuten kohdekehys. Ne ovat ikkunan toisessa vai
 
 ## Koosta ja suorita {#build-and-run}
 
-1. Valitse **Koosta > Koosta ratkaisu** tai paina Ctrl+Vaihto+B. **Tuloste**-paneeli näyttää, mitä koonti tekee. Jos koonti löytää koodista virheitä, **Virheluettelo**-paneeli luettelee ne; siirry virheeseen kaksoisnapsauttamalla sitä.
+1. Valitse **Koosta > Koosta ratkaisu** tai paina Ctrl+Vaihto+B (macOS:ssä Cmd+Vaihto+B). **Tuloste**-paneeli näyttää, mitä koonti tekee. Jos koonti löytää koodista virheitä, **Virheluettelo**-paneeli luettelee ne; siirry virheeseen kaksoisnapsauttamalla sitä.
 2. Valitse **Virheenkorjaus > Suorita ilman virheenkorjausta** tai paina Ctrl+F5 (macOS:ssä Alt+F5). Ohjelma käynnistyy.
 3. Jos haluat suorittaa sen virheenkorjaimessa, paina F5. Sivu [Virheenkorjaus](debugging.md) näyttää, mitä siinä voi tehdä.
 

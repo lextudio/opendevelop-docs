@@ -4,14 +4,14 @@
 
 | Chcete-li | Příkaz | Zkratka |
 |---|---|---|
-| Zkompilovat, co se změnilo | **Sestavení > Sestavit řešení** | Ctrl+Shift+B |
-| Zkompilovat všechno znovu | **Sestavení > Znovu sestavit řešení** | Alt+F8 |
+| Zkompilovat, co se změnilo | **Sestavení > Sestavit řešení** | Ctrl+Shift+B (v macOS Cmd+Shift+B) |
+| Zkompilovat všechno znovu | **Sestavení > Znovu sestavit řešení** | Alt+F8 (v macOS Option+F8) |
 | Smazat výstup sestavení | **Sestavení > Vyčistit řešení** | |
 | Zastavit běžící sestavení | **Sestavení > Přerušit sestavení** | |
 
 **Přerušit sestavení** ukončí `dotnet build` a všechno, co spustil. Tento příkaz jsem pro tuto stránku nezkoušel.
 
-Když je vybraný projekt, má nabídka **Sestavení** i příkazy jen pro tento projekt: Ctrl+B ho sestaví a Alt+F9 ho znovu sestaví.
+Když je vybraný projekt, má nabídka **Sestavení** i příkazy jen pro tento projekt: Ctrl+B (v macOS Cmd+B) ho sestaví a Alt+F9 (v macOS Option+F9) ho znovu sestaví.
 
 Sestavení používá MSBuild ze sady .NET SDK vybrané v části **Nástroje > Možnosti > Obecné > .NET SDK**. Pokud projekt cílí na verzi .NET, kterou tato sada SDK nepodporuje, vyberte jinou. Ve Windows můžete místo toho sestavovat nástrojem MSBuild z Visual Studia, viz [Build Tools ve Windows](installation.md#build-tools).
 

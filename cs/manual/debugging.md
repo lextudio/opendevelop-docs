@@ -46,7 +46,7 @@ Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Naučte se C#](w
 
 Když je program zastavený, najdete v místní nabídce editoru také příkazy **Spustit po kurzor** a **Nastavit aktuální příkaz**.
 
-Od verze 6.0.1 spustí Ctrl+F10 během ladění program po řádek s kurzorem. Od verze 6.0.1 také dokumenty ve vlastních oknech a skupiny karet zůstávají na svém místě, když ladění začne nebo skončí, a klávesnice se vrátí do dokumentu.
+Od verze 6.0.1 spustí Ctrl+F10 (v macOS Cmd+F10) během ladění program po řádek s kurzorem. Od verze 6.0.1 také dokumenty ve vlastních oknech a skupiny karet zůstávají na svém místě, když ladění začne nebo skončí, a klávesnice se vrátí do dokumentu.
 
 ## Zarážky, které umí víc {#breakpoints-that-do-more}
 
@@ -198,7 +198,7 @@ V systémech macOS a Linux běží v panelu **Terminál** také konzolový progr
 
 **Změna hodnoty.** V okně **Lokální proměnné** můžete lokální proměnné přiřadit novou hodnotu. Můžete tam měnit i členy a prvky polí rozbalené hodnoty. Změna v oknech **Sledování** a **Rychlé kukátko** a v popisku vyzkoušena nebyla.
 
-**Hledání hodnoty.** Okna **Lokální proměnné**, **Automatické** a **Sledování** mají panel hledání, který hledá název, hodnotu nebo typ, i uvnitř rozbalených hodnot. Je skrytý, dokud ho nepotřebujete: stiskněte v panelu Ctrl+F nebo klikněte pravým tlačítkem vedle řádků a vyberte **Najít**. Klávesa Esc ho zavře a znovu zobrazí všechny hodnoty. Příkaz **Zobrazovat hodnoty šestnáctkově** v místní nabídce hodnoty změní způsob zobrazení všech čísel.
+**Hledání hodnoty.** Okna **Lokální proměnné**, **Automatické** a **Sledování** mají panel hledání, který hledá název, hodnotu nebo typ, i uvnitř rozbalených hodnot. Je skrytý, dokud ho nepotřebujete: stiskněte v panelu Ctrl+F (v macOS Cmd+F) nebo klikněte pravým tlačítkem vedle řádků a vyberte **Najít**. Klávesa Esc ho zavře a znovu zobrazí všechny hodnoty. Příkaz **Zobrazovat hodnoty šestnáctkově** v místní nabídce hodnoty změní způsob zobrazení všech čísel.
 
 **Kolekce.** Vizualizér seznamu nebo pole zobrazuje jeden řádek pro každou položku a jeden sloupec pro každý její člen. Řádky můžete filtrovat, řadit a exportovat do souboru CSV. Vyzkoušeno to nebylo.
 

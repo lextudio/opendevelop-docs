@@ -7437,16 +7437,16 @@
         <target>| Chcete-li | Příkaz | Zkratka |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="b62e5dbeb298">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="dc4eb6f5c60d">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
-        <target>| Zkompilovat, co se změnilo | **Sestavení &gt; Sestavit řešení** | Ctrl+Shift+B |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B (Cmd+Shift+B on macOS) |</source>
+        <target>| Zkompilovat, co se změnilo | **Sestavení &gt; Sestavit řešení** | Ctrl+Shift+B (v macOS Cmd+Shift+B) |</target>
       </segment>
     </unit>
-    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="daea3446821e">
+    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="13c3f976aa32">
       <segment state="translated">
-        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 |</source>
-        <target>| Zkompilovat všechno znovu | **Sestavení &gt; Znovu sestavit řešení** | Alt+F8 |</target>
+        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 (Option+F8 on macOS) |</source>
+        <target>| Zkompilovat všechno znovu | **Sestavení &gt; Znovu sestavit řešení** | Alt+F8 (v macOS Option+F8) |</target>
       </segment>
     </unit>
     <unit id="u-ea0f90443de4" name="build-commands/b5b2bb1ea764" its:tool="Claude Sonnet 5.6" lx:written="9b78a756f21c">
@@ -7467,10 +7467,10 @@
         <target>**Přerušit sestavení** ukončí `dotnet build` a všechno, co spustil. Tento příkaz jsem pro tuto stránku nezkoušel.</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="07623baee11d">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="09c02f55f967">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
-        <target>Když je vybraný projekt, má nabídka **Sestavení** i příkazy jen pro tento projekt: Ctrl+B ho sestaví a Alt+F9 ho znovu sestaví.</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B (Cmd+B on macOS) builds it and Alt+F9 (Option+F9 on macOS) rebuilds it.</source>
+        <target>Když je vybraný projekt, má nabídka **Sestavení** i příkazy jen pro tento projekt: Ctrl+B (v macOS Cmd+B) ho sestaví a Alt+F9 (v macOS Option+F9) ho znovu sestaví.</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="977cb2aa5bfc">
@@ -8541,10 +8541,10 @@
         <target>Když je program zastavený, najdete v místní nabídce editoru také příkazy **Spustit po kurzor** a **Nastavit aktuální příkaz**.</target>
       </segment>
     </unit>
-    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="f4757fcb7142">
+    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="a5e52d4bc6ce">
       <segment state="translated">
-        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
-        <target>Od verze <mrk id="m1" translate="no">6.0.1</mrk> spustí Ctrl+F10 během ladění program po řádek s kurzorem. Od verze <mrk id="m2" translate="no">6.0.1</mrk> také dokumenty ve vlastních oknech a skupiny karet zůstávají na svém místě, když ladění začne nebo skončí, a klávesnice se vrátí do dokumentu.</target>
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 (Cmd+F10 on macOS) runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
+        <target>Od verze <mrk id="m1" translate="no">6.0.1</mrk> spustí Ctrl+F10 (v macOS Cmd+F10) během ladění program po řádek s kurzorem. Od verze <mrk id="m2" translate="no">6.0.1</mrk> také dokumenty ve vlastních oknech a skupiny karet zůstávají na svém místě, když ladění začne nebo skončí, a klávesnice se vrátí do dokumentu.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="52928be13d72">
@@ -9027,10 +9027,10 @@
         <target>**Změna hodnoty.** V okně **Lokální proměnné** můžete lokální proměnné přiřadit novou hodnotu. Můžete tam měnit i členy a prvky polí rozbalené hodnoty. Změna v oknech **Sledování** a **Rychlé kukátko** a v popisku vyzkoušena nebyla.</target>
       </segment>
     </unit>
-    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="dc525f0ab485">
+    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Sonnet 5.6" lx:written="5ead39b670f5">
       <segment state="translated">
-        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
-        <target>**Hledání hodnoty.** Okna **Lokální proměnné**, **Automatické** a **Sledování** mají panel hledání, který hledá název, hodnotu nebo typ, i uvnitř rozbalených hodnot. Je skrytý, dokud ho nepotřebujete: stiskněte v panelu Ctrl+F nebo klikněte pravým tlačítkem vedle řádků a vyberte **Najít**. Klávesa Esc ho zavře a znovu zobrazí všechny hodnoty. Příkaz **Zobrazovat hodnoty šestnáctkově** v místní nabídce hodnoty změní způsob zobrazení všech čísel.</target>
+        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F (Cmd+F on macOS) in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
+        <target>**Hledání hodnoty.** Okna **Lokální proměnné**, **Automatické** a **Sledování** mají panel hledání, který hledá název, hodnotu nebo typ, i uvnitř rozbalených hodnot. Je skrytý, dokud ho nepotřebujete: stiskněte v panelu Ctrl+F (v macOS Cmd+F) nebo klikněte pravým tlačítkem vedle řádků a vyberte **Najít**. Klávesa Esc ho zavře a znovu zobrazí všechny hodnoty. Příkaz **Zobrazovat hodnoty šestnáctkově** v místní nabídce hodnoty změní způsob zobrazení všech čísel.</target>
       </segment>
     </unit>
     <unit id="u-f1549e0cc081" name="more-debugger-windows/b1e7c1b9ec39" its:tool="Claude Opus 5.6" lx:written="721f51ab14e2">
@@ -11589,10 +11589,10 @@
         <target>Sestavení a spuštění</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="f981dddb82f1">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="608e320cbbec">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Vyberte **Sestavení &gt; Sestavit řešení** nebo stiskněte Ctrl+Shift+B. Panel **Výstup** ukazuje, co se při sestavování děje. Chyby nalezené v kódu uvádí panel **Seznam chyb**; dvojitým kliknutím na chybu na ni přejdete.</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B (Cmd+Shift+B on macOS). The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>Vyberte **Sestavení &gt; Sestavit řešení** nebo stiskněte Ctrl+Shift+B (v macOS Cmd+Shift+B). Panel **Výstup** ukazuje, co se při sestavování děje. Chyby nalezené v kódu uvádí panel **Seznam chyb**; dvojitým kliknutím na chybu na ni přejdete.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="51ab416cd1cc">

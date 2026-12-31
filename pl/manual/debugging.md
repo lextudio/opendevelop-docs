@@ -46,7 +46,7 @@ Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Naucz się C#](walkt
 
 Gdy program jest zatrzymany, menu kontekstowe edytora zawiera także polecenia **Uruchom do kursora** i **Ustaw bieżącą instrukcję**.
 
-Od wersji 6.0.1 klawisze Ctrl+F10 podczas debugowania uruchamiają program do wiersza z kursorem. Również od wersji 6.0.1 dokumenty we własnych oknach i grupy kart pozostają na swoich miejscach, gdy debugowanie się rozpoczyna lub kończy, a fokus klawiatury wraca do dokumentu.
+Od wersji 6.0.1 klawisze Ctrl+F10 (Cmd+F10 w systemie macOS) podczas debugowania uruchamiają program do wiersza z kursorem. Również od wersji 6.0.1 dokumenty we własnych oknach i grupy kart pozostają na swoich miejscach, gdy debugowanie się rozpoczyna lub kończy, a fokus klawiatury wraca do dokumentu.
 
 ## Punkty przerwania o większych możliwościach {#breakpoints-that-do-more}
 
@@ -198,7 +198,7 @@ W systemach macOS i Linux program konsolowy uruchomiony bez debugera (Ctrl+F5, w
 
 **Zmiana wartości.** W oknie **Zmienne lokalne** nadaj zmiennej lokalnej nową wartość. Możesz tam także zmieniać składowe i elementy tablicy w rozwiniętej wartości. Zmieniania ich w oknach **Śledzenie** i **Szybki podgląd** oraz w etykietce narzędzia nie wypróbowano.
 
-**Wyszukiwanie wartości.** Okna **Zmienne lokalne**, **Automatyczne** i **Śledzenie** mają pasek wyszukiwania, który szuka nazwy, wartości lub typu, także wewnątrz rozwiniętych wartości. Jest ukryty, dopóki go nie potrzebujesz: naciśnij Ctrl+F w panelu albo kliknij prawym przyciskiem myszy obok wierszy i wybierz polecenie **Znajdź**. Klawisz Escape zamyka pasek i znów pokazuje wszystkie wartości. Polecenie **Pokaż wartości szesnastkowo** w menu kontekstowym wartości zmienia sposób wyświetlania wszystkich liczb.
+**Wyszukiwanie wartości.** Okna **Zmienne lokalne**, **Automatyczne** i **Śledzenie** mają pasek wyszukiwania, który szuka nazwy, wartości lub typu, także wewnątrz rozwiniętych wartości. Jest ukryty, dopóki go nie potrzebujesz: naciśnij Ctrl+F (Cmd+F w systemie macOS) w panelu albo kliknij prawym przyciskiem myszy obok wierszy i wybierz polecenie **Znajdź**. Klawisz Escape zamyka pasek i znów pokazuje wszystkie wartości. Polecenie **Pokaż wartości szesnastkowo** w menu kontekstowym wartości zmienia sposób wyświetlania wszystkich liczb.
 
 **Kolekcje.** Wizualizator listy lub tablicy pokazuje jeden wiersz dla każdego elementu i jedną kolumnę dla każdej jego składowej. Wiersze możesz filtrować, sortować i eksportować do pliku CSV. Nie wypróbowano tego.
 

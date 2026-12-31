@@ -7437,16 +7437,16 @@
         <target>| Mitä haluat tehdä | Komento | Pikanäppäin |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="77b0c3a917f2">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="1e253b5447e4">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
-        <target>| Käännä muuttunut | **Koosta &gt; Koosta ratkaisu** | Ctrl+Vaihto+B |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B (Cmd+Shift+B on macOS) |</source>
+        <target>| Käännä muuttunut | **Koosta &gt; Koosta ratkaisu** | Ctrl+Vaihto+B (macOS:ssä Cmd+Vaihto+B) |</target>
       </segment>
     </unit>
-    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="dae8b2b9b4e6">
+    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="22d14bc9ee0b">
       <segment state="translated">
-        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 |</source>
-        <target>| Käännä kaikki uudelleen | **Koosta &gt; Koosta ratkaisu uudelleen** | Alt+F8 |</target>
+        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 (Option+F8 on macOS) |</source>
+        <target>| Käännä kaikki uudelleen | **Koosta &gt; Koosta ratkaisu uudelleen** | Alt+F8 (macOS:ssä Option+F8) |</target>
       </segment>
     </unit>
     <unit id="u-ea0f90443de4" name="build-commands/b5b2bb1ea764" its:tool="Claude Sonnet 5.6" lx:written="46b22b6b01ad">
@@ -7467,10 +7467,10 @@
         <target>**Keskeytä koonti** lopettaa `dotnet build` -komennon ja kaiken, mitä se käynnisti. En ole kokeillut komentoa tätä sivua varten.</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="2897033e949b">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="4916883e3140">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
-        <target>Kun projekti on valittuna, **Koosta**-valikossa on myös vain kyseistä projektia koskevat komennot: Ctrl+B koostaa sen ja Alt+F9 koostaa sen uudelleen.</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B (Cmd+B on macOS) builds it and Alt+F9 (Option+F9 on macOS) rebuilds it.</source>
+        <target>Kun projekti on valittuna, **Koosta**-valikossa on myös vain kyseistä projektia koskevat komennot: Ctrl+B (macOS:ssä Cmd+B) koostaa sen ja Alt+F9 (macOS:ssä Option+F9) koostaa sen uudelleen.</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="2881dbf8ddd2">
@@ -8541,10 +8541,10 @@
         <target>Kun ohjelma on pysähtynyt, editorin pikavalikossa ovat myös komennot **Suorita kohdistimeen asti** ja **Aseta nykyinen lause**.</target>
       </segment>
     </unit>
-    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="a2ea4bad24db">
+    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="11729343d9e9">
       <segment state="translated">
-        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
-        <target>Versiosta <mrk id="m1" translate="no">6.0.1</mrk> alkaen Ctrl+F10 suorittaa ohjelman kohdistimen riville virheenkorjauksen aikana. Versiosta <mrk id="m2" translate="no">6.0.1</mrk> alkaen myös omissa ikkunoissaan olevat asiakirjat ja välilehtiryhmät pysyvät paikoillaan, kun virheenkorjaus alkaa tai päättyy, ja näppäimistö palaa asiakirjaan.</target>
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 (Cmd+F10 on macOS) runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
+        <target>Versiosta <mrk id="m1" translate="no">6.0.1</mrk> alkaen Ctrl+F10 (macOS:ssä Cmd+F10) suorittaa ohjelman kohdistimen riville virheenkorjauksen aikana. Versiosta <mrk id="m2" translate="no">6.0.1</mrk> alkaen myös omissa ikkunoissaan olevat asiakirjat ja välilehtiryhmät pysyvät paikoillaan, kun virheenkorjaus alkaa tai päättyy, ja näppäimistö palaa asiakirjaan.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="24774dde4c25">
@@ -9027,10 +9027,10 @@
         <target>**Muuta arvoa.** Anna paikalliselle muuttujalle uusi arvo **Paikalliset muuttujat** -ikkunassa. Voit muuttaa siellä myös laajennetun arvon jäseniä ja taulukon alkioita. Niiden muuttamista **Tarkkailu**-ikkunassa, **Pikatarkkailu**-ikkunassa ja työkaluvihjeessä ei ole kokeiltu.</target>
       </segment>
     </unit>
-    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="60326790030b">
+    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Sonnet 5.6" lx:written="4949d807e361">
       <segment state="translated">
-        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
-        <target>**Etsi arvo.** Ikkunoissa **Paikalliset muuttujat**, **Automaattiset** ja **Tarkkailu** on hakupalkki, joka etsii nimeä, arvoa tai tyyppiä myös laajennettujen arvojen sisältä. Se on piilossa, kunnes tarvitset sitä: paina paneelissa Ctrl+F, tai napsauta rivien vierestä hiiren kakkospainikkeella ja valitse **Etsi**. Esc sulkee hakupalkin ja näyttää taas kaikki arvot. Arvon pikavalikon **Näytä arvot heksadesimaalina** muuttaa kaikkien lukujen esitystavan.</target>
+        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F (Cmd+F on macOS) in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
+        <target>**Etsi arvo.** Ikkunoissa **Paikalliset muuttujat**, **Automaattiset** ja **Tarkkailu** on hakupalkki, joka etsii nimeä, arvoa tai tyyppiä myös laajennettujen arvojen sisältä. Se on piilossa, kunnes tarvitset sitä: paina paneelissa Ctrl+F (macOS:ssä Cmd+F), tai napsauta rivien vierestä hiiren kakkospainikkeella ja valitse **Etsi**. Esc sulkee hakupalkin ja näyttää taas kaikki arvot. Arvon pikavalikon **Näytä arvot heksadesimaalina** muuttaa kaikkien lukujen esitystavan.</target>
       </segment>
     </unit>
     <unit id="u-f1549e0cc081" name="more-debugger-windows/b1e7c1b9ec39" its:tool="Claude Opus 5.6" lx:written="3b6468e31c59">
@@ -11589,10 +11589,10 @@
         <target>Koosta ja suorita</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="85184a065428">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="cf0798151af5">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Valitse **Koosta &gt; Koosta ratkaisu** tai paina Ctrl+Vaihto+B. **Tuloste**-paneeli näyttää, mitä koonti tekee. Jos koonti löytää koodista virheitä, **Virheluettelo**-paneeli luettelee ne; siirry virheeseen kaksoisnapsauttamalla sitä.</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B (Cmd+Shift+B on macOS). The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>Valitse **Koosta &gt; Koosta ratkaisu** tai paina Ctrl+Vaihto+B (macOS:ssä Cmd+Vaihto+B). **Tuloste**-paneeli näyttää, mitä koonti tekee. Jos koonti löytää koodista virheitä, **Virheluettelo**-paneeli luettelee ne; siirry virheeseen kaksoisnapsauttamalla sitä.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="2c8ba8c50409">
