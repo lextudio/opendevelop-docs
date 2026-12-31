@@ -46,7 +46,7 @@ Para seguir os passos no IDE, utilize um guia passo a passo: [Aprender C#](walkt
 
 Enquanto o programa está parado, o menu de contexto do editor também tem **Executar até ao cursor** e **Definir a próxima instrução**.
 
-A partir da versão 6.0.1, Ctrl+F10 executa até à linha do cursor durante a depuração. Também a partir da 6.0.1, os documentos em janelas próprias e os grupos de separadores permanecem onde estão quando a depuração começa ou termina, e o teclado volta para o documento.
+A partir da versão 6.0.1, Ctrl+F10 (Cmd+F10 no macOS) executa até à linha do cursor durante a depuração. Também a partir da 6.0.1, os documentos em janelas próprias e os grupos de separadores permanecem onde estão quando a depuração começa ou termina, e o teclado volta para o documento.
 
 ## Pontos de interrupção que fazem mais {#breakpoints-that-do-more}
 
@@ -198,7 +198,7 @@ No macOS e no Linux, um programa de consola que inicia sem o depurador (Ctrl+F5,
 
 **Alterar um valor.** Na janela **Variáveis locais**, dê um novo valor a uma variável local. Aí também pode alterar os membros e os elementos de matriz de um valor expandido. Não foi experimentado alterá-los em **Inspeção**, em **Inspeção rápida** e na descrição.
 
-**Procurar um valor.** **Variáveis locais**, **Automáticas** e **Inspeção** têm uma barra de pesquisa que procura um nome, um valor ou um tipo, também dentro de valores expandidos. Está oculta até a querer: prima Ctrl+F no painel, ou clique com o botão direito ao lado das linhas e escolha **Localizar** no menu. Escape fecha-a e volta a mostrar todos os valores. **Mostrar valores em hexadecimal**, no menu de contexto de um valor, altera a forma como todos os números são mostrados.
+**Procurar um valor.** **Variáveis locais**, **Automáticas** e **Inspeção** têm uma barra de pesquisa que procura um nome, um valor ou um tipo, também dentro de valores expandidos. Está oculta até a querer: prima Ctrl+F (Cmd+F no macOS) no painel, ou clique com o botão direito ao lado das linhas e escolha **Localizar** no menu. Escape fecha-a e volta a mostrar todos os valores. **Mostrar valores em hexadecimal**, no menu de contexto de um valor, altera a forma como todos os números são mostrados.
 
 **Coleções.** O visualizador de uma lista ou matriz mostra uma linha para cada item e uma coluna para cada um dos seus membros. Pode filtrar e ordenar as linhas e exportá-las para um ficheiro CSV. Não experimentei isto.
 

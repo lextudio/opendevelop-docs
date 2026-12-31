@@ -46,7 +46,7 @@ Per seguire i passaggi nell’IDE, usa una guida passo passo: [Impara C#](walkth
 
 Mentre il programma è fermo, il menu di scelta rapida dell'editor contiene anche **Esegui fino al cursore** e **Imposta istruzione corrente**.
 
-Dalla versione 6.0.1, Ctrl+F10 esegue fino alla riga del cursore durante il debug. Inoltre, dalla 6.0.1, i documenti in finestre proprie e i gruppi di schede restano dove sono quando il debug inizia o termina, e la tastiera torna al documento.
+Dalla versione 6.0.1, Ctrl+F10 (Cmd+F10 su macOS) esegue fino alla riga del cursore durante il debug. Inoltre, dalla 6.0.1, i documenti in finestre proprie e i gruppi di schede restano dove sono quando il debug inizia o termina, e la tastiera torna al documento.
 
 ## Punti di interruzione con altre funzioni {#breakpoints-that-do-more}
 
@@ -198,7 +198,7 @@ In macOS e Linux anche un programma console avviato senza il debugger (Ctrl+F5, 
 
 **Modificare un valore.** Nella finestra **Variabili locali**, assegna un nuovo valore a una variabile locale. Lì puoi anche modificare i membri e gli elementi di matrice di un valore espanso. La modifica in **Espressioni di controllo**, in **Controllo immediato** e nella descrizione comando non è stata provata.
 
-**Trovare un valore.** **Variabili locali**, **Auto** e **Espressioni di controllo** hanno una barra di ricerca che cerca un nome, un valore o un tipo, anche all'interno dei valori espansi. Resta nascosta finché non ti serve: premi Ctrl+F nel riquadro, oppure fai clic con il pulsante destro accanto alle righe e scegli **Trova** nel menu. Esc la chiude e mostra di nuovo tutti i valori. **Mostra valori in esadecimale**, nel menu di scelta rapida di un valore, cambia la visualizzazione di tutti i numeri.
+**Trovare un valore.** **Variabili locali**, **Auto** e **Espressioni di controllo** hanno una barra di ricerca che cerca un nome, un valore o un tipo, anche all'interno dei valori espansi. Resta nascosta finché non ti serve: premi Ctrl+F (Cmd+F su macOS) nel riquadro, oppure fai clic con il pulsante destro accanto alle righe e scegli **Trova** nel menu. Esc la chiude e mostra di nuovo tutti i valori. **Mostra valori in esadecimale**, nel menu di scelta rapida di un valore, cambia la visualizzazione di tutti i numeri.
 
 **Raccolte.** Il visualizzatore di un elenco o di una matrice mostra una riga per ogni elemento e una colonna per ciascuno dei suoi membri. Puoi filtrare e ordinare le righe ed esportarle in un file CSV. Non l'ho provato.
 

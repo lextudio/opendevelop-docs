@@ -27,7 +27,7 @@ Un modello può avere opzioni proprie, come il framework di destinazione. Si tro
 
 ## Compilare ed eseguire {#build-and-run}
 
-1. Scegli **Compila > Compila soluzione**, oppure premi Ctrl+Maiusc+B. Il riquadro **Output** mostra che cosa fa la compilazione. Se trova errori nel codice, il riquadro **Elenco errori** li elenca; fai doppio clic su un errore per raggiungerlo.
+1. Scegli **Compila > Compila soluzione**, oppure premi Ctrl+Maiusc+B (Cmd+Maiusc+B su macOS). Il riquadro **Output** mostra che cosa fa la compilazione. Se trova errori nel codice, il riquadro **Elenco errori** li elenca; fai doppio clic su un errore per raggiungerlo.
 2. Scegli **Debug > Esegui senza debugger**, oppure premi Ctrl+F5 (Alt+F5 su macOS). Il programma si avvia.
 3. Premi F5 per eseguirlo invece nel debugger. [Debug](debugging.md) mostra che cosa puoi fare lì.
 

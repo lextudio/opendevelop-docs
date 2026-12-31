@@ -46,7 +46,7 @@ Para seguir los pasos en el IDE, use una guía paso a paso: [Aprender C#](walkth
 
 Mientras el programa está detenido, el menú contextual del editor también tiene **Ejecutar hasta el cursor** y **Establecer la instrucción actual**.
 
-A partir de la versión 6.0.1, Ctrl+F10 ejecuta hasta la línea del cursor mientras se depura. También a partir de la 6.0.1, los documentos en ventanas propias y los grupos de pestañas permanecen donde están cuando la depuración empieza o termina, y el teclado vuelve al documento.
+A partir de la versión 6.0.1, Ctrl+F10 (Cmd+F10 en macOS) ejecuta hasta la línea del cursor mientras se depura. También a partir de la 6.0.1, los documentos en ventanas propias y los grupos de pestañas permanecen donde están cuando la depuración empieza o termina, y el teclado vuelve al documento.
 
 ## Puntos de interrupción que hacen más {#breakpoints-that-do-more}
 
@@ -198,7 +198,7 @@ En macOS y Linux, un programa de consola que inicia sin el depurador (Ctrl+F5, e
 
 **Cambiar un valor.** En la ventana **Variables locales**, dé un nuevo valor a una variable local. Ahí también puede cambiar los miembros y los elementos de matriz de un valor expandido. No se probó cambiarlos en **Inspección**, en **Inspección rápida** ni en la información sobre herramientas.
 
-**Buscar un valor.** **Variables locales**, **Automático** e **Inspección** tienen una barra de búsqueda que busca un nombre, un valor o un tipo, también dentro de los valores expandidos. Está oculta hasta que la necesite: presione Ctrl+F en el panel, o haga clic derecho junto a las filas y elija **Buscar** en el menú. Esc la cierra y vuelve a mostrar todos los valores. **Mostrar valores en hexadecimal**, en el menú contextual de un valor, cambia cómo se muestran todos los números.
+**Buscar un valor.** **Variables locales**, **Automático** e **Inspección** tienen una barra de búsqueda que busca un nombre, un valor o un tipo, también dentro de los valores expandidos. Está oculta hasta que la necesite: presione Ctrl+F (Cmd+F en macOS) en el panel, o haga clic derecho junto a las filas y elija **Buscar** en el menú. Esc la cierra y vuelve a mostrar todos los valores. **Mostrar valores en hexadecimal**, en el menú contextual de un valor, cambia cómo se muestran todos los números.
 
 **Colecciones.** El visualizador de una lista o una matriz muestra una fila por cada elemento y una columna por cada uno de sus miembros. Puede filtrar y ordenar las filas y exportarlas a un archivo CSV. No lo probé.
 

@@ -27,7 +27,7 @@ Una plantilla puede tener opciones propias, como la plataforma de destino. Está
 
 ## Compilar y ejecutar {#build-and-run}
 
-1. Elija **Compilar > Compilar solución** o presione Ctrl+Shift+B. El panel **Salida** muestra lo que hace la compilación. Si encuentra errores en el código, el panel **Lista de errores** los enumera; haga doble clic en uno para ir a él.
+1. Elija **Compilar > Compilar solución** o presione Ctrl+Shift+B (Cmd+Shift+B en macOS). El panel **Salida** muestra lo que hace la compilación. Si encuentra errores en el código, el panel **Lista de errores** los enumera; haga doble clic en uno para ir a él.
 2. Elija **Depurar > Ejecutar sin depurador** o presione Ctrl+F5 (Alt+F5 en macOS). El programa se inicia.
 3. Para ejecutarlo en el depurador, presione F5 en su lugar. [Depuración](debugging.md) muestra lo que puede hacer ahí.
 

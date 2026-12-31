@@ -27,7 +27,7 @@ Um modelo pode ter opções próprias, como a framework de destino. Estão no se
 
 ## Compilar e executar {#build-and-run}
 
-1. Escolha **Compilar > Compilar solução**, ou prima Ctrl+Shift+B. O painel **Saída** mostra o que a compilação faz. Se esta encontrar erros no código, o painel **Lista de erros** apresenta-os; faça duplo clique num para ir para ele.
+1. Escolha **Compilar > Compilar solução**, ou prima Ctrl+Shift+B (Cmd+Shift+B no macOS). O painel **Saída** mostra o que a compilação faz. Se esta encontrar erros no código, o painel **Lista de erros** apresenta-os; faça duplo clique num para ir para ele.
 2. Escolha **Depurar > Executar sem depurador**, ou prima Ctrl+F5 (Alt+F5 no macOS). O programa arranca.
 3. Prima F5 para o executar antes no depurador. [Depuração](debugging.md) mostra o que pode fazer aí.
 

@@ -7463,16 +7463,16 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>| Чтобы сделать это | Команда | Сочетание клавиш |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="d0b589a59aad">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="babcb89b2739">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
-        <target>| Скомпилировать изменённое | **Сборка &gt; Собрать решение** | Ctrl+Shift+B |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B (Cmd+Shift+B on macOS) |</source>
+        <target>| Скомпилировать изменённое | **Сборка &gt; Собрать решение** | Ctrl+Shift+B (Cmd+Shift+B в macOS) |</target>
       </segment>
     </unit>
-    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="ab4df36a7d63">
+    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="9ac464941a74">
       <segment state="translated">
-        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 |</source>
-        <target>| Скомпилировать всё заново | **Сборка &gt; Перестроить решение** | Alt+F8 |</target>
+        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 (Option+F8 on macOS) |</source>
+        <target>| Скомпилировать всё заново | **Сборка &gt; Перестроить решение** | Alt+F8 (Option+F8 в macOS) |</target>
       </segment>
     </unit>
     <unit id="u-ea0f90443de4" name="build-commands/b5b2bb1ea764" its:tool="Claude Sonnet 5.6" lx:written="12d2d9e6086c">
@@ -7493,10 +7493,10 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>**Прерывание процесса сборки** завершает `dotnet build` и всё, что он запустил. Команда при подготовке этой страницы не проверялась.</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="8b14f09d5e7d">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="33fc9c412d3d">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
-        <target>Когда выбран проект, в меню **Сборка** есть и команды только для этого проекта: Ctrl+B собирает его, а Alt+F9 перестраивает.</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B (Cmd+B on macOS) builds it and Alt+F9 (Option+F9 on macOS) rebuilds it.</source>
+        <target>Когда выбран проект, в меню **Сборка** есть и команды только для этого проекта: Ctrl+B (Cmd+B в macOS) собирает его, а Alt+F9 (Option+F9 в macOS) перестраивает.</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="2c61917e81bd">
@@ -8568,10 +8568,10 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>Пока программа остановлена, в контекстном меню редактора есть также команды **Запуск до курсора** и **Установить текущий оператор**.</target>
       </segment>
     </unit>
-    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="28404d32163e">
+    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="a23c3cb312e7">
       <segment state="translated">
-        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
-        <target>Начиная с версии <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 во время отладки выполняет программу до строки с курсором. Также начиная с <mrk id="m2" translate="no">6.0.1</mrk> документы в отдельных окнах и группы вкладок остаются на своих местах, когда отладка начинается или заканчивается, а ввод с клавиатуры возвращается в документ.</target>
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 (Cmd+F10 on macOS) runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
+        <target>Начиная с версии <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 (Cmd+F10 в macOS) во время отладки выполняет программу до строки с курсором. Также начиная с <mrk id="m2" translate="no">6.0.1</mrk> документы в отдельных окнах и группы вкладок остаются на своих местах, когда отладка начинается или заканчивается, а ввод с клавиатуры возвращается в документ.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude" lx:written="9a8ff870baa5">
@@ -9096,11 +9096,11 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
 массива в развёрнутом значении. Изменение в окнах **Наблюдение** и **Быстрая проверка** и во всплывающей подсказке не проверено.</target>
       </segment>
     </unit>
-    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude" lx:written="19e2b044e2d8">
+    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Sonnet 5.6" lx:written="1d67bf56afc8">
       <segment state="translated">
-        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
+        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F (Cmd+F on macOS) in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
         <target>**Поиск значения.** В окнах **Локальные переменные**, **Видимые** и **Наблюдение** есть строка поиска, которая ищет имя, значение или тип, в том числе внутри развёрнутых значений.
-Она скрыта, пока не понадобится: нажмите Ctrl+F на панели или щёлкните правой кнопкой мыши рядом со строками и выберите в меню **Найти**. Клавиша ESC закрывает её и снова показывает все значения.
+Она скрыта, пока не понадобится: нажмите Ctrl+F (Cmd+F в macOS) на панели или щёлкните правой кнопкой мыши рядом со строками и выберите в меню **Найти**. Клавиша ESC закрывает её и снова показывает все значения.
 Команда **Показать значения в шестнадцатеричном виде** в контекстном меню значения меняет вид всех чисел.</target>
       </segment>
     </unit>
@@ -11682,10 +11682,10 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>Сборка и запуск</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="c5927a29c052">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="474b1588992c">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Выберите **Сборка &gt; Собрать решение** или нажмите Ctrl+Shift+B. На панели **Вывод** видно, что делает сборка. Если она найдёт ошибки в коде, они появятся на панели **Список ошибок**; дважды щёлкните ошибку, чтобы перейти к ней.</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B (Cmd+Shift+B on macOS). The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>Выберите **Сборка &gt; Собрать решение** или нажмите Ctrl+Shift+B (Cmd+Shift+B в macOS). На панели **Вывод** видно, что делает сборка. Если она найдёт ошибки в коде, они появятся на панели **Список ошибок**; дважды щёлкните ошибку, чтобы перейти к ней.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="f82932c91716">
