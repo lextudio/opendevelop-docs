@@ -30,7 +30,7 @@ Przycisk w środowisku IDE: **Rozpocznij debugowanie**
 
 ## 4. Debuguj żądanie {#breakpoint}
 
-Pozostaw program uruchomiony. Kliknij new w swoim wierszu i naciśnij F7, aby ustawić tam punkt przerwania. Ponownie wczytaj adres w przeglądarce: program zatrzyma się, a panel „Zmienne lokalne” pokaże imię. F5 wysyła odpowiedź.
+Pozostaw program uruchomiony. Kliknij new w swoim wierszu i naciśnij F9, aby ustawić tam punkt przerwania. Ponownie wczytaj adres w przeglądarce: program zatrzyma się, a panel „Zmienne lokalne” pokaże imię. F5 wysyła odpowiedź.
 
 ## 5. Opisz interfejs API innym {#openapi}
 

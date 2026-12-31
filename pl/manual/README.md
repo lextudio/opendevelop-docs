@@ -99,4 +99,6 @@ Pytania, pomysły i zgłoszenia błędów są mile widziane jako [zgłoszenia w 
 
 **Buduj > Buduj rozwiązanie** oznacza: otwórz menu **Buduj** i wybierz polecenie **Buduj rozwiązanie**. **Narzędzia > Opcje** otwiera okno opcji; następne nazwy to kategoria i strona w tym oknie.
 
-Skróty są podane dla systemów Windows i Linux. W systemie macOS zamiast Ctrl działa klawisz Command, więc Ctrl+S to także Command+S. Niektóre skróty macOS zachowuje dla siebie. Każdy skrót możesz zmienić na stronie **Narzędzia > Opcje > Ogólne > Klawiatura**.
+Skróty są podane dla systemów Windows i Linux. W systemie macOS zamiast Ctrl działa klawisz Command, więc Ctrl+S to także Command+S. Niektóre skróty macOS zachowuje dla siebie, dlatego kilka poleceń ma tam inny klawisz: **Uruchom bez debugera** to Alt+F5. Każdy skrót możesz zmienić na stronie **Narzędzia > Opcje > Ogólne > Klawiatura**.
+
+Od wersji 6.0.1 obowiązują klawisze programu Visual Studio, chyba że wybierzesz inny [schemat klawiszy](shortcuts.md).

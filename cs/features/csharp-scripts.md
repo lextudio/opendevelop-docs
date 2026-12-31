@@ -25,7 +25,7 @@ Otevřete složku souboru a potom soubor.
 | Chcete-li | Stiskněte |
 |---|---|
 | Ladit soubor se zarážkami a proměnnými | F5 |
-| Spustit ho v panelu **Terminál** | Ctrl+F5 |
+| Spustit ho v panelu **Terminál** | Ctrl+F5 (v macOS Alt+F5) |
 
 Soubor potřebuje příkazy nejvyšší úrovně nebo statickou metodu `Main` a ve své složce ani v nadřazené složce nesmí být projekt C#. Spouští se stejně, jako `dotnet run` spouští soubor, takže potřebujete sadu .NET SDK 10 nebo novější.
 

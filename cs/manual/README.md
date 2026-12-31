@@ -99,4 +99,6 @@ Otázky, nápady i hlášení chyb jsou vítány jako [problémy (issues) na Git
 
 **Sestavení > Sestavit řešení** znamená: otevřete nabídku **Sestavení** a zvolte **Sestavit řešení**. **Nástroje > Možnosti** otevře okno možností; názvy, které následují, označují kategorii a stránku v tomto okně.
 
-Klávesové zkratky jsou uvedeny pro Windows a Linux. V macOS funguje místo klávesy Ctrl klávesa Command, takže Ctrl+S je také Command+S. Některé zkratky si macOS vyhrazuje pro sebe. Kteroukoli zkratku můžete změnit v části **Nástroje > Možnosti > Obecné > Klávesnice**.
+Klávesové zkratky jsou uvedeny pro Windows a Linux. V macOS funguje místo klávesy Ctrl klávesa Command, takže Ctrl+S je také Command+S. Některé zkratky si macOS vyhrazuje pro sebe, proto má několik příkazů jinou klávesu: **Spustit bez ladění** je Alt+F5. Kteroukoli zkratku můžete změnit v části **Nástroje > Možnosti > Obecné > Klávesnice**.
+
+Od verze 6.0.1 platí klávesy z Visual Studia, pokud nezvolíte jiné [schéma kláves](shortcuts.md).

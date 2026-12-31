@@ -50,15 +50,15 @@ Kun OpenDevelop voi korjata tai parantaa kohdistimen kohdalla olevaa koodia, se 
 | Siirry | Komento | Pikanäppäin |
 |---|---|---|
 | Riville, tyyppiin tai tiedostoon | **Haku > Siirry** | Ctrl+G |
-| Symbolin määritelmään | **Haku > Siirry määritelmään** | Ctrl+Enter tai Ctrl+napsautus |
+| Symbolin määritelmään | **Haku > Siirry määritelmään** | F12 tai Ctrl+napsautus |
 | Rajapinnan jäsenen toteutukseen | **Haku > Siirry toteutukseen** | Ctrl+F12 |
 | Muuttujan tai jäsenen tyyppiin | **Haku > Siirry tyypin määritelmään** | |
-| Kaikkiin symbolin käyttökohtiin | **Haku > Etsi viittaukset** | F12 |
+| Kaikkiin symbolin käyttökohtiin | **Haku > Etsi viittaukset** | Vaihto+F12 |
 | Paikkoihin, jotka kutsuvat metodia | **Haku > Etsi kutsujat** | |
 | Metodeihin, joita metodi kutsuu | **Haku > Etsi kutsutut funktiot** | |
 | Johdettuihin tyyppeihin ja korvauksiin | **Haku > Etsi johdetut symbolit** | F6 |
-| Kantatyyppeihin ja -jäseniin | **Haku > Etsi kantasymbolit** | Vaihto+F6 |
-| Vastaavaan sulkeeseen | **Haku > Siirry vastaavaan sulkeeseen** | Ctrl+B |
+| Kantatyyppeihin ja -jäseniin | **Haku > Etsi kantasymbolit** | Alt+Home |
+| Vastaavaan sulkeeseen | **Haku > Siirry vastaavaan sulkeeseen** | Ctrl+] |
 | Seuraavaan välilehteen | **Ikkuna > Seuraava ikkuna** | Ctrl+Tab |
 
 **Haku > Siirry** (Ctrl+G) luettelee myös ratkaisun symbolit, kuten tyypit ja metodit, hetken kuluttua kirjoittamisesta. Kutsujat ja kutsutut metodit näytetään **Hakutulokset**-paneelissa. Siirry toteutukseen ja Siirry tyypin määritelmään hyppäävät kohtaan. Sitä, mitä ne tekevät, kun paikkoja on useita, ei kokeiltu.
@@ -69,9 +69,7 @@ Suuressa ratkaisussa **Etsi viittaukset** voi kestää minuutin tai pidempään.
 
 C#:ssa ja Visual Basicissa jokaisen tyypin ja jäsenen yläpuolella oleva rivi kertoo, kuinka usein sitä käytetään, esimerkiksi "3 viittausta". Tämä on OpenLens. Näet paikkojen luettelon napsauttamalla sitä. Lukumäärä päättyy arvoon "99+ viittausta", kuten Visual Studiossa. Luettelossa ovat silti kaikki, mutta suuressa ratkaisussa sen avautuminen voi kestää minuutin tai pidempään; tilarivi näyttää, että haku on käynnissä.
 
-Komennon **Etsi kantasymbolit** vanhempi näppäin Ctrl+F6 toimii yhä Windowsissa ja Linuxissa, mutta macOS varaa sen itselleen.
-
-Kirjanmerkki merkitsee rivin, jolle haluat palata. Ctrl+M asettaa tai poistaa sellaisen, ja Ctrl+. ja Ctrl+, siirtyvät seuraavaan ja edelliseen. **Kirjanmerkit**-paneeli luettelee ne kaikki.
+Kirjanmerkki merkitsee rivin, jolle haluat palata. Ctrl+K, Ctrl+K asettaa tai poistaa sellaisen, ja Ctrl+K, Ctrl+N ja Ctrl+K, Ctrl+P siirtyvät seuraavaan ja edelliseen. **Kirjanmerkit**-paneeli luettelee ne kaikki.
 
 ## Vedä ja pudota {#drag-and-drop}
 
@@ -92,13 +90,13 @@ Tilarivillä näkyy **INS**, kun kirjoittaminen lisää tekstiä, ja **OVR**, ku
 
 ## Nimeä uudelleen {#rename}
 
-Vie kohdistin symbolin kohdalle ja valitse **Haku > Nimeä uudelleen** tai paina Ctrl+R. Tämä muuttaa symbolin kaikkialla ratkaisussa, toisin kuin etsi ja korvaa, joka vain vertaa tekstiä.
+Vie kohdistin symbolin kohdalle ja valitse **Haku > Nimeä uudelleen** tai paina Ctrl+R, Ctrl+R. Tämä muuttaa symbolin kaikkialla ratkaisussa, toisin kuin etsi ja korvaa, joka vain vertaa tekstiä.
 
 ## Muotoilu {#formatting}
 
 **Muokkaa > Muotoile** -valikko sisentää, muotoilee uudelleen ja kommentoi koodia, muuttaa kirjainkokoa, lajittelee rivejä ja muuntaa sarkaimet välilyönneiksi ja päinvastoin. Myös editorin pikavalikossa on komennot koodin kommentointiin, sisentämiseen ja uudelleenmuotoiluun.
 
-**Muotoile uudelleen** (Ctrl+Vaihto+I) toimii myös projektitiedostoissa ja muissa XML-tiedostoissa. Se muotoilee valinnan tai koko tiedoston, jos mitään ei ole valittu. Se muuttaa vain merkintöjen välisiä tyhjiä merkkejä. Tiedosto, joka ei ole oikein muodostettua XML:ää, jää ennalleen, ja Virheet-paneeli kertoo syyn. Kokeilin koko tiedoston tapausta pikavalikosta `.xml`-tiedostossa macOS:ssä Apple-sirulla, en valintaa, projektitiedostoa enkä pikanäppäintä.
+**Muotoile uudelleen** (Ctrl+K, Ctrl+D) toimii myös projektitiedostoissa ja muissa XML-tiedostoissa. Se muotoilee valinnan tai koko tiedoston, jos mitään ei ole valittu. Se muuttaa vain merkintöjen välisiä tyhjiä merkkejä. Tiedosto, joka ei ole oikein muodostettua XML:ää, jää ennalleen, ja Virheet-paneeli kertoo syyn. Kokeilin koko tiedoston tapausta pikavalikosta `.xml`-tiedostossa macOS:ssä Apple-sirulla, en valintaa, projektitiedostoa enkä pikanäppäintä.
 
 Editori voi tehdä tämän tallentaessasi. Valitse kohdassa **Työkalut > Asetukset > Tekstieditori > Käyttäytyminen** ryhmästä **Tallennus** asetus **Muotoile tiedosto Tallenna- ja Tallenna kaikki -toiminnoissa**. Sen viereinen asetus poistaa ja lajittelee `using`-direktiivit tallennettaessa. Molemmat ovat aluksi pois käytöstä. Kokeilin muotoilua C#-tiedostolla komennolla **Tiedosto > Tallenna**; `using`-asetusta en kokeillut.
 
@@ -129,7 +127,7 @@ OpenDevelop kysyy jokaisesta muutetusta tiedostosta, kun suljet sen, myös sella
 
 ## Taittaminen {#folding}
 
-Supista lohko napsauttamalla sen vasemmalla puolella olevaa merkkiä. Ctrl+Vaihto+M tekee saman kohdistimen kohdalla olevalle lohkolle ja Ctrl+Vaihto+L kaikille lohkoille. **Muokkaa > Taittaminen > Näytä vain määritelmät** supistaa metodien rungot.
+Supista lohko napsauttamalla sen vasemmalla puolella olevaa merkkiä. Ctrl+M, Ctrl+M tekee saman kohdistimen kohdalla olevalle lohkolle ja Ctrl+M, Ctrl+L kaikille lohkoille. **Muokkaa > Taittaminen > Näytä vain määritelmät** supistaa metodien rungot.
 
 ## Koodimallit {#code-templates}
 

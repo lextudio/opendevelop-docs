@@ -30,7 +30,7 @@ Tlačítko v IDE: **Spustit ladění**
 
 ## 4. Laďte požadavek {#breakpoint}
 
-Nechte program běžet. Ve svém řádku klikněte na new a stisknutím F7 tam nastavte zarážku. V prohlížeči adresu znovu načtěte: program se zastaví a panel „Lokální proměnné“ ukáže jméno. F5 odešle odpověď.
+Nechte program běžet. Ve svém řádku klikněte na new a stisknutím F9 tam nastavte zarážku. V prohlížeči adresu znovu načtěte: program se zastaví a panel „Lokální proměnné“ ukáže jméno. F5 odešle odpověď.
 
 ## 5. Popište API ostatním {#openapi}
 

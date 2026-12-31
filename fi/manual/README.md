@@ -99,4 +99,6 @@ Kysymykset, ideat ja virheilmoitukset ovat kaikki tervetulleita [GitHub-issueina
 
 **Koosta > Koosta ratkaisu** tarkoittaa: avaa **Koosta**-valikko ja valitse **Koosta ratkaisu**. **Työkalut > Asetukset** avaa asetusikkunan; sen jälkeen tulevat nimet ovat ikkunan luokka ja sivu.
 
-Pikanäppäimet on kirjoitettu Windowsin ja Linuxin mukaan. macOS:ssä Command toimii Ctrl-näppäimen sijasta, joten Ctrl+S on myös Command+S. macOS varaa jotkin pikanäppäimet itselleen. Voit muuttaa mitä tahansa pikanäppäintä kohdassa **Työkalut > Asetukset > Yleiset > Näppäimistö**.
+Pikanäppäimet on kirjoitettu Windowsin ja Linuxin mukaan. macOS:ssä Command toimii Ctrl-näppäimen sijasta, joten Ctrl+S on myös Command+S. macOS varaa jotkin pikanäppäimet itselleen, joten muutamalla komennolla on siellä toinen näppäin: **Suorita ilman virheenkorjausta** on Alt+F5. Voit muuttaa mitä tahansa pikanäppäintä kohdassa **Työkalut > Asetukset > Yleiset > Näppäimistö**.
+
+Versiosta 6.0.1 alkaen näppäimet ovat Visual Studion näppäimet, ellet valitse toista [näppäinkaaviota](shortcuts.md).

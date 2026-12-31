@@ -22,7 +22,7 @@ Czytając źródła: pasek tytułu panelu ma trzy przyciski:
 
 Przeciągnij panel na inną stronę okna albo pozwól mu pływać. Biblioteka dokowania to obsługuje i nic w OpenDevelop tego nie wyłącza; nie wypróbowano tego. Nie ma polecenia resetującego pojedynczy panel.
 
-W systemach macOS i Linux można też przeciągnąć panel lub dokument do okna pływającego, przesuwać to okno za jego jedyną kartę i ponownie je zadokować, także w innym oknie pływającym. W systemie Linux z Waylandem program nie może wybierać, gdzie znajdują się jego okna.
+W systemach macOS i Linux można też przeciągnąć panel lub dokument do okna pływającego, przesuwać to okno za jego jedyną kartę i ponownie je zadokować, także w innym oknie pływającym. W systemie Linux z Waylandem program nie może wybierać, gdzie znajdują się jego okna. Dlatego pływający panel otwiera się ponownie w miejscu wybranym przez system; jego rozmiar, dokowanie i autoukrywanie są zachowywane.
 
 Po zamknięciu ostatniej karty w grupie lub oknie aktywny staje się dokument używany wcześniej, więc polecenia menu **Okna** pozostają dostępne.
 
@@ -36,6 +36,8 @@ Układ to rozmieszczenie paneli zapisane pod nazwą. Układy są w menu **Okna**
 | **Zastosuj układ okien** | Podmenu. Wymienia **Domyślny układ**, **Układ dekompilatora** i **Tylko dokumenty**, a następnie zapisane przez Ciebie układy. |
 | **Zarządzaj układami okien...** | Otwiera okno dla zapisanych układów. |
 | **Resetuj układ okien** | Wraca do standardowego rozmieszczenia. |
+
+Od wersji 6.0.1, aby odzyskać własny układ po **Tylko dokumenty** lub zapisanym układzie, wybierz ponownie zaznaczony układ. Zmiany wprowadzone w panelach w międzyczasie zostaną utracone.
 
 W tej wersji nie ma starszej listy na pasku narzędzi z napisem **Default layout** ani pozycji **&lt;Edit&gt;** z oknem **Edit layouts**.
 

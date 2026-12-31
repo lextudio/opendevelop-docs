@@ -30,7 +30,7 @@ Painike IDE:ssä: **Aloita virheenkorjaus**
 
 ## 4. Tutki pyyntöä virheenkorjaimella {#breakpoint}
 
-Jätä ohjelma käyntiin. Napsauta rivilläsi sanaa new ja aseta siihen keskeytyskohta painamalla F7. Lataa osoite selaimessa uudelleen: ohjelma pysähtyy, ja Paikalliset muuttujat -paneeli näyttää nimen. F5 lähettää vastauksen.
+Jätä ohjelma käyntiin. Napsauta rivilläsi sanaa new ja aseta siihen keskeytyskohta painamalla F9. Lataa osoite selaimessa uudelleen: ohjelma pysähtyy, ja Paikalliset muuttujat -paneeli näyttää nimen. F5 lähettää vastauksen.
 
 ## 5. Kuvaile API muille {#openapi}
 

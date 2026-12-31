@@ -50,15 +50,15 @@ Když OpenDevelop umí opravit nebo vylepšit kód u kurzoru, zobrazí žárovku
 | Přejít na | Příkaz | Zkratka |
 |---|---|---|
 | Řádek, typ nebo soubor | **Hledat > Přejít na** | Ctrl+G |
-| Definici symbolu | **Hledat > Přejít k definici** | Ctrl+Enter nebo Ctrl+kliknutí |
+| Definici symbolu | **Hledat > Přejít k definici** | F12 nebo Ctrl+kliknutí |
 | Implementaci člena rozhraní | **Hledat > Přejít na implementaci** | Ctrl+F12 |
 | Typ proměnné nebo člena | **Hledat > Přejít k definici typu** | |
-| Všechna použití symbolu | **Hledat > Najít odkazy** | F12 |
+| Všechna použití symbolu | **Hledat > Najít odkazy** | Shift+F12 |
 | Místa, která volají metodu | **Hledat > Najít volající** | |
 | Metody, které metoda volá | **Hledat > Najít volané funkce** | |
 | Odvozené typy a přepsání | **Hledat > Najít odvozené symboly** | F6 |
-| Základní typy a členy | **Hledat > Najít základní symboly** | Shift+F6 |
-| Párovou závorku | **Hledat > Přejít na párovou závorku** | Ctrl+B |
+| Základní typy a členy | **Hledat > Najít základní symboly** | Alt+Home |
+| Párovou závorku | **Hledat > Přejít na párovou závorku** | Ctrl+] |
 | Další kartu | **Okno > Další okno** | Ctrl+Tab |
 
 **Hledat > Přejít na** (Ctrl+G) chvíli po začátku psaní také vypisuje symboly řešení, například typy a metody. Volající a volané metody se zobrazují v panelu **Výsledky hledání**. Přejít na implementaci a Přejít k definici typu skočí na dané místo. Co dělají, když je míst několik, vyzkoušeno nebylo.
@@ -69,9 +69,7 @@ Ve velkém řešení může **Najít odkazy** trvat minutu i déle. Stavový ř�
 
 V C# a Visual Basic říká řádek nad každým typem a členem, jak často se používá, například „3 references“. To je OpenLens. Kliknutím na něj zobrazíte seznam míst. Počet končí na „99+ references“, stejně jako ve Visual Studiu. V seznamu jsou stále všechny, ale ve velkém řešení může jeho otevření trvat minutu i déle; stavový řádek ukazuje, že hledání běží.
 
-Starší klávesa Ctrl+F6 příkazu **Najít základní symboly** stále funguje ve Windows a Linuxu, ale macOS si ji ponechává pro sebe.
-
-Záložka označuje řádek, ke kterému se chcete vrátit. Ctrl+M ji nastaví nebo odstraní a Ctrl+. a Ctrl+, přejdou na další a předchozí. Panel **Záložky** je uvádí všechny.
+Záložka označuje řádek, ke kterému se chcete vrátit. Ctrl+K, Ctrl+K ji nastaví nebo odstraní a Ctrl+K, Ctrl+N a Ctrl+K, Ctrl+P přejdou na další a předchozí záložku. Panel **Záložky** je všechny vypisuje.
 
 ## Přetahování {#drag-and-drop}
 
@@ -92,13 +90,13 @@ Stavový řádek ukazuje **INS**, když psaní text vkládá, a **OVR**, když p
 
 ## Přejmenování {#rename}
 
-Umístěte kurzor na symbol a zvolte **Hledat > Přejmenovat**, nebo stiskněte Ctrl+R. Tím se symbol změní všude v řešení, na rozdíl od hledání a nahrazování, které jen porovnává text.
+Umístěte kurzor na symbol a zvolte **Hledat > Přejmenovat**, nebo stiskněte Ctrl+R, Ctrl+R. Tím se symbol změní všude v řešení, na rozdíl od hledání a nahrazování, které jen porovnává text.
 
 ## Formátování {#formatting}
 
 Nabídka **Úpravy > Formát** odsazuje, přeformátovává a zakomentovává kód, mění velikost písmen, řadí řádky a převádí mezi tabulátory a mezerami. Kontextová nabídka editoru má také příkazy pro zakomentování, odsazení a přeformátování kódu.
 
-**Přeformátovat** (Ctrl+Shift+I) funguje i v souborech projektu a jiných souborech XML. Naformátuje výběr, nebo celý soubor, když není nic vybráno. Mění jen prázdné znaky mezi značkami. Soubor, který není správně vytvořený XML, zůstane, jak je, a panel Seznam chyb uvede proč. Vyzkoušel jsem případ celého souboru z kontextové nabídky v souboru `.xml` v macOS s čipem Apple, ale ne výběr, soubor projektu ani zkratku.
+**Přeformátovat** (Ctrl+K, Ctrl+D) funguje i v souborech projektu a jiných souborech XML. Naformátuje výběr, nebo celý soubor, když není nic vybráno. Mění jen prázdné znaky mezi značkami. Soubor, který není správně vytvořený XML, zůstane, jak je, a panel Seznam chyb uvede proč. Vyzkoušel jsem případ celého souboru z kontextové nabídky v souboru `.xml` v macOS s čipem Apple, ale ne výběr, soubor projektu ani zkratku.
 
 Editor to umí dělat při ukládání. V části **Nástroje > Možnosti > Textový editor > Chování** v oddílu **Ukládání** zvolte **Formátovat dokument při Uložit a Uložit vše**. Volba vedle při ukládání odstraňuje a řadí direktivy `using`. Obě jsou zpočátku vypnuté. Formátování jsem vyzkoušel pomocí **Soubor > Uložit** na souboru C#; volbu pro `using` jsem nezkoušel.
 
@@ -129,7 +127,7 @@ OpenDevelop se při zavírání ptá na každý změněný soubor, i na ten, kte
 
 ## Sbalování {#folding}
 
-Kliknutím na značku vlevo od bloku ho sbalíte. Ctrl+Shift+M udělá totéž pro blok u kurzoru a Ctrl+Shift+L pro všechny bloky. **Úpravy > Sbalování > Zobrazit pouze definice** sbalí těla metod.
+Kliknutím na značku vlevo od bloku ho sbalíte. Ctrl+M, Ctrl+M udělá totéž pro blok u kurzoru a Ctrl+M, Ctrl+L pro všechny bloky. **Úpravy > Sbalování > Zobrazit pouze definice** sbalí těla metod.
 
 ## Šablony kódu {#code-templates}
 

@@ -46,6 +46,8 @@ Napsauta ratkaisua, projektia, kansiota tai tiedostoa **Projektit**-paneelissa h
 
 Avaa **Näytä > Git-muutokset**. Paneeli on oikealla.
 
+Versiosta 6.0.1 alkaen, jos ratkaisu tai avoin kansio ei ole Git-säilössä, valitse paneelista **Luo Git-säilö**. Se luo säilön kyseiseen kansioon, lisää .NET-projekteille tarkoitetun `.gitignore`-tiedoston, jos sellaista ei ole, eikä tee yhtään committia. Ensimmäinen haara nimetään Git-asetuksesi `init.defaultBranch` mukaan. Työtilan on oltava [luotettu](first-project.md#open-a-project-you-already-have).
+
 1. Osoita tiedostoa ryhmässä **Not staged** ja valitse **Lisää indeksiin** tai luettelon yläpuolelta **Lisää kaikki indeksiin**.
 2. Kirjoita commit-viesti.
 3. Valitse **Tee commit** tai paina viestissä Ctrl+Enter.
@@ -55,6 +57,8 @@ Korjaa viimeisin commit valitsemalla ensin **Täydennä**. Jos viesti on tyhjä,
 **Hylkää muutokset** heittää pois sen, mitä ei ole lisätty indeksiin. OpenDevelop kysyy kahdesti. Uudet tiedostot poistetaan. Tätä ei voi kumota.
 
 Yläosan painikkeet tekevät fetch-, pull-, push- ja stash-toiminnot. **Pull**- tai **Push**-painikkeen numero kertoo, montako commitia odottaa.
+
+Versiosta 6.0.1 alkaen paneeli näyttää commitin jälkeen sen tiivisteen ja aiheen. Säilössä, jolla ei ole etäsäilöä, **Fetch**, **Pull** ja **Push** näkyvät harmaina.
 
 Tiedosto ilmestyy luetteloon heti, kun tallennat, luot, poistat tai nimeät sen uudelleen OpenDevelopissa.
 

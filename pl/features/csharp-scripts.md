@@ -25,7 +25,7 @@ Otwórz folder pliku, a potem plik.
 | Aby to zrobić | Naciśnij |
 |---|---|
 | Debugować plik z punktami przerwania i zmiennymi | F5 |
-| Uruchomić go w panelu **Terminal** | Ctrl+F5 |
+| Uruchomić go w panelu **Terminal** | Ctrl+F5 (Alt+F5 w systemie macOS) |
 
 Plik musi mieć instrukcje najwyższego poziomu lub statyczną metodę `Main`, a w jego folderze ani w folderze nadrzędnym nie może być projektu C#. Uruchamia się tak, jak `dotnet run` uruchamia plik, więc potrzebujesz zestawu .NET SDK 10 lub nowszego.
 

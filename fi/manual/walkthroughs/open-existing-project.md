@@ -18,7 +18,7 @@ Projektin koonti voi suorittaa koodia sen kansiosta, joten OpenDevelop kysyy ens
 
 ## 3. Koosta se {#build}
 
-Paina F8. Jos jokin on vialla, Virheluettelo-paneeli luettelee sen; siirry paikkaan kaksoisnapsauttamalla riviä. Jos .NET SDK puuttuu tai on väärä, valitse toinen kohdassa Työkalut > Asetukset > .NET SDK. Merkitse sitten tämä vaihe tehdyksi.
+Paina Ctrl+Vaihto+B. Jos jokin on vialla, Virheluettelo-paneeli luettelee sen; siirry paikkaan kaksoisnapsauttamalla riviä. Jos .NET SDK puuttuu tai on väärä, valitse toinen kohdassa Työkalut > Asetukset > .NET SDK. Merkitse sitten tämä vaihe tehdyksi.
 
 ## 4. Suorita se {#run}
 

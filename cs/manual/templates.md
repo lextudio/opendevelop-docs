@@ -42,4 +42,6 @@ Když jsem zvolil **Vytvořit**, OpenDevelop zapsal `HelloWorld.slnx` a složku 
 | Testy | Testovací projekty **xUnit**, **MSTest** nebo **NUnit**; viz [Testování jednotek](unit-testing.md) |
 | Aplikaci pro telefon nebo multiplatformní | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+Od verze 6.0.1 jsou v macOS a Linuxu šablony WPF a Windows Forms od Microsoftu na konci seznamu, jsou označeny **Jen Windows** a uvádějí šablonu OpenAvalon, která běží všude. Když tam takový projekt vytváříte, OpenDevelop se zeptá, zda přidat `EnableWindowsTargeting`, který projekt potřebuje, aby se sestavil mimo Windows. **Zrušit** se vrátí do okna.
+
 Návrháře pro WPF a Windows Forms popisuje stránka [Vizuální návrháři](designers.md).

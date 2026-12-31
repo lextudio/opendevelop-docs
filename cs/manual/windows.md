@@ -22,7 +22,7 @@ Podle zdrojového kódu má záhlaví panelu tři tlačítka:
 
 Panel můžete přetáhnout na jinou stranu okna nebo ho nechat plovoucí. Dokovací knihovna to podporuje a nic v OpenDevelopu to nevypíná; vyzkoušeno to nebylo. Žádný příkaz neobnovuje jeden panel.
 
-V macOS a Linuxu můžete také přetáhnout panel nebo dokument ven do plovoucího okna, přesouvat toto okno za jeho jedinou kartu a znovu ho ukotvit, i do jiného plovoucího okna. V Linuxu s Waylandem program nemůže určovat, kde jeho okna jsou.
+V macOS a Linuxu můžete také přetáhnout panel nebo dokument ven do plovoucího okna, přesouvat toto okno za jeho jedinou kartu a znovu ho ukotvit, i do jiného plovoucího okna. V Linuxu s Waylandem program nemůže určovat, kde jeho okna jsou. Plovoucí panel se proto znovu otevře na místě, které zvolí systém; jeho velikost, ukotvení a automatické skrývání zůstanou zachovány.
 
 Když zavřete poslední kartu ve skupině nebo okně, stane se aktivním dokument, který jste používali předtím, takže příkazy nabídky **Okno** zůstanou dostupné.
 
@@ -36,6 +36,8 @@ Rozložení je uspořádání panelů uložené pod názvem. Rozložení jsou v 
 | **Použít rozložení oken** | Podnabídka. Uvádí **Výchozí rozložení**, **Rozložení dekompilátoru** a **Pouze dokumenty** a potom rozložení, která jste uložili. |
 | **Spravovat rozložení oken...** | Otevře okno pro vaše uložená rozložení. |
 | **Obnovit rozložení oken** | Vrátí standardní uspořádání. |
+
+Od verze 6.0.1, chcete-li po **Pouze dokumenty** nebo uloženém rozložení získat zpět vlastní uspořádání, znovu zvolte zaškrtnuté rozložení. Změny, které jste mezitím v panelech provedli, se ztratí.
 
 Starší seznam na panelu nástrojů, na kterém stálo **Výchozí rozložení**, a položka **&lt;Edit&gt;** s oknem **Edit layouts** v této verzi nejsou.
 

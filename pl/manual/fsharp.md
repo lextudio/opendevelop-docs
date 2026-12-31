@@ -72,7 +72,7 @@ Projekt F# może odwoływać się do projektu C#. W pliku F# uzupełnianie, info
 
 ## Formatowanie kodu {#format-code}
 
-**Edycja > Format > Przeformatuj** (Ctrl+Shift+I) wymaga [Fantomas](https://fsprojects.github.io/fantomas/), programu formatującego F#. Bez niego nic się nie zmienia, a komunikat proponuje jego instalację. Możesz też zainstalować go samodzielnie dla rozwiązania, w folderze rozwiązania:
+**Edycja > Format > Przeformatuj** (Ctrl+K, Ctrl+D) wymaga [Fantomas](https://fsprojects.github.io/fantomas/), programu formatującego F#. Bez niego nic się nie zmienia, a komunikat proponuje jego instalację. Możesz też zainstalować go samodzielnie dla rozwiązania, w folderze rozwiązania:
 
 ```bash
 dotnet new tool-manifest

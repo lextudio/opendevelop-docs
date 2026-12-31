@@ -46,6 +46,8 @@ Kliknij prawym przyciskiem myszy rozwiązanie, projekt, folder lub plik w panelu
 
 Otwórz **Widok > Zmiany Git**. Panel jest po prawej.
 
+Od wersji 6.0.1, jeśli rozwiązanie lub otwarty folder nie znajduje się w repozytorium Git, wybierz w panelu **Utwórz repozytorium Git**. Polecenie tworzy repozytorium w tym folderze, dodaje `.gitignore` dla .NET, jeśli go nie ma, i niczego nie zatwierdza. Pierwsza gałąź ma nazwę zgodną z ustawieniem Git `init.defaultBranch`. Obszar roboczy musi być [zaufany](first-project.md#open-a-project-you-already-have).
+
 1. Wskaż plik w **Not staged** i wybierz **Dodaj do indeksu** albo **Dodaj wszystko do indeksu** nad listą.
 2. Napisz komunikat commita.
 3. Wybierz **Utwórz commit** albo naciśnij Ctrl+Enter w komunikacie.
@@ -55,6 +57,8 @@ Aby poprawić ostatni commit, najpierw zaznacz **Popraw**. Jeśli komunikat jest
 **Odrzuć zmiany** usuwa to, co nie jest dodane do indeksu. OpenDevelop pyta dwa razy. Nowe pliki są usuwane. Nie można tego cofnąć.
 
 Przyciski u góry pobierają, ściągają, wypychają i odkładają zmiany (stash). Liczba przy **Ściągnij** lub **Wypchnij** mówi, ile commitów czeka.
+
+Od wersji 6.0.1 po zatwierdzeniu panel pokazuje skrót i temat rewizji. W repozytorium bez zdalnego repozytorium przyciski **Fetch**, **Ściągnij** i **Wypchnij** są wyszarzone.
 
 Plik pojawia się na liście, gdy tylko go zapiszesz, utworzysz, usuniesz lub zmienisz jego nazwę w OpenDevelop.
 

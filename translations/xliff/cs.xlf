@@ -2945,10 +2945,10 @@
         <target>| Ladit soubor se zarážkami a proměnnými | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-e8b162d0180c" name="run/a0f085d6dde9" its:tool="Claude Sonnet 5.6" lx:written="185a322095c6">
+    <unit id="u-e8b162d0180c" name="run/a0f085d6dde9" its:tool="Claude Sonnet 5.6" lx:written="322478b37f4f">
       <segment state="translated">
-        <source>| Run it in the **Terminal** pad | Ctrl+F5 |</source>
-        <target>| Spustit ho v panelu **Terminál** | Ctrl+F5 |</target>
+        <source>| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS) |</source>
+        <target>| Spustit ho v panelu **Terminál** | Ctrl+F5 (v macOS Alt+F5) |</target>
       </segment>
     </unit>
     <unit id="u-38b48cdffc00" name="run/3fd6245a0dd5" its:tool="Claude Sonnet 5.6" lx:written="af813bfe53c5">
@@ -5791,10 +5791,16 @@
         <target>**Sestavení &gt; Sestavit řešení** znamená: otevřete nabídku **Sestavení** a zvolte **Sestavit řešení**. **Nástroje &gt; Možnosti** otevře okno možností; názvy, které následují, označují kategorii a stránku v tomto okně.</target>
       </segment>
     </unit>
-    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Opus 5.6" lx:written="fe18bc3f7c3f">
+    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Sonnet 5.6" lx:written="92f89263757f">
       <segment state="translated">
-        <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
-        <target>Klávesové zkratky jsou uvedeny pro Windows a Linux. V macOS funguje místo klávesy Ctrl klávesa Command, takže Ctrl+S je také Command+S. Některé zkratky si macOS vyhrazuje pro sebe. Kteroukoli zkratku můžete změnit v části **Nástroje &gt; Možnosti &gt; Obecné &gt; Klávesnice**.</target>
+        <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself, so a few commands have another key there: **Run without debugger** is Alt+F5. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
+        <target>Klávesové zkratky jsou uvedeny pro Windows a Linux. V macOS funguje místo klávesy Ctrl klávesa Command, takže Ctrl+S je také Command+S. Některé zkratky si macOS vyhrazuje pro sebe, proto má několik příkazů jinou klávesu: **Spustit bez ladění** je Alt+F5. Kteroukoli zkratku můžete změnit v části **Nástroje &gt; Možnosti &gt; Obecné &gt; Klávesnice**.</target>
+      </segment>
+    </unit>
+    <unit id="u-fffd29604e25" name="conventions/262a0123fa5f" its:tool="Claude Sonnet 5.6" lx:written="54f4d0c2290d">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, the keys are those of Visual Studio, unless you choose another [key scheme](<mrk id="m2" translate="no">shortcuts.md</mrk>).</source>
+        <target>Od verze <mrk id="m1" translate="no">6.0.1</mrk> platí klávesy z Visual Studia, pokud nezvolíte jiné [schéma kláves](<mrk id="m2" translate="no">shortcuts.md</mrk>).</target>
       </segment>
     </unit>
   </file>
@@ -7327,10 +7333,10 @@
         <target>Nastavení záložky</target>
       </segment>
     </unit>
-    <unit id="u-59f5fe6993e0" name="set-a-bookmark/0933f1602b1d" its:tool="Claude Sonnet 5.6" lx:written="26c1874c04c0">
+    <unit id="u-59f5fe6993e0" name="set-a-bookmark/0933f1602b1d" its:tool="Claude Sonnet 5.6" lx:written="24f323532fce">
       <segment state="translated">
-        <source>Put the caret on a line and press Ctrl+M, or choose **Search &gt; Toggle Bookmark**. A bookmark icon appears in the margin left of the line number. Press Ctrl+M again on the same line to remove it.</source>
-        <target>Umístěte kurzor na řádek a stiskněte Ctrl+M, nebo zvolte **Hledat &gt; Přepnout záložku**. V okraji vlevo od čísla řádku se objeví ikona záložky. Dalším stisknutím Ctrl+M na stejném řádku ji odstraníte.</target>
+        <source>Put the caret on a line and press Ctrl+K, Ctrl+K, or choose **Search &gt; Toggle Bookmark**. A bookmark icon appears in the margin left of the line number. Press the two keys again on the same line to remove it.</source>
+        <target>Umístěte kurzor na řádek a stiskněte Ctrl+K, Ctrl+K, nebo zvolte **Hledat &gt; Přepnout záložku**. V okraji vlevo od čísla řádku se objeví ikona záložky. Dalším stisknutím těchto dvou kláves na stejném řádku ji odstraníte.</target>
       </segment>
     </unit>
     <unit id="u-8d0a4e02231e" name="set-a-bookmark/464ea25622d1" its:tool="Claude Sonnet 5.6" lx:written="7531c1b4ac6f">
@@ -7339,10 +7345,10 @@
         <target>![Dvě záložky v <mrk id="m1" translate="no">Tip.cs</mrk> a panel Záložky](<mrk id="m2" translate="no">images/bookmarks.png</mrk>)</target>
       </segment>
     </unit>
-    <unit id="u-bfb3bcd9f9c6" name="set-a-bookmark/f32152688225" its:tool="Claude Sonnet 5.6" lx:written="3f6adbc73582">
+    <unit id="u-bfb3bcd9f9c6" name="set-a-bookmark/f32152688225" its:tool="Claude Sonnet 5.6" lx:written="92c8ec3bb5b6">
       <segment state="translated">
-        <source>In the test, bookmarks were set on lines 10 and 21 of `<mrk id="m1" translate="no">Tip.cs</mrk>` with Ctrl+M. The icon showed on line 10 and the **Bookmarks** pad listed `<mrk id="m2" translate="no">Tip.cs</mrk> <mrk id="m3" translate="no">@line</mrk> 10` and `<mrk id="m4" translate="no">Tip.cs</mrk> <mrk id="m5" translate="no">@line</mrk> 21`.</source>
-        <target>V testu byly záložky nastaveny pomocí Ctrl+M na řádcích 10 a 21 souboru `<mrk id="m1" translate="no">Tip.cs</mrk>`. Ikona se zobrazila na řádku 10 a panel **Záložky** uváděl `<mrk id="m2" translate="no">Tip.cs</mrk> <mrk id="m3" translate="no">@line</mrk> 10` a `<mrk id="m4" translate="no">Tip.cs</mrk> <mrk id="m5" translate="no">@line</mrk> 21`.</target>
+        <source>In the test, bookmarks were set on lines 10 and 21 of `<mrk id="m1" translate="no">Tip.cs</mrk>` with Ctrl+M, the key of <mrk id="m2" translate="no">6.0.0</mrk>. The icon showed on line 10 and the **Bookmarks** pad listed `<mrk id="m3" translate="no">Tip.cs</mrk> <mrk id="m4" translate="no">@line</mrk> 10` and `<mrk id="m5" translate="no">Tip.cs</mrk> <mrk id="m6" translate="no">@line</mrk> 21`.</source>
+        <target>V testu byly záložky nastaveny na řádcích 10 a 21 souboru `<mrk id="m1" translate="no">Tip.cs</mrk>` pomocí Ctrl+M, klávesy verze <mrk id="m2" translate="no">6.0.0</mrk>. Ikona se zobrazila na řádku 10 a panel **Záložky** uváděl `<mrk id="m3" translate="no">Tip.cs</mrk> <mrk id="m4" translate="no">@line</mrk> 10` a `<mrk id="m5" translate="no">Tip.cs</mrk> <mrk id="m6" translate="no">@line</mrk> 21`.</target>
       </segment>
     </unit>
     <unit id="u-469489634282" name="#the-bookmarks-pad" its:tool="Claude Sonnet 5.6" lx:written="f928fa337534">
@@ -7363,10 +7369,10 @@
         <target>| Tlačítko | Co dělá |</target>
       </segment>
     </unit>
-    <unit id="u-3570f082337e" name="the-bookmarks-pad/59985c68c424" its:tool="Claude Sonnet 5.6" lx:written="38966cdc5131">
+    <unit id="u-3570f082337e" name="the-bookmarks-pad/59985c68c424" its:tool="Claude Sonnet 5.6" lx:written="032583103a99">
       <segment state="translated">
-        <source>| Set/unset bookmark at current line | The same as Ctrl+M. |</source>
-        <target>| Nastaví nebo odstraní záložku na aktuálním řádku | Totéž co Ctrl+M. |</target>
+        <source>| Set/unset bookmark at current line | The same as Ctrl+K, Ctrl+K. |</source>
+        <target>| Nastaví nebo odstraní záložku na aktuálním řádku | Totéž co Ctrl+K, Ctrl+K. |</target>
       </segment>
     </unit>
     <unit id="u-a2108a579f10" name="the-bookmarks-pad/d74c187b6609" its:tool="Claude Sonnet 5.6" lx:written="c80d5c678f49">
@@ -7390,13 +7396,13 @@
     <unit id="u-5078292578f6" name="the-bookmarks-pad/44a54b7bfa75" its:tool="Claude Sonnet 5.6" lx:written="e58f9ab70465">
       <segment state="translated">
         <source>| Delete all bookmarks in all buffers | Removes every bookmark, in all open files. |</source>
-        <target>| Odstranit všechny záložky ve všech souborech | Odstraní všechny záložky ve všech otevřených souborech. |</target>
+        <target>| Odstranit všechny záložky ve všech vyrovnávacích pamětech | Odstraní všechny záložky ve všech otevřených souborech. |</target>
       </segment>
     </unit>
-    <unit id="u-be5bccc5bb17" name="the-bookmarks-pad/befc5530ed77" its:tool="Claude Sonnet 5.6" lx:written="5c14768a4bbb">
+    <unit id="u-be5bccc5bb17" name="the-bookmarks-pad/befc5530ed77" its:tool="Claude Sonnet 5.6" lx:written="33dcc415a4c7">
       <segment state="translated">
-        <source>With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to line 21, and **Goto previous bookmark** moved it back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other. **Delete all bookmarks in all buffers** emptied the list. Ctrl+M on a line that already has a bookmark removed it.</source>
-        <target>S kurzorem na řádku 1 ho **Přejde na další záložku** přesunulo na řádek 10 a potom na řádek 21 a **Vrátí se na předchozí záložku** ho přesunulo zpět na řádek 10. Stavový řádek ukazoval řádek. **Odstranit záložku** odstranilo vybranou záložku a druhou ponechalo. **Odstranit všechny záložky ve všech souborech** seznam vyprázdnilo. Ctrl+M na řádku, který už záložku má, ji odstranilo.</target>
+        <source>With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to line 21, and **Goto previous bookmark** moved it back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other. **Delete all bookmarks in all buffers** emptied the list. The key on a line that already has a bookmark removed it.</source>
+        <target>S kurzorem na řádku 1 ho **Přejde na další záložku** přesunulo na řádek 10 a potom na řádek 21 a **Vrátí se na předchozí záložku** ho přesunulo zpět na řádek 10. Stavový řádek ukazoval řádek. **Odstranit záložku** odstranilo vybranou záložku a druhou ponechalo. **Odstranit všechny záložky ve všech vyrovnávacích pamětech** seznam vyprázdnilo. Tato klávesa na řádku, který už záložku má, ji odstranila.</target>
       </segment>
     </unit>
     <unit id="u-b79a78995390" name="the-bookmarks-pad/f37b5fa1df6d" its:tool="Claude Sonnet 5.6" lx:written="f659b1df8666">
@@ -7405,10 +7411,10 @@
         <target>Když jsem ve verzi <mrk id="m1" translate="no">6.0</mrk> přidal na začátek souboru tři řádky, ikona v okraji se posunula dolů spolu se svým řádkem. Panel **Záložky** se přizpůsobil: záložky, které byly na řádcích 12 a 21, byly po úpravě uvedeny jako `<mrk id="m2" translate="no">@line</mrk> 15` a `<mrk id="m3" translate="no">@line</mrk> 24`. Ve verzi <mrk id="m4" translate="no">5.9.8</mrk> si panel ponechával stará čísla řádků. V testu panel uváděl pozdější řádek jako první, `<mrk id="m5" translate="no">@line</mrk> 21` před `<mrk id="m6" translate="no">@line</mrk> 12` a `<mrk id="m7" translate="no">@line</mrk> 24` před `<mrk id="m8" translate="no">@line</mrk> 15`. Dvojité kliknutí na položku v panelu po takové úpravě vyzkoušeno nebylo.</target>
       </segment>
     </unit>
-    <unit id="u-8fea8ff17997" name="the-bookmarks-pad/860ff01f90cf" its:tool="Claude Sonnet 5.6" lx:written="f9705029ab5a">
+    <unit id="u-31287a534200" name="the-bookmarks-pad/3765a9436dad" its:tool="Claude Sonnet 5.6" lx:written="f68351c39329">
       <segment state="translated">
-        <source>The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All Bookmarks**. The menu shows Ctrl+comma and Ctrl+period for the previous and the next bookmark. In 6.0 I sent Ctrl+period twice and Ctrl+comma once as keystrokes from a test tool, with the caret on a line that had a bookmark and another bookmark below it. The caret did not move to the other bookmark; the characters `.` and `,` were typed into the file. I cannot say whether the keys work on a real keyboard, because the test tool may not send them the way a keyboard does.</source>
-        <target>Nabídka **Hledat** má stejné příkazy: **Přepnout záložku**, **Předchozí záložka**, **Další záložka** a **Odstranit všechny záložky**. Nabídka u předchozí a další záložky ukazuje Ctrl+čárka a Ctrl+tečka. Ve verzi 6.0 jsem z testovacího nástroje poslal dvakrát Ctrl+tečku a jednou Ctrl+čárku jako stisky kláves s kurzorem na řádku se záložkou a s další záložkou pod ním. Kurzor se na druhou záložku nepřesunul; do souboru se vepsaly znaky `.` a `,`. Nemohu říct, zda klávesy fungují na skutečné klávesnici, protože testovací nástroj je nemusí posílat stejně jako klávesnice.</target>
+        <source>The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All Bookmarks**. With the default key scheme of <mrk id="m1" translate="no">6.0.1</mrk>, the previous bookmark is Ctrl+K, Ctrl+P and the next one Ctrl+K, Ctrl+N. I have not tried these two keys.</source>
+        <target>Nabídka **Hledat** má stejné příkazy: **Přepnout záložku**, **Předchozí záložka**, **Další záložka** a **Odstranit všechny záložky**. Ve výchozím schématu kláves verze <mrk id="m1" translate="no">6.0.1</mrk> je předchozí záložka Ctrl+K, Ctrl+P a další Ctrl+K, Ctrl+N. Tyto dvě klávesy jsem nevyzkoušel.</target>
       </segment>
     </unit>
   </file>
@@ -7431,10 +7437,10 @@
         <target>| Chcete-li | Příkaz | Zkratka |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="7fe21b21e0ef">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="b62e5dbeb298">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | F8 |</source>
-        <target>| Zkompilovat, co se změnilo | **Sestavení &gt; Sestavit řešení** | F8 |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
+        <target>| Zkompilovat, co se změnilo | **Sestavení &gt; Sestavit řešení** | Ctrl+Shift+B |</target>
       </segment>
     </unit>
     <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="daea3446821e">
@@ -7461,10 +7467,10 @@
         <target>**Přerušit sestavení** ukončí `dotnet build` a všechno, co spustil. Tento příkaz jsem pro tuto stránku nezkoušel.</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="d0852e404218">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="07623baee11d">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: F9 builds it and Alt+F9 rebuilds it.</source>
-        <target>Když je vybraný projekt, má nabídka **Sestavení** i příkazy jen pro tento projekt: F9 ho sestaví a Alt+F9 ho znovu sestaví.</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
+        <target>Když je vybraný projekt, má nabídka **Sestavení** i příkazy jen pro tento projekt: Ctrl+B ho sestaví a Alt+F9 ho znovu sestaví.</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="977cb2aa5bfc">
@@ -8425,10 +8431,10 @@
         <target>Zastavení na řádku</target>
       </segment>
     </unit>
-    <unit id="u-019d511148eb" name="stop-at-a-line/6747fb6ead65" its:tool="Claude Opus 5.6" lx:written="af6cb3784be5">
+    <unit id="u-019d511148eb" name="stop-at-a-line/6747fb6ead65" its:tool="Claude Sonnet 5.6" lx:written="28d5d3d30b50">
       <segment state="translated">
-        <source>Click in the margin at the left of `total += i;`, or put the caret on the line and press F7. A red mark shows the breakpoint.</source>
-        <target>Klikněte na okraj vlevo od `total += i;` nebo umístěte kurzor na tento řádek a stiskněte F7. Zarážku ukazuje červená značka.</target>
+        <source>Click in the margin at the left of `total += i;`, or put the caret on the line and press F9. A red mark shows the breakpoint.</source>
+        <target>Klikněte na okraj vlevo od `total += i;` nebo umístěte kurzor na tento řádek a stiskněte F9. Zarážku ukazuje červená značka.</target>
       </segment>
     </unit>
     <unit id="u-4b963cf3ed8f" name="stop-at-a-line/884ce9fcaa71" its:tool="Claude Opus 5.6" lx:written="6d68bf7829f3">
@@ -8475,16 +8481,16 @@
         <target>| Spustit v ladicím programu | **Ladění &gt; Spustit** | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="97f7a6258773">
+    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Sonnet 5.6" lx:written="3a2e7c108673">
       <segment state="translated">
-        <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
-        <target>| Spustit bez ladicího programu | **Ladění &gt; Spustit bez ladění** | Ctrl+F5 |</target>
+        <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 (Alt+F5 on macOS) |</source>
+        <target>| Spustit bez ladicího programu | **Ladění &gt; Spustit bez ladění** | Ctrl+F5 (v macOS Alt+F5) |</target>
       </segment>
     </unit>
-    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="82f9053ac057">
+    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Sonnet 5.6" lx:written="d7f5e1a64aeb">
       <segment state="translated">
-        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
-        <target>| Nastavit nebo odebrat zarážku | **Ladění &gt; Přepnout zarážku** | F7 |</target>
+        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F9 |</source>
+        <target>| Nastavit nebo odebrat zarážku | **Ladění &gt; Přepnout zarážku** | F9 |</target>
       </segment>
     </unit>
     <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="0d24a9eba07b">
@@ -8991,6 +8997,12 @@
         <target>Okna **Živý vizuální strom** a **Průzkumník živých vlastností** zobrazují prvky běžícího programu WPF a jejich vlastnosti. Program spusťte s funkcí Hot Reload. Příkaz **Vybrat prvek** umožňuje kliknout na prvek v programu a najít ho ve stromu, kde můžete změnit lokální hodnotu. Když je program pozastavený, nezobrazují tato okna nic nového. Tato dvě okna vyzkoušena nebyla.</target>
       </segment>
     </unit>
+    <unit id="u-c0915acbf4e3" name="more-debugger-windows/056993ccfc87" its:tool="Claude Sonnet 5.6" lx:written="b5b2fb898d2e">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, when you point at the Hot Reload badge in the title bar of the running program, it shows two buttons for them. **Live Visual Tree** brings the IDE to the front with that window, and **Select Element** starts or ends picking an element.</source>
+        <target>Od verze <mrk id="m1" translate="no">6.0.1</mrk> se po najetí na odznak Hot Reload v záhlaví spuštěného programu zobrazí dvě tlačítka pro ně. **Živý vizuální strom** přenese IDE s tímto oknem do popředí a **Vybrat prvek** zahájí nebo ukončí výběr prvku.</target>
+      </segment>
+    </unit>
     <unit id="u-09c7df64148d" name="more-debugger-windows/c848661b03a9" its:tool="Claude Opus 5.6" lx:written="6e3a7e0ea406">
       <segment state="translated">
         <source>The **Registers** window also has the vector and floating point control registers: `V0` to `V31` on ARM64, and `XMM0` to `XMM15` on x64. A 32-bit x86 program has none. They show only while the top frame of the call stack is selected. The tooltip of a vector register reads it as doubles, floats and integers. I saw `V0` to `V31` on macOS with Apple silicon; x64 was not tried.</source>
@@ -9003,10 +9015,10 @@
         <target>**Konzolové programy v terminálu.** Konzolový program, který ladíte, běží v panelu **Terminál**, kde můžete psát jeho vstup. Panel zůstává vpředu během ladění i po skončení programu. Chcete-li mít výstup raději ve výstupu **Ladění**, vypněte možnost **Spouštět konzolové programy v okně Terminál, které přijímá jejich vstup** v části **Nástroje &gt; Možnosti &gt; Ladění**. Pokud program nebylo možné spustit, přejde dopředu místo toho výstup **Ladění** s uvedením důvodu. Program, který nelze spustit, vyzkoušen nebyl.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="c9c458aa2a9b">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="d6834ba33758">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
-        <target>V systémech macOS a Linux běží v panelu **Terminál** také konzolový program spuštěný bez ladicího programu (Ctrl+F5), a to podle stejné možnosti. Ve Windows si ponechává vlastní okno konzoly. Příkaz **Ukončit program** (Shift+F5) pro takový program není dostupný: stiskněte Ctrl+C na jeho kartě nebo kartu zavřete.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5, on macOS Alt+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>V systémech macOS a Linux běží v panelu **Terminál** také konzolový program spuštěný bez ladicího programu (Ctrl+F5, v macOS Alt+F5), a to podle stejné možnosti. Ve Windows si ponechává vlastní okno konzoly. Příkaz **Ukončit program** (Shift+F5) pro takový program není dostupný: stiskněte Ctrl+C na jeho kartě nebo kartu zavřete.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="195b9590d269">
@@ -10355,10 +10367,10 @@
         <target>| Řádek, typ nebo soubor | **Hledat &gt; Přejít na** | Ctrl+G |</target>
       </segment>
     </unit>
-    <unit id="u-63ef7ee69d01" name="moving-around/950c2eae744a" its:tool="Claude Sonnet 5.6" lx:written="aa9c6eac98ab">
+    <unit id="u-63ef7ee69d01" name="moving-around/950c2eae744a" its:tool="Claude Sonnet 5.6" lx:written="80d19c664198">
       <segment state="translated">
-        <source>| The definition of a symbol | **Search &gt; Goto Definition** | Ctrl+Enter, or Ctrl+click |</source>
-        <target>| Definici symbolu | **Hledat &gt; Přejít k definici** | Ctrl+Enter nebo Ctrl+kliknutí |</target>
+        <source>| The definition of a symbol | **Search &gt; Goto Definition** | F12, or Ctrl+click |</source>
+        <target>| Definici symbolu | **Hledat &gt; Přejít k definici** | F12 nebo Ctrl+kliknutí |</target>
       </segment>
     </unit>
     <unit id="u-44bb8a4703d8" name="moving-around/92c44b440680" its:tool="Claude Sonnet 5.6" lx:written="08bfc8e5d57b">
@@ -10373,10 +10385,10 @@
         <target>| Typ proměnné nebo člena | **Hledat &gt; Přejít k definici typu** | |</target>
       </segment>
     </unit>
-    <unit id="u-ae4c43050c8f" name="moving-around/e4456a75912a" its:tool="Claude Sonnet 5.6" lx:written="78e4d45ae37c">
+    <unit id="u-ae4c43050c8f" name="moving-around/e4456a75912a" its:tool="Claude Sonnet 5.6" lx:written="e53eb392f1d8">
       <segment state="translated">
-        <source>| All uses of a symbol | **Search &gt; Find References** | F12 |</source>
-        <target>| Všechna použití symbolu | **Hledat &gt; Najít odkazy** | F12 |</target>
+        <source>| All uses of a symbol | **Search &gt; Find References** | Shift+F12 |</source>
+        <target>| Všechna použití symbolu | **Hledat &gt; Najít odkazy** | Shift+F12 |</target>
       </segment>
     </unit>
     <unit id="u-868f4e2bc071" name="moving-around/e9e618d8cd49" its:tool="Claude Sonnet 5.6" lx:written="00889b7e5c61">
@@ -10397,16 +10409,16 @@
         <target>| Odvozené typy a přepsání | **Hledat &gt; Najít odvozené symboly** | F6 |</target>
       </segment>
     </unit>
-    <unit id="u-5fce9d143710" name="moving-around/150a4e268d52" its:tool="Claude Sonnet 5.6" lx:written="c698dffc7f8b">
+    <unit id="u-5fce9d143710" name="moving-around/150a4e268d52" its:tool="Claude Sonnet 5.6" lx:written="a388c7996d16">
       <segment state="translated">
-        <source>| Base types and members | **Search &gt; Find base symbols** | Shift+F6 |</source>
-        <target>| Základní typy a členy | **Hledat &gt; Najít základní symboly** | Shift+F6 |</target>
+        <source>| Base types and members | **Search &gt; Find base symbols** | Alt+Home |</source>
+        <target>| Základní typy a členy | **Hledat &gt; Najít základní symboly** | Alt+Home |</target>
       </segment>
     </unit>
-    <unit id="u-6253c9168d0d" name="moving-around/d20dd2bd300d" its:tool="Claude Sonnet 5.6" lx:written="1d8513611976">
+    <unit id="u-6253c9168d0d" name="moving-around/d20dd2bd300d" its:tool="Claude Sonnet 5.6" lx:written="dc795aea31a3">
       <segment state="translated">
-        <source>| The matching brace | **Search &gt; Goto Matching Brace** | Ctrl+B |</source>
-        <target>| Párovou závorku | **Hledat &gt; Přejít na párovou závorku** | Ctrl+B |</target>
+        <source>| The matching brace | **Search &gt; Goto Matching Brace** | Ctrl+] |</source>
+        <target>| Párovou závorku | **Hledat &gt; Přejít na párovou závorku** | Ctrl+] |</target>
       </segment>
     </unit>
     <unit id="u-769b952593f1" name="moving-around/f606edb82a9d" its:tool="Claude Sonnet 5.6" lx:written="bbb84c736cc2">
@@ -10439,16 +10451,10 @@
         <target>V C# a Visual Basic říká řádek nad každým typem a členem, jak často se používá, například „3 references“. To je OpenLens. Kliknutím na něj zobrazíte seznam míst. Počet končí na „99+ references“, stejně jako ve Visual Studiu. V seznamu jsou stále všechny, ale ve velkém řešení může jeho otevření trvat minutu i déle; stavový řádek ukazuje, že hledání běží.</target>
       </segment>
     </unit>
-    <unit id="u-2987d28dc038" name="moving-around/641fae92445e" its:tool="Claude Sonnet 5.6" lx:written="7f1cc89abfc6">
+    <unit id="u-07e2440218b2" name="openlens/de0d274bf1ec" its:tool="Claude Sonnet 5.6" lx:written="c67c11473e41">
       <segment state="translated">
-        <source>The older key Ctrl+F6 of **Find base symbols** still works on Windows and Linux, but macOS keeps it for itself.</source>
-        <target>Starší klávesa Ctrl+F6 příkazu **Najít základní symboly** stále funguje ve Windows a Linuxu, ale macOS si ji ponechává pro sebe.</target>
-      </segment>
-    </unit>
-    <unit id="u-96323a4c5282" name="moving-around/0f4d81ef2a59" its:tool="Claude Sonnet 5.6" lx:written="b759f640c111">
-      <segment state="translated">
-        <source>A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and the previous one. The **Bookmarks** pad lists them all.</source>
-        <target>Záložka označuje řádek, ke kterému se chcete vrátit. Ctrl+M ji nastaví nebo odstraní a Ctrl+. a Ctrl+, přejdou na další a předchozí. Panel **Záložky** je uvádí všechny.</target>
+        <source>A bookmark marks a line that you want to come back to. Ctrl+K, Ctrl+K sets or removes one, and Ctrl+K, Ctrl+N and Ctrl+K, Ctrl+P go to the next and the previous one. The **Bookmarks** pad lists them all.</source>
+        <target>Záložka označuje řádek, ke kterému se chcete vrátit. Ctrl+K, Ctrl+K ji nastaví nebo odstraní a Ctrl+K, Ctrl+N a Ctrl+K, Ctrl+P přejdou na další a předchozí záložku. Panel **Záložky** je všechny vypisuje.</target>
       </segment>
     </unit>
     <unit id="u-c7f526855267" name="#drag-and-drop" its:tool="Claude Sonnet 5.6" lx:written="252a64ba9202">
@@ -10511,10 +10517,10 @@
         <target>Přejmenování</target>
       </segment>
     </unit>
-    <unit id="u-6a0847174ed7" name="rename/e35a72a8fefd" its:tool="Claude Sonnet 5.6" lx:written="10fd450716c9">
+    <unit id="u-6a0847174ed7" name="rename/e35a72a8fefd" its:tool="Claude Sonnet 5.6" lx:written="95a9f3e3a135">
       <segment state="translated">
-        <source>Put the caret on a symbol and choose **Search &gt; Rename**, or press Ctrl+R. This changes the symbol everywhere in the solution, unlike find and replace, which only compares text.</source>
-        <target>Umístěte kurzor na symbol a zvolte **Hledat &gt; Přejmenovat**, nebo stiskněte Ctrl+R. Tím se symbol změní všude v řešení, na rozdíl od hledání a nahrazování, které jen porovnává text.</target>
+        <source>Put the caret on a symbol and choose **Search &gt; Rename**, or press Ctrl+R, Ctrl+R. This changes the symbol everywhere in the solution, unlike find and replace, which only compares text.</source>
+        <target>Umístěte kurzor na symbol a zvolte **Hledat &gt; Přejmenovat**, nebo stiskněte Ctrl+R, Ctrl+R. Tím se symbol změní všude v řešení, na rozdíl od hledání a nahrazování, které jen porovnává text.</target>
       </segment>
     </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="f5fc58e991d5">
@@ -10529,10 +10535,10 @@
         <target>Nabídka **Úpravy &gt; Formát** odsazuje, přeformátovává a zakomentovává kód, mění velikost písmen, řadí řádky a převádí mezi tabulátory a mezerami. Kontextová nabídka editoru má také příkazy pro zakomentování, odsazení a přeformátování kódu.</target>
       </segment>
     </unit>
-    <unit id="u-ce99f5cf9ae2" name="formatting/950708d35448" its:tool="Claude Sonnet 5.6" lx:written="3d7de392ecec">
+    <unit id="u-ce99f5cf9ae2" name="formatting/950708d35448" its:tool="Claude Sonnet 5.6" lx:written="df6b6650d5ce">
       <segment state="translated">
-        <source>**Reformat** (Ctrl+Shift+I) also works in project files and other XML files. It formats the selection, or the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `<mrk id="m1" translate="no">.xml</mrk>` file, on macOS with Apple silicon, but not a selection, a project file or the shortcut.</source>
-        <target>**Přeformátovat** (Ctrl+Shift+I) funguje i v souborech projektu a jiných souborech XML. Naformátuje výběr, nebo celý soubor, když není nic vybráno. Mění jen prázdné znaky mezi značkami. Soubor, který není správně vytvořený XML, zůstane, jak je, a panel Seznam chyb uvede proč. Vyzkoušel jsem případ celého souboru z kontextové nabídky v souboru `<mrk id="m1" translate="no">.xml</mrk>` v macOS s čipem Apple, ale ne výběr, soubor projektu ani zkratku.</target>
+        <source>**Reformat** (Ctrl+K, Ctrl+D) also works in project files and other XML files. It formats the selection, or the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `<mrk id="m1" translate="no">.xml</mrk>` file, on macOS with Apple silicon, but not a selection, a project file or the shortcut.</source>
+        <target>**Přeformátovat** (Ctrl+K, Ctrl+D) funguje i v souborech projektu a jiných souborech XML. Naformátuje výběr, nebo celý soubor, když není nic vybráno. Mění jen prázdné znaky mezi značkami. Soubor, který není správně vytvořený XML, zůstane, jak je, a panel Seznam chyb uvede proč. Vyzkoušel jsem případ celého souboru z kontextové nabídky v souboru `<mrk id="m1" translate="no">.xml</mrk>` v macOS s čipem Apple, ale ne výběr, soubor projektu ani zkratku.</target>
       </segment>
     </unit>
     <unit id="u-ba7eb5d6cde6" name="formatting/4c3722fed9b4" its:tool="Claude Sonnet 5.6" lx:written="581da46cd25d">
@@ -10625,10 +10631,10 @@
         <target>Sbalování</target>
       </segment>
     </unit>
-    <unit id="u-61e8c5a372d7" name="folding/3c6bbe2657f9" its:tool="Claude Sonnet 5.6" lx:written="ecc0a690c463">
+    <unit id="u-61e8c5a372d7" name="folding/3c6bbe2657f9" its:tool="Claude Sonnet 5.6" lx:written="0e4a78757451">
       <segment state="translated">
-        <source>Click the marker at the left of a block to collapse it. Ctrl+Shift+M does the same for the block at the caret, and Ctrl+Shift+L for all blocks. **Edit &gt; Folding &gt; Show definitions only** collapses the method bodies.</source>
-        <target>Kliknutím na značku vlevo od bloku ho sbalíte. Ctrl+Shift+M udělá totéž pro blok u kurzoru a Ctrl+Shift+L pro všechny bloky. **Úpravy &gt; Sbalování &gt; Zobrazit pouze definice** sbalí těla metod.</target>
+        <source>Click the marker at the left of a block to collapse it. Ctrl+M, Ctrl+M does the same for the block at the caret, and Ctrl+M, Ctrl+L for all blocks. **Edit &gt; Folding &gt; Show definitions only** collapses the method bodies.</source>
+        <target>Kliknutím na značku vlevo od bloku ho sbalíte. Ctrl+M, Ctrl+M udělá totéž pro blok u kurzoru a Ctrl+M, Ctrl+L pro všechny bloky. **Úpravy &gt; Sbalování &gt; Zobrazit pouze definice** sbalí těla metod.</target>
       </segment>
     </unit>
     <unit id="u-ec76b4fd0f5a" name="#code-templates" its:tool="Claude Sonnet 5.6" lx:written="c418a6008ab3">
@@ -11583,16 +11589,16 @@
         <target>Sestavení a spuštění</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="b047bfd98e3b">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="f981dddb82f1">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Vyberte **Sestavení &gt; Sestavit řešení** nebo stiskněte F8. Panel **Výstup** ukazuje, co se při sestavování děje. Chyby nalezené v kódu uvádí panel **Seznam chyb**; dvojitým kliknutím na chybu na ni přejdete.</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>Vyberte **Sestavení &gt; Sestavit řešení** nebo stiskněte Ctrl+Shift+B. Panel **Výstup** ukazuje, co se při sestavování děje. Chyby nalezené v kódu uvádí panel **Seznam chyb**; dvojitým kliknutím na chybu na ni přejdete.</target>
       </segment>
     </unit>
-    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="aed8ff62d5a6">
+    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="51ab416cd1cc">
       <segment state="translated">
-        <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5. The program starts.</source>
-        <target>Vyberte **Ladění &gt; Spustit bez ladění** nebo stiskněte Ctrl+F5. Program se spustí.</target>
+        <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5 (Alt+F5 on macOS). The program starts.</source>
+        <target>Vyberte **Ladění &gt; Spustit bez ladění** nebo stiskněte Ctrl+F5 (v macOS Alt+F5). Program se spustí.</target>
       </segment>
     </unit>
     <unit id="u-1e5163a8914e" name="build-and-run/8a26ad2cc7d9" its:tool="Claude Opus 5.6" lx:written="2f37e7e91e65">
@@ -11945,10 +11951,10 @@
         <target>Formátování kódu</target>
       </segment>
     </unit>
-    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Sonnet 5.6" lx:written="f938b317e7dc">
+    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Sonnet 5.6" lx:written="6ad4f6b43927">
       <segment state="translated">
-        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+Shift+I) needs [Fantomas](<mrk id="m1" translate="no">https://fsprojects.github.io/fantomas/),</mrk> the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
-        <target>**Úpravy &gt; Formát &gt; Přeformátovat** (Ctrl+Shift+I) potřebuje [Fantomas](<mrk id="m1" translate="no">https://fsprojects.github.io/fantomas/),</mrk> formátovací nástroj F#. Bez něj se nic nezmění a zpráva nabídne jeho instalaci. Můžete ho také nainstalovat sami pro řešení, ve složce řešení:</target>
+        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+K, Ctrl+D) needs [Fantomas](<mrk id="m1" translate="no">https://fsprojects.github.io/fantomas/),</mrk> the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
+        <target>**Úpravy &gt; Formát &gt; Přeformátovat** (Ctrl+K, Ctrl+D) potřebuje [Fantomas](<mrk id="m1" translate="no">https://fsprojects.github.io/fantomas/),</mrk> formátovací nástroj F#. Bez něj se nic nezmění a zpráva nabídne jeho instalaci. Můžete ho také nainstalovat sami pro řešení, ve složce řešení:</target>
       </segment>
     </unit>
     <unit id="u-d59ef8ba8307" name="format-code/9a91ef185951" its:tool="Claude Sonnet 5.6" lx:written="2ffa08fd3bf6">
@@ -12325,6 +12331,12 @@
         <target>Otevřete **Zobrazení &gt; Změny Git**. Panel je vpravo.</target>
       </segment>
     </unit>
+    <unit id="u-b89dd178694d" name="stage-and-commit/66ef1e4a953c" its:tool="Claude Sonnet 5.6" lx:written="87d1c33ef801">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, if the solution or the open folder is not in a Git repository, choose **Create Git Repository** in the pad. It makes the repository in that folder, adds a `<mrk id="m2" translate="no">.gitignore</mrk>` for <mrk id="m3" translate="no">.NET</mrk> if there is none, and commits nothing. The first branch is named as your Git setting `<mrk id="m4" translate="no">init.defaultBranch</mrk>` says. The workspace must be [trusted](first-<mrk id="m5" translate="no">project.md</mrk>#open-a-project-you-already-have).</source>
+        <target>Od verze <mrk id="m1" translate="no">6.0.1</mrk>, pokud řešení nebo otevřená složka není v repozitáři Git, zvolte v panelu **Vytvořit repozitář Git**. Vytvoří repozitář v této složce, přidá `<mrk id="m2" translate="no">.gitignore</mrk>` pro <mrk id="m3" translate="no">.NET</mrk>, pokud tam žádný není, a nic nepotvrdí. První větev se jmenuje podle vašeho nastavení Gitu `<mrk id="m4" translate="no">init.defaultBranch</mrk>`. Pracovní prostor musí být [důvěryhodný](first-<mrk id="m5" translate="no">project.md</mrk>#open-a-project-you-already-have).</target>
+      </segment>
+    </unit>
     <unit id="u-7b16cfd44a72" name="stage-and-commit/1cb6bbabf942" its:tool="Claude Sonnet 5.6" lx:written="37019bc50fd1">
       <segment state="translated">
         <source>Point at a file in **Not staged** and choose **Stage**, or **Stage All** above the list.</source>
@@ -12359,6 +12371,12 @@
       <segment state="translated">
         <source>The buttons at the top fetch, pull, push and stash. A number on **Pull** or **Push** says how many commits wait.</source>
         <target>Tlačítka nahoře provádějí fetch, pull, push a stash. Číslo u **Pull** nebo **Push** říká, kolik commitů čeká.</target>
+      </segment>
+    </unit>
+    <unit id="u-ad32bd8b7bb2" name="stage-and-commit/77f4083f641e" its:tool="Claude Sonnet 5.6" lx:written="dfed5c1299a1">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, after a commit the pad shows its hash and subject. In a repository without a remote, **Fetch**, **Pull** and **Push** are gray.</source>
+        <target>Od verze <mrk id="m1" translate="no">6.0.1</mrk> panel po potvrzení zobrazí hash a předmět commitu. V repozitáři bez vzdáleného repozitáře jsou tlačítka **Fetch**, **Pull** a **Push** šedá.</target>
       </segment>
     </unit>
     <unit id="u-9e4eaa65ec87" name="stage-and-commit/9007c4454ee7" its:tool="Claude Sonnet 5.6" lx:written="b79651f74e4a">
@@ -14393,10 +14411,10 @@
         <target>| Stránka | Co nastavuje |</target>
       </segment>
     </unit>
-    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="175f3dbcfdc5">
+    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="afdd8e4a0b5b">
       <segment state="translated">
-        <source>| **UI Language** | The language of the menus and windows. |</source>
-        <target>| **Jazyk UI** | Jazyk nabídek a oken. |</target>
+        <source>| **UI Language** | The language of the menus and windows. From <mrk id="m1" translate="no">6.0.1</mrk>, each language has its own name in the list. |</source>
+        <target>| **Jazyk UI** | Jazyk nabídek a oken. Od verze <mrk id="m1" translate="no">6.0.1</mrk> má každý jazyk v seznamu svůj vlastní název. |</target>
       </segment>
     </unit>
     <unit id="u-8b088231bce9" name="general/d61849e33e0d" its:tool="Claude Sonnet 5.6" lx:written="3f00609e86f8">
@@ -14411,10 +14429,10 @@
         <target>| **Motiv rozhraní IDE** | Světlý, tmavý nebo modrý motiv oken. Viz [Písma, barvy a motivy](<mrk id="m1" translate="no">appearance.md</mrk>). |</target>
       </segment>
     </unit>
-    <unit id="u-ea383abe009d" name="general/4477c8b2383d" its:tool="Claude Sonnet 5.6" lx:written="32c938e0280f">
+    <unit id="u-ea383abe009d" name="general/4477c8b2383d" its:tool="Claude Sonnet 5.6" lx:written="5fb7457a32db">
       <segment state="translated">
-        <source>| **Keyboard** | The shortcuts. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>). |</source>
-        <target>| **Klávesnice** | Klávesové zkratky. Viz [Klávesové zkratky](<mrk id="m1" translate="no">shortcuts.md</mrk>). |</target>
+        <source>| **Keyboard** | The shortcuts, and from <mrk id="m1" translate="no">6.0.1</mrk> the key scheme. See [Keyboard shortcuts](<mrk id="m2" translate="no">shortcuts.md</mrk>). |</source>
+        <target>| **Klávesnice** | Klávesové zkratky a od verze <mrk id="m1" translate="no">6.0.1</mrk> i schéma kláves. Viz [Klávesové zkratky](<mrk id="m2" translate="no">shortcuts.md</mrk>). |</target>
       </segment>
     </unit>
     <unit id="u-eb8e436399af" name="general/f180bf8837fe" its:tool="Claude Sonnet 5.6" lx:written="995fccbf04f0">
@@ -14823,7 +14841,7 @@
         <target>Do `<mrk id="m1" translate="no">Tip.cs</mrk>` jsem vložil chybný řádek:</target>
       </segment>
     </unit>
-    <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude Sonnet 5.6" lx:written="fb01e72aa21d">
+    <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude Sonnet 5.6" lx:written="a336d43c4a04">
       <segment state="translated">
         <source>The editor underlines it in red as you type. After a build the pad showed in 6.0 "1 Error, 0 Warnings, 0 Messages" and one row: "Cannot implicitly convert type 'string' to 'int' (CS0029)" with its line and column. In 5.9.8 the same mistake was listed twice, because `dotnet build` prints every diagnostic again in its closing summary and the IDE read both lines; 6.0 lists it once. The first try used a project that targets Windows on macOS; there the build stopped early with a NETSDK1100 warning, and I added `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` to the project to reach the compiler.</source>
         <target>Editor ho během psaní červeně podtrhne. Po sestavení panel ve verzi 6.0 zobrazil „1 Error, 0 Warnings, 0 Messages“ a jeden řádek: „Cannot implicitly convert type 'string' to 'int' (CS0029)“ s řádkem a sloupcem. Ve verzi 5.9.8 byla stejná chyba uvedena dvakrát, protože `dotnet build` na konci v souhrnu vypíše každou diagnostiku znovu a IDE četlo oba řádky; 6.0 ji uvádí jednou. První pokus použil v macOS projekt, který cílí na Windows; tam se sestavení brzy zastavilo s upozorněním NETSDK1100 a já jsem do projektu přidal `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;`, abych se dostal ke kompilátoru.</target>
@@ -15131,10 +15149,10 @@
         <target>| Ladit soubor se zarážkami | F5 nebo **Ladit aplikaci založenou na souboru** v místní nabídce editoru |</target>
       </segment>
     </unit>
-    <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude Opus 5.6" lx:written="5a804e1b71e8">
+    <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude Sonnet 5.6" lx:written="a68c1cb62dee">
       <segment state="translated">
-        <source>| Run it in the **Terminal** pad | Ctrl+F5, or **Run File-Based App** in the right-click menu of the editor |</source>
-        <target>| Spustit ho v panelu **Terminál** | Ctrl+F5 nebo **Spustit aplikaci založenou na souboru** v místní nabídce editoru |</target>
+        <source>| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS), or **Run File-Based App** in the right-click menu of the editor |</source>
+        <target>| Spustit ho v panelu **Terminál** | Ctrl+F5 (v macOS Alt+F5) nebo **Spustit aplikaci založenou na souboru** v místní nabídce editoru |</target>
       </segment>
     </unit>
     <unit id="u-30f6223392fc" name="file-based-apps/6518cf596c1f" its:tool="Claude Opus 5.6" lx:written="392bdce9c46e">
@@ -15545,10 +15563,10 @@
         <target>Tyto příkazy najdete po kliknutí pravým tlačítkem na projekt nebo soubor:</target>
       </segment>
     </unit>
-    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Opus 5.6" lx:written="e36441f29126">
+    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Sonnet 5.6" lx:written="9c60f66bef79">
       <segment state="translated">
-        <source>**Open Folder in Explorer** shows the folder in your file manager.</source>
-        <target>**Otevřít složku v Průzkumníku** zobrazí složku ve vašem správci souborů.</target>
+        <source>**Open Folder in Explorer** shows the folder in your file manager. From <mrk id="m1" translate="no">6.0.1</mrk>, on macOS it is called **Open Folder in Finder**, and on Linux **Open Folder in File Manager**.</source>
+        <target>**Otevřít složku v Průzkumníku** zobrazí složku ve vašem správci souborů. Od verze <mrk id="m1" translate="no">6.0.1</mrk> se v macOS nazývá **Otevřít složku ve Finderu** a v Linuxu **Otevřít složku ve správci souborů**.</target>
       </segment>
     </unit>
     <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="ffa9e6f8a152">
@@ -17031,6 +17049,12 @@
       <segment state="translated">
         <source>| A phone or cross-platform app | **<mrk id="m1" translate="no">.NET</mrk> MAUI**, **Avalonia**, **Uno Platform** |</source>
         <target>| Aplikaci pro telefon nebo multiplatformní | **<mrk id="m1" translate="no">.NET</mrk> MAUI**, **Avalonia**, **Uno Platform** |</target>
+      </segment>
+    </unit>
+    <unit id="u-f72393678aea" name="which-template-for-which-job/cf8a1b4688f4" its:tool="Claude Sonnet 5.6" lx:written="a1cb1fac1bf0">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, on macOS and Linux the templates of Microsoft's WPF and Windows Forms stand last in the list, are marked **Windows only**, and name the OpenAvalon template that runs everywhere. When you create such a project there, OpenDevelop asks whether to add `<mrk id="m2" translate="no">EnableWindowsTargeting</mrk>`, which the project needs to build outside Windows. **Cancel** goes back to the window.</source>
+        <target>Od verze <mrk id="m1" translate="no">6.0.1</mrk> jsou v macOS a Linuxu šablony WPF a Windows Forms od Microsoftu na konci seznamu, jsou označeny **Jen Windows** a uvádějí šablonu OpenAvalon, která běží všude. Když tam takový projekt vytváříte, OpenDevelop se zeptá, zda přidat `<mrk id="m2" translate="no">EnableWindowsTargeting</mrk>`, který projekt potřebuje, aby se sestavil mimo Windows. **Zrušit** se vrátí do okna.</target>
       </segment>
     </unit>
     <unit id="u-8f67874470c7" name="which-template-for-which-job/c6e3e088f8d7" its:tool="Claude Sonnet 5.6" lx:written="c04d03366fd4">
@@ -20105,10 +20129,10 @@
         <target>Panel můžete přetáhnout na jinou stranu okna nebo ho nechat plovoucí. Dokovací knihovna to podporuje a nic v OpenDevelopu to nevypíná; vyzkoušeno to nebylo. Žádný příkaz neobnovuje jeden panel.</target>
       </segment>
     </unit>
-    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="109909adbe28">
+    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="cdadddf1ee63">
       <segment state="translated">
-        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are.</source>
-        <target>V macOS a Linuxu můžete také přetáhnout panel nebo dokument ven do plovoucího okna, přesouvat toto okno za jeho jedinou kartu a znovu ho ukotvit, i do jiného plovoucího okna. V Linuxu s Waylandem program nemůže určovat, kde jeho okna jsou.</target>
+        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are. So a floating pad opens again at a place that the system chooses; its size, docking and auto-hide are kept.</source>
+        <target>V macOS a Linuxu můžete také přetáhnout panel nebo dokument ven do plovoucího okna, přesouvat toto okno za jeho jedinou kartu a znovu ho ukotvit, i do jiného plovoucího okna. V Linuxu s Waylandem program nemůže určovat, kde jeho okna jsou. Plovoucí panel se proto znovu otevře na místě, které zvolí systém; jeho velikost, ukotvení a automatické skrývání zůstanou zachovány.</target>
       </segment>
     </unit>
     <unit id="u-e56550827b3f" name="show-and-hide-a-pad/44c9b32d6a19" its:tool="Claude Sonnet 5.6" lx:written="bd3d5566b29b">
@@ -20157,6 +20181,12 @@
       <segment state="translated">
         <source>| **Reset Window Layout** | Goes back to the standard arrangement. |</source>
         <target>| **Obnovit rozložení oken** | Vrátí standardní uspořádání. |</target>
+      </segment>
+    </unit>
+    <unit id="u-81fc95521eec" name="layouts/df2f1d8ddfbb" its:tool="Claude Sonnet 5.6" lx:written="7c3cc52c170f">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, to get your own arrangement back after **Documents only** or a saved layout, choose the ticked layout again. Changes that you made to the pads in between are lost.</source>
+        <target>Od verze <mrk id="m1" translate="no">6.0.1</mrk>, chcete-li po **Pouze dokumenty** nebo uloženém rozložení získat zpět vlastní uspořádání, znovu zvolte zaškrtnuté rozložení. Změny, které jste mezitím v panelech provedli, se ztratí.</target>
       </segment>
     </unit>
     <unit id="u-c83a177fd283" name="layouts/c6acc6e71f8e" its:tool="Claude Sonnet 5.6" lx:written="7043a7a4a62f">

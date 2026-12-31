@@ -18,7 +18,7 @@ Budowanie projektu może uruchomić kod z jego folderu, dlatego OpenDevelop najp
 
 ## 3. Zbuduj go {#build}
 
-Naciśnij F8. Jeśli coś jest nie tak, zobaczysz to w panelu „Lista błędów”; kliknij pozycję dwukrotnie, aby przejść do tego miejsca. Jeśli brakuje .NET SDK lub jest niewłaściwy, wybierz inny w Narzędzia > Opcje > .NET SDK. Następnie oznacz ten krok jako wykonany.
+Naciśnij Ctrl+Shift+B. Jeśli coś jest nie tak, zobaczysz to w panelu „Lista błędów”; kliknij pozycję dwukrotnie, aby przejść do tego miejsca. Jeśli brakuje .NET SDK lub jest niewłaściwy, wybierz inny w Narzędzia > Opcje > .NET SDK. Następnie oznacz ten krok jako wykonany.
 
 ## 4. Uruchom go {#run}
 

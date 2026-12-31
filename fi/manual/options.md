@@ -12,10 +12,10 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Tutustu OpenDevelopiin
 
 | Sivu | Mitä sillä asetetaan |
 |---|---|
-| **Käyttöliittymän kieli** | Valikkojen ja ikkunoiden kieli. |
+| **Käyttöliittymän kieli** | Valikkojen ja ikkunoiden kieli. Versiosta 6.0.1 alkaen jokaisella kielellä on luettelossa oma nimensä. |
 | **Ulkoasu** | Visuaalinen tyyli, tilarivi ja työkalurivit sekä asiakirjavälilehtien paikka. |
 | **IDE-teema** | Ikkunoiden vaalea, tumma tai sininen teema. Katso [Fontit, värit ja teemat](appearance.md). |
-| **Näppäimistö** | Pikanäppäimet. Katso [Pikanäppäimet](shortcuts.md). |
+| **Näppäimistö** | Pikanäppäimet ja versiosta 6.0.1 alkaen näppäinkaavio. Katso [Pikanäppäimet](shortcuts.md). |
 | **Projektit ja ratkaisut** | Miten projektit koostetaan. Katso [Koostaminen](building.md#build-options). |
 | **.NET SDK** | SDK, joka koostaa projektisi, tekee niiden virheenkorjauksen ja testaa ne. Katso [OpenDevelopin asentaminen](installation.md#choose-the-net-sdk). |
 | **Lataus/tallennus** | Käyttäjätietojen lataus, IDE:n ulkopuolella tehtyjen muutosten havaitseminen, tiedostojen oletuskoodaus ja se, meneekö poistettu tiedosto [roskakoriin](projects.md#delete). |

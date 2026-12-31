@@ -46,6 +46,8 @@ Klikněte pravým tlačítkem na řešení, projekt, složku nebo soubor v panel
 
 Otevřete **Zobrazení > Změny Git**. Panel je vpravo.
 
+Od verze 6.0.1, pokud řešení nebo otevřená složka není v repozitáři Git, zvolte v panelu **Vytvořit repozitář Git**. Vytvoří repozitář v této složce, přidá `.gitignore` pro .NET, pokud tam žádný není, a nic nepotvrdí. První větev se jmenuje podle vašeho nastavení Gitu `init.defaultBranch`. Pracovní prostor musí být [důvěryhodný](first-project.md#open-a-project-you-already-have).
+
 1. Najeďte na soubor v části **Not staged** a zvolte **Přidat do indexu**, nebo nad seznamem **Přidat vše do indexu**.
 2. Napište zprávu commitu.
 3. Zvolte **Commit**, nebo ve zprávě stiskněte Ctrl+Enter.
@@ -55,6 +57,8 @@ Chcete-li opravit poslední commit, nejdřív vyberte **Opravit**. Pokud je zpr�
 **Zahodit změny** zahodí to, co není v indexu. OpenDevelop se zeptá dvakrát. Nové soubory se odstraní. Nelze to vrátit.
 
 Tlačítka nahoře provádějí fetch, pull, push a stash. Číslo u **Pull** nebo **Push** říká, kolik commitů čeká.
+
+Od verze 6.0.1 panel po potvrzení zobrazí hash a předmět commitu. V repozitáři bez vzdáleného repozitáře jsou tlačítka **Fetch**, **Pull** a **Push** šedá.
 
 Soubor se v seznamu objeví, jakmile ho v OpenDevelopu uložíte, vytvoříte, odstraníte nebo přejmenujete.
 

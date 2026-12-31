@@ -12,10 +12,10 @@ Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Seznamte se s Op
 
 | Stránka | Co nastavuje |
 |---|---|
-| **Jazyk UI** | Jazyk nabídek a oken. |
+| **Jazyk UI** | Jazyk nabídek a oken. Od verze 6.0.1 má každý jazyk v seznamu svůj vlastní název. |
 | **Vzhled** | Vizuální styl, stavový řádek a panely nástrojů a umístění karet dokumentů. |
 | **Motiv rozhraní IDE** | Světlý, tmavý nebo modrý motiv oken. Viz [Písma, barvy a motivy](appearance.md). |
-| **Klávesnice** | Klávesové zkratky. Viz [Klávesové zkratky](shortcuts.md). |
+| **Klávesnice** | Klávesové zkratky a od verze 6.0.1 i schéma kláves. Viz [Klávesové zkratky](shortcuts.md). |
 | **Projekty a řešení** | Jak se sestavují projekty. Viz [Sestavování](building.md#build-options). |
 | **.NET SDK** | Sada SDK, která sestavuje, ladí a testuje vaše projekty. Viz [Instalace OpenDevelopu](installation.md#choose-the-net-sdk). |
 | **Otevření/uložení** | Načítání uživatelských dat, rozpoznávání změn provedených mimo IDE, výchozí kódování souborů a to, zda se odstraněné soubory přesouvají do [koše](projects.md#delete). |

@@ -8,12 +8,7 @@ Toto je průvodce **Uchovávejte verze pomocí Gitu** z IDE. Tam **Nápověda > 
 
 ## 1. Otevřete repozitář {#open}
 
-Otevřete řešení, jehož složka je repozitář Git. U nového řešení nejdřív spusťte v panelu „Terminál“ tyto příkazy:
-
-```bash
-git init
-dotnet new gitignore
-```
+Otevřete řešení, jehož složka je repozitář Git. U nového řešení zvolte v panelu „Změny Git“ možnost „Vytvořit repozitář Git“.
 
 ## 2. Změňte soubor {#change}
 

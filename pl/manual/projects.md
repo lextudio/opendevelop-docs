@@ -46,7 +46,7 @@ Plik nie potrzebuje dyrektywy: działa także plik `.cs`, który ma instrukcje n
 | Aby to zrobić | Polecenie |
 |---|---|
 | Debugować plik, z punktami przerwania | F5 albo **Debuguj aplikację opartą na pliku** w menu kontekstowym edytora |
-| Uruchomić go w panelu **Terminal** | Ctrl+F5 albo **Uruchom aplikację opartą na pliku** w menu kontekstowym edytora |
+| Uruchomić go w panelu **Terminal** | Ctrl+F5 (Alt+F5 w systemie macOS) albo **Uruchom aplikację opartą na pliku** w menu kontekstowym edytora |
 
 Oba polecenia menu kontekstowego działają także bez otwartego folderu i przy otwartym rozwiązaniu. Gdy rozwiązanie jest otwarte, F5 uruchamia rozwiązanie.
 
@@ -175,7 +175,7 @@ Od wersji 6.0.1 zmiana pliku importowanego przez projekt, takiego jak `Directory
 
 Kliknij projekt lub plik prawym przyciskiem myszy, aby użyć tych poleceń:
 
-- **Otwórz folder w Eksploratorze** pokazuje folder w Twoim menedżerze plików.
+- **Otwórz folder w Eksploratorze** pokazuje folder w Twoim menedżerze plików. Od wersji 6.0.1 w systemie macOS polecenie nazywa się **Otwórz folder w Finderze**, a w systemie Linux **Otwórz folder w menedżerze plików**.
 - **Otwórz folder wyjściowy** pokazuje, gdzie podczas budowania zapisywany jest program.
 - **Otwórz w terminalu** uruchamia terminal w tym folderze.
 

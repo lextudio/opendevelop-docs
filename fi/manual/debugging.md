@@ -21,7 +21,7 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Opi C#](walkthroughs/l
 
 ## Pysähdy riville {#stop-at-a-line}
 
-1. Napsauta marginaalia rivin `total += i;` vasemmalla puolella, tai vie kohdistin riville ja paina F7. Punainen merkki osoittaa keskeytyskohdan.
+1. Napsauta marginaalia rivin `total += i;` vasemmalla puolella, tai vie kohdistin riville ja paina F9. Punainen merkki osoittaa keskeytyskohdan.
 2. Paina F5. Ohjelma käynnistyy ja pysähtyy, ennen kuin se suorittaa kyseisen rivin.
 3. Katso **Paikalliset muuttujat** -paneelia: `total` on 0 ja `i` on 1.
    ![Ohjelma on pysähtynyt keskeytyskohtaan, ja paneeli näyttää muuttujat](../../manual/images/debugging.png)
@@ -34,8 +34,8 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Opi C#](walkthroughs/l
 | Mitä haluat tehdä | Komento | Pikanäppäin |
 |---|---|---|
 | Käynnistä virheenkorjaimessa | **Virheenkorjaus > Suorita** | F5 |
-| Käynnistä ilman virheenkorjainta | **Virheenkorjaus > Suorita ilman virheenkorjausta** | Ctrl+F5 |
-| Aseta tai poista keskeytyskohta | **Virheenkorjaus > Lisää tai poista keskeytyskohta** | F7 |
+| Käynnistä ilman virheenkorjainta | **Virheenkorjaus > Suorita ilman virheenkorjausta** | Ctrl+F5 (macOS:ssä Alt+F5) |
+| Aseta tai poista keskeytyskohta | **Virheenkorjaus > Lisää tai poista keskeytyskohta** | F9 |
 | Suorita rivi | **Virheenkorjaus > Askella yli** | F10 |
 | Siirry metodiin, jota rivi kutsuu | **Virheenkorjaus > Askella sisään** | F11 |
 | Suorita metodi loppuun ja pysähdy sen kutsujaan | **Virheenkorjaus > Askella ulos** | Vaihto+F11 |
@@ -188,11 +188,13 @@ Kokeilin tätä osaa version 6.0.0 testiversiolla macOS:ssä Apple-sirulla, pien
 - **Pinojäljityksen selain** ottaa vastaan pinojäljityksen, jonka liität esimerkiksi lokista. Kaksoisnapsauta riviä, niin siirryt sen koodiin avoimessa ratkaisussa. Toisen tietokoneen polku yhdistetään tiedoston nimen perusteella.
 - **Live-visuaalipuu** ja **Live-ominaisuusselain** näyttävät käynnissä olevan WPF-ohjelman elementit ja niiden ominaisuudet. Käynnistä ohjelma Hot Reloadin kanssa. Kun valitset **Valitse elementti**, voit napsauttaa ohjelmassa elementtiä ja löytää sen puusta, ja voit muuttaa siellä paikallista arvoa. Kun ohjelma on keskeytetty, ikkunat eivät näytä mitään uutta. En kokeillut näitä kahta.
 
+  Versiosta 6.0.1 alkaen, kun viet osoittimen käynnissä olevan ohjelman otsikkorivin Hot Reload -merkin päälle, siinä näkyy kaksi painiketta niitä varten. **Live-visuaalipuu** tuo IDE:n etualalle kyseisen ikkunan kanssa, ja **Valitse elementti** aloittaa tai lopettaa elementin poimimisen.
+
 **Rekisterit**-ikkunassa ovat myös vektorirekisterit ja liukulukujen ohjausrekisterit: `V0`–`V31` ARM64:ssä ja `XMM0`–`XMM15` x64:ssä. 32-bittisellä x86-ohjelmalla niitä ei ole. Ne näkyvät vain, kun kutsupinon ylin kehys on valittuna. Vektorirekisterin työkaluvihje näyttää sen arvon double-, float- ja kokonaislukuina. Näin rekisterit `V0`–`V31` macOS:ssä Apple-sirulla; x64:ää ei ole kokeiltu.
 
 **Konsoliohjelmat terminaalissa.** Konsoliohjelma, jolle teet virheenkorjausta, suoritetaan **Terminaali**-paneelissa, jossa voit kirjoittaa sen syötteen. Paneeli pysyy edessä virheenkorjauksen ajan ja ohjelman päätyttyä. Jos haluat tulosteen sen sijaan **Virheenkorjaus**-tulosteeseen, poista käytöstä **Suorita konsoliohjelmat Terminaali-ikkunassa, joka ottaa vastaan niiden syötteen** kohdassa **Työkalut > Asetukset > Virheenkorjaus**. Jos ohjelmaa ei voitu käynnistää, edessä näkyy **Virheenkorjaus**-tuloste, jossa kerrotaan syy. En kokeillut ohjelmaa, jota ei voi käynnistää.
 
-macOS- ja Linux-järjestelmissä myös ilman virheenkorjausta (Ctrl+F5) käynnistetty konsoliohjelma suoritetaan **Terminaali**-paneelissa saman asetuksen mukaan. Windowsissa sillä on edelleen oma konsoli-ikkuna. **Pysäytä prosessi** (Vaihto+F5) ei ole käytettävissä tällaiselle ohjelmalle: paina Ctrl+C sen välilehdessä tai sulje välilehti.
+macOS- ja Linux-järjestelmissä myös ilman virheenkorjausta (Ctrl+F5, macOS:ssä Alt+F5) käynnistetty konsoliohjelma suoritetaan **Terminaali**-paneelissa saman asetuksen mukaan. Windowsissa sillä on edelleen oma konsoli-ikkuna. **Pysäytä prosessi** (Vaihto+F5) ei ole käytettävissä tällaiselle ohjelmalle: paina Ctrl+C sen välilehdessä tai sulje välilehti.
 
 **Muuta arvoa.** Anna paikalliselle muuttujalle uusi arvo **Paikalliset muuttujat** -ikkunassa. Voit muuttaa siellä myös laajennetun arvon jäseniä ja taulukon alkioita. Niiden muuttamista **Tarkkailu**-ikkunassa, **Pikatarkkailu**-ikkunassa ja työkaluvihjeessä ei ole kokeiltu.
 

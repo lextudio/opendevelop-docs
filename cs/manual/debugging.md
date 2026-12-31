@@ -21,7 +21,7 @@ Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Naučte se C#](w
 
 ## Zastavení na řádku {#stop-at-a-line}
 
-1. Klikněte na okraj vlevo od `total += i;` nebo umístěte kurzor na tento řádek a stiskněte F7. Zarážku ukazuje červená značka.
+1. Klikněte na okraj vlevo od `total += i;` nebo umístěte kurzor na tento řádek a stiskněte F9. Zarážku ukazuje červená značka.
 2. Stiskněte F5. Program se spustí a zastaví se dříve, než tento řádek provede.
 3. Podívejte se na panel **Lokální proměnné**: `total` je 0 a `i` je 1.
    ![Program je zastavený na zarážce a panel ukazuje proměnné](../../manual/images/debugging.png)
@@ -34,8 +34,8 @@ Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Naučte se C#](w
 | Co chcete udělat | Příkaz | Klávesová zkratka |
 |---|---|---|
 | Spustit v ladicím programu | **Ladění > Spustit** | F5 |
-| Spustit bez ladicího programu | **Ladění > Spustit bez ladění** | Ctrl+F5 |
-| Nastavit nebo odebrat zarážku | **Ladění > Přepnout zarážku** | F7 |
+| Spustit bez ladicího programu | **Ladění > Spustit bez ladění** | Ctrl+F5 (v macOS Alt+F5) |
+| Nastavit nebo odebrat zarážku | **Ladění > Přepnout zarážku** | F9 |
 | Provést řádek | **Ladění > Krokovat bez vnoření** | F10 |
 | Vstoupit do metody, kterou řádek volá | **Ladění > Krokovat s vnořením** | F11 |
 | Dokončit metodu a zastavit v metodě, která ji volala | **Ladění > Krokovat s vystoupením** | Shift+F11 |
@@ -188,11 +188,13 @@ Tato část byla vyzkoušena s testovací verzí 6.0.0 v macOS s čipem Apple, s
 - Okno **Průzkumník trasování zásobníku** přijme trasování zásobníku, které do něj vložíte, například z protokolu. Dvojitým kliknutím na řádek přejdete na jeho kód v otevřeném řešení. Cesta z jiného počítače se přiřadí podle názvu souboru.
 - Okna **Živý vizuální strom** a **Průzkumník živých vlastností** zobrazují prvky běžícího programu WPF a jejich vlastnosti. Program spusťte s funkcí Hot Reload. Příkaz **Vybrat prvek** umožňuje kliknout na prvek v programu a najít ho ve stromu, kde můžete změnit lokální hodnotu. Když je program pozastavený, nezobrazují tato okna nic nového. Tato dvě okna vyzkoušena nebyla.
 
+  Od verze 6.0.1 se po najetí na odznak Hot Reload v záhlaví spuštěného programu zobrazí dvě tlačítka pro ně. **Živý vizuální strom** přenese IDE s tímto oknem do popředí a **Vybrat prvek** zahájí nebo ukončí výběr prvku.
+
 Okno **Registry** obsahuje také vektorové registry a řídicí registry pro plovoucí desetinnou čárku: `V0` až `V31` na ARM64 a `XMM0` až `XMM15` na x64. 32bitový program x86 žádné nemá. Zobrazují se jen tehdy, když je vybrán horní rámec zásobníku volání. Popisek vektorového registru uvádí jeho obsah jako hodnoty double, float a celá čísla. Zobrazení `V0` až `V31` bylo ověřeno v macOS s čipem Apple; x64 vyzkoušeno nebylo.
 
 **Konzolové programy v terminálu.** Konzolový program, který ladíte, běží v panelu **Terminál**, kde můžete psát jeho vstup. Panel zůstává vpředu během ladění i po skončení programu. Chcete-li mít výstup raději ve výstupu **Ladění**, vypněte možnost **Spouštět konzolové programy v okně Terminál, které přijímá jejich vstup** v části **Nástroje > Možnosti > Ladění**. Pokud program nebylo možné spustit, přejde dopředu místo toho výstup **Ladění** s uvedením důvodu. Program, který nelze spustit, vyzkoušen nebyl.
 
-V systémech macOS a Linux běží v panelu **Terminál** také konzolový program spuštěný bez ladicího programu (Ctrl+F5), a to podle stejné možnosti. Ve Windows si ponechává vlastní okno konzoly. Příkaz **Ukončit program** (Shift+F5) pro takový program není dostupný: stiskněte Ctrl+C na jeho kartě nebo kartu zavřete.
+V systémech macOS a Linux běží v panelu **Terminál** také konzolový program spuštěný bez ladicího programu (Ctrl+F5, v macOS Alt+F5), a to podle stejné možnosti. Ve Windows si ponechává vlastní okno konzoly. Příkaz **Ukončit program** (Shift+F5) pro takový program není dostupný: stiskněte Ctrl+C na jeho kartě nebo kartu zavřete.
 
 **Změna hodnoty.** V okně **Lokální proměnné** můžete lokální proměnné přiřadit novou hodnotu. Můžete tam měnit i členy a prvky polí rozbalené hodnoty. Změna v oknech **Sledování** a **Rychlé kukátko** a v popisku vyzkoušena nebyla.
 

@@ -27,8 +27,8 @@ Szablon może mieć własne opcje, na przykład platformę docelową. Znajdują 
 
 ## Budowanie i uruchamianie {#build-and-run}
 
-1. Wybierz polecenie **Buduj > Buduj rozwiązanie** albo naciśnij F8. Panel **Dane wyjściowe** pokazuje przebieg budowania. Jeśli w kodzie są błędy, zawiera je panel **Lista błędów**; kliknij błąd dwukrotnie, aby do niego przejść.
-2. Wybierz polecenie **Debugowanie > Uruchom bez debugera** albo naciśnij Ctrl+F5. Program się uruchomi.
+1. Wybierz polecenie **Buduj > Buduj rozwiązanie** albo naciśnij Ctrl+Shift+B. Panel **Dane wyjściowe** pokazuje przebieg budowania. Jeśli w kodzie są błędy, zawiera je panel **Lista błędów**; kliknij błąd dwukrotnie, aby do niego przejść.
+2. Wybierz polecenie **Debugowanie > Uruchom bez debugera** albo naciśnij Ctrl+F5 (Alt+F5 w systemie macOS). Program się uruchomi.
 3. Aby uruchomić go w debugerze, naciśnij zamiast tego F5. Strona [Debugowanie](debugging.md) pokazuje, co możesz tam zrobić.
 
 ## Otwieranie projektu, który już masz {#open-a-project-you-already-have}

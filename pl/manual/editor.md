@@ -50,15 +50,15 @@ Gdy OpenDevelop potrafi poprawić lub ulepszyć kod przy kursorze, pokazuje żar
 | Przejście do | Polecenie | Skrót |
 |---|---|---|
 | Wiersza, typu lub pliku | **Szukaj > Przejdź do** | Ctrl+G |
-| Definicji symbolu | **Szukaj > Przejdź do definicji** | Ctrl+Enter lub Ctrl+kliknięcie |
+| Definicji symbolu | **Szukaj > Przejdź do definicji** | F12 lub Ctrl+kliknięcie |
 | Implementacji składowej interfejsu | **Szukaj > Przejdź do implementacji** | Ctrl+F12 |
 | Typu zmiennej lub składowej | **Szukaj > Przejdź do definicji typu** | |
-| Wszystkich użyć symbolu | **Szukaj > Znajdź odwołania** | F12 |
+| Wszystkich użyć symbolu | **Szukaj > Znajdź odwołania** | Shift+F12 |
 | Miejsc wywołujących metodę | **Szukaj > Znajdź wywołujących** | |
 | Metod wywoływanych przez metodę | **Szukaj > Znajdź wywoływane funkcje** | |
 | Typów pochodnych i przesłonięć | **Szukaj > Znajdź symbole pochodne** | F6 |
-| Typów i składowych bazowych | **Szukaj > Znajdź symbole bazowe** | Shift+F6 |
-| Pasującego nawiasu | **Szukaj > Przejdź do pasującego nawiasu** | Ctrl+B |
+| Typów i składowych bazowych | **Szukaj > Znajdź symbole bazowe** | Alt+Home |
+| Pasującego nawiasu | **Szukaj > Przejdź do pasującego nawiasu** | Ctrl+] |
 | Następnej karty | **Okna > Następne okno** | Ctrl+Tab |
 
 **Szukaj > Przejdź do** (Ctrl+G) po chwili od pisania wymienia też symbole rozwiązania, takie jak typy i metody. Wywołujący i wywoływane metody są pokazywane w panelu **Wyniki wyszukiwania**. Przejdź do implementacji i Przejdź do definicji typu przeskakują w odpowiednie miejsce. Nie wypróbowano, co robią, gdy miejsc jest kilka.
@@ -69,9 +69,7 @@ W dużym rozwiązaniu **Znajdź odwołania** może trwać minutę lub dłużej. 
 
 W C# i Visual Basic wiersz nad każdym typem i składową mówi, jak często są używane, na przykład „3 references”. To OpenLens. Kliknij go, aby zobaczyć listę miejsc. Licznik kończy się na „99+ references”, jak w Visual Studio. Lista nadal zawiera wszystkie, ale w dużym rozwiązaniu jej otwarcie może trwać minutę lub dłużej; pasek stanu pokazuje, że wyszukiwanie trwa.
 
-Starszy klawisz Ctrl+F6 polecenia **Znajdź symbole bazowe** nadal działa w Windows i Linux, ale macOS zachowuje go dla siebie.
-
-Zakładka oznacza wiersz, do którego chcesz wrócić. Ctrl+M ustawia ją lub usuwa, a Ctrl+. i Ctrl+, przechodzą do następnej i poprzedniej. Panel **Zakładki** wymienia je wszystkie.
+Zakładka oznacza wiersz, do którego chcesz wrócić. Ctrl+K, Ctrl+K ustawia ją lub usuwa, a Ctrl+K, Ctrl+N i Ctrl+K, Ctrl+P przechodzą do następnej i poprzedniej. Panel **Zakładki** wymienia je wszystkie.
 
 ## Przeciąganie i upuszczanie {#drag-and-drop}
 
@@ -92,13 +90,13 @@ Pasek stanu pokazuje **INS**, gdy pisanie wstawia tekst, i **OVR**, gdy zastępu
 
 ## Zmiana nazwy {#rename}
 
-Umieść kursor na symbolu i wybierz **Szukaj > Zmień nazwę** albo naciśnij Ctrl+R. Zmienia to symbol wszędzie w rozwiązaniu, w przeciwieństwie do znajdowania i zamieniania, które tylko porównuje tekst.
+Umieść kursor na symbolu i wybierz **Szukaj > Zmień nazwę** albo naciśnij Ctrl+R, Ctrl+R. Zmienia to symbol wszędzie w rozwiązaniu, w przeciwieństwie do znajdowania i zamieniania, które tylko porównuje tekst.
 
 ## Formatowanie {#formatting}
 
 Menu **Edycja > Format** wcina, przeformatowuje i komentuje kod, zmienia wielkość liter, sortuje wiersze i konwertuje między tabulatorami a spacjami. Menu kontekstowe edytora też ma polecenia komentowania, wcinania i przeformatowywania kodu.
 
-**Przeformatuj** (Ctrl+Shift+I) działa też w plikach projektu i innych plikach XML. Formatuje zaznaczenie albo cały plik, jeśli nic nie zaznaczono. Zmienia tylko białe znaki między znacznikami. Plik, który nie jest poprawnie sformułowanym XML, pozostaje bez zmian, a panel Błędy mówi dlaczego. Wypróbowałem przypadek całego pliku z menu kontekstowego w pliku `.xml`, w systemie macOS z procesorem Apple silicon, ale nie zaznaczenie, plik projektu ani skrót.
+**Przeformatuj** (Ctrl+K, Ctrl+D) działa też w plikach projektu i innych plikach XML. Formatuje zaznaczenie albo cały plik, jeśli nic nie zaznaczono. Zmienia tylko białe znaki między znacznikami. Plik, który nie jest poprawnie sformułowanym XML, pozostaje bez zmian, a panel Błędy mówi dlaczego. Wypróbowałem przypadek całego pliku z menu kontekstowego w pliku `.xml`, w systemie macOS z procesorem Apple silicon, ale nie zaznaczenie, plik projektu ani skrót.
 
 Edytor może to robić przy zapisywaniu. W **Narzędzia > Opcje > Edytor tekstu > Zachowanie**, w sekcji **Zapisywanie**, wybierz **Formatuj dokument przy Zapisz i Zapisz wszystko**. Opcja obok usuwa i sortuje dyrektywy `using` przy zapisie. Obie są początkowo wyłączone. Wypróbowałem formatowanie z **Plik > Zapisz** na pliku C#; nie wypróbowałem opcji `using`.
 
@@ -129,7 +127,7 @@ OpenDevelop pyta o każdy zmieniony plik, gdy go zamykasz, także o taki, który
 
 ## Zwijanie {#folding}
 
-Kliknij znacznik po lewej stronie bloku, aby go zwinąć. Ctrl+Shift+M robi to samo dla bloku przy kursorze, a Ctrl+Shift+L dla wszystkich bloków. **Edycja > Zwijanie > Pokaż tylko definicje** zwija treści metod.
+Kliknij znacznik po lewej stronie bloku, aby go zwinąć. Ctrl+M, Ctrl+M robi to samo dla bloku przy kursorze, a Ctrl+M, Ctrl+L dla wszystkich bloków. **Edycja > Zwijanie > Pokaż tylko definicje** zwija treści metod.
 
 ## Szablony kodu {#code-templates}
 

@@ -20,7 +20,7 @@ Otevřete řešení. V panelu „Projekty“ klikněte pravým tlačítkem na pr
 
 ## 3. Sestavte program {#build}
 
-Stiskněte F8. První sestavení stáhne OpenAvalon. Vaše XAML i kód zůstanou, jak jsou. Pokud sestavení ohlásí chybu, vyhledejte ji v příručce z posledního kroku. Potom tento krok označte jako hotový.
+Stiskněte Ctrl+Shift+B. První sestavení stáhne OpenAvalon. Vaše XAML i kód zůstanou, jak jsou. Pokud sestavení ohlásí chybu, vyhledejte ji v příručce z posledního kroku. Potom tento krok označte jako hotový.
 
 ## 4. Podívejte se na návrh {#design}
 

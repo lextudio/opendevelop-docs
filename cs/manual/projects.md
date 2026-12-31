@@ -46,7 +46,7 @@ Soubor nemusí obsahovat direktivu: funguje i soubor `.cs`, který má příkazy
 | Co chcete udělat | Příkaz |
 |---|---|
 | Ladit soubor se zarážkami | F5 nebo **Ladit aplikaci založenou na souboru** v místní nabídce editoru |
-| Spustit ho v panelu **Terminál** | Ctrl+F5 nebo **Spustit aplikaci založenou na souboru** v místní nabídce editoru |
+| Spustit ho v panelu **Terminál** | Ctrl+F5 (v macOS Alt+F5) nebo **Spustit aplikaci založenou na souboru** v místní nabídce editoru |
 
 Oba příkazy místní nabídky fungují i bez otevřené složky nebo při otevřeném řešení. Když je řešení otevřené, spustí F5 toto řešení.
 
@@ -175,7 +175,7 @@ Když od verze 6.0.1 změníte soubor, který projekt importuje, například `Di
 
 Tyto příkazy najdete po kliknutí pravým tlačítkem na projekt nebo soubor:
 
-- **Otevřít složku v Průzkumníku** zobrazí složku ve vašem správci souborů.
+- **Otevřít složku v Průzkumníku** zobrazí složku ve vašem správci souborů. Od verze 6.0.1 se v macOS nazývá **Otevřít složku ve Finderu** a v Linuxu **Otevřít složku ve správci souborů**.
 - **Otevřít výstupní složku** ukáže, kam sestavení zapisuje program.
 - **Otevřít v terminálu** spustí v této složce terminál.
 

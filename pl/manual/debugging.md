@@ -21,7 +21,7 @@ Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Naucz się C#](walkt
 
 ## Zatrzymywanie w wierszu {#stop-at-a-line}
 
-1. Kliknij margines po lewej stronie wiersza `total += i;` albo ustaw kursor w tym wierszu i naciśnij F7. Punkt przerwania jest oznaczony czerwonym znacznikiem.
+1. Kliknij margines po lewej stronie wiersza `total += i;` albo ustaw kursor w tym wierszu i naciśnij F9. Punkt przerwania jest oznaczony czerwonym znacznikiem.
 2. Naciśnij F5. Program uruchomi się i zatrzyma przed wykonaniem tego wiersza.
 3. Spójrz na panel **Zmienne lokalne**: `total` ma wartość 0, a `i` wartość 1.
    ![Program jest zatrzymany w punkcie przerwania, a panel pokazuje zmienne](../../manual/images/debugging.png)
@@ -34,8 +34,8 @@ Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Naucz się C#](walkt
 | Aby to zrobić | Polecenie | Skrót |
 |---|---|---|
 | Uruchomić w debugerze | **Debugowanie > Uruchom** | F5 |
-| Uruchomić bez debugera | **Debugowanie > Uruchom bez debugera** | Ctrl+F5 |
-| Ustawić lub usunąć punkt przerwania | **Debugowanie > Przełącz punkt przerwania** | F7 |
+| Uruchomić bez debugera | **Debugowanie > Uruchom bez debugera** | Ctrl+F5 (Alt+F5 w systemie macOS) |
+| Ustawić lub usunąć punkt przerwania | **Debugowanie > Przełącz punkt przerwania** | F9 |
 | Wykonać wiersz | **Debugowanie > Przekrocz** | F10 |
 | Wejść do wywoływanej metody | **Debugowanie > Wkrocz** | F11 |
 | Dokończyć metodę i zatrzymać się w metodzie wywołującej | **Debugowanie > Wyjdź** | Shift+F11 |
@@ -188,11 +188,13 @@ Tę część wypróbowano w testowej wersji 6.0.0 w systemie macOS z procesorem 
 - Okno **Eksplorator śladu stosu** przyjmuje wklejony ślad stosu, na przykład z dziennika. Kliknij wiersz dwukrotnie, aby przejść do jego kodu w otwartym rozwiązaniu. Ścieżka z innego komputera jest dopasowywana według nazwy pliku.
 - Okna **Drzewo wizualne na żywo** i **Eksplorator właściwości na żywo** pokazują elementy działającego programu WPF i ich właściwości. Uruchom program z Hot Reload. Polecenie **Wybierz element** pozwala kliknąć element w programie, aby odnaleźć go w drzewie, gdzie możesz też zmienić wartość lokalną. Gdy program jest wstrzymany, okna nie pokazują niczego nowego. Tych dwóch okien nie wypróbowano.
 
+  Od wersji 6.0.1 po wskazaniu plakietki Hot Reload na pasku tytułu uruchomionego programu pojawiają się dwa przyciski do nich. **Drzewo wizualne na żywo** przenosi IDE na pierwszy plan z tym oknem, a **Wybierz element** rozpoczyna lub kończy wskazywanie elementu.
+
 Okno **Rejestry** zawiera także rejestry wektorowe i rejestry sterujące operacji zmiennoprzecinkowych: od `V0` do `V31` w architekturze ARM64 i od `XMM0` do `XMM15` w architekturze x64. Program 32-bitowy x86 ich nie ma. Są widoczne tylko wtedy, gdy zaznaczona jest górna ramka stosu wywołań. Etykietka narzędzia rejestru wektorowego odczytuje go jako wartości double, float i całkowite. W systemie macOS z procesorem Apple widoczne były rejestry od `V0` do `V31`; architektury x64 nie wypróbowano.
 
 **Programy konsolowe w terminalu.** Debugowany program konsolowy działa w panelu **Terminal**, gdzie możesz wpisywać jego dane wejściowe. Panel pozostaje na wierzchu podczas debugowania i po zakończeniu programu. Aby dane wyjściowe trafiały zamiast tego do danych wyjściowych **Debugowanie**, wyłącz opcję **Uruchamiaj programy konsolowe w oknie Terminal, które przyjmuje ich dane** na stronie **Narzędzia > Opcje > Debugowanie**. Jeśli programu nie udało się uruchomić, na wierzchu pojawiają się dane wyjściowe **Debugowanie** z podaną przyczyną. Programu, którego nie można uruchomić, nie wypróbowano.
 
-W systemach macOS i Linux program konsolowy uruchomiony bez debugera (Ctrl+F5) również działa w panelu **Terminal**, zgodnie z tą samą opcją. W systemie Windows zachowuje własne okno konsoli. Polecenie **Zatrzymaj proces** (Shift+F5) nie jest dostępne dla takiego programu: naciśnij Ctrl+C na jego karcie lub zamknij kartę.
+W systemach macOS i Linux program konsolowy uruchomiony bez debugera (Ctrl+F5, w systemie macOS Alt+F5) również działa w panelu **Terminal**, zgodnie z tą samą opcją. W systemie Windows zachowuje własne okno konsoli. Polecenie **Zatrzymaj proces** (Shift+F5) nie jest dostępne dla takiego programu: naciśnij Ctrl+C na jego karcie lub zamknij kartę.
 
 **Zmiana wartości.** W oknie **Zmienne lokalne** nadaj zmiennej lokalnej nową wartość. Możesz tam także zmieniać składowe i elementy tablicy w rozwiniętej wartości. Zmieniania ich w oknach **Śledzenie** i **Szybki podgląd** oraz w etykietce narzędzia nie wypróbowano.
 

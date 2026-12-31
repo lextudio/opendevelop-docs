@@ -25,7 +25,7 @@ Avaa tiedoston kansio ja sitten tiedosto.
 | Mitä haluat tehdä | Paina |
 |---|---|
 | Tee tiedostolle virheenkorjaus keskeytyskohtineen ja muuttujineen | F5 |
-| Suorita se **Terminaali**-paneelissa | Ctrl+F5 |
+| Suorita se **Terminaali**-paneelissa | Ctrl+F5 (macOS:ssä Alt+F5) |
 
 Tiedosto tarvitsee ylimmän tason lauseita tai staattisen `Main`-metodin, eikä sen kansiossa tai ylemmissä kansioissa saa olla C#-projektia. Se suoritetaan samalla tavalla kuin `dotnet run` suorittaa tiedoston, joten tarvitset .NET SDK 10:n tai uudemman.
 

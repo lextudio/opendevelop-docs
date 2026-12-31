@@ -42,4 +42,6 @@ Gdy wybrałem **Utwórz**, OpenDevelop zapisał `HelloWorld.slnx` i folder proje
 | Testy | Projekty testowe **xUnit**, **MSTest** lub **NUnit**; zobacz [Testy jednostkowe](unit-testing.md) |
 | Aplikację na telefon lub wieloplatformową | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+Od wersji 6.0.1 w systemach macOS i Linux szablony WPF i Windows Forms firmy Microsoft stoją na końcu listy, są oznaczone jako **Tylko Windows** i podają nazwę szablonu OpenAvalon, który działa wszędzie. Gdy tworzysz tam taki projekt, OpenDevelop pyta, czy dodać `EnableWindowsTargeting`, którego projekt potrzebuje, aby budować się poza systemem Windows. **Anuluj** wraca do okna.
+
 Projektantów dla WPF i Windows Forms opisuje strona [Projektanci wizualni](designers.md).

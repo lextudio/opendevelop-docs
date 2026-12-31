@@ -20,7 +20,7 @@ Avaa ratkaisu. Napsauta projektia Projektit-paneelissa hiiren kakkospainikkeella
 
 ## 3. Koosta se {#build}
 
-Paina F8. Ensimmäinen koonti lataa OpenAvalonin. XAML ja koodi pysyvät ennallaan. Jos koonti ilmoittaa virheestä, etsi se viimeisen vaiheen oppaasta. Merkitse sitten tämä vaihe tehdyksi.
+Paina Ctrl+Vaihto+B. Ensimmäinen koonti lataa OpenAvalonin. XAML ja koodi pysyvät ennallaan. Jos koonti ilmoittaa virheestä, etsi se viimeisen vaiheen oppaasta. Merkitse sitten tämä vaihe tehdyksi.
 
 ## 4. Katso ulkoasua {#design}
 

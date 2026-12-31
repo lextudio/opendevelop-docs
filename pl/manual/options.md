@@ -12,10 +12,10 @@ Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Poznaj OpenDevelop](
 
 | Strona | Co ustawia |
 |---|---|
-| **Wersja językowa** | Język menu i okien. |
+| **Wersja językowa** | Język menu i okien. Od wersji 6.0.1 każdy język ma na liście swoją własną nazwę. |
 | **Wygląd** | Styl wizualny, pasek stanu i paski narzędzi oraz położenie kart dokumentów. |
 | **Motyw IDE** | Jasny, ciemny lub niebieski motyw okien. Zobacz [Czcionki, kolory i motywy](appearance.md). |
-| **Klawiatura** | Skróty. Zobacz [Skróty klawiaturowe](shortcuts.md). |
+| **Klawiatura** | Skróty, a od wersji 6.0.1 także schemat klawiszy. Zobacz [Skróty klawiaturowe](shortcuts.md). |
 | **Projekty i rozwiązania** | Jak budowane są projekty. Zobacz [Budowanie](building.md#build-options). |
 | **.NET SDK** | Zestaw SDK, który buduje, debuguje i testuje Twoje projekty. Zobacz [Instalowanie OpenDevelop](installation.md#choose-the-net-sdk). |
 | **Wczytaj/Zapisz** | Wczytywanie danych użytkownika, wykrywanie zmian wprowadzonych poza środowiskiem IDE, domyślne kodowanie plików i to, czy usuwane pliki trafiają do [kosza](projects.md#delete). |

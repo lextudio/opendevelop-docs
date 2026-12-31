@@ -46,7 +46,7 @@ Tiedosto ei tarvitse direktiiviä: myös `.cs`-tiedosto, jossa on ylätason laus
 | Mitä haluat tehdä | Komento |
 |---|---|
 | Tee tiedoston virheenkorjaus keskeytyskohtien avulla | F5 tai editorin pikavalikon **Suorita tiedostopohjainen sovellus virheenkorjaimessa** |
-| Suorita se **Terminaali**-paneelissa | Ctrl+F5 tai editorin pikavalikon **Suorita tiedostopohjainen sovellus** |
+| Suorita se **Terminaali**-paneelissa | Ctrl+F5 (macOS:ssä Alt+F5) tai editorin pikavalikon **Suorita tiedostopohjainen sovellus** |
 
 Nämä kaksi pikavalikon komentoa toimivat myös ilman avointa kansiota tai ratkaisun ollessa avoinna. Kun ratkaisu on avoinna, F5 käynnistää ratkaisun.
 
@@ -175,7 +175,7 @@ Kun muutat tiedostoa, jonka projekti tuo, kuten `Directory.Build.props`, `Direct
 
 Napsauta projektia tai tiedostoa hiiren kakkospainikkeella, niin saat nämä komennot:
 
-- **Avaa kansio Resurssienhallinnassa** näyttää kansion tiedostonhallinnassasi.
+- **Avaa kansio Resurssienhallinnassa** näyttää kansion tiedostonhallinnassasi. Versiosta 6.0.1 alkaen sen nimi on macOS:ssä **Avaa kansio Finderissa** ja Linuxissa **Avaa kansio tiedostonhallinnassa**.
 - **Avaa tulostekansio** näyttää, mihin koonti kirjoittaa ohjelman.
 - **Avaa terminaalissa** käynnistää terminaalin kyseisessä kansiossa.
 

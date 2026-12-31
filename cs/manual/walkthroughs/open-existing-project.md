@@ -18,7 +18,7 @@ Sestavení projektu může spustit kód z jeho složky, proto se OpenDevelop nej
 
 ## 3. Sestavte program {#build}
 
-Stiskněte F8. Pokud je něco špatně, uvede to panel „Seznam chyb“; dvojitým kliknutím na položku přejdete na dané místo. Pokud sada .NET SDK chybí nebo je nesprávná, vyberte jinou v Nástroje > Možnosti > .NET SDK. Potom tento krok označte jako hotový.
+Stiskněte Ctrl+Shift+B. Pokud je něco špatně, uvede to panel „Seznam chyb“; dvojitým kliknutím na položku přejdete na dané místo. Pokud sada .NET SDK chybí nebo je nesprávná, vyberte jinou v Nástroje > Možnosti > .NET SDK. Potom tento krok označte jako hotový.
 
 ## 4. Spusťte ho {#run}
 

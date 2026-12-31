@@ -72,7 +72,7 @@ F#-projekti voi viitata C#-projektiin. F#-tiedostossa täydennys, osoitusvihje, 
 
 ## Muotoile koodia {#format-code}
 
-**Muokkaa > Muotoile > Muotoile uudelleen** (Ctrl+Vaihto+I) tarvitsee [Fantomasin](https://fsprojects.github.io/fantomas/), F#:n muotoilijan. Ilman sitä mikään ei muutu, ja viesti tarjoaa sen asentamista. Voit myös asentaa sen itse ratkaisulle ratkaisun kansiossa:
+**Muokkaa > Muotoile > Muotoile uudelleen** (Ctrl+K, Ctrl+D) tarvitsee [Fantomasin](https://fsprojects.github.io/fantomas/), F#:n muotoilijan. Ilman sitä mikään ei muutu, ja viesti tarjoaa sen asentamista. Voit myös asentaa sen itse ratkaisulle ratkaisun kansiossa:
 
 ```bash
 dotnet new tool-manifest

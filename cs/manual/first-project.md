@@ -27,8 +27,8 @@ OpenDevelop vytvoří soubor řešení `HelloWorld.slnx` a složku projektu a ř
 
 ## Sestavení a spuštění {#build-and-run}
 
-1. Vyberte **Sestavení > Sestavit řešení** nebo stiskněte F8. Panel **Výstup** ukazuje, co se při sestavování děje. Chyby nalezené v kódu uvádí panel **Seznam chyb**; dvojitým kliknutím na chybu na ni přejdete.
-2. Vyberte **Ladění > Spustit bez ladění** nebo stiskněte Ctrl+F5. Program se spustí.
+1. Vyberte **Sestavení > Sestavit řešení** nebo stiskněte Ctrl+Shift+B. Panel **Výstup** ukazuje, co se při sestavování děje. Chyby nalezené v kódu uvádí panel **Seznam chyb**; dvojitým kliknutím na chybu na ni přejdete.
+2. Vyberte **Ladění > Spustit bez ladění** nebo stiskněte Ctrl+F5 (v macOS Alt+F5). Program se spustí.
 3. Chcete-li ho spustit v ladicím programu, stiskněte F5. Co v něm můžete dělat, ukazuje stránka [Ladění](debugging.md).
 
 ## Otevření projektu, který už máte {#open-a-project-you-already-have}

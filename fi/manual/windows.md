@@ -22,7 +22,7 @@ Lähdekoodia luettaessa paneelin otsikkorivillä on kolme painiketta:
 
 Vedä paneeli ikkunan toiselle puolelle tai anna sen kellua. Telakointikirjasto tukee tätä, eikä mikään OpenDevelopissa poista sitä käytöstä; sitä ei kokeiltu. Yksittäisen paneelin palauttavaa komentoa ei ole.
 
-macOS:ssä ja Linuxissa voit myös vetää paneelin tai asiakirjan irti kelluvaan ikkunaan, siirtää ikkunaa sen ainoasta välilehdestä ja telakoida sen uudelleen, myös toiseen kelluvaan ikkunaan. Kun Linuxissa käytetään Waylandia, ohjelma ei voi valita, missä sen ikkunat ovat.
+macOS:ssä ja Linuxissa voit myös vetää paneelin tai asiakirjan irti kelluvaan ikkunaan, siirtää ikkunaa sen ainoasta välilehdestä ja telakoida sen uudelleen, myös toiseen kelluvaan ikkunaan. Kun Linuxissa käytetään Waylandia, ohjelma ei voi valita, missä sen ikkunat ovat. Siksi kelluva paneeli avautuu uudelleen järjestelmän valitsemaan paikkaan; sen koko, telakointi ja automaattinen piilotus säilyvät.
 
 Kun suljet ryhmän tai ikkunan viimeisen välilehden, aiemmin käyttämäsi asiakirja tulee aktiiviseksi, joten **Ikkuna**-valikon komennot pysyvät käytettävissä.
 
@@ -36,6 +36,8 @@ Asettelu on paneelien järjestely, joka on tallennettu nimellä. Asettelut ovat 
 | **Ota ikkunan asettelu käyttöön** | Alivalikko. Se luettelee asettelut **Oletusasettelu**, **Takaisinkääntäjän asettelu** ja **Vain asiakirjat** ja sen jälkeen tallentamasi asettelut. |
 | **Hallitse ikkunan asetteluja...** | Avaa ikkunan tallentamillesi asetteluille. |
 | **Palauta ikkunan asettelu** | Palaa vakiojärjestelyyn. |
+
+Versiosta 6.0.1 alkaen saat oman järjestelysi takaisin **Vain asiakirjat** -komennon tai tallennetun asettelun jälkeen valitsemalla valintamerkillä merkityn asettelun uudelleen. Sillä välin paneeleihin tekemäsi muutokset menetetään.
 
 Vanhempaa työkalurivin luetteloa, jossa luki **Oletusasettelu**, ja **&lt;Edit&gt;**-kohtaa **Edit layouts** -ikkunoineen ei ole tässä versiossa.
 

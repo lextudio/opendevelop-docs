@@ -8,12 +8,7 @@ To jest przewodnik **Przechowuj wersje w Git** ze środowiska IDE. Tam **Pomoc >
 
 ## 1. Otwórz repozytorium {#open}
 
-Otwórz rozwiązanie, którego folder jest repozytorium Git. W przypadku nowego rozwiązania najpierw uruchom te polecenia w panelu „Terminal”:
-
-```bash
-git init
-dotnet new gitignore
-```
+Otwórz rozwiązanie, którego folder jest repozytorium Git. W przypadku nowego rozwiązania wybierz „Utwórz repozytorium Git” w panelu „Zmiany Git”.
 
 ## 2. Zmień plik {#change}
 

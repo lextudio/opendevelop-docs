@@ -72,7 +72,7 @@ Projekt F# může odkazovat na projekt C#. V souboru F# znají doplňování, in
 
 ## Formátování kódu {#format-code}
 
-**Úpravy > Formát > Přeformátovat** (Ctrl+Shift+I) potřebuje [Fantomas](https://fsprojects.github.io/fantomas/), formátovací nástroj F#. Bez něj se nic nezmění a zpráva nabídne jeho instalaci. Můžete ho také nainstalovat sami pro řešení, ve složce řešení:
+**Úpravy > Formát > Přeformátovat** (Ctrl+K, Ctrl+D) potřebuje [Fantomas](https://fsprojects.github.io/fantomas/), formátovací nástroj F#. Bez něj se nic nezmění a zpráva nabídne jeho instalaci. Můžete ho také nainstalovat sami pro řešení, ve složce řešení:
 
 ```bash
 dotnet new tool-manifest

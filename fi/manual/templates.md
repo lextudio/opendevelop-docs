@@ -42,4 +42,6 @@ Kun valitsin **Luo**, OpenDevelop kirjoitti tiedoston `HelloWorld.slnx` ja proje
 | Testejä | **xUnit**-, **MSTest**- tai **NUnit**-testiprojektit; katso [Yksikkötestaus](unit-testing.md) |
 | Puhelin- tai monialustasovelluksen | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+Versiosta 6.0.1 alkaen Microsoftin WPF:n ja Windows Formsin mallit ovat macOS:ssä ja Linuxissa luettelon viimeisinä, niissä on merkintä **Vain Windows**, ja ne nimeävät OpenAvalon-mallin, joka toimii kaikkialla. Kun luot siellä tällaisen projektin, OpenDevelop kysyy, lisätäänkö `EnableWindowsTargeting`, jonka projekti tarvitsee koostuakseen Windowsin ulkopuolella. **Peruuta** palaa ikkunaan.
+
 WPF:n ja Windows Formsin suunnittelijat kuvataan sivulla [Visuaaliset suunnittelijat](designers.md).

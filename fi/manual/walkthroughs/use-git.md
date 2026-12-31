@@ -8,12 +8,7 @@ Tämä on IDE:n opastus **Säilytä versiot Gitillä**. IDE:ssä **Ohje > Opastu
 
 ## 1. Avaa säilö {#open}
 
-Avaa ratkaisu, jonka kansio on Git-säilö. Jos ratkaisu on uusi, suorita ensin nämä komennot Terminaali-paneelissa:
-
-```bash
-git init
-dotnet new gitignore
-```
+Avaa ratkaisu, jonka kansio on Git-säilö. Jos ratkaisu on uusi, valitse Git-muutokset-paneelissa Luo Git-säilö.
 
 ## 2. Muuta tiedostoa {#change}
 

@@ -20,7 +20,7 @@ Otwórz rozwiązanie. W panelu „Projekty” kliknij projekt prawym przyciskiem
 
 ## 3. Zbuduj go {#build}
 
-Naciśnij F8. Pierwsze budowanie pobiera OpenAvalon. Twój XAML i kod pozostają bez zmian. Jeśli podczas budowania pojawi się błąd, poszukaj go w przewodniku z ostatniego kroku. Następnie oznacz ten krok jako wykonany.
+Naciśnij Ctrl+Shift+B. Pierwsze budowanie pobiera OpenAvalon. Twój XAML i kod pozostają bez zmian. Jeśli podczas budowania pojawi się błąd, poszukaj go w przewodniku z ostatniego kroku. Następnie oznacz ten krok jako wykonany.
 
 ## 4. Obejrzyj wygląd okien {#design}
 
