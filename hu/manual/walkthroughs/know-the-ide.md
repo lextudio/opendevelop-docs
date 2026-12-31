@@ -26,7 +26,7 @@ Ezután jelölje késznek ezt a lépést.
 
 ## 4. Ugrás fájlhoz vagy típushoz a neve alapján {#goto}
 
-Nyomja le a Ctrl+G billentyűkombinációt, és írja be egy fájl, típus vagy tag nevének néhány betűjét. Az Enter megnyitja a kijelöltet.
+Ugorjon egy tetszőleges helyre (Ctrl+G): írja be egy fájl, típus vagy tag nevének néhány betűjét. Az Enter megnyitja a kijelöltet.
 
 Ezután jelölje késznek ezt a lépést.
 

@@ -50,7 +50,7 @@ Ezután jelölje késznek ezt a lépést.
 
 ## 5. Belépés a könyvtárba {#step}
 
-Kattintson a margóra a Join sorától balra, hogy töréspontot állítson be, és nyomja le az F5 billentyűt. Amikor a program megáll, az F11 belép a könyvtárba, a Shift+F11 pedig kilép belőle. Az első belépés egy könyvtárba egy percig vagy tovább is tarthat.
+Kattintson a margóra a Join sorától balra, hogy töréspontot állítson be, és indítsa el a programot (F5). Amikor a program megáll, lépjen be a könyvtárba (F11), majd lépjen ki belőle (Shift+F11). Az első belépés egy könyvtárba egy percig vagy tovább is tarthat.
 
 ## 6. Tetszőleges .NET-fájl megnyitása {#assembly}
 

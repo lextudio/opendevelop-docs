@@ -14,13 +14,13 @@ Gomb az IDE-ben: **Új megoldás**
 
 ## 2. A mintaoldalak megtekintése {#run}
 
-Nyomja le az F5 billentyűt. Az alkalmazás megnyílik a böngészőben. A Counter oldal gombja a Components/Pages/Counter.razor fájlban lévő C#-metódust futtatja.
+Indítsa el a programot (F5). Az alkalmazás megnyílik a böngészőben. A Counter oldal gombja a Components/Pages/Counter.razor fájlban lévő C#-metódust futtatja.
 
 Gomb az IDE-ben: **Hibakeresés indítása**
 
 ## 3. Oldal hozzáadása {#page}
 
-Állítsa le a programot a Shift+F5 billentyűkkel. A Components/Pages mappában hozzon létre egy üres fájlt Greeting.razor néven, és írja bele ezeket a sorokat:
+Állítsa le a programot (Shift+F5). A Components/Pages mappában hozzon létre egy üres fájlt Greeting.razor néven, és írja bele ezeket a sorokat:
 
 ```razor
 @page "/greeting"
@@ -48,13 +48,13 @@ Nyissa meg a Components/Layout/NavMenu.razor fájlt, és írja be ezeket a sorok
 </div>
 ```
 
-Nyomja le az F5 billentyűt, válassza a Greeting pontot, és írjon be egy nevet. Az alatta lévő szöveg minden billentyűre változik.
+Indítsa el a programot (F5), válassza a Greeting pontot, és írjon be egy nevet. Az alatta lévő szöveg minden billentyűre változik.
 
 Ezután jelölje késznek ezt a lépést.
 
 ## 5. Álljon meg egy töréspontnál {#breakpoint}
 
-A Counter.razor fájlban kattintson a margóra a currentCount++ sorától balra, hogy töréspontot állítson be. Nyomja le az F5 billentyűt, és kattintson a Counter oldal gombjára: a program ennél a sornál megáll. Az F5 folytatja.
+A Counter.razor fájlban kattintson a margóra a currentCount++ sorától balra, hogy töréspontot állítson be. Indítsa el a programot (F5), és kattintson a Counter oldal gombjára: a program ennél a sornál megáll. Folytatás: F5.
 
 ## További információ {#read-more}
 

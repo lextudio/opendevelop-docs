@@ -43,7 +43,7 @@ Markera sedan steget som klart.
 
 ## 4. Skicka kod från en fil {#send}
 
-Öppna en C#-fil, markera några rader och tryck på Alt+Retur. C# Interactive kör dem. Det känner varken till de andra filerna i projektet eller dess paket.
+Öppna en C#-fil, markera några rader och tryck på Alt+Enter. C# Interactive kör dem. Det känner varken till de andra filerna i projektet eller dess paket.
 
 Markera sedan steget som klart.
 

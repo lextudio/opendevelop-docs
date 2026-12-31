@@ -28,13 +28,13 @@ End Module
 
 ## 3. A program futtatása {#run}
 
-Nyomja le az F5 billentyűt. A program a „Terminál” panelen megkérdezi a nevét. Kattintson oda, írja be a nevét, és nyomja le az Entert.
+Indítsa el a programot (F5). A program a „Terminál” panelen megkérdezi a nevét. Kattintson oda, írja be a nevét, és nyomja le az Entert.
 
 Gomb az IDE-ben: **Hibakeresés indítása**
 
 ## 4. Ismétlés {#loop}
 
-Írjon egy ciklust az End Sub fölé, és nyomja le újra az F5 billentyűt:
+Írjon egy ciklust az End Sub fölé, és indítsa el újra a programot (F5):
 
 ```vb
         For i = 1 To 3
@@ -46,17 +46,17 @@ Gomb az IDE-ben: **Hibakeresés indítása**
 
 ## 5. A program működésének követése {#breakpoint}
 
-Kattintson a margóra a ciklus sorától balra, hogy töréspontot állítson be, és nyomja le az F5 billentyűt. A program ott megáll. Mutasson az i vagy a name változóra az értékéhez, és folytassa az F5 billentyűvel.
+Kattintson a margóra a ciklus sorától balra, hogy töréspontot állítson be, és indítsa el a programot (F5). A program ott megáll. Mutasson az i vagy a name változóra az értékéhez, majd folytassa a programot (F5).
 
 ## 6. Ablakos program létrehozása {#window}
 
-Állítsa le a programot a Shift+F5 billentyűkkel. Ezután hozzon létre egy másik megoldást: válassza az „OpenAvalon Windows Forms App” sablont és a VB nyelvet. Windowson, macOS-en és Linuxon is fut.
+Állítsa le a programot (Shift+F5). Ezután hozzon létre egy másik megoldást: válassza az „OpenAvalon Windows Forms App” sablont és a VB nyelvet. Windowson, macOS-en és Linuxon is fut.
 
 Gomb az IDE-ben: **Új megoldás**
 
 ## 7. Művelet egy gombhoz {#button}
 
-Nyissa meg a Form1.vb fájlt, és húzzon egy Button elemet az „Eszközkészlet” panelről az űrlapra. Kattintson rá duplán: a szerkesztő megnyitja a kattintásához tartozó metódust. Írja ezt a sort az End Sub fölé, nyomja le az F5 billentyűt, és kattintson a gombjára:
+Nyissa meg a Form1.vb fájlt, és húzzon egy Button elemet az „Eszközkészlet” panelről az űrlapra. Kattintson rá duplán: a szerkesztő megnyitja a kattintásához tartozó metódust. Írja ezt a sort az End Sub fölé, indítsa el a programot (F5), és kattintson a gombjára:
 
 ```vb
         MessageBox.Show("Hello!")

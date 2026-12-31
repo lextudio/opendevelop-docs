@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Mergeți la definiție {#definition}
 
-Țineți apăsat Ctrl și faceți clic pe Sum în linia care începe cu Console. Cursorul trece la metodă. Ctrl+Enter face același lucru.
+Țineți apăsat Ctrl și faceți clic pe Sum în linia care începe cu Console. Cursorul trece la metodă. F12 face același lucru.
 
 Apoi marcați acest pas ca terminat.
 
 ## 3. Aflați unde este folosit ceva {#references}
 
-Puneți cursorul pe items și apăsați F12. Panoul „Rezultatele căutării” listează toate utilizările din soluție. Un dublu clic vă duce acolo.
+Puneți cursorul pe items și apăsați Shift+F12. Panoul „Rezultatele căutării” listează toate utilizările din soluție. Un dublu clic vă duce acolo.
 
 Apoi marcați acest pas ca terminat.
 
 ## 4. Redenumiți o metodă {#rename}
 
-Puneți cursorul pe Sum, apăsați Ctrl+R și introduceți Total. Se schimbă și apelul, în fiecare fișier al soluției.
+Puneți cursorul pe Sum, apăsați Ctrl+R, Ctrl+R și introduceți Total. Se schimbă și apelul, în fiecare fișier al soluției.
 
 Apoi marcați acest pas ca terminat.
 
@@ -58,7 +58,7 @@ Apoi marcați acest pas ca terminat.
 
 ## 6. Faceți ordine {#format}
 
-Ștergeți câteva spații de la începutul liniilor și apăsați Ctrl+Shift+I. Editorul le pune la loc. Din „Instrumente > Opțiuni > Editor de text > Comportament” puteți face ca acest lucru să se întâmple la fiecare salvare.
+Ștergeți câteva spații de la începutul liniilor și apăsați Ctrl+K, Ctrl+D. Editorul le pune la loc. Din „Instrumente > Opțiuni > Editor de text > Comportament” puteți face ca acest lucru să se întâmple la fiecare salvare.
 
 Apoi marcați acest pas ca terminat.
 

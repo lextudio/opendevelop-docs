@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Vai alla definizione {#definition}
 
-Tieni premuto Ctrl e fai clic su Sum nella riga che inizia con Console. Il cursore va al metodo. Ctrl+Invio fa la stessa cosa.
+Tieni premuto Ctrl e fai clic su Sum nella riga che inizia con Console. Il cursore va al metodo. F12 fa la stessa cosa.
 
 Poi segna questo passaggio come completato.
 
 ## 3. Trova dove viene usato qualcosa {#references}
 
-Metti il cursore su items e premi F12. Il riquadro "Risultati della ricerca" elenca ogni uso nella soluzione. Un doppio clic ti porta lì.
+Metti il cursore su items e premi Maiusc+F12. Il riquadro "Risultati della ricerca" elenca ogni uso nella soluzione. Un doppio clic ti porta lì.
 
 Poi segna questo passaggio come completato.
 
 ## 4. Rinomina un metodo {#rename}
 
-Metti il cursore su Sum, premi Ctrl+R e inserisci Total. Cambia anche la chiamata, in ogni file della soluzione.
+Metti il cursore su Sum, premi Ctrl+R, Ctrl+R e inserisci Total. Cambia anche la chiamata, in ogni file della soluzione.
 
 Poi segna questo passaggio come completato.
 
@@ -58,7 +58,7 @@ Poi segna questo passaggio come completato.
 
 ## 6. Metti in ordine {#format}
 
-Togli alcuni spazi all'inizio delle righe e premi Ctrl+Maiusc+I. L'editor li rimette. Strumenti > Opzioni > Editor di testo > Comportamento può farlo a ogni salvataggio.
+Togli alcuni spazi all'inizio delle righe e premi Ctrl+K, Ctrl+D. L'editor li rimette. Strumenti > Opzioni > Editor di testo > Comportamento può farlo a ogni salvataggio.
 
 Poi segna questo passaggio come completato.
 

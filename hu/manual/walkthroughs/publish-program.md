@@ -12,7 +12,7 @@ Nyissa meg OpenAvalon-projektjét, vagy válassza a Fájl > Új > Megoldás para
 
 ## 2. Ellenőrizze, hogy működik-e {#run}
 
-Nyomja le az F5 billentyűt, és próbálja ki a programot. Ezután zárja be.
+Indítsa el (F5), és próbálja ki a programot. Ezután zárja be.
 
 ## 3. Indítsa el a varázslót {#wizard}
 

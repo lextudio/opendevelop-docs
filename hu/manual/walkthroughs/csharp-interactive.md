@@ -43,7 +43,7 @@ Ezután jelölje késznek ezt a lépést.
 
 ## 4. Kód küldése fájlból {#send}
 
-Nyisson meg egy C#-fájlt, jelöljön ki néhány sort, és nyomja le az Alt+Enter billentyűkombinációt. A C# Interactive futtatja őket. Nem ismeri a projekt többi fájlját, sem a csomagjait.
+Nyisson meg egy C#-fájlt, jelöljön ki néhány sort, és küldje el őket a C# Interactive panelre (Alt+Enter). Az futtatja őket. Nem ismeri a projekt többi fájlját, sem a csomagjait.
 
 Ezután jelölje késznek ezt a lépést.
 

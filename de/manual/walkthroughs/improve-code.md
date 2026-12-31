@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Zur Definition gehen {#definition}
 
-Halten Sie Strg gedrückt und klicken Sie in der Zeile, die mit Console beginnt, auf Sum. Die Einfügemarke springt zur Methode. Strg+Eingabetaste tut dasselbe.
+Halten Sie Strg gedrückt und klicken Sie in der Zeile, die mit Console beginnt, auf Sum. Die Einfügemarke springt zur Methode. F12 tut dasselbe.
 
 Markieren Sie diesen Schritt dann als erledigt.
 
 ## 3. Finden, wo etwas verwendet wird {#references}
 
-Setzen Sie die Einfügemarke auf items und drücken Sie F12. Der Bereich „Suchergebnisse“ listet jede Verwendung in der Projektmappe auf. Ein Doppelklick führt dorthin.
+Setzen Sie die Einfügemarke auf items und drücken Sie Umschalt+F12. Der Bereich „Suchergebnisse“ listet jede Verwendung in der Projektmappe auf. Ein Doppelklick führt dorthin.
 
 Markieren Sie diesen Schritt dann als erledigt.
 
 ## 4. Eine Methode umbenennen {#rename}
 
-Setzen Sie die Einfügemarke auf Sum, drücken Sie Strg+R und geben Sie Total ein. Der Aufruf ändert sich ebenfalls, in jeder Datei der Projektmappe.
+Setzen Sie die Einfügemarke auf Sum, drücken Sie Strg+R, Strg+R und geben Sie Total ein. Der Aufruf ändert sich ebenfalls, in jeder Datei der Projektmappe.
 
 Markieren Sie diesen Schritt dann als erledigt.
 
@@ -58,7 +58,7 @@ Markieren Sie diesen Schritt dann als erledigt.
 
 ## 6. Aufräumen {#format}
 
-Entfernen Sie einige Leerzeichen am Anfang von Zeilen und drücken Sie Strg+Umschalt+I. Der Editor setzt sie wieder ein. Unter Extras > Optionen > Text-Editor > Verhalten können Sie festlegen, dass dies bei jedem Speichern geschieht.
+Entfernen Sie einige Leerzeichen am Anfang von Zeilen und drücken Sie Strg+K, Strg+D. Der Editor setzt sie wieder ein. Unter Extras > Optionen > Text-Editor > Verhalten können Sie festlegen, dass dies bei jedem Speichern geschieht.
 
 Markieren Sie diesen Schritt dann als erledigt.
 

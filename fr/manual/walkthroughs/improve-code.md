@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Aller à la définition {#definition}
 
-Maintenez Ctrl enfoncée et cliquez sur Sum dans la ligne qui commence par Console. Le point d'insertion va à la méthode. Ctrl+Entrée fait la même chose.
+Maintenez Ctrl enfoncée et cliquez sur Sum dans la ligne qui commence par Console. Le point d'insertion va à la méthode. F12 fait la même chose.
 
 Marquez ensuite cette étape comme terminée.
 
 ## 3. Trouver où quelque chose est utilisé {#references}
 
-Placez le point d'insertion sur items et appuyez sur F12. Le volet « Résultats de la recherche » liste chaque utilisation dans la solution. Un double-clic y mène.
+Placez le point d'insertion sur items et appuyez sur Maj+F12. Le volet « Résultats de la recherche » liste chaque utilisation dans la solution. Un double-clic y mène.
 
 Marquez ensuite cette étape comme terminée.
 
 ## 4. Renommer une méthode {#rename}
 
-Placez le point d'insertion sur Sum, appuyez sur Ctrl+R et entrez Total. L'appel change aussi, dans chaque fichier de la solution.
+Placez le point d'insertion sur Sum, appuyez sur Ctrl+R, Ctrl+R et entrez Total. L'appel change aussi, dans chaque fichier de la solution.
 
 Marquez ensuite cette étape comme terminée.
 
@@ -58,7 +58,7 @@ Marquez ensuite cette étape comme terminée.
 
 ## 6. Mettre en ordre {#format}
 
-Supprimez quelques espaces au début des lignes et appuyez sur Ctrl+Maj+I. L'éditeur les remet. Outils > Options > Editeur de texte > Comportement peut le faire à chaque enregistrement.
+Supprimez quelques espaces au début des lignes et appuyez sur Ctrl+K, Ctrl+D. L'éditeur les remet. Outils > Options > Editeur de texte > Comportement peut le faire à chaque enregistrement.
 
 Marquez ensuite cette étape comme terminée.
 

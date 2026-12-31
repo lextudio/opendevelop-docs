@@ -49,7 +49,7 @@ A Shape egy unió: egy értéke vagy kör, vagy téglalap. A match minden esethe
 
 ## 5. A program futtatása {#run}
 
-Nyomja le az F5 billentyűt. A „Terminál” panel mutatja a két alakzatot és a területüket: 3.1 és 6.0.
+Indítsa el a programot (F5). A „Terminál” panel mutatja a két alakzatot és a területüket: 3.1 és 6.0.
 
 ## 6. A hiányzó eset megtalálása a fordítóval {#case}
 
@@ -85,7 +85,7 @@ Az F# a „Projektek” panel sorrendjében fordítja a fájlokat, ezért a Shap
 
 ## 8. Álljon meg egy töréspontnál {#breakpoint}
 
-Kattintson a margóra a \| Circle radius sorától balra, hogy töréspontot állítson be, és nyomja le az F5 billentyűt. Amikor a program megáll, mutasson a radius szóra, vagy nézze meg a „Helyi változók” panelt (Nézet > Hibakeresés > Helyi változók). Az F10 a következő sorra lép, az F5 folytatja.
+Kattintson a margóra a \| Circle radius sorától balra, hogy töréspontot állítson be, és indítsa el a programot (F5). Amikor a program megáll, mutasson a radius szóra, vagy nézze meg a „Helyi változók” panelt (Nézet > Hibakeresés > Helyi változók). Lépés a következő sorra: F10, folytatás: F5.
 
 ## 9. További tanulás {#more}
 

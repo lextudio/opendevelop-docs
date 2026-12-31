@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Go to the definition {#definition}
 
-Hold Ctrl and click Sum in the line that begins with Console. The caret goes to the method. Ctrl+Enter does the same.
+Hold Ctrl and click Sum in the line that begins with Console. The caret goes to the method. F12 does the same.
 
 Then mark this step as done.
 
 ## 3. Find where something is used {#references}
 
-Put the caret on items and press F12. The Search Results pad lists every use in the solution. A double-click goes there.
+Put the caret on items and press Shift+F12. The Search Results pad lists every use in the solution. A double-click goes there.
 
 Then mark this step as done.
 
 ## 4. Rename a method {#rename}
 
-Put the caret on Sum, press Ctrl+R and enter Total. The call changes too, in every file of the solution.
+Put the caret on Sum, press Ctrl+R, Ctrl+R and enter Total. The call changes too, in every file of the solution.
 
 Then mark this step as done.
 
@@ -58,7 +58,7 @@ Then mark this step as done.
 
 ## 6. Tidy up {#format}
 
-Remove some spaces at the beginning of lines and press Ctrl+Shift+I. The editor puts them back. Tools > Options > Text Editor > Behavior can do this each time you save.
+Remove some spaces at the beginning of lines and press Ctrl+K, Ctrl+D. The editor puts them back. Tools > Options > Text Editor > Behavior can do this each time you save.
 
 Then mark this step as done.
 

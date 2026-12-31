@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Przejdź do definicji {#definition}
 
-Przytrzymaj Ctrl i kliknij Sum w wierszu zaczynającym się od Console. Kursor przejdzie do metody. Ctrl+Enter robi to samo.
+Przytrzymaj Ctrl i kliknij Sum w wierszu zaczynającym się od Console. Kursor przejdzie do metody. F12 robi to samo.
 
 Następnie oznacz ten krok jako wykonany.
 
 ## 3. Znajdź miejsca użycia {#references}
 
-Ustaw kursor na items i naciśnij F12. Panel „Wyniki wyszukiwania” wymienia każde użycie w rozwiązaniu. Dwukrotne kliknięcie prowadzi do danego miejsca.
+Ustaw kursor na items i naciśnij Shift+F12. Panel „Wyniki wyszukiwania” wymienia każde użycie w rozwiązaniu. Dwukrotne kliknięcie prowadzi do danego miejsca.
 
 Następnie oznacz ten krok jako wykonany.
 
 ## 4. Zmień nazwę metody {#rename}
 
-Ustaw kursor na Sum, naciśnij Ctrl+R i wpisz Total. Wywołanie też się zmieni, w każdym pliku rozwiązania.
+Ustaw kursor na Sum, naciśnij Ctrl+R, Ctrl+R i wpisz Total. Wywołanie też się zmieni, w każdym pliku rozwiązania.
 
 Następnie oznacz ten krok jako wykonany.
 
@@ -58,7 +58,7 @@ Następnie oznacz ten krok jako wykonany.
 
 ## 6. Uporządkuj kod {#format}
 
-Usuń kilka spacji na początku wierszy i naciśnij Ctrl+Shift+I. Edytor wstawi je z powrotem. W Narzędzia > Opcje > Edytor tekstu > Zachowanie możesz ustawić, aby działo się to przy każdym zapisie.
+Usuń kilka spacji na początku wierszy i naciśnij Ctrl+K, Ctrl+D. Edytor wstawi je z powrotem. W Narzędzia > Opcje > Edytor tekstu > Zachowanie możesz ustawić, aby działo się to przy każdym zapisie.
 
 Następnie oznacz ten krok jako wykonany.
 

@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Tanıma gidin {#definition}
 
-Ctrl tuşunu basılı tutun ve Console ile başlayan satırda Sum sözcüğüne tıklayın. İmleç yönteme gider. Ctrl+Enter da aynısını yapar.
+Ctrl tuşunu basılı tutun ve Console ile başlayan satırda Sum sözcüğüne tıklayın. İmleç yönteme gider. F12 da aynısını yapar.
 
 Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## 3. Bir şeyin nerede kullanıldığını bulun {#references}
 
-İmleci items üzerine getirin ve F12 tuşuna basın. "Arama Sonuçları" paneli çözümdeki her kullanımı listeler. Çift tıklama sizi oraya götürür.
+İmleci items üzerine getirin ve Shift+F12 tuşuna basın. "Arama Sonuçları" paneli çözümdeki her kullanımı listeler. Çift tıklama sizi oraya götürür.
 
 Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## 4. Bir yöntemi yeniden adlandırın {#rename}
 
-İmleci Sum üzerine getirin, Ctrl+R tuşlarına basın ve Total girin. Çağrı da çözümün her dosyasında değişir.
+İmleci Sum üzerine getirin, Ctrl+R, Ctrl+R tuşlarına basın ve Total girin. Çağrı da çözümün her dosyasında değişir.
 
 Ardından bu adımı tamamlandı olarak işaretleyin.
 
@@ -58,7 +58,7 @@ Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## 6. Kodu toparlayın {#format}
 
-Satır başlarındaki birkaç boşluğu silin ve Ctrl+Shift+I tuşlarına basın. Düzenleyici onları geri koyar. "Araçlar > Seçenekler > Metin Düzenleyicisi > Davranış" sayfasında bunun her kaydettiğinizde yapılmasını seçebilirsiniz.
+Satır başlarındaki birkaç boşluğu silin ve Ctrl+K, Ctrl+D tuşlarına basın. Düzenleyici onları geri koyar. "Araçlar > Seçenekler > Metin Düzenleyicisi > Davranış" sayfasında bunun her kaydettiğinizde yapılmasını seçebilirsiniz.
 
 Ardından bu adımı tamamlandı olarak işaretleyin.
 

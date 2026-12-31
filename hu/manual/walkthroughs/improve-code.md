@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Ugrás a definícióra {#definition}
 
-Tartsa lenyomva a Ctrl billentyűt, és kattintson a Sum szóra a Console szóval kezdődő sorban. A kurzor a metódushoz ugrik. A Ctrl+Enter ugyanezt teszi.
+Tartsa lenyomva a Ctrl billentyűt, és kattintson a Sum szóra a Console szóval kezdődő sorban. A kurzor a metódushoz ugrik. Billentyűzettel ugyanez: F12.
 
 Ezután jelölje késznek ezt a lépést.
 
 ## 3. Hol használják? {#references}
 
-Vigye a kurzort az items szóra, és nyomja le az F12 billentyűt. A „Keresési eredmények” panel felsorolja az összes használatot a megoldásban. Dupla kattintással oda ugorhat.
+Vigye a kurzort az items szóra, és keresse meg a hivatkozásait (Shift+F12). A „Keresési eredmények” panel felsorolja az összes használatot a megoldásban. Dupla kattintással oda ugorhat.
 
 Ezután jelölje késznek ezt a lépést.
 
 ## 4. Metódus átnevezése {#rename}
 
-Vigye a kurzort a Sum szóra, nyomja le a Ctrl+R billentyűkombinációt, és írja be: Total. A hívás is megváltozik, a megoldás minden fájljában.
+Vigye a kurzort a Sum szóra, nevezze át (Ctrl+R, Ctrl+R), és írja be: Total. A hívás is megváltozik, a megoldás minden fájljában.
 
 Ezután jelölje késznek ezt a lépést.
 
@@ -58,7 +58,7 @@ Ezután jelölje késznek ezt a lépést.
 
 ## 6. Rendrakás {#format}
 
-Töröljön néhány szóközt a sorok elejéről, és nyomja le a Ctrl+Shift+I billentyűkombinációt. A szerkesztő visszateszi őket. Az Eszközök > Beállítások > Szövegszerkesztő > Viselkedés lapon beállíthatja, hogy ez minden mentéskor megtörténjen.
+Töröljön néhány szóközt a sorok elejéről, és formázza a kódot (Ctrl+K, Ctrl+D). A szerkesztő visszateszi őket. Az Eszközök > Beállítások > Szövegszerkesztő > Viselkedés lapon beállíthatja, hogy ez minden mentéskor megtörténjen.
 
 Ezután jelölje késznek ezt a lépést.
 

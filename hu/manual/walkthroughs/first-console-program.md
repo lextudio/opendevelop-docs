@@ -29,13 +29,13 @@ while (guess != secret)
 
 ## 3. A program futtatása {#run}
 
-Nyomja le az F5 billentyűt. A program a „Terminál” panelen egy számot kér. Kattintson oda, írjon be egy számot, és nyomja le az Entert, amíg el nem találja.
+Indítsa el a programot (F5). A program a „Terminál” panelen egy számot kér. Kattintson oda, írjon be egy számot, és nyomja le az Entert, amíg el nem találja.
 
 Gomb az IDE-ben: **Hibakeresés indítása**
 
 ## 4. Álljon meg egy töréspontnál {#breakpoint}
 
-Kattintson a margóra az int.TryParse sorától balra, hogy töréspontot állítson be, és nyomja le az F5 billentyűt. A program ennél a sornál megáll. Mutasson a secret változóra, és még a tippelés előtt megtudja a számot. Az F5 folytatja, az F10 a következő sorra lép.
+Kattintson a margóra az int.TryParse sorától balra, hogy töréspontot állítson be, és indítsa el a programot (F5). A program ennél a sornál megáll. Mutasson a secret változóra, és még a tippelés előtt megtudja a számot. Folytatás: F5, lépés a következő sorra: F10.
 
 ## További információ {#read-more}
 

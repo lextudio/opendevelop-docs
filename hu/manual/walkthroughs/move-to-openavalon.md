@@ -20,7 +20,7 @@ Nyissa meg a megoldást. A „Projektek” panelen kattintson a jobb gombbal a p
 
 ## 3. Összeállítás {#build}
 
-Nyomja le az Ctrl+Shift+B billentyűt. Az első összeállítás letölti az OpenAvalont. Az XAML és a kód változatlan marad. Ha az összeállítás hibát jelez, keresse meg az utolsó lépés útmutatójában. Ezután jelölje késznek ezt a lépést.
+Állítsa össze a megoldást (Ctrl+Shift+B). Az első összeállítás letölti az OpenAvalont. Az XAML és a kód változatlan marad. Ha az összeállítás hibát jelez, keresse meg az utolsó lépés útmutatójában. Ezután jelölje késznek ezt a lépést.
 
 ## 4. A terv megtekintése {#design}
 
@@ -28,7 +28,7 @@ Nyisson meg egy ablakot vagy űrlapot. A tervezőnézet macOS-en és Linuxon is 
 
 ## 5. A program futtatása {#run}
 
-Nyomja le az F5 billentyűt, és próbáljon ki minden ablakot. Ha teheti, próbálja ki a programot egy második rendszeren is.
+Indítsa el a programot (F5), és próbáljon ki minden ablakot. Ha teheti, próbálja ki a programot egy második rendszeren is.
 
 Gomb az IDE-ben: **Hibakeresés indítása**
 

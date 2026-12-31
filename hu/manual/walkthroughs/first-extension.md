@@ -22,7 +22,7 @@ Az ExecuteCommandAsync metódusban cserélje le a "Hello from" szöveget egy saj
 
 ## 4. Próbálja ki a kiegészítőt {#run}
 
-Nyomja le az F5 billentyűt. Elindul egy második OpenDevelop a kiegészítőjével és saját beállításokkal. Válassza ki a parancsát annak Eszközök menüjében.
+Indítsa el a kiegészítőt (F5). Elindul egy második OpenDevelop a kiegészítőjével és saját beállításokkal. Válassza ki a parancsát annak Eszközök menüjében.
 
 Gomb az IDE-ben: **Hibakeresés indítása**
 

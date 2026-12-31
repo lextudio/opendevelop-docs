@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Siirry määritelmään {#definition}
 
-Pidä Ctrl painettuna ja napsauta Console-alkuisella rivillä sanaa Sum. Kohdistin siirtyy metodiin. Ctrl+Enter tekee saman.
+Pidä Ctrl painettuna ja napsauta Console-alkuisella rivillä sanaa Sum. Kohdistin siirtyy metodiin. F12 tekee saman.
 
 Merkitse sitten tämä vaihe tehdyksi.
 
 ## 3. Etsi, missä jotakin käytetään {#references}
 
-Vie kohdistin sanaan items ja paina F12. Hakutulokset-paneeli luettelee jokaisen käyttökohdan ratkaisussa. Kaksoisnapsautus vie sinne.
+Vie kohdistin sanaan items ja paina Vaihto+F12. Hakutulokset-paneeli luettelee jokaisen käyttökohdan ratkaisussa. Kaksoisnapsautus vie sinne.
 
 Merkitse sitten tämä vaihe tehdyksi.
 
 ## 4. Nimeä metodi uudelleen {#rename}
 
-Vie kohdistin sanaan Sum, paina Ctrl+R ja kirjoita Total. Myös kutsu muuttuu ratkaisun jokaisessa tiedostossa.
+Vie kohdistin sanaan Sum, paina Ctrl+R, Ctrl+R ja kirjoita Total. Myös kutsu muuttuu ratkaisun jokaisessa tiedostossa.
 
 Merkitse sitten tämä vaihe tehdyksi.
 
@@ -58,7 +58,7 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 ## 6. Siisti koodi {#format}
 
-Poista välilyöntejä rivien alusta ja paina Ctrl+Vaihto+I. Editori palauttaa ne. Kohdassa Työkalut > Asetukset > Tekstieditori > Käyttäytyminen voit määrittää, että näin tehdään jokaisella tallennuksella.
+Poista välilyöntejä rivien alusta ja paina Ctrl+K, Ctrl+D. Editori palauttaa ne. Kohdassa Työkalut > Asetukset > Tekstieditori > Käyttäytyminen voit määrittää, että näin tehdään jokaisella tallennuksella.
 
 Merkitse sitten tämä vaihe tehdyksi.
 

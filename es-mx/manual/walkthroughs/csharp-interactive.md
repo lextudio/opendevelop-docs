@@ -43,7 +43,7 @@ Después marque este paso como hecho.
 
 ## 4. Enviar código desde un archivo {#send}
 
-Abra un archivo de C#, seleccione algunas líneas y presione Alt+Entrar. C# Interactive las ejecuta. No conoce los demás archivos del proyecto ni sus paquetes.
+Abra un archivo de C#, seleccione algunas líneas y presione Alt+Enter. C# Interactive las ejecuta. No conoce los demás archivos del proyecto ni sus paquetes.
 
 Después marque este paso como hecho.
 

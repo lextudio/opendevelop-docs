@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Naar de definitie gaan {#definition}
 
-Houd Ctrl ingedrukt en klik op Sum in de regel die met Console begint. De cursor gaat naar de methode. Ctrl+Enter doet hetzelfde.
+Houd Ctrl ingedrukt en klik op Sum in de regel die met Console begint. De cursor gaat naar de methode. F12 doet hetzelfde.
 
 Markeer deze stap daarna als voltooid.
 
 ## 3. Zoeken waar iets wordt gebruikt {#references}
 
-Zet de cursor op items en druk op F12. Het venster "Zoekresultaten" toont elk gebruik in de oplossing. Dubbelklik op een resultaat om ernaartoe te gaan.
+Zet de cursor op items en druk op Shift+F12. Het venster "Zoekresultaten" toont elk gebruik in de oplossing. Dubbelklik op een resultaat om ernaartoe te gaan.
 
 Markeer deze stap daarna als voltooid.
 
 ## 4. Een methode hernoemen {#rename}
 
-Zet de cursor op Sum, druk op Ctrl+R en voer Total in. De aanroep verandert mee, in elk bestand van de oplossing.
+Zet de cursor op Sum, druk op Ctrl+R, Ctrl+R en voer Total in. De aanroep verandert mee, in elk bestand van de oplossing.
 
 Markeer deze stap daarna als voltooid.
 
@@ -58,7 +58,7 @@ Markeer deze stap daarna als voltooid.
 
 ## 6. Opruimen {#format}
 
-Verwijder enkele spaties aan het begin van regels en druk op Ctrl+Shift+I. De editor zet ze terug. Met "Extra > Opties > Teksteditor > Gedrag" kan dit elke keer gebeuren als u opslaat.
+Verwijder enkele spaties aan het begin van regels en druk op Ctrl+K, Ctrl+D. De editor zet ze terug. Met "Extra > Opties > Teksteditor > Gedrag" kan dit elke keer gebeuren als u opslaat.
 
 Markeer deze stap daarna als voltooid.
 

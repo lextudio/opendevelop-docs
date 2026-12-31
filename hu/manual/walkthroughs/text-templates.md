@@ -37,7 +37,7 @@ Gomb az IDE-ben: **T4-sablonok feldolgozása**
 
 ## 4. A generált kód használata {#use}
 
-Cserélje le a Program.cs szövegét erre a sorra, és nyomja le az F5 billentyűt. A program ezt írja ki: Earth.
+Cserélje le a Program.cs szövegét erre a sorra, és indítsa el a programot (F5). A program ezt írja ki: Earth.
 
 ```csharp
 Console.WriteLine(Planets.Earth);

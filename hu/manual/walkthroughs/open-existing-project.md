@@ -18,11 +18,11 @@ Egy projekt összeállítása kódot futtathat a mappájából, ezért az OpenDe
 
 ## 3. Összeállítás {#build}
 
-Nyomja le az Ctrl+Shift+B billentyűt. Ha valami nincs rendben, a „Hibalista” panel felsorolja; egy bejegyzésre duplán kattintva a megfelelő helyre jut. Ha a .NET SDK hiányzik vagy nem a megfelelő, válasszon másikat itt: Eszközök > Beállítások > .NET SDK. Ezután jelölje késznek ezt a lépést.
+Állítsa össze a megoldást (Ctrl+Shift+B). Ha valami nincs rendben, a „Hibalista” panel felsorolja; egy bejegyzésre duplán kattintva a megfelelő helyre jut. Ha a .NET SDK hiányzik vagy nem a megfelelő, válasszon másikat itt: Eszközök > Beállítások > .NET SDK. Ezután jelölje késznek ezt a lépést.
 
 ## 4. Futtassa {#run}
 
-Ha a megoldásban több program van, kattintson a „Projektek” panelen a jobb gombbal az indítandóra, és válassza a „Beállítás indítási projektként” parancsot. Ezután nyomja le az F5 billentyűt.
+Ha a megoldásban több program van, kattintson a „Projektek” panelen a jobb gombbal az indítandóra, és válassza a „Beállítás indítási projektként” parancsot. Ezután indítsa el a programot (F5).
 
 Gomb az IDE-ben: **Hibakeresés indítása**
 

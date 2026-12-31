@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Gå til definisjonen {#definition}
 
-Hold nede Ctrl og klikk på Sum i linjen som begynner med Console. Markøren går til metoden. Ctrl+Enter gjør det samme.
+Hold nede Ctrl og klikk på Sum i linjen som begynner med Console. Markøren går til metoden. F12 gjør det samme.
 
 Merk deretter trinnet som fullført.
 
 ## 3. Finn hvor noe brukes {#references}
 
-Sett markøren på items og trykk på F12. Panelet "Søkeresultater" viser alle steder i løsningen der det brukes. Dobbeltklikk på et av dem for å gå dit.
+Sett markøren på items og trykk på Shift+F12. Panelet "Søkeresultater" viser alle steder i løsningen der det brukes. Dobbeltklikk på et av dem for å gå dit.
 
 Merk deretter trinnet som fullført.
 
 ## 4. Gi en metode nytt navn {#rename}
 
-Sett markøren på Sum, trykk på Ctrl+R og skriv inn Total. Kallet endres også, i alle filene i løsningen.
+Sett markøren på Sum, trykk på Ctrl+R, Ctrl+R og skriv inn Total. Kallet endres også, i alle filene i løsningen.
 
 Merk deretter trinnet som fullført.
 
@@ -58,7 +58,7 @@ Merk deretter trinnet som fullført.
 
 ## 6. Rydd opp {#format}
 
-Fjern noen mellomrom i begynnelsen av linjer og trykk på Ctrl+Shift+I. Redigeringsprogrammet setter dem tilbake. "Verktøy > Alternativer > Tekstredigeringsprogram > Virkemåte" kan gjøre dette hver gang du lagrer.
+Fjern noen mellomrom i begynnelsen av linjer og trykk på Ctrl+K, Ctrl+D. Redigeringsprogrammet setter dem tilbake. "Verktøy > Alternativer > Tekstredigeringsprogram > Virkemåte" kan gjøre dette hver gang du lagrer.
 
 Merk deretter trinnet som fullført.
 

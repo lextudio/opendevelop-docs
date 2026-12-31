@@ -42,7 +42,7 @@ Ezután jelölje késznek ezt a lépést.
 
 ## 5. A fordítás használata {#run}
 
-Cserélje le a Program.cs (Program.vb) szövegét ezekre a sorokra, és nyomja le az F5 billentyűt. A program franciául köszön:
+Cserélje le a Program.cs (Program.vb) szövegét ezekre a sorokra, és indítsa el a programot (F5). A program franciául köszön:
 
 C#:
 

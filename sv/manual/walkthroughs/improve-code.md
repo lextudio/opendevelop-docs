@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Gå till definitionen {#definition}
 
-Håll ned Ctrl och klicka på Sum på raden som börjar med Console. Markören går till metoden. Ctrl+Retur gör samma sak.
+Håll ned Ctrl och klicka på Sum på raden som börjar med Console. Markören går till metoden. F12 gör samma sak.
 
 Markera sedan steget som klart.
 
 ## 3. Hitta var något används {#references}
 
-Placera markören på items och tryck på F12. Panelen "Sökresultat" listar alla ställen i lösningen där det används. Dubbelklicka på ett av dem för att gå dit.
+Placera markören på items och tryck på Skift+F12. Panelen "Sökresultat" listar alla ställen i lösningen där det används. Dubbelklicka på ett av dem för att gå dit.
 
 Markera sedan steget som klart.
 
 ## 4. Byt namn på en metod {#rename}
 
-Placera markören på Sum, tryck på Ctrl+R och ange Total. Anropet ändras också, i alla filer i lösningen.
+Placera markören på Sum, tryck på Ctrl+R, Ctrl+R och ange Total. Anropet ändras också, i alla filer i lösningen.
 
 Markera sedan steget som klart.
 
@@ -58,7 +58,7 @@ Markera sedan steget som klart.
 
 ## 6. Städa upp {#format}
 
-Ta bort några blanksteg i början av rader och tryck på Ctrl+Skift+I. Redigeraren sätter tillbaka dem. "Verktyg > Inställningar > Textredigerare > Beteende" kan göra detta varje gång du sparar.
+Ta bort några blanksteg i början av rader och tryck på Ctrl+K, Ctrl+D. Redigeraren sätter tillbaka dem. "Verktyg > Inställningar > Textredigerare > Beteende" kan göra detta varje gång du sparar.
 
 Markera sedan steget som klart.
 

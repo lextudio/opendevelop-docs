@@ -136,7 +136,7 @@ Ezután jelölje ezt a lépést késznek.
 
 ## 9. A program futtatása {#run}
 
-Nyomja le az F5 billentyűt. Írjon a mezőbe, és az alatta lévő szöveg követi. A lista ezt mutatja: Basil és Mint. Az utolsó három lépéssel a hét napja és a felhasználóneve is megjelenik, a gomb pedig kiüríti a mezőt.
+Indítsa el a programot (F5). Írjon a mezőbe, és az alatta lévő szöveg követi. A lista ezt mutatja: Basil és Mint. Az utolsó három lépéssel a hét napja és a felhasználóneve is megjelenik, a gomb pedig kiüríti a mezőt.
 
 Gomb az IDE-ben: **Hibakeresés indítása**
 

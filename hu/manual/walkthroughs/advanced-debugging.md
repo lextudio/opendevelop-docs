@@ -24,15 +24,15 @@ static int Square(int n)
 
 ## 2. Csak akkor álljon meg, amikor számít {#condition}
 
-Kattintson a margóra a total += Square(i) sorától balra, hogy töréspontot állítson be, majd kattintson rá a jobb gombbal. Válassza a „Feltételes” parancsot, írja be, hogy i == 50, és nyomja le az F5 billentyűt. A program csak az 50. körben áll meg.
+Kattintson a margóra a total += Square(i) sorától balra, hogy töréspontot állítson be, majd kattintson rá a jobb gombbal. Válassza a „Feltételes” parancsot, írja be, hogy i == 50, és indítsa el a programot (F5). A program csak az 50. körben áll meg.
 
 ## 3. Vizsgáljon és módosítson értékeket {#inspect}
 
-Vigye a kurzort a total szóra, és nyomja le a Shift+F9 billentyűkombinációt. A „Gyorsfigyelés” megmutatja az értékét, és olyan kifejezéseket is kiértékel, mint a total / i. A „Helyi változók” panelen (Nézet > Hibakeresés > Helyi változók) más értéket adhat az i változónak; a program azzal folytatja.
+Vigye a kurzort a total szóra, és nyissa meg a „Gyorsfigyelés” ablakot (Shift+F9). Ez megmutatja az értékét, és olyan kifejezéseket is kiértékel, mint a total / i. A „Helyi változók” panelen (Nézet > Hibakeresés > Helyi változók) más értéket adhat az i változónak; a program azzal folytatja.
 
 ## 4. Lépjen oda, ahova szeretne {#step}
 
-Az F11 belép a Square metódusba, a Shift+F11 kilép belőle, az F10 átlép egy hívást. Kattintson a jobb gombbal egy sorra, és válassza a „Futtatás a kurzorig” parancsot, hogy egyből odajusson, vagy az „Aktuális utasítás beállítása” parancsot, hogy onnan folytassa a köztes sorok futtatása nélkül.
+Belépés a Square metódusba: F11, kilépés belőle: Shift+F11, egy hívás átlépése: F10. Kattintson a jobb gombbal egy sorra, és válassza a „Futtatás a kurzorig” parancsot, hogy egyből odajusson, vagy az „Aktuális utasítás beállítása” parancsot, hogy onnan folytassa a köztes sorok futtatása nélkül.
 
 ## 5. Megállás helyett írjon a kimenetre {#log}
 
@@ -42,7 +42,7 @@ Kattintson a jobb gombbal a töréspontra, törölje a feltételt, válassza a �
 {i}: {total}
 ```
 
-Nyomja le az F5 billentyűt. A program nem áll meg, a „Kimenet” panel pedig mutatja az egyes körök értékeit.
+Indítsa el a programot (F5). A program nem áll meg, a „Kimenet” panel pedig mutatja az egyes körök értékeit.
 
 ## 6. Álljon meg a kivételeknél {#exceptions}
 
@@ -64,7 +64,7 @@ while (true)
 }
 ```
 
-Nyomja le az F5 billentyűt. Ezután írja át az n \* n kifejezést n + n-re, és válassza a Hibakeresés > Hot Reload-módosítások alkalmazása parancsot. A futó program kiírja az új eredményt.
+Indítsa el a programot (F5). Ezután írja át az n \* n kifejezést n + n-re, és válassza a Hibakeresés > Hot Reload-módosítások alkalmazása parancsot. A futó program kiírja az új eredményt.
 
 ## 9. Hibakeresés egy már futó programban {#attach}
 

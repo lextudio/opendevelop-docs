@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Přejděte k definici {#definition}
 
-Podržte Ctrl a na řádku, který začíná na Console, klikněte na Sum. Kurzor přejde na metodu. Totéž udělá Ctrl+Enter.
+Podržte Ctrl a na řádku, který začíná na Console, klikněte na Sum. Kurzor přejde na metodu. Totéž udělá F12.
 
 Potom tento krok označte jako hotový.
 
 ## 3. Najděte, kde se něco používá {#references}
 
-Umístěte kurzor na items a stiskněte F12. Panel „Výsledky hledání“ uvede každé použití v řešení. Dvojitým kliknutím tam přejdete.
+Umístěte kurzor na items a stiskněte Shift+F12. Panel „Výsledky hledání“ uvede každé použití v řešení. Dvojitým kliknutím tam přejdete.
 
 Potom tento krok označte jako hotový.
 
 ## 4. Přejmenujte metodu {#rename}
 
-Umístěte kurzor na Sum, stiskněte Ctrl+R a zadejte Total. Změní se i volání, a to v každém souboru řešení.
+Umístěte kurzor na Sum, stiskněte Ctrl+R, Ctrl+R a zadejte Total. Změní se i volání, a to v každém souboru řešení.
 
 Potom tento krok označte jako hotový.
 
@@ -58,7 +58,7 @@ Potom tento krok označte jako hotový.
 
 ## 6. Ukliďte {#format}
 
-Odeberte několik mezer na začátku řádků a stiskněte Ctrl+Shift+I. Editor je vrátí. V Nástroje > Možnosti > Textový editor > Chování můžete nastavit, aby se to dělo při každém uložení.
+Odeberte několik mezer na začátku řádků a stiskněte Ctrl+K, Ctrl+D. Editor je vrátí. V Nástroje > Možnosti > Textový editor > Chování můžete nastavit, aby se to dělo při každém uložení.
 
 Potom tento krok označte jako hotový.
 

@@ -34,19 +34,19 @@ class Cart
 
 ## 2. Ir a la definición {#definition}
 
-Mantenga presionada la tecla Ctrl y haga clic en Sum en la línea que empieza por Console. El cursor va al método. Ctrl+Entrar hace lo mismo.
+Mantenga presionada la tecla Ctrl y haga clic en Sum en la línea que empieza por Console. El cursor va al método. F12 hace lo mismo.
 
 Después marque este paso como hecho.
 
 ## 3. Encontrar dónde se usa algo {#references}
 
-Ponga el cursor en items y presione F12. El panel "Resultados de la búsqueda" muestra cada uso en la solución. Un doble clic lleva hasta él.
+Ponga el cursor en items y presione Mayús+F12. El panel "Resultados de la búsqueda" muestra cada uso en la solución. Un doble clic lleva hasta él.
 
 Después marque este paso como hecho.
 
 ## 4. Cambiar el nombre de un método {#rename}
 
-Ponga el cursor en Sum, presione Ctrl+R y escriba Total. La llamada también cambia, en todos los archivos de la solución.
+Ponga el cursor en Sum, presione Ctrl+R, Ctrl+R y escriba Total. La llamada también cambia, en todos los archivos de la solución.
 
 Después marque este paso como hecho.
 
@@ -58,7 +58,7 @@ Después marque este paso como hecho.
 
 ## 6. Poner orden {#format}
 
-Quite algunos espacios al principio de las líneas y presione Ctrl+Mayús+I. El editor vuelve a ponerlos. En Herramientas > Opciones > Editor de texto > Comportamiento puede hacer que esto ocurra cada vez que guarda.
+Quite algunos espacios al principio de las líneas y presione Ctrl+K, Ctrl+D. El editor vuelve a ponerlos. En Herramientas > Opciones > Editor de texto > Comportamiento puede hacer que esto ocurra cada vez que guarda.
 
 Después marque este paso como hecho.
 

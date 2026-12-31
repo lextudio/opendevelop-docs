@@ -44,15 +44,15 @@ Az eszköztár Futtatás gombja melletti lista tartalmazza az eszközöket, emul
 
 ## 6. Futtassa az alkalmazást {#run}
 
-Nyomja le az F5 billentyűt. Az OpenDevelop összeállítja az alkalmazást, telepíti az eszközre, és elindítja. Az első alkalom néhány percig tart; a „Kimenet” panel mutatja, hol tart.
+Indítsa el az alkalmazást (F5). Az OpenDevelop összeállítja, telepíti az eszközre, és elindítja. Az első alkalom néhány percig tart; a „Kimenet” panel mutatja, hol tart.
 
 ## 7. Álljon meg egy töréspontnál {#breakpoint}
 
-Állítson be töréspontot a MainActivity.cs fájl OnCreate metódusában, iOS esetén pedig az AppDelegate.cs fájl FinishedLaunching metódusában. Nyomja le újra az F5 billentyűt. A hibakereső úgy működik, mint egy ezen a számítógépen futó programnál.
+Állítson be töréspontot a MainActivity.cs fájl OnCreate metódusában, iOS esetén pedig az AppDelegate.cs fájl FinishedLaunching metódusában. Indítsa el újra a programot (F5). A hibakereső úgy működik, mint egy ezen a számítógépen futó programnál.
 
 ## 8. Módosítsa az alkalmazást {#change}
 
-Keresse meg a projektben a "Hello, Android!" vagy a "Hello, iOS!" szöveget, írjon sajátot, és nyomja le az F5 billentyűt.
+Keresse meg a projektben a "Hello, Android!" vagy a "Hello, iOS!" szöveget, írjon sajátot, és indítsa el a programot (F5).
 
 ## 9. Futtassa a saját telefonján {#phone}
 

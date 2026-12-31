@@ -34,13 +34,13 @@ MessageBox.Show("Hello!")
 
 ## 4. A program futtatása {#run}
 
-Nyomja le az F5 billentyűt, és kattintson a gombra a megnyíló ablakban.
+Indítsa el a programot (F5), és kattintson a gombra a megnyíló ablakban.
 
 Gomb az IDE-ben: **Hibakeresés indítása**
 
 ## 5. Álljon meg egy töréspontnál {#breakpoint}
 
-Kattintson a margóra a MessageBox.Show sorától balra, hogy töréspontot állítson be. Nyomja le az F5 billentyűt, és kattintson újra a gombra: a program ennél a sornál megáll. Az F5 folytatja, az F10 a következő sorra lép.
+Kattintson a margóra a MessageBox.Show sorától balra, hogy töréspontot állítson be. Indítsa el a programot (F5), és kattintson újra a gombra: a program ennél a sornál megáll. Folytatás: F5, lépés a következő sorra: F10.
 
 ## További információ {#read-more}
 

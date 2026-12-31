@@ -43,7 +43,7 @@ Markieren Sie diesen Schritt dann als erledigt.
 
 ## 4. Code aus einer Datei senden {#send}
 
-Öffnen Sie eine C#-Datei, markieren Sie einige Zeilen und drücken Sie Alt+Eingabetaste. C# Interactive führt sie aus. Es kennt weder die anderen Dateien des Projekts noch dessen Pakete.
+Öffnen Sie eine C#-Datei, markieren Sie einige Zeilen und drücken Sie Alt+Enter. C# Interactive führt sie aus. Es kennt weder die anderen Dateien des Projekts noch dessen Pakete.
 
 Markieren Sie diesen Schritt dann als erledigt.
 

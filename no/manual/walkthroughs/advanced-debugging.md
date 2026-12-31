@@ -28,11 +28,11 @@ Klikk i margen til venstre for linjen med total += Square(i) for å sette et sto
 
 ## 3. Undersøk og endre verdier {#inspect}
 
-Sett markøren på total og trykk på Skift+F9. "Hurtigovervåking" viser verdien og beregner også uttrykk som total / i. I panelet "Lokale variabler" (Vis > Feilsøking > Lokale variabler) kan du gi i en annen verdi; programmet fortsetter med den.
+Sett markøren på total og trykk på Shift+F9. "Hurtigovervåking" viser verdien og beregner også uttrykk som total / i. I panelet "Lokale variabler" (Vis > Feilsøking > Lokale variabler) kan du gi i en annen verdi; programmet fortsetter med den.
 
 ## 4. Gå dit du vil {#step}
 
-F11 går inn i Square, Skift+F11 går ut igjen, F10 går over et kall. Høyreklikk på en linje og velg "Kjør til markør" for å komme dit med en gang, eller "Sett som gjeldende setning" for å fortsette derfra uten å kjøre linjene imellom.
+F11 går inn i Square, Shift+F11 går ut igjen, F10 går over et kall. Høyreklikk på en linje og velg "Kjør til markør" for å komme dit med en gang, eller "Sett som gjeldende setning" for å fortsette derfra uten å kjøre linjene imellom.
 
 ## 5. Skriv til utdataene i stedet for å stoppe {#log}
 

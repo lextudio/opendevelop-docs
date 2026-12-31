@@ -52,7 +52,7 @@ Ezután jelölje késznek ezt a lépést.
 
 ## 5. A program futtatása {#run}
 
-Nyomja le az F5 billentyűt. A program ezt írja ki: "3 hours ago" és "5 cases".
+Indítsa el a programot (F5). A program ezt írja ki: "3 hours ago" és "5 cases".
 
 ## 6. A csomag naprakészen tartása {#update}
 

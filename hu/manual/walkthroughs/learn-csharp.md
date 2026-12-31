@@ -24,13 +24,13 @@ Console.WriteLine($"Hello, {name}!");
 
 ## 3. A program futtatása {#run}
 
-Nyomja le az F5 billentyűt. A program a „Terminál” panelen megkérdezi a nevét. Kattintson oda, írja be a nevét, és nyomja le az Entert.
+Indítsa el a programot (F5). A program a „Terminál” panelen megkérdezi a nevét. Kattintson oda, írja be a nevét, és nyomja le az Entert.
 
 Gomb az IDE-ben: **Hibakeresés indítása**
 
 ## 4. Ismétlés {#loop}
 
-Adjon a végére egy ciklust, és nyomja le újra az F5 billentyűt:
+Adjon a végére egy ciklust, és indítsa el újra a programot (F5):
 
 ```csharp
 for (int i = 1; i <= 3; i++)
@@ -41,7 +41,7 @@ for (int i = 1; i <= 3; i++)
 
 ## 5. A program működésének követése {#breakpoint}
 
-Kattintson a margóra a ciklus sorától balra, hogy töréspontot állítson be, és nyomja le az F5 billentyűt. A program ott megáll. Mutasson az i vagy a name változóra az értékéhez, és folytassa az F5 billentyűvel.
+Kattintson a margóra a ciklus sorától balra, hogy töréspontot állítson be, és indítsa el a programot (F5). A program ott megáll. Mutasson az i vagy a name változóra az értékéhez, majd folytassa a programot (F5).
 
 ## 6. További tanulás {#more}
 

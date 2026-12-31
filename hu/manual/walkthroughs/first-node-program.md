@@ -40,11 +40,11 @@ Ezután jelölje késznek ezt a lépést.
 
 ## 4. A program futtatása {#run}
 
-Nyomja le az F5 billentyűt. Az első összeállítás az npm segítségével letölti a TypeScript-fordítót, ezért tovább tart. A program ezt írja ki a „Kimenet” panelen: apple.
+Indítsa el a programot (F5). Az első összeállítás az npm segítségével letölti a TypeScript-fordítót, ezért tovább tart. A program ezt írja ki a „Kimenet” panelen: apple.
 
 ## 5. Álljon meg egy töréspontnál {#breakpoint}
 
-Kattintson a margóra a return sorától balra, hogy töréspontot állítson be, és nyomja le az F5 billentyűt. A program ott megáll, és a „Helyi változók” panel (Nézet > Hibakeresés > Helyi változók) mutatja a list értékét. Az F5 folytatja.
+Kattintson a margóra a return sorától balra, hogy töréspontot állítson be, és indítsa el a programot (F5). A program ott megáll, és a „Helyi változók” panel (Nézet > Hibakeresés > Helyi változók) mutatja a list értékét. Folytatás: F5.
 
 ## További információ {#read-more}
 

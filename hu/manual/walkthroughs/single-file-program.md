@@ -30,7 +30,7 @@ Gomb az IDE-ben: **Fájlalapú alkalmazás futtatása**
 
 ## 4. Álljon meg egy töréspontnál {#breakpoint}
 
-Kattintson a margóra a Console.WriteLine sorától balra, hogy töréspontot állítson be, majd indítsa el a hibakeresőt ezzel a gombbal. Amikor a program megáll, nézze meg az i és a name változót a „Helyi változók” panelen (Nézet > Hibakeresés > Helyi változók). Az F10 a következő sorra lép, az F5 folytatja.
+Kattintson a margóra a Console.WriteLine sorától balra, hogy töréspontot állítson be, majd indítsa el a hibakeresőt ezzel a gombbal. Amikor a program megáll, nézze meg az i és a name változót a „Helyi változók” panelen (Nézet > Hibakeresés > Helyi változók). Lépés a következő sorra: F10, folytatás: F5.
 
 Gomb az IDE-ben: **Fájlalapú alkalmazás hibakeresése**
 
