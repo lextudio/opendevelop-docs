@@ -99,4 +99,6 @@ Vragen, ideeën en foutmeldingen zijn allemaal welkom als [GitHub-issues](https:
 
 **Bouwen > Oplossing bouwen** betekent: open het menu **Bouwen** en kies **Oplossing bouwen**. **Extra > Opties** opent het optievenster; de namen erna zijn de categorie en de pagina in dat venster.
 
-Sneltoetsen zijn geschreven voor Windows en Linux. Op macOS werkt Command in plaats van Ctrl, dus Ctrl+S is ook Command+S. macOS houdt sommige sneltoetsen voor zichzelf. U kunt elke sneltoets wijzigen in **Extra > Opties > Algemeen > Toetsenbord**.
+Sneltoetsen zijn geschreven voor Windows en Linux. Op macOS werkt Command in plaats van Ctrl, dus Ctrl+S is ook Command+S. macOS houdt sommige sneltoetsen voor zichzelf, dus een paar opdrachten hebben daar een andere toets: **Uitvoeren zonder foutopsporing** is Alt+F5. U kunt elke sneltoets wijzigen in **Extra > Opties > Algemeen > Toetsenbord**.
+
+Vanaf 6.0.1 zijn de toetsen die van Visual Studio, tenzij u een ander [toetsenschema](shortcuts.md) kiest.

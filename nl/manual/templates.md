@@ -42,4 +42,6 @@ Toen ik **Maken** koos, schreef OpenDevelop `HelloWorld.slnx` en de projectmap. 
 | Tests | **xUnit**-, **MSTest**- of **NUnit**-testprojecten; zie [Unittests](unit-testing.md) |
 | Een telefoon- of platformonafhankelijke app | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+Vanaf 6.0.1 staan op macOS en Linux de sjablonen voor WPF en Windows Forms van Microsoft onderaan in de lijst, zijn ze gemarkeerd met **Alleen Windows** en noemen ze het OpenAvalon-sjabloon dat overal werkt. Wanneer u daar zo'n project maakt, vraagt OpenDevelop of `EnableWindowsTargeting` moet worden toegevoegd, wat het project nodig heeft om buiten Windows te bouwen. **Annuleren** gaat terug naar het venster.
+
 De designers voor WPF en Windows Forms worden beschreven in [Visuele designers](designers.md).

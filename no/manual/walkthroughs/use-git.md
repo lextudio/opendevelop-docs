@@ -8,12 +8,7 @@ Dette er gjennomgangen **Ta vare på versjoner med Git** i IDE-en. Der viser **H
 
 ## 1. Åpne et repositorium {#open}
 
-Åpne en løsning der mappen er et Git-repositorium. For en ny løsning kjører du først disse kommandoene i panelet "Terminal":
-
-```bash
-git init
-dotnet new gitignore
-```
+Åpne en løsning der mappen er et Git-repositorium. For en ny løsning velger du "Opprett Git-repositorium" i panelet "Git-endringer".
 
 ## 2. Endre en fil {#change}
 

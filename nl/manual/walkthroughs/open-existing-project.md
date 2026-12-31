@@ -18,7 +18,7 @@ Bij het bouwen van een project kan code uit de map worden uitgevoerd, daarom vra
 
 ## 3. Het project bouwen {#build}
 
-Druk op F8. Als er iets mis is, staat het in het venster "Foutenlijst". Dubbelklik op een regel om naar de plaats te gaan. Als de .NET SDK ontbreekt of niet de juiste is, kies dan een andere in "Extra > Opties > .NET SDK". Markeer deze stap daarna als voltooid.
+Druk op Ctrl+Shift+B. Als er iets mis is, staat het in het venster "Foutenlijst". Dubbelklik op een regel om naar de plaats te gaan. Als de .NET SDK ontbreekt of niet de juiste is, kies dan een andere in "Extra > Opties > .NET SDK". Markeer deze stap daarna als voltooid.
 
 ## 4. Voer het uit {#run}
 

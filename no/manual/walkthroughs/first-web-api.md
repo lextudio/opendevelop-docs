@@ -30,7 +30,7 @@ Knapp i IDE-en: **Start feilsøking**
 
 ## 4. Feilsøk en forespørsel {#breakpoint}
 
-La programmet kjøre. Klikk på new i linjen din, og trykk på F7 for å sette et stoppunkt der. Last inn adressen i nettleseren igjen: programmet stopper, og panelet "Lokale variabler" viser navnet. F5 sender svaret.
+La programmet kjøre. Klikk på new i linjen din, og trykk på F9 for å sette et stoppunkt der. Last inn adressen i nettleseren igjen: programmet stopper, og panelet "Lokale variabler" viser navnet. F5 sender svaret.
 
 ## 5. Beskriv API-et for andre {#openapi}
 

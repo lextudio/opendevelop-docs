@@ -46,7 +46,7 @@ Het bestand heeft geen instructie nodig: een `.cs`-bestand met instructies op he
 | Wat u wilt doen | Opdracht |
 |---|---|
 | Het bestand debuggen, met onderbrekingspunten | F5, of **Fouten opsporen in op bestanden gebaseerde app** in het contextmenu van de editor |
-| Het uitvoeren in het venster **Terminal** | Ctrl+F5, of **Op bestanden gebaseerde app uitvoeren** in het contextmenu van de editor |
+| Het uitvoeren in het venster **Terminal** | Ctrl+F5 (Alt+F5 op macOS), of **Op bestanden gebaseerde app uitvoeren** in het contextmenu van de editor |
 
 De twee opdrachten van het contextmenu werken ook zonder geopende map of terwijl er een oplossing is geopend. Als er een oplossing is geopend, start F5 de oplossing.
 
@@ -175,7 +175,7 @@ Wanneer u een bestand wijzigt dat een project importeert, zoals `Directory.Build
 
 Klik met de rechtermuisknop op een project of bestand voor deze opdrachten:
 
-- **Map openen in Verkenner** toont de map in uw bestandsbeheer.
+- **Map openen in Verkenner** toont de map in uw bestandsbeheer. Vanaf 6.0.1 heet dit op macOS **Map openen in Finder** en op Linux **Map openen in bestandsbeheer**.
 - **Uitvoermap openen** toont waar de build het programma schrijft.
 - **Openen in terminal** start een terminal in die map.
 

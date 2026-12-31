@@ -2945,10 +2945,10 @@
         <target>| Felsöka filen, med brytpunkter och variabler | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-e8b162d0180c" name="run/a0f085d6dde9" its:tool="Claude Sonnet 5.6" lx:written="c99e2327e420">
+    <unit id="u-e8b162d0180c" name="run/a0f085d6dde9" its:tool="Claude Sonnet 5.6" lx:written="20858ecb2109">
       <segment state="translated">
-        <source>| Run it in the **Terminal** pad | Ctrl+F5 |</source>
-        <target>| Köra den i panelen **Terminal** | Ctrl+F5 |</target>
+        <source>| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS) |</source>
+        <target>| Köra den i panelen **Terminal** | Ctrl+F5 (Alt+F5 på macOS) |</target>
       </segment>
     </unit>
     <unit id="u-38b48cdffc00" name="run/3fd6245a0dd5" its:tool="Claude Sonnet 5.6" lx:written="fd5df865f0fa">
@@ -5791,10 +5791,16 @@
         <target>**Bygg &gt; Bygg lösning** betyder: öppna menyn **Bygg** och välj **Bygg lösning**. **Verktyg &gt; Inställningar** öppnar inställningsfönstret; namnen efter det är kategorin och sidan i det fönstret.</target>
       </segment>
     </unit>
-    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Opus 5.6" lx:written="0ada90a4659c">
+    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Sonnet 5.6" lx:written="6d1585809e2d">
       <segment state="translated">
-        <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
-        <target>Kortkommandon skrivs för Windows och Linux. På macOS fungerar Kommando i stället för Ctrl, så Ctrl+S är också Kommando+S. macOS reserverar vissa kortkommandon för sig själv. Du kan ändra alla kortkommandon i **Verktyg &gt; Inställningar &gt; Allmänt &gt; Tangentbord**.</target>
+        <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself, so a few commands have another key there: **Run without debugger** is Alt+F5. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
+        <target>Kortkommandon skrivs för Windows och Linux. På macOS fungerar Kommando i stället för Ctrl, så Ctrl+S är också Kommando+S. macOS reserverar vissa kortkommandon för sig själv, så några kommandon har en annan tangent där: **Kör utan felsökare** är Alt+F5. Du kan ändra alla kortkommandon i **Verktyg &gt; Inställningar &gt; Allmänt &gt; Tangentbord**.</target>
+      </segment>
+    </unit>
+    <unit id="u-fffd29604e25" name="conventions/262a0123fa5f" its:tool="Claude Sonnet 5.6" lx:written="434b46060a28">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, the keys are those of Visual Studio, unless you choose another [key scheme](<mrk id="m2" translate="no">shortcuts.md</mrk>).</source>
+        <target>Från <mrk id="m1" translate="no">6.0.1</mrk> är tangenterna de i Visual Studio, om du inte väljer ett annat [tangentschema](<mrk id="m2" translate="no">shortcuts.md</mrk>).</target>
       </segment>
     </unit>
   </file>
@@ -7327,10 +7333,10 @@
         <target>Ange ett bokmärke</target>
       </segment>
     </unit>
-    <unit id="u-59f5fe6993e0" name="set-a-bookmark/0933f1602b1d" its:tool="Claude Sonnet 5.6" lx:written="fb477aba946f">
+    <unit id="u-59f5fe6993e0" name="set-a-bookmark/0933f1602b1d" its:tool="Claude Sonnet 5.6" lx:written="49ca98616f26">
       <segment state="translated">
-        <source>Put the caret on a line and press Ctrl+M, or choose **Search &gt; Toggle Bookmark**. A bookmark icon appears in the margin left of the line number. Press Ctrl+M again on the same line to remove it.</source>
-        <target>Sätt insättningspunkten på en rad och tryck på Ctrl+M, eller välj **Sök &gt; Växla bokmärke**. En bokmärkesikon visas i marginalen till vänster om radnumret. Tryck på Ctrl+M igen på samma rad för att ta bort det.</target>
+        <source>Put the caret on a line and press Ctrl+K, Ctrl+K, or choose **Search &gt; Toggle Bookmark**. A bookmark icon appears in the margin left of the line number. Press the two keys again on the same line to remove it.</source>
+        <target>Sätt insättningspunkten på en rad och tryck på Ctrl+K, Ctrl+K, eller välj **Sök &gt; Växla bokmärke**. En bokmärkesikon visas i marginalen till vänster om radnumret. Tryck på de två tangenterna igen på samma rad för att ta bort det.</target>
       </segment>
     </unit>
     <unit id="u-8d0a4e02231e" name="set-a-bookmark/464ea25622d1" its:tool="Claude Sonnet 5.6" lx:written="5bcf9d9000ef">
@@ -7339,10 +7345,10 @@
         <target>![Två bokmärken i <mrk id="m1" translate="no">Tip.cs</mrk> och panelen Bokmärken](<mrk id="m2" translate="no">images/bookmarks.png</mrk>)</target>
       </segment>
     </unit>
-    <unit id="u-bfb3bcd9f9c6" name="set-a-bookmark/f32152688225" its:tool="Claude Sonnet 5.6" lx:written="8b645fb777f8">
+    <unit id="u-bfb3bcd9f9c6" name="set-a-bookmark/f32152688225" its:tool="Claude Sonnet 5.6" lx:written="ce06f7016019">
       <segment state="translated">
-        <source>In the test, bookmarks were set on lines 10 and 21 of `<mrk id="m1" translate="no">Tip.cs</mrk>` with Ctrl+M. The icon showed on line 10 and the **Bookmarks** pad listed `<mrk id="m2" translate="no">Tip.cs</mrk> <mrk id="m3" translate="no">@line</mrk> 10` and `<mrk id="m4" translate="no">Tip.cs</mrk> <mrk id="m5" translate="no">@line</mrk> 21`.</source>
-        <target>I testet angavs bokmärken på raderna 10 och 21 i `<mrk id="m1" translate="no">Tip.cs</mrk>` med Ctrl+M. Ikonen visades på rad 10 och panelen **Bokmärken** listade `<mrk id="m2" translate="no">Tip.cs</mrk> <mrk id="m3" translate="no">@line</mrk> 10` och `<mrk id="m4" translate="no">Tip.cs</mrk> <mrk id="m5" translate="no">@line</mrk> 21`.</target>
+        <source>In the test, bookmarks were set on lines 10 and 21 of `<mrk id="m1" translate="no">Tip.cs</mrk>` with Ctrl+M, the key of <mrk id="m2" translate="no">6.0.0</mrk>. The icon showed on line 10 and the **Bookmarks** pad listed `<mrk id="m3" translate="no">Tip.cs</mrk> <mrk id="m4" translate="no">@line</mrk> 10` and `<mrk id="m5" translate="no">Tip.cs</mrk> <mrk id="m6" translate="no">@line</mrk> 21`.</source>
+        <target>I testet angavs bokmärken på raderna 10 och 21 i `<mrk id="m1" translate="no">Tip.cs</mrk>` med Ctrl+M, tangenten i <mrk id="m2" translate="no">6.0.0</mrk>. Ikonen visades på rad 10 och panelen **Bokmärken** listade `<mrk id="m3" translate="no">Tip.cs</mrk> <mrk id="m4" translate="no">@line</mrk> 10` och `<mrk id="m5" translate="no">Tip.cs</mrk> <mrk id="m6" translate="no">@line</mrk> 21`.</target>
       </segment>
     </unit>
     <unit id="u-469489634282" name="#the-bookmarks-pad" its:tool="Claude Sonnet 5.6" lx:written="81c8ef5db513">
@@ -7363,10 +7369,10 @@
         <target>| Knapp | Vad den gör |</target>
       </segment>
     </unit>
-    <unit id="u-3570f082337e" name="the-bookmarks-pad/59985c68c424" its:tool="Claude Sonnet 5.6" lx:written="600869a11e67">
+    <unit id="u-3570f082337e" name="the-bookmarks-pad/59985c68c424" its:tool="Claude Sonnet 5.6" lx:written="2e79b1276da3">
       <segment state="translated">
-        <source>| Set/unset bookmark at current line | The same as Ctrl+M. |</source>
-        <target>| Lägg till/ta bort bokmärke på aktuell rad | Samma som Ctrl+M. |</target>
+        <source>| Set/unset bookmark at current line | The same as Ctrl+K, Ctrl+K. |</source>
+        <target>| Lägg till/ta bort bokmärke på aktuell rad | Samma som Ctrl+K, Ctrl+K. |</target>
       </segment>
     </unit>
     <unit id="u-a2108a579f10" name="the-bookmarks-pad/d74c187b6609" its:tool="Claude Sonnet 5.6" lx:written="3743b0c3198b">
@@ -7393,10 +7399,10 @@
         <target>| Ta bort alla bokmärken i alla buffertar | Tar bort alla bokmärken, i alla öppna filer. |</target>
       </segment>
     </unit>
-    <unit id="u-be5bccc5bb17" name="the-bookmarks-pad/befc5530ed77" its:tool="Claude Sonnet 5.6" lx:written="8444289c26d2">
+    <unit id="u-be5bccc5bb17" name="the-bookmarks-pad/befc5530ed77" its:tool="Claude Sonnet 5.6" lx:written="dfada0ec443d">
       <segment state="translated">
-        <source>With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to line 21, and **Goto previous bookmark** moved it back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other. **Delete all bookmarks in all buffers** emptied the list. Ctrl+M on a line that already has a bookmark removed it.</source>
-        <target>Med insättningspunkten på rad 1 flyttade **Gå till nästa bokmärke** den till rad 10 och sedan till rad 21, och **Gå till föregående bokmärke** flyttade den tillbaka till rad 10. Statusraden visade raden. **Ta bort bokmärke** tog bort det markerade bokmärket och behöll det andra. **Ta bort alla bokmärken i alla buffertar** tömde listan. Ctrl+M på en rad som redan har ett bokmärke tog bort det.</target>
+        <source>With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to line 21, and **Goto previous bookmark** moved it back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other. **Delete all bookmarks in all buffers** emptied the list. The key on a line that already has a bookmark removed it.</source>
+        <target>Med insättningspunkten på rad 1 flyttade **Gå till nästa bokmärke** den till rad 10 och sedan till rad 21, och **Gå till föregående bokmärke** flyttade den tillbaka till rad 10. Statusraden visade raden. **Ta bort bokmärke** tog bort det markerade bokmärket och behöll det andra. **Ta bort alla bokmärken i alla buffertar** tömde listan. Tangenten på en rad som redan har ett bokmärke tog bort det.</target>
       </segment>
     </unit>
     <unit id="u-b79a78995390" name="the-bookmarks-pad/f37b5fa1df6d" its:tool="Claude Sonnet 5.6" lx:written="e8d57f088d75">
@@ -7405,10 +7411,10 @@
         <target>När jag lade till tre rader överst i filen i <mrk id="m1" translate="no">6.0</mrk> flyttade ikonen i marginalen nedåt med sin rad. Panelen **Bokmärken** följde med: bokmärken som låg på raderna 12 och 21 listades som `<mrk id="m2" translate="no">@line</mrk> 15` och `<mrk id="m3" translate="no">@line</mrk> 24` efter redigeringen. I <mrk id="m4" translate="no">5.9.8</mrk> behöll panelen de gamla radnumren. I testet listade panelen den senare raden först, `<mrk id="m5" translate="no">@line</mrk> 21` före `<mrk id="m6" translate="no">@line</mrk> 12`, och `<mrk id="m7" translate="no">@line</mrk> 24` före `<mrk id="m8" translate="no">@line</mrk> 15`. Att dubbelklicka på en post i panelen provades inte efter en sådan redigering.</target>
       </segment>
     </unit>
-    <unit id="u-8fea8ff17997" name="the-bookmarks-pad/860ff01f90cf" its:tool="Claude Sonnet 5.6" lx:written="b438cbb0a3d9">
+    <unit id="u-31287a534200" name="the-bookmarks-pad/3765a9436dad" its:tool="Claude Sonnet 5.6" lx:written="affdddbf95ad">
       <segment state="translated">
-        <source>The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All Bookmarks**. The menu shows Ctrl+comma and Ctrl+period for the previous and the next bookmark. In 6.0 I sent Ctrl+period twice and Ctrl+comma once as keystrokes from a test tool, with the caret on a line that had a bookmark and another bookmark below it. The caret did not move to the other bookmark; the characters `.` and `,` were typed into the file. I cannot say whether the keys work on a real keyboard, because the test tool may not send them the way a keyboard does.</source>
-        <target>Menyn **Sök** har samma kommandon: **Växla bokmärke**, **Föregående bokmärke**, **Nästa bokmärke** och **Ta bort alla bokmärken**. Menyn visar Ctrl+komma och Ctrl+punkt för föregående och nästa bokmärke. I 6.0 skickade jag Ctrl+punkt två gånger och Ctrl+komma en gång som tangenttryckningar från ett testverktyg, med insättningspunkten på en rad som hade ett bokmärke och ett annat bokmärke nedanför. Insättningspunkten flyttade sig inte till det andra bokmärket; tecknen `.` och `,` skrevs in i filen. Jag kan inte säga om tangenterna fungerar på ett riktigt tangentbord, eftersom testverktyget kanske inte skickar dem på det sätt som ett tangentbord gör.</target>
+        <source>The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All Bookmarks**. With the default key scheme of <mrk id="m1" translate="no">6.0.1</mrk>, the previous bookmark is Ctrl+K, Ctrl+P and the next one Ctrl+K, Ctrl+N. I have not tried these two keys.</source>
+        <target>Menyn **Sök** har samma kommandon: **Växla bokmärke**, **Föregående bokmärke**, **Nästa bokmärke** och **Ta bort alla bokmärken**. Med standardtangentschemat i <mrk id="m1" translate="no">6.0.1</mrk> är föregående bokmärke Ctrl+K, Ctrl+P och nästa Ctrl+K, Ctrl+N. Jag har inte provat de här två tangenterna.</target>
       </segment>
     </unit>
   </file>
@@ -7431,10 +7437,10 @@
         <target>| För att göra detta | Kommando | Kortkommando |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="2fd3bf635497">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="159ed991e8c5">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | F8 |</source>
-        <target>| Kompilera det som har ändrats | **Bygg &gt; Bygg lösning** | F8 |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
+        <target>| Kompilera det som har ändrats | **Bygg &gt; Bygg lösning** | Ctrl+Shift+B |</target>
       </segment>
     </unit>
     <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="63f3dca1e410">
@@ -7461,10 +7467,10 @@
         <target>**Avbryt bygget** avslutar `dotnet build` och allt som det har startat. Jag har inte provat kommandot för den här sidan.</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="187089ee47d3">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="771fbcaf3268">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: F9 builds it and Alt+F9 rebuilds it.</source>
-        <target>När ett projekt är markerat har menyn **Bygg** även kommandon för enbart det projektet: F9 bygger det och Alt+F9 bygger om det.</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
+        <target>När ett projekt är markerat har menyn **Bygg** även kommandon för enbart det projektet: Ctrl+B bygger det och Alt+F9 bygger om det.</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="9f5e7ad06cef">
@@ -8425,10 +8431,10 @@
         <target>Stanna på en rad</target>
       </segment>
     </unit>
-    <unit id="u-019d511148eb" name="stop-at-a-line/6747fb6ead65" its:tool="Claude Opus 5.6" lx:written="0973de264613">
+    <unit id="u-019d511148eb" name="stop-at-a-line/6747fb6ead65" its:tool="Claude Sonnet 5.6" lx:written="0bfec957a00b">
       <segment state="translated">
-        <source>Click in the margin at the left of `total += i;`, or put the caret on the line and press F7. A red mark shows the breakpoint.</source>
-        <target>Klicka i marginalen till vänster om `total += i;`, eller placera markören på raden och tryck på F7. En röd markering visar brytpunkten.</target>
+        <source>Click in the margin at the left of `total += i;`, or put the caret on the line and press F9. A red mark shows the breakpoint.</source>
+        <target>Klicka i marginalen till vänster om `total += i;`, eller placera markören på raden och tryck på F9. En röd markering visar brytpunkten.</target>
       </segment>
     </unit>
     <unit id="u-4b963cf3ed8f" name="stop-at-a-line/884ce9fcaa71" its:tool="Claude Opus 5.6" lx:written="c63661cdf7df">
@@ -8475,16 +8481,16 @@
         <target>| Starta i felsökaren | **Felsök &gt; Kör** | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="fc8f16ce48d0">
+    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Sonnet 5.6" lx:written="f626047d9918">
       <segment state="translated">
-        <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
-        <target>| Starta utan felsökaren | **Felsök &gt; Kör utan felsökare** | Ctrl+F5 |</target>
+        <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 (Alt+F5 on macOS) |</source>
+        <target>| Starta utan felsökaren | **Felsök &gt; Kör utan felsökare** | Ctrl+F5 (Alt+F5 på macOS) |</target>
       </segment>
     </unit>
-    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="51e4ab179ba8">
+    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Sonnet 5.6" lx:written="cc47e2531c16">
       <segment state="translated">
-        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
-        <target>| Sätta eller ta bort en brytpunkt | **Felsök &gt; Växla brytpunkt** | F7 |</target>
+        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F9 |</source>
+        <target>| Sätta eller ta bort en brytpunkt | **Felsök &gt; Växla brytpunkt** | F9 |</target>
       </segment>
     </unit>
     <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="ab29ac97d31c">
@@ -8991,6 +8997,12 @@
         <target>**Levande visuellt träd** och **Utforskaren för levande egenskaper** visar elementen i ett WPF-program som körs och deras egenskaper. Starta programmet med Hot Reload. Med **Välj element** kan du klicka på ett element i programmet för att hitta det i trädet, och du kan ändra ett lokalt värde där. Medan programmet är pausat visar de inget nytt. Jag provade inte dessa två.</target>
       </segment>
     </unit>
+    <unit id="u-c0915acbf4e3" name="more-debugger-windows/056993ccfc87" its:tool="Claude Sonnet 5.6" lx:written="9402f3b37d5f">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, when you point at the Hot Reload badge in the title bar of the running program, it shows two buttons for them. **Live Visual Tree** brings the IDE to the front with that window, and **Select Element** starts or ends picking an element.</source>
+        <target>Från <mrk id="m1" translate="no">6.0.1</mrk> visas två knappar för dem när du pekar på Hot Reload-märket i namnlisten på det program som körs. **Levande visuellt träd** tar fram IDE:n med det fönstret, och **Välj element** startar eller avslutar val av ett element.</target>
+      </segment>
+    </unit>
     <unit id="u-09c7df64148d" name="more-debugger-windows/c848661b03a9" its:tool="Claude Opus 5.6" lx:written="d09e3c794cfc">
       <segment state="translated">
         <source>The **Registers** window also has the vector and floating point control registers: `V0` to `V31` on ARM64, and `XMM0` to `XMM15` on x64. A 32-bit x86 program has none. They show only while the top frame of the call stack is selected. The tooltip of a vector register reads it as doubles, floats and integers. I saw `V0` to `V31` on macOS with Apple silicon; x64 was not tried.</source>
@@ -9003,10 +9015,10 @@
         <target>**Konsolprogram i terminalen.** Ett konsolprogram som du felsöker körs i panelen **Terminal**, där du kan skriva dess indata. Panelen ligger kvar överst medan du felsöker och efter att programmet har avslutats. Om du i stället vill ha utdata i utdata för **Felsök** stänger du av **Kör konsolprogram i Terminal-fönstret, som tar emot deras indata** i **Verktyg &gt; Inställningar &gt; Felsökning**. Om programmet inte kunde startas visas i stället utdata för **Felsök** överst, med orsaken. Jag provade inte ett program som inte kan startas.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="4d0a99d628c6">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="da0076ae0d26">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
-        <target>På macOS och Linux körs även ett konsolprogram som du startar utan felsökaren (Ctrl+F5) i panelen **Terminal**, enligt samma alternativ. I Windows behåller det ett eget konsolfönster. **Stoppa process** (Skift+F5) är inte tillgängligt för ett sådant program: tryck på Ctrl+C på dess flik eller stäng fliken.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5, on macOS Alt+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>På macOS och Linux körs även ett konsolprogram som du startar utan felsökaren (Ctrl+F5, på macOS Alt+F5) i panelen **Terminal**, enligt samma alternativ. I Windows behåller det ett eget konsolfönster. **Stoppa process** (Skift+F5) är inte tillgängligt för ett sådant program: tryck på Ctrl+C på dess flik eller stäng fliken.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="bec5bc74e889">
@@ -10355,10 +10367,10 @@
         <target>| En rad, en typ eller en fil | **Sök &gt; Gå till** | Ctrl+G |</target>
       </segment>
     </unit>
-    <unit id="u-63ef7ee69d01" name="moving-around/950c2eae744a" its:tool="Claude Sonnet 5.6" lx:written="bc72b5522366">
+    <unit id="u-63ef7ee69d01" name="moving-around/950c2eae744a" its:tool="Claude Sonnet 5.6" lx:written="0ee9e4f8e86b">
       <segment state="translated">
-        <source>| The definition of a symbol | **Search &gt; Goto Definition** | Ctrl+Enter, or Ctrl+click |</source>
-        <target>| Definitionen av en symbol | **Sök &gt; Gå till definition** | Ctrl+Retur, eller Ctrl+klick |</target>
+        <source>| The definition of a symbol | **Search &gt; Goto Definition** | F12, or Ctrl+click |</source>
+        <target>| Definitionen av en symbol | **Sök &gt; Gå till definition** | F12, eller Ctrl+klick |</target>
       </segment>
     </unit>
     <unit id="u-44bb8a4703d8" name="moving-around/92c44b440680" its:tool="Claude Sonnet 5.6" lx:written="ddc10b10d246">
@@ -10373,10 +10385,10 @@
         <target>| Typen för en variabel eller medlem | **Sök &gt; Gå till typdefinition** | |</target>
       </segment>
     </unit>
-    <unit id="u-ae4c43050c8f" name="moving-around/e4456a75912a" its:tool="Claude Sonnet 5.6" lx:written="30ceb8905c95">
+    <unit id="u-ae4c43050c8f" name="moving-around/e4456a75912a" its:tool="Claude Sonnet 5.6" lx:written="7be90610e40a">
       <segment state="translated">
-        <source>| All uses of a symbol | **Search &gt; Find References** | F12 |</source>
-        <target>| Alla användningar av en symbol | **Sök &gt; Hitta referenser** | F12 |</target>
+        <source>| All uses of a symbol | **Search &gt; Find References** | Shift+F12 |</source>
+        <target>| Alla användningar av en symbol | **Sök &gt; Hitta referenser** | Shift+F12 |</target>
       </segment>
     </unit>
     <unit id="u-868f4e2bc071" name="moving-around/e9e618d8cd49" its:tool="Claude Sonnet 5.6" lx:written="a75a25c7ef4a">
@@ -10397,16 +10409,16 @@
         <target>| Härledda typer och åsidosättningar | **Sök &gt; Hitta härledda symboler** | F6 |</target>
       </segment>
     </unit>
-    <unit id="u-5fce9d143710" name="moving-around/150a4e268d52" its:tool="Claude Sonnet 5.6" lx:written="7bf304e38f82">
+    <unit id="u-5fce9d143710" name="moving-around/150a4e268d52" its:tool="Claude Sonnet 5.6" lx:written="0f43416c7f81">
       <segment state="translated">
-        <source>| Base types and members | **Search &gt; Find base symbols** | Shift+F6 |</source>
-        <target>| Bastyper och basmedlemmar | **Sök &gt; Hitta bassymboler** | Shift+F6 |</target>
+        <source>| Base types and members | **Search &gt; Find base symbols** | Alt+Home |</source>
+        <target>| Bastyper och basmedlemmar | **Sök &gt; Hitta bassymboler** | Alt+Home |</target>
       </segment>
     </unit>
-    <unit id="u-6253c9168d0d" name="moving-around/d20dd2bd300d" its:tool="Claude Sonnet 5.6" lx:written="b8a04f3e5ddc">
+    <unit id="u-6253c9168d0d" name="moving-around/d20dd2bd300d" its:tool="Claude Sonnet 5.6" lx:written="cc9bd6967997">
       <segment state="translated">
-        <source>| The matching brace | **Search &gt; Goto Matching Brace** | Ctrl+B |</source>
-        <target>| Matchande klammerparentes | **Sök &gt; Gå till matchande klammerparentes** | Ctrl+B |</target>
+        <source>| The matching brace | **Search &gt; Goto Matching Brace** | Ctrl+] |</source>
+        <target>| Matchande klammerparentes | **Sök &gt; Gå till matchande klammerparentes** | Ctrl+] |</target>
       </segment>
     </unit>
     <unit id="u-769b952593f1" name="moving-around/f606edb82a9d" its:tool="Claude Sonnet 5.6" lx:written="11c7d0197d48">
@@ -10439,16 +10451,10 @@
         <target>I C# och Visual Basic anger en rad ovanför varje typ och medlem hur ofta den används, till exempel ”3 references”. Detta är OpenLens. Klicka på den för att få listan med ställena. Ett antal slutar vid ”99+ references”, som i Visual Studio. Listan har fortfarande alla, men i en stor lösning kan den ta en minut eller mer att öppna; statusraden visar att sökningen körs.</target>
       </segment>
     </unit>
-    <unit id="u-2987d28dc038" name="moving-around/641fae92445e" its:tool="Claude Sonnet 5.6" lx:written="59e89df9d9a8">
+    <unit id="u-07e2440218b2" name="openlens/de0d274bf1ec" its:tool="Claude Sonnet 5.6" lx:written="6475db254f8c">
       <segment state="translated">
-        <source>The older key Ctrl+F6 of **Find base symbols** still works on Windows and Linux, but macOS keeps it for itself.</source>
-        <target>Det äldre kortkommandot Ctrl+F6 för **Hitta bassymboler** fungerar fortfarande på Windows och Linux, men macOS behåller det för sig självt.</target>
-      </segment>
-    </unit>
-    <unit id="u-96323a4c5282" name="moving-around/0f4d81ef2a59" its:tool="Claude Sonnet 5.6" lx:written="0ecb19cf9706">
-      <segment state="translated">
-        <source>A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and the previous one. The **Bookmarks** pad lists them all.</source>
-        <target>Ett bokmärke markerar en rad som du vill komma tillbaka till. Ctrl+M anger eller tar bort ett, och Ctrl+. och Ctrl+, går till nästa och föregående. Panelen **Bokmärken** listar alla.</target>
+        <source>A bookmark marks a line that you want to come back to. Ctrl+K, Ctrl+K sets or removes one, and Ctrl+K, Ctrl+N and Ctrl+K, Ctrl+P go to the next and the previous one. The **Bookmarks** pad lists them all.</source>
+        <target>Ett bokmärke markerar en rad som du vill komma tillbaka till. Ctrl+K, Ctrl+K sätter eller tar bort ett, och Ctrl+K, Ctrl+N och Ctrl+K, Ctrl+P går till nästa och föregående. Panelen **Bokmärken** listar alla.</target>
       </segment>
     </unit>
     <unit id="u-c7f526855267" name="#drag-and-drop" its:tool="Claude Sonnet 5.6" lx:written="a47012be6f82">
@@ -10511,10 +10517,10 @@
         <target>Byt namn</target>
       </segment>
     </unit>
-    <unit id="u-6a0847174ed7" name="rename/e35a72a8fefd" its:tool="Claude Sonnet 5.6" lx:written="32e301853947">
+    <unit id="u-6a0847174ed7" name="rename/e35a72a8fefd" its:tool="Claude Sonnet 5.6" lx:written="dc06bd56b9f2">
       <segment state="translated">
-        <source>Put the caret on a symbol and choose **Search &gt; Rename**, or press Ctrl+R. This changes the symbol everywhere in the solution, unlike find and replace, which only compares text.</source>
-        <target>Sätt insättningspunkten på en symbol och välj **Sök &gt; Byt namn**, eller tryck på Ctrl+R. Detta ändrar symbolen överallt i lösningen, till skillnad från sök och ersätt, som bara jämför text.</target>
+        <source>Put the caret on a symbol and choose **Search &gt; Rename**, or press Ctrl+R, Ctrl+R. This changes the symbol everywhere in the solution, unlike find and replace, which only compares text.</source>
+        <target>Sätt insättningspunkten på en symbol och välj **Sök &gt; Byt namn**, eller tryck på Ctrl+R, Ctrl+R. Detta ändrar symbolen överallt i lösningen, till skillnad från sök och ersätt, som bara jämför text.</target>
       </segment>
     </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="d2e35a950a54">
@@ -10529,10 +10535,10 @@
         <target>Menyn **Redigera &gt; Format** gör indrag, formaterar om och kommenterar ut kod, ändrar skiftläge, sorterar rader och konverterar mellan tabbar och blanksteg. Redigerarens snabbmeny har också kommandon för att kommentera ut, göra indrag i och formatera om koden.</target>
       </segment>
     </unit>
-    <unit id="u-ce99f5cf9ae2" name="formatting/950708d35448" its:tool="Claude Sonnet 5.6" lx:written="a9464f63fd4f">
+    <unit id="u-ce99f5cf9ae2" name="formatting/950708d35448" its:tool="Claude Sonnet 5.6" lx:written="135abff95baf">
       <segment state="translated">
-        <source>**Reformat** (Ctrl+Shift+I) also works in project files and other XML files. It formats the selection, or the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `<mrk id="m1" translate="no">.xml</mrk>` file, on macOS with Apple silicon, but not a selection, a project file or the shortcut.</source>
-        <target>**Formatera om** (Ctrl+Shift+I) fungerar även i projektfiler och andra XML-filer. Det formaterar markeringen, eller hela filen om inget är markerat. Det ändrar bara blanktecknen mellan uppmärkningen. En fil som inte är välformad XML förblir som den är, och panelen Fel säger varför. Jag provade fallet med hela filen från snabbmenyn i en `<mrk id="m1" translate="no">.xml</mrk>`-fil, på macOS med Apple silicon, men inte en markering, en projektfil eller kortkommandot.</target>
+        <source>**Reformat** (Ctrl+K, Ctrl+D) also works in project files and other XML files. It formats the selection, or the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `<mrk id="m1" translate="no">.xml</mrk>` file, on macOS with Apple silicon, but not a selection, a project file or the shortcut.</source>
+        <target>**Formatera om** (Ctrl+K, Ctrl+D) fungerar även i projektfiler och andra XML-filer. Det formaterar markeringen, eller hela filen om inget är markerat. Det ändrar bara blanktecknen mellan uppmärkningen. En fil som inte är välformad XML förblir som den är, och panelen Fel säger varför. Jag provade fallet med hela filen från snabbmenyn i en `<mrk id="m1" translate="no">.xml</mrk>`-fil, på macOS med Apple silicon, men inte en markering, en projektfil eller kortkommandot.</target>
       </segment>
     </unit>
     <unit id="u-ba7eb5d6cde6" name="formatting/4c3722fed9b4" its:tool="Claude Sonnet 5.6" lx:written="4d8d89be3016">
@@ -10625,10 +10631,10 @@
         <target>Vikning</target>
       </segment>
     </unit>
-    <unit id="u-61e8c5a372d7" name="folding/3c6bbe2657f9" its:tool="Claude Sonnet 5.6" lx:written="a50e0ec5c37b">
+    <unit id="u-61e8c5a372d7" name="folding/3c6bbe2657f9" its:tool="Claude Sonnet 5.6" lx:written="1614a072d461">
       <segment state="translated">
-        <source>Click the marker at the left of a block to collapse it. Ctrl+Shift+M does the same for the block at the caret, and Ctrl+Shift+L for all blocks. **Edit &gt; Folding &gt; Show definitions only** collapses the method bodies.</source>
-        <target>Klicka på markören till vänster om ett block för att fälla ihop det. Ctrl+Shift+M gör detsamma för blocket vid insättningspunkten, och Ctrl+Shift+L för alla block. **Redigera &gt; Vikning &gt; Visa endast definitioner** fäller ihop metodkropparna.</target>
+        <source>Click the marker at the left of a block to collapse it. Ctrl+M, Ctrl+M does the same for the block at the caret, and Ctrl+M, Ctrl+L for all blocks. **Edit &gt; Folding &gt; Show definitions only** collapses the method bodies.</source>
+        <target>Klicka på markören till vänster om ett block för att fälla ihop det. Ctrl+M, Ctrl+M gör detsamma för blocket vid insättningspunkten, och Ctrl+M, Ctrl+L för alla block. **Redigera &gt; Vikning &gt; Visa endast definitioner** fäller ihop metodkropparna.</target>
       </segment>
     </unit>
     <unit id="u-ec76b4fd0f5a" name="#code-templates" its:tool="Claude Sonnet 5.6" lx:written="c877b1946ee1">
@@ -11583,16 +11589,16 @@
         <target>Bygg och kör</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="4b30049ddcc3">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="9f964c9db262">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Välj **Bygg &gt; Bygg lösning** eller tryck på F8. Panelen **Utdata** visar vad bygget gör. Om det hittar fel i koden visas de i panelen **Fellista**; dubbelklicka på ett fel för att gå till det.</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>Välj **Bygg &gt; Bygg lösning** eller tryck på Ctrl+Shift+B. Panelen **Utdata** visar vad bygget gör. Om det hittar fel i koden visas de i panelen **Fellista**; dubbelklicka på ett fel för att gå till det.</target>
       </segment>
     </unit>
-    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="67503f3c6a06">
+    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="cbf66525dc9b">
       <segment state="translated">
-        <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5. The program starts.</source>
-        <target>Välj **Felsök &gt; Kör utan felsökare** eller tryck på Ctrl+F5. Programmet startar.</target>
+        <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5 (Alt+F5 on macOS). The program starts.</source>
+        <target>Välj **Felsök &gt; Kör utan felsökare** eller tryck på Ctrl+F5 (Alt+F5 på macOS). Programmet startar.</target>
       </segment>
     </unit>
     <unit id="u-1e5163a8914e" name="build-and-run/8a26ad2cc7d9" its:tool="Claude Opus 5.6" lx:written="24d03b69a6ed">
@@ -11945,10 +11951,10 @@
         <target>Formatera kod</target>
       </segment>
     </unit>
-    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Sonnet 5.6" lx:written="27f2e2d72627">
+    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Sonnet 5.6" lx:written="1a3ca3f679d8">
       <segment state="translated">
-        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+Shift+I) needs [Fantomas](<mrk id="m1" translate="no">https://fsprojects.github.io/fantomas/),</mrk> the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
-        <target>**Redigera &gt; Format &gt; Formatera om** (Ctrl+Shift+I) kräver [Fantomas](<mrk id="m1" translate="no">https://fsprojects.github.io/fantomas/),</mrk> formateraren för F#. Utan det ändras ingenting, och ett meddelande erbjuder att installera det. Du kan också installera det själv för en lösning, i lösningens mapp:</target>
+        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+K, Ctrl+D) needs [Fantomas](<mrk id="m1" translate="no">https://fsprojects.github.io/fantomas/),</mrk> the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
+        <target>**Redigera &gt; Format &gt; Formatera om** (Ctrl+K, Ctrl+D) kräver [Fantomas](<mrk id="m1" translate="no">https://fsprojects.github.io/fantomas/),</mrk> formateraren för F#. Utan det ändras ingenting, och ett meddelande erbjuder att installera det. Du kan också installera det själv för en lösning, i lösningens mapp:</target>
       </segment>
     </unit>
     <unit id="u-d59ef8ba8307" name="format-code/9a91ef185951" its:tool="Claude Sonnet 5.6" lx:written="ec80b3bff5fa">
@@ -12325,6 +12331,12 @@
         <target>Öppna **Visa &gt; Git-ändringar**. Panelen ligger till höger.</target>
       </segment>
     </unit>
+    <unit id="u-b89dd178694d" name="stage-and-commit/66ef1e4a953c" its:tool="Claude Sonnet 5.6" lx:written="ba4f8f0b9ae1">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, if the solution or the open folder is not in a Git repository, choose **Create Git Repository** in the pad. It makes the repository in that folder, adds a `<mrk id="m2" translate="no">.gitignore</mrk>` for <mrk id="m3" translate="no">.NET</mrk> if there is none, and commits nothing. The first branch is named as your Git setting `<mrk id="m4" translate="no">init.defaultBranch</mrk>` says. The workspace must be [trusted](first-<mrk id="m5" translate="no">project.md</mrk>#open-a-project-you-already-have).</source>
+        <target>Från <mrk id="m1" translate="no">6.0.1</mrk> väljer du **Skapa Git-lagringsplats** i panelen om lösningen eller den öppna mappen inte finns i en Git-lagringsplats. Det skapar lagringsplatsen i den mappen, lägger till en `<mrk id="m2" translate="no">.gitignore</mrk>` för <mrk id="m3" translate="no">.NET</mrk> om det inte finns någon och checkar inte in något. Den första grenen får det namn som din Git-inställning `<mrk id="m4" translate="no">init.defaultBranch</mrk>` anger. Arbetsytan måste vara [betrodd](first-<mrk id="m5" translate="no">project.md</mrk>#open-a-project-you-already-have).</target>
+      </segment>
+    </unit>
     <unit id="u-7b16cfd44a72" name="stage-and-commit/1cb6bbabf942" its:tool="Claude Sonnet 5.6" lx:written="6a112d136233">
       <segment state="translated">
         <source>Point at a file in **Not staged** and choose **Stage**, or **Stage All** above the list.</source>
@@ -12359,6 +12371,12 @@
       <segment state="translated">
         <source>The buttons at the top fetch, pull, push and stash. A number on **Pull** or **Push** says how many commits wait.</source>
         <target>Knapparna överst hämtar (fetch), gör pull, push och stash. Ett tal på **Pull** eller **Push** anger hur många commits som väntar.</target>
+      </segment>
+    </unit>
+    <unit id="u-ad32bd8b7bb2" name="stage-and-commit/77f4083f641e" its:tool="Claude Sonnet 5.6" lx:written="473580d70ba8">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, after a commit the pad shows its hash and subject. In a repository without a remote, **Fetch**, **Pull** and **Push** are gray.</source>
+        <target>Från <mrk id="m1" translate="no">6.0.1</mrk> visar panelen efter en incheckning dess hash och ämnesrad. I en lagringsplats utan fjärrlagringsplats är **Fetch**, **Pull** och **Push** nedtonade.</target>
       </segment>
     </unit>
     <unit id="u-9e4eaa65ec87" name="stage-and-commit/9007c4454ee7" its:tool="Claude Sonnet 5.6" lx:written="e1923452edc9">
@@ -14393,10 +14411,10 @@
         <target>| Sida | Vad den anger |</target>
       </segment>
     </unit>
-    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="3c7d0812db08">
+    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="77456ae95745">
       <segment state="translated">
-        <source>| **UI Language** | The language of the menus and windows. |</source>
-        <target>| **UI-språk** | Språket i menyer och fönster. |</target>
+        <source>| **UI Language** | The language of the menus and windows. From <mrk id="m1" translate="no">6.0.1</mrk>, each language has its own name in the list. |</source>
+        <target>| **UI-språk** | Språket i menyer och fönster. Från <mrk id="m1" translate="no">6.0.1</mrk> har varje språk sitt eget namn i listan. |</target>
       </segment>
     </unit>
     <unit id="u-8b088231bce9" name="general/d61849e33e0d" its:tool="Claude Sonnet 5.6" lx:written="2133882f7174">
@@ -14411,10 +14429,10 @@
         <target>| **IDE-tema** | Det ljusa, mörka eller blå temat för fönstren. Se [Teckensnitt, färger och teman](<mrk id="m1" translate="no">appearance.md</mrk>). |</target>
       </segment>
     </unit>
-    <unit id="u-ea383abe009d" name="general/4477c8b2383d" its:tool="Claude Sonnet 5.6" lx:written="24d3637042de">
+    <unit id="u-ea383abe009d" name="general/4477c8b2383d" its:tool="Claude Sonnet 5.6" lx:written="8902b91d9c62">
       <segment state="translated">
-        <source>| **Keyboard** | The shortcuts. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>). |</source>
-        <target>| **Tangentbord** | Kortkommandona. Se [Kortkommandon](<mrk id="m1" translate="no">shortcuts.md</mrk>). |</target>
+        <source>| **Keyboard** | The shortcuts, and from <mrk id="m1" translate="no">6.0.1</mrk> the key scheme. See [Keyboard shortcuts](<mrk id="m2" translate="no">shortcuts.md</mrk>). |</source>
+        <target>| **Tangentbord** | Kortkommandona, och från <mrk id="m1" translate="no">6.0.1</mrk> tangentschemat. Se [Kortkommandon](<mrk id="m2" translate="no">shortcuts.md</mrk>). |</target>
       </segment>
     </unit>
     <unit id="u-eb8e436399af" name="general/f180bf8837fe" its:tool="Claude Sonnet 5.6" lx:written="211c91c98dd7">
@@ -14823,7 +14841,7 @@
         <target>Jag skrev in en felaktig rad i `<mrk id="m1" translate="no">Tip.cs</mrk>`:</target>
       </segment>
     </unit>
-    <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude Sonnet 5.6" lx:written="6ce2c31c8a0c">
+    <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude Sonnet 5.6" lx:written="d33de091f9f2">
       <segment state="translated">
         <source>The editor underlines it in red as you type. After a build the pad showed in 6.0 "1 Error, 0 Warnings, 0 Messages" and one row: "Cannot implicitly convert type 'string' to 'int' (CS0029)" with its line and column. In 5.9.8 the same mistake was listed twice, because `dotnet build` prints every diagnostic again in its closing summary and the IDE read both lines; 6.0 lists it once. The first try used a project that targets Windows on macOS; there the build stopped early with a NETSDK1100 warning, and I added `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` to the project to reach the compiler.</source>
         <target>Redigeraren stryker under den med rött medan du skriver. Efter ett bygge visade panelen i 6.0 ”1 Error, 0 Warnings, 0 Messages” och en rad: ”Cannot implicitly convert type 'string' to 'int' (CS0029)” med rad och kolumn. I 5.9.8 listades samma misstag två gånger, eftersom `dotnet build` skriver ut varje diagnostik en gång till i sin avslutande sammanfattning och utvecklingsmiljön läste båda raderna; 6.0 listar det en gång. Det första försöket använde ett projekt som har Windows som mål på macOS; där stannade bygget tidigt med varningen NETSDK1100, och jag lade till `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` i projektet för att nå kompilatorn.</target>
@@ -15131,10 +15149,10 @@
         <target>| Felsöka filen, med brytpunkter | F5, eller **Felsök filbaserad app** på redigerarens högerklicksmeny |</target>
       </segment>
     </unit>
-    <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude Opus 5.6" lx:written="01c8ef33b37a">
+    <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude Sonnet 5.6" lx:written="e61749bb87ff">
       <segment state="translated">
-        <source>| Run it in the **Terminal** pad | Ctrl+F5, or **Run File-Based App** in the right-click menu of the editor |</source>
-        <target>| Köra den i panelen **Terminal** | Ctrl+F5, eller **Kör filbaserad app** på redigerarens högerklicksmeny |</target>
+        <source>| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS), or **Run File-Based App** in the right-click menu of the editor |</source>
+        <target>| Köra den i panelen **Terminal** | Ctrl+F5 (Alt+F5 på macOS), eller **Kör filbaserad app** på redigerarens högerklicksmeny |</target>
       </segment>
     </unit>
     <unit id="u-30f6223392fc" name="file-based-apps/6518cf596c1f" its:tool="Claude Opus 5.6" lx:written="5f99ca81796c">
@@ -15545,10 +15563,10 @@
         <target>Högerklicka på ett projekt eller en fil för de här kommandona:</target>
       </segment>
     </unit>
-    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Opus 5.6" lx:written="dde978f35e16">
+    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Sonnet 5.6" lx:written="3bb26a6a8fb0">
       <segment state="translated">
-        <source>**Open Folder in Explorer** shows the folder in your file manager.</source>
-        <target>**Öppna mapp i Utforskaren** visar mappen i din filhanterare.</target>
+        <source>**Open Folder in Explorer** shows the folder in your file manager. From <mrk id="m1" translate="no">6.0.1</mrk>, on macOS it is called **Open Folder in Finder**, and on Linux **Open Folder in File Manager**.</source>
+        <target>**Öppna mapp i Utforskaren** visar mappen i din filhanterare. Från <mrk id="m1" translate="no">6.0.1</mrk> heter det på macOS **Öppna mapp i Finder** och på Linux **Öppna mapp i filhanteraren**.</target>
       </segment>
     </unit>
     <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="36124f25e02e">
@@ -17031,6 +17049,12 @@
       <segment state="translated">
         <source>| A phone or cross-platform app | **<mrk id="m1" translate="no">.NET</mrk> MAUI**, **Avalonia**, **Uno Platform** |</source>
         <target>| En telefonapp eller plattformsoberoende app | **<mrk id="m1" translate="no">.NET</mrk> MAUI**, **Avalonia**, **Uno Platform** |</target>
+      </segment>
+    </unit>
+    <unit id="u-f72393678aea" name="which-template-for-which-job/cf8a1b4688f4" its:tool="Claude Sonnet 5.6" lx:written="c5e9acc5720d">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, on macOS and Linux the templates of Microsoft's WPF and Windows Forms stand last in the list, are marked **Windows only**, and name the OpenAvalon template that runs everywhere. When you create such a project there, OpenDevelop asks whether to add `<mrk id="m2" translate="no">EnableWindowsTargeting</mrk>`, which the project needs to build outside Windows. **Cancel** goes back to the window.</source>
+        <target>Från <mrk id="m1" translate="no">6.0.1</mrk> står mallarna för Microsofts WPF och Windows Forms sist i listan på macOS och Linux, är märkta **Endast Windows** och anger den OpenAvalon-mall som körs överallt. När du skapar ett sådant projekt där frågar OpenDevelop om `<mrk id="m2" translate="no">EnableWindowsTargeting</mrk>` ska läggas till, vilket projektet behöver för att byggas utanför Windows. **Avbryt** går tillbaka till fönstret.</target>
       </segment>
     </unit>
     <unit id="u-8f67874470c7" name="which-template-for-which-job/c6e3e088f8d7" its:tool="Claude Sonnet 5.6" lx:written="6a6926efddfe">
@@ -20105,10 +20129,10 @@
         <target>Dra en panel till en annan sida av fönstret eller låt den flyta. Dockningsbiblioteket stöder detta och ingenting i OpenDevelop stänger av det; det har inte provats. Det finns inget kommando som återställer en enstaka panel.</target>
       </segment>
     </unit>
-    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="601697f98572">
+    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="327ae490d8e6">
       <segment state="translated">
-        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are.</source>
-        <target>På macOS och Linux kan du också dra ut en panel eller ett dokument till ett flytande fönster, flytta det fönstret i dess enda flik och docka det igen, även i ett annat flytande fönster. Med Wayland på Linux kan ett program inte välja var dess fönster ska ligga.</target>
+        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are. So a floating pad opens again at a place that the system chooses; its size, docking and auto-hide are kept.</source>
+        <target>På macOS och Linux kan du också dra ut en panel eller ett dokument till ett flytande fönster, flytta det fönstret i dess enda flik och docka det igen, även i ett annat flytande fönster. Med Wayland på Linux kan ett program inte välja var dess fönster ska ligga. En flytande panel öppnas därför igen på en plats som systemet väljer; dess storlek, dockning och automatiska döljning behålls.</target>
       </segment>
     </unit>
     <unit id="u-e56550827b3f" name="show-and-hide-a-pad/44c9b32d6a19" its:tool="Claude Sonnet 5.6" lx:written="063c2d4e7a06">
@@ -20157,6 +20181,12 @@
       <segment state="translated">
         <source>| **Reset Window Layout** | Goes back to the standard arrangement. |</source>
         <target>| **Återställ fönsterlayout** | Går tillbaka till standardarrangemanget. |</target>
+      </segment>
+    </unit>
+    <unit id="u-81fc95521eec" name="layouts/df2f1d8ddfbb" its:tool="Claude Sonnet 5.6" lx:written="19debfc60b44">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, to get your own arrangement back after **Documents only** or a saved layout, choose the ticked layout again. Changes that you made to the pads in between are lost.</source>
+        <target>Från <mrk id="m1" translate="no">6.0.1</mrk> får du tillbaka din egen uppställning efter **Endast dokument** eller en sparad layout genom att välja den förbockade layouten igen. Ändringar som du har gjort i panelerna under tiden går förlorade.</target>
       </segment>
     </unit>
     <unit id="u-c83a177fd283" name="layouts/c6acc6e71f8e" its:tool="Claude Sonnet 5.6" lx:written="695d95e71717">

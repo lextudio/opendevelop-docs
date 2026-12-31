@@ -50,15 +50,15 @@ Wanneer OpenDevelop de code bij de cursor kan herstellen of verbeteren, toont he
 | Ga naar | Opdracht | Sneltoets |
 |---|---|---|
 | Een regel, type of bestand | **Zoeken > Ga naar** | Ctrl+G |
-| De definitie van een symbool | **Zoeken > Ga naar definitie** | Ctrl+Enter, of Ctrl+klik |
+| De definitie van een symbool | **Zoeken > Ga naar definitie** | F12, of Ctrl+klik |
 | De implementatie van een interfacelid | **Zoeken > Ga naar implementatie** | Ctrl+F12 |
 | Het type van een variabele of lid | **Zoeken > Ga naar typedefinitie** | |
-| Alle keren dat een symbool wordt gebruikt | **Zoeken > Verwijzingen zoeken** | F12 |
+| Alle keren dat een symbool wordt gebruikt | **Zoeken > Verwijzingen zoeken** | Shift+F12 |
 | De plaatsen die een methode aanroepen | **Zoeken > Aanroepers zoeken** | |
 | De methoden die een methode aanroept | **Zoeken > Aangeroepen functies zoeken** | |
 | Afgeleide typen en overschrijvingen | **Zoeken > Afgeleide symbolen zoeken** | F6 |
-| Basistypen en -leden | **Zoeken > Basissymbolen zoeken** | Shift+F6 |
-| De bijbehorende accolade | **Zoeken > Ga naar bijbehorende accolade** | Ctrl+B |
+| Basistypen en -leden | **Zoeken > Basissymbolen zoeken** | Alt+Home |
+| De bijbehorende accolade | **Zoeken > Ga naar bijbehorende accolade** | Ctrl+] |
 | Het volgende tabblad | **Venster > Volgend venster** | Ctrl+Tab |
 
 **Zoeken > Ga naar** (Ctrl+G) toont even nadat u typt ook de symbolen van de oplossing, zoals typen en methoden. De aanroepers en de aangeroepen methoden worden getoond in het venster **Zoekresultaten**. Ga naar implementatie en Ga naar typedefinitie springen naar de plek. Wat ze doen wanneer er meerdere plaatsen zijn, is niet uitgeprobeerd.
@@ -69,9 +69,7 @@ In een grote oplossing kan **Verwijzingen zoeken** een minuut of langer duren. D
 
 In C# en Visual Basic staat boven elk type en lid een regel die vermeldt hoe vaak het wordt gebruikt, zoals "3 references". Dit is OpenLens. Klik erop voor de lijst met plaatsen. Een telling eindigt bij "99+ references", zoals in Visual Studio. De lijst bevat ze nog steeds allemaal, maar in een grote oplossing kan het openen een minuut of langer duren; de statusbalk toont dat de zoekopdracht loopt.
 
-De oudere toets Ctrl+F6 van **Basissymbolen zoeken** werkt nog steeds op Windows en Linux, maar macOS houdt die voor zichzelf.
-
-Een bladwijzer markeert een regel waarnaar u wilt terugkeren. Ctrl+M stelt er een in of verwijdert hem, en Ctrl+. en Ctrl+, gaan naar de volgende en de vorige. Het venster **Bladwijzers** toont ze allemaal.
+Een bladwijzer markeert een regel waarnaar u wilt terugkeren. Ctrl+K, Ctrl+K plaatst of verwijdert er een, en Ctrl+K, Ctrl+N en Ctrl+K, Ctrl+P gaan naar de volgende en de vorige. Het venster **Bladwijzers** toont ze allemaal.
 
 ## Slepen en neerzetten {#drag-and-drop}
 
@@ -92,13 +90,13 @@ De statusbalk toont **INS** terwijl getypte tekst wordt ingevoegd, en **OVR** te
 
 ## Naam wijzigen {#rename}
 
-Zet de cursor op een symbool en kies **Zoeken > Naam wijzigen**, of druk op Ctrl+R. Dit wijzigt het symbool overal in de oplossing, anders dan zoeken en vervangen, dat alleen tekst vergelijkt.
+Zet de cursor op een symbool en kies **Zoeken > Naam wijzigen**, of druk op Ctrl+R, Ctrl+R. Dit wijzigt het symbool overal in de oplossing, anders dan zoeken en vervangen, dat alleen tekst vergelijkt.
 
 ## Opmaken {#formatting}
 
 Het menu **Bewerken > Indeling** laat code inspringen, opnieuw opmaken en in commentaar zetten, verandert hoofdletters, sorteert regels en converteert tussen tabs en spaties. Het contextmenu van de editor heeft ook opdrachten om code in commentaar te zetten, te laten inspringen en opnieuw op te maken.
 
-**Opnieuw opmaken** (Ctrl+Shift+I) werkt ook in projectbestanden en andere XML-bestanden. Het maakt de selectie op, of het hele bestand als niets is geselecteerd. Het wijzigt alleen de witruimte tussen de opmaakcode. Een bestand dat geen goed gevormde XML is, blijft zoals het is, en het venster Fouten zegt waarom. Ik heb het geval voor het hele bestand vanuit het contextmenu uitgeprobeerd in een `.xml`-bestand, op macOS met Apple silicon, maar niet een selectie, een projectbestand of de sneltoets.
+**Opnieuw opmaken** (Ctrl+K, Ctrl+D) werkt ook in projectbestanden en andere XML-bestanden. Het maakt de selectie op, of het hele bestand als niets is geselecteerd. Het wijzigt alleen de witruimte tussen de opmaakcode. Een bestand dat geen goed gevormde XML is, blijft zoals het is, en het venster Fouten zegt waarom. Ik heb het geval voor het hele bestand vanuit het contextmenu uitgeprobeerd in een `.xml`-bestand, op macOS met Apple silicon, maar niet een selectie, een projectbestand of de sneltoets.
 
 De editor kan dit doen wanneer u opslaat. Kies in **Extra > Opties > Teksteditor > Gedrag**, onder **Opslaan**, de optie **Document opmaken bij Opslaan en Alles opslaan**. De optie ernaast verwijdert en sorteert `using`-instructies bij het opslaan. Beide staan eerst uit. Ik heb het opmaken met **Bestand > Opslaan** op een C#-bestand uitgeprobeerd; de optie voor `using` heb ik niet uitgeprobeerd.
 
@@ -129,7 +127,7 @@ OpenDevelop vraagt bij het sluiten naar elk gewijzigd bestand, ook naar een best
 
 ## Vouwen {#folding}
 
-Klik op de markering links van een blok om het in te klappen. Ctrl+Shift+M doet hetzelfde voor het blok bij de cursor, en Ctrl+Shift+L voor alle blokken. **Bewerken > Vouwen > Alleen definities weergeven** klapt de methodeteksten in.
+Klik op de markering links van een blok om het in te klappen. Ctrl+M, Ctrl+M doet hetzelfde voor het blok bij de cursor, en Ctrl+M, Ctrl+L voor alle blokken. **Bewerken > Vouwen > Alleen definities weergeven** klapt de methodeteksten in.
 
 ## Codesjablonen {#code-templates}
 

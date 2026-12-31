@@ -50,15 +50,15 @@ När OpenDevelop kan rätta eller förbättra koden vid insättningspunkten visa
 | Gå till | Kommando | Kortkommando |
 |---|---|---|
 | En rad, en typ eller en fil | **Sök > Gå till** | Ctrl+G |
-| Definitionen av en symbol | **Sök > Gå till definition** | Ctrl+Retur, eller Ctrl+klick |
+| Definitionen av en symbol | **Sök > Gå till definition** | F12, eller Ctrl+klick |
 | Implementeringen av en gränssnittsmedlem | **Sök > Gå till implementering** | Ctrl+F12 |
 | Typen för en variabel eller medlem | **Sök > Gå till typdefinition** | |
-| Alla användningar av en symbol | **Sök > Hitta referenser** | F12 |
+| Alla användningar av en symbol | **Sök > Hitta referenser** | Shift+F12 |
 | De ställen som anropar en metod | **Sök > Hitta anropare** | |
 | De metoder som en metod anropar | **Sök > Hitta anropade funktioner** | |
 | Härledda typer och åsidosättningar | **Sök > Hitta härledda symboler** | F6 |
-| Bastyper och basmedlemmar | **Sök > Hitta bassymboler** | Shift+F6 |
-| Matchande klammerparentes | **Sök > Gå till matchande klammerparentes** | Ctrl+B |
+| Bastyper och basmedlemmar | **Sök > Hitta bassymboler** | Alt+Home |
+| Matchande klammerparentes | **Sök > Gå till matchande klammerparentes** | Ctrl+] |
 | Nästa flik | **Fönster > Nästa fönster** | Ctrl+Tab |
 
 **Sök > Gå till** (Ctrl+G) listar även lösningens symboler, till exempel typer och metoder, en liten stund efter att du har skrivit. Anroparna och de anropade metoderna visas i panelen **Sökresultat**. Gå till implementering och Gå till typdefinition hoppar till platsen. Vad de gör när det finns flera platser har inte provats.
@@ -69,9 +69,7 @@ I en stor lösning kan **Hitta referenser** ta en minut eller mer. Statusraden v
 
 I C# och Visual Basic anger en rad ovanför varje typ och medlem hur ofta den används, till exempel ”3 references”. Detta är OpenLens. Klicka på den för att få listan med ställena. Ett antal slutar vid ”99+ references”, som i Visual Studio. Listan har fortfarande alla, men i en stor lösning kan den ta en minut eller mer att öppna; statusraden visar att sökningen körs.
 
-Det äldre kortkommandot Ctrl+F6 för **Hitta bassymboler** fungerar fortfarande på Windows och Linux, men macOS behåller det för sig självt.
-
-Ett bokmärke markerar en rad som du vill komma tillbaka till. Ctrl+M anger eller tar bort ett, och Ctrl+. och Ctrl+, går till nästa och föregående. Panelen **Bokmärken** listar alla.
+Ett bokmärke markerar en rad som du vill komma tillbaka till. Ctrl+K, Ctrl+K sätter eller tar bort ett, och Ctrl+K, Ctrl+N och Ctrl+K, Ctrl+P går till nästa och föregående. Panelen **Bokmärken** listar alla.
 
 ## Dra och släpp {#drag-and-drop}
 
@@ -92,13 +90,13 @@ Statusraden visar **INS** när skrivning infogar text, och **ÖVER** när den sk
 
 ## Byt namn {#rename}
 
-Sätt insättningspunkten på en symbol och välj **Sök > Byt namn**, eller tryck på Ctrl+R. Detta ändrar symbolen överallt i lösningen, till skillnad från sök och ersätt, som bara jämför text.
+Sätt insättningspunkten på en symbol och välj **Sök > Byt namn**, eller tryck på Ctrl+R, Ctrl+R. Detta ändrar symbolen överallt i lösningen, till skillnad från sök och ersätt, som bara jämför text.
 
 ## Formatering {#formatting}
 
 Menyn **Redigera > Format** gör indrag, formaterar om och kommenterar ut kod, ändrar skiftläge, sorterar rader och konverterar mellan tabbar och blanksteg. Redigerarens snabbmeny har också kommandon för att kommentera ut, göra indrag i och formatera om koden.
 
-**Formatera om** (Ctrl+Shift+I) fungerar även i projektfiler och andra XML-filer. Det formaterar markeringen, eller hela filen om inget är markerat. Det ändrar bara blanktecknen mellan uppmärkningen. En fil som inte är välformad XML förblir som den är, och panelen Fel säger varför. Jag provade fallet med hela filen från snabbmenyn i en `.xml`-fil, på macOS med Apple silicon, men inte en markering, en projektfil eller kortkommandot.
+**Formatera om** (Ctrl+K, Ctrl+D) fungerar även i projektfiler och andra XML-filer. Det formaterar markeringen, eller hela filen om inget är markerat. Det ändrar bara blanktecknen mellan uppmärkningen. En fil som inte är välformad XML förblir som den är, och panelen Fel säger varför. Jag provade fallet med hela filen från snabbmenyn i en `.xml`-fil, på macOS med Apple silicon, men inte en markering, en projektfil eller kortkommandot.
 
 Redigeraren kan göra detta när du sparar. Under **Verktyg > Inställningar > Textredigerare > Beteende**, under **Spara**, väljer du **Formatera dokumentet vid Spara och Spara alla**. Alternativet bredvid tar bort och sorterar `using`-direktiv vid sparning. Båda är avstängda från början. Jag provade formatering med **Arkiv > Spara** på en C#-fil; jag har inte provat alternativet för `using`.
 
@@ -129,7 +127,7 @@ OpenDevelop frågar om varje ändrad fil när du stänger det, även om en som i
 
 ## Vikning {#folding}
 
-Klicka på markören till vänster om ett block för att fälla ihop det. Ctrl+Shift+M gör detsamma för blocket vid insättningspunkten, och Ctrl+Shift+L för alla block. **Redigera > Vikning > Visa endast definitioner** fäller ihop metodkropparna.
+Klicka på markören till vänster om ett block för att fälla ihop det. Ctrl+M, Ctrl+M gör detsamma för blocket vid insättningspunkten, och Ctrl+M, Ctrl+L för alla block. **Redigera > Vikning > Visa endast definitioner** fäller ihop metodkropparna.
 
 ## Kodmallar {#code-templates}
 

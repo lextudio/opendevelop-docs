@@ -25,7 +25,7 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [C# i én fil](../manual/wa
 | For å gjøre dette | Trykk på |
 |---|---|
 | Feilsøke filen, med stoppunkter og variabler | F5 |
-| Kjøre den i panelet **Terminal** | Ctrl+F5 |
+| Kjøre den i panelet **Terminal** | Ctrl+F5 (Alt+F5 på macOS) |
 
 Filen må ha setninger på toppnivå eller en statisk `Main`-metode, og det kan ikke ligge noe C#-prosjekt i mappen eller en mappe over. Den kjører på samme måte som `dotnet run` kjører en fil, så du trenger .NET SDK 10 eller nyere.
 

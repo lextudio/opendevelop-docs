@@ -12,10 +12,10 @@ Använd en genomgång för att följa stegen i IDE:n: [Lär känna OpenDevelop](
 
 | Sida | Vad den anger |
 |---|---|
-| **UI-språk** | Språket i menyer och fönster. |
+| **UI-språk** | Språket i menyer och fönster. Från 6.0.1 har varje språk sitt eget namn i listan. |
 | **Utseende** | Den visuella stilen, statusraden och verktygsfälten, och var dokumentflikarna sitter. |
 | **IDE-tema** | Det ljusa, mörka eller blå temat för fönstren. Se [Teckensnitt, färger och teman](appearance.md). |
-| **Tangentbord** | Kortkommandona. Se [Kortkommandon](shortcuts.md). |
+| **Tangentbord** | Kortkommandona, och från 6.0.1 tangentschemat. Se [Kortkommandon](shortcuts.md). |
 | **Projekt och lösningar** | Hur projekt byggs. Se [Bygga](building.md#build-options). |
 | **.NET SDK** | Det SDK som bygger, felsöker och testar dina projekt. Se [Installera OpenDevelop](installation.md#choose-the-net-sdk). |
 | **Läs in/spara** | Inläsning av användardata, upptäckt av ändringar gjorda utanför utvecklingsmiljön, standardkodningen för filer och om borttagna filer hamnar i [papperskorgen](projects.md#delete). |

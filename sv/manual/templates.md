@@ -42,4 +42,6 @@ När jag valde **Skapa** skrev OpenDevelop `HelloWorld.slnx` och projektmappen. 
 | Tester | **xUnit**-, **MSTest**- eller **NUnit**-testprojekt; se [Enhetstestning](unit-testing.md) |
 | En telefonapp eller plattformsoberoende app | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+Från 6.0.1 står mallarna för Microsofts WPF och Windows Forms sist i listan på macOS och Linux, är märkta **Endast Windows** och anger den OpenAvalon-mall som körs överallt. När du skapar ett sådant projekt där frågar OpenDevelop om `EnableWindowsTargeting` ska läggas till, vilket projektet behöver för att byggas utanför Windows. **Avbryt** går tillbaka till fönstret.
+
 Designerna för WPF och Windows Forms beskrivs i [Visuella designers](designers.md).

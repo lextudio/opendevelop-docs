@@ -30,7 +30,7 @@ Knapp i IDE:n: **Starta felsökning**
 
 ## 4. Felsök en förfrågan {#breakpoint}
 
-Låt programmet köra. Klicka på new i din rad och tryck på F7 för att sätta en brytpunkt där. Läs in adressen i webbläsaren igen: programmet stannar och panelen "Lokala variabler" visar namnet. F5 skickar svaret.
+Låt programmet köra. Klicka på new i din rad och tryck på F9 för att sätta en brytpunkt där. Läs in adressen i webbläsaren igen: programmet stannar och panelen "Lokala variabler" visar namnet. F5 skickar svaret.
 
 ## 5. Beskriv API:et för andra {#openapi}
 

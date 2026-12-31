@@ -22,7 +22,7 @@ Enligt källkoden har en panels namnlist tre knappar:
 
 Dra en panel till en annan sida av fönstret eller låt den flyta. Dockningsbiblioteket stöder detta och ingenting i OpenDevelop stänger av det; det har inte provats. Det finns inget kommando som återställer en enstaka panel.
 
-På macOS och Linux kan du också dra ut en panel eller ett dokument till ett flytande fönster, flytta det fönstret i dess enda flik och docka det igen, även i ett annat flytande fönster. Med Wayland på Linux kan ett program inte välja var dess fönster ska ligga.
+På macOS och Linux kan du också dra ut en panel eller ett dokument till ett flytande fönster, flytta det fönstret i dess enda flik och docka det igen, även i ett annat flytande fönster. Med Wayland på Linux kan ett program inte välja var dess fönster ska ligga. En flytande panel öppnas därför igen på en plats som systemet väljer; dess storlek, dockning och automatiska döljning behålls.
 
 När du stänger den sista fliken i en grupp eller ett fönster blir det dokument som du använde innan aktivt, så att kommandona på menyn **Fönster** fortsätter att vara tillgängliga.
 
@@ -36,6 +36,8 @@ En layout är arrangemanget av panelerna, sparat under ett namn. Layouterna finn
 | **Tillämpa fönsterlayout** | En undermeny. Den listar **Standardlayout**, **Dekompilatorlayout** och **Endast dokument**, och sedan de layouter som du har sparat. |
 | **Hantera fönsterlayouter...** | Öppnar ett fönster för dina sparade layouter. |
 | **Återställ fönsterlayout** | Går tillbaka till standardarrangemanget. |
+
+Från 6.0.1 får du tillbaka din egen uppställning efter **Endast dokument** eller en sparad layout genom att välja den förbockade layouten igen. Ändringar som du har gjort i panelerna under tiden går förlorade.
 
 Den äldre listan i verktygsfältet som sade **Standardlayout**, och posten **&lt;Redigera&gt;** med dess fönster **Redigera layouter**, finns inte i den här versionen.
 

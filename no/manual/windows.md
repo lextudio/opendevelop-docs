@@ -22,7 +22,7 @@ Ifølge kildekoden har tittellinjen til et panel tre knapper:
 
 Dra et panel til en annen side av vinduet, eller la det flyte. Dokkingbiblioteket støtter dette, og ingenting i OpenDevelop slår det av; det ble ikke prøvd. Det finnes ingen kommando som tilbakestiller ett enkelt panel.
 
-På macOS og Linux kan du også dra et panel eller et dokument ut i et flytende vindu, flytte det vinduet etter den eneste fanen og dokke det igjen, også inn i et annet flytende vindu. Med Wayland på Linux kan et program ikke velge hvor vinduene er.
+På macOS og Linux kan du også dra et panel eller et dokument ut i et flytende vindu, flytte det vinduet etter den eneste fanen og dokke det igjen, også inn i et annet flytende vindu. Med Wayland på Linux kan et program ikke velge hvor vinduene er. Et flytende panel åpnes derfor igjen på et sted som systemet velger; størrelsen, dokkingen og automatisk skjuling beholdes.
 
 Når du lukker den siste fanen i en gruppe eller et vindu, blir dokumentet du brukte før, aktivt, så kommandoene på menyen **Vindu** forblir tilgjengelige.
 
@@ -36,6 +36,8 @@ Et oppsett er plasseringen av panelene, lagret under et navn. Oppsettene finnes 
 | **Bruk vindusoppsett** | En undermeny. Den lister opp **Standardoppsett**, **Dekompilatoroppsett** og **Bare dokumenter**, og deretter oppsettene du har lagret. |
 | **Administrer vindusoppsett** | Åpner et vindu for de lagrede oppsettene dine. |
 | **Tilbakestill vindusoppsett** | Går tilbake til standardplasseringen. |
+
+Fra 6.0.1 får du tilbake ditt eget oppsett etter **Bare dokumenter** eller et lagret vindusoppsett ved å velge oppsettet med hake på nytt. Endringer du har gjort i panelene i mellomtiden, går tapt.
 
 Den eldre listen på verktøylinjen som sa **Standardoppsett**, og oppføringen **&lt;Edit&gt;** med vinduet **Edit layouts**, finnes ikke i denne versjonen.
 

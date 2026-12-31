@@ -18,7 +18,7 @@ Når du bygger et prosjekt, kan det kjøre kode fra mappen, derfor spør OpenDev
 
 ## 3. Bygg prosjektet {#build}
 
-Trykk på F8. Hvis noe er galt, står det i panelet "Feilliste". Dobbeltklikk på en oppføring for å gå til stedet. Hvis .NET SDK mangler eller er feil, velger du en annen i "Verktøy > Alternativer > .NET SDK". Merk deretter trinnet som fullført.
+Trykk på Ctrl+Shift+B. Hvis noe er galt, står det i panelet "Feilliste". Dobbeltklikk på en oppføring for å gå til stedet. Hvis .NET SDK mangler eller er feil, velger du en annen i "Verktøy > Alternativer > .NET SDK". Merk deretter trinnet som fullført.
 
 ## 4. Kjør det {#run}
 

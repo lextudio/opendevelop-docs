@@ -25,7 +25,7 @@ Använd en genomgång för att följa stegen i IDE:n: [C# i en enda fil](../manu
 | För att göra detta | Tryck på |
 |---|---|
 | Felsöka filen, med brytpunkter och variabler | F5 |
-| Köra den i panelen **Terminal** | Ctrl+F5 |
+| Köra den i panelen **Terminal** | Ctrl+F5 (Alt+F5 på macOS) |
 
 Filen behöver toppnivåinstruktioner eller en statisk `Main`-metod, och inget C#-projekt i sin mapp eller en mapp ovanför. Den körs på samma sätt som `dotnet run` kör en fil, så du behöver .NET SDK 10 eller senare.
 

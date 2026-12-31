@@ -72,7 +72,7 @@ Et F#-prosjekt kan referere til et C#-prosjekt. I en F#-fil kjenner fullføring,
 
 ## Formatere kode {#format-code}
 
-**Rediger > Format > Formater på nytt** (Ctrl+Shift+I) trenger [Fantomas](https://fsprojects.github.io/fantomas/), formatereren for F#. Uten den endres ingenting, og en melding tilbyr å installere den. Du kan også installere den selv for en løsning, i mappen til løsningen:
+**Rediger > Format > Formater på nytt** (Ctrl+K, Ctrl+D) trenger [Fantomas](https://fsprojects.github.io/fantomas/), formatereren for F#. Uten den endres ingenting, og en melding tilbyr å installere den. Du kan også installere den selv for en løsning, i mappen til løsningen:
 
 ```bash
 dotnet new tool-manifest

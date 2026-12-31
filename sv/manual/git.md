@@ -46,6 +46,8 @@ Högerklicka på en lösning, ett projekt, en mapp eller en fil i panelen **Proj
 
 Öppna **Visa > Git-ändringar**. Panelen ligger till höger.
 
+Från 6.0.1 väljer du **Skapa Git-lagringsplats** i panelen om lösningen eller den öppna mappen inte finns i en Git-lagringsplats. Det skapar lagringsplatsen i den mappen, lägger till en `.gitignore` för .NET om det inte finns någon och checkar inte in något. Den första grenen får det namn som din Git-inställning `init.defaultBranch` anger. Arbetsytan måste vara [betrodd](first-project.md#open-a-project-you-already-have).
+
 1. Peka på en fil i **Inte stageade** och välj **Stagea**, eller **Stagea alla** ovanför listan.
 2. Skriv commit-meddelandet.
 3. Välj **Committa**, eller tryck på Ctrl+Retur i meddelandet.
@@ -55,6 +57,8 @@ För att rätta den senaste commiten markerar du först **Amend**. Om meddelande
 **Kasta ändringar** kastar bort det som inte är stageat. OpenDevelop frågar dig två gånger. Nya filer tas bort. Det går inte att ångra.
 
 Knapparna överst hämtar (fetch), gör pull, push och stash. Ett tal på **Pull** eller **Push** anger hur många commits som väntar.
+
+Från 6.0.1 visar panelen efter en incheckning dess hash och ämnesrad. I en lagringsplats utan fjärrlagringsplats är **Fetch**, **Pull** och **Push** nedtonade.
 
 En fil visas i listan så snart du sparar, skapar, tar bort eller byter namn på den i OpenDevelop.
 

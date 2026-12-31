@@ -18,7 +18,7 @@ När ett projekt byggs kan kod från dess mapp köras, så OpenDevelop frågar f
 
 ## 3. Bygg projektet {#build}
 
-Tryck på F8. Om något är fel visas det i panelen "Fellista". Dubbelklicka på en post för att gå till stället. Om .NET SDK saknas eller är fel väljer du en annan i "Verktyg > Inställningar > .NET SDK". Markera sedan steget som klart.
+Tryck på Ctrl+Skift+B. Om något är fel visas det i panelen "Fellista". Dubbelklicka på en post för att gå till stället. Om .NET SDK saknas eller är fel väljer du en annan i "Verktyg > Inställningar > .NET SDK". Markera sedan steget som klart.
 
 ## 4. Kör det {#run}
 

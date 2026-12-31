@@ -20,7 +20,7 @@ Commit arbeidet ditt, slik at du kan gå tilbake. Prosjektet må være i SDK-sti
 
 ## 3. Bygg prosjektet {#build}
 
-Trykk på F8. Den første byggingen laster ned OpenAvalon. XAML-en og koden din blir som de er. Hvis byggingen melder om en feil, kan du slå den opp i veiledningen i det siste trinnet. Merk deretter trinnet som fullført.
+Trykk på Ctrl+Shift+B. Den første byggingen laster ned OpenAvalon. XAML-en og koden din blir som de er. Hvis byggingen melder om en feil, kan du slå den opp i veiledningen i det siste trinnet. Merk deretter trinnet som fullført.
 
 ## 4. Se på designet {#design}
 

@@ -21,7 +21,7 @@ Gebruik een rondleiding om de stappen in de IDE te volgen: [C# leren](walkthroug
 
 ## Stoppen op een regel {#stop-at-a-line}
 
-1. Klik in de marge links van `total += i;`, of plaats de cursor op de regel en druk op F7. Een rode markering geeft het onderbrekingspunt aan.
+1. Klik in de marge links van `total += i;`, of plaats de cursor op de regel en druk op F9. Een rode markering geeft het onderbrekingspunt aan.
 2. Druk op F5. Het programma start en stopt voordat het die regel uitvoert.
 3. Bekijk het venster **Lokale variabelen**: `total` is 0 en `i` is 1.
    ![Het programma is gestopt op het onderbrekingspunt en het venster toont de variabelen](../../manual/images/debugging.png)
@@ -34,8 +34,8 @@ Gebruik een rondleiding om de stappen in de IDE te volgen: [C# leren](walkthroug
 | Wat u wilt doen | Opdracht | Sneltoets |
 |---|---|---|
 | Starten in de debugger | **Foutopsporing > Uitvoeren** | F5 |
-| Starten zonder de debugger | **Foutopsporing > Uitvoeren zonder foutopsporing** | Ctrl+F5 |
-| Een onderbrekingspunt instellen of verwijderen | **Foutopsporing > Onderbrekingspunt aan/uit** | F7 |
+| Starten zonder de debugger | **Foutopsporing > Uitvoeren zonder foutopsporing** | Ctrl+F5 (Alt+F5 op macOS) |
+| Een onderbrekingspunt instellen of verwijderen | **Foutopsporing > Onderbrekingspunt aan/uit** | F9 |
 | De regel uitvoeren | **Foutopsporing > Stap over** | F10 |
 | Naar de methode gaan die de regel aanroept | **Foutopsporing > Stap in** | F11 |
 | De methode afmaken en in de aanroeper stoppen | **Foutopsporing > Stap uit** | Shift+F11 |
@@ -188,11 +188,13 @@ Ik heb dit deel geprobeerd in een testversie van 6.0.0 op macOS met Apple silico
 - **Stacktrace-verkenner** neemt een stacktrace die u plakt, bijvoorbeeld uit een logboek. Dubbelklik op een regel om naar de code ervan in de geopende oplossing te gaan. Een pad van een andere computer wordt aan de hand van de bestandsnaam gevonden.
 - **Live visuele structuur** en **Live eigenschappenverkenner** tonen de elementen van een actief WPF-programma en hun eigenschappen. Start het programma met Hot Reload. Met **Element selecteren** kunt u op een element in het programma klikken om het in de structuur te vinden, en u kunt daar een lokale waarde wijzigen. Zolang het programma is onderbroken, tonen ze niets nieuws. Deze twee heb ik niet geprobeerd.
 
+  Vanaf 6.0.1 verschijnen er twee knoppen hiervoor wanneer u de Hot Reload-badge in de titelbalk van het actieve programma aanwijst. **Live visuele structuur** haalt de IDE met dat venster naar voren, en **Element selecteren** start of beëindigt het aanwijzen van een element.
+
 Het venster **Registers** bevat ook de vectorregisters en de besturingsregisters voor drijvende komma: `V0` tot en met `V31` op ARM64 en `XMM0` tot en met `XMM15` op x64. Een 32-bits x86-programma heeft er geen. Ze worden alleen getoond zolang het bovenste frame van de aanroepstack is geselecteerd. De knopinfo van een vectorregister geeft het weer als doubles, floats en gehele getallen. Ik heb `V0` tot en met `V31` gezien op macOS met Apple silicon; x64 is niet geprobeerd.
 
 **Consoleprogramma’s in de terminal.** Een consoleprogramma dat u debugt, wordt uitgevoerd in het venster **Terminal**, waar u de invoer kunt typen. Het venster blijft op de voorgrond tijdens de foutopsporing en nadat het programma is geëindigd. Wilt u de uitvoer in plaats daarvan in de uitvoer **Foutopsporing**, schakel dan **Consoleprogramma's uitvoeren in het venster Terminal, dat hun invoer ontvangt** uit in **Extra > Opties > Foutopsporing**. Als het programma niet kon worden gestart, komt in plaats daarvan de uitvoer **Foutopsporing** op de voorgrond, met de reden. Een programma dat niet kan worden gestart, heb ik niet geprobeerd.
 
-Op macOS en Linux draait ook een consoleprogramma dat u zonder foutopsporing start (Ctrl+F5) in het deelvenster **Terminal**, volgens dezelfde optie. Op Windows houdt het een eigen consolevenster. **Proces stoppen** (Shift+F5) is niet beschikbaar voor zo'n programma: druk op Ctrl+C in het tabblad ervan of sluit het tabblad.
+Op macOS en Linux draait ook een consoleprogramma dat u zonder foutopsporing start (Ctrl+F5, op macOS Alt+F5) in het deelvenster **Terminal**, volgens dezelfde optie. Op Windows houdt het een eigen consolevenster. **Proces stoppen** (Shift+F5) is niet beschikbaar voor zo'n programma: druk op Ctrl+C in het tabblad ervan of sluit het tabblad.
 
 **Een waarde wijzigen.** Geef in het venster **Lokale variabelen** een lokale variabele een nieuwe waarde. U kunt daar ook de leden en matrixelementen van een uitgevouwen waarde wijzigen. Het wijzigen in **Controle**, **Snel controleren** en de knopinfo is niet geprobeerd.
 

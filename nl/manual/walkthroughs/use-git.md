@@ -8,12 +8,7 @@ Dit is de rondleiding **Versies bewaren met Git** van de IDE. Daar toont **Help 
 
 ## 1. Een opslagplaats openen {#open}
 
-Open een oplossing waarvan de map een Git-opslagplaats is. Voer voor een nieuwe oplossing eerst deze opdrachten uit in het venster "Terminal":
-
-```bash
-git init
-dotnet new gitignore
-```
+Open een oplossing waarvan de map een Git-opslagplaats is. Kies voor een nieuwe oplossing "Git-opslagplaats maken" in het venster "Git-wijzigingen".
 
 ## 2. Een bestand wijzigen {#change}
 

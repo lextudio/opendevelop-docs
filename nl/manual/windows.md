@@ -22,7 +22,7 @@ Volgens de broncode heeft de titelbalk van een venster drie knoppen:
 
 Sleep een venster naar een andere kant van het IDE-venster of laat het zweven. De dockingbibliotheek ondersteunt dit en niets in OpenDevelop schakelt het uit; het is niet uitgeprobeerd. Er is geen opdracht die één venster terugzet.
 
-Op macOS en Linux kunt u ook een venster of document naar een zwevend venster slepen, dat venster aan zijn enige tabblad verplaatsen en het weer koppelen, ook in een ander zwevend venster. Met Wayland op Linux kan een programma niet kiezen waar zijn vensters staan.
+Op macOS en Linux kunt u ook een venster of document naar een zwevend venster slepen, dat venster aan zijn enige tabblad verplaatsen en het weer koppelen, ook in een ander zwevend venster. Met Wayland op Linux kan een programma niet kiezen waar zijn vensters staan. Een zwevend venster gaat daarom weer open op een plek die het systeem kiest; de grootte, de koppeling en automatisch verbergen blijven behouden.
 
 Wanneer u het laatste tabblad van een groep of venster sluit, wordt het document dat u daarvoor gebruikte actief, zodat de opdrachten van het menu **Venster** beschikbaar blijven.
 
@@ -36,6 +36,8 @@ Een indeling is de rangschikking van de vensters, onder een naam opgeslagen. De 
 | **Vensterindeling toepassen** | Een submenu. Het bevat **Standaardindeling**, **Decompilerindeling** en **Alleen documenten**, en daarna de indelingen die u hebt opgeslagen. |
 | **Vensterindelingen beheren...** | Opent een venster voor uw opgeslagen indelingen. |
 | **Vensterindeling terugzetten** | Gaat terug naar de standaardrangschikking. |
+
+Vanaf 6.0.1 kiest u de aangevinkte indeling opnieuw om na **Alleen documenten** of een opgeslagen indeling uw eigen schikking terug te krijgen. Wijzigingen die u intussen in de vensters hebt aangebracht, gaan verloren.
 
 De oudere werkbalklijst die **Standaardindeling** vermeldde en de vermelding **&lt;Edit&gt;** met het venster **Edit layouts** zitten niet in deze versie.
 

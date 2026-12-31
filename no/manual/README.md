@@ -99,4 +99,6 @@ Spørsmål, ideer og feilrapporter er alle velkomne som [GitHub-saker](https://g
 
 **Bygg > Bygg løsning** betyr: Åpne menyen **Bygg** og velg **Bygg løsning**. **Verktøy > Alternativer** åpner alternativvinduet; navnene etter det er kategorien og siden i det vinduet.
 
-Hurtigtaster er skrevet for Windows og Linux. På macOS virker Command i stedet for Ctrl, så Ctrl+S er også Command+S. macOS beholder noen hurtigtaster for seg selv. Du kan endre alle hurtigtaster i **Verktøy > Alternativer > Generelt > Tastatur**.
+Hurtigtaster er skrevet for Windows og Linux. På macOS virker Command i stedet for Ctrl, så Ctrl+S er også Command+S. macOS beholder noen hurtigtaster for seg selv, så noen få kommandoer har en annen tast der: **Kjør uten feilsøker** er Alt+F5. Du kan endre alle hurtigtaster i **Verktøy > Alternativer > Generelt > Tastatur**.
+
+Fra 6.0.1 er tastene de samme som i Visual Studio, med mindre du velger et annet [tastoppsett](shortcuts.md).

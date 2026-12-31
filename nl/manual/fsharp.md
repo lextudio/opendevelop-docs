@@ -72,7 +72,7 @@ Een F#-project kan naar een C#-project verwijzen. In een F#-bestand kennen volto
 
 ## Code opmaken {#format-code}
 
-**Bewerken > Indeling > Opnieuw opmaken** (Ctrl+Shift+I) heeft [Fantomas](https://fsprojects.github.io/fantomas/) nodig, de formatter van F#. Zonder deze verandert er niets, en een bericht biedt aan om haar te installeren. U kunt haar ook zelf voor een oplossing installeren, in de map van de oplossing:
+**Bewerken > Indeling > Opnieuw opmaken** (Ctrl+K, Ctrl+D) heeft [Fantomas](https://fsprojects.github.io/fantomas/) nodig, de formatter van F#. Zonder deze verandert er niets, en een bericht biedt aan om haar te installeren. U kunt haar ook zelf voor een oplossing installeren, in de map van de oplossing:
 
 ```bash
 dotnet new tool-manifest

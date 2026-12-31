@@ -27,8 +27,8 @@ Een sjabloon kan eigen opties hebben, zoals het doelframework. Deze staan in de 
 
 ## Bouwen en uitvoeren {#build-and-run}
 
-1. Kies **Bouwen > Oplossing bouwen** of druk op F8. Het venster **Uitvoer** toont wat de build doet. Als er fouten in de code worden gevonden, staan die in het venster **Foutenlijst**; dubbelklik op een fout om ernaartoe te gaan.
-2. Kies **Foutopsporing > Uitvoeren zonder foutopsporing** of druk op Ctrl+F5. Het programma start.
+1. Kies **Bouwen > Oplossing bouwen** of druk op Ctrl+Shift+B. Het venster **Uitvoer** toont wat de build doet. Als er fouten in de code worden gevonden, staan die in het venster **Foutenlijst**; dubbelklik op een fout om ernaartoe te gaan.
+2. Kies **Foutopsporing > Uitvoeren zonder foutopsporing** of druk op Ctrl+F5 (Alt+F5 op macOS). Het programma start.
 3. Druk op F5 om het in plaats daarvan in de debugger uit te voeren. [Foutopsporing](debugging.md) laat zien wat u daar kunt doen.
 
 ## Een project openen dat u al hebt {#open-a-project-you-already-have}

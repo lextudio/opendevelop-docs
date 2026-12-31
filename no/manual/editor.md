@@ -50,15 +50,15 @@ Når OpenDevelop kan rette eller forbedre koden ved markøren, viser det en lysp
 | Gå til | Kommando | Hurtigtast |
 |---|---|---|
 | En linje, en type eller en fil | **Søk > Gå til** | Ctrl+G |
-| Definisjonen av et symbol | **Søk > Gå til definisjon** | Ctrl+Enter, eller Ctrl+klikk |
+| Definisjonen av et symbol | **Søk > Gå til definisjon** | F12, eller Ctrl+klikk |
 | Implementasjonen av et grensesnittmedlem | **Søk > Gå til implementasjon** | Ctrl+F12 |
 | Typen til en variabel eller et medlem | **Søk > Gå til typedefinisjon** | |
-| Alle bruksstedene til et symbol | **Søk > Finn referanser** | F12 |
+| Alle bruksstedene til et symbol | **Søk > Finn referanser** | Shift+F12 |
 | Stedene som kaller en metode | **Søk > Finn kallere** | |
 | Metodene en metode kaller | **Søk > Finn kalte funksjoner** | |
 | Avledede typer og overstyringer | **Søk > Finn avledede symboler** | F6 |
-| Basistyper og basismedlemmer | **Søk > Finn basissymboler** | Shift+F6 |
-| Den samsvarende klammeparentesen | **Søk > Gå til samsvarende parentes** | Ctrl+B |
+| Basistyper og basismedlemmer | **Søk > Finn basissymboler** | Alt+Home |
+| Den samsvarende klammeparentesen | **Søk > Gå til samsvarende parentes** | Ctrl+] |
 | Den neste fanen | **Vindu > Neste vindu** | Ctrl+Tab |
 
 **Søk > Gå til** (Ctrl+G) lister også opp symbolene i løsningen, for eksempel typer og metoder, et øyeblikk etter at du har skrevet. Kallerne og de kalte metodene vises i panelet **Søkeresultater**. Gå til implementasjon og Gå til typedefinisjon hopper til stedet. Hva de gjør når det er flere steder, ble ikke prøvd.
@@ -69,9 +69,7 @@ I en stor løsning kan **Finn referanser** ta ett minutt eller mer. Statuslinjen
 
 I C# og Visual Basic sier en linje over hver type og hvert medlem hvor ofte det brukes, for eksempel «3 references». Dette er OpenLens. Klikk på den for listen over stedene. Tellingen slutter på «99+ references», som i Visual Studio. Listen har fortsatt alle, men i en stor løsning kan det ta ett minutt eller mer å åpne den; statuslinjen viser at søket kjører.
 
-Den eldre tasten Ctrl+F6 for **Finn basissymboler** virker fortsatt på Windows og Linux, men macOS holder den for seg selv.
-
-Et bokmerke markerer en linje du vil tilbake til. Ctrl+M setter eller fjerner et, og Ctrl+. og Ctrl+, går til neste og forrige. Panelet **Bokmerker** lister opp alle.
+Et bokmerke markerer en linje du vil komme tilbake til. Ctrl+K, Ctrl+K setter eller fjerner et, og Ctrl+K, Ctrl+N og Ctrl+K, Ctrl+P går til det neste og det forrige. Panelet **Bokmerker** lister opp alle.
 
 ## Dra og slipp {#drag-and-drop}
 
@@ -92,13 +90,13 @@ Statuslinjen viser **INS** mens skriving setter inn tekst, og **OVR** mens den o
 
 ## Gi nytt navn {#rename}
 
-Sett markøren på et symbol og velg **Søk > Gi nytt navn**, eller trykk på Ctrl+R. Dette endrer symbolet overalt i løsningen, i motsetning til finn og erstatt, som bare sammenligner tekst.
+Sett markøren på et symbol og velg **Søk > Gi nytt navn**, eller trykk på Ctrl+R, Ctrl+R. Dette endrer symbolet overalt i løsningen, i motsetning til finn og erstatt, som bare sammenligner tekst.
 
 ## Formatering {#formatting}
 
 Menyen **Rediger > Format** rykker inn, formaterer på nytt og kommenterer ut kode, endrer store og små bokstaver, sorterer linjer og konverterer mellom tabulatorer og mellomrom. Hurtigmenyen i redigeringsprogrammet har også kommandoer for å kommentere ut, rykke inn og formatere koden på nytt.
 
-**Formater på nytt** (Ctrl+Shift+I) virker også i prosjektfiler og andre XML-filer. Den formaterer merkingen, eller hele filen hvis ingenting er merket. Den endrer bare blanktegnene mellom markeringene. En fil som ikke er velformet XML, forblir som den er, og panelet Feil sier hvorfor. Jeg prøvde hele filen fra hurtigmenyen i en `.xml`-fil, på macOS med Apple silicon, men ikke en merking, en prosjektfil eller hurtigtasten.
+**Formater på nytt** (Ctrl+K, Ctrl+D) virker også i prosjektfiler og andre XML-filer. Den formaterer merkingen, eller hele filen hvis ingenting er merket. Den endrer bare blanktegnene mellom markeringene. En fil som ikke er velformet XML, forblir som den er, og panelet Feil sier hvorfor. Jeg prøvde hele filen fra hurtigmenyen i en `.xml`-fil, på macOS med Apple silicon, men ikke en merking, en prosjektfil eller hurtigtasten.
 
 Redigeringsprogrammet kan gjøre dette når du lagrer. I **Verktøy > Alternativer > Tekstredigeringsprogram > Virkemåte**, under **Lagring**, velger du **Formater dokumentet ved Lagre og Lagre alle**. Alternativet ved siden av fjerner og sorterer `using`-direktiver ved lagring. Begge er av til å begynne med. Jeg prøvde formatering med **Fil > Lagre** på en C#-fil; jeg prøvde ikke `using`-alternativet.
 
@@ -129,7 +127,7 @@ OpenDevelop spør om hver endrede fil når du lukker det, også om en som ikke h
 
 ## Sammenfolding {#folding}
 
-Klikk på merket til venstre for en blokk for å folde den sammen. Ctrl+Shift+M gjør det samme for blokken ved markøren, og Ctrl+Shift+L for alle blokker. **Rediger > Sammenfolding > Vis bare definisjoner** folder sammen metodekroppene.
+Klikk på merket til venstre for en blokk for å folde den sammen. Ctrl+M, Ctrl+M gjør det samme for blokken ved markøren, og Ctrl+M, Ctrl+L for alle blokker. **Rediger > Sammenfolding > Vis bare definisjoner** folder sammen metodekroppene.
 
 ## Kodemaler {#code-templates}
 

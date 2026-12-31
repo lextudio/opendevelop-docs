@@ -30,7 +30,7 @@ Knop in de IDE: **Foutopsporing starten**
 
 ## 4. Een verzoek debuggen {#breakpoint}
 
-Laat het programma draaien. Klik in uw regel op new en druk op F7 om daar een onderbrekingspunt in te stellen. Laad het adres opnieuw in de browser: het programma stopt en het venster "Lokale variabelen" toont de naam. F5 verstuurt het antwoord.
+Laat het programma draaien. Klik in uw regel op new en druk op F9 om daar een onderbrekingspunt in te stellen. Laad het adres opnieuw in de browser: het programma stopt en het venster "Lokale variabelen" toont de naam. F5 verstuurt het antwoord.
 
 ## 5. De API voor anderen beschrijven {#openapi}
 

@@ -12,10 +12,10 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [Bli kjent med OpenDevelop]
 
 | Side | Hva den angir |
 |---|---|
-| **UI-språk** | Språket i menyene og vinduene. |
+| **UI-språk** | Språket i menyene og vinduene. Fra 6.0.1 har hvert språk sitt eget navn i listen. |
 | **Utseende** | Den visuelle stilen, statuslinjen og verktøylinjene og hvor dokumentfanene er. |
 | **IDE-tema** | Det lyse, mørke eller blå temaet for vinduene. Se [Skrifter, farger og temaer](appearance.md). |
-| **Tastatur** | Hurtigtastene. Se [Hurtigtaster](shortcuts.md). |
+| **Tastatur** | Hurtigtastene, og fra 6.0.1 tastoppsettet. Se [Hurtigtaster](shortcuts.md). |
 | **Prosjekter og løsninger** | Hvordan prosjekter bygges. Se [Bygging](building.md#build-options). |
 | **.NET SDK** | SDK-en som bygger, feilsøker og tester prosjektene dine. Se [Installere OpenDevelop](installation.md#choose-the-net-sdk). |
 | **Åpne/lagre** | Innlasting av brukerdata, oppdaging av endringer gjort utenfor IDE-en, standard filkoding og om slettede filer går til [papirkurven](projects.md#delete). |

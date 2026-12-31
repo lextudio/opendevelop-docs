@@ -8,12 +8,7 @@ Det här är genomgången **Spara versioner med Git** i IDE:n. Där visar **Hjä
 
 ## 1. Öppna en lagringsplats {#open}
 
-Öppna en lösning vars mapp är en Git-lagringsplats. För en ny lösning kör du först de här kommandona i panelen "Terminal":
-
-```bash
-git init
-dotnet new gitignore
-```
+Öppna en lösning vars mapp är en Git-lagringsplats. För en ny lösning väljer du "Skapa Git-lagringsplats" i panelen "Git-ändringar".
 
 ## 2. Ändra en fil {#change}
 

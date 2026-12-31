@@ -21,7 +21,7 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [Lær C#](walkthroughs/lear
 
 ## Stoppe på en linje {#stop-at-a-line}
 
-1. Klikk i margen til venstre for `total += i;`, eller sett markøren på linjen og trykk på F7. Et rødt merke viser stoppunktet.
+1. Klikk i margen til venstre for `total += i;`, eller sett markøren på linjen og trykk på F9. Et rødt merke viser stoppunktet.
 2. Trykk på F5. Programmet starter og stopper før det kjører den linjen.
 3. Se på panelet **Lokale variabler**: `total` er 0 og `i` er 1.
    ![Programmet er stoppet ved stoppunktet, og panelet viser variablene](../../manual/images/debugging.png)
@@ -34,8 +34,8 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [Lær C#](walkthroughs/lear
 | For å gjøre dette | Kommando | Hurtigtast |
 |---|---|---|
 | Starte i feilsøkeren | **Feilsøking > Kjør** | F5 |
-| Starte uten feilsøkeren | **Feilsøking > Kjør uten feilsøker** | Ctrl+F5 |
-| Sette eller fjerne et stoppunkt | **Feilsøking > Sett/fjern stoppunkt** | F7 |
+| Starte uten feilsøkeren | **Feilsøking > Kjør uten feilsøker** | Ctrl+F5 (Alt+F5 på macOS) |
+| Sette eller fjerne et stoppunkt | **Feilsøking > Sett/fjern stoppunkt** | F9 |
 | Kjøre linjen | **Feilsøking > Gå over** | F10 |
 | Gå inn i metoden som linjen kaller | **Feilsøking > Gå inn** | F11 |
 | Fullføre metoden og stoppe der den ble kalt | **Feilsøking > Gå ut** | Shift+F11 |
@@ -188,11 +188,13 @@ Jeg prøvde denne delen på en testversjon av 6.0.0 på macOS med Apple silicon,
 - **Stakksporingsutforsker** tar imot en stakksporing som du limer inn, for eksempel fra en logg. Dobbeltklikk på en linje for å gå til koden i den åpne løsningen. En bane fra en annen datamaskin finnes igjen ved hjelp av filnavnet.
 - **Levende visuelt tre** og **Levende egenskapsutforsker** viser elementene i et WPF-program som kjører, og egenskapene deres. Start programmet med Hot Reload. Med **Velg element** kan du klikke på et element i programmet for å finne det i treet, og der kan du endre en lokal verdi. Mens programmet er satt på pause, viser de ikke noe nytt. Jeg prøvde ikke disse to.
 
+  Fra 6.0.1 vises to knapper for dem når du peker på Hot Reload-merket i tittellinjen til programmet som kjører. **Levende visuelt tre** henter frem IDE-en med det vinduet, og **Velg element** starter eller avslutter valg av et element.
+
 Vinduet **Registre** har også vektorregistrene og kontrollregistrene for flyttall: `V0` til `V31` på ARM64 og `XMM0` til `XMM15` på x64. Et 32-biters x86-program har ingen. De vises bare mens den øverste rammen i kallstakken er valgt. Verktøytipset for et vektorregister viser det som double-, float- og heltallsverdier. Jeg så `V0` til `V31` på macOS med Apple silicon; x64 er ikke prøvd.
 
 **Konsollprogrammer i terminalen.** Et konsollprogram som du feilsøker, kjører i panelet **Terminal**, der du kan skrive inndata til det. Panelet blir liggende øverst mens du feilsøker og etter at programmet er avsluttet. Hvis du heller vil se det programmet skriver, i utdataene **Feilsøking**, slår du av **Kjør konsollprogrammer i Terminal-vinduet, som tar imot inndataene deres** i **Verktøy > Alternativer > Feilsøking**. Hvis programmet ikke kunne startes, vises i stedet utdataene **Feilsøking** øverst, med årsaken. Jeg prøvde ikke et program som ikke kan startes.
 
-På macOS og Linux kjører også et konsollprogram som du starter uten feilsøkeren (Ctrl+F5), i panelet **Terminal**, etter det samme alternativet. I Windows beholder det sitt eget konsollvindu. **Stopp prosessen** (Shift+F5) er ikke tilgjengelig for et slikt program: trykk Ctrl+C i fanen til programmet, eller lukk fanen.
+På macOS og Linux kjører også et konsollprogram som du starter uten feilsøkeren (Ctrl+F5, på macOS Alt+F5), i panelet **Terminal**, etter det samme alternativet. I Windows beholder det sitt eget konsollvindu. **Stopp prosessen** (Shift+F5) er ikke tilgjengelig for et slikt program: trykk Ctrl+C i fanen til programmet, eller lukk fanen.
 
 **Endre en verdi.** I vinduet **Lokale variabler** kan du gi en lokal variabel en ny verdi. Der kan du også endre medlemmene og matriseelementene i en utvidet verdi. Å endre dem i **Overvåking**, **Hurtigovervåking** og verktøytipset er ikke prøvd.
 

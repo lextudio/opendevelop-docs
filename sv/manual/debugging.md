@@ -21,7 +21,7 @@ Använd en genomgång för att följa stegen i IDE:n: [Lär dig C#](walkthroughs
 
 ## Stanna på en rad {#stop-at-a-line}
 
-1. Klicka i marginalen till vänster om `total += i;`, eller placera markören på raden och tryck på F7. En röd markering visar brytpunkten.
+1. Klicka i marginalen till vänster om `total += i;`, eller placera markören på raden och tryck på F9. En röd markering visar brytpunkten.
 2. Tryck på F5. Programmet startar och stannar innan det kör den raden.
 3. Titta på panelen **Lokala variabler**: `total` är 0 och `i` är 1.
    ![Programmet har stannat vid brytpunkten och panelen visar variablerna](../../manual/images/debugging.png)
@@ -34,8 +34,8 @@ Använd en genomgång för att följa stegen i IDE:n: [Lär dig C#](walkthroughs
 | För att göra detta | Kommando | Kortkommando |
 |---|---|---|
 | Starta i felsökaren | **Felsök > Kör** | F5 |
-| Starta utan felsökaren | **Felsök > Kör utan felsökare** | Ctrl+F5 |
-| Sätta eller ta bort en brytpunkt | **Felsök > Växla brytpunkt** | F7 |
+| Starta utan felsökaren | **Felsök > Kör utan felsökare** | Ctrl+F5 (Alt+F5 på macOS) |
+| Sätta eller ta bort en brytpunkt | **Felsök > Växla brytpunkt** | F9 |
 | Köra raden | **Felsök > Stega över** | F10 |
 | Gå in i metoden som raden anropar | **Felsök > Stega in** | F11 |
 | Slutföra metoden och stanna i anroparen | **Felsök > Stega ut** | Skift+F11 |
@@ -188,11 +188,13 @@ Jag provade den här delen i en testversion av 6.0.0 på macOS med Apple Silicon
 - **Utforskaren för stackspårning** tar emot en stackspårning som du klistrar in, till exempel från en logg. Dubbelklicka på en rad för att gå till dess kod i den öppna lösningen. En sökväg från en annan dator matchas med filens namn.
 - **Levande visuellt träd** och **Utforskaren för levande egenskaper** visar elementen i ett WPF-program som körs och deras egenskaper. Starta programmet med Hot Reload. Med **Välj element** kan du klicka på ett element i programmet för att hitta det i trädet, och du kan ändra ett lokalt värde där. Medan programmet är pausat visar de inget nytt. Jag provade inte dessa två.
 
+  Från 6.0.1 visas två knappar för dem när du pekar på Hot Reload-märket i namnlisten på det program som körs. **Levande visuellt träd** tar fram IDE:n med det fönstret, och **Välj element** startar eller avslutar val av ett element.
+
 Fönstret **Register** innehåller också vektorregistren och kontrollregistren för flyttal: `V0` till `V31` på ARM64 och `XMM0` till `XMM15` på x64. Ett 32-bitars x86-program har inga. De visas endast medan den översta stackramen i anropsstacken är vald. Verktygstipset för ett vektorregister läser det som double-värden, float-värden och heltal. Jag såg `V0` till `V31` på macOS med Apple Silicon; x64 har inte provats.
 
 **Konsolprogram i terminalen.** Ett konsolprogram som du felsöker körs i panelen **Terminal**, där du kan skriva dess indata. Panelen ligger kvar överst medan du felsöker och efter att programmet har avslutats. Om du i stället vill ha utdata i utdata för **Felsök** stänger du av **Kör konsolprogram i Terminal-fönstret, som tar emot deras indata** i **Verktyg > Inställningar > Felsökning**. Om programmet inte kunde startas visas i stället utdata för **Felsök** överst, med orsaken. Jag provade inte ett program som inte kan startas.
 
-På macOS och Linux körs även ett konsolprogram som du startar utan felsökaren (Ctrl+F5) i panelen **Terminal**, enligt samma alternativ. I Windows behåller det ett eget konsolfönster. **Stoppa process** (Skift+F5) är inte tillgängligt för ett sådant program: tryck på Ctrl+C på dess flik eller stäng fliken.
+På macOS och Linux körs även ett konsolprogram som du startar utan felsökaren (Ctrl+F5, på macOS Alt+F5) i panelen **Terminal**, enligt samma alternativ. I Windows behåller det ett eget konsolfönster. **Stoppa process** (Skift+F5) är inte tillgängligt för ett sådant program: tryck på Ctrl+C på dess flik eller stäng fliken.
 
 **Ändra ett värde.** Ge en lokal variabel ett nytt värde i fönstret **Lokala variabler**. Där kan du också ändra medlemmar och matriselement i ett expanderat värde. Att ändra dem i **Bevakning**, **Snabbövervakning** och verktygstipset har inte provats.
 

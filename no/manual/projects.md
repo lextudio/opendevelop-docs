@@ -46,7 +46,7 @@ Filen trenger ikke noe direktiv: En `.cs`-fil som har setninger på øverste niv
 | For å gjøre dette | Kommando |
 |---|---|
 | Feilsøke filen, med stoppunkter | F5, eller **Feilsøk filbasert app** på høyreklikkmenyen i redigeringsprogrammet |
-| Kjøre den i panelet **Terminal** | Ctrl+F5, eller **Kjør filbasert app** på høyreklikkmenyen i redigeringsprogrammet |
+| Kjøre den i panelet **Terminal** | Ctrl+F5 (Alt+F5 på macOS), eller **Kjør filbasert app** på høyreklikkmenyen i redigeringsprogrammet |
 
 De to kommandoene på høyreklikkmenyen virker også uten en åpen mappe, eller mens en løsning er åpen. Når en løsning er åpen, starter F5 løsningen.
 
@@ -175,7 +175,7 @@ Når du endrer en fil som et prosjekt importerer, for eksempel `Directory.Build.
 
 Høyreklikk på et prosjekt eller en fil for å få disse kommandoene:
 
-- **Åpne mappe i Utforsker** viser mappen i filbehandleren.
+- **Åpne mappe i Utforsker** viser mappen i filbehandleren. Fra 6.0.1 heter den **Åpne mappe i Finder** på macOS og **Åpne mappe i filbehandleren** på Linux.
 - **Åpne utdatamappe** viser hvor byggingen skriver programmet.
 - **Åpne i terminal** starter en terminal i den mappen.
 

@@ -99,4 +99,6 @@ Frågor, idéer och felrapporter är alla välkomna som [GitHub-ärenden](https:
 
 **Bygg > Bygg lösning** betyder: öppna menyn **Bygg** och välj **Bygg lösning**. **Verktyg > Inställningar** öppnar inställningsfönstret; namnen efter det är kategorin och sidan i det fönstret.
 
-Kortkommandon skrivs för Windows och Linux. På macOS fungerar Kommando i stället för Ctrl, så Ctrl+S är också Kommando+S. macOS reserverar vissa kortkommandon för sig själv. Du kan ändra alla kortkommandon i **Verktyg > Inställningar > Allmänt > Tangentbord**.
+Kortkommandon skrivs för Windows och Linux. På macOS fungerar Kommando i stället för Ctrl, så Ctrl+S är också Kommando+S. macOS reserverar vissa kortkommandon för sig själv, så några kommandon har en annan tangent där: **Kör utan felsökare** är Alt+F5. Du kan ändra alla kortkommandon i **Verktyg > Inställningar > Allmänt > Tangentbord**.
+
+Från 6.0.1 är tangenterna de i Visual Studio, om du inte väljer ett annat [tangentschema](shortcuts.md).

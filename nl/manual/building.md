@@ -4,14 +4,14 @@
 
 | Om dit te doen | Opdracht | Sneltoets |
 |---|---|---|
-| Compileren wat is gewijzigd | **Bouwen > Oplossing bouwen** | F8 |
+| Compileren wat is gewijzigd | **Bouwen > Oplossing bouwen** | Ctrl+Shift+B |
 | Alles opnieuw compileren | **Bouwen > Oplossing herbouwen** | Alt+F8 |
 | De build-uitvoer verwijderen | **Bouwen > Oplossing opschonen** | |
 | Een actieve build stoppen | **Bouwen > Bouwen afbreken** | |
 
 **Bouwen afbreken** beëindigt `dotnet build` en alles wat het heeft gestart. Ik heb de opdracht voor deze pagina niet uitgeprobeerd.
 
-Wanneer een project is geselecteerd, bevat het menu **Bouwen** ook opdrachten voor alleen dat project: F9 bouwt het en Alt+F9 herbouwt het.
+Wanneer een project is geselecteerd, bevat het menu **Bouwen** ook opdrachten voor alleen dat project: Ctrl+B bouwt het en Alt+F9 herbouwt het.
 
 De build gebruikt MSBuild uit de .NET SDK die is geselecteerd in **Extra > Opties > Algemeen > .NET SDK**. Als een project is gericht op een versie van .NET die deze SDK niet ondersteunt, selecteer dan een andere. Op Windows kunt u in plaats daarvan met de MSBuild van Visual Studio bouwen, zie [Build Tools op Windows](installation.md#build-tools).
 

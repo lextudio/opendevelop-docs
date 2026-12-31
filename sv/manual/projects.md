@@ -46,7 +46,7 @@ Filen behöver inget direktiv: en `.cs`-fil som har instruktioner på toppnivå 
 | För att göra detta | Kommando |
 |---|---|
 | Felsöka filen, med brytpunkter | F5, eller **Felsök filbaserad app** på redigerarens högerklicksmeny |
-| Köra den i panelen **Terminal** | Ctrl+F5, eller **Kör filbaserad app** på redigerarens högerklicksmeny |
+| Köra den i panelen **Terminal** | Ctrl+F5 (Alt+F5 på macOS), eller **Kör filbaserad app** på redigerarens högerklicksmeny |
 
 De två kommandona på högerklicksmenyn fungerar också utan en öppen mapp, eller medan en lösning är öppen. När en lösning är öppen startar F5 lösningen.
 
@@ -175,7 +175,7 @@ När du ändrar en fil som ett projekt importerar, till exempel `Directory.Build
 
 Högerklicka på ett projekt eller en fil för de här kommandona:
 
-- **Öppna mapp i Utforskaren** visar mappen i din filhanterare.
+- **Öppna mapp i Utforskaren** visar mappen i din filhanterare. Från 6.0.1 heter det på macOS **Öppna mapp i Finder** och på Linux **Öppna mapp i filhanteraren**.
 - **Öppna utdatamapp** visar var bygget skriver programmet.
 - **Öppna i terminal** startar en terminal i den mappen.
 

@@ -20,7 +20,7 @@ Open de oplossing. Klik in het venster "Projecten" met de rechtermuisknop op het
 
 ## 3. Het project bouwen {#build}
 
-Druk op F8. Bij de eerste build wordt OpenAvalon gedownload. Uw XAML en code blijven zoals ze zijn. Meldt de build een fout, zoek die dan op in de handleiding van de laatste stap. Markeer deze stap daarna als voltooid.
+Druk op Ctrl+Shift+B. Bij de eerste build wordt OpenAvalon gedownload. Uw XAML en code blijven zoals ze zijn. Meldt de build een fout, zoek die dan op in de handleiding van de laatste stap. Markeer deze stap daarna als voltooid.
 
 ## 4. Het ontwerp bekijken {#design}
 

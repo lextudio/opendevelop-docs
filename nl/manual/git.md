@@ -46,6 +46,8 @@ Klik met de rechtermuisknop op een oplossing, project, map of bestand in het ven
 
 Open **Weergave > Git-wijzigingen**. Het venster staat rechts.
 
+Vanaf 6.0.1 kiest u **Git-opslagplaats maken** in het venster als de oplossing of de geopende map niet in een Git-opslagplaats staat. Dit maakt de opslagplaats in die map, voegt een `.gitignore` voor .NET toe als die er niet is, en commit niets. De eerste vertakking krijgt de naam die uw Git-instelling `init.defaultBranch` aangeeft. De werkruimte moet [vertrouwd](first-project.md#open-a-project-you-already-have) zijn.
+
 1. Wijs een bestand in **Not staged** aan en kies **Stagen**, of **Alles stagen** boven de lijst.
 2. Schrijf het commitbericht.
 3. Kies **Committen**, of druk op Ctrl+Enter in het bericht.
@@ -55,6 +57,8 @@ Selecteer eerst **Amend** om de laatste commit te corrigeren. Als het bericht le
 **Wijzigingen verwerpen** gooit weg wat niet is gestaged. OpenDevelop vraagt het u twee keer. Nieuwe bestanden worden verwijderd. U kunt dit niet ongedaan maken.
 
 De knoppen bovenaan doen fetch, pull, push en stash. Een getal op **Pull** of **Push** vermeldt hoeveel commits wachten.
+
+Vanaf 6.0.1 toont het venster na een commit de hash en het onderwerp ervan. In een opslagplaats zonder externe opslagplaats zijn **Fetch**, **Pull** en **Push** grijs.
 
 Een bestand verschijnt in de lijst zodra u het in OpenDevelop opslaat, maakt, verwijdert of hernoemt.
 

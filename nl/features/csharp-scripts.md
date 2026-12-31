@@ -25,7 +25,7 @@ Open de map van het bestand en daarna het bestand.
 | Om dit te doen | Druk op |
 |---|---|
 | Het bestand debuggen, met onderbrekingspunten en variabelen | F5 |
-| Het uitvoeren in het venster **Terminal** | Ctrl+F5 |
+| Het uitvoeren in het venster **Terminal** | Ctrl+F5 (Alt+F5 op macOS) |
 
 Het bestand heeft instructies op het hoogste niveau of een statische methode `Main` nodig, en er mag geen C#-project in de map of in een bovenliggende map staan. Het wordt uitgevoerd zoals `dotnet run` een bestand uitvoert, dus u hebt de .NET SDK 10 of later nodig.
 

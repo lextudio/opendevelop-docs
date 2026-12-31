@@ -12,10 +12,10 @@ Gebruik een rondleiding om de stappen in de IDE te volgen: [OpenDevelop leren ke
 
 | Pagina | Wat ze instelt |
 |---|---|
-| **Taal van de gebruikersinterface** | De taal van de menu’s en vensters. |
+| **Taal van de gebruikersinterface** | De taal van de menu’s en vensters. Vanaf 6.0.1 heeft elke taal in de lijst haar eigen naam. |
 | **Vormgeving** | De visuele stijl, de statusbalk en werkbalken, en waar de documenttabbladen staan. |
 | **IDE-thema** | Het lichte, donkere of blauwe thema van de vensters. Zie [Lettertypen, kleuren en thema’s](appearance.md). |
-| **Toetsenbord** | De sneltoetsen. Zie [Sneltoetsen](shortcuts.md). |
+| **Toetsenbord** | De sneltoetsen, en vanaf 6.0.1 het toetsenschema. Zie [Sneltoetsen](shortcuts.md). |
 | **Projecten en oplossingen** | Hoe projecten worden gebouwd. Zie [Bouwen](building.md#build-options). |
 | **.NET SDK** | De SDK die uw projecten bouwt, debugt en test. Zie [OpenDevelop installeren](installation.md#choose-the-net-sdk). |
 | **Laden/opslaan** | Het laden van gebruikersgegevens, het detecteren van wijzigingen buiten de IDE, de standaardbestandscodering en of verwijderde bestanden naar de [prullenbak](projects.md#delete) gaan. |

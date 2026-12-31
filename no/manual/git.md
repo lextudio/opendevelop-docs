@@ -46,6 +46,8 @@ Høyreklikk på en løsning, et prosjekt, en mappe eller en fil i panelet **Pros
 
 Åpne **Vis > Git-endringer**. Panelet er til høyre.
 
+Fra 6.0.1 velger du **Opprett Git-repositorium** i panelet hvis løsningen eller den åpne mappen ikke ligger i et Git-repositorium. Det oppretter repositoriet i den mappen, legger til en `.gitignore` for .NET hvis det ikke finnes noen, og committer ingenting. Den første grenen får navnet som Git-innstillingen din `init.defaultBranch` angir. Arbeidsområdet må være [klarert](first-project.md#open-a-project-you-already-have).
+
 1. Pek på en fil under **Ikke staget** og velg **Stage**, eller **Stage alle** over listen.
 2. Skriv commit-meldingen.
 3. Velg **Commit**, eller trykk på Ctrl+Enter i meldingen.
@@ -55,6 +57,8 @@ For å rette siste commit velger du **Amend** først. Hvis meldingen er tom, fyl
 **Forkast endringer** kaster det som ikke er staget. OpenDevelop spør deg to ganger. Nye filer slettes. Du kan ikke angre dette.
 
 Knappene øverst henter, puller, pusher og stasher. Et tall på **Pull** eller **Push** sier hvor mange commits som venter.
+
+Fra 6.0.1 viser panelet hashen og emnet etter en commit. I et repositorium uten eksternt repositorium er **Fetch**, **Pull** og **Push** nedtonet.
 
 En fil vises i listen så snart du lagrer, oppretter, sletter eller gir den nytt navn i OpenDevelop.
 

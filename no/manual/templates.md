@@ -42,4 +42,6 @@ Da jeg valgte **Opprett**, skrev OpenDevelop `HelloWorld.slnx` og prosjektmappen
 | Tester | Testprosjekter for **xUnit**, **MSTest** eller **NUnit**; se [Enhetstesting](unit-testing.md) |
 | En telefonapp eller en app for flere plattformer | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+Fra 6.0.1 står malene for Microsofts WPF og Windows Forms sist i listen på macOS og Linux, er merket **Bare Windows** og oppgir OpenAvalon-malen som kjører overalt. Når du oppretter et slikt prosjekt der, spør OpenDevelop om `EnableWindowsTargeting` skal legges til, noe prosjektet trenger for å bygges utenfor Windows. **Avbryt** går tilbake til vinduet.
+
 Designerne for WPF og Windows Forms er beskrevet i [Visuelle designere](designers.md).
