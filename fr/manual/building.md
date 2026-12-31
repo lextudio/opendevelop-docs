@@ -4,14 +4,14 @@
 
 | Pour | Commande | Raccourci |
 |---|---|---|
-| Compiler ce qui a changé | **Construire > Construire la solution** | Ctrl+Maj+B |
-| Tout recompiler | **Construire > Reconstruire la solution** | Alt+F8 |
+| Compiler ce qui a changé | **Construire > Construire la solution** | Ctrl+Maj+B (Cmd+Maj+B sous macOS) |
+| Tout recompiler | **Construire > Reconstruire la solution** | Alt+F8 (Option+F8 sous macOS) |
 | Supprimer la sortie de génération | **Construire > Nettoyer la solution** | |
 | Arrêter une génération en cours | **Construire > Interrompre la construction** | |
 
 **Interrompre la construction** met fin à `dotnet build` et à tout ce qu'il a démarré. Je n'ai pas essayé la commande pour cette page.
 
-Quand un projet est sélectionné, le menu **Construire** propose aussi des commandes pour ce seul projet : Ctrl+B le génère et Alt+F9 le regénère.
+Quand un projet est sélectionné, le menu **Construire** propose aussi des commandes pour ce seul projet : Ctrl+B (Cmd+B sous macOS) le génère et Alt+F9 (Option+F9 sous macOS) le regénère.
 
 La génération utilise MSBuild du SDK .NET sélectionné dans **Outils > Options > Général > .NET SDK**. Si un projet cible une version de .NET que ce SDK ne prend pas en charge, sélectionnez-en un autre. Sous Windows, vous pouvez aussi générer avec le MSBuild de Visual Studio, voir [Build Tools sous Windows](installation.md#build-tools).
 

@@ -31,7 +31,7 @@ janela, ao lado do nome. [Tipos de projeto e linguagens](templates.md) descreve 
 
 ## Compilar e executar {#build-and-run}
 
-1. Escolha **Compilar > Compilar Solução** ou pressione Ctrl+Shift+B. O painel **Saída** mostra o que a compilação faz. Se ela encontrar erros no código, o painel **Lista de Erros** os lista; clique duas vezes em um deles para ir até ele.
+1. Escolha **Compilar > Compilar Solução** ou pressione Ctrl+Shift+B (Cmd+Shift+B no macOS). O painel **Saída** mostra o que a compilação faz. Se ela encontrar erros no código, o painel **Lista de Erros** os lista; clique duas vezes em um deles para ir até ele.
 2. Escolha **Depurar > Executar sem depuração** ou pressione Ctrl+F5 (Alt+F5 no macOS). O programa é iniciado.
 3. Pressione F5 para executá-lo no depurador. [Depuração](debugging.md) mostra o que você pode fazer ali.
 

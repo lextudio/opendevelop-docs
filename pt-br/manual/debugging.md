@@ -47,7 +47,7 @@ Para seguir as etapas no IDE, use um guia passo a passo: [Aprender C#](walkthrou
 
 Enquanto o programa está parado, o menu de contexto do editor também tem **Executar até o cursor** e **Definir a próxima instrução**.
 
-A partir da versão 6.0.1, Ctrl+F10 executa até a linha do cursor durante a depuração. Também a partir da 6.0.1, os documentos em janelas próprias e os grupos de guias permanecem onde estão quando a depuração começa ou termina, e o teclado volta para o documento.
+A partir da versão 6.0.1, Ctrl+F10 (Cmd+F10 no macOS) executa até a linha do cursor durante a depuração. Também a partir da 6.0.1, os documentos em janelas próprias e os grupos de guias permanecem onde estão quando a depuração começa ou termina, e o teclado volta para o documento.
 
 ## Pontos de interrupção que fazem mais {#breakpoints-that-do-more}
 
@@ -242,7 +242,7 @@ No macOS e no Linux, um programa de console que você inicia sem o depurador (Ct
 de um valor expandido. Alterá-los em **Inspeção**, em **Inspeção Rápida** e na dica de ferramenta não foi testado.
 
 **Localizar um valor.** **Variáveis Locais**, **Automáticos** e **Inspeção** têm uma barra de pesquisa que procura um nome, um valor ou um tipo, também dentro de valores expandidos.
-Ela fica oculta até você precisar dela: pressione Ctrl+F no painel, ou clique com o botão direito ao lado das linhas e escolha **Localizar** no menu. Escape a fecha e mostra todos os valores de novo.
+Ela fica oculta até você precisar dela: pressione Ctrl+F (Cmd+F no macOS) no painel, ou clique com o botão direito ao lado das linhas e escolha **Localizar** no menu. Escape a fecha e mostra todos os valores de novo.
 **Mostrar valores em hexadecimal**, no menu de contexto de um valor, altera como todos os números são mostrados.
 
 **Coleções.** O visualizador de uma lista ou matriz mostra uma linha para cada item e uma coluna para cada um de seus membros. Você pode filtrar

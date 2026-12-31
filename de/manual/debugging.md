@@ -47,7 +47,7 @@ Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [C# lerne
 
 Solange das Programm angehalten ist, enthält das Kontextmenü des Editors auch **Bis zum Cursor ausführen** und **Aktive Anweisung festlegen**.
 
-Ab 6.0.1 führt Strg+F10 während des Debuggens bis zur Zeile der Einfügemarke aus. Ebenfalls ab 6.0.1 bleiben Dokumente in eigenen Fenstern und Registerkartengruppen an ihrem Platz, wenn das Debuggen beginnt oder endet, und die Tastatur kehrt zum Dokument zurück.
+Ab 6.0.1 führt Strg+F10 (unter macOS Cmd+F10) während des Debuggens bis zur Zeile der Einfügemarke aus. Ebenfalls ab 6.0.1 bleiben Dokumente in eigenen Fenstern und Registerkartengruppen an ihrem Platz, wenn das Debuggen beginnt oder endet, und die Tastatur kehrt zum Dokument zurück.
 
 ## Haltepunkte, die mehr können {#breakpoints-that-do-more}
 
@@ -242,7 +242,7 @@ Unter macOS und Linux läuft auch ein Konsolenprogramm, das Sie ohne Debugger st
 eines aufgeklappten Werts ändern. Das Ändern in **Überwachen**, in **Schnellüberwachung** und in der QuickInfo wurde nicht ausprobiert.
 
 **Einen Wert finden.** **Lokale Variablen**, **Auto** und **Überwachen** haben eine Suchleiste, die einen Namen, einen Wert oder einen Typ sucht, auch in aufgeklappten Werten.
-Sie ist ausgeblendet, bis Sie sie brauchen: Drücken Sie Strg+F im Bereich, oder klicken Sie mit der rechten Maustaste neben die Zeilen und wählen Sie **Suchen**. Esc schließt sie und zeigt wieder alle Werte.
+Sie ist ausgeblendet, bis Sie sie brauchen: Drücken Sie Strg+F (unter macOS Cmd+F) im Bereich, oder klicken Sie mit der rechten Maustaste neben die Zeilen und wählen Sie **Suchen**. Esc schließt sie und zeigt wieder alle Werte.
 **Werte hexadezimal anzeigen** im Kontextmenü eines Werts ändert, wie alle Zahlen angezeigt werden.
 
 **Auflistungen.** Die Schnellansicht einer Liste oder eines Arrays zeigt eine Zeile für jedes Element und eine Spalte für jedes seiner Member. Sie können die Zeilen filtern

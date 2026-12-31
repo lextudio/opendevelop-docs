@@ -4,14 +4,14 @@
 
 | Dazu | Befehl | Tastenkombination |
 |---|---|---|
-| Geändertes kompilieren | **Erstellen > Projektmappe erstellen** | Strg+Umschalt+B |
-| Alles neu kompilieren | **Erstellen > Projektmappe neu erstellen** | Alt+F8 |
+| Geändertes kompilieren | **Erstellen > Projektmappe erstellen** | Strg+Umschalt+B (unter macOS Cmd+Umschalt+B) |
+| Alles neu kompilieren | **Erstellen > Projektmappe neu erstellen** | Alt+F8 (unter macOS Option+F8) |
 | Die Build-Ausgabe löschen | **Erstellen > Projektmappe säubern** | |
 | Einen laufenden Build abbrechen | **Erstellen > Erstellen abbrechen** | |
 
 **Erstellen abbrechen** beendet `dotnet build` und alles, was es gestartet hat. Den Befehl habe ich für diese Seite nicht ausprobiert.
 
-Wenn ein Projekt ausgewählt ist, hat das Menü **Erstellen** auch Befehle für dieses Projekt allein: Strg+B erstellt es, und Alt+F9 erstellt es neu.
+Wenn ein Projekt ausgewählt ist, hat das Menü **Erstellen** auch Befehle für dieses Projekt allein: Strg+B (unter macOS Cmd+B) erstellt es, und Alt+F9 (unter macOS Option+F9) erstellt es neu.
 
 Der Build verwendet MSBuild aus dem .NET SDK, das unter **Extras > Optionen > Allgemein > .NET SDK** ausgewählt ist. Wenn ein Projekt eine .NET-Version als Ziel hat, die dieses SDK nicht unterstützt, wählen Sie ein anderes. Unter Windows können Sie stattdessen mit dem MSBuild von Visual Studio erstellen, siehe [Build Tools unter Windows](installation.md#build-tools).
 

@@ -47,7 +47,7 @@ Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Apprendre C#
 
 Quand le programme est arrêté, le menu contextuel de l'éditeur propose aussi **Exécuter jusqu'au curseur** et **Définir l'instruction suivante**.
 
-À partir de la 6.0.1, Ctrl+F10 exécute jusqu'à la ligne du point d'insertion pendant le débogage. Également à partir de la 6.0.1, les documents placés dans leurs propres fenêtres et les groupes d'onglets restent à leur place au début et à la fin du débogage, et le clavier revient au document.
+À partir de la 6.0.1, Ctrl+F10 (Cmd+F10 sous macOS) exécute jusqu'à la ligne du point d'insertion pendant le débogage. Également à partir de la 6.0.1, les documents placés dans leurs propres fenêtres et les groupes d'onglets restent à leur place au début et à la fin du débogage, et le clavier revient au document.
 
 ## Des points d'arrêt qui en font plus {#breakpoints-that-do-more}
 
@@ -242,7 +242,7 @@ Sur macOS et Linux, un programme console que vous démarrez sans le débogueur (
 de tableau d'une valeur développée. Les modifier dans **Espions**, **Espion express** et l'info-bulle n'a pas été essayé.
 
 **Trouver une valeur.** **Variables locales**, **Automatique** et **Espions** ont une barre de recherche qui cherche un nom, une valeur ou un type, y compris dans les valeurs développées.
-Elle est masquée jusqu'à ce que vous en ayez besoin : appuyez sur Ctrl+F dans le volet, ou choisissez **Rechercher** dans le menu d'un clic droit à côté des lignes. Échap la ferme et montre de nouveau toutes les valeurs.
+Elle est masquée jusqu'à ce que vous en ayez besoin : appuyez sur Ctrl+F (Cmd+F sous macOS) dans le volet, ou choisissez **Rechercher** dans le menu d'un clic droit à côté des lignes. Échap la ferme et montre de nouveau toutes les valeurs.
 **Afficher les valeurs en hexadécimal**, dans le menu contextuel d'une valeur, change la façon dont tous les nombres sont montrés.
 
 **Collections.** Le visualiseur d'une liste ou d'un tableau montre une ligne par élément et une colonne par membre. Vous pouvez filtrer
