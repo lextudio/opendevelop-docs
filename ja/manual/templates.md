@@ -42,4 +42,6 @@
 | テスト | **xUnit**、**MSTest**、**NUnit** のテスト プロジェクト。[単体テスト](unit-testing.md)を参照 |
 | 携帯電話向けやクロスプラットフォームのアプリ | **.NET MAUI**、**Avalonia**、**Uno Platform** |
 
+6.0.1 以降では、macOS と Linux において、Microsoft の WPF と Windows フォームのテンプレートは一覧の末尾に置かれ、**Windows のみ**と表示され、どこでも動作する OpenAvalon テンプレートの名前が示されます。そこでこのようなプロジェクトを作成すると、OpenDevelop は `EnableWindowsTargeting` を追加するかどうかを尋ねます。Windows 以外でプロジェクトをビルドするにはこれが必要です。**キャンセル**でウィンドウに戻ります。
+
 WPF と Windows フォームのデザイナーは、[ビジュアル デザイナー](designers.md)で説明しています。

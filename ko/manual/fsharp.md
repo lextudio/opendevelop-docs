@@ -72,7 +72,7 @@ F# 프로젝트는 C# 프로젝트를 참조할 수 있습니다. F# 파일에�
 
 ## 코드 서식 지정 {#format-code}
 
-**편집 > 형식 > 서식 다시 지정**(Ctrl+Shift+I)에는 F#의 서식 도구인 [Fantomas](https://fsprojects.github.io/fantomas/)가 필요합니다. 없으면 아무것도 바뀌지 않으며, 설치를 제안하는 메시지가 표시됩니다. 솔루션 폴더에서 직접 솔루션용으로 설치할 수도 있습니다.
+**편집 > 형식 > 서식 다시 지정**(Ctrl+K, Ctrl+D)에는 F#의 서식 도구인 [Fantomas](https://fsprojects.github.io/fantomas/)가 필요합니다. 없으면 아무것도 바뀌지 않으며, 설치를 제안하는 메시지가 표시됩니다. 솔루션 폴더에서 직접 솔루션용으로 설치할 수도 있습니다.
 
 ```bash
 dotnet new tool-manifest

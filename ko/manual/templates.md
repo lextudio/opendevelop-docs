@@ -42,4 +42,6 @@
 | 테스트 | **xUnit**, **MSTest** 또는 **NUnit** 테스트 프로젝트. [단위 테스트](unit-testing.md) 참조 |
 | 휴대폰 또는 크로스 플랫폼 앱 | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+6.0.1부터는 macOS와 Linux에서 Microsoft의 WPF 및 Windows Forms 템플릿이 목록의 맨 뒤에 놓이고 **Windows 전용**으로 표시되며, 어디서나 실행되는 OpenAvalon 템플릿의 이름을 알려 줍니다. 그곳에서 이런 프로젝트를 만들면 OpenDevelop이 `EnableWindowsTargeting`을 추가할지 묻습니다. Windows 밖에서 프로젝트를 빌드하려면 이것이 필요합니다. **취소**를 누르면 창으로 돌아갑니다.
+
 WPF와 Windows Forms의 디자이너는 [시각적 디자이너](designers.md)에 설명되어 있습니다.

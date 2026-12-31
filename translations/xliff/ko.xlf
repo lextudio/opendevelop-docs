@@ -2945,10 +2945,10 @@
         <target>| 중단점과 변수와 함께 파일 디버그 | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-e8b162d0180c" name="run/a0f085d6dde9" its:tool="Claude Sonnet 5.6" lx:written="3ac9d18549f2">
+    <unit id="u-e8b162d0180c" name="run/a0f085d6dde9" its:tool="Claude Sonnet 5.6" lx:written="5636751f9a1f">
       <segment state="translated">
-        <source>| Run it in the **Terminal** pad | Ctrl+F5 |</source>
-        <target>| **터미널** 패널에서 실행 | Ctrl+F5 |</target>
+        <source>| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS) |</source>
+        <target>| **터미널** 패널에서 실행 | Ctrl+F5(macOS에서는 Alt+F5) |</target>
       </segment>
     </unit>
     <unit id="u-38b48cdffc00" name="run/3fd6245a0dd5" its:tool="Claude Sonnet 5.6" lx:written="29c160618448">
@@ -5791,10 +5791,16 @@
         <target>**빌드 &gt; 솔루션 빌드**는 **빌드** 메뉴를 열고 **솔루션 빌드**를 선택하라는 뜻입니다. **도구 &gt; 옵션**은 옵션 창을 엽니다. 그 뒤에 나오는 이름은 그 창의 범주와 페이지입니다.</target>
       </segment>
     </unit>
-    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude" lx:written="1046cd3c271d">
+    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Sonnet 5.6" lx:written="228c8cf7627a">
       <segment state="translated">
-        <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
-        <target>바로 가기 키는 Windows와 Linux 기준으로 적습니다. macOS에서는 Ctrl 대신 Command를 쓸 수 있으므로 Ctrl+S는 Command+S이기도 합니다. macOS는 일부 바로 가기 키를 자체적으로 사용합니다. 모든 바로 가기 키는 **도구 &gt; 옵션 &gt; 일반 &gt; 키보드**에서 바꿀 수 있습니다.</target>
+        <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself, so a few commands have another key there: **Run without debugger** is Alt+F5. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
+        <target>바로 가기 키는 Windows와 Linux 기준으로 적습니다. macOS에서는 Ctrl 대신 Command를 쓸 수 있으므로 Ctrl+S는 Command+S이기도 합니다. macOS는 일부 바로 가기 키를 자체적으로 사용하므로 몇몇 명령은 거기서 다른 키를 씁니다. **디버거 없이 실행**은 Alt+F5입니다. 모든 바로 가기 키는 **도구 &gt; 옵션 &gt; 일반 &gt; 키보드**에서 바꿀 수 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-fffd29604e25" name="conventions/262a0123fa5f" its:tool="Claude Sonnet 5.6" lx:written="5ff7f223858e">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, the keys are those of Visual Studio, unless you choose another [key scheme](<mrk id="m2" translate="no">shortcuts.md</mrk>).</source>
+        <target><mrk id="m1" translate="no">6.0.1</mrk>부터는 다른 [키 구성표](<mrk id="m2" translate="no">shortcuts.md</mrk>)를 선택하지 않는 한 키는 Visual Studio와 같습니다.</target>
       </segment>
     </unit>
   </file>
@@ -7327,10 +7333,10 @@
         <target>책갈피 설정</target>
       </segment>
     </unit>
-    <unit id="u-59f5fe6993e0" name="set-a-bookmark/0933f1602b1d" its:tool="Claude Sonnet 5.6" lx:written="81aadef4d56d">
+    <unit id="u-59f5fe6993e0" name="set-a-bookmark/0933f1602b1d" its:tool="Claude Sonnet 5.6" lx:written="4fb809674e19">
       <segment state="translated">
-        <source>Put the caret on a line and press Ctrl+M, or choose **Search &gt; Toggle Bookmark**. A bookmark icon appears in the margin left of the line number. Press Ctrl+M again on the same line to remove it.</source>
-        <target>캐럿을 줄에 두고 Ctrl+M을 누르거나 **검색 &gt; 책갈피 표시/지우기**를 선택합니다. 줄 번호 왼쪽 여백에 책갈피 아이콘이 나타납니다. 같은 줄에서 Ctrl+M을 다시 누르면 제거됩니다.</target>
+        <source>Put the caret on a line and press Ctrl+K, Ctrl+K, or choose **Search &gt; Toggle Bookmark**. A bookmark icon appears in the margin left of the line number. Press the two keys again on the same line to remove it.</source>
+        <target>캐럿을 줄에 두고 Ctrl+K, Ctrl+K를 누르거나 **검색 &gt; 책갈피 표시/지우기**를 선택합니다. 줄 번호 왼쪽 여백에 책갈피 아이콘이 나타납니다. 같은 줄에서 두 키를 다시 누르면 제거됩니다.</target>
       </segment>
     </unit>
     <unit id="u-8d0a4e02231e" name="set-a-bookmark/464ea25622d1" its:tool="Claude Sonnet 5.6" lx:written="4ea26f5fe35c">
@@ -7339,10 +7345,10 @@
         <target>![<mrk id="m1" translate="no">Tip.cs</mrk>의 책갈피 두 개와 책갈피 패널](<mrk id="m2" translate="no">images/bookmarks.png</mrk>)</target>
       </segment>
     </unit>
-    <unit id="u-bfb3bcd9f9c6" name="set-a-bookmark/f32152688225" its:tool="Claude Sonnet 5.6" lx:written="a67b712c9210">
+    <unit id="u-bfb3bcd9f9c6" name="set-a-bookmark/f32152688225" its:tool="Claude Sonnet 5.6" lx:written="f9f7a1cb0c58">
       <segment state="translated">
-        <source>In the test, bookmarks were set on lines 10 and 21 of `<mrk id="m1" translate="no">Tip.cs</mrk>` with Ctrl+M. The icon showed on line 10 and the **Bookmarks** pad listed `<mrk id="m2" translate="no">Tip.cs</mrk> <mrk id="m3" translate="no">@line</mrk> 10` and `<mrk id="m4" translate="no">Tip.cs</mrk> <mrk id="m5" translate="no">@line</mrk> 21`.</source>
-        <target>시험에서는 `<mrk id="m1" translate="no">Tip.cs</mrk>`의 10번째와 21번째 줄에 Ctrl+M으로 책갈피를 설정했습니다. 10번째 줄에 아이콘이 표시되었고 **책갈피** 패널에는 `<mrk id="m2" translate="no">Tip.cs</mrk> <mrk id="m3" translate="no">@line</mrk> 10`과 `<mrk id="m4" translate="no">Tip.cs</mrk> <mrk id="m5" translate="no">@line</mrk> 21`이 나열되었습니다.</target>
+        <source>In the test, bookmarks were set on lines 10 and 21 of `<mrk id="m1" translate="no">Tip.cs</mrk>` with Ctrl+M, the key of <mrk id="m2" translate="no">6.0.0</mrk>. The icon showed on line 10 and the **Bookmarks** pad listed `<mrk id="m3" translate="no">Tip.cs</mrk> <mrk id="m4" translate="no">@line</mrk> 10` and `<mrk id="m5" translate="no">Tip.cs</mrk> <mrk id="m6" translate="no">@line</mrk> 21`.</source>
+        <target>시험에서는 `<mrk id="m1" translate="no">Tip.cs</mrk>`의 10번째와 21번째 줄에 <mrk id="m2" translate="no">6.0.0</mrk>의 키인 Ctrl+M으로 책갈피를 설정했습니다. 10번째 줄에 아이콘이 표시되었고 **책갈피** 패널에는 `<mrk id="m3" translate="no">Tip.cs</mrk> <mrk id="m4" translate="no">@line</mrk> 10`과 `<mrk id="m5" translate="no">Tip.cs</mrk> <mrk id="m6" translate="no">@line</mrk> 21`이 나열되었습니다.</target>
       </segment>
     </unit>
     <unit id="u-469489634282" name="#the-bookmarks-pad" its:tool="Claude Sonnet 5.6" lx:written="a13be791b1e7">
@@ -7363,10 +7369,10 @@
         <target>| 단추 | 하는 일 |</target>
       </segment>
     </unit>
-    <unit id="u-3570f082337e" name="the-bookmarks-pad/59985c68c424" its:tool="Claude Sonnet 5.6" lx:written="828b5c737f8b">
+    <unit id="u-3570f082337e" name="the-bookmarks-pad/59985c68c424" its:tool="Claude Sonnet 5.6" lx:written="b1f34088b572">
       <segment state="translated">
-        <source>| Set/unset bookmark at current line | The same as Ctrl+M. |</source>
-        <target>| 현재 줄에 책갈피를 표시하거나 표시하지 않습니다 | Ctrl+M과 같습니다. |</target>
+        <source>| Set/unset bookmark at current line | The same as Ctrl+K, Ctrl+K. |</source>
+        <target>| 현재 줄에 책갈피를 표시하거나 표시하지 않습니다 | Ctrl+K, Ctrl+K와 같습니다. |</target>
       </segment>
     </unit>
     <unit id="u-a2108a579f10" name="the-bookmarks-pad/d74c187b6609" its:tool="Claude Sonnet 5.6" lx:written="112b8c80a955">
@@ -7390,13 +7396,13 @@
     <unit id="u-5078292578f6" name="the-bookmarks-pad/44a54b7bfa75" its:tool="Claude Sonnet 5.6" lx:written="83d1b3b23cd9">
       <segment state="translated">
         <source>| Delete all bookmarks in all buffers | Removes every bookmark, in all open files. |</source>
-        <target>| Delete all bookmarks in all buffers | 열려 있는 모든 파일의 모든 책갈피를 제거합니다. |</target>
+        <target>| 모든 버퍼에서 모든 책갈피 지우기 | 열려 있는 모든 파일의 모든 책갈피를 제거합니다. |</target>
       </segment>
     </unit>
-    <unit id="u-be5bccc5bb17" name="the-bookmarks-pad/befc5530ed77" its:tool="Claude Sonnet 5.6" lx:written="734b3a79e9a2">
+    <unit id="u-be5bccc5bb17" name="the-bookmarks-pad/befc5530ed77" its:tool="Claude Sonnet 5.6" lx:written="e81740bfe932">
       <segment state="translated">
-        <source>With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to line 21, and **Goto previous bookmark** moved it back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other. **Delete all bookmarks in all buffers** emptied the list. Ctrl+M on a line that already has a bookmark removed it.</source>
-        <target>캐럿을 1번째 줄에 두고 **다음 책갈피로 가기**를 누르면 10번째 줄로, 다시 21번째 줄로 이동했고, **이전 책갈피로 가기**는 10번째 줄로 되돌렸습니다. 상태 표시줄에 줄이 표시되었습니다. **책갈피 지우기**는 선택한 책갈피를 제거하고 나머지는 남겼습니다. **Delete all bookmarks in all buffers**는 목록을 비웠습니다. 이미 책갈피가 있는 줄에서 Ctrl+M을 누르면 제거되었습니다.</target>
+        <source>With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to line 21, and **Goto previous bookmark** moved it back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other. **Delete all bookmarks in all buffers** emptied the list. The key on a line that already has a bookmark removed it.</source>
+        <target>캐럿을 1번째 줄에 두고 **다음 책갈피로 가기**를 누르면 10번째 줄로, 다시 21번째 줄로 이동했고, **이전 책갈피로 가기**는 10번째 줄로 되돌렸습니다. 상태 표시줄에 줄이 표시되었습니다. **책갈피 지우기**는 선택한 책갈피를 제거하고 나머지는 남겼습니다. **모든 버퍼에서 모든 책갈피 지우기**는 목록을 비웠습니다. 이미 책갈피가 있는 줄에서 이 키를 누르면 제거되었습니다.</target>
       </segment>
     </unit>
     <unit id="u-b79a78995390" name="the-bookmarks-pad/f37b5fa1df6d" its:tool="Claude Sonnet 5.6" lx:written="511deae66f64">
@@ -7405,10 +7411,10 @@
         <target><mrk id="m1" translate="no">6.0</mrk>에서 파일 맨 위에 세 줄을 추가하자 여백의 아이콘이 줄과 함께 아래로 이동했습니다. **책갈피** 패널도 따라갔습니다. 12번째와 21번째 줄의 책갈피는 편집 후 `<mrk id="m2" translate="no">@line</mrk> 15`와 `<mrk id="m3" translate="no">@line</mrk> 24`로 나열되었습니다. <mrk id="m4" translate="no">5.9.8</mrk>에서는 패널이 옛 줄 번호를 유지했습니다. 시험에서 패널은 뒤의 줄을 먼저 나열했습니다. `<mrk id="m5" translate="no">@line</mrk> 12`보다 `<mrk id="m6" translate="no">@line</mrk> 21`이, `<mrk id="m7" translate="no">@line</mrk> 15`보다 `<mrk id="m8" translate="no">@line</mrk> 24`가 먼저였습니다. 이런 편집 후 패널의 항목을 두 번 클릭하는 것은 시험하지 않았습니다.</target>
       </segment>
     </unit>
-    <unit id="u-8fea8ff17997" name="the-bookmarks-pad/860ff01f90cf" its:tool="Claude Sonnet 5.6" lx:written="e5e175083c42">
+    <unit id="u-31287a534200" name="the-bookmarks-pad/3765a9436dad" its:tool="Claude Sonnet 5.6" lx:written="9350711b5659">
       <segment state="translated">
-        <source>The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All Bookmarks**. The menu shows Ctrl+comma and Ctrl+period for the previous and the next bookmark. In 6.0 I sent Ctrl+period twice and Ctrl+comma once as keystrokes from a test tool, with the caret on a line that had a bookmark and another bookmark below it. The caret did not move to the other bookmark; the characters `.` and `,` were typed into the file. I cannot say whether the keys work on a real keyboard, because the test tool may not send them the way a keyboard does.</source>
-        <target>**검색** 메뉴에도 같은 명령이 있습니다. **책갈피 표시/지우기**, **이전 책갈피**, **다음 책갈피**, **모든 책갈피 지우기**입니다. 메뉴에는 이전 책갈피와 다음 책갈피에 Ctrl+쉼표와 Ctrl+마침표가 표시됩니다. 6.0에서 캐럿을 책갈피가 있는 줄에 두고 아래에 다른 책갈피를 둔 상태로, 테스트 도구에서 Ctrl+마침표를 두 번, Ctrl+쉼표를 한 번 키 입력으로 보냈습니다. 캐럿은 다른 책갈피로 이동하지 않았고 `.`와 `,` 문자가 파일에 입력되었습니다. 테스트 도구가 키보드처럼 키를 보내지 않을 수 있으므로, 실제 키보드에서 이 키가 작동하는지는 말할 수 없습니다.</target>
+        <source>The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All Bookmarks**. With the default key scheme of <mrk id="m1" translate="no">6.0.1</mrk>, the previous bookmark is Ctrl+K, Ctrl+P and the next one Ctrl+K, Ctrl+N. I have not tried these two keys.</source>
+        <target>**검색** 메뉴에도 같은 명령이 있습니다. **책갈피 표시/지우기**, **이전 책갈피**, **다음 책갈피**, **모든 책갈피 지우기**입니다. <mrk id="m1" translate="no">6.0.1</mrk>의 기본 키 구성표에서 이전 책갈피는 Ctrl+K, Ctrl+P이고 다음 책갈피는 Ctrl+K, Ctrl+N입니다. 이 두 키는 시험하지 않았습니다.</target>
       </segment>
     </unit>
   </file>
@@ -7431,10 +7437,10 @@
         <target>| 하려는 일 | 명령 | 바로 가기 키 |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="c4dcfe004541">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="ee76caf20653">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | F8 |</source>
-        <target>| 변경된 것 컴파일 | **빌드 &gt; 솔루션 빌드** | F8 |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
+        <target>| 변경된 것 컴파일 | **빌드 &gt; 솔루션 빌드** | Ctrl+Shift+B |</target>
       </segment>
     </unit>
     <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="03c4c0789f2c">
@@ -7461,10 +7467,10 @@
         <target>**빌드 무르기**는 `dotnet build`와 그것이 시작한 모든 것을 종료합니다. 이 페이지를 위해 이 명령은 시험하지 않았습니다.</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="097086a79842">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="c7cdde7a9ece">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: F9 builds it and Alt+F9 rebuilds it.</source>
-        <target>프로젝트를 선택하면 **빌드** 메뉴에 그 프로젝트만을 위한 명령도 있습니다. F9는 빌드하고 Alt+F9는 다시 빌드합니다.</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
+        <target>프로젝트를 선택하면 **빌드** 메뉴에 그 프로젝트만을 위한 명령도 있습니다. Ctrl+B는 빌드하고 Alt+F9는 다시 빌드합니다.</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="266b19167f40">
@@ -8425,10 +8431,10 @@
         <target>한 줄에서 멈추기</target>
       </segment>
     </unit>
-    <unit id="u-019d511148eb" name="stop-at-a-line/6747fb6ead65" its:tool="Claude" lx:written="6094796ddf9b">
+    <unit id="u-019d511148eb" name="stop-at-a-line/6747fb6ead65" its:tool="Claude Sonnet 5.6" lx:written="62f0ed595949">
       <segment state="translated">
-        <source>Click in the margin at the left of `total += i;`, or put the caret on the line and press F7. A red mark shows the breakpoint.</source>
-        <target>`total += i;` 왼쪽의 여백을 클릭하거나, 캐럿을 그 줄에 두고 F7을 누릅니다. 빨간 표시가 중단점을 나타냅니다.</target>
+        <source>Click in the margin at the left of `total += i;`, or put the caret on the line and press F9. A red mark shows the breakpoint.</source>
+        <target>`total += i;` 왼쪽의 여백을 클릭하거나, 캐럿을 그 줄에 두고 F9를 누릅니다. 빨간 표시가 중단점을 나타냅니다.</target>
       </segment>
     </unit>
     <unit id="u-4b963cf3ed8f" name="stop-at-a-line/884ce9fcaa71" its:tool="Claude" lx:written="62e8d59c165a">
@@ -8475,16 +8481,16 @@
         <target>| 디버거에서 시작 | **디버그 &gt; 실행** | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude" lx:written="72040ae63009">
+    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Sonnet 5.6" lx:written="9fbf87e53812">
       <segment state="translated">
-        <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
-        <target>| 디버거 없이 시작 | **디버그 &gt; 디버거 없이 실행** | Ctrl+F5 |</target>
+        <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 (Alt+F5 on macOS) |</source>
+        <target>| 디버거 없이 시작 | **디버그 &gt; 디버거 없이 실행** | Ctrl+F5(macOS에서는 Alt+F5) |</target>
       </segment>
     </unit>
-    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude" lx:written="06adcf9b045c">
+    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Sonnet 5.6" lx:written="8d3f7e48ee86">
       <segment state="translated">
-        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
-        <target>| 중단점 설정 또는 제거 | **디버그 &gt; 중단점 설정/해제** | F7 |</target>
+        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F9 |</source>
+        <target>| 중단점 설정 또는 제거 | **디버그 &gt; 중단점 설정/해제** | F9 |</target>
       </segment>
     </unit>
     <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude" lx:written="4e374efbd342">
@@ -8991,6 +8997,12 @@
         <target>**라이브 시각적 트리**와 **라이브 속성 탐색기**는 실행 중인 WPF 프로그램의 요소와 그 속성을 표시합니다. Hot Reload로 프로그램을 시작하세요. **요소 선택**을 사용하면 프로그램에서 요소를 클릭하여 트리에서 찾을 수 있고, 거기서 로컬 값을 바꿀 수 있습니다. 프로그램이 일시 중지된 동안에는 새로운 것을 표시하지 않습니다. 이 둘은 시도하지 않았습니다.</target>
       </segment>
     </unit>
+    <unit id="u-c0915acbf4e3" name="more-debugger-windows/056993ccfc87" its:tool="Claude Sonnet 5.6" lx:written="82727ff3c0d3">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, when you point at the Hot Reload badge in the title bar of the running program, it shows two buttons for them. **Live Visual Tree** brings the IDE to the front with that window, and **Select Element** starts or ends picking an element.</source>
+        <target><mrk id="m1" translate="no">6.0.1</mrk>부터는 실행 중인 프로그램의 제목 표시줄에 있는 Hot Reload 배지를 가리키면 이를 위한 단추 두 개가 표시됩니다. **라이브 시각적 트리**는 IDE를 해당 창과 함께 앞으로 가져오고, **요소 선택**은 요소 고르기를 시작하거나 끝냅니다.</target>
+      </segment>
+    </unit>
     <unit id="u-09c7df64148d" name="more-debugger-windows/c848661b03a9" its:tool="Claude" lx:written="954bce07618f">
       <segment state="translated">
         <source>The **Registers** window also has the vector and floating point control registers: `V0` to `V31` on ARM64, and `XMM0` to `XMM15` on x64. A 32-bit x86 program has none. They show only while the top frame of the call stack is selected. The tooltip of a vector register reads it as doubles, floats and integers. I saw `V0` to `V31` on macOS with Apple silicon; x64 was not tried.</source>
@@ -9003,10 +9015,10 @@
         <target>**터미널의 콘솔 프로그램.** 디버그하는 콘솔 프로그램은 **터미널** 패널에서 실행되며, 거기서 입력할 수 있습니다. 이 패널은 디버그하는 동안과 프로그램이 끝난 뒤에도 앞에 남아 있습니다. 대신 **디버그** 출력에서 출력을 보려면 **도구 &gt; 옵션 &gt; 디버깅**에서 **입력을 받는 터미널 창에서 콘솔 프로그램 실행**을 끕니다. 프로그램을 시작할 수 없었으면 대신 **디버그** 출력이 이유와 함께 앞으로 나옵니다. 시작할 수 없는 프로그램은 시도하지 않았습니다.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="345b97977de5">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="5bbaaa80f62d">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
-        <target>macOS와 Linux에서는 디버깅 없이 시작한(Ctrl+F5) 콘솔 프로그램도 같은 옵션에 따라 **터미널** 패널에서 실행됩니다. Windows에서는 별도의 콘솔 창이 열립니다. 이렇게 시작한 프로그램에는 **프로세스 종료** (Shift+F5)를 사용할 수 없습니다. 해당 탭에서 Ctrl+C를 누르거나 탭을 닫습니다.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5, on macOS Alt+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>macOS와 Linux에서는 디버깅 없이 시작한(Ctrl+F5, macOS에서는 Alt+F5) 콘솔 프로그램도 같은 옵션에 따라 **터미널** 패널에서 실행됩니다. Windows에서는 별도의 콘솔 창이 열립니다. 이렇게 시작한 프로그램에는 **프로세스 종료** (Shift+F5)를 사용할 수 없습니다. 해당 탭에서 Ctrl+C를 누르거나 탭을 닫습니다.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude" lx:written="340881a392a0">
@@ -10355,10 +10367,10 @@
         <target>| 줄, 형식 또는 파일 | **검색 &gt; 줄로 이동** | Ctrl+G |</target>
       </segment>
     </unit>
-    <unit id="u-63ef7ee69d01" name="moving-around/950c2eae744a" its:tool="Claude Sonnet 5.6" lx:written="cc285b24daf8">
+    <unit id="u-63ef7ee69d01" name="moving-around/950c2eae744a" its:tool="Claude Sonnet 5.6" lx:written="0cd19a36fec2">
       <segment state="translated">
-        <source>| The definition of a symbol | **Search &gt; Goto Definition** | Ctrl+Enter, or Ctrl+click |</source>
-        <target>| 기호의 정의 | **검색 &gt; 정의로 가기** | Ctrl+Enter 또는 Ctrl+클릭 |</target>
+        <source>| The definition of a symbol | **Search &gt; Goto Definition** | F12, or Ctrl+click |</source>
+        <target>| 기호의 정의 | **검색 &gt; 정의로 가기** | F12 또는 Ctrl+클릭 |</target>
       </segment>
     </unit>
     <unit id="u-44bb8a4703d8" name="moving-around/92c44b440680" its:tool="Claude Sonnet 5.6" lx:written="24797c3807fd">
@@ -10373,10 +10385,10 @@
         <target>| 변수나 멤버의 형식 | **검색 &gt; 형식 정의로 이동** | |</target>
       </segment>
     </unit>
-    <unit id="u-ae4c43050c8f" name="moving-around/e4456a75912a" its:tool="Claude Sonnet 5.6" lx:written="0908081ae74d">
+    <unit id="u-ae4c43050c8f" name="moving-around/e4456a75912a" its:tool="Claude Sonnet 5.6" lx:written="b153266872f4">
       <segment state="translated">
-        <source>| All uses of a symbol | **Search &gt; Find References** | F12 |</source>
-        <target>| 기호의 모든 사용 위치 | **검색 &gt; 참조 찾기** | F12 |</target>
+        <source>| All uses of a symbol | **Search &gt; Find References** | Shift+F12 |</source>
+        <target>| 기호의 모든 사용 위치 | **검색 &gt; 참조 찾기** | Shift+F12 |</target>
       </segment>
     </unit>
     <unit id="u-868f4e2bc071" name="moving-around/e9e618d8cd49" its:tool="Claude Sonnet 5.6" lx:written="efdf3f2f554e">
@@ -10397,16 +10409,16 @@
         <target>| 파생 형식과 재정의 | **검색 &gt; 파생 기호 찾기** | F6 |</target>
       </segment>
     </unit>
-    <unit id="u-5fce9d143710" name="moving-around/150a4e268d52" its:tool="Claude Sonnet 5.6" lx:written="8de357bf1b47">
+    <unit id="u-5fce9d143710" name="moving-around/150a4e268d52" its:tool="Claude Sonnet 5.6" lx:written="7aa6a331d721">
       <segment state="translated">
-        <source>| Base types and members | **Search &gt; Find base symbols** | Shift+F6 |</source>
-        <target>| 기본 형식과 멤버 | **검색 &gt; 기본 기호 찾기** | Shift+F6 |</target>
+        <source>| Base types and members | **Search &gt; Find base symbols** | Alt+Home |</source>
+        <target>| 기본 형식과 멤버 | **검색 &gt; 기본 기호 찾기** | Alt+Home |</target>
       </segment>
     </unit>
-    <unit id="u-6253c9168d0d" name="moving-around/d20dd2bd300d" its:tool="Claude Sonnet 5.6" lx:written="0696fec6d57b">
+    <unit id="u-6253c9168d0d" name="moving-around/d20dd2bd300d" its:tool="Claude Sonnet 5.6" lx:written="740ad39bd803">
       <segment state="translated">
-        <source>| The matching brace | **Search &gt; Goto Matching Brace** | Ctrl+B |</source>
-        <target>| 짝을 이루는 괄호 | **검색 &gt; 짝을 이루는 괄호로 가기** | Ctrl+B |</target>
+        <source>| The matching brace | **Search &gt; Goto Matching Brace** | Ctrl+] |</source>
+        <target>| 짝을 이루는 괄호 | **검색 &gt; 짝을 이루는 괄호로 가기** | Ctrl+] |</target>
       </segment>
     </unit>
     <unit id="u-769b952593f1" name="moving-around/f606edb82a9d" its:tool="Claude Sonnet 5.6" lx:written="087e07451b56">
@@ -10439,16 +10451,10 @@
         <target>C#과 Visual Basic에서는 각 형식과 멤버 위의 줄에 "3 references"처럼 사용 횟수가 표시됩니다. 이것이 OpenLens입니다. 클릭하면 위치 목록이 나옵니다. 횟수는 Visual Studio처럼 "99+ references"에서 끝납니다. 목록에는 여전히 모두 있지만, 큰 솔루션에서는 열리는 데 1분 이상 걸릴 수 있습니다. 상태 표시줄에 검색 중임이 표시됩니다.</target>
       </segment>
     </unit>
-    <unit id="u-2987d28dc038" name="moving-around/641fae92445e" its:tool="Claude Sonnet 5.6" lx:written="34d1241625bd">
+    <unit id="u-07e2440218b2" name="openlens/de0d274bf1ec" its:tool="Claude Sonnet 5.6" lx:written="9349583a2f91">
       <segment state="translated">
-        <source>The older key Ctrl+F6 of **Find base symbols** still works on Windows and Linux, but macOS keeps it for itself.</source>
-        <target>**기본 기호 찾기**의 이전 키 Ctrl+F6은 Windows와 Linux에서 여전히 작동하지만, macOS는 이 키를 자체적으로 사용합니다.</target>
-      </segment>
-    </unit>
-    <unit id="u-96323a4c5282" name="moving-around/0f4d81ef2a59" its:tool="Claude Sonnet 5.6" lx:written="7bea8a06ad97">
-      <segment state="translated">
-        <source>A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and the previous one. The **Bookmarks** pad lists them all.</source>
-        <target>책갈피는 다시 돌아오고 싶은 줄을 표시합니다. Ctrl+M으로 설정하거나 제거하고, Ctrl+.과 Ctrl+,로 다음과 이전 책갈피로 이동합니다. **책갈피** 패널에 모두 나열됩니다.</target>
+        <source>A bookmark marks a line that you want to come back to. Ctrl+K, Ctrl+K sets or removes one, and Ctrl+K, Ctrl+N and Ctrl+K, Ctrl+P go to the next and the previous one. The **Bookmarks** pad lists them all.</source>
+        <target>책갈피는 다시 돌아오고 싶은 줄을 표시합니다. Ctrl+K, Ctrl+K는 책갈피를 설정하거나 제거하고, Ctrl+K, Ctrl+N과 Ctrl+K, Ctrl+P는 다음 책갈피와 이전 책갈피로 이동합니다. **책갈피** 패널에 모두 나열됩니다.</target>
       </segment>
     </unit>
     <unit id="u-c7f526855267" name="#drag-and-drop" its:tool="Claude Sonnet 5.6" lx:written="aa4b4a5e2f68">
@@ -10511,10 +10517,10 @@
         <target>이름 바꾸기</target>
       </segment>
     </unit>
-    <unit id="u-6a0847174ed7" name="rename/e35a72a8fefd" its:tool="Claude Sonnet 5.6" lx:written="8a8033da274f">
+    <unit id="u-6a0847174ed7" name="rename/e35a72a8fefd" its:tool="Claude Sonnet 5.6" lx:written="d16f0b2ed5d3">
       <segment state="translated">
-        <source>Put the caret on a symbol and choose **Search &gt; Rename**, or press Ctrl+R. This changes the symbol everywhere in the solution, unlike find and replace, which only compares text.</source>
-        <target>캐럿을 기호에 두고 **검색 &gt; 이름 바꾸기**를 선택하거나 Ctrl+R을 누릅니다. 텍스트만 비교하는 찾기 및 바꾸기와 달리, 솔루션 전체에서 기호를 바꿉니다.</target>
+        <source>Put the caret on a symbol and choose **Search &gt; Rename**, or press Ctrl+R, Ctrl+R. This changes the symbol everywhere in the solution, unlike find and replace, which only compares text.</source>
+        <target>캐럿을 기호에 두고 **검색 &gt; 이름 바꾸기**를 선택하거나 Ctrl+R, Ctrl+R을 누릅니다. 텍스트만 비교하는 찾기 및 바꾸기와 달리, 솔루션 전체에서 기호를 바꿉니다.</target>
       </segment>
     </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="81c3207bf96e">
@@ -10529,10 +10535,10 @@
         <target>**편집 &gt; 형식** 메뉴는 코드를 들여쓰고, 다시 서식 지정하고, 주석 처리하고, 대소문자를 바꾸고, 줄을 정렬하고, 탭과 공백을 변환합니다. 편집기의 상황에 맞는 메뉴에도 코드를 주석 처리하고, 들여쓰고, 다시 서식 지정하는 명령이 있습니다.</target>
       </segment>
     </unit>
-    <unit id="u-ce99f5cf9ae2" name="formatting/950708d35448" its:tool="Claude Sonnet 5.6" lx:written="cd137b77c96f">
+    <unit id="u-ce99f5cf9ae2" name="formatting/950708d35448" its:tool="Claude Sonnet 5.6" lx:written="8af554d4c32a">
       <segment state="translated">
-        <source>**Reformat** (Ctrl+Shift+I) also works in project files and other XML files. It formats the selection, or the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `<mrk id="m1" translate="no">.xml</mrk>` file, on macOS with Apple silicon, but not a selection, a project file or the shortcut.</source>
-        <target>**서식 다시 지정**(Ctrl+Shift+I)은 프로젝트 파일과 다른 XML 파일에서도 작동합니다. 선택 영역을, 선택한 것이 없으면 파일 전체를 서식 지정합니다. 태그 사이의 공백만 바꿉니다. 올바른 형식이 아닌 XML 파일은 그대로 남으며 오류 패널이 이유를 알려 줍니다. 파일 전체의 경우는 Apple Silicon의 macOS에서 `<mrk id="m1" translate="no">.xml</mrk>` 파일의 상황에 맞는 메뉴로 시험했지만, 선택 영역, 프로젝트 파일, 바로 가기 키는 시험하지 않았습니다.</target>
+        <source>**Reformat** (Ctrl+K, Ctrl+D) also works in project files and other XML files. It formats the selection, or the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `<mrk id="m1" translate="no">.xml</mrk>` file, on macOS with Apple silicon, but not a selection, a project file or the shortcut.</source>
+        <target>**서식 다시 지정**(Ctrl+K, Ctrl+D)은 프로젝트 파일과 다른 XML 파일에서도 작동합니다. 선택 영역을, 선택한 것이 없으면 파일 전체를 서식 지정합니다. 태그 사이의 공백만 바꿉니다. 올바른 형식이 아닌 XML 파일은 그대로 남으며 오류 패널이 이유를 알려 줍니다. 파일 전체의 경우는 Apple Silicon의 macOS에서 `<mrk id="m1" translate="no">.xml</mrk>` 파일의 상황에 맞는 메뉴로 시험했지만, 선택 영역, 프로젝트 파일, 바로 가기 키는 시험하지 않았습니다.</target>
       </segment>
     </unit>
     <unit id="u-ba7eb5d6cde6" name="formatting/4c3722fed9b4" its:tool="Claude Sonnet 5.6" lx:written="3a3c60595498">
@@ -10625,10 +10631,10 @@
         <target>코드 접기</target>
       </segment>
     </unit>
-    <unit id="u-61e8c5a372d7" name="folding/3c6bbe2657f9" its:tool="Claude Sonnet 5.6" lx:written="6a91faa28165">
+    <unit id="u-61e8c5a372d7" name="folding/3c6bbe2657f9" its:tool="Claude Sonnet 5.6" lx:written="d8a6ef584b6a">
       <segment state="translated">
-        <source>Click the marker at the left of a block to collapse it. Ctrl+Shift+M does the same for the block at the caret, and Ctrl+Shift+L for all blocks. **Edit &gt; Folding &gt; Show definitions only** collapses the method bodies.</source>
-        <target>블록 왼쪽의 표시를 클릭하면 접힙니다. Ctrl+Shift+M은 캐럿 위치의 블록에, Ctrl+Shift+L은 모든 블록에 같은 작업을 합니다. **편집 &gt; 코드 접기 &gt; 정의만 보이기**는 메서드 본문을 접습니다.</target>
+        <source>Click the marker at the left of a block to collapse it. Ctrl+M, Ctrl+M does the same for the block at the caret, and Ctrl+M, Ctrl+L for all blocks. **Edit &gt; Folding &gt; Show definitions only** collapses the method bodies.</source>
+        <target>블록 왼쪽의 표시를 클릭하면 접힙니다. Ctrl+M, Ctrl+M은 캐럿 위치의 블록에, Ctrl+M, Ctrl+L은 모든 블록에 같은 작업을 합니다. **편집 &gt; 코드 접기 &gt; 정의만 보이기**는 메서드 본문을 접습니다.</target>
       </segment>
     </unit>
     <unit id="u-ec76b4fd0f5a" name="#code-templates" its:tool="Claude Sonnet 5.6" lx:written="c38adf3949cc">
@@ -11583,16 +11589,16 @@
         <target>빌드와 실행</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude" lx:written="5f7b74560af2">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="25dabaa8415a">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>**빌드 &gt; 솔루션 빌드**를 선택하거나 F8을 누릅니다. **출력** 패널에 빌드가 하는 일이 표시됩니다. 코드에서 잘못된 곳이 발견되면 **오류 목록** 패널에 나열됩니다. 항목을 두 번 클릭하면 그 위치로 이동합니다.</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>**빌드 &gt; 솔루션 빌드**를 선택하거나 Ctrl+Shift+B를 누릅니다. **출력** 패널에 빌드가 하는 일이 표시됩니다. 코드에서 잘못된 곳이 발견되면 **오류 목록** 패널에 나열됩니다. 항목을 두 번 클릭하면 그 위치로 이동합니다.</target>
       </segment>
     </unit>
-    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude" lx:written="a4f69c2d11e0">
+    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="bc3086ece555">
       <segment state="translated">
-        <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5. The program starts.</source>
-        <target>**디버그 &gt; 디버거 없이 실행**을 선택하거나 Ctrl+F5를 누릅니다. 프로그램이 시작됩니다.</target>
+        <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5 (Alt+F5 on macOS). The program starts.</source>
+        <target>**디버그 &gt; 디버거 없이 실행**을 선택하거나 Ctrl+F5(macOS에서는 Alt+F5)를 누릅니다. 프로그램이 시작됩니다.</target>
       </segment>
     </unit>
     <unit id="u-1e5163a8914e" name="build-and-run/8a26ad2cc7d9" its:tool="Claude" lx:written="802d0a8ee818">
@@ -11945,10 +11951,10 @@
         <target>코드 서식 지정</target>
       </segment>
     </unit>
-    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Sonnet 5.6" lx:written="58e2f64b167d">
+    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Sonnet 5.6" lx:written="6938053237ff">
       <segment state="translated">
-        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+Shift+I) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
-        <target>**편집 &gt; 형식 &gt; 서식 다시 지정**(Ctrl+Shift+I)에는 F#의 서식 도구인 [Fantomas](https://fsprojects.github.io/fantomas/)가 필요합니다. 없으면 아무것도 바뀌지 않으며, 설치를 제안하는 메시지가 표시됩니다. 솔루션 폴더에서 직접 솔루션용으로 설치할 수도 있습니다.</target>
+        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+K, Ctrl+D) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
+        <target>**편집 &gt; 형식 &gt; 서식 다시 지정**(Ctrl+K, Ctrl+D)에는 F#의 서식 도구인 [Fantomas](https://fsprojects.github.io/fantomas/)가 필요합니다. 없으면 아무것도 바뀌지 않으며, 설치를 제안하는 메시지가 표시됩니다. 솔루션 폴더에서 직접 솔루션용으로 설치할 수도 있습니다.</target>
       </segment>
     </unit>
     <unit id="u-d59ef8ba8307" name="format-code/9a91ef185951" its:tool="Claude Sonnet 5.6" lx:written="4ff9f9e0735b">
@@ -12325,6 +12331,12 @@
         <target>**보기 &gt; Git 변경 내용**을 엽니다. 패널은 오른쪽에 있습니다.</target>
       </segment>
     </unit>
+    <unit id="u-b89dd178694d" name="stage-and-commit/66ef1e4a953c" its:tool="Claude Sonnet 5.6" lx:written="9cf36dfb16fc">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, if the solution or the open folder is not in a Git repository, choose **Create Git Repository** in the pad. It makes the repository in that folder, adds a `<mrk id="m2" translate="no">.gitignore</mrk>` for <mrk id="m3" translate="no">.NET</mrk> if there is none, and commits nothing. The first branch is named as your Git setting `<mrk id="m4" translate="no">init.defaultBranch</mrk>` says. The workspace must be [trusted](first-<mrk id="m5" translate="no">project.md</mrk>#open-a-project-you-already-have).</source>
+        <target><mrk id="m1" translate="no">6.0.1</mrk>부터는 솔루션이나 열린 폴더가 Git 저장소에 있지 않으면 패널에서 **Git 저장소 만들기**를 선택합니다. 그 폴더에 저장소를 만들고, `<mrk id="m2" translate="no">.gitignore</mrk>`가 없으면 <mrk id="m3" translate="no">.NET</mrk>용 파일을 추가하며, 아무것도 커밋하지 않습니다. 첫 번째 분기의 이름은 Git 설정 `<mrk id="m4" translate="no">init.defaultBranch</mrk>`를 따릅니다. 작업 영역은 [신뢰되어야](first-<mrk id="m5" translate="no">project.md</mrk>#open-a-project-you-already-have) 합니다.</target>
+      </segment>
+    </unit>
     <unit id="u-7b16cfd44a72" name="stage-and-commit/1cb6bbabf942" its:tool="Claude Sonnet 5.6" lx:written="21d8db9ebfbc">
       <segment state="translated">
         <source>Point at a file in **Not staged** and choose **Stage**, or **Stage All** above the list.</source>
@@ -12359,6 +12371,12 @@
       <segment state="translated">
         <source>The buttons at the top fetch, pull, push and stash. A number on **Pull** or **Push** says how many commits wait.</source>
         <target>위의 단추로 가져오기(fetch), 풀, 푸시, 스태시를 합니다. **풀** 또는 **푸시**의 숫자는 대기 중인 커밋 수입니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-ad32bd8b7bb2" name="stage-and-commit/77f4083f641e" its:tool="Claude Sonnet 5.6" lx:written="562161d30c19">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, after a commit the pad shows its hash and subject. In a repository without a remote, **Fetch**, **Pull** and **Push** are gray.</source>
+        <target><mrk id="m1" translate="no">6.0.1</mrk>부터는 커밋한 뒤 패널에 해당 커밋의 해시와 제목이 표시됩니다. 원격이 없는 저장소에서는 **Fetch**, **풀**, **푸시**가 회색으로 표시됩니다.</target>
       </segment>
     </unit>
     <unit id="u-9e4eaa65ec87" name="stage-and-commit/9007c4454ee7" its:tool="Claude Sonnet 5.6" lx:written="b570667d9866">
@@ -14393,10 +14411,10 @@
         <target>| 페이지 | 설정하는 것 |</target>
       </segment>
     </unit>
-    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="0180d692207c">
+    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="eeb7540aa8e1">
       <segment state="translated">
-        <source>| **UI Language** | The language of the menus and windows. |</source>
-        <target>| **사용자 인터페이스 언어** | 메뉴와 창의 언어. |</target>
+        <source>| **UI Language** | The language of the menus and windows. From <mrk id="m1" translate="no">6.0.1</mrk>, each language has its own name in the list. |</source>
+        <target>| **사용자 인터페이스 언어** | 메뉴와 창의 언어. <mrk id="m1" translate="no">6.0.1</mrk>부터는 목록의 각 언어가 자기 언어로 된 이름을 가집니다. |</target>
       </segment>
     </unit>
     <unit id="u-8b088231bce9" name="general/d61849e33e0d" its:tool="Claude Sonnet 5.6" lx:written="737c5ae8cf9e">
@@ -14411,10 +14429,10 @@
         <target>| **IDE 테마** | 창의 밝은, 어두운, 파란 테마. [글꼴, 색, 테마](<mrk id="m1" translate="no">appearance.md</mrk>) 참조. |</target>
       </segment>
     </unit>
-    <unit id="u-ea383abe009d" name="general/4477c8b2383d" its:tool="Claude Sonnet 5.6" lx:written="b8f413a9aa28">
+    <unit id="u-ea383abe009d" name="general/4477c8b2383d" its:tool="Claude Sonnet 5.6" lx:written="04d4ff57a65d">
       <segment state="translated">
-        <source>| **Keyboard** | The shortcuts. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>). |</source>
-        <target>| **키보드** | 바로 가기 키. [바로 가기 키](<mrk id="m1" translate="no">shortcuts.md</mrk>) 참조. |</target>
+        <source>| **Keyboard** | The shortcuts, and from <mrk id="m1" translate="no">6.0.1</mrk> the key scheme. See [Keyboard shortcuts](<mrk id="m2" translate="no">shortcuts.md</mrk>). |</source>
+        <target>| **키보드** | 바로 가기 키와, <mrk id="m1" translate="no">6.0.1</mrk>부터는 키 구성표. [바로 가기 키](<mrk id="m2" translate="no">shortcuts.md</mrk>) 참조. |</target>
       </segment>
     </unit>
     <unit id="u-eb8e436399af" name="general/f180bf8837fe" its:tool="Claude Sonnet 5.6" lx:written="34dc9f4ba1bf">
@@ -14823,7 +14841,7 @@
         <target>`<mrk id="m1" translate="no">Tip.cs</mrk>`에 잘못된 줄을 넣었습니다.</target>
       </segment>
     </unit>
-    <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude Sonnet 5.6" lx:written="9f863153181f">
+    <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude Sonnet 5.6" lx:written="7a4606405007">
       <segment state="translated">
         <source>The editor underlines it in red as you type. After a build the pad showed in 6.0 "1 Error, 0 Warnings, 0 Messages" and one row: "Cannot implicitly convert type 'string' to 'int' (CS0029)" with its line and column. In 5.9.8 the same mistake was listed twice, because `dotnet build` prints every diagnostic again in its closing summary and the IDE read both lines; 6.0 lists it once. The first try used a project that targets Windows on macOS; there the build stopped early with a NETSDK1100 warning, and I added `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` to the project to reach the compiler.</source>
         <target>편집기는 입력할 때 빨간 밑줄을 긋습니다. 빌드 후 6.0에서는 패널에 "1 Error, 0 Warnings, 0 Messages"와 행 하나가 표시되었습니다. 줄과 열이 있는 "Cannot implicitly convert type 'string' to 'int' (CS0029)"입니다. 5.9.8에서는 `dotnet build`가 마지막 요약에서 모든 진단을 다시 출력하고 IDE가 두 줄을 모두 읽었기 때문에 같은 실수가 두 번 나열되었습니다. 6.0은 한 번만 나열합니다. 첫 번째 시도는 macOS에서 Windows를 대상으로 하는 프로젝트였습니다. 거기에서는 빌드가 NETSDK1100 경고로 일찍 멈춰서, 컴파일러까지 가도록 프로젝트에 `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;`을 추가했습니다.</target>
@@ -15131,10 +15149,10 @@
         <target>| 중단점을 사용하여 파일 디버그 | F5 또는 편집기의 오른쪽 클릭 메뉴에서 **파일 기반 앱 디버그** |</target>
       </segment>
     </unit>
-    <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude" lx:written="973ab1188784">
+    <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude Sonnet 5.6" lx:written="f9c47dc93679">
       <segment state="translated">
-        <source>| Run it in the **Terminal** pad | Ctrl+F5, or **Run File-Based App** in the right-click menu of the editor |</source>
-        <target>| **터미널** 패널에서 실행 | Ctrl+F5 또는 편집기의 오른쪽 클릭 메뉴에서 **파일 기반 앱 실행** |</target>
+        <source>| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS), or **Run File-Based App** in the right-click menu of the editor |</source>
+        <target>| **터미널** 패널에서 실행 | Ctrl+F5(macOS에서는 Alt+F5) 또는 편집기의 오른쪽 클릭 메뉴에서 **파일 기반 앱 실행** |</target>
       </segment>
     </unit>
     <unit id="u-30f6223392fc" name="file-based-apps/6518cf596c1f" its:tool="Claude" lx:written="da26fb63b24a">
@@ -15545,10 +15563,10 @@
         <target>프로젝트나 파일을 마우스 오른쪽 단추로 클릭하면 다음 명령이 있습니다.</target>
       </segment>
     </unit>
-    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude" lx:written="431204a5e7eb">
+    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Sonnet 5.6" lx:written="d31b152caf38">
       <segment state="translated">
-        <source>**Open Folder in Explorer** shows the folder in your file manager.</source>
-        <target>**탐색기에서 폴더 열기**는 파일 관리자에 폴더를 표시합니다.</target>
+        <source>**Open Folder in Explorer** shows the folder in your file manager. From <mrk id="m1" translate="no">6.0.1</mrk>, on macOS it is called **Open Folder in Finder**, and on Linux **Open Folder in File Manager**.</source>
+        <target>**탐색기에서 폴더 열기**는 파일 관리자에 폴더를 표시합니다. <mrk id="m1" translate="no">6.0.1</mrk>부터는 macOS에서는 **Finder에서 폴더 열기**, Linux에서는 **파일 관리자에서 폴더 열기**라고 합니다.</target>
       </segment>
     </unit>
     <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude" lx:written="82a8f38ec025">
@@ -17031,6 +17049,12 @@
       <segment state="translated">
         <source>| A phone or cross-platform app | **<mrk id="m1" translate="no">.NET</mrk> MAUI**, **Avalonia**, **Uno Platform** |</source>
         <target>| 휴대폰 또는 크로스 플랫폼 앱 | **<mrk id="m1" translate="no">.NET</mrk> MAUI**, **Avalonia**, **Uno Platform** |</target>
+      </segment>
+    </unit>
+    <unit id="u-f72393678aea" name="which-template-for-which-job/cf8a1b4688f4" its:tool="Claude Sonnet 5.6" lx:written="85e199cd7125">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, on macOS and Linux the templates of Microsoft's WPF and Windows Forms stand last in the list, are marked **Windows only**, and name the OpenAvalon template that runs everywhere. When you create such a project there, OpenDevelop asks whether to add `<mrk id="m2" translate="no">EnableWindowsTargeting</mrk>`, which the project needs to build outside Windows. **Cancel** goes back to the window.</source>
+        <target><mrk id="m1" translate="no">6.0.1</mrk>부터는 macOS와 Linux에서 Microsoft의 WPF 및 Windows Forms 템플릿이 목록의 맨 뒤에 놓이고 **Windows 전용**으로 표시되며, 어디서나 실행되는 OpenAvalon 템플릿의 이름을 알려 줍니다. 그곳에서 이런 프로젝트를 만들면 OpenDevelop이 `<mrk id="m2" translate="no">EnableWindowsTargeting</mrk>`을 추가할지 묻습니다. Windows 밖에서 프로젝트를 빌드하려면 이것이 필요합니다. **취소**를 누르면 창으로 돌아갑니다.</target>
       </segment>
     </unit>
     <unit id="u-8f67874470c7" name="which-template-for-which-job/c6e3e088f8d7" its:tool="Claude Sonnet 5.6" lx:written="461b0e6325dc">
@@ -20105,10 +20129,10 @@
         <target>패널을 창의 다른 쪽으로 끌거나 띄울 수 있습니다. 도킹 라이브러리가 이를 지원하며 OpenDevelop에서 끄는 것은 없지만 시험하지 않았습니다. 패널 하나만 재설정하는 명령은 없습니다.</target>
       </segment>
     </unit>
-    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="78b048ccf75f">
+    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="bf7028165bcc">
       <segment state="translated">
-        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are.</source>
-        <target>macOS와 Linux에서는 패널이나 문서를 끌어내어 떠 있는 창으로 만들고, 하나뿐인 탭으로 그 창을 옮긴 다음 다시 도킹할 수도 있으며, 다른 떠 있는 창에도 도킹할 수 있습니다. Wayland를 사용하는 Linux에서는 프로그램이 창의 위치를 정할 수 없습니다.</target>
+        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are. So a floating pad opens again at a place that the system chooses; its size, docking and auto-hide are kept.</source>
+        <target>macOS와 Linux에서는 패널이나 문서를 끌어내어 떠 있는 창으로 만들고, 하나뿐인 탭으로 그 창을 옮긴 다음 다시 도킹할 수도 있으며, 다른 떠 있는 창에도 도킹할 수 있습니다. Wayland를 사용하는 Linux에서는 프로그램이 창의 위치를 정할 수 없습니다. 그래서 떠 있는 패널은 시스템이 정한 위치에 다시 열리며, 크기, 도킹, 자동 숨김 상태는 유지됩니다.</target>
       </segment>
     </unit>
     <unit id="u-e56550827b3f" name="show-and-hide-a-pad/44c9b32d6a19" its:tool="Claude Sonnet 5.6" lx:written="1bbaad673ded">
@@ -20157,6 +20181,12 @@
       <segment state="translated">
         <source>| **Reset Window Layout** | Goes back to the standard arrangement. |</source>
         <target>| **창 레이아웃 재설정** | 표준 배치로 돌아갑니다. |</target>
+      </segment>
+    </unit>
+    <unit id="u-81fc95521eec" name="layouts/df2f1d8ddfbb" its:tool="Claude Sonnet 5.6" lx:written="f3a18644d824">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, to get your own arrangement back after **Documents only** or a saved layout, choose the ticked layout again. Changes that you made to the pads in between are lost.</source>
+        <target><mrk id="m1" translate="no">6.0.1</mrk>부터는 **문서만**이나 저장한 레이아웃을 사용한 뒤 자신의 배치를 되찾으려면 선택 표시가 있는 레이아웃을 다시 선택합니다. 그 사이에 패널에 적용한 변경 내용은 사라집니다.</target>
       </segment>
     </unit>
     <unit id="u-c83a177fd283" name="layouts/c6acc6e71f8e" its:tool="Claude Sonnet 5.6" lx:written="aaa353223f02">
