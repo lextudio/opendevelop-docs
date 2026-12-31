@@ -60,7 +60,7 @@ Nový ovládací prvek má velikost odpovídající jeho typu: tlačítko má v 
 - `FontFamily` uvádí nainstalovaná písma, každé napsané vlastními znaky. Položky `TextDecorations` ukazují své čáry.
 - `RowDefinitions` a `ColumnDefinitions` prvku `Grid` zobrazují velikosti jako text, například `40, *, Auto`, a můžete je tam psát. Tlačítko vedle otevře jeden řádek pro každý řádek nebo sloupec s jeho číslem, jednotkou a aktuální velikostí a s tlačítky pro vložení a odstranění. Když řádek nebo sloupec vložíte nebo odstraníte, ovládací prvky v ostatních zůstanou tam, kde byly. Jedno **Zpět** vrátí jednu změnu. Když je velikost svázána s daty nebo jsou všechny velikosti napsány v jednom atributu, například `RowDefinitions="40,*"`, můžete je měnit jen v XAML. Tyto dva případy jsem nezkoušel. Tento editor byl ověřen jen v macOS.
 
-**Nabídka Úpravy.** **Vyjmout**, **Kopírovat**, **Vložit**, **Odstranit**, **Zpět** a **Znovu** fungují i v návrhu, z nabídky i svými klávesami.
+**Nabídka Úpravy.** **Vyjmout**, **Kopírovat**, **Vložit**, **Odstranit**, **Zpět** a **Znovu** fungují i v návrhu, z nabídky i pomocí kláves. Od verze 6.0.1 fungují také hned po kliknutí na kartu **Návrh** a z panelu **Osnova**. Shift+kliknutí nebo Ctrl+kliknutí přidá prvek do výběru, nebo ho z něj odebere.
 
 ### Vlastní název obslužné rutiny události {#event-names}
 
@@ -225,6 +225,8 @@ Můžete upravovat vlastnosti, které `ToolTip` nebo `ErrorProvider` dává osta
 **Ručně změněný kód.** Návrhář může změnit nebo odstranit kód v `InitializeComponent`, který žádný návrhář nezapisuje, například `#if` nebo cyklus. Jeho stavový řádek jmenuje první takový řádek. Vlastní kód mějte v konstruktoru za voláním `InitializeComponent` nebo v jiné metodě.
 
 Tyto věci jsem vyzkoušel v testovací verzi 6.0.0 v macOS s formulářem C# prostřednictvím automatizace IDE: tlačítko v `Panel` a zaškrtávací políčko ve `FlowLayoutPanel`, zkopírovaný panel s tlačítkem v jiném kontejneru, obě dialogová okna a upozornění na `#if`. Přetahování myší, ostatní kontejnery, vkládání do jiného formuláře ani **(ApplicationSettings)** jsem nezkoušel.
+
+**Změny zvenčí.** Od verze 6.0.1 platí, že když formulář změní jiný program, návrh změnu hned zobrazí. Dokud je v kódu syntaktická chyba, zůstává zobrazený poslední obraz, ztlumený, a stavový řádek uvádí soubor a řádek. Návrh se vrátí, jakmile je kód v pořádku.
 
 ### Formuláře vytvořené pro .NET Framework {#net-framework-forms}
 

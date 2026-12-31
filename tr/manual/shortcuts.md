@@ -68,8 +68,11 @@ Bunlar menülerin Windows ve Linux için yazılmış kısayollarıdır. macOS'ta
 | Programı durdurma | **Hata Ayıkla > İşlemi Durdur** | Shift+F5 |
 | Üzerinden, içine, dışına adımlama | **Hata Ayıkla > Üzerinden Adımla**, **İçine Adımla**, **Dışına Adımla** | F10, F11, Shift+F11 |
 | Kesme noktası koyma veya kaldırma | **Hata Ayıkla > Kesme Noktasını Aç/Kapat** | F7 |
+| Hata ayıklarken imlecin bulunduğu satıra kadar çalıştırma (6.0.1'den başlayarak) | **İmlece Kadar Çalıştır** | Ctrl+F10 |
 | [C# veya F# Interactive](interactive.md)'e kod gönderme | **Düzen > C# Interactive'e Gönder**, **F# Interactive'e Gönder** | Alt+Enter |
 | İfade izleme | **Hata Ayıkla > İzleme ifadesi ekle** | Ctrl+F7 |
+
+6.0.1'den başlayarak Shift+F10 veya menü tuşu, **Projeler** panelinde ve hata ayıklayıcı panellerinde bağlam menüsünü açar. Düzenleyicide menü imlecin bulunduğu yerde açılır.
 
 ## Pencereler ve paneller {#windows-and-pads}
 

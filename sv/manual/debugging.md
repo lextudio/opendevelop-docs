@@ -46,6 +46,8 @@ Använd en genomgång för att följa stegen i IDE:n: [Lär dig C#](walkthroughs
 
 När programmet har stannat innehåller redigerarens snabbmeny också **Kör till markören** och **Ange aktuell instruktion**.
 
+Från 6.0.1 kör Ctrl+F10 fram till markörens rad medan du felsöker. Från 6.0.1 ligger dessutom dokument i egna fönster och flikgrupper kvar där de är när felsökningen startar eller avslutas, och tangentbordet går tillbaka till dokumentet.
+
 ## Brytpunkter som gör mer {#breakpoints-that-do-more}
 
 Högerklicka på en brytpunkt för att ändra när den stoppar programmet:

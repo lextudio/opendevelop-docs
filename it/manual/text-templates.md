@@ -23,9 +23,11 @@ Ho scritto le righe io stesso, come le scrive Visual Studio:
 </ItemGroup>
 ```
 
-Senza l'elemento `Generator` il comando non fa nulla, e non lo segnala. I generatori sono `TextTemplatingFileGenerator`, che esegue il modello, e `TextTemplatingFilePreprocessor`, che scrive una classe (vedi sotto).
+Senza l'elemento `Generator` il comando salta il modello, e il riquadro **Output** segnala che non ha uno strumento personalizzato. I generatori sono `TextTemplatingFileGenerator`, che esegue il modello, e `TextTemplatingFilePreprocessor`, che scrive una classe (vedi sotto).
 
 Nella prova i file `.tt` e `.ttinclude` non erano elencati nel riquadro Progetti, quindi aprili con **File > Apri**.
+
+Dalla versione 6.0.1, `$(TargetDir)` e `$(TargetPath)` in un modello puntano all'output di compilazione del progetto.
 
 ## Eseguire un modello {#run-a-template}
 

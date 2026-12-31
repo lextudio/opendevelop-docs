@@ -22,6 +22,10 @@ Secondo il codice sorgente, la barra del titolo di un riquadro ha tre pulsanti:
 
 Trascina un riquadro su un altro lato della finestra o rendilo mobile. La libreria di ancoraggio lo supporta e nulla in OpenDevelop lo disattiva; non è stato provato. Non esiste un comando che reimposti un singolo riquadro.
 
+Su macOS e Linux puoi anche trascinare un riquadro o un documento in una finestra mobile, spostare quella finestra tramite la sua unica scheda e ancorarla di nuovo, anche in un'altra finestra mobile. Con Wayland su Linux, un programma non può scegliere dove si trovano le proprie finestre.
+
+Quando chiudi l'ultima scheda di un gruppo o di una finestra, diventa attivo il documento che hai usato prima, così i comandi del menu **Finestra** restano disponibili.
+
 ## Layout {#layouts}
 
 Un layout è la disposizione dei riquadri, salvata con un nome. I layout sono nel menu **Finestra** di OpenDevelop 6.0:

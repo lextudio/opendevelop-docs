@@ -46,6 +46,8 @@ Gebruik een rondleiding om de stappen in de IDE te volgen: [C# leren](walkthroug
 
 Zolang het programma is gestopt, bevat het contextmenu van de editor ook **Uitvoeren tot de cursor** en **Huidige instructie instellen**.
 
+Vanaf 6.0.1 voert Ctrl+F10 tijdens het opsporen van fouten uit tot de regel van de cursor. Ook vanaf 6.0.1 blijven documenten in eigen vensters en tabbladgroepen op hun plaats wanneer het opsporen van fouten begint of eindigt, en gaat het toetsenbord terug naar het document.
+
 ## Onderbrekingspunten die meer doen {#breakpoints-that-do-more}
 
 Klik met de rechtermuisknop op een onderbrekingspunt om te wijzigen wanneer het stopt:

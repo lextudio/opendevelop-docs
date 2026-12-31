@@ -10,6 +10,10 @@ Para seguir los pasos en el IDE, use una guía paso a paso: [Abrir un proyecto q
 
 Elija **Archivo > Abrir > Proyecto/solución** (Ctrl+Mayús+O) y seleccione un archivo de solución (`.sln` o `.slnx`) o un archivo de proyecto. Un archivo de proyecto se abre en una solución propia. Para crear una nueva, consulte [Su primer proyecto](first-project.md).
 
+### Cuando OpenDevelop ya está abierto {#choose-a-window}
+
+A partir de la versión 6.0.1: si vuelve a iniciar OpenDevelop con archivos para abrir, por ejemplo con un administrador de archivos o desde la línea de comandos, pregunta **En qué ventana desea abrir**los. Elija una de las ventanas abiertas o **Nueva ventana** y haga clic en **Aceptar**. **Cancelar** no abre nada. Una solución, un proyecto o una carpeta siempre se abre en una ventana propia.
+
 ## Los proyectos deben ser de estilo SDK {#sdk-style}
 
 OpenDevelop solo admite proyectos de estilo SDK. El archivo de un proyecto así nombra un SDK, normalmente en su primera línea:
@@ -164,6 +168,8 @@ Un proyecto compartido (`.shproj`) contiene archivos de código fuente que otros
 ## Editar el archivo de proyecto {#edit-the-project-file}
 
 Haga clic derecho en un proyecto y elija **Editar archivo de proyecto** para modificar su `.csproj` en el editor. **Proyecto > Opciones del proyecto** tiene la configuración del proyecto en una ventana; consulte [Opciones de un proyecto](building.md#project-options). Elija **Propiedades** para ver las propiedades del elemento seleccionado.
+
+Cuando cambia un archivo que un proyecto importa, como `Directory.Build.props`, `Directory.Build.targets` o `Directory.Packages.props`, el cambio surte efecto sin reiniciar a partir de la versión 6.0.1. Esto también funciona con un archivo nuevo con estos nombres y con un cambio hecho por Git u otro editor. OpenDevelop revisa estos archivos cuando regresa a su ventana, cuando guarda uno y después de un comando de Git en el IDE. Para los cambios externos, **Detectar cambios externos en los archivos** en **Herramientas > Opciones > General > Cargar/Guardar** debe estar activado, como lo está de forma predeterminada.
 
 ## Encontrar los archivos en el disco {#find-the-files-on-disk}
 

@@ -10,6 +10,10 @@ Använd en genomgång för att följa stegen i IDE:n: [Öppna ett projekt som du
 
 Välj **Arkiv > Öppna > Projekt/lösning** (Ctrl+Skift+O) och markera en lösningsfil (`.sln` eller `.slnx`) eller en projektfil. En projektfil öppnas i en egen lösning. Hur du skapar en ny beskrivs i [Ditt första projekt](first-project.md).
 
+### När OpenDevelop redan är öppet {#choose-a-window}
+
+Från 6.0.1: om du startar OpenDevelop igen med filer att öppna, till exempel med en filhanterare eller på kommandoraden, frågar det **I vilket fönster ska** de **öppnas**. Välj ett av de öppna fönstren eller **Nytt fönster** och klicka på **OK**. **Avbryt** öppnar ingenting. En lösning, ett projekt eller en mapp öppnas alltid i ett eget fönster.
+
 ## Projekt måste vara i SDK-stil {#sdk-style}
 
 OpenDevelop stöder endast projekt i SDK-stil. Filen för ett sådant projekt anger en SDK, vanligtvis på första raden:
@@ -164,6 +168,8 @@ Ett delat projekt (`.shproj`) innehåller källfiler som andra projekt kompilera
 ## Redigera projektfilen {#edit-the-project-file}
 
 Högerklicka på ett projekt och välj **Redigera projektfil** för att ändra dess `.csproj` i redigeraren. **Projekt > Projektalternativ** visar projektets inställningar i ett fönster; se [Alternativ för ett projekt](building.md#project-options). Välj **Egenskaper** för att se det markerade objektets egenskaper.
+
+När du ändrar en fil som ett projekt importerar, till exempel `Directory.Build.props`, `Directory.Build.targets` eller `Directory.Packages.props`, börjar ändringen gälla utan omstart från 6.0.1. Det fungerar även för en ny fil med något av dessa namn och för en ändring som gjorts av Git eller en annan redigerare. OpenDevelop kontrollerar dessa filer när du återvänder till dess fönster, när du sparar en av dem och efter ett Git-kommando i IDE:t. För ändringar utifrån måste **Identifiera externa ändringar i filer** i **Verktyg > Inställningar > Allmänt > Läs in/spara** vara aktiverat, vilket det är som standard.
 
 ## Hitta filerna på disken {#find-the-files-on-disk}
 

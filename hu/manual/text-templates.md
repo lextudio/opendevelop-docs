@@ -23,9 +23,11 @@ A sorokat magam írtam, ahogyan a Visual Studio írja:
 </ItemGroup>
 ```
 
-A `Generator` elem nélkül a parancs nem tesz semmit, és ezt nem is jelzi. A generátorok: `TextTemplatingFileGenerator`, amely futtatja a sablont, és `TextTemplatingFilePreprocessor`, amely osztályt ír (lásd alább).
+A `Generator` elem nélkül a parancs kihagyja a sablont, és a **Kimenet** panel jelzi, hogy nincs egyéni eszköze. A generátorok: `TextTemplatingFileGenerator`, amely futtatja a sablont, és `TextTemplatingFilePreprocessor`, amely osztályt ír (lásd alább).
 
 A tesztben a `.tt` és `.ttinclude` fájlok nem szerepeltek a Projektek panelen, ezért a **Fájl > Megnyitás** paranccsal nyissa meg őket.
+
+A 6.0.1-es verziótól a sablonban a `$(TargetDir)` és a `$(TargetPath)` a projekt összeállítási kimenetére mutat.
 
 ## Sablon futtatása {#run-a-template}
 

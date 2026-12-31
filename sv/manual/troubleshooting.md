@@ -40,6 +40,19 @@ Före det första bygget kan redigeraren markera typer och andra namn som den in
 
 Med X11 kan en meddelanderuta ovanpå en dialogruta förbli synlig när du har valt **OK**, tills nästa fönster öppnas. Den gör ingenting längre och inget går förlorat. Det är en känd begränsning i OpenDevelop 6.0.1.
 
+## Fönster flimrar eller förblir svarta på Linux med Wayland {#wayland}
+
+Från 6.0.1 visas fönster på ett nytt sätt på Wayland, testat endast på GNOME med Mesa-drivrutinerna. Om fönster flimrar, förblir svarta eller slutar uppdateras, starta OpenDevelop så här och [berätta för oss](https://github.com/lextudio/OpenDevelop/issues) vilken drivrutin och skrivbordsmiljö du har:
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## En meny eller tangent beter sig konstigt på GNOME {#gnome}
+
+- En öppen meny förblir öppen efter ett klick på skrivbordet. Tryck på Escape för att stänga den.
+- GNOME använder själv Ctrl+Alt+F10. För **Framtvinga körning till markören** väljer du en annan tangent i **Verktyg > Inställningar > Allmänt > Tangentbord**.
+
 ## Panelen Enhetstester visar inga tester, eller kan inte köra dem {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Panelen kör tester endast med Microsoft.Testing.Platform. Ett projekt som har skapats från .NET 10-mallen för xUnit, MSTest eller NUnit använder den äldre testköraren VSTest. Se [Använd Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).

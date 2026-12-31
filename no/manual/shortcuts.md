@@ -68,8 +68,11 @@ Dette er hurtigtastene i menyene, slik de skrives for Windows og Linux. På macO
 | Stoppe programmet | **Feilsøking > Stopp prosessen** | Shift+F5 |
 | Gå over, inn, ut | **Feilsøking > Gå over**, **Gå inn**, **Gå ut** | F10, F11, Shift+F11 |
 | Sette eller fjerne et stoppunkt | **Feilsøking > Sett/fjern stoppunkt** | F7 |
+| Kjøre til linjen med markøren under feilsøking (fra 6.0.1) | **Kjør til markør** | Ctrl+F10 |
 | Sende kode til [C# eller F# Interactive](interactive.md) | **Rediger > Send til C# Interactive**, **Send til F# Interactive** | Alt+Enter |
 | Overvåke et uttrykk | **Feilsøking > Legg til overvåkingsuttrykk** | Ctrl+F7 |
+
+Fra 6.0.1 åpner Shift+F10 eller menytasten hurtigmenyen i panelet **Prosjekter** og i feilsøkerpanelene. I redigeringsprogrammet åpnes menyen ved markøren.
 
 ## Vinduer og paneler {#windows-and-pads}
 

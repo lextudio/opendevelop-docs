@@ -23,9 +23,11 @@ Příkaz spouští jen šablony, jejichž položka projektu jmenuje generátor. 
 </ItemGroup>
 ```
 
-Bez elementu `Generator` příkaz nic neudělá a neřekne to. Generátory jsou `TextTemplatingFileGenerator`, který šablonu spustí, a `TextTemplatingFilePreprocessor`, který zapíše třídu (viz níže).
+Bez elementu `Generator` příkaz šablonu přeskočí a panel **Výstup** uvede, že šablona nemá vlastní nástroj. Generátory jsou `TextTemplatingFileGenerator`, který šablonu spustí, a `TextTemplatingFilePreprocessor`, který zapíše třídu (viz níže).
 
 V testu soubory `.tt` a `.ttinclude` v panelu Projekty uvedeny nebyly, proto je otevřete pomocí **Soubor > Otevřít**.
+
+Od verze 6.0.1 ukazují `$(TargetDir)` a `$(TargetPath)` v šabloně na výstup sestavení projektu.
 
 ## Spuštění šablony {#run-a-template}
 

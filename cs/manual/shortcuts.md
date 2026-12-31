@@ -68,8 +68,11 @@ Toto jsou zkratky z nabídek, jak jsou zapsány pro Windows a Linux. V macOS fun
 | Zastavit program | **Ladění > Ukončit program** | Shift+F5 |
 | Krokovat bez vnoření, s vnořením, s vystoupením | **Ladění > Krokovat bez vnoření**, **Krokovat s vnořením**, **Krokovat s vystoupením** | F10, F11, Shift+F11 |
 | Nastavit nebo odstranit zarážku | **Ladění > Přepnout zarážku** | F7 |
+| Spustit program po řádek s kurzorem během ladění (od verze 6.0.1) | **Spustit po kurzor** | Ctrl+F10 |
 | Odeslat kód do [C# nebo F# Interactive](interactive.md) | **Úpravy > Odeslat do C# Interactive**, **Odeslat do F# Interactive** | Alt+Enter |
 | Sledovat výraz | **Ladění > Přidat výraz sledování** | Ctrl+F7 |
+
+Od verze 6.0.1 otevře Shift+F10 nebo klávesa nabídky místní nabídku v panelu **Projekty** a v panelech ladicího programu. V editoru se nabídka otevře u kurzoru.
 
 ## Okna a panely {#windows-and-pads}
 

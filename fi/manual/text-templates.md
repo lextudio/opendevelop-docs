@@ -23,9 +23,11 @@ Kirjoitin rivit itse, kuten Visual Studio ne kirjoittaa:
 </ItemGroup>
 ```
 
-Ilman `Generator`-elementtiä komento ei tee mitään eikä kerro sitä. Generaattorit ovat `TextTemplatingFileGenerator`, joka suorittaa mallin, ja `TextTemplatingFilePreprocessor`, joka kirjoittaa luokan (katso alla).
+Ilman `Generator`-elementtiä komento ohittaa mallin, ja **Tuloste**-paneeli ilmoittaa, ettei mallilla ole mukautettua työkalua. Generaattorit ovat `TextTemplatingFileGenerator`, joka suorittaa mallin, ja `TextTemplatingFilePreprocessor`, joka kirjoittaa luokan (katso alla).
 
 Testissä `.tt`- ja `.ttinclude`-tiedostoja ei lueteltu Projektit-paneelissa, joten avaa ne komennolla **Tiedosto > Avaa**.
+
+Versiosta 6.0.1 alkaen mallin `$(TargetDir)` ja `$(TargetPath)` osoittavat projektin koontitulokseen.
 
 ## Suorita malli {#run-a-template}
 

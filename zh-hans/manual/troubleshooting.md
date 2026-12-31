@@ -40,6 +40,19 @@
 
 使用 X11 时，对话框上方的消息框在你选择**确定**之后可能仍然显示，直到打开下一个窗口。它已经不起作用，也不会丢失任何内容。这是 OpenDevelop 6.0.1 的已知限制。
 
+## 在使用 Wayland 的 Linux 上窗口闪烁或一直黑屏 {#wayland}
+
+从 6.0.1 起，在 Wayland 上窗口以新的方式显示，仅在使用 Mesa 驱动的 GNOME 上测试过。如果窗口闪烁、一直黑屏或停止刷新，请像下面这样启动 OpenDevelop，并把你的驱动和桌面环境[告诉我们](https://github.com/lextudio/OpenDevelop/issues)：
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## 在 GNOME 上某个菜单或按键行为异常 {#gnome}
+
+- 在桌面上单击后，打开的菜单仍保持打开。按 Esc 键关闭它。
+- GNOME 自己占用了 Ctrl+Alt+F10。要使用**强制运行到光标处**，请在**工具 > 选项 > 常规 > 键盘**中另选一个按键。
+
 ## “单元测试”面板没有显示测试，或无法运行它们 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 该面板只通过 Microsoft.Testing.Platform 运行测试。用 .NET 10 的 xUnit、MSTest 或 NUnit 模板创建的项目使用较旧的 VSTest 运行器。参见[使用 Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform)。

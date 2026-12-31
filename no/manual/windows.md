@@ -22,6 +22,10 @@ Ifølge kildekoden har tittellinjen til et panel tre knapper:
 
 Dra et panel til en annen side av vinduet, eller la det flyte. Dokkingbiblioteket støtter dette, og ingenting i OpenDevelop slår det av; det ble ikke prøvd. Det finnes ingen kommando som tilbakestiller ett enkelt panel.
 
+På macOS og Linux kan du også dra et panel eller et dokument ut i et flytende vindu, flytte det vinduet etter den eneste fanen og dokke det igjen, også inn i et annet flytende vindu. Med Wayland på Linux kan et program ikke velge hvor vinduene er.
+
+Når du lukker den siste fanen i en gruppe eller et vindu, blir dokumentet du brukte før, aktivt, så kommandoene på menyen **Vindu** forblir tilgjengelige.
+
 ## Oppsett {#layouts}
 
 Et oppsett er plasseringen av panelene, lagret under et navn. Oppsettene finnes på menyen **Vindu** i OpenDevelop 6.0:

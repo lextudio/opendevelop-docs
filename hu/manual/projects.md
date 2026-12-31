@@ -10,6 +10,10 @@ Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Meglé
 
 Válassza a **Fájl > Megnyitás > Projekt/megoldás** parancsot (Ctrl+Shift+O), és jelöljön ki egy megoldásfájlt (`.sln` vagy `.slnx`) vagy egy projektfájlt. A projektfájl saját megoldásban nyílik meg. Új létrehozásáról lásd: [Az első projekt](first-project.md).
 
+### Amikor az OpenDevelop már meg van nyitva {#choose-a-window}
+
+A 6.0.1-es verziótól: ha az OpenDevelopot megnyitandó fájlokkal újra elindítja, például egy fájlkezelőből vagy a parancssorból, megkérdezi, hogy **melyik ablakban** nyíljanak meg. Válassza ki valamelyik megnyitott ablakot vagy az **Új ablak** elemet, és kattintson az **OK** gombra. A **Mégse** semmit sem nyit meg. A megoldás, a projekt vagy a mappa mindig saját ablakban nyílik meg.
+
 ## A projekteknek SDK-stílusúnak kell lenniük {#sdk-style}
 
 Az OpenDevelop csak az SDK-stílusú projekteket támogatja. Az ilyen projekt fájlja megnevez egy SDK-t, általában az első sorában:
@@ -164,6 +168,8 @@ A megosztott projekt (`.shproj`) olyan forrásfájlokat tartalmaz, amelyeket má
 ## A projektfájl szerkesztése {#edit-the-project-file}
 
 Kattintson a jobb gombbal egy projektre, és válassza a **Projektfájl szerkesztése** parancsot, hogy a `.csproj` fájlját a szerkesztőben módosítsa. A **Projekt > Projektbeállítások** parancs egy ablakban jeleníti meg a projekt beállításait; lásd: [Projekt beállításai](building.md#project-options). A kijelölt elem tulajdonságainak megtekintéséhez válassza a **Tulajdonságok** parancsot.
+
+A 6.0.1-es verziótól, ha módosít egy olyan fájlt, amelyet egy projekt importál, például a `Directory.Build.props`, a `Directory.Build.targets` vagy a `Directory.Packages.props` fájlt, a módosítás újraindítás nélkül érvénybe lép. Ez az ilyen nevű új fájlokra, valamint a Git vagy egy másik szerkesztő által végzett módosításokra is érvényes. Az OpenDevelop akkor nézi meg ezeket a fájlokat, amikor visszatér az ablakához, amikor elmenti valamelyiket, és az IDE-ben futtatott Git-parancs után. A kívülről érkező módosításokhoz az **Eszközök > Beállítások > Általános > Betöltés/mentés** helyen lévő **A fájlok külső módosításainak észlelése** beállításnak bekapcsolva kell lennie, ahogy alapértelmezés szerint van.
 
 ## A fájlok megkeresése a lemezen {#find-the-files-on-disk}
 

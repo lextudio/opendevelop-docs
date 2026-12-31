@@ -68,8 +68,11 @@ Detta är menyernas kortkommandon så som de skrivs för Windows och Linux. På 
 | Stoppa programmet | **Felsök > Stoppa process** | Shift+F5 |
 | Stega över, in, ut | **Felsök > Stega över**, **Stega in**, **Stega ut** | F10, F11, Shift+F11 |
 | Ange eller ta bort en brytpunkt | **Felsök > Växla brytpunkt** | F7 |
+| Kör till markörens rad under felsökning (från 6.0.1) | **Kör till markören** | Ctrl+F10 |
 | Skicka kod till [C# eller F# Interactive](interactive.md) | **Redigera > Skicka till C# Interactive**, **Skicka till F# Interactive** | Alt+Enter |
 | Bevaka ett uttryck | **Felsök > Lägg till bevakningsuttryck** | Ctrl+F7 |
+
+Från 6.0.1 öppnar Skift+F10 eller menytangenten snabbmenyn i panelen **Projekt** och i felsökningspanelerna. I redigeraren öppnas menyn vid markören.
 
 ## Fönster och paneler {#windows-and-pads}
 

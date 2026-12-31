@@ -60,7 +60,7 @@ Un control nou are o dimensiune potrivită tipului său: un buton are lățimea 
 - `FontFamily` listează fonturile instalate, fiecare scris cu propriile litere. Intrările din `TextDecorations` își arată liniile.
 - `RowDefinitions` și `ColumnDefinitions` ale unui `Grid` arată dimensiunile ca text, cum ar fi `40, *, Auto`, și puteți tasta acolo. Butonul de alături deschide câte o linie pentru fiecare rând sau coloană, cu numărul, unitatea și dimensiunea actuală, plus butoane de inserare și ștergere. Când inserați sau ștergeți un rând sau o coloană, controalele din celelalte rămân unde erau. O singură comandă **Anulează** revine asupra unei modificări. Când o dimensiune este legată de date sau toate dimensiunile sunt scrise într-un singur atribut, cum ar fi `RowDefinitions="40,*"`, le puteți modifica numai în XAML. Nu am încercat aceste două cazuri. Acest editor a fost verificat numai pe macOS.
 
-**Meniul Editare.** **Decupează**, **Copiază**, **Lipește**, **Șterge**, **Anulează** și **Refă** funcționează și în design, din meniu și cu tastele lor.
+**Meniul Editare.** **Decupează**, **Copiază**, **Lipește**, **Șterge**, **Anulează** și **Refă** funcționează și în design, din meniu și cu tastele lor. Începând cu 6.0.1, funcționează și imediat după un clic pe fila **Proiectare** și din panoul **Schiță**. Shift+clic sau Ctrl+clic adaugă un element la selecție sau îl scoate din ea.
 
 ### Dați dumneavoastră numele unui handler de evenimente {#event-names}
 
@@ -225,6 +225,8 @@ Puteți edita proprietățile pe care un `ToolTip` sau un `ErrorProvider` le dă
 **Cod pe care l-ați modificat manual.** Designerul poate modifica sau elimina din `InitializeComponent` cod pe care niciun designer nu îl scrie, cum ar fi `#if` sau o buclă. Bara sa de stare numește prima linie de acest fel. Păstrați codul propriu în constructor, după apelul `InitializeComponent`, sau în altă metodă.
 
 Am încercat acestea într-o versiune de test 6.0.0 pe macOS cu un formular C#, prin automatizarea IDE-ului: un buton într-un `Panel` și o casetă de selectare într-un `FlowLayoutPanel`, un panou copiat împreună cu butonul său în alt container, cele două casete de dialog și avertismentul pentru un `#if`. Nu am încercat tragerea cu mouse-ul, celelalte containere, lipirea în alt formular sau **(ApplicationSettings)**.
+
+**Modificări din exterior.** Începând cu 6.0.1, când alt program modifică formularul, designul arată imediat modificarea. Cât timp codul are o eroare de sintaxă, ultima imagine rămâne, estompată, iar bara de stare indică fișierul și linia. Designul revine când codul este corect.
 
 ### Formulare făcute pentru .NET Framework {#net-framework-forms}
 

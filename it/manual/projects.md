@@ -10,6 +10,10 @@ Per seguire i passaggi nell’IDE, usa una guida passo passo: [Apri un progetto 
 
 Scegli **File > Apri > Progetto/soluzione** (Ctrl+Maiusc+O) e seleziona un file di soluzione (`.sln` o `.slnx`) o un file di progetto. Un file di progetto si apre in una soluzione propria. Per crearne uno nuovo, vedi [Il tuo primo progetto](first-project.md).
 
+### Quando OpenDevelop è già aperto {#choose-a-window}
+
+Dalla versione 6.0.1: se avvii di nuovo OpenDevelop con file da aprire, per esempio con un file manager o dalla riga di comando, chiede **In quale finestra aprire** i file. Scegli una delle finestre aperte o **Nuova finestra** e fai clic su **OK**. **Annulla** non apre nulla. Una soluzione, un progetto o una cartella si apre sempre in una finestra propria.
+
 ## I progetti devono essere in stile SDK {#sdk-style}
 
 OpenDevelop supporta solo i progetti in stile SDK. Il file di un progetto di questo tipo indica un SDK, di solito nella prima riga:
@@ -164,6 +168,8 @@ Un progetto condiviso (`.shproj`) contiene file di origine che altri progetti co
 ## Modificare il file di progetto {#edit-the-project-file}
 
 Fai clic con il pulsante destro su un progetto e scegli **Modifica file di progetto** per modificare il suo `.csproj` nell'editor. **Progetto > Opzioni progetto** mostra le impostazioni del progetto in una finestra; vedi [Opzioni di un progetto](building.md#project-options). Scegli **Proprietà** per vedere le proprietà dell'elemento selezionato.
+
+Quando modifichi un file importato da un progetto, come `Directory.Build.props`, `Directory.Build.targets` o `Directory.Packages.props`, dalla versione 6.0.1 la modifica ha effetto senza riavviare. Questo vale anche per un nuovo file con questi nomi e per una modifica fatta da Git o da un altro editor. OpenDevelop controlla questi file quando torni alla sua finestra, quando ne salvi uno e dopo un comando Git nell'IDE. Per le modifiche dall'esterno, **Controlla modifiche esterne ai file** in **Strumenti > Opzioni > Generale > Carica/Salva** deve essere attivo, come lo è per impostazione predefinita.
 
 ## Trovare i file sul disco {#find-the-files-on-disk}
 

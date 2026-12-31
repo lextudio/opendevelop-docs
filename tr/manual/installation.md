@@ -46,6 +46,8 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Ubuntu ve diğer Linux dağıtımları.** `OpenDevelop-linux-x64.tar.xz` veya `OpenDevelop-linux-arm64.tar.xz` dosyasını ayıklayın ve içindeki `OpenDevelop` dosyasını çalıştırın. Başlamazsa gerektirdiği kitaplıklar için [Linux'ta OpenDevelop'u başlatma](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md) sayfasına bakın.
 
+6.0.1'den başlayarak `OpenDevelop` başlatma betiği, `PATH` içinde olmayan bir .NET SDK'sını da, örneğin `~/.dotnet` içinde, bulur. Bir .NET 11 çalışma zamanı bulamazsa neyin yükleneceğini söyler.
+
 Dosya ve klasör açan veya kaydeden iletişim kutuları `zenity` veya `kdialog` kullanır. İkisi de yüklü değilse böyle bir iletişim kutusu görünmez. Ubuntu'da `sudo apt install zenity` komutuyla birini yükleyin.
 
 ## .NET SDK'yı seçme {#choose-the-net-sdk}

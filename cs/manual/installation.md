@@ -46,6 +46,8 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Ubuntu a ostatní distribuce Linuxu.** Rozbalte `OpenDevelop-linux-x64.tar.xz` nebo `OpenDevelop-linux-arm64.tar.xz` a spusťte v něm soubor `OpenDevelop`. Pokud se nespustí, najdete potřebné knihovny na stránce [Spuštění OpenDevelopu v Linuxu](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md).
 
+Od verze 6.0.1 najde spouštěcí skript `OpenDevelop` také sadu .NET SDK, která není v `PATH`, například v `~/.dotnet`. Pokud nenajde žádný modul runtime .NET 11, řekne, co nainstalovat.
+
 Dialogová okna pro otevírání a ukládání souborů a složek používají `zenity` nebo `kdialog`. Pokud není nainstalován ani jeden z těchto programů, žádné takové okno se nezobrazí. V Ubuntu jeden z nich nainstalujete příkazem `sudo apt install zenity`.
 
 ## Výběr sady .NET SDK {#choose-the-net-sdk}

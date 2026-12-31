@@ -40,6 +40,19 @@ Przed pierwszym budowaniem edytor może oznaczać typy i inne nazwy, których je
 
 W X11 okno komunikatu nad oknem dialogowym może pozostać widoczne po wybraniu **OK**, dopóki nie otworzy się następne okno. Nie pełni już żadnej funkcji i nic nie ginie. Jest to znane ograniczenie OpenDevelop 6.0.1.
 
+## Okna migoczą lub pozostają czarne w systemie Linux z Waylandem {#wayland}
+
+Od wersji 6.0.1 okna są w Waylandzie wyświetlane w nowy sposób, przetestowany tylko w GNOME ze sterownikami Mesa. Jeśli okna migoczą, pozostają czarne lub przestają się odświeżać, uruchom OpenDevelop w ten sposób i [podaj nam](https://github.com/lextudio/OpenDevelop/issues) swój sterownik i środowisko graficzne:
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## Menu lub klawisz działa dziwnie w GNOME {#gnome}
+
+- Otwarte menu pozostaje otwarte po kliknięciu pulpitu. Naciśnij Escape, aby je zamknąć.
+- GNOME sam używa skrótu Ctrl+Alt+F10. Dla polecenia **Wymuś uruchomienie do kursora** wybierz inny skrót w **Narzędzia > Opcje > Ogólne > Klawiatura**.
+
 ## Panel Testy jednostkowe nie pokazuje testów lub nie może ich uruchomić {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Panel uruchamia testy tylko za pomocą Microsoft.Testing.Platform. Projekt utworzony z szablonu xUnit, MSTest lub NUnit z .NET 10 używa starszego modułu uruchamiającego VSTest. Zobacz sekcję [Używanie Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).

@@ -22,6 +22,10 @@ D'après le code source, la barre de titre d'un volet a trois boutons :
 
 Faites glisser un volet vers un autre côté de la fenêtre ou laissez-le flotter. La bibliothèque d'ancrage le permet et rien dans OpenDevelop ne le désactive ; cela n'a pas été essayé. Il n'y a pas de commande qui réinitialise un seul volet.
 
+Sous macOS et Linux, vous pouvez aussi faire sortir un volet ou un document dans une fenêtre flottante, déplacer cette fenêtre par son unique onglet et l'ancrer de nouveau, y compris dans une autre fenêtre flottante. Avec Wayland sous Linux, un programme ne peut pas choisir où se placent ses fenêtres.
+
+Lorsque vous fermez le dernier onglet d'un groupe ou d'une fenêtre, le document que vous utilisiez auparavant devient actif, de sorte que les commandes du menu **Fenêtre** restent disponibles.
+
 ## Dispositions {#layouts}
 
 Une disposition est l'agencement des volets, enregistré sous un nom. Les dispositions sont dans le menu **Fenêtre** d'OpenDevelop 6.0 :

@@ -23,9 +23,11 @@ Ik heb de regels zelf geschreven, zoals Visual Studio ze schrijft:
 </ItemGroup>
 ```
 
-Zonder het element `Generator` doet de opdracht niets, en zegt dat ook niet. De generators zijn `TextTemplatingFileGenerator`, die het sjabloon uitvoert, en `TextTemplatingFilePreprocessor`, die een klasse schrijft (zie hieronder).
+Zonder het element `Generator` slaat de opdracht het sjabloon over, en het venster **Uitvoer** meldt dat het geen aangepast hulpprogramma heeft. De generators zijn `TextTemplatingFileGenerator`, die het sjabloon uitvoert, en `TextTemplatingFilePreprocessor`, die een klasse schrijft (zie hieronder).
 
 In de test werden de bestanden `.tt` en `.ttinclude` niet in het venster Projecten vermeld, dus open ze met **Bestand > Openen**.
+
+Vanaf 6.0.1 verwijzen `$(TargetDir)` en `$(TargetPath)` in een sjabloon naar de build-uitvoer van het project.
 
 ## Een sjabloon uitvoeren {#run-a-template}
 

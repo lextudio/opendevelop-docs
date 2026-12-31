@@ -46,6 +46,8 @@ Per seguire i passaggi nell’IDE, usa una guida passo passo: [Impara C#](walkth
 
 Mentre il programma è fermo, il menu di scelta rapida dell'editor contiene anche **Esegui fino al cursore** e **Imposta istruzione corrente**.
 
+Dalla versione 6.0.1, Ctrl+F10 esegue fino alla riga del cursore durante il debug. Inoltre, dalla 6.0.1, i documenti in finestre proprie e i gruppi di schede restano dove sono quando il debug inizia o termina, e la tastiera torna al documento.
+
 ## Punti di interruzione con altre funzioni {#breakpoints-that-do-more}
 
 Fai clic con il pulsante destro su un punto di interruzione per cambiare quando si ferma:

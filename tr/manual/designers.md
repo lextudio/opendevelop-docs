@@ -60,7 +60,7 @@ Yeni bir denetimin boyutu türüne uygundur: bir düğme XAML'de ayarlanmış 75
 - `FontFamily`, yüklü yazı tiplerini her biri kendi harfleriyle yazılmış olarak listeler. `TextDecorations` girdileri çizgilerini gösterir.
 - Bir `Grid`'in `RowDefinitions` ve `ColumnDefinitions` özellikleri boyutları `40, *, Auto` gibi metin olarak gösterir ve oraya yazabilirsiniz. Yanındaki düğme, her satır veya sütun için numarası, birimi ve o anki boyutuyla bir satır ile ekleme ve silme düğmeleri açar. Bir satır veya sütun eklediğinizde ya da sildiğinizde diğerlerindeki denetimler oldukları yerde kalır. Tek bir **Geri Al** tek bir değişikliği geri alır. Bir boyut veriye bağlıysa veya bütün boyutlar `RowDefinitions="40,*"` gibi tek bir öznitelikte yazılmışsa onları yalnızca XAML'de değiştirebilirsiniz. Bu iki durumu denemedim. Bu düzenleyici yalnızca macOS'ta denetlendi.
 
-**Düzen menüsü.** **Kes**, **Kopyala**, **Yapıştır**, **Sil**, **Geri Al** ve **Yinele** menüden ve tuşlarıyla tasarımda da çalışır.
+**Düzen menüsü.** **Kes**, **Kopyala**, **Yapıştır**, **Sil**, **Geri Al** ve **Yinele** tasarımda da menüden ve tuşlarıyla çalışır. 6.0.1'den başlayarak, **Tasarım** sekmesine tıkladıktan hemen sonra ve **Ana Hat** panelinden de çalışır. Shift+tıklama veya Ctrl+tıklama bir öğeyi seçime ekler veya seçimden çıkarır.
 
 ### Bir olay işleyicisine kendiniz ad verme {#event-names}
 
@@ -225,6 +225,8 @@ Bir `ToolTip` veya `ErrorProvider` bileşeninin diğer denetimlere verdiği öze
 **Elle değiştirdiğiniz kod.** Tasarımcı, `#if` veya döngü gibi hiçbir tasarımcının yazmadığı `InitializeComponent` içindeki kodu değiştirebilir veya kaldırabilir. Durum çubuğu böyle ilk satırı adlandırır. Kendi kodunuzu oluşturucuda, `InitializeComponent` çağrısından sonra veya başka bir yöntemde tutun.
 
 Bunları 6.0.0'ın bir test sürümünde macOS'ta bir C# formuyla, IDE'nin otomasyonu aracılığıyla denedim: bir `Panel` içinde bir düğme ve bir `FlowLayoutPanel` içinde bir onay kutusu, düğmesiyle birlikte başka bir kapsayıcıya kopyalanmış bir panel, iki iletişim kutusu ve `#if` uyarısı. Fareyle sürüklemeyi, diğer kapsayıcıları, başka bir forma yapıştırmayı veya **(ApplicationSettings)**'i denemedim.
+
+**Dışarıdan yapılan değişiklikler.** 6.0.1'den başlayarak, başka bir program formu değiştirdiğinde tasarım değişikliği hemen gösterir. Kodda bir sözdizimi hatası olduğu sürece son görüntü soluk olarak kalır ve durum çubuğu dosyayı ve satırı belirtir. Kod düzeldiğinde tasarım geri gelir.
 
 ### .NET Framework için yapılmış formlar {#net-framework-forms}
 

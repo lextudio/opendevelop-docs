@@ -68,8 +68,11 @@ Az **Alapszimbólumok keresése** billentyűje Shift+F6. A régebbi Ctrl+F6 bill
 | A program leállítása | **Hibakeresés > Folyamat leállítása** | Shift+F5 |
 | Átlépés, belépés, kilépés | **Hibakeresés > Átlépés**, **Belépés**, **Kilépés** | F10, F11, Shift+F11 |
 | Töréspont elhelyezése vagy törlése | **Hibakeresés > Töréspont elhelyezése/törlése** | F7 |
+| A kurzor soráig futtatás hibakeresés közben (6.0.1-től) | **Futtatás a kurzorig** | Ctrl+F10 |
 | Kód küldése a [C# vagy F# Interactive](interactive.md) ablakba | **Szerkesztés > Küldés a C# Interactive-nak**, **Küldés az F# Interactive-nak** | Alt+Enter |
 | Kifejezés figyelése | **Hibakeresés > Figyelőkifejezés hozzáadása** | Ctrl+F7 |
+
+A 6.0.1-es verziótól a Shift+F10 vagy a menübillentyű megnyitja a helyi menüt a **Projektek** panelen és a hibakereső paneljein. A szerkesztőben a menü a kurzornál nyílik meg.
 
 ## Ablakok és panelek {#windows-and-pads}
 

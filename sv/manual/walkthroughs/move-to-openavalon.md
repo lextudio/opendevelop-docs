@@ -15,7 +15,7 @@ Committa ditt arbete så att du kan gå tillbaka. Projektet måste vara i SDK-st
 Öppna lösningen. Högerklicka på projektet i panelen "Projekt" och välj "Redigera projektfil". Ersätt den första raden med den här, ändra inget annat och spara filen:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.243">
 ```
 
 ## 3. Bygg projektet {#build}

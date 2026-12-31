@@ -22,6 +22,10 @@ Pela leitura do código-fonte, a barra de título de um painel tem três botões
 
 Arraste um painel para outro lado da janela ou deixe-o flutuar. A biblioteca de ancoragem suporta isto e nada no OpenDevelop o desativa; não foi experimentado. Não há nenhum comando que reponha um único painel.
 
+No macOS e no Linux, também pode arrastar um painel ou um documento para uma janela flutuante, mover essa janela pelo seu único separador e voltar a ancorá-la, inclusive noutra janela flutuante. Com Wayland no Linux, um programa não pode escolher onde ficam as suas janelas.
+
+Quando fecha o último separador de um grupo ou de uma janela, o documento que utilizou antes fica ativo, pelo que os comandos do menu **Janela** continuam disponíveis.
+
 ## Disposições {#layouts}
 
 Uma disposição é a organização dos painéis, guardada com um nome. As disposições estão no menu **Janela** do OpenDevelop 6.0:

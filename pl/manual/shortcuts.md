@@ -68,8 +68,11 @@ To skróty menu w zapisie dla Windows i Linux. W macOS klawisz Command działa w
 | Zatrzymać program | **Debugowanie > Zatrzymaj proces** | Shift+F5 |
 | Przekroczyć, wkroczyć, wyjść | **Debugowanie > Przekrocz**, **Wkrocz**, **Wyjdź** | F10, F11, Shift+F11 |
 | Ustawić lub usunąć punkt przerwania | **Debugowanie > Przełącz punkt przerwania** | F7 |
+| Uruchomić program do wiersza z kursorem podczas debugowania (od wersji 6.0.1) | **Uruchom do kursora** | Ctrl+F10 |
 | Wysłać kod do [C# lub F# Interactive](interactive.md) | **Edycja > Wyślij do C# Interactive**, **Wyślij do F# Interactive** | Alt+Enter |
 | Śledzić wyrażenie | **Debugowanie > Dodaj wyrażenie śledzone** | Ctrl+F7 |
+
+Od wersji 6.0.1 Shift+F10 lub klawisz menu otwiera menu kontekstowe w panelu **Projekty** i w panelach debugera. W edytorze menu otwiera się przy kursorze.
 
 ## Okna i panele {#windows-and-pads}
 

@@ -40,6 +40,19 @@ Před prvním sestavením může editor označit typy a další názvy, které z
 
 V X11 může okno se zprávou nad dialogem zůstat viditelné i po volbě **OK**, dokud se neotevře další okno. Už nic nedělá a nic se neztratí. Je to známé omezení OpenDevelopu 6.0.1.
 
+## Okna v Linuxu s Waylandem blikají nebo zůstávají černá {#wayland}
+
+Od verze 6.0.1 se okna ve Waylandu zobrazují novým způsobem, vyzkoušeným jen v GNOME s ovladači Mesa. Pokud okna blikají, zůstávají černá nebo se přestanou překreslovat, spusťte OpenDevelop takto a [napište nám](https://github.com/lextudio/OpenDevelop/issues), jaký máte ovladač a desktopové prostředí:
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## Nabídka nebo klávesa se v GNOME chová podivně {#gnome}
+
+- Otevřená nabídka zůstane po kliknutí na plochu otevřená. Zavřete ji klávesou Escape.
+- GNOME používá Ctrl+Alt+F10 pro sebe. Pro příkaz **Vynutit spuštění ke kurzoru** zvolte jinou klávesu v části **Nástroje > Možnosti > Obecné > Klávesnice**.
+
 ## Panel Testy jednotek nezobrazuje žádné testy nebo je nemůže spustit {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Panel spouští testy jen přes Microsoft.Testing.Platform. Projekt vytvořený ze šablony .NET 10 pro xUnit, MSTest nebo NUnit používá starší spouštěč VSTest. Viz [Použití platformy Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).

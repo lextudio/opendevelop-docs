@@ -529,9 +529,11 @@
 /cs/manual/packages
 /cs/manual/packages#add-a-package
 /cs/manual/packages#balíčky-nuget
+/cs/manual/packages#package-operations
 /cs/manual/packages#package-sources
 /cs/manual/packages#remove-or-update-a-package
 /cs/manual/packages#signatures
+/cs/manual/packages#solution-packages
 /cs/manual/packages#the-package-manager-console
 /cs/manual/problems
 /cs/manual/problems#chyby-a-úkoly
@@ -543,6 +545,7 @@
 /cs/manual/problems#which-comments-are-found
 /cs/manual/projects
 /cs/manual/projects#add-to-a-project
+/cs/manual/projects#choose-a-window
 /cs/manual/projects#delete
 /cs/manual/projects#dockerfile-and-containerfile
 /cs/manual/projects#drop-and-paste
@@ -637,6 +640,7 @@
 /cs/manual/troubleshooting
 /cs/manual/troubleshooting#a-breakpoint-is-never-hit
 /cs/manual/troubleshooting#al-exe
+/cs/manual/troubleshooting#gnome
 /cs/manual/troubleshooting#known-problems-in-60-rc2
 /cs/manual/troubleshooting#message-box-stays
 /cs/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -646,6 +650,7 @@
 /cs/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /cs/manual/troubleshooting#the-first-build-takes-a-long-time
 /cs/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/cs/manual/troubleshooting#wayland
 /cs/manual/troubleshooting#řešení-potíží
 /cs/manual/unit-testing
 /cs/manual/unit-testing#a-new-project
@@ -1642,9 +1647,11 @@
 /de/manual/packages
 /de/manual/packages#add-a-package
 /de/manual/packages#nuget-pakete
+/de/manual/packages#package-operations
 /de/manual/packages#package-sources
 /de/manual/packages#remove-or-update-a-package
 /de/manual/packages#signatures
+/de/manual/packages#solution-packages
 /de/manual/packages#the-package-manager-console
 /de/manual/problems
 /de/manual/problems#error-list
@@ -1656,6 +1663,7 @@
 /de/manual/problems#which-comments-are-found
 /de/manual/projects
 /de/manual/projects#add-to-a-project
+/de/manual/projects#choose-a-window
 /de/manual/projects#delete
 /de/manual/projects#dockerfile-and-containerfile
 /de/manual/projects#drop-and-paste
@@ -1750,6 +1758,7 @@
 /de/manual/troubleshooting
 /de/manual/troubleshooting#a-breakpoint-is-never-hit
 /de/manual/troubleshooting#al-exe
+/de/manual/troubleshooting#gnome
 /de/manual/troubleshooting#known-problems-in-60-rc2
 /de/manual/troubleshooting#message-box-stays
 /de/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -1760,6 +1769,7 @@
 /de/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /de/manual/troubleshooting#the-first-build-takes-a-long-time
 /de/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/de/manual/troubleshooting#wayland
 /de/manual/unit-testing
 /de/manual/unit-testing#a-new-project
 /de/manual/unit-testing#an-existing-vstest-project
@@ -2778,10 +2788,12 @@
 /es-mx/manual/options#tools
 /es-mx/manual/packages
 /es-mx/manual/packages#add-a-package
+/es-mx/manual/packages#package-operations
 /es-mx/manual/packages#package-sources
 /es-mx/manual/packages#paquetes-nuget
 /es-mx/manual/packages#remove-or-update-a-package
 /es-mx/manual/packages#signatures
+/es-mx/manual/packages#solution-packages
 /es-mx/manual/packages#the-package-manager-console
 /es-mx/manual/problems
 /es-mx/manual/problems#error-list
@@ -2793,6 +2805,7 @@
 /es-mx/manual/problems#which-comments-are-found
 /es-mx/manual/projects
 /es-mx/manual/projects#add-to-a-project
+/es-mx/manual/projects#choose-a-window
 /es-mx/manual/projects#delete
 /es-mx/manual/projects#dockerfile-and-containerfile
 /es-mx/manual/projects#drop-and-paste
@@ -2887,6 +2900,7 @@
 /es-mx/manual/troubleshooting
 /es-mx/manual/troubleshooting#a-breakpoint-is-never-hit
 /es-mx/manual/troubleshooting#al-exe
+/es-mx/manual/troubleshooting#gnome
 /es-mx/manual/troubleshooting#known-problems-in-60-rc2
 /es-mx/manual/troubleshooting#message-box-stays
 /es-mx/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -2897,6 +2911,7 @@
 /es-mx/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /es-mx/manual/troubleshooting#the-first-build-takes-a-long-time
 /es-mx/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/es-mx/manual/troubleshooting#wayland
 /es-mx/manual/unit-testing
 /es-mx/manual/unit-testing#a-new-project
 /es-mx/manual/unit-testing#an-existing-vstest-project
@@ -3891,10 +3906,12 @@
 /es/manual/options#tools
 /es/manual/packages
 /es/manual/packages#add-a-package
+/es/manual/packages#package-operations
 /es/manual/packages#package-sources
 /es/manual/packages#paquetes-nuget
 /es/manual/packages#remove-or-update-a-package
 /es/manual/packages#signatures
+/es/manual/packages#solution-packages
 /es/manual/packages#the-package-manager-console
 /es/manual/problems
 /es/manual/problems#error-list
@@ -3906,6 +3923,7 @@
 /es/manual/problems#which-comments-are-found
 /es/manual/projects
 /es/manual/projects#add-to-a-project
+/es/manual/projects#choose-a-window
 /es/manual/projects#delete
 /es/manual/projects#dockerfile-and-containerfile
 /es/manual/projects#drop-and-paste
@@ -4000,6 +4018,7 @@
 /es/manual/troubleshooting
 /es/manual/troubleshooting#a-breakpoint-is-never-hit
 /es/manual/troubleshooting#al-exe
+/es/manual/troubleshooting#gnome
 /es/manual/troubleshooting#known-problems-in-60-rc2
 /es/manual/troubleshooting#message-box-stays
 /es/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -4010,6 +4029,7 @@
 /es/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /es/manual/troubleshooting#the-first-build-takes-a-long-time
 /es/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/es/manual/troubleshooting#wayland
 /es/manual/unit-testing
 /es/manual/unit-testing#a-new-project
 /es/manual/unit-testing#an-existing-vstest-project
@@ -5618,9 +5638,11 @@
 /fi/manual/packages
 /fi/manual/packages#add-a-package
 /fi/manual/packages#nuget-paketit
+/fi/manual/packages#package-operations
 /fi/manual/packages#package-sources
 /fi/manual/packages#remove-or-update-a-package
 /fi/manual/packages#signatures
+/fi/manual/packages#solution-packages
 /fi/manual/packages#the-package-manager-console
 /fi/manual/problems
 /fi/manual/problems#error-list
@@ -5632,6 +5654,7 @@
 /fi/manual/problems#which-comments-are-found
 /fi/manual/projects
 /fi/manual/projects#add-to-a-project
+/fi/manual/projects#choose-a-window
 /fi/manual/projects#delete
 /fi/manual/projects#dockerfile-and-containerfile
 /fi/manual/projects#drop-and-paste
@@ -5726,6 +5749,7 @@
 /fi/manual/troubleshooting
 /fi/manual/troubleshooting#a-breakpoint-is-never-hit
 /fi/manual/troubleshooting#al-exe
+/fi/manual/troubleshooting#gnome
 /fi/manual/troubleshooting#known-problems-in-60-rc2
 /fi/manual/troubleshooting#message-box-stays
 /fi/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -5736,6 +5760,7 @@
 /fi/manual/troubleshooting#the-first-build-takes-a-long-time
 /fi/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
 /fi/manual/troubleshooting#vianmääritys
+/fi/manual/troubleshooting#wayland
 /fi/manual/unit-testing
 /fi/manual/unit-testing#a-new-project
 /fi/manual/unit-testing#an-existing-vstest-project
@@ -6730,10 +6755,12 @@
 /fr/manual/options#tools
 /fr/manual/packages
 /fr/manual/packages#add-a-package
+/fr/manual/packages#package-operations
 /fr/manual/packages#package-sources
 /fr/manual/packages#packages-nuget
 /fr/manual/packages#remove-or-update-a-package
 /fr/manual/packages#signatures
+/fr/manual/packages#solution-packages
 /fr/manual/packages#the-package-manager-console
 /fr/manual/problems
 /fr/manual/problems#erreurs-et-tâches
@@ -6745,6 +6772,7 @@
 /fr/manual/problems#which-comments-are-found
 /fr/manual/projects
 /fr/manual/projects#add-to-a-project
+/fr/manual/projects#choose-a-window
 /fr/manual/projects#delete
 /fr/manual/projects#dockerfile-and-containerfile
 /fr/manual/projects#drop-and-paste
@@ -6839,6 +6867,7 @@
 /fr/manual/troubleshooting
 /fr/manual/troubleshooting#a-breakpoint-is-never-hit
 /fr/manual/troubleshooting#al-exe
+/fr/manual/troubleshooting#gnome
 /fr/manual/troubleshooting#known-problems-in-60-rc2
 /fr/manual/troubleshooting#message-box-stays
 /fr/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -6849,6 +6878,7 @@
 /fr/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /fr/manual/troubleshooting#the-first-build-takes-a-long-time
 /fr/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/fr/manual/troubleshooting#wayland
 /fr/manual/unit-testing
 /fr/manual/unit-testing#a-new-project
 /fr/manual/unit-testing#an-existing-vstest-project
@@ -7864,9 +7894,11 @@
 /hu/manual/packages
 /hu/manual/packages#add-a-package
 /hu/manual/packages#nuget-csomagok
+/hu/manual/packages#package-operations
 /hu/manual/packages#package-sources
 /hu/manual/packages#remove-or-update-a-package
 /hu/manual/packages#signatures
+/hu/manual/packages#solution-packages
 /hu/manual/packages#the-package-manager-console
 /hu/manual/problems
 /hu/manual/problems#error-list
@@ -7878,6 +7910,7 @@
 /hu/manual/problems#which-comments-are-found
 /hu/manual/projects
 /hu/manual/projects#add-to-a-project
+/hu/manual/projects#choose-a-window
 /hu/manual/projects#delete
 /hu/manual/projects#dockerfile-and-containerfile
 /hu/manual/projects#drop-and-paste
@@ -7972,6 +8005,7 @@
 /hu/manual/troubleshooting
 /hu/manual/troubleshooting#a-breakpoint-is-never-hit
 /hu/manual/troubleshooting#al-exe
+/hu/manual/troubleshooting#gnome
 /hu/manual/troubleshooting#hibaelhárítás
 /hu/manual/troubleshooting#known-problems-in-60-rc2
 /hu/manual/troubleshooting#message-box-stays
@@ -7982,6 +8016,7 @@
 /hu/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /hu/manual/troubleshooting#the-first-build-takes-a-long-time
 /hu/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/hu/manual/troubleshooting#wayland
 /hu/manual/unit-testing
 /hu/manual/unit-testing#a-new-project
 /hu/manual/unit-testing#an-existing-vstest-project
@@ -8977,9 +9012,11 @@
 /it/manual/packages
 /it/manual/packages#add-a-package
 /it/manual/packages#pacchetti-nuget
+/it/manual/packages#package-operations
 /it/manual/packages#package-sources
 /it/manual/packages#remove-or-update-a-package
 /it/manual/packages#signatures
+/it/manual/packages#solution-packages
 /it/manual/packages#the-package-manager-console
 /it/manual/problems
 /it/manual/problems#error-list
@@ -8991,6 +9028,7 @@
 /it/manual/problems#which-comments-are-found
 /it/manual/projects
 /it/manual/projects#add-to-a-project
+/it/manual/projects#choose-a-window
 /it/manual/projects#delete
 /it/manual/projects#dockerfile-and-containerfile
 /it/manual/projects#drop-and-paste
@@ -9085,6 +9123,7 @@
 /it/manual/troubleshooting
 /it/manual/troubleshooting#a-breakpoint-is-never-hit
 /it/manual/troubleshooting#al-exe
+/it/manual/troubleshooting#gnome
 /it/manual/troubleshooting#known-problems-in-60-rc2
 /it/manual/troubleshooting#message-box-stays
 /it/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -9095,6 +9134,7 @@
 /it/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /it/manual/troubleshooting#the-first-build-takes-a-long-time
 /it/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/it/manual/troubleshooting#wayland
 /it/manual/unit-testing
 /it/manual/unit-testing#a-new-project
 /it/manual/unit-testing#an-existing-vstest-project
@@ -10090,9 +10130,11 @@
 /ja/manual/packages
 /ja/manual/packages#add-a-package
 /ja/manual/packages#nuget-パッケージ
+/ja/manual/packages#package-operations
 /ja/manual/packages#package-sources
 /ja/manual/packages#remove-or-update-a-package
 /ja/manual/packages#signatures
+/ja/manual/packages#solution-packages
 /ja/manual/packages#the-package-manager-console
 /ja/manual/problems
 /ja/manual/problems#error-list
@@ -10104,6 +10146,7 @@
 /ja/manual/problems#エラーとタスク
 /ja/manual/projects
 /ja/manual/projects#add-to-a-project
+/ja/manual/projects#choose-a-window
 /ja/manual/projects#delete
 /ja/manual/projects#dockerfile-and-containerfile
 /ja/manual/projects#drop-and-paste
@@ -10198,6 +10241,7 @@
 /ja/manual/troubleshooting
 /ja/manual/troubleshooting#a-breakpoint-is-never-hit
 /ja/manual/troubleshooting#al-exe
+/ja/manual/troubleshooting#gnome
 /ja/manual/troubleshooting#known-problems-in-60-rc2
 /ja/manual/troubleshooting#message-box-stays
 /ja/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -10207,6 +10251,7 @@
 /ja/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /ja/manual/troubleshooting#the-first-build-takes-a-long-time
 /ja/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/ja/manual/troubleshooting#wayland
 /ja/manual/troubleshooting#トラブルシューティング
 /ja/manual/unit-testing
 /ja/manual/unit-testing#a-new-project
@@ -11203,9 +11248,11 @@
 /ko/manual/packages
 /ko/manual/packages#add-a-package
 /ko/manual/packages#nuget-패키지
+/ko/manual/packages#package-operations
 /ko/manual/packages#package-sources
 /ko/manual/packages#remove-or-update-a-package
 /ko/manual/packages#signatures
+/ko/manual/packages#solution-packages
 /ko/manual/packages#the-package-manager-console
 /ko/manual/problems
 /ko/manual/problems#error-list
@@ -11217,6 +11264,7 @@
 /ko/manual/problems#오류와-작업
 /ko/manual/projects
 /ko/manual/projects#add-to-a-project
+/ko/manual/projects#choose-a-window
 /ko/manual/projects#delete
 /ko/manual/projects#dockerfile-and-containerfile
 /ko/manual/projects#drop-and-paste
@@ -11311,6 +11359,7 @@
 /ko/manual/troubleshooting
 /ko/manual/troubleshooting#a-breakpoint-is-never-hit
 /ko/manual/troubleshooting#al-exe
+/ko/manual/troubleshooting#gnome
 /ko/manual/troubleshooting#known-problems-in-60-rc2
 /ko/manual/troubleshooting#message-box-stays
 /ko/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -11320,6 +11369,7 @@
 /ko/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /ko/manual/troubleshooting#the-first-build-takes-a-long-time
 /ko/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/ko/manual/troubleshooting#wayland
 /ko/manual/troubleshooting#문제-해결
 /ko/manual/unit-testing
 /ko/manual/unit-testing#a-new-project
@@ -12119,9 +12169,11 @@
 /manual/packages
 /manual/packages#add-a-package
 /manual/packages#nuget-packages
+/manual/packages#package-operations
 /manual/packages#package-sources
 /manual/packages#remove-or-update-a-package
 /manual/packages#signatures
+/manual/packages#solution-packages
 /manual/packages#the-package-manager-console
 /manual/problems
 /manual/problems#error-list
@@ -12133,6 +12185,7 @@
 /manual/problems#which-comments-are-found
 /manual/projects
 /manual/projects#add-to-a-project
+/manual/projects#choose-a-window
 /manual/projects#delete
 /manual/projects#dockerfile-and-containerfile
 /manual/projects#drop-and-paste
@@ -12227,6 +12280,7 @@
 /manual/troubleshooting
 /manual/troubleshooting#a-breakpoint-is-never-hit
 /manual/troubleshooting#al-exe
+/manual/troubleshooting#gnome
 /manual/troubleshooting#known-problems-in-60-rc2
 /manual/troubleshooting#message-box-stays
 /manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -12237,6 +12291,7 @@
 /manual/troubleshooting#the-first-build-takes-a-long-time
 /manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
 /manual/troubleshooting#troubleshooting
+/manual/troubleshooting#wayland
 /manual/unit-testing
 /manual/unit-testing#a-new-project
 /manual/unit-testing#an-existing-vstest-project
@@ -13147,9 +13202,11 @@
 /nl/manual/packages
 /nl/manual/packages#add-a-package
 /nl/manual/packages#nuget-pakketten
+/nl/manual/packages#package-operations
 /nl/manual/packages#package-sources
 /nl/manual/packages#remove-or-update-a-package
 /nl/manual/packages#signatures
+/nl/manual/packages#solution-packages
 /nl/manual/packages#the-package-manager-console
 /nl/manual/problems
 /nl/manual/problems#error-list
@@ -13161,6 +13218,7 @@
 /nl/manual/problems#which-comments-are-found
 /nl/manual/projects
 /nl/manual/projects#add-to-a-project
+/nl/manual/projects#choose-a-window
 /nl/manual/projects#delete
 /nl/manual/projects#dockerfile-and-containerfile
 /nl/manual/projects#drop-and-paste
@@ -13255,6 +13313,7 @@
 /nl/manual/troubleshooting
 /nl/manual/troubleshooting#a-breakpoint-is-never-hit
 /nl/manual/troubleshooting#al-exe
+/nl/manual/troubleshooting#gnome
 /nl/manual/troubleshooting#known-problems-in-60-rc2
 /nl/manual/troubleshooting#message-box-stays
 /nl/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -13265,6 +13324,7 @@
 /nl/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /nl/manual/troubleshooting#the-first-build-takes-a-long-time
 /nl/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/nl/manual/troubleshooting#wayland
 /nl/manual/unit-testing
 /nl/manual/unit-testing#a-new-project
 /nl/manual/unit-testing#an-existing-vstest-project
@@ -14260,9 +14320,11 @@
 /no/manual/packages
 /no/manual/packages#add-a-package
 /no/manual/packages#nuget-pakker
+/no/manual/packages#package-operations
 /no/manual/packages#package-sources
 /no/manual/packages#remove-or-update-a-package
 /no/manual/packages#signatures
+/no/manual/packages#solution-packages
 /no/manual/packages#the-package-manager-console
 /no/manual/problems
 /no/manual/problems#error-list
@@ -14274,6 +14336,7 @@
 /no/manual/problems#which-comments-are-found
 /no/manual/projects
 /no/manual/projects#add-to-a-project
+/no/manual/projects#choose-a-window
 /no/manual/projects#delete
 /no/manual/projects#dockerfile-and-containerfile
 /no/manual/projects#drop-and-paste
@@ -14368,6 +14431,7 @@
 /no/manual/troubleshooting
 /no/manual/troubleshooting#a-breakpoint-is-never-hit
 /no/manual/troubleshooting#al-exe
+/no/manual/troubleshooting#gnome
 /no/manual/troubleshooting#known-problems-in-60-rc2
 /no/manual/troubleshooting#message-box-stays
 /no/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -14378,6 +14442,7 @@
 /no/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /no/manual/troubleshooting#the-first-build-takes-a-long-time
 /no/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/no/manual/troubleshooting#wayland
 /no/manual/unit-testing
 /no/manual/unit-testing#a-new-project
 /no/manual/unit-testing#an-existing-vstest-project
@@ -15386,10 +15451,12 @@
 /pl/manual/options#tools
 /pl/manual/packages
 /pl/manual/packages#add-a-package
+/pl/manual/packages#package-operations
 /pl/manual/packages#package-sources
 /pl/manual/packages#pakiety-nuget
 /pl/manual/packages#remove-or-update-a-package
 /pl/manual/packages#signatures
+/pl/manual/packages#solution-packages
 /pl/manual/packages#the-package-manager-console
 /pl/manual/problems
 /pl/manual/problems#błędy-i-zadania
@@ -15401,6 +15468,7 @@
 /pl/manual/problems#which-comments-are-found
 /pl/manual/projects
 /pl/manual/projects#add-to-a-project
+/pl/manual/projects#choose-a-window
 /pl/manual/projects#delete
 /pl/manual/projects#dockerfile-and-containerfile
 /pl/manual/projects#drop-and-paste
@@ -15495,6 +15563,7 @@
 /pl/manual/troubleshooting
 /pl/manual/troubleshooting#a-breakpoint-is-never-hit
 /pl/manual/troubleshooting#al-exe
+/pl/manual/troubleshooting#gnome
 /pl/manual/troubleshooting#known-problems-in-60-rc2
 /pl/manual/troubleshooting#message-box-stays
 /pl/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -15505,6 +15574,7 @@
 /pl/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /pl/manual/troubleshooting#the-first-build-takes-a-long-time
 /pl/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/pl/manual/troubleshooting#wayland
 /pl/manual/unit-testing
 /pl/manual/unit-testing#a-new-project
 /pl/manual/unit-testing#an-existing-vstest-project
@@ -16506,10 +16576,12 @@
 /pt-br/manual/options#tools
 /pt-br/manual/packages
 /pt-br/manual/packages#add-a-package
+/pt-br/manual/packages#package-operations
 /pt-br/manual/packages#package-sources
 /pt-br/manual/packages#pacotes-nuget
 /pt-br/manual/packages#remove-or-update-a-package
 /pt-br/manual/packages#signatures
+/pt-br/manual/packages#solution-packages
 /pt-br/manual/packages#the-package-manager-console
 /pt-br/manual/problems
 /pt-br/manual/problems#error-list
@@ -16521,6 +16593,7 @@
 /pt-br/manual/problems#which-comments-are-found
 /pt-br/manual/projects
 /pt-br/manual/projects#add-to-a-project
+/pt-br/manual/projects#choose-a-window
 /pt-br/manual/projects#delete
 /pt-br/manual/projects#dockerfile-and-containerfile
 /pt-br/manual/projects#drop-and-paste
@@ -16615,6 +16688,7 @@
 /pt-br/manual/troubleshooting
 /pt-br/manual/troubleshooting#a-breakpoint-is-never-hit
 /pt-br/manual/troubleshooting#al-exe
+/pt-br/manual/troubleshooting#gnome
 /pt-br/manual/troubleshooting#known-problems-in-60-rc2
 /pt-br/manual/troubleshooting#message-box-stays
 /pt-br/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -16625,6 +16699,7 @@
 /pt-br/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /pt-br/manual/troubleshooting#the-first-build-takes-a-long-time
 /pt-br/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/pt-br/manual/troubleshooting#wayland
 /pt-br/manual/unit-testing
 /pt-br/manual/unit-testing#a-new-project
 /pt-br/manual/unit-testing#an-existing-vstest-project
@@ -17619,10 +17694,12 @@
 /pt/manual/options#tools
 /pt/manual/packages
 /pt/manual/packages#add-a-package
+/pt/manual/packages#package-operations
 /pt/manual/packages#package-sources
 /pt/manual/packages#pacotes-nuget
 /pt/manual/packages#remove-or-update-a-package
 /pt/manual/packages#signatures
+/pt/manual/packages#solution-packages
 /pt/manual/packages#the-package-manager-console
 /pt/manual/problems
 /pt/manual/problems#error-list
@@ -17634,6 +17711,7 @@
 /pt/manual/problems#which-comments-are-found
 /pt/manual/projects
 /pt/manual/projects#add-to-a-project
+/pt/manual/projects#choose-a-window
 /pt/manual/projects#delete
 /pt/manual/projects#dockerfile-and-containerfile
 /pt/manual/projects#drop-and-paste
@@ -17728,6 +17806,7 @@
 /pt/manual/troubleshooting
 /pt/manual/troubleshooting#a-breakpoint-is-never-hit
 /pt/manual/troubleshooting#al-exe
+/pt/manual/troubleshooting#gnome
 /pt/manual/troubleshooting#known-problems-in-60-rc2
 /pt/manual/troubleshooting#message-box-stays
 /pt/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -17738,6 +17817,7 @@
 /pt/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /pt/manual/troubleshooting#the-first-build-takes-a-long-time
 /pt/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/pt/manual/troubleshooting#wayland
 /pt/manual/unit-testing
 /pt/manual/unit-testing#a-new-project
 /pt/manual/unit-testing#an-existing-vstest-project
@@ -18733,9 +18813,11 @@
 /ro/manual/packages
 /ro/manual/packages#add-a-package
 /ro/manual/packages#pachete-nuget
+/ro/manual/packages#package-operations
 /ro/manual/packages#package-sources
 /ro/manual/packages#remove-or-update-a-package
 /ro/manual/packages#signatures
+/ro/manual/packages#solution-packages
 /ro/manual/packages#the-package-manager-console
 /ro/manual/problems
 /ro/manual/problems#erori-și-activități
@@ -18747,6 +18829,7 @@
 /ro/manual/problems#which-comments-are-found
 /ro/manual/projects
 /ro/manual/projects#add-to-a-project
+/ro/manual/projects#choose-a-window
 /ro/manual/projects#delete
 /ro/manual/projects#dockerfile-and-containerfile
 /ro/manual/projects#drop-and-paste
@@ -18842,6 +18925,7 @@
 /ro/manual/troubleshooting#a-breakpoint-is-never-hit
 /ro/manual/troubleshooting#al-exe
 /ro/manual/troubleshooting#depanarea-problemelor
+/ro/manual/troubleshooting#gnome
 /ro/manual/troubleshooting#known-problems-in-60-rc2
 /ro/manual/troubleshooting#message-box-stays
 /ro/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -18851,6 +18935,7 @@
 /ro/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /ro/manual/troubleshooting#the-first-build-takes-a-long-time
 /ro/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/ro/manual/troubleshooting#wayland
 /ro/manual/unit-testing
 /ro/manual/unit-testing#a-new-project
 /ro/manual/unit-testing#an-existing-vstest-project
@@ -19845,9 +19930,11 @@
 /ru/manual/options#окно-параметры
 /ru/manual/packages
 /ru/manual/packages#add-a-package
+/ru/manual/packages#package-operations
 /ru/manual/packages#package-sources
 /ru/manual/packages#remove-or-update-a-package
 /ru/manual/packages#signatures
+/ru/manual/packages#solution-packages
 /ru/manual/packages#the-package-manager-console
 /ru/manual/packages#пакеты-nuget
 /ru/manual/problems
@@ -19860,6 +19947,7 @@
 /ru/manual/problems#ошибки-и-задачи
 /ru/manual/projects
 /ru/manual/projects#add-to-a-project
+/ru/manual/projects#choose-a-window
 /ru/manual/projects#delete
 /ru/manual/projects#dockerfile-and-containerfile
 /ru/manual/projects#drop-and-paste
@@ -19954,6 +20042,7 @@
 /ru/manual/troubleshooting
 /ru/manual/troubleshooting#a-breakpoint-is-never-hit
 /ru/manual/troubleshooting#al-exe
+/ru/manual/troubleshooting#gnome
 /ru/manual/troubleshooting#known-problems-in-60-rc2
 /ru/manual/troubleshooting#message-box-stays
 /ru/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -19963,6 +20052,7 @@
 /ru/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /ru/manual/troubleshooting#the-first-build-takes-a-long-time
 /ru/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/ru/manual/troubleshooting#wayland
 /ru/manual/troubleshooting#устранение-неполадок
 /ru/manual/unit-testing
 /ru/manual/unit-testing#a-new-project
@@ -20959,9 +21049,11 @@
 /sv/manual/packages
 /sv/manual/packages#add-a-package
 /sv/manual/packages#nuget-paket
+/sv/manual/packages#package-operations
 /sv/manual/packages#package-sources
 /sv/manual/packages#remove-or-update-a-package
 /sv/manual/packages#signatures
+/sv/manual/packages#solution-packages
 /sv/manual/packages#the-package-manager-console
 /sv/manual/problems
 /sv/manual/problems#error-list
@@ -20973,6 +21065,7 @@
 /sv/manual/problems#which-comments-are-found
 /sv/manual/projects
 /sv/manual/projects#add-to-a-project
+/sv/manual/projects#choose-a-window
 /sv/manual/projects#delete
 /sv/manual/projects#dockerfile-and-containerfile
 /sv/manual/projects#drop-and-paste
@@ -21067,6 +21160,7 @@
 /sv/manual/troubleshooting
 /sv/manual/troubleshooting#a-breakpoint-is-never-hit
 /sv/manual/troubleshooting#al-exe
+/sv/manual/troubleshooting#gnome
 /sv/manual/troubleshooting#known-problems-in-60-rc2
 /sv/manual/troubleshooting#message-box-stays
 /sv/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -21077,6 +21171,7 @@
 /sv/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /sv/manual/troubleshooting#the-first-build-takes-a-long-time
 /sv/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/sv/manual/troubleshooting#wayland
 /sv/manual/unit-testing
 /sv/manual/unit-testing#a-new-project
 /sv/manual/unit-testing#an-existing-vstest-project
@@ -22093,9 +22188,11 @@
 /tr/manual/packages
 /tr/manual/packages#add-a-package
 /tr/manual/packages#nuget-paketleri
+/tr/manual/packages#package-operations
 /tr/manual/packages#package-sources
 /tr/manual/packages#remove-or-update-a-package
 /tr/manual/packages#signatures
+/tr/manual/packages#solution-packages
 /tr/manual/packages#the-package-manager-console
 /tr/manual/problems
 /tr/manual/problems#error-list
@@ -22107,6 +22204,7 @@
 /tr/manual/problems#which-comments-are-found
 /tr/manual/projects
 /tr/manual/projects#add-to-a-project
+/tr/manual/projects#choose-a-window
 /tr/manual/projects#delete
 /tr/manual/projects#dockerfile-and-containerfile
 /tr/manual/projects#drop-and-paste
@@ -22201,6 +22299,7 @@
 /tr/manual/troubleshooting
 /tr/manual/troubleshooting#a-breakpoint-is-never-hit
 /tr/manual/troubleshooting#al-exe
+/tr/manual/troubleshooting#gnome
 /tr/manual/troubleshooting#known-problems-in-60-rc2
 /tr/manual/troubleshooting#message-box-stays
 /tr/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -22211,6 +22310,7 @@
 /tr/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /tr/manual/troubleshooting#the-first-build-takes-a-long-time
 /tr/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/tr/manual/troubleshooting#wayland
 /tr/manual/unit-testing
 /tr/manual/unit-testing#a-new-project
 /tr/manual/unit-testing#an-existing-vstest-project
@@ -23249,9 +23349,11 @@
 /zh-hans/manual/packages
 /zh-hans/manual/packages#add-a-package
 /zh-hans/manual/packages#nuget-包
+/zh-hans/manual/packages#package-operations
 /zh-hans/manual/packages#package-sources
 /zh-hans/manual/packages#remove-or-update-a-package
 /zh-hans/manual/packages#signatures
+/zh-hans/manual/packages#solution-packages
 /zh-hans/manual/packages#the-package-manager-console
 /zh-hans/manual/problems
 /zh-hans/manual/problems#error-list
@@ -23263,6 +23365,7 @@
 /zh-hans/manual/problems#错误和任务
 /zh-hans/manual/projects
 /zh-hans/manual/projects#add-to-a-project
+/zh-hans/manual/projects#choose-a-window
 /zh-hans/manual/projects#delete
 /zh-hans/manual/projects#dockerfile-and-containerfile
 /zh-hans/manual/projects#drop-and-paste
@@ -23357,6 +23460,7 @@
 /zh-hans/manual/troubleshooting
 /zh-hans/manual/troubleshooting#a-breakpoint-is-never-hit
 /zh-hans/manual/troubleshooting#al-exe
+/zh-hans/manual/troubleshooting#gnome
 /zh-hans/manual/troubleshooting#known-problems-in-60-rc2
 /zh-hans/manual/troubleshooting#message-box-stays
 /zh-hans/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -23366,6 +23470,7 @@
 /zh-hans/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /zh-hans/manual/troubleshooting#the-first-build-takes-a-long-time
 /zh-hans/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/zh-hans/manual/troubleshooting#wayland
 /zh-hans/manual/troubleshooting#故障排除
 /zh-hans/manual/unit-testing
 /zh-hans/manual/unit-testing#a-new-project
@@ -24362,9 +24467,11 @@
 /zh-hant/manual/packages
 /zh-hant/manual/packages#add-a-package
 /zh-hant/manual/packages#nuget-套件
+/zh-hant/manual/packages#package-operations
 /zh-hant/manual/packages#package-sources
 /zh-hant/manual/packages#remove-or-update-a-package
 /zh-hant/manual/packages#signatures
+/zh-hant/manual/packages#solution-packages
 /zh-hant/manual/packages#the-package-manager-console
 /zh-hant/manual/problems
 /zh-hant/manual/problems#error-list
@@ -24376,6 +24483,7 @@
 /zh-hant/manual/problems#錯誤與工作
 /zh-hant/manual/projects
 /zh-hant/manual/projects#add-to-a-project
+/zh-hant/manual/projects#choose-a-window
 /zh-hant/manual/projects#delete
 /zh-hant/manual/projects#dockerfile-and-containerfile
 /zh-hant/manual/projects#drop-and-paste
@@ -24470,6 +24578,7 @@
 /zh-hant/manual/troubleshooting
 /zh-hant/manual/troubleshooting#a-breakpoint-is-never-hit
 /zh-hant/manual/troubleshooting#al-exe
+/zh-hant/manual/troubleshooting#gnome
 /zh-hant/manual/troubleshooting#known-problems-in-60-rc2
 /zh-hant/manual/troubleshooting#message-box-stays
 /zh-hant/manual/troubleshooting#no-suggestions-or-no-colors-in-a-file
@@ -24479,6 +24588,7 @@
 /zh-hant/manual/troubleshooting#the-editor-marks-errors-that-the-build-does-not-have
 /zh-hant/manual/troubleshooting#the-first-build-takes-a-long-time
 /zh-hant/manual/troubleshooting#the-unit-tests-pad-shows-no-tests-or-cannot-run-them
+/zh-hant/manual/troubleshooting#wayland
 /zh-hant/manual/troubleshooting#疑難排解
 /zh-hant/manual/unit-testing
 /zh-hant/manual/unit-testing#a-new-project

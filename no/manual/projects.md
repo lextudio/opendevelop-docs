@@ -10,6 +10,10 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [Åpne et prosjekt du aller
 
 Velg **Fil > Åpne > Prosjekt/løsning** (Ctrl+Shift+O) og velg en løsningsfil (`.sln` eller `.slnx`) eller en prosjektfil. En prosjektfil åpnes i en egen løsning. Se [Ditt første prosjekt](first-project.md) hvis du vil opprette en ny.
 
+### Når OpenDevelop allerede er åpent {#choose-a-window}
+
+Fra 6.0.1: hvis du starter OpenDevelop en gang til med filer som skal åpnes, for eksempel fra en filbehandler eller på kommandolinjen, spør det **I hvilket vindu** de skal åpnes. Velg et av de åpne vinduene eller **Nytt vindu**, og klikk på **OK**. **Avbryt** åpner ingenting. En løsning, et prosjekt eller en mappe åpnes alltid i et eget vindu.
+
 ## Prosjekter må være i SDK-stil {#sdk-style}
 
 OpenDevelop støtter bare prosjekter i SDK-stil. Filen til et slikt prosjekt oppgir en SDK, vanligvis på den første linjen:
@@ -164,6 +168,8 @@ Et delt prosjekt (`.shproj`) inneholder kildefiler som andre prosjekter kompiler
 ## Redigere prosjektfilen {#edit-the-project-file}
 
 Høyreklikk på et prosjekt og velg **Rediger prosjektfil** for å endre `.csproj`-filen i redigeringsprogrammet. **Prosjekt > Prosjektalternativer** har innstillingene for prosjektet i et vindu; se [Alternativer for et prosjekt](building.md#project-options). Velg **Egenskaper** for å se egenskapene til det merkede elementet.
+
+Når du endrer en fil som et prosjekt importerer, for eksempel `Directory.Build.props`, `Directory.Build.targets` eller `Directory.Packages.props`, trer endringen i kraft uten omstart fra 6.0.1. Dette virker også for en ny fil med et av disse navnene, og for en endring gjort av Git eller et annet redigeringsprogram. OpenDevelop ser på disse filene når du går tilbake til vinduet, når du lagrer en av dem, og etter en Git-kommando i IDE-en. For endringer utenfra må **Overvåk eksterne endringer av filer** i **Verktøy > Alternativer > Generelt > Åpne/lagre** være slått på, slik det er som standard.
 
 ## Finne filene på disken {#find-the-files-on-disk}
 

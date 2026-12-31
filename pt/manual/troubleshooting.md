@@ -40,6 +40,19 @@ Antes da primeira compilação, o editor pode marcar tipos e outros nomes que ai
 
 Com X11, uma caixa de mensagem sobre uma caixa de diálogo pode continuar visível depois de escolher **OK**, até se abrir a janela seguinte. Já não faz nada e nada se perde. É uma limitação conhecida do OpenDevelop 6.0.1.
 
+## As janelas cintilam ou ficam pretas no Linux com Wayland {#wayland}
+
+A partir da versão 6.0.1, as janelas são apresentadas de uma nova forma no Wayland, testada apenas no GNOME com os controladores Mesa. Se as janelas cintilarem, ficarem pretas ou deixarem de ser atualizadas, inicie o OpenDevelop assim e [indique-nos](https://github.com/lextudio/OpenDevelop/issues) o seu controlador e ambiente de trabalho:
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## Um menu ou uma tecla comporta-se de forma estranha no GNOME {#gnome}
+
+- Um menu aberto continua aberto após um clique no ambiente de trabalho. Prima Escape para o fechar.
+- O próprio GNOME utiliza Ctrl+Alt+F10. Para **Forçar execução até ao cursor**, escolha outra tecla em **Ferramentas > Opções > Geral > Teclado**.
+
 ## O painel Testes de unidade não mostra testes ou não os consegue executar {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 O painel só executa testes através da Microsoft.Testing.Platform. Um projeto criado a partir do modelo xUnit, MSTest ou NUnit do .NET 10 utiliza o executor VSTest, mais antigo. Consulte [Utilizar a Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).

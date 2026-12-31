@@ -40,6 +40,19 @@ Prima compilare a unui proiect descarcă pachetele lui NuGet, ceea ce poate dura
 
 Cu X11, o casetă de mesaj aflată peste o casetă de dialog poate rămâne vizibilă după ce alegeți **OK**, până când se deschide următoarea fereastră. Nu mai are nicio funcție și nu se pierde nimic. Aceasta este o limitare cunoscută a OpenDevelop 6.0.1.
 
+## Ferestrele pâlpâie sau rămân negre pe Linux cu Wayland {#wayland}
+
+Începând cu 6.0.1, ferestrele sunt afișate într-un mod nou pe Wayland, testat numai pe GNOME cu driverele Mesa. Dacă ferestrele pâlpâie, rămân negre sau nu se mai actualizează, porniți OpenDevelop astfel și [spuneți-ne](https://github.com/lextudio/OpenDevelop/issues) ce driver și ce mediu desktop aveți:
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## Un meniu sau o tastă se comportă ciudat pe GNOME {#gnome}
+
+- Un meniu deschis rămâne deschis după un clic pe desktop. Apăsați Escape pentru a-l închide.
+- GNOME folosește el însuși Ctrl+Alt+F10. Pentru **Forțează rularea până la cursor**, alegeți altă tastă în **Instrumente > Opțiuni > General > Tastatură**.
+
 ## Panoul Teste unitare nu arată niciun test sau nu le poate rula {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Panoul rulează teste numai prin Microsoft.Testing.Platform. Un proiect creat din șablonul .NET 10 pentru xUnit, MSTest sau NUnit folosește executorul de teste mai vechi, VSTest. Consultați [Folosiți Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).

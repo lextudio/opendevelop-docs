@@ -10,6 +10,10 @@ Para seguir os passos no IDE, utilize um guia passo a passo: [Abrir um projeto q
 
 Escolha **Ficheiro > Abrir > Projeto/Solução** (Ctrl+Shift+O) e selecione um ficheiro de solução (`.sln` ou `.slnx`) ou um ficheiro de projeto. Um ficheiro de projeto abre-se numa solução própria. Para criar uma nova, consulte [O seu primeiro projeto](first-project.md).
 
+### Quando o OpenDevelop já está aberto {#choose-a-window}
+
+A partir da versão 6.0.1: se iniciar o OpenDevelop novamente com ficheiros para abrir, por exemplo com um gestor de ficheiros ou na linha de comandos, ele pergunta **Em que janela pretende abrir** esses ficheiros. Escolha uma das janelas abertas ou **Nova janela** e clique em **OK**. **Cancelar** não abre nada. Uma solução, um projeto ou uma pasta abre sempre numa janela própria.
+
 ## Os projetos têm de ser do estilo SDK {#sdk-style}
 
 O OpenDevelop só suporta projetos do estilo SDK. O ficheiro de um projeto destes indica um SDK, normalmente na primeira linha:
@@ -164,6 +168,8 @@ Um projeto partilhado (`.shproj`) contém ficheiros de código-fonte que outros 
 ## Editar o ficheiro de projeto {#edit-the-project-file}
 
 Clique com o botão direito num projeto e escolha **Editar ficheiro de projeto** para alterar o respetivo `.csproj` no editor. **Projeto > Opções do projeto** apresenta as definições do projeto numa janela; consulte [Opções de um projeto](building.md#project-options). Escolha **Propriedades** para ver as propriedades do item selecionado.
+
+Quando altera um ficheiro que um projeto importa, como `Directory.Build.props`, `Directory.Build.targets` ou `Directory.Packages.props`, a alteração produz efeito sem reiniciar, a partir da versão 6.0.1. Isto funciona também para um novo ficheiro com um destes nomes e para uma alteração feita pelo Git ou por outro editor. O OpenDevelop verifica estes ficheiros quando regressa à respetiva janela, quando guarda um deles e após um comando Git no IDE. Para alterações externas, **Detetar alterações externas a ficheiros** em **Ferramentas > Opções > Geral > Carregar/Guardar** tem de estar ativado, como está por predefinição.
 
 ## Encontrar os ficheiros no disco {#find-the-files-on-disk}
 

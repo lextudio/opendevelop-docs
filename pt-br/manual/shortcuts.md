@@ -68,8 +68,11 @@ Estes são os atalhos dos menus, escritos para Windows e Linux. No macOS, Comman
 | Parar o programa | **Depurar > Parar processo** | Shift+F5 |
 | Contornar, intervir, sair | **Depurar > Contornar**, **Intervir**, **Sair** | F10, F11, Shift+F11 |
 | Definir ou remover um ponto de interrupção | **Depurar > Alternar ponto de interrupção** | F7 |
+| Executar até a linha do cursor durante a depuração (a partir da 6.0.1) | **Executar até o cursor** | Ctrl+F10 |
 | Enviar código ao [C# ou F# Interactive](interactive.md) | **Editar > Enviar para o C# Interactive**, **Enviar para o F# Interactive** | Alt+Enter |
 | Inspecionar uma expressão | **Depurar > Adicionar expressão de inspeção** | Ctrl+F7 |
+
+A partir da versão 6.0.1, Shift+F10 ou a tecla de menu abre o menu de contexto no painel **Projetos** e nos painéis do depurador. No editor, o menu abre na posição do cursor.
 
 ## Janelas e painéis {#windows-and-pads}
 

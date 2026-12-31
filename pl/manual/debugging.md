@@ -46,6 +46,8 @@ Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Naucz się C#](walkt
 
 Gdy program jest zatrzymany, menu kontekstowe edytora zawiera także polecenia **Uruchom do kursora** i **Ustaw bieżącą instrukcję**.
 
+Od wersji 6.0.1 klawisze Ctrl+F10 podczas debugowania uruchamiają program do wiersza z kursorem. Również od wersji 6.0.1 dokumenty we własnych oknach i grupy kart pozostają na swoich miejscach, gdy debugowanie się rozpoczyna lub kończy, a fokus klawiatury wraca do dokumentu.
+
 ## Punkty przerwania o większych możliwościach {#breakpoints-that-do-more}
 
 Kliknij punkt przerwania prawym przyciskiem myszy, aby zmienić, kiedy zatrzymuje program:

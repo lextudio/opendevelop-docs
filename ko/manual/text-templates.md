@@ -23,9 +23,11 @@ IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [템플릿
 </ItemGroup>
 ```
 
-`Generator` 요소가 없으면 명령은 아무것도 하지 않으며 그렇다고 알려 주지도 않습니다. 생성기는 템플릿을 실행하는 `TextTemplatingFileGenerator`와 클래스를 쓰는 `TextTemplatingFilePreprocessor`(아래 참조)입니다.
+`Generator` 요소가 없으면 명령은 해당 템플릿을 건너뛰고, **출력** 패널에 사용자 지정 도구가 없다고 표시합니다. 생성기는 템플릿을 실행하는 `TextTemplatingFileGenerator`와 클래스를 쓰는 `TextTemplatingFilePreprocessor`(아래 참조)입니다.
 
 시험에서 `.tt`와 `.ttinclude` 파일은 프로젝트 패널에 나열되지 않았으므로 **파일 > 열기**로 여세요.
+
+6.0.1부터 템플릿의 `$(TargetDir)`와 `$(TargetPath)`는 프로젝트의 빌드 출력을 가리킵니다.
 
 ## 템플릿 실행 {#run-a-template}
 

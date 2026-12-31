@@ -46,6 +46,8 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Învățați C#](wa
 
 Cât timp programul este oprit, meniul contextual al editorului are și comenzile **Rulează până la cursor** și **Setează instrucțiunea curentă**.
 
+Începând cu 6.0.1, Ctrl+F10 rulează până la linia cursorului în timpul depanării. Tot începând cu 6.0.1, documentele aflate în ferestre proprii și grupurile de file rămân la locul lor când depanarea începe sau se termină, iar tastatura revine la document.
+
 ## Puncte de întrerupere care fac mai mult {#breakpoints-that-do-more}
 
 Faceți clic dreapta pe un punct de întrerupere pentru a schimba când oprește programul:

@@ -10,6 +10,10 @@ Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Otwórz projekt, kt�
 
 Wybierz polecenie **Plik > Otwórz > Projekt/Rozwiązanie** (Ctrl+Shift+O) i wskaż plik rozwiązania (`.sln` lub `.slnx`) albo plik projektu. Plik projektu otwiera się we własnym rozwiązaniu. Tworzenie nowego rozwiązania opisuje strona [Twój pierwszy projekt](first-project.md).
 
+### Gdy OpenDevelop jest już otwarty {#choose-a-window}
+
+Od wersji 6.0.1: jeśli uruchomisz OpenDevelop ponownie z plikami do otwarcia, na przykład z menedżera plików lub z wiersza polecenia, program zapyta, **w którym oknie** je otworzyć. Wybierz jedno z otwartych okien lub **Nowe okno** i kliknij **OK**. **Anuluj** niczego nie otwiera. Rozwiązanie, projekt lub folder zawsze otwiera się we własnym oknie.
+
 ## Projekty muszą być w stylu SDK {#sdk-style}
 
 OpenDevelop obsługuje tylko projekty w stylu SDK. Plik takiego projektu podaje nazwę zestawu SDK, zwykle w pierwszym wierszu:
@@ -164,6 +168,8 @@ Projekt udostępniony (`.shproj`) zawiera pliki źródłowe, które inne projekt
 ## Edytowanie pliku projektu {#edit-the-project-file}
 
 Kliknij projekt prawym przyciskiem myszy i wybierz polecenie **Edytuj plik projektu**, aby zmienić jego plik `.csproj` w edytorze. Polecenie **Projekt > Opcje projektu** otwiera okno z ustawieniami projektu; zobacz sekcję [Opcje projektu](building.md#project-options). Wybierz polecenie **Właściwości**, aby zobaczyć właściwości zaznaczonego elementu.
+
+Od wersji 6.0.1 zmiana pliku importowanego przez projekt, takiego jak `Directory.Build.props`, `Directory.Build.targets` lub `Directory.Packages.props`, zaczyna obowiązywać bez ponownego uruchamiania. Dotyczy to także nowego pliku o jednej z tych nazw oraz zmiany wprowadzonej przez Git lub inny edytor. OpenDevelop sprawdza te pliki, gdy wracasz do jego okna, gdy zapisujesz jeden z nich oraz po poleceniu Git w środowisku IDE. W przypadku zmian z zewnątrz opcja **Wykryj zewnętrzne zmiany w plikach** w **Narzędzia > Opcje > Ogólne > Wczytaj/Zapisz** musi być włączona, tak jak jest domyślnie.
 
 ## Znajdowanie plików na dysku {#find-the-files-on-disk}
 

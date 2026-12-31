@@ -10,6 +10,10 @@ Gebruik een rondleiding om de stappen in de IDE te volgen: [Een project openen d
 
 Kies **Bestand > Openen > Project/Oplossing** (Ctrl+Shift+O) en selecteer een oplossingsbestand (`.sln` of `.slnx`) of een projectbestand. Een projectbestand wordt in een eigen oplossing geopend. Zie [Uw eerste project](first-project.md) als u een nieuwe wilt maken.
 
+### Wanneer OpenDevelop al geopend is {#choose-a-window}
+
+Vanaf 6.0.1: als u OpenDevelop opnieuw start met bestanden om te openen, bijvoorbeeld via een bestandsbeheerder of op de opdrachtregel, vraagt het **In welk venster wilt u** ze **openen**. Kies een van de geopende vensters of **Nieuw venster** en klik op **OK**. **Annuleren** opent niets. Een oplossing, project of map wordt altijd in een eigen venster geopend.
+
 ## Projecten moeten in SDK-stijl zijn {#sdk-style}
 
 OpenDevelop ondersteunt alleen projecten in SDK-stijl. Het bestand van zo’n project noemt een SDK, meestal op de eerste regel:
@@ -164,6 +168,8 @@ Een gedeeld project (`.shproj`) bevat bronbestanden die andere projecten compile
 ## Het projectbestand bewerken {#edit-the-project-file}
 
 Klik met de rechtermuisknop op een project en kies **Projectbestand bewerken** om het `.csproj`-bestand in de editor te wijzigen. **Project > Projectopties** toont de instellingen van het project in een venster; zie [Opties van een project](building.md#project-options). Kies **Eigenschappen** om de eigenschappen van het geselecteerde item te zien.
+
+Wanneer u een bestand wijzigt dat een project importeert, zoals `Directory.Build.props`, `Directory.Build.targets` of `Directory.Packages.props`, wordt de wijziging vanaf 6.0.1 van kracht zonder opnieuw te starten. Dit werkt ook voor een nieuw bestand met een van deze namen en voor een wijziging door Git of een andere editor. OpenDevelop bekijkt deze bestanden wanneer u naar het IDE-venster terugkeert, wanneer u er een opslaat en na een Git-opdracht in de IDE. Voor wijzigingen van buitenaf moet **Externe wijzigingen in bestanden detecteren** in **Extra > Opties > Algemeen > Laden/opslaan** ingeschakeld zijn, zoals standaard het geval is.
 
 ## De bestanden op de schijf zoeken {#find-the-files-on-disk}
 

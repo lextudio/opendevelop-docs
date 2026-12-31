@@ -13,6 +13,10 @@ Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Ein vorh
 Wählen Sie **Datei > Öffnen > Projekt/Projektmappe** (Strg+Umschalt+O) und dann eine Projektmappendatei (`.sln` oder `.slnx`) oder eine Projektdatei aus.
 Eine Projektdatei wird in einer eigenen Projektmappe geöffnet. Wie Sie eine neue anlegen, steht unter [Ihr erstes Projekt](first-project.md).
 
+### Wenn OpenDevelop bereits geöffnet ist {#choose-a-window}
+
+Ab 6.0.1: Wenn Sie OpenDevelop erneut mit zu öffnenden Dateien starten, zum Beispiel über einen Dateimanager oder die Befehlszeile, erscheint die Frage **In welchem Fenster soll** … geöffnet werden? Wählen Sie eines der offenen Fenster oder **Neues Fenster** und klicken Sie auf **OK**. **Abbrechen** öffnet nichts. Eine Projektmappe, ein Projekt oder ein Ordner wird immer in einem eigenen Fenster geöffnet.
+
 ## Projekte müssen im SDK-Stil sein {#sdk-style}
 
 OpenDevelop unterstützt nur Projekte im SDK-Stil. Die Datei eines solchen Projekts nennt ein SDK, meist in der ersten Zeile:
@@ -199,6 +203,8 @@ der IDE angelegt.
 
 Klicken Sie mit der rechten Maustaste auf ein Projekt und wählen Sie **Projektdatei bearbeiten**, um seine `.csproj` im Editor zu ändern. **Projekt > Projektoptionen**
 zeigt die Einstellungen des Projekts in einem Fenster; siehe [Optionen eines Projekts](building.md#project-options). Wählen Sie **Eigenschaften**, um die Eigenschaften des ausgewählten Elements zu sehen.
+
+Wenn Sie eine Datei ändern, die ein Projekt importiert, etwa `Directory.Build.props`, `Directory.Build.targets` oder `Directory.Packages.props`, wirkt die Änderung ab 6.0.1 ohne Neustart. Das gilt auch für eine neue Datei mit diesen Namen und für eine Änderung durch Git oder einen anderen Editor. OpenDevelop prüft diese Dateien, wenn Sie zu seinem Fenster zurückkehren, wenn Sie eine davon speichern und nach einem Git-Befehl in der IDE. Für Änderungen von außen muss **Überwache Dateien auf externe Änderungen** unter **Extras > Optionen > Allgemein > Laden/Speichern** eingeschaltet sein, wie es standardmäßig der Fall ist.
 
 ## Die Dateien auf dem Datenträger finden {#find-the-files-on-disk}
 

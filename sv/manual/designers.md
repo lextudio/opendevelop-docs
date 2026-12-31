@@ -60,7 +60,7 @@ En ny kontroll har en storlek som passar dess typ: en knapp är 75 bred och 23 h
 - `FontFamily` listar de installerade teckensnitten, vart och ett skrivet med sina egna bokstäver. Posterna för `TextDecorations` visar sina linjer.
 - `RowDefinitions` och `ColumnDefinitions` för en `Grid` visar storlekarna som text, till exempel `40, *, Auto`, och du kan skriva där. Knappen bredvid öppnar en rad för varje rad eller kolumn, med dess nummer, enhet och nuvarande storlek, och knappar för att infoga och ta bort. När du infogar eller tar bort en rad eller kolumn står kontrollerna i de andra kvar där de var. Ett **Ångra** tar tillbaka en ändring. När en storlek är bunden till data, eller alla storlekar skrivs i ett enda attribut som `RowDefinitions="40,*"`, kan du bara ändra dem i XAML-koden. Jag har inte provat de två fallen. Den här redigeraren har kontrollerats endast på macOS.
 
-**Menyn Redigera.** **Klipp ut**, **Kopiera**, **Klistra in**, **Ta bort**, **Ångra** och **Gör om** fungerar även i designen, från menyn och med sina tangenter.
+**Menyn Redigera.** **Klipp ut**, **Kopiera**, **Klistra in**, **Ta bort**, **Ångra** och **Gör om** fungerar även i designen, från menyn och med sina tangenter. Från 6.0.1 fungerar de också direkt efter ett klick på fliken **Design** och från panelen **Disposition**. Skift+klick eller Ctrl+klick lägger till ett element i markeringen eller tar bort det ur den.
 
 ### Namnge en händelsehanterare själv {#event-names}
 
@@ -225,6 +225,8 @@ Du kan redigera de egenskaper som en `ToolTip` eller en `ErrorProvider` ger de a
 **Kod som du har ändrat för hand.** Designern kan ändra eller ta bort kod i `InitializeComponent` som ingen designer skriver, till exempel `#if` eller en slinga. Dess statusrad namnger den första sådana raden. Håll egen kod i konstruktorn, efter anropet av `InitializeComponent`, eller i en annan metod.
 
 Jag provade dessa i en testversion av 6.0.0 på macOS med ett C#-formulär, genom utvecklingsmiljöns automatisering: en knapp i en `Panel` och en kryssruta i en `FlowLayoutPanel`, en kopierad panel med dess knapp i en annan behållare, de två dialogrutorna och varningen för ett `#if`. Jag har inte provat att dra med musen, de andra behållarna, att klistra in i ett annat formulär eller **(ApplicationSettings)**.
+
+**Ändringar utifrån.** Från 6.0.1 visar designen ändringen direkt när ett annat program ändrar formuläret. Så länge koden har ett syntaxfel ligger den senaste bilden kvar, nedtonad, och statusfältet anger filen och raden. Designen kommer tillbaka när koden är rätt.
 
 ### Formulär gjorda för .NET Framework {#net-framework-forms}
 

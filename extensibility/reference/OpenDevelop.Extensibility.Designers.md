@@ -34,7 +34,7 @@ A visual designer for a kind of document, declared as a `[Contribution]` static 
 | `IReadOnlyList<string> Extensions { get; }` |  |
 | `string? FileNamePattern { get; init; }` | A regular expression the file's name must match, in place of the one built from `Designer.Extensions`, for a designer that wants only some of those files. |
 | `DesignerHost? Host { get; init; }` | The design host the IDE starts for these documents. |
-| `Type? HostLauncher { get; init; }` | Optional: a class deriving from the design canvas's `ICSharpCode.SharpDevelop.Designer.Surface.DesignerHostLauncher` that checks the machine before the host starts and sets up the host process's environment (a native toolkit's library paths). It runs in the IDE, so it needs `RequiresInProcessHosting` for now. |
+| `Type? HostLauncher { get; init; }` | Optional: a class deriving from the design canvas's `ICSharpCode.SharpDevelop.Designer.Surface.DesignerHostLauncher` that checks the machine before the host starts and sets up the host process's environment (a native toolkit's library paths). It can also build a native host, one for each kind of project. It runs in the IDE, so it needs `RequiresInProcessHosting` for now. |
 | `string Id { get; }` |  |
 | `Type? View { get; init; }` | Optional, for a designer whose surface the shared design view cannot draw yet (a graph editor, a device preview): the extension's own view, an `ICSharpCode.SharpDevelop.Workbench.IViewContent` with a public constructor taking the design file (`OpenedFile`), optionally followed by the canvas's `ContributedDesignerDescriptor`, or taking the file's own view (`IViewContent`) instead. The declaration (claim, dialect, host) stays declarative; the view runs in the IDE, so it needs `RequiresInProcessHosting`, and `Designer.CodeBehind` and `Designer.HostLauncher` are the view's to use. |
 | `IReadOnlyList<string>? XamlDialects { get; init; }` | Optional: the XAML dialects these documents are (such as "Workflow"), for a designer of `.xaml` files, which several frameworks share. The IDE routes the dialects' files to this designer only, so another framework's designer does not open them too, and registers a dialect from `Designer.Claim` unless the extension (or the IDE, for its built-in WPF, WinUI and Uno dialects) registers it with a richer test. With no `Designer.Claim`, the designer opens the files the dialects' registrations claim, and asks again once the projects are loaded, since such a test usually reads the owning project. |
@@ -111,10 +111,11 @@ How the IDE starts a designer's host process.
 
 | Member | Summary |
 |---|---|
-| `string Path { get; }` | The host's .dll relative to the add-in folder, with `/` separators. |
+| `string Path { get; }` | The host's .dll or program relative to the add-in folder, with `/` separators. |
 | `string? PoolKey { get; init; }` | Documents with the same pool key share one host process. Null: the designer's id. A `DesignerHostRuntime.ProjectRuntime` host is further partitioned by the project's runtime graph, so two projects share a process only when they run on the same graph. |
 | `DesignerHostRuntime Runtime { get; }` |  |
 | `static DesignerHost Bundled(string path)` | A host the extension ships, run on the IDE's runtime. |
+| `static DesignerHost Executable(string path)` | A native program, started without a .NET runtime. A build for one platform goes under `<host folder>/<rid>/` beside `path`, named for the portable runtime identifier such as `linux-arm64`, `linux-musl-x64`, `osx-arm64` or `win-x64`. A `Designer.HostLauncher` can name another program instead, such as one it built on this machine. macOS on Apple silicon starts only signed programs: sign the one for it, at least ad hoc. Since API 1.3 (OpenDevelop 6.0.1), which the generated manifest asks for. |
 | `static DesignerHost ProjectRuntime(string path)` | A host the extension ships, run with the designed project's runtime graph. |
 | `DesignerHost WithPoolKey(string poolKey)` | A copy whose documents share the host process named `poolKey` (see `DesignerHost.PoolKey`). |
 
@@ -132,3 +133,4 @@ Which runtime a design host runs on.
 |---|---|
 | `Bundled` | The host the extension ships, run on the IDE's own .NET runtime (a source-model designer such as GTK 4). |
 | `ProjectRuntime` | The host the extension ships, run with the designed project's own runtime graph (its build output's `.runtimeconfig.json` and `.deps.json`), so it can load the project's real controls. |
+| `Executable` | A native program that speaks the design host protocol itself, for a framework that is not .NET (a Lazarus form designer written in Pascal). It is started as it is, without a .NET runtime. |

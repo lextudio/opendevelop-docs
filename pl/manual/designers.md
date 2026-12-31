@@ -60,7 +60,7 @@ Nowa kontrolka ma rozmiar odpowiedni do swojego typu: przycisk ma 75 szerokości
 - `FontFamily` wymienia zainstalowane czcionki, każdą zapisaną jej własnymi literami. Pozycje `TextDecorations` pokazują swoje linie.
 - `RowDefinitions` i `ColumnDefinitions` elementu `Grid` pokazują rozmiary jako tekst, taki jak `40, *, Auto`, i można w nim pisać. Przycisk obok otwiera po jednym wierszu dla każdego wiersza lub kolumny, z numerem, jednostką i obecnym rozmiarem oraz przyciskami wstawiania i usuwania. Po wstawieniu lub usunięciu wiersza lub kolumny kontrolki w pozostałych zostają tam, gdzie były. Jedno **Cofnij** cofa jedną zmianę. Gdy rozmiar jest powiązany z danymi albo wszystkie rozmiary są zapisane w jednym atrybucie, takim jak `RowDefinitions="40,*"`, można je zmieniać tylko w XAML. Nie wypróbowałem tych dwóch przypadków. Ten edytor sprawdzono tylko w macOS.
 
-**Menu Edycja.** **Wytnij**, **Kopiuj**, **Wklej**, **Usuń**, **Cofnij** i **Ponów** działają także w projekcie, z menu i skrótami klawiszowymi.
+**Menu Edycja.** **Wytnij**, **Kopiuj**, **Wklej**, **Usuń**, **Cofnij** i **Ponów** działają także w projekcie, z menu i za pomocą skrótów klawiszowych. Od wersji 6.0.1 działają one również od razu po kliknięciu karty **Projekt** oraz z panelu **Konspekt**. Shift+kliknięcie lub Ctrl+kliknięcie dodaje element do zaznaczenia albo go z niego usuwa.
 
 ### Samodzielne nazywanie procedury obsługi zdarzenia {#event-names}
 
@@ -225,6 +225,8 @@ Można edytować właściwości, które `ToolTip` lub `ErrorProvider` przekazuj�
 **Kod zmieniony ręcznie.** Projektant może zmienić lub usunąć z `InitializeComponent` kod, którego żaden projektant nie pisze, taki jak `#if` lub pętla. Jego pasek stanu wymienia pierwszy taki wiersz. Własny kod trzymaj w konstruktorze po wywołaniu `InitializeComponent` albo w innej metodzie.
 
 Wypróbowałem to w testowej wersji 6.0.0 w systemie macOS z formularzem C#, przez automatyzację środowiska IDE: przycisk w `Panel` i pole wyboru w `FlowLayoutPanel`, panel skopiowany wraz z przyciskiem do innego kontenera, dwa okna dialogowe i ostrzeżenie dla `#if`. Nie wypróbowałem przeciągania myszą, pozostałych kontenerów, wklejania do innego formularza ani **(ApplicationSettings)**.
+
+**Zmiany z zewnątrz.** Od wersji 6.0.1, gdy inny program zmieni formularz, projekt od razu pokazuje tę zmianę. Dopóki w kodzie jest błąd składni, pozostaje ostatni obraz, przygaszony, a pasek stanu podaje nazwę pliku i wiersz. Projekt wraca, gdy kod jest poprawny.
 
 ### Formularze utworzone dla .NET Framework {#net-framework-forms}
 

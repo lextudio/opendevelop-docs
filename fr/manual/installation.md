@@ -56,6 +56,8 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 S'il ne démarre pas, consultez [Lancer OpenDevelop sous Linux (en anglais)](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md) pour
 connaître les bibliothèques nécessaires.
 
+À partir de la 6.0.1, le script de démarrage `OpenDevelop` trouve aussi un SDK .NET qui n'est pas dans votre `PATH`, par exemple dans `~/.dotnet`. S'il ne trouve aucun runtime .NET 11, il indique quoi installer.
+
 Les boîtes de dialogue qui ouvrent ou enregistrent des fichiers et des dossiers utilisent `zenity` ou `kdialog`. Si aucun des deux n'est installé, ces boîtes de dialogue n'apparaissent pas.
 Sous Ubuntu, installez-en un avec `sudo apt install zenity`.
 

@@ -23,9 +23,11 @@ Escribí las líneas yo, como las escribe Visual Studio:
 </ItemGroup>
 ```
 
-Sin el elemento `Generator`, el comando no hace nada, y no lo dice. Los generadores son `TextTemplatingFileGenerator`, que ejecuta la plantilla, y `TextTemplatingFilePreprocessor`, que escribe una clase (véase más abajo).
+Sin el elemento `Generator`, el comando omite la plantilla, y el panel **Salida** indica que no tiene una herramienta personalizada. Los generadores son `TextTemplatingFileGenerator`, que ejecuta la plantilla, y `TextTemplatingFilePreprocessor`, que escribe una clase (véase más abajo).
 
 En la prueba, los archivos `.tt` y `.ttinclude` no aparecían en el panel Proyectos, así que ábralos con **Archivo > Abrir**.
+
+A partir de la versión 6.0.1, `$(TargetDir)` y `$(TargetPath)` en una plantilla apuntan a la salida de compilación del proyecto.
 
 ## Ejecutar una plantilla {#run-a-template}
 

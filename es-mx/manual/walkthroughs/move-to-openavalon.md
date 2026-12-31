@@ -15,7 +15,7 @@ Haga commit de su trabajo para poder volver atrás. El proyecto debe ser de esti
 Abra la solución. En el panel "Proyectos", haga clic derecho en el proyecto y elija "Editar archivo de proyecto". Reemplace la primera línea con esta, no cambie nada más y guarde el archivo:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.243">
 ```
 
 ## 3. Compilarlo {#build}

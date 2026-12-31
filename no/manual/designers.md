@@ -60,7 +60,7 @@ En ny kontroll har en størrelse som passer typen: En knapp er 75 bred og 23 hø
 - `FontFamily` lister opp de installerte skriftene, hver skrevet med sine egne bokstaver. Oppføringene for `TextDecorations` viser strekene sine.
 - `RowDefinitions` og `ColumnDefinitions` for en `Grid` viser størrelsene som tekst, for eksempel `40, *, Auto`, og du kan skrive der. Knappen ved siden av åpner én linje for hver rad eller kolonne, med nummeret, enheten og størrelsen nå, og knapper for å sette inn og slette. Når du setter inn eller sletter en rad eller kolonne, blir kontrollene i de andre stående der de var. Ett **Angre** tar tilbake én endring. Når en størrelse er bundet til data, eller alle størrelser er skrevet i ett attributt som `RowDefinitions="40,*"`, kan du bare endre dem i XAML-koden. Jeg prøvde ikke disse to tilfellene. Dette redigeringsfeltet ble bare kontrollert på macOS.
 
-**Rediger-menyen.** **Klipp ut**, **Kopier**, **Lim inn**, **Slett**, **Angre** og **Gjør om** virker i designen også, fra menyen og med tastene.
+**Rediger-menyen.** **Klipp ut**, **Kopier**, **Lim inn**, **Slett**, **Angre** og **Gjør om** virker i designen også, fra menyen og med tastene. Fra 6.0.1 virker de også rett etter et klikk på fanen **Design** og fra panelet **Disposisjon**. Shift+klikk eller Ctrl+klikk legger et element til i utvalget eller tar det ut.
 
 ### Navngi en hendelsesbehandler selv {#event-names}
 
@@ -225,6 +225,8 @@ Du kan redigere egenskapene som en `ToolTip` eller en `ErrorProvider` gir de and
 **Kode du har endret for hånd.** Designeren kan endre eller fjerne kode i `InitializeComponent` som ingen designer skriver, for eksempel `#if` eller en løkke. Statuslinjen navngir den første slike linjen. Ha din egen kode i konstruktøren, etter kallet av `InitializeComponent`, eller i en annen metode.
 
 Jeg prøvde disse i en testversjon av 6.0.0 på macOS med et C#-skjema, gjennom automatiseringen i IDE-en: en knapp i et `Panel` og en avmerkingsboks i et `FlowLayoutPanel`, et kopiert panel med knappen i en annen beholder, de to dialogboksene og advarselen for en `#if`. Jeg prøvde ikke å dra med musen, de andre beholderne, innliming i et annet skjema eller **(ApplicationSettings)**.
+
+**Endringer utenfra.** Fra 6.0.1 viser designen endringen med en gang når et annet program endrer skjemaet. Så lenge koden har en syntaksfeil, blir det siste bildet stående nedtonet, og statuslinjen oppgir filen og linjen. Designen kommer tilbake når koden er riktig.
 
 ### Skjemaer laget for .NET Framework {#net-framework-forms}
 

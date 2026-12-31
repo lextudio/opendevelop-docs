@@ -33,6 +33,26 @@ Die Registerkarte **Installiert** listet die Pakete des Projekts auf. Klicken Si
 
 Das Fenster hat weitere Registerkarten: **Zuletzt verwendet**, **Abhängigkeiten**, **Konsolidieren** und **Zentrale Pakete**. Sie wurden nicht ausprobiert.
 
+## Pakete der gesamten Projektmappe {#solution-packages}
+
+Ab 6.0.1 arbeitet **Pakete verwalten** auch mit allen Projekten zugleich. Wählen Sie die Projektmappe im Bereich **Projekte** aus, klicken Sie mit der rechten Maustaste darauf und wählen Sie **Pakete verwalten...**. Das funktioniert mit Projekten im SDK-Stil. Eine Projektmappe mit nur einem Projekt zählt als dieses Projekt.
+
+- **Installiert** hat eine Zeile für jedes Paket mit der höchsten Version, die ein Projekt verwendet. Die Details führen die Projekte und ihre Versionen auf.
+- **Updates** führt ein Paket auf, sobald ein Projekt zurückliegt. **Alle aktualisieren** aktualisiert jedes Projekt, das zurückliegt.
+- **Verwalten** in einer Zeile führt die Projekte auf, jedes mit einem Kontrollkästchen. In **Installiert** und **Verfügbar** bedeutet ein Häkchen, dass das Projekt das Paket hat: Setzen Sie es, um das Paket zu installieren, und entfernen Sie es, um das Paket zu entfernen. Ein Projekt, das das Paket bereits hat, behält seine Version. Um die Version zu ändern, verwenden Sie **Updates** oder **Konsolidieren**. In **Updates** können Sie nur Projekte ankreuzen, die eine ältere Version haben.
+
+Wenn Ihre Projektmappe die Versionen in `Directory.Packages.props` führt, ändert ein Update die gemeinsame Version. Es gilt dann auch für Projekte, die Sie nicht angekreuzt haben; diese werden beim nächsten Erstellen wiederhergestellt. Ein Projekt mit `VersionOverride` ändert nur seine eigene Version. Diese Versionen erscheinen auch im Paket-Manager, im Bereich **Projekte** und im Bereich **Eigenschaften**.
+
+Ein Projekt mit mehreren `PackageReference`-Einträgen für ein Paket, zum Beispiel einem für jedes Zielframework, wird nicht aktualisiert. Die Meldung fordert Sie auf, die Projektdatei zu bearbeiten. `packages.config` wird hier nicht unterstützt.
+
+## Während ein Vorgang läuft {#package-operations}
+
+Ab 6.0.1 sagt die Zeile am unteren Rand des Fensters, was gerade geschieht, mit einem Fortschrittsbalken darüber. Sie nennt jede Änderung und ihre Nummer, etwa **Serilog wird in Lib auf 4.4.2 aktualisiert (2 von 4)**. Zuerst werden alle Projekte geändert und dann gemeinsam wiederhergestellt. Während der Wiederherstellung zeigt die Zeile die Zeit und die letzte Zeile der Ausgabe.
+
+Drücken Sie **Abbrechen** neben der Zeile oder Esc, um anzuhalten. Was bis dahin wiederhergestellt ist, bleibt, und der Rest wird zurückgenommen. Das Schließen des Fensters bricht nicht ab.
+
+Wenn ein Projekt nicht wiederhergestellt werden kann, erhält seine Datei wieder den vorherigen Stand, wie in Visual Studio. Die anderen Projekte bleiben geändert. In `Directory.Packages.props` werden die Versionen, die das fehlgeschlagene Projekt verwendet, zurückgesetzt, und zwar für alle Projekte. OpenDevelop überschreibt keine Datei, die andere Änderungen enthält, und die Meldung sagt das.
+
 ## Paketquellen {#package-sources}
 
 Die Dropdownliste über dem Suchfeld legt fest, wo gesucht wird. Die Liste ist die unter **Extras > Optionen > Paketverwaltung > Paketquellen**. Aktivieren Sie **Vorabversionen einschließen**, um Vorschauversionen zu sehen; das wurde nicht ausprobiert.

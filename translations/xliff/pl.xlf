@@ -8535,6 +8535,12 @@
         <target>Gdy program jest zatrzymany, menu kontekstowe edytora zawiera także polecenia **Uruchom do kursora** i **Ustaw bieżącą instrukcję**.</target>
       </segment>
     </unit>
+    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="500e0cdc6dcb">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
+        <target>Od wersji <mrk id="m1" translate="no">6.0.1</mrk> klawisze Ctrl+F10 podczas debugowania uruchamiają program do wiersza z kursorem. Również od wersji <mrk id="m2" translate="no">6.0.1</mrk> dokumenty we własnych oknach i grupy kart pozostają na swoich miejscach, gdy debugowanie się rozpoczyna lub kończy, a fokus klawiatury wraca do dokumentu.</target>
+      </segment>
+    </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="2eff560aa3db">
       <segment state="translated">
         <source>Breakpoints that do more</source>
@@ -9299,10 +9305,10 @@
         <target>`RowDefinitions` i `ColumnDefinitions` elementu `Grid` pokazują rozmiary jako tekst, taki jak `40, *, Auto`, i można w nim pisać. Przycisk obok otwiera po jednym wierszu dla każdego wiersza lub kolumny, z numerem, jednostką i obecnym rozmiarem oraz przyciskami wstawiania i usuwania. Po wstawieniu lub usunięciu wiersza lub kolumny kontrolki w pozostałych zostają tam, gdzie były. Jedno **Cofnij** cofa jedną zmianę. Gdy rozmiar jest powiązany z danymi albo wszystkie rozmiary są zapisane w jednym atrybucie, takim jak `RowDefinitions="40,*"`, można je zmieniać tylko w XAML. Nie wypróbowałem tych dwóch przypadków. Ten edytor sprawdzono tylko w macOS.</target>
       </segment>
     </unit>
-    <unit id="u-de96f0aa8ded" name="edit-a-window-or-a-form/4f3f48623793" its:tool="Claude Sonnet 5.6" lx:written="473e7f9819b9">
+    <unit id="u-de96f0aa8ded" name="edit-a-window-or-a-form/4f3f48623793" its:tool="Claude Sonnet 5.6" lx:written="12c6184bb93b">
       <segment state="translated">
-        <source>**The Edit menu.** **Cut**, **Copy**, **Paste**, **Delete**, **Undo** and **Redo** work in the design too, from the menu and with their keys.</source>
-        <target>**Menu Edycja.** **Wytnij**, **Kopiuj**, **Wklej**, **Usuń**, **Cofnij** i **Ponów** działają także w projekcie, z menu i skrótami klawiszowymi.</target>
+        <source>**The Edit menu.** **Cut**, **Copy**, **Paste**, **Delete**, **Undo** and **Redo** work in the design too, from the menu and with their keys. From <mrk id="m1" translate="no">6.0.1</mrk>, they also work right after a click on the **Design** tab and from the **Outline** pad. Shift+click or Ctrl+click adds an element to the selection, or takes it out.</source>
+        <target>**Menu Edycja.** **Wytnij**, **Kopiuj**, **Wklej**, **Usuń**, **Cofnij** i **Ponów** działają także w projekcie, z menu i za pomocą skrótów klawiszowych. Od wersji <mrk id="m1" translate="no">6.0.1</mrk> działają one również od razu po kliknięciu karty **Projekt** oraz z panelu **Konspekt**. Shift+kliknięcie lub Ctrl+kliknięcie dodaje element do zaznaczenia albo go z niego usuwa.</target>
       </segment>
     </unit>
     <unit id="u-d3ff313a5b21" name="#event-names" its:tool="Claude Sonnet 5.6" lx:written="61fd7f4ed461">
@@ -9795,6 +9801,12 @@
       <segment state="translated">
         <source>I tried these in a test version of <mrk id="m1" translate="no">6.0.0</mrk> on macOS with a C# form, through the IDE's automation: a button in a `<mrk id="m2" translate="no">Panel</mrk>` and a check box in a `<mrk id="m3" translate="no">FlowLayoutPanel</mrk>`, a copied panel with its button in another container, the two dialogs, and the warning for an `<mrk id="m4" translate="no">#if</mrk>`. I did not try dragging with the mouse, the other containers, pasting into another form, or **(ApplicationSettings)**.</source>
         <target>Wypróbowałem to w testowej wersji <mrk id="m1" translate="no">6.0.0</mrk> w systemie macOS z formularzem C#, przez automatyzację środowiska IDE: przycisk w `<mrk id="m2" translate="no">Panel</mrk>` i pole wyboru w `<mrk id="m3" translate="no">FlowLayoutPanel</mrk>`, panel skopiowany wraz z przyciskiem do innego kontenera, dwa okna dialogowe i ostrzeżenie dla `<mrk id="m4" translate="no">#if</mrk>`. Nie wypróbowałem przeciągania myszą, pozostałych kontenerów, wklejania do innego formularza ani **(ApplicationSettings)**.</target>
+      </segment>
+    </unit>
+    <unit id="u-5000633a8a2e" name="windows-forms/d4b33450dbbd" its:tool="Claude Sonnet 5.6" lx:written="243cebe73f08">
+      <segment state="translated">
+        <source>**Changes from outside.** From <mrk id="m1" translate="no">6.0.1</mrk>, when another program changes the form, the design shows the change at once. While the code has a syntax error, the last picture stays, dimmed, and the status bar names the file and the line. The design comes back when the code is right.</source>
+        <target>**Zmiany z zewnątrz.** Od wersji <mrk id="m1" translate="no">6.0.1</mrk>, gdy inny program zmieni formularz, projekt od razu pokazuje tę zmianę. Dopóki w kodzie jest błąd składni, pozostaje ostatni obraz, przygaszony, a pasek stanu podaje nazwę pliku i wiersz. Projekt wraca, gdy kod jest poprawny.</target>
       </segment>
     </unit>
     <unit id="u-b7e47eca7b15" name="#net-framework-forms" its:tool="Claude Sonnet 5.6" lx:written="c6d289508f77">
@@ -13631,6 +13643,12 @@
         <target>**Ubuntu i inne dystrybucje systemu Linux.** Wyodrębnij plik `<mrk id="m1" translate="no">OpenDevelop-linux-x64.tar.xz</mrk>` lub `<mrk id="m2" translate="no">OpenDevelop-linux-arm64.tar.xz</mrk>` i uruchom znajdujący się w nim plik `<mrk id="m3" translate="no">OpenDevelop</mrk>`. Jeśli program się nie uruchamia, na stronie [Uruchamianie OpenDevelop w systemie Linux](<mrk id="m4" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)</mrk> znajdziesz wymagane biblioteki.</target>
       </segment>
     </unit>
+    <unit id="u-39ab714c4e3b" name="download-and-start/24333c38e41e" its:tool="Claude Sonnet 5.6" lx:written="a72e79de9a26">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, the `<mrk id="m2" translate="no">OpenDevelop</mrk>` start script also finds a <mrk id="m3" translate="no">.NET</mrk> SDK that is not on your `<mrk id="m4" translate="no">PATH</mrk>`, for example in `<mrk id="m5" translate="no">~/.dotnet</mrk>`. If it finds no <mrk id="m6" translate="no">.NET</mrk> 11 runtime, it says what to install.</source>
+        <target>Od wersji <mrk id="m1" translate="no">6.0.1</mrk> skrypt startowy `<mrk id="m2" translate="no">OpenDevelop</mrk>` znajduje także zestaw SDK platformy <mrk id="m3" translate="no">.NET</mrk>, którego nie ma w `<mrk id="m4" translate="no">PATH</mrk>`, na przykład w `<mrk id="m5" translate="no">~/.dotnet</mrk>`. Jeśli nie znajdzie środowiska uruchomieniowego <mrk id="m6" translate="no">.NET</mrk> 11, informuje, co zainstalować.</target>
+      </segment>
+    </unit>
     <unit id="u-d36e4939d8ef" name="download-and-start/a29f6f55ab27" its:tool="Claude Opus 5.6" lx:written="6329603de4fd">
       <segment state="translated">
         <source>The dialogs that open or save files and folders use `<mrk id="m1" translate="no">zenity</mrk>` or `<mrk id="m2" translate="no">kdialog</mrk>`. If neither is installed, no such dialog appears. On Ubuntu, install one with `sudo apt install zenity`.</source>
@@ -14629,6 +14647,72 @@
         <target>Okno ma więcej kart: **Ostatnie**, **Zależności**, **Konsoliduj** i **Pakiety centralne**. Nie wypróbowano ich.</target>
       </segment>
     </unit>
+    <unit id="u-aef075b1695d" name="#solution-packages" its:tool="Claude Sonnet 5.6" lx:written="98ed39972e28">
+      <segment state="translated">
+        <source>Packages of the whole solution</source>
+        <target>Pakiety całego rozwiązania</target>
+      </segment>
+    </unit>
+    <unit id="u-a0d46cf54c40" name="solution-packages/d9a4ec645f4a" its:tool="Claude Sonnet 5.6" lx:written="2dd6819c7ee5">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, **Manage Packages** also works on all projects together. Select the solution in the **Projects** pad, right-click it and choose **Manage Packages...**. It works on the SDK-style projects. A solution with one project counts as that project.</source>
+        <target>Od wersji <mrk id="m1" translate="no">6.0.1</mrk> polecenie **Zarządzaj pakietami** działa także na wszystkich projektach jednocześnie. Zaznacz rozwiązanie w panelu **Projekty**, kliknij je prawym przyciskiem myszy i wybierz **Zarządzaj pakietami...**. Działa to z projektami w stylu SDK. Rozwiązanie z jednym projektem jest traktowane jak ten projekt.</target>
+      </segment>
+    </unit>
+    <unit id="u-f88a5887ffbf" name="solution-packages/30c493a9fa9a" its:tool="Claude Sonnet 5.6" lx:written="87708d5eb674">
+      <segment state="translated">
+        <source>**Installed** has one row for each package, with the highest version that a project uses. The details list the projects and their versions.</source>
+        <target>Karta **Zainstalowane** ma po jednym wierszu dla każdego pakietu, z najwyższą wersją używaną przez któryś projekt. Szczegóły wymieniają projekty i ich wersje.</target>
+      </segment>
+    </unit>
+    <unit id="u-238813935460" name="solution-packages/a7158ccdd6ed" its:tool="Claude Sonnet 5.6" lx:written="d22f82342240">
+      <segment state="translated">
+        <source>**Updates** lists a package as soon as one project is behind. **Update All** updates every project that is behind.</source>
+        <target>Karta **Aktualizacje** wymienia pakiet, gdy tylko choć jeden projekt ma starszą wersję. **Aktualizuj wszystko** aktualizuje wszystkie projekty ze starszą wersją.</target>
+      </segment>
+    </unit>
+    <unit id="u-67fff5480c95" name="solution-packages/455a642e9279" its:tool="Claude Sonnet 5.6" lx:written="73d26891f654">
+      <segment state="translated">
+        <source>**Manage** on a row lists the projects, each with a check box. In **Installed** and **Available**, a tick means that the project has the package: tick it to install the package, clear it to remove it. A project that has the package keeps its version. To change the version, use **Updates** or **Consolidate**. In **Updates**, you can tick only projects that have an older version.</source>
+        <target>**Zarządzaj** w wierszu wyświetla projekty, każdy z polem wyboru. W kartach **Zainstalowane** i **Dostępne** zaznaczenie oznacza, że projekt ma pakiet: zaznacz pole, aby zainstalować pakiet, a wyczyść je, aby go usunąć. Projekt, który ma już pakiet, zachowuje swoją wersję. Aby zmienić wersję, użyj karty **Aktualizacje** lub **Konsoliduj**. W karcie **Aktualizacje** można zaznaczyć tylko projekty ze starszą wersją.</target>
+      </segment>
+    </unit>
+    <unit id="u-c4f21bb3213f" name="solution-packages/7db4ddcfa654" its:tool="Claude Sonnet 5.6" lx:written="e048d50a7f30">
+      <segment state="translated">
+        <source>If your solution keeps its versions in `<mrk id="m1" translate="no">Directory.Packages.props</mrk>`, an update changes the shared version. It then also counts for projects that you did not tick, and they are restored with their next build. A project with `<mrk id="m2" translate="no">VersionOverride</mrk>` changes only its own version. These versions also show in the package manager, the **Projects** pad and the **Properties** pad.</source>
+        <target>Jeśli rozwiązanie przechowuje wersje w pliku `<mrk id="m1" translate="no">Directory.Packages.props</mrk>`, aktualizacja zmienia wspólną wersję. Obowiązuje ona wtedy także w projektach, których nie zaznaczono, i są one przywracane przy następnym budowaniu. Projekt z `<mrk id="m2" translate="no">VersionOverride</mrk>` zmienia tylko własną wersję. Te wersje widać także w menedżerze pakietów, w panelu **Projekty** i w panelu **Właściwości**.</target>
+      </segment>
+    </unit>
+    <unit id="u-8bc237ce6580" name="solution-packages/e45b6d437cae" its:tool="Claude Sonnet 5.6" lx:written="38ff65094dfe">
+      <segment state="translated">
+        <source>A project with several `<mrk id="m1" translate="no">PackageReference</mrk>` entries for one package, for example one for each target framework, is not updated. The message says to edit the project file. `<mrk id="m2" translate="no">packages.config</mrk>` is not supported here.</source>
+        <target>Projekt z kilkoma wpisami `<mrk id="m1" translate="no">PackageReference</mrk>` dla jednego pakietu, na przykład po jednym dla każdej platformy docelowej, nie jest aktualizowany. Komunikat informuje, że należy edytować plik projektu. Plik `<mrk id="m2" translate="no">packages.config</mrk>` nie jest tu obsługiwany.</target>
+      </segment>
+    </unit>
+    <unit id="u-954c9f111a77" name="#package-operations" its:tool="Claude Sonnet 5.6" lx:written="5f3472ea19d9">
+      <segment state="translated">
+        <source>While an operation runs</source>
+        <target>Gdy operacja trwa</target>
+      </segment>
+    </unit>
+    <unit id="u-6e6409172c50" name="package-operations/747c4fbe879a" its:tool="Claude Sonnet 5.6" lx:written="1259c0247d27">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, the line at the bottom of the window says what is happening, with a progress bar above it. It names each change and its number, such as **Updating Serilog to <mrk id="m2" translate="no">4.4.2</mrk> in Lib (2 of 4)**. All projects are changed first and then restored together. During the restore, the line shows the time and the last line of the output.</source>
+        <target>Od wersji <mrk id="m1" translate="no">6.0.1</mrk> wiersz u dołu okna informuje, co się dzieje, a nad nim widnieje pasek postępu. Wymienia on każdą zmianę i jej numer, na przykład **Aktualizowanie Serilog do wersji <mrk id="m2" translate="no">4.4.2</mrk> w Lib (2 z 4)**. Najpierw zmieniane są wszystkie projekty, a potem są one przywracane razem. Podczas przywracania wiersz pokazuje czas i ostatni wiersz danych wyjściowych.</target>
+      </segment>
+    </unit>
+    <unit id="u-8e0b16db197a" name="package-operations/daf43cd4fee3" its:tool="Claude Sonnet 5.6" lx:written="741d0a83bc3e">
+      <segment state="translated">
+        <source>Press **Cancel** beside the line, or Escape, to stop. What is restored by then stays, and the rest goes back. Closing the window does not cancel.</source>
+        <target>Aby przerwać, naciśnij **Anuluj** obok wiersza albo klawisz Escape. To, co zostało już przywrócone, pozostaje, a reszta wraca do poprzedniego stanu. Zamknięcie okna nie anuluje operacji.</target>
+      </segment>
+    </unit>
+    <unit id="u-53c6fa542cba" name="package-operations/5698fcf3ffbd" its:tool="Claude Sonnet 5.6" lx:written="4f4b268eee04">
+      <segment state="translated">
+        <source>If a project cannot be restored, its file goes back to what it was before, as in Visual Studio. The other projects stay changed. In `<mrk id="m1" translate="no">Directory.Packages.props</mrk>`, the versions that the failed project uses go back, for all projects. OpenDevelop does not overwrite a file that has other changes, and the message says so.</source>
+        <target>Jeśli projektu nie można przywrócić, jego plik wraca do poprzedniego stanu, tak jak w programie Visual Studio. Pozostałe projekty pozostają zmienione. W pliku `<mrk id="m1" translate="no">Directory.Packages.props</mrk>` wersje używane przez projekt, którego przywrócenie się nie powiodło, wracają do poprzednich wartości dla wszystkich projektów. OpenDevelop nie nadpisuje pliku, w którym są inne zmiany, o czym informuje komunikat.</target>
+      </segment>
+    </unit>
     <unit id="u-ebaaaced2041" name="#package-sources" its:tool="Claude Sonnet 5.6" lx:written="85cfe04562e2">
       <segment state="translated">
         <source>Package sources</source>
@@ -14943,6 +15027,18 @@
       <segment state="translated">
         <source>Choose **File &gt; Open &gt; Project/Solution** (Ctrl+Shift+O) and select a solution file (`<mrk id="m1" translate="no">.sln</mrk>` or `<mrk id="m2" translate="no">.slnx</mrk>`) or a project file. A project file opens in a solution of its own. To create a new one, see [Your first project](first-<mrk id="m3" translate="no">project.md</mrk>).</source>
         <target>Wybierz polecenie **Plik &gt; Otwórz &gt; Projekt/Rozwiązanie** (Ctrl+Shift+O) i wskaż plik rozwiązania (`<mrk id="m1" translate="no">.sln</mrk>` lub `<mrk id="m2" translate="no">.slnx</mrk>`) albo plik projektu. Plik projektu otwiera się we własnym rozwiązaniu. Tworzenie nowego rozwiązania opisuje strona [Twój pierwszy projekt](first-<mrk id="m3" translate="no">project.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-ddd058bdb273" name="#choose-a-window" its:tool="Claude Sonnet 5.6" lx:written="35f4ec004f2a">
+      <segment state="translated">
+        <source>When OpenDevelop is already open</source>
+        <target>Gdy OpenDevelop jest już otwarty</target>
+      </segment>
+    </unit>
+    <unit id="u-af67a588067c" name="choose-a-window/b16e4ee8844b" its:tool="Claude Sonnet 5.6" lx:written="f6e18412cd50">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>: if you start OpenDevelop again with files to open, for example with a file manager or on the command line, it asks **Which window should open** them. Pick one of the open windows or **New window**, and click **OK**. **Cancel** opens nothing. A solution, project or folder always opens in a window of its own.</source>
+        <target>Od wersji <mrk id="m1" translate="no">6.0.1</mrk>: jeśli uruchomisz OpenDevelop ponownie z plikami do otwarcia, na przykład z menedżera plików lub z wiersza polecenia, program zapyta, **w którym oknie** je otworzyć. Wybierz jedno z otwartych okien lub **Nowe okno** i kliknij **OK**. **Anuluj** niczego nie otwiera. Rozwiązanie, projekt lub folder zawsze otwiera się we własnym oknie.</target>
       </segment>
     </unit>
     <unit id="u-771967d8124c" name="#sdk-style" its:tool="Claude Opus 5.6" lx:written="184c095d4e09">
@@ -15429,6 +15525,12 @@
       <segment state="translated">
         <source>Right-click a project and choose **Edit Project File** to change its `.csproj` in the editor. **Project &gt; Project Options** has the settings of the project in a window; see [Options of a project](building.md#project-options). Choose **Properties** to see the properties of the selected item.</source>
         <target>Kliknij projekt prawym przyciskiem myszy i wybierz polecenie **Edytuj plik projektu**, aby zmienić jego plik `.csproj` w edytorze. Polecenie **Projekt &gt; Opcje projektu** otwiera okno z ustawieniami projektu; zobacz sekcję [Opcje projektu](building.md#project-options). Wybierz polecenie **Właściwości**, aby zobaczyć właściwości zaznaczonego elementu.</target>
+      </segment>
+    </unit>
+    <unit id="u-05720ae8fc91" name="edit-the-project-file/3ed2a0bb1dcf" its:tool="Claude Sonnet 5.6" lx:written="9642c11c3b3a">
+      <segment state="translated">
+        <source>When you change a file that a project imports, such as `<mrk id="m1" translate="no">Directory.Build.props</mrk>`, `<mrk id="m2" translate="no">Directory.Build.targets</mrk>` or `<mrk id="m3" translate="no">Directory.Packages.props</mrk>`, the change takes effect without a restart from <mrk id="m4" translate="no">6.0.1</mrk>. This also works for a new file of these names, and for a change by Git or another editor. OpenDevelop looks at these files when you return to its window, when you save one, and after a Git command in the IDE. For changes from outside, **Detect external changes to files** in **Tools &gt; Options &gt; General &gt; Load/Save** has to be on, as it is by default.</source>
+        <target>Od wersji <mrk id="m4" translate="no">6.0.1</mrk> zmiana pliku importowanego przez projekt, takiego jak `<mrk id="m1" translate="no">Directory.Build.props</mrk>`, `<mrk id="m2" translate="no">Directory.Build.targets</mrk>` lub `<mrk id="m3" translate="no">Directory.Packages.props</mrk>`, zaczyna obowiązywać bez ponownego uruchamiania. Dotyczy to także nowego pliku o jednej z tych nazw oraz zmiany wprowadzonej przez Git lub inny edytor. OpenDevelop sprawdza te pliki, gdy wracasz do jego okna, gdy zapisujesz jeden z nich oraz po poleceniu Git w środowisku IDE. W przypadku zmian z zewnątrz opcja **Wykryj zewnętrzne zmiany w plikach** w **Narzędzia &gt; Opcje &gt; Ogólne &gt; Wczytaj/Zapisz** musi być włączona, tak jak jest domyślnie.</target>
       </segment>
     </unit>
     <unit id="u-e696bee3f5bf" name="#find-the-files-on-disk" its:tool="Claude Opus 5.6" lx:written="0ae2d44e0f97">
@@ -16477,6 +16579,12 @@
         <target>| Ustawić lub usunąć punkt przerwania | **Debugowanie &gt; Przełącz punkt przerwania** | F7 |</target>
       </segment>
     </unit>
+    <unit id="u-f3cb4d44bbbc" name="building-and-debugging/8b1158ce7e40" its:tool="Claude Sonnet 5.6" lx:written="d8081363dc22">
+      <segment state="translated">
+        <source>| Run to the line of the caret while debugging (from <mrk id="m1" translate="no">6.0.1</mrk>) | **Run to cursor** | Ctrl+F10 |</source>
+        <target>| Uruchomić program do wiersza z kursorem podczas debugowania (od wersji <mrk id="m1" translate="no">6.0.1</mrk>) | **Uruchom do kursora** | Ctrl+F10 |</target>
+      </segment>
+    </unit>
     <unit id="u-5fbc9e247dcb" name="building-and-debugging/cf4a9567a8aa" its:tool="Claude Sonnet 5.6" lx:written="6850c833f8e3">
       <segment state="translated">
         <source>| Send code to [C# or F# Interactive](<mrk id="m1" translate="no">interactive.md</mrk>) | **Edit &gt; Send To C# Interactive**, **Send To F# Interactive** | Alt+Enter |</source>
@@ -16487,6 +16595,12 @@
       <segment state="translated">
         <source>| Watch an expression | **Debug &gt; Add watch expression** | Ctrl+F7 |</source>
         <target>| Śledzić wyrażenie | **Debugowanie &gt; Dodaj wyrażenie śledzone** | Ctrl+F7 |</target>
+      </segment>
+    </unit>
+    <unit id="u-095521f352dc" name="building-and-debugging/06b9b809cc24" its:tool="Claude Sonnet 5.6" lx:written="1a98b2bc887e">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Shift+F10 or the menu key opens the context menu in the **Projects** pad and in the debugger pads. In the editor, the menu opens at the caret.</source>
+        <target>Od wersji <mrk id="m1" translate="no">6.0.1</mrk> Shift+F10 lub klawisz menu otwiera menu kontekstowe w panelu **Projekty** i w panelach debugera. W edytorze menu otwiera się przy kursorze.</target>
       </segment>
     </unit>
     <unit id="u-a8518f0664fc" name="#windows-and-pads" its:tool="Claude Sonnet 5.6" lx:written="bdbabde42e8f">
@@ -17061,16 +17175,22 @@
         <target>Wiersze napisałem sam, tak jak zapisuje je Visual Studio:</target>
       </segment>
     </unit>
-    <unit id="u-3f9ce5024225" name="set-up-a-template/cf6dab91d98b" its:tool="Claude Sonnet 5.6" lx:written="0b5cdf615dc6">
+    <unit id="u-3f9ce5024225" name="set-up-a-template/cf6dab91d98b" its:tool="Claude Sonnet 5.6" lx:written="fdf591c6869b">
       <segment state="translated">
-        <source>Without the `<mrk id="m1" translate="no">Generator</mrk>` element the command does nothing, and it does not say so. The generators are `<mrk id="m2" translate="no">TextTemplatingFileGenerator</mrk>`, which runs the template, and `<mrk id="m3" translate="no">TextTemplatingFilePreprocessor</mrk>`, which writes a class (see below).</source>
-        <target>Bez elementu `<mrk id="m1" translate="no">Generator</mrk>` polecenie nic nie robi i o tym nie informuje. Generatory to `<mrk id="m2" translate="no">TextTemplatingFileGenerator</mrk>`, który uruchamia szablon, oraz `<mrk id="m3" translate="no">TextTemplatingFilePreprocessor</mrk>`, który zapisuje klasę (zobacz niżej).</target>
+        <source>Without the `<mrk id="m1" translate="no">Generator</mrk>` element the command skips the template, and the **Output** pad says that it has no custom tool. The generators are `<mrk id="m2" translate="no">TextTemplatingFileGenerator</mrk>`, which runs the template, and `<mrk id="m3" translate="no">TextTemplatingFilePreprocessor</mrk>`, which writes a class (see below).</source>
+        <target>Bez elementu `<mrk id="m1" translate="no">Generator</mrk>` polecenie pomija szablon, a panel **Dane wyjściowe** informuje, że nie ma on narzędzia niestandardowego. Generatory to `<mrk id="m2" translate="no">TextTemplatingFileGenerator</mrk>`, który uruchamia szablon, oraz `<mrk id="m3" translate="no">TextTemplatingFilePreprocessor</mrk>`, który zapisuje klasę (zobacz niżej).</target>
       </segment>
     </unit>
     <unit id="u-860abbc207df" name="set-up-a-template/6af5c9fce1a9" its:tool="Claude Sonnet 5.6" lx:written="65dce6d1edb3">
       <segment state="translated">
         <source>In the test the `<mrk id="m1" translate="no">.tt</mrk>` and `<mrk id="m2" translate="no">.ttinclude</mrk>` files were not listed in the Projects pad, so open them with **File &gt; Open**.</source>
         <target>W teście pliki `<mrk id="m1" translate="no">.tt</mrk>` i `<mrk id="m2" translate="no">.ttinclude</mrk>` nie były wymienione w panelu Projekty, więc otwieraj je poleceniem **Plik &gt; Otwórz**.</target>
+      </segment>
+    </unit>
+    <unit id="u-00a90ff7e1cf" name="set-up-a-template/aca62f48b2cf" its:tool="Claude Sonnet 5.6" lx:written="dd641adc69b4">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, `<mrk id="m2" translate="no">$(TargetDir)</mrk>` and `<mrk id="m3" translate="no">$(TargetPath)</mrk>` in a template point to the build output of the project.</source>
+        <target>Od wersji <mrk id="m1" translate="no">6.0.1</mrk> właściwości `<mrk id="m2" translate="no">$(TargetDir)</mrk>` i `<mrk id="m3" translate="no">$(TargetPath)</mrk>` w szablonie wskazują dane wyjściowe budowania projektu.</target>
       </segment>
     </unit>
     <unit id="u-318196ac9a85" name="#run-a-template" its:tool="Claude Sonnet 5.6" lx:written="a94eb543b356">
@@ -17893,6 +18013,36 @@
       <segment state="translated">
         <source>With X11, a message box over a dialog can stay visible after you choose **OK**, until the next window opens. It does nothing any more, and nothing is lost. This is a known limit of OpenDevelop <mrk id="m1" translate="no">6.0.1</mrk>.</source>
         <target>W X11 okno komunikatu nad oknem dialogowym może pozostać widoczne po wybraniu **OK**, dopóki nie otworzy się następne okno. Nie pełni już żadnej funkcji i nic nie ginie. Jest to znane ograniczenie OpenDevelop <mrk id="m1" translate="no">6.0.1</mrk>.</target>
+      </segment>
+    </unit>
+    <unit id="u-8e5d344eb1e0" name="#wayland" its:tool="Claude Sonnet 5.6" lx:written="ed58634fe3f0">
+      <segment state="translated">
+        <source>Windows flicker or stay black on Linux with Wayland</source>
+        <target>Okna migoczą lub pozostają czarne w systemie Linux z Waylandem</target>
+      </segment>
+    </unit>
+    <unit id="u-2640359ce8c9" name="wayland/e8846cf06467" its:tool="Claude Sonnet 5.6" lx:written="eef35a3bc623">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, windows are shown in a new way on Wayland, tested on GNOME with the Mesa drivers only. If windows flicker, stay black or stop updating, start OpenDevelop like this, and [tell us](<mrk id="m2" translate="no">https://github.com/lextudio/OpenDevelop/issues)</mrk> your driver and desktop:</source>
+        <target>Od wersji <mrk id="m1" translate="no">6.0.1</mrk> okna są w Waylandzie wyświetlane w nowy sposób, przetestowany tylko w GNOME ze sterownikami Mesa. Jeśli okna migoczą, pozostają czarne lub przestają się odświeżać, uruchom OpenDevelop w ten sposób i [podaj nam](<mrk id="m2" translate="no">https://github.com/lextudio/OpenDevelop/issues)</mrk> swój sterownik i środowisko graficzne:</target>
+      </segment>
+    </unit>
+    <unit id="u-b217d06f3c8a" name="#gnome" its:tool="Claude Sonnet 5.6" lx:written="2ef46f83f3c8">
+      <segment state="translated">
+        <source>A menu or key behaves oddly on GNOME</source>
+        <target>Menu lub klawisz działa dziwnie w GNOME</target>
+      </segment>
+    </unit>
+    <unit id="u-86e50cf84f58" name="gnome/40b7b2974735" its:tool="Claude Sonnet 5.6" lx:written="7da7b3a0c172">
+      <segment state="translated">
+        <source>An open menu stays open after a click on the desktop. Press Escape to close it.</source>
+        <target>Otwarte menu pozostaje otwarte po kliknięciu pulpitu. Naciśnij Escape, aby je zamknąć.</target>
+      </segment>
+    </unit>
+    <unit id="u-dfda2efd3efe" name="gnome/fb9d08e8401a" its:tool="Claude Sonnet 5.6" lx:written="be48df773140">
+      <segment state="translated">
+        <source>GNOME uses Ctrl+Alt+F10 itself. For **Force Run to Cursor**, choose another key in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
+        <target>GNOME sam używa skrótu Ctrl+Alt+F10. Dla polecenia **Wymuś uruchomienie do kursora** wybierz inny skrót w **Narzędzia &gt; Opcje &gt; Ogólne &gt; Klawiatura**.</target>
       </segment>
     </unit>
     <unit id="u-f9bf17e8c3fc" name="#the-unit-tests-pad-shows-no-tests-or-cannot-run-them" its:tool="Claude Opus 5.6" lx:written="6c6aaa100329">
@@ -19953,6 +20103,18 @@
       <segment state="translated">
         <source>Drag a pad to another side of the window or let it float. The docking library supports this and nothing in OpenDevelop turns it off; it was not tried. There is no command that resets a single pad.</source>
         <target>Przeciągnij panel na inną stronę okna albo pozwól mu pływać. Biblioteka dokowania to obsługuje i nic w OpenDevelop tego nie wyłącza; nie wypróbowano tego. Nie ma polecenia resetującego pojedynczy panel.</target>
+      </segment>
+    </unit>
+    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="4792dbf03779">
+      <segment state="translated">
+        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are.</source>
+        <target>W systemach macOS i Linux można też przeciągnąć panel lub dokument do okna pływającego, przesuwać to okno za jego jedyną kartę i ponownie je zadokować, także w innym oknie pływającym. W systemie Linux z Waylandem program nie może wybierać, gdzie znajdują się jego okna.</target>
+      </segment>
+    </unit>
+    <unit id="u-e56550827b3f" name="show-and-hide-a-pad/44c9b32d6a19" its:tool="Claude Sonnet 5.6" lx:written="3573db6a11d8">
+      <segment state="translated">
+        <source>When you close the last tab of a group or window, the document that you used before becomes active, so the commands of the **Window** menu stay available.</source>
+        <target>Po zamknięciu ostatniej karty w grupie lub oknie aktywny staje się dokument używany wcześniej, więc polecenia menu **Okna** pozostają dostępne.</target>
       </segment>
     </unit>
     <unit id="u-e6d784362615" name="#layouts" its:tool="Claude Sonnet 5.6" lx:written="251ef139d719">

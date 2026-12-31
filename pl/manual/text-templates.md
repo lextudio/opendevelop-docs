@@ -23,9 +23,11 @@ Wiersze napisałem sam, tak jak zapisuje je Visual Studio:
 </ItemGroup>
 ```
 
-Bez elementu `Generator` polecenie nic nie robi i o tym nie informuje. Generatory to `TextTemplatingFileGenerator`, który uruchamia szablon, oraz `TextTemplatingFilePreprocessor`, który zapisuje klasę (zobacz niżej).
+Bez elementu `Generator` polecenie pomija szablon, a panel **Dane wyjściowe** informuje, że nie ma on narzędzia niestandardowego. Generatory to `TextTemplatingFileGenerator`, który uruchamia szablon, oraz `TextTemplatingFilePreprocessor`, który zapisuje klasę (zobacz niżej).
 
 W teście pliki `.tt` i `.ttinclude` nie były wymienione w panelu Projekty, więc otwieraj je poleceniem **Plik > Otwórz**.
+
+Od wersji 6.0.1 właściwości `$(TargetDir)` i `$(TargetPath)` w szablonie wskazują dane wyjściowe budowania projektu.
 
 ## Uruchamianie szablonu {#run-a-template}
 

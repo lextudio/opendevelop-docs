@@ -46,6 +46,8 @@ Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [C# tan
 
 Amíg a program áll, a szerkesztő helyi menüjében a **Futtatás a kurzorig** és az **Aktuális utasítás beállítása** parancs is megtalálható.
 
+A 6.0.1-es verziótól a Ctrl+F10 hibakeresés közben a kurzor soráig futtatja a programot. Szintén a 6.0.1-es verziótól a saját ablakban lévő dokumentumok és a lapcsoportok a helyükön maradnak, amikor a hibakeresés elindul vagy befejeződik, a billentyűzet pedig visszakerül a dokumentumba.
+
 ## Többet tudó töréspontok {#breakpoints-that-do-more}
 
 Kattintson a jobb gombbal egy töréspontra, ha módosítani szeretné, hogy mikor álljon meg:

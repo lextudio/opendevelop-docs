@@ -33,6 +33,26 @@ Fliken **Installerade** listar projektets paket. Tryck på **Ta bort** på en ra
 
 Fönstret har fler flikar: **Senaste**, **Beroenden**, **Konsolidera** och **Centrala paket**. De har inte provats.
 
+## Paket för hela lösningen {#solution-packages}
+
+Från 6.0.1 fungerar **Hantera paket** även på alla projekt samtidigt. Markera lösningen i panelen **Projekt**, högerklicka på den och välj **Hantera paket...**. Det fungerar på projekt i SDK-stil. En lösning med ett enda projekt räknas som det projektet.
+
+- **Installerade** har en rad för varje paket, med den högsta version som något projekt använder. Detaljerna listar projekten och deras versioner.
+- **Uppdateringar** listar ett paket så snart ett projekt ligger efter. **Uppdatera alla** uppdaterar alla projekt som ligger efter.
+- **Hantera** på en rad listar projekten, vart och ett med en kryssruta. I **Installerade** och **Tillgängliga** betyder en bock att projektet har paketet: markera rutan för att installera paketet, avmarkera den för att ta bort det. Ett projekt som har paketet behåller sin version. Använd **Uppdateringar** eller **Konsolidera** för att ändra versionen. I **Uppdateringar** kan du bara markera projekt som har en äldre version.
+
+Om din lösning har sina versioner i `Directory.Packages.props` ändrar en uppdatering den delade versionen. Den gäller då även för projekt som du inte markerade, och de återställs vid sitt nästa bygge. Ett projekt med `VersionOverride` ändrar bara sin egen version. Dessa versioner visas också i pakethanteraren, i panelen **Projekt** och i panelen **Egenskaper**.
+
+Ett projekt med flera `PackageReference`-poster för ett och samma paket, till exempel en för varje målramverk, uppdateras inte. Meddelandet säger att du ska redigera projektfilen. `packages.config` stöds inte här.
+
+## Medan en åtgärd körs {#package-operations}
+
+Från 6.0.1 visar raden längst ned i fönstret vad som händer, med en förloppsindikator ovanför. Den anger varje ändring och dess nummer, till exempel **Uppdaterar Serilog till 4.4.2 i Lib (2 av 4)**. Först ändras alla projekt och sedan återställs de tillsammans. Under återställningen visar raden tiden och den sista raden i utdata.
+
+Tryck på **Avbryt** bredvid raden, eller på Escape, för att stoppa. Det som är återställt då finns kvar, och resten återgår. Att stänga fönstret avbryter inte.
+
+Om ett projekt inte kan återställas blir dess fil som den var innan, precis som i Visual Studio. De andra projekten förblir ändrade. I `Directory.Packages.props` återgår de versioner som det misslyckade projektet använder, för alla projekt. OpenDevelop skriver inte över en fil som har andra ändringar, och meddelandet säger det.
+
 ## Paketkällor {#package-sources}
 
 Listrutan ovanför sökrutan väljer var sökningen letar. Listan är den under **Verktyg > Inställningar > Pakethantering > Paketkällor**. Markera **Inkludera förhandsversioner** för att se förhandsversioner; detta har inte provats.

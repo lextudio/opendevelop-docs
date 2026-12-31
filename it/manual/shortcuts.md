@@ -68,8 +68,11 @@ Queste sono le scorciatoie dei menu, come scritte per Windows e Linux. Su macOS,
 | Arrestare il programma | **Debug > Arresta processo** | Shift+F5 |
 | Eseguire passo passo: istruzione/routine, istruzione, uscita | **Debug > Esegui istruzione/routine**, **Esegui istruzione**, **Esci da istruzione/routine** | F10, F11, Shift+F11 |
 | Impostare o rimuovere un punto di interruzione | **Debug > Attiva/disattiva punto di interruzione** | F7 |
+| Eseguire fino alla riga del cursore durante il debug (dalla 6.0.1) | **Esegui fino al cursore** | Ctrl+F10 |
 | Inviare codice a [C# o F# Interactive](interactive.md) | **Modifica > Invia a C# Interactive**, **Invia a F# Interactive** | Alt+Enter |
 | Controllare un'espressione | **Debug > Aggiungi espressione di controllo** | Ctrl+F7 |
+
+Dalla versione 6.0.1, Maiusc+F10 o il tasto menu apre il menu contestuale nel riquadro **Progetti** e nei riquadri del debugger. Nell'editor, il menu si apre nella posizione del cursore.
 
 ## Finestre e riquadri {#windows-and-pads}
 

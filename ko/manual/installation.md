@@ -46,6 +46,8 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Ubuntu와 다른 Linux 배포판.** `OpenDevelop-linux-x64.tar.xz` 또는 `OpenDevelop-linux-arm64.tar.xz`의 압축을 풀고 그 안의 `OpenDevelop` 파일을 실행합니다. 시작되지 않으면 필요한 라이브러리를 [Linux에서 OpenDevelop 시작하기](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)에서 확인하세요.
 
+6.0.1부터 `OpenDevelop` 시작 스크립트는 `~/.dotnet`처럼 `PATH`에 없는 .NET SDK도 찾습니다. .NET 11 런타임을 찾지 못하면 무엇을 설치해야 하는지 알려 줍니다.
+
 파일과 폴더를 열거나 저장하는 대화 상자는 `zenity` 또는 `kdialog`를 사용합니다. 둘 다 설치되어 있지 않으면 대화 상자가 나타나지 않습니다. Ubuntu에서는 `sudo apt install zenity` 명령으로 설치합니다.
 
 ## .NET SDK 선택 {#choose-the-net-sdk}

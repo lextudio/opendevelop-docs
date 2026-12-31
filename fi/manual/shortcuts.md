@@ -68,8 +68,11 @@ Komennolla **Etsi kantasymbolit** on näppäin Shift+F6. Vanhempi näppäin Ctrl
 | Pysäyttää ohjelman | **Virheenkorjaus > Pysäytä prosessi** | Shift+F5 |
 | Askeltaa yli, sisään, ulos | **Virheenkorjaus > Askella yli**, **Askella sisään**, **Askella ulos** | F10, F11, Shift+F11 |
 | Lisätä tai poistaa keskeytyskohdan | **Virheenkorjaus > Lisää tai poista keskeytyskohta** | F7 |
+| Suorittaa kohdistimen riville virheenkorjauksen aikana (versiosta 6.0.1 alkaen) | **Suorita kohdistimeen asti** | Ctrl+F10 |
 | Lähettää koodia [C# tai F# Interactiveen](interactive.md) | **Muokkaa > Lähetä C# Interactiveen**, **Lähetä F# Interactiveen** | Alt+Enter |
 | Tarkkailla lauseketta | **Virheenkorjaus > Lisää tarkkailulauseke** | Ctrl+F7 |
+
+Versiosta 6.0.1 alkaen Shift+F10 tai valikkonäppäin avaa pikavalikon **Projektit**-paneelissa ja virheenkorjaimen paneeleissa. Editorissa valikko avautuu kohdistimen kohdalle.
 
 ## Ikkunat ja paneelit {#windows-and-pads}
 

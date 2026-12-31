@@ -22,6 +22,10 @@ Citind codul sursă, bara de titlu a unui panou are trei butoane:
 
 Trageți un panou în altă parte a ferestrei sau lăsați-l să plutească. Biblioteca de andocare permite acest lucru și nimic din OpenDevelop nu îl dezactivează; nu a fost încercat. Nu există o comandă care să reseteze un singur panou.
 
+Pe macOS și Linux, puteți și să trageți un panou sau un document afară într-o fereastră flotantă, să mutați acea fereastră de singura ei filă și să o andocați din nou, inclusiv într-o altă fereastră flotantă. Cu Wayland pe Linux, un program nu poate alege unde sunt ferestrele sale.
+
+Când închideți ultima filă a unui grup sau a unei ferestre, documentul folosit înainte devine activ, astfel încât comenzile din meniul **Ferestre** rămân disponibile.
+
 ## Aranjamente {#layouts}
 
 Un aranjament este dispunerea panourilor, salvată sub un nume. Aranjamentele sunt în meniul **Ferestre** din OpenDevelop 6.0:

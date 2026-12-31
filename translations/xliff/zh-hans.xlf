@@ -8315,6 +8315,12 @@
         <target>程序暂停时，编辑器的上下文菜单中还有**运行到光标处**和**设置当前语句**。</target>
       </segment>
     </unit>
+    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="9efd22343bc5">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
+        <target>从 <mrk id="m1" translate="no">6.0.1</mrk> 起，调试时按 Ctrl+F10 会运行到插入符号所在的行。同样从 <mrk id="m2" translate="no">6.0.1</mrk> 起，开始或结束调试时，位于独立窗口中的文档和选项卡组保持原位，键盘焦点回到文档。</target>
+      </segment>
+    </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude" lx:written="1a0f38a683f1">
       <segment state="translated">
         <source>Breakpoints that do more</source>
@@ -9079,10 +9085,10 @@
         <target>`Grid` 的 `RowDefinitions` 和 `ColumnDefinitions` 把各行或各列的尺寸显示为文本，例如 `40, *, Auto`，可以直接在那里输入。旁边的按钮会为每一行或每一列展开一行编辑框，包括数值、单位和当前尺寸，以及插入和删除按钮。插入或删除行、列时，其他行、列中的控件会留在原来的行、列里。每次**撤消**撤回一处修改。如果尺寸使用了数据绑定，或者所有尺寸写在一个特性里（例如 `RowDefinitions="40,*"`），就只能在 XAML 中修改。这两种情况我没有试过。这个编辑器只在 macOS 上检查过。</target>
       </segment>
     </unit>
-    <unit id="u-de96f0aa8ded" name="edit-a-window-or-a-form/4f3f48623793" its:tool="Claude Opus 5.6" lx:written="6e646d3a3d0e">
+    <unit id="u-de96f0aa8ded" name="edit-a-window-or-a-form/4f3f48623793" its:tool="Claude Sonnet 5.6" lx:written="ba6cc1005ddb">
       <segment state="translated">
-        <source>**The Edit menu.** **Cut**, **Copy**, **Paste**, **Delete**, **Undo** and **Redo** work in the design too, from the menu and with their keys.</source>
-        <target>**编辑菜单。** **剪切**、**复制**、**粘贴**、**删除**、**撤消**和**重做**也可以在设计图中使用，菜单和快捷键都可以。</target>
+        <source>**The Edit menu.** **Cut**, **Copy**, **Paste**, **Delete**, **Undo** and **Redo** work in the design too, from the menu and with their keys. From <mrk id="m1" translate="no">6.0.1</mrk>, they also work right after a click on the **Design** tab and from the **Outline** pad. Shift+click or Ctrl+click adds an element to the selection, or takes it out.</source>
+        <target>**编辑菜单。** **剪切**、**复制**、**粘贴**、**删除**、**撤消**和**重做**也可以在设计图中使用，菜单和快捷键都可以。从 <mrk id="m1" translate="no">6.0.1</mrk> 起，刚单击过**设计**选项卡之后以及在**大纲**面板中也能使用它们。Shift+单击或 Ctrl+单击可把元素加入选择，或从选择中移除。</target>
       </segment>
     </unit>
     <unit id="u-d3ff313a5b21" name="#event-names" its:tool="Claude" lx:written="07073efcee90">
@@ -9575,6 +9581,12 @@
       <segment state="translated">
         <source>I tried these in a test version of <mrk id="m1" translate="no">6.0.0</mrk> on macOS with a C# form, through the IDE's automation: a button in a `<mrk id="m2" translate="no">Panel</mrk>` and a check box in a `<mrk id="m3" translate="no">FlowLayoutPanel</mrk>`, a copied panel with its button in another container, the two dialogs, and the warning for an `<mrk id="m4" translate="no">#if</mrk>`. I did not try dragging with the mouse, the other containers, pasting into another form, or **(ApplicationSettings)**.</source>
         <target>我在 macOS 上用 <mrk id="m1" translate="no">6.0.0</mrk> 的测试版和一个 C# 窗体，通过 IDE 的自动化功能试过：`<mrk id="m2" translate="no">Panel</mrk>` 中的按钮和 `<mrk id="m3" translate="no">FlowLayoutPanel</mrk>` 中的复选框、把带按钮的面板复制到另一个容器、两个对话框，以及针对 `<mrk id="m4" translate="no">#if</mrk>` 的提醒。没有试过用鼠标拖动、其他容器、粘贴到另一个窗体，以及 **(ApplicationSettings)**。</target>
+      </segment>
+    </unit>
+    <unit id="u-5000633a8a2e" name="windows-forms/d4b33450dbbd" its:tool="Claude Sonnet 5.6" lx:written="062332e225a1">
+      <segment state="translated">
+        <source>**Changes from outside.** From <mrk id="m1" translate="no">6.0.1</mrk>, when another program changes the form, the design shows the change at once. While the code has a syntax error, the last picture stays, dimmed, and the status bar names the file and the line. The design comes back when the code is right.</source>
+        <target>**来自外部的更改。** 从 <mrk id="m1" translate="no">6.0.1</mrk> 起，当其他程序更改窗体时，设计图会立即显示更改。当代码有语法错误时，最后一次的画面会保留并变暗，状态栏指出文件和行。代码正确后设计图会恢复。</target>
       </segment>
     </unit>
     <unit id="u-b7e47eca7b15" name="#net-framework-forms" its:tool="Claude Opus 5.6" lx:written="d094c91f5469">
@@ -13043,7 +13055,7 @@
         <target>在代码中右键单击类型或方法，选择**显示 IL**。对于方法，**显示 IL 与 C#** 还会在指令之间列出 C# 语句。</target>
       </segment>
     </unit>
-    <unit id="u-af5330ced3b5" name="read-il/d23b374bf0f8" its:tool="Claude Sonnet 5.6" lx:written="9bc2ccd0a12f">
+    <unit id="u-af5330ced3b5" name="read-il/d23b374bf0f8" lx:written="93ee762559ce">
       <segment state="translated">
         <source>The language list of the decompiler toolbar has **C#**, **IL** and **IL with C#** too. It counts for what the decompiler shows itself; the files of a project stay C#.</source>
         <target>反编译器工具栏的语言列表也有 **C#**、**IL** 和 **IL with C#**。它只影响反编译器自己显示的内容，项目中的文件始终是 C#。</target>
@@ -13409,6 +13421,12 @@
       <segment state="translated">
         <source>**Ubuntu and other Linux distributions.** Extract `<mrk id="m1" translate="no">OpenDevelop-linux-x64.tar.xz</mrk>` or `<mrk id="m2" translate="no">OpenDevelop-linux-arm64.tar.xz</mrk>` and run the `<mrk id="m3" translate="no">OpenDevelop</mrk>` file inside. If it does not start, see [Launching OpenDevelop on Linux](<mrk id="m4" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)</mrk> for the libraries it needs.</source>
         <target>**Ubuntu 和其他 Linux 发行版：** 解压 `<mrk id="m1" translate="no">OpenDevelop-linux-x64.tar.xz</mrk>` 或 `<mrk id="m2" translate="no">OpenDevelop-linux-arm64.tar.xz</mrk>`，运行其中的 `<mrk id="m3" translate="no">OpenDevelop</mrk>`。如果无法启动，请查看[所需的库（英文）](<mrk id="m4" translate="no">https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)</mrk>。</target>
+      </segment>
+    </unit>
+    <unit id="u-39ab714c4e3b" name="download-and-start/24333c38e41e" its:tool="Claude Sonnet 5.6" lx:written="c0feb9b801d5">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, the `<mrk id="m2" translate="no">OpenDevelop</mrk>` start script also finds a <mrk id="m3" translate="no">.NET</mrk> SDK that is not on your `<mrk id="m4" translate="no">PATH</mrk>`, for example in `<mrk id="m5" translate="no">~/.dotnet</mrk>`. If it finds no <mrk id="m6" translate="no">.NET</mrk> 11 runtime, it says what to install.</source>
+        <target>从 <mrk id="m1" translate="no">6.0.1</mrk> 起，`<mrk id="m2" translate="no">OpenDevelop</mrk>` 启动脚本也能找到不在 `<mrk id="m4" translate="no">PATH</mrk>` 上的 <mrk id="m3" translate="no">.NET</mrk> SDK，例如位于 `<mrk id="m5" translate="no">~/.dotnet</mrk>` 中的 SDK。如果找不到 <mrk id="m6" translate="no">.NET</mrk> 11 运行时，它会说明需要安装什么。</target>
       </segment>
     </unit>
     <unit id="u-d36e4939d8ef" name="download-and-start/a29f6f55ab27" its:tool="Claude" lx:written="a67f9336d990">
@@ -14409,6 +14427,72 @@
         <target>这个窗口还有其他选项卡：**最近使用**、**依赖项**、**合并**和**中央包**。它们没有试过。</target>
       </segment>
     </unit>
+    <unit id="u-aef075b1695d" name="#solution-packages" its:tool="Claude Sonnet 5.6" lx:written="3d78f6b07c85">
+      <segment state="translated">
+        <source>Packages of the whole solution</source>
+        <target>整个解决方案的包</target>
+      </segment>
+    </unit>
+    <unit id="u-a0d46cf54c40" name="solution-packages/d9a4ec645f4a" its:tool="Claude Sonnet 5.6" lx:written="0717f0fb3683">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, **Manage Packages** also works on all projects together. Select the solution in the **Projects** pad, right-click it and choose **Manage Packages...**. It works on the SDK-style projects. A solution with one project counts as that project.</source>
+        <target>从 <mrk id="m1" translate="no">6.0.1</mrk> 起，**管理包**也可以同时处理所有项目。在**项目**面板中选中解决方案，右键单击它并选择**管理包...**。它适用于 SDK 样式的项目。只含一个项目的解决方案按该项目处理。</target>
+      </segment>
+    </unit>
+    <unit id="u-f88a5887ffbf" name="solution-packages/30c493a9fa9a" its:tool="Claude Sonnet 5.6" lx:written="27e15bf4191b">
+      <segment state="translated">
+        <source>**Installed** has one row for each package, with the highest version that a project uses. The details list the projects and their versions.</source>
+        <target>**已安装**为每个包列出一行，显示某个项目使用的最高版本。详细信息列出各项目及其版本。</target>
+      </segment>
+    </unit>
+    <unit id="u-238813935460" name="solution-packages/a7158ccdd6ed" its:tool="Claude Sonnet 5.6" lx:written="240793f8f4ac">
+      <segment state="translated">
+        <source>**Updates** lists a package as soon as one project is behind. **Update All** updates every project that is behind.</source>
+        <target>只要有一个项目落后，**更新**就会列出该包。**全部更新**会更新所有落后的项目。</target>
+      </segment>
+    </unit>
+    <unit id="u-67fff5480c95" name="solution-packages/455a642e9279" its:tool="Claude Sonnet 5.6" lx:written="34f93bb7824b">
+      <segment state="translated">
+        <source>**Manage** on a row lists the projects, each with a check box. In **Installed** and **Available**, a tick means that the project has the package: tick it to install the package, clear it to remove it. A project that has the package keeps its version. To change the version, use **Updates** or **Consolidate**. In **Updates**, you can tick only projects that have an older version.</source>
+        <target>某一行上的**管理**列出各项目，每个项目带一个复选框。在**已安装**和**可用**中，勾选表示该项目有此包：勾选即安装该包，清除勾选即移除。已有该包的项目保持其版本。要更改版本，请使用**更新**或**合并**。在**更新**中，只能勾选版本较旧的项目。</target>
+      </segment>
+    </unit>
+    <unit id="u-c4f21bb3213f" name="solution-packages/7db4ddcfa654" its:tool="Claude Sonnet 5.6" lx:written="1f6d3ce2f889">
+      <segment state="translated">
+        <source>If your solution keeps its versions in `<mrk id="m1" translate="no">Directory.Packages.props</mrk>`, an update changes the shared version. It then also counts for projects that you did not tick, and they are restored with their next build. A project with `<mrk id="m2" translate="no">VersionOverride</mrk>` changes only its own version. These versions also show in the package manager, the **Projects** pad and the **Properties** pad.</source>
+        <target>如果解决方案把版本保存在 `<mrk id="m1" translate="no">Directory.Packages.props</mrk>` 中，更新会更改共享版本。因此它对你没有勾选的项目也生效，这些项目会在下次生成时还原。带 `<mrk id="m2" translate="no">VersionOverride</mrk>` 的项目只更改自己的版本。这些版本也会显示在包管理器、**项目**面板和**属性**面板中。</target>
+      </segment>
+    </unit>
+    <unit id="u-8bc237ce6580" name="solution-packages/e45b6d437cae" its:tool="Claude Sonnet 5.6" lx:written="41ad90199054">
+      <segment state="translated">
+        <source>A project with several `<mrk id="m1" translate="no">PackageReference</mrk>` entries for one package, for example one for each target framework, is not updated. The message says to edit the project file. `<mrk id="m2" translate="no">packages.config</mrk>` is not supported here.</source>
+        <target>如果某个项目对同一个包有多个 `<mrk id="m1" translate="no">PackageReference</mrk>` 项（例如每个目标框架一项），则不会更新它。消息会提示你编辑项目文件。此处不支持 `<mrk id="m2" translate="no">packages.config</mrk>`。</target>
+      </segment>
+    </unit>
+    <unit id="u-954c9f111a77" name="#package-operations" its:tool="Claude Sonnet 5.6" lx:written="64dc229621fd">
+      <segment state="translated">
+        <source>While an operation runs</source>
+        <target>操作运行时</target>
+      </segment>
+    </unit>
+    <unit id="u-6e6409172c50" name="package-operations/747c4fbe879a" its:tool="Claude Sonnet 5.6" lx:written="d3ede379affe">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, the line at the bottom of the window says what is happening, with a progress bar above it. It names each change and its number, such as **Updating Serilog to <mrk id="m2" translate="no">4.4.2</mrk> in Lib (2 of 4)**. All projects are changed first and then restored together. During the restore, the line shows the time and the last line of the output.</source>
+        <target>从 <mrk id="m1" translate="no">6.0.1</mrk> 起，窗口底部的一行说明正在进行什么，其上方有进度条。它给出每项更改及其序号，例如**正在将 Lib 中的 Serilog 更新到 <mrk id="m2" translate="no">4.4.2</mrk> (2/4)**。先更改所有项目，然后一起还原。还原期间，该行显示耗时和输出的最后一行。</target>
+      </segment>
+    </unit>
+    <unit id="u-8e0b16db197a" name="package-operations/daf43cd4fee3" its:tool="Claude Sonnet 5.6" lx:written="c7ec8bb85750">
+      <segment state="translated">
+        <source>Press **Cancel** beside the line, or Escape, to stop. What is restored by then stays, and the rest goes back. Closing the window does not cancel.</source>
+        <target>按该行旁边的**取消**或 Esc 键可以停止。届时已还原的部分会保留，其余的撤回原状。关闭窗口不会取消操作。</target>
+      </segment>
+    </unit>
+    <unit id="u-53c6fa542cba" name="package-operations/5698fcf3ffbd" its:tool="Claude Sonnet 5.6" lx:written="6cfd7b95b2cb">
+      <segment state="translated">
+        <source>If a project cannot be restored, its file goes back to what it was before, as in Visual Studio. The other projects stay changed. In `<mrk id="m1" translate="no">Directory.Packages.props</mrk>`, the versions that the failed project uses go back, for all projects. OpenDevelop does not overwrite a file that has other changes, and the message says so.</source>
+        <target>如果某个项目无法还原，它的文件会恢复为之前的内容，与 Visual Studio 一样。其他项目保持更改后的状态。在 `<mrk id="m1" translate="no">Directory.Packages.props</mrk>` 中，失败项目所用的版本会恢复原值，对所有项目都是如此。OpenDevelop 不会覆盖含有其他更改的文件，消息会说明这一点。</target>
+      </segment>
+    </unit>
     <unit id="u-ebaaaced2041" name="#package-sources" its:tool="Claude" lx:written="ad558d9b1c5f">
       <segment state="translated">
         <source>Package sources</source>
@@ -14723,6 +14807,18 @@
       <segment state="translated">
         <source>Choose **File &gt; Open &gt; Project/Solution** (Ctrl+Shift+O) and select a solution file (`<mrk id="m1" translate="no">.sln</mrk>` or `<mrk id="m2" translate="no">.slnx</mrk>`) or a project file. A project file opens in a solution of its own. To create a new one, see [Your first project](first-<mrk id="m3" translate="no">project.md</mrk>).</source>
         <target>选择**文件 &gt; 打开 &gt; 项目/解决方案**（Ctrl+Shift+O），然后选择解决方案文件（`<mrk id="m1" translate="no">.sln</mrk>` 或 `<mrk id="m2" translate="no">.slnx</mrk>`）或项目文件。项目文件会在它自己的解决方案中打开。要创建新的解决方案，参见[你的第一个项目](first-<mrk id="m3" translate="no">project.md</mrk>)。</target>
+      </segment>
+    </unit>
+    <unit id="u-ddd058bdb273" name="#choose-a-window" its:tool="Claude Sonnet 5.6" lx:written="dc15f817fdae">
+      <segment state="translated">
+        <source>When OpenDevelop is already open</source>
+        <target>当 OpenDevelop 已经打开时</target>
+      </segment>
+    </unit>
+    <unit id="u-af67a588067c" name="choose-a-window/b16e4ee8844b" its:tool="Claude Sonnet 5.6" lx:written="4aa218859bab">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>: if you start OpenDevelop again with files to open, for example with a file manager or on the command line, it asks **Which window should open** them. Pick one of the open windows or **New window**, and click **OK**. **Cancel** opens nothing. A solution, project or folder always opens in a window of its own.</source>
+        <target>从 <mrk id="m1" translate="no">6.0.1</mrk> 起：如果你带着要打开的文件再次启动 OpenDevelop（例如通过文件管理器或命令行），它会询问**要在哪个窗口中打开**这些文件。选择一个已打开的窗口或**新窗口**，然后单击**确定**。单击**取消**则什么也不打开。解决方案、项目或文件夹总是在它自己的窗口中打开。</target>
       </segment>
     </unit>
     <unit id="u-771967d8124c" name="#sdk-style" its:tool="Claude" lx:written="932728f754cb">
@@ -15209,6 +15305,12 @@
       <segment state="translated">
         <source>Right-click a project and choose **Edit Project File** to change its `.csproj` in the editor. **Project &gt; Project Options** has the settings of the project in a window; see [Options of a project](building.md#project-options). Choose **Properties** to see the properties of the selected item.</source>
         <target>右键单击项目并选择**编辑项目文件**，在编辑器中修改其 `.csproj`。**项目 &gt; 项目选项**在一个窗口中列出项目的设置，请参阅[项目的选项](building.md#project-options)。选择**属性**查看所选项的属性。</target>
+      </segment>
+    </unit>
+    <unit id="u-05720ae8fc91" name="edit-the-project-file/3ed2a0bb1dcf" its:tool="Claude Sonnet 5.6" lx:written="d8d48cdb6148">
+      <segment state="translated">
+        <source>When you change a file that a project imports, such as `<mrk id="m1" translate="no">Directory.Build.props</mrk>`, `<mrk id="m2" translate="no">Directory.Build.targets</mrk>` or `<mrk id="m3" translate="no">Directory.Packages.props</mrk>`, the change takes effect without a restart from <mrk id="m4" translate="no">6.0.1</mrk>. This also works for a new file of these names, and for a change by Git or another editor. OpenDevelop looks at these files when you return to its window, when you save one, and after a Git command in the IDE. For changes from outside, **Detect external changes to files** in **Tools &gt; Options &gt; General &gt; Load/Save** has to be on, as it is by default.</source>
+        <target>从 <mrk id="m4" translate="no">6.0.1</mrk> 起，当你更改项目导入的文件（例如 `<mrk id="m1" translate="no">Directory.Build.props</mrk>`、`<mrk id="m2" translate="no">Directory.Build.targets</mrk>` 或 `<mrk id="m3" translate="no">Directory.Packages.props</mrk>`）时，更改无需重新启动即可生效。新建的同名文件，以及由 Git 或其他编辑器所做的更改，也同样如此。当你回到 OpenDevelop 窗口时、保存其中某个文件时，以及在 IDE 中执行 Git 命令之后，OpenDevelop 会检查这些文件。对于来自外部的更改，需要启用**工具 &gt; 选项 &gt; 常规 &gt; 读取/保存**中的**检测文件外部变化**（默认已启用）。</target>
       </segment>
     </unit>
     <unit id="u-e696bee3f5bf" name="#find-the-files-on-disk" its:tool="Claude" lx:written="1cfc78e84b7a">
@@ -16257,6 +16359,12 @@
         <target>| 设置或取消断点 | **调试 &gt; 设置断点** | F7 |</target>
       </segment>
     </unit>
+    <unit id="u-f3cb4d44bbbc" name="building-and-debugging/8b1158ce7e40" its:tool="Claude Sonnet 5.6" lx:written="80cd19368ce7">
+      <segment state="translated">
+        <source>| Run to the line of the caret while debugging (from <mrk id="m1" translate="no">6.0.1</mrk>) | **Run to cursor** | Ctrl+F10 |</source>
+        <target>| 调试时运行到插入符号所在的行（从 <mrk id="m1" translate="no">6.0.1</mrk> 起） | **运行到光标处** | Ctrl+F10 |</target>
+      </segment>
+    </unit>
     <unit id="u-5fbc9e247dcb" name="building-and-debugging/cf4a9567a8aa" its:tool="Claude" lx:written="741f0c79f7ef">
       <segment state="translated">
         <source>| Send code to [C# or F# Interactive](<mrk id="m1" translate="no">interactive.md</mrk>) | **Edit &gt; Send To C# Interactive**, **Send To F# Interactive** | Alt+Enter |</source>
@@ -16267,6 +16375,12 @@
       <segment state="translated">
         <source>| Watch an expression | **Debug &gt; Add watch expression** | Ctrl+F7 |</source>
         <target>| 监视表达式 | **调试 &gt; 添加监视表达式** | Ctrl+F7 |</target>
+      </segment>
+    </unit>
+    <unit id="u-095521f352dc" name="building-and-debugging/06b9b809cc24" its:tool="Claude Sonnet 5.6" lx:written="8bf6454abd6f">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Shift+F10 or the menu key opens the context menu in the **Projects** pad and in the debugger pads. In the editor, the menu opens at the caret.</source>
+        <target>从 <mrk id="m1" translate="no">6.0.1</mrk> 起，在**项目**面板和调试器面板中，按 Shift+F10 或菜单键会打开上下文菜单。在编辑器中，菜单在插入符号处打开。</target>
       </segment>
     </unit>
     <unit id="u-a8518f0664fc" name="#windows-and-pads" its:tool="Claude" lx:written="a9dd639768fc">
@@ -16841,16 +16955,22 @@
         <target>我是自己写入这几行的，内容与 Visual Studio 写的相同：</target>
       </segment>
     </unit>
-    <unit id="u-3f9ce5024225" name="set-up-a-template/cf6dab91d98b" its:tool="Claude" lx:written="537a19c9261c">
+    <unit id="u-3f9ce5024225" name="set-up-a-template/cf6dab91d98b" its:tool="Claude Sonnet 5.6" lx:written="d2961ff9311a">
       <segment state="translated">
-        <source>Without the `<mrk id="m1" translate="no">Generator</mrk>` element the command does nothing, and it does not say so. The generators are `<mrk id="m2" translate="no">TextTemplatingFileGenerator</mrk>`, which runs the template, and `<mrk id="m3" translate="no">TextTemplatingFilePreprocessor</mrk>`, which writes a class (see below).</source>
-        <target>如果没有 `<mrk id="m1" translate="no">Generator</mrk>` 元素，命令什么也不做，也不会提示。生成器有两个：`<mrk id="m2" translate="no">TextTemplatingFileGenerator</mrk>` 运行模板，`<mrk id="m3" translate="no">TextTemplatingFilePreprocessor</mrk>` 生成一个类（见下文）。</target>
+        <source>Without the `<mrk id="m1" translate="no">Generator</mrk>` element the command skips the template, and the **Output** pad says that it has no custom tool. The generators are `<mrk id="m2" translate="no">TextTemplatingFileGenerator</mrk>`, which runs the template, and `<mrk id="m3" translate="no">TextTemplatingFilePreprocessor</mrk>`, which writes a class (see below).</source>
+        <target>如果没有 `<mrk id="m1" translate="no">Generator</mrk>` 元素，命令会跳过该模板，**输出**面板会说明它没有自定义工具。生成器有两个：`<mrk id="m2" translate="no">TextTemplatingFileGenerator</mrk>` 运行模板，`<mrk id="m3" translate="no">TextTemplatingFilePreprocessor</mrk>` 生成一个类（见下文）。</target>
       </segment>
     </unit>
     <unit id="u-860abbc207df" name="set-up-a-template/6af5c9fce1a9" its:tool="Claude" lx:written="49b6b966aed0">
       <segment state="translated">
         <source>In the test the `<mrk id="m1" translate="no">.tt</mrk>` and `<mrk id="m2" translate="no">.ttinclude</mrk>` files were not listed in the Projects pad, so open them with **File &gt; Open**.</source>
         <target>测试中 `<mrk id="m1" translate="no">.tt</mrk>` 和 `<mrk id="m2" translate="no">.ttinclude</mrk>` 文件没有列在项目面板中，所以请用**文件 &gt; 打开**打开它们。</target>
+      </segment>
+    </unit>
+    <unit id="u-00a90ff7e1cf" name="set-up-a-template/aca62f48b2cf" its:tool="Claude Sonnet 5.6" lx:written="aeacd1b31287">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, `<mrk id="m2" translate="no">$(TargetDir)</mrk>` and `<mrk id="m3" translate="no">$(TargetPath)</mrk>` in a template point to the build output of the project.</source>
+        <target>从 <mrk id="m1" translate="no">6.0.1</mrk> 起，模板中的 `<mrk id="m2" translate="no">$(TargetDir)</mrk>` 和 `<mrk id="m3" translate="no">$(TargetPath)</mrk>` 指向项目的生成输出。</target>
       </segment>
     </unit>
     <unit id="u-318196ac9a85" name="#run-a-template" its:tool="Claude" lx:written="a2e4516262a7">
@@ -17673,6 +17793,36 @@
       <segment state="translated">
         <source>With X11, a message box over a dialog can stay visible after you choose **OK**, until the next window opens. It does nothing any more, and nothing is lost. This is a known limit of OpenDevelop <mrk id="m1" translate="no">6.0.1</mrk>.</source>
         <target>使用 X11 时，对话框上方的消息框在你选择**确定**之后可能仍然显示，直到打开下一个窗口。它已经不起作用，也不会丢失任何内容。这是 OpenDevelop <mrk id="m1" translate="no">6.0.1</mrk> 的已知限制。</target>
+      </segment>
+    </unit>
+    <unit id="u-8e5d344eb1e0" name="#wayland" its:tool="Claude Sonnet 5.6" lx:written="88d66e2563cc">
+      <segment state="translated">
+        <source>Windows flicker or stay black on Linux with Wayland</source>
+        <target>在使用 Wayland 的 Linux 上窗口闪烁或一直黑屏</target>
+      </segment>
+    </unit>
+    <unit id="u-2640359ce8c9" name="wayland/e8846cf06467" its:tool="Claude Sonnet 5.6" lx:written="5909844e9e15">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, windows are shown in a new way on Wayland, tested on GNOME with the Mesa drivers only. If windows flicker, stay black or stop updating, start OpenDevelop like this, and [tell us](<mrk id="m2" translate="no">https://github.com/lextudio/OpenDevelop/issues)</mrk> your driver and desktop:</source>
+        <target>从 <mrk id="m1" translate="no">6.0.1</mrk> 起，在 Wayland 上窗口以新的方式显示，仅在使用 Mesa 驱动的 GNOME 上测试过。如果窗口闪烁、一直黑屏或停止刷新，请像下面这样启动 OpenDevelop，并把你的驱动和桌面环境[告诉我们](<mrk id="m2" translate="no">https://github.com/lextudio/OpenDevelop/issues)</mrk>：</target>
+      </segment>
+    </unit>
+    <unit id="u-b217d06f3c8a" name="#gnome" its:tool="Claude Sonnet 5.6" lx:written="94e586a26b8c">
+      <segment state="translated">
+        <source>A menu or key behaves oddly on GNOME</source>
+        <target>在 GNOME 上某个菜单或按键行为异常</target>
+      </segment>
+    </unit>
+    <unit id="u-86e50cf84f58" name="gnome/40b7b2974735" its:tool="Claude Sonnet 5.6" lx:written="75018e17cb36">
+      <segment state="translated">
+        <source>An open menu stays open after a click on the desktop. Press Escape to close it.</source>
+        <target>在桌面上单击后，打开的菜单仍保持打开。按 Esc 键关闭它。</target>
+      </segment>
+    </unit>
+    <unit id="u-dfda2efd3efe" name="gnome/fb9d08e8401a" its:tool="Claude Sonnet 5.6" lx:written="e2972c9a4cfb">
+      <segment state="translated">
+        <source>GNOME uses Ctrl+Alt+F10 itself. For **Force Run to Cursor**, choose another key in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
+        <target>GNOME 自己占用了 Ctrl+Alt+F10。要使用**强制运行到光标处**，请在**工具 &gt; 选项 &gt; 常规 &gt; 键盘**中另选一个按键。</target>
       </segment>
     </unit>
     <unit id="u-f9bf17e8c3fc" name="#the-unit-tests-pad-shows-no-tests-or-cannot-run-them" its:tool="Claude" lx:written="27060494d4f4">
@@ -19733,6 +19883,18 @@
       <segment state="translated">
         <source>Drag a pad to another side of the window or let it float. The docking library supports this and nothing in OpenDevelop turns it off; it was not tried. There is no command that resets a single pad.</source>
         <target>可以把面板拖到窗口的另一侧，或让它浮动。停靠库支持这一点，OpenDevelop 中没有任何设置关闭它；没有实际试过。没有重置单个面板的命令。</target>
+      </segment>
+    </unit>
+    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="c984011d218b">
+      <segment state="translated">
+        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are.</source>
+        <target>在 macOS 和 Linux 上，你还可以把面板或文档拖出成为浮动窗口，通过其唯一的选项卡移动该窗口，并把它重新停靠，也可以停靠到另一个浮动窗口中。在使用 Wayland 的 Linux 上，程序无法决定其窗口的位置。</target>
+      </segment>
+    </unit>
+    <unit id="u-e56550827b3f" name="show-and-hide-a-pad/44c9b32d6a19" its:tool="Claude Sonnet 5.6" lx:written="1584ad8d5061">
+      <segment state="translated">
+        <source>When you close the last tab of a group or window, the document that you used before becomes active, so the commands of the **Window** menu stay available.</source>
+        <target>当你关闭某个组或窗口的最后一个选项卡时，你之前使用的文档会变为活动文档，因此**窗口**菜单的命令仍然可用。</target>
       </segment>
     </unit>
     <unit id="u-e6d784362615" name="#layouts" its:tool="Claude" lx:written="faa2f2ed6735">

@@ -33,6 +33,26 @@ Fila **Instalate** listează pachetele proiectului. Apăsați **Elimină** pe un
 
 Fereastra are mai multe file: **Recente**, **Dependențe**, **Consolidează** și **Pachete centrale**. Nu au fost încercate.
 
+## Pachetele întregii soluții {#solution-packages}
+
+Începând cu 6.0.1, **Gestionează pachetele** funcționează și pe toate proiectele împreună. Selectați soluția în panoul **Proiecte**, faceți clic dreapta pe ea și alegeți **Gestionează pachetele...**. Funcționează pe proiectele în stil SDK. O soluție cu un singur proiect este tratată ca acel proiect.
+
+- **Instalate** are câte un rând pentru fiecare pachet, cu cea mai mare versiune pe care o folosește un proiect. Detaliile listează proiectele și versiunile lor.
+- **Actualizări** listează un pachet de îndată ce un proiect a rămas în urmă. **Actualizează tot** actualizează toate proiectele rămase în urmă.
+- **Gestionează** de pe un rând listează proiectele, fiecare cu o casetă de selectare. În **Instalate** și **Disponibile**, o bifă înseamnă că proiectul are pachetul: bifați caseta pentru a instala pachetul, debifați-o pentru a-l elimina. Un proiect care are pachetul își păstrează versiunea. Pentru a schimba versiunea, folosiți **Actualizări** sau **Consolidează**. În **Actualizări**, puteți bifa numai proiectele care au o versiune mai veche.
+
+Dacă soluția dumneavoastră își păstrează versiunile în `Directory.Packages.props`, o actualizare modifică versiunea comună. Aceasta se aplică atunci și proiectelor pe care nu le-ați bifat, iar ele sunt restaurate la următoarea compilare. Un proiect cu `VersionOverride` își modifică numai propria versiune. Aceste versiuni apar și în managerul de pachete, în panoul **Proiecte** și în panoul **Proprietăți**.
+
+Un proiect cu mai multe intrări `PackageReference` pentru un singur pachet, de exemplu câte una pentru fiecare platformă țintă, nu este actualizat. Mesajul spune să editați fișierul de proiect. `packages.config` nu este acceptat aici.
+
+## În timpul unei operații {#package-operations}
+
+Începând cu 6.0.1, linia din partea de jos a ferestrei spune ce se întâmplă, iar deasupra ei se află o bară de progres. Ea numește fiecare modificare și numărul acesteia, de exemplu **Se actualizează Serilog la 4.4.2 în Lib (2 din 4)**. Mai întâi sunt modificate toate proiectele, apoi sunt restaurate împreună. În timpul restaurării, linia arată timpul și ultima linie a ieșirii.
+
+Apăsați **Anulează** de lângă linie sau Escape pentru a opri. Ce este restaurat până atunci rămâne, iar restul revine la starea anterioară. Închiderea ferestrei nu anulează operația.
+
+Dacă un proiect nu poate fi restaurat, fișierul lui revine la starea de dinainte, ca în Visual Studio. Celelalte proiecte rămân modificate. În `Directory.Packages.props`, versiunile pe care le folosește proiectul eșuat revin la valorile anterioare, pentru toate proiectele. OpenDevelop nu suprascrie un fișier care are alte modificări, iar mesajul spune acest lucru.
+
 ## Surse de pachete {#package-sources}
 
 Lista derulantă de deasupra casetei de căutare alege unde caută. Lista este cea din **Instrumente > Opțiuni > Gestionarea pachetelor > Surse de pachete**. Bifați **Include versiunile preliminare** pentru a vedea versiunile preliminare; acest lucru nu a fost încercat.

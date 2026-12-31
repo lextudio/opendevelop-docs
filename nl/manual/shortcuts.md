@@ -68,8 +68,11 @@ Dit zijn de sneltoetsen van de menu’s, zoals geschreven voor Windows en Linux.
 | Het programma stoppen | **Foutopsporing > Proces stoppen** | Shift+F5 |
 | Stap over, in, uit | **Foutopsporing > Stap over**, **Stap in**, **Stap uit** | F10, F11, Shift+F11 |
 | Een onderbrekingspunt instellen of verwijderen | **Foutopsporing > Onderbrekingspunt aan/uit** | F7 |
+| Uitvoeren tot de regel van de cursor tijdens het opsporen van fouten (vanaf 6.0.1) | **Uitvoeren tot de cursor** | Ctrl+F10 |
 | Code verzenden naar [C# of F# Interactive](interactive.md) | **Bewerken > Verzenden naar C# Interactive**, **Verzenden naar F# Interactive** | Alt+Enter |
 | Een expressie controleren | **Foutopsporing > Controle-expressie toevoegen** | Ctrl+F7 |
+
+Vanaf 6.0.1 opent Shift+F10 of de menutoets het contextmenu in het venster **Projecten** en in de vensters van het foutopsporingsprogramma. In de editor opent het menu bij de cursor.
 
 ## Vensters {#windows-and-pads}
 

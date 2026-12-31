@@ -46,6 +46,8 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Ubuntu og andre Linux-distribusjoner.** Pakk ut `OpenDevelop-linux-x64.tar.xz` eller `OpenDevelop-linux-arm64.tar.xz` og kjør filen `OpenDevelop` i den. Hvis det ikke starter, kan du se [Starte OpenDevelop på Linux](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md) for å finne bibliotekene som trengs.
 
+Fra 6.0.1 finner startskriptet `OpenDevelop` også en .NET SDK som ikke ligger i `PATH`, for eksempel i `~/.dotnet`. Hvis det ikke finner noen .NET 11-kjøretid, sier det hva du må installere.
+
 Dialogboksene som åpner eller lagrer filer og mapper, bruker `zenity` eller `kdialog`. Hvis ingen av dem er installert, vises ingen slik dialogboks. På Ubuntu installerer du en av dem med `sudo apt install zenity`.
 
 ## Velge .NET SDK {#choose-the-net-sdk}

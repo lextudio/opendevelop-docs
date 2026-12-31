@@ -15,7 +15,7 @@ IDE의 따라 하기 **WPF 또는 Windows Forms 프로그램을 모든 시스템
 솔루션을 엽니다. "프로젝트" 패널에서 프로젝트를 마우스 오른쪽 단추로 클릭하고 "프로젝트 파일 편집"을 선택합니다. 첫 줄을 다음 줄로 바꾸고, 다른 것은 바꾸지 말고 파일을 저장합니다:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.243">
 ```
 
 ## 3. 빌드하기 {#build}

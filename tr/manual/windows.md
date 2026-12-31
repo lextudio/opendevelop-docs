@@ -22,6 +22,10 @@ Kaynaktan okunduğuna göre bir panelin başlık çubuğunda üç düğme vardı
 
 Bir paneli pencerenin başka bir tarafına sürükleyin veya serbest bırakın. Yerleştirme kitaplığı bunu destekler ve OpenDevelop'ta hiçbir şey onu kapatmaz; denenmedi. Tek bir paneli sıfırlayan komut yoktur.
 
+macOS ve Linux'ta bir paneli veya belgeyi sürükleyip kayan bir pencereye de çıkarabilir, o pencereyi tek sekmesinden taşıyabilir ve başka bir kayan pencerenin içine de olmak üzere yeniden yerleştirebilirsiniz. Linux'ta Wayland ile bir program, pencerelerinin nerede olacağını seçemez.
+
+Bir grubun veya pencerenin son sekmesini kapattığınızda, daha önce kullandığınız belge etkin olur; böylece **Pencere** menüsünün komutları kullanılabilir kalır.
+
 ## Düzenler {#layouts}
 
 Düzen, panellerin bir adla kaydedilmiş yerleşimidir. Düzenler OpenDevelop 6.0'ın **Pencere** menüsündedir:

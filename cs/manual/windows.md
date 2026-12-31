@@ -22,6 +22,10 @@ Podle zdrojového kódu má záhlaví panelu tři tlačítka:
 
 Panel můžete přetáhnout na jinou stranu okna nebo ho nechat plovoucí. Dokovací knihovna to podporuje a nic v OpenDevelopu to nevypíná; vyzkoušeno to nebylo. Žádný příkaz neobnovuje jeden panel.
 
+V macOS a Linuxu můžete také přetáhnout panel nebo dokument ven do plovoucího okna, přesouvat toto okno za jeho jedinou kartu a znovu ho ukotvit, i do jiného plovoucího okna. V Linuxu s Waylandem program nemůže určovat, kde jeho okna jsou.
+
+Když zavřete poslední kartu ve skupině nebo okně, stane se aktivním dokument, který jste používali předtím, takže příkazy nabídky **Okno** zůstanou dostupné.
+
 ## Rozložení {#layouts}
 
 Rozložení je uspořádání panelů uložené pod názvem. Rozložení jsou v OpenDevelopu 6.0 v nabídce **Okno**:

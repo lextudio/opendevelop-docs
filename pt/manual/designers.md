@@ -60,7 +60,7 @@ Um controlo novo tem um tamanho adequado ao seu tipo: um botão tem 75 de largur
 - `FontFamily` apresenta os tipos de letra instalados, cada um escrito nas suas próprias letras. As entradas de `TextDecorations` mostram as respetivas linhas.
 - `RowDefinitions` e `ColumnDefinitions` de uma `Grid` mostram os tamanhos como texto, como `40, *, Auto`, e pode escrever aí. O botão ao lado abre uma linha para cada linha ou coluna da grelha, com o número, a unidade e o tamanho atual, e botões para inserir e eliminar. Quando insere ou elimina uma linha ou coluna, os controlos nas outras ficam onde estavam. Um **Desfazer** anula uma alteração. Quando um tamanho está ligado a dados, ou todos os tamanhos são escritos num único atributo, como `RowDefinitions="40,*"`, só os pode alterar no XAML. Não experimentei estes dois casos. Este editor só foi verificado em macOS.
 
-**O menu Editar.** **Cortar**, **Copiar**, **Colar**, **Eliminar**, **Desfazer** e **Refazer** funcionam também no design, pelo menu e com as respetivas teclas.
+**O menu Editar.** **Cortar**, **Copiar**, **Colar**, **Eliminar**, **Desfazer** e **Refazer** funcionam também no design, pelo menu e com as respetivas teclas. A partir da versão 6.0.1, funcionam também logo após um clique no separador **Design** e a partir do painel **Estrutura**. Shift+clique ou Ctrl+clique adiciona um elemento à seleção ou retira-o dela.
 
 ### Dar você mesmo o nome a um processador de eventos {#event-names}
 
@@ -225,6 +225,8 @@ Pode editar as propriedades que um `ToolTip` ou um `ErrorProvider` atribui aos o
 **Código que alterou à mão.** O designer pode alterar ou remover código em `InitializeComponent` que nenhum designer escreve, como `#if` ou um ciclo. A barra de estado indica a primeira linha dessas. Mantenha o seu próprio código no construtor, depois da chamada a `InitializeComponent`, ou noutro método.
 
 Experimentei estas funções numa versão de teste da 6.0.0 em macOS com um formulário C#, através da automação do IDE: um botão num `Panel` e uma caixa de verificação num `FlowLayoutPanel`, um painel copiado com o seu botão noutro contentor, as duas caixas de diálogo e o aviso de um `#if`. Não experimentei arrastar com o rato, os outros contentores, colar noutro formulário nem **(ApplicationSettings)**.
+
+**Alterações externas.** A partir da versão 6.0.1, quando outro programa altera o formulário, o design mostra a alteração de imediato. Enquanto o código tiver um erro de sintaxe, a última imagem permanece, esbatida, e a barra de estado indica o ficheiro e a linha. O design regressa quando o código estiver correto.
 
 ### Formulários feitos para o .NET Framework {#net-framework-forms}
 

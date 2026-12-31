@@ -10,6 +10,10 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Deschideți un proi
 
 Alegeți **Fișier > Deschide > Proiect/soluție** (Ctrl+Shift+O) și selectați un fișier de soluție (`.sln` sau `.slnx`) sau un fișier de proiect. Un fișier de proiect se deschide într-o soluție proprie. Pentru a crea o soluție nouă, consultați [Primul dumneavoastră proiect](first-project.md).
 
+### Când OpenDevelop este deja deschis {#choose-a-window}
+
+Începând cu 6.0.1: dacă porniți din nou OpenDevelop cu fișiere de deschis, de exemplu dintr-un manager de fișiere sau din linia de comandă, acesta întreabă **în ce fereastră** să le deschidă. Alegeți una dintre ferestrele deschise sau **Fereastră nouă** și faceți clic pe **OK**. **Anulează** nu deschide nimic. O soluție, un proiect sau un folder se deschide întotdeauna într-o fereastră proprie.
+
 ## Proiectele trebuie să fie în stil SDK {#sdk-style}
 
 OpenDevelop acceptă numai proiecte în stil SDK. Fișierul unui astfel de proiect numește un SDK, de obicei în prima linie:
@@ -164,6 +168,8 @@ Un proiect partajat (`.shproj`) conține fișiere sursă pe care alte proiecte l
 ## Editați fișierul de proiect {#edit-the-project-file}
 
 Faceți clic dreapta pe un proiect și alegeți **Editează fișierul de proiect** pentru a-i modifica fișierul `.csproj` în editor. **Proiect > Opțiuni proiect** are setările proiectului într-o fereastră; consultați [Opțiunile unui proiect](building.md#project-options). Alegeți **Proprietăți** pentru a vedea proprietățile elementului selectat.
+
+Când modificați un fișier pe care îl importă un proiect, cum ar fi `Directory.Build.props`, `Directory.Build.targets` sau `Directory.Packages.props`, începând cu 6.0.1 modificarea are efect fără repornire. Acest lucru funcționează și pentru un fișier nou cu unul dintre aceste nume și pentru o modificare făcută de Git sau de alt editor. OpenDevelop verifică aceste fișiere când reveniți la fereastra lui, când salvați unul dintre ele și după o comandă Git din IDE. Pentru modificările din exterior, opțiunea **Detectează modificările externe ale fișierelor** din **Instrumente > Opțiuni > General > Încărcare/Salvare** trebuie să fie activată, așa cum este implicit.
 
 ## Găsiți fișierele pe disc {#find-the-files-on-disk}
 

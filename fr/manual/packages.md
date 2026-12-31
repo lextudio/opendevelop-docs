@@ -33,6 +33,26 @@ L'onglet **Installé** répertorie les packages du projet. Appuyez sur **Retirer
 
 La fenêtre a d'autres onglets : **Récents**, **Dépendances**, **Consolider** et **Packages centraux**. Ils n'ont pas été essayés.
 
+## Packages de toute la solution {#solution-packages}
+
+À partir de la 6.0.1, **Gestion des packages** fonctionne aussi sur tous les projets à la fois. Sélectionnez la solution dans le volet **Projets**, cliquez dessus avec le bouton droit et choisissez **Gestion des packages...**. Cela fonctionne avec les projets de style SDK. Une solution d'un seul projet compte comme ce projet.
+
+- **Installé** comporte une ligne par package, avec la version la plus élevée utilisée par un projet. Les détails répertorient les projets et leurs versions.
+- **Mises à jour** répertorie un package dès qu'un projet est en retard. **Tout mettre à jour** met à jour chaque projet en retard.
+- **Gérer** sur une ligne répertorie les projets, chacun avec une case à cocher. Dans **Installé** et **Disponible**, une coche signifie que le projet a le package : cochez-la pour installer le package, décochez-la pour le supprimer. Un projet qui a le package garde sa version. Pour changer de version, utilisez **Mises à jour** ou **Consolider**. Dans **Mises à jour**, vous ne pouvez cocher que les projets qui ont une version plus ancienne.
+
+Si votre solution conserve ses versions dans `Directory.Packages.props`, une mise à jour change la version partagée. Elle vaut alors aussi pour les projets que vous n'avez pas cochés, et ceux-ci sont restaurés à leur prochaine génération. Un projet avec `VersionOverride` ne change que sa propre version. Ces versions apparaissent aussi dans le gestionnaire de packages, le volet **Projets** et le volet **Propriétés**.
+
+Un projet qui a plusieurs entrées `PackageReference` pour un même package, par exemple une par framework cible, n'est pas mis à jour. Le message demande de modifier le fichier projet. `packages.config` n'est pas pris en charge ici.
+
+## Pendant qu'une opération s'exécute {#package-operations}
+
+À partir de la 6.0.1, la ligne en bas de la fenêtre indique ce qui se passe, avec une barre de progression au-dessus. Elle nomme chaque changement et son numéro, par exemple **Mise à jour de Serilog vers 4.4.2 dans Lib (2 sur 4)**. Tous les projets sont d'abord modifiés, puis restaurés ensemble. Pendant la restauration, la ligne affiche le temps et la dernière ligne de la sortie.
+
+Appuyez sur **Annuler** à côté de la ligne, ou sur Échap, pour arrêter. Ce qui est restauré à ce moment-là reste, et le reste revient à l'état antérieur. Fermer la fenêtre n'annule pas.
+
+Si un projet ne peut pas être restauré, son fichier revient à ce qu'il était, comme dans Visual Studio. Les autres projets restent modifiés. Dans `Directory.Packages.props`, les versions utilisées par le projet en échec sont rétablies, pour tous les projets. OpenDevelop n'écrase pas un fichier qui contient d'autres modifications, et le message le signale.
+
 ## Sources de packages {#package-sources}
 
 La liste déroulante au-dessus de la zone de recherche choisit l'endroit où la recherche s'effectue. La liste est celle de **Outils > Options > Gestion des packages > Sources de packages**. Cochez **Inclure les préversions** pour voir les versions préliminaires ; cela n'a pas été essayé.

@@ -23,9 +23,11 @@ Ich habe die Zeilen selbst geschrieben, so wie Visual Studio sie schreibt:
 </ItemGroup>
 ```
 
-Ohne das Element `Generator` tut der Befehl nichts und sagt es auch nicht. Die Generatoren sind `TextTemplatingFileGenerator`, der die Vorlage ausführt, und `TextTemplatingFilePreprocessor`, der eine Klasse schreibt (siehe unten).
+Ohne das Element `Generator` überspringt der Befehl die Vorlage, und der Bereich **Ausgabe** meldet, dass sie kein benutzerdefiniertes Tool hat. Die Generatoren sind `TextTemplatingFileGenerator`, der die Vorlage ausführt, und `TextTemplatingFilePreprocessor`, der eine Klasse schreibt (siehe unten).
 
 Im Test wurden die `.tt`- und `.ttinclude`-Dateien nicht im Bereich „Projekte“ aufgeführt, öffnen Sie sie also mit **Datei > Öffnen**.
+
+Ab 6.0.1 verweisen `$(TargetDir)` und `$(TargetPath)` in einer Vorlage auf die Erstellungsausgabe des Projekts.
 
 ## Eine Vorlage ausführen {#run-a-template}
 

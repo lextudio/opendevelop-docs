@@ -46,6 +46,8 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [C# öğrenin]
 
 Program durmuşken düzenleyicinin bağlam menüsünde **İmlece Kadar Çalıştır** ve **Geçerli Deyimi Ayarla** komutları da bulunur.
 
+6.0.1'den başlayarak Ctrl+F10, hata ayıklarken programı imlecin bulunduğu satıra kadar çalıştırır. Yine 6.0.1'den başlayarak, kendi pencerelerindeki belgeler ve sekme grupları hata ayıklama başladığında veya bittiğinde yerlerinde kalır ve klavye odağı belgeye geri döner.
+
 ## Daha fazlasını yapan kesme noktaları {#breakpoints-that-do-more}
 
 Ne zaman duracağını değiştirmek için bir kesme noktasına sağ tıklayın:

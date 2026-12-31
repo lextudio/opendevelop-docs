@@ -33,6 +33,26 @@ La scheda **Installati** elenca i pacchetti del progetto. Premi **Rimuovi** su u
 
 La finestra ha altre schede: **Recenti**, **Dipendenze**, **Consolida** e **Pacchetti centrali**. Non sono state provate.
 
+## Pacchetti dell'intera soluzione {#solution-packages}
+
+Dalla versione 6.0.1, **Gestisci pacchetti** funziona anche su tutti i progetti insieme. Seleziona la soluzione nel riquadro **Progetti**, fai clic destro su di essa e scegli **Gestisci pacchetti...**. Funziona sui progetti in stile SDK. Una soluzione con un solo progetto vale come quel progetto.
+
+- **Installati** ha una riga per ogni pacchetto, con la versione più alta usata da un progetto. I dettagli elencano i progetti e le relative versioni.
+- **Aggiornamenti** elenca un pacchetto non appena un progetto è rimasto indietro. **Aggiorna tutto** aggiorna tutti i progetti rimasti indietro.
+- **Gestisci** su una riga elenca i progetti, ciascuno con una casella di controllo. In **Installati** e **Disponibili**, un segno di spunta indica che il progetto ha il pacchetto: selezionalo per installare il pacchetto, deselezionalo per rimuoverlo. Un progetto che ha il pacchetto mantiene la sua versione. Per cambiare la versione, usa **Aggiornamenti** o **Consolida**. In **Aggiornamenti** puoi selezionare solo i progetti che hanno una versione precedente.
+
+Se la soluzione tiene le versioni in `Directory.Packages.props`, un aggiornamento modifica la versione condivisa. Vale quindi anche per i progetti che non hai selezionato, che vengono ripristinati alla compilazione successiva. Un progetto con `VersionOverride` modifica solo la propria versione. Queste versioni compaiono anche nel gestore pacchetti, nel riquadro **Progetti** e nel riquadro **Proprietà**.
+
+Un progetto con più voci `PackageReference` per uno stesso pacchetto, per esempio una per ogni framework di destinazione, non viene aggiornato. Il messaggio dice di modificare il file di progetto. `packages.config` non è supportato qui.
+
+## Mentre è in corso un'operazione {#package-operations}
+
+Dalla versione 6.0.1, la riga in fondo alla finestra indica che cosa sta succedendo, con una barra di avanzamento sopra. Nomina ogni modifica e il suo numero, per esempio **Aggiornamento di Serilog a 4.4.2 in Lib (2 di 4)**. Prima vengono modificati tutti i progetti, poi vengono ripristinati insieme. Durante il ripristino, la riga mostra il tempo e l'ultima riga dell'output.
+
+Premi **Annulla** accanto alla riga, oppure Esc, per interrompere. Ciò che a quel punto è già ripristinato resta, il resto torna com'era. La chiusura della finestra non annulla.
+
+Se un progetto non può essere ripristinato, il suo file torna com'era prima, come in Visual Studio. Gli altri progetti restano modificati. In `Directory.Packages.props`, le versioni usate dal progetto non riuscito tornano indietro, per tutti i progetti. OpenDevelop non sovrascrive un file che ha altre modifiche, e il messaggio lo segnala.
+
 ## Origini dei pacchetti {#package-sources}
 
 L'elenco a discesa sopra la casella di ricerca sceglie dove cercare. L'elenco è quello di **Strumenti > Opzioni > Gestione pacchetti > Origini pacchetti**. Seleziona **Includi prerelease** per vedere le versioni preliminari; non è stato provato.

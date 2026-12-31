@@ -53,6 +53,20 @@ downloads the packages and creates the missing code, and then the marks disappea
 With X11, a message box over a dialog can stay visible after you choose **OK**, until the next window opens. It does nothing any more, and nothing is lost.
 This is a known limit of OpenDevelop 6.0.1.
 
+## Windows flicker or stay black on Linux with Wayland {#wayland}
+
+From 6.0.1, windows are shown in a new way on Wayland, tested on GNOME with the Mesa drivers only. If windows flicker, stay black or stop
+updating, start OpenDevelop like this, and [tell us](https://github.com/lextudio/OpenDevelop/issues) your driver and desktop:
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## A menu or key behaves oddly on GNOME {#gnome}
+
+- An open menu stays open after a click on the desktop. Press Escape to close it.
+- GNOME uses Ctrl+Alt+F10 itself. For **Force Run to Cursor**, choose another key in **Tools > Options > General > Keyboard**.
+
 ## The Unit Tests pad shows no tests, or cannot run them {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 The pad runs tests only through Microsoft.Testing.Platform. A project made from the .NET 10 xUnit, MSTest or NUnit template

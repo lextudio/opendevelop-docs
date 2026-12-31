@@ -60,7 +60,7 @@ Ein neues Steuerelement hat eine zu seinem Typ passende Größe: Eine Schaltflä
 - `FontFamily` listet die installierten Schriftarten auf, jede in ihren eigenen Buchstaben. Die Einträge von `TextDecorations` zeigen ihre Linien.
 - `RowDefinitions` und `ColumnDefinitions` eines `Grid` zeigen die Größen als Text, etwa `40, *, Auto`, und Sie können dort tippen. Die Schaltfläche daneben öffnet je eine Zeile für jede Zeile oder Spalte, mit ihrer Nummer, ihrer Einheit und ihrer aktuellen Größe sowie Schaltflächen zum Einfügen und Löschen. Wenn Sie eine Zeile oder Spalte einfügen oder löschen, bleiben die Steuerelemente in den anderen dort, wo sie waren. Ein **Rückgängig** nimmt eine Änderung zurück. Ist eine Größe an Daten gebunden oder stehen alle Größen in einem Attribut wie `RowDefinitions="40,*"`, können Sie sie nur im XAML ändern. Diese beiden Fälle habe ich nicht ausprobiert. Dieser Editor wurde nur unter macOS geprüft.
 
-**Das Menü „Bearbeiten“.** **Ausschneiden**, **Kopieren**, **Einfügen**, **Löschen**, **Rückgängig** und **Wiederherstellen** funktionieren auch im Entwurf, über das Menü und mit ihren Tasten.
+**Das Menü „Bearbeiten“.** **Ausschneiden**, **Kopieren**, **Einfügen**, **Löschen**, **Rückgängig** und **Wiederherstellen** funktionieren auch im Entwurf, über das Menü und mit ihren Tasten. Ab 6.0.1 funktionieren sie auch direkt nach einem Klick auf die Registerkarte **Entwurf** und aus dem Bereich **Gliederung**. Umschalt+Klick oder Strg+Klick fügt ein Element der Auswahl hinzu oder entfernt es daraus.
 
 ### Einen Ereignishandler selbst benennen {#event-names}
 
@@ -225,6 +225,8 @@ Sie können die Eigenschaften bearbeiten, die ein `ToolTip` oder ein `ErrorProvi
 **Code, den Sie von Hand geändert haben.** Der Designer kann Code in `InitializeComponent` ändern oder entfernen, den kein Designer schreibt, etwa `#if` oder eine Schleife. Seine Statusleiste nennt die erste solche Zeile. Halten Sie eigenen Code im Konstruktor, nach dem Aufruf von `InitializeComponent`, oder in einer anderen Methode.
 
 Ich habe diese Punkte in einer Testversion von 6.0.0 unter macOS mit einem C#-Formular über die Automatisierung der IDE ausprobiert: eine Schaltfläche in einem `Panel` und ein Kontrollkästchen in einem `FlowLayoutPanel`, ein kopiertes Panel mit seiner Schaltfläche in einem anderen Container, die beiden Dialoge und die Warnung für ein `#if`. Das Ziehen mit der Maus, die anderen Container, das Einfügen in ein anderes Formular und **(ApplicationSettings)** habe ich nicht ausprobiert.
+
+**Änderungen von außen.** Wenn ein anderes Programm das Formular ändert, zeigt der Entwurf ab 6.0.1 die Änderung sofort an. Solange der Code einen Syntaxfehler hat, bleibt das letzte Bild abgeblendet stehen, und die Statusleiste nennt die Datei und die Zeile. Der Entwurf kommt zurück, wenn der Code wieder stimmt.
 
 ### Formulare für .NET Framework {#net-framework-forms}
 

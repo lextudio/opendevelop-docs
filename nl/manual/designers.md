@@ -60,7 +60,7 @@ Een nieuw besturingselement heeft een grootte die bij het type past: een knop is
 - `FontFamily` toont de geïnstalleerde lettertypen, elk in zijn eigen letters geschreven. De vermeldingen van `TextDecorations` tonen hun lijnen.
 - `RowDefinitions` en `ColumnDefinitions` van een `Grid` tonen de groottes als tekst, zoals `40, *, Auto`, en u kunt daar typen. De knop ernaast opent één regel voor elke rij of kolom, met het nummer, de eenheid en de huidige grootte, en knoppen om in te voegen en te verwijderen. Wanneer u een rij of kolom invoegt of verwijdert, blijven de besturingselementen in de andere waar ze waren. Eén keer **Ongedaan maken** neemt één wijziging terug. Wanneer een grootte aan gegevens is gebonden, of alle groottes in één kenmerk zoals `RowDefinitions="40,*"` zijn geschreven, kunt u ze alleen in de XAML wijzigen. Deze twee gevallen heb ik niet uitgeprobeerd. Deze editor is alleen op macOS gecontroleerd.
 
-**Het menu Bewerken.** **Knippen**, **Kopiëren**, **Plakken**, **Verwijderen**, **Ongedaan maken** en **Opnieuw** werken ook in het ontwerp, vanuit het menu en met hun toetsen.
+**Het menu Bewerken.** **Knippen**, **Kopiëren**, **Plakken**, **Verwijderen**, **Ongedaan maken** en **Opnieuw** werken ook in het ontwerp, vanuit het menu en met hun toetsen. Vanaf 6.0.1 werken ze ook direct na een klik op het tabblad **Ontwerp** en vanuit het venster **Overzicht**. Shift+klik of Ctrl+klik voegt een element toe aan de selectie of haalt het eruit.
 
 ### Zelf een gebeurtenis-handler een naam geven {#event-names}
 
@@ -225,6 +225,8 @@ U kunt de eigenschappen bewerken die een `ToolTip` of een `ErrorProvider` aan de
 **Code die u met de hand hebt gewijzigd.** De designer kan code in `InitializeComponent` wijzigen of verwijderen die geen enkele designer schrijft, zoals `#if` of een lus. De statusbalk noemt de eerste zo’n regel. Zet eigen code in de constructor, na de aanroep van `InitializeComponent`, of in een andere methode.
 
 Ik heb dit uitgeprobeerd in een testversie van 6.0.0 op macOS met een C#-formulier, via de automatisering van de IDE: een knop in een `Panel` en een selectievakje in een `FlowLayoutPanel`, een gekopieerd paneel met zijn knop in een andere container, de twee dialoogvensters en de waarschuwing voor een `#if`. Slepen met de muis, de andere containers, plakken in een ander formulier en **(ApplicationSettings)** heb ik niet uitgeprobeerd.
+
+**Wijzigingen van buitenaf.** Vanaf 6.0.1 toont het ontwerp een wijziging direct wanneer een ander programma het formulier wijzigt. Zolang de code een syntaxisfout bevat, blijft de laatste weergave gedimd staan en noemt de statusbalk het bestand en de regel. Het ontwerp komt terug wanneer de code in orde is.
 
 ### Formulieren die voor .NET Framework zijn gemaakt {#net-framework-forms}
 

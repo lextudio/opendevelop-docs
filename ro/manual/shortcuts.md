@@ -68,8 +68,11 @@ Acestea sunt comenzile rapide ale meniurilor, așa cum sunt scrise pentru Window
 | Oprește programul | **Depanare > Oprește procesul** | Shift+F5 |
 | Pas peste, în interior, în afară | **Depanare > Sari peste**, **Intră în funcție**, **Ieși din funcție** | F10, F11, Shift+F11 |
 | Setează sau elimină un punct de întrerupere | **Depanare > Comută punctul de întrerupere** | F7 |
+| Rulează până la linia cursorului în timpul depanării (începând cu 6.0.1) | **Rulează până la cursor** | Ctrl+F10 |
 | Trimite cod la [C# sau F# Interactive](interactive.md) | **Editare > Trimite către C# Interactive**, **Trimite către F# Interactive** | Alt+Enter |
 | Urmărește o expresie | **Depanare > Adaugă expresie de urmărit** | Ctrl+F7 |
+
+Începând cu 6.0.1, Shift+F10 sau tasta de meniu deschide meniul contextual în panoul **Proiecte** și în panourile depanatorului. În editor, meniul se deschide la cursor.
 
 ## Ferestre și panouri {#windows-and-pads}
 

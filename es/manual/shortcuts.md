@@ -68,8 +68,11 @@ Estos son los métodos abreviados de los menús, tal como se escriben para Windo
 | Detener el programa | **Depurar > Detener el proceso** | Mayús+F5 |
 | Paso a paso por procedimientos, por instrucciones y para salir | **Depurar > Paso a paso por procedimientos**, **Paso a paso por instrucciones**, **Paso a paso para salir** | F10, F11, Mayús+F11 |
 | Poner o quitar un punto de interrupción | **Depurar > Alternar Punto de Interrupción** | F7 |
+| Ejecutar hasta la línea del punto de inserción al depurar (a partir de la 6.0.1) | **Ejecutar hasta el cursor** | Ctrl+F10 |
 | Enviar código a [C# o F# Interactive](interactive.md) | **Editar > Enviar a C# Interactive**, **Enviar a F# Interactive** | Alt+Intro |
 | Inspeccionar una expresión | **Depurar > Agregar expresión de inspección** | Ctrl+F7 |
+
+A partir de la 6.0.1, Mayús+F10 o la tecla de menú abre el menú contextual en el panel **Proyectos** y en los paneles del depurador. En el editor, el menú se abre en el punto de inserción.
 
 ## Ventanas y paneles {#windows-and-pads}
 

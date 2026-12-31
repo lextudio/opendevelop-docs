@@ -46,6 +46,8 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Ubuntu ja muut Linux-jakelut.** Pura `OpenDevelop-linux-x64.tar.xz` tai `OpenDevelop-linux-arm64.tar.xz` ja suorita siinä oleva `OpenDevelop`-tiedosto. Jos se ei käynnisty, katso tarvittavat kirjastot sivulta [OpenDevelopin käynnistäminen Linuxissa](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md).
 
+Versiosta 6.0.1 alkaen `OpenDevelop`-käynnistyskomentosarja löytää myös .NET SDK:n, joka ei ole `PATH`-polussa, esimerkiksi hakemistosta `~/.dotnet`. Jos se ei löydä .NET 11 -ajonaikaista ympäristöä, se kertoo, mitä pitää asentaa.
+
 Valintaikkunat, joissa avataan tai tallennetaan tiedostoja ja kansioita, käyttävät ohjelmaa `zenity` tai `kdialog`. Jos kumpaakaan ei ole asennettu, valintaikkunaa ei tule näkyviin. Ubuntussa voit asentaa toisen niistä komennolla `sudo apt install zenity`.
 
 ## Valitse .NET SDK {#choose-the-net-sdk}

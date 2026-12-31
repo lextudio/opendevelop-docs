@@ -40,6 +40,19 @@ Windows で [Visual Studio の MSBuild](installation.md#build-tools) を使う�
 
 X11 では、ダイアログの上のメッセージ ボックスが、**OK**を選択した後も、次のウィンドウが開くまで表示されたままになることがあります。もう何の機能もなく、失われるものもありません。これは OpenDevelop 6.0.1 の既知の制限です。
 
+## Wayland を使う Linux でウィンドウがちらつく、または黒いままになる {#wayland}
+
+6.0.1 からは、Wayland でのウィンドウの表示方法が新しくなりました。テストは Mesa ドライバーを使う GNOME でのみ行っています。ウィンドウがちらつく、黒いままになる、更新されなくなる場合は、次のように OpenDevelop を起動し、お使いのドライバーとデスクトップ環境を[お知らせください](https://github.com/lextudio/OpenDevelop/issues)。
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## GNOME でメニューやキーの動作がおかしい {#gnome}
+
+- デスクトップをクリックしても、開いたメニューは開いたままになります。Esc キーを押して閉じてください。
+- Ctrl+Alt+F10 は GNOME 自体が使っています。**[カーソル位置まで強制実行]** には、**[ツール] > [オプション] > [全般] > [キーボード]** で別のキーを選んでください。
+
 ## [単体テスト] パッドにテストが表示されない、または実行できない {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 このパッドは、Microsoft.Testing.Platform を通してのみテストを実行します。.NET 10 の xUnit、MSTest、NUnit のテンプレートから作成したプロジェクトは、古い VSTest ランナーを使います。[Microsoft.Testing.Platform を使う](unit-testing.md#microsoft-testing-platform)をご覧ください。

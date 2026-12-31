@@ -40,6 +40,19 @@ Windows에서 [Visual Studio의 MSBuild](installation.md#build-tools)를 사용�
 
 X11에서는 대화 상자 위의 메시지 상자가 **확인**을 선택한 뒤에도 다음 창이 열릴 때까지 계속 보일 수 있습니다. 더 이상 아무 기능이 없으며, 잃는 것도 없습니다. 이는 OpenDevelop 6.0.1의 알려진 제한 사항입니다.
 
+## Wayland를 사용하는 Linux에서 창이 깜박이거나 검은 화면으로 남는 경우 {#wayland}
+
+6.0.1부터 Wayland에서는 창이 새로운 방식으로 표시되며, Mesa 드라이버를 사용하는 GNOME에서만 테스트했습니다. 창이 깜박이거나 검은 화면으로 남거나 갱신되지 않으면 다음과 같이 OpenDevelop을 시작하고, 사용 중인 드라이버와 데스크톱 환경을 [알려 주세요](https://github.com/lextudio/OpenDevelop/issues).
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## GNOME에서 메뉴나 키가 이상하게 동작하는 경우 {#gnome}
+
+- 바탕 화면을 클릭한 후에도 열린 메뉴가 닫히지 않습니다. Esc 키를 눌러 닫으세요.
+- GNOME 자체가 Ctrl+Alt+F10을 사용합니다. **커서까지 강제 실행**에는 **도구 > 옵션 > 일반 > 키보드**에서 다른 키를 지정하세요.
+
 ## 단위 테스트 패널에 테스트가 표시되지 않거나 실행되지 않음 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 이 패널은 Microsoft.Testing.Platform을 통해서만 테스트를 실행합니다. .NET 10의 xUnit, MSTest, NUnit 템플릿으로 만든 프로젝트는 이전 VSTest 실행기를 사용합니다. [Microsoft.Testing.Platform 사용](unit-testing.md#microsoft-testing-platform)을 참조하세요.

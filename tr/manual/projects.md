@@ -10,6 +10,10 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Var olan bir 
 
 **Dosya > Aç > Proje/Çözüm** komutunu (Ctrl+Shift+O) seçin ve bir çözüm dosyası (`.sln` veya `.slnx`) ya da proje dosyası belirleyin. Bir proje dosyası kendi çözümünde açılır. Yeni bir proje oluşturmak için [İlk projeniz](first-project.md) sayfasına bakın.
 
+### OpenDevelop zaten açıkken {#choose-a-window}
+
+6.0.1'den başlayarak: OpenDevelop'u açılacak dosyalarla yeniden başlatırsanız (örneğin bir dosya yöneticisinden veya komut satırından), bunların **hangi pencerede açılacağını** sorar. Açık pencerelerden birini veya **Yeni pencere** seçeneğini belirleyip **Tamam** düğmesine tıklayın. **İptal** hiçbir şey açmaz. Bir çözüm, proje veya klasör her zaman kendi penceresinde açılır.
+
 ## Projeler SDK stilinde olmalıdır {#sdk-style}
 
 OpenDevelop yalnızca SDK stilindeki projeleri destekler. Böyle bir projenin dosyası, genellikle ilk satırında bir SDK belirtir:
@@ -164,6 +168,8 @@ Paylaşılan proje (`.shproj`), diğer projelerin kendi dosyaları gibi derledi�
 ## Proje dosyasını düzenleme {#edit-the-project-file}
 
 Bir projenin `.csproj` dosyasını düzenleyicide değiştirmek için projeye sağ tıklayın ve **Proje Dosyasını Düzenle** komutunu seçin. **Proje > Proje Seçenekleri** komutu projenin ayarlarını bir pencerede gösterir; [Bir projenin seçenekleri](building.md#project-options) bölümüne bakın. Seçili öğenin özelliklerini görmek için **Özellikler** komutunu seçin.
+
+`Directory.Build.props`, `Directory.Build.targets` veya `Directory.Packages.props` gibi bir projenin içeri aktardığı bir dosyayı değiştirdiğinizde, 6.0.1'den başlayarak değişiklik yeniden başlatmaya gerek kalmadan geçerli olur. Bu, bu adlardan birini taşıyan yeni bir dosya için de, Git'in veya başka bir düzenleyicinin yaptığı bir değişiklik için de geçerlidir. OpenDevelop bu dosyalara, penceresine döndüğünüzde, birini kaydettiğinizde ve IDE'deki bir Git komutundan sonra bakar. Dışarıdan yapılan değişiklikler için **Araçlar > Seçenekler > Genel > Yükle/Kaydet** altındaki **Dosyalardaki harici değişiklikleri algıla** seçeneğinin, varsayılan olarak olduğu gibi, açık olması gerekir.
 
 ## Dosyaları diskte bulma {#find-the-files-on-disk}
 

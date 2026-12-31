@@ -85,6 +85,8 @@ a test version of 6.0.0 on macOS with Apple silicon, through the IDE's automatio
   these two cases. This editor was checked only on macOS.
 
 **The Edit menu.** **Cut**, **Copy**, **Paste**, **Delete**, **Undo** and **Redo** work in the design too, from the menu and with their keys.
+From 6.0.1, they also work right after a click on the **Design** tab and from the **Outline** pad. Shift+click or Ctrl+click adds an element to
+the selection, or takes it out.
 
 ### Name an event handler yourself {#event-names}
 
@@ -288,6 +290,9 @@ try settings, **From file...** or Visual Basic.
 
 I tried these in a test version of 6.0.0 on macOS with a C# form, through the IDE's automation: a button in a `Panel` and a check box in a `FlowLayoutPanel`, a copied panel with its button in another container,
 the two dialogs, and the warning for an `#if`. I did not try dragging with the mouse, the other containers, pasting into another form, or **(ApplicationSettings)**.
+
+**Changes from outside.** From 6.0.1, when another program changes the form, the design shows the change at once. While the code has a syntax
+error, the last picture stays, dimmed, and the status bar names the file and the line. The design comes back when the code is right.
 
 ### Forms made for .NET Framework {#net-framework-forms}
 

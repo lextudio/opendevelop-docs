@@ -57,6 +57,9 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 If it does not start, see [Launching OpenDevelop on Linux](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md) for
 the libraries it needs.
 
+From 6.0.1, the `OpenDevelop` start script also finds a .NET SDK that is not on your `PATH`, for example in `~/.dotnet`. If it finds no
+.NET 11 runtime, it says what to install.
+
 The dialogs that open or save files and folders use `zenity` or `kdialog`. If neither is installed, no such dialog appears.
 On Ubuntu, install one with `sudo apt install zenity`.
 

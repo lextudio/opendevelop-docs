@@ -22,6 +22,10 @@ Czytając źródła: pasek tytułu panelu ma trzy przyciski:
 
 Przeciągnij panel na inną stronę okna albo pozwól mu pływać. Biblioteka dokowania to obsługuje i nic w OpenDevelop tego nie wyłącza; nie wypróbowano tego. Nie ma polecenia resetującego pojedynczy panel.
 
+W systemach macOS i Linux można też przeciągnąć panel lub dokument do okna pływającego, przesuwać to okno za jego jedyną kartę i ponownie je zadokować, także w innym oknie pływającym. W systemie Linux z Waylandem program nie może wybierać, gdzie znajdują się jego okna.
+
+Po zamknięciu ostatniej karty w grupie lub oknie aktywny staje się dokument używany wcześniej, więc polecenia menu **Okna** pozostają dostępne.
+
 ## Układy {#layouts}
 
 Układ to rozmieszczenie paneli zapisane pod nazwą. Układy są w menu **Okna** OpenDevelop 6.0:

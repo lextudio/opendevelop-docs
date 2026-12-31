@@ -40,6 +40,19 @@ Az első összeállítás előtt a szerkesztő megjelölhet olyan típusokat és
 
 X11 használatakor egy párbeszédpanel fölötti üzenetablak a(z) **OK** választása után is látható maradhat, amíg a következő ablak meg nem nyílik. Ekkor már nincs funkciója, és semmi sem vész el. Ez az OpenDevelop 6.0.1 ismert korlátja.
 
+## Az ablakok villognak vagy feketék maradnak Linuxon Waylanddel {#wayland}
+
+A 6.0.1-es verziótól az ablakok Waylanden új módon jelennek meg; ezt csak GNOME alatt, Mesa-illesztőprogramokkal teszteltük. Ha az ablakok villognak, feketék maradnak vagy nem frissülnek tovább, indítsa el az OpenDevelopot így, és [írja meg nekünk](https://github.com/lextudio/OpenDevelop/issues), milyen illesztőprogramot és asztali környezetet használ:
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## Egy menü vagy billentyű furcsán viselkedik GNOME alatt {#gnome}
+
+- A megnyitott menü az asztalra kattintás után is nyitva marad. A bezárásához nyomja le az Escape billentyűt.
+- A GNOME maga használja a Ctrl+Alt+F10 billentyűkombinációt. A **Futtatás kényszerítése a kurzorig** parancshoz válasszon másik billentyűt az **Eszközök > Beállítások > Általános > Billentyűzet** helyen.
+
 ## Az Egységtesztek panel nem mutat teszteket, vagy nem tudja futtatni őket {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 A panel csak a Microsoft.Testing.Platformon keresztül futtat teszteket. A .NET 10 xUnit-, MSTest- vagy NUnit-sablonjából készült projekt a régebbi VSTest-futtatót használja. Lásd: [A Microsoft.Testing.Platform használata](unit-testing.md#microsoft-testing-platform).

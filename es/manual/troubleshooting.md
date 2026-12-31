@@ -50,6 +50,19 @@ descarga los paquetes y crea el código que falta, y entonces las marcas desapar
 
 Con X11, un cuadro de mensaje sobre un diálogo puede seguir visible después de elegir **Aceptar**, hasta que se abra la siguiente ventana. Ya no hace nada y no se pierde nada. Es una limitación conocida de OpenDevelop 6.0.1.
 
+## Las ventanas parpadean o se quedan en negro en Linux con Wayland {#wayland}
+
+A partir de la 6.0.1, las ventanas se muestran de una forma nueva en Wayland, probada solo en GNOME con los controladores Mesa. Si las ventanas parpadean, se quedan en negro o dejan de actualizarse, inicie OpenDevelop así y [díganos](https://github.com/lextudio/OpenDevelop/issues) su controlador y su escritorio:
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## Un menú o una tecla se comporta de forma extraña en GNOME {#gnome}
+
+- Un menú abierto permanece abierto después de hacer clic en el escritorio. Pulse Esc para cerrarlo.
+- GNOME usa Ctrl+Alt+F10 para sí mismo. Para **Forzar ejecución hasta el cursor**, elija otra tecla en **Herramientas > Opciones > General > Teclado**.
+
 ## El panel Pruebas unitarias no muestra pruebas o no puede ejecutarlas {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 El panel solo ejecuta pruebas mediante Microsoft.Testing.Platform. Un proyecto creado con la plantilla de xUnit, MSTest o NUnit de .NET 10

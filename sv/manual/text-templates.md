@@ -23,9 +23,11 @@ Jag skrev raderna själv, så som Visual Studio skriver dem:
 </ItemGroup>
 ```
 
-Utan elementet `Generator` gör kommandot ingenting, och det säger inte det. Generatorerna är `TextTemplatingFileGenerator`, som kör mallen, och `TextTemplatingFilePreprocessor`, som skriver en klass (se nedan).
+Utan elementet `Generator` hoppar kommandot över mallen, och panelen **Utdata** säger att den inte har något anpassat verktyg. Generatorerna är `TextTemplatingFileGenerator`, som kör mallen, och `TextTemplatingFilePreprocessor`, som skriver en klass (se nedan).
 
 I testet listades inte `.tt`- och `.ttinclude`-filerna i panelen Projekt, så öppna dem med **Arkiv > Öppna**.
+
+Från 6.0.1 pekar `$(TargetDir)` och `$(TargetPath)` i en mall på projektets byggutdata.
 
 ## Kör en mall {#run-a-template}
 

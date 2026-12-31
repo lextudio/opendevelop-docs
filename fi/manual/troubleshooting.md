@@ -40,6 +40,19 @@ Ennen ensimmäistä koontia editori voi merkitä tyyppejä ja muita nimiä, joit
 
 X11:ssä valintaikkunan päällä oleva viesti-ikkuna voi jäädä näkyviin, kun olet valinnut **OK**, kunnes seuraava ikkuna avautuu. Se ei tee enää mitään, eikä mitään katoa. Tämä on OpenDevelop 6.0.1:n tunnettu rajoitus.
 
+## Ikkunat vilkkuvat tai pysyvät mustina Linuxissa Waylandin kanssa {#wayland}
+
+Versiosta 6.0.1 alkaen ikkunat näytetään Waylandissa uudella tavalla, jota on testattu vain GNOMEssa Mesa-ajureilla. Jos ikkunat vilkkuvat, pysyvät mustina tai lakkaavat päivittymästä, käynnistä OpenDevelop näin ja [kerro meille](https://github.com/lextudio/OpenDevelop/issues) ajurisi ja työpöytäympäristösi:
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## Valikko tai näppäin toimii oudosti GNOMEssa {#gnome}
+
+- Avoin valikko pysyy auki työpöydän napsauttamisen jälkeen. Sulje se painamalla Esc-näppäintä.
+- GNOME käyttää yhdistelmää Ctrl+Alt+F10 itse. Valitse komennolle **Pakota suoritus kohdistimeen** toinen näppäin kohdassa **Työkalut > Asetukset > Yleiset > Näppäimistö**.
+
 ## Yksikkötestit-paneeli ei näytä testejä tai ei voi suorittaa niitä {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Paneeli suorittaa testejä vain Microsoft.Testing.Platformin kautta. .NET 10:n xUnit-, MSTest- tai NUnit-mallista tehty projekti käyttää vanhempaa VSTest-suoritusohjelmaa. Katso [Käytä Microsoft.Testing.Platformia](unit-testing.md#microsoft-testing-platform).

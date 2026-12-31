@@ -46,6 +46,8 @@ Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Naučte se C#](w
 
 Když je program zastavený, najdete v místní nabídce editoru také příkazy **Spustit po kurzor** a **Nastavit aktuální příkaz**.
 
+Od verze 6.0.1 spustí Ctrl+F10 během ladění program po řádek s kurzorem. Od verze 6.0.1 také dokumenty ve vlastních oknech a skupiny karet zůstávají na svém místě, když ladění začne nebo skončí, a klávesnice se vrátí do dokumentu.
+
 ## Zarážky, které umí víc {#breakpoints-that-do-more}
 
 Klikněte pravým tlačítkem na zarážku a změňte, kdy se na ní program zastaví:

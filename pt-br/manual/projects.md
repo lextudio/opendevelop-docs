@@ -13,6 +13,10 @@ Para seguir as etapas no IDE, use um guia passo a passo: [Abrir um projeto que v
 Escolha **Arquivo > Abrir > Projeto/Solução** (Ctrl+Shift+O) e selecione um arquivo de solução (`.sln` ou `.slnx`) ou um arquivo de projeto.
 Um arquivo de projeto é aberto em uma solução própria. Para criar uma nova, consulte [Seu primeiro projeto](first-project.md).
 
+### Quando o OpenDevelop já está aberto {#choose-a-window}
+
+A partir da versão 6.0.1: se você iniciar o OpenDevelop novamente com arquivos para abrir, por exemplo por um gerenciador de arquivos ou pela linha de comando, ele pergunta **Em qual janela deseja abrir** esses arquivos. Escolha uma das janelas abertas ou **Nova janela** e clique em **OK**. **Cancelar** não abre nada. Uma solução, um projeto ou uma pasta sempre abre em uma janela própria.
+
 ## Os projetos precisam ser no estilo SDK {#sdk-style}
 
 O OpenDevelop dá suporte somente a projetos no estilo SDK. O arquivo de um projeto assim cita um SDK, normalmente na primeira linha:
@@ -199,6 +203,8 @@ no IDE.
 
 Clique com o botão direito em um projeto e escolha **Editar Arquivo de Projeto** para alterar o `.csproj` dele no editor. **Projeto > Opções do Projeto**
 tem as configurações do projeto em uma janela; consulte [Opções de um projeto](building.md#project-options). Escolha **Propriedades** para ver as propriedades do item selecionado.
+
+Quando você altera um arquivo que um projeto importa, como `Directory.Build.props`, `Directory.Build.targets` ou `Directory.Packages.props`, a alteração passa a valer sem reiniciar, a partir da versão 6.0.1. Isso também funciona para um novo arquivo com um desses nomes e para uma alteração feita pelo Git ou por outro editor. O OpenDevelop verifica esses arquivos quando você volta à janela dele, quando você salva um deles e após um comando Git no IDE. Para alterações externas, **Detectar mudanças externas nos arquivos** em **Ferramentas > Opções > Geral > Carregar/Salvar** precisa estar ativado, como está por padrão.
 
 ## Encontrar os arquivos no disco {#find-the-files-on-disk}
 

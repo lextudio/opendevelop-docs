@@ -46,6 +46,8 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Ubuntu és más Linux-disztribúciók.** Csomagolja ki az `OpenDevelop-linux-x64.tar.xz` vagy az `OpenDevelop-linux-arm64.tar.xz` fájlt, és futtassa a benne lévő `OpenDevelop` fájlt. Ha nem indul el, a szükséges kódtárakról lásd: [Az OpenDevelop indítása Linuxon](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md).
 
+A 6.0.1-es verziótól az `OpenDevelop` indítószkript olyan .NET SDK-t is megtalál, amely nincs a `PATH` változóban, például a `~/.dotnet` mappában. Ha nem talál .NET 11 futtatókörnyezetet, megmondja, mit kell telepíteni.
+
 A fájlokat és mappákat megnyitó vagy mentő párbeszédpanelek a `zenity` vagy a `kdialog` programot használják. Ha egyik sincs telepítve, nem jelenik meg ilyen párbeszédpanel. Ubuntun a `sudo apt install zenity` paranccsal telepítheti az egyiket.
 
 ## A .NET SDK kiválasztása {#choose-the-net-sdk}

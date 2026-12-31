@@ -60,7 +60,7 @@ Uudella ohjausobjektilla on tyyppiinsä sopiva koko: painike on XAML:ssa asetett
 - `FontFamily` luettelee asennetut fontit, kukin omilla kirjaimillaan kirjoitettuna. `TextDecorations`-kohdat näyttävät viivansa.
 - `Grid`-elementin `RowDefinitions` ja `ColumnDefinitions` näyttävät koot tekstinä, kuten `40, *, Auto`, ja sinne voi kirjoittaa. Viereinen painike avaa yhden rivin kutakin riviä tai saraketta kohden, jossa on sen numero, yksikkö ja nykyinen koko sekä lisäys- ja poistopainikkeet. Kun lisäät tai poistat rivin tai sarakkeen, muissa olevat ohjausobjektit pysyvät paikallaan. Yksi **Kumoa** peruuttaa yhden muutoksen. Kun koko on sidottu dataan tai kaikki koot on kirjoitettu yhteen määritteeseen, kuten `RowDefinitions="40,*"`, niitä voi muuttaa vain XAML:ssa. En kokeillut näitä kahta tapausta. Tätä editoria tarkistettiin vain macOS:ssä.
 
-**Muokkaa-valikko.** **Leikkaa**, **Kopioi**, **Liitä**, **Poista**, **Kumoa** ja **Tee uudelleen** toimivat myös suunnittelunäkymässä, valikosta ja näppäimillään.
+**Muokkaa-valikko.** **Leikkaa**, **Kopioi**, **Liitä**, **Poista**, **Kumoa** ja **Tee uudelleen** toimivat myös suunnittelunäkymässä, valikosta ja näppäimillään. Versiosta 6.0.1 alkaen ne toimivat myös heti **Suunnittelu**-välilehden napsauttamisen jälkeen sekä **Jäsennys**-paneelista. Shift+napsautus tai Ctrl+napsautus lisää elementin valintaan tai poistaa sen siitä.
 
 ### Nimeä tapahtumankäsittelijä itse {#event-names}
 
@@ -225,6 +225,8 @@ Voit muokata ominaisuuksia, jotka `ToolTip` tai `ErrorProvider` antaa muille ohj
 **Käsin muuttamasi koodi.** Suunnittelija voi muuttaa tai poistaa metodin `InitializeComponent` koodia, jota mikään suunnittelija ei kirjoita, kuten `#if`-lausetta tai silmukkaa. Sen tilarivi nimeää ensimmäisen tällaisen rivin. Pidä oma koodisi konstruktorissa, `InitializeComponent`-kutsun jälkeen, tai toisessa metodissa.
 
 Kokeilin näitä version 6.0.0 testiversiolla macOS:ssä C#-lomakkeella IDE:n automaation kautta: painiketta `Panel`-elementissä ja valintaruutua `FlowLayoutPanel`-elementissä, kopioitua paneelia painikkeineen toisessa säilössä, kahta valintaikkunaa ja varoitusta `#if`-lauseesta. En kokeillut vetämistä hiirellä, muita säilöjä, liittämistä toiseen lomakkeeseen enkä **(ApplicationSettings)**-riviä.
+
+**Ulkopuoliset muutokset.** Versiosta 6.0.1 alkaen suunnittelunäkymä näyttää muutoksen heti, kun toinen ohjelma muuttaa lomaketta. Niin kauan kuin koodissa on syntaksivirhe, viimeisin kuva jää näkyviin himmennettynä ja tilarivi ilmoittaa tiedoston ja rivin. Suunnittelunäkymä palaa, kun koodi on kunnossa.
 
 ### .NET Frameworkille tehdyt lomakkeet {#net-framework-forms}
 

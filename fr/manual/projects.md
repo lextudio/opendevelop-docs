@@ -13,6 +13,10 @@ Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Ouvrir un pr
 Choisissez **Fichier > Ouvrir > Projet/Solution** (Ctrl+Maj+O) et sélectionnez un fichier solution (`.sln` ou `.slnx`) ou un fichier projet.
 Un fichier projet s'ouvre dans une solution à lui. Pour en créer une, consultez [Votre premier projet](first-project.md).
 
+### Lorsque OpenDevelop est déjà ouvert {#choose-a-window}
+
+À partir de la 6.0.1 : si vous relancez OpenDevelop avec des fichiers à ouvrir, par exemple depuis un gestionnaire de fichiers ou en ligne de commande, il demande **Dans quelle fenêtre voulez-vous ouvrir** ces fichiers. Choisissez l'une des fenêtres ouvertes ou **Nouvelle fenêtre**, puis cliquez sur **OK**. **Annuler** n'ouvre rien. Une solution, un projet ou un dossier s'ouvre toujours dans sa propre fenêtre.
+
 ## Les projets doivent être de type SDK {#sdk-style}
 
 OpenDevelop ne prend en charge que les projets de type SDK. Le fichier d'un tel projet nomme un SDK, généralement à sa première ligne :
@@ -199,6 +203,8 @@ l'IDE.
 
 Cliquez avec le bouton droit sur un projet et choisissez **Modifier le fichier projet** pour modifier son `.csproj` dans l'éditeur. **Projet > Options du projet**
 présente les paramètres du projet dans une fenêtre ; consultez [Options d'un projet](building.md#project-options). Choisissez **Propriétés** pour voir les propriétés de l'élément sélectionné.
+
+Lorsque vous modifiez un fichier qu'un projet importe, comme `Directory.Build.props`, `Directory.Build.targets` ou `Directory.Packages.props`, la modification prend effet sans redémarrage à partir de la 6.0.1. Cela vaut aussi pour un nouveau fichier portant l'un de ces noms, et pour une modification faite par Git ou un autre éditeur. OpenDevelop examine ces fichiers lorsque vous revenez à sa fenêtre, lorsque vous en enregistrez un et après une commande Git dans l'IDE. Pour les modifications venant de l'extérieur, **Détecter les changements externes des fichiers** dans **Outils > Options > Général > Charger/Sauver** doit être activé, comme c'est le cas par défaut.
 
 ## Trouver les fichiers sur le disque {#find-the-files-on-disk}
 

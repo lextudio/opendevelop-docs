@@ -30,6 +30,12 @@ Reading the source, the title bar of a pad has three buttons:
 Drag a pad to another side of the window or let it float. The docking library supports this and nothing in OpenDevelop turns
 it off; it was not tried. There is no command that resets a single pad.
 
+On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again,
+also into another floating window. With Wayland on Linux, a program cannot choose where its windows are.
+
+When you close the last tab of a group or window, the document that you used before becomes active, so the commands of the **Window** menu
+stay available.
+
 ## Layouts {#layouts}
 
 A layout is the arrangement of the pads, saved under a name. The layouts are in the **Window** menu of OpenDevelop 6.0:

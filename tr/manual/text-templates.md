@@ -23,9 +23,11 @@ Satırları Visual Studio'nun yazdığı biçimde kendim yazdım:
 </ItemGroup>
 ```
 
-`Generator` öğesi olmadan komut hiçbir şey yapmaz ve bunu söylemez. Üreteçler, şablonu çalıştıran `TextTemplatingFileGenerator` ile bir sınıf yazan `TextTemplatingFilePreprocessor` üreteçleridir (aşağıya bakın).
+`Generator` öğesi olmadan komut şablonu atlar ve **Çıktı** paneli şablonun özel aracı olmadığını söyler. Üreteçler, şablonu çalıştıran `TextTemplatingFileGenerator` ile bir sınıf yazan `TextTemplatingFilePreprocessor` üreteçleridir (aşağıya bakın).
 
 Testte `.tt` ve `.ttinclude` dosyaları Projeler panelinde listelenmedi; bu yüzden **Dosya > Aç** ile açın.
+
+6.0.1'den başlayarak bir şablondaki `$(TargetDir)` ve `$(TargetPath)`, projenin derleme çıktısını gösterir.
 
 ## Şablon çalıştırma {#run-a-template}
 

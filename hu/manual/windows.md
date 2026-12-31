@@ -22,6 +22,10 @@ A forráskód szerint a panel címsorában három gomb van:
 
 Húzzon egy panelt az ablak másik oldalára, vagy hagyja lebegni. A dokkoló kódtár ezt támogatja, és az OpenDevelopban semmi sem kapcsolja ki; nem próbáltuk ki. Nincs olyan parancs, amely egyetlen panelt állítana vissza.
 
+macOS-en és Linuxon a paneleket és dokumentumokat lebegő ablakba is kihúzhatja, az ablakot az egyetlen fülénél fogva mozgathatja, majd újra dokkolhatja, akár egy másik lebegő ablakba is. Linuxon Waylanddel a programok nem választhatják meg, hol legyenek az ablakaik.
+
+Amikor bezárja egy csoport vagy ablak utolsó lapját, a korábban használt dokumentum lesz aktív, így az **Ablak** menü parancsai elérhetők maradnak.
+
 ## Elrendezések {#layouts}
 
 Az elrendezés a panelek névvel elmentett elhelyezése. Az elrendezések az OpenDevelop 6.0 **Ablak** menüjében vannak:

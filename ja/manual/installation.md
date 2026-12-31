@@ -46,6 +46,8 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Ubuntu とその他の Linux ディストリビューション。** `OpenDevelop-linux-x64.tar.xz` または `OpenDevelop-linux-arm64.tar.xz` を展開し、中の `OpenDevelop` ファイルを実行します。起動しない場合は、必要なライブラリについて [Linux での OpenDevelop の起動](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)をご覧ください。
 
+6.0.1 からは、`OpenDevelop` の起動スクリプトは、`~/.dotnet` のように `PATH` にない .NET SDK も見つけます。.NET 11 ランタイムが見つからない場合は、何をインストールすればよいかを表示します。
+
 ファイルやフォルダーを開いたり保存したりするダイアログには、`zenity` または `kdialog` を使用します。どちらもインストールされていない場合、これらのダイアログは表示されません。Ubuntu では、`sudo apt install zenity` でインストールします。
 
 ## .NET SDK を選択する {#choose-the-net-sdk}

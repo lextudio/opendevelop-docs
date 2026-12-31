@@ -48,6 +48,8 @@ Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Apprendre C#
 
 Quand le programme est arrêté, le menu contextuel de l'éditeur propose aussi **Exécuter jusqu'au curseur** et **Définir l'instruction suivante**.
 
+À partir de la 6.0.1, Ctrl+F10 exécute jusqu'à la ligne du point d'insertion pendant le débogage. Également à partir de la 6.0.1, les documents placés dans leurs propres fenêtres et les groupes d'onglets restent à leur place au début et à la fin du débogage, et le clavier revient au document.
+
 ## Des points d'arrêt qui en font plus {#breakpoints-that-do-more}
 
 Cliquez avec le bouton droit sur un point d'arrêt pour choisir quand il arrête le programme :

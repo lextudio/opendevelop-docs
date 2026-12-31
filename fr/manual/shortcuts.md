@@ -68,8 +68,11 @@ Voici les raccourcis des menus, tels qu'ils sont écrits pour Windows et Linux. 
 | Arrêter le programme | **Déboguer > Arrêter le processus** | Maj+F5 |
 | Pas-à-pas principal, détaillé, sortant | **Déboguer > Pas-à-pas principal**, **Pas-à-pas détaillé**, **Pas-à-pas sortant** | F10, F11, Maj+F11 |
 | Poser ou retirer un point d'arrêt | **Déboguer > Activer/Désactiver un point d'arrêt** | F7 |
+| Exécuter jusqu'à la ligne du point d'insertion pendant le débogage (à partir de la 6.0.1) | **Exécuter jusqu'au curseur** | Ctrl+F10 |
 | Envoyer du code à [C# ou F# Interactive](interactive.md) | **Editer > Envoyer à C# Interactive**, **Envoyer à F# Interactive** | Alt+Enter |
 | Surveiller une expression | **Déboguer > Ajouter une expression espion** | Ctrl+F7 |
+
+À partir de la 6.0.1, Maj+F10 ou la touche Menu ouvre le menu contextuel dans le volet **Projets** et dans les volets du débogueur. Dans l'éditeur, le menu s'ouvre au point d'insertion.
 
 ## Fenêtres et volets {#windows-and-pads}
 

@@ -22,6 +22,10 @@ Según el código fuente, la barra de título de un panel tiene tres botones:
 
 Arrastre un panel a otro lado de la ventana o déjelo flotante. La biblioteca de acoplamiento lo admite y nada en OpenDevelop lo desactiva; no se probó. No hay ningún comando que restablezca un solo panel.
 
+En macOS y Linux, también puede arrastrar un panel o un documento fuera hasta una ventana flotante, mover esa ventana por su única pestaña y volver a acoplarlo, también en otra ventana flotante. Con Wayland en Linux, un programa no puede elegir dónde están sus ventanas.
+
+Cuando cierra la última pestaña de un grupo o de una ventana, se activa el documento que usaba antes, por lo que los comandos del menú **Ventana** siguen disponibles.
+
 ## Diseños {#layouts}
 
 Un diseño es la disposición de los paneles, guardada con un nombre. Los diseños están en el menú **Ventana** de OpenDevelop 6.0:

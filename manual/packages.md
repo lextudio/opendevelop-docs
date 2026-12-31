@@ -39,6 +39,36 @@ not tried.
 
 The window has more tabs: **Recent**, **Dependencies**, **Consolidate** and **Central packages**. They were not tried.
 
+## Packages of the whole solution {#solution-packages}
+
+From 6.0.1, **Manage Packages** also works on all projects together. Select the solution in the **Projects** pad, right-click it and choose
+**Manage Packages...**. It works on the SDK-style projects. A solution with one project counts as that project.
+
+- **Installed** has one row for each package, with the highest version that a project uses. The details list the projects and their versions.
+- **Updates** lists a package as soon as one project is behind. **Update All** updates every project that is behind.
+- **Manage** on a row lists the projects, each with a check box. In **Installed** and **Available**, a tick means that the project has the
+  package: tick it to install the package, clear it to remove it. A project that has the package keeps its version. To change the version,
+  use **Updates** or **Consolidate**. In **Updates**, you can tick only projects that have an older version.
+
+If your solution keeps its versions in `Directory.Packages.props`, an update changes the shared version. It then also counts for projects that
+you did not tick, and they are restored with their next build. A project with `VersionOverride` changes only its own version. These versions
+also show in the package manager, the **Projects** pad and the **Properties** pad.
+
+A project with several `PackageReference` entries for one package, for example one for each target framework, is not updated. The message says
+to edit the project file. `packages.config` is not supported here.
+
+## While an operation runs {#package-operations}
+
+From 6.0.1, the line at the bottom of the window says what is happening, with a progress bar above it. It names each change and its number, such
+as **Updating Serilog to 4.4.2 in Lib (2 of 4)**. All projects are changed first and then restored together. During the restore, the line shows
+the time and the last line of the output.
+
+Press **Cancel** beside the line, or Escape, to stop. What is restored by then stays, and the rest goes back. Closing the window does not cancel.
+
+If a project cannot be restored, its file goes back to what it was before, as in Visual Studio. The other projects stay changed. In
+`Directory.Packages.props`, the versions that the failed project uses go back, for all projects. OpenDevelop does not overwrite a file that
+has other changes, and the message says so.
+
 ## Package sources {#package-sources}
 
 The drop-down above the search box chooses where the search looks. The list is the one in **Tools > Options > Package

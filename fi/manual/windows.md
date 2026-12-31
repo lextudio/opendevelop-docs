@@ -22,6 +22,10 @@ Lähdekoodia luettaessa paneelin otsikkorivillä on kolme painiketta:
 
 Vedä paneeli ikkunan toiselle puolelle tai anna sen kellua. Telakointikirjasto tukee tätä, eikä mikään OpenDevelopissa poista sitä käytöstä; sitä ei kokeiltu. Yksittäisen paneelin palauttavaa komentoa ei ole.
 
+macOS:ssä ja Linuxissa voit myös vetää paneelin tai asiakirjan irti kelluvaan ikkunaan, siirtää ikkunaa sen ainoasta välilehdestä ja telakoida sen uudelleen, myös toiseen kelluvaan ikkunaan. Kun Linuxissa käytetään Waylandia, ohjelma ei voi valita, missä sen ikkunat ovat.
+
+Kun suljet ryhmän tai ikkunan viimeisen välilehden, aiemmin käyttämäsi asiakirja tulee aktiiviseksi, joten **Ikkuna**-valikon komennot pysyvät käytettävissä.
+
 ## Asettelut {#layouts}
 
 Asettelu on paneelien järjestely, joka on tallennettu nimellä. Asettelut ovat OpenDevelop 6.0:n **Ikkuna**-valikossa:

@@ -10,6 +10,10 @@ Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Otevřete projek
 
 Zvolte **Soubor > Otevřít > Projekt/řešení** (Ctrl+Shift+O) a vyberte soubor řešení (`.sln` nebo `.slnx`) nebo soubor projektu. Soubor projektu se otevře ve vlastním řešení. Jak vytvořit nový projekt, popisuje stránka [Váš první projekt](first-project.md).
 
+### Když už je OpenDevelop otevřený {#choose-a-window}
+
+Od verze 6.0.1: pokud spustíte OpenDevelop znovu se soubory k otevření, například ze správce souborů nebo z příkazového řádku, zeptá se, **ve kterém okně** se mají otevřít. Vyberte jedno z otevřených oken nebo **Nové okno** a klikněte na **OK**. **Zrušit** neotevře nic. Řešení, projekt nebo složka se vždy otevře ve vlastním okně.
+
 ## Projekty musí být ve stylu SDK {#sdk-style}
 
 OpenDevelop podporuje jen projekty ve stylu SDK. Soubor takového projektu uvádí sadu SDK, obvykle na prvním řádku:
@@ -164,6 +168,8 @@ Sdílený projekt (`.shproj`) obsahuje zdrojové soubory, které jiné projekty 
 ## Úprava souboru projektu {#edit-the-project-file}
 
 Klikněte pravým tlačítkem na projekt a zvolte **Upravit soubor projektu**, chcete-li jeho soubor `.csproj` změnit v editoru. Příkaz **Projekt > Možnosti projektu** otevře nastavení projektu v okně; viz [Možnosti projektu](building.md#project-options). Příkazem **Vlastnosti** zobrazíte vlastnosti vybrané položky.
+
+Když od verze 6.0.1 změníte soubor, který projekt importuje, například `Directory.Build.props`, `Directory.Build.targets` nebo `Directory.Packages.props`, změna se projeví bez restartu. Funguje to i pro nový soubor s některým z těchto názvů a pro změnu provedenou Gitem nebo jiným editorem. OpenDevelop tyto soubory kontroluje, když se vrátíte do jeho okna, když některý z nich uložíte a po příkazu Git v IDE. Pro změny zvenčí musí být zapnutá volba **Zjišťovat vnější změny souborů** v části **Nástroje > Možnosti > Obecné > Otevření/uložení**, jako je tomu ve výchozím nastavení.
 
 ## Nalezení souborů na disku {#find-the-files-on-disk}
 

@@ -48,6 +48,8 @@ Para seguir los pasos en el IDE, use una guía paso a paso: [Aprender C#](walkth
 
 Mientras el programa está detenido, el menú contextual del editor tiene además **Ejecutar hasta el cursor** y **Establecer la instrucción siguiente**.
 
+A partir de la 6.0.1, Ctrl+F10 ejecuta hasta la línea del punto de inserción mientras depura. También a partir de la 6.0.1, los documentos en ventanas propias y los grupos de pestañas permanecen en su sitio cuando la depuración empieza o termina, y el teclado vuelve al documento.
+
 ## Puntos de interrupción que hacen más {#breakpoints-that-do-more}
 
 Haga clic con el botón derecho en un punto de interrupción para cambiar cuándo se detiene:

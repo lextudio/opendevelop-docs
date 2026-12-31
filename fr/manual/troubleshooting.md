@@ -50,6 +50,19 @@ télécharge les packages et crée le code manquant, puis ces marques disparaiss
 
 Avec X11, une boîte de message au-dessus d’une boîte de dialogue peut rester visible après avoir choisi **OK**, jusqu’à l’ouverture de la fenêtre suivante. Elle ne fait plus rien, et rien n’est perdu. C’est une limite connue d’OpenDevelop 6.0.1.
 
+## Les fenêtres scintillent ou restent noires sous Linux avec Wayland {#wayland}
+
+À partir de la 6.0.1, les fenêtres sont affichées d'une nouvelle manière sous Wayland, testée uniquement sur GNOME avec les pilotes Mesa. Si des fenêtres scintillent, restent noires ou cessent de se mettre à jour, démarrez OpenDevelop comme ceci et [indiquez-nous](https://github.com/lextudio/OpenDevelop/issues) votre pilote et votre bureau :
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## Un menu ou une touche se comporte bizarrement sous GNOME {#gnome}
+
+- Un menu ouvert reste ouvert après un clic sur le bureau. Appuyez sur Échap pour le fermer.
+- GNOME utilise lui-même Ctrl+Alt+F10. Pour **Forcer l'exécution jusqu'au curseur**, choisissez une autre touche dans **Outils > Options > Général > Clavier**.
+
 ## Le volet Tests unitaires ne montre aucun test, ou ne peut pas les exécuter {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Le volet n'exécute les tests que par Microsoft.Testing.Platform. Un projet créé avec le modèle xUnit, MSTest ou NUnit de .NET 10

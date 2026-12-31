@@ -60,7 +60,7 @@ Az új vezérlőnek a típusához illő mérete van: egy gomb 75 széles és 23 
 - A `FontFamily` a telepített betűtípusokat sorolja fel, mindegyiket a saját betűivel írva. A `TextDecorations` bejegyzései megmutatják a vonalaikat.
 - Egy `Grid` `RowDefinitions` és `ColumnDefinitions` tulajdonsága szövegként mutatja a méreteket, például `40, *, Auto`, és ott be is írhatja. A mellette lévő gomb minden sorhoz vagy oszlophoz egy sort nyit a számával, egységével és jelenlegi méretével, valamint beszúró és törlő gombokkal. Sor vagy oszlop beszúrásakor vagy törlésekor a többiben lévő vezérlők a helyükön maradnak. Egyetlen **Visszavonás** egy módosítást von vissza. Ha egy méret adathoz van kötve, vagy az összes méret egyetlen attribútumban van megadva, például `RowDefinitions="40,*"`, csak az XAML-ben módosíthatja. Ezt a két esetet nem próbáltam ki. Ezt a szerkesztőt csak macOS-en ellenőriztük.
 
-**A Szerkesztés menü.** A **Kivágás**, a **Másolás**, a **Beillesztés**, a **Törlés**, a **Visszavonás** és az **Ismétlés** a tervben is működik, a menüből és a billentyűparancsaikkal.
+**A Szerkesztés menü.** A **Kivágás**, **Másolás**, **Beillesztés**, **Törlés**, **Visszavonás** és **Ismétlés** a tervben is működik, a menüből és a billentyűikkel is. A 6.0.1-es verziótól közvetlenül a **Tervezés** fülre kattintás után és a **Vázlat** panelről is működnek. A Shift+kattintás vagy Ctrl+kattintás hozzáad egy elemet a kijelöléshez, vagy kiveszi belőle.
 
 ### Eseménykezelő elnevezése {#event-names}
 
@@ -225,6 +225,8 @@ Szerkesztheti azokat a tulajdonságokat, amelyeket egy `ToolTip` vagy `ErrorProv
 **Kézzel módosított kód.** A tervező módosíthatja vagy eltávolíthatja az `InitializeComponent` metódus olyan kódját, amelyet tervező nem ír, például egy `#if` utasítást vagy egy ciklust. Az állapotsora megnevezi az első ilyen sort. A saját kódot tartsa a konstruktorban, az `InitializeComponent` hívása után, vagy egy másik metódusban.
 
 Ezeket a 6.0.0 egyik tesztverziójában, macOS-en, egy C#-űrlappal próbáltam ki az IDE automatizálásán keresztül: egy gombot egy `Panel` elemben és egy jelölőnégyzetet egy `FlowLayoutPanel` elemben, egy gombbal együtt másik tárolóba másolt panelt, a két párbeszédpanelt és az `#if` miatti figyelmeztetést. Az egérrel való húzást, a többi tárolót, a másik űrlapra való beillesztést és az **(ApplicationSettings)** sort nem próbáltam ki.
+
+**Külső módosítások.** A 6.0.1-es verziótól, ha egy másik program módosítja az űrlapot, a terv azonnal megmutatja a változást. Amíg a kódban szintaktikai hiba van, az utolsó kép halványítva megmarad, és az állapotsor megnevezi a fájlt és a sort. A terv visszatér, amikor a kód helyes.
 
 ### .NET Frameworkhöz készült űrlapok {#net-framework-forms}
 

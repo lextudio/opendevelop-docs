@@ -15,7 +15,7 @@ Commit uw werk, zodat u terug kunt. Het moet een project in SDK-stijl zijn met .
 Open de oplossing. Klik in het venster "Projecten" met de rechtermuisknop op het project en kies "Projectbestand bewerken". Vervang de eerste regel door deze, wijzig verder niets en sla het bestand op:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.243">
 ```
 
 ## 3. Het project bouwen {#build}

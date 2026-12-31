@@ -48,6 +48,9 @@ To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn
 
 While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.
 
+From 6.0.1, Ctrl+F10 runs to the line of the caret while you debug. Also from 6.0.1, documents in windows of their own and tab groups stay
+where they are when debugging starts or ends, and the keyboard goes back to the document.
+
 ## Breakpoints that do more {#breakpoints-that-do-more}
 
 Right-click a breakpoint to change when it stops:

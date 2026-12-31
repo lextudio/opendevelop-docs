@@ -40,6 +40,19 @@ Vóór de eerste build kan de editor typen en andere namen markeren die hij nog 
 
 Met X11 kan een berichtvenster boven een dialoogvenster zichtbaar blijven nadat u **OK** hebt gekozen, totdat het volgende venster opent. Het doet niets meer en er gaat niets verloren. Dit is een bekende beperking van OpenDevelop 6.0.1.
 
+## Vensters flikkeren of blijven zwart op Linux met Wayland {#wayland}
+
+Vanaf 6.0.1 worden vensters op Wayland op een nieuwe manier weergegeven; dit is alleen getest op GNOME met de Mesa-stuurprogramma's. Als vensters flikkeren, zwart blijven of niet meer worden bijgewerkt, start OpenDevelop dan zo en [laat ons](https://github.com/lextudio/OpenDevelop/issues) uw stuurprogramma en bureaubladomgeving weten:
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## Een menu of toets gedraagt zich vreemd op GNOME {#gnome}
+
+- Een geopend menu blijft open na een klik op het bureaublad. Druk op Escape om het te sluiten.
+- GNOME gebruikt Ctrl+Alt+F10 zelf. Kies voor **Uitvoeren tot cursor afdwingen** een andere toets in **Extra > Opties > Algemeen > Toetsenbord**.
+
 ## Het venster Unittests toont geen tests of kan ze niet uitvoeren {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Het venster voert tests alleen uit via Microsoft.Testing.Platform. Een project dat met het xUnit-, MSTest- of NUnit-sjabloon van .NET 10 is gemaakt, gebruikt de oudere VSTest-runner. Zie [Microsoft.Testing.Platform gebruiken](unit-testing.md#microsoft-testing-platform).

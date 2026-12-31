@@ -46,6 +46,8 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Ubuntu i inne dystrybucje systemu Linux.** Wyodrębnij plik `OpenDevelop-linux-x64.tar.xz` lub `OpenDevelop-linux-arm64.tar.xz` i uruchom znajdujący się w nim plik `OpenDevelop`. Jeśli program się nie uruchamia, na stronie [Uruchamianie OpenDevelop w systemie Linux](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md) znajdziesz wymagane biblioteki.
 
+Od wersji 6.0.1 skrypt startowy `OpenDevelop` znajduje także zestaw SDK platformy .NET, którego nie ma w `PATH`, na przykład w `~/.dotnet`. Jeśli nie znajdzie środowiska uruchomieniowego .NET 11, informuje, co zainstalować.
+
 Okna dialogowe otwierania i zapisywania plików i folderów używają programu `zenity` lub `kdialog`. Jeśli żaden z nich nie jest zainstalowany, takie okno się nie pojawia. W systemie Ubuntu zainstaluj jeden z nich poleceniem `sudo apt install zenity`.
 
 ## Wybór zestawu .NET SDK {#choose-the-net-sdk}

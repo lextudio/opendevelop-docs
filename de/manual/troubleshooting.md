@@ -50,6 +50,19 @@ lädt die Pakete herunter und erzeugt den fehlenden Code, und dann verschwinden 
 
 Mit X11 kann ein Meldungsfenster über einem Dialog nach der Auswahl von **OK** sichtbar bleiben, bis sich das nächste Fenster öffnet. Es hat keine Funktion mehr, und nichts geht verloren. Das ist eine bekannte Einschränkung von OpenDevelop 6.0.1.
 
+## Fenster flackern oder bleiben unter Linux mit Wayland schwarz {#wayland}
+
+Ab 6.0.1 werden Fenster unter Wayland auf eine neue Weise angezeigt, getestet nur unter GNOME mit den Mesa-Treibern. Wenn Fenster flackern, schwarz bleiben oder nicht mehr aktualisiert werden, starten Sie OpenDevelop so und [teilen Sie uns](https://github.com/lextudio/OpenDevelop/issues) Ihren Treiber und Desktop mit:
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## Ein Menü oder eine Taste verhält sich unter GNOME seltsam {#gnome}
+
+- Ein geöffnetes Menü bleibt nach einem Klick auf den Desktop offen. Drücken Sie Esc, um es zu schließen.
+- GNOME verwendet Strg+Alt+F10 selbst. Wählen Sie für **Ausführung bis Cursor erzwingen** eine andere Taste unter **Extras > Optionen > Allgemein > Tastatur**.
+
 ## Der Bereich „Unit-Tests“ zeigt keine Tests oder kann sie nicht ausführen {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Der Bereich führt Tests nur über Microsoft.Testing.Platform aus. Ein Projekt aus der xUnit-, MSTest- oder NUnit-Vorlage von .NET 10

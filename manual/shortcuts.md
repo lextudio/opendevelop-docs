@@ -70,8 +70,12 @@ Ctrl+F6 for itself.
 | Stop the program | **Debug > Stop process** | Shift+F5 |
 | Step over, into, out | **Debug > Step over**, **Step into**, **Step out** | F10, F11, Shift+F11 |
 | Set or remove a breakpoint | **Debug > Toggle Breakpoint** | F7 |
+| Run to the line of the caret while debugging (from 6.0.1) | **Run to cursor** | Ctrl+F10 |
 | Send code to [C# or F# Interactive](interactive.md) | **Edit > Send To C# Interactive**, **Send To F# Interactive** | Alt+Enter |
 | Watch an expression | **Debug > Add watch expression** | Ctrl+F7 |
+
+From 6.0.1, Shift+F10 or the menu key opens the context menu in the **Projects** pad and in the debugger pads. In the editor, the menu opens
+at the caret.
 
 ## Windows and pads {#windows-and-pads}
 

@@ -33,6 +33,26 @@ Paketti palautetaan, kun koostat seuraavan kerran. **Projekti > Palauta paketit*
 
 Ikkunassa on lisää välilehtiä: **Viimeisimmät**, **Riippuvuudet**, **Yhdistä** ja **Keskitetyt paketit**. Niitä ei kokeiltu.
 
+## Koko ratkaisun paketit {#solution-packages}
+
+Versiosta 6.0.1 alkaen **Hallitse paketteja** toimii myös kaikissa projekteissa yhdessä. Valitse ratkaisu **Projektit**-paneelissa, napsauta sitä hiiren kakkospainikkeella ja valitse **Hallitse paketteja...**. Se toimii SDK-tyylisissä projekteissa. Ratkaisu, jossa on yksi projekti, lasketaan kyseiseksi projektiksi.
+
+- **Asennetut**-välilehdellä on yksi rivi kutakin pakettia kohti, ja rivillä näkyy korkein versio, jota jokin projekti käyttää. Tiedoissa luetellaan projektit ja niiden versiot.
+- **Päivitykset** luettelee paketin heti, kun yksikin projekti on jäljessä. **Päivitä kaikki** päivittää kaikki jäljessä olevat projektit.
+- Rivin **Hallitse** luettelee projektit, joista kullakin on valintaruutu. **Asennetut**- ja **Saatavilla**-välilehdillä valintamerkki tarkoittaa, että projektissa on paketti: valitse ruutu asentaaksesi paketin ja tyhjennä se poistaaksesi paketin. Projekti, jossa paketti jo on, säilyttää versionsa. Vaihda versio **Päivitykset**- tai **Yhdistä**-välilehdellä. **Päivitykset**-välilehdellä voit valita vain projekteja, joissa on vanhempi versio.
+
+Jos ratkaisusi pitää versiot tiedostossa `Directory.Packages.props`, päivitys muuttaa yhteistä versiota. Silloin se koskee myös projekteja, joita et valinnut, ja ne palautetaan seuraavan koonnin yhteydessä. Projekti, jossa on `VersionOverride`, muuttaa vain omaa versiotaan. Nämä versiot näkyvät myös pakettienhallinnassa, **Projektit**-paneelissa ja **Ominaisuudet**-paneelissa.
+
+Projektia, jossa on samalle paketille useita `PackageReference`-merkintöjä, esimerkiksi yksi kutakin kohdekehystä varten, ei päivitetä. Viesti kehottaa muokkaamaan projektitiedostoa. Tiedostoa `packages.config` ei tueta tässä.
+
+## Kun toiminto on käynnissä {#package-operations}
+
+Versiosta 6.0.1 alkaen ikkunan alareunan rivi kertoo, mitä on tapahtumassa, ja sen yläpuolella on edistymispalkki. Se nimeää jokaisen muutoksen ja sen numeron, esimerkiksi **Päivitetään Serilog versioon 4.4.2 projektissa Lib (2/4)**. Ensin muutetaan kaikki projektit, ja sitten ne palautetaan yhdessä. Palautuksen aikana rivi näyttää kuluneen ajan ja tulosteen viimeisen rivin.
+
+Keskeytä painamalla rivin vieressä olevaa **Peruuta**-painiketta tai Esc-näppäintä. Siihen mennessä palautetut jäävät voimaan, ja muut palaavat ennalleen. Ikkunan sulkeminen ei peruuta toimintoa.
+
+Jos projektia ei voi palauttaa, sen tiedosto palautetaan aiempaan tilaansa, kuten Visual Studiossa. Muut projektit pysyvät muutettuina. Tiedostossa `Directory.Packages.props` epäonnistuneen projektin käyttämät versiot palautetaan ennalleen kaikkien projektien osalta. OpenDevelop ei korvaa tiedostoa, jossa on muita muutoksia, ja viesti kertoo siitä.
+
 ## Pakettilähteet {#package-sources}
 
 Hakukentän yläpuolella oleva avattava luettelo valitsee, mistä haetaan. Luettelo on sama kuin kohdassa **Työkalut > Asetukset > Pakettien hallinta > Pakettilähteet**. Näet esiversiot valitsemalla **Sisällytä esiversiot**; tätä ei kokeiltu.

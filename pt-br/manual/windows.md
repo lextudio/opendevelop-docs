@@ -22,6 +22,10 @@ Pela leitura do código-fonte, a barra de título de um painel tem três botões
 
 Arraste um painel para outro lado da janela ou deixe-o flutuar. A biblioteca de encaixe suporta isso, e nada no OpenDevelop o desativa; isso não foi testado. Não há um comando que redefina um único painel.
 
+No macOS e no Linux, você também pode arrastar um painel ou um documento para uma janela flutuante, mover essa janela pela sua única guia e encaixá-la novamente, inclusive em outra janela flutuante. Com Wayland no Linux, um programa não pode escolher onde ficam as suas janelas.
+
+Quando você fecha a última guia de um grupo ou de uma janela, o documento que você usou antes fica ativo, de modo que os comandos do menu **Janelas** continuam disponíveis.
+
 ## Layouts {#layouts}
 
 Um layout é a disposição dos painéis, salva com um nome. Os layouts estão no menu **Janelas** do OpenDevelop 6.0:

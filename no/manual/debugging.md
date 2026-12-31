@@ -46,6 +46,8 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [Lær C#](walkthroughs/lear
 
 Mens programmet er stoppet, har hurtigmenyen i redigeringsprogrammet også **Kjør til markør** og **Sett som gjeldende setning**.
 
+Fra 6.0.1 kjører Ctrl+F10 til linjen med markøren mens du feilsøker. Fra 6.0.1 blir dessuten dokumenter i egne vinduer og fanegrupper stående der de er når feilsøkingen starter eller slutter, og tastaturet går tilbake til dokumentet.
+
 ## Stoppunkter som gjør mer {#breakpoints-that-do-more}
 
 Høyreklikk på et stoppunkt for å endre når det stopper:

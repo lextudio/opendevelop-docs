@@ -68,8 +68,11 @@ Dies sind die Tastenkombinationen der Menüs, wie sie für Windows und Linux gel
 | Das Programm beenden | **Debuggen > Prozess beenden** | Umschalt+F5 |
 | Prozedurschritt, Einzelschritt, bis Rücksprung | **Debuggen > Prozedurschritt**, **Einzelschritt**, **Ausführen bis Rücksprung** | F10, F11, Umschalt+F11 |
 | Einen Haltepunkt setzen oder entfernen | **Debuggen > Haltepunkt umschalten** | F7 |
+| Beim Debuggen bis zur Zeile der Einfügemarke ausführen (ab 6.0.1) | **Bis zum Cursor ausführen** | Strg+F10 |
 | Code an [C# oder F# Interactive](interactive.md) senden | **Bearbeiten > An C# Interactive senden**, **An F# Interactive senden** | Alt+Enter |
 | Einen Ausdruck überwachen | **Debuggen > Ausdruck zur Überwachung hinzufügen** | Strg+F7 |
+
+Ab 6.0.1 öffnet Umschalt+F10 oder die Menütaste das Kontextmenü im Bereich **Projekte** und in den Debugger-Bereichen. Im Editor öffnet sich das Menü an der Einfügemarke.
 
 ## Fenster und Bereiche {#windows-and-pads}
 

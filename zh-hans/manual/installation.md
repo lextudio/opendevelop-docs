@@ -46,6 +46,8 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Ubuntu 和其他 Linux 发行版：** 解压 `OpenDevelop-linux-x64.tar.xz` 或 `OpenDevelop-linux-arm64.tar.xz`，运行其中的 `OpenDevelop`。如果无法启动，请查看[所需的库（英文）](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md)。
 
+从 6.0.1 起，`OpenDevelop` 启动脚本也能找到不在 `PATH` 上的 .NET SDK，例如位于 `~/.dotnet` 中的 SDK。如果找不到 .NET 11 运行时，它会说明需要安装什么。
+
 打开和保存文件、文件夹的对话框由 `zenity` 或 `kdialog` 提供。两个都没有安装时，对话框不会出现。在 Ubuntu 上可以运行 `sudo apt install zenity` 安装。
 
 ## 选择 .NET SDK {#choose-the-net-sdk}

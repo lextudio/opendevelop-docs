@@ -23,9 +23,11 @@ T4 範本是副檔名為 `.tt` 的檔案，用來產生另一個檔案：類別�
 </ItemGroup>
 ```
 
-少了 `Generator` 元素，指令什麼也不做，也不會告訴你。產生器有兩種：`TextTemplatingFileGenerator` 會執行範本，`TextTemplatingFilePreprocessor` 會寫出一個類別（見下文）。
+少了 `Generator` 元素，指令會略過該範本，**輸出**窗格會說明它沒有自訂工具。產生器有兩種：`TextTemplatingFileGenerator` 會執行範本，`TextTemplatingFilePreprocessor` 會寫出一個類別（見下文）。
 
 測試中，`.tt` 和 `.ttinclude` 檔案沒有列在**專案**面板裡，所以請用**檔案 > 開啟**開啟它們。
+
+從 6.0.1 起，範本中的 `$(TargetDir)` 和 `$(TargetPath)` 指向專案的建置輸出。
 
 ## 執行範本 {#run-a-template}
 

@@ -46,6 +46,8 @@ Para seguir os passos no IDE, utilize um guia passo a passo: [Aprender C#](walkt
 
 Enquanto o programa está parado, o menu de contexto do editor também tem **Executar até ao cursor** e **Definir a próxima instrução**.
 
+A partir da versão 6.0.1, Ctrl+F10 executa até à linha do cursor durante a depuração. Também a partir da 6.0.1, os documentos em janelas próprias e os grupos de separadores permanecem onde estão quando a depuração começa ou termina, e o teclado volta para o documento.
+
 ## Pontos de interrupção que fazem mais {#breakpoints-that-do-more}
 
 Clique com o botão direito num ponto de interrupção para alterar quando para:

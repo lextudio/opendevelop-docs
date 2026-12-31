@@ -22,6 +22,10 @@ Volgens de broncode heeft de titelbalk van een venster drie knoppen:
 
 Sleep een venster naar een andere kant van het IDE-venster of laat het zweven. De dockingbibliotheek ondersteunt dit en niets in OpenDevelop schakelt het uit; het is niet uitgeprobeerd. Er is geen opdracht die één venster terugzet.
 
+Op macOS en Linux kunt u ook een venster of document naar een zwevend venster slepen, dat venster aan zijn enige tabblad verplaatsen en het weer koppelen, ook in een ander zwevend venster. Met Wayland op Linux kan een programma niet kiezen waar zijn vensters staan.
+
+Wanneer u het laatste tabblad van een groep of venster sluit, wordt het document dat u daarvoor gebruikte actief, zodat de opdrachten van het menu **Venster** beschikbaar blijven.
+
 ## Indelingen {#layouts}
 
 Een indeling is de rangschikking van de vensters, onder een naam opgeslagen. De indelingen staan in het menu **Venster** van OpenDevelop 6.0:

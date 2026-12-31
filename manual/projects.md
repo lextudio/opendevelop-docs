@@ -13,6 +13,12 @@ To follow the steps in the IDE, use a walkthrough: [Open a project you already h
 Choose **File > Open > Project/Solution** (Ctrl+Shift+O) and select a solution file (`.sln` or `.slnx`) or a project file.
 A project file opens in a solution of its own. To create a new one, see [Your first project](first-project.md).
 
+### When OpenDevelop is already open {#choose-a-window}
+
+From 6.0.1: if you start OpenDevelop again with files to open, for example with a file manager or on the command line, it asks
+**Which window should open** them. Pick one of the open windows or **New window**, and click **OK**. **Cancel** opens nothing. A solution,
+project or folder always opens in a window of its own.
+
 ## Projects have to be SDK-style {#sdk-style}
 
 OpenDevelop supports only SDK-style projects. The file of such a project names an SDK, usually in its first line:
@@ -203,6 +209,11 @@ the IDE.
 
 Right-click a project and choose **Edit Project File** to change its `.csproj` in the editor. **Project > Project Options**
 has the settings of the project in a window; see [Options of a project](building.md#project-options). Choose **Properties** to see the properties of the selected item.
+
+When you change a file that a project imports, such as `Directory.Build.props`, `Directory.Build.targets` or `Directory.Packages.props`,
+the change takes effect without a restart from 6.0.1. This also works for a new file of these names, and for a change by Git or another
+editor. OpenDevelop looks at these files when you return to its window, when you save one, and after a Git command in the IDE. For changes
+from outside, **Detect external changes to files** in **Tools > Options > General > Load/Save** has to be on, as it is by default.
 
 ## Find the files on disk {#find-the-files-on-disk}
 

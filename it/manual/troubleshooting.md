@@ -40,6 +40,19 @@ Prima della prima compilazione, l'editor può segnalare tipi e altri nomi che no
 
 Con X11, una finestra di messaggio sopra una finestra di dialogo può restare visibile dopo aver scelto **OK**, finché non si apre la finestra successiva. Non fa più nulla e non si perde nulla. È un limite noto di OpenDevelop 6.0.1.
 
+## Le finestre sfarfallano o restano nere su Linux con Wayland {#wayland}
+
+Dalla versione 6.0.1, su Wayland le finestre vengono mostrate in un modo nuovo, provato solo su GNOME con i driver Mesa. Se le finestre sfarfallano, restano nere o smettono di aggiornarsi, avvia OpenDevelop così e [segnalaci](https://github.com/lextudio/OpenDevelop/issues) il driver e l'ambiente desktop:
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## Un menu o un tasto si comporta in modo strano su GNOME {#gnome}
+
+- Un menu aperto resta aperto dopo un clic sul desktop. Premi Esc per chiuderlo.
+- GNOME usa per sé Ctrl+Alt+F10. Per **Forza esecuzione fino al cursore**, scegli un altro tasto in **Strumenti > Opzioni > Generale > Tastiera**.
+
 ## Il riquadro Unit test non mostra test o non può eseguirli {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Il riquadro esegue i test solo tramite Microsoft.Testing.Platform. Un progetto creato dal modello xUnit, MSTest o NUnit di .NET 10 usa il vecchio strumento di esecuzione VSTest. Vedi [Usare Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).

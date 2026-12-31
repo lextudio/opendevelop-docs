@@ -40,6 +40,19 @@ Düzenleyici, ilk derlemeden önce henüz bulamadığı türleri ve diğer adlar
 
 X11'de, bir iletişim kutusunun üzerindeki ileti kutusu, **Tamam** seçildikten sonra da bir sonraki pencere açılana kadar görünür kalabilir. Artık bir işlevi yoktur ve hiçbir şey kaybolmaz. Bu, OpenDevelop 6.0.1'in bilinen bir sınırlamasıdır.
 
+## Wayland kullanan Linux'ta pencereler titriyor veya siyah kalıyor {#wayland}
+
+6.0.1'den başlayarak pencereler Wayland üzerinde yeni bir yöntemle gösterilir; bu yöntem yalnızca Mesa sürücüleriyle GNOME üzerinde test edilmiştir. Pencereler titriyorsa, siyah kalıyorsa veya güncellenmeyi bırakıyorsa OpenDevelop'u şu şekilde başlatın ve sürücünüzü ve masaüstü ortamınızı [bize bildirin](https://github.com/lextudio/OpenDevelop/issues):
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## GNOME'da bir menü veya tuş tuhaf davranıyor {#gnome}
+
+- Açık bir menü, masaüstüne tıklandıktan sonra da açık kalır. Kapatmak için Escape tuşuna basın.
+- GNOME, Ctrl+Alt+F10 kısayolunu kendisi kullanır. **İmlece Kadar Çalıştırmaya Zorla** için **Araçlar > Seçenekler > Genel > Klavye** altında başka bir tuş seçin.
+
 ## Birim Testleri paneli test göstermiyor veya testleri çalıştıramıyor {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Panel, testleri yalnızca Microsoft.Testing.Platform aracılığıyla çalıştırır. .NET 10 xUnit, MSTest veya NUnit şablonundan oluşturulan bir proje, daha eski olan VSTest çalıştırıcısını kullanır. [Microsoft.Testing.Platform kullanma](unit-testing.md#microsoft-testing-platform) bölümüne bakın.

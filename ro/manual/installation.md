@@ -46,6 +46,8 @@ xattr -d com.apple.quarantine /Applications/OpenDevelop.app
 
 **Ubuntu și alte distribuții Linux.** Extrageți `OpenDevelop-linux-x64.tar.xz` sau `OpenDevelop-linux-arm64.tar.xz` și rulați fișierul `OpenDevelop` din interior. Dacă nu pornește, consultați [Lansarea OpenDevelop pe Linux](https://github.com/lextudio/OpenDevelop/blob/master/LINUX.md) pentru bibliotecile de care are nevoie.
 
+Începând cu 6.0.1, scriptul de pornire `OpenDevelop` găsește și un SDK .NET care nu se află în `PATH`, de exemplu în `~/.dotnet`. Dacă nu găsește niciun runtime .NET 11, spune ce trebuie instalat.
+
 Casetele de dialog care deschid sau salvează fișiere și foldere folosesc `zenity` sau `kdialog`. Dacă nu este instalat niciunul, nu apare nicio astfel de casetă de dialog. Pe Ubuntu, instalați unul cu `sudo apt install zenity`.
 
 ## Alegeți SDK-ul .NET {#choose-the-net-sdk}

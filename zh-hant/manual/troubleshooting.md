@@ -40,6 +40,19 @@
 
 使用 X11 時，對話方塊上方的訊息方塊在你選擇**確定**之後可能仍然顯示，直到開啟下一個視窗。它已經沒有作用，也不會遺失任何內容。這是 OpenDevelop 6.0.1 的已知限制。
 
+## 在使用 Wayland 的 Linux 上視窗閃爍或持續全黑 {#wayland}
+
+從 6.0.1 起，在 Wayland 上視窗以新的方式顯示，僅在使用 Mesa 驅動程式的 GNOME 上測試過。如果視窗閃爍、持續全黑或停止更新，請照以下方式啟動 OpenDevelop，並[告訴我們](https://github.com/lextudio/OpenDevelop/issues)你的驅動程式和桌面環境：
+
+```bash
+PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
+```
+
+## 在 GNOME 上某個功能表或按鍵行為異常 {#gnome}
+
+- 在桌面上按一下後，開啟的功能表仍保持開啟。按 Esc 鍵關閉它。
+- GNOME 本身佔用了 Ctrl+Alt+F10。若要使用**強制執行至游標處**，請在**工具 > 選項 > 一般 > 鍵盤**中另選按鍵。
+
 ## 「單元測試」面板沒有顯示測試，或無法執行測試 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 該面板只透過 Microsoft.Testing.Platform 執行測試。用 .NET 10 的 xUnit、MSTest 或 NUnit 範本建立的專案使用較舊的 VSTest 執行器。請見[使用 Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform)。

@@ -33,6 +33,26 @@ Karta **Zainstalowane** wymienia pakiety projektu. Naciśnij **Usuń** w wierszu
 
 Okno ma więcej kart: **Ostatnie**, **Zależności**, **Konsoliduj** i **Pakiety centralne**. Nie wypróbowano ich.
 
+## Pakiety całego rozwiązania {#solution-packages}
+
+Od wersji 6.0.1 polecenie **Zarządzaj pakietami** działa także na wszystkich projektach jednocześnie. Zaznacz rozwiązanie w panelu **Projekty**, kliknij je prawym przyciskiem myszy i wybierz **Zarządzaj pakietami...**. Działa to z projektami w stylu SDK. Rozwiązanie z jednym projektem jest traktowane jak ten projekt.
+
+- Karta **Zainstalowane** ma po jednym wierszu dla każdego pakietu, z najwyższą wersją używaną przez któryś projekt. Szczegóły wymieniają projekty i ich wersje.
+- Karta **Aktualizacje** wymienia pakiet, gdy tylko choć jeden projekt ma starszą wersję. **Aktualizuj wszystko** aktualizuje wszystkie projekty ze starszą wersją.
+- **Zarządzaj** w wierszu wyświetla projekty, każdy z polem wyboru. W kartach **Zainstalowane** i **Dostępne** zaznaczenie oznacza, że projekt ma pakiet: zaznacz pole, aby zainstalować pakiet, a wyczyść je, aby go usunąć. Projekt, który ma już pakiet, zachowuje swoją wersję. Aby zmienić wersję, użyj karty **Aktualizacje** lub **Konsoliduj**. W karcie **Aktualizacje** można zaznaczyć tylko projekty ze starszą wersją.
+
+Jeśli rozwiązanie przechowuje wersje w pliku `Directory.Packages.props`, aktualizacja zmienia wspólną wersję. Obowiązuje ona wtedy także w projektach, których nie zaznaczono, i są one przywracane przy następnym budowaniu. Projekt z `VersionOverride` zmienia tylko własną wersję. Te wersje widać także w menedżerze pakietów, w panelu **Projekty** i w panelu **Właściwości**.
+
+Projekt z kilkoma wpisami `PackageReference` dla jednego pakietu, na przykład po jednym dla każdej platformy docelowej, nie jest aktualizowany. Komunikat informuje, że należy edytować plik projektu. Plik `packages.config` nie jest tu obsługiwany.
+
+## Gdy operacja trwa {#package-operations}
+
+Od wersji 6.0.1 wiersz u dołu okna informuje, co się dzieje, a nad nim widnieje pasek postępu. Wymienia on każdą zmianę i jej numer, na przykład **Aktualizowanie Serilog do wersji 4.4.2 w Lib (2 z 4)**. Najpierw zmieniane są wszystkie projekty, a potem są one przywracane razem. Podczas przywracania wiersz pokazuje czas i ostatni wiersz danych wyjściowych.
+
+Aby przerwać, naciśnij **Anuluj** obok wiersza albo klawisz Escape. To, co zostało już przywrócone, pozostaje, a reszta wraca do poprzedniego stanu. Zamknięcie okna nie anuluje operacji.
+
+Jeśli projektu nie można przywrócić, jego plik wraca do poprzedniego stanu, tak jak w programie Visual Studio. Pozostałe projekty pozostają zmienione. W pliku `Directory.Packages.props` wersje używane przez projekt, którego przywrócenie się nie powiodło, wracają do poprzednich wartości dla wszystkich projektów. OpenDevelop nie nadpisuje pliku, w którym są inne zmiany, o czym informuje komunikat.
+
 ## Źródła pakietów {#package-sources}
 
 Lista rozwijana nad polem wyszukiwania wybiera, gdzie szukać. Jest to lista z **Narzędzia > Opcje > Zarządzanie pakietami > Źródła pakietów**. Zaznacz **Uwzględnij wersje wstępne**, aby widzieć wersje zapoznawcze; tego nie wypróbowano.

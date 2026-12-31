@@ -15,7 +15,7 @@ Commit arbeidet ditt, slik at du kan gå tilbake. Prosjektet må være i SDK-sti
 Åpne løsningen. Høyreklikk på prosjektet i panelet "Prosjekter" og velg "Rediger prosjektfil". Erstatt den første linjen med denne, ikke endre noe annet, og lagre filen:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.242">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.243">
 ```
 
 ## 3. Bygg prosjektet {#build}

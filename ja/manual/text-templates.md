@@ -23,9 +23,11 @@ Visual Studio が書くのと同じように、次の行を自分で書きまし
 </ItemGroup>
 ```
 
-`Generator` 要素がないと、コマンドは何もせず、その旨も表示しません。ジェネレーターは、テンプレートを実行する `TextTemplatingFileGenerator` と、クラスを書き出す `TextTemplatingFilePreprocessor` (下記参照) です。
+`Generator` 要素がないと、コマンドはそのテンプレートをスキップし、**[出力]** パッドにカスタム ツールがないと表示されます。ジェネレーターは、テンプレートを実行する `TextTemplatingFileGenerator` と、クラスを書き出す `TextTemplatingFilePreprocessor` (下記参照) です。
 
 テストでは、`.tt` と `.ttinclude` のファイルは [プロジェクト] パッドに表示されなかったため、**[ファイル] > [開く]** で開いてください。
+
+6.0.1 からは、テンプレート内の `$(TargetDir)` と `$(TargetPath)` はプロジェクトのビルド出力を指します。
 
 ## テンプレートを実行する {#run-a-template}
 

@@ -10,6 +10,10 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Avaa projekti, joka si
 
 Valitse **Tiedosto > Avaa > Projekti/ratkaisu** (Ctrl+Vaihto+O) ja sitten ratkaisutiedosto (`.sln` tai `.slnx`) tai projektitiedosto. Projektitiedosto avautuu omaan ratkaisuunsa. Uuden projektin luominen kuvataan sivulla [Ensimmäinen projektisi](first-project.md).
 
+### Kun OpenDevelop on jo avoinna {#choose-a-window}
+
+Versiosta 6.0.1 alkaen: jos käynnistät OpenDevelopin uudelleen ja annat sille avattavia tiedostoja, esimerkiksi tiedostonhallinnasta tai komentoriviltä, se kysyy, **missä ikkunassa** ne avataan. Valitse jokin avoimista ikkunoista tai **Uusi ikkuna** ja napsauta **OK**. **Peruuta** ei avaa mitään. Ratkaisu, projekti tai kansio avautuu aina omaan ikkunaansa.
+
 ## Projektien on oltava SDK-tyylisiä {#sdk-style}
 
 OpenDevelop tukee vain SDK-tyylisiä projekteja. Tällaisen projektin tiedosto nimeää SDK:n, yleensä ensimmäisellä rivillään:
@@ -164,6 +168,8 @@ Jaettu projekti (`.shproj`) sisältää lähdetiedostoja, jotka muut projektit k
 ## Muokkaa projektitiedostoa {#edit-the-project-file}
 
 Napsauta projektia hiiren kakkospainikkeella ja valitse **Muokkaa projektitiedostoa**, niin voit muuttaa sen `.csproj`-tiedostoa editorissa. **Projekti > Projektin asetukset** näyttää projektin asetukset ikkunassa; katso [Projektin asetukset](building.md#project-options). Valitse **Ominaisuudet**, jos haluat nähdä valitun kohteen ominaisuudet.
+
+Kun muutat tiedostoa, jonka projekti tuo, kuten `Directory.Build.props`, `Directory.Build.targets` tai `Directory.Packages.props`, muutos tulee versiosta 6.0.1 alkaen voimaan ilman uudelleenkäynnistystä. Tämä toimii myös uudelle näiden nimiselle tiedostolle sekä Gitin tai toisen editorin tekemälle muutokselle. OpenDevelop tarkistaa nämä tiedostot, kun palaat sen ikkunaan, kun tallennat jonkin niistä ja kun IDE:ssä on suoritettu Git-komento. Ulkopuolisia muutoksia varten asetuksen **Havaitse tiedostojen ulkoiset muutokset** kohdassa **Työkalut > Asetukset > Yleiset > Lataus/tallennus** on oltava käytössä, kuten se oletuksena on.
 
 ## Etsi tiedostot levyltä {#find-the-files-on-disk}
 

@@ -60,7 +60,7 @@ Un nuovo controllo ha una dimensione adatta al suo tipo: un pulsante è largo 75
 - `FontFamily` elenca i tipi di carattere installati, ciascuno scritto con i propri caratteri. Le voci di `TextDecorations` mostrano le loro linee.
 - `RowDefinitions` e `ColumnDefinitions` di una `Grid` mostrano le dimensioni come testo, ad esempio `40, *, Auto`, e lì puoi digitare. Il pulsante accanto apre una riga per ogni riga o colonna, con il suo numero, la sua unità e la dimensione attuale, e pulsanti per inserire ed eliminare. Quando inserisci o elimini una riga o una colonna, i controlli nelle altre restano dov'erano. Un **Annulla** annulla una modifica. Quando una dimensione è associata a dati, o tutte le dimensioni sono scritte in un unico attributo come `RowDefinitions="40,*"`, le puoi modificare solo nello XAML. Non ho provato questi due casi. Questo editor è stato verificato solo su macOS.
 
-**Il menu Modifica.** **Taglia**, **Copia**, **Incolla**, **Elimina**, **Annulla** e **Ripristina** funzionano anche nel design, dal menu e con i rispettivi tasti.
+**Il menu Modifica.** **Taglia**, **Copia**, **Incolla**, **Elimina**, **Annulla** e **Ripristina** funzionano anche nel design, dal menu e con i rispettivi tasti. Dalla versione 6.0.1 funzionano anche subito dopo un clic sulla scheda **Progettazione** e dal riquadro **Struttura**. Maiusc+clic o Ctrl+clic aggiunge un elemento alla selezione o lo toglie.
 
 ### Scegliere il nome di un gestore di eventi {#event-names}
 
@@ -225,6 +225,8 @@ Puoi modificare le proprietà che un `ToolTip` o un `ErrorProvider` assegna agli
 **Codice che hai modificato a mano.** Il designer può modificare o rimuovere in `InitializeComponent` il codice che nessun designer scrive, come `#if` o un ciclo. La sua barra di stato indica la prima riga di questo tipo. Tieni il tuo codice nel costruttore, dopo la chiamata a `InitializeComponent`, o in un altro metodo.
 
 Ho provato queste funzioni in una versione di prova della 6.0.0 su macOS con un form C#, tramite l'automazione dell'IDE: un pulsante in un `Panel` e una casella di controllo in un `FlowLayoutPanel`, un pannello copiato con il suo pulsante in un altro contenitore, le due finestre di dialogo e l'avviso per un `#if`. Non ho provato il trascinamento con il mouse, gli altri contenitori, l'incollaggio in un altro form né **(ApplicationSettings)**.
+
+**Modifiche dall'esterno.** Dalla versione 6.0.1, quando un altro programma modifica il form, il design mostra subito la modifica. Finché il codice ha un errore di sintassi, resta l'ultima immagine, attenuata, e la barra di stato indica il file e la riga. Il design ritorna quando il codice è corretto.
 
 ### Form creati per .NET Framework {#net-framework-forms}
 

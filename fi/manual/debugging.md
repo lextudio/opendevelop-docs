@@ -46,6 +46,8 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Opi C#](walkthroughs/l
 
 Kun ohjelma on pysähtynyt, editorin pikavalikossa ovat myös komennot **Suorita kohdistimeen asti** ja **Aseta nykyinen lause**.
 
+Versiosta 6.0.1 alkaen Ctrl+F10 suorittaa ohjelman kohdistimen riville virheenkorjauksen aikana. Versiosta 6.0.1 alkaen myös omissa ikkunoissaan olevat asiakirjat ja välilehtiryhmät pysyvät paikoillaan, kun virheenkorjaus alkaa tai päättyy, ja näppäimistö palaa asiakirjaan.
+
 ## Keskeytyskohdat, jotka tekevät enemmän {#breakpoints-that-do-more}
 
 Napsauta keskeytyskohtaa hiiren kakkospainikkeella ja muuta, milloin se pysäyttää ohjelman:

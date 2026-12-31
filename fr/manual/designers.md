@@ -60,7 +60,7 @@ Un nouveau contrôle a une taille adaptée à son type : un bouton fait 75 de la
 - `FontFamily` répertorie les polices installées, chacune écrite avec ses propres caractères. Les entrées de `TextDecorations` montrent leurs lignes.
 - `RowDefinitions` et `ColumnDefinitions` d'une `Grid` affichent les tailles sous forme de texte, comme `40, *, Auto`, et vous pouvez saisir à cet endroit. Le bouton à côté ouvre une ligne pour chaque ligne ou colonne, avec son numéro, son unité et sa taille actuelle, et des boutons pour insérer et supprimer. Quand vous insérez ou supprimez une ligne ou une colonne, les contrôles des autres restent où ils étaient. Un seul **Défaire** reprend une modification. Quand une taille est liée à des données, ou que toutes les tailles sont écrites dans un seul attribut comme `RowDefinitions="40,*"`, vous ne pouvez les modifier que dans le XAML. Je n'ai pas essayé ces deux cas. Cet éditeur n'a été vérifié que sous macOS.
 
-**Le menu Editer.** **Couper**, **Copier**, **Coller**, **Supprimer**, **Défaire** et **Refaire** fonctionnent aussi dans le design, depuis le menu et avec leurs touches.
+**Le menu Editer.** **Couper**, **Copier**, **Coller**, **Supprimer**, **Défaire** et **Refaire** fonctionnent aussi dans le design, depuis le menu et avec leurs touches. À partir de la 6.0.1, ils fonctionnent également juste après un clic sur l'onglet **Design** et depuis le volet **Structure du document**. Maj+clic ou Ctrl+clic ajoute un élément à la sélection, ou l'en retire.
 
 ### Nommer vous-même un gestionnaire d'événement {#event-names}
 
@@ -225,6 +225,8 @@ Vous pouvez modifier les propriétés qu'un `ToolTip` ou un `ErrorProvider` donn
 **Code que vous avez modifié à la main.** Le concepteur peut modifier ou supprimer, dans `InitializeComponent`, du code qu'aucun concepteur n'écrit, comme `#if` ou une boucle. Sa barre d'état indique la première ligne de ce genre. Gardez votre propre code dans le constructeur, après l'appel à `InitializeComponent`, ou dans une autre méthode.
 
 J'ai essayé cela dans une version de test de 6.0.0 sous macOS avec un formulaire C#, au moyen de l'automatisation de l'IDE : un bouton dans un `Panel` et une case à cocher dans un `FlowLayoutPanel`, un panneau copié avec son bouton dans un autre conteneur, les deux boîtes de dialogue et l'avertissement pour un `#if`. Je n'ai pas essayé le glissement à la souris, les autres conteneurs, le collage dans un autre formulaire ni **(ApplicationSettings)**.
+
+**Modifications venant de l'extérieur.** À partir de la 6.0.1, lorsqu'un autre programme modifie le formulaire, le design affiche aussitôt la modification. Tant que le code contient une erreur de syntaxe, la dernière image reste affichée, estompée, et la barre d'état indique le fichier et la ligne. Le design revient quand le code est correct.
 
 ### Formulaires créés pour .NET Framework {#net-framework-forms}
 

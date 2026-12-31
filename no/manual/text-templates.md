@@ -23,9 +23,11 @@ Jeg skrev linjene selv, slik Visual Studio skriver dem:
 </ItemGroup>
 ```
 
-Uten elementet `Generator` gjør kommandoen ingenting, og den sier ikke fra om det. Generatorene er `TextTemplatingFileGenerator`, som kjører malen, og `TextTemplatingFilePreprocessor`, som skriver en klasse (se nedenfor).
+Uten elementet `Generator` hopper kommandoen over malen, og panelet **Utdata** sier at den ikke har noe egendefinert verktøy. Generatorene er `TextTemplatingFileGenerator`, som kjører malen, og `TextTemplatingFilePreprocessor`, som skriver en klasse (se nedenfor).
 
 I testen var `.tt`- og `.ttinclude`-filene ikke listet opp i panelet Prosjekter, så åpne dem med **Fil > Åpne**.
+
+Fra 6.0.1 peker `$(TargetDir)` og `$(TargetPath)` i en mal til byggeutdataene til prosjektet.
 
 ## Kjøre en mal {#run-a-template}
 

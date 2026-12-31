@@ -23,9 +23,11 @@ T4 模板是扩展名为 `.tt` 的文件，它用来生成另一个文件：一�
 </ItemGroup>
 ```
 
-如果没有 `Generator` 元素，命令什么也不做，也不会提示。生成器有两个：`TextTemplatingFileGenerator` 运行模板，`TextTemplatingFilePreprocessor` 生成一个类（见下文）。
+如果没有 `Generator` 元素，命令会跳过该模板，**输出**面板会说明它没有自定义工具。生成器有两个：`TextTemplatingFileGenerator` 运行模板，`TextTemplatingFilePreprocessor` 生成一个类（见下文）。
 
 测试中 `.tt` 和 `.ttinclude` 文件没有列在项目面板中，所以请用**文件 > 打开**打开它们。
+
+从 6.0.1 起，模板中的 `$(TargetDir)` 和 `$(TargetPath)` 指向项目的生成输出。
 
 ## 运行模板 {#run-a-template}
 

@@ -25,11 +25,13 @@ I wrote the lines myself, as Visual Studio writes them:
 </ItemGroup>
 ```
 
-Without the `Generator` element the command does nothing, and it does not say so. The generators are `TextTemplatingFileGenerator`, which
+Without the `Generator` element the command skips the template, and the **Output** pad says that it has no custom tool. The generators are `TextTemplatingFileGenerator`, which
 runs the template, and `TextTemplatingFilePreprocessor`, which writes a class (see below).
 
 In the test the `.tt` and `.ttinclude`
 files were not listed in the Projects pad, so open them with **File > Open**.
+
+From 6.0.1, `$(TargetDir)` and `$(TargetPath)` in a template point to the build output of the project.
 
 ## Run a template {#run-a-template}
 

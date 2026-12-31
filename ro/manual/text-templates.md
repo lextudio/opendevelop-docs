@@ -23,9 +23,11 @@ Am scris liniile eu însumi, așa cum le scrie Visual Studio:
 </ItemGroup>
 ```
 
-Fără elementul `Generator` comanda nu face nimic și nu spune asta. Generatoarele sunt `TextTemplatingFileGenerator`, care rulează șablonul, și `TextTemplatingFilePreprocessor`, care scrie o clasă (vedeți mai jos).
+Fără elementul `Generator` comanda sare peste șablon, iar panoul **Ieșire** spune că acesta nu are un instrument personalizat. Generatoarele sunt `TextTemplatingFileGenerator`, care rulează șablonul, și `TextTemplatingFilePreprocessor`, care scrie o clasă (vedeți mai jos).
 
 În test, fișierele `.tt` și `.ttinclude` nu erau listate în panoul Proiecte, așa că deschideți-le cu **Fișier > Deschide**.
+
+Începând cu 6.0.1, `$(TargetDir)` și `$(TargetPath)` dintr-un șablon indică spre rezultatul compilării proiectului.
 
 ## Rulați un șablon {#run-a-template}
 
