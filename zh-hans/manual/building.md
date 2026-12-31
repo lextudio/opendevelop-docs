@@ -4,14 +4,14 @@
 
 | 要做什么 | 命令 | 快捷键 |
 |---|---|---|
-| 编译有改动的部分 | **生成 > 生成解决方案** | Ctrl+Shift+B |
-| 全部重新编译 | **生成 > 重新生成解决方案** | Alt+F8 |
+| 编译有改动的部分 | **生成 > 生成解决方案** | Ctrl+Shift+B（macOS 上为 Cmd+Shift+B） |
+| 全部重新编译 | **生成 > 重新生成解决方案** | Alt+F8（macOS 上为 Option+F8） |
 | 删除生成输出 | **生成 > 清理解决方案** | |
 | 停止正在进行的生成 | **生成 > 放弃生成** | |
 
 **放弃生成**会结束 `dotnet build` 以及由它启动的所有进程。我没有为本页试过这个命令。
 
-选中某个项目时，**生成**菜单还有只针对该项目的命令：Ctrl+B 生成它，Alt+F9 重新生成它。
+选中某个项目时，**生成**菜单还有只针对该项目的命令：Ctrl+B（macOS 上为 Cmd+B） 生成它，Alt+F9（macOS 上为 Option+F9） 重新生成它。
 
 生成使用**工具 > 选项 > 常规 > .NET SDK** 中所选 .NET SDK 里的 MSBuild。如果项目面向的 .NET 版本不受该 SDK 支持，请选择另一个。在 Windows 上，也可以改用 Visual Studio 的 MSBuild 生成，见 [Windows 上的生成工具](installation.md#build-tools)。
 

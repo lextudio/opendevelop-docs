@@ -4,14 +4,14 @@
 
 | 要做的事 | 指令 | 快速鍵 |
 |---|---|---|
-| 編譯有變更的部分 | **建置 > 建置方案** | Ctrl+Shift+B |
-| 全部重新編譯 | **建置 > 重新建置方案** | Alt+F8 |
+| 編譯有變更的部分 | **建置 > 建置方案** | Ctrl+Shift+B（macOS 上為 Cmd+Shift+B） |
+| 全部重新編譯 | **建置 > 重新建置方案** | Alt+F8（macOS 上為 Option+F8） |
 | 刪除建置輸出 | **建置 > 清理方案** | |
 | 停止正在進行的建置 | **建置 > 放棄建置** | |
 
 **放棄建置**會結束 `dotnet build` 以及由它啟動的所有處理序。我沒有為本頁試過這個指令。
 
-選取某個專案時，**建置**功能表還有只針對該專案的指令：Ctrl+B 建置它，Alt+F9 重新建置它。
+選取某個專案時，**建置**功能表還有只針對該專案的指令：Ctrl+B（macOS 上為 Cmd+B） 建置它，Alt+F9（macOS 上為 Option+F9） 重新建置它。
 
 建置使用**工具 > 選項 > 一般 > .NET SDK** 中所選 .NET SDK 裡的 MSBuild。如果專案的目標 .NET 版本不受該 SDK 支援，請選擇另一個。在 Windows 上，也可以改用 Visual Studio 的 MSBuild 建置，請見 [Windows 上的建置工具](installation.md#build-tools)。
 

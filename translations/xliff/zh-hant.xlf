@@ -7216,16 +7216,16 @@
         <target>| 要做的事 | 指令 | 快速鍵 |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="dc66e19b9d77">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="afbae1bf74a2">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
-        <target>| 編譯有變更的部分 | **建置 &gt; 建置方案** | Ctrl+Shift+B |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B (Cmd+Shift+B on macOS) |</source>
+        <target>| 編譯有變更的部分 | **建置 &gt; 建置方案** | Ctrl+Shift+B（macOS 上為 Cmd+Shift+B） |</target>
       </segment>
     </unit>
-    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude" lx:written="f0a635fbbbff">
+    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="0e5f7937ad6b">
       <segment state="translated">
-        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 |</source>
-        <target>| 全部重新編譯 | **建置 &gt; 重新建置方案** | Alt+F8 |</target>
+        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 (Option+F8 on macOS) |</source>
+        <target>| 全部重新編譯 | **建置 &gt; 重新建置方案** | Alt+F8（macOS 上為 Option+F8） |</target>
       </segment>
     </unit>
     <unit id="u-ea0f90443de4" name="build-commands/b5b2bb1ea764" its:tool="Claude" lx:written="948ce7848af1">
@@ -7246,10 +7246,10 @@
         <target>**放棄建置**會結束 `dotnet build` 以及由它啟動的所有處理序。我沒有為本頁試過這個指令。</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="d86674ad5994">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="27728329af63">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
-        <target>選取某個專案時，**建置**功能表還有只針對該專案的指令：Ctrl+B 建置它，Alt+F9 重新建置它。</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B (Cmd+B on macOS) builds it and Alt+F9 (Option+F9 on macOS) rebuilds it.</source>
+        <target>選取某個專案時，**建置**功能表還有只針對該專案的指令：Ctrl+B（macOS 上為 Cmd+B） 建置它，Alt+F9（macOS 上為 Option+F9） 重新建置它。</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="70272322c955">
@@ -8321,10 +8321,10 @@
         <target>程式停住時，編輯器的右鍵功能表還有**執行到游標處**和**設定目前陳述式**。</target>
       </segment>
     </unit>
-    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="c431047adb26">
+    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="e276f75a33c9">
       <segment state="translated">
-        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
-        <target>從 <mrk id="m1" translate="no">6.0.1</mrk> 起，偵錯時按 Ctrl+F10 會執行到插入號所在的行。同樣從 <mrk id="m2" translate="no">6.0.1</mrk> 起，開始或結束偵錯時，位於獨立視窗中的文件和索引標籤群組會保持原位，鍵盤焦點回到文件。</target>
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 (Cmd+F10 on macOS) runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
+        <target>從 <mrk id="m1" translate="no">6.0.1</mrk> 起，偵錯時按 Ctrl+F10（macOS 上為 Cmd+F10） 會執行到插入號所在的行。同樣從 <mrk id="m2" translate="no">6.0.1</mrk> 起，開始或結束偵錯時，位於獨立視窗中的文件和索引標籤群組會保持原位，鍵盤焦點回到文件。</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude" lx:written="29e52f53d005">
@@ -8807,10 +8807,10 @@
         <target>**修改值。**在**區域變數**視窗中，可以給區域變數設定新值，也可以修改展開值的成員和陣列元素。在**監看**、**快速監看式**和工具提示中修改沒有試過。</target>
       </segment>
     </unit>
-    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude" lx:written="e1da96750be4">
+    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Sonnet 5.6" lx:written="f9957df06d8e">
       <segment state="translated">
-        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
-        <target>**尋找值。** **區域變數**、**自動變數**和**監看**有一個搜尋列，可以依名稱、值或型別尋找，也會尋找展開的值內部。它平時是隱藏的：在面板中按 Ctrl+F，或在各列旁邊的空白處按右鍵並選擇**尋找**，就會開啟。按 Esc 會關閉它，並重新顯示所有值。值的快顯功能表中的**顯示十六進位值**會改變所有數字的顯示方式。</target>
+        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F (Cmd+F on macOS) in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
+        <target>**尋找值。** **區域變數**、**自動變數**和**監看**有一個搜尋列，可以依名稱、值或型別尋找，也會尋找展開的值內部。它平時是隱藏的：在面板中按 Ctrl+F（macOS 上為 Cmd+F），或在各列旁邊的空白處按右鍵並選擇**尋找**，就會開啟。按 Esc 會關閉它，並重新顯示所有值。值的快顯功能表中的**顯示十六進位值**會改變所有數字的顯示方式。</target>
       </segment>
     </unit>
     <unit id="u-f1549e0cc081" name="more-debugger-windows/b1e7c1b9ec39" its:tool="Claude" lx:written="6b4bf1c1f387">
@@ -11369,10 +11369,10 @@
         <target>建置與執行</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="cf304e14f5ae">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="48e601069e46">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>選擇**建置 &gt; 建置方案**，或按 Ctrl+Shift+B。**輸出**窗格顯示建置的過程。如果在程式碼中發現錯誤，**錯誤清單**窗格會列出它們；按兩下即可跳到該處。</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B (Cmd+Shift+B on macOS). The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>選擇**建置 &gt; 建置方案**，或按 Ctrl+Shift+B（macOS 上為 Cmd+Shift+B）。**輸出**窗格顯示建置的過程。如果在程式碼中發現錯誤，**錯誤清單**窗格會列出它們；按兩下即可跳到該處。</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="9edb273e7b99">
