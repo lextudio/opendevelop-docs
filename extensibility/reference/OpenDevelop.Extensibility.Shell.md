@@ -8,17 +8,27 @@
 |---|---|
 | [`ChoiceDescription`](#choicedescription) | A choice of a prompt: its text. A string converts to one, as in VisualStudio.Extensibility's ChoiceDescription. |
 | [`ChoiceResultCollection<TResult>`](#choiceresultcollectiontresult) | The choices of a prompt in order, each mapped to the result it returns, as VisualStudio.Extensibility's ChoiceResultCollection. Supports collection initializers: `{ { "Save", Choice.Save }, ... }`. |
+| [`DebugAdapterLaunch`](#debugadapterlaunch) | **Experimental (`ODEXT003`).** A Debug Adapter Protocol adapter for `ShellExtensibility.StartDebugAdapterAsync`. Paths are paths on the workspace machine, where the adapter runs. |
+| [`DebugConfigurationContext`](#debugconfigurationcontext) | **Experimental (`ODEXT003`).** A launch.json configuration the user started with F5. |
+| [`DebugConfigurationProvider`](#debugconfigurationprovider) | **Experimental (`ODEXT003`).** Debugs the launch.json configurations of some types when the user presses F5 in a folder workspace, like a VS Code extension's `debuggers` contribution. The IDE reads launch.json, picks the configuration and checks the workspace is trusted to run programs; the provider usually starts a debug adapter with `ShellExtensibility.StartDebugAdapterAsync`. |
+| [`DebugConfigurationProviderConfiguration`](#debugconfigurationproviderconfiguration) | **Experimental (`ODEXT003`).** The launch.json configuration types (`"type"`) a `DebugConfigurationProvider` debugs. |
 | [`DialogFilter`](#dialogfilter) | One entry of a file dialog's type list, as VisualStudio.Extensibility's DialogFilter: a name and its extensions. |
 | [`DialogFilters`](#dialogfilters) | The type list of a file dialog, as VisualStudio.Extensibility's DialogFilters. |
 | [`DialogOption`](#dialogoption) | The buttons of a dialog. |
 | [`DialogResult`](#dialogresult) | How the user closed a dialog. |
+| [`DotNetDebugAdapter`](#dotnetdebugadapter) | **Experimental (`ODEXT003`).** The files of the IDE's .NET debug adapter for another environment. |
+| [`DotNetDebugAttach`](#dotnetdebugattach) | **Experimental (`ODEXT003`).** A .NET program that already runs in another environment than the IDE's, such as a Linux container, for `ShellExtensibility.AttachDotNetDebuggerAsync`. The IDE's .NET debug adapter runs in that environment, on its .NET 10 or later runtime, from a copy of `ShellExtensibility.PrepareDotNetDebugAdapterAsync`'s folder. |
+| [`DotNetDebugLaunch`](#dotnetdebuglaunch) | **Experimental (`ODEXT003`).** A .NET program to debug in another environment than the IDE's, such as a Linux container, for `ShellExtensibility.StartDotNetDebuggingAsync`. The IDE's .NET debug adapter runs in that environment, on its .NET 11 or later runtime, and starts the program there. The program must have been built on this machine: its symbols name the source files the IDE has open. |
 | [`FileDialogOptions`](#filedialogoptions) | What an open or save dialog starts with, as VisualStudio.Extensibility's FileDialogOptions; every part is optional. |
+| [`FileRunContext`](#fileruncontext) | **Experimental (`ODEXT003`).** A file the user started with F5 or Ctrl+F5. |
+| [`FileRunner`](#filerunner) | **Experimental (`ODEXT003`).** Runs and debugs single files of some kinds, such as scripts, that need no project. F5 and Ctrl+F5 of a folder workspace start the active file when a runner takes it, else the only such file at the top of the folder. The IDE saves the documents, checks that the workspace is trusted to run programs and reads the chosen launch profile; the runner usually opens a terminal (`ShellExtensibility.OpenTerminalAsync`) or starts a debug adapter (`ShellExtensibility.StartDebugAdapterAsync`). A command of the extension starts a file the same way with `ShellExtensibility.StartFileAsync`. |
+| [`FileRunnerConfiguration`](#filerunnerconfiguration) | **Experimental (`ODEXT003`).** The kinds of file a `FileRunner` runs. |
 | [`FolderDialogOptions`](#folderdialogoptions) | What a folder dialog starts with, as VisualStudio.Extensibility's FolderDialogOptions. |
-| [`IdeCommand`](#idecommand) | IDE commands an extension can run, each as its menu item does. |
+| [`IdeCommand`](#idecommand) | **Experimental (`ODEXT003`).** IDE commands an extension can run, each as its menu item does. |
 | [`InputPromptOptions`](#inputpromptoptions) | A prompt that asks for a line of text, as VisualStudio.Extensibility's InputPromptOptions. |
 | [`InputValidation`](#inputvalidation) | A rule for `InputPromptOptions.Validation`, as VisualStudio.Extensibility's InputValidation: the entered text must match `InputValidation.Pattern` as a whole, else the prompt shows `InputValidation.ErrorMessage` and asks again. |
 | [`InputValidationCallback`](#inputvalidationcallback) | Checks the text of an input prompt (`InputPromptOptions.ValidationCallback`): returns null to accept it or the message to show when rejecting it. |
-| [`ProductInfo`](#productinfo) | The IDE's name, version (as About shows it) and copyright notice. |
+| [`ProductInfo`](#productinfo) | **Experimental (`ODEXT003`).** The IDE's name, version (as About shows it) and copyright notice. |
 | [`ProgressReporter`](#progressreporter) | The IDE's progress entry for one piece of background work (its status bar), as VisualStudio.Extensibility's ProgressReporter. Dispose it when the work ends. May be used from any thread. |
 | [`ProgressReporterOptions`](#progressreporteroptions) | How background work reports progress, as VisualStudio.Extensibility's ProgressReporterOptions. |
 | [`ProgressStatus`](#progressstatus) | One progress update, as VisualStudio.Extensibility's ProgressStatus. |
@@ -26,8 +36,15 @@
 | [`PromptIcon`](#prompticon) | The icon a prompt shows beside its message (`PromptOptions.Icon`). |
 | [`PromptOptions`](#promptoptions) | What a prompt shows, as VisualStudio.Extensibility's PromptOptions: `PromptOptions` for choices, `InputPromptOptions` for text. The common choice prompts are the static members. |
 | [`PromptOptions<TResult>`](#promptoptionstresult) | A prompt that offers `PromptOptions.Choices` and returns the result mapped to the one the user picks, as VisualStudio.Extensibility's PromptOptions&lt;TResult>. |
+| [`SearchMatch`](#searchmatch) | **Experimental (`ODEXT003`).** A match to show in the Search Results window: `SearchMatch.Length` characters at `SearchMatch.Offset` in the text of `SearchMatch.FilePath` as the IDE reads it (the open editor's text, or else the file on disk). |
+| [`SearchResultsWriter`](#searchresultswriter) | **Experimental (`ODEXT003`).** Adds matches to a set of search results; see `ShellExtensibility.ShowSearchResultsAsync`. |
 | [`ShellExtensibility`](#shellextensibility) | The shell area: prompts and other IDE-wide UI. |
-| [`TerminalRequest`](#terminalrequest) | A program to start in the IDE's integrated terminal: its arguments, working directory, the tab's title, and a stable key the IDE uses to reuse the same terminal (distinct from the title). |
+| [`StatusBarItem`](#statusbaritem) | **Experimental (`ODEXT003`).** An entry an extension shows in the IDE's status bar (`ShellExtensibility.SetStatusBarItemAsync`): a short text, such as the interpreter a language uses, and the extension command a click runs. |
+| [`TerminalRequest`](#terminalrequest) | **Experimental (`ODEXT003`).** A program to start in the IDE's integrated terminal: its arguments, working directory, the tab's title, and a stable key the IDE uses to reuse the same terminal (distinct from the title). |
+| [`Walkthrough`](#walkthrough) | **Experimental (`ODEXT003`).** A guide of a few steps that the IDE shows to the user ([Contribution] static property), as VS Code's `contributes.walkthroughs`. It is data: the build writes it into the extension's manifest, and the IDE lists it, with the state of each step, without loading the extension. |
+| [`WalkthroughAction`](#walkthroughaction) | **Experimental (`ODEXT003`).** The button of a `WalkthroughStep`: it runs a command of the extension or opens a web page. |
+| [`WalkthroughGroup`](#walkthroughgroup) | **Experimental (`ODEXT003`).** A heading of the Walkthroughs pad. An extension uses one of the IDE's, or its own (`WalkthroughGroup.Custom`), which comes after them. |
+| [`WalkthroughStep`](#walkthroughstep) | **Experimental (`ODEXT003`).** A step of a `Walkthrough`. It is done once `WalkthroughStep.CompletedWhen` has been true, or, without that, when the user started its `WalkthroughStep.Action`; the user can also mark it as done or not done. |
 
 ## ChoiceDescription
 
@@ -58,6 +75,78 @@ The choices of a prompt in order, each mapped to the result it returns, as Visua
 | `int Count { get; }` |  |
 | `KeyValuePair<ChoiceDescription, TResult> this[int index] { get; }` |  |
 | `void Add(ChoiceDescription choice, TResult result)` |  |
+
+## DebugAdapterLaunch
+
+```csharp
+public sealed class DebugAdapterLaunch
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A Debug Adapter Protocol adapter for `ShellExtensibility.StartDebugAdapterAsync`. Paths are paths on the workspace machine, where the adapter runs.
+
+| Member | Summary |
+|---|---|
+| `DebugAdapterLaunch(string Name, string Executable, IReadOnlyList<string> Arguments, string Configuration)` | A Debug Adapter Protocol adapter for `ShellExtensibility.StartDebugAdapterAsync`. Paths are paths on the workspace machine, where the adapter runs. |
+| `string AdapterId { get; init; }` | The `adapterID` of the DAP `initialize` request, such as `python`. |
+| `IReadOnlyList<string> Arguments { get; init; }` | Its arguments, such as `-m debugpy.adapter`. |
+| `IReadOnlyList<string>? BreakpointExtensions { get; init; }` | The extensions, with their dot, of the source files whose breakpoints the adapter is given, such as `.py`; null for every file. |
+| `string Configuration { get; init; }` | The arguments of the DAP `launch` or `attach` request as a JSON object, in the adapter's own terms (a VS Code launch configuration without `name`, `type` and `request`), such as `{"program":"/w/app.py","cwd":"/w"}`. |
+| `IReadOnlyDictionary<string, string>? Environment { get; init; }` | Variables added to the adapter's environment, on top of the IDE's; null or empty adds none. |
+| `string Executable { get; init; }` | The adapter program's full path, such as a Python interpreter. |
+| `string Name { get; init; }` | The session's name, shown in the Output pad, such as `Python: app.py`. |
+| `string Request { get; init; }` | The DAP request that starts the debuggee: `launch` (the default) or `attach`. |
+| `string? WorkingDirectory { get; init; }` | The folder the adapter starts in (a full path); null for the IDE's choice. |
+
+## DebugConfigurationContext
+
+```csharp
+public sealed class DebugConfigurationContext
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A launch.json configuration the user started with F5.
+
+| Member | Summary |
+|---|---|
+| `DebugConfigurationContext(string WorkspaceFolder, string Name, string Type, string? Request, string Configuration)` | A launch.json configuration the user started with F5. |
+| `string Configuration { get; init; }` | The whole configuration as a JSON object, with the variables of VS Code the IDE knows (`${workspaceFolder}`, `${workspaceFolderBasename}`, `${env:NAME}`, `${/}`) expanded in every string. |
+| `string Name { get; init; }` | The configuration's `name`. |
+| `string? Request { get; init; }` | Its `request`, such as `launch` or `attach`; null when missing. |
+| `string Type { get; init; }` | Its `type`, one of the provider's. |
+| `string WorkspaceFolder { get; init; }` | The folder workspace's full path (`${workspaceFolder}`). |
+
+## DebugConfigurationProvider
+
+```csharp
+public abstract class DebugConfigurationProvider : ExtensionPart
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+Debugs the launch.json configurations of some types when the user presses F5 in a folder workspace, like a VS Code extension's `debuggers` contribution. The IDE reads launch.json, picks the configuration and checks the workspace is trusted to run programs; the provider usually starts a debug adapter with `ShellExtensibility.StartDebugAdapterAsync`.
+
+| Member | Summary |
+|---|---|
+| `abstract DebugConfigurationProviderConfiguration DebugConfigurationProviderConfiguration { get; }` |  |
+| `abstract Task LaunchAsync(DebugConfigurationContext context, CancellationToken cancellationToken)` | Starts debugging the configuration; completes when the session was started, not when it ends. An exception is shown to the user as the reason why nothing was started. |
+
+## DebugConfigurationProviderConfiguration
+
+```csharp
+public sealed class DebugConfigurationProviderConfiguration
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+The launch.json configuration types (`"type"`) a `DebugConfigurationProvider` debugs.
+
+| Member | Summary |
+|---|---|
+| `DebugConfigurationProviderConfiguration(params string[] types)` |  |
+| `IReadOnlyList<string> Types { get; }` |  |
 
 ## DialogFilter
 
@@ -114,6 +203,69 @@ How the user closed a dialog.
 | `OK` |  |
 | `Cancel` |  |
 
+## DotNetDebugAdapter
+
+```csharp
+public sealed class DotNetDebugAdapter
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+The files of the IDE's .NET debug adapter for another environment.
+
+| Member | Summary |
+|---|---|
+| `DotNetDebugAdapter(string Folder, string Version)` | The files of the IDE's .NET debug adapter for another environment. |
+| `string Folder { get; init; }` | The full path, on this machine, of a folder that has these files and nothing else. |
+| `string Version { get; init; }` | Letters and digits that change with the files, to tell whether an environment already has them. |
+
+## DotNetDebugAttach
+
+```csharp
+public sealed class DotNetDebugAttach
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A .NET program that already runs in another environment than the IDE's, such as a Linux container, for `ShellExtensibility.AttachDotNetDebuggerAsync`. The IDE's .NET debug adapter runs in that environment, on its .NET 10 or later runtime, from a copy of `ShellExtensibility.PrepareDotNetDebugAdapterAsync`'s folder.
+
+| Member | Summary |
+|---|---|
+| `DotNetDebugAttach(string Name, string Executable, IReadOnlyList<string> Arguments, string AdapterFolder, int ProcessId)` | A .NET program that already runs in another environment than the IDE's, such as a Linux container, for `ShellExtensibility.AttachDotNetDebuggerAsync`. The IDE's .NET debug adapter runs in that environment, on its .NET 10 or later runtime, from a copy of `ShellExtensibility.PrepareDotNetDebugAdapterAsync`'s folder. |
+| `string AdapterFolder { get; init; }` | The folder in the environment that has the adapter's files. |
+| `IReadOnlyList<string> Arguments { get; init; }` | Its arguments up to the command to run, such as `exec -i -u 1654 app`. The command must run as the program's user, or the program's runtime does not answer the debugger. The IDE adds the adapter's command and speaks with the adapter over the standard input and output, so the program must pass both on unchanged. |
+| `string DotNetHost { get; init; }` | The `dotnet` command of the environment, which runs the adapter. |
+| `string Executable { get; init; }` | The full path, on this machine, of the program that runs a command in the environment, such as `container`. |
+| `string Name { get; init; }` | The program's name in the Processes pad and the Output pad. |
+| `int ProcessId { get; init; }` | The program's process id in the environment. |
+| `IReadOnlyDictionary<string, string>? ToolEnvironment { get; init; }` | Variables for `DotNetDebugAttach.Executable` itself, on this machine and on top of the IDE's own, such as `DOCKER_HOST`; null or empty for none. The program that is debugged does not get them. |
+
+## DotNetDebugLaunch
+
+```csharp
+public sealed class DotNetDebugLaunch
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A .NET program to debug in another environment than the IDE's, such as a Linux container, for `ShellExtensibility.StartDotNetDebuggingAsync`. The IDE's .NET debug adapter runs in that environment, on its .NET 11 or later runtime, and starts the program there. The program must have been built on this machine: its symbols name the source files the IDE has open.
+
+| Member | Summary |
+|---|---|
+| `DotNetDebugLaunch(string Name, string Executable, IReadOnlyList<string> Arguments, string AdapterFolder, string Program)` | A .NET program to debug in another environment than the IDE's, such as a Linux container, for `ShellExtensibility.StartDotNetDebuggingAsync`. The IDE's .NET debug adapter runs in that environment, on its .NET 11 or later runtime, and starts the program there. The program must have been built on this machine: its symbols name the source files the IDE has open. |
+| `const string AdapterFolderVariable` | In `DotNetDebugLaunch.Arguments`, the full path of the debug adapter's folder on this machine. |
+| `string AdapterFolder { get; init; }` | Where the environment sees the adapter's folder, such as `/opt/opendevelop/debugger`. |
+| `IReadOnlyList<string> Arguments { get; init; }` | Its arguments up to the command to run, such as `run -i --rm -v ... image`. The IDE adds the adapter's command (`DotNetDebugLaunch.DotNetHost` and its arguments) and speaks with the adapter over the standard input and output, so the program must pass both on unchanged. `DotNetDebugLaunch.AdapterFolderVariable` in an argument stands for the adapter's folder on this machine. |
+| `string DotNetHost { get; init; }` | The `dotnet` command of the environment, which runs the adapter and the program. |
+| `IReadOnlyDictionary<string, string>? Environment { get; init; }` | Variables set for the program on top of the environment's own; null or empty for none. |
+| `string Executable { get; init; }` | The full path, on this machine, of the program that runs a command in the environment, such as `container`. |
+| `string Name { get; init; }` | The program's name in the Processes pad and the Output pad. |
+| `string Program { get; init; }` | The path, in the environment, of the program's managed assembly. |
+| `IReadOnlyList<string>? ProgramArguments { get; init; }` | The program's arguments; null or empty for none. |
+| `string? ProjectPath { get; init; }` | The full path, on this machine, of the open solution's project whose current build output `DotNetDebugLaunch.Program` is; null for none. With it, code edits can be applied to the running program (Hot Reload), where the project and the user's options allow it. |
+| `IReadOnlyDictionary<string, string>? ToolEnvironment { get; init; }` | Variables for `DotNetDebugLaunch.Executable` itself, on this machine and on top of the IDE's own, such as `DOCKER_HOST`; null or empty for none. The program that is debugged does not get them. |
+| `string? WorkingDirectory { get; init; }` | The program's working directory in the environment; null for the folder of `DotNetDebugLaunch.Program`. |
+
 ## FileDialogOptions
 
 ```csharp
@@ -129,6 +281,55 @@ What an open or save dialog starts with, as VisualStudio.Extensibility's FileDia
 | `string? InitialDirectory { get; init; }` |  |
 | `string? InitialFileName { get; init; }` | The file name the dialog proposes. |
 | `string? Title { get; init; }` |  |
+
+## FileRunContext
+
+```csharp
+public sealed class FileRunContext
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A file the user started with F5 or Ctrl+F5.
+
+| Member | Summary |
+|---|---|
+| `FileRunContext(string FilePath, string WorkingDirectory, bool Debug)` | A file the user started with F5 or Ctrl+F5. |
+| `string? Arguments { get; init; }` | The command line of the launch profile in `<name>.run.json` beside the file, as written there; it may be empty. Null when the file has no such profile, so that the runner can use a default of its own. |
+| `bool Debug { get; init; }` | Whether to debug it (F5) or only run it (Ctrl+F5). |
+| `IReadOnlyDictionary<string, string>? Environment { get; init; }` | The launch profile's environment variables, to add to the IDE's; null or empty adds none. |
+| `string FilePath { get; init; }` | The file's full path; it has been saved. |
+| `string WorkingDirectory { get; init; }` | The full path of the folder to run it in: the launch profile's, else the file's own. |
+
+## FileRunner
+
+```csharp
+public abstract class FileRunner : ExtensionPart
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+Runs and debugs single files of some kinds, such as scripts, that need no project. F5 and Ctrl+F5 of a folder workspace start the active file when a runner takes it, else the only such file at the top of the folder. The IDE saves the documents, checks that the workspace is trusted to run programs and reads the chosen launch profile; the runner usually opens a terminal (`ShellExtensibility.OpenTerminalAsync`) or starts a debug adapter (`ShellExtensibility.StartDebugAdapterAsync`). A command of the extension starts a file the same way with `ShellExtensibility.StartFileAsync`.
+
+| Member | Summary |
+|---|---|
+| `abstract FileRunnerConfiguration FileRunnerConfiguration { get; }` |  |
+| `abstract Task StartAsync(FileRunContext context, CancellationToken cancellationToken)` | Runs or debugs the file; completes when it was started, not when it ends. An exception is shown to the user as the reason why nothing was started. |
+
+## FileRunnerConfiguration
+
+```csharp
+public sealed class FileRunnerConfiguration
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+The kinds of file a `FileRunner` runs.
+
+| Member | Summary |
+|---|---|
+| `FileRunnerConfiguration(params string[] extensions)` |  |
+| `IReadOnlyList<string> Extensions { get; }` |  |
 
 ## FolderDialogOptions
 
@@ -150,12 +351,15 @@ What a folder dialog starts with, as VisualStudio.Extensibility's FolderDialogOp
 public enum IdeCommand
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 IDE commands an extension can run, each as its menu item does.
 
 | Member | Summary |
 |---|---|
 | `OpenSolution` | File > Open > Solution: asks the user for a solution and opens it. |
 | `NewSolution` | File > New > Solution: the new-solution dialog. |
+| `ShowOptions` | Tools > Options: the IDE's options dialog, which also lists every extension's options pages. |
 
 ## InputPromptOptions
 
@@ -204,6 +408,8 @@ Checks the text of an input prompt (`InputPromptOptions.ValidationCallback`): re
 ```csharp
 public sealed class ProductInfo
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 The IDE's name, version (as About shows it) and copyright notice.
 
@@ -327,6 +533,39 @@ A prompt that offers `PromptOptions.Choices` and returns the result mapped to th
 | `protected override Type EqualityContract { get; }` |  |
 | `PromptOptions<TResult> WithCancel(TResult cancelResult, bool isDefault = false)` | A copy with a "Cancel" choice added after the others, returning `cancelResult` (which Escape also picks); the default choice when `isDefault`. |
 
+## SearchMatch
+
+```csharp
+public sealed class SearchMatch
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A match to show in the Search Results window: `SearchMatch.Length` characters at `SearchMatch.Offset` in the text of `SearchMatch.FilePath` as the IDE reads it (the open editor's text, or else the file on disk).
+
+| Member | Summary |
+|---|---|
+| `SearchMatch(string FilePath, int Offset, int Length)` | A match to show in the Search Results window: `SearchMatch.Length` characters at `SearchMatch.Offset` in the text of `SearchMatch.FilePath` as the IDE reads it (the open editor's text, or else the file on disk). |
+| `string FilePath { get; init; }` |  |
+| `int Length { get; init; }` |  |
+| `int Offset { get; init; }` |  |
+
+## SearchResultsWriter
+
+```csharp
+public sealed class SearchResultsWriter : IDisposable
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+Adds matches to a set of search results; see `ShellExtensibility.ShowSearchResultsAsync`.
+
+| Member | Summary |
+|---|---|
+| `CancellationToken StopRequested { get; }` | Cancelled when the user stops the search in the Search Results window. |
+| `void Add(IReadOnlyList<SearchMatch> matches)` | Adds `matches`; any thread. Matches added after `SearchResultsWriter.Dispose` are dropped. |
+| `void Dispose()` | Marks the results complete. |
+
 ## ShellExtensibility
 
 ```csharp
@@ -337,13 +576,20 @@ The shell area: prompts and other IDE-wide UI.
 
 | Member | Summary |
 |---|---|
-| `Task CloseToolWindowAsync(string toolWindowType, CancellationToken cancellationToken)` | Closes the extension tool window whose type has this full name, as VS's CloseToolWindowAsync: one in the document area (`ToolWindowPlacement.DocumentWell`) is closed, a docked one (a pad) is hidden. |
-| `Task ExecuteCommandAsync(IdeCommand command, CancellationToken cancellationToken)` | Runs an IDE command as its menu item does; completes when the command (and any dialog it shows) is done. |
-| `Task<ProductInfo> GetProductInfoAsync(CancellationToken cancellationToken)` | The IDE's name, version and copyright notice, for an extension that shows them (a start page, an About box). |
+| `Task AttachDebuggerAsync(int processId, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Attaches the IDE's debugger to the running process `processId`, as Debug > Attach to Process does. Returns when the debugger has attached. `InvalidOperationException` when the IDE already debugs the process or has no debugger. |
+| `Task AttachDotNetDebuggerAsync(DotNetDebugAttach attach, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Attaches the IDE's .NET debugger to a program that runs in another environment. Stopping the session, or closing the IDE, leaves the program running. Source files are found in the open solution, also when the program was built elsewhere, as by a Dockerfile. Completes once the program's runtime has answered; fails with the reason when it does not. |
+| `Task CloseToolWindowAsync(string toolWindowType, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Closes the extension tool window whose type has this full name, as VS's CloseToolWindowAsync: one in the document area (`ToolWindowPlacement.DocumentWell`) is closed, a docked one (a pad) is hidden. |
+| `Task ExecuteCommandAsync(IdeCommand command, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Runs an IDE command as its menu item does; completes when the command (and any dialog it shows) is done. |
+| `Task<ProductInfo> GetProductInfoAsync(CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** The IDE's name, version and copyright notice, for an extension that shows them (a start page, an About box). |
 | `T? GetToolWindow<T>()` | The instance of the tool window `T` this extension created (the IDE creates one when the window is first shown), or null when none exists yet or it was closed. Mirrors VisualStudio.Extensibility's GetToolWindow&lt;T>. |
 | `Task HideToolWindowAsync(string toolWindowType, CancellationToken cancellationToken)` | Hides the extension tool window whose type has this full name: a pad is hidden (showing it again brings back the same content), a document-area tool window is closed. Nothing happens when it is not shown. |
-| `Task OpenTerminalAsync(TerminalRequest request, CancellationToken cancellationToken)` | Shows the Terminal pad and starts `request`'s program in it. `InvalidOperationException` when the IDE has no integrated terminal. |
-| `Task SetClipboardTextAsync(string text, CancellationToken cancellationToken)` | Puts `text` on the system clipboard. |
+| `Task<string> LocalizeAsync(string text, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** `text` with each `${res:Name}` replaced by the IDE's string resource of that name in the user's language, as command and tool window titles are; text without such tags comes back as it is. |
+| `Task OpenTerminalAsync(TerminalRequest request, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Shows the Terminal pad and starts `request`'s program in it. `InvalidOperationException` when the IDE has no integrated terminal. |
+| `Task<DotNetDebugAdapter> PrepareDotNetDebugAdapterAsync(string architecture, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** The IDE's .NET debug adapter for Linux on an architecture, in a folder to copy into a running container before `ShellExtensibility.AttachDotNetDebuggerAsync`. It has what images with either C library (glibc, musl) need. |
+| `Task RemoveStatusBarItemAsync(string id, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Removes the status bar entry with this id (see `ShellExtensibility.SetStatusBarItemAsync`); nothing happens when there is none. |
+| `Task<bool> SendTerminalTextAsync(string sessionKey, string text, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Types `text` into the running terminal that `ShellExtensibility.OpenTerminalAsync` started with `TerminalRequest.SessionKey``sessionKey`, as if the user had typed it (use `\r` for Enter), without showing or focusing its tab. Returns false when no such terminal is running, such as after its program has ended or the user has closed it. `InvalidOperationException` when the IDE has no integrated terminal. |
+| `Task SetClipboardTextAsync(string text, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Puts `text` on the system clipboard. |
+| `Task SetStatusBarItemAsync(StatusBarItem item, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Shows `item` in the IDE's status bar, or updates the entry with its `StatusBarItem.Id`, until `ShellExtensibility.RemoveStatusBarItemAsync` or the end of the session. Clicking it runs its `StatusBarItem.Command`. Visual Studio's extensibility has no status bar entries. |
 | `Task<DialogResult> ShowDialogAsync(RemoteUserControl content, string title, DialogOption options, CancellationToken cancellationToken)` | Shows a modal dialog owned by the IDE whose body is `content` (rendered and bound like a tool window's, in or out of process) and returns how the user closed it. The caller keeps ownership of the content. Cancelling the token closes the dialog. |
 | `Task<string?> ShowOpenFileDialogAsync(FileDialogOptions options, CancellationToken cancellationToken)` | Asks the user for an existing file; null when they cancel. Mirrors VisualStudio.Extensibility's ShowOpenFileDialogAsync. |
 | `Task<string?> ShowOpenFolderDialogAsync(FolderDialogOptions options, CancellationToken cancellationToken)` | Asks the user for a folder; null when they cancel. Mirrors VisualStudio.Extensibility's ShowOpenFolderDialogAsync. |
@@ -351,9 +597,33 @@ The shell area: prompts and other IDE-wide UI.
 | `Task<TResult> ShowPromptAsync<TResult>(string message, PromptOptions<TResult> options, CancellationToken cancellationToken)` | Shows a modal prompt with `options`'s choices and returns the result of the one the user picks, or `PromptOptions.DismissedReturns` when they close it. Cancelling the token closes the prompt; the result is then meaningless. Mirrors VisualStudio.Extensibility's ShowPromptAsync&lt;TResult>; `PromptOptions.OKCancel` and the like give a `bool`. |
 | `Task<string?> ShowPromptAsync(string message, InputPromptOptions options, CancellationToken cancellationToken)` | Asks the user for a line of text; null when they dismiss the prompt. Mirrors VisualStudio.Extensibility's ShowPromptAsync with InputPromptOptions. Text that fails `InputPromptOptions.Validation` or `InputPromptOptions.ValidationCallback` is not returned: the prompt opens again with the text and the error message under the original message. |
 | `Task<string?> ShowSaveAsFileDialogAsync(FileDialogOptions options, CancellationToken cancellationToken)` | Asks the user where to save a file (confirming an overwrite); null when they cancel. |
+| `Task<SearchResultsWriter> ShowSearchResultsAsync(string title, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Shows a new set of results in the Search Results window, the one Find References uses, as Find in Files does: add the matches as they are found, then dispose the writer. The window groups them by file (and project), shows each match's line highlighted, and opens the file at a match the user picks. When the user stops the search, `SearchResultsWriter.StopRequested` is cancelled. |
 | `Task ShowToolWindowAsync(string toolWindowType, bool activate, CancellationToken cancellationToken)` | Shows the extension tool window whose type has this full name (see `ShowToolWindowAsync<T>`). |
+| `Task StartDebugAdapterAsync(DebugAdapterLaunch launch, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Starts a debug session through a Debug Adapter Protocol adapter, such as debugpy for Python: the IDE starts `DebugAdapterLaunch.Executable`, speaks DAP with it over its standard input and output, sends it the user's breakpoints in files of `DebugAdapterLaunch.BreakpointExtensions` and the launch or attach configuration, and then runs the session as its own: Continue, the Step commands and Stop, the current line, and the Call Stack, Locals, Watch and Console pads. Returns once the adapter has accepted the configuration. `InvalidOperationException` when another such session is running, the workspace may not run programs, or the adapter refuses the configuration (its message says why). |
+| `Task StartDotNetDebuggingAsync(DotNetDebugLaunch launch, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Debugs a .NET program in another environment, such as a Linux container, with the IDE's own .NET debugger: every debugger window, breakpoint kind and step works as for a program on this machine, except what needs its process or its files here (Hot Reload, dumps, symbols found or decompiled by the IDE). A program that is started while others are debugged joins them. Returns once the program runs. `InvalidOperationException` when it could not be started; the message says why, with what the command wrote to its standard error. |
+| `Task StartFileAsync(string filePath, bool debug, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Runs or debugs one file that needs no project, as Ctrl+F5 and F5 do in a folder workspace, also when a solution or nothing is open: a C# file-based app, or a file an extension's `FileRunner` takes, with the launch profile the user chose for it. The IDE saves the documents first and tells the user when the file cannot start. Completes when the IDE has taken the request. `InvalidOperationException` when nothing runs files of this kind. |
 | `Task<ProgressReporter> StartProgressReportingAsync(string workDisplayName, CancellationToken cancellationToken)` | Starts the IDE's progress entry for background work named `workDisplayName`; it is not cancellable by the user. Mirrors VisualStudio.Extensibility's StartProgressReportingAsync. |
 | `Task<ProgressReporter> StartProgressReportingAsync(string workDisplayName, ProgressReporterOptions options, CancellationToken cancellationToken)` | Starts the IDE's progress entry for background work, with `options`. |
+| `Task<IDisposable> SubscribeUILanguageChangedAsync(Action changeHandler, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Calls `changeHandler` on the thread pool after the user switched the IDE's UI language, until the result is disposed, so an extension that keeps texts it read with `ShellExtensibility.LocalizeAsync` can read them again. Visual Studio has no such event: its UI language takes a restart, OpenDevelop's does not. A view model behind Remote UI must then raise PropertyChanged for each property that changed: the proxy does not pass on an all-properties (empty name) notification. Texts in XAML with `{core:Localize}` follow the switch by themselves. The notification travels on the host's setting-change channel (`IExtensibilityHost.UILanguageChangedId`). |
+
+## StatusBarItem
+
+```csharp
+public sealed class StatusBarItem
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+An entry an extension shows in the IDE's status bar (`ShellExtensibility.SetStatusBarItemAsync`): a short text, such as the interpreter a language uses, and the extension command a click runs.
+
+| Member | Summary |
+|---|---|
+| `StatusBarItem(string Id, string Text)` | An entry an extension shows in the IDE's status bar (`ShellExtensibility.SetStatusBarItemAsync`): a short text, such as the interpreter a language uses, and the extension command a click runs. |
+| `Type? Command { get; init; }` | The extension's `Command` class a click runs; none when null. |
+| `ImageMoniker? Icon { get; init; }` | An icon drawn before `StatusBarItem.Text`; none when null. With an icon the text may be short or empty. |
+| `string Id { get; init; }` |  |
+| `string Text { get; init; }` |  |
+| `string? Tooltip { get; init; }` | Shown when the pointer rests on the entry. |
 
 ## TerminalRequest
 
@@ -361,13 +631,97 @@ The shell area: prompts and other IDE-wide UI.
 public sealed class TerminalRequest
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 A program to start in the IDE's integrated terminal: its arguments, working directory, the tab's title, and a stable key the IDE uses to reuse the same terminal (distinct from the title).
 
 | Member | Summary |
 |---|---|
 | `TerminalRequest(string Executable, IReadOnlyList<string> Arguments, string WorkingDirectory, string? Title = null, string? SessionKey = null)` | A program to start in the IDE's integrated terminal: its arguments, working directory, the tab's title, and a stable key the IDE uses to reuse the same terminal (distinct from the title). |
 | `IReadOnlyList<string> Arguments { get; init; }` |  |
+| `IReadOnlyDictionary<string, string>? Environment { get; init; }` | Variables added to the program's environment, on top of the IDE's; null or empty adds none. |
 | `string Executable { get; init; }` |  |
 | `string? SessionKey { get; init; }` |  |
 | `string? Title { get; init; }` |  |
 | `string WorkingDirectory { get; init; }` |  |
+
+## Walkthrough
+
+```csharp
+public sealed class Walkthrough
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A guide of a few steps that the IDE shows to the user ([Contribution] static property), as VS Code's `contributes.walkthroughs`. It is data: the build writes it into the extension's manifest, and the IDE lists it, with the state of each step, without loading the extension.
+
+| Member | Summary |
+|---|---|
+| `Walkthrough(string id, string title, string description, params WalkthroughStep[] steps)` |  |
+| `string Description { get; }` |  |
+| `WalkthroughGroup? Group { get; init; }` | The heading of the Walkthroughs pad that lists it; null for the common one, which is the last. |
+| `string Id { get; }` |  |
+| `int Order { get; init; }` | Its place among all walkthroughs, the lowest first. |
+| `IReadOnlyList<WalkthroughStep> Steps { get; }` |  |
+| `string Title { get; }` |  |
+| `ActivationConstraint? VisibleWhen { get; init; }` | When set, the walkthrough is listed only while the constraint is true. |
+
+## WalkthroughAction
+
+```csharp
+public sealed class WalkthroughAction
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+The button of a `WalkthroughStep`: it runs a command of the extension or opens a web page.
+
+| Member | Summary |
+|---|---|
+| `string? Address { get; }` | The page it opens; null when it runs a command. |
+| `Type? CommandType { get; }` | The command it runs; null when it opens a page. |
+| `string DisplayName { get; }` | The button's text; "%Key%" is localized. |
+| `static WalkthroughAction Command<T>(string displayName)` | Runs `T`, a [Contribution] command of the same extension; it needs no placement. The button is disabled while the command is disabled or hidden. |
+| `static WalkthroughAction Open(string displayName, string address)` | Opens a web page (an http or https address) in the user's browser. |
+
+## WalkthroughGroup
+
+```csharp
+public sealed class WalkthroughGroup
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A heading of the Walkthroughs pad. An extension uses one of the IDE's, or its own (`WalkthroughGroup.Custom`), which comes after them.
+
+| Member | Summary |
+|---|---|
+| `static WalkthroughGroup Applications { get; }` | Programs for the desktop, the web and mobile devices, with their designers. |
+| `static WalkthroughGroup DebuggingAndTests { get; }` | Finding faults: the debugger, unit tests, the profiler. |
+| `static WalkthroughGroup GitAndPublishing { get; }` | Version control and giving the program to others. |
+| `static WalkthroughGroup Languages { get; }` | What the IDE does for a language. |
+| `static WalkthroughGroup StartHere { get; }` | The first steps in the IDE and in a language. |
+| `string Title { get; }` | The title as the manifest has it. |
+| `static WalkthroughGroup ToolsAndExtensions { get; }` | The other tools of the IDE, and extending it. |
+| `static WalkthroughGroup Custom(string title)` | A heading of the extension's own. Walkthroughs with the same title are listed together. |
+
+## WalkthroughStep
+
+```csharp
+public sealed class WalkthroughStep
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A step of a `Walkthrough`. It is done once `WalkthroughStep.CompletedWhen` has been true, or, without that, when the user started its `WalkthroughStep.Action`; the user can also mark it as done or not done.
+
+| Member | Summary |
+|---|---|
+| `WalkthroughStep(string id, string title, string text)` |  |
+| `WalkthroughAction? Action { get; init; }` | The step's button; null for none. |
+| `ActivationConstraint? CompletedWhen { get; init; }` | The step is done as soon as this has been true once while its walkthrough is open, also when it is false again later. |
+| `string Id { get; }` |  |
+| `string? Picture { get; init; }` | A picture file beside the extension's assembly, as a relative path with '/', such as `Resources/step1.png`; null for none. |
+| `string? PictureDescription { get; init; }` | What the picture shows, for screen readers; "%Key%" is localized. |
+| `string Text { get; }` |  |
+| `string Title { get; }` |  |

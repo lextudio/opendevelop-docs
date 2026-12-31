@@ -168,7 +168,7 @@ uma solução tiver mais de um programa, clique com o botão direito na soluçã
 
 F5 (depurar) e Ctrl+F5 (executar sem o depurador) sempre iniciam o projeto de inicialização, seja o que for que esteja selecionado no painel **Projetos**.
 
-No Windows, Ctrl+F5 mantém a janela de um programa de console aberta até você pressionar uma tecla. Não testei isso.
+No Windows, Ctrl+F5 mantém a janela de um programa de console aberta até você pressionar uma tecla. Não testei isso. No macOS e no Linux, o programa é executado no painel **Terminal**, a menos que você desative **Executar programas de console na janela Terminal, que recebe a entrada deles** em **Ferramentas > Opções > Depuração**.
 
 F5 depura todos os projetos definidos como **Iniciar**, não somente o primeiro. **Parar** encerra todos eles, e
 **Reiniciar** compila e inicia todos de novo. Consulte [Depurar vários programas](debugging.md#debug-several-programs). Em uma execução, são depurados somente uma página

@@ -6,9 +6,9 @@
 
 | Type | Summary |
 |---|---|
-| [`BinaryDocumentModel`](#binarydocumentmodel) | The data context of a `DocumentEditorConfiguration.Binary` editor: the file's bytes over the base64 `TextDocumentModel.Text`. |
-| [`DocumentEditor`](#documenteditor) | An editor for a kind of text file ([Contribution]): the IDE opens such files in it, in the document area, instead of the text editor (the text editor stays available under Open With), or, for a `DocumentEditorConfiguration.Secondary` editor, beside it as another tab. Like a tool window it returns a `RemoteUserControl`, whose data context must be a `TextDocumentModel`: the IDE reads and writes the file and keeps the model's `TextDocumentModel.Text` in step with it, so the editor only parses that text and writes it back when the user edits. The file is dirty while the text differs from what was last loaded or saved. An in-process editor may show a WPF control of its own instead (`DocumentEditorConfiguration.UsesStreams`). |
-| [`DocumentEditorConfiguration`](#documenteditorconfiguration) | Describes a `DocumentEditor`; read at build time from an uninitialized instance. |
+| [`BinaryDocumentModel`](#binarydocumentmodel) | **Experimental (`ODEXT003`).** The data context of a `DocumentEditorConfiguration.Binary` editor: the file's bytes over the base64 `TextDocumentModel.Text`. |
+| [`DocumentEditor`](#documenteditor) | **Experimental (`ODEXT003`).** An editor for a kind of text file ([Contribution]): the IDE opens such files in it, in the document area, instead of the text editor (the text editor stays available under Open With), or, for a `DocumentEditorConfiguration.Secondary` editor, beside it as another tab. Like a tool window it returns a `RemoteUserControl`, whose data context must be a `TextDocumentModel`: the IDE reads and writes the file and keeps the model's `TextDocumentModel.Text` in step with it, so the editor only parses that text and writes it back when the user edits. The file is dirty while the text differs from what was last loaded or saved. An in-process editor may show a WPF control of its own instead (`DocumentEditorConfiguration.UsesStreams`). |
+| [`DocumentEditorConfiguration`](#documenteditorconfiguration) | **Experimental (`ODEXT003`).** Describes a `DocumentEditor`; read at build time from an uninitialized instance. |
 | [`DocumentEventArgs`](#documenteventargs) | A document event: what happened to which file (full path). |
 | [`DocumentEventKind`](#documenteventkind) | The kinds of document event a listener receives. |
 | [`DocumentsExtensibility`](#documentsextensibility) | The documents area: open documents and read their text. Documents are named by their full path; text is returned as a snapshot (a string), never as a live buffer. |
@@ -17,14 +17,16 @@
 | [`OpenDocumentOptions`](#opendocumentoptions) | How `DocumentsExtensibility.OpenDocumentAsync` opens a document (VS's OpenDocumentOptions, with ranges as offsets). `OpenDocumentOptions.Selection` is selected in a text editor; `OpenDocumentOptions.EnsureVisible` (the selection when null) is scrolled into view; `OpenDocumentOptions.Activate` null means activate. A range past the end of the text is clipped to it. |
 | [`RenamedDocumentEventArgs`](#renameddocumenteventargs) | A rename, as VisualStudio.Extensibility's RenamedDocumentEventArgs: the new path and the old one. |
 | [`SaveDocumentOption`](#savedocumentoption) | What closing a document does with its unsaved changes (VS's SaveDocumentOption). |
-| [`Templates`](#templates) | `dotnet new` templates the extension ships, declared as a `[Contribution]` static property: the IDE installs them into its template engine, so the New File and New Project dialogs list them. Purely declarative, like `FileType`: none of the extension's code runs for it. |
-| [`TextDocumentModel`](#textdocumentmodel) | The data context of a `DocumentEditor`'s content. The IDE sets `TextDocumentModel.FilePath` and `TextDocumentModel.Text` when the file is opened, loaded again or renamed, and saves `TextDocumentModel.Text`; the editor sets `TextDocumentModel.Text` when the user changes the document. After each save the IDE sets `TextDocumentModel.SaveStamp`, which raises `TextDocumentModel.Saved`: the place to update other files the document drives. Derive from it to add the editor's own properties. |
+| [`Templates`](#templates) | **Experimental (`ODEXT003`).** `dotnet new` templates the extension ships, declared as a `[Contribution]` static property: the IDE installs them into its template engine, so the New File and New Project dialogs list them. Purely declarative, like `FileType`: none of the extension's code runs for it. |
+| [`TextDocumentModel`](#textdocumentmodel) | **Experimental (`ODEXT003`).** The data context of a `DocumentEditor`'s content. The IDE sets `TextDocumentModel.FilePath` and `TextDocumentModel.Text` when the file is opened, loaded again or renamed, and saves `TextDocumentModel.Text`; the editor sets `TextDocumentModel.Text` when the user changes the document. After each save the IDE sets `TextDocumentModel.SaveStamp`, which raises `TextDocumentModel.Saved`: the place to update other files the document drives. Derive from it to add the editor's own properties. |
 
 ## BinaryDocumentModel
 
 ```csharp
 public class BinaryDocumentModel : TextDocumentModel
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 The data context of a `DocumentEditorConfiguration.Binary` editor: the file's bytes over the base64 `TextDocumentModel.Text`.
 
@@ -40,6 +42,8 @@ The data context of a `DocumentEditorConfiguration.Binary` editor: the file's by
 public abstract class DocumentEditor : ToolWindow
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 An editor for a kind of text file ([Contribution]): the IDE opens such files in it, in the document area, instead of the text editor (the text editor stays available under Open With), or, for a `DocumentEditorConfiguration.Secondary` editor, beside it as another tab. Like a tool window it returns a `RemoteUserControl`, whose data context must be a `TextDocumentModel`: the IDE reads and writes the file and keeps the model's `TextDocumentModel.Text` in step with it, so the editor only parses that text and writes it back when the user edits. The file is dirty while the text differs from what was last loaded or saved. An in-process editor may show a WPF control of its own instead (`DocumentEditorConfiguration.UsesStreams`).
 
 | Member | Summary |
@@ -52,6 +56,8 @@ An editor for a kind of text file ([Contribution]): the IDE opens such files in 
 ```csharp
 public sealed class DocumentEditorConfiguration
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 Describes a `DocumentEditor`; read at build time from an uninitialized instance.
 
@@ -113,17 +119,21 @@ The documents area: open documents and read their text. Documents are named by t
 | Member | Summary |
 |---|---|
 | `Task<bool> CloseDocumentAsync(string path, SaveDocumentOption saveOption, CancellationToken cancellationToken)` | Closes every view of the file; `saveOption` says what happens to unsaved changes. True when the file is no longer open (also when it was not open), false when the user kept it open from the save prompt. |
+| `Task<bool> CloseDocumentAsync(Uri documentUri, SaveDocumentOption saveOption, CancellationToken cancellationToken)` | Closes the file a `file:` URI names; see `DocumentsExtensibility.CloseDocumentAsync`. |
 | `Task<string> GetDocumentTextAsync(string path, CancellationToken cancellationToken)` | A snapshot of the document's text: the editor's current text when the file is open (including unsaved changes), otherwise the file on disk. |
 | `Task<TextDocumentSnapshot?> GetOpenDocumentAsync(string path, CancellationToken cancellationToken)` | A snapshot of the open document at `path` (its text as the editor holds it, unsaved changes included), or null when the file is not open. Mirrors VisualStudio.Extensibility's GetOpenDocumentAsync. |
 | `Task<TextDocumentSnapshot?> GetOpenDocumentAsync(Uri documentUri, CancellationToken cancellationToken)` | The open document a `file:` URI names, or null; see `DocumentsExtensibility.GetOpenDocumentAsync`. |
-| `Task<IReadOnlyList<string>> GetOpenDocumentPathsAsync(CancellationToken cancellationToken)` | The full paths of the files open in the IDE, untitled documents excluded. |
+| `Task<IReadOnlyList<string>> GetOpenDocumentPathsAsync(CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** The full paths of the files open in the IDE, untitled documents excluded. |
 | `Task OpenDocumentAsync(string path, CancellationToken cancellationToken)` | Opens the file in its default editor and makes it the active document. |
 | `Task OpenDocumentAsync(string path, OpenDocumentOptions options, CancellationToken cancellationToken)` | Opens the file in its default editor as `options` says: a text selection, a range scrolled into view, and whether the document becomes active. |
+| `Task OpenDocumentAsync(Uri documentUri, CancellationToken cancellationToken)` | Opens the file a `file:` URI names; see `DocumentsExtensibility.OpenDocumentAsync`. |
+| `Task OpenDocumentAsync(Uri documentUri, OpenDocumentOptions options, CancellationToken cancellationToken)` | Opens the file a `file:` URI names; see `DocumentsExtensibility.OpenDocumentAsync`. |
 | `Task ReloadDocumentAsync(string path, CancellationToken cancellationToken)` | Reloads the file from disk if it is open in the IDE, dropping its unsaved changes (VS's `ITextDocumentEditor.Reload`); a file that is not open is left alone. |
 | `Task<bool> RenameDocumentAsync(string path, string newPath, CancellationToken cancellationToken)` | Renames the file on disk to `newPath`, as the IDE renames files (projects and open documents follow; VS's `ITextDocumentEditor.Rename`). False when it was not renamed. |
 | `Task SaveAllAsync(CancellationToken cancellationToken)` | Saves every open file with unsaved changes. |
 | `Task<bool> SaveDocumentAsAsync(string path, string newPath, CancellationToken cancellationToken)` | Saves the file open in the IDE under `newPath` (VS's `ITextDocumentEditor.SaveAs`); the document is then that file. False when the file is not open or could not be saved. |
 | `Task SaveDocumentAsync(string path, CancellationToken cancellationToken)` | Saves the file if it is open in the IDE; a file that is not open is left alone. |
+| `Task SaveDocumentAsync(Uri documentUri, CancellationToken cancellationToken)` | Saves the file a `file:` URI names; see `DocumentsExtensibility.SaveDocumentAsync`. |
 | `Task<bool> SaveDocumentCopyAsync(string path, string newPath, CancellationToken cancellationToken)` | Writes the content of the file open in the IDE, unsaved changes included, to `newPath` (VS's `ITextDocumentEditor.SaveCopy`); the document keeps its path and dirty state. False when the file is not open or could not be saved. |
 | `Task<IDisposable> SubscribeAsync(IDocumentEventsListener listener, string? filterRegex, CancellationToken cancellationToken)` | Subscribes `listener` to document events (opened, closed, saved) of files whose full path matches `filterRegex` (case-insensitive; null for every file). Dispose the result to stop. |
 
@@ -141,10 +151,12 @@ A kind of file the extension teaches the IDE about, declared as a `[Contribution
 | `string? CompletionTriggerCharacters { get; init; }` | With `FileType.UsesLanguageServer`: the characters, besides letters and `_`, whose typing asks the language service for completion. Null: the language-server defaults (`< . : =`). |
 | `string DisplayName { get; }` |  |
 | `IReadOnlyList<string> Extensions { get; }` |  |
+| `IReadOnlyList<string> FileNamePatterns { get; init; }` | Glob patterns for files of this type their extension does not tell, such as `Dockerfile` or `Dockerfile.*`; they match as `DocumentFilter.FromGlobPattern` does. A file whose extension another file type's highlighting or language server claims stays with that one. The patterns apply to `FileType.TextMateLanguage` and `FileType.UsesLanguageServer`, not to the file dialogs and the icon. |
 | `ImageMoniker? Icon { get; init; }` | The name of an IDE image resource shown for these files in the project browser, such as `Icons.16x16.TextFileIcon`. |
 | `string Id { get; }` |  |
 | `bool InFileDialogs { get; init; }` | Whether the file dialogs offer a filter for these files; false for a file type that only gives an icon. |
 | `string? MimeType { get; init; }` | The MIME type the file dialogs report, if any. |
+| `string? TextMateLanguage { get; init; }` | The id of the TextMate language that highlights these files in the editor, one the IDE's grammar package ships (VS Code's language ids, such as `dockerfile`); null for none. The IDE's own grammars win an extension. |
 | `bool UsesLanguageServer { get; init; }` | Whether the editor asks a language server for these files' completion and outline. The extension registers the server itself, with `Languages().RegisterLanguageServerAsync`; until it does (or when it finds no server program), the files open with their TextMate highlighting only. |
 | `bool UsesLanguageServerOutline { get; init; }` | With `FileType.UsesLanguageServer`: whether the language server's document symbols make the editor's outline. False for an extension that draws its own outline (with a `TextViewExtension`). |
 | `bool UsesRoslyn { get; init; }` | Whether the IDE's own Roslyn workspace serves these files (C# and Visual Basic source): its parser, completion and code actions. The extension registers the language service for the extensions itself. |
@@ -216,6 +228,8 @@ What closing a document does with its unsaved changes (VS's SaveDocumentOption).
 public sealed class Templates
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 `dotnet new` templates the extension ships, declared as a `[Contribution]` static property: the IDE installs them into its template engine, so the New File and New Project dialogs list them. Purely declarative, like `FileType`: none of the extension's code runs for it.
 
 | Member | Summary |
@@ -229,6 +243,8 @@ public sealed class Templates
 ```csharp
 public class TextDocumentModel : NotifyPropertyChangedObject
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 The data context of a `DocumentEditor`'s content. The IDE sets `TextDocumentModel.FilePath` and `TextDocumentModel.Text` when the file is opened, loaded again or renamed, and saves `TextDocumentModel.Text`; the editor sets `TextDocumentModel.Text` when the user changes the document. After each save the IDE sets `TextDocumentModel.SaveStamp`, which raises `TextDocumentModel.Saved`: the place to update other files the document drives. Derive from it to add the editor's own properties.
 

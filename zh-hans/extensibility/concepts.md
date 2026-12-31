@@ -94,11 +94,12 @@ API 有自己的版本号，即*契约版本*，它与 OpenDevelop 的版本无�
 
 ### 实验性 API {#experimental-api}
 
-有些类型之所以是公共的，只是因为 IDE 由多个程序集组成。使用它们时编译器会报错，[API 参考（英文）](../../extensibility/reference/README.md)里也不列出它们：
+有些类型和成员不提供兼容性保证。使用它们时编译器会报错，[API 参考（英文）](../../extensibility/reference/README.md)会把它们列出并标上 **Experimental**：
 
 | 错误 | 标记的内容 |
 |---|---|
 | `ODEXT001` | `OpenDevelop.Extensibility.Designers`，用于添加可视化设计器。目前只有 OpenDevelop 自己的设计器使用它，因为它的形态仍在变化。 |
 | `ODEXT002` | `OpenDevelop.Extensibility.Hosting` 和其他一些成员，由 IDE 自身实现和调用。扩展不需要它们。 |
+| `ODEXT003` | OpenDevelop 自有的 API，VisualStudio.Extensibility 中没有对应的部分。它的形式还没有定下来。 |
 
 它们在任何版本中都可能变化或消失，包括次版本。如果你想发布一个设计器，请[提交 issue](https://github.com/lextudio/OpenDevelop/issues)，告诉我们你需要什么。

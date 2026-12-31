@@ -143,7 +143,7 @@ Uitvoeren en debuggen starten het **startproject**. Klik met de rechtermuisknop 
 
 F5 (debuggen) en Ctrl+F5 (uitvoeren zonder de debugger) starten altijd het startproject, wat er ook in het venster **Projecten** is geselecteerd.
 
-Op Windows houdt Ctrl+F5 het venster van een consoleprogramma open totdat u op een toets drukt. Ik heb dit niet geprobeerd.
+Op Windows houdt Ctrl+F5 het venster van een consoleprogramma open totdat u op een toets drukt. Ik heb dit niet geprobeerd. Op macOS en Linux draait het programma in het deelvenster **Terminal**, tenzij u **Consoleprogramma's uitvoeren in het venster Terminal, dat hun invoer ontvangt** uitschakelt in **Extra > Opties > Foutopsporing**.
 
 F5 debugt elk project dat op **Starten** is ingesteld, niet alleen het eerste. **Stoppen** beëindigt ze allemaal, en **Opnieuw starten** bouwt en start ze allemaal weer. Zie [Meerdere programma’s debuggen](debugging.md#debug-several-programs). Per keer worden slechts één webpagina en één Android-app gedebugd; de andere pagina’s worden in uw gewone browser geopend, en een andere Android-app wordt zonder de debugger uitgevoerd. De uitvoer Foutopsporing noemt de pagina die niet wordt gedebugd.
 

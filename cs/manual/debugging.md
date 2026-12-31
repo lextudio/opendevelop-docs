@@ -190,6 +190,8 @@ Okno **Registry** obsahuje také vektorové registry a řídicí registry pro pl
 
 **Konzolové programy v terminálu.** Konzolový program, který ladíte, běží v panelu **Terminál**, kde můžete psát jeho vstup. Panel zůstává vpředu během ladění i po skončení programu. Chcete-li mít výstup raději ve výstupu **Ladění**, vypněte možnost **Spouštět konzolové programy v okně Terminál, které přijímá jejich vstup** v části **Nástroje > Možnosti > Ladění**. Pokud program nebylo možné spustit, přejde dopředu místo toho výstup **Ladění** s uvedením důvodu. Program, který nelze spustit, vyzkoušen nebyl.
 
+V systémech macOS a Linux běží v panelu **Terminál** také konzolový program spuštěný bez ladicího programu (Ctrl+F5), a to podle stejné možnosti. Ve Windows si ponechává vlastní okno konzoly. Toto vyzkoušeno nebylo.
+
 **Změna hodnoty.** V okně **Lokální proměnné** můžete lokální proměnné přiřadit novou hodnotu. Můžete tam měnit i členy a prvky polí rozbalené hodnoty. Změna v oknech **Sledování** a **Rychlé kukátko** a v popisku vyzkoušena nebyla.
 
 **Hledání hodnoty.** Okna **Lokální proměnné**, **Automatické** a **Sledování** mají panel hledání, který hledá název, hodnotu nebo typ, i uvnitř rozbalených hodnot. Je skrytý, dokud ho nepotřebujete: stiskněte v panelu Ctrl+F nebo klikněte pravým tlačítkem vedle řádků a vyberte **Najít**. Klávesa Esc ho zavře a znovu zobrazí všechny hodnoty. Příkaz **Zobrazovat hodnoty šestnáctkově** v místní nabídce hodnoty změní způsob zobrazení všech čísel.

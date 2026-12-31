@@ -1025,7 +1025,7 @@
     </unit>
     <unit id="u-ae9260d04720" name="experimental-api/5ff7b8653c4d">
       <segment state="initial">
-        <source>Some types are public only because the IDE consists of several assemblies. The compiler reports an error when you use them, and the [API reference](reference/README.md) leaves them out:</source>
+        <source>Some types and members carry no compatibility promise. The compiler reports an error when you use them, and the [API reference](reference/README.md) lists them with the mark **Experimental**:</source>
       </segment>
     </unit>
     <unit id="u-5ddc3493aaee" name="experimental-api/ede46a63eb41">
@@ -1041,6 +1041,11 @@
     <unit id="u-486d148e45e0" name="experimental-api/d488db750d51">
       <segment state="initial">
         <source>| `ODEXT002` | `OpenDevelop.Extensibility.Hosting` and a few other members, which the IDE itself implements and calls. Extensions do not need them. |</source>
+      </segment>
+    </unit>
+    <unit id="u-d0b1448548f1" name="experimental-api/fb289c566899">
+      <segment state="initial">
+        <source>| `ODEXT003` | API of OpenDevelop's own, for which VisualStudio.Extensibility has nothing like it. Its shape is not settled yet. |</source>
       </segment>
     </unit>
     <unit id="u-dda55128d6b1" name="experimental-api/a52aab9a34d8">
@@ -2162,6 +2167,26 @@
     <unit id="u-39849dbcdbdc" name="arrange-the-page/69378c53ae4f">
       <segment state="initial">
         <source>Set `Description` to explain a setting, and `ParentCategory` to group settings under a heading. `EnabledWhen` and `VisibleWhen` make a setting depend on another one.</source>
+      </segment>
+    </unit>
+    <unit id="u-6cbe00b6105d" name="#reset-to-defaults">
+      <segment state="initial">
+        <source>Reset to defaults</source>
+      </segment>
+    </unit>
+    <unit id="u-e64c389f0ee5" name="reset-to-defaults/b93ef7a90262">
+      <segment state="initial">
+        <source>A page whose values your extension keeps itself (an `ExternalSettingsProvider`) can offer **Reset to defaults**. Assign `DefaultValue` to each setting that has a default:</source>
+      </segment>
+    </unit>
+    <unit id="u-981945f66d9e" name="reset-to-defaults/88220fa946f6">
+      <segment state="initial">
+        <source>The button puts the defaults into the page, and they are stored when the user chooses **OK**. A setting without a default stays as it is. The value is read once, when the extension is built, so it must not depend on the computer.</source>
+      </segment>
+    </unit>
+    <unit id="u-e420ef672c53" name="reset-to-defaults/c99eff8fe46b">
+      <segment state="initial">
+        <source>`DefaultValue` is part of version 1.3 of the extension API. An extension that is built with it needs OpenDevelop 6.0.1 or later.</source>
       </segment>
     </unit>
     <unit id="u-f9683efdd80c" name="arrange-the-page/8dec9921d3c7">
@@ -6064,9 +6089,9 @@
         <source>Options</source>
       </segment>
     </unit>
-    <unit id="u-64085072f550" name="options/0e1de9b03041">
+    <unit id="u-b87a1a28d198" name="options/b3b6a3946975">
       <segment state="initial">
-        <source>**Tools &gt; Options &gt; Decompiler** sets the C# version and the style of the code. An assembly that is already open keeps its code until you right-click it and choose **Reload**.</source>
+        <source>**Tools &gt; Options &gt; Decompiler** sets the C# version and the style of the code. After **OK**, assemblies that are open are decompiled again. See [the options of the decompiler](ilspy.md#options).</source>
       </segment>
     </unit>
     <unit id="u-e7b447bf7519" name="options/3f05b8aaad52">
@@ -7564,6 +7589,12 @@
       <segment state="translated">
         <source>**Console programs in the Terminal.** A console program that you debug runs in the **Terminal** pad, where you can type its input. The pad stays in front while you debug and after the program ends. To have the output in the **Debug** output instead, turn off **Run console programs in the Terminal window, which takes their input** in **Tools &gt; Options &gt; Debugging**. If the program could not be started, the **Debug** output comes to the front instead, with the reason. I did not try a program that cannot be started.</source>
         <target>**Programy konsolowe w terminalu.** Debugowany program konsolowy działa w panelu **Terminal**, gdzie możesz wpisywać jego dane wejściowe. Panel pozostaje na wierzchu podczas debugowania i po zakończeniu programu. Aby dane wyjściowe trafiały zamiast tego do danych wyjściowych **Debugowanie**, wyłącz opcję **Uruchamiaj programy konsolowe w oknie Terminal, które przyjmuje ich dane** na stronie **Narzędzia &gt; Opcje &gt; Debugowanie**. Jeśli programu nie udało się uruchomić, na wierzchu pojawiają się dane wyjściowe **Debugowanie** z podaną przyczyną. Programu, którego nie można uruchomić, nie wypróbowano.</target>
+      </segment>
+    </unit>
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="33412eba7caf">
+      <segment state="translated">
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. I have not tried this.</source>
+        <target>W systemach macOS i Linux program konsolowy uruchomiony bez debugera (Ctrl+F5) również działa w panelu **Terminal**, zgodnie z tą samą opcją. W systemie Windows zachowuje własne okno konsoli. Nie zostało to przeze mnie sprawdzone.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="84c17caf0790">
@@ -11255,7 +11286,7 @@
     </unit>
     <unit id="u-6b78347dd64c" name="assembly-menu/0c3ead1aeff1">
       <segment state="initial">
-        <source>| **Reload** | Reads the file again, for example after a build or a change of the options |</source>
+        <source>| **Reload** | Reads the file again, for example after a build |</source>
       </segment>
     </unit>
     <unit id="u-8ca22d4a25b1" name="#toolbar">
@@ -11268,9 +11299,49 @@
         <source>An assembly list is a named set of open assemblies. Choose one in the ILSpy toolbar, and OpenDevelop closes the assemblies that are not in it. **Manage assembly lists** adds and removes lists.</source>
       </segment>
     </unit>
-    <unit id="u-00ea1c709c7f" name="toolbar/23d1551a9000">
+    <unit id="u-3c5c1d6dbcfb" name="toolbar/2249fb8e0369">
       <segment state="initial">
-        <source>**Options...** opens ILSpy's own options, with more switches than **Tools &gt; Options &gt; Decompiler**.</source>
+        <source>**Options...** opens **Tools &gt; Options** at the **Decompiler** page.</source>
+      </segment>
+    </unit>
+    <unit id="u-37bc9fec7053" name="#options">
+      <segment state="initial">
+        <source>Options of the decompiler</source>
+      </segment>
+    </unit>
+    <unit id="u-70939a36501c" name="options/57104c3e0878">
+      <segment state="initial">
+        <source>**Tools &gt; Options &gt; Decompiler** has the C# version and every switch of ILSpy's decompiler, in groups by the C# version that brought the feature, followed by further groups. Type in the **Filter** box to find a switch. **Reset to defaults** puts ILSpy's defaults into the page, and **OK** stores them. After **OK**, assemblies that are open are decompiled again.</source>
+      </segment>
+    </unit>
+    <unit id="u-0cdb59dbc517" name="options/7090809b2e38">
+      <segment state="initial">
+        <source>**Tools &gt; Options &gt; Decompiler &gt; Display** has:</source>
+      </segment>
+    </unit>
+    <unit id="u-f38a374b38bb" name="options/ed0403a7a5a4">
+      <segment state="initial">
+        <source>**Indentation**: tabs or spaces, the tab size and the indent size;</source>
+      </segment>
+    </unit>
+    <unit id="u-594097b2a02d" name="options/18dbf33a4b2a">
+      <segment state="initial">
+        <source>**Decompilation view options**: information from debug symbols, the raw offsets and bytes before each instruction, and decoded custom attribute blobs;</source>
+      </segment>
+    </unit>
+    <unit id="u-96a37af68ec9" name="options/b7a87170d6f7">
+      <segment state="initial">
+        <source>**Tree view options**: metadata tokens, empty metadata tables and nested namespaces;</source>
+      </segment>
+    </unit>
+    <unit id="u-b6cedc3dea43" name="options/1fbc8dc84f3a">
+      <segment state="initial">
+        <source>**Other options**: sorting of search results by fitness.</source>
+      </segment>
+    </unit>
+    <unit id="u-7e0792d04967" name="options/7b84bd17234d">
+      <segment state="initial">
+        <source>Line numbers, word wrap and similar settings of ILSpy are not there. Decompiled code opens in the editor of the IDE, which has its own options.</source>
       </segment>
     </unit>
     <unit id="u-f78b73f1802c" name="#language">
@@ -11290,7 +11361,7 @@
     </unit>
     <unit id="u-b1d7af550c4b" name="not-tried/2f84a3b444c5">
       <segment state="initial">
-        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the display options in ILSpy's dialog, the buttons for assembly lists, and the metadata tables on Windows.</source>
+        <source>I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the buttons for assembly lists, and the metadata tables on Windows.</source>
       </segment>
     </unit>
     <unit id="u-ba57f2314a5f" name="#see-also">
@@ -12998,10 +13069,10 @@
         <target>F5 (debugowanie) i Ctrl+F5 (uruchamianie bez debugera) zawsze uruchamiają projekt startowy, niezależnie od tego, co jest zaznaczone w panelu **Projekty**.</target>
       </segment>
     </unit>
-    <unit id="u-3f4a311ef534" name="the-startup-project/16a1d387b103" its:tool="Claude Opus 5.6" lx:written="674b061ae279">
+    <unit id="u-3f4a311ef534" name="the-startup-project/16a1d387b103" its:tool="Claude Sonnet 5.6" lx:written="62d0d6679153">
       <segment state="translated">
-        <source>On Windows, Ctrl+F5 keeps the window of a console program open until you press a key. I have not tried this.</source>
-        <target>W systemie Windows Ctrl+F5 pozostawia okno programu konsolowego otwarte do naciśnięcia klawisza. Nie wypróbowano tego.</target>
+        <source>On Windows, Ctrl+F5 keeps the window of a console program open until you press a key. I have not tried this. On macOS and Linux, the program runs in the **Terminal** pad, unless you turn off **Run console programs in the Terminal window, which takes their input** in **Tools &gt; Options &gt; Debugging**.</source>
+        <target>W systemie Windows Ctrl+F5 pozostawia okno programu konsolowego otwarte do naciśnięcia klawisza. Nie wypróbowano tego. W systemach macOS i Linux program działa w panelu **Terminal**, chyba że wyłączysz opcję **Uruchamiaj programy konsolowe w oknie Terminal, które przyjmuje ich dane** w **Narzędzia &gt; Opcje &gt; Debugowanie**.</target>
       </segment>
     </unit>
     <unit id="u-3beb402dd3e8" name="the-startup-project/c28127aff02f" its:tool="Claude Opus 5.6" lx:written="48a3c4998fe1">

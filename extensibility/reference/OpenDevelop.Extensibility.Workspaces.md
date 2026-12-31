@@ -7,15 +7,22 @@
 | Type | Summary |
 |---|---|
 | [`AssemblyReferenceSnapshot`](#assemblyreferencesnapshot) | An assembly a project references by name, or a COM or native reference (`AssemblyReferenceSnapshot.Type`); the path is its hint path in full, or null. |
-| [`BuildMessage`](#buildmessage) | One error or warning of a build. |
+| [`BuildMessage`](#buildmessage) | **Experimental (`ODEXT003`).** One error or warning of a build. |
 | [`ComTypeLibrarySnapshot`](#comtypelibrarysnapshot) | The type library a COM reference names. |
-| [`CustomTool`](#customtool) | A single-file generator (Visual Studio's "custom tool"): the IDE runs it when a project item whose `Generator` metadata names it is saved or "Run custom tool" is chosen, and writes what it returns. `CustomTool.GenerateAsync` runs on a background thread, in process or in the add-in host process. |
-| [`CustomToolConfiguration`](#customtoolconfiguration) | How a `CustomTool` is named in a project item's `Generator` metadata and which files it accepts. |
-| [`CustomToolInput`](#customtoolinput) | What the IDE gives a custom tool: the input file as saved, and where its output goes. |
-| [`CustomToolOutput`](#customtooloutput) | What a custom tool generated. The IDE writes it beside the input as `input name + FileNameSuffix`, adds it to the project as a dependent, auto-generated item and records it as the item's `LastGenOutput`. |
+| [`CustomTool`](#customtool) | **Experimental (`ODEXT003`).** A single-file generator (Visual Studio's "custom tool"): the IDE runs it when a project item whose `Generator` metadata names it is saved or "Run custom tool" is chosen, and writes what it returns. `CustomTool.GenerateAsync` runs on a background thread, in process or in the add-in host process. |
+| [`CustomToolConfiguration`](#customtoolconfiguration) | **Experimental (`ODEXT003`).** How a `CustomTool` is named in a project item's `Generator` metadata and which files it accepts. |
+| [`CustomToolInput`](#customtoolinput) | **Experimental (`ODEXT003`).** What the IDE gives a custom tool: the input file as saved, and where its output goes. |
+| [`CustomToolOutput`](#customtooloutput) | **Experimental (`ODEXT003`).** What a custom tool generated. The IDE writes it beside the input as `input name + FileNameSuffix`, adds it to the project as a dependent, auto-generated item and records it as the item's `LastGenOutput`. |
+| [`DotNetSdkSnapshot`](#dotnetsdksnapshot) | **Experimental (`ODEXT003`).** A .NET SDK: its root folder, its `dotnet` program and its newest SDK version. |
+| [`FileOperationEventArgs`](#fileoperationeventargs) | A file or folder the IDE created, copied, deleted or renamed: its full path, and for a copy or rename the path it came from. |
+| [`FileOperationKind`](#fileoperationkind) | The kinds of event an `IFileOperationListener` receives. |
+| [`IFileOperationListener`](#ifileoperationlistener) | Receives the IDE's file operations. Implement the members you need; the others do nothing. Calls arrive on a background thread, one at a time per subscription, in the order the IDE made the changes. |
+| [`IItemBadgeProvider`](#iitembadgeprovider) | **Experimental (`ODEXT003`).** Gives the badges of Solution Explorer nodes; see `WorkspacesExtensibility.RegisterItemBadgeProviderAsync`. |
 | [`IProjectSnapshot`](#iprojectsnapshot) | A project as a query sees it, after VS's project query `IProjectSnapshot`; implemented by `ProjectSnapshot`. |
 | [`ISolutionEventsListener`](#isolutioneventslistener) | Receives solution events. Implement the members you need; the others do nothing. Calls arrive on a background thread, one at a time per subscription, in the order the IDE raised the events. |
 | [`ISolutionSnapshot`](#isolutionsnapshot) | The open solution as a query sees it, after VS's project query `ISolutionSnapshot`; implemented by `SolutionSnapshot`. |
+| [`ItemBadge`](#itembadge) | **Experimental (`ODEXT003`).** A badge on a Solution Explorer node: `ItemBadge.Glyph`, a path in WPF's geometry mini-language on a 16x16 grid, drawn in white on a circle of `ItemBadge.Background` (a color such as `#2E7D32`). Badges with the same `ItemBadge.Key` must look the same: the IDE draws each key once. |
+| [`ItemBadgeRegistration`](#itembadgeregistration) | **Experimental (`ODEXT003`).** A registered `IItemBadgeProvider`. Dispose it to take the badges away. |
 | [`LaunchProfileSnapshot`](#launchprofilesnapshot) | One profile of a project's `launchSettings.json`. |
 | [`LaunchProfileTypeSnapshot`](#launchprofiletypesnapshot) | A kind of launch profile, by the `commandName` its profiles carry. |
 | [`OutputGroupSnapshot`](#outputgroupsnapshot) | The files of one kind a project produces or ships, after VS's output groups. `OutputGroupSnapshot.Name` is `Built`, `Symbols`, `Documentation`, `SourceFiles` or `ContentFiles`. Files not built yet are listed too. |
@@ -27,11 +34,17 @@
 | [`ProjectContextSnapshot`](#projectcontextsnapshot) | Whether and how a solution configuration builds one project (its full path): the project configuration and platform it maps to. |
 | [`ProjectFileSnapshot`](#projectfilesnapshot) | One file item of a project: its full path and MSBuild item type. |
 | [`ProjectFolderSnapshot`](#projectfoldersnapshot) | A folder of a project, after VS's project query `IFolderSnapshot`. |
+| [`ProjectLaunchContext`](#projectlaunchcontext) | **Experimental (`ODEXT003`).** A start of a project that a `ProjectLauncher` may take over. |
+| [`ProjectLauncher`](#projectlauncher) | **Experimental (`ODEXT003`).** Starts a kind of project in its own way when the user presses F5 or Ctrl+F5, for example one that runs other projects too. The IDE has built the project by then. What the launcher starts with `WorkspacesExtensibility.StartProjectSessionAsync` is one run for the user: while a session of it lives, F5 starts nothing else and Stop ends them all. |
+| [`ProjectLauncherConfiguration`](#projectlauncherconfiguration) | **Experimental (`ODEXT003`).** Which projects a `ProjectLauncher` starts: those that name one of these NuGet packages or MSBuild SDKs, or those started with a launch profile of a kind (`ProjectLauncherConfiguration.ForLaunchProfiles`). |
 | [`ProjectPropertySnapshot`](#projectpropertysnapshot) | An MSBuild property of a project: its evaluated value (null when it is empty or not defined), that value as it is written, with `$(...)` not expanded, and where it was set last. `ProjectPropertySnapshot.FilePath` is the file that sets it, or null when no file does. |
 | [`ProjectPropertySource`](#projectpropertysource) | Where the value of an MSBuild property comes from. |
 | [`ProjectPropertyStorage`](#projectpropertystorage) | The file a project property is written to. |
 | [`ProjectQueryExtensions`](#projectqueryextensions) |  |
 | [`ProjectReferenceSnapshot`](#projectreferencesnapshot) | A project's reference to another project of the solution, by the full path of that project's file. |
+| [`ProjectSession`](#projectsession) | **Experimental (`ODEXT003`).** A project that `WorkspacesExtensibility.StartProjectSessionAsync` started. |
+| [`ProjectSessionOutput`](#projectsessionoutput) | **Experimental (`ODEXT003`).** A line a project session's program wrote. |
+| [`ProjectSessionRequest`](#projectsessionrequest) | **Experimental (`ODEXT003`).** A project of the open solution to start as it was built, without building it. |
 | [`ProjectSnapshot`](#projectsnapshot) | An immutable copy of one project. |
 | [`PropertyCategorySnapshot`](#propertycategorysnapshot) | A group of properties on a page, after VS's project query `ICategorySnapshot`. |
 | [`PropertyPageSnapshot`](#propertypagesnapshot) | A page of project properties, after VS's project query `IPropertyPageSnapshot`. It describes the properties; their values are read with `GetProjectConfigurationAsync` or `GetProjectPropertiesAsync` and changed with `SetProperty` or `SetConfigurationProperty`. |
@@ -47,9 +60,9 @@
 | [`UIPropertyEditorSnapshot`](#uipropertyeditorsnapshot) | An editor for a property, after VS's project query `IUIPropertyEditorSnapshot`. |
 | [`UIPropertySnapshot`](#uipropertysnapshot) | The description of one property on a page, after VS's project query `IUIPropertySnapshot`. |
 | [`UIPropertyType`](#uipropertytype) | The kind of value a property on a page holds. |
-| [`WorkspaceBuildAction`](#workspacebuildaction) | What a build does. |
-| [`WorkspaceBuildResult`](#workspacebuildresult) | How a build, rebuild or clean ended. |
-| [`WorkspaceCapability`](#workspacecapability) | Things the user's workspace trust decision allows or blocks (Workspace Trust, doc/technotes/workspace-trust.md). |
+| [`WorkspaceBuildAction`](#workspacebuildaction) | **Experimental (`ODEXT003`).** What a build does. |
+| [`WorkspaceBuildResult`](#workspacebuildresult) | **Experimental (`ODEXT003`).** How a build, rebuild or clean ended. |
+| [`WorkspaceCapability`](#workspacecapability) | **Experimental (`ODEXT003`).** Things the user's workspace trust decision allows or blocks (Workspace Trust, doc/technotes/workspace-trust.md). |
 | [`WorkspaceUpdateBatch`](#workspaceupdatebatch) | Collects the changes of one `WorkspacesExtensibility.UpdateAsync` call. |
 | [`WorkspacesExtensibility`](#workspacesextensibility) | The workspaces area: snapshots of the solution and its projects. A snapshot is a copy taken on the IDE's main thread; it does not change when the solution does. |
 
@@ -83,6 +96,8 @@ An assembly a project references by name, or a COM or native reference (`Assembl
 ```csharp
 public sealed class BuildMessage
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 One error or warning of a build.
 
@@ -119,6 +134,8 @@ The type library a COM reference names.
 public abstract class CustomTool : ExtensionPart
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 A single-file generator (Visual Studio's "custom tool"): the IDE runs it when a project item whose `Generator` metadata names it is saved or "Run custom tool" is chosen, and writes what it returns. `CustomTool.GenerateAsync` runs on a background thread, in process or in the add-in host process.
 
 | Member | Summary |
@@ -131,6 +148,8 @@ A single-file generator (Visual Studio's "custom tool"): the IDE runs it when a 
 ```csharp
 public sealed class CustomToolConfiguration
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 How a `CustomTool` is named in a project item's `Generator` metadata and which files it accepts.
 
@@ -146,6 +165,8 @@ How a `CustomTool` is named in a project item's `Generator` metadata and which f
 ```csharp
 public sealed class CustomToolInput
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 What the IDE gives a custom tool: the input file as saved, and where its output goes.
 
@@ -167,6 +188,8 @@ What the IDE gives a custom tool: the input file as saved, and where its output 
 public sealed class CustomToolOutput
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 What a custom tool generated. The IDE writes it beside the input as `input name + FileNameSuffix`, adds it to the project as a dependent, auto-generated item and records it as the item's `LastGenOutput`.
 
 | Member | Summary |
@@ -174,6 +197,84 @@ What a custom tool generated. The IDE writes it beside the input as `input name 
 | `CustomToolOutput(string FileNameSuffix, string Text)` | What a custom tool generated. The IDE writes it beside the input as `input name + FileNameSuffix`, adds it to the project as a dependent, auto-generated item and records it as the item's `LastGenOutput`. |
 | `string FileNameSuffix { get; init; }` | Appended to the input's name without its extension, such as `.Designer.cs`. |
 | `string Text { get; init; }` | The generated text, written as UTF-8. |
+| `void Validate()` | **Experimental (`ODEXT002`).** Throws when the output cannot be written beside its input. |
+
+## DotNetSdkSnapshot
+
+```csharp
+public sealed class DotNetSdkSnapshot
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A .NET SDK: its root folder, its `dotnet` program and its newest SDK version.
+
+| Member | Summary |
+|---|---|
+| `DotNetSdkSnapshot(string RootPath, string DotNetPath, string Version)` | A .NET SDK: its root folder, its `dotnet` program and its newest SDK version. |
+| `string DotNetPath { get; init; }` |  |
+| `string RootPath { get; init; }` |  |
+| `string Version { get; init; }` |  |
+
+## FileOperationEventArgs
+
+```csharp
+public sealed class FileOperationEventArgs
+```
+
+A file or folder the IDE created, copied, deleted or renamed: its full path, and for a copy or rename the path it came from.
+
+| Member | Summary |
+|---|---|
+| `FileOperationEventArgs(FileOperationKind Kind, string Path, string? SourcePath, bool IsDirectory)` | A file or folder the IDE created, copied, deleted or renamed: its full path, and for a copy or rename the path it came from. |
+| `bool IsDirectory { get; init; }` |  |
+| `FileOperationKind Kind { get; init; }` |  |
+| `string Path { get; init; }` |  |
+| `string? SourcePath { get; init; }` |  |
+
+## FileOperationKind
+
+```csharp
+public enum FileOperationKind
+```
+
+The kinds of event an `IFileOperationListener` receives.
+
+| Member | Summary |
+|---|---|
+| `Created` |  |
+| `Copied` |  |
+| `Deleted` |  |
+| `Renamed` |  |
+
+## IFileOperationListener
+
+```csharp
+public interface IFileOperationListener
+```
+
+Receives the IDE's file operations. Implement the members you need; the others do nothing. Calls arrive on a background thread, one at a time per subscription, in the order the IDE made the changes.
+
+| Member | Summary |
+|---|---|
+| `Task CopiedAsync(FileOperationEventArgs e, CancellationToken cancellationToken)` |  |
+| `Task CreatedAsync(FileOperationEventArgs e, CancellationToken cancellationToken)` |  |
+| `Task DeletedAsync(FileOperationEventArgs e, CancellationToken cancellationToken)` |  |
+| `Task RenamedAsync(FileOperationEventArgs e, CancellationToken cancellationToken)` |  |
+
+## IItemBadgeProvider
+
+```csharp
+public interface IItemBadgeProvider
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+Gives the badges of Solution Explorer nodes; see `WorkspacesExtensibility.RegisterItemBadgeProviderAsync`.
+
+| Member | Summary |
+|---|---|
+| `ItemBadge? GetBadge(string path, bool isDirectory)` | The badge of `path`, or null for none. Called on the IDE's main thread as the tree draws, so it must return at once: answer from a cache and call `ItemBadgeRegistration.Invalidate` when it changes. |
 
 ## IProjectSnapshot
 
@@ -226,6 +327,8 @@ Receives solution events. Implement the members you need; the others do nothing.
 | Member | Summary |
 |---|---|
 | `Task ClosedAsync(SolutionEventArgs e, CancellationToken cancellationToken)` |  |
+| `Task FolderClosedAsync(SolutionEventArgs e, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** The folder workspace `SolutionEventArgs.SolutionPath` was closed. |
+| `Task FolderOpenedAsync(SolutionEventArgs e, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** A folder was opened as a workspace (File > Open > Folder), or was open when the listener subscribed; the folder's full path is `SolutionEventArgs.SolutionPath`. A folder workspace has no solution: the IDE closes the solution before it opens one, and `ISolutionEventsListener.FolderClosedAsync` comes before another folder opens. |
 | `Task OpenedAsync(SolutionEventArgs e, CancellationToken cancellationToken)` |  |
 | `Task OpeningAsync(SolutionEventArgs e, CancellationToken cancellationToken)` | The IDE starts loading a solution, or was loading one when the listener subscribed. `ISolutionEventsListener.OpenedAsync` follows unless the load fails or is cancelled. A solution the IDE opens without a background load, such as the one it makes for a project file, is only reported when it is open. |
 | `Task ProjectAddedAsync(SolutionEventArgs e, CancellationToken cancellationToken)` |  |
@@ -255,6 +358,39 @@ The open solution as a query sees it, after VS's project query `ISolutionSnapsho
 | `IReadOnlyList<SolutionConfigurationSnapshot> SolutionConfigurations { get; }` |  |
 | `IReadOnlyList<SolutionFolderSnapshot> SolutionFolders { get; }` |  |
 | `IReadOnlyList<string> StartupProjects { get; }` |  |
+
+## ItemBadge
+
+```csharp
+public sealed class ItemBadge
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A badge on a Solution Explorer node: `ItemBadge.Glyph`, a path in WPF's geometry mini-language on a 16x16 grid, drawn in white on a circle of `ItemBadge.Background` (a color such as `#2E7D32`). Badges with the same `ItemBadge.Key` must look the same: the IDE draws each key once.
+
+| Member | Summary |
+|---|---|
+| `ItemBadge(string Key, string Glyph, string Background)` | A badge on a Solution Explorer node: `ItemBadge.Glyph`, a path in WPF's geometry mini-language on a 16x16 grid, drawn in white on a circle of `ItemBadge.Background` (a color such as `#2E7D32`). Badges with the same `ItemBadge.Key` must look the same: the IDE draws each key once. |
+| `string Background { get; init; }` |  |
+| `string Glyph { get; init; }` |  |
+| `string Key { get; init; }` |  |
+| `string? ToolTip { get; init; }` | Shown when the pointer rests on the node, if the tree shows tooltips. |
+
+## ItemBadgeRegistration
+
+```csharp
+public sealed class ItemBadgeRegistration : IDisposable
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A registered `IItemBadgeProvider`. Dispose it to take the badges away.
+
+| Member | Summary |
+|---|---|
+| `void Dispose()` |  |
+| `void Invalidate(string? path = null)` | Asks for the badge of `path` again, or of every node when it is null. Any thread. |
 
 ## LaunchProfileSnapshot
 
@@ -482,6 +618,57 @@ A folder of a project, after VS's project query `IFolderSnapshot`.
 | `string Path { get; init; }` |  |
 | `string? SharedProjectPath { get; init; }` | The `.projitems` file of the shared project that every file in the folder comes from; null otherwise. |
 
+## ProjectLaunchContext
+
+```csharp
+public sealed class ProjectLaunchContext
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A start of a project that a `ProjectLauncher` may take over.
+
+| Member | Summary |
+|---|---|
+| `ProjectLaunchContext(string ProjectPath, bool Debug)` | A start of a project that a `ProjectLauncher` may take over. |
+| `bool Debug { get; init; }` | True for F5, false for Ctrl+F5. |
+| `string? LaunchProfile { get; init; }` | The name of the launch profile selected for the project; null when it has none. |
+| `string? OutputAssemblyPath { get; init; }` | The full path of the assembly the project was built to; null when the IDE does not know it. |
+| `string ProjectPath { get; init; }` | The project file's full path. |
+| `IReadOnlyList<string> ProjectsWithBreakpoints { get; init; }` | The full paths of the solution's projects that have an enabled breakpoint in one of their files. |
+
+## ProjectLauncher
+
+```csharp
+public abstract class ProjectLauncher : ExtensionPart
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+Starts a kind of project in its own way when the user presses F5 or Ctrl+F5, for example one that runs other projects too. The IDE has built the project by then. What the launcher starts with `WorkspacesExtensibility.StartProjectSessionAsync` is one run for the user: while a session of it lives, F5 starts nothing else and Stop ends them all.
+
+| Member | Summary |
+|---|---|
+| `abstract ProjectLauncherConfiguration ProjectLauncherConfiguration { get; }` |  |
+| `abstract Task<bool> LaunchAsync(ProjectLaunchContext context, CancellationToken cancellationToken)` | Starts the project; completes when it was started, not when it ends. False leaves the start to the IDE. An exception is shown to the user as the reason why the project was not started. |
+
+## ProjectLauncherConfiguration
+
+```csharp
+public sealed class ProjectLauncherConfiguration
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+Which projects a `ProjectLauncher` starts: those that name one of these NuGet packages or MSBuild SDKs, or those started with a launch profile of a kind (`ProjectLauncherConfiguration.ForLaunchProfiles`).
+
+| Member | Summary |
+|---|---|
+| `ProjectLauncherConfiguration(params string[] packagesOrSdks)` |  |
+| `IReadOnlyList<string> LaunchProfileCommandNames { get; }` | The kinds of launch profile of `ProjectLauncherConfiguration.ForLaunchProfiles`; empty for a launcher of packages or SDKs. |
+| `IReadOnlyList<string> PackagesOrSdks { get; }` |  |
+| `static ProjectLauncherConfiguration ForLaunchProfiles(params string[] commandNames)` | The launcher starts any project whose selected `launchSettings.json` profile has one of these `commandName` values, such as `Docker`. The IDE then offers such profiles beside its own `Project` ones; a project that has both keeps starting with a `Project` one until the user selects another. |
+
 ## ProjectPropertySnapshot
 
 ```csharp
@@ -556,6 +743,58 @@ A project's reference to another project of the solution, by the full path of th
 | `bool? CopyLocal { get; init; }` | Whether the build copies its output beside the project's own; null when the project does not say, which means yes. |
 | `string Path { get; init; }` |  |
 | `bool ReferencesOutput { get; init; }` | False when the other project is only built first, and its assembly is not referenced. |
+
+## ProjectSession
+
+```csharp
+public sealed class ProjectSession
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A project that `WorkspacesExtensibility.StartProjectSessionAsync` started.
+
+| Member | Summary |
+|---|---|
+| `Task<int?> Completion { get; }` | Completes after the last output when the program has ended, with its exit code; null when that is not known. |
+| `int ProcessId { get; }` | The program's process id. |
+| `Task StopAsync(CancellationToken cancellationToken)` | Ends the program, and the debugger's session when it runs under the debugger. Does nothing when it has ended. |
+
+## ProjectSessionOutput
+
+```csharp
+public sealed class ProjectSessionOutput
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A line a project session's program wrote.
+
+| Member | Summary |
+|---|---|
+| `ProjectSessionOutput(string Line, bool IsError)` | A line a project session's program wrote. |
+| `bool IsError { get; init; }` |  |
+| `string Line { get; init; }` |  |
+
+## ProjectSessionRequest
+
+```csharp
+public sealed class ProjectSessionRequest
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A project of the open solution to start as it was built, without building it.
+
+| Member | Summary |
+|---|---|
+| `ProjectSessionRequest(string ProjectPath)` | A project of the open solution to start as it was built, without building it. |
+| `IReadOnlyList<string>? Arguments { get; init; }` | The program's arguments, replacing the profile's; null keeps those. |
+| `bool Debug { get; init; }` | Runs it under the IDE's debugger, which debugs one program at a time. |
+| `IReadOnlyDictionary<string, string>? Environment { get; init; }` | Variables set on top of the IDE's environment and the profile's; null or empty for none. |
+| `string? LaunchProfile { get; init; }` | That profile's name; null for the one the IDE has selected for the project. No profile is applied when none has the name. |
+| `string ProjectPath { get; init; }` | The project file's full path. |
+| `bool UseLaunchProfile { get; init; }` | Applies a profile of the project's `launchSettings.json`. |
 
 ## ProjectSnapshot
 
@@ -725,6 +964,8 @@ The kinds of solution event a listener receives.
 | `Opening` | The IDE starts loading a solution in the background; `SolutionEventKind.Opened` follows unless the load fails or is cancelled. |
 | `ProjectChanged` | Files, references or properties of a project changed; several changes at once are one event. |
 | `StartupProjectsChanged` | Other startup projects were chosen. |
+| `FolderOpened` | **Experimental (`ODEXT003`).** A folder was opened as a workspace (File > Open > Folder); `SolutionEventArgs.SolutionPath` is the folder. |
+| `FolderClosed` | **Experimental (`ODEXT003`).** The folder workspace was closed; `SolutionEventArgs.SolutionPath` is the folder. |
 
 ## SolutionFolderSnapshot
 
@@ -845,6 +1086,8 @@ The kind of value a property on a page holds.
 public enum WorkspaceBuildAction
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 What a build does.
 
 | Member | Summary |
@@ -858,6 +1101,8 @@ What a build does.
 ```csharp
 public sealed class WorkspaceBuildResult
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 How a build, rebuild or clean ended.
 
@@ -875,6 +1120,8 @@ How a build, rebuild or clean ended.
 ```csharp
 public enum WorkspaceCapability
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 Things the user's workspace trust decision allows or blocks (Workspace Trust, doc/technotes/workspace-trust.md).
 
@@ -950,12 +1197,13 @@ The workspaces area: snapshots of the solution and its projects. A snapshot is a
 | `Task<WorkspaceBuildResult> CleanAsync(IReadOnlyList<string>? projectPaths, CancellationToken cancellationToken)` | As `WorkspacesExtensibility.BuildAsync`, deleting the build's output instead. |
 | `Task<bool> DebugAsync(string? projectPath, CancellationToken cancellationToken)` | Builds and starts a project (a full path; null for the startup projects) under the debugger, as F5 does. Completes when the project was started, not when it ends. |
 | `Task<ProjectSnapshot?> GetActiveProjectAsync(IClientContext context, CancellationToken cancellationToken)` | The project of the item a command was invoked on (its selected path, else the active document), or null: the project whose file that is, else the one that lists it as a file, else the one whose folder holds it. Mirrors VisualStudio.Extensibility's `GetActiveProjectAsync(IClientContext)`. |
+| `Task<DotNetSdkSnapshot?> GetDotNetSdkAsync(CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** The .NET SDK the IDE builds with: the one chosen in Tools > Options > .NET SDK, else the one the IDE started with; null when there is no usable SDK. Run `DotNetSdkSnapshot.DotNetPath` to use it, never a `dotnet` found on the PATH. |
 | `Task<ProjectConfigurationSnapshot> GetProjectConfigurationAsync(string projectPath, string? configuration, string? platform, string? targetFramework, IReadOnlyList<string> propertyNames, CancellationToken cancellationToken)` | Evaluates a project in one of its configurations, which need not be the active one: its outputs and the values of `propertyNames`. Evaluating takes time, so ask for every property at once. |
 | `Task<IReadOnlyDictionary<string, string?>> GetProjectPropertiesAsync(string projectPath, IReadOnlyList<string> names, CancellationToken cancellationToken)` | The evaluated values of MSBuild properties of a project in its active configuration, by name; a property that is empty or not defined is null. Change one with `WorkspaceUpdateBatch.SetProperty`. |
-| `Task<IReadOnlyList<string>> GetRecentSolutionsAsync(CancellationToken cancellationToken)` | The solutions and projects the user opened recently, most recent first (full paths; a file may be gone). |
+| `Task<IReadOnlyList<string>> GetRecentSolutionsAsync(CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** The solutions and projects the user opened recently, most recent first (full paths; a file may be gone). |
 | `Task<SolutionSnapshot?> GetSolutionAsync(CancellationToken cancellationToken)` | A snapshot of the open solution, or null when no solution is open. |
-| `Task<bool> IsTrustedForAsync(WorkspaceCapability capability, CancellationToken cancellationToken)` | Whether the open workspace is trusted for `capability`; true with no workspace trust service. |
-| `Task<bool> OpenSolutionAsync(string path, CancellationToken cancellationToken)` | Opens a solution or project file in place of the open solution, as File > Open > Solution does (the IDE may ask the user to save first). Returns whether it opened. |
+| `Task<bool> IsTrustedForAsync(WorkspaceCapability capability, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Whether the open workspace is trusted for `capability`; true with no workspace trust service. |
+| `Task<bool> OpenSolutionAsync(string path, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Opens a solution or project file in place of the open solution, as File > Open > Solution does (the IDE may ask the user to save first). Returns whether it opened. |
 | `Task<IReadOnlyList<T?>> QueryProjectByGuidAsync<T>(Func<IQueryable<ProjectSnapshot>, IEnumerable<T?>> query, Guid projectGuid, CancellationToken cancellationToken)` | `WorkspacesExtensibility.QueryProjectsAsync` over the project with this GUID, as VS's QueryProjectByGuidAsync. |
 | `Task<IReadOnlyList<T?>> QueryProjectByPathAsync<T>(Func<IQueryable<ProjectSnapshot>, IEnumerable<T?>> query, string projectPath, CancellationToken cancellationToken)` | `WorkspacesExtensibility.QueryProjectsAsync` over the project with this full path (none when it is not in the solution), as VisualStudio.Extensibility's QueryProjectByPathAsync. |
 | `Task<IReadOnlyList<T?>> QueryProjectsAsync<T>(Func<IQueryable<ProjectSnapshot>, IEnumerable<T?>> query, CancellationToken cancellationToken)` | Queries the open solution's projects, after VisualStudio.Extensibility's `Workspaces().QueryProjectsAsync`: `query` filters and projects them with LINQ, and an empty list is the answer when no solution is open. Like VS's query, it is read before it runs: the host leaves each project's files and project references out of the snapshot unless the query uses them (or the projects themselves), so the query is called twice, the first time over no projects, and should have no side effects. |
@@ -964,10 +1212,13 @@ The workspaces area: snapshots of the solution and its projects. A snapshot is a
 | `Task<IReadOnlyList<T?>> QueryProjectsByPathAsync<T>(Func<IQueryable<ProjectSnapshot>, IEnumerable<T?>> query, string[] projectPaths, CancellationToken cancellationToken)` | `WorkspacesExtensibility.QueryProjectsAsync` over the projects with these full paths. |
 | `Task<WorkspaceBuildResult> RebuildAsync(IReadOnlyList<string>? projectPaths, CancellationToken cancellationToken)` | As `WorkspacesExtensibility.BuildAsync`, cleaning first. |
 | `Task<WorkspaceBuildResult> RebuildAsync(IReadOnlyList<string>? projectPaths, IReadOnlyDictionary<string, string> properties, CancellationToken cancellationToken)` | The same with MSBuild global `properties` for the projects built, as `dotnet build -p:name=value` sets them. The projects they depend on are built without them. |
+| `Task<ItemBadgeRegistration> RegisterItemBadgeProviderAsync(IItemBadgeProvider provider, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Shows `provider`'s badges, such as a version control status, on the Solution Explorer's files and folders until the registration is disposed; `ItemBadgeRegistration.Invalidate` asks for them again. The tree calls the provider as it draws, so only an extension with `RequiresInProcessHosting` can register one. |
 | `Task<bool> ReloadProjectAsync(string projectPath, CancellationToken cancellationToken)` | Reads a project's file again, loading the project when it was unloaded. Returns whether it is loaded now; false also when the change needs the whole solution to be opened again. |
-| `Task RemoveRecentSolutionAsync(string path, CancellationToken cancellationToken)` | Removes a solution or project from the recent list (the file is not touched). |
+| `Task RemoveRecentSolutionAsync(string path, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Removes a solution or project from the recent list (the file is not touched). |
 | `Task<bool> RunAsync(string? projectPath, CancellationToken cancellationToken)` | As `WorkspacesExtensibility.DebugAsync`, without the debugger (Ctrl+F5). |
+| `Task<ProjectSession> StartProjectSessionAsync(ProjectSessionRequest request, IProgress<ProjectSessionOutput>? output, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Starts a project of the open solution as it was built, with its launch profile, and follows it until it ends. For a `ProjectLauncher`, and for anything else that decides itself how a project is run. |
 | `Task<IDisposable> SubscribeAsync(ISolutionEventsListener listener, CancellationToken cancellationToken)` | Subscribes `listener` to solution events: a solution opened or closed, a project added to or removed from the open solution, a project's files, references or properties changed. Dispose the result to stop. Take a new snapshot to see the solution as it is. |
+| `Task<IDisposable> SubscribeAsync(IFileOperationListener listener, CancellationToken cancellationToken)` | Subscribes `listener` to the files and folders the IDE creates, copies, deletes or renames, in a project, the file browser or a refactoring (not changes other programs make on disk). Dispose the result to stop. |
 | `Task<IDisposable> TrackProjectsAsync<T>(Func<IQueryable<ProjectSnapshot>, IEnumerable<T?>> query, Func<IReadOnlyList<T?>, Task> onChanged, CancellationToken cancellationToken)` | Tracks a query's results, after VisualStudio.Extensibility's tracked queries (`TrackUpdatesAsync`): `onChanged` receives the results of `WorkspacesExtensibility.QueryProjectsAsync` now, and again each time a solution event (a solution opened or closed, a project added, removed or changed) changes them. Dispose the result to stop. |
 | `Task<bool> UnloadProjectAsync(string projectPath, CancellationToken cancellationToken)` | Unloads a project: it stays in the solution, but is neither read nor built until it is reloaded. False when it is unloaded already or has unsaved documents. |
 | `Task UpdateAsync(Action<WorkspaceUpdateBatch> buildBatch, CancellationToken cancellationToken)` | Applies the changes `buildBatch` adds, all or none: every change is checked before the first is made, and each changed project is saved once. Changes are checked against the solution as it is before the batch, so use what one change creates (a project, a solution folder, a launch profile) in a later batch. A disk error while the changes are made can still leave the first ones done. |

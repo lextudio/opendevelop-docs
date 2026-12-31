@@ -143,7 +143,7 @@ A execução e a depuração iniciam o **projeto de arranque**. Para o mudar, cl
 
 F5 (depurar) e Ctrl+F5 (executar sem o depurador) iniciam sempre o projeto de arranque, seja o que for que esteja selecionado no painel **Projetos**.
 
-Em Windows, Ctrl+F5 mantém aberta a janela de um programa de consola até premir uma tecla. Não experimentei isto.
+Em Windows, Ctrl+F5 mantém aberta a janela de um programa de consola até premir uma tecla. Não experimentei isto. No macOS e no Linux, o programa é executado no painel **Terminal**, a não ser que desative **Executar programas de consola na janela Terminal, que recebe a entrada deles** em **Ferramentas > Opções > Depuração**.
 
 F5 depura todos os projetos definidos como **Iniciar**, e não só o primeiro. **Parar** termina-os a todos, e **Reiniciar** compila-os e volta a iniciá-los a todos. Consulte [Depurar vários programas](debugging.md#debug-several-programs). Só são depuradas uma página Web e uma aplicação Android em cada execução; as outras páginas abrem-se no seu browser habitual, e outra aplicação Android é executada sem o depurador. A saída Depurar indica a página que não é depurada.
 

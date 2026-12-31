@@ -42,4 +42,18 @@ await Extensibility.Settings().WriteValueAsync(HelloSettings.Greeting, "Good mor
 Set `Description` to explain a setting, and `ParentCategory` to group settings under a heading. `EnabledWhen` and
 `VisibleWhen` make a setting depend on another one.
 
+## Reset to defaults {#reset-to-defaults}
+
+A page whose values your extension keeps itself (an `ExternalSettingsProvider`) can offer **Reset to defaults**. Assign
+`DefaultValue` to each setting that has a default:
+
+```csharp
+setting.DefaultValue = "Hello";
+```
+
+The button puts the defaults into the page, and they are stored when the user chooses **OK**. A setting without a default stays as it
+is. The value is read once, when the extension is built, so it must not depend on the computer.
+
+`DefaultValue` is part of version 1.3 of the extension API. An extension that is built with it needs OpenDevelop 6.0.1 or later.
+
 More members are in the [reference](reference/OpenDevelop.Extensibility.Settings.md).

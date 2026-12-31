@@ -190,6 +190,8 @@ Kokeilin tätä osaa version 6.0.0 testiversiolla macOS:ssä Apple-sirulla, pien
 
 **Konsoliohjelmat terminaalissa.** Konsoliohjelma, jolle teet virheenkorjausta, suoritetaan **Terminaali**-paneelissa, jossa voit kirjoittaa sen syötteen. Paneeli pysyy edessä virheenkorjauksen ajan ja ohjelman päätyttyä. Jos haluat tulosteen sen sijaan **Virheenkorjaus**-tulosteeseen, poista käytöstä **Suorita konsoliohjelmat Terminaali-ikkunassa, joka ottaa vastaan niiden syötteen** kohdassa **Työkalut > Asetukset > Virheenkorjaus**. Jos ohjelmaa ei voitu käynnistää, edessä näkyy **Virheenkorjaus**-tuloste, jossa kerrotaan syy. En kokeillut ohjelmaa, jota ei voi käynnistää.
 
+macOS- ja Linux-järjestelmissä myös ilman virheenkorjausta (Ctrl+F5) käynnistetty konsoliohjelma suoritetaan **Terminaali**-paneelissa saman asetuksen mukaan. Windowsissa sillä on edelleen oma konsoli-ikkuna. En ole kokeillut tätä.
+
 **Muuta arvoa.** Anna paikalliselle muuttujalle uusi arvo **Paikalliset muuttujat** -ikkunassa. Voit muuttaa siellä myös laajennetun arvon jäseniä ja taulukon alkioita. Niiden muuttamista **Tarkkailu**-ikkunassa, **Pikatarkkailu**-ikkunassa ja työkaluvihjeessä ei ole kokeiltu.
 
 **Etsi arvo.** Ikkunoissa **Paikalliset muuttujat**, **Automaattiset** ja **Tarkkailu** on hakupalkki, joka etsii nimeä, arvoa tai tyyppiä myös laajennettujen arvojen sisältä. Se on piilossa, kunnes tarvitset sitä: paina paneelissa Ctrl+F, tai napsauta rivien vierestä hiiren kakkospainikkeella ja valitse **Etsi**. Esc sulkee hakupalkin ja näyttää taas kaikki arvot. Arvon pikavalikon **Näytä arvot heksadesimaalina** muuttaa kaikkien lukujen esitystavan.

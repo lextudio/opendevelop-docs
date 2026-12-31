@@ -233,6 +233,8 @@ a entrada deles** em **Ferramentas > Opções > Depuração**. Se o programa
 não puder ser iniciado, a saída **Depurar** vem para a frente, com o motivo. Não testei um programa
 que não pode ser iniciado.
 
+No macOS e no Linux, um programa de console que você inicia sem o depurador (Ctrl+F5) também é executado no painel **Terminal**, conforme a mesma opção. No Windows, ele mantém a própria janela de console. Não testei isso.
+
 **Alterar um valor.** Na janela **Variáveis Locais**, dê um novo valor a uma variável local. Ali você também pode alterar os membros e os elementos de matriz
 de um valor expandido. Alterá-los em **Inspeção**, em **Inspeção Rápida** e na dica de ferramenta não foi testado.
 

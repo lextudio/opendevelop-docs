@@ -38,4 +38,16 @@ await Extensibility.Settings().WriteValueAsync(HelloSettings.Greeting, "Good mor
 
 設定 `Description` 來解釋某個設定，設定 `ParentCategory` 把設定歸到某個標題下。`EnabledWhen` 和 `VisibleWhen` 讓一個設定依賴另一個設定。
 
+## 重設為預設值 {#reset-to-defaults}
+
+如果頁面上的值由你的擴充功能自己儲存（`ExternalSettingsProvider`），頁面可以提供**重設為預設值**。給每個有預設值的設定指定 `DefaultValue`：
+
+```csharp
+setting.DefaultValue = "Hello";
+```
+
+這個按鈕把預設值填到頁面上，使用者選擇**確定**時才儲存。沒有預設值的設定保持原樣。預設值只在建置擴充功能時讀取一次，所以不能取決於特定的電腦。
+
+`DefaultValue` 屬於擴充功能 API 的 1.3 版。用它建置的擴充功能需要 OpenDevelop 6.0.1 或更新版本。
+
 更多成員請見[參考文件（英文）](../../extensibility/reference/OpenDevelop.Extensibility.Settings.md)。

@@ -190,6 +190,8 @@ Vinduet **Registre** har også vektorregistrene og kontrollregistrene for flytta
 
 **Konsollprogrammer i terminalen.** Et konsollprogram som du feilsøker, kjører i panelet **Terminal**, der du kan skrive inndata til det. Panelet blir liggende øverst mens du feilsøker og etter at programmet er avsluttet. Hvis du heller vil se det programmet skriver, i utdataene **Feilsøking**, slår du av **Kjør konsollprogrammer i Terminal-vinduet, som tar imot inndataene deres** i **Verktøy > Alternativer > Feilsøking**. Hvis programmet ikke kunne startes, vises i stedet utdataene **Feilsøking** øverst, med årsaken. Jeg prøvde ikke et program som ikke kan startes.
 
+På macOS og Linux kjører også et konsollprogram som du starter uten feilsøkeren (Ctrl+F5), i panelet **Terminal**, etter det samme alternativet. I Windows beholder det sitt eget konsollvindu. Dette har jeg ikke prøvd.
+
 **Endre en verdi.** I vinduet **Lokale variabler** kan du gi en lokal variabel en ny verdi. Der kan du også endre medlemmene og matriseelementene i en utvidet verdi. Å endre dem i **Overvåking**, **Hurtigovervåking** og verktøytipset er ikke prøvd.
 
 **Finne en verdi.** **Lokale variabler**, **Auto** og **Overvåking** har et søkefelt som leter etter et navn, en verdi eller en type, også inne i utvidede verdier. Det er skjult til du trenger det: Trykk på Ctrl+F i panelet, eller høyreklikk ved siden av radene og velg **Finn** på menyen. Escape lukker det og viser alle verdiene igjen. **Vis verdier heksadesimalt** på hurtigmenyen for en verdi endrer hvordan alle tall vises.

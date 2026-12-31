@@ -9,11 +9,13 @@
 | [`DiagnosticSeverity`](#diagnosticseverity) | How serious a `DocumentDiagnostic` is; it picks the Error List category and the squiggle. |
 | [`DiagnosticsReporter`](#diagnosticsreporter) | Shows an extension's diagnostics, as VS's `DiagnosticsReporter`. Diagnostics reported for a file are added to the ones the reporter already shows there until `DiagnosticsReporter.ClearDiagnosticsAsync` removes them; disposing the reporter removes all of them. |
 | [`DocumentDiagnostic`](#documentdiagnostic) | A problem an extension found in a file, as VS's `DocumentDiagnostic`: the IDE lists it in the Error List and underlines it in an open editor. |
+| [`ILanguageServerClient`](#ilanguageserverclient) | **Experimental (`ODEXT003`).** Answers what a language server asks its client beyond what the IDE answers itself: the registration's `LanguageServerRegistration.ClientRequests` and `LanguageServerRegistration.ClientNotifications`. Parameters and results are JSON text. |
+| [`LanguageServerCompanionFeatures`](#languageservercompanionfeatures) | **Experimental (`ODEXT003`).** What a companion language server (`LanguageServerRegistration.CompanionFeatures`) contributes. |
 | [`LanguageServerEnablementState`](#languageserverenablementstate) | Whether a `LanguageServerProvider` serves its documents, as VisualStudio.Extensibility's `LanguageServerEnablementState`. |
 | [`LanguageServerInitializationFailureInfo`](#languageserverinitializationfailureinfo) | Why a server session could not start, as VisualStudio.Extensibility's `LanguageServerInitializationFailureInfo`. |
 | [`LanguageServerProvider`](#languageserverprovider) | A language server the extension runs itself, as VisualStudio.Extensibility's `LanguageServerProvider`: mark the class with [Contribution]. When the IDE needs the server for one of its documents it asks `LanguageServerProvider.CreateServerConnectionAsync` for a connection and speaks LSP over it, through its own client (completion, hover, diagnostics, formatting, outline and navigation). The connection reaches the IDE through a local pipe, so the provider works the same in process and in the extension's add-in host process. |
 | [`LanguageServerProviderConfiguration`](#languageserverproviderconfiguration) | Describes a `LanguageServerProvider`, as VisualStudio.Extensibility's `LanguageServerProviderConfiguration`. |
-| [`LanguageServerRegistration`](#languageserverregistration) | A language server the IDE starts for files with the given extensions: it then provides their completion, hover, diagnostics, formatting, outline and navigation through the IDE's own LSP client. |
+| [`LanguageServerRegistration`](#languageserverregistration) | **Experimental (`ODEXT003`).** A language server the IDE starts for files with the given extensions: it then provides their completion, hover, diagnostics, formatting, outline and navigation through the IDE's own LSP client. |
 | [`LanguagesExtensibility`](#languagesextensibility) | Language features the extension provides to the IDE's editors. |
 | [`ServerInitializationResult`](#serverinitializationresult) | How starting a server session went, as VisualStudio.Extensibility's `ServerInitializationResult`. |
 
@@ -69,6 +71,39 @@ A problem an extension found in a file, as VS's `DocumentDiagnostic`: the IDE li
 | `string? ProviderName { get; init; }` | The tool that found it, such as `markdownlint`. |
 | `DiagnosticSeverity Severity { get; init; }` | How serious it is; `DiagnosticSeverity.Warning` unless set. |
 | `static DocumentDiagnostic Create(TextDocumentSnapshot document, TextRange range, string message)` | A diagnostic at a range of a document snapshot, as VS's `DocumentDiagnostic(TextRange, string)`. |
+
+## ILanguageServerClient
+
+```csharp
+public interface ILanguageServerClient
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+Answers what a language server asks its client beyond what the IDE answers itself: the registration's `LanguageServerRegistration.ClientRequests` and `LanguageServerRegistration.ClientNotifications`. Parameters and results are JSON text.
+
+| Member | Summary |
+|---|---|
+| `void HandleNotification(string method, string parametersJson)` | Receives a notification. |
+| `Task<string?> HandleRequestAsync(string method, string parametersJson, CancellationToken cancellationToken)` | Answers a request: the result as JSON (`null` for a JSON null), or null for no result. |
+
+## LanguageServerCompanionFeatures
+
+```csharp
+public enum LanguageServerCompanionFeatures
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+What a companion language server (`LanguageServerRegistration.CompanionFeatures`) contributes.
+
+| Member | Summary |
+|---|---|
+| `None` | It only receives the documents, for a server that acts on them itself. |
+| `Diagnostics` | Its diagnostics are shown with the main server's. |
+| `CodeActions` | Its code actions (quick fixes) are offered with the main server's. |
+| `Formatting` | It formats the documents instead of the main server. |
+| `All` | All of the above. |
 
 ## LanguageServerEnablementState
 
@@ -134,16 +169,30 @@ Describes a `LanguageServerProvider`, as VisualStudio.Extensibility's `LanguageS
 public sealed class LanguageServerRegistration
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 A language server the IDE starts for files with the given extensions: it then provides their completion, hover, diagnostics, formatting, outline and navigation through the IDE's own LSP client.
 
 | Member | Summary |
 |---|---|
 | `LanguageServerRegistration(string LanguageId, IReadOnlyList<string> Extensions, string Executable, IReadOnlyList<string> Arguments)` | A language server the IDE starts for files with the given extensions: it then provides their completion, hover, diagnostics, formatting, outline and navigation through the IDE's own LSP client. |
 | `IReadOnlyList<string> Arguments { get; init; }` | Its command-line arguments, such as `lsp`. |
+| `IReadOnlyList<string>? ClientNotifications { get; init; }` | LSP notifications from the server that the IDE also passes to the registration's `ILanguageServerClient`. |
+| `IReadOnlyList<string>? ClientRequests { get; init; }` | LSP requests the server sends its client (such as `razor/updateHtml`) that the extension answers: the IDE passes them to the `ILanguageServerClient` given with the registration. |
+| `LanguageServerCompanionFeatures? CompanionFeatures { get; init; }` | What the server does beside the main language server of its files, for a linter or formatter that runs alongside it (as Ruff does beside a Python type checker); null, the default, for the main server, which a later main registration for the same extension replaces. A companion receives every change of the files the main server receives; with `LanguageServerCompanionFeatures.Diagnostics` and `LanguageServerCompanionFeatures.CodeActions` its diagnostics and code actions are shown with the main server's, and with `LanguageServerCompanionFeatures.Formatting` it formats the files instead of the main server. A later companion registration with the same executable and arguments replaces an earlier one. Files with no main server are served by their first companion alone, with all its features. Not with `LanguageServerRegistration.XamlRuntime`. |
+| `IReadOnlyList<string>? EnvironmentVariablesToRemove { get; init; }` | Environment variables the IDE's own process has that the server must not inherit, such as `DOTNET_ROOT`. |
 | `string Executable { get; init; }` | The server program's full path; empty when the IDE connects to `LanguageServerRegistration.PipeName`. |
 | `IReadOnlyList<string> Extensions { get; init; }` | The file name extensions with their dot, such as `.blp`. |
+| `IReadOnlyList<string>? FileNamePatterns { get; init; }` | Glob patterns for files the server serves that `LanguageServerRegistration.Extensions` do not tell, such as `Dockerfile` or `Dockerfile.*`; they match as `DocumentFilter.FromGlobPattern` does. A file whose extension has a language service of its own stays with that service. |
+| `string? InitializationOptions { get; init; }` | The server's own `initializationOptions` for LSP's `initialize` request, as a JSON object such as `{"AutomaticWorkspaceInit":true}`; null to send none. |
 | `string LanguageId { get; init; }` | The LSP language id, such as `blueprint`. |
 | `string? PipeName { get; init; }` | The local pipe (a `NamedPipeServerStream`) the IDE connects to for each server session instead of starting `LanguageServerRegistration.Executable`; a `LanguageServerProvider`'s connections. |
+| `bool RestartOnSettingsChange { get; init; }` | Whether new `LanguageServerRegistration.Settings` (from `LanguagesExtensibility.SetLanguageServerSettingsAsync`) restart the running servers instead of being sent in `workspace/didChangeConfiguration`: for a server that reads its settings only when it starts, such as ty. The open documents are opened again in the new process. |
+| `string? Settings { get; init; }` | The server's settings, as a JSON object of sections such as `{"powershell":{"codeFormatting":{...}}}`; null for none. The IDE sends them in LSP's `workspace/didChangeConfiguration` right after `initialized` (again whenever the server restarts), and answers the server's `workspace/configuration` requests from them: a dotted section such as `powershell.rename` names a nested object, and a section the settings lack is null. A top-level `$folders` member, an object from a folder's full path to settings of the same shape, gives parts of the workspace settings of their own (such as each project's interpreter): each of those folders is also a workspace folder of the server, a `workspace/configuration` request whose `scopeUri` lies in one is answered from the innermost one's settings, and `$folders` itself is never sent to the server. |
+| `bool StartsInWorkspace { get; init; }` | Start the server in the folder of the solution or project of the file it serves (else the file's own folder); the IDE then runs one server per such folder. Not with `LanguageServerRegistration.WorkingDirectory`. |
+| `bool SupportsCompletionSnippets { get; init; }` | Tell the server the editor accepts snippet completions (LSP's `completionItem.snippetSupport`). |
+| `string? WorkingDirectory { get; init; }` | The folder `LanguageServerRegistration.Executable` starts in (a full path); null for the IDE's choice. |
+| `string? XamlRuntime { get; init; }` | For a XAML server: the XAML runtime it serves, such as `MicrosoftWpf`, `LibreWpf`, `MicrosoftWinUI`, `Uno` or a designer's own dialect key. Each `.xaml` file then goes to the server of its own runtime (its project's), so servers for different runtimes do not replace one another; the IDE adds `--workspace <project folder>` to the arguments. `LanguageServerRegistration.Extensions` must be just `.xaml`. |
 
 ## LanguagesExtensibility
 
@@ -155,8 +204,15 @@ Language features the extension provides to the IDE's editors.
 
 | Member | Summary |
 |---|---|
+| `Task CloseServerDocumentAsync(string filePath, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Closes a document `LanguagesExtensibility.SendDocumentRequestAsync` opened in its language server. |
 | `DiagnosticsReporter GetDiagnosticsReporter(string name)` | A reporter that shows this extension's diagnostics in the Error List and the editors, as VS's `GetDiagnosticsReporter`. `name` tells this reporter's diagnostics apart from others'. |
 | `Task RegisterLanguageServerAsync(LanguageServerRegistration registration, CancellationToken cancellationToken)` | Starts serving files with the registration's extensions from its language server, for the rest of the IDE session (typically from a `RunAtStartup` command, after finding the server program). A later registration for the same extension replaces it. Declare the extensions as a `FileType` with `UsesLanguageServer` so the editor asks the server for completion and the outline. |
+| `Task RegisterLanguageServerAsync(LanguageServerRegistration registration, ILanguageServerClient client, CancellationToken cancellationToken)` | As `LanguagesExtensibility.RegisterLanguageServerAsync`, and passes the server's `LanguageServerRegistration.ClientRequests` and `LanguageServerRegistration.ClientNotifications` to `client`. |
+| `Task<string?> SendDocumentRequestAsync(string filePath, string text, string method, string parametersJson, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Sends an LSP request (`method`, such as `textDocument/completion`, with `parametersJson`) to the language server that serves `filePath`'s extension, about that file with the content `text`: the IDE opens or updates the document in the server first. The file need not exist or be open in an editor (a generated projection, say). Returns the result as JSON (`null` for a JSON null), or null when no server serves the file or it gave no result. |
+| `Task SetLanguageServerSettingsAsync(string languageId, string settings, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Replaces the `LanguageServerRegistration.Settings` of the language servers registered for `languageId` (a JSON object of sections), and tells the running ones in LSP's `workspace/didChangeConfiguration`; servers started later get the new settings. Call it when the user changes an option the settings come from. |
+| `Task SetServerDiagnosticsAsync(string filePath, string? publishDiagnosticsJson, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Shows diagnostics in LSP's `textDocument/publishDiagnostics` form (`publishDiagnosticsJson`) for `filePath` along with those of the language server that serves it, as if that server had published them (an embedded language's, say); a later call replaces them, and null clears them. |
+| `Task ShowLanguageServiceLensesAsync(string providerId, string extension, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Shows the IDE's OpenLens indicators (references, implementations and the like, answered by the file's language service or server) above the declarations in files with `extension`, for the rest of the IDE session. `providerId` names them in the editor options, where the user can turn them off. |
+| `Task<IDisposable> SubscribeServerNotificationsAsync(string extension, Action<string, string> sink, CancellationToken cancellationToken)` | **Experimental (`ODEXT003`).** Passes `sink` (method, parameters as JSON) the notifications, such as `textDocument/publishDiagnostics`, of the language servers that serve files with `extension` and that this extension sent a `LanguagesExtensibility.SendDocumentRequestAsync`. Diagnostics for an older version of a document than the one last sent are left out. Dispose the result to stop. |
 
 ## ServerInitializationResult
 

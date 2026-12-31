@@ -6,9 +6,26 @@
 
 | Type | Summary |
 |---|---|
-| [`ProjectLanguage`](#projectlanguage) | A programming language's projects ([Contribution] on a static property): the project file type the IDE opens and creates, the class that loads it, and how the IDE presents it. The binding class implements the IDE's `ICSharpCode.SharpDevelop.Project.IProjectBinding`, so only an extension with `ExtensionConfiguration.RequiresInProcessHosting` may contribute one. Its source files' highlighting, filter and completion are a `FileType`. |
-| [`ProjectOptionsTab`](#projectoptionstab) | A tab of Project Options: a class deriving from the IDE's `ICSharpCode.SharpDevelop.Gui.OptionPanels.ProjectOptionPanel`. |
-| [`TemplateSubcategory`](#templatesubcategory) | A subcategory of a language's templates and where it is listed. |
+| [`FolderProjectFile`](#folderprojectfile) | **Experimental (`ODEXT003`).** A project file for a folder: when a folder workspace has one of `FolderProjectFile.Markers` at its top level, and neither a solution nor a project file of the language, the Projects pad's Switch Views offers to create `<folder name><extension>` holding only `<Project Sdk="" />`, and opens it. The marker (pyproject.toml, package.json) stays what the language's own tools read; the project file adds what a solution needs, and its SDK's defaults take the folder's files. |
+| [`ProjectLanguage`](#projectlanguage) | **Experimental (`ODEXT003`).** A programming language's projects ([Contribution] on a static property): the project file type the IDE opens and creates, the class that loads it, and how the IDE presents it. A binding class implements the IDE's `ICSharpCode.SharpDevelop.Project.IProjectBinding`, so only an extension with `ExtensionConfiguration.RequiresInProcessHosting` may contribute one (or `ProjectLanguage.OptionsTabs`). Without one, as in Visual Studio's Common Project System, the IDE loads the projects as plain MSBuild projects whose behaviour comes from their MSBuild SDK (an add-in may ship one, see `Sdks/<Name>/Sdk`), their capabilities and a `ProjectLauncher`; any extension may contribute such a language. Its source files' highlighting, filter and completion are a `FileType`. |
+| [`ProjectOptionsTab`](#projectoptionstab) | **Experimental (`ODEXT003`).** A tab of Project Options: a class deriving from the IDE's `ICSharpCode.SharpDevelop.Gui.OptionPanels.ProjectOptionPanel`. |
+| [`TemplateSubcategory`](#templatesubcategory) | **Experimental (`ODEXT003`).** A subcategory of a language's templates and where it is listed. |
+
+## FolderProjectFile
+
+```csharp
+public sealed class FolderProjectFile
+```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A project file for a folder: when a folder workspace has one of `FolderProjectFile.Markers` at its top level, and neither a solution nor a project file of the language, the Projects pad's Switch Views offers to create `<folder name><extension>` holding only `<Project Sdk="" />`, and opens it. The marker (pyproject.toml, package.json) stays what the language's own tools read; the project file adds what a solution needs, and its SDK's defaults take the folder's files.
+
+| Member | Summary |
+|---|---|
+| `FolderProjectFile(string sdk, params string[] markers)` |  |
+| `IReadOnlyList<string> Markers { get; }` | The file names that make a folder one to offer the project file. |
+| `string Sdk { get; }` | The MSBuild SDK the project file names. |
 
 ## ProjectLanguage
 
@@ -16,14 +33,19 @@
 public sealed class ProjectLanguage
 ```
 
-A programming language's projects ([Contribution] on a static property): the project file type the IDE opens and creates, the class that loads it, and how the IDE presents it. The binding class implements the IDE's `ICSharpCode.SharpDevelop.Project.IProjectBinding`, so only an extension with `ExtensionConfiguration.RequiresInProcessHosting` may contribute one. Its source files' highlighting, filter and completion are a `FileType`.
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
+A programming language's projects ([Contribution] on a static property): the project file type the IDE opens and creates, the class that loads it, and how the IDE presents it. A binding class implements the IDE's `ICSharpCode.SharpDevelop.Project.IProjectBinding`, so only an extension with `ExtensionConfiguration.RequiresInProcessHosting` may contribute one (or `ProjectLanguage.OptionsTabs`). Without one, as in Visual Studio's Common Project System, the IDE loads the projects as plain MSBuild projects whose behaviour comes from their MSBuild SDK (an add-in may ship one, see `Sdks/<Name>/Sdk`), their capabilities and a `ProjectLauncher`; any extension may contribute such a language. Its source files' highlighting, filter and completion are a `FileType`.
 
 | Member | Summary |
 |---|---|
 | `ProjectLanguage(string id, string displayName, Guid projectTypeGuid, string projectFileExtension, Type binding, params string[] sourceExtensions)` |  |
-| `Type Binding { get; }` |  |
+| `ProjectLanguage(string id, string displayName, Guid projectTypeGuid, string projectFileExtension, params string[] sourceExtensions)` | A language whose projects the IDE loads as plain MSBuild projects, with no binding class of the extension's own: open to out-of-process extensions. |
+| `Type? Binding { get; }` | The extension's `IProjectBinding` class; null when the IDE loads the projects as plain MSBuild projects. |
 | `IReadOnlyList<string> CompileTaskNames { get; init; }` | The names of the MSBuild tasks that compile the language (such as `csc`): while one runs, the IDE reports "Compiling ProjectName...". |
 | `string DisplayName { get; }` |  |
+| `IReadOnlyList<string> FolderMarkers { get; init; }` | File names, such as `pyproject.toml`, that make a folder holding one at its root open as a folder workspace (File > Open > Folder) for the language's files, without a project file. |
+| `FolderProjectFile? FolderProjectFile { get; init; }` | How a folder opened as a workspace gets a project file of the language, so that it also opens as a project; null: it does not. |
 | `string Id { get; }` |  |
 | `IReadOnlyList<ProjectOptionsTab> OptionsTabs { get; init; }` | The tabs of Project Options for the language's projects, in order, before the tabs every managed project has. |
 | `string ProjectFileExtension { get; }` |  |
@@ -39,6 +61,8 @@ A programming language's projects ([Contribution] on a static property): the pro
 public sealed class ProjectOptionsTab
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 A tab of Project Options: a class deriving from the IDE's `ICSharpCode.SharpDevelop.Gui.OptionPanels.ProjectOptionPanel`.
 
 | Member | Summary |
@@ -52,6 +76,8 @@ A tab of Project Options: a class deriving from the IDE's `ICSharpCode.SharpDeve
 ```csharp
 public sealed class TemplateSubcategory
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 A subcategory of a language's templates and where it is listed.
 

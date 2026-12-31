@@ -110,13 +110,14 @@ This promise does not cover:
 
 ### Experimental API {#experimental-api}
 
-Some types are public only because the IDE consists of several assemblies. The compiler reports an error when you use them,
-and the [API reference](reference/README.md) leaves them out:
+Some types and members carry no compatibility promise. The compiler reports an error when you use them,
+and the [API reference](reference/README.md) lists them with the mark **Experimental**:
 
 | Error | What it marks |
 |---|---|
 | `ODEXT001` | `OpenDevelop.Extensibility.Designers`, which adds visual designers. Only OpenDevelop's own designers use it, because its shape still changes. |
 | `ODEXT002` | `OpenDevelop.Extensibility.Hosting` and a few other members, which the IDE itself implements and calls. Extensions do not need them. |
+| `ODEXT003` | API of OpenDevelop's own, for which VisualStudio.Extensibility has nothing like it. Its shape is not settled yet. |
 
 They may change or disappear in every version, including minor ones. If you want to ship a designer, please
 [open an issue](https://github.com/lextudio/OpenDevelop/issues) and tell us what you need.

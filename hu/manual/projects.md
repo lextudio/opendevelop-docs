@@ -143,7 +143,7 @@ A futtatás és a hibakeresés az **indítási projektet** indítja el. Ha módo
 
 Az F5 (hibakeresés) és a Ctrl+F5 (futtatás a hibakereső nélkül) mindig az indítási projektet indítja el, függetlenül attól, mi van kijelölve a **Projektek** panelen.
 
-Windowson a Ctrl+F5 nyitva tartja a konzolos program ablakát, amíg le nem nyom egy billentyűt. Ezt nem próbáltam ki.
+Windowson a Ctrl+F5 nyitva tartja a konzolos program ablakát, amíg le nem nyom egy billentyűt. Ezt nem próbáltam ki. macOS és Linux rendszeren a program a **Terminál** panelen fut, hacsak ki nem kapcsolja a **Konzolos programok futtatása a Terminál ablakban, amely fogadja a bemenetüket** beállítást az **Eszközök > Beállítások > Hibakeresés** lapon.
 
 Az F5 minden olyan projektben hibakeresést végez, amelynek a művelete **Indítás**, nem csak az elsőben. A **Leállítás** parancs mindegyiket befejezi, az **Újraindítás** parancs pedig összeállítja és újra elindítja mindet. Lásd: [Hibakeresés több programban](debugging.md#debug-several-programs). Egy futtatáskor csak egy weblapon és egy Android-alkalmazásban végezhető hibakeresés; a többi lap a szokásos böngészőjében nyílik meg, a további Android-alkalmazás pedig a hibakereső nélkül fut. A Hibakeresés kimenet megnevezi azt a lapot, amelyen nincs hibakeresés.
 

@@ -143,7 +143,7 @@ Suoritus ja virheenkorjaus käynnistävät **käynnistysprojektin**. Vaihda se n
 
 F5 (virheenkorjaus) ja Ctrl+F5 (suoritus ilman virheenkorjainta) käynnistävät aina käynnistysprojektin riippumatta siitä, mikä **Projektit**-paneelissa on valittuna.
 
-Windowsissa Ctrl+F5 pitää konsoliohjelman ikkunan avoinna, kunnes painat jotakin näppäintä. En ole kokeillut tätä.
+Windowsissa Ctrl+F5 pitää konsoliohjelman ikkunan avoinna, kunnes painat jotakin näppäintä. En ole kokeillut tätä. macOS- ja Linux-järjestelmissä ohjelma suoritetaan **Terminaali**-paneelissa, ellet poista käytöstä asetusta **Suorita konsoliohjelmat Terminaali-ikkunassa, joka ottaa vastaan niiden syötteen** kohdassa **Työkalut > Asetukset > Virheenkorjaus**.
 
 F5 aloittaa virheenkorjauksen jokaiselle projektille, jonka asetuksena on **Käynnistä**, ei vain ensimmäiselle. **Pysäytä** lopettaa ne kaikki, ja **Käynnistä uudelleen** koostaa ja käynnistää ne kaikki uudelleen. Katso [Tee virheenkorjaus usealle ohjelmalle](debugging.md#debug-several-programs). Yhdellä suorituskerralla virheenkorjaus koskee vain yhtä verkkosivua ja yhtä Android-sovellusta; muut sivut avautuvat tavalliseen selaimeesi, ja toinen Android-sovellus suoritetaan ilman virheenkorjainta. Virheenkorjaus-tuloste nimeää sivun, jolle virheenkorjausta ei tehdä.
 

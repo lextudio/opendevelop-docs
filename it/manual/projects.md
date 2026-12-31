@@ -143,7 +143,7 @@ L'esecuzione e il debug avviano il **progetto di avvio**. Per cambiarlo, fai cli
 
 F5 (debug) e Ctrl+F5 (esecuzione senza il debugger) avviano sempre il progetto di avvio, indipendentemente da ciò che è selezionato nel riquadro **Progetti**.
 
-Su Windows, Ctrl+F5 tiene aperta la finestra di un programma console finché non premi un tasto. Non l'ho provato.
+Su Windows, Ctrl+F5 tiene aperta la finestra di un programma console finché non premi un tasto. Non l'ho provato. In macOS e Linux il programma viene eseguito nel riquadro **Terminale**, a meno che non disattivi **Esegui i programmi console nella finestra Terminale, che ne riceve l'input** in **Strumenti > Opzioni > Debug**.
 
 F5 esegue il debug di ogni progetto impostato su **Avvia**, non solo del primo. **Arresta** li termina tutti e **Riavvia** li compila e li avvia tutti di nuovo. Vedi [Eseguire il debug di più programmi](debugging.md#debug-several-programs). In un'esecuzione il debug riguarda una sola pagina web e una sola app Android; le altre pagine si aprono nel tuo browser abituale e un'altra app Android viene eseguita senza il debugger. L'output Debug indica la pagina di cui non viene eseguito il debug.
 

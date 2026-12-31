@@ -168,7 +168,7 @@ eine Projektmappe mehr als ein Programm, klicken Sie mit der rechten Maustaste a
 
 F5 (debuggen) und Strg+F5 (ohne Debugger ausführen) starten immer das Startprojekt, unabhängig davon, was im Bereich **Projekte** ausgewählt ist.
 
-Unter Windows hält Strg+F5 das Fenster eines Konsolenprogramms offen, bis Sie eine Taste drücken. Ich habe das nicht ausprobiert.
+Unter Windows hält Strg+F5 das Fenster eines Konsolenprogramms offen, bis Sie eine Taste drücken. Ich habe das nicht ausprobiert. Unter macOS und Linux läuft das Programm im Bereich **Terminal**, außer Sie schalten **Konsolenprogramme im Terminalfenster ausführen, das ihre Eingabe entgegennimmt** unter **Extras > Optionen > Debugger** aus.
 
 F5 debuggt jedes Projekt, das auf **Starten** eingestellt ist, nicht nur das erste. **Beenden** beendet alle, und
 **Neu starten** erstellt und startet sie alle erneut. Siehe [Mehrere Programme debuggen](debugging.md#debug-several-programs). Je Lauf werden nur eine Webseite

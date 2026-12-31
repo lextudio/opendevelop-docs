@@ -143,7 +143,7 @@ Rularea și depanarea pornesc **proiectul de pornire**. Pentru a-l schimba, face
 
 F5 (depanare) și Ctrl+F5 (rulare fără depanator) pornesc întotdeauna proiectul de pornire, orice ar fi selectat în panoul **Proiecte**.
 
-Pe Windows, Ctrl+F5 ține deschisă fereastra unui program de consolă până când apăsați o tastă. Nu am încercat acest lucru.
+Pe Windows, Ctrl+F5 ține deschisă fereastra unui program de consolă până când apăsați o tastă. Nu am încercat acest lucru. Pe macOS și Linux, programul rulează în panoul **Terminal**, dacă nu dezactivați **Rulează programele de consolă în fereastra Terminal, care le preia intrarea** în **Instrumente > Opțiuni > Depanare**.
 
 F5 depanează fiecare proiect setat la **Pornește**, nu numai pe primul. **Oprește** le încheie pe toate, iar **Repornește** le compilează și le pornește din nou pe toate. Consultați [Depanați mai multe programe](debugging.md#debug-several-programs). La o rulare se depanează o singură pagină web și o singură aplicație Android; celelalte pagini se deschid în browserul dumneavoastră obișnuit, iar altă aplicație Android rulează fără depanator. Ieșirea Depanare numește pagina care nu este depanată.
 

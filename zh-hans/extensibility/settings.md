@@ -38,4 +38,16 @@ await Extensibility.Settings().WriteValueAsync(HelloSettings.Greeting, "Good mor
 
 设置 `Description` 来解释某个设置，设置 `ParentCategory` 把设置归到某个标题下。`EnabledWhen` 和 `VisibleWhen` 让一个设置依赖另一个设置。
 
+## 重置为默认值 {#reset-to-defaults}
+
+如果页面上的值由你的扩展自己保存（`ExternalSettingsProvider`），页面可以提供**重置为默认值**。给每个有默认值的设置指定 `DefaultValue`：
+
+```csharp
+setting.DefaultValue = "Hello";
+```
+
+这个按钮把默认值填到页面上，用户选择**确定**时才保存。没有默认值的设置保持原样。默认值只在生成扩展时读取一次，所以不能依赖于具体的计算机。
+
+`DefaultValue` 属于扩展 API 的 1.3 版。用它生成的扩展需要 OpenDevelop 6.0.1 或更高版本。
+
 更多成员见[参考（英文）](../../extensibility/reference/OpenDevelop.Extensibility.Settings.md)。

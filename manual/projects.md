@@ -170,7 +170,9 @@ a solution has more than one program, right-click the solution and choose **Conf
 
 F5 (debug) and Ctrl+F5 (run without the debugger) always start the startup project, whatever is selected in the **Projects** pad.
 
-On Windows, Ctrl+F5 keeps the window of a console program open until you press a key. I have not tried this.
+On Windows, Ctrl+F5 keeps the window of a console program open until you press a key. I have not tried this. On macOS and Linux, the
+program runs in the **Terminal** pad, unless you turn off **Run console programs in the Terminal window, which takes their input** in
+**Tools > Options > Debugging**.
 
 F5 debugs every project that is set to **Start**, not only the first one. **Stop** ends all of them, and
 **Restart** builds and starts them all again. See [Debug several programs](debugging.md#debug-several-programs). Only one web

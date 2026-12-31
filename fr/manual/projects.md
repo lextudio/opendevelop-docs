@@ -168,7 +168,7 @@ une solution contient plus d'un programme, cliquez avec le bouton droit sur la s
 
 F5 (déboguer) et Ctrl+F5 (exécuter sans le débogueur) démarrent toujours le projet de démarrage, quoi que vous ayez sélectionné dans le volet **Projets**.
 
-Sous Windows, Ctrl+F5 garde la fenêtre d'un programme console ouverte jusqu'à ce que vous appuyiez sur une touche. Je ne l'ai pas essayé.
+Sous Windows, Ctrl+F5 garde la fenêtre d'un programme console ouverte jusqu'à ce que vous appuyiez sur une touche. Je ne l'ai pas essayé. Sur macOS et Linux, le programme s'exécute dans le volet **Terminal**, sauf si vous désactivez **Exécuter les programmes console dans la fenêtre Terminal, qui reçoit leurs entrées** dans **Outils > Options > Débogage**.
 
 F5 débogue chaque projet défini sur **Démarrer**, et pas seulement le premier. **Arrêter** les termine tous, et
 **Redémarrer** les génère et les démarre tous de nouveau. Consultez [Déboguer plusieurs programmes](debugging.md#debug-several-programs). Une seule page

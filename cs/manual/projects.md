@@ -143,7 +143,7 @@ Příkazy pro spuštění a ladění spouštějí **spouštěný projekt**. Chce
 
 F5 (ladění) a Ctrl+F5 (spuštění bez ladicího programu) vždy spustí spouštěný projekt bez ohledu na to, co je vybráno v panelu **Projekty**.
 
-Ve Windows ponechá Ctrl+F5 okno konzolového programu otevřené, dokud nestisknete klávesu. Vyzkoušeno to nebylo.
+Ve Windows ponechá Ctrl+F5 okno konzolového programu otevřené, dokud nestisknete klávesu. Vyzkoušeno to nebylo. V systémech macOS a Linux běží program v panelu **Terminál**, pokud nevypnete možnost **Spouštět konzolové programy v okně Terminál, které přijímá jejich vstup** v části **Nástroje > Možnosti > Ladění**.
 
 F5 ladí každý projekt nastavený na **Spustit**, nejen první. Příkaz **Zastavit** je všechny ukončí a příkaz **Restartovat** je všechny znovu sestaví a spustí. Viz [Ladění několika programů](debugging.md#debug-several-programs). Při jednom spuštění se ladí jen jedna webová stránka a jedna aplikace pro Android; ostatní stránky se otevřou ve vašem běžném prohlížeči a další aplikace pro Android běží bez ladicího programu. Stránku, která se neladí, uvádí výstup Ladění.
 

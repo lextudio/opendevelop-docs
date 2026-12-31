@@ -190,6 +190,8 @@ A janela **Registos** também tem os registos vetoriais e os registos de control
 
 **Programas de consola no Terminal.** Um programa de consola que está a depurar é executado no painel **Terminal**, onde pode escrever a respetiva entrada. O painel fica à frente durante a depuração e depois de o programa terminar. Para ter a saída do programa na saída **Depurar**, desative **Executar programas de consola na janela Terminal, que recebe a entrada deles** em **Ferramentas > Opções > Depuração**. Se não tiver sido possível iniciar o programa, é a saída **Depurar** que passa para a frente, com o motivo. Não experimentei um programa que não pode ser iniciado.
 
+No macOS e no Linux, um programa de consola que inicia sem o depurador (Ctrl+F5) também é executado no painel **Terminal**, segundo a mesma opção. No Windows, mantém a sua própria janela de consola. Não experimentei isto.
+
 **Alterar um valor.** Na janela **Variáveis locais**, dê um novo valor a uma variável local. Aí também pode alterar os membros e os elementos de matriz de um valor expandido. Não foi experimentado alterá-los em **Inspeção**, em **Inspeção rápida** e na descrição.
 
 **Procurar um valor.** **Variáveis locais**, **Automáticas** e **Inspeção** têm uma barra de pesquisa que procura um nome, um valor ou um tipo, também dentro de valores expandidos. Está oculta até a querer: prima Ctrl+F no painel, ou clique com o botão direito ao lado das linhas e escolha **Localizar** no menu. Escape fecha-a e volta a mostrar todos os valores. **Mostrar valores em hexadecimal**, no menu de contexto de um valor, altera a forma como todos os números são mostrados.

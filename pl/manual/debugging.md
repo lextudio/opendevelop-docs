@@ -190,6 +190,8 @@ Okno **Rejestry** zawiera także rejestry wektorowe i rejestry sterujące operac
 
 **Programy konsolowe w terminalu.** Debugowany program konsolowy działa w panelu **Terminal**, gdzie możesz wpisywać jego dane wejściowe. Panel pozostaje na wierzchu podczas debugowania i po zakończeniu programu. Aby dane wyjściowe trafiały zamiast tego do danych wyjściowych **Debugowanie**, wyłącz opcję **Uruchamiaj programy konsolowe w oknie Terminal, które przyjmuje ich dane** na stronie **Narzędzia > Opcje > Debugowanie**. Jeśli programu nie udało się uruchomić, na wierzchu pojawiają się dane wyjściowe **Debugowanie** z podaną przyczyną. Programu, którego nie można uruchomić, nie wypróbowano.
 
+W systemach macOS i Linux program konsolowy uruchomiony bez debugera (Ctrl+F5) również działa w panelu **Terminal**, zgodnie z tą samą opcją. W systemie Windows zachowuje własne okno konsoli. Nie zostało to przeze mnie sprawdzone.
+
 **Zmiana wartości.** W oknie **Zmienne lokalne** nadaj zmiennej lokalnej nową wartość. Możesz tam także zmieniać składowe i elementy tablicy w rozwiniętej wartości. Zmieniania ich w oknach **Śledzenie** i **Szybki podgląd** oraz w etykietce narzędzia nie wypróbowano.
 
 **Wyszukiwanie wartości.** Okna **Zmienne lokalne**, **Automatyczne** i **Śledzenie** mają pasek wyszukiwania, który szuka nazwy, wartości lub typu, także wewnątrz rozwiniętych wartości. Jest ukryty, dopóki go nie potrzebujesz: naciśnij Ctrl+F w panelu albo kliknij prawym przyciskiem myszy obok wierszy i wybierz polecenie **Znajdź**. Klawisz Escape zamyka pasek i znów pokazuje wszystkie wartości. Polecenie **Pokaż wartości szesnastkowo** w menu kontekstowym wartości zmienia sposób wyświetlania wszystkich liczb.

@@ -143,7 +143,7 @@ Bir proje, artık diskte olmayan bir dosyanın adını içerebilir. Bu dosyayı 
 
 **Projeler** panelinde ne seçili olursa olsun F5 (hata ayıklama) ve Ctrl+F5 (hata ayıklayıcı olmadan çalıştırma) her zaman başlangıç projesini başlatır.
 
-Windows'ta Ctrl+F5, siz bir tuşa basana kadar konsol programının penceresini açık tutar. Bunu denemedim.
+Windows'ta Ctrl+F5, siz bir tuşa basana kadar konsol programının penceresini açık tutar. Bunu denemedim. macOS ve Linux'ta, **Araçlar > Seçenekler > Hata Ayıklama** sayfasında **Konsol programlarını girdilerini alan Terminal penceresinde çalıştır** seçeneğini kapatmadığınız sürece program **Terminal** panelinde çalışır.
 
 F5 yalnızca ilk projede değil, **Başlat** olarak ayarlanmış her projede hata ayıklar. **Durdur** hepsini sonlandırır, **Yeniden Başlat** ise hepsini yeniden derleyip başlatır. [Birkaç programda hata ayıklama](debugging.md#debug-several-programs) bölümüne bakın. Bir çalıştırmada yalnızca bir web sayfasında ve bir Android uygulamasında hata ayıklanır; diğer sayfalar normal tarayıcınızda açılır, başka bir Android uygulaması da hata ayıklayıcı olmadan çalışır. Hata Ayıkla çıktısı, hata ayıklanmayan sayfayı belirtir.
 

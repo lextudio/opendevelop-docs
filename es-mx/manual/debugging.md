@@ -190,6 +190,8 @@ La ventana **Registros** tiene también los registros vectoriales y los de contr
 
 **Programas de consola en el terminal.** Un programa de consola que depura se ejecuta en el panel **Terminal**, donde puede escribir su entrada. El panel permanece al frente mientras depura y después de que termina el programa. Para tener la salida en la salida **Depurar**, desactive **Ejecutar los programas de consola en la ventana Terminal, que recibe su entrada** en **Herramientas > Opciones > Depuración**. Si el programa no se pudo iniciar, pasa al frente la salida **Depurar**, con el motivo. No probé un programa que no se pueda iniciar.
 
+En macOS y Linux, un programa de consola que inicia sin el depurador (Ctrl+F5) también se ejecuta en el panel **Terminal**, según la misma opción. En Windows conserva su propia ventana de consola. No lo he probado.
+
 **Cambiar un valor.** En la ventana **Variables locales**, dé un nuevo valor a una variable local. Ahí también puede cambiar los miembros y los elementos de matriz de un valor expandido. No se probó cambiarlos en **Inspección**, en **Inspección rápida** ni en la información sobre herramientas.
 
 **Buscar un valor.** **Variables locales**, **Automático** e **Inspección** tienen una barra de búsqueda que busca un nombre, un valor o un tipo, también dentro de los valores expandidos. Está oculta hasta que la necesite: presione Ctrl+F en el panel, o haga clic derecho junto a las filas y elija **Buscar** en el menú. Esc la cierra y vuelve a mostrar todos los valores. **Mostrar valores en hexadecimal**, en el menú contextual de un valor, cambia cómo se muestran todos los números.

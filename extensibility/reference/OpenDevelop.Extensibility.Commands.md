@@ -18,12 +18,12 @@
 | [`DynamicCommand`](#dynamiccommand) | A command added at run time to a `DynamicCommandAnchor`, as VS's DynamicCommand: its callback runs it, and its state (`Command.SetEnabledState`, `Command.SetVisibilityState`, `DynamicCommand.IsChecked`) works as a declared command's. |
 | [`DynamicCommandAnchor`](#dynamiccommandanchor) | A place in menus that the extension fills with commands at run time (a recent-items list, say), as VS's DynamicCommandAnchor. Mark the class with `ContributionAttribute`; the host creates one instance per extension, which commands and other parts receive by constructor injection. |
 | [`DynamicCommandAnchorConfiguration`](#dynamiccommandanchorconfiguration) | How a `DynamicCommandAnchor` is placed. |
-| [`DynamicCommandMetadata`](#dynamiccommandmetadata) | What a `DynamicCommand` shows, as VS's command metadata. |
-| [`DynamicMenuCommand`](#dynamicmenucommand) | An item that runs a callback. |
-| [`DynamicMenuCommandsAt`](#dynamicmenucommandsat) | See `DynamicMenuItem.CommandsAt`. |
-| [`DynamicMenuItem`](#dynamicmenuitem) | An item a `DynamicCommandAnchor` shows for one opening of its menu (`DynamicCommandAnchor.CreateMenuItems`): a `DynamicMenuCommand`, a `DynamicSubmenu`, `DynamicMenuItem.Separator` or `DynamicMenuItem.CommandsAt`. |
-| [`DynamicMenuSeparator`](#dynamicmenuseparator) | See `DynamicMenuItem.Separator`. |
-| [`DynamicSubmenu`](#dynamicsubmenu) | An item that opens a submenu. |
+| [`DynamicCommandMetadata`](#dynamiccommandmetadata) | **Experimental (`ODEXT003`).** What a `DynamicCommand` shows, as VS's command metadata. |
+| [`DynamicMenuCommand`](#dynamicmenucommand) | **Experimental (`ODEXT003`).** An item that runs a callback. |
+| [`DynamicMenuCommandsAt`](#dynamicmenucommandsat) | **Experimental (`ODEXT003`).** See `DynamicMenuItem.CommandsAt`. |
+| [`DynamicMenuItem`](#dynamicmenuitem) | **Experimental (`ODEXT003`).** An item a `DynamicCommandAnchor` shows for one opening of its menu (`DynamicCommandAnchor.CreateMenuItems`): a `DynamicMenuCommand`, a `DynamicSubmenu`, `DynamicMenuItem.Separator` or `DynamicMenuItem.CommandsAt`. |
+| [`DynamicMenuSeparator`](#dynamicmenuseparator) | **Experimental (`ODEXT003`).** See `DynamicMenuItem.Separator`. |
+| [`DynamicSubmenu`](#dynamicsubmenu) | **Experimental (`ODEXT003`).** An item that opens a submenu. |
 | [`IClientContext`](#iclientcontext) | The context a command was invoked in. |
 | [`ICommand`](#icommand) | A command's state, as VisualStudio.Extensibility's `ICommand`; implemented by `Command`. |
 | [`IExecutableCommand`](#iexecutablecommand) | A command that runs, as VisualStudio.Extensibility's `IExecutableCommand`; implemented by `Command`. |
@@ -144,6 +144,7 @@ A place in the IDE's menus or toolbars where a command appears.
 
 | Member | Summary |
 |---|---|
+| `const string OwnedContextMenusPath` | **Experimental (`ODEXT002`).** Where the IDE keeps the menus of `CommandPlacement.ContextMenu`. |
 | `string AddInTreePath { get; }` | The AddInTree path this placement stands for. |
 | `ImageMoniker? DropDownIcon { get; }` | For a `CommandPlacement.ToolBarDropDown`: the button's icon; null for a `CommandPlacement.Submenu`. |
 | `bool HasInsertPosition { get; }` | Whether `CommandPlacement.WithInsertPosition` gave this placement its own insert position. |
@@ -245,6 +246,7 @@ A command added at run time to a `DynamicCommandAnchor`, as VS's DynamicCommand:
 | `bool IsChecked { get; set; }` | Whether the command is checked; shown when its `DynamicCommand.Flags` include `CommandFlags.CanToggle`. |
 | `UInt32 RelativeDisplayOrder { get; }` |  |
 | `string? TooltipText { get; }` |  |
+| `static string DynamicStateKey(string anchorType, string id)` | **Experimental (`ODEXT002`).** The key a dynamic command's states are kept under in the IDE: the anchor's type full name, '/', the id. |
 | `override Task ExecuteCommandAsync(IClientContext context, CancellationToken cancellationToken)` |  |
 
 ## DynamicCommandAnchor
@@ -285,6 +287,8 @@ How a `DynamicCommandAnchor` is placed.
 public sealed class DynamicCommandMetadata
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 What a `DynamicCommand` shows, as VS's command metadata.
 
 | Member | Summary |
@@ -303,12 +307,16 @@ What a `DynamicCommand` shows, as VS's command metadata.
 public sealed class DynamicMenuCommand : DynamicMenuItem
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 An item that runs a callback.
 
 | Member | Summary |
 |---|---|
 | `DynamicMenuCommand(string displayName, Func<IClientContext, CancellationToken, Task> callback)` |  |
+| `DynamicMenuCommand? Alternate { get; init; }` | A second action of the same item, drawn as a small button with its icon at the end of the row, such as debugging one test case where the item itself runs it. Shown by a `MenuCodeLens`'s menu; its own `DynamicMenuCommand.Alternate` is ignored. |
 | `Func<IClientContext, CancellationToken, Task> Callback { get; }` |  |
+| `string? DetailText { get; init; }` | Secondary text drawn dimmed after the item's text, such as a test's duration. Shown by a `MenuCodeLens`'s menu. |
 | `string DisplayName { get; }` |  |
 | `ImageMoniker? Icon { get; init; }` | The image: one of `KnownValues`, or an IDE image resource by name, for example `Icons.16x16.Find`. |
 | `bool IsChecked { get; init; }` |  |
@@ -321,6 +329,8 @@ An item that runs a callback.
 ```csharp
 public sealed class DynamicMenuCommandsAt : DynamicMenuItem
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 See `DynamicMenuItem.CommandsAt`.
 
@@ -335,6 +345,8 @@ See `DynamicMenuItem.CommandsAt`.
 public abstract class DynamicMenuItem
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 An item a `DynamicCommandAnchor` shows for one opening of its menu (`DynamicCommandAnchor.CreateMenuItems`): a `DynamicMenuCommand`, a `DynamicSubmenu`, `DynamicMenuItem.Separator` or `DynamicMenuItem.CommandsAt`.
 
 | Member | Summary |
@@ -348,6 +360,8 @@ An item a `DynamicCommandAnchor` shows for one opening of its menu (`DynamicComm
 public sealed class DynamicMenuSeparator : DynamicMenuItem
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 See `DynamicMenuItem.Separator`.
 
 ## DynamicSubmenu
@@ -355,6 +369,8 @@ See `DynamicMenuItem.Separator`.
 ```csharp
 public sealed class DynamicSubmenu : DynamicMenuItem
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 An item that opens a submenu.
 

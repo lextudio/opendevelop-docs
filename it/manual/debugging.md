@@ -190,6 +190,8 @@ La finestra **Registri** contiene anche i registri vettoriali e i registri di co
 
 **Programmi console nel terminale.** Un programma console di cui esegui il debug viene eseguito nel riquadro **Terminale**, dove puoi digitarne l'input. Il riquadro resta in primo piano durante il debug e dopo la fine del programma. Per avere invece l'output del programma nell'output **Debug**, disattiva **Esegui i programmi console nella finestra Terminale, che ne riceve l'input** in **Strumenti > Opzioni > Debug**. Se non è stato possibile avviare il programma, passa in primo piano l'output **Debug**, con il motivo. Non ho provato un programma che non può essere avviato.
 
+In macOS e Linux anche un programma console avviato senza il debugger (Ctrl+F5) viene eseguito nel riquadro **Terminale**, in base alla stessa opzione. In Windows mantiene una propria finestra della console. Non l'ho provato.
+
 **Modificare un valore.** Nella finestra **Variabili locali**, assegna un nuovo valore a una variabile locale. Lì puoi anche modificare i membri e gli elementi di matrice di un valore espanso. La modifica in **Espressioni di controllo**, in **Controllo immediato** e nella descrizione comando non è stata provata.
 
 **Trovare un valore.** **Variabili locali**, **Auto** e **Espressioni di controllo** hanno una barra di ricerca che cerca un nome, un valore o un tipo, anche all'interno dei valori espansi. Resta nascosta finché non ti serve: premi Ctrl+F nel riquadro, oppure fai clic con il pulsante destro accanto alle righe e scegli **Trova** nel menu. Esc la chiude e mostra di nuovo tutti i valori. **Mostra valori in esadecimale**, nel menu di scelta rapida di un valore, cambia la visualizzazione di tutti i numeri.

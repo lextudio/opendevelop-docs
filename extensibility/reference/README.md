@@ -2,19 +2,24 @@
 
 # API reference
 
-Contract version 1.0. This reference is generated from the comments in the OpenDevelop source code.
+Contract version 1.3. This reference is generated from the comments in the OpenDevelop source code.
+
+Types and members marked **Experimental** carry no compatibility promise. See [Experimental API](../concepts.md#experimental-api).
 
 | Namespace | Types |
 |---|---|
-| [OpenDevelop.Extensibility](OpenDevelop.Extensibility.md) | 38 |
+| [OpenDevelop.Extensibility](OpenDevelop.Extensibility.md) | 40 |
 | [OpenDevelop.Extensibility.Commands](OpenDevelop.Extensibility.Commands.md) | 28 |
 | [OpenDevelop.Extensibility.DebuggerVisualizers](OpenDevelop.Extensibility.DebuggerVisualizers.md) | 8 |
+| [OpenDevelop.Extensibility.Designers](OpenDevelop.Extensibility.Designers.md) | 6 |
 | [OpenDevelop.Extensibility.Documents](OpenDevelop.Extensibility.Documents.md) | 13 |
-| [OpenDevelop.Extensibility.Editor](OpenDevelop.Extensibility.Editor.md) | 84 |
-| [OpenDevelop.Extensibility.Languages](OpenDevelop.Extensibility.Languages.md) | 10 |
-| [OpenDevelop.Extensibility.Projects](OpenDevelop.Extensibility.Projects.md) | 3 |
+| [OpenDevelop.Extensibility.Editor](OpenDevelop.Extensibility.Editor.md) | 86 |
+| [OpenDevelop.Extensibility.Hosting](OpenDevelop.Extensibility.Hosting.md) | 32 |
+| [OpenDevelop.Extensibility.Languages](OpenDevelop.Extensibility.Languages.md) | 12 |
+| [OpenDevelop.Extensibility.Projects](OpenDevelop.Extensibility.Projects.md) | 4 |
 | [OpenDevelop.Extensibility.Settings](OpenDevelop.Extensibility.Settings.md) | 76 |
-| [OpenDevelop.Extensibility.Shell](OpenDevelop.Extensibility.Shell.md) | 22 |
+| [OpenDevelop.Extensibility.Shell](OpenDevelop.Extensibility.Shell.md) | 39 |
+| [OpenDevelop.Extensibility.Testing](OpenDevelop.Extensibility.Testing.md) | 11 |
 | [OpenDevelop.Extensibility.ToolWindows](OpenDevelop.Extensibility.ToolWindows.md) | 13 |
 | [OpenDevelop.Extensibility.Views](OpenDevelop.Extensibility.Views.md) | 3 |
-| [OpenDevelop.Extensibility.Workspaces](OpenDevelop.Extensibility.Workspaces.md) | 46 |
+| [OpenDevelop.Extensibility.Workspaces](OpenDevelop.Extensibility.Workspaces.md) | 59 |

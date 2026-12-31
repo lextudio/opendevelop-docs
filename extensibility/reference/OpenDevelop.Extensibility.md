@@ -8,7 +8,7 @@
 |---|---|
 | [`ActivationConstraint`](#activationconstraint) | A condition on the IDE's state that decides whether a contribution is enabled or visible (`CommandConfiguration.EnabledWhen`, `CommandConfiguration.VisibleWhen`). Like VisualStudio.Extensibility's constraints it is data, not code: the build writes it into the extension's manifest and the IDE evaluates it without loading the extension. |
 | [`ActivationConstraintKind`](#activationconstraintkind) |  |
-| [`BrokeredServiceConfiguration`](#brokeredserviceconfiguration) | A service an extension offers to other extensions ([Contribution] static property), as VisualStudio.Extensibility's BrokeredServiceConfiguration: an interface and the class implementing it. There are two kinds: One with a name and a version is shared between processes, as in VS: any extension, in its own process or in the IDE's, gets a proxy for the interface (`BrokeredServices.GetServiceAsync`), and each client an instance of its own.One without is an object in the IDE process, created once on first use: other in-process extensions reference the interface's assembly and get it from the IDE (`SD.GetRequiredService<T>()`). |
+| [`BrokeredServiceConfiguration`](#brokeredserviceconfiguration) | A service an extension offers to other extensions ([Contribution] static property), as VisualStudio.Extensibility's BrokeredServiceConfiguration: an interface and the class implementing it. There are two kinds: One with a name and a version is shared between processes, as in VS: any extension, in its own process or in the IDE's, gets a proxy for the interface (`BrokeredServices.GetServiceAsync`), and each client an instance of its own.One without is an object in the IDE process, created once on first use: other in-process extensions reference the interface's assembly and get it with `BrokeredServices.GetServiceAsync`. |
 | [`BrokeredServices`](#brokeredservices) | The services extensions share between processes (VS's service broker); see `BrokeredServiceConfiguration`. |
 | [`BrokeredServicesExtensions`](#brokeredservicesextensions) |  |
 | [`ClientContextKey`](#clientcontextkey) | Keys for `ActivationConstraint.ClientContext`. |
@@ -25,6 +25,8 @@
 | [`ExtensibilityContract`](#extensibilitycontract) | The version of this API, as opposed to the product version the assembly carries. An extension runs on an IDE whose contract has the same major version and at least the minor version it was built against: a minor version only adds, a major version may remove or change. The IDE declares it as the add-in identity `ExtensibilityContract.AddInIdentity`, and every generated manifest depends on it, so the add-in manager disables an extension that needs a newer contract and says why, before any of its code is loaded. |
 | [`Extension`](#extension) | The entry point of an extension. Each extension assembly has exactly one class deriving from it. The host creates it when the extension is first used and, as VisualStudio.Extensibility does, disposes it when it shuts the extension down. |
 | [`ExtensionConfiguration`](#extensionconfiguration) | Configuration of an `Extension`. |
+| [`ExtensionKind`](#extensionkind) | Where an extension runs when the IDE's window and the workspace are on different machines (remote development, planned for 6.1); like VS Code's extension kind. |
+| [`ExtensionLog`](#extensionlog) | Logging for extensions. As in VisualStudio.Extensibility, an extension logs through a `TraceSource`; this one is named after the extension's assembly, and the IDE sends what it records to its own log (an extension that runs in its own process writes to its standard error, which the IDE logs). Keep one in a static field: static readonly TraceSource Log = ExtensionLog.For(typeof(MyExtension).Assembly); and write with `ExtensionLog.Debug`, `ExtensionLog.Info`, `ExtensionLog.Warn` and `ExtensionLog.Error`. |
 | [`ExtensionMetadata`](#extensionmetadata) | Identity and description of an extension. |
 | [`ExtensionPart`](#extensionpart) | Base class of the parts an extension contributes. The host sets `ExtensionPart.Extensibility` before it calls `ExtensionPart.InitializeAsync`. |
 | [`HostCommand`](#hostcommand) | The IDE's own commands a `HostContributionKind.HostCommand` item shows. |
@@ -69,6 +71,7 @@ A condition on the IDE's state that decides whether a contribution is enabled or
 | `static ActivationConstraint Or(params ActivationConstraint[] constraints)` |  |
 | `static ActivationConstraint ProjectAddedItem(string pattern)` | True when the project (as `Project` keys pick it) has an item whose full path matches `pattern` (case-insensitive), such as `\.xaml$`. |
 | `static ActivationConstraint Setting<T>(Setting<T?> setting, T? value)` | True while the extension setting `setting` has `value`, as VisualStudio.Extensibility's `Setting` constraint: its stored text is the value's (compared exactly), or, when `value` is the default, nothing is stored. |
+| `static ActivationConstraint ShellPart(string part)` | **Experimental (`ODEXT003`).** True when the host has the Keystone Shell part `part` (such as `projects` or `debugger`): always in OpenDevelop, and in a standalone product only when it lists the part. A command that needs solutions shows only where there are any with `VisibleWhen = ShellPart("projects")`. Written as "not absent", so a host older than the key, which knows no absent parts, has every part too. |
 | `static ActivationConstraint SolutionHasProjectBuildProperty(string buildProperty, string regexPattern)` | True when the evaluated MSBuild property `buildProperty` of any project of the open solution matches `regexPattern`. |
 | `static ActivationConstraint SolutionHasProjectCapability(string expression)` | True when any project of the open solution has the capabilities of `expression`, as VisualStudio.Extensibility's `SolutionHasProjectCapability`; the expression is the one `ActivationConstraint.ActiveProjectCapability` takes, and one project must satisfy all of it. |
 | `static ActivationConstraint SolutionState(SolutionState state)` | True when the solution is in `state`. |
@@ -93,7 +96,7 @@ public enum ActivationConstraintKind
 public sealed class BrokeredServiceConfiguration
 ```
 
-A service an extension offers to other extensions ([Contribution] static property), as VisualStudio.Extensibility's BrokeredServiceConfiguration: an interface and the class implementing it. There are two kinds: One with a name and a version is shared between processes, as in VS: any extension, in its own process or in the IDE's, gets a proxy for the interface (`BrokeredServices.GetServiceAsync`), and each client an instance of its own.One without is an object in the IDE process, created once on first use: other in-process extensions reference the interface's assembly and get it from the IDE (`SD.GetRequiredService<T>()`).
+A service an extension offers to other extensions ([Contribution] static property), as VisualStudio.Extensibility's BrokeredServiceConfiguration: an interface and the class implementing it. There are two kinds: One with a name and a version is shared between processes, as in VS: any extension, in its own process or in the IDE's, gets a proxy for the interface (`BrokeredServices.GetServiceAsync`), and each client an instance of its own.One without is an object in the IDE process, created once on first use: other in-process extensions reference the interface's assembly and get it with `BrokeredServices.GetServiceAsync`.
 
 | Member | Summary |
 |---|---|
@@ -117,6 +120,8 @@ The services extensions share between processes (VS's service broker); see `Brok
 | Member | Summary |
 |---|---|
 | `Task<T?> GetServiceAsync<T>(string name, Version version, CancellationToken cancellationToken)` | A proxy for the service `name`, whose extension is started if necessary; null when no installed extension offers it. Each call gives a connection and an instance of its own: dispose the proxy when done (`(service as IDisposable)?.Dispose()`). Its methods run in the offering extension's process; an exception there comes back as StreamJsonRpc's RemoteInvocationException, and a lost process as its ConnectionLostException. |
+| `Task<T?> GetServiceAsync<T>(CancellationToken cancellationToken)` | The object in the IDE process an in-process extension offers as `T` (a `BrokeredServiceConfiguration` without a name): the same instance for every caller, and not a proxy, so nothing to dispose. Null when no extension offers it, or when the caller runs in a process of its own. |
+| `Task<IReadOnlyList<T>> GetServicesAsync<T>(string name, Version version, CancellationToken cancellationToken)` | Proxies for every service `name` that serves `version`, in the order their extensions are installed: for a service that many extensions offer, each adding something of its own. Their extensions are started if necessary; one that does not start is left out and reported by the IDE. Dispose each proxy when done, see `BrokeredServices.GetServiceAsync`. |
 
 ## BrokeredServicesExtensions
 
@@ -196,6 +201,7 @@ public static class ClientContextKey.Shell
 
 | Member | Summary |
 |---|---|
+| `static ClientContextKey AbsentParts { get; }` | **Experimental (`ODEXT003`).** The Keystone Shell parts this host leaves out, separated by spaces, such as `projects debugger`; empty in OpenDevelop, which has them all. Use `ActivationConstraint.ShellPart` rather than this key. |
 | `static ClientContextKey ActiveEditorContentType { get; }` | The content type of the active text editor's document: its language id (the TextMate/language service id, such as `XML` or `C#`); empty when no text editor is active. |
 | `static ClientContextKey ActiveEditorFileName { get; }` | The full path of the active editor's file; empty when no file is active. |
 | `static ClientContextKey ActiveSelectionFileName { get; }` | The file name (without folder) of `Shell.ActiveSelectionPath`; empty when there is none. |
@@ -233,6 +239,7 @@ State an extension keeps between IDE sessions, as VisualStudio.Extensibility's `
 
 | Member | Summary |
 |---|---|
+| `const string SettingIdPrefix` | **Experimental (`ODEXT002`).** The prefix of a persisted state's setting id, so it never meets an options page setting. |
 | `Task<T?> GetPersistedStateAsync<T>(CancellationToken cancellationToken)` | The state stored under `T`'s full name, or default when none is. |
 | `Task<T?> GetPersistedStateAsync<T>(string key, CancellationToken cancellationToken)` | The state stored under `key`, or default when none is (or it no longer reads as `T`). |
 | `Task WritePersistedStateAsync<T>(T? state, CancellationToken cancellationToken)` | Stores `state` under `T`'s full name. |
@@ -324,9 +331,41 @@ Configuration of an `Extension`.
 | Member | Summary |
 |---|---|
 | `ExtensionConfiguration()` |  |
+| `ExtensionKind EffectiveKind { get; }` | The declared `ExtensionConfiguration.Kind`, or the one implied by `ExtensionConfiguration.RequiresInProcessHosting`. |
+| `ExtensionKind? Kind { get; init; }` | Which machine the extension belongs on once the workspace can be remote: `ExtensionKind.UI` beside the IDE's window, or `ExtensionKind.Workspace` beside the files, builds and tools it works on. Null (the default) means UI for an extension with `ExtensionConfiguration.RequiresInProcessHosting` and Workspace otherwise. An in-process extension cannot be Workspace: the build refuses it. Today both kinds run on the one machine. |
 | `ActivationConstraint? LoadedWhen { get; init; }` | When the extension needs to be loaded (VS's LoadedWhen). OpenDevelop already starts an extension's add-in host only when one of its contributions is first used, so the constraint is kept as metadata; null (the default) means the same as in VS: no constraint of its own. |
 | `ExtensionMetadata? Metadata { get; init; }` |  |
 | `bool RequiresInProcessHosting { get; init; }` | False (the default): the IDE runs the extension in an add-in host process, so a crash or a hang there cannot take the IDE down. True: the extension is loaded into the IDE process. Read from an uninitialized instance, like the rest of the configuration. |
+
+## ExtensionKind
+
+```csharp
+public enum ExtensionKind
+```
+
+Where an extension runs when the IDE's window and the workspace are on different machines (remote development, planned for 6.1); like VS Code's extension kind.
+
+| Member | Summary |
+|---|---|
+| `Workspace` | Beside the workspace: reads and changes its files, runs its builds and tools, shows UI only as Remote UI. |
+| `UI` | Beside the IDE's window: works on the IDE itself or renders, and never touches the workspace's files directly. |
+
+## ExtensionLog
+
+```csharp
+public static class ExtensionLog
+```
+
+Logging for extensions. As in VisualStudio.Extensibility, an extension logs through a `TraceSource`; this one is named after the extension's assembly, and the IDE sends what it records to its own log (an extension that runs in its own process writes to its standard error, which the IDE logs). Keep one in a static field: static readonly TraceSource Log = ExtensionLog.For(typeof(MyExtension).Assembly); and write with `ExtensionLog.Debug`, `ExtensionLog.Info`, `ExtensionLog.Warn` and `ExtensionLog.Error`.
+
+| Member | Summary |
+|---|---|
+| `static TraceListener? Listener { get; set; }` | Set by the process that hosts extensions: the listener every extension's trace source writes to, those made before included. An extension does not set it. |
+| `static void Debug(this TraceSource source, string message)` |  |
+| `static void Error(this TraceSource source, string message, Exception? exception = null)` |  |
+| `static TraceSource For(Assembly assembly)` | The trace source of an extension's assembly; every call with the same assembly gives the same one. |
+| `static void Info(this TraceSource source, string message)` |  |
+| `static void Warn(this TraceSource source, string message, Exception? exception = null)` |  |
 
 ## ExtensionMetadata
 
@@ -502,6 +541,7 @@ The IDE services a `HostContributionKind.ServiceProvider` implements.
 | `DecompiledSourceNavigator` | `ICSharpCode.SharpDevelop.Debugging.IDecompiledSourceNavigator`: shows the debugger's position in decompiled code. |
 | `DecompiledSymbolProvider` | `ICSharpCode.SharpDevelop.Debugging.IDecompiledSymbolProvider`: decompiled sources and symbols for modules without them. |
 | `LayoutTemplate` | `ICSharpCode.SharpDevelop.Workbench.ILayoutTemplateProvider`: named window layouts. |
+| `ReadOnlyNodes` | `ICSharpCode.SharpDevelop.Project.IReadOnlyNodeProvider`: nodes below an opened assembly in the Projects pad. |
 
 ## ImageMoniker
 
@@ -630,6 +670,7 @@ The project capabilities the IDE reports (`Project.Capabilities`), named as Visu
 | `static ProjectCapability WPF { get; }` | A WPF project: it sets `UseWPF`. |
 | `static ProjectCapability WindowsForms { get; }` | A Windows Forms project: it sets `UseWindowsForms`. |
 | `static ProjectCapability Custom(string name)` | A capability by name (VS's Custom), for one the list above does not name. |
+| `static bool Satisfies(string expression, IReadOnlyList<string> capabilities)` | **Experimental (`ODEXT002`).** Whether `capabilities` satisfy `expression`, a capability expression as `ActivationConstraint.ActiveProjectCapability` takes (`CSharp & !TestContainer`). |
 
 ## SettingsExtensibilityExtensions
 

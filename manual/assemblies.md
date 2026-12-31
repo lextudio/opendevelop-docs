@@ -80,8 +80,8 @@ runtime on your computer. If it does not build, replace these references with th
 
 ## Options {#options}
 
-**Tools > Options > Decompiler** sets the C# version and the style of the code. An assembly that is already open keeps its code until you
-right-click it and choose **Reload**.
+**Tools > Options > Decompiler** sets the C# version and the style of the code. After **OK**, assemblies that are open are decompiled
+again. See [the options of the decompiler](ilspy.md#options).
 
 Clear **Decompile code without symbols while debugging** if you do not want decompiled code during a debugging session.
 

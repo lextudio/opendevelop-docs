@@ -190,6 +190,8 @@ Bu bölümü 6.0.0'ın bir test sürümünde, Apple silicon işlemcili macOS'ta,
 
 **Terminalde konsol programları.** Hata ayıkladığınız bir konsol programı, girdisini yazabileceğiniz **Terminal** panelinde çalışır. Panel, siz hata ayıklarken ve program sona erdikten sonra önde kalır. Çıktının bunun yerine **Hata Ayıkla** çıktısında görünmesi için **Araçlar > Seçenekler > Hata Ayıklama** sayfasında **Konsol programlarını girdilerini alan Terminal penceresinde çalıştır** seçeneğini kapatın. Program başlatılamadıysa bunun yerine **Hata Ayıkla** çıktısı, nedeniyle birlikte öne gelir. Başlatılamayan bir programı denemedim.
 
+macOS ve Linux'ta hata ayıklayıcı olmadan başlattığınız (Ctrl+F5) bir konsol programı da aynı seçeneğe göre **Terminal** panelinde çalışır. Windows'ta kendi konsol penceresini korur. Bunu denemedim.
+
 **Bir değeri değiştirme.** **Yerel Değişkenler** penceresinde bir yerel değişkene yeni bir değer verin. Genişletilmiş bir değerin üyelerini ve dizi öğelerini de orada değiştirebilirsiniz. Bunları **İzleme** ve **Hızlı İzleme** pencerelerinde ve ipucunda değiştirmek denenmedi.
 
 **Bir değeri bulma.** **Yerel Değişkenler**, **Otomatikler** ve **İzleme** pencerelerinde bir ad, değer veya tür arayan bir arama çubuğu vardır; genişletilmiş değerlerin içinde de arar. Çubuk, siz isteyene kadar gizlidir: panelde Ctrl+F tuşlarına basın veya satırların yanında sağ tıklayınca açılan menüde **Bul** komutunu seçin. Escape çubuğu kapatır ve bütün değerleri yeniden gösterir. Bir değerin bağlam menüsündeki **Değerleri Onaltılık Göster** seçeneği, bütün sayıların gösterimini değiştirir.

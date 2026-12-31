@@ -190,6 +190,8 @@ Fönstret **Register** innehåller också vektorregistren och kontrollregistren 
 
 **Konsolprogram i terminalen.** Ett konsolprogram som du felsöker körs i panelen **Terminal**, där du kan skriva dess indata. Panelen ligger kvar överst medan du felsöker och efter att programmet har avslutats. Om du i stället vill ha utdata i utdata för **Felsök** stänger du av **Kör konsolprogram i Terminal-fönstret, som tar emot deras indata** i **Verktyg > Inställningar > Felsökning**. Om programmet inte kunde startas visas i stället utdata för **Felsök** överst, med orsaken. Jag provade inte ett program som inte kan startas.
 
+På macOS och Linux körs även ett konsolprogram som du startar utan felsökaren (Ctrl+F5) i panelen **Terminal**, enligt samma alternativ. I Windows behåller det ett eget konsolfönster. Det har jag inte provat.
+
 **Ändra ett värde.** Ge en lokal variabel ett nytt värde i fönstret **Lokala variabler**. Där kan du också ändra medlemmar och matriselement i ett expanderat värde. Att ändra dem i **Bevakning**, **Snabbövervakning** och verktygstipset har inte provats.
 
 **Hitta ett värde.** **Lokala variabler**, **Automatiska** och **Bevakning** har ett sökfält som letar efter ett namn, ett värde eller en typ, även inuti expanderade värden. Det är dolt tills du vill ha det: tryck på Ctrl+F i panelen, eller högerklicka bredvid raderna och välj **Sök** på menyn. Esc stänger det och visar alla värden igen. **Visa värden hexadecimalt** på snabbmenyn för ett värde ändrar hur alla tal visas.

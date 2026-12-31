@@ -190,6 +190,8 @@ Het venster **Registers** bevat ook de vectorregisters en de besturingsregisters
 
 **Consoleprogramma’s in de terminal.** Een consoleprogramma dat u debugt, wordt uitgevoerd in het venster **Terminal**, waar u de invoer kunt typen. Het venster blijft op de voorgrond tijdens de foutopsporing en nadat het programma is geëindigd. Wilt u de uitvoer in plaats daarvan in de uitvoer **Foutopsporing**, schakel dan **Consoleprogramma's uitvoeren in het venster Terminal, dat hun invoer ontvangt** uit in **Extra > Opties > Foutopsporing**. Als het programma niet kon worden gestart, komt in plaats daarvan de uitvoer **Foutopsporing** op de voorgrond, met de reden. Een programma dat niet kan worden gestart, heb ik niet geprobeerd.
 
+Op macOS en Linux draait ook een consoleprogramma dat u zonder foutopsporing start (Ctrl+F5) in het deelvenster **Terminal**, volgens dezelfde optie. Op Windows houdt het een eigen consolevenster. Dit heb ik niet geprobeerd.
+
 **Een waarde wijzigen.** Geef in het venster **Lokale variabelen** een lokale variabele een nieuwe waarde. U kunt daar ook de leden en matrixelementen van een uitgevouwen waarde wijzigen. Het wijzigen in **Controle**, **Snel controleren** en de knopinfo is niet geprobeerd.
 
 **Een waarde zoeken.** **Lokale variabelen**, **Auto** en **Controle** hebben een zoekbalk die naar een naam, een waarde of een type zoekt, ook in uitgevouwen waarden. De zoekbalk is verborgen totdat u deze nodig hebt: druk op Ctrl+F in het venster, of klik met de rechtermuisknop naast de rijen en kies **Zoeken** in het menu. Met Escape sluit u de zoekbalk en worden alle waarden weer getoond. **Waarden hexadecimaal tonen** in het contextmenu van een waarde wijzigt hoe alle getallen worden weergegeven.

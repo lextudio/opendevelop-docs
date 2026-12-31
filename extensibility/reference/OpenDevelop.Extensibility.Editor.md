@@ -23,11 +23,11 @@
 | [`CodeLensLabel`](#codelenslabel) | The text a CodeLens shows, as VisualStudio.Extensibility's `CodeLensLabel`. |
 | [`CodeLensProviderConfiguration`](#codelensproviderconfiguration) | Describes an `ICodeLensProvider`, as VisualStudio.Extensibility's `CodeLensProviderConfiguration`. |
 | [`CodeLensTag`](#codelenstag) | A code element an extension's tagger reports (VS's CodeLensTag), so CodeLens providers show lenses on it as they do on the language service's elements. A tagger returns it inside a `TextMarkerTag` whose range is where the element starts. |
-| [`CompletionItem`](#completionitem) | An entry of a `CompletionList`. |
-| [`CompletionList`](#completionlist) | A `CompletionSource`'s answer. |
-| [`CompletionRequest`](#completionrequest) | What a `CompletionSource` is asked: to complete `CompletionRequest.Document` at `CompletionRequest.Position`. |
-| [`CompletionSource`](#completionsource) | Completes text in the documents it applies to ([Contribution]), beside what their language offers. This is OpenDevelop's own: VisualStudio.Extensibility has only language servers for it (`LanguageServer`, which is the better choice for a language of the extension's own), while Visual Studio's editor has `IAsyncCompletionSource`, after which it is named. The IDE shows the list when the caret has not left the word meanwhile and no other list is open. It runs in process or in the extension's add-in host. |
-| [`CompletionSourceConfiguration`](#completionsourceconfiguration) | Which documents a `CompletionSource` completes, and which typed characters ask it. |
+| [`CompletionItem`](#completionitem) | **Experimental (`ODEXT003`).** An entry of a `CompletionList`. |
+| [`CompletionList`](#completionlist) | **Experimental (`ODEXT003`).** A `CompletionSource`'s answer. |
+| [`CompletionRequest`](#completionrequest) | **Experimental (`ODEXT003`).** What a `CompletionSource` is asked: to complete `CompletionRequest.Document` at `CompletionRequest.Position`. |
+| [`CompletionSource`](#completionsource) | **Experimental (`ODEXT003`).** Completes text in the documents it applies to ([Contribution]), beside what their language offers. This is OpenDevelop's own: VisualStudio.Extensibility has only language servers for it (`LanguageServer`, which is the better choice for a language of the extension's own), while Visual Studio's editor has `IAsyncCompletionSource`, after which it is named. The IDE shows the list when the caret has not left the word meanwhile and no other list is open. It runs in process or in the extension's add-in host. |
+| [`CompletionSourceConfiguration`](#completionsourceconfiguration) | **Experimental (`ODEXT003`).** Which documents a `CompletionSource` completes, and which typed characters ask it. |
 | [`DocumentChangedException`](#documentchangedexception) | Thrown by the host when a document no longer has the text of the snapshot an edit or selection was made against; `EditorExtensibility.EditAsync` reports it as a failed `EditResponse`. No edit of the batch has been applied; take a new snapshot and try again. |
 | [`DocumentFilter`](#documentfilter) | Which documents a `TextViewExtensionConfiguration` applies to, as VisualStudio.Extensibility's `DocumentFilter`: the documents of a file type, or the files a glob pattern matches. |
 | [`EditBatch`](#editbatch) | Collects the edits of one `EditorExtensibility.EditAsync` call. |
@@ -45,16 +45,18 @@
 | [`ITextViewExtensionConfigurationProvider`](#itextviewextensionconfigurationprovider) | Which text views a contributed listener applies to, as in VisualStudio.Extensibility; without it, every one. |
 | [`ITextViewOpenClosedListener`](#itextviewopenclosedlistener) | Told when a text view opens and closes, after VisualStudio.Extensibility's ITextViewOpenClosedListener. A [Contribution] `ExtensionPart` implementing it (or `ITextViewChangedListener`) is created when the IDE starts and told about the text views its `ITextViewExtensionConfigurationProvider` applies to, including those already open; calls arrive on a background thread, one at a time, in order. |
 | [`ITextViewSnapshot`](#itextviewsnapshot) | An editor's document, selection and caret at one moment, as VisualStudio.Extensibility's `ITextViewSnapshot`; implemented by `TextViewSnapshot`. |
+| [`InlineCompletionSource`](#inlinecompletionsource) | Suggests the text that follows the caret, which the editor shows as grey "ghost text" that Tab inserts ([Contribution]; an OpenDevelop addition, after Visual Studio's inline suggestions and VS Code's `InlineCompletionItemProvider`). The editor asks one source at a time and cancels the request when the document or caret changes. It runs in process or in the extension's add-in host. |
+| [`InlineCompletionSourceConfiguration`](#inlinecompletionsourceconfiguration) | The documents an `InlineCompletionSource` completes, and its name in Tools > Options. |
 | [`InvokableCodeLens`](#invokablecodelens) | A CodeLens the user can click, as VisualStudio.Extensibility's `InvokableCodeLens`. |
 | [`KnownDocumentOptions`](#knowndocumentoptions) | The document options OpenDevelop reports, as VisualStudio.Extensibility's `KnownDocumentOptions`. |
 | [`KnownViewOptions`](#knownviewoptions) | The view options of VisualStudio.Extensibility's `KnownViewOptions`: whether the editor is read-only, and its line spacing (always 1: OpenDevelop's editor draws lines single-spaced). |
 | [`MarginPlacement`](#marginplacement) | Names another margin to order a margin against (VS's MarginPlacement): an extension margin of the same container, or one of the editor's own margins (`KnownValues`). OpenDevelop's code editor has `KnownValues.Glyph`, `KnownValues.LineNumber` and `KnownValues.Outlining` in the left container; its scroll bars are inside the editor, so the other containers hold extension margins only. A name that matches no margin of the same container is ignored. |
 | [`MarginPlacement.KnownValues`](#marginplacementknownvalues) | The names of the editor's own margins, as VS's PredefinedMarginNames. |
-| [`MenuCodeLens`](#menucodelens) | A CodeLens that opens a menu when the user clicks it (an OpenDevelop addition; VisualStudio.Extensibility has none): the test lens offers Run and Debug this way. |
+| [`MenuCodeLens`](#menucodelens) | **Experimental (`ODEXT003`).** A CodeLens that opens a menu when the user clicks it (an OpenDevelop addition; VisualStudio.Extensibility has none): the test lens offers Run and Debug this way. |
 | [`NormalizedTextRangeCollection`](#normalizedtextrangecollection) | Ranges of one document in order, none touching another (VS's NormalizedTextRangeCollection): ranges that share characters or touch are joined. |
 | [`PenDashStyle`](#pendashstyle) | The dash pattern of a text marker's border, as VisualStudio.Extensibility's `PenDashStyle`. |
-| [`QuickInfoSource`](#quickinfosource) | Gives the text of the tooltip at the mouse in the documents it applies to ([Contribution]). As `CompletionSource`, it is named after Visual Studio's editor (`IAsyncQuickInfoSource`). It is asked before the document's language, and the first text wins. It runs in process or in the extension's add-in host. |
-| [`QuickInfoSourceConfiguration`](#quickinfosourceconfiguration) | The documents a `QuickInfoSource` describes. |
+| [`QuickInfoSource`](#quickinfosource) | **Experimental (`ODEXT003`).** Gives the text of the tooltip at the mouse in the documents it applies to ([Contribution]). As `CompletionSource`, it is named after Visual Studio's editor (`IAsyncQuickInfoSource`). It is asked before the document's language, and the first text wins. It runs in process or in the extension's add-in host. |
+| [`QuickInfoSourceConfiguration`](#quickinfosourceconfiguration) | **Experimental (`ODEXT003`).** The documents a `QuickInfoSource` describes. |
 | [`TextDocumentOption<T>`](#textdocumentoptiont) | An option of a document's editor, as VisualStudio.Extensibility's `TextDocumentOption<T>`. |
 | [`TextDocumentSnapshot`](#textdocumentsnapshot) | An immutable copy of a document's text at one moment. Edits are made against a snapshot. |
 | [`TextDocumentSnapshotEditResponse`](#textdocumentsnapshoteditresponse) | A document's part of an `EditResponse`, as VisualStudio.Extensibility's `TextDocumentSnapshotEditResponse`. |
@@ -148,6 +150,7 @@ How text of an extension's classification type is drawn, as VisualStudio.Extensi
 | `bool IsUserVisible { get; init; }` |  |
 | `TextStyle TextStyle { get; init; }` |  |
 | `Dictionary<Theme, ClassificationColors> ThemedColors { get; init; }` | The colors per theme; the light colors serve a dark theme that has none, and the reverse. |
+| `ClassificationColors? ColorsFor(bool dark)` | **Experimental (`ODEXT002`).** The colors for a light or dark editor, falling back to the other theme's. |
 
 ## ClassificationTag
 
@@ -216,6 +219,8 @@ An extension's own classification type with its style, as VisualStudio.Extensibi
 | `string Name { get; }` |  |
 | `ClassificationType[] ParentClassifications { get; init; }` |  |
 | `ClassificationStyle? Style { get; init; }` |  |
+| `static ClassificationTypeConfiguration? Find(string name)` | **Experimental (`ODEXT002`).** The contributed configuration named `name`, or null. |
+| `static void RegisterContributions(Assembly assembly)` | **Experimental (`ODEXT002`).** Registers the [Contribution] static `ClassificationTypeConfiguration` properties of `assembly`; the host calls it when it initializes the assembly's extension. The first registration of a name wins, as one classification type has one style in the editor. |
 
 ## CodeElement
 
@@ -310,7 +315,7 @@ The text a CodeLens shows, as VisualStudio.Extensibility's `CodeLensLabel`.
 | Member | Summary |
 |---|---|
 | `CodeLensLabel()` |  |
-| `ImageMoniker? Image { get; init; }` | The image shown before the text (VS's Image), for example `KnownValues`' FindSymbol; null for none. |
+| `ImageMoniker? Image { get; init; }` | The image shown before the text (VS's Image), for example `KnownValues`' FindSymbol; null for none. With an empty text the image stands alone. |
 | `string Text { get; init; }` |  |
 | `string? Tooltip { get; init; }` |  |
 
@@ -327,7 +332,7 @@ Describes an `ICodeLensProvider`, as VisualStudio.Extensibility's `CodeLensProvi
 | `CodeLensProviderConfiguration(string displayName)` |  |
 | `bool CreateWhenVisible { get; init; }` | True to create a lens only when its element scrolls into view, with a placeholder until then (an OpenDevelop addition): for labels that are costly to get, such as those that start a process. By default every element of the document is asked for at once, unless its `CodeLensTag.DisplayBeforeCreatingCodeLenses` says otherwise. |
 | `string DisplayName { get; }` |  |
-| `int Priority { get; init; }` | Orders this provider's lenses among the others on an element: lower first. |
+| `int Priority { get; init; }` | Orders this provider's lenses among the others on an element: lower first. The IDE's own lenses (references) come before every provider with a priority of 0 or more; a negative priority places the provider ahead of them. |
 
 ## CodeLensTag
 
@@ -354,6 +359,8 @@ A code element an extension's tagger reports (VS's CodeLensTag), so CodeLens pro
 public class CompletionItem
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 An entry of a `CompletionList`.
 
 | Member | Summary |
@@ -372,6 +379,8 @@ An entry of a `CompletionList`.
 public sealed class CompletionList
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 A `CompletionSource`'s answer.
 
 | Member | Summary |
@@ -386,6 +395,8 @@ A `CompletionSource`'s answer.
 ```csharp
 public sealed class CompletionRequest
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 What a `CompletionSource` is asked: to complete `CompletionRequest.Document` at `CompletionRequest.Position`.
 
@@ -402,6 +413,8 @@ What a `CompletionSource` is asked: to complete `CompletionRequest.Document` at 
 public abstract class CompletionSource : ExtensionPart
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 Completes text in the documents it applies to ([Contribution]), beside what their language offers. This is OpenDevelop's own: VisualStudio.Extensibility has only language servers for it (`LanguageServer`, which is the better choice for a language of the extension's own), while Visual Studio's editor has `IAsyncCompletionSource`, after which it is named. The IDE shows the list when the caret has not left the word meanwhile and no other list is open. It runs in process or in the extension's add-in host.
 
 | Member | Summary |
@@ -415,6 +428,8 @@ Completes text in the documents it applies to ([Contribution]), beside what thei
 ```csharp
 public sealed class CompletionSourceConfiguration
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 Which documents a `CompletionSource` completes, and which typed characters ask it.
 
@@ -669,6 +684,33 @@ An editor's document, selection and caret at one moment, as VisualStudio.Extensi
 | `IReadOnlyList<TextRange> Selections { get; }` |  |
 | `Uri Uri { get; }` |  |
 
+## InlineCompletionSource
+
+```csharp
+public abstract class InlineCompletionSource : ExtensionPart
+```
+
+Suggests the text that follows the caret, which the editor shows as grey "ghost text" that Tab inserts ([Contribution]; an OpenDevelop addition, after Visual Studio's inline suggestions and VS Code's `InlineCompletionItemProvider`). The editor asks one source at a time and cancels the request when the document or caret changes. It runs in process or in the extension's add-in host.
+
+| Member | Summary |
+|---|---|
+| `abstract InlineCompletionSourceConfiguration InlineCompletionSourceConfiguration { get; }` | Read at build time from an uninitialized instance: return a new object, using no fields. |
+| `abstract Task<string?> GetInlineCompletionAsync(TextDocumentSnapshot document, int position, CancellationToken cancellationToken)` | The text to insert at `position`; null or empty for none. |
+
+## InlineCompletionSourceConfiguration
+
+```csharp
+public sealed class InlineCompletionSourceConfiguration
+```
+
+The documents an `InlineCompletionSource` completes, and its name in Tools > Options.
+
+| Member | Summary |
+|---|---|
+| `InlineCompletionSourceConfiguration(string displayName)` |  |
+| `IReadOnlyList<DocumentFilter> AppliesTo { get; init; }` | The documents it completes, as a text view extension's; none for every document. |
+| `string DisplayName { get; }` | The name the user picks the source by when several are installed. |
+
 ## InvokableCodeLens
 
 ```csharp
@@ -758,11 +800,13 @@ The names of the editor's own margins, as VS's PredefinedMarginNames.
 public abstract class MenuCodeLens : CodeLens
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 A CodeLens that opens a menu when the user clicks it (an OpenDevelop addition; VisualStudio.Extensibility has none): the test lens offers Run and Debug this way.
 
 | Member | Summary |
 |---|---|
-| `abstract Task<IReadOnlyList<DynamicMenuCommand>> GetMenuItemsAsync(CodeElementContext codeElementContext, CancellationToken cancellationToken)` | The menu's items, asked for with the lens's label. An item that is not enabled is left out. Its callback runs on a background thread when the user picks it, with the lens's document as the active document and the selection. |
+| `abstract Task<IReadOnlyList<DynamicMenuItem>> GetMenuItemsAsync(CodeElementContext codeElementContext, CancellationToken cancellationToken)` | The menu's items, asked for with the lens's label: `DynamicMenuCommand`s and `DynamicMenuItem.Separator`s (other kinds are left out). A command that is not enabled is left out. Its callback runs on a background thread when the user picks it, with the lens's document as the active document and the selection. A command's `DynamicMenuCommand.DetailText` and `DynamicMenuCommand.Alternate` are shown too, so a lens can list several cases with a status icon, a duration and a second action each. |
 
 ## NormalizedTextRangeCollection
 
@@ -806,6 +850,8 @@ The dash pattern of a text marker's border, as VisualStudio.Extensibility's `Pen
 public abstract class QuickInfoSource : ExtensionPart
 ```
 
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
+
 Gives the text of the tooltip at the mouse in the documents it applies to ([Contribution]). As `CompletionSource`, it is named after Visual Studio's editor (`IAsyncQuickInfoSource`). It is asked before the document's language, and the first text wins. It runs in process or in the extension's add-in host.
 
 | Member | Summary |
@@ -818,6 +864,8 @@ Gives the text of the tooltip at the mouse in the documents it applies to ([Cont
 ```csharp
 public sealed class QuickInfoSourceConfiguration
 ```
+
+> **Experimental (`ODEXT003`).** It can change or be removed in any version. See [Experimental API](../concepts.md#experimental-api).
 
 The documents a `QuickInfoSource` describes.
 
@@ -954,6 +1002,7 @@ How the editor draws a `TextMarkerTag`.
 | `static TextMarkerKind Styled { get; }` | Text drawn in an extension's own `TextMarkerTag.MarkerStyle`. |
 | `static TextMarkerKind Suggestion { get; }` | A gray underline, as for a suggestion (solid: LibreWPF cannot yet hit-test a dotted one). |
 | `static TextMarkerKind Warning { get; }` | A green squiggle. |
+| `static TextMarkerKind Parse(string name)` | **Experimental (`ODEXT002`).** The kind named `name` (its `TextMarkerKind.ToString`, case-insensitive). |
 
 ## TextMarkerStyleConfiguration
 
@@ -973,6 +1022,7 @@ An extension's own text marker style, as VisualStudio.Extensibility's `TextMarke
 | `string Name { get; }` |  |
 | `Dictionary<Theme, TextMarkerColors> ThemedColors { get; init; }` | The colors per theme; the light colors serve a dark theme that has none, and the reverse. |
 | `int ZIndex { get; init; }` |  |
+| `TextMarkerColors? ColorsFor(bool dark)` | **Experimental (`ODEXT002`).** The colors for a light or dark editor, falling back to the other theme's. |
 
 ## TextMarkerTag
 
@@ -1165,6 +1215,7 @@ Where a text view margin sits, as VisualStudio.Extensibility's `ContainerMarginP
 | `static TextViewMarginContainer Left { get; }` | Left of the text, beside the line numbers and the other left margins. |
 | `static TextViewMarginContainer Right { get; }` | Right of the text and its vertical scroll bar. |
 | `static TextViewMarginContainer Top { get; }` | Above the text, across the editor. |
+| `static TextViewMarginContainer Parse(string name)` | **Experimental (`ODEXT002`).** The container named `name` (its `TextViewMarginContainer.ToString`, case-insensitive). |
 
 ## TextViewMarginGridUnitType
 

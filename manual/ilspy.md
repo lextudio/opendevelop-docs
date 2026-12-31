@@ -90,15 +90,31 @@ files.
 | **Set Target Framework...** and **Reset Target Framework** | Says for which framework the assembly's references are looked up |
 | **Extract all package entries** | Writes the files inside a single-file program to a folder. **Extract package entry** writes one |
 | **Open containing folder in Explorer** and **Open in Terminal** | Go to the folder of the file |
-| **Reload** | Reads the file again, for example after a build or a change of the options |
+| **Reload** | Reads the file again, for example after a build |
 
 ## Assembly lists and options {#toolbar}
 
 An assembly list is a named set of open assemblies. Choose one in the ILSpy toolbar, and OpenDevelop closes the assemblies that are not
 in it. **Manage assembly lists** adds and removes lists.
 
-**Options...** opens ILSpy's own options, with more switches than **Tools > Options > Decompiler**.
-<!-- RECHECK in 6.0.0: five switches show raw names such as DecompilerSettings.InlineArrays. -->
+**Options...** opens **Tools > Options** at the **Decompiler** page.
+
+## Options of the decompiler {#options}
+
+**Tools > Options > Decompiler** has the C# version and every switch of ILSpy's decompiler, in groups by the C# version that brought the
+feature, followed by further groups. Type in the **Filter** box to find a switch. **Reset to defaults** puts ILSpy's defaults into the
+page, and **OK** stores them. After **OK**, assemblies that are open are decompiled again.
+
+**Tools > Options > Decompiler > Display** has:
+
+- **Indentation**: tabs or spaces, the tab size and the indent size;
+- **Decompilation view options**: information from debug symbols, the raw offsets and bytes before each instruction, and decoded
+  custom attribute blobs;
+- **Tree view options**: metadata tokens, empty metadata tables and nested namespaces;
+- **Other options**: sorting of search results by fitness.
+
+Line numbers, word wrap and similar settings of ILSpy are not there. Decompiled code opens in the editor of the IDE, which has its own
+options.
 
 ## Choose the interface language {#language}
 
@@ -107,7 +123,7 @@ translations are machine-made, and no native speaker has reviewed them.
 
 ## Not tried {#not-tried}
 
-I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the display options in ILSpy's dialog, the
+I tried the functions on macOS and Linux, mostly through the IDE's automation. Not tried: the two option pages in a window, the
 buttons for assembly lists, and the metadata tables on Windows.
 
 ## See also {#see-also}

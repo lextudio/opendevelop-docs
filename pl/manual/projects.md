@@ -143,7 +143,7 @@ Uruchamianie i debugowanie dotyczy **projektu startowego**. Aby go zmienić, kli
 
 F5 (debugowanie) i Ctrl+F5 (uruchamianie bez debugera) zawsze uruchamiają projekt startowy, niezależnie od tego, co jest zaznaczone w panelu **Projekty**.
 
-W systemie Windows Ctrl+F5 pozostawia okno programu konsolowego otwarte do naciśnięcia klawisza. Nie wypróbowano tego.
+W systemie Windows Ctrl+F5 pozostawia okno programu konsolowego otwarte do naciśnięcia klawisza. Nie wypróbowano tego. W systemach macOS i Linux program działa w panelu **Terminal**, chyba że wyłączysz opcję **Uruchamiaj programy konsolowe w oknie Terminal, które przyjmuje ich dane** w **Narzędzia > Opcje > Debugowanie**.
 
 F5 debuguje każdy projekt, dla którego ustawiono **Uruchom**, a nie tylko pierwszy. Polecenie **Zatrzymaj** kończy je wszystkie, a polecenie **Uruchom ponownie** jeszcze raz je wszystkie buduje i uruchamia. Zobacz sekcję [Debugowanie kilku programów](debugging.md#debug-several-programs). W jednym uruchomieniu debugowana jest tylko jedna strona internetowa i jedna aplikacja dla Androida; pozostałe strony otwierają się w zwykłej przeglądarce, a kolejna aplikacja dla Androida działa bez debugera. Dane wyjściowe Debugowanie podają nazwę strony, która nie jest debugowana.
 

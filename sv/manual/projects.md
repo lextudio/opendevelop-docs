@@ -143,7 +143,7 @@ När du kör och felsöker startas **startprojektet**. Högerklicka på ett proj
 
 F5 (felsöka) och Ctrl+F5 (köra utan felsökaren) startar alltid startprojektet, oavsett vad som är markerat i panelen **Projekt**.
 
-På Windows håller Ctrl+F5 fönstret för ett konsolprogram öppet tills du trycker på en tangent. Jag har inte provat detta.
+På Windows håller Ctrl+F5 fönstret för ett konsolprogram öppet tills du trycker på en tangent. Jag har inte provat detta. På macOS och Linux körs programmet i panelen **Terminal**, om du inte stänger av **Kör konsolprogram i Terminal-fönstret, som tar emot deras indata** i **Verktyg > Inställningar > Felsökning**.
 
 F5 felsöker varje projekt som är inställt på **Starta**, inte bara det första. **Stoppa** avslutar alla, och **Starta om** bygger och startar alla igen. Se [Felsök flera program](debugging.md#debug-several-programs). Endast en webbsida och en Android-app felsöks per körning; de andra sidorna öppnas i din vanliga webbläsare, och ytterligare en Android-app körs utan felsökaren. Utdata för Felsök anger vilken sida som inte felsöks.
 

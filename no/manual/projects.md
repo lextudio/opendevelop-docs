@@ -143,7 +143,7 @@ Kjøring og feilsøking starter **oppstartsprosjektet**. Høyreklikk på et pros
 
 F5 (feilsøke) og Ctrl+F5 (kjøre uten feilsøkeren) starter alltid oppstartsprosjektet, uansett hva som er merket i panelet **Prosjekter**.
 
-På Windows holder Ctrl+F5 vinduet til et konsollprogram åpent til du trykker på en tast. Jeg har ikke prøvd dette.
+På Windows holder Ctrl+F5 vinduet til et konsollprogram åpent til du trykker på en tast. Jeg har ikke prøvd dette. På macOS og Linux kjører programmet i panelet **Terminal**, med mindre du slår av **Kjør konsollprogrammer i Terminal-vinduet, som tar imot inndataene deres** i **Verktøy > Alternativer > Feilsøking**.
 
 F5 feilsøker hvert prosjekt som er satt til **Start**, ikke bare det første. **Stopp** avslutter alle, og **Start på nytt** bygger og starter alle igjen. Se [Feilsøke flere programmer](debugging.md#debug-several-programs). Bare én nettside og én Android-app feilsøkes i en kjøring; de andre sidene åpnes i den vanlige nettleseren din, og en annen Android-app kjører uten feilsøkeren. Feilsøkingsutdataene oppgir siden som ikke feilsøkes.
 
