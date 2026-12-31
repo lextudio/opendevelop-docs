@@ -7908,6 +7908,206 @@
       </segment>
     </unit>
   </file>
+  <file id="f-1ce5b731c331" original="../../manual/customizing.md">
+    <unit id="u-79987e743cf5" name="#menus-and-tool-bars" its:tool="Claude Sonnet 5.6" lx:written="520d7c440f13">
+      <segment state="translated">
+        <source>Menus and tool bars</source>
+        <target>菜单和工具栏</target>
+      </segment>
+    </unit>
+    <unit id="u-21a8f8b9ab6e" name="menus-and-tool-bars/724b31f3b6bf" its:tool="Claude Sonnet 5.6" lx:written="38d60e80b986">
+      <segment state="translated">
+        <source>You can show and hide the tool bars, make your own, and change what is in the menus and on the tool bars. This is new in OpenDevelop 6.0.1. It is for the desktop version; the web, Android and iPad versions do not have it.</source>
+        <target>你可以显示和隐藏工具栏、创建自己的工具栏，并更改菜单和工具栏上的内容。这是 OpenDevelop 6.0.1 的新功能，用于桌面版；网页版、Android 版和 iPad 版没有它。</target>
+      </segment>
+    </unit>
+    <unit id="u-99d2280c6349" name="#open" its:tool="Claude Sonnet 5.6" lx:written="794fc46161ea">
+      <segment state="translated">
+        <source>Open the Customize window</source>
+        <target>打开“自定义”窗口</target>
+      </segment>
+    </unit>
+    <unit id="u-76214acb46ca" name="open/e81b3c3160ec" its:tool="Claude Sonnet 5.6" lx:written="d1105bd5b828">
+      <segment state="translated">
+        <source>There are three ways:</source>
+        <target>有三种方法：</target>
+      </segment>
+    </unit>
+    <unit id="u-a33c498dbd33" name="open/a06d5ad25126" its:tool="Claude Sonnet 5.6" lx:written="e05e47642532">
+      <segment state="translated">
+        <source>Choose **Tools &gt; Customize...**.</source>
+        <target>选择**工具 &gt; 自定义**。</target>
+      </segment>
+    </unit>
+    <unit id="u-a08127572049" name="open/f19c9a75ddf1" its:tool="Claude Sonnet 5.6" lx:written="2a104efcdb15">
+      <segment state="translated">
+        <source>Right-click a tool bar or the menu row, and choose **Customize...**.</source>
+        <target>右键单击工具栏或菜单栏所在的行，选择**自定义**。</target>
+      </segment>
+    </unit>
+    <unit id="u-ff45bf9dc2ff" name="open/dd28a4f1f645" its:tool="Claude Sonnet 5.6" lx:written="b4121bd63748">
+      <segment state="translated">
+        <source>Click the arrow at the end of a tool bar of the main window, choose **Add or Remove Buttons**, and then **Customize...**.</source>
+        <target>单击主窗口某个工具栏末尾的箭头，选择**添加或移除按钮**，再选择**自定义**。</target>
+      </segment>
+    </unit>
+    <unit id="u-97560f3b8bfc" name="open/13c79623c471" its:tool="Claude Sonnet 5.6" lx:written="45b6c3f06695">
+      <segment state="translated">
+        <source>A change is made at once, so there is no **Cancel**. Close the window with **Close**.</source>
+        <target>更改会立即生效，所以没有**取消**按钮。用**关闭**按钮关闭窗口。</target>
+      </segment>
+    </unit>
+    <unit id="u-9e229ff7d9b9" name="#toolbars" its:tool="Claude Sonnet 5.6" lx:written="9a838e5bc6b9">
+      <segment state="translated">
+        <source>Show, hide and add tool bars</source>
+        <target>显示、隐藏和添加工具栏</target>
+      </segment>
+    </unit>
+    <unit id="u-afdbda042fdb" name="toolbars/f7a063881d34" its:tool="Claude Sonnet 5.6" lx:written="5f7bb3b41237">
+      <segment state="translated">
+        <source>The tab **Toolbars** lists the tool bars. The check box of a tool bar shows or hides it.</source>
+        <target>**工具栏**选项卡列出所有工具栏。工具栏的复选框用来显示或隐藏它。</target>
+      </segment>
+    </unit>
+    <unit id="u-f4d7d1548860" name="toolbars/38b5cc2c40c4" its:tool="Claude Sonnet 5.6" lx:written="3c042afc7abc">
+      <segment state="translated">
+        <source>**New...** makes a tool bar of your own.</source>
+        <target>**新建**创建一个自己的工具栏。</target>
+      </segment>
+    </unit>
+    <unit id="u-07574f65d947" name="toolbars/4bef481fccaa" its:tool="Claude Sonnet 5.6" lx:written="6b714e4026aa">
+      <segment state="translated">
+        <source>**Rename...** and **Delete** are for your own tool bars.</source>
+        <target>**重命名**和**删除**用于你自己创建的工具栏。</target>
+      </segment>
+    </unit>
+    <unit id="u-c24c0c229850" name="toolbars/38282d3b1dc8" its:tool="Claude Sonnet 5.6" lx:written="695d4c430591">
+      <segment state="translated">
+        <source>**Reset** brings back a tool bar of the IDE that you have changed. It asks first.</source>
+        <target>**重置**把你改过的 IDE 工具栏恢复原样。执行前会先询问。</target>
+      </segment>
+    </unit>
+    <unit id="u-fc58d342ad48" name="toolbars/00a1b491ff21" its:tool="Claude Sonnet 5.6" lx:written="d423756d9048">
+      <segment state="translated">
+        <source>The tool bars in the pads are not in this list, and you cannot change them.</source>
+        <target>面板中的工具栏不在这个列表里，无法更改。</target>
+      </segment>
+    </unit>
+    <unit id="u-0d67c86cc362" name="#commands" its:tool="Claude Sonnet 5.6" lx:written="72de4e1b057d">
+      <segment state="translated">
+        <source>Change menus and tool bars</source>
+        <target>更改菜单和工具栏</target>
+      </segment>
+    </unit>
+    <unit id="u-3503050ac6da" name="commands/74bb6652aaa3" its:tool="Claude Sonnet 5.6" lx:written="d101fdae6e70">
+      <segment state="translated">
+        <source>On the tab **Commands**, choose what to change: **Menu bar** with the menu bar or one of its submenus, or **Toolbar** with a tool bar. The list shows what is in it.</source>
+        <target>在**命令**选项卡上选择要更改的对象：**菜单栏**用于菜单栏或它的某个子菜单，**工具栏**用于某个工具栏。下面的列表显示其中的内容。</target>
+      </segment>
+    </unit>
+    <unit id="u-cf076d171b76" name="commands/519cf5e49b96" its:tool="Claude Sonnet 5.6" lx:written="35ca706d8ff3">
+      <segment state="translated">
+        <source>| Button | What it does |</source>
+        <target>| 按钮 | 作用 |</target>
+      </segment>
+    </unit>
+    <unit id="u-ca7b2603b8f9" name="commands/c43783c1edf1" its:tool="Claude Sonnet 5.6" lx:written="e9d919222946">
+      <segment state="translated">
+        <source>| **Add Command...** | Puts a command in front of the selected entry. Choose it from a category, or search for it. |</source>
+        <target>| **添加命令** | 在所选项前面放入一个命令。可以按类别选择，也可以搜索。 |</target>
+      </segment>
+    </unit>
+    <unit id="u-f90959f60b23" name="commands/ee9b0e7b419c" its:tool="Claude Sonnet 5.6" lx:written="01bfedcabf24">
+      <segment state="translated">
+        <source>| **Delete** | Takes the selected entry out. |</source>
+        <target>| **删除** | 移除所选项。 |</target>
+      </segment>
+    </unit>
+    <unit id="u-7a7c91b6d84b" name="commands/fc2b157d3137" its:tool="Claude Sonnet 5.6" lx:written="00834afce9c4">
+      <segment state="translated">
+        <source>| **Move Up**, **Move Down** | Moves the selected entry. |</source>
+        <target>| **上移**、**下移** | 移动所选项。 |</target>
+      </segment>
+    </unit>
+    <unit id="u-0cd2dbc0083e" name="commands/e3720ff3a95a" its:tool="Claude Sonnet 5.6" lx:written="64ad5dea66b1">
+      <segment state="translated">
+        <source>| **Begin a Group** | Puts a separator line in front of the selected entry, or takes it away. |</source>
+        <target>| **开始一组** | 在所选项前面添加分隔线，或去掉它。 |</target>
+      </segment>
+    </unit>
+    <unit id="u-435ae89ae54b" name="commands/0c8246a00e91" its:tool="Claude Sonnet 5.6" lx:written="138478cd4019">
+      <segment state="translated">
+        <source>| **Reset all** | Brings back all menus and tool bars and deletes your own tool bars. It asks first. |</source>
+        <target>| **全部重置** | 恢复所有菜单和工具栏，并删除你自己创建的工具栏。执行前会先询问。 |</target>
+      </segment>
+    </unit>
+    <unit id="u-56fced855ada" name="commands/64a84fe4606c" its:tool="Claude Sonnet 5.6" lx:written="440bf83686f2">
+      <segment state="translated">
+        <source>The Delete key takes the selected entry out, too, and Alt with the Up or Down arrow key moves it.</source>
+        <target>按 Delete 键同样可以移除所选项，按 Alt 加上箭头键或下箭头键可以移动它。</target>
+      </segment>
+    </unit>
+    <unit id="u-38afbb4b840d" name="commands/618c58b8a97b" its:tool="Claude Sonnet 5.6" lx:written="4e826cbf949d">
+      <segment state="translated">
+        <source>You can add the commands of the main menu, of the tool bars of the main window and of the tool windows. The commands of context menus are not offered.</source>
+        <target>可以添加主菜单、主窗口工具栏和工具窗口中的命令。右键菜单中的命令不提供。</target>
+      </segment>
+    </unit>
+    <unit id="u-9744ed0fb211" name="commands/f3d7623ed281" its:tool="Claude Sonnet 5.6" lx:written="afab2fb48984">
+      <segment state="translated">
+        <source>A command that you take out of a menu or tool bar keeps its keyboard shortcut. To change shortcuts, choose **Keyboard...**, which opens **Tools &gt; Options &gt; Keyboard**. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>).</source>
+        <target>从菜单或工具栏中移除的命令仍保留它的键盘快捷键。要更改快捷键，请选择**键盘**，它会打开**工具 &gt; 选项 &gt; 键盘**。参见[键盘快捷键](<mrk id="m1" translate="no">shortcuts.md</mrk>)。</target>
+      </segment>
+    </unit>
+    <unit id="u-be52df8f48a4" name="#add-or-remove-buttons" its:tool="Claude Sonnet 5.6" lx:written="5dbf39eb7a74">
+      <segment state="translated">
+        <source>Buttons of one tool bar</source>
+        <target>单个工具栏的按钮</target>
+      </segment>
+    </unit>
+    <unit id="u-af67d5d8788b" name="add-or-remove-buttons/7ac020365ec6" its:tool="Claude Sonnet 5.6" lx:written="10a79ee52a7c">
+      <segment state="translated">
+        <source>To change one tool bar quickly, click the arrow at its end and choose **Add or Remove Buttons**. A check mark shows what is on the tool bar. The list stays open, so you can change several buttons.</source>
+        <target>要快速更改某个工具栏，请单击它末尾的箭头，选择**添加或移除按钮**。勾号表示工具栏上现有的按钮。列表会保持打开，因此可以一次更改多个按钮。</target>
+      </segment>
+    </unit>
+    <unit id="u-c76f509ea0d3" name="#move" its:tool="Claude Sonnet 5.6" lx:written="b03b7d0862bb">
+      <segment state="translated">
+        <source>Move a tool bar</source>
+        <target>移动工具栏</target>
+      </segment>
+    </unit>
+    <unit id="u-47b41ec5dcbb" name="move/328f5b6b4e76" its:tool="Claude Sonnet 5.6" lx:written="89f38c55ad43">
+      <segment state="translated">
+        <source>Drag a tool bar by the grip at its left end. You can put it anywhere in a row, also first, or in a row of its own.</source>
+        <target>拖动工具栏左端的手柄。可以把它放到某一行的任意位置（包括最前面），也可以让它单独成行。</target>
+      </segment>
+    </unit>
+    <unit id="u-615a3fed1018" name="#get-back" its:tool="Claude Sonnet 5.6" lx:written="1eaa102ee9a3">
+      <segment state="translated">
+        <source>If everything is hidden</source>
+        <target>如果全部都隐藏了</target>
+      </segment>
+    </unit>
+    <unit id="u-20129538e2ac" name="get-back/b7edf6d4c10d" its:tool="Claude Sonnet 5.6" lx:written="f88bd439f4fd">
+      <segment state="translated">
+        <source>Right-click the row of the menu bar and choose **Customize...**. This works also when all tool bars are hidden and all menus are empty.</source>
+        <target>右键单击菜单栏所在的行，选择**自定义**。即使所有工具栏都已隐藏、所有菜单都已清空，这个方法仍然有效。</target>
+      </segment>
+    </unit>
+    <unit id="u-d889a16a6e7a" name="#where" its:tool="Claude Sonnet 5.6" lx:written="7ec95d4f013e">
+      <segment state="translated">
+        <source>Where the changes are kept</source>
+        <target>更改保存在哪里</target>
+      </segment>
+    </unit>
+    <unit id="u-024421c273f4" name="where/d5cd076c491b" its:tool="Claude Sonnet 5.6" lx:written="2071ef709ef3">
+      <segment state="translated">
+        <source>Your changes are in the file `<mrk id="m1" translate="no">CommandBars.xml</mrk>` in the [settings folder](<mrk id="m2" translate="no">windows.md</mrk>#where-layouts-are-stored). It holds only what differs from the IDE as it is, so a later version can add commands of its own.</source>
+        <target>你的更改保存在[设置文件夹](<mrk id="m2" translate="no">windows.md</mrk>#where-layouts-are-stored)中的 `<mrk id="m1" translate="no">CommandBars.xml</mrk>` 文件里。它只记录与 IDE 原样不同的部分，因此以后的版本可以添加自己的命令。</target>
+      </segment>
+    </unit>
+  </file>
   <file id="f-1f019823c129" original="../../manual/debugging.md">
     <unit id="u-c9046f7a37ad" name="description" its:tool="Claude" lx:written="c3e24a5f953b">
       <segment state="translated">
