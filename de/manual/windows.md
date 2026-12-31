@@ -29,7 +29,7 @@ Ein Layout ist die Anordnung der Bereiche, unter einem Namen gespeichert. Die La
 | Menüeintrag | Was er tut |
 |---|---|
 | **Fensterlayout speichern** | Speichert die aktuelle Anordnung unter einem Namen, den Sie eingeben. |
-| **Fensterlayout anwenden** | Ein Untermenü. Es listet **Standard-Layout**, **ILSpy-Layout** und **Nur Dokumente** auf und dann die von Ihnen gespeicherten Layouts. |
+| **Fensterlayout anwenden** | Ein Untermenü. Es listet **Standard-Layout**, **Decompiler-Layout** und **Nur Dokumente** auf und dann die von Ihnen gespeicherten Layouts. |
 | **Fensterlayouts verwalten** | Öffnet ein Fenster für Ihre gespeicherten Layouts. |
 | **Fensterlayout zurücksetzen** | Kehrt zur Standardanordnung zurück. |
 
@@ -45,7 +45,7 @@ Diese Schritte wurden mit einer Testversion von 6.0.0 unter macOS über die Auto
 Mehr aus derselben Version:
 
 - Ein von mir gespeichertes Layout war noch aufgeführt, nachdem ich die IDE geschlossen und mit demselben Einstellungsordner erneut gestartet hatte, und das Anwenden meldete Erfolg.
-- Das Umschalten auf das **ILSpy-Layout** legte die Registerkarten „Projekte“, „Toolbox“ und „Unit-Tests“ nach links, den Suchbereich über den Editor, die Registerkarten „Eigenschaften“ und „Chat“ nach rechts und die Bereiche „Analysieren“, „Fehlerliste“, „Ausgabe“ und „Aufgabenliste“ nach unten.
+- Das Umschalten auf das **Decompiler-Layout** legte die Registerkarten „Projekte“, „Toolbox“ und „Unit-Tests“ nach links, den Suchbereich über den Editor, die Registerkarten „Eigenschaften“ und „Chat“ nach rechts und die Bereiche „Analysieren“, „Fehlerliste“, „Ausgabe“ und „Aufgabenliste“ nach unten.
 - Ich habe ein kleines Konsolenprogramm bis zu einem Haltepunkt debuggt. Während der Sitzung hieß das aktive Layout Debug, und nachdem ich die Sitzung beendet hatte, war es wieder Default.
 
 Was ich nicht ausprobiert habe: **Fensterlayout speichern** und **Fensterlayouts verwalten** mit der Maus zu öffnen. Als ich diese Befehle aus der Automatisierung der IDE ausführte, erschien kein Fenster, ich konnte also nicht sehen, wie sie aussehen. Die Menüs selbst sind Popupfenster, die mein Testwerkzeug nicht anklicken kann.

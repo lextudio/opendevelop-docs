@@ -71,7 +71,7 @@ its menus and pads freely. The first version has these:
 | `output` | The Output pad |
 | `editor` | Text documents, and the Edit, Format and Search menus |
 | `folders` | Open Folder, the Folder View and Workspace Trust. Needs `editor` |
-| `decompiler` | The assembly browser and the decompiler of the ILSpy add-in, with ILSpy's own menu items. Needs `editor` |
+| `decompiler` | The assembly browser and the decompiler, with their own menu items. Needs `editor` |
 
 `properties`, `errors`, `projects` and `debugger` are named in the standard too, but the host does not implement them yet.
 A name that the host does not know stops the start with a message.

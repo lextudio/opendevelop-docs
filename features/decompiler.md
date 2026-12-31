@@ -41,7 +41,7 @@ If the debugger finds the original symbols and source of the library, it shows t
 - **Show IL** opens the IL, also with the C# statements between the instructions.
 - **Save as C# Project...** writes the code to a folder.
 
-ILSpy's search, metadata tables, resources and comparison of two assemblies are there too. If you know ILSpy, see
+The decompiler's search, metadata tables, resources and comparison of two assemblies are there too. If you know ILSpy, see
 [Use OpenDevelop as an ILSpy replacement](../manual/ilspy.md).
 
 ## Good to know {#good-to-know}

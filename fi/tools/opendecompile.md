@@ -1,13 +1,13 @@
 # OpenDecompile {#opendecompile}
 
-OpenDecompile avaa .NET-kokoonpanoja ja näyttää ne C#:na. Se on OpenDevelopin ILSpy-apuohjelma yksinään, ilman IDE:tä. Lue ensin [Itsenäiset työkalut](README.md), niin tiedät, missä tilassa se on: se on rakennettu ja kokeiltu vain macOS:ssä Apple-sirulla, eikä mitään voi vielä ladata. Kuvake on peräisin [Project Romasta](https://github.com/lextudio/project-roma), jonka lisenssi on MIT.
+OpenDecompile avaa .NET-kokoonpanoja ja näyttää ne C#:na. Se on OpenDevelopin takaisinkääntäjäapuohjelma yksinään, ilman IDE:tä. Lue ensin [Itsenäiset työkalut](README.md), niin tiedät, missä tilassa se on: se on rakennettu ja kokeiltu vain macOS:ssä Apple-sirulla, eikä mitään voi vielä ladata. Kuvake on peräisin [Project Romasta](https://github.com/lextudio/project-roma), jonka lisenssi on MIT.
 
 ## Mitä voit tehdä {#what-you-can-do}
 
 - Avaa kokoonpano ja käy sitä läpi **Kokoonpanot**-paneelissa.
 - Etsi siitä **Haku**-paneelissa ja selvitä **Analysoi**-paneelissa, missä jotakin käytetään.
 - Lue takaisinkäännettyä koodia editorissa.
-- Käytä ILSpyn **Tiedosto**-, **Näytä**- ja **Ikkuna**-valikoita.
+- Käytä takaisinkääntäjän **Tiedosto**-, **Näytä**- ja **Ikkuna**-valikoita.
 - Valitse käyttöliittymän kieli. Se noudattaa järjestelmää, kuten IDE:ssä, ja siinä on samat kielet.
 
 Se toimii kuten ILSpy: kokoonpanot ovat puuna omassa paneelissaan. IDE:ssä ne ovat sen sijaan projekteja, mutta toiminnot ovat samat. [Käytä OpenDevelopia ILSpyn korvaajana](../manual/ilspy.md) kuvaa ne.

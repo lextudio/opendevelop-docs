@@ -29,7 +29,7 @@ Układ to rozmieszczenie paneli zapisane pod nazwą. Układy są w menu **Okna**
 | Element menu | Działanie |
 |---|---|
 | **Zapisz układ okien...** | Zapisuje obecne rozmieszczenie pod wpisaną nazwą. |
-| **Zastosuj układ okien** | Podmenu. Wymienia **Domyślny układ**, **Układ ILSpy** i **Tylko dokumenty**, a następnie zapisane przez Ciebie układy. |
+| **Zastosuj układ okien** | Podmenu. Wymienia **Domyślny układ**, **Układ dekompilatora** i **Tylko dokumenty**, a następnie zapisane przez Ciebie układy. |
 | **Zarządzaj układami okien...** | Otwiera okno dla zapisanych układów. |
 | **Resetuj układ okien** | Wraca do standardowego rozmieszczenia. |
 
@@ -45,7 +45,7 @@ Te kroki wypróbowano w testowej wersji 6.0.0 w macOS przez automatyzację środ
 Więcej z tej samej wersji:
 
 - Zapisany przeze mnie układ był nadal wymieniony po zamknięciu środowiska IDE i ponownym uruchomieniu z tym samym folderem ustawień, a jego zastosowanie zgłosiło powodzenie.
-- Przełączenie na **Układ ILSpy** umieściło karty Projekty, Przybornik i Testy jednostkowe po lewej, panel Szukaj nad edytorem, karty Właściwości i Czat po prawej, a panele Analizuj, Lista błędów, Dane wyjściowe i Lista zadań na dole.
+- Przełączenie na **Układ dekompilatora** umieściło karty Projekty, Przybornik i Testy jednostkowe po lewej, panel Szukaj nad edytorem, karty Właściwości i Czat po prawej, a panele Analizuj, Lista błędów, Dane wyjściowe i Lista zadań na dole.
 - Debugowałem mały program konsolowy do punktu przerwania. Podczas sesji aktywny układ nazywał się Debug, a po zatrzymaniu sesji znów był Default.
 
 Czego nie wypróbowałem: otwierania myszą **Zapisz układ okien...** i **Zarządzaj układami okien...**. Gdy uruchomiłem te polecenia z automatyzacji środowiska IDE, żadne okno się nie pojawiło, więc nie widziałem, jak wyglądają. Same menu to wyskakujące okna, których moje narzędzie testowe nie potrafi klikać.

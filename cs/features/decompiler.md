@@ -37,7 +37,7 @@ Pokud ladicí program najde původní symboly a zdrojový kód knihovny, zobraz�
 - **Zobrazit IL** otevře IL, i s příkazy C# mezi instrukcemi.
 - **Uložit jako projekt C#...** zapíše kód do složky.
 
-Je tu také hledání z ILSpy, tabulky metadat, prostředky a porovnání dvou sestavení. Pokud ILSpy znáte, viz [OpenDevelop jako náhrada za ILSpy](../manual/ilspy.md).
+Je tu také hledání z dekompilátoru, tabulky metadat, prostředky a porovnání dvou sestavení. Pokud ILSpy znáte, viz [OpenDevelop jako náhrada za ILSpy](../manual/ilspy.md).
 
 ## Dobré vědět {#good-to-know}
 

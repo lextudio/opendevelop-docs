@@ -37,7 +37,7 @@ description: 把 DLL 或 NuGet 套件當作唯讀 C# 專案開啟，瀏覽其中
 - **顯示 IL** 開啟 IL，也可以在指令之間顯示 C# 陳述式。
 - **另存為 C# 專案...** 把程式碼寫到資料夾中。
 
-ILSpy 的搜尋、中繼資料表、資源和組件比較也都在。如果你熟悉 ILSpy，請看[用 OpenDevelop 取代 ILSpy](../manual/ilspy.md)。
+反編譯器的搜尋、中繼資料表、資源和組件比較也都在。如果你熟悉 ILSpy，請看[用 OpenDevelop 取代 ILSpy](../manual/ilspy.md)。
 
 ## 使用前請了解 {#good-to-know}
 

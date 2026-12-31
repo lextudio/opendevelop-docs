@@ -29,7 +29,7 @@ En layout är arrangemanget av panelerna, sparat under ett namn. Layouterna finn
 | Menyobjekt | Vad det gör |
 |---|---|
 | **Spara fönsterlayout...** | Sparar det nuvarande arrangemanget under ett namn som du skriver. |
-| **Tillämpa fönsterlayout** | En undermeny. Den listar **Standardlayout**, **ILSpy-layout** och **Endast dokument**, och sedan de layouter som du har sparat. |
+| **Tillämpa fönsterlayout** | En undermeny. Den listar **Standardlayout**, **Dekompilatorlayout** och **Endast dokument**, och sedan de layouter som du har sparat. |
 | **Hantera fönsterlayouter...** | Öppnar ett fönster för dina sparade layouter. |
 | **Återställ fönsterlayout** | Går tillbaka till standardarrangemanget. |
 
@@ -45,7 +45,7 @@ Dessa steg provades med en testversion av 6.0.0 på macOS genom utvecklingsmilj�
 Mer från samma version:
 
 - En layout som jag sparade listades fortfarande efter att jag stängt utvecklingsmiljön och startat den igen med samma inställningsmapp, och att tillämpa den rapporterade att det lyckades.
-- Att byta till **ILSpy-layout** placerade flikarna Projekt, Verktygslåda och Enhetstester till vänster, panelen Sök ovanför redigeraren, flikarna Egenskaper och Chatt till höger och panelerna Analysera, Fellista, Utdata och Uppgiftslista längst ned.
+- Att byta till **Dekompilatorlayout** placerade flikarna Projekt, Verktygslåda och Enhetstester till vänster, panelen Sök ovanför redigeraren, flikarna Egenskaper och Chatt till höger och panelerna Analysera, Fellista, Utdata och Uppgiftslista längst ned.
 - Jag felsökte ett litet konsolprogram till en brytpunkt. Under sessionen hette den aktiva layouten Debug, och när jag hade stoppat sessionen var den Default igen.
 
 Vad jag inte har provat: att öppna **Spara fönsterlayout...** och **Hantera fönsterlayouter...** med musen. När jag körde de kommandona från utvecklingsmiljöns automatisering visades inget fönster, så jag kunde inte se hur de ser ut. Själva menyerna är popupfönster som mitt testverktyg inte kan klicka på.

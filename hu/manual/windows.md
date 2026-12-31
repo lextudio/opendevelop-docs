@@ -29,7 +29,7 @@ Az elrendezés a panelek névvel elmentett elhelyezése. Az elrendezések az Ope
 | Menüelem | Mit tesz |
 |---|---|
 | **Ablakelrendezés mentése** | A jelenlegi elrendezést egy beírt néven menti. |
-| **Ablakelrendezés alkalmazása** | Almenü. Felsorolja az **Alapértelmezett elrendezés**, az **ILSpy-elrendezés** és a **Csak dokumentumok** elemet, majd a mentett elrendezéseit. |
+| **Ablakelrendezés alkalmazása** | Almenü. Felsorolja az **Alapértelmezett elrendezés**, a **Visszafejtő-elrendezés** és a **Csak dokumentumok** elemet, majd a mentett elrendezéseit. |
 | **Ablakelrendezések kezelése** | Ablakot nyit a mentett elrendezéseihez. |
 | **Ablakelrendezés visszaállítása** | Visszatér a szabványos elrendezéshez. |
 
@@ -45,7 +45,7 @@ Ezeket a lépéseket a 6.0.0 egyik tesztverziójával, macOS-en, az IDE automati
 Még ugyanebből a verzióból:
 
 - Az általam mentett elrendezés az IDE bezárása és ugyanazzal a beállításmappával való újraindítása után is szerepelt a listában, és az alkalmazása sikert jelzett.
-- Az **ILSpy-elrendezésre** váltva a Projektek, Eszközkészlet és Egységtesztek fül balra került, a Keresés panel a szerkesztő fölé, a Tulajdonságok és Csevegés fül jobbra, az Elemzés, Hibalista, Kimenet és Feladatlista panel pedig alulra.
+- A **Visszafejtő-elrendezésre** váltva a Projektek, Eszközkészlet és Egységtesztek fül balra került, a Keresés panel a szerkesztő fölé, a Tulajdonságok és Csevegés fül jobbra, az Elemzés, Hibalista, Kimenet és Feladatlista panel pedig alulra.
 - Egy kis konzolprogramban töréspontig végeztem hibakeresést. A munkamenet alatt az aktív elrendezés neve Debug volt, a leállítás után pedig ismét Default.
 
 Amit nem próbáltam ki: az **Ablakelrendezés mentése** és az **Ablakelrendezések kezelése** megnyitását egérrel. Amikor az IDE automatizálásából futtattam ezeket a parancsokat, nem jelent meg ablak, ezért nem láttam, hogyan néznek ki. Maguk a menük felugró ablakok, amelyekre a teszteszközöm nem tud kattintani.

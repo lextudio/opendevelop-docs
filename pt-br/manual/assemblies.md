@@ -4,7 +4,7 @@
 
 O OpenDevelop mostra um programa ou uma biblioteca .NET compilados como código C#. Use isso para ver como funciona uma biblioteca que você usa, ou para examinar um programa que você compilou. O descompilador é o mecanismo do [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-Um assembly abre como um projeto somente leitura no painel **Projetos**. O painel **Assemblies** das versões anteriores deixou de existir. Para as funções do próprio ILSpy, como **Analisar**, tabelas de metadados e comparação, consulte [Usar o OpenDevelop no lugar do ILSpy](ilspy.md).
+Um assembly abre como um projeto somente leitura no painel **Projetos**. O painel **Assemblies** das versões anteriores deixou de existir. Para mais funções do descompilador, como **Analisar**, tabelas de metadados e comparação, consulte [Usar o OpenDevelop no lugar do ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Para seguir as etapas no IDE, use um guia passo a passo: [Ver código sem ter o código-fonte](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ A pasta **Código-fonte** tem todos os arquivos C# do assembly, um para cada tip
 
 Abra um tipo, ou um arquivo em **Código-fonte**. A guia dele tem um cadeado e **[decompiled]** depois do nome. Você pode ler e copiar o código, mas não alterá-lo.
 
-As primeiras linhas dizem de onde o código vem: o assembly e a versão, o arquivo ou o pacote, e as versões do mecanismo do ILSpy e do OpenDevelop. Quando o assembly tem um PDB, as variáveis locais mantêm os nomes do código-fonte.
+As primeiras linhas dizem de onde o código vem: o assembly e a versão, o arquivo ou o pacote, e as versões do mecanismo do descompilador e do OpenDevelop. Quando o assembly tem um PDB, as variáveis locais mantêm os nomes do código-fonte.
 
 - **Ir para definição** e **Localizar Referências** funcionam como no seu próprio código. **Localizar Referências** também vai entre o seu código e um assembly aberto, nas duas direções.
 - **Localizar símbolos base** e **Localizar símbolos derivados** listam os tipos acima e abaixo de um tipo.

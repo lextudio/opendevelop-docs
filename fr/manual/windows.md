@@ -29,7 +29,7 @@ Une disposition est l'agencement des volets, enregistré sous un nom. Les dispos
 | Élément de menu | Ce qu'il fait |
 |---|---|
 | **Enregistrer la disposition des fenêtres...** | Enregistre l'agencement actuel sous un nom que vous saisissez. |
-| **Appliquer la disposition des fenêtres** | Un sous-menu. Il répertorie **Par défaut**, **Disposition ILSpy** et **Documents uniquement**, puis les dispositions que vous avez enregistrées. |
+| **Appliquer la disposition des fenêtres** | Un sous-menu. Il répertorie **Par défaut**, **Disposition du décompilateur** et **Documents uniquement**, puis les dispositions que vous avez enregistrées. |
 | **Gérer les dispositions des fenêtres...** | Ouvre une fenêtre pour vos dispositions enregistrées. |
 | **Réinitialiser la disposition des fenêtres** | Revient à l'agencement standard. |
 
@@ -45,7 +45,7 @@ Ces étapes ont été essayées avec une version de test de 6.0.0 sous macOS au 
 Autres constats de la même version :
 
 - Une disposition que j'avais enregistrée était toujours répertoriée après la fermeture de l'IDE et son redémarrage avec le même dossier de paramètres, et son application a signalé une réussite.
-- Le passage à la **Disposition ILSpy** a placé les onglets Projets, Boîte à outils et Tests unitaires à gauche, le volet Rechercher au-dessus de l'éditeur, les onglets Propriétés et Chat à droite, et les volets Analyser, Liste d'erreurs, Sortie et Liste des tâches en bas.
+- Le passage à la **Disposition du décompilateur** a placé les onglets Projets, Boîte à outils et Tests unitaires à gauche, le volet Rechercher au-dessus de l'éditeur, les onglets Propriétés et Chat à droite, et les volets Analyser, Liste d'erreurs, Sortie et Liste des tâches en bas.
 - J'ai débogué un petit programme console jusqu'à un point d'arrêt. Pendant la session, la disposition active s'appelait Debug, et après l'arrêt de la session elle était de nouveau Default.
 
 Ce que je n'ai pas essayé : ouvrir **Enregistrer la disposition des fenêtres...** et **Gérer les dispositions des fenêtres...** à la souris. Quand j'ai lancé ces commandes depuis l'automatisation de l'IDE, aucune fenêtre n'est apparue ; je n'ai donc pas pu voir à quoi elles ressemblent. Les menus eux-mêmes sont des fenêtres contextuelles sur lesquelles mon outil de test ne peut pas cliquer.

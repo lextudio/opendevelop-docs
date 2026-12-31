@@ -37,7 +37,7 @@ Dacă depanatorul găsește simbolurile și sursele originale ale bibliotecii, l
 - **Afișează IL** deschide IL-ul, și cu instrucțiunile C# între instrucțiunile IL.
 - **Salvează ca proiect C#** scrie codul într-un folder.
 
-Căutarea, tabelele de metadate, resursele și compararea a două ansambluri din ILSpy sunt și ele acolo. Dacă cunoașteți ILSpy, consultați [OpenDevelop ca înlocuitor pentru ILSpy](../manual/ilspy.md).
+Căutarea, tabelele de metadate, resursele și compararea a două ansambluri din decompilator sunt și ele acolo. Dacă cunoașteți ILSpy, consultați [OpenDevelop ca înlocuitor pentru ILSpy](../manual/ilspy.md).
 
 ## Bine de știut {#good-to-know}
 

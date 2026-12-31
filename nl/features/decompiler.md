@@ -37,7 +37,7 @@ Als de debugger de oorspronkelijke symbolen en broncode van de bibliotheek vindt
 - **IL weergeven** opent de IL, ook met de C#-instructies tussen de instructies.
 - **Opslaan als C#-project...** schrijft de code naar een map.
 
-Ook de zoekfunctie, metagegevenstabellen, resources en vergelijking van twee assembly’s van ILSpy zijn aanwezig. Als u ILSpy kent, zie dan [OpenDevelop gebruiken als vervanging van ILSpy](../manual/ilspy.md).
+Ook de zoekfunctie, metagegevenstabellen, resources en vergelijking van twee assembly’s van de decompiler zijn aanwezig. Als u ILSpy kent, zie dan [OpenDevelop gebruiken als vervanging van ILSpy](../manual/ilspy.md).
 
 ## Goed om te weten {#good-to-know}
 

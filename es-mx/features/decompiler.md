@@ -37,7 +37,7 @@ Si el depurador encuentra los símbolos y el código fuente originales de la bib
 - **Mostrar IL** abre el IL, también con las instrucciones de C# entre las instrucciones de IL.
 - **Guardar como proyecto de C#...** escribe el código en una carpeta.
 
-También están la búsqueda de ILSpy, las tablas de metadatos, los recursos y la comparación de dos ensamblados. Si conoce ILSpy, consulte [Usar OpenDevelop en lugar de ILSpy](../manual/ilspy.md).
+También están la búsqueda del descompilador, las tablas de metadatos, los recursos y la comparación de dos ensamblados. Si conoce ILSpy, consulte [Usar OpenDevelop en lugar de ILSpy](../manual/ilspy.md).
 
 ## Conviene saber {#good-to-know}
 

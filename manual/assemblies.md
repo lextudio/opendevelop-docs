@@ -5,7 +5,7 @@
 OpenDevelop shows a compiled .NET program or library as C# code. Use it to see how a library that you use works, or to look into a
 program that you built. The decompiler is the engine of [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-An assembly opens as a read-only project in the **Projects** pad. The **Assemblies** pad of earlier versions is gone. For ILSpy's own functions, such as **Analyze**, metadata tables and comparing, see
+An assembly opens as a read-only project in the **Projects** pad. The **Assemblies** pad of earlier versions is gone. For more functions of the decompiler, such as **Analyze**, metadata tables and comparing, see
 [Use OpenDevelop as an ILSpy replacement](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
@@ -54,7 +54,7 @@ marked there too.
 
 Open a type, or a file in **Source**. Its tab has a lock and **[decompiled]** after the name. You can read and copy the code, but not change it.
 
-The first lines say where the code comes from: the assembly and its version, the file or the package, and the versions of the ILSpy engine
+The first lines say where the code comes from: the assembly and its version, the file or the package, and the versions of the decompiler engine
 and of OpenDevelop. When the assembly has a PDB, local variables keep the names from its source.
 
 - **Go To Definition** and **Find References** work as in your own code. **Find References** also goes between your code and an open

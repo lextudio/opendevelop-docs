@@ -56,7 +56,7 @@ Uma parte é uma porção com nome das janelas do próprio anfitrião. Um produt
 | `output` | O painel Saída |
 | `editor` | Documentos de texto e os menus Editar, Formato e Procurar |
 | `folders` | Abrir pasta, a Vista de pasta e a Confiança na área de trabalho. Precisa de `editor` |
-| `decompiler` | O navegador de assemblagens e o descompilador do suplemento ILSpy, com os itens de menu do próprio ILSpy. Precisa de `editor` |
+| `decompiler` | O navegador de assemblagens e o descompilador com os seus próprios itens de menu. Precisa de `editor` |
 
 `properties`, `errors`, `projects` e `debugger` também são referidas na norma, mas o anfitrião ainda não as implementa. Um nome que o anfitrião não conheça impede o arranque, com uma mensagem.
 

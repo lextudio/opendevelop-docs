@@ -12,7 +12,7 @@ Para seguir os passos no IDE, utilize um guia passo a passo: [Ver código sem te
 
 ## O que mudou de sítio na 6.0 {#moved}
 
-Antes da 6.0, o OpenDevelop tinha o painel **Assemblagens** do próprio ILSpy. Agora:
+Antes da 6.0, o descompilador do OpenDevelop tinha o seu próprio painel **Assemblagens**. Agora:
 
 | No ILSpy e antes da 6.0 | A partir da 6.0.0 |
 |---|---|
@@ -23,11 +23,11 @@ Antes da 6.0, o OpenDevelop tinha o painel **Assemblagens** do próprio ILSpy. A
 | O menu de uma assemblagem | O menu da assemblagem no painel **Projetos** |
 | Os painéis **Procurar** e **Analisar** | Os mesmos painéis |
 
-A barra de ferramentas do ILSpy tem a pesquisa, as listas de assemblagens, a linguagem, a versão de C# e **Opções**. **Janela > Aplicar disposição da janela > Disposição do ILSpy** coloca o painel **Procurar** acima do código e o painel **Analisar** abaixo.
+A barra de ferramentas do descompilador tem a pesquisa, as listas de assemblagens, a linguagem, a versão de C# e **Opções**. **Janela > Aplicar disposição da janela > Disposição do descompilador** coloca o painel **Procurar** acima do código e o painel **Analisar** abaixo.
 
 ## Procurar {#search}
 
-Escolha o botão de pesquisa da barra de ferramentas do ILSpy e escreva um nome. Um prefixo restringe a pesquisa:
+Escolha o botão de pesquisa da barra de ferramentas do descompilador e escreva um nome. Um prefixo restringe a pesquisa:
 
 | Prefixo | Encontra |
 |---|---|
@@ -47,7 +47,7 @@ A pesquisa abrange as assemblagens abertas. Para incluir as bibliotecas que uma 
 
 Clique com o botão direito num tipo ou método no código e escolha **Mostrar IL**. Num método, **Mostrar IL com C#** também coloca as instruções C# entre as instruções.
 
-A lista de linguagens da barra de ferramentas do ILSpy também tem **C#**, **IL** e **IL com C#**. Conta para o que o próprio ILSpy mostra; os ficheiros de um projeto continuam em C#.
+A lista de linguagens da barra de ferramentas do descompilador também tem **C#**, **IL** e **IL com C#**. Conta para o que o próprio descompilador mostra; os ficheiros de um projeto continuam em C#.
 
 ## Descobrir onde algo é utilizado {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ Para guardar o que um item mostra, clique nele com o botão direito e escolha **
 
 ## Listas de assemblagens e opções {#toolbar}
 
-Uma lista de assemblagens é um conjunto com nome de assemblagens abertas. Escolha uma na barra de ferramentas do ILSpy e o OpenDevelop fecha as assemblagens que não estejam nela. **Gerir listas de assemblagens** adiciona e remove listas.
+Uma lista de assemblagens é um conjunto com nome de assemblagens abertas. Escolha uma na barra de ferramentas do descompilador e o OpenDevelop fecha as assemblagens que não estejam nela. **Gerir listas de assemblagens** adiciona e remove listas.
 
 **Opções** abre **Ferramentas > Opções** na página **Descompilador**.
 
 ## Opções do descompilador {#options}
 
-**Ferramentas > Opções > Descompilador** tem a versão de C# e todas as opções do descompilador do ILSpy, em grupos pela versão de C# que introduziu a funcionalidade, seguidos de outros grupos. Escreva na caixa **Filtro** para encontrar uma opção. **Repor predefinições** coloca as predefinições do ILSpy na página, e **OK** armazena-as. Depois de **OK**, as assemblagens abertas são descompiladas novamente.
+**Ferramentas > Opções > Descompilador** tem a versão de C# e todas as opções do descompilador, em grupos pela versão de C# que introduziu a funcionalidade, seguidos de outros grupos. Escreva na caixa **Filtro** para encontrar uma opção. **Repor predefinições** coloca as predefinições do descompilador na página, e **OK** armazena-as. Depois de **OK**, as assemblagens abertas são descompiladas novamente.
 
 **Ferramentas > Opções > Descompilador > Apresentação** tem:
 
@@ -99,7 +99,7 @@ Os números de linha, a mudança de linha automática e definições semelhantes
 
 ## Escolher a língua da interface {#language}
 
-O OpenDevelop obtém a língua do seu sistema; também a pode escolher em **Ferramentas > Opções**. As funções do ILSpy seguem-na. As traduções são feitas por máquina e nenhum falante nativo as reviu.
+O OpenDevelop obtém a língua do seu sistema; também a pode escolher em **Ferramentas > Opções**. As funções do descompilador seguem-na. As traduções são feitas por máquina e nenhum falante nativo as reviu.
 
 ## Não experimentado {#not-tried}
 

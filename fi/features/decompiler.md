@@ -37,7 +37,7 @@ Jos virheenkorjain löytää kirjaston alkuperäiset symbolit ja lähdekoodin, s
 - **Näytä IL** avaa IL-koodin, myös C#-lauseet käskyjen välissä.
 - **Tallenna C#-projektina...** kirjoittaa koodin kansioon.
 
-Mukana ovat myös ILSpyn haku, metatietotaulukot, resurssit ja kahden kokoonpanon vertailu. Jos tunnet ILSpyn, katso [Käytä OpenDevelopia ILSpyn korvaajana](../manual/ilspy.md).
+Mukana ovat myös takaisinkääntäjän haku, metatietotaulukot, resurssit ja kahden kokoonpanon vertailu. Jos tunnet ILSpyn, katso [Käytä OpenDevelopia ILSpyn korvaajana](../manual/ilspy.md).
 
 ## Hyvä tietää {#good-to-know}
 

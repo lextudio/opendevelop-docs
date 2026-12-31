@@ -12,7 +12,7 @@ Använd en genomgång för att följa stegen i IDE:n: [Titta in i kod utan käll
 
 ## Vad som har flyttats i 6.0 {#moved}
 
-Före 6.0 hade OpenDevelop ILSpys egen panel **Sammansättningar**. Nu:
+Före 6.0 hade dekompilatorn i OpenDevelop en egen panel **Sammansättningar**. Nu:
 
 | I ILSpy och före 6.0 | Från 6.0.0 |
 |---|---|
@@ -23,11 +23,11 @@ Före 6.0 hade OpenDevelop ILSpys egen panel **Sammansättningar**. Nu:
 | Menyn för en sammansättning | Menyn för sammansättningen i panelen **Projekt** |
 | Panelerna **Sök** och **Analysera** | Samma paneler |
 
-ILSpy-verktygsfältet har sökningen, sammansättningslistorna, språket, C#-versionen och **Alternativ...**. **Fönster > Tillämpa fönsterlayout > ILSpy-layout** lägger panelen **Sök** ovanför koden och panelen **Analysera** nedanför.
+Dekompilatorns verktygsfält har sökningen, sammansättningslistorna, språket, C#-versionen och **Alternativ...**. **Fönster > Tillämpa fönsterlayout > Dekompilatorlayout** lägger panelen **Sök** ovanför koden och panelen **Analysera** nedanför.
 
 ## Sök {#search}
 
-Välj sökknappen i ILSpy-verktygsfältet och skriv ett namn. Ett prefix begränsar sökningen:
+Välj sökknappen i dekompilatorns verktygsfält och skriv ett namn. Ett prefix begränsar sökningen:
 
 | Prefix | Hittar |
 |---|---|
@@ -47,7 +47,7 @@ Sökningen omfattar de sammansättningar som är öppna. För att ta med de bibl
 
 Högerklicka på en typ eller metod i koden och välj **Visa IL**. För en metod lägger **Visa IL med C#** även in C#-instruktionerna mellan instruktionerna.
 
-Språklistan i ILSpy-verktygsfältet har också **C#**, **IL** och **IL with C#**. Den gäller för det som ILSpy visar självt; filerna i ett projekt förblir C#.
+Språklistan i dekompilatorns verktygsfält har också **C#**, **IL** och **IL with C#**. Den gäller för det som dekompilatorn visar själv; filerna i ett projekt förblir C#.
 
 ## Hitta var något används {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ För att spara det som ett objekt visar högerklickar du på det och väljer **S
 
 ## Sammansättningslistor och inställningar {#toolbar}
 
-En sammansättningslista är en namngiven uppsättning öppna sammansättningar. Välj en i ILSpy-verktygsfältet, så stänger OpenDevelop de sammansättningar som inte finns i den. **Hantera sammansättningslistor** lägger till och tar bort listor.
+En sammansättningslista är en namngiven uppsättning öppna sammansättningar. Välj en i dekompilatorns verktygsfält, så stänger OpenDevelop de sammansättningar som inte finns i den. **Hantera sammansättningslistor** lägger till och tar bort listor.
 
 **Alternativ...** öppnar **Verktyg > Inställningar** på sidan **Dekompilator**.
 
 ## Dekompilatorns inställningar {#options}
 
-**Verktyg > Inställningar > Dekompilator** har C#-versionen och alla växlar i ILSpys dekompilator, i grupper efter den C#-version som införde funktionen, följda av fler grupper. Skriv i rutan **Filter** för att hitta en växel. **Återställ standardvärden** för in ILSpys standardvärden på sidan, och **OK** lagrar dem. Efter **OK** dekompileras de öppna sammansättningarna på nytt.
+**Verktyg > Inställningar > Dekompilator** har C#-versionen och alla växlar i dekompilatorn, i grupper efter den C#-version som införde funktionen, följda av fler grupper. Skriv i rutan **Filter** för att hitta en växel. **Återställ standardvärden** för in dekompilatorns standardvärden på sidan, och **OK** lagrar dem. Efter **OK** dekompileras de öppna sammansättningarna på nytt.
 
 **Verktyg > Inställningar > Dekompilator > Visning** har:
 
@@ -99,7 +99,7 @@ Radnummer, radbrytning och liknande inställningar i ILSpy finns inte där. Deko
 
 ## Välj gränssnittsspråk {#language}
 
-OpenDevelop tar sitt språk från ditt system; du kan också välja det under **Verktyg > Inställningar**. ILSpys funktioner följer det. Översättningarna är maskingjorda, och ingen modersmålstalare har granskat dem.
+OpenDevelop tar sitt språk från ditt system; du kan också välja det under **Verktyg > Inställningar**. Dekompilatorns funktioner följer det. Översättningarna är maskingjorda, och ingen modersmålstalare har granskat dem.
 
 ## Inte provat {#not-tried}
 

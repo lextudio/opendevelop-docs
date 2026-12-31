@@ -56,7 +56,7 @@ Une partie est un élément nommé des fenêtres propres à l'hôte. Un produit 
 | `output` | Le volet Sortie |
 | `editor` | Les documents texte et les menus Editer, Format et Rechercher |
 | `folders` | Ouvrir un dossier, la vue Dossier et Confiance de l'espace de travail. Nécessite `editor` |
-| `decompiler` | Le navigateur d'assemblys et le décompilateur de l'add-in ILSpy, avec les éléments de menu propres à ILSpy. Nécessite `editor` |
+| `decompiler` | Le navigateur d'assemblys et le décompilateur avec leurs propres éléments de menu. Nécessite `editor` |
 
 `properties`, `errors`, `projects` et `debugger` sont aussi nommées dans la norme, mais l'hôte ne les implémente pas encore. Un nom que l'hôte ne connaît pas interrompt le démarrage avec un message.
 

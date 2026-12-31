@@ -29,7 +29,7 @@ Rozložení je uspořádání panelů uložené pod názvem. Rozložení jsou v 
 | Položka nabídky | Co dělá |
 |---|---|
 | **Uložit rozložení oken...** | Uloží aktuální uspořádání pod názvem, který napíšete. |
-| **Použít rozložení oken** | Podnabídka. Uvádí **Výchozí rozložení**, **Rozložení ILSpy** a **Pouze dokumenty** a potom rozložení, která jste uložili. |
+| **Použít rozložení oken** | Podnabídka. Uvádí **Výchozí rozložení**, **Rozložení dekompilátoru** a **Pouze dokumenty** a potom rozložení, která jste uložili. |
 | **Spravovat rozložení oken...** | Otevře okno pro vaše uložená rozložení. |
 | **Obnovit rozložení oken** | Vrátí standardní uspořádání. |
 
@@ -45,7 +45,7 @@ Tyto kroky byly vyzkoušeny s testovací verzí 6.0.0 v macOS prostřednictvím 
 Další ze stejné verze:
 
 - Rozložení, které jsem uložil, bylo v seznamu i po zavření IDE a jeho novém spuštění se stejnou složkou nastavení a jeho použití ohlásilo úspěch.
-- Přepnutí na **Rozložení ILSpy** umístilo karty Projekty, Panel nástrojů a Testy jednotek doleva, panel Hledat nad editor, karty Vlastnosti a Chat doprava a panely Analyzovat, Seznam chyb, Výstup a Seznam úkolů dolů.
+- Přepnutí na **Rozložení dekompilátoru** umístilo karty Projekty, Panel nástrojů a Testy jednotek doleva, panel Hledat nad editor, karty Vlastnosti a Chat doprava a panely Analyzovat, Seznam chyb, Výstup a Seznam úkolů dolů.
 - Ladil jsem malý konzolový program po zarážku. Během relace se aktivní rozložení jmenovalo Debug a po ukončení relace bylo opět Default.
 
 Co jsem nezkoušel: otevření **Uložit rozložení oken...** a **Spravovat rozložení oken...** myší. Když jsem tyto příkazy spustil z automatizace IDE, žádné okno se neobjevilo, takže jsem neviděl, jak vypadají. Samotné nabídky jsou vyskakovací okna, na která můj testovací nástroj neumí klikat.

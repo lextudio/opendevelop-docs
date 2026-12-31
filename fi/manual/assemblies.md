@@ -4,7 +4,7 @@
 
 OpenDevelop näyttää käännetyn .NET-ohjelman tai -kirjaston C#-koodina. Sen avulla voit katsoa, miten käyttämäsi kirjasto toimii, tai tutkia koostamaasi ohjelmaa. Takaisinkääntäjänä on [ILSpyn](https://github.com/icsharpcode/ILSpy) moottori.
 
-Kokoonpano avautuu vain luku -projektina **Projektit**-paneeliin. Aiempien versioiden **Kokoonpanot**-paneelia ei enää ole. ILSpyn omista toiminnoista, kuten **Analysoi**, metatietotaulukot ja vertailu, katso [Käytä OpenDevelopia ILSpyn korvaajana](ilspy.md).
+Kokoonpano avautuu vain luku -projektina **Projektit**-paneeliin. Aiempien versioiden **Kokoonpanot**-paneelia ei enää ole. Takaisinkääntäjän muista toiminnoista, kuten **Analysoi**, metatietotaulukot ja vertailu, katso [Käytä OpenDevelopia ILSpyn korvaajana](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Katso koodia, jonka lähdettä sinulla ei ole](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ Kansiossa **Lähde** ovat kaikki kokoonpanon C#-tiedostot, yksi kutakin tyyppiä
 
 Avaa tyyppi tai tiedosto **Lähde**-kansiosta. Sen välilehdellä on lukko ja nimen perässä **[decompiled]**. Voit lukea ja kopioida koodia mutta et muuttaa sitä.
 
-Ensimmäiset rivit kertovat, mistä koodi on peräisin: kokoonpanon ja sen version, tiedoston tai paketin sekä ILSpyn moottorin ja OpenDevelopin versiot. Kun kokoonpanolla on PDB-tiedosto, paikallisilla muuttujilla on lähdekoodin mukaiset nimet.
+Ensimmäiset rivit kertovat, mistä koodi on peräisin: kokoonpanon ja sen version, tiedoston tai paketin sekä takaisinkääntäjän moottorin ja OpenDevelopin versiot. Kun kokoonpanolla on PDB-tiedosto, paikallisilla muuttujilla on lähdekoodin mukaiset nimet.
 
 - **Siirry määritelmään** ja **Etsi viittaukset** toimivat kuten omassa koodissasi. **Etsi viittaukset** toimii myös oman koodisi ja avatun kokoonpanon välillä, kumpaankin suuntaan.
 - **Etsi kantasymbolit** ja **Etsi johdetut symbolit** luettelevat tyypin yläpuolella ja alapuolella olevat tyypit.

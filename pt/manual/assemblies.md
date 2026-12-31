@@ -4,7 +4,7 @@
 
 O OpenDevelop mostra um programa ou biblioteca .NET compilado como código C#. Utilize-o para ver como funciona uma biblioteca que usa, ou para examinar um programa que compilou. O descompilador é o motor do [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-Uma assemblagem abre-se como um projeto só de leitura no painel **Projetos**. O painel **Assemblagens** das versões anteriores já não existe. Para as funções próprias do ILSpy, como **Analisar**, as tabelas de metadados e a comparação, consulte [Utilizar o OpenDevelop como substituto do ILSpy](ilspy.md).
+Uma assemblagem abre-se como um projeto só de leitura no painel **Projetos**. O painel **Assemblagens** das versões anteriores já não existe. Para mais funções do descompilador, como **Analisar**, as tabelas de metadados e a comparação, consulte [Utilizar o OpenDevelop como substituto do ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Para seguir os passos no IDE, utilize um guia passo a passo: [Ver código sem ter o código-fonte](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ A pasta **Código-fonte** tem todos os ficheiros C# da assemblagem, um por tipo,
 
 Abra um tipo, ou um ficheiro em **Código-fonte**. O respetivo separador tem um cadeado e **[decompiled]** a seguir ao nome. Pode ler e copiar o código, mas não o alterar.
 
-As primeiras linhas dizem de onde vem o código: a assemblagem e a respetiva versão, o ficheiro ou o pacote, e as versões do motor do ILSpy e do OpenDevelop. Quando a assemblagem tem um PDB, as variáveis locais mantêm os nomes do código-fonte.
+As primeiras linhas dizem de onde vem o código: a assemblagem e a respetiva versão, o ficheiro ou o pacote, e as versões do motor do descompilador e do OpenDevelop. Quando a assemblagem tem um PDB, as variáveis locais mantêm os nomes do código-fonte.
 
 - **Ir para a definição** e **Localizar referências** funcionam como no seu próprio código. **Localizar referências** também vai entre o seu código e uma assemblagem aberta, em ambos os sentidos.
 - **Localizar símbolos base** e **Localizar símbolos derivados** apresentam os tipos acima e abaixo de um tipo.

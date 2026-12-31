@@ -56,7 +56,7 @@ OpenDevelop 的一部分功能不需要 IDE 也有用：管理容器、阅读已
 | `output` | 输出面板 |
 | `editor` | 文本文档，以及“编辑”、“格式”和“搜索”菜单 |
 | `folders` | 打开文件夹、文件夹视图和工作区信任。需要 `editor` |
-| `decompiler` | ILSpy 插件的程序集浏览器和反编译器，带 ILSpy 自己的菜单项。需要 `editor` |
+| `decompiler` | 程序集浏览器和反编译器，带它们自己的菜单项。需要 `editor` |
 
 标准里还命名了 `properties`、`errors`、`projects` 和 `debugger`，但宿主还没有实现它们。宿主不认识的名称会让启动停下，并给出一条消息。
 

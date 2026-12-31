@@ -56,7 +56,7 @@ Ein Teil ist ein benanntes Stück der eigenen Fenster des Hosts. Ein Produkt ben
 | `output` | Der Bereich „Ausgabe“ |
 | `editor` | Textdokumente sowie die Menüs Bearbeiten, Format und Suchen |
 | `folders` | Ordner öffnen, die Ordneransicht und das Arbeitsbereichsvertrauen. Benötigt `editor` |
-| `decompiler` | Der Assemblybrowser und der Decompiler des ILSpy-Add-Ins mit ILSpys eigenen Menüeinträgen. Benötigt `editor` |
+| `decompiler` | Der Assemblybrowser und der Decompiler mit ihren eigenen Menüeinträgen. Benötigt `editor` |
 
 `properties`, `errors`, `projects` und `debugger` werden im Standard ebenfalls genannt, aber der Host implementiert sie noch nicht. Ein Name, den der Host nicht kennt, bricht den Start mit einer Meldung ab.
 

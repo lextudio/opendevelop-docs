@@ -37,7 +37,7 @@ description: 把 DLL 或 NuGet 包作为只读 C# 项目打开，浏览其中的
 - **显示 IL** 打开 IL，也可以在指令之间显示 C# 语句。
 - **另存为 C# 项目...** 把代码写到文件夹中。
 
-ILSpy 的搜索、元数据表、资源和程序集比较也都在。如果你熟悉 ILSpy，请看[用 OpenDevelop 代替 ILSpy](../manual/ilspy.md)。
+反编译器的搜索、元数据表、资源和程序集比较也都在。如果你熟悉 ILSpy，请看[用 OpenDevelop 代替 ILSpy](../manual/ilspy.md)。
 
 ## 使用前请了解 {#good-to-know}
 

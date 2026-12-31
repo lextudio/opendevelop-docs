@@ -12,7 +12,7 @@ Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Zajrzyj do kodu bez 
 
 ## Co przeniesiono w 6.0 {#moved}
 
-Przed 6.0 OpenDevelop miał własny panel **Zestawy** z ILSpy. Teraz:
+Przed 6.0 dekompilator OpenDevelop miał własny panel **Zestawy**. Teraz:
 
 | W ILSpy i przed 6.0 | Od 6.0.0 |
 |---|---|
@@ -23,11 +23,11 @@ Przed 6.0 OpenDevelop miał własny panel **Zestawy** z ILSpy. Teraz:
 | Menu zestawu | Menu zestawu w panelu **Projekty** |
 | Panele **Szukaj** i **Analizuj** | Te same panele |
 
-Pasek narzędzi ILSpy ma wyszukiwanie, listy zestawów, język, wersję C# i **Opcje...**. **Okna > Zastosuj układ okien > Układ ILSpy** umieszcza panel **Szukaj** nad kodem, a panel **Analizuj** pod nim.
+Pasek narzędzi dekompilatora ma wyszukiwanie, listy zestawów, język, wersję C# i **Opcje...**. **Okna > Zastosuj układ okien > Układ dekompilatora** umieszcza panel **Szukaj** nad kodem, a panel **Analizuj** pod nim.
 
 ## Wyszukiwanie {#search}
 
-Wybierz przycisk wyszukiwania na pasku narzędzi ILSpy i wpisz nazwę. Przedrostek zawęża wyszukiwanie:
+Wybierz przycisk wyszukiwania na pasku narzędzi dekompilatora i wpisz nazwę. Przedrostek zawęża wyszukiwanie:
 
 | Przedrostek | Znajduje |
 |---|---|
@@ -47,7 +47,7 @@ Wyszukiwanie obejmuje otwarte zestawy. Aby uwzględnić biblioteki używane prze
 
 Kliknij typ lub metodę w kodzie prawym przyciskiem myszy i wybierz **Pokaż IL**. Dla metody **Pokaż IL z C#** wstawia też instrukcje C# między instrukcjami IL.
 
-Lista języków na pasku narzędzi ILSpy ma też **C#**, **IL** i **IL z C#**. Liczy się ona dla tego, co pokazuje sam ILSpy; pliki projektu pozostają w C#.
+Lista języków na pasku narzędzi dekompilatora ma też **C#**, **IL** i **IL z C#**. Liczy się ona dla tego, co pokazuje sam dekompilator; pliki projektu pozostają w C#.
 
 ## Znajdowanie miejsc użycia {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ Aby zapisać to, co pokazuje jeden element, kliknij go prawym przyciskiem myszy 
 
 ## Listy zestawów i opcje {#toolbar}
 
-Lista zestawów to nazwany zbiór otwartych zestawów. Wybierz jedną na pasku narzędzi ILSpy, a OpenDevelop zamknie zestawy, których na niej nie ma. **Zarządzaj listami zestawów** dodaje i usuwa listy.
+Lista zestawów to nazwany zbiór otwartych zestawów. Wybierz jedną na pasku narzędzi dekompilatora, a OpenDevelop zamknie zestawy, których na niej nie ma. **Zarządzaj listami zestawów** dodaje i usuwa listy.
 
 **Opcje...** otwiera **Narzędzia > Opcje** na stronie **Dekompilator**.
 
 ## Opcje dekompilatora {#options}
 
-**Narzędzia > Opcje > Dekompilator** zawiera wersję C# i wszystkie przełączniki dekompilatora ILSpy, w grupach według wersji C#, która wprowadziła daną funkcję, a za nimi dalsze grupy. Wpisz tekst w polu **Filtr**, aby znaleźć przełącznik. **Przywróć wartości domyślne** wstawia na stronę wartości domyślne ILSpy, a **OK** je zapisuje. Po wybraniu **OK** otwarte zestawy są dekompilowane ponownie.
+**Narzędzia > Opcje > Dekompilator** zawiera wersję C# i wszystkie przełączniki dekompilatora, w grupach według wersji C#, która wprowadziła daną funkcję, a za nimi dalsze grupy. Wpisz tekst w polu **Filtr**, aby znaleźć przełącznik. **Przywróć wartości domyślne** wstawia na stronę wartości domyślne dekompilatora, a **OK** je zapisuje. Po wybraniu **OK** otwarte zestawy są dekompilowane ponownie.
 
 **Narzędzia > Opcje > Dekompilator > Wyświetlanie** zawiera:
 
@@ -99,7 +99,7 @@ Numerów wierszy, zawijania wierszy i podobnych ustawień ILSpy tu nie ma. Zdeko
 
 ## Wybieranie języka interfejsu {#language}
 
-OpenDevelop bierze język z systemu; można go też wybrać w **Narzędzia > Opcje**. Funkcje ILSpy stosują ten język. Tłumaczenia są maszynowe i nie sprawdził ich żaden rodzimy użytkownik języka.
+OpenDevelop bierze język z systemu; można go też wybrać w **Narzędzia > Opcje**. Funkcje dekompilatora stosują ten język. Tłumaczenia są maszynowe i nie sprawdził ich żaden rodzimy użytkownik języka.
 
 ## Nie wypróbowano {#not-tried}
 

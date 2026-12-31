@@ -4,7 +4,7 @@
 
 OpenDevelop mostra un programma o una libreria .NET compilati come codice C#. Usalo per vedere come funziona una libreria che usi, o per esaminare un programma che hai compilato. Il decompilatore è il motore di [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-Un assembly si apre come progetto di sola lettura nel riquadro **Progetti**. Il riquadro **Assembly** delle versioni precedenti non c'è più. Per le funzioni proprie di ILSpy, come **Analizza**, le tabelle dei metadati e il confronto, vedi [Usare OpenDevelop al posto di ILSpy](ilspy.md).
+Un assembly si apre come progetto di sola lettura nel riquadro **Progetti**. Il riquadro **Assembly** delle versioni precedenti non c'è più. Per altre funzioni del decompilatore, come **Analizza**, le tabelle dei metadati e il confronto, vedi [Usare OpenDevelop al posto di ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Per seguire i passaggi nell’IDE, usa una guida passo passo: [Guarda dentro il codice senza sorgente](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ La cartella **Codice sorgente** contiene tutti i file C# dell'assembly, uno per 
 
 Apri un tipo, o un file in **Codice sorgente**. La sua scheda ha un lucchetto e **[decompiled]** dopo il nome. Puoi leggere e copiare il codice, ma non modificarlo.
 
-Le prime righe dicono da dove proviene il codice: l'assembly e la sua versione, il file o il pacchetto, e le versioni del motore ILSpy e di OpenDevelop. Quando l'assembly ha un PDB, le variabili locali mantengono i nomi del suo codice sorgente.
+Le prime righe dicono da dove proviene il codice: l'assembly e la sua versione, il file o il pacchetto, e le versioni del motore del decompilatore e di OpenDevelop. Quando l'assembly ha un PDB, le variabili locali mantengono i nomi del suo codice sorgente.
 
 - **Vai alla definizione** e **Trova riferimenti** funzionano come nel tuo codice. **Trova riferimenti** passa anche dal tuo codice a un assembly aperto e viceversa.
 - **Trova simboli di base** e **Trova simboli derivati** elencano i tipi sopra e sotto un tipo.

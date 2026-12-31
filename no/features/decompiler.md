@@ -37,7 +37,7 @@ Hvis feilsøkeren finner de opprinnelige symbolene og kildekoden til biblioteket
 - **Vis IL** åpner IL-koden, også med C#-setningene mellom instruksjonene.
 - **Lagre som C#-prosjekt** skriver koden til en mappe.
 
-ILSpys søk, metadatatabeller, ressurser og sammenligning av to assemblyer finnes også. Hvis du kjenner ILSpy, se [Bruke OpenDevelop som erstatning for ILSpy](../manual/ilspy.md).
+Dekompilatorens søk, metadatatabeller, ressurser og sammenligning av to assemblyer finnes også. Hvis du kjenner ILSpy, se [Bruke OpenDevelop som erstatning for ILSpy](../manual/ilspy.md).
 
 ## Greit å vite {#good-to-know}
 

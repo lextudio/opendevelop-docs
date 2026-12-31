@@ -4,7 +4,7 @@
 
 OpenDevelop toont een gecompileerd .NET-programma of -bibliotheek als C#-code. Gebruik het om te zien hoe een bibliotheek die u gebruikt werkt, of om in een programma te kijken dat u hebt gebouwd. De decompiler is de engine van [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-Een assembly wordt geopend als alleen-lezen project in het venster **Projecten**. Het venster **Assembly's** van eerdere versies is verdwenen. Zie [OpenDevelop gebruiken als vervanging van ILSpy](ilspy.md) voor de eigen functies van ILSpy, zoals **Analyseren**, metagegevenstabellen en vergelijken.
+Een assembly wordt geopend als alleen-lezen project in het venster **Projecten**. Het venster **Assembly's** van eerdere versies is verdwenen. Zie [OpenDevelop gebruiken als vervanging van ILSpy](ilspy.md) voor meer functies van de decompiler, zoals **Analyseren**, metagegevenstabellen en vergelijken.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Gebruik een rondleiding om de stappen in de IDE te volgen: [In code kijken zonder de broncode](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ De map **Bron** bevat alle C#-bestanden van de assembly, één voor elk type, en
 
 Open een type of een bestand in **Bron**. Het tabblad ervan heeft een slot en **[decompiled]** achter de naam. U kunt de code lezen en kopiëren, maar niet wijzigen.
 
-De eerste regels vermelden waar de code vandaan komt: de assembly en de versie ervan, het bestand of het pakket, en de versies van de ILSpy-engine en van OpenDevelop. Wanneer de assembly een PDB heeft, behouden lokale variabelen de namen uit de broncode.
+De eerste regels vermelden waar de code vandaan komt: de assembly en de versie ervan, het bestand of het pakket, en de versies van de decompiler-engine en van OpenDevelop. Wanneer de assembly een PDB heeft, behouden lokale variabelen de namen uit de broncode.
 
 - **Ga naar definitie** en **Verwijzingen zoeken** werken zoals in uw eigen code. **Verwijzingen zoeken** gaat ook tussen uw code en een geopende assembly, in beide richtingen.
 - **Basissymbolen zoeken** en **Afgeleide symbolen zoeken** tonen de typen boven en onder een type.

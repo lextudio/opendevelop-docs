@@ -37,7 +37,7 @@ A layout is the arrangement of the pads, saved under a name. The layouts are in 
 | Menu item | What it does |
 |---|---|
 | **Save Window Layout...** | Saves the present arrangement under a name that you type. |
-| **Apply Window Layout** | A submenu. It lists **Default layout**, **ILSpy layout** and **Documents only**, and then the layouts that you saved. |
+| **Apply Window Layout** | A submenu. It lists **Default layout**, **Decompiler layout** and **Documents only**, and then the layouts that you saved. |
 | **Manage Window Layouts...** | Opens a window for your saved layouts. |
 | **Reset Window Layout** | Goes back to the standard arrangement. |
 
@@ -59,7 +59,7 @@ More from the same version:
 
 - A layout that I saved was still listed after I closed the IDE and started it again with the same settings folder, and applying it
   reported success.
-- Switching to the **ILSpy layout** put the Projects, Toolbox and Unit Tests tabs on the left, the Search pad
+- Switching to the **Decompiler layout** put the Projects, Toolbox and Unit Tests tabs on the left, the Search pad
   above the editor, the Properties and Chat tabs on the right, and the Analyze, Error List, Output and Task List pads at the bottom.
 - I debugged a small console program to a breakpoint. During the session the active layout was named Debug, and after I stopped the session
   it was Default again.

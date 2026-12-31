@@ -4,7 +4,7 @@
 
 OpenDevelop zeigt ein kompiliertes .NET-Programm oder eine Bibliothek als C#-Code an. Nutzen Sie das, um zu sehen, wie eine Bibliothek funktioniert, die Sie verwenden, oder um in ein Programm zu schauen, das Sie erstellt haben. Der Decompiler ist die Engine von [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-Eine Assembly wird als schreibgeschütztes Projekt im Bereich **Projekte** geöffnet. Den Bereich **Assemblies** früherer Versionen gibt es nicht mehr. Für die eigenen Funktionen von ILSpy, etwa **Analysieren**, Metadatentabellen und Vergleichen, siehe [OpenDevelop als Ersatz für ILSpy verwenden](ilspy.md).
+Eine Assembly wird als schreibgeschütztes Projekt im Bereich **Projekte** geöffnet. Den Bereich **Assemblies** früherer Versionen gibt es nicht mehr. Für weitere Funktionen des Decompilers, etwa **Analysieren**, Metadatentabellen und Vergleichen, siehe [OpenDevelop als Ersatz für ILSpy verwenden](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [In Code ohne Quelltext hineinsehen](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ Der Ordner **Source** enthält alle C#-Dateien der Assembly, eine je Typ, und is
 
 Öffnen Sie einen Typ oder eine Datei unter **Source**. Ihre Registerkarte hat ein Schloss und **[decompiled]** hinter dem Namen. Sie können den Code lesen und kopieren, aber nicht ändern.
 
-Die ersten Zeilen sagen, woher der Code stammt: die Assembly und ihre Version, die Datei oder das Paket sowie die Versionen der ILSpy-Engine und von OpenDevelop. Wenn die Assembly eine PDB hat, behalten lokale Variablen die Namen aus ihrem Quellcode.
+Die ersten Zeilen sagen, woher der Code stammt: die Assembly und ihre Version, die Datei oder das Paket sowie die Versionen der Decompiler-Engine und von OpenDevelop. Wenn die Assembly eine PDB hat, behalten lokale Variablen die Namen aus ihrem Quellcode.
 
 - **Gehe zur Definition** und **Verweise suchen** funktionieren wie in Ihrem eigenen Code. **Verweise suchen** führt auch zwischen Ihrem Code und einer geöffneten Assembly hin und her.
 - **Basissymbole suchen** und **Abgeleitete Symbole suchen** listen die Typen über und unter einem Typ auf.

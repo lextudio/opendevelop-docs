@@ -56,7 +56,7 @@ Parça, ana uygulamanın kendi pencerelerinin adlandırılmış bir bölümüdü
 | `output` | Çıktı paneli |
 | `editor` | Metin belgeleri ve Düzen, Biçim ve Arama menüleri |
 | `folders` | Klasör Aç, Klasör Görünümü ve Çalışma Alanı Güveni. `editor` gerektirir |
-| `decompiler` | ILSpy eklentisinin bütünleştirilmiş kod tarayıcısı ve kaynak koda dönüştürücüsü, ILSpy'ın kendi menü öğeleriyle. `editor` gerektirir |
+| `decompiler` | Bütünleştirilmiş kod tarayıcısı ve kaynak koda dönüştürücü, kendi menü öğeleriyle. `editor` gerektirir |
 
 `properties`, `errors`, `projects` ve `debugger` de standartta adlandırılmıştır, ancak ana uygulama bunları henüz gerçekleştirmiyor. Ana uygulamanın tanımadığı bir ad, başlatmayı bir iletiyle durdurur.
 

@@ -4,7 +4,7 @@
 
 OpenDevelop viser et kompilert .NET-program eller -bibliotek som C#-kode. Bruk det til å se hvordan et bibliotek du bruker, virker, eller til å se inn i et program du har bygget. Dekompilatoren er motoren fra [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-En assembly åpnes som et skrivebeskyttet prosjekt i panelet **Prosjekter**. Panelet **Samlinger** fra tidligere versjoner er borte. Om ILSpys egne funksjoner, for eksempel **Analyser**, metadatatabeller og sammenligning, se [Bruke OpenDevelop som erstatning for ILSpy](ilspy.md).
+En assembly åpnes som et skrivebeskyttet prosjekt i panelet **Prosjekter**. Panelet **Samlinger** fra tidligere versjoner er borte. Om flere funksjoner i dekompilatoren, for eksempel **Analyser**, metadatatabeller og sammenligning, se [Bruke OpenDevelop som erstatning for ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Bruk en gjennomgang for å følge trinnene i IDE-en: [Se inn i kode uten kildekoden](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ Mappen **Source** har alle C#-filene i assemblyen, én for hver type, og er lukk
 
 Åpne en type, eller en fil i **Source**. Fanen har en lås og **[dekompilert]** etter navnet. Du kan lese og kopiere koden, men ikke endre den.
 
-De første linjene sier hvor koden kommer fra: assemblyen og versjonen, filen eller pakken, og versjonene av ILSpy-motoren og OpenDevelop. Når assemblyen har en PDB, beholder lokale variabler navnene fra kildekoden.
+De første linjene sier hvor koden kommer fra: assemblyen og versjonen, filen eller pakken, og versjonene av dekompilatormotoren og OpenDevelop. Når assemblyen har en PDB, beholder lokale variabler navnene fra kildekoden.
 
 - **Gå til definisjon** og **Finn referanser** virker som i din egen kode. **Finn referanser** går også mellom koden din og en åpen assembly, i begge retninger.
 - **Finn basissymboler** og **Finn avledede symboler** lister opp typene over og under en type.

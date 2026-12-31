@@ -56,7 +56,7 @@ En del er et navngitt stykke av vertens egne vinduer. Et produkt navngir deler, 
 | `output` | Panelet Utdata |
 | `editor` | Tekstdokumenter og menyene Rediger, Format og Søk |
 | `folders` | Åpne mappe, Mappevisning og Arbeidsområdetillit. Krever `editor` |
-| `decompiler` | Assemblyutforskeren og dekompilatoren fra ILSpy-tillegget, med ILSpys egne menyelementer. Krever `editor` |
+| `decompiler` | Assemblyutforskeren og dekompilatoren, med sine egne menyelementer. Krever `editor` |
 
 `properties`, `errors`, `projects` og `debugger` er også navngitt i standarden, men verten implementerer dem ikke ennå. Et navn som verten ikke kjenner, stopper oppstarten med en melding.
 

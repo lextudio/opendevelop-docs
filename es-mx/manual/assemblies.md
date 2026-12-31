@@ -4,7 +4,7 @@
 
 OpenDevelop muestra un programa o una biblioteca .NET compilados como código C#. Úselo para ver cómo funciona una biblioteca que usa, o para examinar un programa que ha compilado. El descompilador es el motor de [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-Un ensamblado se abre como un proyecto de solo lectura en el panel **Proyectos**. El panel **Ensamblados** de las versiones anteriores ya no existe. Para las funciones propias de ILSpy, como **Analizar**, las tablas de metadatos y la comparación, consulte [Usar OpenDevelop en lugar de ILSpy](ilspy.md).
+Un ensamblado se abre como un proyecto de solo lectura en el panel **Proyectos**. El panel **Ensamblados** de las versiones anteriores ya no existe. Para más funciones del descompilador, como **Analizar**, las tablas de metadatos y la comparación, consulte [Usar OpenDevelop en lugar de ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Para seguir los pasos en el IDE, use una guía paso a paso: [Mirar dentro de código sin su fuente](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ La carpeta **Código fuente** tiene todos los archivos de C# del ensamblado, uno
 
 Abra un tipo, o un archivo de **Código fuente**. Su pestaña tiene un candado y **[decompiled]** después del nombre. Puede leer y copiar el código, pero no cambiarlo.
 
-Las primeras líneas indican de dónde procede el código: el ensamblado y su versión, el archivo o el paquete, y las versiones del motor de ILSpy y de OpenDevelop. Cuando el ensamblado tiene un PDB, las variables locales conservan los nombres de su código fuente.
+Las primeras líneas indican de dónde procede el código: el ensamblado y su versión, el archivo o el paquete, y las versiones del motor del descompilador y de OpenDevelop. Cuando el ensamblado tiene un PDB, las variables locales conservan los nombres de su código fuente.
 
 - **Ir a definición** y **Buscar referencias** funcionan como en su propio código. **Buscar referencias** también va entre su código y un ensamblado abierto, en ambos sentidos.
 - **Buscar símbolos base** y **Buscar símbolos derivados** enumeran los tipos por encima y por debajo de un tipo.

@@ -12,7 +12,7 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [Se inn i kode uten kildeko
 
 ## Hva som ble flyttet i 6.0 {#moved}
 
-Før 6.0 hadde OpenDevelop ILSpys eget panel **Samlinger**. Nå:
+Før 6.0 hadde dekompilatoren i OpenDevelop sitt eget panel **Samlinger**. Nå:
 
 | I ILSpy og før 6.0 | Fra 6.0.0 |
 |---|---|
@@ -23,11 +23,11 @@ Før 6.0 hadde OpenDevelop ILSpys eget panel **Samlinger**. Nå:
 | Menyen til en assembly | Menyen til assemblyen i panelet **Prosjekter** |
 | Panelene **Søk** og **Analyser** | De samme panelene |
 
-ILSpy-verktøylinjen har søket, samlingslistene, språket, C#-versjonen og **Alternativer**. **Vindu > Bruk vindusoppsett > ILSpy-oppsett** setter panelet **Søk** over koden og panelet **Analyser** under den.
+Dekompilatorverktøylinjen har søket, samlingslistene, språket, C#-versjonen og **Alternativer**. **Vindu > Bruk vindusoppsett > Dekompilatoroppsett** setter panelet **Søk** over koden og panelet **Analyser** under den.
 
 ## Søke {#search}
 
-Velg søkeknappen på ILSpy-verktøylinjen og skriv et navn. Et prefiks begrenser søket:
+Velg søkeknappen på dekompilatorverktøylinjen og skriv et navn. Et prefiks begrenser søket:
 
 | Prefiks | Finner |
 |---|---|
@@ -47,7 +47,7 @@ Søket dekker assemblyene som er åpne. For å ta med bibliotekene en assembly b
 
 Høyreklikk på en type eller metode i koden og velg **Vis IL**. For en metode setter **Vis IL med C#** også C#-setningene inn mellom instruksjonene.
 
-Språklisten på ILSpy-verktøylinjen har også **C#**, **IL** og **IL med C#**. Den gjelder det ILSpy viser selv; filene i et prosjekt forblir C#.
+Språklisten på dekompilatorverktøylinjen har også **C#**, **IL** og **IL med C#**. Den gjelder det dekompilatoren viser selv; filene i et prosjekt forblir C#.
 
 ## Finne hvor noe brukes {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ For å lagre det ett element viser, høyreklikker du på det og velger **Lagre k
 
 ## Samlingslister og alternativer {#toolbar}
 
-En samlingsliste er et navngitt sett med åpne assemblyer. Velg en på ILSpy-verktøylinjen, så lukker OpenDevelop assemblyene som ikke er i den. **Administrer samlingslister** legger til og fjerner lister.
+En samlingsliste er et navngitt sett med åpne assemblyer. Velg en på dekompilatorverktøylinjen, så lukker OpenDevelop assemblyene som ikke er i den. **Administrer samlingslister** legger til og fjerner lister.
 
 **Alternativer** åpner **Verktøy > Alternativer** på siden **Dekompilator**.
 
 ## Alternativene for dekompilatoren {#options}
 
-**Verktøy > Alternativer > Dekompilator** har C#-versjonen og alle brytere i ILSpys dekompilator, i grupper etter C#-versjonen som brakte funksjonen, fulgt av flere grupper. Skriv i boksen **Filter** for å finne en bryter. **Tilbakestill til standardverdier** setter ILSpys standarder inn på siden, og **OK** lagrer dem. Etter **OK** dekompileres åpne assemblyer på nytt.
+**Verktøy > Alternativer > Dekompilator** har C#-versjonen og alle brytere i dekompilatoren, i grupper etter C#-versjonen som brakte funksjonen, fulgt av flere grupper. Skriv i boksen **Filter** for å finne en bryter. **Tilbakestill til standardverdier** setter dekompilatorens standarder inn på siden, og **OK** lagrer dem. Etter **OK** dekompileres åpne assemblyer på nytt.
 
 **Verktøy > Alternativer > Dekompilator > Visning** har:
 
@@ -99,7 +99,7 @@ Linjenumre, tekstbryting og lignende innstillinger fra ILSpy finnes ikke der. De
 
 ## Velge språket i grensesnittet {#language}
 
-OpenDevelop henter språket fra systemet ditt; du kan også velge det i **Verktøy > Alternativer**. Funksjonene fra ILSpy følger det. Oversettelsene er maskinlaget, og ingen med språket som morsmål har gjennomgått dem.
+OpenDevelop henter språket fra systemet ditt; du kan også velge det i **Verktøy > Alternativer**. Dekompilatorens funksjoner følger det. Oversettelsene er maskinlaget, og ingen med språket som morsmål har gjennomgått dem.
 
 ## Ikke prøvd {#not-tried}
 

@@ -56,7 +56,7 @@ Una parte es un componente con nombre de las propias ventanas del host. Un produ
 | `output` | El panel Salida |
 | `editor` | Documentos de texto, y los menús Editar, Formato y Buscar |
 | `folders` | Abrir carpeta, la Vista de carpetas y la Confianza del área de trabajo. Necesita `editor` |
-| `decompiler` | El explorador de ensamblados y el descompilador del complemento ILSpy, con los propios elementos de menú de ILSpy. Necesita `editor` |
+| `decompiler` | El explorador de ensamblados y el descompilador con sus propios elementos de menú. Necesita `editor` |
 
 `properties`, `errors`, `projects` y `debugger` también se nombran en el estándar, pero el host aún no las implementa. Un nombre que el host no conoce detiene el inicio con un mensaje.
 

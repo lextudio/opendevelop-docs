@@ -56,7 +56,7 @@ O parte este o bucată cu nume din ferestrele proprii ale gazdei. Un produs nume
 | `output` | Panoul Ieșire |
 | `editor` | Documente text și meniurile Editare, Format și Căutare |
 | `folders` | Deschide folderul, Vizualizare folder și Încredere în spațiul de lucru. Are nevoie de `editor` |
-| `decompiler` | Browserul de ansambluri și decompilatorul din suplimentul ILSpy, cu elementele de meniu proprii ale ILSpy. Are nevoie de `editor` |
+| `decompiler` | Browserul de ansambluri și decompilatorul, cu propriile lor elemente de meniu. Are nevoie de `editor` |
 
 `properties`, `errors`, `projects` și `debugger` sunt și ele numite în standard, dar gazda nu le implementează încă. Un nume pe care gazda nu îl cunoaște oprește pornirea cu un mesaj.
 

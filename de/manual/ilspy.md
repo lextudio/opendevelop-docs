@@ -12,7 +12,7 @@ Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [In Code 
 
 ## Was in 6.0 umgezogen ist {#moved}
 
-Vor 6.0 hatte OpenDevelop den eigenen Bereich **Assemblys** von ILSpy. Jetzt:
+Vor 6.0 hatte der Decompiler von OpenDevelop einen eigenen Bereich **Assemblys**. Jetzt:
 
 | In ILSpy und vor 6.0 | Ab 6.0.0 |
 |---|---|
@@ -23,11 +23,11 @@ Vor 6.0 hatte OpenDevelop den eigenen Bereich **Assemblys** von ILSpy. Jetzt:
 | Das Menü einer Assembly | Das Menü der Assembly im Bereich **Projekte** |
 | Die Bereiche **Suchen** und **Analysieren** | Dieselben Bereiche |
 
-Die ILSpy-Symbolleiste enthält die Suche, die Assemblylisten, die Sprache, die C#-Version und **Optionen**. **Fenster > Fensterlayout anwenden > ILSpy-Layout** legt den Bereich **Suchen** über den Code und den Bereich **Analysieren** darunter.
+Die Decompiler-Symbolleiste enthält die Suche, die Assemblylisten, die Sprache, die C#-Version und **Optionen**. **Fenster > Fensterlayout anwenden > Decompiler-Layout** legt den Bereich **Suchen** über den Code und den Bereich **Analysieren** darunter.
 
 ## Suchen {#search}
 
-Wählen Sie die Suchschaltfläche der ILSpy-Symbolleiste und geben Sie einen Namen ein. Ein Präfix grenzt die Suche ein:
+Wählen Sie die Suchschaltfläche der Decompiler-Symbolleiste und geben Sie einen Namen ein. Ein Präfix grenzt die Suche ein:
 
 | Präfix | Findet |
 |---|---|
@@ -47,7 +47,7 @@ Die Suche deckt die geöffneten Assemblys ab. Um die Bibliotheken einzuschließe
 
 Klicken Sie im Code mit der rechten Maustaste auf einen Typ oder eine Methode und wählen Sie **IL anzeigen**. Bei einer Methode setzt **IL mit C# anzeigen** außerdem die C#-Anweisungen zwischen die Instruktionen.
 
-Auch die Sprachliste der ILSpy-Symbolleiste enthält **C#**, **IL** und **IL with C#**. Sie gilt für das, was ILSpy selbst anzeigt; die Dateien eines Projekts bleiben C#.
+Auch die Sprachliste der Decompiler-Symbolleiste enthält **C#**, **IL** und **IL with C#**. Sie gilt für das, was der Decompiler selbst anzeigt; die Dateien eines Projekts bleiben C#.
 
 ## Finden, wo etwas verwendet wird {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ Um zu speichern, was ein Element zeigt, klicken Sie mit der rechten Maustaste da
 
 ## Assemblylisten und Optionen {#toolbar}
 
-Eine Assemblyliste ist eine benannte Menge geöffneter Assemblys. Wählen Sie eine in der ILSpy-Symbolleiste, und OpenDevelop schließt die Assemblys, die nicht darin sind. **Assemblylisten verwalten** fügt Listen hinzu und entfernt sie.
+Eine Assemblyliste ist eine benannte Menge geöffneter Assemblys. Wählen Sie eine in der Decompiler-Symbolleiste, und OpenDevelop schließt die Assemblys, die nicht darin sind. **Assemblylisten verwalten** fügt Listen hinzu und entfernt sie.
 
 **Optionen** öffnet **Extras > Optionen** auf der Seite **Decompiler**.
 
 ## Optionen des Decompilers {#options}
 
-**Extras > Optionen > Decompiler** enthält die C#-Version und jeden Schalter des Decompilers von ILSpy, gruppiert nach der C#-Version, die das Feature eingeführt hat, gefolgt von weiteren Gruppen. Geben Sie etwas in das Feld **Filter** ein, um einen Schalter zu finden. **Auf Standardwerte zurücksetzen** trägt die Standardwerte von ILSpy in die Seite ein, und **OK** speichert sie. Nach **OK** werden die geöffneten Assemblys erneut dekompiliert.
+**Extras > Optionen > Decompiler** enthält die C#-Version und jeden Schalter des Decompilers, gruppiert nach der C#-Version, die das Feature eingeführt hat, gefolgt von weiteren Gruppen. Geben Sie etwas in das Feld **Filter** ein, um einen Schalter zu finden. **Auf Standardwerte zurücksetzen** trägt die Standardwerte des Decompilers in die Seite ein, und **OK** speichert sie. Nach **OK** werden die geöffneten Assemblys erneut dekompiliert.
 
 **Extras > Optionen > Decompiler > Anzeige** enthält:
 
@@ -99,7 +99,7 @@ Zeilennummern, Zeilenumbruch und ähnliche Einstellungen von ILSpy gibt es nicht
 
 ## Die Sprache der Oberfläche wählen {#language}
 
-OpenDevelop übernimmt seine Sprache von Ihrem System; Sie können sie auch unter **Extras > Optionen** wählen. Die Funktionen von ILSpy folgen ihr. Die Übersetzungen sind maschinell erstellt, und kein Muttersprachler hat sie geprüft.
+OpenDevelop übernimmt seine Sprache von Ihrem System; Sie können sie auch unter **Extras > Optionen** wählen. Die Funktionen des Decompilers folgen ihr. Die Übersetzungen sind maschinell erstellt, und kein Muttersprachler hat sie geprüft.
 
 ## Nicht ausprobiert {#not-tried}
 

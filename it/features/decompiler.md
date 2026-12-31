@@ -37,7 +37,7 @@ Se il debugger trova i simboli e il codice sorgente originali della libreria, mo
 - **Mostra IL** apre l'IL, anche con le istruzioni C# intercalate alle istruzioni IL.
 - **Salva come progetto C#** scrive il codice in una cartella.
 
-Ci sono anche la ricerca, le tabelle dei metadati, le risorse e il confronto di due assembly di ILSpy. Se conosci ILSpy, vedi [Usare OpenDevelop al posto di ILSpy](../manual/ilspy.md).
+Ci sono anche la ricerca, le tabelle dei metadati, le risorse e il confronto di due assembly del decompilatore. Se conosci ILSpy, vedi [Usare OpenDevelop al posto di ILSpy](../manual/ilspy.md).
 
 ## Da sapere {#good-to-know}
 

@@ -37,7 +37,7 @@ Si le débogueur trouve les symboles et le code source d'origine de la biblioth�
 - **Afficher l’IL** ouvre l'IL, avec éventuellement les instructions C# entre les instructions IL.
 - **Enregistrer en tant que projet C#...** écrit le code dans un dossier.
 
-La recherche, les tables de métadonnées, les ressources et la comparaison de deux assemblys d'ILSpy sont également présentes. Si vous connaissez ILSpy, voyez [Utiliser OpenDevelop à la place d'ILSpy](../manual/ilspy.md).
+La recherche, les tables de métadonnées, les ressources et la comparaison de deux assemblys du décompilateur sont également présentes. Si vous connaissez ILSpy, voyez [Utiliser OpenDevelop à la place d'ILSpy](../manual/ilspy.md).
 
 ## Bon à savoir {#good-to-know}
 

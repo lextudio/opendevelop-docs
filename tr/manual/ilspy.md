@@ -12,7 +12,7 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Kaynağı olm
 
 ## 6.0'da taşınanlar {#moved}
 
-6.0'dan önce OpenDevelop'ta ILSpy'ın kendi **Bütünleştirilmiş Kodlar** paneli vardı. Şimdi:
+6.0'dan önce OpenDevelop'un kaynak koda dönüştürücüsünün kendi **Bütünleştirilmiş Kodlar** paneli vardı. Şimdi:
 
 | ILSpy'da ve 6.0'dan önce | 6.0.0'dan itibaren |
 |---|---|
@@ -23,11 +23,11 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Kaynağı olm
 | Bütünleştirilmiş kodun menüsü | **Projeler** panelinde bütünleştirilmiş kodun menüsü |
 | **Ara** ve **Çözümle** panelleri | Aynı paneller |
 
-ILSpy araç çubuğunda arama, bütünleştirilmiş kod listeleri, dil, C# sürümü ve **Seçenekler...** bulunur. **Pencere > Pencere Düzenini Uygula > ILSpy düzeni**, **Ara** panelini kodun üstüne, **Çözümle** panelini altına koyar.
+Kaynak koda dönüştürücü araç çubuğunda arama, bütünleştirilmiş kod listeleri, dil, C# sürümü ve **Seçenekler...** bulunur. **Pencere > Pencere Düzenini Uygula > Kaynak koda dönüştürücü düzeni**, **Ara** panelini kodun üstüne, **Çözümle** panelini altına koyar.
 
 ## Arama {#search}
 
-ILSpy araç çubuğunun arama düğmesini seçin ve bir ad yazın. Bir ön ek aramayı daraltır:
+Kaynak koda dönüştürücü araç çubuğunun arama düğmesini seçin ve bir ad yazın. Bir ön ek aramayı daraltır:
 
 | Ön ek | Bulur |
 |---|---|
@@ -47,7 +47,7 @@ Arama, açık olan bütünleştirilmiş kodları kapsar. Bir bütünleştirilmi�
 
 Kodda bir türe veya yönteme sağ tıklayın ve **IL'yi Göster**'i seçin. Bir yöntem için **IL'yi C# ile Göster** talimatların arasına C# deyimlerini de koyar.
 
-ILSpy araç çubuğunun dil listesinde **C#**, **IL** ve **IL with C#** da vardır. ILSpy'ın kendi gösterdiği şeyler için geçerlidir; bir projenin dosyaları C# kalır.
+Kaynak koda dönüştürücü araç çubuğunun dil listesinde **C#**, **IL** ve **IL with C#** da vardır. Kaynak koda dönüştürücünün kendi gösterdiği şeyler için geçerlidir; bir projenin dosyaları C# kalır.
 
 ## Bir şeyin nerede kullanıldığını bulma {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ Bir `.baml` kaynağının menüsündeki **Save Code...**, XAML'yi değil derlenm
 
 ## Bütünleştirilmiş kod listeleri ve seçenekler {#toolbar}
 
-Bütünleştirilmiş kod listesi, açık bütünleştirilmiş kodların adlandırılmış bir kümesidir. ILSpy araç çubuğunda birini seçin; OpenDevelop listede olmayanları kapatır. **Bütünleştirilmiş kod listelerini yönet** liste ekler ve kaldırır.
+Bütünleştirilmiş kod listesi, açık bütünleştirilmiş kodların adlandırılmış bir kümesidir. Kaynak koda dönüştürücü araç çubuğunda birini seçin; OpenDevelop listede olmayanları kapatır. **Bütünleştirilmiş kod listelerini yönet** liste ekler ve kaldırır.
 
 **Seçenekler...**, **Araçlar > Seçenekler** penceresini **Kaynak koda dönüştürücü** sayfasında açar.
 
 ## Kaynak koda dönüştürücünün seçenekleri {#options}
 
-**Araçlar > Seçenekler > Kaynak koda dönüştürücü** altında C# sürümü ve ILSpy'ın kaynak koda dönüştürücüsünün her anahtarı bulunur; özelliği getiren C# sürümüne göre gruplar halinde, ardından başka gruplar. Bir anahtarı bulmak için **Filtre** kutusuna yazın. **Varsayılanlara sıfırla** ILSpy'ın varsayılanlarını sayfaya koyar, **Tamam** onları saklar. **Tamam**'dan sonra açık olan bütünleştirilmiş kodlar yeniden kaynak koda dönüştürülür.
+**Araçlar > Seçenekler > Kaynak koda dönüştürücü** altında C# sürümü ve kaynak koda dönüştürücünün her anahtarı bulunur; özelliği getiren C# sürümüne göre gruplar halinde, ardından başka gruplar. Bir anahtarı bulmak için **Filtre** kutusuna yazın. **Varsayılanlara sıfırla** kaynak koda dönüştürücünün varsayılanlarını sayfaya koyar, **Tamam** onları saklar. **Tamam**'dan sonra açık olan bütünleştirilmiş kodlar yeniden kaynak koda dönüştürülür.
 
 **Araçlar > Seçenekler > Kaynak koda dönüştürücü > Display** altında şunlar vardır:
 
@@ -99,7 +99,7 @@ ILSpy'ın satır numaraları, sözcük kaydırma ve benzeri ayarları orada yokt
 
 ## Arabirim dilini seçme {#language}
 
-OpenDevelop dilini sisteminizden alır; **Araçlar > Seçenekler** altında da seçebilirsiniz. ILSpy işlevleri onu izler. Çeviriler makine yapımıdır ve hiçbir ana dil konuşuru incelememiştir.
+OpenDevelop dilini sisteminizden alır; **Araçlar > Seçenekler** altında da seçebilirsiniz. Kaynak koda dönüştürücünün işlevleri onu izler. Çeviriler makine yapımıdır ve hiçbir ana dil konuşuru incelememiştir.
 
 ## Denenmeyenler {#not-tried}
 

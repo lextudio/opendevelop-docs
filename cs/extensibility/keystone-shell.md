@@ -56,7 +56,7 @@ Produkt je složka se souborem `product.json` v kořeni aplikace. Hostitel ho p�
 | `output` | Panel Výstup |
 | `editor` | Textové dokumenty a nabídky Úpravy, Formát a Hledat |
 | `folders` | Otevřít složku, Zobrazení složky a Důvěryhodnost pracovního prostoru. Vyžaduje `editor` |
-| `decompiler` | Prohlížeč sestavení a dekompilátor doplňku ILSpy s vlastními položkami nabídky ILSpy. Vyžaduje `editor` |
+| `decompiler` | Prohlížeč sestavení a dekompilátor s vlastními položkami nabídky. Vyžaduje `editor` |
 
 Standard jmenuje i `properties`, `errors`, `projects` a `debugger`, ale hostitel je zatím neimplementuje. Název, který hostitel nezná, zastaví spuštění se zprávou.
 

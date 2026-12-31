@@ -12,7 +12,7 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Katso koodia, jonka l�
 
 ## Mitä siirtyi versiossa 6.0 {#moved}
 
-Ennen versiota 6.0 OpenDevelopissa oli ILSpyn oma **Kokoonpanot**-paneeli. Nyt:
+Ennen versiota 6.0 OpenDevelopin takaisinkääntäjällä oli oma **Kokoonpanot**-paneeli. Nyt:
 
 | ILSpyssä ja ennen versiota 6.0 | Versiosta 6.0.0 alkaen |
 |---|---|
@@ -23,11 +23,11 @@ Ennen versiota 6.0 OpenDevelopissa oli ILSpyn oma **Kokoonpanot**-paneeli. Nyt:
 | Kokoonpanon valikko | Kokoonpanon valikko **Projektit**-paneelissa |
 | **Haku**- ja **Analysoi**-paneelit | Samat paneelit |
 
-ILSpyn työkalurivillä ovat haku, kokoonpanoluettelot, kieli, C#-versio ja **Asetukset...**. **Ikkuna > Ota ikkunan asettelu käyttöön > ILSpy-asettelu** asettaa **Haku**-paneelin koodin yläpuolelle ja **Analysoi**-paneelin sen alapuolelle.
+Takaisinkääntäjän työkalurivillä ovat haku, kokoonpanoluettelot, kieli, C#-versio ja **Asetukset...**. **Ikkuna > Ota ikkunan asettelu käyttöön > Takaisinkääntäjän asettelu** asettaa **Haku**-paneelin koodin yläpuolelle ja **Analysoi**-paneelin sen alapuolelle.
 
 ## Haku {#search}
 
-Valitse ILSpyn työkalurivin hakupainike ja kirjoita nimi. Etuliite rajaa hakua:
+Valitse takaisinkääntäjän työkalurivin hakupainike ja kirjoita nimi. Etuliite rajaa hakua:
 
 | Etuliite | Löytää |
 |---|---|
@@ -47,7 +47,7 @@ Haku kattaa avoinna olevat kokoonpanot. Ota mukaan kokoonpanon käyttämät kirj
 
 Napsauta tyyppiä tai metodia koodissa hiiren kakkospainikkeella ja valitse **Näytä IL**. Metodille **Näytä IL ja C#** lisää myös C#-lauseet käskyjen väliin.
 
-ILSpyn työkalurivin kieliluettelossa ovat myös **C#**, **IL** ja **IL with C#**. Se koskee sitä, mitä ILSpy näyttää itse; projektin tiedostot pysyvät C#:na.
+Takaisinkääntäjän työkalurivin kieliluettelossa ovat myös **C#**, **IL** ja **IL with C#**. Se koskee sitä, mitä takaisinkääntäjä näyttää itse; projektin tiedostot pysyvät C#:na.
 
 ## Selvitä, missä jotakin käytetään {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ Tallenna yhden kohteen näyttämä sisältö napsauttamalla sitä hiiren kakkosp
 
 ## Kokoonpanoluettelot ja asetukset {#toolbar}
 
-Kokoonpanoluettelo on nimetty joukko avoimia kokoonpanoja. Valitse jokin ILSpyn työkaluriviltä, niin OpenDevelop sulkee kokoonpanot, jotka eivät ole siinä. **Hallitse kokoonpanoluetteloita** lisää ja poistaa luetteloita.
+Kokoonpanoluettelo on nimetty joukko avoimia kokoonpanoja. Valitse jokin takaisinkääntäjän työkaluriviltä, niin OpenDevelop sulkee kokoonpanot, jotka eivät ole siinä. **Hallitse kokoonpanoluetteloita** lisää ja poistaa luetteloita.
 
 **Asetukset...** avaa kohdan **Työkalut > Asetukset** sivulta **Takaisinkääntäjä**.
 
 ## Takaisinkääntäjän asetukset {#options}
 
-**Työkalut > Asetukset > Takaisinkääntäjä** sisältää C#-version ja ILSpyn takaisinkääntäjän jokaisen valitsimen ryhminä ominaisuuden tuoneen C#-version mukaan ja niiden jälkeen muita ryhmiä. Etsi valitsin kirjoittamalla **Suodatin**-ruutuun. **Palauta oletusarvot** asettaa ILSpyn oletukset sivulle, ja **OK** tallentaa ne. **OK**-painikkeen jälkeen avoinna olevat kokoonpanot takaisinkäännetään uudelleen.
+**Työkalut > Asetukset > Takaisinkääntäjä** sisältää C#-version ja takaisinkääntäjän jokaisen valitsimen ryhminä ominaisuuden tuoneen C#-version mukaan ja niiden jälkeen muita ryhmiä. Etsi valitsin kirjoittamalla **Suodatin**-ruutuun. **Palauta oletusarvot** asettaa takaisinkääntäjän oletukset sivulle, ja **OK** tallentaa ne. **OK**-painikkeen jälkeen avoinna olevat kokoonpanot takaisinkäännetään uudelleen.
 
 **Työkalut > Asetukset > Takaisinkääntäjä > Näyttö** sisältää:
 
@@ -99,7 +99,7 @@ ILSpyn rivinumeroita, rivitystä ja vastaavia asetuksia ei ole. Takaisinkäänne
 
 ## Valitse käyttöliittymän kieli {#language}
 
-OpenDevelop ottaa kielensä järjestelmästäsi; voit myös valita sen kohdassa **Työkalut > Asetukset**. ILSpyn toiminnot noudattavat sitä. Käännökset on tehty koneellisesti, eikä yksikään äidinkielinen puhuja ole tarkistanut niitä.
+OpenDevelop ottaa kielensä järjestelmästäsi; voit myös valita sen kohdassa **Työkalut > Asetukset**. Takaisinkääntäjän toiminnot noudattavat sitä. Käännökset on tehty koneellisesti, eikä yksikään äidinkielinen puhuja ole tarkistanut niitä.
 
 ## Ei kokeiltu {#not-tried}
 

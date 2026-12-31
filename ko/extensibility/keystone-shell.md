@@ -56,7 +56,7 @@ OpenDevelop이 하는 일 중 일부는 IDE 없이도 유용합니다. 컨테이
 | `output` | 출력 패널 |
 | `editor` | 텍스트 문서와 편집, 형식, 검색 메뉴 |
 | `folders` | 폴더 열기, 폴더 보기, 작업 영역 신뢰. `editor` 필요 |
-| `decompiler` | ILSpy 추가 기능의 어셈블리 브라우저와 디컴파일러, ILSpy 자체 메뉴 항목 포함. `editor` 필요 |
+| `decompiler` | 어셈블리 브라우저와 디컴파일러, 자체 메뉴 항목 포함. `editor` 필요 |
 
 `properties`, `errors`, `projects`, `debugger`도 표준에 이름이 있지만 호스트가 아직 구현하지 않았습니다. 호스트가 모르는 이름이 있으면 메시지와 함께 시작이 중단됩니다.
 

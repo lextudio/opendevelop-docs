@@ -29,7 +29,7 @@ Un diseño es la disposición de los paneles, guardada con un nombre. Los diseñ
 | Elemento de menú | Qué hace |
 |---|---|
 | **Save Window Layout...** | Guarda la disposición actual con un nombre que usted escribe. |
-| **Aplicar diseño de ventanas** | Un submenú. Enumera **Diseño predeterminado**, **Diseño de ILSpy** y **Solo documentos**, y después los diseños que haya guardado. |
+| **Aplicar diseño de ventanas** | Un submenú. Enumera **Diseño predeterminado**, **Diseño del descompilador** y **Solo documentos**, y después los diseños que haya guardado. |
 | **Manage Window Layouts...** | Abre una ventana para sus diseños guardados. |
 | **Restablecer diseño de ventanas** | Vuelve a la disposición estándar. |
 
@@ -45,7 +45,7 @@ Estos pasos se probaron con una versión de prueba de 6.0.0 en macOS mediante la
 Más de la misma versión:
 
 - Un diseño que guardé seguía en la lista después de cerrar el IDE y volver a iniciarlo con la misma carpeta de configuración, y al aplicarlo reportó que se había hecho correctamente.
-- Al cambiar al **Diseño de ILSpy**, las pestañas Proyectos, Cuadro de herramientas y Pruebas unitarias quedaron a la izquierda, el panel Buscar encima del editor, las pestañas Propiedades y Chat a la derecha, y los paneles Analizar, Lista de errores, Salida y Lista de tareas abajo.
+- Al cambiar al **Diseño del descompilador**, las pestañas Proyectos, Cuadro de herramientas y Pruebas unitarias quedaron a la izquierda, el panel Buscar encima del editor, las pestañas Propiedades y Chat a la derecha, y los paneles Analizar, Lista de errores, Salida y Lista de tareas abajo.
 - Depuré un pequeño programa de consola hasta un punto de interrupción. Durante la sesión, el diseño activo se llamaba Debug, y después de detener la sesión volvió a ser Default.
 
 Lo que no probé: abrir **Save Window Layout...** y **Manage Window Layouts...** con el mouse. Cuando ejecuté esos comandos desde la automatización del IDE no apareció ninguna ventana, así que no pude ver su aspecto. Los propios menús son ventanas emergentes en las que mi herramienta de pruebas no puede hacer clic.

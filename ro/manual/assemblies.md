@@ -4,7 +4,7 @@
 
 OpenDevelop arată un program sau o bibliotecă .NET compilată sub formă de cod C#. Folosiți-l pentru a vedea cum funcționează o bibliotecă pe care o folosiți sau pentru a vă uita într-un program pe care l-ați compilat. Decompilatorul este motorul [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-Un ansamblu se deschide ca proiect doar în citire în panoul **Proiecte**. Panoul **Ansambluri** din versiunile anterioare a dispărut. Pentru funcțiile proprii ale ILSpy, cum ar fi **Analizează**, tabelele de metadate și compararea, consultați [OpenDevelop ca înlocuitor pentru ILSpy](ilspy.md).
+Un ansamblu se deschide ca proiect doar în citire în panoul **Proiecte**. Panoul **Ansambluri** din versiunile anterioare a dispărut. Pentru mai multe funcții ale decompilatorului, cum ar fi **Analizează**, tabelele de metadate și compararea, consultați [OpenDevelop ca înlocuitor pentru ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Priviți codul fără a avea sursa](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ Folderul **Sursă** are toate fișierele C# ale ansamblului, câte unul pentru f
 
 Deschideți un tip sau un fișier din **Sursă**. Fila lui are un lacăt și **[decompilat]** după nume. Puteți citi și copia codul, dar nu îl puteți modifica.
 
-Primele linii spun de unde provine codul: ansamblul și versiunea lui, fișierul sau pachetul și versiunile motorului ILSpy și ale OpenDevelop. Când ansamblul are un PDB, variabilele locale păstrează numele din sursa lui.
+Primele linii spun de unde provine codul: ansamblul și versiunea lui, fișierul sau pachetul și versiunile motorului decompilatorului și ale OpenDevelop. Când ansamblul are un PDB, variabilele locale păstrează numele din sursa lui.
 
 - **Mergi la definiție** și **Găsește referințele** funcționează ca în propriul cod. **Găsește referințele** trece și între codul dumneavoastră și un ansamblu deschis, în ambele direcții.
 - **Găsește simbolurile de bază** și **Găsește simbolurile derivate** listează tipurile de deasupra și de dedesubtul unui tip.

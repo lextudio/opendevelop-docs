@@ -12,7 +12,7 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Priviți codul făr
 
 ## Ce s-a mutat în 6.0 {#moved}
 
-Înainte de 6.0, OpenDevelop avea panoul **Ansambluri** propriu al ILSpy. Acum:
+Înainte de 6.0, decompilatorul din OpenDevelop avea propriul panou **Ansambluri**. Acum:
 
 | În ILSpy și înainte de 6.0 | Începând cu 6.0.0 |
 |---|---|
@@ -23,11 +23,11 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Priviți codul făr
 | Meniul unui ansamblu | Meniul ansamblului în panoul **Proiecte** |
 | Panourile **Căutare** și **Analizează** | Aceleași panouri |
 
-Bara de instrumente ILSpy are căutarea, listele de ansambluri, limbajul, versiunea C# și **Opțiuni**. **Ferestre > Aplică aranjamentul ferestrelor > Aranjament ILSpy** pune panoul **Căutare** deasupra codului și panoul **Analizează** dedesubt.
+Bara de instrumente a decompilatorului are căutarea, listele de ansambluri, limbajul, versiunea C# și **Opțiuni**. **Ferestre > Aplică aranjamentul ferestrelor > Aranjament decompilator** pune panoul **Căutare** deasupra codului și panoul **Analizează** dedesubt.
 
 ## Căutare {#search}
 
-Alegeți butonul de căutare din bara de instrumente ILSpy și tastați un nume. Un prefix restrânge căutarea:
+Alegeți butonul de căutare din bara de instrumente a decompilatorului și tastați un nume. Un prefix restrânge căutarea:
 
 | Prefix | Găsește |
 |---|---|
@@ -47,7 +47,7 @@ Căutarea acoperă ansamblurile deschise. Pentru a include bibliotecile pe care 
 
 Faceți clic dreapta pe un tip sau o metodă în cod și alegeți **Afișează IL**. Pentru o metodă, **Afișează IL cu C#** pune și instrucțiunile C# între instrucțiunile IL.
 
-Și lista de limbaje din bara de instrumente ILSpy are **C#**, **IL** și **IL cu C#**. Ea contează pentru ce arată ILSpy însuși; fișierele unui proiect rămân C#.
+Și lista de limbaje din bara de instrumente a decompilatorului are **C#**, **IL** și **IL cu C#**. Ea contează pentru ce arată decompilatorul însuși; fișierele unui proiect rămân C#.
 
 ## Găsiți unde este folosit ceva {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ Pentru a salva ce arată un element, faceți clic dreapta pe el și alegeți **S
 
 ## Liste de ansambluri și opțiuni {#toolbar}
 
-O listă de ansambluri este un set numit de ansambluri deschise. Alegeți una în bara de instrumente ILSpy, iar OpenDevelop închide ansamblurile care nu sunt în ea. **Gestionează listele de ansambluri** adaugă și elimină liste.
+O listă de ansambluri este un set numit de ansambluri deschise. Alegeți una în bara de instrumente a decompilatorului, iar OpenDevelop închide ansamblurile care nu sunt în ea. **Gestionează listele de ansambluri** adaugă și elimină liste.
 
 **Opțiuni** deschide **Instrumente > Opțiuni** la pagina **Decompilator**.
 
 ## Opțiunile decompilatorului {#options}
 
-**Instrumente > Opțiuni > Decompilator** are versiunea C# și fiecare comutator al decompilatorului ILSpy, în grupuri după versiunea C# care a adus funcția, urmate de alte grupuri. Tastați în caseta **Filtru** pentru a găsi un comutator. **Restabilește valorile implicite** pune în pagină valorile implicite ale ILSpy, iar **OK** le stochează. După **OK**, ansamblurile deschise sunt decompilate din nou.
+**Instrumente > Opțiuni > Decompilator** are versiunea C# și fiecare comutator al decompilatorului, în grupuri după versiunea C# care a adus funcția, urmate de alte grupuri. Tastați în caseta **Filtru** pentru a găsi un comutator. **Restabilește valorile implicite** pune în pagină valorile implicite ale decompilatorului, iar **OK** le stochează. După **OK**, ansamblurile deschise sunt decompilate din nou.
 
 **Instrumente > Opțiuni > Decompilator > Afișare** are:
 
@@ -99,7 +99,7 @@ Numerele de linie, încadrarea cuvintelor și setările similare din ILSpy nu su
 
 ## Alegeți limba interfeței {#language}
 
-OpenDevelop își ia limba din sistem; o puteți alege și în **Instrumente > Opțiuni**. Funcțiile ILSpy o urmează. Traducerile sunt făcute de mașină și niciun vorbitor nativ nu le-a verificat.
+OpenDevelop își ia limba din sistem; o puteți alege și în **Instrumente > Opțiuni**. Funcțiile decompilatorului o urmează. Traducerile sunt făcute de mașină și niciun vorbitor nativ nu le-a verificat.
 
 ## Neîncercate {#not-tried}
 

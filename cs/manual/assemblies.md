@@ -4,7 +4,7 @@
 
 OpenDevelop zobrazuje zkompilovaný program nebo knihovnu .NET jako kód C#. Použijte to, abyste viděli, jak funguje knihovna, kterou používáte, nebo abyste nahlédli do programu, který jste sestavili. Dekompilátorem je engine nástroje [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-Sestavení se otevře jako projekt jen pro čtení v panelu **Projekty**. Panel **Sestavení** z dřívějších verzí už není. Vlastní funkce ILSpy, například **Analyzovat**, tabulky metadat a porovnávání, popisuje stránka [OpenDevelop jako náhrada za ILSpy](ilspy.md).
+Sestavení se otevře jako projekt jen pro čtení v panelu **Projekty**. Panel **Sestavení** z dřívějších verzí už není. Další funkce dekompilátoru, například **Analyzovat**, tabulky metadat a porovnávání, popisuje stránka [OpenDevelop jako náhrada za ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Nahlédněte do kódu bez zdrojového textu](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ Složka **Zdrojový kód** obsahuje všechny soubory C# sestavení, jeden pro ka
 
 Otevřete typ nebo soubor ve složce **Zdrojový kód**. Jeho karta má zámek a za názvem **[dekompilováno]**. Kód můžete číst a kopírovat, ale ne měnit.
 
-První řádky říkají, odkud kód pochází: sestavení a jeho verze, soubor nebo balíček a verze enginu ILSpy a OpenDevelopu. Když má sestavení soubor PDB, místní proměnné si zachovají názvy ze zdrojového kódu.
+První řádky říkají, odkud kód pochází: sestavení a jeho verze, soubor nebo balíček a verze enginu dekompilátoru a OpenDevelopu. Když má sestavení soubor PDB, místní proměnné si zachovají názvy ze zdrojového kódu.
 
 - **Přejít k definici** a **Najít odkazy** fungují jako ve vašem vlastním kódu. **Najít odkazy** také vede mezi vaším kódem a otevřeným sestavením, v obou směrech.
 - **Najít základní symboly** a **Najít odvozené symboly** vypisují typy nad typem a pod ním.

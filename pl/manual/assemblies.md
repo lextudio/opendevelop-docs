@@ -4,7 +4,7 @@
 
 OpenDevelop pokazuje skompilowany program lub bibliotekę .NET jako kod C#. Użyj tego, aby zobaczyć, jak działa używana biblioteka, albo zajrzeć do zbudowanego przez siebie programu. Dekompilatorem jest silnik [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-Zestaw otwiera się jako projekt tylko do odczytu w panelu **Projekty**. Panelu **Zestawy** z wcześniejszych wersji już nie ma. Własne funkcje ILSpy, takie jak **Analizuj**, tabele metadanych i porównywanie, opisuje strona [Używanie OpenDevelop zamiast ILSpy](ilspy.md).
+Zestaw otwiera się jako projekt tylko do odczytu w panelu **Projekty**. Panelu **Zestawy** z wcześniejszych wersji już nie ma. Inne funkcje dekompilatora, takie jak **Analizuj**, tabele metadanych i porównywanie, opisuje strona [Używanie OpenDevelop zamiast ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Zajrzyj do kodu bez jego źródeł](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ Folder **Kod źródłowy** zawiera wszystkie pliki C# zestawu, po jednym dla ka�
 
 Otwórz typ lub plik w folderze **Kod źródłowy**. Jego karta ma kłódkę i **[decompiled]** po nazwie. Możesz czytać i kopiować kod, ale nie możesz go zmieniać.
 
-Pierwsze wiersze mówią, skąd pochodzi kod: zestaw i jego wersja, plik lub pakiet oraz wersje silnika ILSpy i OpenDevelop. Gdy zestaw ma plik PDB, zmienne lokalne zachowują nazwy z jego źródeł.
+Pierwsze wiersze mówią, skąd pochodzi kod: zestaw i jego wersja, plik lub pakiet oraz wersje silnika dekompilatora i OpenDevelop. Gdy zestaw ma plik PDB, zmienne lokalne zachowują nazwy z jego źródeł.
 
 - **Przejdź do definicji** i **Znajdź odwołania** działają tak jak w Twoim kodzie. **Znajdź odwołania** przechodzi też między Twoim kodem a otwartym zestawem, w obu kierunkach.
 - **Znajdź symbole bazowe** i **Znajdź symbole pochodne** wymieniają typy powyżej i poniżej danego typu.

@@ -37,7 +37,7 @@ Hata ayıklayıcı kitaplığın özgün sembollerini ve kaynağını bulursa on
 - **IL'yi Göster**, talimatlar arasında C# deyimleriyle birlikte IL'yi de açar.
 - **C# Projesi Olarak Kaydet...** kodu bir klasöre yazar.
 
-ILSpy'ın araması, meta veri tabloları, kaynakları ve iki bütünleştirilmiş kodun karşılaştırılması da vardır. ILSpy'ı biliyorsanız [OpenDevelop'u ILSpy yerine kullanma](../manual/ilspy.md) sayfasına bakın.
+Kaynak koda dönüştürücünün araması, meta veri tabloları, kaynakları ve iki bütünleştirilmiş kodun karşılaştırılması da vardır. ILSpy'ı biliyorsanız [OpenDevelop'u ILSpy yerine kullanma](../manual/ilspy.md) sayfasına bakın.
 
 ## Bilinmesi gerekenler {#good-to-know}
 

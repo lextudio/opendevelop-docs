@@ -12,7 +12,7 @@ Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Beteki
 
 ## Mi költözött el a 6.0-ban {#moved}
 
-A 6.0 előtt az OpenDevelopban az ILSpy saját **Szerelvények** panelje volt. Most:
+A 6.0 előtt az OpenDevelop visszafejtőjének saját **Szerelvények** panelje volt. Most:
 
 | Az ILSpyban és a 6.0 előtt | A 6.0.0-tól |
 |---|---|
@@ -23,11 +23,11 @@ A 6.0 előtt az OpenDevelopban az ILSpy saját **Szerelvények** panelje volt. M
 | Egy szerelvény menüje | A szerelvény menüje a **Projektek** panelen |
 | A **Keresés** és az **Elemzés** panel | Ugyanezek a panelek |
 
-Az ILSpy eszköztárán található a keresés, a szerelvénylisták, a nyelv, a C# verziója és a **Beállítások** gomb. Az **Ablak > Ablakelrendezés alkalmazása > ILSpy-elrendezés** a **Keresés** panelt a kód fölé, az **Elemzés** panelt alá helyezi.
+A visszafejtő eszköztárán található a keresés, a szerelvénylisták, a nyelv, a C# verziója és a **Beállítások** gomb. Az **Ablak > Ablakelrendezés alkalmazása > Visszafejtő-elrendezés** a **Keresés** panelt a kód fölé, az **Elemzés** panelt alá helyezi.
 
 ## Keresés {#search}
 
-Válassza az ILSpy eszköztárának keresőgombját, és írjon be egy nevet. Egy előtag szűkíti a keresést:
+Válassza a visszafejtő eszköztárának keresőgombját, és írjon be egy nevet. Egy előtag szűkíti a keresést:
 
 | Előtag | Mit talál meg |
 |---|---|
@@ -47,7 +47,7 @@ A keresés a megnyitott szerelvényekre terjed ki. Ha egy szerelvény által has
 
 Kattintson a jobb gombbal egy típusra vagy metódusra a kódban, és válassza az **IL megjelenítése** parancsot. Metódusnál az **IL megjelenítése C#-pal** a C#-utasításokat is az utasítások közé helyezi.
 
-Az ILSpy eszköztárának nyelvlistájában is szerepel a **C#**, az **IL** és az **IL with C#**. Ez arra vonatkozik, amit az ILSpy maga mutat; egy projekt fájljai C#-ban maradnak.
+A visszafejtő eszköztárának nyelvlistájában is szerepel a **C#**, az **IL** és az **IL with C#**. Ez arra vonatkozik, amit a visszafejtő maga mutat; egy projekt fájljai C#-ban maradnak.
 
 ## Annak megkeresése, hol használnak valamit {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ Egy `.baml` erőforrás menüjének **Save Code...** parancsa a lefordított fá
 
 ## Szerelvénylisták és beállítások {#toolbar}
 
-A szerelvénylista megnyitott szerelvények névvel ellátott halmaza. Válasszon egyet az ILSpy eszköztárán, és az OpenDevelop bezárja a benne nem szereplő szerelvényeket. A **Szerelvénylisták kezelése** hozzáad és eltávolít listákat.
+A szerelvénylista megnyitott szerelvények névvel ellátott halmaza. Válasszon egyet a visszafejtő eszköztárán, és az OpenDevelop bezárja a benne nem szereplő szerelvényeket. A **Szerelvénylisták kezelése** hozzáad és eltávolít listákat.
 
 A **Beállítások** gomb az **Eszközök > Beállítások** **Visszafejtő** lapját nyitja meg.
 
 ## A visszafejtő beállításai {#options}
 
-Az **Eszközök > Beállítások > Visszafejtő** lapon található a C# verziója és az ILSpy visszafejtőjének minden kapcsolója, a funkciót bevezető C#-verzió szerinti csoportokban, amelyeket további csoportok követnek. A **Szűrő** mezőbe gépelve találhat meg egy kapcsolót. Az **Alapértelmezett értékek visszaállítása** az ILSpy alapértelmezéseit írja a lapra, az **OK** pedig eltárolja őket. Az **OK** után a megnyitott szerelvények újra visszafejtődnek.
+Az **Eszközök > Beállítások > Visszafejtő** lapon található a C# verziója és a visszafejtő minden kapcsolója, a funkciót bevezető C#-verzió szerinti csoportokban, amelyeket további csoportok követnek. A **Szűrő** mezőbe gépelve találhat meg egy kapcsolót. Az **Alapértelmezett értékek visszaállítása** a visszafejtő alapértelmezéseit írja a lapra, az **OK** pedig eltárolja őket. Az **OK** után a megnyitott szerelvények újra visszafejtődnek.
 
 Az **Eszközök > Beállítások > Visszafejtő > Megjelenítés** tartalma:
 
@@ -99,7 +99,7 @@ Az ILSpy sorszám-, sortörés- és hasonló beállításai nincsenek ott. A vis
 
 ## A felület nyelvének kiválasztása {#language}
 
-Az OpenDevelop a nyelvét a rendszeréből veszi; az **Eszközök > Beállítások** alatt is kiválaszthatja. Az ILSpy funkciói ezt követik. A fordítások gépiek, és anyanyelvi beszélő nem lektorálta őket.
+Az OpenDevelop a nyelvét a rendszeréből veszi; az **Eszközök > Beállítások** alatt is kiválaszthatja. A visszafejtő funkciói ezt követik. A fordítások gépiek, és anyanyelvi beszélő nem lektorálta őket.
 
 ## Nincs kipróbálva {#not-tried}
 

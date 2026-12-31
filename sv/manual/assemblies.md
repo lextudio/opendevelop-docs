@@ -4,7 +4,7 @@
 
 OpenDevelop visar ett kompilerat .NET-program eller -bibliotek som C#-kod. Använd det för att se hur ett bibliotek som du använder fungerar, eller för att titta in i ett program som du har byggt. Dekompilatorn är motorn i [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-En sammansättning öppnas som ett skrivskyddat projekt i panelen **Projekt**. Panelen **Sammansättningar** från tidigare versioner är borta. För ILSpys egna funktioner, såsom **Analysera**, metadatatabeller och jämförelser, se [Använd OpenDevelop som ersättning för ILSpy](ilspy.md).
+En sammansättning öppnas som ett skrivskyddat projekt i panelen **Projekt**. Panelen **Sammansättningar** från tidigare versioner är borta. För fler funktioner i dekompilatorn, såsom **Analysera**, metadatatabeller och jämförelser, se [Använd OpenDevelop som ersättning för ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Använd en genomgång för att följa stegen i IDE:n: [Titta in i kod utan källkoden](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ Mappen **Source** har sammansättningens alla C#-filer, en för varje typ, och �
 
 Öppna en typ, eller en fil i **Source**. Dess flik har ett lås och **[dekompilerad]** efter namnet. Du kan läsa och kopiera koden, men inte ändra den.
 
-De första raderna anger var koden kommer från: sammansättningen och dess version, filen eller paketet, och versionerna av ILSpy-motorn och OpenDevelop. När sammansättningen har en PDB behåller de lokala variablerna namnen från dess källkod.
+De första raderna anger var koden kommer från: sammansättningen och dess version, filen eller paketet, och versionerna av dekompilatormotorn och OpenDevelop. När sammansättningen har en PDB behåller de lokala variablerna namnen från dess källkod.
 
 - **Gå till definition** och **Hitta referenser** fungerar som i din egen kod. **Hitta referenser** går också mellan din kod och en öppen sammansättning, i båda riktningarna.
 - **Hitta bassymboler** och **Hitta härledda symboler** listar typerna ovanför och nedanför en typ.

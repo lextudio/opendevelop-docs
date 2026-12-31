@@ -29,7 +29,7 @@ Asettelu on paneelien järjestely, joka on tallennettu nimellä. Asettelut ovat 
 | Valikkokohta | Mitä se tekee |
 |---|---|
 | **Tallenna ikkunan asettelu...** | Tallentaa nykyisen järjestelyn kirjoittamallasi nimellä. |
-| **Ota ikkunan asettelu käyttöön** | Alivalikko. Se luettelee asettelut **Oletusasettelu**, **ILSpy-asettelu** ja **Vain asiakirjat** ja sen jälkeen tallentamasi asettelut. |
+| **Ota ikkunan asettelu käyttöön** | Alivalikko. Se luettelee asettelut **Oletusasettelu**, **Takaisinkääntäjän asettelu** ja **Vain asiakirjat** ja sen jälkeen tallentamasi asettelut. |
 | **Hallitse ikkunan asetteluja...** | Avaa ikkunan tallentamillesi asetteluille. |
 | **Palauta ikkunan asettelu** | Palaa vakiojärjestelyyn. |
 
@@ -45,7 +45,7 @@ Näitä vaiheita kokeiltiin version 6.0.0 testiversiolla macOS:ssä IDE:n automa
 Lisää samasta versiosta:
 
 - Tallentamani asettelu oli yhä luettelossa, kun suljin IDE:n ja käynnistin sen uudelleen samalla asetuskansiolla, ja sen käyttöön ottaminen ilmoitti onnistumisesta.
-- Vaihtaminen **ILSpy-asetteluun** toi Projektit-, Työkalupakki- ja Yksikkötestit-välilehdet vasemmalle, Haku-paneelin editorin yläpuolelle, Ominaisuudet- ja Keskustelu-välilehdet oikealle sekä Analysoi-, Virheluettelo-, Tuloste- ja Tehtäväluettelo-paneelit alas.
+- Vaihtaminen **Takaisinkääntäjän asetteluun** toi Projektit-, Työkalupakki- ja Yksikkötestit-välilehdet vasemmalle, Haku-paneelin editorin yläpuolelle, Ominaisuudet- ja Keskustelu-välilehdet oikealle sekä Analysoi-, Virheluettelo-, Tuloste- ja Tehtäväluettelo-paneelit alas.
 - Tein virheenkorjausta pienelle konsoliohjelmalle keskeytyskohtaan asti. Istunnon aikana aktiivisen asettelun nimi oli Debug, ja istunnon pysäyttämisen jälkeen se oli taas Default.
 
 Mitä en kokeillut: komentojen **Tallenna ikkunan asettelu...** ja **Hallitse ikkunan asetteluja...** avaamista hiirellä. Kun suoritin ne komennot IDE:n automaatiosta, ikkunaa ei ilmestynyt, joten en voinut nähdä, miltä ne näyttävät. Itse valikot ovat ponnahdusikkunoita, joita testityökaluni ei voi napsauttaa.

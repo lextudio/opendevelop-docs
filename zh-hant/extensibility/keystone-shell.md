@@ -56,7 +56,7 @@ OpenDevelop 的一部分功能不需要 IDE 也有用：管理容器、閱讀已
 | `output` | 輸出面板 |
 | `editor` | 文字文件，以及「編輯」、「格式」和「搜尋」功能表 |
 | `folders` | 開啟資料夾、資料夾檢視和工作區信任。需要 `editor` |
-| `decompiler` | ILSpy 增益集的組件瀏覽器和反編譯器，帶 ILSpy 自己的功能表項目。需要 `editor` |
+| `decompiler` | 組件瀏覽器和反編譯器，帶它們自己的功能表項目。需要 `editor` |
 
 標準裡還命名了 `properties`、`errors`、`projects` 和 `debugger`，但主機還沒有實作它們。主機不認識的名稱會讓啟動停下，並給出一則訊息。
 

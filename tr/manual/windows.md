@@ -29,7 +29,7 @@ Düzen, panellerin bir adla kaydedilmiş yerleşimidir. Düzenler OpenDevelop 6.
 | Menü öğesi | Ne yapar |
 |---|---|
 | **Pencere Düzenini Kaydet...** | Mevcut yerleşimi yazdığınız bir adla kaydeder. |
-| **Pencere Düzenini Uygula** | Bir alt menü. **Varsayılan düzen**, **ILSpy düzeni** ve **Yalnızca belgeler** öğelerini, ardından kaydettiğiniz düzenleri listeler. |
+| **Pencere Düzenini Uygula** | Bir alt menü. **Varsayılan düzen**, **Kaynak koda dönüştürücü düzeni** ve **Yalnızca belgeler** öğelerini, ardından kaydettiğiniz düzenleri listeler. |
 | **Pencere Düzenlerini Yönet...** | Kaydettiğiniz düzenler için bir pencere açar. |
 | **Pencere Düzenini Sıfırla** | Standart yerleşime döner. |
 
@@ -45,7 +45,7 @@ Bu adımlar macOS'ta 6.0.0'ın bir test sürümüyle, menü öğelerinin pencere
 Aynı sürümden daha fazlası:
 
 - Kaydettiğim bir düzen, IDE'yi kapatıp aynı ayarlar klasörüyle yeniden başlattıktan sonra da listedeydi ve uygulanması başarılı oldu.
-- **ILSpy düzeni**'ne geçmek Projeler, Araç Kutusu ve Birim Testleri sekmelerini sola, Ara panelini düzenleyicinin üstüne, Özellikler ve Sohbet sekmelerini sağa ve Çözümle, Hata Listesi, Çıktı ve Görev Listesi panellerini alta koydu.
+- **Kaynak koda dönüştürücü düzeni**'ne geçmek Projeler, Araç Kutusu ve Birim Testleri sekmelerini sola, Ara panelini düzenleyicinin üstüne, Özellikler ve Sohbet sekmelerini sağa ve Çözümle, Hata Listesi, Çıktı ve Görev Listesi panellerini alta koydu.
 - Küçük bir konsol programında bir kesme noktasına kadar hata ayıkladım. Oturum sırasında etkin düzenin adı Debug idi; oturumu durdurduktan sonra yeniden Default oldu.
 
 Denemediklerim: **Pencere Düzenini Kaydet...** ve **Pencere Düzenlerini Yönet...** pencerelerini fareyle açmak. Bu komutları IDE otomasyonundan çalıştırdığımda hiçbir pencere görünmedi; bu yüzden neye benzediklerini göremedim. Menülerin kendisi, test aracımın tıklayamadığı açılır pencerelerdir.

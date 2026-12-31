@@ -37,7 +37,7 @@ Jeśli debuger znajdzie oryginalne symbole i kod źródłowy biblioteki, pokaże
 - **Pokaż IL** otwiera kod IL, także z instrukcjami C# pomiędzy instrukcjami IL.
 - **Zapisz jako projekt C#...** zapisuje kod do folderu.
 
-Są też wyszukiwanie ILSpy, tabele metadanych, zasoby i porównywanie dwóch zestawów. Jeśli znasz ILSpy, zobacz [Używanie OpenDevelop zamiast ILSpy](../manual/ilspy.md).
+Są też wyszukiwanie dekompilatora, tabele metadanych, zasoby i porównywanie dwóch zestawów. Jeśli znasz ILSpy, zobacz [Używanie OpenDevelop zamiast ILSpy](../manual/ilspy.md).
 
 ## Warto wiedzieć {#good-to-know}
 

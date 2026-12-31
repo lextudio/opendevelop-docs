@@ -37,7 +37,7 @@ Findet der Debugger die ursprünglichen Symbole und den Quellcode der Bibliothek
 - **IL anzeigen** öffnet den IL-Code, auch mit den C#-Anweisungen zwischen den Instruktionen.
 - **Als C#-Projekt speichern** schreibt den Code in einen Ordner.
 
-Auch die Suche, die Metadatentabellen, die Ressourcen und der Vergleich zweier Assemblys von ILSpy sind vorhanden. Wenn Sie ILSpy kennen, lesen Sie [OpenDevelop als Ersatz für ILSpy verwenden](../manual/ilspy.md).
+Auch die Suche, die Metadatentabellen, die Ressourcen und der Vergleich zweier Assemblys des Decompilers sind vorhanden. Wenn Sie ILSpy kennen, lesen Sie [OpenDevelop als Ersatz für ILSpy verwenden](../manual/ilspy.md).
 
 ## Gut zu wissen {#good-to-know}
 

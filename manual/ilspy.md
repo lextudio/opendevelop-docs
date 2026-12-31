@@ -14,7 +14,7 @@ To follow the steps in the IDE, use a walkthrough: [Look into code without its s
 
 ## What moved in 6.0 {#moved}
 
-Before 6.0, OpenDevelop had ILSpy's own **Assemblies** pad. Now:
+Before 6.0, the decompiler of OpenDevelop had its own **Assemblies** pad. Now:
 
 | In ILSpy and before 6.0 | From 6.0.0 |
 |---|---|
@@ -25,12 +25,12 @@ Before 6.0, OpenDevelop had ILSpy's own **Assemblies** pad. Now:
 | The menu of an assembly | The menu of the assembly in the **Projects** pad |
 | The **Search** and **Analyze** pads | The same pads |
 
-The ILSpy toolbar has the search, the assembly lists, the language, the C# version and **Options...**. **Window > Apply Window Layout >
-ILSpy layout** puts the **Search** pad above the code and the **Analyze** pad below it.
+The decompiler toolbar has the search, the assembly lists, the language, the C# version and **Options...**. **Window > Apply Window Layout >
+Decompiler layout** puts the **Search** pad above the code and the **Analyze** pad below it.
 
 ## Search {#search}
 
-Choose the search button of the ILSpy toolbar and type a name. A prefix narrows the search:
+Choose the search button of the decompiler toolbar and type a name. A prefix narrows the search:
 
 | Prefix | Finds |
 |---|---|
@@ -53,7 +53,7 @@ Dependencies**.
 Right-click a type or method in the code and choose **Show IL**. For a method, **Show IL with C#** also puts the C# statements between the
 instructions.
 
-The language list of the ILSpy toolbar has **C#**, **IL** and **IL with C#** too. It counts for what ILSpy shows itself; the files of a
+The language list of the decompiler toolbar has **C#**, **IL** and **IL with C#** too. It counts for what the decompiler shows itself; the files of a
 project stay C#.
 
 ## Find where something is used {#find-where-something-is-used}
@@ -94,15 +94,15 @@ files.
 
 ## Assembly lists and options {#toolbar}
 
-An assembly list is a named set of open assemblies. Choose one in the ILSpy toolbar, and OpenDevelop closes the assemblies that are not
+An assembly list is a named set of open assemblies. Choose one in the decompiler toolbar, and OpenDevelop closes the assemblies that are not
 in it. **Manage assembly lists** adds and removes lists.
 
 **Options...** opens **Tools > Options** at the **Decompiler** page.
 
 ## Options of the decompiler {#options}
 
-**Tools > Options > Decompiler** has the C# version and every switch of ILSpy's decompiler, in groups by the C# version that brought the
-feature, followed by further groups. Type in the **Filter** box to find a switch. **Reset to defaults** puts ILSpy's defaults into the
+**Tools > Options > Decompiler** has the C# version and every switch of the decompiler, in groups by the C# version that brought the
+feature, followed by further groups. Type in the **Filter** box to find a switch. **Reset to defaults** puts the decompiler's defaults into the
 page, and **OK** stores them. After **OK**, assemblies that are open are decompiled again.
 
 **Tools > Options > Decompiler > Display** has:
@@ -118,7 +118,7 @@ options.
 
 ## Choose the interface language {#language}
 
-OpenDevelop takes its language from your system; you can also choose it in **Tools > Options**. ILSpy's functions follow it. The
+OpenDevelop takes its language from your system; you can also choose it in **Tools > Options**. The decompiler's functions follow it. The
 translations are machine-made, and no native speaker has reviewed them.
 
 ## Not tried {#not-tried}

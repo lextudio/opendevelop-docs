@@ -29,7 +29,7 @@ Um layout é a disposição dos painéis, salva com um nome. Os layouts estão n
 | Item de menu | O que faz |
 |---|---|
 | **Salvar Layout da Janela...** | Salva a disposição atual com um nome que você digita. |
-| **Aplicar Layout da Janela** | Um submenu. Ele lista **Disposição padrão**, **Layout do ILSpy** e **Somente documentos**, e depois os layouts que você salvou. |
+| **Aplicar Layout da Janela** | Um submenu. Ele lista **Disposição padrão**, **Layout do descompilador** e **Somente documentos**, e depois os layouts que você salvou. |
 | **Gerenciar Layouts de Janela...** | Abre uma janela para os layouts salvos. |
 | **Redefinir Layout da Janela** | Volta à disposição padrão. |
 
@@ -45,7 +45,7 @@ Esses passos foram testados com uma versão de teste da 6.0.0 no macOS por meio 
 Mais da mesma versão:
 
 - Um layout que salvei ainda estava listado depois que fechei o IDE e o iniciei novamente com a mesma pasta de configurações, e aplicá-lo informou êxito.
-- Mudar para o **Layout do ILSpy** colocou as guias Projetos, Caixa de Ferramentas e Testes de unidade à esquerda, o painel Pesquisar acima do editor, as guias Propriedades e Chat à direita e os painéis Analisar, Lista de Erros, Saída e Lista de Tarefas na parte inferior.
+- Mudar para o **Layout do descompilador** colocou as guias Projetos, Caixa de Ferramentas e Testes de unidade à esquerda, o painel Pesquisar acima do editor, as guias Propriedades e Chat à direita e os painéis Analisar, Lista de Erros, Saída e Lista de Tarefas na parte inferior.
 - Depurei um pequeno programa de console até um ponto de interrupção. Durante a sessão, o layout ativo se chamava Debug, e depois que parei a sessão voltou a ser Default.
 
 O que não testei: abrir **Salvar Layout da Janela...** e **Gerenciar Layouts de Janela...** com o mouse. Quando executei esses comandos pela automação do IDE, nenhuma janela apareceu, portanto não pude ver como elas são. Os próprios menus são janelas pop-up em que minha ferramenta de teste não consegue clicar.

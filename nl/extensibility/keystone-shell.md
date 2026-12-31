@@ -56,7 +56,7 @@ Een onderdeel is een benoemd stuk van de eigen vensters van de host. Een product
 | `output` | Het venster Uitvoer |
 | `editor` | Tekstdocumenten en de menu’s Bewerken, Indeling en Zoeken |
 | `folders` | Map openen, de Mapweergave en Werkruimtevertrouwen. Vereist `editor` |
-| `decompiler` | De assemblybrowser en de decompiler van de ILSpy-invoegtoepassing, met de eigen menu-items van ILSpy. Vereist `editor` |
+| `decompiler` | De assemblybrowser en de decompiler met hun eigen menu-items. Vereist `editor` |
 
 `properties`, `errors`, `projects` en `debugger` worden ook in de standaard genoemd, maar de host implementeert ze nog niet. Een naam die de host niet kent, stopt het opstarten met een bericht.
 

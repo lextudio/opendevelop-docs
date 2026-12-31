@@ -29,7 +29,7 @@ Uma disposição é a organização dos painéis, guardada com um nome. As dispo
 | Item de menu | O que faz |
 |---|---|
 | **Guardar disposição da janela** | Guarda a organização atual com um nome que escreve. |
-| **Aplicar disposição da janela** | Um submenu. Apresenta **Disposição predefinida**, **Disposição do ILSpy** e **Apenas documentos**, e depois as disposições que guardou. |
+| **Aplicar disposição da janela** | Um submenu. Apresenta **Disposição predefinida**, **Disposição do descompilador** e **Apenas documentos**, e depois as disposições que guardou. |
 | **Gerir disposições da janela** | Abre uma janela para as suas disposições guardadas. |
 | **Repor disposição da janela** | Regressa à organização padrão. |
 
@@ -45,7 +45,7 @@ Estes passos foram experimentados com uma versão de teste da 6.0.0 em macOS atr
 Mais da mesma versão:
 
 - Uma disposição que guardei continuava a ser apresentada depois de fechar o IDE e o arrancar novamente com a mesma pasta de definições, e aplicá-la comunicou êxito.
-- Mudar para a **Disposição do ILSpy** colocou os separadores Projetos, Caixa de ferramentas e Testes de unidade à esquerda, o painel Procurar acima do editor, os separadores Propriedades e Chat à direita e os painéis Analisar, Lista de erros, Saída e Lista de tarefas em baixo.
+- Mudar para a **Disposição do descompilador** colocou os separadores Projetos, Caixa de ferramentas e Testes de unidade à esquerda, o painel Procurar acima do editor, os separadores Propriedades e Chat à direita e os painéis Analisar, Lista de erros, Saída e Lista de tarefas em baixo.
 - Depurei um pequeno programa de consola até um ponto de interrupção. Durante a sessão, a disposição ativa chamava-se Debug, e depois de parar a sessão era novamente Default.
 
 O que não experimentei: abrir **Guardar disposição da janela** e **Gerir disposições da janela** com o rato. Quando executei esses comandos a partir da automação do IDE, nenhuma janela apareceu, pelo que não pude ver o seu aspeto. Os próprios menus são janelas pop-up em que a minha ferramenta de teste não consegue clicar.

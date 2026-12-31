@@ -29,7 +29,7 @@ Un layout è la disposizione dei riquadri, salvata con un nome. I layout sono ne
 | Voce di menu | Che cosa fa |
 |---|---|
 | **Salva layout finestra** | Salva la disposizione attuale con un nome che digiti. |
-| **Applica layout finestra** | Un sottomenu. Elenca **Layout predefinito**, **Layout ILSpy** e **Solo documenti**, poi i layout che hai salvato. |
+| **Applica layout finestra** | Un sottomenu. Elenca **Layout predefinito**, **Layout decompilatore** e **Solo documenti**, poi i layout che hai salvato. |
 | **Gestisci layout finestra** | Apre una finestra per i layout salvati. |
 | **Reimposta layout finestra** | Torna alla disposizione standard. |
 
@@ -45,7 +45,7 @@ Questi passaggi sono stati provati con una versione di prova della 6.0.0 su macO
 Altro, dalla stessa versione:
 
 - Un layout che ho salvato era ancora elencato dopo aver chiuso l'IDE e averlo riavviato con la stessa cartella delle impostazioni, e la sua applicazione ha segnalato esito positivo.
-- Il passaggio al **Layout ILSpy** ha messo le schede Progetti, Casella degli strumenti e Unit test a sinistra, il riquadro Cerca sopra l'editor, le schede Proprietà e Chat a destra, e i riquadri Analizza, Elenco errori, Output ed Elenco attività in basso.
+- Il passaggio al **Layout decompilatore** ha messo le schede Progetti, Casella degli strumenti e Unit test a sinistra, il riquadro Cerca sopra l'editor, le schede Proprietà e Chat a destra, e i riquadri Analizza, Elenco errori, Output ed Elenco attività in basso.
 - Ho fatto il debug di un piccolo programma console fino a un punto di interruzione. Durante la sessione il layout attivo si chiamava Debug, e dopo aver arrestato la sessione era di nuovo Default.
 
 Che cosa non ho provato: aprire con il mouse **Salva layout finestra** e **Gestisci layout finestra**. Quando ho eseguito quei comandi dall'automazione dell'IDE non è comparsa alcuna finestra, quindi non ho potuto vedere come sono. I menu stessi sono finestre popup su cui il mio strumento di test non può fare clic.

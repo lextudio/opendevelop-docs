@@ -29,7 +29,7 @@ Een indeling is de rangschikking van de vensters, onder een naam opgeslagen. De 
 | Menu-item | Wat het doet |
 |---|---|
 | **Vensterindeling opslaan...** | Slaat de huidige rangschikking op onder een naam die u typt. |
-| **Vensterindeling toepassen** | Een submenu. Het bevat **Standaardindeling**, **ILSpy-indeling** en **Alleen documenten**, en daarna de indelingen die u hebt opgeslagen. |
+| **Vensterindeling toepassen** | Een submenu. Het bevat **Standaardindeling**, **Decompilerindeling** en **Alleen documenten**, en daarna de indelingen die u hebt opgeslagen. |
 | **Vensterindelingen beheren...** | Opent een venster voor uw opgeslagen indelingen. |
 | **Vensterindeling terugzetten** | Gaat terug naar de standaardrangschikking. |
 
@@ -45,7 +45,7 @@ Deze stappen zijn uitgeprobeerd met een testversie van 6.0.0 op macOS via de aut
 Meer uit dezelfde versie:
 
 - Een indeling die ik had opgeslagen, stond nog in de lijst nadat ik de IDE had gesloten en met dezelfde instellingenmap opnieuw had gestart, en het toepassen ervan meldde succes.
-- Overschakelen naar de **ILSpy-indeling** zette de tabbladen Projecten, Werkset en Unittests links, het venster Zoeken boven de editor, de tabbladen Eigenschappen en Chat rechts en de vensters Analyseren, Foutenlijst, Uitvoer en Takenlijst onderaan.
+- Overschakelen naar de **Decompilerindeling** zette de tabbladen Projecten, Werkset en Unittests links, het venster Zoeken boven de editor, de tabbladen Eigenschappen en Chat rechts en de vensters Analyseren, Foutenlijst, Uitvoer en Takenlijst onderaan.
 - Ik debugde een klein consoleprogramma tot een onderbrekingspunt. Tijdens de sessie heette de actieve indeling Debug, en nadat ik de sessie had gestopt was het weer Default.
 
 Wat ik niet heb uitgeprobeerd: **Vensterindeling opslaan...** en **Vensterindelingen beheren...** met de muis openen. Toen ik die opdrachten vanuit de automatisering van de IDE uitvoerde, verscheen er geen venster, dus ik kon niet zien hoe ze eruitzien. De menu’s zelf zijn pop-upvensters waarop mijn testhulpprogramma niet kan klikken.

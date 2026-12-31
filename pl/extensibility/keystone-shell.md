@@ -56,7 +56,7 @@ Część to nazwany fragment okien samego hosta. Produkt wymienia części, nigd
 | `output` | Panel Dane wyjściowe |
 | `editor` | Dokumenty tekstowe oraz menu Edycja, Format i Szukaj |
 | `folders` | Otwórz folder, Widok folderu i Zaufanie obszaru roboczego. Wymaga `editor` |
-| `decompiler` | Przeglądarka zestawów i dekompilator dodatku ILSpy z własnymi elementami menu ILSpy. Wymaga `editor` |
+| `decompiler` | Przeglądarka zestawów i dekompilator z własnymi elementami menu. Wymaga `editor` |
 
 `properties`, `errors`, `projects` i `debugger` także są wymienione w standardzie, ale host jeszcze ich nie implementuje. Nazwa, której host nie zna, zatrzymuje uruchamianie z komunikatem.
 

@@ -12,7 +12,7 @@ Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Nahlédněte do 
 
 ## Co se ve verzi 6.0 přesunulo {#moved}
 
-Před verzí 6.0 měl OpenDevelop vlastní panel **Sestavení** z ILSpy. Nyní:
+Před verzí 6.0 měl dekompilátor OpenDevelopu vlastní panel **Sestavení**. Nyní:
 
 | V ILSpy a před 6.0 | Od 6.0.0 |
 |---|---|
@@ -23,11 +23,11 @@ Před verzí 6.0 měl OpenDevelop vlastní panel **Sestavení** z ILSpy. Nyní:
 | Nabídka sestavení | Nabídka sestavení v panelu **Projekty** |
 | Panely **Hledat** a **Analyzovat** | Stejné panely |
 
-Panel nástrojů ILSpy obsahuje hledání, seznamy sestavení, jazyk, verzi C# a **Možnosti...**. **Okno > Použít rozložení oken > Rozložení ILSpy** umístí panel **Hledat** nad kód a panel **Analyzovat** pod něj.
+Panel nástrojů dekompilátoru obsahuje hledání, seznamy sestavení, jazyk, verzi C# a **Možnosti...**. **Okno > Použít rozložení oken > Rozložení dekompilátoru** umístí panel **Hledat** nad kód a panel **Analyzovat** pod něj.
 
 ## Hledání {#search}
 
-Zvolte tlačítko hledání na panelu nástrojů ILSpy a napište název. Předpona hledání zúží:
+Zvolte tlačítko hledání na panelu nástrojů dekompilátoru a napište název. Předpona hledání zúží:
 
 | Předpona | Najde |
 |---|---|
@@ -47,7 +47,7 @@ Hledání prochází otevřená sestavení. Chcete-li zahrnout knihovny, které 
 
 Klikněte v kódu pravým tlačítkem na typ nebo metodu a zvolte **Zobrazit IL**. U metody volba **Zobrazit IL s C#** vloží mezi instrukce také příkazy C#.
 
-Seznam jazyků na panelu nástrojů ILSpy má také **C#**, **IL** a **IL with C#**. Platí pro to, co ILSpy zobrazuje samo; soubory projektu zůstávají v C#.
+Seznam jazyků na panelu nástrojů dekompilátoru má také **C#**, **IL** a **IL with C#**. Platí pro to, co dekompilátor zobrazuje sám; soubory projektu zůstávají v C#.
 
 ## Zjištění, kde se něco používá {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ Chcete-li uložit to, co zobrazuje jedna položka, klikněte na ni pravým tlač
 
 ## Seznamy sestavení a možnosti {#toolbar}
 
-Seznam sestavení je pojmenovaná sada otevřených sestavení. Zvolte některý na panelu nástrojů ILSpy a OpenDevelop zavře sestavení, která v něm nejsou. **Spravovat seznamy sestavení** přidává a odebírá seznamy.
+Seznam sestavení je pojmenovaná sada otevřených sestavení. Zvolte některý na panelu nástrojů dekompilátoru a OpenDevelop zavře sestavení, která v něm nejsou. **Spravovat seznamy sestavení** přidává a odebírá seznamy.
 
 **Možnosti...** otevře **Nástroje > Možnosti** na stránce **Dekompilátor**.
 
 ## Možnosti dekompilátoru {#options}
 
-**Nástroje > Možnosti > Dekompilátor** obsahuje verzi C# a všechny přepínače dekompilátoru ILSpy ve skupinách podle verze C#, která danou funkci přinesla, a za nimi další skupiny. Přepínač najdete psaním do pole **Filtr**. **Obnovit výchozí hodnoty** vloží do stránky výchozí hodnoty ILSpy a **OK** je uloží. Po **OK** se otevřená sestavení dekompilují znovu.
+**Nástroje > Možnosti > Dekompilátor** obsahuje verzi C# a všechny přepínače dekompilátoru ve skupinách podle verze C#, která danou funkci přinesla, a za nimi další skupiny. Přepínač najdete psaním do pole **Filtr**. **Obnovit výchozí hodnoty** vloží do stránky výchozí hodnoty dekompilátoru a **OK** je uloží. Po **OK** se otevřená sestavení dekompilují znovu.
 
 **Nástroje > Možnosti > Dekompilátor > Zobrazení** obsahuje:
 
@@ -99,7 +99,7 @@ Seznam sestavení je pojmenovaná sada otevřených sestavení. Zvolte některý
 
 ## Volba jazyka rozhraní {#language}
 
-OpenDevelop přebírá jazyk ze systému; můžete ho také zvolit v **Nástroje > Možnosti**. Funkce ILSpy se jím řídí. Překlady jsou strojové a nezkontroloval je žádný rodilý mluvčí.
+OpenDevelop přebírá jazyk ze systému; můžete ho také zvolit v **Nástroje > Možnosti**. Funkce dekompilátoru se jím řídí. Překlady jsou strojové a nezkontroloval je žádný rodilý mluvčí.
 
 ## Nevyzkoušeno {#not-tried}
 

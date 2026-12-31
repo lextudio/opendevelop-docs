@@ -4,7 +4,7 @@
 
 OpenDevelop affiche un programme ou une bibliothèque .NET compilés sous forme de code C#. Servez-vous-en pour voir comment fonctionne une bibliothèque que vous utilisez, ou pour examiner un programme que vous avez généré. Le décompilateur est le moteur d'[ILSpy](https://github.com/icsharpcode/ILSpy).
 
-Un assembly s'ouvre comme un projet en lecture seule dans le volet **Projets**. Le volet **Assemblies** des versions antérieures a disparu. Pour les fonctions propres à ILSpy, comme **Analyser**, les tables de métadonnées et la comparaison, voir [Utiliser OpenDevelop à la place d'ILSpy](ilspy.md).
+Un assembly s'ouvre comme un projet en lecture seule dans le volet **Projets**. Le volet **Assemblies** des versions antérieures a disparu. Pour d'autres fonctions du décompilateur, comme **Analyser**, les tables de métadonnées et la comparaison, voir [Utiliser OpenDevelop à la place d'ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Regarder dans du code sans sa source](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ Le dossier **Source** contient tous les fichiers C# de l'assembly, un par type, 
 
 Ouvrez un type, ou un fichier dans **Source**. Son onglet porte un cadenas et **[decompiled]** après le nom. Vous pouvez lire et copier le code, mais pas le modifier.
 
-Les premières lignes indiquent d'où vient le code : l'assembly et sa version, le fichier ou le package, ainsi que les versions du moteur ILSpy et d'OpenDevelop. Quand l'assembly a un PDB, les variables locales conservent les noms de sa source.
+Les premières lignes indiquent d'où vient le code : l'assembly et sa version, le fichier ou le package, ainsi que les versions du moteur de décompilation et d'OpenDevelop. Quand l'assembly a un PDB, les variables locales conservent les noms de sa source.
 
 - **Aller à la définition** et **Trouver les références** fonctionnent comme dans votre propre code. **Trouver les références** va aussi entre votre code et un assembly ouvert, dans les deux sens.
 - **Trouver les symboles de base** et **Trouver les symboles dérivés** répertorient les types au-dessus et au-dessous d'un type.

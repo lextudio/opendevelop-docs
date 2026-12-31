@@ -56,7 +56,7 @@ Una parte è un pezzo con un nome delle finestre proprie dell'host. Un prodotto 
 | `output` | Il riquadro Output |
 | `editor` | Documenti di testo e i menu Modifica, Formato e Cerca |
 | `folders` | Apri cartella, Visualizzazione cartella e Attendibilità area di lavoro. Richiede `editor` |
-| `decompiler` | Il browser degli assembly e il decompilatore del componente aggiuntivo ILSpy, con le voci di menu di ILSpy. Richiede `editor` |
+| `decompiler` | Il browser degli assembly e il decompilatore con le rispettive voci di menu. Richiede `editor` |
 
 Anche `properties`, `errors`, `projects` e `debugger` sono nominate nello standard, ma l'host non le implementa ancora. Un nome che l'host non conosce interrompe l'avvio con un messaggio.
 

@@ -37,7 +37,7 @@ Ha a hibakereső megtalálja a kódtár eredeti szimbólumait és forráskódjá
 - Az **IL megjelenítése** megnyitja az IL-kódot, akár az utasítások közötti C#-utasításokkal együtt.
 - A **Mentés C#-projektként** parancs mappába írja a kódot.
 
-Megvan az ILSpy keresése, metaadattáblái, erőforrásai és két szerelvény összehasonlítása is. Ha ismeri az ILSpyt, lásd: [Az OpenDevelop használata az ILSpy helyett](../manual/ilspy.md).
+Megvan a visszafejtő keresése, metaadattáblái, erőforrásai és két szerelvény összehasonlítása is. Ha ismeri az ILSpyt, lásd: [Az OpenDevelop használata az ILSpy helyett](../manual/ilspy.md).
 
 ## Jó tudni {#good-to-know}
 

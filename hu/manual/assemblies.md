@@ -4,7 +4,7 @@
 
 Az OpenDevelop C#-kódként jeleníti meg a lefordított .NET-programokat és -kódtárakat. Így megnézheti, hogyan működik egy Ön által használt kódtár, vagy belenézhet egy saját maga összeállított programba. A visszafejtő az [ILSpy](https://github.com/icsharpcode/ILSpy) motorja.
 
-A szerelvény csak olvasható projektként nyílik meg a **Projektek** panelen. A korábbi verziók **Szerelvények** panelje megszűnt. Az ILSpy saját funkcióiról, például az **Elemzés**, a metaadattáblák és az összehasonlítás funkcióról lásd: [Az OpenDevelop használata az ILSpy helyett](ilspy.md).
+A szerelvény csak olvasható projektként nyílik meg a **Projektek** panelen. A korábbi verziók **Szerelvények** panelje megszűnt. A visszafejtő további funkcióiról, például az **Elemzés**, a metaadattáblák és az összehasonlítás funkcióról lásd: [Az OpenDevelop használata az ILSpy helyett](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Betekintés kódba a forrása nélkül](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ A **Forráskód** mappa a szerelvény összes C#-fájlját tartalmazza, típuson
 
 Nyisson meg egy típust vagy egy fájlt a **Forráskód** mappában. A fülén egy lakat látható, a név után pedig a **[visszafejtett]** felirat. A kódot olvashatja és másolhatja, de nem módosíthatja.
 
-Az első sorok megmondják, honnan származik a kód: a szerelvény és a verziója, a fájl vagy a csomag, valamint az ILSpy motor és az OpenDevelop verziója. Ha a szerelvénynek van PDB-je, a helyi változók megtartják a forrásban szereplő nevüket.
+Az első sorok megmondják, honnan származik a kód: a szerelvény és a verziója, a fájl vagy a csomag, valamint a visszafejtő motor és az OpenDevelop verziója. Ha a szerelvénynek van PDB-je, a helyi változók megtartják a forrásban szereplő nevüket.
 
 - Az **Ugrás a definícióra** és a **Hivatkozások keresése** ugyanúgy működik, mint a saját kódjában. A **Hivatkozások keresése** a kódja és egy megnyitott szerelvény között is, mindkét irányban működik.
 - Az **Alapszimbólumok keresése** és a **Származtatott szimbólumok keresése** egy típus fölötti és alatti típusokat sorolja fel.

@@ -56,7 +56,7 @@ A rész a gazda saját ablakainak egy névvel ellátott darabja. A termék rész
 | `output` | A Kimenet panelt |
 | `editor` | Szöveges dokumentumokat, valamint a Szerkesztés, a Formázás és a Keresés menüt |
 | `folders` | A Mappa megnyitása parancsot, a Mappanézetet és a Munkaterület-megbízhatóságot. Szükséges hozzá az `editor` |
-| `decompiler` | Az ILSpy-kiegészítő szerelvényböngészőjét és visszafejtőjét, az ILSpy saját menüelemeivel. Szükséges hozzá az `editor` |
+| `decompiler` | A szerelvényböngészőt és a visszafejtőt, saját menüelemeikkel. Szükséges hozzá az `editor` |
 
 A szabvány a `properties`, `errors`, `projects` és `debugger` részeket is megnevezi, de a gazda még nem valósítja meg őket. Az a név, amelyet a gazda nem ismer, üzenettel leállítja az indulást.
 

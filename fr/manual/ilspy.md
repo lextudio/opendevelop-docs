@@ -12,7 +12,7 @@ Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Regarder dan
 
 ## Ce qui a été déplacé dans la 6.0 {#moved}
 
-Avant la 6.0, OpenDevelop avait le volet **Assemblies** propre à ILSpy. Désormais :
+Avant la 6.0, le décompilateur d'OpenDevelop avait son propre volet **Assemblies**. Désormais :
 
 | Dans ILSpy et avant la 6.0 | À partir de la 6.0.0 |
 |---|---|
@@ -23,11 +23,11 @@ Avant la 6.0, OpenDevelop avait le volet **Assemblies** propre à ILSpy. Désorm
 | Le menu d'un assembly | Le menu de l'assembly dans le volet **Projets** |
 | Les volets **Rechercher** et **Analyser** | Les mêmes volets |
 
-La barre d'outils ILSpy contient la recherche, les listes d'assemblys, le langage, la version de C# et **Options...**. **Fenêtre > Appliquer la disposition des fenêtres > Disposition ILSpy** place le volet **Rechercher** au-dessus du code et le volet **Analyser** en dessous.
+La barre d'outils du décompilateur contient la recherche, les listes d'assemblys, le langage, la version de C# et **Options...**. **Fenêtre > Appliquer la disposition des fenêtres > Disposition du décompilateur** place le volet **Rechercher** au-dessus du code et le volet **Analyser** en dessous.
 
 ## Rechercher {#search}
 
-Choisissez le bouton de recherche de la barre d'outils ILSpy et saisissez un nom. Un préfixe restreint la recherche :
+Choisissez le bouton de recherche de la barre d'outils du décompilateur et saisissez un nom. Un préfixe restreint la recherche :
 
 | Préfixe | Trouve |
 |---|---|
@@ -47,7 +47,7 @@ La recherche porte sur les assemblys ouverts. Pour inclure les bibliothèques qu
 
 Faites un clic droit sur un type ou une méthode dans le code et choisissez **Afficher l’IL**. Pour une méthode, **Afficher l’IL avec C#** place aussi les instructions C# entre les instructions IL.
 
-La liste des langages de la barre d'outils ILSpy propose aussi **C#**, **IL** et **IL with C#**. Elle vaut pour ce qu'ILSpy montre lui-même ; les fichiers d'un projet restent en C#.
+La liste des langages de la barre d'outils du décompilateur propose aussi **C#**, **IL** et **IL with C#**. Elle vaut pour ce que le décompilateur montre lui-même ; les fichiers d'un projet restent en C#.
 
 ## Trouver où quelque chose est utilisé {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ Pour enregistrer ce que montre un élément, faites un clic droit dessus et choi
 
 ## Listes d'assemblys et options {#toolbar}
 
-Une liste d'assemblys est un ensemble nommé d'assemblys ouverts. Choisissez-en une dans la barre d'outils ILSpy, et OpenDevelop ferme les assemblys qui n'en font pas partie. **Gérer les listes d'assemblys** permet d'ajouter et de supprimer des listes.
+Une liste d'assemblys est un ensemble nommé d'assemblys ouverts. Choisissez-en une dans la barre d'outils du décompilateur, et OpenDevelop ferme les assemblys qui n'en font pas partie. **Gérer les listes d'assemblys** permet d'ajouter et de supprimer des listes.
 
 **Options...** ouvre **Outils > Options** à la page **Décompilateur**.
 
 ## Options du décompilateur {#options}
 
-**Outils > Options > Décompilateur** contient la version de C# et tous les commutateurs du décompilateur d'ILSpy, en groupes selon la version de C# qui a apporté la fonctionnalité, suivis d'autres groupes. Saisissez du texte dans la zone **Filtre** pour trouver un commutateur. **Rétablir les valeurs par défaut** place les valeurs par défaut d'ILSpy dans la page, et **OK** les enregistre. Après **OK**, les assemblys ouverts sont décompilés à nouveau.
+**Outils > Options > Décompilateur** contient la version de C# et tous les commutateurs du décompilateur, en groupes selon la version de C# qui a apporté la fonctionnalité, suivis d'autres groupes. Saisissez du texte dans la zone **Filtre** pour trouver un commutateur. **Rétablir les valeurs par défaut** place les valeurs par défaut du décompilateur dans la page, et **OK** les enregistre. Après **OK**, les assemblys ouverts sont décompilés à nouveau.
 
 **Outils > Options > Décompilateur > Affichage** contient :
 
@@ -99,7 +99,7 @@ Les numéros de ligne, le retour automatique à la ligne et les paramètres semb
 
 ## Choisir la langue de l'interface {#language}
 
-OpenDevelop reprend la langue de votre système ; vous pouvez aussi la choisir dans **Outils > Options**. Les fonctions d'ILSpy la suivent. Les traductions sont automatiques et aucun locuteur natif ne les a relues.
+OpenDevelop reprend la langue de votre système ; vous pouvez aussi la choisir dans **Outils > Options**. Les fonctions du décompilateur la suivent. Les traductions sont automatiques et aucun locuteur natif ne les a relues.
 
 ## Non essayé {#not-tried}
 

@@ -2093,10 +2093,10 @@
         <target>| `<mrk id="m1" translate="no">folders</mrk>` | Klasör Aç, Klasör Görünümü ve Çalışma Alanı Güveni. `<mrk id="m2" translate="no">editor</mrk>` gerektirir |</target>
       </segment>
     </unit>
-    <unit id="u-230e660bac1b" name="parts/78e68b11f5b8" its:tool="Claude Sonnet 5.6" lx:written="5298d420d603">
+    <unit id="u-230e660bac1b" name="parts/78e68b11f5b8" its:tool="Claude Sonnet 5.6" lx:written="39b8794dc657">
       <segment state="translated">
-        <source>| `<mrk id="m1" translate="no">decompiler</mrk>` | The assembly browser and the decompiler of the ILSpy add-in, with ILSpy's own menu items. Needs `<mrk id="m2" translate="no">editor</mrk>` |</source>
-        <target>| `<mrk id="m1" translate="no">decompiler</mrk>` | ILSpy eklentisinin bütünleştirilmiş kod tarayıcısı ve kaynak koda dönüştürücüsü, ILSpy'ın kendi menü öğeleriyle. `<mrk id="m2" translate="no">editor</mrk>` gerektirir |</target>
+        <source>| `<mrk id="m1" translate="no">decompiler</mrk>` | The assembly browser and the decompiler, with their own menu items. Needs `<mrk id="m2" translate="no">editor</mrk>` |</source>
+        <target>| `<mrk id="m1" translate="no">decompiler</mrk>` | Bütünleştirilmiş kod tarayıcısı ve kaynak koda dönüştürücü, kendi menü öğeleriyle. `<mrk id="m2" translate="no">editor</mrk>` gerektirir |</target>
       </segment>
     </unit>
     <unit id="u-b64bf92b6d9a" name="parts/d0b2e27f02b5" its:tool="Claude Sonnet 5.6" lx:written="062f28137928">
@@ -3441,10 +3441,10 @@
         <target>**C# Projesi Olarak Kaydet...** kodu bir klasöre yazar.</target>
       </segment>
     </unit>
-    <unit id="u-1a02195a46ca" name="in-the-ide/b7f998d8c3f1" its:tool="Claude Sonnet 5.6" lx:written="098296df9d8d">
+    <unit id="u-1a02195a46ca" name="in-the-ide/b7f998d8c3f1" its:tool="Claude Sonnet 5.6" lx:written="dbef8be153ad">
       <segment state="translated">
-        <source>ILSpy's search, metadata tables, resources and comparison of two assemblies are there too. If you know ILSpy, see [Use OpenDevelop as an ILSpy replacement](../<mrk id="m1" translate="no">manual/ilspy.md</mrk>).</source>
-        <target>ILSpy'ın araması, meta veri tabloları, kaynakları ve iki bütünleştirilmiş kodun karşılaştırılması da vardır. ILSpy'ı biliyorsanız [OpenDevelop'u ILSpy yerine kullanma](../<mrk id="m1" translate="no">manual/ilspy.md</mrk>) sayfasına bakın.</target>
+        <source>The decompiler's search, metadata tables, resources and comparison of two assemblies are there too. If you know ILSpy, see [Use OpenDevelop as an ILSpy replacement](../<mrk id="m1" translate="no">manual/ilspy.md</mrk>).</source>
+        <target>Kaynak koda dönüştürücünün araması, meta veri tabloları, kaynakları ve iki bütünleştirilmiş kodun karşılaştırılması da vardır. ILSpy'ı biliyorsanız [OpenDevelop'u ILSpy yerine kullanma](../<mrk id="m1" translate="no">manual/ilspy.md</mrk>) sayfasına bakın.</target>
       </segment>
     </unit>
     <unit id="u-9222a79e166d" name="#good-to-know" its:tool="Claude Sonnet 5.6" lx:written="95ce80d6e366">
@@ -6859,10 +6859,10 @@
         <target>OpenDevelop, derlenmiş bir <mrk id="m1" translate="no">.NET</mrk> programını veya kitaplığını C# kodu olarak gösterir. Kullandığınız bir kitaplığın nasıl çalıştığını görmek veya derlediğiniz bir programın içine bakmak için kullanın. Kaynak koda dönüştürücü, [ILSpy](https://github.com/icsharpcode/ILSpy) motorudur.</target>
       </segment>
     </unit>
-    <unit id="u-1aa32122d940" name="browse-an-assembly/58636dae8fe4" its:tool="Claude Sonnet 5.6" lx:written="76e26977a378">
+    <unit id="u-1aa32122d940" name="browse-an-assembly/58636dae8fe4" its:tool="Claude Sonnet 5.6" lx:written="1b44ef636174">
       <segment state="translated">
-        <source>An assembly opens as a read-only project in the **Projects** pad. The **Assemblies** pad of earlier versions is gone. For ILSpy's own functions, such as **Analyze**, metadata tables and comparing, see [Use OpenDevelop as an ILSpy replacement](<mrk id="m1" translate="no">ilspy.md</mrk>).</source>
-        <target>Bir bütünleştirilmiş kod **Projeler** panelinde salt okunur bir proje olarak açılır. Önceki sürümlerin **Bütünleştirilmiş Kodlar** paneli artık yoktur. **Çözümle**, meta veri tabloları ve karşılaştırma gibi ILSpy'ın kendi işlevleri için [OpenDevelop'u ILSpy yerine kullanma](<mrk id="m1" translate="no">ilspy.md</mrk>) sayfasına bakın.</target>
+        <source>An assembly opens as a read-only project in the **Projects** pad. The **Assemblies** pad of earlier versions is gone. For more functions of the decompiler, such as **Analyze**, metadata tables and comparing, see [Use OpenDevelop as an ILSpy replacement](<mrk id="m1" translate="no">ilspy.md</mrk>).</source>
+        <target>Bir bütünleştirilmiş kod **Projeler** panelinde salt okunur bir proje olarak açılır. Önceki sürümlerin **Bütünleştirilmiş Kodlar** paneli artık yoktur. **Çözümle**, meta veri tabloları ve karşılaştırma gibi kaynak koda dönüştürücünün diğer işlevleri için [OpenDevelop'u ILSpy yerine kullanma](<mrk id="m1" translate="no">ilspy.md</mrk>) sayfasına bakın.</target>
       </segment>
     </unit>
     <unit id="u-263d0d05cd13" name="#open-an-assembly" its:tool="Claude Sonnet 5.6" lx:written="b40a2121106e">
@@ -6979,10 +6979,10 @@
         <target>Bir tür veya **Kaynak** içindeki bir dosya açın. Sekmesinde bir kilit ve adın ardından **[decompiled]** bulunur. Kodu okuyup kopyalayabilirsiniz, ancak değiştiremezsiniz.</target>
       </segment>
     </unit>
-    <unit id="u-3b45f48a5fe7" name="read-the-code/6375133ce4b4" its:tool="Claude Sonnet 5.6" lx:written="c3d32b7fa328">
+    <unit id="u-3b45f48a5fe7" name="read-the-code/6375133ce4b4" its:tool="Claude Sonnet 5.6" lx:written="b251a34d7943">
       <segment state="translated">
-        <source>The first lines say where the code comes from: the assembly and its version, the file or the package, and the versions of the ILSpy engine and of OpenDevelop. When the assembly has a PDB, local variables keep the names from its source.</source>
-        <target>İlk satırlar kodun nereden geldiğini söyler: bütünleştirilmiş kod ve sürümü, dosya veya paket ile ILSpy motorunun ve OpenDevelop'un sürümleri. Bütünleştirilmiş kodun bir PDB'si varsa yerel değişkenler kaynaktaki adlarını korur.</target>
+        <source>The first lines say where the code comes from: the assembly and its version, the file or the package, and the versions of the decompiler engine and of OpenDevelop. When the assembly has a PDB, local variables keep the names from its source.</source>
+        <target>İlk satırlar kodun nereden geldiğini söyler: bütünleştirilmiş kod ve sürümü, dosya veya paket ile kaynak koda dönüştürücü motorunun ve OpenDevelop'un sürümleri. Bütünleştirilmiş kodun bir PDB'si varsa yerel değişkenler kaynaktaki adlarını korur.</target>
       </segment>
     </unit>
     <unit id="u-3b887894b962" name="read-the-code/60bedef242a9" its:tool="Claude Sonnet 5.6" lx:written="821645a47ade">
@@ -13125,10 +13125,10 @@
         <target><mrk id="m1" translate="no">6.0</mrk>'da taşınanlar</target>
       </segment>
     </unit>
-    <unit id="u-8e7c6b6666d5" name="moved/9989f421fed6" its:tool="Claude Sonnet 5.6" lx:written="560cdcba344d">
+    <unit id="u-8e7c6b6666d5" name="moved/9989f421fed6" its:tool="Claude Sonnet 5.6" lx:written="d0bf20adf198">
       <segment state="translated">
-        <source>Before <mrk id="m1" translate="no">6.0</mrk>, OpenDevelop had ILSpy's own **Assemblies** pad. Now:</source>
-        <target><mrk id="m1" translate="no">6.0</mrk>'dan önce OpenDevelop'ta ILSpy'ın kendi **Bütünleştirilmiş Kodlar** paneli vardı. Şimdi:</target>
+        <source>Before <mrk id="m1" translate="no">6.0</mrk>, the decompiler of OpenDevelop had its own **Assemblies** pad. Now:</source>
+        <target><mrk id="m1" translate="no">6.0</mrk>'dan önce OpenDevelop'un kaynak koda dönüştürücüsünün kendi **Bütünleştirilmiş Kodlar** paneli vardı. Şimdi:</target>
       </segment>
     </unit>
     <unit id="u-2238826275a8" name="moved/7a83b6bdf98c" its:tool="Claude Sonnet 5.6" lx:written="eaa10a64b04a">
@@ -13173,10 +13173,10 @@
         <target>| **Ara** ve **Çözümle** panelleri | Aynı paneller |</target>
       </segment>
     </unit>
-    <unit id="u-682faae7859c" name="moved/763cfed90a11" its:tool="Claude Sonnet 5.6" lx:written="e0cdfeaaf200">
+    <unit id="u-682faae7859c" name="moved/763cfed90a11" its:tool="Claude Sonnet 5.6" lx:written="5d5a0b0d5e9c">
       <segment state="translated">
-        <source>The ILSpy toolbar has the search, the assembly lists, the language, the C# version and **Options...**. **Window &gt; Apply Window Layout &gt; ILSpy layout** puts the **Search** pad above the code and the **Analyze** pad below it.</source>
-        <target>ILSpy araç çubuğunda arama, bütünleştirilmiş kod listeleri, dil, C# sürümü ve **Seçenekler...** bulunur. **Pencere &gt; Pencere Düzenini Uygula &gt; ILSpy düzeni**, **Ara** panelini kodun üstüne, **Çözümle** panelini altına koyar.</target>
+        <source>The decompiler toolbar has the search, the assembly lists, the language, the C# version and **Options...**. **Window &gt; Apply Window Layout &gt; Decompiler layout** puts the **Search** pad above the code and the **Analyze** pad below it.</source>
+        <target>Kaynak koda dönüştürücü araç çubuğunda arama, bütünleştirilmiş kod listeleri, dil, C# sürümü ve **Seçenekler...** bulunur. **Pencere &gt; Pencere Düzenini Uygula &gt; Kaynak koda dönüştürücü düzeni**, **Ara** panelini kodun üstüne, **Çözümle** panelini altına koyar.</target>
       </segment>
     </unit>
     <unit id="u-52af756cc139" name="#search" its:tool="Claude Sonnet 5.6" lx:written="e81a70218d01">
@@ -13185,10 +13185,10 @@
         <target>Arama</target>
       </segment>
     </unit>
-    <unit id="u-0febd4bb39cc" name="search/d131df608b5f" its:tool="Claude Sonnet 5.6" lx:written="0851165d8ca6">
+    <unit id="u-0febd4bb39cc" name="search/d131df608b5f" its:tool="Claude Sonnet 5.6" lx:written="0cf7c7372d79">
       <segment state="translated">
-        <source>Choose the search button of the ILSpy toolbar and type a name. A prefix narrows the search:</source>
-        <target>ILSpy araç çubuğunun arama düğmesini seçin ve bir ad yazın. Bir ön ek aramayı daraltır:</target>
+        <source>Choose the search button of the decompiler toolbar and type a name. A prefix narrows the search:</source>
+        <target>Kaynak koda dönüştürücü araç çubuğunun arama düğmesini seçin ve bir ad yazın. Bir ön ek aramayı daraltır:</target>
       </segment>
     </unit>
     <unit id="u-526ae256a74d" name="search/b534fb91c5ac" its:tool="Claude Sonnet 5.6" lx:written="8848d6ce05f2">
@@ -13263,10 +13263,10 @@
         <target>Kodda bir türe veya yönteme sağ tıklayın ve **IL'yi Göster**'i seçin. Bir yöntem için **IL'yi C# ile Göster** talimatların arasına C# deyimlerini de koyar.</target>
       </segment>
     </unit>
-    <unit id="u-af5330ced3b5" name="read-il/d23b374bf0f8" its:tool="Claude Sonnet 5.6" lx:written="77ddaf35e69d">
+    <unit id="u-af5330ced3b5" name="read-il/d23b374bf0f8" its:tool="Claude Sonnet 5.6" lx:written="200a27050871">
       <segment state="translated">
-        <source>The language list of the ILSpy toolbar has **C#**, **IL** and **IL with C#** too. It counts for what ILSpy shows itself; the files of a project stay C#.</source>
-        <target>ILSpy araç çubuğunun dil listesinde **C#**, **IL** ve **IL with C#** da vardır. ILSpy'ın kendi gösterdiği şeyler için geçerlidir; bir projenin dosyaları C# kalır.</target>
+        <source>The language list of the decompiler toolbar has **C#**, **IL** and **IL with C#** too. It counts for what the decompiler shows itself; the files of a project stay C#.</source>
+        <target>Kaynak koda dönüştürücü araç çubuğunun dil listesinde **C#**, **IL** ve **IL with C#** da vardır. Kaynak koda dönüştürücünün kendi gösterdiği şeyler için geçerlidir; bir projenin dosyaları C# kalır.</target>
       </segment>
     </unit>
     <unit id="u-10bd6b5f1bbb" name="#find-where-something-is-used" its:tool="Claude Sonnet 5.6" lx:written="3dae41d5d295">
@@ -13383,10 +13383,10 @@
         <target>Bütünleştirilmiş kod listeleri ve seçenekler</target>
       </segment>
     </unit>
-    <unit id="u-81eeaf5eba44" name="toolbar/62a6a6279336" its:tool="Claude Sonnet 5.6" lx:written="fc270f698fc4">
+    <unit id="u-81eeaf5eba44" name="toolbar/62a6a6279336" its:tool="Claude Sonnet 5.6" lx:written="70ac0620f7c2">
       <segment state="translated">
-        <source>An assembly list is a named set of open assemblies. Choose one in the ILSpy toolbar, and OpenDevelop closes the assemblies that are not in it. **Manage assembly lists** adds and removes lists.</source>
-        <target>Bütünleştirilmiş kod listesi, açık bütünleştirilmiş kodların adlandırılmış bir kümesidir. ILSpy araç çubuğunda birini seçin; OpenDevelop listede olmayanları kapatır. **Bütünleştirilmiş kod listelerini yönet** liste ekler ve kaldırır.</target>
+        <source>An assembly list is a named set of open assemblies. Choose one in the decompiler toolbar, and OpenDevelop closes the assemblies that are not in it. **Manage assembly lists** adds and removes lists.</source>
+        <target>Bütünleştirilmiş kod listesi, açık bütünleştirilmiş kodların adlandırılmış bir kümesidir. Kaynak koda dönüştürücü araç çubuğunda birini seçin; OpenDevelop listede olmayanları kapatır. **Bütünleştirilmiş kod listelerini yönet** liste ekler ve kaldırır.</target>
       </segment>
     </unit>
     <unit id="u-3c5c1d6dbcfb" name="toolbar/2249fb8e0369" its:tool="Claude Sonnet 5.6" lx:written="bc3ef4ee49fa">
@@ -13401,10 +13401,10 @@
         <target>Kaynak koda dönüştürücünün seçenekleri</target>
       </segment>
     </unit>
-    <unit id="u-70939a36501c" name="options/57104c3e0878" its:tool="Claude Sonnet 5.6" lx:written="6aa4dfc65c29">
+    <unit id="u-70939a36501c" name="options/57104c3e0878" its:tool="Claude Sonnet 5.6" lx:written="0cf911cb842d">
       <segment state="translated">
-        <source>**Tools &gt; Options &gt; Decompiler** has the C# version and every switch of ILSpy's decompiler, in groups by the C# version that brought the feature, followed by further groups. Type in the **Filter** box to find a switch. **Reset to defaults** puts ILSpy's defaults into the page, and **OK** stores them. After **OK**, assemblies that are open are decompiled again.</source>
-        <target>**Araçlar &gt; Seçenekler &gt; Kaynak koda dönüştürücü** altında C# sürümü ve ILSpy'ın kaynak koda dönüştürücüsünün her anahtarı bulunur; özelliği getiren C# sürümüne göre gruplar halinde, ardından başka gruplar. Bir anahtarı bulmak için **Filtre** kutusuna yazın. **Varsayılanlara sıfırla** ILSpy'ın varsayılanlarını sayfaya koyar, **Tamam** onları saklar. **Tamam**'dan sonra açık olan bütünleştirilmiş kodlar yeniden kaynak koda dönüştürülür.</target>
+        <source>**Tools &gt; Options &gt; Decompiler** has the C# version and every switch of the decompiler, in groups by the C# version that brought the feature, followed by further groups. Type in the **Filter** box to find a switch. **Reset to defaults** puts the decompiler's defaults into the page, and **OK** stores them. After **OK**, assemblies that are open are decompiled again.</source>
+        <target>**Araçlar &gt; Seçenekler &gt; Kaynak koda dönüştürücü** altında C# sürümü ve kaynak koda dönüştürücünün her anahtarı bulunur; özelliği getiren C# sürümüne göre gruplar halinde, ardından başka gruplar. Bir anahtarı bulmak için **Filtre** kutusuna yazın. **Varsayılanlara sıfırla** kaynak koda dönüştürücünün varsayılanlarını sayfaya koyar, **Tamam** onları saklar. **Tamam**'dan sonra açık olan bütünleştirilmiş kodlar yeniden kaynak koda dönüştürülür.</target>
       </segment>
     </unit>
     <unit id="u-0cdb59dbc517" name="options/7090809b2e38" its:tool="Claude Sonnet 5.6" lx:written="41264c7c6bad">
@@ -13449,10 +13449,10 @@
         <target>Arabirim dilini seçme</target>
       </segment>
     </unit>
-    <unit id="u-5e6ebcc889c3" name="language/af451c47a3dd" its:tool="Claude Sonnet 5.6" lx:written="d086071c636f">
+    <unit id="u-5e6ebcc889c3" name="language/af451c47a3dd" its:tool="Claude Sonnet 5.6" lx:written="2d2a1c52c9ff">
       <segment state="translated">
-        <source>OpenDevelop takes its language from your system; you can also choose it in **Tools &gt; Options**. ILSpy's functions follow it. The translations are machine-made, and no native speaker has reviewed them.</source>
-        <target>OpenDevelop dilini sisteminizden alır; **Araçlar &gt; Seçenekler** altında da seçebilirsiniz. ILSpy işlevleri onu izler. Çeviriler makine yapımıdır ve hiçbir ana dil konuşuru incelememiştir.</target>
+        <source>OpenDevelop takes its language from your system; you can also choose it in **Tools &gt; Options**. The decompiler's functions follow it. The translations are machine-made, and no native speaker has reviewed them.</source>
+        <target>OpenDevelop dilini sisteminizden alır; **Araçlar &gt; Seçenekler** altında da seçebilirsiniz. Kaynak koda dönüştürücünün işlevleri onu izler. Çeviriler makine yapımıdır ve hiçbir ana dil konuşuru incelememiştir.</target>
       </segment>
     </unit>
     <unit id="u-73993cc54e33" name="#not-tried" its:tool="Claude Sonnet 5.6" lx:written="27daf575b6cb">
@@ -19979,10 +19979,10 @@
         <target>| **Pencere Düzenini Kaydet...** | Mevcut yerleşimi yazdığınız bir adla kaydeder. |</target>
       </segment>
     </unit>
-    <unit id="u-b3ec896bb67f" name="layouts/520eda3fbe9e" its:tool="Claude Sonnet 5.6" lx:written="a8fcb8bc15a0">
+    <unit id="u-b3ec896bb67f" name="layouts/520eda3fbe9e" its:tool="Claude Sonnet 5.6" lx:written="b0d288a85b09">
       <segment state="translated">
-        <source>| **Apply Window Layout** | A submenu. It lists **Default layout**, **ILSpy layout** and **Documents only**, and then the layouts that you saved. |</source>
-        <target>| **Pencere Düzenini Uygula** | Bir alt menü. **Varsayılan düzen**, **ILSpy düzeni** ve **Yalnızca belgeler** öğelerini, ardından kaydettiğiniz düzenleri listeler. |</target>
+        <source>| **Apply Window Layout** | A submenu. It lists **Default layout**, **Decompiler layout** and **Documents only**, and then the layouts that you saved. |</source>
+        <target>| **Pencere Düzenini Uygula** | Bir alt menü. **Varsayılan düzen**, **Kaynak koda dönüştürücü düzeni** ve **Yalnızca belgeler** öğelerini, ardından kaydettiğiniz düzenleri listeler. |</target>
       </segment>
     </unit>
     <unit id="u-014a81c66c4d" name="layouts/6cfa22b7f27d" its:tool="Claude Sonnet 5.6" lx:written="40a30b082e9b">
@@ -20045,10 +20045,10 @@
         <target>Kaydettiğim bir düzen, IDE'yi kapatıp aynı ayarlar klasörüyle yeniden başlattıktan sonra da listedeydi ve uygulanması başarılı oldu.</target>
       </segment>
     </unit>
-    <unit id="u-0386c6e23b98" name="layouts/0afcf491a1c5" its:tool="Claude Sonnet 5.6" lx:written="a3af2b026a79">
+    <unit id="u-0386c6e23b98" name="layouts/0afcf491a1c5" its:tool="Claude Sonnet 5.6" lx:written="a9f7374a2274">
       <segment state="translated">
-        <source>Switching to the **ILSpy layout** put the Projects, Toolbox and Unit Tests tabs on the left, the Search pad above the editor, the Properties and Chat tabs on the right, and the Analyze, Error List, Output and Task List pads at the bottom.</source>
-        <target>**ILSpy düzeni**'ne geçmek Projeler, Araç Kutusu ve Birim Testleri sekmelerini sola, Ara panelini düzenleyicinin üstüne, Özellikler ve Sohbet sekmelerini sağa ve Çözümle, Hata Listesi, Çıktı ve Görev Listesi panellerini alta koydu.</target>
+        <source>Switching to the **Decompiler layout** put the Projects, Toolbox and Unit Tests tabs on the left, the Search pad above the editor, the Properties and Chat tabs on the right, and the Analyze, Error List, Output and Task List pads at the bottom.</source>
+        <target>**Kaynak koda dönüştürücü düzeni**'ne geçmek Projeler, Araç Kutusu ve Birim Testleri sekmelerini sola, Ara panelini düzenleyicinin üstüne, Özellikler ve Sohbet sekmelerini sağa ve Çözümle, Hata Listesi, Çıktı ve Görev Listesi panellerini alta koydu.</target>
       </segment>
     </unit>
     <unit id="u-3664c87c3fc6" name="layouts/a033f2c1a6e5" its:tool="Claude Sonnet 5.6" lx:written="582eaa21158f">
@@ -20971,10 +20971,10 @@
         <target>OpenDecompile</target>
       </segment>
     </unit>
-    <unit id="u-20ea12580728" name="opendecompile/d378b539d76f" its:tool="Claude Sonnet 5.6" lx:written="a25e64180c87">
+    <unit id="u-20ea12580728" name="opendecompile/d378b539d76f" its:tool="Claude Sonnet 5.6" lx:written="d3d5823f88b9">
       <segment state="translated">
-        <source>OpenDecompile opens <mrk id="m1" translate="no">.NET</mrk> assemblies and shows them as C#. It is the ILSpy add-in of OpenDevelop on its own, without the IDE. Read [Standalone tools](<mrk id="m2" translate="no">README.md</mrk>) first for what state it is in: it was built and tried on macOS with Apple silicon only, and nothing is downloadable yet. The icon comes from [Project Roma](https://github.com/lextudio/project-roma), which is MIT licensed.</source>
-        <target>OpenDecompile <mrk id="m1" translate="no">.NET</mrk> bütünleştirilmiş kodlarını açar ve C# olarak gösterir. IDE olmadan tek başına OpenDevelop'un ILSpy eklentisidir. Ne durumda olduğunu görmek için önce [Bağımsız araçlar](<mrk id="m2" translate="no">README.md</mrk>) sayfasını okuyun: yalnızca Apple silicon işlemcili macOS'ta derlenip denendi ve henüz indirilebilecek bir şey yok. Simgesi MIT lisanslı [Project Roma](https://github.com/lextudio/project-roma) projesinden gelir.</target>
+        <source>OpenDecompile opens <mrk id="m1" translate="no">.NET</mrk> assemblies and shows them as C#. It is the decompiler add-in of OpenDevelop on its own, without the IDE. Read [Standalone tools](<mrk id="m2" translate="no">README.md</mrk>) first for what state it is in: it was built and tried on macOS with Apple silicon only, and nothing is downloadable yet. The icon comes from [Project Roma](https://github.com/lextudio/project-roma), which is MIT licensed.</source>
+        <target>OpenDecompile <mrk id="m1" translate="no">.NET</mrk> bütünleştirilmiş kodlarını açar ve C# olarak gösterir. IDE olmadan tek başına OpenDevelop'un kaynak koda dönüştürücü eklentisidir. Ne durumda olduğunu görmek için önce [Bağımsız araçlar](<mrk id="m2" translate="no">README.md</mrk>) sayfasını okuyun: yalnızca Apple silicon işlemcili macOS'ta derlenip denendi ve henüz indirilebilecek bir şey yok. Simgesi MIT lisanslı [Project Roma](https://github.com/lextudio/project-roma) projesinden gelir.</target>
       </segment>
     </unit>
     <unit id="u-c96c76e307dd" name="#what-you-can-do" its:tool="Claude Sonnet 5.6" lx:written="a6128ebe509f">
@@ -21001,10 +21001,10 @@
         <target>Kaynak koda dönüştürülmüş kodu düzenleyicide okuyun.</target>
       </segment>
     </unit>
-    <unit id="u-5ff4538ef5b5" name="what-you-can-do/2bbc38b3ce65" its:tool="Claude Sonnet 5.6" lx:written="acba04a9ce34">
+    <unit id="u-5ff4538ef5b5" name="what-you-can-do/2bbc38b3ce65" its:tool="Claude Sonnet 5.6" lx:written="3d5073a5f010">
       <segment state="translated">
-        <source>Use the **File**, **View** and **Window** menus of ILSpy.</source>
-        <target>ILSpy'ın **Dosya**, **Görünüm** ve **Pencere** menülerini kullanın.</target>
+        <source>Use the **File**, **View** and **Window** menus of the decompiler.</source>
+        <target>Kaynak koda dönüştürücünün **Dosya**, **Görünüm** ve **Pencere** menülerini kullanın.</target>
       </segment>
     </unit>
     <unit id="u-202dc0dfde3e" name="what-you-can-do/bf61a01f8809" its:tool="Claude Sonnet 5.6" lx:written="c181b3b8f320">

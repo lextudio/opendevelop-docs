@@ -29,7 +29,7 @@ Un aranjament este dispunerea panourilor, salvată sub un nume. Aranjamentele su
 | Element de meniu | Ce face |
 |---|---|
 | **Salvează aranjamentul ferestrelor** | Salvează dispunerea actuală sub un nume pe care îl tastați. |
-| **Aplică aranjamentul ferestrelor** | Un submeniu. Listează **Aranjament implicit**, **Aranjament ILSpy** și **Doar documente**, apoi aranjamentele salvate de dumneavoastră. |
+| **Aplică aranjamentul ferestrelor** | Un submeniu. Listează **Aranjament implicit**, **Aranjament decompilator** și **Doar documente**, apoi aranjamentele salvate de dumneavoastră. |
 | **Gestionează aranjamentele ferestrelor** | Deschide o fereastră pentru aranjamentele salvate. |
 | **Resetează aranjamentul ferestrelor** | Revine la dispunerea standard. |
 
@@ -45,7 +45,7 @@ Acești pași au fost încercați cu o versiune de test 6.0.0 pe macOS prin auto
 Mai multe din aceeași versiune:
 
 - Un aranjament salvat de mine era încă listat după ce am închis IDE-ul și l-am pornit din nou cu același folder de setări, iar aplicarea lui a raportat succes.
-- Trecerea la **Aranjament ILSpy** a pus filele Proiecte, Casetă de instrumente și Teste unitare în stânga, panoul Căutare deasupra editorului, filele Proprietăți și Chat în dreapta și panourile Analizează, Lista erorilor, Ieșire și Listă de activități în partea de jos.
+- Trecerea la **Aranjament decompilator** a pus filele Proiecte, Casetă de instrumente și Teste unitare în stânga, panoul Căutare deasupra editorului, filele Proprietăți și Chat în dreapta și panourile Analizează, Lista erorilor, Ieșire și Listă de activități în partea de jos.
 - Am depanat un mic program de consolă până la un punct de întrerupere. În timpul sesiunii, aranjamentul activ se numea Debug, iar după ce am oprit sesiunea era din nou Default.
 
 Ce nu am încercat: deschiderea cu mouse-ul a **Salvează aranjamentul ferestrelor** și **Gestionează aranjamentele ferestrelor**. Când am rulat acele comenzi din automatizarea IDE-ului, nu a apărut nicio fereastră, așa că nu am putut vedea cum arată. Meniurile însele sunt ferestre pop-up pe care instrumentul meu de test nu poate face clic.

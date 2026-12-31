@@ -37,7 +37,7 @@ Om felsökaren hittar bibliotekets ursprungliga symboler och källkod visar den 
 - **Visa IL** öppnar IL-koden, även med C#-instruktionerna mellan instruktionerna.
 - **Spara som C#-projekt...** skriver koden till en mapp.
 
-ILSpys sökning, metadatatabeller, resurser och jämförelse av två sammansättningar finns där också. Om du kan ILSpy, se [Använd OpenDevelop som ersättning för ILSpy](../manual/ilspy.md).
+Dekompilatorns sökning, metadatatabeller, resurser och jämförelse av två sammansättningar finns där också. Om du kan ILSpy, se [Använd OpenDevelop som ersättning för ILSpy](../manual/ilspy.md).
 
 ## Bra att veta {#good-to-know}
 

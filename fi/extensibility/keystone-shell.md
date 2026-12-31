@@ -56,7 +56,7 @@ Osa on nimetty pala isännän omista ikkunoista. Tuote nimeää osia, ei koskaan
 | `output` | Tuloste-paneelin |
 | `editor` | Tekstiasiakirjat sekä Muokkaa-, Muotoile- ja Haku-valikot |
 | `folders` | Avaa kansio -komennon, Kansionäkymän ja Työtilan luottamuksen. Vaatii osan `editor` |
-| `decompiler` | ILSpy-apuohjelman kokoonpanoselaimen ja takaisinkääntäjän ILSpyn omine valikkokohtineen. Vaatii osan `editor` |
+| `decompiler` | Kokoonpanoselaimen ja takaisinkääntäjän omine valikkokohtineen. Vaatii osan `editor` |
 
 Myös `properties`, `errors`, `projects` ja `debugger` on nimetty standardissa, mutta isäntä ei vielä toteuta niitä. Nimi, jota isäntä ei tunne, keskeyttää käynnistyksen ilmoituksella.
 

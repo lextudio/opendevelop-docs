@@ -56,7 +56,7 @@ En del är en namngiven bit av värdens egna fönster. En produkt namnger delar,
 | `output` | Panelen Utdata |
 | `editor` | Textdokument, och menyerna Redigera, Format och Sök |
 | `folders` | Öppna mapp, Mappvy och Förtroende för arbetsyta. Kräver `editor` |
-| `decompiler` | Sammansättningsbläddraren och dekompilatorn från tillägget ILSpy, med ILSpys egna menyobjekt. Kräver `editor` |
+| `decompiler` | Sammansättningsbläddraren och dekompilatorn med sina egna menyobjekt. Kräver `editor` |
 
 `properties`, `errors`, `projects` och `debugger` namnges också i standarden, men värden implementerar dem inte än. Ett namn som värden inte känner till stoppar starten med ett meddelande.
 

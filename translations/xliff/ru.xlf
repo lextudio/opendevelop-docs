@@ -2093,10 +2093,10 @@
         <target>| `<mrk id="m1" translate="no">folders</mrk>` | Открытие папки, «Представление папки» и «Доверие рабочей области». Требует `<mrk id="m2" translate="no">editor</mrk>` |</target>
       </segment>
     </unit>
-    <unit id="u-230e660bac1b" name="parts/78e68b11f5b8" its:tool="Claude Sonnet 5.6" lx:written="aa39de88ac30">
+    <unit id="u-230e660bac1b" name="parts/78e68b11f5b8" its:tool="Claude Sonnet 5.6" lx:written="a7e6d5ce3b84">
       <segment state="translated">
-        <source>| `<mrk id="m1" translate="no">decompiler</mrk>` | The assembly browser and the decompiler of the ILSpy add-in, with ILSpy's own menu items. Needs `<mrk id="m2" translate="no">editor</mrk>` |</source>
-        <target>| `<mrk id="m1" translate="no">decompiler</mrk>` | Обозреватель сборок и декомпилятор плагина ILSpy с собственными пунктами меню ILSpy. Требует `<mrk id="m2" translate="no">editor</mrk>` |</target>
+        <source>| `<mrk id="m1" translate="no">decompiler</mrk>` | The assembly browser and the decompiler, with their own menu items. Needs `<mrk id="m2" translate="no">editor</mrk>` |</source>
+        <target>| `<mrk id="m1" translate="no">decompiler</mrk>` | Обозреватель сборок и декомпилятор с собственными пунктами меню. Требует `<mrk id="m2" translate="no">editor</mrk>` |</target>
       </segment>
     </unit>
     <unit id="u-b64bf92b6d9a" name="parts/d0b2e27f02b5" its:tool="Claude Sonnet 5.6" lx:written="c17f42223631">
@@ -3446,10 +3446,10 @@ Windows, macOS и Ubuntu. Другие дистрибутивы Linux подде
         <target>**Сохранить как проект C#** записывает код в папку.</target>
       </segment>
     </unit>
-    <unit id="u-1a02195a46ca" name="in-the-ide/b7f998d8c3f1" its:tool="Claude Sonnet 5.6" lx:written="3427f6e21931">
+    <unit id="u-1a02195a46ca" name="in-the-ide/b7f998d8c3f1" its:tool="Claude Sonnet 5.6" lx:written="34fb52d220a6">
       <segment state="translated">
-        <source>ILSpy's search, metadata tables, resources and comparison of two assemblies are there too. If you know ILSpy, see [Use OpenDevelop as an ILSpy replacement](../<mrk id="m1" translate="no">manual/ilspy.md</mrk>).</source>
-        <target>Есть и поиск ILSpy, таблицы метаданных, ресурсы и сравнение двух сборок. Если вы знакомы с ILSpy, см. [Использование OpenDevelop вместо ILSpy](../<mrk id="m1" translate="no">manual/ilspy.md</mrk>).</target>
+        <source>The decompiler's search, metadata tables, resources and comparison of two assemblies are there too. If you know ILSpy, see [Use OpenDevelop as an ILSpy replacement](../<mrk id="m1" translate="no">manual/ilspy.md</mrk>).</source>
+        <target>Есть и поиск декомпилятора, таблицы метаданных, ресурсы и сравнение двух сборок. Если вы знакомы с ILSpy, см. [Использование OpenDevelop вместо ILSpy](../<mrk id="m1" translate="no">manual/ilspy.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-9222a79e166d" name="#good-to-know" its:tool="Claude Sonnet 5.6" lx:written="7e8fa6b11f5a">
@@ -6886,10 +6886,10 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>OpenDevelop показывает скомпилированную программу или библиотеку <mrk id="m1" translate="no">.NET</mrk> как код C#. Используйте это, чтобы увидеть, как работает используемая вами библиотека, или заглянуть в собранную вами программу. Декомпилятор — это движок [ILSpy](<mrk id="m2" translate="no">https://github.com/icsharpcode/ILSpy).</mrk></target>
       </segment>
     </unit>
-    <unit id="u-1aa32122d940" name="browse-an-assembly/58636dae8fe4" its:tool="Claude Sonnet 5.6" lx:written="c7802299f0f8">
+    <unit id="u-1aa32122d940" name="browse-an-assembly/58636dae8fe4" its:tool="Claude Sonnet 5.6" lx:written="2d91a57450e0">
       <segment state="translated">
-        <source>An assembly opens as a read-only project in the **Projects** pad. The **Assemblies** pad of earlier versions is gone. For ILSpy's own functions, such as **Analyze**, metadata tables and comparing, see [Use OpenDevelop as an ILSpy replacement](<mrk id="m1" translate="no">ilspy.md</mrk>).</source>
-        <target>Сборка открывается как проект только для чтения на панели **Проекты**. Панели **Сборки** из предыдущих версий больше нет. О функциях самого ILSpy, таких как **Анализировать**, таблицы метаданных и сравнение, см. [Использование OpenDevelop вместо ILSpy](<mrk id="m1" translate="no">ilspy.md</mrk>).</target>
+        <source>An assembly opens as a read-only project in the **Projects** pad. The **Assemblies** pad of earlier versions is gone. For more functions of the decompiler, such as **Analyze**, metadata tables and comparing, see [Use OpenDevelop as an ILSpy replacement](<mrk id="m1" translate="no">ilspy.md</mrk>).</source>
+        <target>Сборка открывается как проект только для чтения на панели **Проекты**. Панели **Сборки** из предыдущих версий больше нет. О других функциях декомпилятора, таких как **Анализировать**, таблицы метаданных и сравнение, см. [Использование OpenDevelop вместо ILSpy](<mrk id="m1" translate="no">ilspy.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-263d0d05cd13" name="#open-an-assembly" its:tool="Claude Sonnet 5.6" lx:written="340066092266">
@@ -7006,10 +7006,10 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>Откройте тип или файл в **Source**. На его вкладке есть замок и пометка **[декомпилировано]** после имени. Код можно читать и копировать, но нельзя изменять.</target>
       </segment>
     </unit>
-    <unit id="u-3b45f48a5fe7" name="read-the-code/6375133ce4b4" its:tool="Claude Sonnet 5.6" lx:written="4691b6522baa">
+    <unit id="u-3b45f48a5fe7" name="read-the-code/6375133ce4b4" its:tool="Claude Sonnet 5.6" lx:written="2f5f15610ac1">
       <segment state="translated">
-        <source>The first lines say where the code comes from: the assembly and its version, the file or the package, and the versions of the ILSpy engine and of OpenDevelop. When the assembly has a PDB, local variables keep the names from its source.</source>
-        <target>В первых строках сказано, откуда взят код: сборка и её версия, файл или пакет и версии движка ILSpy и OpenDevelop. Если у сборки есть PDB, локальные переменные сохраняют имена из её исходного кода.</target>
+        <source>The first lines say where the code comes from: the assembly and its version, the file or the package, and the versions of the decompiler engine and of OpenDevelop. When the assembly has a PDB, local variables keep the names from its source.</source>
+        <target>В первых строках сказано, откуда взят код: сборка и её версия, файл или пакет и версии движка декомпилятора и OpenDevelop. Если у сборки есть PDB, локальные переменные сохраняют имена из её исходного кода.</target>
       </segment>
     </unit>
     <unit id="u-3b887894b962" name="read-the-code/60bedef242a9" its:tool="Claude Sonnet 5.6" lx:written="ccb00a9c218a">
@@ -13225,10 +13225,10 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>Что переехало в <mrk id="m1" translate="no">6.0</mrk></target>
       </segment>
     </unit>
-    <unit id="u-8e7c6b6666d5" name="moved/9989f421fed6" its:tool="Claude Sonnet 5.6" lx:written="ad4f47075a62">
+    <unit id="u-8e7c6b6666d5" name="moved/9989f421fed6" its:tool="Claude Sonnet 5.6" lx:written="bd2a168ac68c">
       <segment state="translated">
-        <source>Before <mrk id="m1" translate="no">6.0</mrk>, OpenDevelop had ILSpy's own **Assemblies** pad. Now:</source>
-        <target>До <mrk id="m1" translate="no">6.0</mrk> в OpenDevelop была собственная панель **Сборки** из ILSpy. Теперь:</target>
+        <source>Before <mrk id="m1" translate="no">6.0</mrk>, the decompiler of OpenDevelop had its own **Assemblies** pad. Now:</source>
+        <target>До <mrk id="m1" translate="no">6.0</mrk> у декомпилятора OpenDevelop была собственная панель **Сборки**. Теперь:</target>
       </segment>
     </unit>
     <unit id="u-2238826275a8" name="moved/7a83b6bdf98c" its:tool="Claude Sonnet 5.6" lx:written="11395567e17b">
@@ -13273,10 +13273,10 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>| Панели **Поиск** и **Анализировать** | Те же панели |</target>
       </segment>
     </unit>
-    <unit id="u-682faae7859c" name="moved/763cfed90a11" its:tool="Claude Sonnet 5.6" lx:written="6e58988176cd">
+    <unit id="u-682faae7859c" name="moved/763cfed90a11" its:tool="Claude Sonnet 5.6" lx:written="a3a1b8305867">
       <segment state="translated">
-        <source>The ILSpy toolbar has the search, the assembly lists, the language, the C# version and **Options...**. **Window &gt; Apply Window Layout &gt; ILSpy layout** puts the **Search** pad above the code and the **Analyze** pad below it.</source>
-        <target>На панели инструментов ILSpy есть поиск, списки сборок, язык, версия C# и **Параметры**. **Окно &gt; Применить макет окон &gt; Макет ILSpy** помещает панель **Поиск** над кодом, а панель **Анализировать** — под ним.</target>
+        <source>The decompiler toolbar has the search, the assembly lists, the language, the C# version and **Options...**. **Window &gt; Apply Window Layout &gt; Decompiler layout** puts the **Search** pad above the code and the **Analyze** pad below it.</source>
+        <target>На панели инструментов декомпилятора есть поиск, списки сборок, язык, версия C# и **Параметры**. **Окно &gt; Применить макет окон &gt; Макет декомпилятора** помещает панель **Поиск** над кодом, а панель **Анализировать** — под ним.</target>
       </segment>
     </unit>
     <unit id="u-52af756cc139" name="#search" its:tool="Claude Sonnet 5.6" lx:written="180f58ab9753">
@@ -13285,10 +13285,10 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>Поиск</target>
       </segment>
     </unit>
-    <unit id="u-0febd4bb39cc" name="search/d131df608b5f" its:tool="Claude Sonnet 5.6" lx:written="c36690deef78">
+    <unit id="u-0febd4bb39cc" name="search/d131df608b5f" its:tool="Claude Sonnet 5.6" lx:written="e42c340d69dc">
       <segment state="translated">
-        <source>Choose the search button of the ILSpy toolbar and type a name. A prefix narrows the search:</source>
-        <target>Нажмите кнопку поиска на панели инструментов ILSpy и введите имя. Префикс сужает поиск:</target>
+        <source>Choose the search button of the decompiler toolbar and type a name. A prefix narrows the search:</source>
+        <target>Нажмите кнопку поиска на панели инструментов декомпилятора и введите имя. Префикс сужает поиск:</target>
       </segment>
     </unit>
     <unit id="u-526ae256a74d" name="search/b534fb91c5ac" its:tool="Claude Sonnet 5.6" lx:written="c3931bb67675">
@@ -13363,10 +13363,10 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>Щёлкните тип или метод в коде правой кнопкой и выберите **Показать IL**. Для метода **Показать IL с C#** также помещает операторы C# между инструкциями.</target>
       </segment>
     </unit>
-    <unit id="u-af5330ced3b5" name="read-il/d23b374bf0f8" its:tool="Claude Sonnet 5.6" lx:written="02c6990fffa1">
+    <unit id="u-af5330ced3b5" name="read-il/d23b374bf0f8" its:tool="Claude Sonnet 5.6" lx:written="4964d290df12">
       <segment state="translated">
-        <source>The language list of the ILSpy toolbar has **C#**, **IL** and **IL with C#** too. It counts for what ILSpy shows itself; the files of a project stay C#.</source>
-        <target>В списке языков на панели инструментов ILSpy тоже есть **C#**, **IL** и **IL with C#**. Он действует на то, что показывает сам ILSpy; файлы проекта остаются на C#.</target>
+        <source>The language list of the decompiler toolbar has **C#**, **IL** and **IL with C#** too. It counts for what the decompiler shows itself; the files of a project stay C#.</source>
+        <target>В списке языков на панели инструментов декомпилятора тоже есть **C#**, **IL** и **IL with C#**. Он действует на то, что показывает сам декомпилятор; файлы проекта остаются на C#.</target>
       </segment>
     </unit>
     <unit id="u-10bd6b5f1bbb" name="#find-where-something-is-used" its:tool="Claude Sonnet 5.6" lx:written="001dbb2ddfb4">
@@ -13483,10 +13483,10 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>Списки сборок и параметры</target>
       </segment>
     </unit>
-    <unit id="u-81eeaf5eba44" name="toolbar/62a6a6279336" its:tool="Claude Sonnet 5.6" lx:written="ed66252be55f">
+    <unit id="u-81eeaf5eba44" name="toolbar/62a6a6279336" its:tool="Claude Sonnet 5.6" lx:written="d3e2043b08f3">
       <segment state="translated">
-        <source>An assembly list is a named set of open assemblies. Choose one in the ILSpy toolbar, and OpenDevelop closes the assemblies that are not in it. **Manage assembly lists** adds and removes lists.</source>
-        <target>Список сборок — это именованный набор открытых сборок. Выберите один на панели инструментов ILSpy, и OpenDevelop закроет сборки, которых в нём нет. **Управление списками сборок** добавляет и удаляет списки.</target>
+        <source>An assembly list is a named set of open assemblies. Choose one in the decompiler toolbar, and OpenDevelop closes the assemblies that are not in it. **Manage assembly lists** adds and removes lists.</source>
+        <target>Список сборок — это именованный набор открытых сборок. Выберите один на панели инструментов декомпилятора, и OpenDevelop закроет сборки, которых в нём нет. **Управление списками сборок** добавляет и удаляет списки.</target>
       </segment>
     </unit>
     <unit id="u-3c5c1d6dbcfb" name="toolbar/2249fb8e0369" its:tool="Claude Sonnet 5.6" lx:written="26102ef4afde">
@@ -13501,10 +13501,10 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>Параметры декомпилятора</target>
       </segment>
     </unit>
-    <unit id="u-70939a36501c" name="options/57104c3e0878" its:tool="Claude Sonnet 5.6" lx:written="6b1c7df4c730">
+    <unit id="u-70939a36501c" name="options/57104c3e0878" its:tool="Claude Sonnet 5.6" lx:written="8a514c75d55e">
       <segment state="translated">
-        <source>**Tools &gt; Options &gt; Decompiler** has the C# version and every switch of ILSpy's decompiler, in groups by the C# version that brought the feature, followed by further groups. Type in the **Filter** box to find a switch. **Reset to defaults** puts ILSpy's defaults into the page, and **OK** stores them. After **OK**, assemblies that are open are decompiled again.</source>
-        <target>В разделе **Инструменты &gt; Параметры &gt; Декомпилятор** есть версия C# и все переключатели декомпилятора ILSpy в группах по версии C#, в которой появилась функция, а далее — другие группы. Чтобы найти переключатель, вводите текст в поле **Фильтр**. **Восстановить значения по умолчанию** подставляет значения ILSpy на страницу, а **ОК** сохраняет их. После **ОК** открытые сборки декомпилируются заново.</target>
+        <source>**Tools &gt; Options &gt; Decompiler** has the C# version and every switch of the decompiler, in groups by the C# version that brought the feature, followed by further groups. Type in the **Filter** box to find a switch. **Reset to defaults** puts the decompiler's defaults into the page, and **OK** stores them. After **OK**, assemblies that are open are decompiled again.</source>
+        <target>В разделе **Инструменты &gt; Параметры &gt; Декомпилятор** есть версия C# и все переключатели декомпилятора в группах по версии C#, в которой появилась функция, а далее — другие группы. Чтобы найти переключатель, вводите текст в поле **Фильтр**. **Восстановить значения по умолчанию** подставляет значения декомпилятора на страницу, а **ОК** сохраняет их. После **ОК** открытые сборки декомпилируются заново.</target>
       </segment>
     </unit>
     <unit id="u-0cdb59dbc517" name="options/7090809b2e38" its:tool="Claude Sonnet 5.6" lx:written="54f9cd1a6ca7">
@@ -13549,10 +13549,10 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>Выбор языка интерфейса</target>
       </segment>
     </unit>
-    <unit id="u-5e6ebcc889c3" name="language/af451c47a3dd" its:tool="Claude Sonnet 5.6" lx:written="9836ec9b47ab">
+    <unit id="u-5e6ebcc889c3" name="language/af451c47a3dd" its:tool="Claude Sonnet 5.6" lx:written="9bbedf59ba53">
       <segment state="translated">
-        <source>OpenDevelop takes its language from your system; you can also choose it in **Tools &gt; Options**. ILSpy's functions follow it. The translations are machine-made, and no native speaker has reviewed them.</source>
-        <target>OpenDevelop берёт язык из вашей системы; его можно также выбрать в **Инструменты &gt; Параметры**. Функции ILSpy следуют ему. Переводы машинные, и ни один носитель языка их не проверял.</target>
+        <source>OpenDevelop takes its language from your system; you can also choose it in **Tools &gt; Options**. The decompiler's functions follow it. The translations are machine-made, and no native speaker has reviewed them.</source>
+        <target>OpenDevelop берёт язык из вашей системы; его можно также выбрать в **Инструменты &gt; Параметры**. Функции декомпилятора следуют ему. Переводы машинные, и ни один носитель языка их не проверял.</target>
       </segment>
     </unit>
     <unit id="u-73993cc54e33" name="#not-tried" its:tool="Claude Sonnet 5.6" lx:written="025cf3c3eace">
@@ -20157,10 +20157,10 @@ IDE, может остаться каркасом, если проект исп�
         <target>| **Сохранить макет окон** | Сохраняет текущее расположение под именем, которое вы вводите. |</target>
       </segment>
     </unit>
-    <unit id="u-b3ec896bb67f" name="layouts/520eda3fbe9e" its:tool="Claude Sonnet 5.6" lx:written="25ed25e9c0f9">
+    <unit id="u-b3ec896bb67f" name="layouts/520eda3fbe9e" its:tool="Claude Sonnet 5.6" lx:written="56c7f618e133">
       <segment state="translated">
-        <source>| **Apply Window Layout** | A submenu. It lists **Default layout**, **ILSpy layout** and **Documents only**, and then the layouts that you saved. |</source>
-        <target>| **Применить макет окон** | Подменю. Перечисляет **Расположение окон по умолчанию**, **Макет ILSpy** и **Только документы**, а затем сохранённые вами макеты. |</target>
+        <source>| **Apply Window Layout** | A submenu. It lists **Default layout**, **Decompiler layout** and **Documents only**, and then the layouts that you saved. |</source>
+        <target>| **Применить макет окон** | Подменю. Перечисляет **Расположение окон по умолчанию**, **Макет декомпилятора** и **Только документы**, а затем сохранённые вами макеты. |</target>
       </segment>
     </unit>
     <unit id="u-014a81c66c4d" name="layouts/6cfa22b7f27d" its:tool="Claude Sonnet 5.6" lx:written="1ed7b2a3065f">
@@ -20223,10 +20223,10 @@ IDE, может остаться каркасом, если проект исп�
         <target>Сохранённый макет оставался в списке после закрытия IDE и запуска её снова с той же папкой настроек, и его применение сообщило об успехе.</target>
       </segment>
     </unit>
-    <unit id="u-0386c6e23b98" name="layouts/0afcf491a1c5" its:tool="Claude Sonnet 5.6" lx:written="33e3c128ea69">
+    <unit id="u-0386c6e23b98" name="layouts/0afcf491a1c5" its:tool="Claude Sonnet 5.6" lx:written="9118f08fcc6c">
       <segment state="translated">
-        <source>Switching to the **ILSpy layout** put the Projects, Toolbox and Unit Tests tabs on the left, the Search pad above the editor, the Properties and Chat tabs on the right, and the Analyze, Error List, Output and Task List pads at the bottom.</source>
-        <target>Переключение на **Макет ILSpy** поместило вкладки «Проекты», «Панель элементов» и «Тесты» слева, панель «Поиск» над редактором, вкладки «Свойства» и «Чат» справа, а панели «Анализировать», «Список ошибок», «Вывод» и «Список задач» — внизу.</target>
+        <source>Switching to the **Decompiler layout** put the Projects, Toolbox and Unit Tests tabs on the left, the Search pad above the editor, the Properties and Chat tabs on the right, and the Analyze, Error List, Output and Task List pads at the bottom.</source>
+        <target>Переключение на **Макет декомпилятора** поместило вкладки «Проекты», «Панель элементов» и «Тесты» слева, панель «Поиск» над редактором, вкладки «Свойства» и «Чат» справа, а панели «Анализировать», «Список ошибок», «Вывод» и «Список задач» — внизу.</target>
       </segment>
     </unit>
     <unit id="u-3664c87c3fc6" name="layouts/a033f2c1a6e5" its:tool="Claude Sonnet 5.6" lx:written="79bc6374cad4">
@@ -21149,10 +21149,10 @@ IDE, может остаться каркасом, если проект исп�
         <target>OpenDecompile</target>
       </segment>
     </unit>
-    <unit id="u-20ea12580728" name="opendecompile/d378b539d76f" its:tool="Claude Sonnet 5.6" lx:written="9dad8b8a4149">
+    <unit id="u-20ea12580728" name="opendecompile/d378b539d76f" its:tool="Claude Sonnet 5.6" lx:written="90581ac7cd65">
       <segment state="translated">
-        <source>OpenDecompile opens <mrk id="m1" translate="no">.NET</mrk> assemblies and shows them as C#. It is the ILSpy add-in of OpenDevelop on its own, without the IDE. Read [Standalone tools](<mrk id="m2" translate="no">README.md</mrk>) first for what state it is in: it was built and tried on macOS with Apple silicon only, and nothing is downloadable yet. The icon comes from [Project Roma](<mrk id="m3" translate="no">https://github.com/lextudio/project-roma),</mrk> which is MIT licensed.</source>
-        <target>OpenDecompile открывает сборки <mrk id="m1" translate="no">.NET</mrk> и показывает их как C#. Это плагин ILSpy из OpenDevelop сам по себе, без IDE. Сначала прочитайте [Автономные инструменты](<mrk id="m2" translate="no">README.md</mrk>), чтобы узнать, в каком он состоянии: он собирался и проверялся только в macOS на Apple silicon, и пока ничего нельзя скачать. Значок взят из [Project Roma](<mrk id="m3" translate="no">https://github.com/lextudio/project-roma),</mrk> распространяемого по лицензии MIT.</target>
+        <source>OpenDecompile opens <mrk id="m1" translate="no">.NET</mrk> assemblies and shows them as C#. It is the decompiler add-in of OpenDevelop on its own, without the IDE. Read [Standalone tools](<mrk id="m2" translate="no">README.md</mrk>) first for what state it is in: it was built and tried on macOS with Apple silicon only, and nothing is downloadable yet. The icon comes from [Project Roma](<mrk id="m3" translate="no">https://github.com/lextudio/project-roma),</mrk> which is MIT licensed.</source>
+        <target>OpenDecompile открывает сборки <mrk id="m1" translate="no">.NET</mrk> и показывает их как C#. Это плагин декомпилятора из OpenDevelop сам по себе, без IDE. Сначала прочитайте [Автономные инструменты](<mrk id="m2" translate="no">README.md</mrk>), чтобы узнать, в каком он состоянии: он собирался и проверялся только в macOS на Apple silicon, и пока ничего нельзя скачать. Значок взят из [Project Roma](<mrk id="m3" translate="no">https://github.com/lextudio/project-roma),</mrk> распространяемого по лицензии MIT.</target>
       </segment>
     </unit>
     <unit id="u-c96c76e307dd" name="#what-you-can-do" its:tool="Claude Sonnet 5.6" lx:written="44cab80b89f1">
@@ -21179,10 +21179,10 @@ IDE, может остаться каркасом, если проект исп�
         <target>Читать декомпилированный код в редакторе.</target>
       </segment>
     </unit>
-    <unit id="u-5ff4538ef5b5" name="what-you-can-do/2bbc38b3ce65" its:tool="Claude Sonnet 5.6" lx:written="4d196b51bb66">
+    <unit id="u-5ff4538ef5b5" name="what-you-can-do/2bbc38b3ce65" its:tool="Claude Sonnet 5.6" lx:written="881426b07ad3">
       <segment state="translated">
-        <source>Use the **File**, **View** and **Window** menus of ILSpy.</source>
-        <target>Пользоваться меню **File**, **View** и **Window** из ILSpy.</target>
+        <source>Use the **File**, **View** and **Window** menus of the decompiler.</source>
+        <target>Пользоваться меню **File**, **View** и **Window** декомпилятора.</target>
       </segment>
     </unit>
     <unit id="u-202dc0dfde3e" name="what-you-can-do/bf61a01f8809" its:tool="Claude Sonnet 5.6" lx:written="3cb051b3edad">

@@ -4,7 +4,7 @@
 
 OpenDevelop, derlenmiş bir .NET programını veya kitaplığını C# kodu olarak gösterir. Kullandığınız bir kitaplığın nasıl çalıştığını görmek veya derlediğiniz bir programın içine bakmak için kullanın. Kaynak koda dönüştürücü, [ILSpy](https://github.com/icsharpcode/ILSpy) motorudur.
 
-Bir bütünleştirilmiş kod **Projeler** panelinde salt okunur bir proje olarak açılır. Önceki sürümlerin **Bütünleştirilmiş Kodlar** paneli artık yoktur. **Çözümle**, meta veri tabloları ve karşılaştırma gibi ILSpy'ın kendi işlevleri için [OpenDevelop'u ILSpy yerine kullanma](ilspy.md) sayfasına bakın.
+Bir bütünleştirilmiş kod **Projeler** panelinde salt okunur bir proje olarak açılır. Önceki sürümlerin **Bütünleştirilmiş Kodlar** paneli artık yoktur. **Çözümle**, meta veri tabloları ve karşılaştırma gibi kaynak koda dönüştürücünün diğer işlevleri için [OpenDevelop'u ILSpy yerine kullanma](ilspy.md) sayfasına bakın.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Kaynağı olmayan kodun içine bakın](walkthroughs/code-without-source.md).
@@ -44,7 +44,7 @@ Ad alanlarını görmek için **Projeler** panelinde bütünleştirilmiş kodu g
 
 Bir tür veya **Kaynak** içindeki bir dosya açın. Sekmesinde bir kilit ve adın ardından **[decompiled]** bulunur. Kodu okuyup kopyalayabilirsiniz, ancak değiştiremezsiniz.
 
-İlk satırlar kodun nereden geldiğini söyler: bütünleştirilmiş kod ve sürümü, dosya veya paket ile ILSpy motorunun ve OpenDevelop'un sürümleri. Bütünleştirilmiş kodun bir PDB'si varsa yerel değişkenler kaynaktaki adlarını korur.
+İlk satırlar kodun nereden geldiğini söyler: bütünleştirilmiş kod ve sürümü, dosya veya paket ile kaynak koda dönüştürücü motorunun ve OpenDevelop'un sürümleri. Bütünleştirilmiş kodun bir PDB'si varsa yerel değişkenler kaynaktaki adlarını korur.
 
 - **Tanıma Git** ve **Başvuruları Bul** kendi kodunuzdaki gibi çalışır. **Başvuruları Bul** kodunuz ile açık bir bütünleştirilmiş kod arasında iki yönde de gider.
 - **Temel Sembolleri Bul** ve **Türetilmiş Sembolleri Bul** bir türün üstündeki ve altındaki türleri listeler.

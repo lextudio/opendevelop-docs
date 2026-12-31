@@ -12,7 +12,7 @@ Per seguire i passaggi nell’IDE, usa una guida passo passo: [Guarda dentro il 
 
 ## Che cosa è cambiato di posto nella 6.0 {#moved}
 
-Prima della 6.0, OpenDevelop aveva il riquadro **Assembly** di ILSpy. Ora:
+Prima della 6.0, il decompilatore di OpenDevelop aveva un proprio riquadro **Assembly**. Ora:
 
 | In ILSpy e prima della 6.0 | Dalla 6.0.0 |
 |---|---|
@@ -23,11 +23,11 @@ Prima della 6.0, OpenDevelop aveva il riquadro **Assembly** di ILSpy. Ora:
 | Il menu di un assembly | Il menu dell'assembly nel riquadro **Progetti** |
 | I riquadri **Cerca** e **Analizza** | Gli stessi riquadri |
 
-La barra degli strumenti di ILSpy contiene la ricerca, gli elenchi di assembly, il linguaggio, la versione di C# e **Opzioni**. **Finestra > Applica layout finestra > Layout ILSpy** mette il riquadro **Cerca** sopra il codice e il riquadro **Analizza** sotto.
+La barra degli strumenti del decompilatore contiene la ricerca, gli elenchi di assembly, il linguaggio, la versione di C# e **Opzioni**. **Finestra > Applica layout finestra > Layout decompilatore** mette il riquadro **Cerca** sopra il codice e il riquadro **Analizza** sotto.
 
 ## Cercare {#search}
 
-Scegli il pulsante di ricerca nella barra degli strumenti di ILSpy e digita un nome. Un prefisso restringe la ricerca:
+Scegli il pulsante di ricerca nella barra degli strumenti del decompilatore e digita un nome. Un prefisso restringe la ricerca:
 
 | Prefisso | Trova |
 |---|---|
@@ -47,7 +47,7 @@ La ricerca copre gli assembly aperti. Per includere le librerie usate da un asse
 
 Fai clic con il pulsante destro su un tipo o metodo nel codice e scegli **Mostra IL**. Per un metodo, **Mostra IL con C#** inserisce anche le istruzioni C# tra le istruzioni IL.
 
-Anche l'elenco dei linguaggi nella barra degli strumenti di ILSpy ha **C#**, **IL** e **IL with C#**. Vale per ciò che ILSpy mostra da sé; i file di un progetto restano in C#.
+Anche l'elenco dei linguaggi nella barra degli strumenti del decompilatore ha **C#**, **IL** e **IL with C#**. Vale per ciò che il decompilatore mostra da sé; i file di un progetto restano in C#.
 
 ## Scoprire dove viene usato qualcosa {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ Per salvare ciò che mostra un elemento, fai clic con il pulsante destro su di e
 
 ## Elenchi di assembly e opzioni {#toolbar}
 
-Un elenco di assembly è un insieme con nome di assembly aperti. Scegline uno nella barra degli strumenti di ILSpy e OpenDevelop chiude gli assembly che non ne fanno parte. **Gestisci elenchi di assembly** aggiunge e rimuove elenchi.
+Un elenco di assembly è un insieme con nome di assembly aperti. Scegline uno nella barra degli strumenti del decompilatore e OpenDevelop chiude gli assembly che non ne fanno parte. **Gestisci elenchi di assembly** aggiunge e rimuove elenchi.
 
 **Opzioni** apre **Strumenti > Opzioni** alla pagina **Decompilatore**.
 
 ## Opzioni del decompilatore {#options}
 
-**Strumenti > Opzioni > Decompilatore** contiene la versione di C# e tutte le opzioni del decompilatore di ILSpy, in gruppi in base alla versione di C# che ha introdotto la funzionalità, seguiti da altri gruppi. Digita nella casella **Filtro** per trovare un'opzione. **Ripristina valori predefiniti** inserisce nella pagina i valori predefiniti di ILSpy, e **OK** li memorizza. Dopo **OK**, gli assembly aperti vengono decompilati di nuovo.
+**Strumenti > Opzioni > Decompilatore** contiene la versione di C# e tutte le opzioni del decompilatore, in gruppi in base alla versione di C# che ha introdotto la funzionalità, seguiti da altri gruppi. Digita nella casella **Filtro** per trovare un'opzione. **Ripristina valori predefiniti** inserisce nella pagina i valori predefiniti del decompilatore, e **OK** li memorizza. Dopo **OK**, gli assembly aperti vengono decompilati di nuovo.
 
 **Strumenti > Opzioni > Decompilatore > Visualizzazione** contiene:
 
@@ -99,7 +99,7 @@ Numeri di riga, ritorno a capo automatico e impostazioni simili di ILSpy non ci 
 
 ## Scegliere la lingua dell'interfaccia {#language}
 
-OpenDevelop prende la lingua dal sistema; puoi anche sceglierla in **Strumenti > Opzioni**. Le funzioni di ILSpy la seguono. Le traduzioni sono automatiche e nessun madrelingua le ha riviste.
+OpenDevelop prende la lingua dal sistema; puoi anche sceglierla in **Strumenti > Opzioni**. Le funzioni del decompilatore la seguono. Le traduzioni sono automatiche e nessun madrelingua le ha riviste.
 
 ## Non provato {#not-tried}
 

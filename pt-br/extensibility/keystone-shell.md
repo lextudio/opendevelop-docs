@@ -56,7 +56,7 @@ Uma parte é um pedaço nomeado das janelas do próprio host. Um produto nomeia 
 | `output` | O painel Saída |
 | `editor` | Documentos de texto e os menus Editar, Formatar e Pesquisar |
 | `folders` | Abrir pasta, a Exibição de Pastas e a Confiança do Workspace. Precisa de `editor` |
-| `decompiler` | O navegador de assemblies e o descompilador do suplemento ILSpy, com os itens de menu do próprio ILSpy. Precisa de `editor` |
+| `decompiler` | O navegador de assemblies e o descompilador com seus próprios itens de menu. Precisa de `editor` |
 
 `properties`, `errors`, `projects` e `debugger` também são nomeados no padrão, mas o host ainda não os implementa. Um nome que o host não conhece interrompe a inicialização com uma mensagem.
 

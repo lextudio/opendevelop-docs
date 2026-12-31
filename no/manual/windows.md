@@ -29,7 +29,7 @@ Et oppsett er plasseringen av panelene, lagret under et navn. Oppsettene finnes 
 | Menyelement | Hva det gjør |
 |---|---|
 | **Lagre vindusoppsett** | Lagrer den nåværende plasseringen under et navn du skriver. |
-| **Bruk vindusoppsett** | En undermeny. Den lister opp **Standardoppsett**, **ILSpy-oppsett** og **Bare dokumenter**, og deretter oppsettene du har lagret. |
+| **Bruk vindusoppsett** | En undermeny. Den lister opp **Standardoppsett**, **Dekompilatoroppsett** og **Bare dokumenter**, og deretter oppsettene du har lagret. |
 | **Administrer vindusoppsett** | Åpner et vindu for de lagrede oppsettene dine. |
 | **Tilbakestill vindusoppsett** | Går tilbake til standardplasseringen. |
 
@@ -45,7 +45,7 @@ Disse trinnene ble prøvd med en testversjon av 6.0.0 på macOS gjennom automati
 Mer fra samme versjon:
 
 - Et oppsett jeg lagret, var fortsatt i listen etter at jeg lukket IDE-en og startet den på nytt med samme innstillingsmappe, og å bruke det rapporterte at det lyktes.
-- Å bytte til **ILSpy-oppsett** satte fanene Prosjekter, Verktøykasse og Enhetstester til venstre, panelet Søk over redigeringsprogrammet, fanene Egenskaper og Chat til høyre og panelene Analyser, Feilliste, Utdata og Oppgaveliste nederst.
+- Å bytte til **Dekompilatoroppsett** satte fanene Prosjekter, Verktøykasse og Enhetstester til venstre, panelet Søk over redigeringsprogrammet, fanene Egenskaper og Chat til høyre og panelene Analyser, Feilliste, Utdata og Oppgaveliste nederst.
 - Jeg feilsøkte et lite konsollprogram til et stoppunkt. Under økten het det aktive oppsettet Debug, og etter at jeg stoppet økten, var det Default igjen.
 
 Hva jeg ikke prøvde: å åpne **Lagre vindusoppsett** og **Administrer vindusoppsett** med musen. Da jeg kjørte disse kommandoene fra automatiseringen i IDE-en, dukket det ikke opp noe vindu, så jeg kunne ikke se hvordan de ser ut. Selve menyene er sprettoppvinduer som testverktøyet mitt ikke kan klikke på.

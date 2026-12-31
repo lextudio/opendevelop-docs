@@ -12,7 +12,7 @@ Gebruik een rondleiding om de stappen in de IDE te volgen: [In code kijken zonde
 
 ## Wat in 6.0 is verplaatst {#moved}
 
-Vóór 6.0 had OpenDevelop het eigen venster **Assembly's** van ILSpy. Nu:
+Vóór 6.0 had de decompiler van OpenDevelop een eigen venster **Assembly's**. Nu:
 
 | In ILSpy en vóór 6.0 | Vanaf 6.0.0 |
 |---|---|
@@ -23,11 +23,11 @@ Vóór 6.0 had OpenDevelop het eigen venster **Assembly's** van ILSpy. Nu:
 | Het menu van een assembly | Het menu van de assembly in het venster **Projecten** |
 | De vensters **Zoeken** en **Analyseren** | Dezelfde vensters |
 
-De ILSpy-werkbalk bevat het zoeken, de assemblylijsten, de taal, de C#-versie en **Opties...**. **Venster > Vensterindeling toepassen > ILSpy-indeling** zet het venster **Zoeken** boven de code en het venster **Analyseren** eronder.
+De decompilerwerkbalk bevat het zoeken, de assemblylijsten, de taal, de C#-versie en **Opties...**. **Venster > Vensterindeling toepassen > Decompilerindeling** zet het venster **Zoeken** boven de code en het venster **Analyseren** eronder.
 
 ## Zoeken {#search}
 
-Kies de zoekknop van de ILSpy-werkbalk en typ een naam. Een voorvoegsel beperkt het zoeken:
+Kies de zoekknop van de decompilerwerkbalk en typ een naam. Een voorvoegsel beperkt het zoeken:
 
 | Voorvoegsel | Vindt |
 |---|---|
@@ -47,7 +47,7 @@ Het zoeken omvat de geopende assembly’s. Klik met de rechtermuisknop op de ass
 
 Klik met de rechtermuisknop op een type of methode in de code en kies **IL weergeven**. Voor een methode zet **IL met C# weergeven** ook de C#-instructies tussen de instructies.
 
-De talenlijst van de ILSpy-werkbalk heeft ook **C#**, **IL** en **IL with C#**. Die geldt voor wat ILSpy zelf toont; de bestanden van een project blijven C#.
+De talenlijst van de decompilerwerkbalk heeft ook **C#**, **IL** en **IL with C#**. Die geldt voor wat de decompiler zelf toont; de bestanden van een project blijven C#.
 
 ## Zoeken waar iets wordt gebruikt {#find-where-something-is-used}
 
@@ -80,13 +80,13 @@ Klik met de rechtermuisknop op een item en kies **Save Code...** om op te slaan 
 
 ## Assemblylijsten en opties {#toolbar}
 
-Een assemblylijst is een benoemde verzameling geopende assembly’s. Kies er een in de ILSpy-werkbalk, en OpenDevelop sluit de assembly’s die er niet in staan. **Assemblylijsten beheren** voegt lijsten toe en verwijdert ze.
+Een assemblylijst is een benoemde verzameling geopende assembly’s. Kies er een in de decompilerwerkbalk, en OpenDevelop sluit de assembly’s die er niet in staan. **Assemblylijsten beheren** voegt lijsten toe en verwijdert ze.
 
 **Opties...** opent **Extra > Opties** op de pagina **Decompiler**.
 
 ## Opties van de decompiler {#options}
 
-**Extra > Opties > Decompiler** heeft de C#-versie en elke schakelaar van de ILSpy-decompiler, in groepen op de C#-versie die de functie heeft ingevoerd, gevolgd door verdere groepen. Typ in het vak **Filter** om een schakelaar te vinden. **Standaardwaarden herstellen** zet de standaardwaarden van ILSpy in de pagina, en **OK** slaat ze op. Na **OK** worden geopende assembly’s opnieuw gedecompileerd.
+**Extra > Opties > Decompiler** heeft de C#-versie en elke schakelaar van de decompiler, in groepen op de C#-versie die de functie heeft ingevoerd, gevolgd door verdere groepen. Typ in het vak **Filter** om een schakelaar te vinden. **Standaardwaarden herstellen** zet de standaardwaarden van de decompiler in de pagina, en **OK** slaat ze op. Na **OK** worden geopende assembly’s opnieuw gedecompileerd.
 
 **Extra > Opties > Decompiler > Weergave** bevat:
 
@@ -99,7 +99,7 @@ Regelnummers, regelterugloop en vergelijkbare instellingen van ILSpy zijn er nie
 
 ## De taal van de interface kiezen {#language}
 
-OpenDevelop neemt de taal van uw systeem over; u kunt deze ook kiezen in **Extra > Opties**. De functies van ILSpy volgen die. De vertalingen zijn machinaal gemaakt en geen moedertaalspreker heeft ze nagekeken.
+OpenDevelop neemt de taal van uw systeem over; u kunt deze ook kiezen in **Extra > Opties**. De functies van de decompiler volgen die. De vertalingen zijn machinaal gemaakt en geen moedertaalspreker heeft ze nagekeken.
 
 ## Niet uitgeprobeerd {#not-tried}
 
