@@ -72,7 +72,7 @@ F# 项目可以引用 C# 项目。在 F# 文件中，补全、悬停提示、参
 
 ## 格式化代码 {#format-code}
 
-**编辑 > 格式 > 重新格式化**（Ctrl+Shift+I）需要 F# 的格式化工具 [Fantomas](https://fsprojects.github.io/fantomas/)（英文）。没有安装时，代码不会有任何变化，并会出现提示，询问是否安装。也可以自己为一个解决方案安装，在它的文件夹中运行：
+**编辑 > 格式 > 重新格式化**（Ctrl+K, Ctrl+D）需要 F# 的格式化工具 [Fantomas](https://fsprojects.github.io/fantomas/)（英文）。没有安装时，代码不会有任何变化，并会出现提示，询问是否安装。也可以自己为一个解决方案安装，在它的文件夹中运行：
 
 ```bash
 dotnet new tool-manifest

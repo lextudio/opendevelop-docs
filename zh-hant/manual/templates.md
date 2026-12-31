@@ -42,4 +42,6 @@
 | 測試 | **xUnit**、**MSTest** 或 **NUnit** 測試專案；請見[單元測試](unit-testing.md) |
 | 手機或跨平台應用程式 | **.NET MAUI**、**Avalonia**、**Uno Platform** |
 
+自 6.0.1 起，在 macOS 和 Linux 上，Microsoft 的 WPF 和 Windows Forms 範本排在清單最後，標示為**僅限 Windows**，並指出可在各平台執行的 OpenAvalon 範本。當你在這些系統上建立這類專案時，OpenDevelop 會詢問是否加入 `EnableWindowsTargeting`，專案需要它才能在 Windows 以外建置。**取消**會回到該視窗。
+
 WPF 和 Windows Forms 的設計工具說明在[視覺化設計工具](designers.md)。

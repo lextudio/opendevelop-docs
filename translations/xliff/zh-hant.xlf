@@ -2946,10 +2946,10 @@
         <target>| 對檔案偵錯，可以使用中斷點和查看變數 | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-e8b162d0180c" name="run/a0f085d6dde9" its:tool="Claude" lx:written="117288f5833e">
+    <unit id="u-e8b162d0180c" name="run/a0f085d6dde9" its:tool="Claude Sonnet 5.6" lx:written="8fa1590e8192">
       <segment state="translated">
-        <source>| Run it in the **Terminal** pad | Ctrl+F5 |</source>
-        <target>| 在**終端機**面板中執行 | Ctrl+F5 |</target>
+        <source>| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS) |</source>
+        <target>| 在**終端機**面板中執行 | Ctrl+F5（macOS 上為 Alt+F5） |</target>
       </segment>
     </unit>
     <unit id="u-38b48cdffc00" name="run/3fd6245a0dd5" its:tool="Claude" lx:written="9998c02f7eaf">
@@ -5570,10 +5570,16 @@
         <target>**建置 &gt; 建置方案**的意思是：開啟**建置**功能表並選擇**建置方案**。**工具 &gt; 選項**會開啟選項視窗；其後的名稱是該視窗中的類別和頁面。</target>
       </segment>
     </unit>
-    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude" lx:written="a48f2217271f">
+    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Sonnet 5.6" lx:written="1149d696eeb6">
       <segment state="translated">
-        <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
-        <target>快速鍵以 Windows 和 Linux 為準。在 macOS 上，Command 可代替 Ctrl，所以 Ctrl+S 也是 Command+S。macOS 保留了一些快速鍵供自己使用。你可以在**工具 &gt; 選項 &gt; 一般 &gt; 鍵盤**中修改任何快速鍵。</target>
+        <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself, so a few commands have another key there: **Run without debugger** is Alt+F5. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
+        <target>快速鍵以 Windows 和 Linux 為準。在 macOS 上，Command 可代替 Ctrl，所以 Ctrl+S 也是 Command+S。macOS 保留了一些快速鍵供自己使用，因此少數指令在那裡使用另一個按鍵：**執行（不偵錯）**是 Alt+F5。你可以在**工具 &gt; 選項 &gt; 一般 &gt; 鍵盤**中修改任何快速鍵。</target>
+      </segment>
+    </unit>
+    <unit id="u-fffd29604e25" name="conventions/262a0123fa5f" its:tool="Claude Sonnet 5.6" lx:written="bbc92ade80f2">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, the keys are those of Visual Studio, unless you choose another [key scheme](<mrk id="m2" translate="no">shortcuts.md</mrk>).</source>
+        <target>自 <mrk id="m1" translate="no">6.0.1</mrk> 起，按鍵與 Visual Studio 相同，除非你另選一種[鍵盤配置](<mrk id="m2" translate="no">shortcuts.md</mrk>)。</target>
       </segment>
     </unit>
   </file>
@@ -7106,10 +7112,10 @@
         <target>設定書籤</target>
       </segment>
     </unit>
-    <unit id="u-59f5fe6993e0" name="set-a-bookmark/0933f1602b1d" its:tool="Claude" lx:written="23835bace1fc">
+    <unit id="u-59f5fe6993e0" name="set-a-bookmark/0933f1602b1d" its:tool="Claude Sonnet 5.6" lx:written="ad4bbc4a9539">
       <segment state="translated">
-        <source>Put the caret on a line and press Ctrl+M, or choose **Search &gt; Toggle Bookmark**. A bookmark icon appears in the margin left of the line number. Press Ctrl+M again on the same line to remove it.</source>
-        <target>把游標放在某行並按 Ctrl+M，或選擇**搜尋 &gt; 設定/取消書籤**。行號左側的邊欄會出現書籤圖示。在同一行再按一次 Ctrl+M 即可移除。</target>
+        <source>Put the caret on a line and press Ctrl+K, Ctrl+K, or choose **Search &gt; Toggle Bookmark**. A bookmark icon appears in the margin left of the line number. Press the two keys again on the same line to remove it.</source>
+        <target>把游標放在某行並按 Ctrl+K, Ctrl+K，或選擇**搜尋 &gt; 設定/取消書籤**。行號左側的邊欄會出現書籤圖示。在同一行再按一次這兩個鍵即可移除。</target>
       </segment>
     </unit>
     <unit id="u-8d0a4e02231e" name="set-a-bookmark/464ea25622d1" its:tool="Claude" lx:written="a2631ce1058b">
@@ -7118,10 +7124,10 @@
         <target>![<mrk id="m1" translate="no">Tip.cs</mrk> 中的兩個書籤和「書籤」窗格](<mrk id="m2" translate="no">images/bookmarks.png</mrk>)</target>
       </segment>
     </unit>
-    <unit id="u-bfb3bcd9f9c6" name="set-a-bookmark/f32152688225" its:tool="Claude" lx:written="156e73610ac1">
+    <unit id="u-bfb3bcd9f9c6" name="set-a-bookmark/f32152688225" its:tool="Claude Sonnet 5.6" lx:written="a99a9c30c16b">
       <segment state="translated">
-        <source>In the test, bookmarks were set on lines 10 and 21 of `<mrk id="m1" translate="no">Tip.cs</mrk>` with Ctrl+M. The icon showed on line 10 and the **Bookmarks** pad listed `<mrk id="m2" translate="no">Tip.cs</mrk> <mrk id="m3" translate="no">@line</mrk> 10` and `<mrk id="m4" translate="no">Tip.cs</mrk> <mrk id="m5" translate="no">@line</mrk> 21`.</source>
-        <target>在測試中，用 Ctrl+M 在 `<mrk id="m1" translate="no">Tip.cs</mrk>` 的第 10 行和第 21 行設定了書籤。第 10 行顯示了圖示，**書籤**窗格列出 `<mrk id="m2" translate="no">Tip.cs</mrk> <mrk id="m3" translate="no">@line</mrk> 10` 和 `<mrk id="m4" translate="no">Tip.cs</mrk> <mrk id="m5" translate="no">@line</mrk> 21`。</target>
+        <source>In the test, bookmarks were set on lines 10 and 21 of `<mrk id="m1" translate="no">Tip.cs</mrk>` with Ctrl+M, the key of <mrk id="m2" translate="no">6.0.0</mrk>. The icon showed on line 10 and the **Bookmarks** pad listed `<mrk id="m3" translate="no">Tip.cs</mrk> <mrk id="m4" translate="no">@line</mrk> 10` and `<mrk id="m5" translate="no">Tip.cs</mrk> <mrk id="m6" translate="no">@line</mrk> 21`.</source>
+        <target>在測試中，用 <mrk id="m2" translate="no">6.0.0</mrk> 的按鍵 Ctrl+M 在 `<mrk id="m1" translate="no">Tip.cs</mrk>` 的第 10 行和第 21 行設定了書籤。第 10 行顯示了圖示，**書籤**窗格列出 `<mrk id="m3" translate="no">Tip.cs</mrk> <mrk id="m4" translate="no">@line</mrk> 10` 和 `<mrk id="m5" translate="no">Tip.cs</mrk> <mrk id="m6" translate="no">@line</mrk> 21`。</target>
       </segment>
     </unit>
     <unit id="u-469489634282" name="#the-bookmarks-pad" its:tool="Claude" lx:written="29d0ef6e3694">
@@ -7142,10 +7148,10 @@
         <target>| 按鈕 | 作用 |</target>
       </segment>
     </unit>
-    <unit id="u-3570f082337e" name="the-bookmarks-pad/59985c68c424" its:tool="Claude" lx:written="6ba431778b96">
+    <unit id="u-3570f082337e" name="the-bookmarks-pad/59985c68c424" its:tool="Claude Sonnet 5.6" lx:written="9c9585245f66">
       <segment state="translated">
-        <source>| Set/unset bookmark at current line | The same as Ctrl+M. |</source>
-        <target>| 在目前行設定/取消書籤 | 同 Ctrl+M。 |</target>
+        <source>| Set/unset bookmark at current line | The same as Ctrl+K, Ctrl+K. |</source>
+        <target>| 在目前行設定/取消書籤 | 同 Ctrl+K, Ctrl+K。 |</target>
       </segment>
     </unit>
     <unit id="u-a2108a579f10" name="the-bookmarks-pad/d74c187b6609" its:tool="Claude" lx:written="1faac5f5e76d">
@@ -7172,10 +7178,10 @@
         <target>| 刪除緩衝區中的所有書籤 | 移除所有開啟檔案中的所有書籤。 |</target>
       </segment>
     </unit>
-    <unit id="u-be5bccc5bb17" name="the-bookmarks-pad/befc5530ed77" its:tool="Claude" lx:written="f498dd5a4581">
+    <unit id="u-be5bccc5bb17" name="the-bookmarks-pad/befc5530ed77" its:tool="Claude Sonnet 5.6" lx:written="3aefb29623ff">
       <segment state="translated">
-        <source>With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to line 21, and **Goto previous bookmark** moved it back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other. **Delete all bookmarks in all buffers** emptied the list. Ctrl+M on a line that already has a bookmark removed it.</source>
-        <target>游標在第 1 行時，**移至下一個書籤**把它移到第 10 行，再移到第 21 行，**移至前一個書籤**把它移回第 10 行。狀態列顯示該行。**刪除書籤**移除了選取的書籤並保留另一個。**刪除緩衝區中的所有書籤**清空了清單。在已有書籤的行上按 Ctrl+M 會移除它。</target>
+        <source>With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to line 21, and **Goto previous bookmark** moved it back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other. **Delete all bookmarks in all buffers** emptied the list. The key on a line that already has a bookmark removed it.</source>
+        <target>游標在第 1 行時，**移至下一個書籤**把它移到第 10 行，再移到第 21 行，**移至前一個書籤**把它移回第 10 行。狀態列顯示該行。**刪除書籤**移除了選取的書籤並保留另一個。**刪除緩衝區中的所有書籤**清空了清單。在已有書籤的行上按該快速鍵會移除它。</target>
       </segment>
     </unit>
     <unit id="u-b79a78995390" name="the-bookmarks-pad/f37b5fa1df6d" its:tool="Claude" lx:written="c03218d3ead9">
@@ -7184,10 +7190,10 @@
         <target>在 <mrk id="m1" translate="no">6.0</mrk> 中，我在檔案頂端新增三行後，邊欄中的圖示隨著它的行下移。**書籤**窗格也跟著更新：原在第 12 和 21 行的書籤在編輯後列為 `<mrk id="m2" translate="no">@line</mrk> 15` 和 `<mrk id="m3" translate="no">@line</mrk> 24`。在 <mrk id="m4" translate="no">5.9.8</mrk> 中窗格保留舊的行號。測試中窗格把較後面的行列在前面：`<mrk id="m5" translate="no">@line</mrk> 21` 在 `<mrk id="m6" translate="no">@line</mrk> 12` 之前，`<mrk id="m7" translate="no">@line</mrk> 24` 在 `<mrk id="m8" translate="no">@line</mrk> 15` 之前。在這類編輯之後沒有試過按兩下窗格中的項目。</target>
       </segment>
     </unit>
-    <unit id="u-8fea8ff17997" name="the-bookmarks-pad/860ff01f90cf" its:tool="Claude" lx:written="eec300613f06">
+    <unit id="u-31287a534200" name="the-bookmarks-pad/3765a9436dad" its:tool="Claude Sonnet 5.6" lx:written="5cd3adbcd2cd">
       <segment state="translated">
-        <source>The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All Bookmarks**. The menu shows Ctrl+comma and Ctrl+period for the previous and the next bookmark. In 6.0 I sent Ctrl+period twice and Ctrl+comma once as keystrokes from a test tool, with the caret on a line that had a bookmark and another bookmark below it. The caret did not move to the other bookmark; the characters `.` and `,` were typed into the file. I cannot say whether the keys work on a real keyboard, because the test tool may not send them the way a keyboard does.</source>
-        <target>**搜尋**功能表有相同的命令：**設定/取消書籤**、**前一書籤**、**下一書籤**和**清除所有書籤**。功能表顯示前一個和下一個書籤的快速鍵為 Ctrl+逗號和 Ctrl+句號。在 6.0 中，我用測試工具把 Ctrl+句號傳送兩次、Ctrl+逗號傳送一次，當時游標在有書籤的行上，且下方還有另一個書籤。游標沒有移到另一個書籤；字元 `.` 和 `,` 被輸入到檔案中。我無法判斷這些按鍵在實體鍵盤上是否有效，因為測試工具傳送按鍵的方式可能和鍵盤不同。</target>
+        <source>The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All Bookmarks**. With the default key scheme of <mrk id="m1" translate="no">6.0.1</mrk>, the previous bookmark is Ctrl+K, Ctrl+P and the next one Ctrl+K, Ctrl+N. I have not tried these two keys.</source>
+        <target>**搜尋**功能表有相同的指令：**設定/取消書籤**、**前一書籤**、**下一書籤**和**清除所有書籤**。使用 <mrk id="m1" translate="no">6.0.1</mrk> 的預設鍵盤配置時，前一個書籤是 Ctrl+K, Ctrl+P，下一個書籤是 Ctrl+K, Ctrl+N。這兩個快速鍵我沒有試過。</target>
       </segment>
     </unit>
   </file>
@@ -7210,10 +7216,10 @@
         <target>| 要做的事 | 指令 | 快速鍵 |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude" lx:written="d011c410d755">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="dc66e19b9d77">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | F8 |</source>
-        <target>| 編譯有變更的部分 | **建置 &gt; 建置方案** | F8 |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
+        <target>| 編譯有變更的部分 | **建置 &gt; 建置方案** | Ctrl+Shift+B |</target>
       </segment>
     </unit>
     <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude" lx:written="f0a635fbbbff">
@@ -7240,10 +7246,10 @@
         <target>**放棄建置**會結束 `dotnet build` 以及由它啟動的所有處理序。我沒有為本頁試過這個指令。</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude" lx:written="000993ef9498">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="d86674ad5994">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: F9 builds it and Alt+F9 rebuilds it.</source>
-        <target>選取某個專案時，**建置**功能表還有只針對該專案的指令：F9 建置它，Alt+F9 重新建置它。</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
+        <target>選取某個專案時，**建置**功能表還有只針對該專案的指令：Ctrl+B 建置它，Alt+F9 重新建置它。</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="70272322c955">
@@ -8205,10 +8211,10 @@
         <target>在某一行停下</target>
       </segment>
     </unit>
-    <unit id="u-019d511148eb" name="stop-at-a-line/6747fb6ead65" its:tool="Claude" lx:written="f0be4a35caf7">
+    <unit id="u-019d511148eb" name="stop-at-a-line/6747fb6ead65" its:tool="Claude Sonnet 5.6" lx:written="48e225796083">
       <segment state="translated">
-        <source>Click in the margin at the left of `total += i;`, or put the caret on the line and press F7. A red mark shows the breakpoint.</source>
-        <target>按一下 `total += i;` 左側的邊界，或把插入點放在該行後按 F7。紅色標記表示中斷點。</target>
+        <source>Click in the margin at the left of `total += i;`, or put the caret on the line and press F9. A red mark shows the breakpoint.</source>
+        <target>按一下 `total += i;` 左側的邊界，或把插入點放在該行後按 F9。紅色標記表示中斷點。</target>
       </segment>
     </unit>
     <unit id="u-4b963cf3ed8f" name="stop-at-a-line/884ce9fcaa71" its:tool="Claude" lx:written="e952e20c21cb">
@@ -8255,16 +8261,16 @@
         <target>| 在偵錯器中啟動 | **偵錯 &gt; 執行** | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude" lx:written="f232566104a1">
+    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Sonnet 5.6" lx:written="12406786c54e">
       <segment state="translated">
-        <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
-        <target>| 不用偵錯器啟動 | **偵錯 &gt; 執行（不偵錯）** | Ctrl+F5 |</target>
+        <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 (Alt+F5 on macOS) |</source>
+        <target>| 不用偵錯器啟動 | **偵錯 &gt; 執行（不偵錯）** | Ctrl+F5（macOS 上為 Alt+F5） |</target>
       </segment>
     </unit>
-    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude" lx:written="31d97431ad17">
+    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Sonnet 5.6" lx:written="e8f6f69aadef">
       <segment state="translated">
-        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
-        <target>| 設定或移除中斷點 | **偵錯 &gt; 設定中斷點** | F7 |</target>
+        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F9 |</source>
+        <target>| 設定或移除中斷點 | **偵錯 &gt; 設定中斷點** | F9 |</target>
       </segment>
     </unit>
     <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude" lx:written="8427c0f5aab0">
@@ -8771,6 +8777,12 @@
         <target>**即時視覺化樹狀結構**和**即時屬性總管**顯示執行中的 WPF 程式的元素及其屬性。請用熱重新載入啟動程式。**選取元素**讓你在程式中按一下某個元素，並在樹狀結構中找到它；本機值可以在那裡修改。程式暫停時，它們不會更新。這兩個視窗我沒有試過。</target>
       </segment>
     </unit>
+    <unit id="u-c0915acbf4e3" name="more-debugger-windows/056993ccfc87" its:tool="Claude Sonnet 5.6" lx:written="d2c16c137503">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, when you point at the Hot Reload badge in the title bar of the running program, it shows two buttons for them. **Live Visual Tree** brings the IDE to the front with that window, and **Select Element** starts or ends picking an element.</source>
+        <target>自 <mrk id="m1" translate="no">6.0.1</mrk> 起，將指標指向執行中程式標題列上的 Hot Reload 徽章時，它會為此顯示兩個按鈕。**即時視覺化樹狀結構**把 IDE 帶到前景並開啟該視窗，**選取元素**開始或結束元素挑選。</target>
+      </segment>
+    </unit>
     <unit id="u-09c7df64148d" name="more-debugger-windows/c848661b03a9" its:tool="Claude" lx:written="8f57919643e0">
       <segment state="translated">
         <source>The **Registers** window also has the vector and floating point control registers: `V0` to `V31` on ARM64, and `XMM0` to `XMM15` on x64. A 32-bit x86 program has none. They show only while the top frame of the call stack is selected. The tooltip of a vector register reads it as doubles, floats and integers. I saw `V0` to `V31` on macOS with Apple silicon; x64 was not tried.</source>
@@ -8783,10 +8795,10 @@
         <target>**在終端機中執行的主控台程式。**偵錯主控台程式時，它在**終端機**面板中執行，你可以在那裡輸入內容。該面板在偵錯期間和程式結束後一直留在前面。如果想改為在**偵錯**輸出中查看程式的輸出，請在**工具 &gt; 選項 &gt; 偵錯**中取消勾選**在終端機視窗中執行主控台程式，由它接收程式的輸入**。如果程式無法啟動，則會改為顯示**偵錯**輸出，裡面有原因。我沒有試過程式無法啟動的情況。</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="3f179350b7a7">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="ec2748250699">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
-        <target>在 macOS 和 Linux 上，不偵錯啟動（Ctrl+F5）的主控台程式也在**終端機**面板中執行，由同一個選項控制。在 Windows 上，它仍有自己的主控台視窗。這樣啟動的程式不能用**終止處理序**（Shift+F5）結束：請在它的索引標籤中按 Ctrl+C，或關閉該索引標籤。</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5, on macOS Alt+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>在 macOS 和 Linux 上，不偵錯啟動（Ctrl+F5，macOS 上為 Alt+F5）的主控台程式也在**終端機**面板中執行，由同一個選項控制。在 Windows 上，它仍有自己的主控台視窗。這樣啟動的程式不能用**終止處理序**（Shift+F5）結束：請在它的索引標籤中按 Ctrl+C，或關閉該索引標籤。</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude" lx:written="28a93b485c0a">
@@ -10135,10 +10147,10 @@
         <target>| 某行、型別或檔案 | **搜尋 &gt; 移至** | Ctrl+G |</target>
       </segment>
     </unit>
-    <unit id="u-63ef7ee69d01" name="moving-around/950c2eae744a" its:tool="Claude" lx:written="c8f5ff8b7504">
+    <unit id="u-63ef7ee69d01" name="moving-around/950c2eae744a" its:tool="Claude Sonnet 5.6" lx:written="cf42ad12d4d1">
       <segment state="translated">
-        <source>| The definition of a symbol | **Search &gt; Goto Definition** | Ctrl+Enter, or Ctrl+click |</source>
-        <target>| 符號的定義 | **搜尋 &gt; 移至定義** | Ctrl+Enter，或 Ctrl+按一下 |</target>
+        <source>| The definition of a symbol | **Search &gt; Goto Definition** | F12, or Ctrl+click |</source>
+        <target>| 符號的定義 | **搜尋 &gt; 移至定義** | F12，或 Ctrl+按一下 |</target>
       </segment>
     </unit>
     <unit id="u-44bb8a4703d8" name="moving-around/92c44b440680" its:tool="Claude" lx:written="87f468bbac35">
@@ -10153,10 +10165,10 @@
         <target>| 變數或成員的型別 | **搜尋 &gt; 移至型別定義** | |</target>
       </segment>
     </unit>
-    <unit id="u-ae4c43050c8f" name="moving-around/e4456a75912a" its:tool="Claude" lx:written="4f4c12b93c67">
+    <unit id="u-ae4c43050c8f" name="moving-around/e4456a75912a" its:tool="Claude Sonnet 5.6" lx:written="5ee364b4d1f1">
       <segment state="translated">
-        <source>| All uses of a symbol | **Search &gt; Find References** | F12 |</source>
-        <target>| 符號的所有使用處 | **搜尋 &gt; 尋找參考** | F12 |</target>
+        <source>| All uses of a symbol | **Search &gt; Find References** | Shift+F12 |</source>
+        <target>| 符號的所有使用處 | **搜尋 &gt; 尋找參考** | Shift+F12 |</target>
       </segment>
     </unit>
     <unit id="u-868f4e2bc071" name="moving-around/e9e618d8cd49" its:tool="Claude" lx:written="9aeae19bd2a4">
@@ -10177,16 +10189,16 @@
         <target>| 衍生型別和覆寫 | **搜尋 &gt; 尋找衍生符號** | F6 |</target>
       </segment>
     </unit>
-    <unit id="u-5fce9d143710" name="moving-around/150a4e268d52" its:tool="Claude" lx:written="36a1dfe090c9">
+    <unit id="u-5fce9d143710" name="moving-around/150a4e268d52" its:tool="Claude Sonnet 5.6" lx:written="67156307d57f">
       <segment state="translated">
-        <source>| Base types and members | **Search &gt; Find base symbols** | Shift+F6 |</source>
-        <target>| 基底型別和成員 | **搜尋 &gt; 尋找基底符號** | Shift+F6 |</target>
+        <source>| Base types and members | **Search &gt; Find base symbols** | Alt+Home |</source>
+        <target>| 基底型別和成員 | **搜尋 &gt; 尋找基底符號** | Alt+Home |</target>
       </segment>
     </unit>
-    <unit id="u-6253c9168d0d" name="moving-around/d20dd2bd300d" its:tool="Claude" lx:written="43d71e9abb8a">
+    <unit id="u-6253c9168d0d" name="moving-around/d20dd2bd300d" its:tool="Claude Sonnet 5.6" lx:written="e78a2e92eebb">
       <segment state="translated">
-        <source>| The matching brace | **Search &gt; Goto Matching Brace** | Ctrl+B |</source>
-        <target>| 對應的括號 | **搜尋 &gt; 移至相符的括號** | Ctrl+B |</target>
+        <source>| The matching brace | **Search &gt; Goto Matching Brace** | Ctrl+] |</source>
+        <target>| 對應的括號 | **搜尋 &gt; 移至相符的括號** | Ctrl+] |</target>
       </segment>
     </unit>
     <unit id="u-769b952593f1" name="moving-around/f606edb82a9d" its:tool="Claude" lx:written="0986dc24f790">
@@ -10219,16 +10231,10 @@
         <target>在 C# 和 Visual Basic 中，每個型別和成員上方有一行字，說明它被使用了多少次，例如「3 references」。這就是 OpenLens。按一下它會列出這些位置。計數最多顯示到「99+ references」，與 Visual Studio 相同。清單中仍會包含全部位置，但在大型方案中，可能要等一分鐘或更久才會開啟；狀態列會顯示尋找正在執行。</target>
       </segment>
     </unit>
-    <unit id="u-2987d28dc038" name="moving-around/641fae92445e" its:tool="Claude" lx:written="b263463b08b0">
+    <unit id="u-07e2440218b2" name="openlens/de0d274bf1ec" its:tool="Claude Sonnet 5.6" lx:written="0a5f96cc5064">
       <segment state="translated">
-        <source>The older key Ctrl+F6 of **Find base symbols** still works on Windows and Linux, but macOS keeps it for itself.</source>
-        <target>**尋找基底符號**以前的快速鍵 Ctrl+F6 在 Windows 和 Linux 上仍然可用，但 macOS 會把它保留給自己使用。</target>
-      </segment>
-    </unit>
-    <unit id="u-96323a4c5282" name="moving-around/0f4d81ef2a59" its:tool="Claude" lx:written="f98db597d16f">
-      <segment state="translated">
-        <source>A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and the previous one. The **Bookmarks** pad lists them all.</source>
-        <target>書籤標記你想回來的行。Ctrl+M 設定或移除書籤，Ctrl+. 和 Ctrl+, 移至下一個和前一個。**書籤**窗格列出全部。</target>
+        <source>A bookmark marks a line that you want to come back to. Ctrl+K, Ctrl+K sets or removes one, and Ctrl+K, Ctrl+N and Ctrl+K, Ctrl+P go to the next and the previous one. The **Bookmarks** pad lists them all.</source>
+        <target>書籤標記你想回到的行。Ctrl+K, Ctrl+K 設定或移除書籤，Ctrl+K, Ctrl+N 和 Ctrl+K, Ctrl+P 移至下一個和前一個書籤。**書籤**窗格列出所有書籤。</target>
       </segment>
     </unit>
     <unit id="u-c7f526855267" name="#drag-and-drop" its:tool="Claude" lx:written="1cf6dead9cf5">
@@ -10291,10 +10297,10 @@
         <target>重新命名</target>
       </segment>
     </unit>
-    <unit id="u-6a0847174ed7" name="rename/e35a72a8fefd" its:tool="Claude" lx:written="19b0700c2f58">
+    <unit id="u-6a0847174ed7" name="rename/e35a72a8fefd" its:tool="Claude Sonnet 5.6" lx:written="942c442395b1">
       <segment state="translated">
-        <source>Put the caret on a symbol and choose **Search &gt; Rename**, or press Ctrl+R. This changes the symbol everywhere in the solution, unlike find and replace, which only compares text.</source>
-        <target>把游標放在符號上，選擇**搜尋 &gt; 重新命名**，或按 Ctrl+R。這會在整個方案中變更該符號，不像尋找取代只比較文字。</target>
+        <source>Put the caret on a symbol and choose **Search &gt; Rename**, or press Ctrl+R, Ctrl+R. This changes the symbol everywhere in the solution, unlike find and replace, which only compares text.</source>
+        <target>把游標放在符號上，選擇**搜尋 &gt; 重新命名**，或按 Ctrl+R, Ctrl+R。這會在整個方案中變更該符號，不像尋找取代只比較文字。</target>
       </segment>
     </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude" lx:written="f69273dbbebf">
@@ -10309,10 +10315,10 @@
         <target>**編輯 &gt; 格式化**功能表可縮排、重新格式化和註解程式碼、變更大小寫、排序行，以及在 Tab 和空格之間轉換。編輯器的快顯功能表也有註解、縮排和重新格式化程式碼的命令。</target>
       </segment>
     </unit>
-    <unit id="u-ce99f5cf9ae2" name="formatting/950708d35448" its:tool="Claude" lx:written="2ec37696a88a">
+    <unit id="u-ce99f5cf9ae2" name="formatting/950708d35448" its:tool="Claude Sonnet 5.6" lx:written="9f273a825bcc">
       <segment state="translated">
-        <source>**Reformat** (Ctrl+Shift+I) also works in project files and other XML files. It formats the selection, or the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `<mrk id="m1" translate="no">.xml</mrk>` file, on macOS with Apple silicon, but not a selection, a project file or the shortcut.</source>
-        <target>**重新格式化**（Ctrl+Shift+I）也適用於專案檔和其他 XML 檔案。它格式化選取範圍，未選取任何內容時則格式化整個檔案。它只改變標記之間的空白字元。格式不正確的 XML 檔案維持原狀，「錯誤」窗格會說明原因。我在 Apple 晶片的 macOS 上，在 `<mrk id="m1" translate="no">.xml</mrk>` 檔案中從快顯功能表試過整個檔案的情況，但沒有試過選取範圍、專案檔或快速鍵。</target>
+        <source>**Reformat** (Ctrl+K, Ctrl+D) also works in project files and other XML files. It formats the selection, or the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `<mrk id="m1" translate="no">.xml</mrk>` file, on macOS with Apple silicon, but not a selection, a project file or the shortcut.</source>
+        <target>**重新格式化**（Ctrl+K, Ctrl+D）也適用於專案檔和其他 XML 檔案。它格式化選取範圍，未選取任何內容時則格式化整個檔案。它只改變標記之間的空白字元。格式不正確的 XML 檔案維持原狀，「錯誤」窗格會說明原因。我在 Apple 晶片的 macOS 上，在 `<mrk id="m1" translate="no">.xml</mrk>` 檔案中從快顯功能表試過整個檔案的情況，但沒有試過選取範圍、專案檔或快速鍵。</target>
       </segment>
     </unit>
     <unit id="u-ba7eb5d6cde6" name="formatting/4c3722fed9b4" its:tool="Claude" lx:written="c2b02cb6c624">
@@ -10405,10 +10411,10 @@
         <target>摺疊</target>
       </segment>
     </unit>
-    <unit id="u-61e8c5a372d7" name="folding/3c6bbe2657f9" its:tool="Claude" lx:written="4a65da1e824e">
+    <unit id="u-61e8c5a372d7" name="folding/3c6bbe2657f9" its:tool="Claude Sonnet 5.6" lx:written="4d23eb0836b4">
       <segment state="translated">
-        <source>Click the marker at the left of a block to collapse it. Ctrl+Shift+M does the same for the block at the caret, and Ctrl+Shift+L for all blocks. **Edit &gt; Folding &gt; Show definitions only** collapses the method bodies.</source>
-        <target>按一下區塊左側的標記即可摺疊。Ctrl+Shift+M 對游標所在的區塊做同樣的事，Ctrl+Shift+L 則針對所有區塊。**編輯 &gt; 摺疊 &gt; 只顯示定義**會摺疊方法主體。</target>
+        <source>Click the marker at the left of a block to collapse it. Ctrl+M, Ctrl+M does the same for the block at the caret, and Ctrl+M, Ctrl+L for all blocks. **Edit &gt; Folding &gt; Show definitions only** collapses the method bodies.</source>
+        <target>按一下區塊左側的標記即可摺疊。Ctrl+M, Ctrl+M 對游標所在的區塊做同樣的事，Ctrl+M, Ctrl+L 則針對所有區塊。**編輯 &gt; 摺疊 &gt; 只顯示定義**會摺疊方法主體。</target>
       </segment>
     </unit>
     <unit id="u-ec76b4fd0f5a" name="#code-templates" its:tool="Claude" lx:written="c280b69a564e">
@@ -11363,16 +11369,16 @@
         <target>建置與執行</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude" lx:written="c4827897cc9b">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="cf304e14f5ae">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>選擇**建置 &gt; 建置方案**，或按 F8。**輸出**窗格顯示建置的過程。如果在程式碼中發現錯誤，**錯誤清單**窗格會列出它們；按兩下即可跳到該處。</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>選擇**建置 &gt; 建置方案**，或按 Ctrl+Shift+B。**輸出**窗格顯示建置的過程。如果在程式碼中發現錯誤，**錯誤清單**窗格會列出它們；按兩下即可跳到該處。</target>
       </segment>
     </unit>
-    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude" lx:written="2dd016cb02c4">
+    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="9edb273e7b99">
       <segment state="translated">
-        <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5. The program starts.</source>
-        <target>選擇**偵錯 &gt; 執行（不偵錯）**，或按 Ctrl+F5。程式就會啟動。</target>
+        <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5 (Alt+F5 on macOS). The program starts.</source>
+        <target>選擇**偵錯 &gt; 執行（不偵錯）**，或按 Ctrl+F5（macOS 上為 Alt+F5）。程式就會啟動。</target>
       </segment>
     </unit>
     <unit id="u-1e5163a8914e" name="build-and-run/8a26ad2cc7d9" its:tool="Claude" lx:written="161f622ee31e">
@@ -11725,10 +11731,10 @@
         <target>格式化程式碼</target>
       </segment>
     </unit>
-    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Opus 5.6" lx:written="b4c425d19f86">
+    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Sonnet 5.6" lx:written="d381ca98807e">
       <segment state="translated">
-        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+Shift+I) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
-        <target>**編輯 &gt; 格式 &gt; 重新格式化**（Ctrl+Shift+I）需要 F# 的格式化工具 [Fantomas](https://fsprojects.github.io/fantomas/)（英文）。沒有安裝時，程式碼不會有任何變化，並會出現提示，詢問是否安裝。也可以自己為一個方案安裝，在它的資料夾中執行：</target>
+        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+K, Ctrl+D) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
+        <target>**編輯 &gt; 格式 &gt; 重新格式化**（Ctrl+K, Ctrl+D）需要 F# 的格式化工具 [Fantomas](https://fsprojects.github.io/fantomas/)（英文）。沒有安裝時，程式碼不會有任何變化，並會出現提示，詢問是否安裝。也可以自己為一個方案安裝，在它的資料夾中執行：</target>
       </segment>
     </unit>
     <unit id="u-d59ef8ba8307" name="format-code/9a91ef185951" its:tool="Claude Opus 5.6" lx:written="7bb7425deb62">
@@ -12105,6 +12111,12 @@
         <target>開啟**檢視 &gt; Git 變更**。這個面板在右側。</target>
       </segment>
     </unit>
+    <unit id="u-b89dd178694d" name="stage-and-commit/66ef1e4a953c" its:tool="Claude Sonnet 5.6" lx:written="5cd961707d29">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, if the solution or the open folder is not in a Git repository, choose **Create Git Repository** in the pad. It makes the repository in that folder, adds a `<mrk id="m2" translate="no">.gitignore</mrk>` for <mrk id="m3" translate="no">.NET</mrk> if there is none, and commits nothing. The first branch is named as your Git setting `<mrk id="m4" translate="no">init.defaultBranch</mrk>` says. The workspace must be [trusted](first-<mrk id="m5" translate="no">project.md</mrk>#open-a-project-you-already-have).</source>
+        <target>自 <mrk id="m1" translate="no">6.0.1</mrk> 起，如果方案或開啟的資料夾不在 Git 儲存庫中，請在窗格中選擇**建立 Git 儲存庫**。它在該資料夾中建立儲存庫，若沒有 `<mrk id="m2" translate="no">.gitignore</mrk>` 就加入一個適用於 <mrk id="m3" translate="no">.NET</mrk> 的檔案，且不認可任何內容。第一個分支依你的 Git 設定 `<mrk id="m4" translate="no">init.defaultBranch</mrk>` 命名。工作區必須是[受信任的](first-<mrk id="m5" translate="no">project.md</mrk>#open-a-project-you-already-have)。</target>
+      </segment>
+    </unit>
     <unit id="u-7b16cfd44a72" name="stage-and-commit/1cb6bbabf942" its:tool="Claude" lx:written="8bdd617dd3eb">
       <segment state="translated">
         <source>Point at a file in **Not staged** and choose **Stage**, or **Stage All** above the list.</source>
@@ -12139,6 +12151,12 @@
       <segment state="translated">
         <source>The buttons at the top fetch, pull, push and stash. A number on **Pull** or **Push** says how many commits wait.</source>
         <target>頂端的按鈕用來擷取、拉取、推送和儲藏。**拉取**或**推送**上的數字表示有多少個提交在等待。</target>
+      </segment>
+    </unit>
+    <unit id="u-ad32bd8b7bb2" name="stage-and-commit/77f4083f641e" its:tool="Claude Sonnet 5.6" lx:written="5d7bb12d8d6f">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, after a commit the pad shows its hash and subject. In a repository without a remote, **Fetch**, **Pull** and **Push** are gray.</source>
+        <target>自 <mrk id="m1" translate="no">6.0.1</mrk> 起，認可之後窗格會顯示該認可的雜湊和主旨。在沒有遠端的儲存庫中，**Fetch**、**拉取**和**推送**會呈灰色。</target>
       </segment>
     </unit>
     <unit id="u-9e4eaa65ec87" name="stage-and-commit/9007c4454ee7" its:tool="Claude" lx:written="ea608b5e6c94">
@@ -14173,10 +14191,10 @@
         <target>| 頁面 | 設定內容 |</target>
       </segment>
     </unit>
-    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude" lx:written="ad3a382e140d">
+    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="9bd6fe20093c">
       <segment state="translated">
-        <source>| **UI Language** | The language of the menus and windows. |</source>
-        <target>| **使用者介面語言(UI)** | 功能表和視窗的語言。 |</target>
+        <source>| **UI Language** | The language of the menus and windows. From <mrk id="m1" translate="no">6.0.1</mrk>, each language has its own name in the list. |</source>
+        <target>| **使用者介面語言(UI)** | 功能表和視窗的語言。自 <mrk id="m1" translate="no">6.0.1</mrk> 起，清單中的每種語言都以自己的名稱顯示。 |</target>
       </segment>
     </unit>
     <unit id="u-8b088231bce9" name="general/d61849e33e0d" its:tool="Claude" lx:written="179bd90afafd">
@@ -14191,10 +14209,10 @@
         <target>| **IDE 主題** | 視窗的淺色、深色或藍色主題。請見[字型、色彩與主題](<mrk id="m1" translate="no">appearance.md</mrk>)。 |</target>
       </segment>
     </unit>
-    <unit id="u-ea383abe009d" name="general/4477c8b2383d" its:tool="Claude" lx:written="a0d848bee111">
+    <unit id="u-ea383abe009d" name="general/4477c8b2383d" its:tool="Claude Sonnet 5.6" lx:written="1eb55177b4ed">
       <segment state="translated">
-        <source>| **Keyboard** | The shortcuts. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>). |</source>
-        <target>| **鍵盤** | 快速鍵。請見[鍵盤快速鍵](<mrk id="m1" translate="no">shortcuts.md</mrk>)。 |</target>
+        <source>| **Keyboard** | The shortcuts, and from <mrk id="m1" translate="no">6.0.1</mrk> the key scheme. See [Keyboard shortcuts](<mrk id="m2" translate="no">shortcuts.md</mrk>). |</source>
+        <target>| **鍵盤** | 快速鍵，以及自 <mrk id="m1" translate="no">6.0.1</mrk> 起的鍵盤配置。請見[鍵盤快速鍵](<mrk id="m2" translate="no">shortcuts.md</mrk>)。 |</target>
       </segment>
     </unit>
     <unit id="u-eb8e436399af" name="general/f180bf8837fe" its:tool="Claude" lx:written="9c3ffdd8c46e">
@@ -14603,7 +14621,7 @@
         <target>我在 `<mrk id="m1" translate="no">Tip.cs</mrk>` 中寫了一行錯誤的程式：</target>
       </segment>
     </unit>
-    <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude" lx:written="880432fa1225">
+    <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude Sonnet 5.6" lx:written="cacb63562f1c">
       <segment state="translated">
         <source>The editor underlines it in red as you type. After a build the pad showed in 6.0 "1 Error, 0 Warnings, 0 Messages" and one row: "Cannot implicitly convert type 'string' to 'int' (CS0029)" with its line and column. In 5.9.8 the same mistake was listed twice, because `dotnet build` prints every diagnostic again in its closing summary and the IDE read both lines; 6.0 lists it once. The first try used a project that targets Windows on macOS; there the build stopped early with a NETSDK1100 warning, and I added `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` to the project to reach the compiler.</source>
         <target>你打字時，編輯器就用紅色底線標示它。建置後，6.0 中的面板顯示「1 Error, 0 Warnings, 0 Messages」和一列：「Cannot implicitly convert type 'string' to 'int' (CS0029)」，帶有行和欄。在 5.9.8 中同一個錯誤列了兩次，因為 `dotnet build` 在結尾摘要中會把每個診斷再印一次，而 IDE 兩行都讀了；6.0 只列一次。第一次嘗試用的是在 macOS 上、目標為 Windows 的專案；建置提早以 NETSDK1100 警告停止，我在專案中加了 `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` 才走到編譯器。</target>
@@ -14911,10 +14929,10 @@
         <target>| 對檔案偵錯，可以使用中斷點 | F5，或編輯器右鍵功能表中的**偵錯以檔案為基礎的應用程式** |</target>
       </segment>
     </unit>
-    <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude" lx:written="c95554d5b9b2">
+    <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude Sonnet 5.6" lx:written="8c3d5491183c">
       <segment state="translated">
-        <source>| Run it in the **Terminal** pad | Ctrl+F5, or **Run File-Based App** in the right-click menu of the editor |</source>
-        <target>| 在**終端機**窗格中執行 | Ctrl+F5，或編輯器右鍵功能表中的**執行以檔案為基礎的應用程式** |</target>
+        <source>| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS), or **Run File-Based App** in the right-click menu of the editor |</source>
+        <target>| 在**終端機**窗格中執行 | Ctrl+F5（macOS 上為 Alt+F5），或編輯器右鍵功能表中的**執行以檔案為基礎的應用程式** |</target>
       </segment>
     </unit>
     <unit id="u-30f6223392fc" name="file-based-apps/6518cf596c1f" its:tool="Claude" lx:written="a82db8aeeb20">
@@ -15325,10 +15343,10 @@
         <target>對專案或檔案按右鍵可使用以下命令：</target>
       </segment>
     </unit>
-    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude" lx:written="889da1e1af71">
+    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Sonnet 5.6" lx:written="9324806a9e43">
       <segment state="translated">
-        <source>**Open Folder in Explorer** shows the folder in your file manager.</source>
-        <target>**開啟所在的資料夾**在檔案管理員中顯示資料夾。</target>
+        <source>**Open Folder in Explorer** shows the folder in your file manager. From <mrk id="m1" translate="no">6.0.1</mrk>, on macOS it is called **Open Folder in Finder**, and on Linux **Open Folder in File Manager**.</source>
+        <target>**開啟所在的資料夾**在檔案管理員中顯示資料夾。自 <mrk id="m1" translate="no">6.0.1</mrk> 起，它在 macOS 上稱為**在 Finder 中開啟資料夾**，在 Linux 上稱為**在檔案管理員中開啟資料夾**。</target>
       </segment>
     </unit>
     <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude" lx:written="ba1077b29020">
@@ -16811,6 +16829,12 @@
       <segment state="translated">
         <source>| A phone or cross-platform app | **<mrk id="m1" translate="no">.NET</mrk> MAUI**, **Avalonia**, **Uno Platform** |</source>
         <target>| 手機或跨平台應用程式 | **<mrk id="m1" translate="no">.NET</mrk> MAUI**、**Avalonia**、**Uno Platform** |</target>
+      </segment>
+    </unit>
+    <unit id="u-f72393678aea" name="which-template-for-which-job/cf8a1b4688f4" its:tool="Claude Sonnet 5.6" lx:written="e713ebaa50de">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, on macOS and Linux the templates of Microsoft's WPF and Windows Forms stand last in the list, are marked **Windows only**, and name the OpenAvalon template that runs everywhere. When you create such a project there, OpenDevelop asks whether to add `<mrk id="m2" translate="no">EnableWindowsTargeting</mrk>`, which the project needs to build outside Windows. **Cancel** goes back to the window.</source>
+        <target>自 <mrk id="m1" translate="no">6.0.1</mrk> 起，在 macOS 和 Linux 上，Microsoft 的 WPF 和 Windows Forms 範本排在清單最後，標示為**僅限 Windows**，並指出可在各平台執行的 OpenAvalon 範本。當你在這些系統上建立這類專案時，OpenDevelop 會詢問是否加入 `<mrk id="m2" translate="no">EnableWindowsTargeting</mrk>`，專案需要它才能在 Windows 以外建置。**取消**會回到該視窗。</target>
       </segment>
     </unit>
     <unit id="u-8f67874470c7" name="which-template-for-which-job/c6e3e088f8d7" its:tool="Claude" lx:written="6d5f5b2a4532">
@@ -19885,10 +19909,10 @@
         <target>把窗格拖到視窗的另一側，或讓它浮動。停駐程式庫支援這樣做，OpenDevelop 沒有任何地方把它關閉；這沒有試過。沒有重設單一窗格的命令。</target>
       </segment>
     </unit>
-    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="1600161d737a">
+    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="b682a45934f7">
       <segment state="translated">
-        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are.</source>
-        <target>在 macOS 和 Linux 上，你也可以把窗格或文件拖出成為浮動視窗，透過其唯一的索引標籤移動該視窗，並將它重新停駐，也可以停駐到另一個浮動視窗中。在使用 Wayland 的 Linux 上，程式無法決定其視窗的位置。</target>
+        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are. So a floating pad opens again at a place that the system chooses; its size, docking and auto-hide are kept.</source>
+        <target>在 macOS 和 Linux 上，你也可以把窗格或文件拖出成為浮動視窗，透過其唯一的索引標籤移動該視窗，並將它重新停駐，也可以停駐到另一個浮動視窗中。在使用 Wayland 的 Linux 上，程式無法決定其視窗的位置。因此浮動窗格會在系統選擇的位置重新開啟；其大小、停駐和自動隱藏狀態會保留。</target>
       </segment>
     </unit>
     <unit id="u-e56550827b3f" name="show-and-hide-a-pad/44c9b32d6a19" its:tool="Claude Sonnet 5.6" lx:written="47d744483da6">
@@ -19937,6 +19961,12 @@
       <segment state="translated">
         <source>| **Reset Window Layout** | Goes back to the standard arrangement. |</source>
         <target>| **重設視窗版面配置** | 回到標準排列。 |</target>
+      </segment>
+    </unit>
+    <unit id="u-81fc95521eec" name="layouts/df2f1d8ddfbb" its:tool="Claude Sonnet 5.6" lx:written="5ccbf7e1ede3">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, to get your own arrangement back after **Documents only** or a saved layout, choose the ticked layout again. Changes that you made to the pads in between are lost.</source>
+        <target>自 <mrk id="m1" translate="no">6.0.1</mrk> 起，若要在使用**僅文件**或某個已儲存的版面配置後找回自己的排列，請再次選擇打勾的版面配置。這段期間對窗格所做的變更會遺失。</target>
       </segment>
     </unit>
     <unit id="u-c83a177fd283" name="layouts/c6acc6e71f8e" its:tool="Claude" lx:written="aa6f5e19771e">

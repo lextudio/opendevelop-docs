@@ -42,4 +42,6 @@
 | 测试 | **xUnit**、**MSTest** 或 **NUnit** 测试项目；参见[单元测试](unit-testing.md) |
 | 手机或跨平台应用 | **.NET MAUI**、**Avalonia**、**Uno Platform** |
 
+从 6.0.1 起，在 macOS 和 Linux 上，Microsoft 的 WPF 和 Windows 窗体模板排在列表末尾，标有**仅限 Windows**，并指出可在所有平台运行的 OpenAvalon 模板。当你在这些系统上创建此类项目时，OpenDevelop 会询问是否添加 `EnableWindowsTargeting`，项目需要它才能在 Windows 之外生成。**取消**返回该窗口。
+
 WPF 和 Windows 窗体的设计器见[可视化设计器](designers.md)。

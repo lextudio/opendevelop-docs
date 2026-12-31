@@ -72,7 +72,7 @@ F# 專案可以參考 C# 專案。在 F# 檔案中，自動完成、停留提示
 
 ## 格式化程式碼 {#format-code}
 
-**編輯 > 格式 > 重新格式化**（Ctrl+Shift+I）需要 F# 的格式化工具 [Fantomas](https://fsprojects.github.io/fantomas/)（英文）。沒有安裝時，程式碼不會有任何變化，並會出現提示，詢問是否安裝。也可以自己為一個方案安裝，在它的資料夾中執行：
+**編輯 > 格式 > 重新格式化**（Ctrl+K, Ctrl+D）需要 F# 的格式化工具 [Fantomas](https://fsprojects.github.io/fantomas/)（英文）。沒有安裝時，程式碼不會有任何變化，並會出現提示，詢問是否安裝。也可以自己為一個方案安裝，在它的資料夾中執行：
 
 ```bash
 dotnet new tool-manifest
