@@ -18004,10 +18004,10 @@ IDE.</target>
         <target>Linux</target>
       </segment>
     </unit>
-    <unit id="u-794aac4e68fd" name="linux/26a3c4c22546" its:tool="Claude Sonnet 5.6" lx:written="349ad1c3a5e8">
+    <unit id="u-794aac4e68fd" name="linux/26a3c4c22546" its:tool="Claude Sonnet 5.6" lx:written="dc7f1d3cdda3">
       <segment state="translated">
         <source>Linux has the same keys as Windows. A desktop can take a key before OpenDevelop sees it. For example, on Ubuntu Ctrl+Alt+T opens a terminal, Ctrl+Alt+L can lock the screen, Ctrl+Alt+F10 does not arrive, Ctrl+Alt+Left and Ctrl+Alt+Right can switch the workspace, and Alt+F7, Alt+F8 and Alt+F10 move, resize and maximize windows. Give the command another key in **Tools &gt; Options &gt; General &gt; Keyboard**, or change the key of the desktop.</source>
-        <target>В Linux те же клавиши, что и в Windows. Окружение рабочего стола может перехватить клавишу раньше, чем её получит OpenDevelop. Например, в Ubuntu Ctrl+Alt+T открывает терминал, Ctrl+Alt+L может заблокировать экран, Ctrl+Alt+F10 не доходит, Ctrl+Alt+Left и Ctrl+Alt+Right могут переключать рабочие пространства, а Alt+F7, Alt+F8 и Alt+F10 перемещают, изменяют размер и разворачивают окна. Назначьте команде другую клавишу в **Сервис &gt; Параметры &gt; Общие &gt; Клавиатура** или измените клавишу окружения.</target>
+        <target>В Linux те же клавиши, что и в Windows. Окружение рабочего стола может перехватить клавишу раньше, чем её получит OpenDevelop. Например, в Ubuntu Ctrl+Alt+T открывает терминал, Ctrl+Alt+L может заблокировать экран, Ctrl+Alt+F10 не доходит, Ctrl+Alt+Left и Ctrl+Alt+Right могут переключать рабочие пространства, а Alt+F7, Alt+F8 и Alt+F10 перемещают, изменяют размер и разворачивают окна. Назначьте команде другую клавишу в **Инструменты &gt; Параметры &gt; Общие &gt; Клавиатура** или измените клавишу окружения.</target>
       </segment>
     </unit>
     <unit id="u-d11774f8ea41" name="#windows" its:tool="Claude Sonnet 5.6" lx:written="d598026a9cbc">
