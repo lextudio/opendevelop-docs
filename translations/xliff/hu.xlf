@@ -7437,16 +7437,16 @@
         <target>| Teendő | Parancs | Billentyűparancs |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="0532ba9e5aba">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="cc2a1a0adbe0">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
-        <target>| A módosítások fordítása | **Összeállítás &gt; Megoldás összeállítása** | Ctrl+Shift+B |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B (Cmd+Shift+B on macOS) |</source>
+        <target>| A módosítások fordítása | **Összeállítás &gt; Megoldás összeállítása** | Ctrl+Shift+B (macOS-en Cmd+Shift+B) |</target>
       </segment>
     </unit>
-    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="ce23377c9b76">
+    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="54de9ffddf52">
       <segment state="translated">
-        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 |</source>
-        <target>| Minden újrafordítása | **Összeállítás &gt; Megoldás újbóli összeállítása** | Alt+F8 |</target>
+        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 (Option+F8 on macOS) |</source>
+        <target>| Minden újrafordítása | **Összeállítás &gt; Megoldás újbóli összeállítása** | Alt+F8 (macOS-en Option+F8) |</target>
       </segment>
     </unit>
     <unit id="u-ea0f90443de4" name="build-commands/b5b2bb1ea764" its:tool="Claude Sonnet 5.6" lx:written="76a40c0276f8">
@@ -7467,10 +7467,10 @@
         <target>Az **Összeállítás megszakítása** leállítja a `dotnet build` parancsot és mindazt, amit elindított. A parancsot ehhez a laphoz nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="d3f54fc02db7">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="d5ae59c51944">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
-        <target>Ha egy projekt ki van jelölve, az **Összeállítás** menüben a kizárólag arra a projektre vonatkozó parancsok is megjelennek: a Ctrl+B összeállítja, az Alt+F9 újra összeállítja.</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B (Cmd+B on macOS) builds it and Alt+F9 (Option+F9 on macOS) rebuilds it.</source>
+        <target>Ha egy projekt ki van jelölve, az **Összeállítás** menüben a kizárólag arra a projektre vonatkozó parancsok is megjelennek: a Ctrl+B (macOS-en Cmd+B) összeállítja, az Alt+F9 (macOS-en Option+F9) újra összeállítja.</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="4e45ee7f2b31">
@@ -8541,10 +8541,10 @@
         <target>Amíg a program áll, a szerkesztő helyi menüjében a **Futtatás a kurzorig** és az **Aktuális utasítás beállítása** parancs is megtalálható.</target>
       </segment>
     </unit>
-    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="a355708596c9">
+    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="51e6696ec50f">
       <segment state="translated">
-        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
-        <target>A <mrk id="m1" translate="no">6.0.1</mrk>-es verziótól a Ctrl+F10 hibakeresés közben a kurzor soráig futtatja a programot. Szintén a <mrk id="m2" translate="no">6.0.1</mrk>-es verziótól a saját ablakban lévő dokumentumok és a lapcsoportok a helyükön maradnak, amikor a hibakeresés elindul vagy befejeződik, a billentyűzet pedig visszakerül a dokumentumba.</target>
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 (Cmd+F10 on macOS) runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
+        <target>A <mrk id="m1" translate="no">6.0.1</mrk>-es verziótól a Ctrl+F10 (macOS-en Cmd+F10) hibakeresés közben a kurzor soráig futtatja a programot. Szintén a <mrk id="m2" translate="no">6.0.1</mrk>-es verziótól a saját ablakban lévő dokumentumok és a lapcsoportok a helyükön maradnak, amikor a hibakeresés elindul vagy befejeződik, a billentyűzet pedig visszakerül a dokumentumba.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="27d27fae9e36">
@@ -9027,10 +9027,10 @@
         <target>**Érték módosítása.** A **Helyi változók** ablakban új értéket adhat egy helyi változónak. Egy kibontott érték tagjait és tömbelemeit is módosíthatja ott. A **Figyelő** és a **Gyorsfigyelés** ablakban, valamint az elemleírásban végzett módosítást nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="ac5a614371aa">
+    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Sonnet 5.6" lx:written="1d115d9266c2">
       <segment state="translated">
-        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
-        <target>**Érték keresése.** A **Helyi változók**, az **Automatikus** és a **Figyelő** ablakban keresősáv található, amely nevet, értéket vagy típust keres, a kibontott értékeken belül is. Alapesetben rejtve van: nyomja le a Ctrl+F billentyűkombinációt a panelen, vagy kattintson a jobb gombbal a sorok mellé, és válassza a **Keresés** parancsot. Az Escape billentyű bezárja, és újra megjelenít minden értéket. Az érték helyi menüjében lévő **Értékek megjelenítése hexadecimálisan** parancs az összes szám megjelenítését megváltoztatja.</target>
+        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F (Cmd+F on macOS) in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
+        <target>**Érték keresése.** A **Helyi változók**, az **Automatikus** és a **Figyelő** ablakban keresősáv található, amely nevet, értéket vagy típust keres, a kibontott értékeken belül is. Alapesetben rejtve van: nyomja le a Ctrl+F (macOS-en Cmd+F) billentyűkombinációt a panelen, vagy kattintson a jobb gombbal a sorok mellé, és válassza a **Keresés** parancsot. Az Escape billentyű bezárja, és újra megjelenít minden értéket. Az érték helyi menüjében lévő **Értékek megjelenítése hexadecimálisan** parancs az összes szám megjelenítését megváltoztatja.</target>
       </segment>
     </unit>
     <unit id="u-f1549e0cc081" name="more-debugger-windows/b1e7c1b9ec39" its:tool="Claude Opus 5.6" lx:written="416940c4742d">
@@ -11589,10 +11589,10 @@
         <target>Összeállítás és futtatás</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="c23c20466a3e">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="e8302179b315">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Válassza az **Összeállítás &gt; Megoldás összeállítása** parancsot, vagy nyomja le a Ctrl+Shift+B billentyűkombinációt. A **Kimenet** panel mutatja, mit csinál az összeállítás. Ha hibákat talál a kódban, a **Hibalista** panel felsorolja őket; duplán kattintva egy hibára odaugorhat.</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B (Cmd+Shift+B on macOS). The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>Válassza az **Összeállítás &gt; Megoldás összeállítása** parancsot, vagy nyomja le a Ctrl+Shift+B (macOS-en Cmd+Shift+B) billentyűkombinációt. A **Kimenet** panel mutatja, mit csinál az összeállítás. Ha hibákat talál a kódban, a **Hibalista** panel felsorolja őket; duplán kattintva egy hibára odaugorhat.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="261c524c77ac">

@@ -7437,16 +7437,16 @@
         <target>| Ce doriți să faceți | Comandă | Tastă rapidă |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="dfa8645f859b">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="a1135577b7b7">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
-        <target>| Compilați ce s-a schimbat | **Compilare &gt; Compilează soluția** | Ctrl+Shift+B |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B (Cmd+Shift+B on macOS) |</source>
+        <target>| Compilați ce s-a schimbat | **Compilare &gt; Compilează soluția** | Ctrl+Shift+B (Cmd+Shift+B pe macOS) |</target>
       </segment>
     </unit>
-    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="c4a89b63e7ba">
+    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="431674b87da0">
       <segment state="translated">
-        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 |</source>
-        <target>| Compilați totul din nou | **Compilare &gt; Recompilează soluția** | Alt+F8 |</target>
+        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 (Option+F8 on macOS) |</source>
+        <target>| Compilați totul din nou | **Compilare &gt; Recompilează soluția** | Alt+F8 (Option+F8 pe macOS) |</target>
       </segment>
     </unit>
     <unit id="u-ea0f90443de4" name="build-commands/b5b2bb1ea764" its:tool="Claude Sonnet 5.6" lx:written="a62133fdc5fd">
@@ -7467,10 +7467,10 @@
         <target>**Anulează compilarea** încheie `dotnet build` și tot ce a pornit. Nu am încercat comanda pentru această pagină.</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="a285db696e99">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="b139c2e01fc7">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
-        <target>Când este selectat un proiect, meniul **Compilare** are și comenzi numai pentru acel proiect: Ctrl+B îl compilează, iar Alt+F9 îl recompilează.</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B (Cmd+B on macOS) builds it and Alt+F9 (Option+F9 on macOS) rebuilds it.</source>
+        <target>Când este selectat un proiect, meniul **Compilare** are și comenzi numai pentru acel proiect: Ctrl+B (Cmd+B pe macOS) îl compilează, iar Alt+F9 (Option+F9 pe macOS) îl recompilează.</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="29a0320922b5">
@@ -8541,10 +8541,10 @@
         <target>Cât timp programul este oprit, meniul contextual al editorului are și comenzile **Rulează până la cursor** și **Setează instrucțiunea curentă**.</target>
       </segment>
     </unit>
-    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="a51f9b2e059f">
+    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="2895928d6e88">
       <segment state="translated">
-        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
-        <target>Începând cu <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 rulează până la linia cursorului în timpul depanării. Tot începând cu <mrk id="m2" translate="no">6.0.1</mrk>, documentele aflate în ferestre proprii și grupurile de file rămân la locul lor când depanarea începe sau se termină, iar tastatura revine la document.</target>
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 (Cmd+F10 on macOS) runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
+        <target>Începând cu <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 (Cmd+F10 pe macOS) rulează până la linia cursorului în timpul depanării. Tot începând cu <mrk id="m2" translate="no">6.0.1</mrk>, documentele aflate în ferestre proprii și grupurile de file rămân la locul lor când depanarea începe sau se termină, iar tastatura revine la document.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="847bb470eb0d">
@@ -9027,10 +9027,10 @@
         <target>**Modificați o valoare.** În fereastra **Variabile locale**, dați unei variabile locale o valoare nouă. Tot acolo puteți modifica și membrii și elementele de tablou ale unei valori extinse. Modificarea lor în **Urmărire**, în **Urmărire rapidă** și în sugestie nu a fost încercată.</target>
       </segment>
     </unit>
-    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="a53a41fd01ae">
+    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Sonnet 5.6" lx:written="3084d732c096">
       <segment state="translated">
-        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
-        <target>**Găsiți o valoare.** **Variabile locale**, **Variabile automate** și **Urmărire** au o bară de căutare care caută un nume, o valoare sau un tip, inclusiv în interiorul valorilor extinse. Ea este ascunsă până când aveți nevoie de ea: apăsați Ctrl+F în panou sau alegeți **Caută** în meniul care apare la clic dreapta lângă rânduri. Escape o închide și arată din nou toate valorile. **Arată valorile în hexazecimal** din meniul contextual al unei valori schimbă modul în care sunt afișate toate numerele.</target>
+        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F (Cmd+F on macOS) in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
+        <target>**Găsiți o valoare.** **Variabile locale**, **Variabile automate** și **Urmărire** au o bară de căutare care caută un nume, o valoare sau un tip, inclusiv în interiorul valorilor extinse. Ea este ascunsă până când aveți nevoie de ea: apăsați Ctrl+F (Cmd+F pe macOS) în panou sau alegeți **Caută** în meniul care apare la clic dreapta lângă rânduri. Escape o închide și arată din nou toate valorile. **Arată valorile în hexazecimal** din meniul contextual al unei valori schimbă modul în care sunt afișate toate numerele.</target>
       </segment>
     </unit>
     <unit id="u-f1549e0cc081" name="more-debugger-windows/b1e7c1b9ec39" its:tool="Claude Opus 5.6" lx:written="883750c13301">
@@ -11589,10 +11589,10 @@
         <target>Compilați și rulați</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="029f2f3eff04">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="b6c3eac1f1d6">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Alegeți **Compilare &gt; Compilează soluția** sau apăsați Ctrl+Shift+B. Panoul **Ieșire** arată ce face compilarea. Dacă aceasta găsește greșeli în cod, panoul **Lista erorilor** le listează; faceți dublu clic pe una pentru a merge la ea.</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B (Cmd+Shift+B on macOS). The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>Alegeți **Compilare &gt; Compilează soluția** sau apăsați Ctrl+Shift+B (Cmd+Shift+B pe macOS). Panoul **Ieșire** arată ce face compilarea. Dacă aceasta găsește greșeli în cod, panoul **Lista erorilor** le listează; faceți dublu clic pe una pentru a merge la ea.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="c4b1c312e2d3">

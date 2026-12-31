@@ -4,14 +4,14 @@
 
 | Ce doriți să faceți | Comandă | Tastă rapidă |
 |---|---|---|
-| Compilați ce s-a schimbat | **Compilare > Compilează soluția** | Ctrl+Shift+B |
-| Compilați totul din nou | **Compilare > Recompilează soluția** | Alt+F8 |
+| Compilați ce s-a schimbat | **Compilare > Compilează soluția** | Ctrl+Shift+B (Cmd+Shift+B pe macOS) |
+| Compilați totul din nou | **Compilare > Recompilează soluția** | Alt+F8 (Option+F8 pe macOS) |
 | Ștergeți rezultatul compilării | **Compilare > Curăță soluția** | |
 | Opriți o compilare în curs | **Compilare > Anulează compilarea** | |
 
 **Anulează compilarea** încheie `dotnet build` și tot ce a pornit. Nu am încercat comanda pentru această pagină.
 
-Când este selectat un proiect, meniul **Compilare** are și comenzi numai pentru acel proiect: Ctrl+B îl compilează, iar Alt+F9 îl recompilează.
+Când este selectat un proiect, meniul **Compilare** are și comenzi numai pentru acel proiect: Ctrl+B (Cmd+B pe macOS) îl compilează, iar Alt+F9 (Option+F9 pe macOS) îl recompilează.
 
 Compilarea folosește MSBuild din SDK-ul .NET selectat în **Instrumente > Opțiuni > General > .NET SDK**. Dacă un proiect vizează o versiune de .NET pe care acest SDK nu o acceptă, selectați altul. Pe Windows, puteți compila în schimb cu MSBuild din Visual Studio, consultați [Instrumente de compilare în Windows](installation.md#build-tools).
 

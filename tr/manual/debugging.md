@@ -46,7 +46,7 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [C# öğrenin]
 
 Program durmuşken düzenleyicinin bağlam menüsünde **İmlece Kadar Çalıştır** ve **Geçerli Deyimi Ayarla** komutları da bulunur.
 
-6.0.1'den başlayarak Ctrl+F10, hata ayıklarken programı imlecin bulunduğu satıra kadar çalıştırır. Yine 6.0.1'den başlayarak, kendi pencerelerindeki belgeler ve sekme grupları hata ayıklama başladığında veya bittiğinde yerlerinde kalır ve klavye odağı belgeye geri döner.
+6.0.1'den başlayarak Ctrl+F10 (macOS'ta Cmd+F10), hata ayıklarken programı imlecin bulunduğu satıra kadar çalıştırır. Yine 6.0.1'den başlayarak, kendi pencerelerindeki belgeler ve sekme grupları hata ayıklama başladığında veya bittiğinde yerlerinde kalır ve klavye odağı belgeye geri döner.
 
 ## Daha fazlasını yapan kesme noktaları {#breakpoints-that-do-more}
 
@@ -198,7 +198,7 @@ macOS ve Linux'ta hata ayıklayıcı olmadan başlattığınız (Ctrl+F5, macOS'
 
 **Bir değeri değiştirme.** **Yerel Değişkenler** penceresinde bir yerel değişkene yeni bir değer verin. Genişletilmiş bir değerin üyelerini ve dizi öğelerini de orada değiştirebilirsiniz. Bunları **İzleme** ve **Hızlı İzleme** pencerelerinde ve ipucunda değiştirmek denenmedi.
 
-**Bir değeri bulma.** **Yerel Değişkenler**, **Otomatikler** ve **İzleme** pencerelerinde bir ad, değer veya tür arayan bir arama çubuğu vardır; genişletilmiş değerlerin içinde de arar. Çubuk, siz isteyene kadar gizlidir: panelde Ctrl+F tuşlarına basın veya satırların yanında sağ tıklayınca açılan menüde **Bul** komutunu seçin. Escape çubuğu kapatır ve bütün değerleri yeniden gösterir. Bir değerin bağlam menüsündeki **Değerleri Onaltılık Göster** seçeneği, bütün sayıların gösterimini değiştirir.
+**Bir değeri bulma.** **Yerel Değişkenler**, **Otomatikler** ve **İzleme** pencerelerinde bir ad, değer veya tür arayan bir arama çubuğu vardır; genişletilmiş değerlerin içinde de arar. Çubuk, siz isteyene kadar gizlidir: panelde Ctrl+F (macOS'ta Cmd+F) tuşlarına basın veya satırların yanında sağ tıklayınca açılan menüde **Bul** komutunu seçin. Escape çubuğu kapatır ve bütün değerleri yeniden gösterir. Bir değerin bağlam menüsündeki **Değerleri Onaltılık Göster** seçeneği, bütün sayıların gösterimini değiştirir.
 
 **Koleksiyonlar.** Bir listenin veya dizinin görselleştiricisi, her öğe için bir satır ve öğelerin her üyesi için bir sütun gösterir. Satırları filtreleyip sıralayabilir ve bir CSV dosyasına aktarabilirsiniz. Bunu denemedim.
 

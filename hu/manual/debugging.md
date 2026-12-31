@@ -46,7 +46,7 @@ Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [C# tan
 
 Amíg a program áll, a szerkesztő helyi menüjében a **Futtatás a kurzorig** és az **Aktuális utasítás beállítása** parancs is megtalálható.
 
-A 6.0.1-es verziótól a Ctrl+F10 hibakeresés közben a kurzor soráig futtatja a programot. Szintén a 6.0.1-es verziótól a saját ablakban lévő dokumentumok és a lapcsoportok a helyükön maradnak, amikor a hibakeresés elindul vagy befejeződik, a billentyűzet pedig visszakerül a dokumentumba.
+A 6.0.1-es verziótól a Ctrl+F10 (macOS-en Cmd+F10) hibakeresés közben a kurzor soráig futtatja a programot. Szintén a 6.0.1-es verziótól a saját ablakban lévő dokumentumok és a lapcsoportok a helyükön maradnak, amikor a hibakeresés elindul vagy befejeződik, a billentyűzet pedig visszakerül a dokumentumba.
 
 ## Többet tudó töréspontok {#breakpoints-that-do-more}
 
@@ -198,7 +198,7 @@ macOS és Linux rendszeren a hibakereső nélkül indított (Ctrl+F5, macOS-en A
 
 **Érték módosítása.** A **Helyi változók** ablakban új értéket adhat egy helyi változónak. Egy kibontott érték tagjait és tömbelemeit is módosíthatja ott. A **Figyelő** és a **Gyorsfigyelés** ablakban, valamint az elemleírásban végzett módosítást nem próbáltam ki.
 
-**Érték keresése.** A **Helyi változók**, az **Automatikus** és a **Figyelő** ablakban keresősáv található, amely nevet, értéket vagy típust keres, a kibontott értékeken belül is. Alapesetben rejtve van: nyomja le a Ctrl+F billentyűkombinációt a panelen, vagy kattintson a jobb gombbal a sorok mellé, és válassza a **Keresés** parancsot. Az Escape billentyű bezárja, és újra megjelenít minden értéket. Az érték helyi menüjében lévő **Értékek megjelenítése hexadecimálisan** parancs az összes szám megjelenítését megváltoztatja.
+**Érték keresése.** A **Helyi változók**, az **Automatikus** és a **Figyelő** ablakban keresősáv található, amely nevet, értéket vagy típust keres, a kibontott értékeken belül is. Alapesetben rejtve van: nyomja le a Ctrl+F (macOS-en Cmd+F) billentyűkombinációt a panelen, vagy kattintson a jobb gombbal a sorok mellé, és válassza a **Keresés** parancsot. Az Escape billentyű bezárja, és újra megjelenít minden értéket. Az érték helyi menüjében lévő **Értékek megjelenítése hexadecimálisan** parancs az összes szám megjelenítését megváltoztatja.
 
 **Gyűjtemények.** A listák és a tömbök megjelenítője minden elemhez egy sort, az elemek minden tagjához pedig egy oszlopot jelenít meg. A sorokat szűrheti, rendezheti, és CSV-fájlba exportálhatja. Ezt nem próbáltam ki.
 

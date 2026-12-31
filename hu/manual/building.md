@@ -4,14 +4,14 @@
 
 | Teendő | Parancs | Billentyűparancs |
 |---|---|---|
-| A módosítások fordítása | **Összeállítás > Megoldás összeállítása** | Ctrl+Shift+B |
-| Minden újrafordítása | **Összeállítás > Megoldás újbóli összeállítása** | Alt+F8 |
+| A módosítások fordítása | **Összeállítás > Megoldás összeállítása** | Ctrl+Shift+B (macOS-en Cmd+Shift+B) |
+| Minden újrafordítása | **Összeállítás > Megoldás újbóli összeállítása** | Alt+F8 (macOS-en Option+F8) |
 | Az összeállítási kimenet törlése | **Összeállítás > Megoldás tisztítása** | |
 | Futó összeállítás leállítása | **Összeállítás > Összeállítás megszakítása** | |
 
 Az **Összeállítás megszakítása** leállítja a `dotnet build` parancsot és mindazt, amit elindított. A parancsot ehhez a laphoz nem próbáltam ki.
 
-Ha egy projekt ki van jelölve, az **Összeállítás** menüben a kizárólag arra a projektre vonatkozó parancsok is megjelennek: a Ctrl+B összeállítja, az Alt+F9 újra összeállítja.
+Ha egy projekt ki van jelölve, az **Összeállítás** menüben a kizárólag arra a projektre vonatkozó parancsok is megjelennek: a Ctrl+B (macOS-en Cmd+B) összeállítja, az Alt+F9 (macOS-en Option+F9) újra összeállítja.
 
 Az összeállítás annak a .NET SDK-nak az MSBuildjét használja, amely az **Eszközök > Beállítások > Általános > .NET SDK** lapon van kiválasztva. Ha egy projekt a .NET olyan verzióját célozza, amelyet ez az SDK nem támogat, válasszon másikat. Windowson helyette a Visual Studio MSBuildjével is összeállíthat, lásd: [Build Tools Windowson](installation.md#build-tools).
 

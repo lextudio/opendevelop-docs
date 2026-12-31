@@ -46,7 +46,7 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Învățați C#](wa
 
 Cât timp programul este oprit, meniul contextual al editorului are și comenzile **Rulează până la cursor** și **Setează instrucțiunea curentă**.
 
-Începând cu 6.0.1, Ctrl+F10 rulează până la linia cursorului în timpul depanării. Tot începând cu 6.0.1, documentele aflate în ferestre proprii și grupurile de file rămân la locul lor când depanarea începe sau se termină, iar tastatura revine la document.
+Începând cu 6.0.1, Ctrl+F10 (Cmd+F10 pe macOS) rulează până la linia cursorului în timpul depanării. Tot începând cu 6.0.1, documentele aflate în ferestre proprii și grupurile de file rămân la locul lor când depanarea începe sau se termină, iar tastatura revine la document.
 
 ## Puncte de întrerupere care fac mai mult {#breakpoints-that-do-more}
 
@@ -198,7 +198,7 @@ Pe macOS și Linux, și un program de consolă pornit fără depanator (Ctrl+F5,
 
 **Modificați o valoare.** În fereastra **Variabile locale**, dați unei variabile locale o valoare nouă. Tot acolo puteți modifica și membrii și elementele de tablou ale unei valori extinse. Modificarea lor în **Urmărire**, în **Urmărire rapidă** și în sugestie nu a fost încercată.
 
-**Găsiți o valoare.** **Variabile locale**, **Variabile automate** și **Urmărire** au o bară de căutare care caută un nume, o valoare sau un tip, inclusiv în interiorul valorilor extinse. Ea este ascunsă până când aveți nevoie de ea: apăsați Ctrl+F în panou sau alegeți **Caută** în meniul care apare la clic dreapta lângă rânduri. Escape o închide și arată din nou toate valorile. **Arată valorile în hexazecimal** din meniul contextual al unei valori schimbă modul în care sunt afișate toate numerele.
+**Găsiți o valoare.** **Variabile locale**, **Variabile automate** și **Urmărire** au o bară de căutare care caută un nume, o valoare sau un tip, inclusiv în interiorul valorilor extinse. Ea este ascunsă până când aveți nevoie de ea: apăsați Ctrl+F (Cmd+F pe macOS) în panou sau alegeți **Caută** în meniul care apare la clic dreapta lângă rânduri. Escape o închide și arată din nou toate valorile. **Arată valorile în hexazecimal** din meniul contextual al unei valori schimbă modul în care sunt afișate toate numerele.
 
 **Colecții.** Vizualizatorul unei liste sau al unui tablou arată un rând pentru fiecare element și o coloană pentru fiecare membru al elementelor. Puteți filtra și sorta rândurile și le puteți exporta într-un fișier CSV. Nu am încercat acest lucru.
 
