@@ -46,7 +46,7 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [Lær C#](walkthroughs/lear
 
 Mens programmet er stoppet, har hurtigmenyen i redigeringsprogrammet også **Kjør til markør** og **Sett som gjeldende setning**.
 
-Fra 6.0.1 kjører Ctrl+F10 til linjen med markøren mens du feilsøker. Fra 6.0.1 blir dessuten dokumenter i egne vinduer og fanegrupper stående der de er når feilsøkingen starter eller slutter, og tastaturet går tilbake til dokumentet.
+Fra 6.0.1 kjører Ctrl+F10 (Cmd+F10 på macOS) til linjen med markøren mens du feilsøker. Fra 6.0.1 blir dessuten dokumenter i egne vinduer og fanegrupper stående der de er når feilsøkingen starter eller slutter, og tastaturet går tilbake til dokumentet.
 
 ## Stoppunkter som gjør mer {#breakpoints-that-do-more}
 
@@ -198,7 +198,7 @@ På macOS og Linux kjører også et konsollprogram som du starter uten feilsøke
 
 **Endre en verdi.** I vinduet **Lokale variabler** kan du gi en lokal variabel en ny verdi. Der kan du også endre medlemmene og matriseelementene i en utvidet verdi. Å endre dem i **Overvåking**, **Hurtigovervåking** og verktøytipset er ikke prøvd.
 
-**Finne en verdi.** **Lokale variabler**, **Auto** og **Overvåking** har et søkefelt som leter etter et navn, en verdi eller en type, også inne i utvidede verdier. Det er skjult til du trenger det: Trykk på Ctrl+F i panelet, eller høyreklikk ved siden av radene og velg **Finn** på menyen. Escape lukker det og viser alle verdiene igjen. **Vis verdier heksadesimalt** på hurtigmenyen for en verdi endrer hvordan alle tall vises.
+**Finne en verdi.** **Lokale variabler**, **Auto** og **Overvåking** har et søkefelt som leter etter et navn, en verdi eller en type, også inne i utvidede verdier. Det er skjult til du trenger det: Trykk på Ctrl+F (Cmd+F på macOS) i panelet, eller høyreklikk ved siden av radene og velg **Finn** på menyen. Escape lukker det og viser alle verdiene igjen. **Vis verdier heksadesimalt** på hurtigmenyen for en verdi endrer hvordan alle tall vises.
 
 **Samlinger.** Visualiseringen av en liste eller matrise viser én rad for hvert element og én kolonne for hvert av medlemmene. Du kan filtrere og sortere radene og eksportere dem til en CSV-fil. Jeg prøvde ikke dette.
 

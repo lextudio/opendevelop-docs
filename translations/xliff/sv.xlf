@@ -7437,16 +7437,16 @@
         <target>| För att göra detta | Kommando | Kortkommando |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="159ed991e8c5">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="b88b9810c7d0">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
-        <target>| Kompilera det som har ändrats | **Bygg &gt; Bygg lösning** | Ctrl+Shift+B |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B (Cmd+Shift+B on macOS) |</source>
+        <target>| Kompilera det som har ändrats | **Bygg &gt; Bygg lösning** | Ctrl+Shift+B (Cmd+Shift+B på macOS) |</target>
       </segment>
     </unit>
-    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="63f3dca1e410">
+    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="f6c10f1e6139">
       <segment state="translated">
-        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 |</source>
-        <target>| Kompilera allt igen | **Bygg &gt; Bygg om lösning** | Alt+F8 |</target>
+        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 (Option+F8 on macOS) |</source>
+        <target>| Kompilera allt igen | **Bygg &gt; Bygg om lösning** | Alt+F8 (Option+F8 på macOS) |</target>
       </segment>
     </unit>
     <unit id="u-ea0f90443de4" name="build-commands/b5b2bb1ea764" its:tool="Claude Sonnet 5.6" lx:written="e15ef5688a2c">
@@ -7467,10 +7467,10 @@
         <target>**Avbryt bygget** avslutar `dotnet build` och allt som det har startat. Jag har inte provat kommandot för den här sidan.</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="771fbcaf3268">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="e126624239a6">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
-        <target>När ett projekt är markerat har menyn **Bygg** även kommandon för enbart det projektet: Ctrl+B bygger det och Alt+F9 bygger om det.</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B (Cmd+B on macOS) builds it and Alt+F9 (Option+F9 on macOS) rebuilds it.</source>
+        <target>När ett projekt är markerat har menyn **Bygg** även kommandon för enbart det projektet: Ctrl+B (Cmd+B på macOS) bygger det och Alt+F9 (Option+F9 på macOS) bygger om det.</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="9f5e7ad06cef">
@@ -8541,10 +8541,10 @@
         <target>När programmet har stannat innehåller redigerarens snabbmeny också **Kör till markören** och **Ange aktuell instruktion**.</target>
       </segment>
     </unit>
-    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="fab9ccfdfdc8">
+    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="4a3224d4b768">
       <segment state="translated">
-        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
-        <target>Från <mrk id="m1" translate="no">6.0.1</mrk> kör Ctrl+F10 fram till markörens rad medan du felsöker. Från <mrk id="m2" translate="no">6.0.1</mrk> ligger dessutom dokument i egna fönster och flikgrupper kvar där de är när felsökningen startar eller avslutas, och tangentbordet går tillbaka till dokumentet.</target>
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 (Cmd+F10 on macOS) runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
+        <target>Från <mrk id="m1" translate="no">6.0.1</mrk> kör Ctrl+F10 (Cmd+F10 på macOS) fram till markörens rad medan du felsöker. Från <mrk id="m2" translate="no">6.0.1</mrk> ligger dessutom dokument i egna fönster och flikgrupper kvar där de är när felsökningen startar eller avslutas, och tangentbordet går tillbaka till dokumentet.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="5bf7ac2501cc">
@@ -9027,10 +9027,10 @@
         <target>**Ändra ett värde.** Ge en lokal variabel ett nytt värde i fönstret **Lokala variabler**. Där kan du också ändra medlemmar och matriselement i ett expanderat värde. Att ändra dem i **Bevakning**, **Snabbövervakning** och verktygstipset har inte provats.</target>
       </segment>
     </unit>
-    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="aa1909b49c85">
+    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Sonnet 5.6" lx:written="d715caab00c4">
       <segment state="translated">
-        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
-        <target>**Hitta ett värde.** **Lokala variabler**, **Automatiska** och **Bevakning** har ett sökfält som letar efter ett namn, ett värde eller en typ, även inuti expanderade värden. Det är dolt tills du vill ha det: tryck på Ctrl+F i panelen, eller högerklicka bredvid raderna och välj **Sök** på menyn. Esc stänger det och visar alla värden igen. **Visa värden hexadecimalt** på snabbmenyn för ett värde ändrar hur alla tal visas.</target>
+        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F (Cmd+F on macOS) in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
+        <target>**Hitta ett värde.** **Lokala variabler**, **Automatiska** och **Bevakning** har ett sökfält som letar efter ett namn, ett värde eller en typ, även inuti expanderade värden. Det är dolt tills du vill ha det: tryck på Ctrl+F (Cmd+F på macOS) i panelen, eller högerklicka bredvid raderna och välj **Sök** på menyn. Esc stänger det och visar alla värden igen. **Visa värden hexadecimalt** på snabbmenyn för ett värde ändrar hur alla tal visas.</target>
       </segment>
     </unit>
     <unit id="u-f1549e0cc081" name="more-debugger-windows/b1e7c1b9ec39" its:tool="Claude Opus 5.6" lx:written="3f52cd90ed52">
@@ -11589,10 +11589,10 @@
         <target>Bygg och kör</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="9f964c9db262">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="d7198a7da7af">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Välj **Bygg &gt; Bygg lösning** eller tryck på Ctrl+Shift+B. Panelen **Utdata** visar vad bygget gör. Om det hittar fel i koden visas de i panelen **Fellista**; dubbelklicka på ett fel för att gå till det.</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B (Cmd+Shift+B on macOS). The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>Välj **Bygg &gt; Bygg lösning** eller tryck på Ctrl+Shift+B (Cmd+Shift+B på macOS). Panelen **Utdata** visar vad bygget gör. Om det hittar fel i koden visas de i panelen **Fellista**; dubbelklicka på ett fel för att gå till det.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="cbf66525dc9b">

@@ -46,7 +46,7 @@ Gebruik een rondleiding om de stappen in de IDE te volgen: [C# leren](walkthroug
 
 Zolang het programma is gestopt, bevat het contextmenu van de editor ook **Uitvoeren tot de cursor** en **Huidige instructie instellen**.
 
-Vanaf 6.0.1 voert Ctrl+F10 tijdens het opsporen van fouten uit tot de regel van de cursor. Ook vanaf 6.0.1 blijven documenten in eigen vensters en tabbladgroepen op hun plaats wanneer het opsporen van fouten begint of eindigt, en gaat het toetsenbord terug naar het document.
+Vanaf 6.0.1 voert Ctrl+F10 (Cmd+F10 op macOS) tijdens het opsporen van fouten uit tot de regel van de cursor. Ook vanaf 6.0.1 blijven documenten in eigen vensters en tabbladgroepen op hun plaats wanneer het opsporen van fouten begint of eindigt, en gaat het toetsenbord terug naar het document.
 
 ## Onderbrekingspunten die meer doen {#breakpoints-that-do-more}
 
@@ -198,7 +198,7 @@ Op macOS en Linux draait ook een consoleprogramma dat u zonder foutopsporing sta
 
 **Een waarde wijzigen.** Geef in het venster **Lokale variabelen** een lokale variabele een nieuwe waarde. U kunt daar ook de leden en matrixelementen van een uitgevouwen waarde wijzigen. Het wijzigen in **Controle**, **Snel controleren** en de knopinfo is niet geprobeerd.
 
-**Een waarde zoeken.** **Lokale variabelen**, **Auto** en **Controle** hebben een zoekbalk die naar een naam, een waarde of een type zoekt, ook in uitgevouwen waarden. De zoekbalk is verborgen totdat u deze nodig hebt: druk op Ctrl+F in het venster, of klik met de rechtermuisknop naast de rijen en kies **Zoeken** in het menu. Met Escape sluit u de zoekbalk en worden alle waarden weer getoond. **Waarden hexadecimaal tonen** in het contextmenu van een waarde wijzigt hoe alle getallen worden weergegeven.
+**Een waarde zoeken.** **Lokale variabelen**, **Auto** en **Controle** hebben een zoekbalk die naar een naam, een waarde of een type zoekt, ook in uitgevouwen waarden. De zoekbalk is verborgen totdat u deze nodig hebt: druk op Ctrl+F (Cmd+F op macOS) in het venster, of klik met de rechtermuisknop naast de rijen en kies **Zoeken** in het menu. Met Escape sluit u de zoekbalk en worden alle waarden weer getoond. **Waarden hexadecimaal tonen** in het contextmenu van een waarde wijzigt hoe alle getallen worden weergegeven.
 
 **Verzamelingen.** De visualizer van een lijst of een matrix toont één rij voor elk item en één kolom voor elk van de leden ervan. U kunt de rijen filteren en sorteren en ze naar een CSV-bestand exporteren. Ik heb dit niet geprobeerd.
 

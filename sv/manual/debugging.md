@@ -46,7 +46,7 @@ Använd en genomgång för att följa stegen i IDE:n: [Lär dig C#](walkthroughs
 
 När programmet har stannat innehåller redigerarens snabbmeny också **Kör till markören** och **Ange aktuell instruktion**.
 
-Från 6.0.1 kör Ctrl+F10 fram till markörens rad medan du felsöker. Från 6.0.1 ligger dessutom dokument i egna fönster och flikgrupper kvar där de är när felsökningen startar eller avslutas, och tangentbordet går tillbaka till dokumentet.
+Från 6.0.1 kör Ctrl+F10 (Cmd+F10 på macOS) fram till markörens rad medan du felsöker. Från 6.0.1 ligger dessutom dokument i egna fönster och flikgrupper kvar där de är när felsökningen startar eller avslutas, och tangentbordet går tillbaka till dokumentet.
 
 ## Brytpunkter som gör mer {#breakpoints-that-do-more}
 
@@ -198,7 +198,7 @@ På macOS och Linux körs även ett konsolprogram som du startar utan felsökare
 
 **Ändra ett värde.** Ge en lokal variabel ett nytt värde i fönstret **Lokala variabler**. Där kan du också ändra medlemmar och matriselement i ett expanderat värde. Att ändra dem i **Bevakning**, **Snabbövervakning** och verktygstipset har inte provats.
 
-**Hitta ett värde.** **Lokala variabler**, **Automatiska** och **Bevakning** har ett sökfält som letar efter ett namn, ett värde eller en typ, även inuti expanderade värden. Det är dolt tills du vill ha det: tryck på Ctrl+F i panelen, eller högerklicka bredvid raderna och välj **Sök** på menyn. Esc stänger det och visar alla värden igen. **Visa värden hexadecimalt** på snabbmenyn för ett värde ändrar hur alla tal visas.
+**Hitta ett värde.** **Lokala variabler**, **Automatiska** och **Bevakning** har ett sökfält som letar efter ett namn, ett värde eller en typ, även inuti expanderade värden. Det är dolt tills du vill ha det: tryck på Ctrl+F (Cmd+F på macOS) i panelen, eller högerklicka bredvid raderna och välj **Sök** på menyn. Esc stänger det och visar alla värden igen. **Visa värden hexadecimalt** på snabbmenyn för ett värde ändrar hur alla tal visas.
 
 **Samlingar.** Visualiseraren för en lista eller en matris visar en rad för varje objekt och en kolumn för var och en av dess medlemmar. Du kan filtrera och sortera raderna och exportera dem till en CSV-fil. Jag provade inte detta.
 

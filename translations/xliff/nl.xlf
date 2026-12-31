@@ -7437,16 +7437,16 @@
         <target>| Om dit te doen | Opdracht | Sneltoets |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="60dfc9ed83a9">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="807fc3c5b39e">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
-        <target>| Compileren wat is gewijzigd | **Bouwen &gt; Oplossing bouwen** | Ctrl+Shift+B |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B (Cmd+Shift+B on macOS) |</source>
+        <target>| Compileren wat is gewijzigd | **Bouwen &gt; Oplossing bouwen** | Ctrl+Shift+B (Cmd+Shift+B op macOS) |</target>
       </segment>
     </unit>
-    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="5f93b10af953">
+    <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="69b4b973545d">
       <segment state="translated">
-        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 |</source>
-        <target>| Alles opnieuw compileren | **Bouwen &gt; Oplossing herbouwen** | Alt+F8 |</target>
+        <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 (Option+F8 on macOS) |</source>
+        <target>| Alles opnieuw compileren | **Bouwen &gt; Oplossing herbouwen** | Alt+F8 (Option+F8 op macOS) |</target>
       </segment>
     </unit>
     <unit id="u-ea0f90443de4" name="build-commands/b5b2bb1ea764" its:tool="Claude Sonnet 5.6" lx:written="4e3cba651789">
@@ -7467,10 +7467,10 @@
         <target>**Bouwen afbreken** beëindigt `dotnet build` en alles wat het heeft gestart. Ik heb de opdracht voor deze pagina niet uitgeprobeerd.</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="330fbd4e3868">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="ebbffd3933bb">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
-        <target>Wanneer een project is geselecteerd, bevat het menu **Bouwen** ook opdrachten voor alleen dat project: Ctrl+B bouwt het en Alt+F9 herbouwt het.</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B (Cmd+B on macOS) builds it and Alt+F9 (Option+F9 on macOS) rebuilds it.</source>
+        <target>Wanneer een project is geselecteerd, bevat het menu **Bouwen** ook opdrachten voor alleen dat project: Ctrl+B (Cmd+B op macOS) bouwt het en Alt+F9 (Option+F9 op macOS) herbouwt het.</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="c333ea8aedcd">
@@ -8541,10 +8541,10 @@
         <target>Zolang het programma is gestopt, bevat het contextmenu van de editor ook **Uitvoeren tot de cursor** en **Huidige instructie instellen**.</target>
       </segment>
     </unit>
-    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="b83d3db42af5">
+    <unit id="u-5283eb9f0ef6" name="commands/abf7cd0e04aa" its:tool="Claude Sonnet 5.6" lx:written="982e67ebfaf8">
       <segment state="translated">
-        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
-        <target>Vanaf <mrk id="m1" translate="no">6.0.1</mrk> voert Ctrl+F10 tijdens het opsporen van fouten uit tot de regel van de cursor. Ook vanaf <mrk id="m2" translate="no">6.0.1</mrk> blijven documenten in eigen vensters en tabbladgroepen op hun plaats wanneer het opsporen van fouten begint of eindigt, en gaat het toetsenbord terug naar het document.</target>
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, Ctrl+F10 (Cmd+F10 on macOS) runs to the line of the caret while you debug. Also from <mrk id="m2" translate="no">6.0.1</mrk>, documents in windows of their own and tab groups stay where they are when debugging starts or ends, and the keyboard goes back to the document.</source>
+        <target>Vanaf <mrk id="m1" translate="no">6.0.1</mrk> voert Ctrl+F10 (Cmd+F10 op macOS) tijdens het opsporen van fouten uit tot de regel van de cursor. Ook vanaf <mrk id="m2" translate="no">6.0.1</mrk> blijven documenten in eigen vensters en tabbladgroepen op hun plaats wanneer het opsporen van fouten begint of eindigt, en gaat het toetsenbord terug naar het document.</target>
       </segment>
     </unit>
     <unit id="u-8f521130572b" name="#breakpoints-that-do-more" its:tool="Claude Opus 5.6" lx:written="9ff66ec95668">
@@ -9027,10 +9027,10 @@
         <target>**Een waarde wijzigen.** Geef in het venster **Lokale variabelen** een lokale variabele een nieuwe waarde. U kunt daar ook de leden en matrixelementen van een uitgevouwen waarde wijzigen. Het wijzigen in **Controle**, **Snel controleren** en de knopinfo is niet geprobeerd.</target>
       </segment>
     </unit>
-    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Opus 5.6" lx:written="92647d623350">
+    <unit id="u-10bdb65755cc" name="more-debugger-windows/cfc5cdfe4979" its:tool="Claude Sonnet 5.6" lx:written="cf1baca7f435">
       <segment state="translated">
-        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
-        <target>**Een waarde zoeken.** **Lokale variabelen**, **Auto** en **Controle** hebben een zoekbalk die naar een naam, een waarde of een type zoekt, ook in uitgevouwen waarden. De zoekbalk is verborgen totdat u deze nodig hebt: druk op Ctrl+F in het venster, of klik met de rechtermuisknop naast de rijen en kies **Zoeken** in het menu. Met Escape sluit u de zoekbalk en worden alle waarden weer getoond. **Waarden hexadecimaal tonen** in het contextmenu van een waarde wijzigt hoe alle getallen worden weergegeven.</target>
+        <source>**Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values. It is hidden until you want it: press Ctrl+F (Cmd+F on macOS) in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again. **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.</source>
+        <target>**Een waarde zoeken.** **Lokale variabelen**, **Auto** en **Controle** hebben een zoekbalk die naar een naam, een waarde of een type zoekt, ook in uitgevouwen waarden. De zoekbalk is verborgen totdat u deze nodig hebt: druk op Ctrl+F (Cmd+F op macOS) in het venster, of klik met de rechtermuisknop naast de rijen en kies **Zoeken** in het menu. Met Escape sluit u de zoekbalk en worden alle waarden weer getoond. **Waarden hexadecimaal tonen** in het contextmenu van een waarde wijzigt hoe alle getallen worden weergegeven.</target>
       </segment>
     </unit>
     <unit id="u-f1549e0cc081" name="more-debugger-windows/b1e7c1b9ec39" its:tool="Claude Opus 5.6" lx:written="8c8d9ec59934">
@@ -11589,10 +11589,10 @@
         <target>Bouwen en uitvoeren</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="d9bc23d0bd0e">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="fbec5e70aa73">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Kies **Bouwen &gt; Oplossing bouwen** of druk op Ctrl+Shift+B. Het venster **Uitvoer** toont wat de build doet. Als er fouten in de code worden gevonden, staan die in het venster **Foutenlijst**; dubbelklik op een fout om ernaartoe te gaan.</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B (Cmd+Shift+B on macOS). The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>Kies **Bouwen &gt; Oplossing bouwen** of druk op Ctrl+Shift+B (Cmd+Shift+B op macOS). Het venster **Uitvoer** toont wat de build doet. Als er fouten in de code worden gevonden, staan die in het venster **Foutenlijst**; dubbelklik op een fout om ernaartoe te gaan.</target>
       </segment>
     </unit>
     <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="ff03a01257d2">

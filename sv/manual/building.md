@@ -4,14 +4,14 @@
 
 | För att göra detta | Kommando | Kortkommando |
 |---|---|---|
-| Kompilera det som har ändrats | **Bygg > Bygg lösning** | Ctrl+Shift+B |
-| Kompilera allt igen | **Bygg > Bygg om lösning** | Alt+F8 |
+| Kompilera det som har ändrats | **Bygg > Bygg lösning** | Ctrl+Shift+B (Cmd+Shift+B på macOS) |
+| Kompilera allt igen | **Bygg > Bygg om lösning** | Alt+F8 (Option+F8 på macOS) |
 | Ta bort byggutdatan | **Bygg > Rensa lösning** | |
 | Stoppa ett pågående bygge | **Bygg > Avbryt bygget** | |
 
 **Avbryt bygget** avslutar `dotnet build` och allt som det har startat. Jag har inte provat kommandot för den här sidan.
 
-När ett projekt är markerat har menyn **Bygg** även kommandon för enbart det projektet: Ctrl+B bygger det och Alt+F9 bygger om det.
+När ett projekt är markerat har menyn **Bygg** även kommandon för enbart det projektet: Ctrl+B (Cmd+B på macOS) bygger det och Alt+F9 (Option+F9 på macOS) bygger om det.
 
 Bygget använder MSBuild från det .NET SDK som är valt under **Verktyg > Inställningar > Allmänt > .NET SDK**. Om ett projekt har en .NET-version som mål som detta SDK inte stöder väljer du ett annat. I Windows kan du i stället bygga med MSBuild från Visual Studio, se [Build Tools på Windows](installation.md#build-tools).
 

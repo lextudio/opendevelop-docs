@@ -27,7 +27,7 @@ En mal kan ha egne alternativer, for eksempel hvilket målrammeverk som skal bru
 
 ## Bygge og kjøre {#build-and-run}
 
-1. Velg **Bygg > Bygg løsning**, eller trykk på Ctrl+Shift+B. Panelet **Utdata** viser hva byggingen gjør. Hvis den finner feil i koden, vises de i panelet **Feilliste**; dobbeltklikk på en feil for å gå til den.
+1. Velg **Bygg > Bygg løsning**, eller trykk på Ctrl+Shift+B (Cmd+Shift+B på macOS). Panelet **Utdata** viser hva byggingen gjør. Hvis den finner feil i koden, vises de i panelet **Feilliste**; dobbeltklikk på en feil for å gå til den.
 2. Velg **Feilsøking > Kjør uten feilsøker**, eller trykk på Ctrl+F5 (Alt+F5 på macOS). Programmet starter.
 3. Trykk på F5 for å kjøre det i feilsøkeren i stedet. [Feilsøking](debugging.md) viser hva du kan gjøre der.
 

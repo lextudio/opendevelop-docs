@@ -27,7 +27,7 @@ En mall kan ha egna alternativ, till exempel vilket ramverk som ska vara mål. D
 
 ## Bygg och kör {#build-and-run}
 
-1. Välj **Bygg > Bygg lösning** eller tryck på Ctrl+Shift+B. Panelen **Utdata** visar vad bygget gör. Om det hittar fel i koden visas de i panelen **Fellista**; dubbelklicka på ett fel för att gå till det.
+1. Välj **Bygg > Bygg lösning** eller tryck på Ctrl+Shift+B (Cmd+Shift+B på macOS). Panelen **Utdata** visar vad bygget gör. Om det hittar fel i koden visas de i panelen **Fellista**; dubbelklicka på ett fel för att gå till det.
 2. Välj **Felsök > Kör utan felsökare** eller tryck på Ctrl+F5 (Alt+F5 på macOS). Programmet startar.
 3. Tryck på F5 för att i stället köra det i felsökaren. [Felsökning](debugging.md) visar vad du kan göra där.
 
