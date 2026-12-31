@@ -48,7 +48,7 @@ To follow the steps in the IDE, use a walkthrough: [Learn C#](walkthroughs/learn
 
 While the program is stopped, the context menu of the editor also has **Run to cursor** and **Set current statement**.
 
-From 6.0.1, Ctrl+F10 runs to the line of the caret while you debug. Also from 6.0.1, documents in windows of their own and tab groups stay
+From 6.0.1, Ctrl+F10 (Cmd+F10 on macOS) runs to the line of the caret while you debug. Also from 6.0.1, documents in windows of their own and tab groups stay
 where they are when debugging starts or ends, and the keyboard goes back to the document.
 
 ## Breakpoints that do more {#breakpoints-that-do-more}
@@ -247,7 +247,7 @@ program: press Ctrl+C in its tab, or close the tab.
 elements of an expanded value there. Changing them in **Watch**, **QuickWatch** and the tooltip was not tried.
 
 **Find a value.** **Local variables**, **Autos** and **Watch** have a search bar that looks for a name, a value or a type, also inside expanded values.
-It is hidden until you want it: press Ctrl+F in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again.
+It is hidden until you want it: press Ctrl+F (Cmd+F on macOS) in the pad, or choose **Find** in the menu of a right-click beside the rows. Escape closes it and shows all values again.
 **Show values in hexadecimal** in the context menu of a value changes how all numbers are shown.
 
 **Collections.** The visualizer of a list or an array shows one row for each item and one column for each of its members. You can filter

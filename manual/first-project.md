@@ -31,7 +31,7 @@ window, next to the name. [Project types and languages](templates.md) describes 
 
 ## Build and run {#build-and-run}
 
-1. Choose **Build > Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the
+1. Choose **Build > Build Solution**, or press Ctrl+Shift+B (Cmd+Shift+B on macOS). The **Output** pad shows what the build does. If it finds mistakes in the
    code, the **Error List** pad lists them; double-click one to go to it.
 2. Choose **Debug > Run without debugger**, or press Ctrl+F5 (Alt+F5 on macOS). The program starts.
 3. Press F5 to run it in the debugger instead. [Debugging](debugging.md) shows what you can do there.
