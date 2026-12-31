@@ -75,6 +75,8 @@ OpenDevelop에는 Node 프로젝트(`.nodeproj`)도 있습니다. `package.json`
 
 일부 명령은 의미가 있는 곳에만 나타납니다. 예를 들어 **추가 > 새 프로젝트**는 솔루션에서 제공됩니다.
 
+6.0.1부터 **추가 > 새 항목**에는 **WPF 창**, **WPF 사용자 컨트롤**, **WPF 페이지**, **WPF 리소스 사전** 템플릿과 **Windows Form**, **Windows Forms 사용자 컨트롤** 템플릿이 C#과 Visual Basic으로 제공됩니다. 이 템플릿은 목록 맨 앞에 나오며 WPF 또는 Windows Forms를 사용하는 프로젝트(`UseWPF` 또는 `UseWindowsForms`)에만 표시됩니다. 새 C# 파일의 네임스페이스는 프로젝트의 루트 네임스페이스 뒤에 폴더 이름을 붙인 것입니다.
+
 새 폴더는 패널에 바로 나타나며, [이름을 바꿀](#rename) 때처럼 그 행에 이름을 입력합니다.
 
 ### 파일 놓기, 복사, 이동 {#drop-and-paste}

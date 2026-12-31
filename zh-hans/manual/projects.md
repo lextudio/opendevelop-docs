@@ -75,6 +75,8 @@ OpenDevelop 还有 Node 项目（`.nodeproj`）。在含有 `package.json` 的�
 
 有些命令只在适用的地方出现。例如**添加 > 新建项目**只在解决方案上提供。
 
+从 6.0.1 起，**添加 > 新建项** 提供 **WPF 窗口**、**WPF 用户控件**、**WPF 页面** 和 **WPF 资源字典** 模板，以及 **Windows 窗体** 和 **Windows 窗体用户控件** 模板，支持 C# 和 Visual Basic。它们排在列表最前面，且只出现在使用 WPF 或 Windows Forms 的项目中（`UseWPF` 或 `UseWindowsForms`）。新的 C# 文件使用项目的根命名空间，后接所在文件夹的名称。
+
 新建的文件夹会立即出现在面板中，可以直接在那一行输入名称，与[重命名](#rename)时一样。
 
 ### 拖放、复制和移动文件 {#drop-and-paste}

@@ -89,6 +89,8 @@ Das Menü **Projekt** und das Kontextmenü des Bereichs **Projekte** haben beide
 
 Einige Befehle erscheinen nur dort, wo sie sinnvoll sind. **Hinzufügen > Neues Projekt** zum Beispiel wird bei einer Projektmappe angeboten.
 
+Ab 6.0.1 enthält **Hinzufügen > Neues Element** Vorlagen für **WPF-Fenster**, **WPF-Benutzersteuerelement**, **WPF-Seite** und **WPF-Ressourcenwörterbuch** sowie für **Windows Form** und **Windows Forms-Benutzersteuerelement**, jeweils in C# und Visual Basic. Sie stehen am Anfang der Liste und erscheinen nur in einem Projekt, das WPF oder Windows Forms verwendet (`UseWPF` oder `UseWindowsForms`). Eine neue C#-Datei erhält den Stammnamespace des Projekts, gefolgt von den Namen ihrer Ordner.
+
 Ein neuer Ordner erscheint sofort im Bereich, und Sie geben seinen Namen in der Zeile ein, wie beim [Umbenennen](#rename).
 
 ### Dateien ablegen, kopieren und verschieben {#drop-and-paste}

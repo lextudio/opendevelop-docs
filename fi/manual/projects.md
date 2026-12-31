@@ -75,6 +75,8 @@ Uusi projekti latautuu macOS:ssä. En tarkistanut Windowsia enkä Linuxia.
 
 Jotkin komennot näkyvät vain siellä, missä niistä on hyötyä. Esimerkiksi **Lisää > Uusi projekti** on tarjolla ratkaisulle.
 
+Versiosta 6.0.1 alkaen **Lisää > Uusi kohde** sisältää mallit **WPF-ikkuna**, **WPF-käyttäjäohjausobjekti**, **WPF-sivu** ja **WPF-resurssisanasto** sekä **Windows-lomake** ja **Windows Forms -käyttäjäohjausobjekti** kielillä C# ja Visual Basic. Ne ovat luettelon alussa ja näkyvät vain projektissa, joka käyttää WPF:ää tai Windows Formsia (`UseWPF` tai `UseWindowsForms`). Uusi C#-tiedosto saa projektin juurinimiavaruuden, jota seuraavat kansioiden nimet.
+
 Uusi kansio ilmestyy paneeliin heti, ja kirjoitat sen nimen sen riville samalla tavalla kuin [nimetessäsi](#rename) jotakin uudelleen.
 
 ### Pudota, kopioi ja siirrä tiedostoja {#drop-and-paste}

@@ -75,6 +75,8 @@ OpenDevelop 還有 Node 專案（`.nodeproj`）。在含有 `package.json` 的�
 
 有些命令只在有意義的地方出現。例如**新增 > 新增專案**是在方案上提供的。
 
+從 6.0.1 起，**新增 > 新增項目** 提供 **WPF 視窗**、**WPF 使用者控制項**、**WPF 頁面** 和 **WPF 資源字典** 範本，以及 **Windows 表單** 和 **Windows Forms 使用者控制項** 範本，支援 C# 和 Visual Basic。它們排在清單最前面，且只出現在使用 WPF 或 Windows Forms 的專案中（`UseWPF` 或 `UseWindowsForms`）。新的 C# 檔案使用專案的根命名空間，後接所在資料夾的名稱。
+
 新增的資料夾會立即出現在面板中，可以直接在那一列輸入名稱，與[重新命名](#rename)時一樣。
 
 ### 拖放、複製和移動檔案 {#drop-and-paste}

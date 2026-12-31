@@ -75,6 +75,8 @@ Meniul **Proiect** și meniul clic dreapta al panoului **Proiecte** au în comun
 
 Unele comenzi apar numai acolo unde au sens. **Adaugă > Proiect nou**, de exemplu, este oferită pentru o soluție.
 
+Începând cu 6.0.1, **Adaugă > Element nou** are șabloane pentru **Fereastră WPF**, **Control utilizator WPF**, **Pagină WPF** și **Dicționar de resurse WPF**, precum și pentru **Formular Windows** și **Control utilizator Windows Forms**, în C# și Visual Basic. Sunt la începutul listei și apar numai într-un proiect care folosește WPF sau Windows Forms (`UseWPF` sau `UseWindowsForms`). Un fișier C# nou primește spațiul de nume rădăcină al proiectului, urmat de numele folderelor sale.
+
 Un folder nou apare imediat în panou, iar numele îl tastați în rândul lui, la fel ca atunci când [redenumiți](#rename) ceva.
 
 ### Trageți, copiați și mutați fișiere {#drop-and-paste}

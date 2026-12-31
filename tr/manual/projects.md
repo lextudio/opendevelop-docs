@@ -75,6 +75,8 @@ Yeni bir proje macOS'ta yüklenir. Windows'u ve Linux'u denetlemedim.
 
 Bazı komutlar yalnızca anlamlı oldukları yerde görünür. Örneğin **Ekle > Yeni Proje** bir çözümde sunulur.
 
+6.0.1 sürümünden itibaren **Ekle > Yeni Öğe** içinde C# ve Visual Basic için **WPF Penceresi**, **WPF Kullanıcı Denetimi**, **WPF Sayfası** ve **WPF Kaynak Sözlüğü** şablonları ile **Windows Formu** ve **Windows Forms Kullanıcı Denetimi** şablonları bulunur. Listenin başında yer alırlar ve yalnızca WPF veya Windows Forms kullanan bir projede (`UseWPF` veya `UseWindowsForms`) görünürler. Yeni bir C# dosyası, projenin kök ad alanını ve ardından klasörlerinin adlarını alır.
+
 Yeni bir klasör panelde hemen görünür ve adını, bir şeyi [yeniden adlandırırken](#rename) olduğu gibi kendi satırında yazarsınız.
 
 ### Dosyaları bırakma, kopyalama ve taşıma {#drop-and-paste}

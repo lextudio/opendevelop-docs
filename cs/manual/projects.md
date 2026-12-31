@@ -75,6 +75,8 @@ Nabídka **Projekt** a místní nabídka panelu **Projekty** mají společné p�
 
 Některé příkazy se zobrazují jen tam, kde mají smysl. Například příkaz **Přidat > Nový projekt** je nabízen u řešení.
 
+Od verze 6.0.1 nabízí **Přidat > Nová položka** šablony **Okno WPF**, **Uživatelský ovládací prvek WPF**, **Stránka WPF** a **Slovník prostředků WPF** a také **Formulář Windows** a **Uživatelský ovládací prvek Windows Forms**, v C# a Visual Basicu. Jsou na začátku seznamu a zobrazují se jen v projektu, který používá WPF nebo Windows Forms (`UseWPF` nebo `UseWindowsForms`). Nový soubor C# dostane kořenový obor názvů projektu následovaný názvy složek.
+
 Nová složka se v panelu objeví hned a její název napíšete přímo do jejího řádku, stejně jako když něco [přejmenováváte](#rename).
 
 ### Přetahování, kopírování a přesouvání souborů {#drop-and-paste}

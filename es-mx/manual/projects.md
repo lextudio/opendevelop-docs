@@ -75,6 +75,8 @@ El menú **Proyecto** y el menú contextual del panel **Proyectos** comparten lo
 
 Algunos comandos solo aparecen donde tienen sentido. **Agregar > Nuevo proyecto**, por ejemplo, se ofrece en una solución.
 
+A partir de la versión 6.0.1, **Agregar > Nuevo elemento** tiene plantillas de **Ventana de WPF**, **Control de usuario de WPF**, **Página de WPF** y **Diccionario de recursos de WPF**, y de **Formulario de Windows** y **Control de usuario de Windows Forms**, en C# y Visual Basic. Aparecen al principio de la lista, y solo en un proyecto que usa WPF o Windows Forms (`UseWPF` o `UseWindowsForms`). Un archivo C# nuevo recibe el espacio de nombres raíz del proyecto, seguido de los nombres de sus carpetas.
+
 Una carpeta nueva aparece de inmediato en el panel, y usted escribe su nombre en su fila, como cuando [cambia el nombre](#rename) de algo.
 
 ### Soltar, copiar y mover archivos {#drop-and-paste}

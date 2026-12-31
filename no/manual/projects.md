@@ -75,6 +75,8 @@ Menyen **Prosjekt** og høyreklikkmenyen i panelet **Prosjekter** har de samme k
 
 Noen kommandoer vises bare der de gir mening. **Legg til > Nytt prosjekt** tilbys for eksempel for en løsning.
 
+Fra 6.0.1 har **Legg til > Nytt element** maler for **WPF-vindu**, **WPF-brukerkontroll**, **WPF-side** og **WPF-ressursordliste**, og for **Windows-skjema** og **Windows Forms-brukerkontroll**, i C# og Visual Basic. De står øverst i listen, og bare i et prosjekt som bruker WPF eller Windows Forms (`UseWPF` eller `UseWindowsForms`). En ny C#-fil får prosjektets rotnavneområde, etterfulgt av navnene på mappene.
+
 En ny mappe vises i panelet med en gang, og du skriver navnet i raden, slik du gjør når du [gir noe nytt navn](#rename).
 
 ### Slippe, kopiere og flytte filer {#drop-and-paste}

@@ -75,6 +75,8 @@ Het menu **Project** en het contextmenu van het venster **Projecten** hebben dez
 
 Sommige opdrachten verschijnen alleen waar ze zinvol zijn. **Toevoegen > Nieuw project** is er bijvoorbeeld bij een oplossing.
 
+Vanaf 6.0.1 heeft **Toevoegen > Nieuw item** sjablonen voor **WPF-venster**, **WPF-gebruikersbesturingselement**, **WPF-pagina** en **WPF-resourcewoordenlijst**, en voor **Windows-formulier** en **Windows Forms-gebruikersbesturingselement**, in C# en Visual Basic. Ze staan bovenaan in de lijst, en alleen in een project dat WPF of Windows Forms gebruikt (`UseWPF` of `UseWindowsForms`). Een nieuw C#-bestand krijgt de hoofdnaamruimte van het project, gevolgd door de namen van zijn mappen.
+
 Een nieuwe map verschijnt meteen in het venster en u typt de naam in de rij ervan, net als wanneer u iets [hernoemt](#rename).
 
 ### Bestanden neerzetten, kopiëren en verplaatsen {#drop-and-paste}

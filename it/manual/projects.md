@@ -75,6 +75,8 @@ Il menu **Progetto** e il menu di scelta rapida del riquadro **Progetti** hanno 
 
 Alcuni comandi compaiono solo dove hanno senso. **Aggiungi > Nuovo progetto**, ad esempio, è disponibile su una soluzione.
 
+Dalla 6.0.1, **Aggiungi > Nuovo elemento** contiene i modelli **Finestra WPF**, **Controllo utente WPF**, **Pagina WPF** e **Dizionario risorse WPF**, oltre a **Windows Form** e **Controllo utente Windows Forms**, in C# e Visual Basic. Compaiono all’inizio dell’elenco, e solo in un progetto che usa WPF o Windows Forms (`UseWPF` o `UseWindowsForms`). Un nuovo file C# riceve lo spazio dei nomi radice del progetto, seguito dai nomi delle sue cartelle.
+
 Una nuova cartella compare subito nel riquadro e ne digiti il nome nella sua riga, come quando [rinomini](#rename) qualcosa.
 
 ### Trascinare, copiare e spostare file {#drop-and-paste}

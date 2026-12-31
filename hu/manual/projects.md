@@ -75,6 +75,8 @@ A **Projekt** menü és a **Projektek** panel helyi menüje ugyanazokat a **Hozz
 
 Egyes parancsok csak ott jelennek meg, ahol értelmük van. A **Hozzáadás > Új projekt** parancs például a megoldásnál érhető el.
 
+A 6.0.1-es verziótól az **Hozzáadás > Új elem** párbeszédben **WPF-ablak**, **WPF felhasználói vezérlő**, **WPF-oldal** és **WPF-erőforrásszótár**, valamint **Windows-űrlap** és **Windows Forms felhasználói vezérlő** sablon is van, C# és Visual Basic nyelven. A lista elején állnak, és csak olyan projektben jelennek meg, amely WPF-et vagy Windows Formst használ (`UseWPF` vagy `UseWindowsForms`). Az új C#-fájl a projekt gyökérnévterét kapja, utána a mappái nevét.
+
 Az új mappa azonnal megjelenik a panelen, a nevét pedig a sorában írhatja be, ugyanúgy, mint amikor [átnevez](#rename) valamit.
 
 ### Fájlok húzása, másolása és áthelyezése {#drop-and-paste}

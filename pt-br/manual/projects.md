@@ -89,6 +89,8 @@ O menu **Projeto** e o menu de contexto do painel **Projetos** compartilham os c
 
 Alguns comandos aparecem somente onde fazem sentido. **Adicionar > Novo Projeto**, por exemplo, é oferecido em uma solução.
 
+A partir da versão 6.0.1, **Adicionar > Novo Item** tem modelos de **Janela do WPF**, **Controle de Usuário do WPF**, **Página do WPF** e **Dicionário de Recursos do WPF**, além de **Formulário do Windows** e **Controle de Usuário do Windows Forms**, em C# e Visual Basic. Eles aparecem no início da lista, e somente em um projeto que usa WPF ou Windows Forms (`UseWPF` ou `UseWindowsForms`). Um novo arquivo C# recebe o namespace raiz do projeto, seguido dos nomes das pastas.
+
 Uma pasta nova aparece no painel imediatamente, e você digita o nome dela na própria linha, como quando [renomeia](#rename) algo.
 
 ### Soltar, copiar e mover arquivos {#drop-and-paste}

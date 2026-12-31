@@ -89,6 +89,8 @@ Le menu **Projet** et le menu contextuel du volet **Projets** ont en commun les 
 
 Certaines commandes n'apparaissent que là où elles ont un sens. **Ajouter > Nouveau projet**, par exemple, est proposé sur une solution.
 
+À partir de la version 6.0.1, **Ajouter > Nouvel élément** propose des modèles **Fenêtre WPF**, **Contrôle utilisateur WPF**, **Page WPF** et **Dictionnaire de ressources WPF**, ainsi que **Formulaire Windows** et **Contrôle utilisateur Windows Forms**, en C# et Visual Basic. Ils figurent en tête de liste, et uniquement dans un projet qui utilise WPF ou Windows Forms (`UseWPF` ou `UseWindowsForms`). Un nouveau fichier C# reçoit l’espace de noms racine du projet, suivi des noms de ses dossiers.
+
 Un nouveau dossier apparaît aussitôt dans le volet, et vous tapez son nom dans sa ligne, comme lorsque vous [renommez](#rename) un élément.
 
 ### Déposer, copier et déplacer des fichiers {#drop-and-paste}

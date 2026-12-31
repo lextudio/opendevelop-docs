@@ -93,6 +93,8 @@ The **Project** menu and the right-click menu of the **Projects** pad share the 
 
 Some commands appear only where they make sense. **Add > New Project**, for example, is offered on a solution.
 
+From 6.0.1, **Add > New Item** has templates for a **WPF Window**, **WPF User Control**, **WPF Page** and **WPF Resource Dictionary**, and for a **Windows Form** and a **Windows Forms User Control**, in C# and Visual Basic. They come first in the list, and only in a project that uses WPF or Windows Forms (`UseWPF` or `UseWindowsForms`). A new C# file gets the root namespace of the project, followed by the names of its folders.
+
 A new folder appears in the pad at once, and you type its name in its row, as when you [rename](#rename) something.
 
 ### Drop, copy and move files {#drop-and-paste}

@@ -75,6 +75,8 @@ Menu **Projekt** i menu kontekstowe panelu **Projekty** mają te same polecenia 
 
 Niektóre polecenia pojawiają się tylko tam, gdzie mają sens. Na przykład polecenie **Dodaj > Nowy projekt** jest dostępne dla rozwiązania.
 
+Od wersji 6.0.1 **Dodaj > Nowy element** ma szablony **Okno WPF**, **Kontrolka użytkownika WPF**, **Strona WPF** i **Słownik zasobów WPF** oraz **Formularz systemu Windows** i **Kontrolka użytkownika Windows Forms**, w językach C# i Visual Basic. Są na początku listy i pojawiają się tylko w projekcie, który używa WPF lub Windows Forms (`UseWPF` lub `UseWindowsForms`). Nowy plik C# otrzymuje główną przestrzeń nazw projektu, po której następują nazwy jego folderów.
+
 Nowy folder od razu pojawia się w panelu, a jego nazwę wpisujesz w jego wierszu, tak jak przy [zmianie nazwy](#rename).
 
 ### Upuszczanie, kopiowanie i przenoszenie plików {#drop-and-paste}
