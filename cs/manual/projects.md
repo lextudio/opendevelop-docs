@@ -25,7 +25,7 @@ Starý soubor projektu má `ToolsVersion`, sám importuje soubory jako `Microsof
 
 Nástroj pro tuto příručku vyzkoušen nebyl.
 
-Výjimkou jsou projekty C++ (`.vcxproj`). Potřebují doplněk a fungují jen ve Windows: viz [Projekty C++](../../manual/cpp-projects.md).
+Výjimkou jsou projekty C++ (`.vcxproj`). Potřebují doplněk a fungují jen ve Windows: viz [Projekty C++](cpp-projects.md).
 
 ## Otevření složky {#open-a-folder}
 
@@ -97,7 +97,7 @@ Vyberte soubor v panelu **Projekty**. Panel **Vlastnosti** obsahuje tato nastave
 
 - **Akce sestavení** určuje, co sestavení se souborem udělá, například `Compile`, `Content`, `Resource` nebo `None`. Seznam obsahuje akce projektu.
 - **Kopírovat do výstupního adresáře** určuje, zda se soubor zkopíruje vedle programu.
-- **Vlastní nástroj** a **Obor názvů vlastního nástroje** určují nástroj, který ze souboru vytváří kód, například u [textových šablon](../../manual/text-templates.md).
+- **Vlastní nástroj** a **Obor názvů vlastního nástroje** určují nástroj, který ze souboru vytváří kód, například u [textových šablon](text-templates.md).
 
 Změna se hned zapíše do souboru projektu. Neplatí to pro projekty C++. Zatím to nebylo vyzkoušeno.
 
@@ -113,7 +113,7 @@ Seznam sleduje editor: když změníte kód, je seznam aktuální chvíli poté,
 
 Kód, který `#if` v aktuální konfiguraci projektu vynechává, v seznamu není. Soubor, který obsahuje jen příkazy nejvyšší úrovně, nemá žádné typy k zobrazení. Soubory, které patří k sobě, například `Form1.Designer.cs`, zůstávají pod svým hlavním souborem nad typy.
 
-Vyzkoušeno s třídami, záznamy, výčty a rozhraními v testovací verzi 6.0.0 v macOS s čipem Apple, prostřednictvím automatizace IDE. Vývojáři OpenDevelopu to vyzkoušeli ve Windows. Informace o zkompilovaném sestavení najdete v části [Hledání typu nebo členu](../../manual/assemblies.md#find-a-type).
+Vyzkoušeno s třídami, záznamy, výčty a rozhraními v testovací verzi 6.0.0 v macOS s čipem Apple, prostřednictvím automatizace IDE. Vývojáři OpenDevelopu to vyzkoušeli ve Windows. Informace o zkompilovaném sestavení najdete v části [Hledání typu nebo členu](assemblies.md#find-a-type).
 
 ## Odstranění souborů {#delete}
 
@@ -135,7 +135,7 @@ Projekt může uvádět soubor, který už na disku není. Chcete-li ho z projek
 
 ## Odkazy a balíčky {#references-and-packages}
 
-Příkaz **Projekt > Přidat odkaz** přidá do vybraného projektu odkaz na jiný projekt nebo sestavení. Příkaz **Projekt > Spravovat balíčky** instaluje balíčky NuGet; viz [Sestavování](../../manual/building.md#packages).
+Příkaz **Projekt > Přidat odkaz** přidá do vybraného projektu odkaz na jiný projekt nebo sestavení. Příkaz **Projekt > Spravovat balíčky** instaluje balíčky NuGet; viz [Sestavování](building.md#packages).
 
 ## Spouštěný projekt {#the-startup-project}
 
@@ -163,7 +163,7 @@ Sdílený projekt (`.shproj`) obsahuje zdrojové soubory, které jiné projekty 
 
 ## Úprava souboru projektu {#edit-the-project-file}
 
-Klikněte pravým tlačítkem na projekt a zvolte **Upravit soubor projektu**, chcete-li jeho soubor `.csproj` změnit v editoru. Příkaz **Projekt > Možnosti projektu** otevře nastavení projektu v okně; viz [Možnosti projektu](../../manual/building.md#project-options). Příkazem **Vlastnosti** zobrazíte vlastnosti vybrané položky.
+Klikněte pravým tlačítkem na projekt a zvolte **Upravit soubor projektu**, chcete-li jeho soubor `.csproj` změnit v editoru. Příkaz **Projekt > Možnosti projektu** otevře nastavení projektu v okně; viz [Možnosti projektu](building.md#project-options). Příkazem **Vlastnosti** zobrazíte vlastnosti vybrané položky.
 
 ## Nalezení souborů na disku {#find-the-files-on-disk}
 
@@ -189,6 +189,6 @@ Psaní v tomto místě zatím vyzkoušeno nebylo.
 
 Soubor otevřený v editoru zůstane otevřený pod novým názvem, i se změnami, které jste neuložili. Zadáte-li název, který už má jiný soubor, nic se nezmění.
 
-Nový název dostane jen soubor. Chcete-li přejmenovat třídu ve všech souborech, které ji používají, přečtěte si stránku [Editor](../../manual/editor.md#rename).
+Nový název dostane jen soubor. Chcete-li přejmenovat třídu ve všech souborech, které ji používají, přečtěte si stránku [Editor](editor.md#rename).
 
 S testovacími verzemi 6.0.0 bylo v macOS s čipem Apple prostřednictvím automatizace IDE vyzkoušeno přejmenování řešení, souboru, otevřeného souboru s neuloženými změnami a složky. Linux vyzkoušen nebyl.

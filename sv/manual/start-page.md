@@ -12,7 +12,7 @@ Sidan är en flik i dokumentområdet med följande delar:
 
 - En banderoll med logotypen, produktnamnet, orden **The .NET Workbench** och versionen till höger.
 - Rutan **Välj projekt**. Den visar dina senaste lösningar. Varje post visar namnet, datumet för den senaste ändringen och sökvägen. Lösningar som inte längre finns på disken utelämnas.
-- Knapparna **Öppna lösning**, **Ny lösning** och **Öppna GitHub-lagringsplats...** under listan. Om du har loggat in på [GitHub](../../manual/github.md) visas ditt namn bredvid dem.
+- Knapparna **Öppna lösning**, **Ny lösning** och **Öppna GitHub-lagringsplats...** under listan. Om du har loggat in på [GitHub](github.md) visas ditt namn bredvid dem.
 - Avsnittet **Lär dig**. Det visar de första [genomgångarna](walkthroughs.md) som du inte har slutfört, så många som får plats i fönstret. Välj en för att öppna dess steg i panelen **Genomgångar**, eller **Alla genomgångar** för hela listan. **Dölj** tar bort avsnittet. Om du vill få tillbaka det väljer du **Hjälp > Genomgångar** och markerar **Visa på startsidan** längst ned i panelen.
 - Längst ned finns upphovsrättsmeddelandet och uppgiften att OpenDevelop är licensierat under MIT-licensen.
 
@@ -22,7 +22,7 @@ Välj **Visa > Visa startsida**. Sidan öppnas vid start endast när inget annat
 
 ### Öppna en nyligen använd lösning {#open-a-recent-solution}
 
-Klicka på lösningens namn, eller markera dess post och tryck på Retur. Lösningen öppnas och startsidan stängs av sig själv. Om du inte har angett att du litar på mappen än frågar OpenDevelop först om du [litar på dess upphovsmän](../../manual/workspace-trust.md).
+Klicka på lösningens namn, eller markera dess post och tryck på Retur. Lösningen öppnas och startsidan stängs av sig själv. Om du inte har angett att du litar på mappen än frågar OpenDevelop först om du [litar på dess upphovsmän](workspace-trust.md).
 
 Om du högerklickar på en post öppnas en meny med två kommandon:
 

@@ -12,7 +12,7 @@ La pagina è una scheda nell'area dei documenti, con queste parti:
 
 - Un banner con il logo, il nome del prodotto, le parole **The .NET Workbench** e, a destra, la versione.
 - La casella **Scegli progetto**. Elenca le tue soluzioni recenti. Ogni voce mostra il nome, la data dell'ultima modifica e il percorso. Le soluzioni che non esistono più sul disco vengono omesse.
-- I pulsanti **Apri soluzione**, **Nuova soluzione** e **Apri repository GitHub...** sotto l'elenco. Se hai eseguito l'accesso a [GitHub](../../manual/github.md), accanto compare il tuo nome.
+- I pulsanti **Apri soluzione**, **Nuova soluzione** e **Apri repository GitHub...** sotto l'elenco. Se hai eseguito l'accesso a [GitHub](github.md), accanto compare il tuo nome.
 - La sezione **Impara**. Mostra le prime [guide passo passo](walkthroughs.md) che non hai completato, tante quante ne entrano nella finestra. Scegline una per aprirne i passaggi nel riquadro **Guide passo passo**, oppure **Tutte le guide** per l'elenco completo. **Nascondi** rimuove la sezione. Per ripristinarla, scegli **Aiuto > Guide passo passo** e seleziona **Mostra nella pagina iniziale** in fondo al riquadro.
 - In fondo, l'avviso di copyright e l'indicazione che OpenDevelop è concesso con la licenza MIT.
 
@@ -22,7 +22,7 @@ Scegli **Visualizza > Mostra pagina iniziale**. All'avvio la pagina si apre solo
 
 ### Aprire una soluzione recente {#open-a-recent-solution}
 
-Fai clic sul nome della soluzione, oppure seleziona la sua voce e premi Invio. La soluzione si apre e la pagina iniziale si chiude da sola. Se non hai ancora indicato la cartella come attendibile, OpenDevelop chiede prima se [consideri attendibili i suoi autori](../../manual/workspace-trust.md).
+Fai clic sul nome della soluzione, oppure seleziona la sua voce e premi Invio. La soluzione si apre e la pagina iniziale si chiude da sola. Se non hai ancora indicato la cartella come attendibile, OpenDevelop chiede prima se [consideri attendibili i suoi autori](workspace-trust.md).
 
 Un clic con il pulsante destro su una voce apre un menu con due comandi:
 

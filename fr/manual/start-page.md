@@ -14,7 +14,7 @@ La page est un onglet de la zone de documents, avec les parties suivantes :
 - Une bannière avec le logo, le nom du produit, les mots **The .NET Workbench** et, à droite, la version.
 - Le cadre **Choix du projet**. Il énumère vos solutions récentes. Chaque entrée montre le nom, la date de la dernière modification et le chemin. Les solutions qui n'existent plus
   sur le disque n'y figurent pas.
-- Les boutons **Ouvrir une solution**, **Nouvelle solution** et **Ouvrir un dépôt GitHub...** sous la liste. Si vous vous êtes connecté à [GitHub](../../manual/github.md), votre nom figure à côté.
+- Les boutons **Ouvrir une solution**, **Nouvelle solution** et **Ouvrir un dépôt GitHub...** sous la liste. Si vous vous êtes connecté à [GitHub](github.md), votre nom figure à côté.
 - La section **Apprendre**. Elle montre les premières [visites guidées](walkthroughs.md) que vous n'avez pas terminées, autant que la fenêtre peut en contenir. Choisissez-en une pour ouvrir ses étapes dans le volet **Visites guidées**, ou **Toutes les visites guidées** pour la liste complète. **Masquer** retire la section. Pour la retrouver, choisissez **Aide > Visites guidées** et cochez **Afficher sur la page de démarrage** en bas du volet.
 - En bas, la mention de copyright et l'indication qu'OpenDevelop est sous licence MIT.
 
@@ -25,7 +25,7 @@ vous passez en ligne de commande compte comme chargé, et il n'y a alors pas de 
 
 ### Ouvrir une solution récente {#open-a-recent-solution}
 
-Cliquez sur le nom de la solution, ou sélectionnez son entrée et appuyez sur Entrée. La solution s'ouvre et la Page de démarrage se ferme d'elle-même. Si vous n'avez pas encore approuvé le dossier, OpenDevelop demande d'abord si vous [faites confiance à ses auteurs](../../manual/workspace-trust.md).
+Cliquez sur le nom de la solution, ou sélectionnez son entrée et appuyez sur Entrée. La solution s'ouvre et la Page de démarrage se ferme d'elle-même. Si vous n'avez pas encore approuvé le dossier, OpenDevelop demande d'abord si vous [faites confiance à ses auteurs](workspace-trust.md).
 
 Un clic droit sur une entrée ouvre un menu avec deux commandes :
 

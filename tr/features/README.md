@@ -9,28 +9,28 @@ OpenDevelop, C# ve .NET için ücretsiz ve açık kaynaklı bir IDE'dir. [Resmî
 
 | Özellik | Yapabilecekleriniz |
 |---|---|
-| [WPF tasarımcısı](../../features/wpf-designer.md) | Bir WPF penceresini XAML'sinin yanında elle tasarlama |
-| [Windows Forms tasarımcısı](../../features/windows-forms-designer.md) | Bir formu kodunun yanında tasarlama |
-| [Özellik düzenleyicileri](../../features/properties-pad.md) | Yazı tiplerini, renkleri ve kenar boşluklarını, değerleri elle yazmadan ayarlama |
-| [Hata ayıklama](../../features/debugging.md) | Bir programın veya aynı anda birkaç programın ne yaptığını öğrenme |
-| [Kaynak koda dönüştürücü](../../features/decompiler.md) | Bir DLL dosyasını proje olarak açma ve kaynağı olmadan hatalarını ayıklama |
-| [Projesiz C# dosyaları](../../features/csharp-scripts.md) | Tek bir dosyayı çalıştırma ve hatalarını ayıklama ya da birkaç satır deneme |
-| [Android ve iOS uygulamaları](../../features/mobile.md) | Bir uygulamayı derleme ve öykünücüde veya simülatörde hatalarını ayıklama |
+| [WPF tasarımcısı](wpf-designer.md) | Bir WPF penceresini XAML'sinin yanında elle tasarlama |
+| [Windows Forms tasarımcısı](windows-forms-designer.md) | Bir formu kodunun yanında tasarlama |
+| [Özellik düzenleyicileri](properties-pad.md) | Yazı tiplerini, renkleri ve kenar boşluklarını, değerleri elle yazmadan ayarlama |
+| [Hata ayıklama](debugging.md) | Bir programın veya aynı anda birkaç programın ne yaptığını öğrenme |
+| [Kaynak koda dönüştürücü](decompiler.md) | Bir DLL dosyasını proje olarak açma ve kaynağı olmadan hatalarını ayıklama |
+| [Projesiz C# dosyaları](csharp-scripts.md) | Tek bir dosyayı çalıştırma ve hatalarını ayıklama ya da birkaç satır deneme |
+| [Android ve iOS uygulamaları](mobile.md) | Bir uygulamayı derleme ve öykünücüde veya simülatörde hatalarını ayıklama |
 | [Tarayıcıda, Android tabletlerde ve iPad'de](mobile-and-web.md) | IDE'yi bir web sayfasında önizleme olarak deneme; Android tablet ve iPad sürümleri yakında geliyor |
 | [SharpDevelop'tan gelenler için](sharpdevelop.md) | Nelerin kaldığını ve nelerin değiştiğini görme |
 
 ## Ayrıca birlikte gelenler {#also-in-the-box}
 
-- **Düzenleme:** kod tamamlama, gezinti, hızlı düzeltmeler ve yeniden düzenlemeler. C# ve Visual Basic, Roslyn'i kullanır. [Düzenleyici](../../manual/editor.md) sayfasına bakın.
-- **Projeler:** SDK stilinde projeler, `.slnx` çözümleri ve [NuGet paketleri](../../manual/packages.md).
-- **Web:** [ASP.NET Core ve Blazor projeleri](../../manual/web-projects.md).
-- **Testler:** [birim testlerini](../../manual/unit-testing.md) bulma, çalıştırma ve hatalarını ayıklama.
-- **Araçlar:** [Git](../../manual/git.md), bir [terminal](../../manual/terminal.md) ve bir [kaynak koda dönüştürücü](../../manual/assemblies.md).
+- **Düzenleme:** kod tamamlama, gezinti, hızlı düzeltmeler ve yeniden düzenlemeler. C# ve Visual Basic, Roslyn'i kullanır. [Düzenleyici](../manual/editor.md) sayfasına bakın.
+- **Projeler:** SDK stilinde projeler, `.slnx` çözümleri ve [NuGet paketleri](../manual/packages.md).
+- **Web:** [ASP.NET Core ve Blazor projeleri](../manual/web-projects.md).
+- **Testler:** [birim testlerini](../manual/unit-testing.md) bulma, çalıştırma ve hatalarını ayıklama.
+- **Araçlar:** [Git](../manual/git.md), bir [terminal](../manual/terminal.md) ve bir [kaynak koda dönüştürücü](../manual/assemblies.md).
 - **Diller:** menüler ve pencereler [İngilizce ve 21 dilde daha](../manual/installation.md#language-of-the-ide) kullanılabilir.
 
 ## Ayrı eklentiler olarak {#as-separate-add-ins}
 
-Profil oluşturucu, kod kapsama, sınıf diyagramları, HTTP istemcisi ve daha fazlası [ek eklentiler](../../manual/extra-addins.md) olarak sunulur. Bunlar, birlikte gelen parçalardan daha az kararlıdır; o sayfa nelerin çalıştığını belirtir.
+Profil oluşturucu, kod kapsama, sınıf diyagramları, HTTP istemcisi ve daha fazlası [ek eklentiler](../manual/extra-addins.md) olarak sunulur. Bunlar, birlikte gelen parçalardan daha az kararlıdır; o sayfa nelerin çalıştığını belirtir.
 
 ## Ne değildir {#what-it-is-not}
 

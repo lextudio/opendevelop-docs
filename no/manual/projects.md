@@ -25,7 +25,7 @@ En gammel prosjektfil har en `ToolsVersion`, importerer selv filer som `Microsof
 
 Jeg har ikke prøvd verktøyet.
 
-C++-prosjekter (`.vcxproj`) er unntaket. De trenger et tillegg og virker bare på Windows: Se [C++-prosjekter](../../manual/cpp-projects.md).
+C++-prosjekter (`.vcxproj`) er unntaket. De trenger et tillegg og virker bare på Windows: Se [C++-prosjekter](cpp-projects.md).
 
 ## Åpne en mappe {#open-a-folder}
 
@@ -97,7 +97,7 @@ Merk en fil i panelet **Prosjekter**. Panelet **Egenskaper** har disse innstilli
 
 - **Bygghandling** angir hva byggingen gjør med filen, for eksempel `Compile`, `Content`, `Resource` eller `None`. Listen inneholder handlingene i prosjektet.
 - **Kopier til utdatakatalog** angir om filen kopieres til mappen med programmet.
-- **Egendefinert verktøy** og **Navneområde for egendefinert verktøy** angir verktøyet som lager kode av filen, som for [tekstmaler](../../manual/text-templates.md).
+- **Egendefinert verktøy** og **Navneområde for egendefinert verktøy** angir verktøyet som lager kode av filen, som for [tekstmaler](text-templates.md).
 
 En endring skrives til prosjektfilen med en gang. Dette gjelder ikke for C++-prosjekter. Jeg har ikke prøvd det ennå.
 
@@ -113,7 +113,7 @@ Listen følger redigeringsprogrammet: Når du endrer koden, er den oppdatert et 
 
 Kode som `#if` utelater i den gjeldende konfigurasjonen av prosjektet, er ikke i listen. En fil med bare setninger på øverste nivå har ingen typer å vise. Filer som hører sammen, for eksempel `Form1.Designer.cs`, blir værende under hovedfilen, over typene.
 
-Jeg prøvde dette med klasser, poster (records), enumer og grensesnitt i en testversjon av 6.0.0 på macOS med Apple silicon, gjennom automatiseringen i utviklingsmiljøet. Utviklerne av OpenDevelop prøvde det på Windows. For en kompilert assembly kan du se [Finne en type eller et medlem](../../manual/assemblies.md#find-a-type).
+Jeg prøvde dette med klasser, poster (records), enumer og grensesnitt i en testversjon av 6.0.0 på macOS med Apple silicon, gjennom automatiseringen i utviklingsmiljøet. Utviklerne av OpenDevelop prøvde det på Windows. For en kompilert assembly kan du se [Finne en type eller et medlem](assemblies.md#find-a-type).
 
 ## Slette filer {#delete}
 
@@ -135,7 +135,7 @@ Et prosjekt kan oppgi en fil som ikke lenger er på disken. Hvis du vil ta den u
 
 ## Referanser og pakker {#references-and-packages}
 
-**Prosjekt > Legg til referanse** legger til et annet prosjekt eller en assembly i det valgte prosjektet. **Prosjekt > Administrer pakker** installerer NuGet-pakker; se [Bygging](../../manual/building.md#packages).
+**Prosjekt > Legg til referanse** legger til et annet prosjekt eller en assembly i det valgte prosjektet. **Prosjekt > Administrer pakker** installerer NuGet-pakker; se [Bygging](building.md#packages).
 
 ## Oppstartsprosjektet {#the-startup-project}
 
@@ -163,7 +163,7 @@ Et delt prosjekt (`.shproj`) inneholder kildefiler som andre prosjekter kompiler
 
 ## Redigere prosjektfilen {#edit-the-project-file}
 
-Høyreklikk på et prosjekt og velg **Rediger prosjektfil** for å endre `.csproj`-filen i redigeringsprogrammet. **Prosjekt > Prosjektalternativer** har innstillingene for prosjektet i et vindu; se [Alternativer for et prosjekt](../../manual/building.md#project-options). Velg **Egenskaper** for å se egenskapene til det merkede elementet.
+Høyreklikk på et prosjekt og velg **Rediger prosjektfil** for å endre `.csproj`-filen i redigeringsprogrammet. **Prosjekt > Prosjektalternativer** har innstillingene for prosjektet i et vindu; se [Alternativer for et prosjekt](building.md#project-options). Velg **Egenskaper** for å se egenskapene til det merkede elementet.
 
 ## Finne filene på disken {#find-the-files-on-disk}
 
@@ -189,6 +189,6 @@ Jeg har ikke prøvd å skrive der ennå.
 
 En fil som er åpen i redigeringsprogrammet, blir værende åpen med det nye navnet, med endringene som du ikke har lagret. Et nytt navn som en annen fil allerede har, endrer ingenting.
 
-Bare filen får det nye navnet. Hvis du vil gi en klasse nytt navn i alle filene som bruker den, kan du se [redigeringsprogrammet](../../manual/editor.md#rename).
+Bare filen får det nye navnet. Hvis du vil gi en klasse nytt navn i alle filene som bruker den, kan du se [redigeringsprogrammet](editor.md#rename).
 
 Med testversjoner av 6.0.0 ga jeg nytt navn til en løsning, en fil, en åpen fil med ulagrede endringer og en mappe på macOS med Apple silicon, gjennom automatiseringen i utviklingsmiljøet. Jeg prøvde ikke Linux.

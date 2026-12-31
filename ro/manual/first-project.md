@@ -6,7 +6,7 @@ description: Creați, compilați și rulați prima dumneavoastră aplicație de 
 
 Această pagină creează o aplicație de consolă, o compilează și o rulează.
 
-Este vorba despre versiunea pe care o instalați. [Versiunea web](../../manual/web.md) rulează mai puține tipuri de proiecte și are [pașii ei proprii](../../manual/web.md#make-a-project).
+Este vorba despre versiunea pe care o instalați. [Versiunea web](web.md) rulează mai puține tipuri de proiecte și are [pașii ei proprii](web.md#make-a-project).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Deschideți un proiect pe care îl aveți deja](walkthroughs/open-existing-project.md), [Învățați C#](walkthroughs/learn-csharp.md), [Primul dumneavoastră program de consolă](walkthroughs/first-console-program.md), [Învățați Visual Basic](walkthroughs/learn-visual-basic.md).
@@ -23,7 +23,7 @@ OpenDevelop creează un fișier de soluție, `HelloWorld.slnx`, și un folder pe
 
 ![Soluția nouă în panoul Proiecte și Program.cs în editor](../../manual/images/first-project.png)
 
-Un șablon poate avea opțiuni proprii, de exemplu framework-ul vizat. Ele se află în al doilea pas al ferestrei, lângă nume. [Tipuri de proiecte și limbaje](../../manual/templates.md) descrie ambii pași.
+Un șablon poate avea opțiuni proprii, de exemplu framework-ul vizat. Ele se află în al doilea pas al ferestrei, lângă nume. [Tipuri de proiecte și limbaje](templates.md) descrie ambii pași.
 
 ## Compilați și rulați {#build-and-run}
 

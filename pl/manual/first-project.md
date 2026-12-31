@@ -6,7 +6,7 @@ description: Utwórz, zbuduj i uruchom swoją pierwszą aplikację konsolową C#
 
 Ta strona pokazuje, jak utworzyć, zbudować i uruchomić aplikację konsolową.
 
-Dotyczy wersji instalowanej na komputerze. [Wersja przeglądarkowa](../../manual/web.md) uruchamia mniej typów projektów i ma [własne kroki](../../manual/web.md#make-a-project).
+Dotyczy wersji instalowanej na komputerze. [Wersja przeglądarkowa](web.md) uruchamia mniej typów projektów i ma [własne kroki](web.md#make-a-project).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Otwórz projekt, który już masz](walkthroughs/open-existing-project.md), [Naucz się C#](walkthroughs/learn-csharp.md), [Twój pierwszy program konsolowy](walkthroughs/first-console-program.md), [Naucz się Visual Basic](walkthroughs/learn-visual-basic.md).
@@ -23,7 +23,7 @@ OpenDevelop utworzy plik rozwiązania `HelloWorld.slnx` i folder projektu, a nas
 
 ![Nowe rozwiązanie w panelu Projekty i plik Program.cs w edytorze](../../manual/images/first-project.png)
 
-Szablon może mieć własne opcje, na przykład platformę docelową. Znajdują się one w drugim kroku okna, obok nazwy. Oba kroki opisuje strona [Typy projektów i języki](../../manual/templates.md).
+Szablon może mieć własne opcje, na przykład platformę docelową. Znajdują się one w drugim kroku okna, obok nazwy. Oba kroki opisuje strona [Typy projektów i języki](templates.md).
 
 ## Budowanie i uruchamianie {#build-and-run}
 

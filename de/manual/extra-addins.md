@@ -1,0 +1,210 @@
+# Zusätzliche Add-Ins (Vorschau)
+
+Das Repository [lextudio/opendevelop-addins](https://github.com/lextudio/opendevelop-addins) veröffentlicht Add-Ins, die nicht im OpenDevelop-Paket enthalten sind. Installieren Sie sie bei Bedarf über den **AddIn Manager**.
+
+> **Weniger stabil, weniger Unterstützung.** Diese Add-Ins sind weniger stabil als die mit OpenDevelop ausgelieferten. Sie werden auch weniger unterstützt. Rechnen Sie mit fehlenden Teilen, nicht übersetzten Beschriftungen und Funktionen, die nicht auf jeder Plattform funktionieren. Melden Sie Probleme in den [OpenDevelop-Issues](https://github.com/lextudio/OpenDevelop/issues).
+
+## Installieren {#install-them}
+
+OpenDevelop 6.0 vertraut `lextudio/opendevelop-addins` von Haus aus. Seine Add-Ins sind unter **Verfügbar** in **Extras > AddIn Manager** aufgeführt. Sie stammen als `.odaddin`-Dateien aus den GitHub-Releases dieses Repositorys.
+
+1. Öffnen Sie **Extras > AddIn Manager**.
+2. Wählen Sie ein Add-In unter **Verfügbar** aus und wählen Sie **Installieren**. Es erscheint kein Bestätigungsdialog.
+3. Starten Sie OpenDevelop neu. Das Add-In wird nach dem Neustart geladen.
+
+Der Manager bietet das neueste Release des Repositorys an. Zeigt er noch ein älteres, wählen Sie **Aktualisieren**: Die Liste kann von einem früheren Besuch stammen.
+
+::: warning Die Liste kann in OpenDevelop 6.0.0 leer sein
+Für 6.0.0 gibt es kein Release der Add-Ins. Das nächste ist für 6.0.1 geplant, zusammen mit OpenDevelop 6.0.1. Bis dahin ist das neueste Release `v6.0.0-rc12`, das als Prerelease gekennzeichnet ist, und OpenDevelop 6.0.0 listet Prereleases zunächst nicht auf. Um es zu sehen, wählen Sie im Manager **Prereleases anzeigen**. Dass diese Add-Ins in 6.0.0 funktionieren, wurde noch nicht ausprobiert.
+:::
+
+Die Add-Ins von Release `v6.0.0-rc12` funktionieren möglicherweise nicht in Versionen vor 6.0.0.
+
+Ein Add-In, das Ihr System nicht unterstützt, wird nicht installiert. Unter macOS zeigt **C++ Binding** „Cpp Binding cannot be installed here: it supports only windows, and this is macos.“ Auch der **File Type Registerer** wird unter macOS nicht installiert.
+
+Die 19 Add-Ins von `v6.0.0-rc12` sind zusammen ein Download von etwa 123 MB. Allein Stride Game Studio macht davon 70 MB aus.
+
+## Die Add-Ins {#the-addins}
+
+Die Anmerkungen sagen, was unter macOS (Apple Silicon) mit einer frühen Testversion von OpenDevelop 6.0 passierte, sofern sie nichts anderes nennen. Unter Windows haben die Entwickler drei Add-Ins von Release `v6.0.0-rc12` mit dem AddIn Manager in einer späten Testversion von 6.0.0 installiert: C++ Binding, Reporting und Workflow Designer. Alle drei wurden geladen. Auch etwas ältere Builds der anderen wurden dort geladen. Linux hat niemand ausprobiert.
+
+| Add-In | Was es tut | Wo man es findet | Was beobachtet wurde |
+|---|---|---|---|
+| HTTP Client | Sendet Anfragen aus `.http`-Dateien | **Extras > HTTP Client** | Funktioniert |
+| Resource Editor | Bearbeitet `.resx`-Dateien | Eine `.resx`-Datei öffnen | Funktioniert |
+| Regular Expressions Toolkit | Testet reguläre Ausdrücke | **Extras > Toolkit für reguläre Ausdrücke** | Funktioniert |
+| Hex Editor | Zeigt Binärdateien hexadezimal an | Eine Binärdatei öffnen | Funktioniert |
+| [Workflow Designer](#workflow-designer-and-mewui-designer) | Entwirft Aktivitäten der Windows Workflow Foundation (CoreWF) | Eine Workflow-`.xaml`-Datei öffnen | Funktioniert |
+| MewUI Designer | Entwirft Aprillz.MewUI-Fenster | Eine `.mxaml`-Datei öffnen | Funktioniert |
+| [GTK Designer](#gtk-designer) | Entwirft Fenster für GTK 4 | Eine `.ui`-Datei für GTK 4 öffnen | Funktioniert unter Windows |
+| Class Diagram | Zeichnet die Typen eines Projekts | **Klassendiagramm** im Kontextmenü des Projekts | Funktioniert, mit Lücken |
+| Profiler | Zeichnet CPU- und Zuordnungsprofile auf | **Analyse > Profiler** | Funktioniert, mit Lücken |
+| Code Coverage | Zeigt, welchen Code die Tests ausgeführt haben | **Analyse > Test > Alle Tests mit Codeabdeckung ausführen** | Funktioniert, mit Lücken |
+| Container Manager | Listet Container und Images auf | **Ansicht > Container** | Teilweise |
+| [Google Cloud](google-cloud.md) | Zeigt `gcloud`, Cloud Run-Dienste und -Protokolle und stellt in Cloud Run bereit | **Extras > Google Cloud** | Öffnet sich (noch nicht veröffentlicht) |
+| [AWS Lambda](aws-lambda.md) | Zeigt `aws`, Lambda-Funktionen und -Protokolle und stellt in Lambda bereit | **Extras > AWS Lambda** | Öffnet sich (noch nicht veröffentlicht) |
+| [Azure Functions](azure-functions.md) | Legt Azure Functions-Projekte lokal an und führt sie aus | **Extras > Azure Functions** | Öffnet sich (noch nicht veröffentlicht) |
+| [Aspire](aspire.md) | Legt Aspire-Apps an, führt den AppHost aus und hängt den Debugger an | **Extras > Aspire** | Funktioniert, mit Lücken (noch nicht veröffentlicht) |
+| Database Explorer | Durchsucht Datenbankverbindungen | **Ansicht > Datenbank-Explorer** | Bereich öffnet sich |
+| Code Quality | Zeigt Abhängigkeitsmatrizen von Assemblys | **Analyse > Codequalität analysieren** | Öffnet sich |
+| Icon Editor | Bearbeitet `.ico`-Dateien | Eine `.ico`-Datei öffnen | Funktioniert unter Windows |
+| AddIn Scout | Durchsucht den geladenen AddIn-Tree | **Extras > AddIn Scout** | Text fehlt |
+| File Type Registerer | Registriert OpenDevelop-Dateitypen | **Extras > Optionen > Allgemein > Dateiverknüpfungen** | Nur Windows |
+| [Reporting](#report-designer) | Entwirft Berichte | Eine `.srd`-Datei öffnen | Funktioniert unter Windows, mit Lücken |
+| [Stride Game Studio](#stride-game-studio) | Hostet die Asset- und Szeneneditoren von Stride | Die `.sdpkg`-Datei eines Stride-Spiels öffnen | Funktioniert, mit Lücken |
+| [C++ Binding](cpp-projects.md) | Öffnet und erstellt C++-Projekte | Eine `.vcxproj`-Datei öffnen | Funktioniert unter Windows, mit Lücken. Nur Windows |
+
+## Hinweise zu den einzelnen Add-Ins {#notes-per-addin}
+
+### HTTP Client {#http-client}
+
+`.http`-Dateien erhalten Syntaxfärbung. Setzen Sie die Einfügemarke auf eine Anfrage und wählen Sie **Extras > HTTP Client > Send HTTP Request** oder denselben Befehl im Kontextmenü. Die Antwort öffnet sich in einem neuen Dokument mit der Statuszeile, den Headern und dem Body.
+
+Alle Befehle dieses Add-Ins sind unter **Extras > HTTP Client**.
+
+Das funktioniert gut mit einem ASP.NET Core-Projekt. Die Vorlage `webapi` erzeugt `Api.http` mit einer Anfrage `GET {{Api_HostAddress}}/weatherforecast/`:
+
+1. Führen Sie das Projekt mit **Projekt ohne Debugger starten** aus. Das Fenster „Ausgabe“ zeigt die Adresse, etwa `Now listening on: http://localhost:5104`. `@Api_HostAddress` am Anfang von `Api.http` enthält dieselbe Adresse.
+2. Setzen Sie die Einfügemarke in die Zeile mit `GET` und senden Sie sie. Die Antwort zeigt `HTTP/1.1 200 OK` und die JSON-Vorhersage.
+
+Das Antwortdokument wird unverändert geöffnet, sodass **Alles speichern** und Builds Sie nicht bitten, es zu speichern.
+
+Eine fehlgeschlagene Anfrage zeigt ein Fehlerfenster mit dem Grund, etwa „Request failed: Connection refused (127.0.0.1:18766)“. Wählen Sie **Fortsetzen**, um es zu schließen.
+
+### Resource Editor {#resource-editor}
+
+Er zeigt **Name**, **Typ**, **Inhalt** und **Kommentar** jeder Ressource, mit einem Feld **Filter**.
+
+### Hex Editor {#hex-editor}
+
+Er zeigt den Offset, die Bytes und den Text, 16 Bytes je Zeile, mit Spaltenbeschriftungen `0` bis `F`. Ist der Editor schmal, verschiebt eine horizontale Bildlaufleiste die Bytes und den Text, und die Offsetspalte bleibt stehen.
+
+Die Textspalte zeigt für jedes Byte ein Zeichen: druckbare ASCII-Zeichen wie sie sind und für jedes andere Byte einen Punkt.
+
+Ziehen Sie über Bytes in einer der Spalten, um sie auszuwählen. Die Auswahl wird in dieser Spalte hervorgehoben und in der anderen umrandet. Ein Klick auf ein Byte setzt die Einfügemarke darauf, und ein gepunktetes Kästchen markiert dasselbe Byte in der anderen Spalte. Beides funktioniert auch bei gescrollter Ansicht. Das Kopieren von Bytes wurde nicht ausprobiert.
+
+### Workflow Designer und MewUI Designer {#workflow-designer-and-mewui-designer}
+
+Beide öffnen sich mit einer Ansicht **Entwurf** und einer Quellansicht nebeneinander und mit einer Toolbox.
+
+- **Workflow Designer:** Es gibt keine Vorlage für einen Workflow, öffnen Sie also eine `.xaml`-Datei, die einen enthält. Die Toolbox listet 60 Aktivitäten auf, und die Statuszeile nennt die Anzahl der Aktivitäten im Workflow.
+- **MewUI Designer:** Die Vorschau zeichnet das Fenster.
+
+**Einen Fehler in einem Workflow finden.** Wählen Sie eine Aktivität aus und wählen Sie die Schaltfläche **Haltepunkt** über dem Entwurf (Strg+E, B) und dann **Ausführen**. Die Schaltflächen daneben führen weiter:
+
+| Schaltfläche | Was sie tut | Tasten |
+|---|---|---|
+| **Fortsetzen** | Läuft bis zum nächsten Haltepunkt weiter | Strg+E, D |
+| **Step** | Geht zur nächsten Aktivität, auch zu einer inneren | Strg+E, S |
+| **Prozedurschritt** | Geht zur nächsten Aktivität auf derselben Ebene und führt die inneren ohne Halt aus | |
+| **Ausführen bis Rücksprung** | Läuft, bis die Aktivität um diese herum verlassen wird | |
+
+Ein Haltepunkt hält an, bevor seine Aktivität ausgeführt wird, und er bleibt bei der Aktivität, wenn Sie den Workflow ändern. Auch Schritte eines Flussdiagramms, die nicht verbunden sind, werden angezeigt. Die Entwickler haben einen Haltepunkt und **Prozedurschritt** mit Release `v6.0.0-rc12` unter Windows ausprobiert. Die anderen Schaltflächen und der Rest dieses Absatzes folgen den Hinweisen zum Release und dem Quellcode.
+
+Wenn der Workflow anhält, scrollt der Entwurf nicht zur aktuellen Aktivität. Die Zeile unter dem Entwurf nennt sie.
+
+Die Engine, die den Workflow ausführt, stammt aus [Rehosted Workflow Designer](/de/openavalon/showcase#rehosted-workflow-designer) von Andrei Oros.
+
+### GTK Designer {#gtk-designer}
+
+Er fügt `.ui`-Dateien für GTK 4 eine Registerkarte **Entwurf** hinzu. Dateien für GTK 3 öffnen sich nur im Texteditor. GTK 4 muss auf Ihrem Computer installiert sein.
+
+Ein Objekt, das Sie im Designer umbenennen, erhält den neuen Namen auch im Code, und **Rückgängig** nimmt beides zurück. Die Entwickler haben unter Windows ein Fenster mit dem Designer geöffnet. Ich habe es nicht ausprobiert.
+
+### Report Designer {#report-designer}
+
+Das Add-In **Reporting** entwirft Berichte, also `.srd`-Dateien. Wählen Sie **Datei > Neu > Datei** und suchen Sie nach `report`, um einen leeren zu erstellen. Ein Bericht hat drei Registerkarten: den Entwurf, sein XML in **XmlView** und eine Vorschau in **WpfPreview**.
+
+Sie arbeiten mit der Maus:
+
+- **Ein Element hinzufügen:** Ziehen Sie es aus dem Bereich **Toolbox** auf einen Abschnitt, oder wählen Sie es dort aus und zeichnen Sie es. Es gibt `Label`, `DataField`, `Line`, `Rectangle`, `Circle`, `GroupHeader`, `DataRow` und `Image`.
+- **Ändern:** Verschieben Sie es, auch in einen anderen Abschnitt, oder ziehen Sie an seinen Griffen. Ziehen Sie einen Rahmen um mehrere Elemente, um sie auszuwählen. Der Bereich **Eigenschaften** zeigt, was sie gemeinsam haben.
+- **Weitere Befehle:** Klicken Sie mit der rechten Maustaste auf ein Element für **Ausschneiden**, **Kopieren**, **Einfügen**, **Löschen** und **Code anzeigen**. Auf einer leeren Stelle eines Abschnitts gibt es nur **Einfügen**. Die Abschnitte selbst können nicht gelöscht werden.
+
+Ein Bericht aus SharpDevelop 4 behält beim Speichern, was dieser Designer nicht kennt.
+
+Was noch nicht funktioniert:
+
+- Die IDE kann einen Bericht nicht als PDF exportieren. Das ist für das nächste Release der Add-Ins geplant.
+- Sie können keine Datei für ein Bild wählen. Auch das ist geplant. In einem Bericht, der eines hat, bleibt die Datei im Bericht.
+- Ist eine Schriftart des Berichts nicht auf Ihrem Computer, schreibt das Speichern eine andere Schriftart in die Datei.
+- Ein Element mit einem Text von mehr als 200 Zeichen lässt sich möglicherweise nicht löschen.
+- **Datei > Öffnen** über seine Tasten, Strg+O, tut nichts, solange der Entwurf den Fokus hat. Klicken Sie zuerst in einen anderen Bereich.
+
+Die Entwickler haben das unter Windows mit eigenen Builds von OpenDevelop und dem Add-In ausprobiert. Mit Release `v6.0.0-rc12` haben sie ein Element verschoben, den Bericht gespeichert und das Kontextmenü geöffnet.
+
+### Stride Game Studio {#stride-game-studio}
+
+Die Entwickler von OpenDevelop haben mit Release `v6.0.0-rc9` unter macOS Szenen geöffnet. Es kann immer nur ein Stride-Spiel geöffnet sein.
+
+Ein mit einer älteren Version von Stride erstelltes Spiel braucht ein Upgrade, zum Beispiel von 4.3 auf 4.4. OpenDevelop fragt vorher und listet auf, was sich ändert:
+
+- **Skip** ändert nichts. Das Spiel wird nicht geöffnet.
+- **Upgrade** ändert das Projekt und öffnet das Spiel. Die ursprüngliche Projektdatei wird neben dem Spiel in einem Ordner `.stride-backup-` mit der Uhrzeit aufbewahrt.
+
+Ein Upgrade kann Assets beschädigen, committen oder kopieren Sie das Spiel also vorher. Starten Sie OpenDevelop nach **Skip** neu: In Release `v6.0.0-rc9` öffnet sich bis dahin kein Stride-Spiel, obwohl die Meldung sagt, dass Sie die Datei schließen und erneut öffnen können.
+
+Ich habe beide Antworten mit einem kleinen Spiel ohne Assets in einer Testversion von OpenDevelop 6.0.0 unter macOS mit Apple Silicon ausprobiert.
+
+### Class Diagram {#class-diagram}
+
+Wählen Sie **Klassendiagramm** im Kontextmenü eines Projekts im Bereich **Projekte**. Es erzeugt `<project>.cd` und zeichnet die Typen des Projekts. Die Statuszeile zählt die Typen und ihre Beziehungen.
+
+Eigenschaften, die ein `record` in seinem primären Konstruktor deklariert, werden nicht angezeigt. Es erscheinen nur die Eigenschaften im Rumpf des Records.
+
+### Profiler {#profiler}
+
+**Analyse > Profiler > Aktuelles Projekt profilieren (CPU)** startet das Startprojekt und zeigt ein kleines Fenster „Collecting samples...“. Benutzen Sie das Programm und wählen Sie dann **Beenden und Bericht anzeigen**. Der Bericht öffnet sich als `cpu.nettrace`, mit einer Zeitleiste und einer **Aufrufstruktur**. Seine Dateien werden im Ordner `.od/profiling` der Projektmappe aufbewahrt.
+
+Bei einem ASP.NET Core-Projekt entfiel der größte Teil der Aufrufstruktur auf den Prozess `dotnet run` (`Microsoft.DotNet.Cli...`), nicht auf die Webanwendung. Mit einem Konsolen- oder Desktopprojekt wurde der Profiler nicht ausprobiert.
+
+### Code Coverage {#code-coverage}
+
+**Analyse > Test > Alle Tests mit Codeabdeckung ausführen** erstellt die Tests, führt sie mit AltCover aus und öffnet den Bereich **Code-Abdeckung**.
+
+Bei einem aus der Vorlage `xunit` erstellten xUnit-Projekt listete der Bereich die Assemblys des Testframeworks auf (`xunit.core`, `Microsoft.TestPlatform...`) und meldete keinen ihrer Codes als besucht. Die Vorlage hat kein zu testendes Projekt. Die Abdeckung eines separaten zu testenden Projekts wurde nicht ausprobiert.
+
+### Container Manager {#container-manager}
+
+Der Bereich **Container** fand das Befehlszeilentool `container` von Apple und zeigte seine Version und eine Zählung, etwa „1 containers (1 running), 8 images“. Die Liste selbst blieb leer. **Extras > Container Manager** wurde nicht ausprobiert.
+
+Das Add-In färbt auch Dockerfiles. Siehe [Dockerfile-Hervorhebung und -Vervollständigung](dockerfile.md).
+
+**Ein .NET-Projekt in einem Container debuggen.** Das habe ich nicht ausprobiert. Das Projekt muss .NET 10 oder neuer als Ziel haben.
+
+- **Add Container Launch Profile** im Kontextmenü eines Projekts schreibt ein Startprofil mit `"commandName": "Docker"`. Mit diesem Profil debuggt F5 das Projekt in einem neuen Linux-Container, und Strg+F5 führt es dort aus. Der Container wird entfernt, wenn das Programm endet.
+- **Attach Debugger** in der Liste der Container verbindet den Debugger mit einem .NET-Programm in einem laufenden Container.
+- C#-[Hot Reload](debugging.md#change-code-while-it-runs) funktioniert in einem Container. Mit F5 ist nichts weiter nötig. Mit **Attach Debugger** muss der Container mit `-e DOTNET_MODIFIABLE_ASSEMBLIES=debug` gestartet worden sein, und er muss denselben Build ausführen, der im Ausgabeordner des Projekts liegt. Wenn nicht, enthält die Ausgabe **Debuggen** eine Zeile, die mit „No Hot Reload:“ beginnt und den Grund nennt, und Sie können ohne Hot Reload debuggen.
+- Unmittelbar nach dem Öffnen eines Projekts werden seine Verweise noch geladen. OpenDevelop kann Sie dann bitten, die Änderung gleich noch einmal anzuwenden.
+
+Hot Reload wurde mit einer .NET 10-Konsolen-App in Apples `container` unter macOS mit Apple Silicon getestet. Webprojekte, Docker, Podman, Windows und Linux wurden nicht getestet.
+
+### Database Explorer {#database-explorer-and-chat}
+
+Der Bereich zeigt **Verbindung hinzufügen** und einen Knoten **Datenbanken**. Eine Verbindung wurde nicht ausprobiert.
+
+[Chat](chat.md) ist Teil von OpenDevelop und kein Add-In, das Sie installieren.
+
+### Code Quality {#code-quality}
+
+Es öffnet den **Code Quality Analyzer** mit einer Registerkarte **Abhängigkeitsmatrix**, den Schaltflächen **Assembly hinzufügen** und **Assembly des aktuellen Projekts hinzufügen** und „Please select an assembly“. Das Laden einer Assembly wurde nicht ausprobiert.
+
+### Regular Expressions Toolkit {#regular-expressions-toolkit}
+
+Es öffnet sich als Dokumentregisterkarte. Geben Sie ein Muster in **Regex** und etwas Text in das Feld darunter ein und wählen Sie dann **Suchen**. Die Treffer werden mit **Wert**, **Index**, **Ende**, **Länge** und **Gruppen** aufgelistet. Nur **Suchen** wurde ausprobiert.
+
+### AddIn Scout {#addin-scout}
+
+Die Registerkarte öffnet sich mit dem Baum links und den Details rechts, aber unter macOS haben die Baumeinträge und Beschriftungen keinen Text, sodass er nicht verwendet werden kann.
+
+### Icon Editor {#addins-that-did-not-work}
+
+Er zeigt die Bilder eines Symbols in allen Farbtiefen. Die Entwickler haben ihn unter Windows ausprobiert.
+
+### StyleCop-Regeln {#stylecop}
+
+Das Add-In Source Analysis, das Code mit StyleCop prüfte, wird nicht mehr veröffentlicht. Wenn Sie es haben, entfernen Sie es im **AddIn Manager**. Es wird nicht gebraucht: [Fügen Sie das NuGet-Paket](packages.md#add-a-package) `StyleCop.Analyzers` zu Ihrem C#-Projekt hinzu. Beim Erstellen meldet der Compiler die Regeln als Warnungen mit Nummern wie SA1300. Ich habe die Version 1.2.0-beta.556 des Pakets mit einem kleinen Konsolenprojekt unter macOS und `dotnet build` ausprobiert, nicht in der IDE.
+
+## Ein Add-In entfernen {#remove-an-addin}
+
+Wählen Sie es unter **Installiert** aus, wählen Sie **Deinstallieren** oder **Deaktivieren** und starten Sie neu. Siehe [Add-Ins](addins.md).

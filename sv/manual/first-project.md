@@ -6,7 +6,7 @@ description: Skapa, bygg och kör din första C#-konsolapp i OpenDevelop, och ö
 
 På den här sidan skapar du en konsolapp, bygger den och kör den.
 
-Den handlar om versionen som du installerar. [Webbversionen](../../manual/web.md) kör färre typer av projekt och har [egna steg](../../manual/web.md#make-a-project).
+Den handlar om versionen som du installerar. [Webbversionen](web.md) kör färre typer av projekt och har [egna steg](web.md#make-a-project).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Använd en genomgång för att följa stegen i IDE:n: [Öppna ett projekt som du redan har](walkthroughs/open-existing-project.md), [Lär dig C#](walkthroughs/learn-csharp.md), [Ditt första konsolprogram](walkthroughs/first-console-program.md), [Lär dig Visual Basic](walkthroughs/learn-visual-basic.md).
@@ -23,7 +23,7 @@ OpenDevelop skapar en lösningsfil, `HelloWorld.slnx`, och en mapp för projekte
 
 ![Den nya lösningen i panelen Projekt och Program.cs i redigeraren](../../manual/images/first-project.png)
 
-En mall kan ha egna alternativ, till exempel vilket ramverk som ska vara mål. De finns i fönstrets andra steg, bredvid namnet. [Projekttyper och språk](../../manual/templates.md) beskriver båda stegen.
+En mall kan ha egna alternativ, till exempel vilket ramverk som ska vara mål. De finns i fönstrets andra steg, bredvid namnet. [Projekttyper och språk](templates.md) beskriver båda stegen.
 
 ## Bygg och kör {#build-and-run}
 

@@ -25,7 +25,7 @@ Un archivo de proyecto antiguo tiene un `ToolsVersion`, importa él mismo archiv
 
 No probé la herramienta.
 
-Los proyectos de C++ (`.vcxproj`) son la excepción. Necesitan un complemento y solo funcionan en Windows: consulte [Proyectos de C++](../../manual/cpp-projects.md).
+Los proyectos de C++ (`.vcxproj`) son la excepción. Necesitan un complemento y solo funcionan en Windows: consulte [Proyectos de C++](cpp-projects.md).
 
 ## Abrir una carpeta {#open-a-folder}
 
@@ -97,7 +97,7 @@ Seleccione un archivo en el panel **Proyectos**. El panel **Propiedades** tiene 
 
 - **Acción de compilación** indica qué hace la compilación con el archivo, como `Compile`, `Content`, `Resource` o `None`. La lista contiene las acciones del proyecto.
 - **Copiar en el directorio de salida** indica si el archivo se copia junto al programa.
-- **Herramienta personalizada** y **Espacio de nombres de la herramienta personalizada** nombran la herramienta que crea código a partir del archivo, como en las [plantillas de texto](../../manual/text-templates.md).
+- **Herramienta personalizada** y **Espacio de nombres de la herramienta personalizada** nombran la herramienta que crea código a partir del archivo, como en las [plantillas de texto](text-templates.md).
 
 Un cambio se escribe de inmediato en el archivo de proyecto. Esto no se aplica a los proyectos de C++. Todavía no lo probé.
 
@@ -113,7 +113,7 @@ La lista sigue al editor: cuando cambia el código, se actualiza un momento desp
 
 El código que `#if` deja fuera en la configuración actual del proyecto no está en la lista. Un archivo que solo tiene instrucciones de nivel superior no tiene tipos que mostrar. Los archivos que van juntos, como `Form1.Designer.cs`, permanecen debajo de su archivo principal, encima de los tipos.
 
-Lo probé con clases, registros, enumeraciones e interfaces en una versión de prueba de la 6.0.0 en macOS con Apple silicon, mediante la automatización del IDE. Los desarrolladores de OpenDevelop lo probaron en Windows. Para un ensamblado compilado, consulte [Buscar un tipo o un miembro](../../manual/assemblies.md#find-a-type).
+Lo probé con clases, registros, enumeraciones e interfaces en una versión de prueba de la 6.0.0 en macOS con Apple silicon, mediante la automatización del IDE. Los desarrolladores de OpenDevelop lo probaron en Windows. Para un ensamblado compilado, consulte [Buscar un tipo o un miembro](assemblies.md#find-a-type).
 
 ## Eliminar archivos {#delete}
 
@@ -135,7 +135,7 @@ Un proyecto puede nombrar un archivo que ya no está en el disco. Para sacarlo d
 
 ## Referencias y paquetes {#references-and-packages}
 
-**Proyecto > Agregar referencia** agrega otro proyecto o un ensamblado al proyecto seleccionado. **Proyecto > Administrar paquetes** instala paquetes NuGet; consulte [Compilar](../../manual/building.md#packages).
+**Proyecto > Agregar referencia** agrega otro proyecto o un ensamblado al proyecto seleccionado. **Proyecto > Administrar paquetes** instala paquetes NuGet; consulte [Compilar](building.md#packages).
 
 ## El proyecto de inicio {#the-startup-project}
 
@@ -163,7 +163,7 @@ Un proyecto compartido (`.shproj`) contiene archivos de código fuente que otros
 
 ## Editar el archivo de proyecto {#edit-the-project-file}
 
-Haga clic derecho en un proyecto y elija **Editar archivo de proyecto** para modificar su `.csproj` en el editor. **Proyecto > Opciones del proyecto** tiene la configuración del proyecto en una ventana; consulte [Opciones de un proyecto](../../manual/building.md#project-options). Elija **Propiedades** para ver las propiedades del elemento seleccionado.
+Haga clic derecho en un proyecto y elija **Editar archivo de proyecto** para modificar su `.csproj` en el editor. **Proyecto > Opciones del proyecto** tiene la configuración del proyecto en una ventana; consulte [Opciones de un proyecto](building.md#project-options). Elija **Propiedades** para ver las propiedades del elemento seleccionado.
 
 ## Encontrar los archivos en el disco {#find-the-files-on-disk}
 
@@ -189,6 +189,6 @@ Todavía no probé escribir ahí.
 
 Un archivo que está abierto en el editor sigue abierto con su nuevo nombre, con los cambios que no ha guardado. Un nuevo nombre que ya tiene otro archivo no cambia nada.
 
-Solo el archivo recibe el nuevo nombre. Para cambiar el nombre de una clase en todos los archivos que la usan, consulte [el editor](../../manual/editor.md#rename).
+Solo el archivo recibe el nuevo nombre. Para cambiar el nombre de una clase en todos los archivos que la usan, consulte [el editor](editor.md#rename).
 
 Con versiones de prueba de la 6.0.0, cambié el nombre de una solución, un archivo, un archivo abierto con cambios sin guardar y una carpeta en macOS con Apple silicon, mediante la automatización del IDE. No probé Linux.

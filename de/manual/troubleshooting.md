@@ -8,7 +8,7 @@ Suchen Sie das Symptom und folgen Sie dann dem Link. Jeder Eintrag beschreibt et
   debuggt oder getestet werden. Wählen Sie **Extras > Arbeitsbereichsvertrauen**, um ihrem Ordner zu vertrauen. Siehe [Ihr erstes Projekt](first-project.md#open-a-project-you-already-have).
 - **Das Projekt braucht ein neueres .NET.** Zum Erstellen wird das SDK verwendet, das unter **Extras > Optionen > Allgemein > .NET SDK** ausgewählt ist. Wenn das Projekt
   eine .NET-Version als Ziel hat, die dieses SDK nicht unterstützt, wählen Sie ein anderes SDK, oder wählen Sie **Benutzerdefinierten Pfad hinzufügen** für eines in einem
-  Ordner. Siehe [OpenDevelop installieren](installation.md#choose-the-net-sdk) und [Erstellen](../../manual/building.md).
+  Ordner. Siehe [OpenDevelop installieren](installation.md#choose-the-net-sdk) und [Erstellen](building.md).
 - **Die Projektdatei ist veraltet.** OpenDevelop unterstützt nur Projekte im SDK-Stil. Siehe
   [ein altes Projekt erkennen und konvertieren](projects.md#sdk-style).
 
@@ -28,19 +28,19 @@ Unter Windows kann mit dem [MSBuild von Visual Studio](installation.md#build-too
 ## Das erste Erstellen dauert lange {#the-first-build-takes-a-long-time}
 
 Beim ersten Erstellen eines Projekts werden seine NuGet-Pakete heruntergeladen, was einige Minuten dauern kann. Ein Projekt, das OpenAvalon verwendet,
-lädt auch dieses herunter. Danach geht das Erstellen schnell. Siehe [Erstellen](../../manual/building.md#packages).
+lädt auch dieses herunter. Danach geht das Erstellen schnell. Siehe [Erstellen](building.md#packages).
 
 ## Der Editor markiert Fehler, die es beim Erstellen nicht gibt {#the-editor-marks-errors-that-the-build-does-not-have}
 
 Vor dem ersten Erstellen kann der Editor Typen und andere Namen markieren, die er noch nicht findet. Das Erstellen
 lädt die Pakete herunter und erzeugt den fehlenden Code, und dann verschwinden die Markierungen. Erstellen Sie die Projektmappe. Siehe
-[Ihr erstes OpenAvalon-Programm](../../ui-framework/first-program.md).
+[Ihr erstes OpenAvalon-Programm](../ui-framework/first-program.md).
 
 ## Die Entwurfsansicht ist leer oder meldet, dass sie nicht zeichnen kann {#the-design-view-is-empty-or-says-it-cannot-draw}
 
-- **Ein Programm, das noch nie erstellt wurde, hat nichts anzuzeigen.** Erstellen Sie zuerst die Projektmappe. Siehe [Visuelle Designer](../../manual/designers.md).
+- **Ein Programm, das noch nie erstellt wurde, hat nichts anzuzeigen.** Erstellen Sie zuerst die Projektmappe. Siehe [Visuelle Designer](designers.md).
 - **Unter macOS und Linux kann ein Programm, das Microsoft WPF verwendet, nicht gezeichnet werden.** Die Entwurfsansicht weist darauf hin. Stellen Sie das Projekt auf
-  OpenAvalon um. Siehe [Ein WPF- oder Windows Forms-Programm migrieren](../../ui-framework/migrating.md).
+  OpenAvalon um. Siehe [Ein WPF- oder Windows Forms-Programm migrieren](../ui-framework/migrating.md).
 - **Das Projekt verwendet ein neueres OpenAvalon als die IDE.** Die Entwurfsansicht bittet Sie dann, OpenDevelop zu aktualisieren. Das Programm lässt sich weiterhin erstellen und ausführen.
   Siehe [Updates](installation.md#updates).
 - **Ein Windows-Formular zeigt Kästen anstelle seiner Steuerelemente.** Auf einem langsamen Computer kann das erste Formular, das Sie nach dem Start der
@@ -53,7 +53,7 @@ Mit X11 kann ein Meldungsfenster über einem Dialog nach der Auswahl von **OK** 
 ## Der Bereich „Unit-Tests“ zeigt keine Tests oder kann sie nicht ausführen {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 Der Bereich führt Tests nur über Microsoft.Testing.Platform aus. Ein Projekt aus der xUnit-, MSTest- oder NUnit-Vorlage von .NET 10
-verwendet das ältere VSTest. Siehe [Microsoft.Testing.Platform verwenden](../../manual/unit-testing.md#microsoft-testing-platform).
+verwendet das ältere VSTest. Siehe [Microsoft.Testing.Platform verwenden](unit-testing.md#microsoft-testing-platform).
 
 ## Ein Haltepunkt wird nie erreicht {#a-breakpoint-is-never-hit}
 
@@ -63,7 +63,7 @@ Erstellen Sie die Debugkonfiguration, und erstellen Sie erneut, wenn sich der Co
 ## Keine Vorschläge oder keine Farben in einer Datei {#no-suggestions-or-no-colors-in-a-file}
 
 Die Sprache einer Datei wird an ihrer Erweiterung erkannt. Prüfen Sie diese zuerst. Eine Projektmappe im eingeschränkten Modus hat nur einfache
-Farben. Siehe [Schriftarten, Farben und Designs](../../manual/appearance.md) und [HTML-IntelliSense](../../manual/html-intellisense.md).
+Farben. Siehe [Schriftarten, Farben und Designs](appearance.md) und [HTML-IntelliSense](html-intellisense.md).
 
 <a id="known-problems-in-60-rc2"></a>
 

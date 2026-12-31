@@ -92,7 +92,7 @@ Ambele acționează asupra tuturor programelor pe care le depanați. Un program 
 
 ## Depanați mai multe programe {#debug-several-programs}
 
-Depanatorul poate depana mai multe programe în același timp, de exemplu mai multe [proiecte de pornire](projects.md#the-startup-project), serviciile unei aplicații [Aspire](../../manual/aspire.md) sau un proces la care vă atașați în timpul depanării. Când un program se oprește, și celelalte sunt puse în pauză, iar **Continuă** le pornește din nou pe toate. Pentru a le lăsa pe celelalte să ruleze, debifați **Întrerupe toate programele când unul dintre ele se oprește** în **Instrumente > Opțiuni > Depanare**. Nu am încercat această punere în pauză.
+Depanatorul poate depana mai multe programe în același timp, de exemplu mai multe [proiecte de pornire](projects.md#the-startup-project), serviciile unei aplicații [Aspire](aspire.md) sau un proces la care vă atașați în timpul depanării. Când un program se oprește, și celelalte sunt puse în pauză, iar **Continuă** le pornește din nou pe toate. Pentru a le lăsa pe celelalte să ruleze, debifați **Întrerupe toate programele când unul dintre ele se oprește** în **Instrumente > Opțiuni > Depanare**. Nu am încercat această punere în pauză.
 
 Panourile de depanare, **Continuă** și comenzile de execuție pas cu pas urmează un singur program. Pentru a-l alege, folosiți lista de procese din bara de instrumente de depanare sau faceți dublu clic pe el în fereastra **Procese**. Dacă un alt program se oprește în timp ce examinați unul oprit, IDE-ul îl arată după ce continuați.
 
@@ -115,7 +115,7 @@ Puteți depana o bibliotecă fără codul ei sursă. OpenDevelop o decompilează
 
 Fila are un lacăt și **[decompiled]** după nume, iar biblioteca apare în panoul **Proiecte**. Puteți citi codul, dar nu îl puteți modifica. Punctele de întrerupere sunt atinse și când porniți din nou programul. Când depanatorul găsește simbolurile și sursa originale ale bibliotecii, le arată pe acestea și nu decompilează.
 
-Puteți, de asemenea, să faceți clic dreapta pe o bibliotecă în fereastra **Module încărcate** și să alegeți **Deschide codul decompilat**. Consultați [Citirea unui ansamblu fără codul sursă](../../manual/assemblies.md).
+Puteți, de asemenea, să faceți clic dreapta pe o bibliotecă în fereastra **Module încărcate** și să alegeți **Deschide codul decompilat**. Consultați [Citirea unui ansamblu fără codul sursă](assemblies.md).
 
 **Pas în interior** intră în codul unei biblioteci numai când opțiunea **Folosește funcția „Just My Code” la pas cu pas** este dezactivată în **Instrumente > Opțiuni > Depanare**. În mod implicit este activată, iar atunci **Pas în interior** rămâne în codul dumneavoastră. Cu opțiunea dezactivată, depanatorul se oprește și în mici metode ajutătoare din .NET; **Pas în afară** vă aduce înapoi.
 
@@ -165,13 +165,13 @@ Bibliotecile C++/CLI, compilate cu `/clr`, nu au nevoie de această opțiune: co
 
 Dezvoltatorii au încercat acest lucru în IDE pe Windows x64, cu o versiune de test 6.0.0 și cu depanatorul inclus în ea. Eu nu l-am încercat.
 
-Pentru a deschide și a compila în OpenDevelop și biblioteca C++, consultați [Proiecte C++](../../manual/cpp-projects.md).
+Pentru a deschide și a compila în OpenDevelop și biblioteca C++, consultați [Proiecte C++](cpp-projects.md).
 
 ## Modificați codul în timp ce rulează {#change-code-while-it-runs}
 
 **Depanare > Pornește Hot Reload** pornește programul cu Hot Reload, dacă tipul de proiect îl acceptă. Editați codul, apoi alegeți **Depanare > Aplică modificările Hot Reload**. În **Instrumente > Opțiuni > Depanare > General** puteți seta ca modificările să fie aplicate la fiecare salvare. Hot Reload este dezactivat cât timp [depanați și cod C++](#native-code).
 
-Hot Reload pentru C# funcționează și după **Depanare > Atașează la proces**, dacă programul a fost pornit cu variabila de mediu `DOTNET_MODIFIABLE_ASSEMBLIES=debug` și este versiunea compilată din folderul de ieșire al proiectului dumneavoastră. Am încercat acest lucru pe macOS cu o aplicație de consolă: a fost aplicată o modificare care nu fusese salvată. Pe Linux nu a rulat încă. Când programul nu poate primi modificări, de exemplu pentru că variabila lipsește, ieșirea **Depanare** conține o linie care începe cu „No Hot Reload:” și arată motivul. Pentru containere, consultați [Container Manager](../../manual/extra-addins.md#container-manager).
+Hot Reload pentru C# funcționează și după **Depanare > Atașează la proces**, dacă programul a fost pornit cu variabila de mediu `DOTNET_MODIFIABLE_ASSEMBLIES=debug` și este versiunea compilată din folderul de ieșire al proiectului dumneavoastră. Am încercat acest lucru pe macOS cu o aplicație de consolă: a fost aplicată o modificare care nu fusese salvată. Pe Linux nu a rulat încă. Când programul nu poate primi modificări, de exemplu pentru că variabila lipsește, ieșirea **Depanare** conține o linie care începe cu „No Hot Reload:” și arată motivul. Pentru containere, consultați [Container Manager](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

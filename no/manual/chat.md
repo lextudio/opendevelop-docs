@@ -1,0 +1,23 @@
+# Chat og KI-kodefullføring
+
+Chat-vinduet er en del av OpenDevelop. Det følger ikke med noen KI-modell. Det virker med kommandolinjeverktøyene Codex, Claude Code og OpenCode, som du installerer og logger på selv. Det du sender, og koden rundt, går til tjenesten til det verktøyet du bruker, under vilkårene der.
+
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+<!-- /walkthroughs -->
+
+## Chat {#chat}
+
+Åpne det med **Vis > Chat**. Du kan velge modellen, og resonneringsnivået og hurtigmodusen der modellen har dem. Mens agenten arbeider, kan du sende en ny melding: Den kan styre svaret, vente i en kø eller stoppe svaret og sendes med en gang.
+
+Agentene kan lese det IDE-en vet: det åpne dokumentet med endringer du ikke har lagret, **Feilliste**, løsningen, kallstakken og variablene i et program på pause og de siste testresultatene. De kan ikke starte en bygging eller en testkjøring på denne måten. Det en agent leser, går til tjenesten til verktøyet, på samme måte som meldingene dine.
+
+Du kan også gi agentene dine egne MCP-servere, én gang for alle, i **Verktøy > Alternativer > Verktøy > MCP-servere**. En `.mcp.json`-fil i mappen til den åpne løsningen legger til serverne sine når du [klarerer mappen](workspace-trust.md). Jeg har ikke prøvd dette.
+
+## KI-kodefullføring {#ai-code-completion}
+
+Agenten du velger i Chat, kan foreslå kode ved markøren. Trykk på **Alt+\\** for å be om et forslag, og på **Tab** for å godta det. Forslag mens du skriver er slått av som standard. For å bruke en annen agent eller modell til fullføring åpner du **Verktøy > Alternativer > Tekstredigeringsprogram > AI-fullføring**.
+
+## Hva som ble prøvd {#what-was-tried}
+
+På macOS med Apple silicon, med en testversjon av 6.0.0, gjennom automatiseringen i IDE-en: **Vis > Chat** finnes, og redigeringsprogrammet for en C#-fil tilbyr fullføringskilden fra Chat. Jeg sendte ingen melding og ba ikke om noe forslag, så alt annet på denne siden kommer fra utgivelsesmerknadene. Windows og Linux ble ikke prøvd.

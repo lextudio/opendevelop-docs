@@ -92,7 +92,7 @@ Hata ayıklamayı bitirmek için bunlardan birini seçin:
 
 ## Birkaç programda hata ayıklama {#debug-several-programs}
 
-Hata ayıklayıcı aynı anda birden çok programda hata ayıklayabilir: örneğin birkaç [başlangıç projesi](projects.md#the-startup-project), bir [Aspire](../../manual/aspire.md) uygulamasının hizmetleri veya hata ayıklarken eklendiğiniz bir işlem. Bir program durduğunda diğerleri de duraklatılır ve **Devam** hepsini yeniden çalıştırır. Diğerlerinin çalışmaya devam etmesi için **Araçlar > Seçenekler > Hata Ayıklama** sayfasındaki **Programlardan biri durduğunda tümünü duraklat** seçeneğinin işaretini kaldırın. Bu duraklatmayı denemedim.
+Hata ayıklayıcı aynı anda birden çok programda hata ayıklayabilir: örneğin birkaç [başlangıç projesi](projects.md#the-startup-project), bir [Aspire](aspire.md) uygulamasının hizmetleri veya hata ayıklarken eklendiğiniz bir işlem. Bir program durduğunda diğerleri de duraklatılır ve **Devam** hepsini yeniden çalıştırır. Diğerlerinin çalışmaya devam etmesi için **Araçlar > Seçenekler > Hata Ayıklama** sayfasındaki **Programlardan biri durduğunda tümünü duraklat** seçeneğinin işaretini kaldırın. Bu duraklatmayı denemedim.
 
 Hata ayıklayıcı panelleri, **Devam** ve adımlama komutları tek bir programı izler. Bu programı seçmek için Hata Ayıkla araç çubuğundaki işlem listesini kullanın veya **İşlemler** penceresinde programa çift tıklayın. Durmuş bir programa bakarken başka bir program durursa IDE, siz devam ettikten sonra onu gösterir.
 
@@ -115,7 +115,7 @@ Kaynak kodu olmayan bir kitaplıkta hata ayıklayabilirsiniz. OpenDevelop kitapl
 
 Sekmede bir kilit ve addan sonra **[kaynağa dönüştürüldü]** ifadesi bulunur; kitaplık da **Projeler** panelinde görünür. Kodu okuyabilir, ancak değiştiremezsiniz. Programı yeniden başlattığınızda da kesme noktalarında durulur. Hata ayıklayıcı kitaplığın özgün sembollerini ve kaynağını bulursa onları gösterir ve kaynak koda dönüştürme yapmaz.
 
-**Yüklenen Modüller** penceresinde bir kitaplığa sağ tıklayıp **Kaynak Koda Dönüştürülmüş Kodu Aç** seçeneğini de belirleyebilirsiniz. [Bütünleştirilmiş kodu kaynağı olmadan okuma](../../manual/assemblies.md) sayfasına bakın.
+**Yüklenen Modüller** penceresinde bir kitaplığa sağ tıklayıp **Kaynak Koda Dönüştürülmüş Kodu Aç** seçeneğini de belirleyebilirsiniz. [Bütünleştirilmiş kodu kaynağı olmadan okuma](assemblies.md) sayfasına bakın.
 
 **İçine Adımla** komutu, yalnızca **Araçlar > Seçenekler > Hata Ayıklama** sayfasındaki **Adımlama için 'Just My Code' özelliğini kullan** seçeneği kapalıyken bir kitaplığın koduna girer. Bu seçenek varsayılan olarak açıktır ve o durumda **İçine Adımla** kendi kodunuzda kalır. Seçenek kapalıyken hata ayıklayıcı .NET'in küçük yardımcı yöntemlerinde de durur; **Dışına Adımla** sizi geri getirir.
 
@@ -165,13 +165,13 @@ Yapmadıkları:
 
 Geliştiriciler bunu Windows x64'te, IDE'de, 6.0.0'ın bir test sürümüyle ve onunla birlikte gelen hata ayıklayıcıyla denedi. Ben denemedim.
 
-C++ kitaplığını OpenDevelop'ta açıp derlemek de istiyorsanız [C++ projeleri](../../manual/cpp-projects.md) sayfasına bakın.
+C++ kitaplığını OpenDevelop'ta açıp derlemek de istiyorsanız [C++ projeleri](cpp-projects.md) sayfasına bakın.
 
 ## Kodu program çalışırken değiştirme {#change-code-while-it-runs}
 
 Projenin türü destekliyorsa **Hata Ayıkla > Hot Reload'u Başlat** komutu programı Hot Reload ile başlatır. Kodu düzenleyin, ardından **Hata Ayıkla > Hot Reload Değişikliklerini Uygula** komutunu seçin. **Araçlar > Seçenekler > Hata Ayıklama > Genel** sayfasında, değişikliklerin her kaydettiğinizde uygulanmasını sağlayabilirsiniz. [C++ kodunda da hata ayıklarken](#native-code) Hot Reload kapalıdır.
 
-Program `DOTNET_MODIFIABLE_ASSEMBLIES=debug` ortam değişkeniyle başlatıldıysa ve projenizin çıktı klasöründeki derlemeyse, C# Hot Reload **Hata Ayıkla > İşleme Ekle** komutundan sonra da çalışır. Bunu macOS'ta bir konsol uygulamasıyla denedim: kaydedilmemiş bir değişiklik uygulandı. Linux'ta çalıştırılmadı. Program düzenlemeleri kabul edemiyorsa, örneğin değişken eksik olduğu için, **Hata Ayıkla** çıktısında “No Hot Reload:” ile başlayan ve nedeni belirten bir satır bulunur. Kapsayıcılar için [Container Manager](../../manual/extra-addins.md#container-manager) bölümüne bakın.
+Program `DOTNET_MODIFIABLE_ASSEMBLIES=debug` ortam değişkeniyle başlatıldıysa ve projenizin çıktı klasöründeki derlemeyse, C# Hot Reload **Hata Ayıkla > İşleme Ekle** komutundan sonra da çalışır. Bunu macOS'ta bir konsol uygulamasıyla denedim: kaydedilmemiş bir değişiklik uygulandı. Linux'ta çalıştırılmadı. Program düzenlemeleri kabul edemiyorsa, örneğin değişken eksik olduğu için, **Hata Ayıkla** çıktısında “No Hot Reload:” ile başlayan ve nedeni belirten bir satır bulunur. Kapsayıcılar için [Container Manager](extra-addins.md#container-manager) bölümüne bakın.
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

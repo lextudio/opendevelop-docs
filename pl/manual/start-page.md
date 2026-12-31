@@ -12,7 +12,7 @@ Strona jest kartą w obszarze dokumentów i składa się z następujących czę�
 
 - Baner z logo, nazwą produktu, słowami **The .NET Workbench** i, po prawej stronie, wersją.
 - Pole **Wybierz projekt**. Zawiera listę ostatnich rozwiązań. Każda pozycja pokazuje nazwę, datę ostatniej zmiany i ścieżkę. Rozwiązania, których nie ma już na dysku, są pomijane.
-- Przyciski **Otwórz rozwiązanie**, **Nowe rozwiązanie** i **Otwórz repozytorium GitHub...** pod listą. Po zalogowaniu się w [GitHubie](../../manual/github.md) obok nich widać Twoją nazwę.
+- Przyciski **Otwórz rozwiązanie**, **Nowe rozwiązanie** i **Otwórz repozytorium GitHub...** pod listą. Po zalogowaniu się w [GitHubie](github.md) obok nich widać Twoją nazwę.
 - Sekcja **Nauka**. Pokazuje pierwsze nieukończone [przewodniki](walkthroughs.md), tyle, ile zmieści się w oknie. Wybierz przewodnik, aby otworzyć jego kroki w panelu **Przewodniki**, albo **Wszystkie przewodniki**, aby zobaczyć całą listę. Polecenie **Ukryj** usuwa tę sekcję. Aby ją przywrócić, wybierz polecenie **Pomoc > Przewodniki** i zaznacz opcję **Pokaż na stronie startowej** u dołu panelu.
 - U dołu informacja o prawach autorskich i o tym, że OpenDevelop jest udostępniany na licencji MIT.
 
@@ -22,7 +22,7 @@ Wybierz polecenie **Widok > Pokaż stronę startową**. Przy uruchamianiu strona
 
 ### Otwieranie ostatniego rozwiązania {#open-a-recent-solution}
 
-Kliknij nazwę rozwiązania albo zaznacz jego pozycję i naciśnij Enter. Rozwiązanie się otworzy, a strona startowa sama się zamknie. Jeśli folder nie jest jeszcze zaufany, OpenDevelop najpierw zapyta, czy [ufasz jego autorom](../../manual/workspace-trust.md).
+Kliknij nazwę rozwiązania albo zaznacz jego pozycję i naciśnij Enter. Rozwiązanie się otworzy, a strona startowa sama się zamknie. Jeśli folder nie jest jeszcze zaufany, OpenDevelop najpierw zapyta, czy [ufasz jego autorom](workspace-trust.md).
 
 Kliknięcie pozycji prawym przyciskiem myszy otwiera menu z dwoma poleceniami:
 

@@ -32,7 +32,7 @@ Un ancien fichier projet a un `ToolsVersion`, importe lui-même des fichiers tel
 
 Je n'ai pas essayé l'outil.
 
-Les projets C++ (`.vcxproj`) sont l'exception. Ils nécessitent un AddIn et ne fonctionnent que sous Windows : consultez [Projets C++](../../manual/cpp-projects.md).
+Les projets C++ (`.vcxproj`) sont l'exception. Ils nécessitent un AddIn et ne fonctionnent que sous Windows : consultez [Projets C++](cpp-projects.md).
 
 ## Ouvrir un dossier {#open-a-folder}
 
@@ -111,7 +111,7 @@ Sélectionnez un fichier dans le volet **Projets**. Le volet **Propriétés** co
 
 - **Action de génération** indique ce que la génération fait du fichier, comme `Compile`, `Content`, `Resource` ou `None`. La liste contient les actions du projet.
 - **Copier dans le répertoire de sortie** indique si le fichier est copié à côté du programme.
-- **Outil personnalisé** et **Espace de noms de l'outil personnalisé** désignent l'outil qui crée du code à partir du fichier, comme pour les [modèles de texte](../../manual/text-templates.md).
+- **Outil personnalisé** et **Espace de noms de l'outil personnalisé** désignent l'outil qui crée du code à partir du fichier, comme pour les [modèles de texte](text-templates.md).
 
 Une modification est écrite aussitôt dans le fichier projet. Cela ne s'applique pas aux projets C++. Je ne l'ai pas encore essayé.
 
@@ -129,7 +129,7 @@ Le code que `#if` écarte dans la configuration actuelle du projet n'est pas dan
 restent sous leur fichier principal, au-dessus des types.
 
 J'ai essayé cela avec des classes, des records, des enums et des interfaces dans une version de test de 6.0.0 sous macOS avec une puce Apple, par l'automatisation de l'IDE. Les développeurs d'OpenDevelop
-l'ont essayé sous Windows. Pour un assembly compilé, consultez [Trouver un type ou un membre](../../manual/assemblies.md#find-a-type).
+l'ont essayé sous Windows. Pour un assembly compilé, consultez [Trouver un type ou un membre](assemblies.md#find-a-type).
 
 ## Supprimer des fichiers {#delete}
 
@@ -159,7 +159,7 @@ Un projet peut nommer un fichier qui n'est plus sur le disque. Pour l'enlever du
 ## Références et packages {#references-and-packages}
 
 **Projet > Ajouter une référence** ajoute un autre projet ou un assembly au projet sélectionné. **Projet > Gestion des packages**
-installe des packages NuGet ; consultez [Génération](../../manual/building.md#packages).
+installe des packages NuGet ; consultez [Génération](building.md#packages).
 
 ## Le projet de démarrage {#the-startup-project}
 
@@ -198,7 +198,7 @@ l'IDE.
 ## Modifier le fichier projet {#edit-the-project-file}
 
 Cliquez avec le bouton droit sur un projet et choisissez **Modifier le fichier projet** pour modifier son `.csproj` dans l'éditeur. **Projet > Options du projet**
-présente les paramètres du projet dans une fenêtre ; consultez [Options d'un projet](../../manual/building.md#project-options). Choisissez **Propriétés** pour voir les propriétés de l'élément sélectionné.
+présente les paramètres du projet dans une fenêtre ; consultez [Options d'un projet](building.md#project-options). Choisissez **Propriétés** pour voir les propriétés de l'élément sélectionné.
 
 ## Trouver les fichiers sur le disque {#find-the-files-on-disk}
 
@@ -226,6 +226,6 @@ Je n'ai pas encore essayé d'y taper un nom.
 
 Un fichier ouvert dans l'éditeur reste ouvert sous son nouveau nom, avec les modifications que vous n'avez pas enregistrées. Un nouveau nom que porte déjà un autre fichier ne change rien.
 
-Seul le fichier reçoit le nouveau nom. Pour renommer une classe dans tous les fichiers qui l'utilisent, consultez [l'éditeur](../../manual/editor.md#rename).
+Seul le fichier reçoit le nouveau nom. Pour renommer une classe dans tous les fichiers qui l'utilisent, consultez [l'éditeur](editor.md#rename).
 
 Avec des versions de test de 6.0.0, j'ai renommé une solution, un fichier, un fichier ouvert avec des modifications non enregistrées et un dossier sous macOS avec une puce Apple, par l'automatisation de l'IDE. Je n'ai pas essayé Linux.

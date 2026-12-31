@@ -25,7 +25,7 @@ A régi projektfájlokban szerepel a `ToolsVersion`, maguk importálják az olya
 
 Az eszközt nem próbáltam ki.
 
-A C++-projektek (`.vcxproj`) kivételt képeznek. Kiegészítő szükséges hozzájuk, és csak Windowson működnek. Lásd: [C++-projektek](../../manual/cpp-projects.md).
+A C++-projektek (`.vcxproj`) kivételt képeznek. Kiegészítő szükséges hozzájuk, és csak Windowson működnek. Lásd: [C++-projektek](cpp-projects.md).
 
 ## Mappa megnyitása {#open-a-folder}
 
@@ -97,7 +97,7 @@ Jelöljön ki egy fájlt a **Projektek** panelen. A **Tulajdonságok** panelen a
 
 - Az **Összeállítási művelet** adja meg, mit tegyen az összeállítás a fájllal, például `Compile`, `Content`, `Resource` vagy `None`. A lista a projektben elérhető műveleteket tartalmazza.
 - A **Másolás a kimeneti mappába** beállítás adja meg, hogy a fájl a program mellé másolódjon-e.
-- Az **Egyéni eszköz** és az **Egyéni eszköz névtere** azt az eszközt nevezi meg, amely kódot készít a fájlból, mint a [szövegsablonok](../../manual/text-templates.md) esetén.
+- Az **Egyéni eszköz** és az **Egyéni eszköz névtere** azt az eszközt nevezi meg, amely kódot készít a fájlból, mint a [szövegsablonok](text-templates.md) esetén.
 
 A módosítás azonnal bekerül a projektfájlba. Ez nem vonatkozik a C++-projektekre. Ezt még nem próbáltam ki.
 
@@ -113,7 +113,7 @@ A lista követi a szerkesztőt: ha módosítja a kódot, a lista egy pillanattal
 
 Az a kód, amelyet az `#if` a projekt aktuális konfigurációjában kihagy, nem szerepel a listában. A csak felső szintű utasításokat tartalmazó fájlban nincs megjeleníthető típus. Az összetartozó fájlok, például a `Form1.Designer.cs`, a fő fájljuk alatt maradnak, a típusok fölött.
 
-Ezt osztályokkal, rekordokkal, enumokkal és interfészekkel próbáltam ki a 6.0.0 egyik tesztverziójában, Apple-chipes macOS-en, az IDE automatizálásán keresztül. Windowson az OpenDevelop fejlesztői próbálták ki. Lefordított szerelvényről lásd: [Típus vagy tag keresése](../../manual/assemblies.md#find-a-type).
+Ezt osztályokkal, rekordokkal, enumokkal és interfészekkel próbáltam ki a 6.0.0 egyik tesztverziójában, Apple-chipes macOS-en, az IDE automatizálásán keresztül. Windowson az OpenDevelop fejlesztői próbálták ki. Lefordított szerelvényről lásd: [Típus vagy tag keresése](assemblies.md#find-a-type).
 
 ## Fájlok törlése {#delete}
 
@@ -135,7 +135,7 @@ Egy projekt megnevezhet olyan fájlt, amely már nincs a lemezen. Ha ki szeretn�
 
 ## Hivatkozások és csomagok {#references-and-packages}
 
-A **Projekt > Hivatkozás hozzáadása** parancs másik projektet vagy szerelvényt ad a kijelölt projekthez. A **Projekt > Csomagok kezelése** parancs NuGet-csomagokat telepít; lásd: [Összeállítás](../../manual/building.md#packages).
+A **Projekt > Hivatkozás hozzáadása** parancs másik projektet vagy szerelvényt ad a kijelölt projekthez. A **Projekt > Csomagok kezelése** parancs NuGet-csomagokat telepít; lásd: [Összeállítás](building.md#packages).
 
 ## Az indítási projekt {#the-startup-project}
 
@@ -163,7 +163,7 @@ A megosztott projekt (`.shproj`) olyan forrásfájlokat tartalmaz, amelyeket má
 
 ## A projektfájl szerkesztése {#edit-the-project-file}
 
-Kattintson a jobb gombbal egy projektre, és válassza a **Projektfájl szerkesztése** parancsot, hogy a `.csproj` fájlját a szerkesztőben módosítsa. A **Projekt > Projektbeállítások** parancs egy ablakban jeleníti meg a projekt beállításait; lásd: [Projekt beállításai](../../manual/building.md#project-options). A kijelölt elem tulajdonságainak megtekintéséhez válassza a **Tulajdonságok** parancsot.
+Kattintson a jobb gombbal egy projektre, és válassza a **Projektfájl szerkesztése** parancsot, hogy a `.csproj` fájlját a szerkesztőben módosítsa. A **Projekt > Projektbeállítások** parancs egy ablakban jeleníti meg a projekt beállításait; lásd: [Projekt beállításai](building.md#project-options). A kijelölt elem tulajdonságainak megtekintéséhez válassza a **Tulajdonságok** parancsot.
 
 ## A fájlok megkeresése a lemezen {#find-the-files-on-disk}
 
@@ -189,6 +189,6 @@ Az ottani gépelést még nem próbáltam ki.
 
 A szerkesztőben megnyitott fájl az új nevén is nyitva marad, a még nem mentett módosításokkal együtt. Ha egy másik fájlnak már ez a neve, semmi sem változik.
 
-Csak a fájl kapja meg az új nevet. Ha egy osztályt az összes azt használó fájlban szeretne átnevezni, lásd: [a szerkesztő](../../manual/editor.md#rename).
+Csak a fájl kapja meg az új nevet. Ha egy osztályt az összes azt használó fájlban szeretne átnevezni, lásd: [a szerkesztő](editor.md#rename).
 
 A 6.0.0 tesztverzióival átneveztem egy megoldást, egy fájlt, egy nem mentett módosításokat tartalmazó megnyitott fájlt és egy mappát Apple-chipes macOS-en, az IDE automatizálásán keresztül. Linuxon nem próbáltam ki.

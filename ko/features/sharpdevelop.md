@@ -20,11 +20,11 @@ OpenDevelop은 2026년 7월에 코드의 전체 기록과 함께 만들어진 Sh
 | C#과 Visual Basic | NRefactory | Roslyn |
 | 디버거 | .NET Framework용 자체 디버거 | .NET용 SharpDbg |
 | 디자이너 | IDE 안에서 실행 | 별도 프로세스에서 실행되므로 결함이 생겨도 IDE가 멈추지 않음 |
-| 추가 기능 API | AddIn 트리 | [OpenDevelop.Extensibility](../../extensibility/README.md). AddIn 트리는 더 이상 권장되지 않음 |
+| 추가 기능 API | AddIn 트리 | [OpenDevelop.Extensibility](../extensibility/README.md). AddIn 트리는 더 이상 권장되지 않음 |
 
 ## 옮기기 전에 {#before-you-switch}
 
 - 먼저 SharpDevelop의 프로젝트를 SDK 스타일과 최신 .NET으로 옮기세요. OpenDevelop은 [SDK 스타일 프로젝트](../manual/projects.md#sdk-style)만 지원하며 .NET Framework 프로그램은 디버그하지 않습니다.
-- SharpDevelop용 추가 기능은 수정해야 합니다. [AddIn 트리 API에서 옮기기](../../extensibility/from-addin-tree.md)를 참조하세요.
+- SharpDevelop용 추가 기능은 수정해야 합니다. [AddIn 트리 API에서 옮기기](../extensibility/from-addin-tree.md)를 참조하세요.
 
-전체 이야기는 [역사](../../history/README.md)에 있습니다. 다음: [OpenDevelop 설치](../manual/installation.md).
+전체 이야기는 [역사](../history/README.md)에 있습니다. 다음: [OpenDevelop 설치](../manual/installation.md).

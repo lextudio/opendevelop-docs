@@ -92,7 +92,7 @@ Båda gäller alla program som du felsöker. Ett anslutet program körs också v
 
 ## Felsök flera program {#debug-several-programs}
 
-Felsökaren kan felsöka mer än ett program i taget, till exempel flera [startprojekt](projects.md#the-startup-project), tjänsterna i en [Aspire](../../manual/aspire.md)-app eller en process som du ansluter till medan du felsöker. När ett program stannar pausas även de andra, och **Fortsätt** kör alla vidare. Om du vill låta de andra köra avmarkerar du **Bryt alla program när ett av dem stannar** i **Verktyg > Inställningar > Felsökning**. Jag har inte provat den här pausen.
+Felsökaren kan felsöka mer än ett program i taget, till exempel flera [startprojekt](projects.md#the-startup-project), tjänsterna i en [Aspire](aspire.md)-app eller en process som du ansluter till medan du felsöker. När ett program stannar pausas även de andra, och **Fortsätt** kör alla vidare. Om du vill låta de andra köra avmarkerar du **Bryt alla program när ett av dem stannar** i **Verktyg > Inställningar > Felsökning**. Jag har inte provat den här pausen.
 
 Felsökarens paneler, **Fortsätt** och stegkommandona följer ett program. Välj det i listan över processer i verktygsfältet Felsök, eller dubbelklicka på det i fönstret **Processer**. Om ett annat program stannar medan du tittar på ett stoppat program visar utvecklingsmiljön det när du har fortsatt.
 
@@ -115,7 +115,7 @@ Du kan felsöka ett bibliotek utan dess källkod. OpenDevelop dekompilerar det t
 
 Fliken har ett lås och **[decompiled]** efter namnet, och biblioteket visas i panelen **Projekt**. Du kan läsa koden men inte ändra den. Brytpunkterna nås också när du startar programmet igen. När felsökaren hittar bibliotekets ursprungliga symboler och källkod visar den dem och dekompilerar inte.
 
-Du kan också högerklicka på ett bibliotek i fönstret **Inlästa moduler** och välja **Öppna dekompilerad kod**. Se [Läs en sammansättning utan dess källkod](../../manual/assemblies.md).
+Du kan också högerklicka på ett bibliotek i fönstret **Inlästa moduler** och välja **Öppna dekompilerad kod**. Se [Läs en sammansättning utan dess källkod](assemblies.md).
 
 **Stega in** går in i ett biblioteks kod endast när **Använd funktionen "Just My Code" vid stegning** är avstängt i **Verktyg > Inställningar > Felsökning**. Det är på som standard, och då stannar **Stega in** i din egen kod. När alternativet är avstängt stannar felsökaren också i små hjälpfunktioner i .NET; **Stega ut** tar dig tillbaka.
 
@@ -165,13 +165,13 @@ C++/CLI-bibliotek, som byggs med `/clr`, behöver inte alternativet: deras hante
 
 Utvecklarna provade detta i utvecklingsmiljön på Windows x64, med en testversion av 6.0.0 och den felsökare som följer med. Jag har inte provat det.
 
-Om du vill öppna och bygga även C++-biblioteket i OpenDevelop, se [C++-projekt](../../manual/cpp-projects.md).
+Om du vill öppna och bygga även C++-biblioteket i OpenDevelop, se [C++-projekt](cpp-projects.md).
 
 ## Ändra kod medan den körs {#change-code-while-it-runs}
 
 **Felsök > Starta Hot Reload** startar programmet med Hot Reload, om projekttypen stöder det. Redigera koden och välj sedan **Felsök > Tillämpa Hot Reload-ändringar**. Med **Verktyg > Inställningar > Felsökning > Allmänt** kan ändringar tillämpas varje gång du sparar. Hot Reload är avstängt medan du [även felsöker C++-kod](#native-code).
 
-Hot Reload för C# fungerar också efter **Felsök > Anslut till process** om programmet startades med miljövariabeln `DOTNET_MODIFIABLE_ASSEMBLIES=debug` och är bygget i projektets utdatamapp. Jag provade det på macOS med en konsolapp: en ändring som inte hade sparats tillämpades. Det har inte körts på Linux. När programmet inte kan ta emot ändringar, till exempel för att variabeln saknas, innehåller utdata för **Felsök** en rad som börjar med ”No Hot Reload:” och anger orsaken. Information om containrar finns i [Container Manager](../../manual/extra-addins.md#container-manager).
+Hot Reload för C# fungerar också efter **Felsök > Anslut till process** om programmet startades med miljövariabeln `DOTNET_MODIFIABLE_ASSEMBLIES=debug` och är bygget i projektets utdatamapp. Jag provade det på macOS med en konsolapp: en ändring som inte hade sparats tillämpades. Det har inte körts på Linux. När programmet inte kan ta emot ändringar, till exempel för att variabeln saknas, innehåller utdata för **Felsök** en rad som börjar med ”No Hot Reload:” och anger orsaken. Information om containrar finns i [Container Manager](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

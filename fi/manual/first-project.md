@@ -6,7 +6,7 @@ description: Luo, koosta ja suorita ensimmäinen C#-konsolisovelluksesi OpenDeve
 
 Tällä sivulla luodaan konsolisovellus, koostetaan se ja suoritetaan se.
 
-Sivu koskee asennettavaa versiota. [Verkkoversio](../../manual/web.md) suorittaa harvempia projektityyppejä, ja sillä on [omat vaiheensa](../../manual/web.md#make-a-project).
+Sivu koskee asennettavaa versiota. [Verkkoversio](web.md) suorittaa harvempia projektityyppejä, ja sillä on [omat vaiheensa](web.md#make-a-project).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Avaa projekti, joka sinulla jo on](walkthroughs/open-existing-project.md), [Opi C#](walkthroughs/learn-csharp.md), [Ensimmäinen konsoliohjelmasi](walkthroughs/first-console-program.md), [Opi Visual Basicia](walkthroughs/learn-visual-basic.md).
@@ -23,7 +23,7 @@ OpenDevelop luo ratkaisutiedoston `HelloWorld.slnx` ja kansion projektille ja av
 
 ![Uusi ratkaisu Projektit-paneelissa ja Program.cs editorissa](../../manual/images/first-project.png)
 
-Mallilla voi olla omia asetuksia, kuten kohdekehys. Ne ovat ikkunan toisessa vaiheessa nimen vieressä. [Projektityypit ja kielet](../../manual/templates.md) kuvaa molemmat vaiheet.
+Mallilla voi olla omia asetuksia, kuten kohdekehys. Ne ovat ikkunan toisessa vaiheessa nimen vieressä. [Projektityypit ja kielet](templates.md) kuvaa molemmat vaiheet.
 
 ## Koosta ja suorita {#build-and-run}
 

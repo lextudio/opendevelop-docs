@@ -4,7 +4,7 @@ description: Töltse le és telepítse az OpenDevelopot Windowson, macOS-en vagy
 
 # Az OpenDevelop telepítése
 
-Ha telepítés nélkül szeretné kipróbálni az OpenDevelopot, nyissa meg a [webes verziót](../../manual/web.md) Chrome-ban vagy Edge-ben. Ez előzetes verzió, és nem olyan stabil, mint a telepített.
+Ha telepítés nélkül szeretné kipróbálni az OpenDevelopot, nyissa meg a [webes verziót](web.md) Chrome-ban vagy Edge-ben. Ez előzetes verzió, és nem olyan stabil, mint a telepített.
 
 ## Mire van szükség {#what-you-need}
 
@@ -61,7 +61,7 @@ Windows rendszeren ugyanazon a lapon található a **Buildeszközök** csoport. 
 - **.NET-projektek buildelése a .NET CLI-vel** – ez az alapértelmezés.
 - **.NET-projektek buildelése a Visual Studio MSBuild eszközével**. A visszaállítás, a buildelés, az újraépítés, a tisztítás és a közzététel ekkor ezzel a programmal fut, a fent kiválasztott SDK-val. A közzétételt ezzel a beállítással még nem próbáltuk ki.
 
-Alatta választható ki a használandó Visual Studio vagy Build Tools: **Automatikus**, amely a legújabbat veszi, egy elem a listából vagy egy Ön által kijelölt mappa. A [C++-projekteknek](../../manual/cpp-projects.md) és a rájuk hivatkozó projekteknek mindig szükségük van rá, bármit választott is fent. Ha a kiválasztott már nincs meg, üzenet jelenik meg. Az OpenDevelop nem használ helyette másikat. A módosítás azonnal érvényes, újraindítás nélkül.
+Alatta választható ki a használandó Visual Studio vagy Build Tools: **Automatikus**, amely a legújabbat veszi, egy elem a listából vagy egy Ön által kijelölt mappa. A [C++-projekteknek](cpp-projects.md) és a rájuk hivatkozó projekteknek mindig szükségük van rá, bármit választott is fent. Ha a kiválasztott már nincs meg, üzenet jelenik meg. Az OpenDevelop nem használ helyette másikat. A módosítás azonnal érvényes, újraindítás nélkül.
 
 MSBuild használatakor vegye figyelembe a következőket:
 

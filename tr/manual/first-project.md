@@ -6,7 +6,7 @@ description: OpenDevelop'ta ilk C# konsol uygulamanızı oluşturun, derleyin ve
 
 Bu sayfada bir konsol uygulaması oluşturulur, derlenir ve çalıştırılır.
 
-Burada, yüklediğiniz sürüm anlatılır. [Web sürümü](../../manual/web.md) daha az proje türünü çalıştırır ve [kendine özgü adımları](../../manual/web.md#make-a-project) vardır.
+Burada, yüklediğiniz sürüm anlatılır. [Web sürümü](web.md) daha az proje türünü çalıştırır ve [kendine özgü adımları](web.md#make-a-project) vardır.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Var olan bir projenizi açın](walkthroughs/open-existing-project.md), [C# öğrenin](walkthroughs/learn-csharp.md), [İlk konsol programınız](walkthroughs/first-console-program.md), [Visual Basic öğrenin](walkthroughs/learn-visual-basic.md).
@@ -23,7 +23,7 @@ OpenDevelop, `HelloWorld.slnx` adlı bir çözüm dosyası ve proje için bir kl
 
 ![Projeler panelinde yeni çözüm, düzenleyicide Program.cs](../../manual/images/first-project.png)
 
-Bir şablonun, hedeflenecek çerçeve gibi kendi seçenekleri olabilir. Bunlar pencerenin ikinci adımında, adın yanındadır. [Proje türleri ve diller](../../manual/templates.md) sayfası iki adımı da anlatır.
+Bir şablonun, hedeflenecek çerçeve gibi kendi seçenekleri olabilir. Bunlar pencerenin ikinci adımında, adın yanındadır. [Proje türleri ve diller](templates.md) sayfası iki adımı da anlatır.
 
 ## Derleme ve çalıştırma {#build-and-run}
 

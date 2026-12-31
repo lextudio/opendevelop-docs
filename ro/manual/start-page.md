@@ -12,7 +12,7 @@ Pagina este o filă în zona documentelor, cu aceste părți:
 
 - Un banner cu sigla, numele produsului, cuvintele **The .NET Workbench** și, în dreapta, versiunea.
 - Caseta **Alegeți proiectul**. Ea listează soluțiile dumneavoastră recente. Fiecare intrare arată numele, data ultimei modificări și calea. Soluțiile care nu mai există pe disc nu apar.
-- Butoanele **Deschide o soluție**, **Soluție nouă** și **Deschide depozit GitHub...** de sub listă. Dacă v-ați conectat la [GitHub](../../manual/github.md), numele dumneavoastră este lângă ele.
+- Butoanele **Deschide o soluție**, **Soluție nouă** și **Deschide depozit GitHub...** de sub listă. Dacă v-ați conectat la [GitHub](github.md), numele dumneavoastră este lângă ele.
 - Secțiunea **Învățați**. Ea arată primele [ghiduri pas cu pas](walkthroughs.md) pe care nu le-ați terminat, atâtea câte încap în fereastră. Alegeți unul pentru a-i deschide pașii în panoul **Ghiduri pas cu pas** sau **Toate ghidurile** pentru întreaga listă. **Ascunde** elimină secțiunea. Pentru a o readuce, alegeți **Ajutor > Ghiduri pas cu pas** și bifați **Afișează pe pagina de start** în partea de jos a panoului.
 - În partea de jos, nota privind drepturile de autor și mențiunea că OpenDevelop este oferit sub licența MIT.
 
@@ -22,7 +22,7 @@ Alegeți **Vizualizare > Arată pagina de start**. Pagina se deschide la pornire
 
 ### Deschideți o soluție recentă {#open-a-recent-solution}
 
-Faceți clic pe numele soluției sau selectați intrarea ei și apăsați Enter. Soluția se deschide, iar Pagina de start se închide singură. Dacă nu ați acordat încă încredere folderului, OpenDevelop vă întreabă mai întâi dacă [aveți încredere în autorii lui](../../manual/workspace-trust.md).
+Faceți clic pe numele soluției sau selectați intrarea ei și apăsați Enter. Soluția se deschide, iar Pagina de start se închide singură. Dacă nu ați acordat încă încredere folderului, OpenDevelop vă întreabă mai întâi dacă [aveți încredere în autorii lui](workspace-trust.md).
 
 Un clic dreapta pe o intrare deschide un meniu cu două comenzi:
 

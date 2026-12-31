@@ -5,7 +5,7 @@
 ## 빌드가 시작되지 않거나 바로 실패함 {#the-build-does-not-start-or-it-fails-at-once}
 
 - **솔루션이 제한 모드입니다.** OpenDevelop이 신뢰하지 않는 솔루션은 읽고 편집할 수 있지만 빌드, 실행, 디버그, 테스트는 할 수 없습니다. 폴더를 신뢰하려면 **도구 > 작업 영역 신뢰**를 선택합니다. [첫 번째 프로젝트](first-project.md#open-a-project-you-already-have)를 참조하세요.
-- **프로젝트에 더 새로운 .NET이 필요합니다.** 빌드는 **도구 > 옵션 > 일반 > .NET SDK**에서 선택한 SDK를 사용합니다. 프로젝트가 이 SDK에서 지원하지 않는 .NET 버전을 대상으로 하면 다른 SDK를 선택하거나, 폴더에 있는 SDK는 **사용자 지정 경로 추가**를 선택합니다. [OpenDevelop 설치](installation.md#choose-the-net-sdk)와 [빌드](../../manual/building.md)를 참조하세요.
+- **프로젝트에 더 새로운 .NET이 필요합니다.** 빌드는 **도구 > 옵션 > 일반 > .NET SDK**에서 선택한 SDK를 사용합니다. 프로젝트가 이 SDK에서 지원하지 않는 .NET 버전을 대상으로 하면 다른 SDK를 선택하거나, 폴더에 있는 SDK는 **사용자 지정 경로 추가**를 선택합니다. [OpenDevelop 설치](installation.md#choose-the-net-sdk)와 [빌드](building.md)를 참조하세요.
 - **프로젝트 파일이 이전 형식입니다.** OpenDevelop은 SDK 스타일 프로젝트만 지원합니다. [이전 프로젝트를 알아보고 변환하는 방법](projects.md#sdk-style)을 참조하세요.
 
 ## 빌드가 MSB3086과 al.exe 때문에 중단됨 {#al-exe}
@@ -23,16 +23,16 @@ Windows에서 [Visual Studio의 MSBuild](installation.md#build-tools)를 사용�
 
 ## 첫 빌드가 오래 걸림 {#the-first-build-takes-a-long-time}
 
-프로젝트를 처음 빌드하면 NuGet 패키지를 다운로드하므로 몇 분이 걸릴 수 있습니다. OpenAvalon을 사용하는 프로젝트는 그것도 다운로드합니다. 그다음 빌드는 빠릅니다. [빌드](../../manual/building.md#packages)를 참조하세요.
+프로젝트를 처음 빌드하면 NuGet 패키지를 다운로드하므로 몇 분이 걸릴 수 있습니다. OpenAvalon을 사용하는 프로젝트는 그것도 다운로드합니다. 그다음 빌드는 빠릅니다. [빌드](building.md#packages)를 참조하세요.
 
 ## 빌드에는 없는 오류를 편집기가 표시함 {#the-editor-marks-errors-that-the-build-does-not-have}
 
-첫 빌드 전에는 편집기가 아직 찾지 못한 형식과 다른 이름을 오류로 표시할 수 있습니다. 빌드가 패키지를 다운로드하고 빠진 코드를 만들면 표시가 사라집니다. 솔루션을 빌드하세요. [첫 번째 OpenAvalon 프로그램](../../ui-framework/first-program.md)을 참조하세요.
+첫 빌드 전에는 편집기가 아직 찾지 못한 형식과 다른 이름을 오류로 표시할 수 있습니다. 빌드가 패키지를 다운로드하고 빠진 코드를 만들면 표시가 사라집니다. 솔루션을 빌드하세요. [첫 번째 OpenAvalon 프로그램](../ui-framework/first-program.md)을 참조하세요.
 
 ## 디자인 뷰가 비어 있거나 그릴 수 없다고 표시됨 {#the-design-view-is-empty-or-says-it-cannot-draw}
 
-- **한 번도 빌드하지 않은 프로그램에는 표시할 것이 없습니다.** 먼저 솔루션을 빌드하세요. [시각적 디자이너](../../manual/designers.md)를 참조하세요.
-- **macOS와 Linux에서는 Microsoft WPF를 사용하는 프로그램을 그릴 수 없습니다.** 디자인 뷰에 그렇게 표시됩니다. 프로젝트를 OpenAvalon으로 바꾸세요. [WPF 또는 Windows Forms 프로그램 마이그레이션](../../ui-framework/migrating.md)을 참조하세요.
+- **한 번도 빌드하지 않은 프로그램에는 표시할 것이 없습니다.** 먼저 솔루션을 빌드하세요. [시각적 디자이너](designers.md)를 참조하세요.
+- **macOS와 Linux에서는 Microsoft WPF를 사용하는 프로그램을 그릴 수 없습니다.** 디자인 뷰에 그렇게 표시됩니다. 프로젝트를 OpenAvalon으로 바꾸세요. [WPF 또는 Windows Forms 프로그램 마이그레이션](../ui-framework/migrating.md)을 참조하세요.
 - **프로젝트가 IDE보다 새로운 OpenAvalon을 사용합니다.** 이때 디자인 뷰는 OpenDevelop을 업데이트하라고 요청합니다. 프로그램을 빌드하고 실행하는 것은 계속 됩니다. [업데이트](installation.md#updates)를 참조하세요.
 - **Windows 폼에 컨트롤 대신 상자가 표시됩니다.** 느린 컴퓨터에서는 OpenAvalon을 사용하는 프로젝트에서 IDE를 시작한 뒤 처음 여는 폼이 와이어프레임으로 남아 있을 수 있습니다. 그림이 준비되면 디자인이 폼을 저절로 그립니다. 코드에는 영향이 없습니다.
 
@@ -42,7 +42,7 @@ X11에서는 대화 상자 위의 메시지 상자가 **확인**을 선택한 �
 
 ## 단위 테스트 패널에 테스트가 표시되지 않거나 실행되지 않음 {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
-이 패널은 Microsoft.Testing.Platform을 통해서만 테스트를 실행합니다. .NET 10의 xUnit, MSTest, NUnit 템플릿으로 만든 프로젝트는 이전 VSTest 실행기를 사용합니다. [Microsoft.Testing.Platform 사용](../../manual/unit-testing.md#microsoft-testing-platform)을 참조하세요.
+이 패널은 Microsoft.Testing.Platform을 통해서만 테스트를 실행합니다. .NET 10의 xUnit, MSTest, NUnit 템플릿으로 만든 프로젝트는 이전 VSTest 실행기를 사용합니다. [Microsoft.Testing.Platform 사용](unit-testing.md#microsoft-testing-platform)을 참조하세요.
 
 ## 중단점에서 멈추지 않음 {#a-breakpoint-is-never-hit}
 
@@ -50,7 +50,7 @@ Debug 구성으로 빌드하고, 마지막 빌드 이후 코드가 바뀌었으�
 
 ## 파일에 제안이나 색이 없음 {#no-suggestions-or-no-colors-in-a-file}
 
-파일의 언어는 확장명으로 인식됩니다. 먼저 확장명을 확인하세요. 제한 모드의 솔루션에는 기본 색 지정만 있습니다. [글꼴, 색, 테마](../../manual/appearance.md)와 [HTML IntelliSense](../../manual/html-intellisense.md)를 참조하세요.
+파일의 언어는 확장명으로 인식됩니다. 먼저 확장명을 확인하세요. 제한 모드의 솔루션에는 기본 색 지정만 있습니다. [글꼴, 색, 테마](appearance.md)와 [HTML IntelliSense](html-intellisense.md)를 참조하세요.
 
 <a id="known-problems-in-60-rc2"></a>
 

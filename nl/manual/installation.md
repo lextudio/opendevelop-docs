@@ -4,7 +4,7 @@ description: Download en installeer OpenDevelop op Windows, macOS of Ubuntu, en 
 
 # OpenDevelop installeren
 
-Wilt u OpenDevelop proberen zonder iets te installeren, open dan de [webversie](../../manual/web.md) in Chrome of Edge. Dat is een preview, die niet zo stabiel is als de versie die u installeert.
+Wilt u OpenDevelop proberen zonder iets te installeren, open dan de [webversie](web.md) in Chrome of Edge. Dat is een preview, die niet zo stabiel is als de versie die u installeert.
 
 ## Wat u nodig hebt {#what-you-need}
 
@@ -61,7 +61,7 @@ Op Windows heeft dezelfde pagina de groep **Buildtools**. Die bepaalt welk progr
 - **.NET-projecten bouwen met de .NET CLI**, de standaard.
 - **.NET-projecten bouwen met de MSBuild van Visual Studio**. Herstellen, Bouwen, Opnieuw bouwen, Opschonen en Publiceren worden dan met dat programma uitgevoerd, met de SDK die u hierboven hebt gekozen. Publiceren is met deze keuze nog niet geprobeerd.
 
-Daaronder kiest u de Visual Studio of Build Tools die u wilt gebruiken: **Automatisch**, die de nieuwste neemt, een uit de lijst of een map die u selecteert. [C++-projecten](../../manual/cpp-projects.md), en projecten die ernaar verwijzen, hebben die altijd nodig, wat u hierboven ook kiest. Is de geselecteerde er niet meer, dan krijgt u een melding. OpenDevelop neemt geen andere in de plaats. Een wijziging geldt direct, zonder herstart.
+Daaronder kiest u de Visual Studio of Build Tools die u wilt gebruiken: **Automatisch**, die de nieuwste neemt, een uit de lijst of een map die u selecteert. [C++-projecten](cpp-projects.md), en projecten die ernaar verwijzen, hebben die altijd nodig, wat u hierboven ook kiest. Is de geselecteerde er niet meer, dan krijgt u een melding. OpenDevelop neemt geen andere in de plaats. Een wijziging geldt direct, zonder herstart.
 
 Let bij MSBuild op het volgende:
 

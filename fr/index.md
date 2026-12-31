@@ -26,21 +26,21 @@ hero:
       link: https://ide.opendevelop.net/
     - theme: alt
       text: Guide de la version web
-      link: /manual/web
+      link: /fr/manual/web
 
 features:
   - title: Concepteur WPF
     details: Faites glisser des contrôles sur une fenêtre et voyez le code XAML changer en même temps, sous macOS et Linux aussi.
-    link: /features/wpf-designer
+    link: /fr/features/wpf-designer
   - title: Concepteur Windows Forms
     details: Dessinez un formulaire, définissez ses propriétés et ses événements, et gardez le code dans le fichier du concepteur.
-    link: /features/windows-forms-designer
+    link: /fr/features/windows-forms-designer
   - title: Débogueur
     details: Points d'arrêt conditionnels, messages de journal, attachement à un processus et plusieurs programmes à la fois.
-    link: /features/debugging
+    link: /fr/features/debugging
   - title: Android et iOS
     details: Générez une application et déboguez-la dans un émulateur ou un simulateur.
-    link: /features/mobile
+    link: /fr/features/mobile
   - title: 'Bientôt : tablettes Android'
     details: Modifiez, générez et concevez des fenêtres WPF sur une tablette, avec le véritable IDE.
     link: /fr/features/mobile-and-web#on-an-android-tablet
@@ -49,23 +49,23 @@ features:
     link: /fr/features/mobile-and-web#on-the-ipad
   - title: 'Préversion : dans le navigateur'
     details: Ouvrez un dépôt GitHub dans Chrome ou Edge, puis modifiez, générez, déboguez et envoyez vos modifications, sans rien installer.
-    link: /manual/web
+    link: /fr/manual/web
   - title: 'Apprendre C# dans le navigateur'
     details: Créez un projet, puis écrivez-le, exécutez-le et déboguez-le, sans installer Visual Studio, VS Code ni un SDK .NET.
-    link: /manual/web#learn-csharp
+    link: /fr/manual/web#learn-csharp
   - title: Depuis SharpDevelop
     details: Le même environnement de travail, porté sur le .NET actuel et sur trois systèmes.
     link: /fr/features/sharpdevelop
   - title: Add-ins
     details: Écrivez les vôtres avec une API documentée, et installez-en d'autres depuis le gestionnaire d'add-ins.
-    link: /extensibility/
+    link: /fr/extensibility/
 ---
 
 ## Documentation {#documentation}
 
 - [Manuel d'utilisation](manual/README.md) : installez l'IDE, puis modifiez, générez et déboguez vos programmes.
-- [Extensibilité](../extensibility/README.md) : guides, exemples et référence de l'API pour écrire des add-ins.
-- [OpenAvalon](/openavalon/) : découvrez le framework d'interface utilisateur open source sur lequel repose OpenDevelop.
-- [Framework d'interface utilisateur](../ui-framework/README.md) : guides pour les programmes WPF et Windows Forms.
-- [DevFlow](../devflow/README.md) : laissez un script observer une application de bureau en cours d'exécution et la manipuler, pour la tester.
-- [Histoire](../history/README.md) : SharpDevelop depuis 2000, et OpenDevelop depuis 2026.
+- [Extensibilité](extensibility/README.md) : guides, exemples et référence de l'API pour écrire des add-ins.
+- [OpenAvalon](/fr/openavalon/) : découvrez le framework d'interface utilisateur open source sur lequel repose OpenDevelop.
+- [Framework d'interface utilisateur](ui-framework/README.md) : guides pour les programmes WPF et Windows Forms.
+- [DevFlow](devflow/README.md) : laissez un script observer une application de bureau en cours d'exécution et la manipuler, pour la tester.
+- [Histoire](history/README.md) : SharpDevelop depuis 2000, et OpenDevelop depuis 2026.

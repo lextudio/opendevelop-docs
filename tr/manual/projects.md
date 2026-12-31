@@ -25,7 +25,7 @@ Eski bir proje dosyasında `ToolsVersion` bulunur; bu dosya `Microsoft.CSharp.ta
 
 Bu aracı denemedim.
 
-C++ projeleri (`.vcxproj`) istisnadır. Bir eklenti gerektirir ve yalnızca Windows'ta çalışırlar: [C++ projeleri](../../manual/cpp-projects.md) sayfasına bakın.
+C++ projeleri (`.vcxproj`) istisnadır. Bir eklenti gerektirir ve yalnızca Windows'ta çalışırlar: [C++ projeleri](cpp-projects.md) sayfasına bakın.
 
 ## Bir klasörü açma {#open-a-folder}
 
@@ -97,7 +97,7 @@ Panel, başka bir programın proje klasöründe oluşturduğu veya sildiği dosy
 
 - **Derleme eylemi**, derlemenin dosyayla ne yapacağını belirtir; örneğin `Compile`, `Content`, `Resource` veya `None`. Listede projenin işlemleri bulunur.
 - **Çıktı dizinine kopyala**, dosyanın programın yanına kopyalanıp kopyalanmayacağını belirtir.
-- **Özel Araç** ve **Özel Araç Ad Alanı**, [metin şablonlarında](../../manual/text-templates.md) olduğu gibi, dosyadan kod üreten aracı belirtir.
+- **Özel Araç** ve **Özel Araç Ad Alanı**, [metin şablonlarında](text-templates.md) olduğu gibi, dosyadan kod üreten aracı belirtir.
 
 Bir değişiklik proje dosyasına hemen yazılır. Bu, C++ projeleri için geçerli değildir. Bunu henüz denemedim.
 
@@ -113,7 +113,7 @@ Liste düzenleyiciyi izler: kodu değiştirdiğinizde, yazmayı bıraktıktan k�
 
 `#if` yönergesinin projenin geçerli yapılandırmasında dışarıda bıraktığı kod listede yer almaz. Yalnızca üst düzey deyimler içeren bir dosyada gösterilecek tür yoktur. `Form1.Designer.cs` gibi birbirine ait dosyalar, ana dosyalarının altında, türlerin üstünde kalır.
 
-Bunu Apple silicon işlemcili macOS'ta, 6.0.0'ın bir test sürümünde sınıflar, kayıtlar, numaralandırmalar ve arabirimlerle, IDE'nin otomasyonu aracılığıyla denedim. OpenDevelop geliştiricileri Windows'ta denedi. Derlenmiş bir bütünleştirilmiş kod için [Bir türü veya üyeyi bulma](../../manual/assemblies.md#find-a-type) bölümüne bakın.
+Bunu Apple silicon işlemcili macOS'ta, 6.0.0'ın bir test sürümünde sınıflar, kayıtlar, numaralandırmalar ve arabirimlerle, IDE'nin otomasyonu aracılığıyla denedim. OpenDevelop geliştiricileri Windows'ta denedi. Derlenmiş bir bütünleştirilmiş kod için [Bir türü veya üyeyi bulma](assemblies.md#find-a-type) bölümüne bakın.
 
 ## Dosyaları silme {#delete}
 
@@ -135,7 +135,7 @@ Bir proje, artık diskte olmayan bir dosyanın adını içerebilir. Bu dosyayı 
 
 ## Başvurular ve paketler {#references-and-packages}
 
-**Proje > Başvuru Ekle** komutu, seçili projeye başka bir proje veya bütünleştirilmiş kod ekler. **Proje > Paketleri Yönet** komutu NuGet paketlerini yükler; [Derleme](../../manual/building.md#packages) sayfasına bakın.
+**Proje > Başvuru Ekle** komutu, seçili projeye başka bir proje veya bütünleştirilmiş kod ekler. **Proje > Paketleri Yönet** komutu NuGet paketlerini yükler; [Derleme](building.md#packages) sayfasına bakın.
 
 ## Başlangıç projesi {#the-startup-project}
 
@@ -163,7 +163,7 @@ Paylaşılan proje (`.shproj`), diğer projelerin kendi dosyaları gibi derledi�
 
 ## Proje dosyasını düzenleme {#edit-the-project-file}
 
-Bir projenin `.csproj` dosyasını düzenleyicide değiştirmek için projeye sağ tıklayın ve **Proje Dosyasını Düzenle** komutunu seçin. **Proje > Proje Seçenekleri** komutu projenin ayarlarını bir pencerede gösterir; [Bir projenin seçenekleri](../../manual/building.md#project-options) bölümüne bakın. Seçili öğenin özelliklerini görmek için **Özellikler** komutunu seçin.
+Bir projenin `.csproj` dosyasını düzenleyicide değiştirmek için projeye sağ tıklayın ve **Proje Dosyasını Düzenle** komutunu seçin. **Proje > Proje Seçenekleri** komutu projenin ayarlarını bir pencerede gösterir; [Bir projenin seçenekleri](building.md#project-options) bölümüne bakın. Seçili öğenin özelliklerini görmek için **Özellikler** komutunu seçin.
 
 ## Dosyaları diskte bulma {#find-the-files-on-disk}
 
@@ -189,6 +189,6 @@ Orada yazmayı henüz denemedim.
 
 Düzenleyicide açık olan bir dosya, kaydetmediğiniz değişikliklerle birlikte yeni adıyla açık kalır. Başka bir dosyanın zaten taşıdığı bir yeni ad hiçbir şeyi değiştirmez.
 
-Yalnızca dosya yeni adı alır. Bir sınıfı, onu kullanan bütün dosyalarda yeniden adlandırmak için [düzenleyici](../../manual/editor.md#rename) sayfasına bakın.
+Yalnızca dosya yeni adı alır. Bir sınıfı, onu kullanan bütün dosyalarda yeniden adlandırmak için [düzenleyici](editor.md#rename) sayfasına bakın.
 
 6.0.0'ın test sürümleriyle, Apple silicon işlemcili macOS'ta IDE'nin otomasyonu aracılığıyla bir çözümü, bir dosyayı, kaydedilmemiş değişiklikleri olan açık bir dosyayı ve bir klasörü yeniden adlandırdım. Linux'u denemedim.

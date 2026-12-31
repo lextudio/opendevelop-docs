@@ -4,7 +4,7 @@ description: Last ned og installer OpenDevelop på Windows, macOS eller Ubuntu, 
 
 # Installere OpenDevelop
 
-Hvis du vil prøve OpenDevelop uten å installere noe, åpner du [nettversjonen](../../manual/web.md) i Chrome eller Edge. Den er en forhåndsversjon og ikke så stabil som versjonen du installerer.
+Hvis du vil prøve OpenDevelop uten å installere noe, åpner du [nettversjonen](web.md) i Chrome eller Edge. Den er en forhåndsversjon og ikke så stabil som versjonen du installerer.
 
 ## Hva du trenger {#what-you-need}
 
@@ -61,7 +61,7 @@ På Windows har den samme siden gruppen **Byggeverktøy**. Den angir hvilket pro
 - **Bygg .NET-prosjekter med .NET CLI**, standardvalget.
 - **Bygg .NET-prosjekter med MSBuild fra Visual Studio**. Gjenoppretting, bygging, ombygging, rensing og publisering kjøres da med dette programmet, med SDK-en du valgte ovenfor. Publisering er ikke prøvd med dette valget.
 
-Under velger du hvilken Visual Studio eller Build Tools som skal brukes: **Automatisk**, som tar den nyeste, en fra listen eller en mappe du velger. [C++-prosjekter](../../manual/cpp-projects.md), og prosjekter som refererer til et, trenger den alltid, uansett hva du valgte ovenfor. Hvis den du valgte ikke finnes lenger, får du en melding. OpenDevelop bruker ikke en annen i stedet. En endring gjelder med en gang, uten omstart.
+Under velger du hvilken Visual Studio eller Build Tools som skal brukes: **Automatisk**, som tar den nyeste, en fra listen eller en mappe du velger. [C++-prosjekter](cpp-projects.md), og prosjekter som refererer til et, trenger den alltid, uansett hva du valgte ovenfor. Hvis den du valgte ikke finnes lenger, får du en melding. OpenDevelop bruker ikke en annen i stedet. En endring gjelder med en gang, uten omstart.
 
 Merk følgende med MSBuild:
 

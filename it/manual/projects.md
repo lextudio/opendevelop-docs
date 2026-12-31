@@ -25,7 +25,7 @@ Un vecchio file di progetto ha un `ToolsVersion`, importa direttamente file come
 
 Non ho provato lo strumento.
 
-I progetti C++ (`.vcxproj`) sono l'eccezione. Richiedono un componente aggiuntivo e funzionano solo su Windows: vedi [Progetti C++](../../manual/cpp-projects.md).
+I progetti C++ (`.vcxproj`) sono l'eccezione. Richiedono un componente aggiuntivo e funzionano solo su Windows: vedi [Progetti C++](cpp-projects.md).
 
 ## Aprire una cartella {#open-a-folder}
 
@@ -97,7 +97,7 @@ Seleziona un file nel riquadro **Progetti**. Il riquadro **Proprietà** contiene
 
 - **Azione di compilazione** indica che cosa fa la compilazione con il file, ad esempio `Compile`, `Content`, `Resource` o `None`. L'elenco contiene le azioni del progetto.
 - **Copia nella directory di output** indica se il file viene copiato accanto al programma.
-- **Strumento personalizzato** e **Spazio dei nomi dello strumento personalizzato** indicano lo strumento che genera codice dal file, come per i [modelli di testo](../../manual/text-templates.md).
+- **Strumento personalizzato** e **Spazio dei nomi dello strumento personalizzato** indicano lo strumento che genera codice dal file, come per i [modelli di testo](text-templates.md).
 
 Una modifica viene scritta subito nel file di progetto. Questo non vale per i progetti C++. Non l'ho ancora provato.
 
@@ -113,7 +113,7 @@ L'elenco segue l'editor: quando modifichi il codice, si aggiorna un istante dopo
 
 Il codice che `#if` esclude nella configurazione corrente del progetto non è nell'elenco. Un file con sole istruzioni di primo livello non ha tipi da mostrare. I file associati, come `Form1.Designer.cs`, restano sotto il file principale, sopra i tipi.
 
-L'ho provato con classi, record, enumerazioni e interfacce in una versione di test della 6.0.0 su macOS con Apple silicon, tramite l'automazione dell'IDE. Gli sviluppatori di OpenDevelop l'hanno provato su Windows. Per un assembly compilato, vedi [Trovare un tipo o un membro](../../manual/assemblies.md#find-a-type).
+L'ho provato con classi, record, enumerazioni e interfacce in una versione di test della 6.0.0 su macOS con Apple silicon, tramite l'automazione dell'IDE. Gli sviluppatori di OpenDevelop l'hanno provato su Windows. Per un assembly compilato, vedi [Trovare un tipo o un membro](assemblies.md#find-a-type).
 
 ## Eliminare file {#delete}
 
@@ -135,7 +135,7 @@ Un progetto può indicare un file che non è più sul disco. Per toglierlo dal p
 
 ## Riferimenti e pacchetti {#references-and-packages}
 
-**Progetto > Aggiungi riferimento** aggiunge un altro progetto o un assembly al progetto selezionato. **Progetto > Gestisci pacchetti** installa i pacchetti NuGet; vedi [Compilazione](../../manual/building.md#packages).
+**Progetto > Aggiungi riferimento** aggiunge un altro progetto o un assembly al progetto selezionato. **Progetto > Gestisci pacchetti** installa i pacchetti NuGet; vedi [Compilazione](building.md#packages).
 
 ## Il progetto di avvio {#the-startup-project}
 
@@ -163,7 +163,7 @@ Un progetto condiviso (`.shproj`) contiene file di origine che altri progetti co
 
 ## Modificare il file di progetto {#edit-the-project-file}
 
-Fai clic con il pulsante destro su un progetto e scegli **Modifica file di progetto** per modificare il suo `.csproj` nell'editor. **Progetto > Opzioni progetto** mostra le impostazioni del progetto in una finestra; vedi [Opzioni di un progetto](../../manual/building.md#project-options). Scegli **Proprietà** per vedere le proprietà dell'elemento selezionato.
+Fai clic con il pulsante destro su un progetto e scegli **Modifica file di progetto** per modificare il suo `.csproj` nell'editor. **Progetto > Opzioni progetto** mostra le impostazioni del progetto in una finestra; vedi [Opzioni di un progetto](building.md#project-options). Scegli **Proprietà** per vedere le proprietà dell'elemento selezionato.
 
 ## Trovare i file sul disco {#find-the-files-on-disk}
 
@@ -189,6 +189,6 @@ Non ho ancora provato a digitare lì.
 
 Un file aperto nell'editor resta aperto con il nuovo nome, con le modifiche che non hai salvato. Un nuovo nome già usato da un altro file non cambia nulla.
 
-Solo il file riceve il nuovo nome. Per rinominare una classe in tutti i file che la usano, vedi [l'editor](../../manual/editor.md#rename).
+Solo il file riceve il nuovo nome. Per rinominare una classe in tutti i file che la usano, vedi [l'editor](editor.md#rename).
 
 Con versioni di test della 6.0.0 ho rinominato una soluzione, un file, un file aperto con modifiche non salvate e una cartella su macOS con Apple silicon, tramite l'automazione dell'IDE. Non ho provato Linux.

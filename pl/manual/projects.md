@@ -25,7 +25,7 @@ Stary plik projektu ma atrybut `ToolsVersion`, sam importuje pliki takie jak `Mi
 
 Tego narzędzia nie wypróbowano.
 
-Wyjątkiem są projekty C++ (`.vcxproj`). Wymagają dodatku i działają tylko w systemie Windows: zobacz stronę [Projekty C++](../../manual/cpp-projects.md).
+Wyjątkiem są projekty C++ (`.vcxproj`). Wymagają dodatku i działają tylko w systemie Windows: zobacz stronę [Projekty C++](cpp-projects.md).
 
 ## Otwieranie folderu {#open-a-folder}
 
@@ -97,7 +97,7 @@ Zaznacz plik w panelu **Projekty**. Panel **Właściwości** zawiera następują
 
 - **Akcja budowania** określa, co podczas budowania dzieje się z plikiem, na przykład `Compile`, `Content`, `Resource` lub `None`. Lista zawiera akcje projektu.
 - **Kopiuj do katalogu wyjściowego** określa, czy plik jest kopiowany do folderu programu.
-- **Narzędzie niestandardowe** i **Przestrzeń nazw narzędzia niestandardowego** określają narzędzie, które tworzy kod z pliku, tak jak w przypadku [szablonów tekstowych](../../manual/text-templates.md).
+- **Narzędzie niestandardowe** i **Przestrzeń nazw narzędzia niestandardowego** określają narzędzie, które tworzy kod z pliku, tak jak w przypadku [szablonów tekstowych](text-templates.md).
 
 Zmiana jest od razu zapisywana w pliku projektu. Nie dotyczy to projektów C++. Jeszcze tego nie wypróbowano.
 
@@ -113,7 +113,7 @@ Lista nadąża za edytorem: gdy zmieniasz kod, jest aktualna chwilę po tym, jak
 
 Na liście nie ma kodu, który `#if` pomija w bieżącej konfiguracji projektu. Plik zawierający tylko instrukcje najwyższego poziomu nie ma typów do pokazania. Pliki, które należą do siebie, na przykład `Form1.Designer.cs`, pozostają pod swoim plikiem głównym, nad typami.
 
-Wypróbowano to z klasami, rekordami, wyliczeniami i interfejsami w testowej wersji 6.0.0 w systemie macOS z procesorem Apple, za pomocą automatyzacji środowiska IDE. Deweloperzy OpenDevelop wypróbowali to w systemie Windows. Informacje dotyczące skompilowanego zestawu zawiera sekcja [Znajdowanie typu lub składowej](../../manual/assemblies.md#find-a-type).
+Wypróbowano to z klasami, rekordami, wyliczeniami i interfejsami w testowej wersji 6.0.0 w systemie macOS z procesorem Apple, za pomocą automatyzacji środowiska IDE. Deweloperzy OpenDevelop wypróbowali to w systemie Windows. Informacje dotyczące skompilowanego zestawu zawiera sekcja [Znajdowanie typu lub składowej](assemblies.md#find-a-type).
 
 ## Usuwanie plików {#delete}
 
@@ -135,7 +135,7 @@ Projekt może zawierać nazwę pliku, którego nie ma już na dysku. Aby usuną�
 
 ## Odwołania i pakiety {#references-and-packages}
 
-Polecenie **Projekt > Dodaj odwołanie** dodaje inny projekt lub zestaw do zaznaczonego projektu. Polecenie **Projekt > Zarządzaj pakietami** instaluje pakiety NuGet; zobacz stronę [Budowanie](../../manual/building.md#packages).
+Polecenie **Projekt > Dodaj odwołanie** dodaje inny projekt lub zestaw do zaznaczonego projektu. Polecenie **Projekt > Zarządzaj pakietami** instaluje pakiety NuGet; zobacz stronę [Budowanie](building.md#packages).
 
 ## Projekt startowy {#the-startup-project}
 
@@ -163,7 +163,7 @@ Projekt udostępniony (`.shproj`) zawiera pliki źródłowe, które inne projekt
 
 ## Edytowanie pliku projektu {#edit-the-project-file}
 
-Kliknij projekt prawym przyciskiem myszy i wybierz polecenie **Edytuj plik projektu**, aby zmienić jego plik `.csproj` w edytorze. Polecenie **Projekt > Opcje projektu** otwiera okno z ustawieniami projektu; zobacz sekcję [Opcje projektu](../../manual/building.md#project-options). Wybierz polecenie **Właściwości**, aby zobaczyć właściwości zaznaczonego elementu.
+Kliknij projekt prawym przyciskiem myszy i wybierz polecenie **Edytuj plik projektu**, aby zmienić jego plik `.csproj` w edytorze. Polecenie **Projekt > Opcje projektu** otwiera okno z ustawieniami projektu; zobacz sekcję [Opcje projektu](building.md#project-options). Wybierz polecenie **Właściwości**, aby zobaczyć właściwości zaznaczonego elementu.
 
 ## Znajdowanie plików na dysku {#find-the-files-on-disk}
 
@@ -189,6 +189,6 @@ Wpisywania w tym miejscu jeszcze nie wypróbowano.
 
 Plik otwarty w edytorze pozostaje otwarty pod nową nazwą, wraz z niezapisanymi zmianami. Jeśli nową nazwę ma już inny plik, nic się nie zmienia.
 
-Nową nazwę otrzymuje tylko plik. Informacje o zmienianiu nazwy klasy we wszystkich plikach, które jej używają, zawiera strona [Edytor](../../manual/editor.md#rename).
+Nową nazwę otrzymuje tylko plik. Informacje o zmienianiu nazwy klasy we wszystkich plikach, które jej używają, zawiera strona [Edytor](editor.md#rename).
 
 W testowych wersjach 6.0.0 zmieniono nazwę rozwiązania, pliku, otwartego pliku z niezapisanymi zmianami i folderu w systemie macOS z procesorem Apple, za pomocą automatyzacji środowiska IDE. Systemu Linux nie wypróbowano.

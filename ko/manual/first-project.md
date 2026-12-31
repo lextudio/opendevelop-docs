@@ -6,7 +6,7 @@ description: OpenDevelop에서 첫 번째 C# 콘솔 앱을 만들고 빌드하�
 
 이 페이지에서는 콘솔 앱을 만들고 빌드하고 실행합니다.
 
-설치하는 버전에 대한 내용입니다. [웹 버전](../../manual/web.md)은 실행할 수 있는 프로젝트 형식이 더 적고 [별도의 단계](../../manual/web.md#make-a-project)가 있습니다.
+설치하는 버전에 대한 내용입니다. [웹 버전](web.md)은 실행할 수 있는 프로젝트 형식이 더 적고 [별도의 단계](web.md#make-a-project)가 있습니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [이미 있는 프로젝트 열기](walkthroughs/open-existing-project.md), [C# 배우기](walkthroughs/learn-csharp.md), [첫 번째 콘솔 프로그램](walkthroughs/first-console-program.md), [Visual Basic 배우기](walkthroughs/learn-visual-basic.md).
@@ -23,7 +23,7 @@ OpenDevelop은 솔루션 파일 `HelloWorld.slnx`와 프로젝트 폴더를 만�
 
 ![프로젝트 패널의 새 솔루션과 편집기의 Program.cs](../../manual/images/first-project.png)
 
-템플릿에는 대상 프레임워크와 같은 자체 옵션이 있을 수 있습니다. 옵션은 창의 두 번째 단계에서 이름 옆에 있습니다. [프로젝트 형식과 언어](../../manual/templates.md)에서 두 단계를 모두 설명합니다.
+템플릿에는 대상 프레임워크와 같은 자체 옵션이 있을 수 있습니다. 옵션은 창의 두 번째 단계에서 이름 옆에 있습니다. [프로젝트 형식과 언어](templates.md)에서 두 단계를 모두 설명합니다.
 
 ## 빌드와 실행 {#build-and-run}
 

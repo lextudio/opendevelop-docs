@@ -92,7 +92,7 @@ Beide werken op alle programma’s die u debugt. Een gekoppeld programma gaat oo
 
 ## Meerdere programma’s debuggen {#debug-several-programs}
 
-De debugger kan meer dan één programma tegelijk debuggen, bijvoorbeeld meerdere [startprojecten](projects.md#the-startup-project), de services van een [Aspire](../../manual/aspire.md)-app, of een proces waaraan u tijdens de foutopsporing koppelt. Wanneer één programma stopt, worden de andere ook onderbroken, en **Doorgaan** laat ze allemaal doorgaan. Wilt u de andere laten doorgaan, schakel dan **Alle programma's onderbreken wanneer een ervan stopt** uit in **Extra > Opties > Foutopsporing**. Dit onderbreken heb ik niet geprobeerd.
+De debugger kan meer dan één programma tegelijk debuggen, bijvoorbeeld meerdere [startprojecten](projects.md#the-startup-project), de services van een [Aspire](aspire.md)-app, of een proces waaraan u tijdens de foutopsporing koppelt. Wanneer één programma stopt, worden de andere ook onderbroken, en **Doorgaan** laat ze allemaal doorgaan. Wilt u de andere laten doorgaan, schakel dan **Alle programma's onderbreken wanneer een ervan stopt** uit in **Extra > Opties > Foutopsporing**. Dit onderbreken heb ik niet geprobeerd.
 
 De debuggervensters, **Doorgaan** en de stapopdrachten volgen één programma. U kiest het in de lijst met processen op de werkbalk Foutopsporing, of door erop te dubbelklikken in het venster **Processen**. Als een ander programma stopt terwijl u een gestopt programma bekijkt, toont de IDE het nadat u bent doorgegaan.
 
@@ -115,7 +115,7 @@ U kunt een bibliotheek debuggen zonder de broncode. OpenDevelop decompileert dez
 
 Het tabblad heeft een slot en **[decompiled]** achter de naam, en de bibliotheek verschijnt in het venster **Projecten**. U kunt de code lezen, maar niet wijzigen. Het programma stopt ook op de onderbrekingspunten wanneer u het opnieuw start. Wanneer de debugger de oorspronkelijke symbolen en broncode van de bibliotheek vindt, toont hij die en decompileert hij niet.
 
-U kunt ook met de rechtermuisknop op een bibliotheek in het venster **Geladen modules** klikken en **Gedecompileerde code openen** kiezen. Zie [Een assembly lezen zonder de broncode](../../manual/assemblies.md).
+U kunt ook met de rechtermuisknop op een bibliotheek in het venster **Geladen modules** klikken en **Gedecompileerde code openen** kiezen. Zie [Een assembly lezen zonder de broncode](assemblies.md).
 
 **Stap in** gaat alleen naar de code van een bibliotheek wanneer **'Alleen mijn code' gebruiken bij het stappen** is uitgeschakeld in **Extra > Opties > Foutopsporing**. De optie is standaard ingeschakeld en dan blijft **Stap in** in uw eigen code. Is de optie uitgeschakeld, dan stopt de debugger ook in kleine hulpmethoden van .NET; met **Stap uit** komt u terug.
 
@@ -165,13 +165,13 @@ C++/CLI-bibliotheken, die met `/clr` worden gebouwd, hebben de optie niet nodig:
 
 De ontwikkelaars hebben dit in de IDE geprobeerd op Windows x64, met een testversie van 6.0.0 en de bijbehorende debugger. Ik heb het niet geprobeerd.
 
-Wilt u de C++-bibliotheek ook in OpenDevelop openen en bouwen, zie dan [C++-projecten](../../manual/cpp-projects.md).
+Wilt u de C++-bibliotheek ook in OpenDevelop openen en bouwen, zie dan [C++-projecten](cpp-projects.md).
 
 ## Code wijzigen terwijl het programma wordt uitgevoerd {#change-code-while-it-runs}
 
 **Foutopsporing > Hot Reload starten** start het programma met Hot Reload, als het soort project dit ondersteunt. Bewerk de code en kies **Foutopsporing > Hot Reload-wijzigingen toepassen**. Via **Extra > Opties > Foutopsporing > Algemeen** kunnen wijzigingen ook bij elke keer opslaan worden toegepast. Hot Reload is uitgeschakeld wanneer u [ook C++-code debugt](#native-code).
 
-Hot Reload voor C# werkt ook na **Foutopsporing > Koppelen aan proces**, als het programma is gestart met de omgevingsvariabele `DOTNET_MODIFIABLE_ASSEMBLIES=debug` en de build in de uitvoermap van uw project is. Ik heb dit op macOS geprobeerd met een console-app: een wijziging die niet was opgeslagen, werd toegepast. Op Linux is het niet uitgevoerd. Wanneer het programma geen wijzigingen kan overnemen, bijvoorbeeld omdat de variabele ontbreekt, bevat de uitvoer **Foutopsporing** een regel die begint met “No Hot Reload:” en de reden geeft. Zie voor containers [Container Manager](../../manual/extra-addins.md#container-manager).
+Hot Reload voor C# werkt ook na **Foutopsporing > Koppelen aan proces**, als het programma is gestart met de omgevingsvariabele `DOTNET_MODIFIABLE_ASSEMBLIES=debug` en de build in de uitvoermap van uw project is. Ik heb dit op macOS geprobeerd met een console-app: een wijziging die niet was opgeslagen, werd toegepast. Op Linux is het niet uitgevoerd. Wanneer het programma geen wijzigingen kan overnemen, bijvoorbeeld omdat de variabele ontbreekt, bevat de uitvoer **Foutopsporing** een regel die begint met “No Hot Reload:” en de reden geeft. Zie voor containers [Container Manager](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

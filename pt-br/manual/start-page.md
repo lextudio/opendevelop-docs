@@ -14,7 +14,7 @@ A página é uma guia na área de documentos com estas partes:
 - Uma faixa com o logotipo, o nome do produto, as palavras **The .NET Workbench** e, à direita, a versão.
 - A caixa **Escolha o Projeto**. Ela lista suas soluções recentes. Cada entrada mostra o nome, a data da última alteração e o caminho. As soluções que não existem mais
   no disco são omitidas.
-- Os botões **Abrir solução**, **Nova solução** e **Abrir repositório do GitHub...** abaixo da lista. Se você entrou no [GitHub](../../manual/github.md), seu nome aparece ao lado deles.
+- Os botões **Abrir solução**, **Nova solução** e **Abrir repositório do GitHub...** abaixo da lista. Se você entrou no [GitHub](github.md), seu nome aparece ao lado deles.
 - A seção **Aprender**. Ela mostra os primeiros [guias passo a passo](walkthroughs.md) que você ainda não concluiu, tantos quantos couberem na janela. Escolha um para abrir as etapas dele no painel **Guias passo a passo**, ou **Todos os guias** para ver a lista completa. **Ocultar** remove a seção. Para trazê-la de volta, escolha **Ajuda > Guias passo a passo** e marque **Mostrar na página inicial** na parte inferior do painel.
 - Na parte inferior, o aviso de direitos autorais e a declaração de que o OpenDevelop é licenciado sob a licença MIT.
 
@@ -25,7 +25,7 @@ você passa na linha de comando conta como carregado, e então não há Página 
 
 ### Abrir uma solução recente {#open-a-recent-solution}
 
-Clique no nome da solução, ou selecione a entrada dela e pressione Enter. A solução é aberta e a Página Inicial se fecha sozinha. Se você ainda não confia na pasta, o OpenDevelop pergunta primeiro se você [confia nos autores dela](../../manual/workspace-trust.md).
+Clique no nome da solução, ou selecione a entrada dela e pressione Enter. A solução é aberta e a Página Inicial se fecha sozinha. Se você ainda não confia na pasta, o OpenDevelop pergunta primeiro se você [confia nos autores dela](workspace-trust.md).
 
 Um clique com o botão direito em uma entrada abre um menu com dois comandos:
 

@@ -4,7 +4,7 @@ description: Lataa ja asenna OpenDevelop Windowsiin, macOS:ään tai Ubuntuun ja
 
 # OpenDevelopin asentaminen
 
-Jos haluat kokeilla OpenDevelopia asentamatta mitään, avaa [verkkoversio](../../manual/web.md) Chromessa tai Edgessä. Se on esiversio eikä yhtä vakaa kuin asennettava versio.
+Jos haluat kokeilla OpenDevelopia asentamatta mitään, avaa [verkkoversio](web.md) Chromessa tai Edgessä. Se on esiversio eikä yhtä vakaa kuin asennettava versio.
 
 ## Mitä tarvitset {#what-you-need}
 
@@ -61,7 +61,7 @@ Windowsissa samalla sivulla on ryhmä **Koontityökalut**. Se määrää, mikä 
 - **Koosta .NET-projektit .NET CLI:llä**, oletus.
 - **Koosta .NET-projektit Visual Studion MSBuildilla**. Palautus, koonti, uudelleenkoonti, puhdistus ja julkaisu suoritetaan tällöin tällä ohjelmalla, yllä valitulla SDK:lla. Julkaisua ei ole kokeiltu tällä valinnalla.
 
-Sen alla valitaan käytettävä Visual Studio tai Build Tools: **Automaattinen**, joka ottaa uusimman, jokin luettelosta tai valitsemasi kansio. [C++-projektit](../../manual/cpp-projects.md) ja niihin viittaavat projektit tarvitsevat sen aina, valitsit yllä mitä tahansa. Jos valitsemaasi ei enää ole, saat ilmoituksen. OpenDevelop ei ota toista sen tilalle. Muutos on voimassa heti ilman uudelleenkäynnistystä.
+Sen alla valitaan käytettävä Visual Studio tai Build Tools: **Automaattinen**, joka ottaa uusimman, jokin luettelosta tai valitsemasi kansio. [C++-projektit](cpp-projects.md) ja niihin viittaavat projektit tarvitsevat sen aina, valitsit yllä mitä tahansa. Jos valitsemaasi ei enää ole, saat ilmoituksen. OpenDevelop ei ota toista sen tilalle. Muutos on voimassa heti ilman uudelleenkäynnistystä.
 
 Huomaa MSBuildin kanssa seuraavat:
 

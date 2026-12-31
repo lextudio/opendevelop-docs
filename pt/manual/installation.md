@@ -4,7 +4,7 @@ description: Transfira e instale o OpenDevelop em Windows, macOS ou Ubuntu, e es
 
 # Instalar o OpenDevelop
 
-Para experimentar o OpenDevelop sem instalar nada, abra a [versão Web](../../manual/web.md) no Chrome ou no Edge. É uma pré-visualização e não é tão estável como a versão que se instala.
+Para experimentar o OpenDevelop sem instalar nada, abra a [versão Web](web.md) no Chrome ou no Edge. É uma pré-visualização e não é tão estável como a versão que se instala.
 
 ## O que é necessário {#what-you-need}
 
@@ -61,7 +61,7 @@ No Windows, a mesma página tem o grupo **Ferramentas de compilação**. Indica 
 - **Compilar projetos .NET com a CLI .NET**, a predefinição.
 - **Compilar projetos .NET com o MSBuild do Visual Studio**. Restaurar, Compilar, Recompilar, Limpar e Publicar passam a ser executados com esse programa, com o SDK escolhido acima. A publicação não foi experimentada com esta opção.
 
-Abaixo, escolhe o Visual Studio ou as Build Tools a usar: **Automático**, que usa o mais recente, um da lista ou uma pasta que selecionar. Os [projetos C++](../../manual/cpp-projects.md), e os projetos que referenciam um, precisam sempre dele, independentemente da escolha acima. Se o que selecionou já não existir, aparece uma mensagem. O OpenDevelop não usa outro em substituição. A alteração aplica-se de imediato, sem reiniciar.
+Abaixo, escolhe o Visual Studio ou as Build Tools a usar: **Automático**, que usa o mais recente, um da lista ou uma pasta que selecionar. Os [projetos C++](cpp-projects.md), e os projetos que referenciam um, precisam sempre dele, independentemente da escolha acima. Se o que selecionou já não existir, aparece uma mensagem. O OpenDevelop não usa outro em substituição. A alteração aplica-se de imediato, sem reiniciar.
 
 Com o MSBuild, tenha em atenção o seguinte:
 

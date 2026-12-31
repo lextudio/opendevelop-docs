@@ -25,7 +25,7 @@ Een oud projectbestand heeft een `ToolsVersion`, importeert zelf bestanden zoals
 
 Ik heb het hulpprogramma niet geprobeerd.
 
-C++-projecten (`.vcxproj`) zijn de uitzondering. Ze hebben een invoegtoepassing nodig en werken alleen op Windows: zie [C++-projecten](../../manual/cpp-projects.md).
+C++-projecten (`.vcxproj`) zijn de uitzondering. Ze hebben een invoegtoepassing nodig en werken alleen op Windows: zie [C++-projecten](cpp-projects.md).
 
 ## Een map openen {#open-a-folder}
 
@@ -97,7 +97,7 @@ Selecteer een bestand in het venster **Projecten**. Het venster **Eigenschappen*
 
 - **Buildactie** geeft aan wat de build met het bestand doet, zoals `Compile`, `Content`, `Resource` of `None`. De lijst bevat de acties van het project.
 - **Naar uitvoermap kopiëren** geeft aan of het bestand naast het programma wordt gekopieerd.
-- **Aangepaste tool** en **Naamruimte van aangepaste tool** noemen het hulpprogramma dat code uit het bestand maakt, zoals bij [tekstsjablonen](../../manual/text-templates.md).
+- **Aangepaste tool** en **Naamruimte van aangepaste tool** noemen het hulpprogramma dat code uit het bestand maakt, zoals bij [tekstsjablonen](text-templates.md).
 
 Een wijziging wordt meteen in het projectbestand geschreven. Dit geldt niet voor C++-projecten. Ik heb dit nog niet geprobeerd.
 
@@ -113,7 +113,7 @@ De lijst volgt de editor: wanneer u de code wijzigt, is de lijst bijgewerkt kort
 
 Code die `#if` in de huidige configuratie van het project weglaat, staat niet in de lijst. Een bestand met alleen instructies op het hoogste niveau heeft geen typen om te tonen. Bestanden die bij elkaar horen, zoals `Form1.Designer.cs`, blijven onder hun hoofdbestand staan, boven de typen.
 
-Ik heb dit geprobeerd met klassen, records, enums en interfaces in een testversie van 6.0.0 op macOS met Apple silicon, via de automatisering van de IDE. De ontwikkelaars van OpenDevelop hebben het op Windows geprobeerd. Zie voor een gecompileerde assembly [Een type of een lid zoeken](../../manual/assemblies.md#find-a-type).
+Ik heb dit geprobeerd met klassen, records, enums en interfaces in een testversie van 6.0.0 op macOS met Apple silicon, via de automatisering van de IDE. De ontwikkelaars van OpenDevelop hebben het op Windows geprobeerd. Zie voor een gecompileerde assembly [Een type of een lid zoeken](assemblies.md#find-a-type).
 
 ## Bestanden verwijderen {#delete}
 
@@ -135,7 +135,7 @@ Een project kan een bestand noemen dat niet meer op de schijf staat. Wilt u het 
 
 ## Verwijzingen en pakketten {#references-and-packages}
 
-**Project > Verwijzing toevoegen** voegt een ander project of een assembly toe aan het geselecteerde project. **Project > Pakketten beheren** installeert NuGet-pakketten; zie [Bouwen](../../manual/building.md#packages).
+**Project > Verwijzing toevoegen** voegt een ander project of een assembly toe aan het geselecteerde project. **Project > Pakketten beheren** installeert NuGet-pakketten; zie [Bouwen](building.md#packages).
 
 ## Het startproject {#the-startup-project}
 
@@ -163,7 +163,7 @@ Een gedeeld project (`.shproj`) bevat bronbestanden die andere projecten compile
 
 ## Het projectbestand bewerken {#edit-the-project-file}
 
-Klik met de rechtermuisknop op een project en kies **Projectbestand bewerken** om het `.csproj`-bestand in de editor te wijzigen. **Project > Projectopties** toont de instellingen van het project in een venster; zie [Opties van een project](../../manual/building.md#project-options). Kies **Eigenschappen** om de eigenschappen van het geselecteerde item te zien.
+Klik met de rechtermuisknop op een project en kies **Projectbestand bewerken** om het `.csproj`-bestand in de editor te wijzigen. **Project > Projectopties** toont de instellingen van het project in een venster; zie [Opties van een project](building.md#project-options). Kies **Eigenschappen** om de eigenschappen van het geselecteerde item te zien.
 
 ## De bestanden op de schijf zoeken {#find-the-files-on-disk}
 
@@ -189,6 +189,6 @@ Ik heb het typen daar nog niet geprobeerd.
 
 Een bestand dat in de editor is geopend, blijft onder de nieuwe naam geopend, met de wijzigingen die u nog niet hebt opgeslagen. Een nieuwe naam die een ander bestand al heeft, verandert niets.
 
-Alleen het bestand krijgt de nieuwe naam. Wilt u een klasse hernoemen in alle bestanden die deze gebruiken, zie dan [de editor](../../manual/editor.md#rename).
+Alleen het bestand krijgt de nieuwe naam. Wilt u een klasse hernoemen in alle bestanden die deze gebruiken, zie dan [de editor](editor.md#rename).
 
 Met testversies van 6.0.0 heb ik op macOS met Apple silicon een oplossing, een bestand, een geopend bestand met niet-opgeslagen wijzigingen en een map hernoemd, via de automatisering van de IDE. Linux heb ik niet geprobeerd.

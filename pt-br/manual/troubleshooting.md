@@ -8,7 +8,7 @@ Encontre o sintoma e siga o link. Cada entrada descreve algo que acontece no Ope
   depurada nem testada. Escolha **Ferramentas > Confiança do Workspace** para confiar na pasta dela. Consulte [Seu primeiro projeto](first-project.md#open-a-project-you-already-have).
 - **O projeto precisa de um .NET mais recente.** A compilação usa o SDK selecionado em **Ferramentas > Opções > Geral > .NET SDK**. Se o projeto
   tiver como destino uma versão do .NET à qual esse SDK não dá suporte, selecione outro SDK ou escolha **Adicionar Caminho Personalizado** para usar um que esteja em uma
-  pasta. Consulte [Instalar o OpenDevelop](installation.md#choose-the-net-sdk) e [Compilar](../../manual/building.md).
+  pasta. Consulte [Instalar o OpenDevelop](installation.md#choose-the-net-sdk) e [Compilar](building.md).
 - **O arquivo de projeto é antigo.** O OpenDevelop dá suporte somente a projetos no estilo SDK. Consulte
   [como reconhecer e converter um projeto antigo](projects.md#sdk-style).
 
@@ -28,19 +28,19 @@ No Windows, com o [MSBuild do Visual Studio](installation.md#build-tools), um pr
 ## A primeira compilação demora muito {#the-first-build-takes-a-long-time}
 
 A primeira compilação de um projeto baixa os pacotes NuGet dele, o que pode levar alguns minutos. Um projeto que usa o OpenAvalon
-também o baixa. As compilações seguintes são rápidas. Consulte [Compilar](../../manual/building.md#packages).
+também o baixa. As compilações seguintes são rápidas. Consulte [Compilar](building.md#packages).
 
 ## O editor marca erros que a compilação não tem {#the-editor-marks-errors-that-the-build-does-not-have}
 
 Antes da primeira compilação, o editor pode marcar tipos e outros nomes que ainda não encontra. A compilação
 baixa os pacotes e cria o código que falta, e então as marcas desaparecem. Compile a solução. Consulte
-[Seu primeiro programa com o OpenAvalon](../../ui-framework/first-program.md).
+[Seu primeiro programa com o OpenAvalon](../ui-framework/first-program.md).
 
 ## O modo de design está vazio ou diz que não consegue desenhar {#the-design-view-is-empty-or-says-it-cannot-draw}
 
-- **Um programa que nunca foi compilado não tem nada para mostrar.** Compile primeiro a solução. Consulte [Designers visuais](../../manual/designers.md).
+- **Um programa que nunca foi compilado não tem nada para mostrar.** Compile primeiro a solução. Consulte [Designers visuais](designers.md).
 - **No macOS e no Linux, um programa que usa o WPF da Microsoft não pode ser desenhado.** O modo de design informa isso. Mude o projeto para o
-  OpenAvalon. Consulte [Migrar um programa do WPF ou do Windows Forms](../../ui-framework/migrating.md).
+  OpenAvalon. Consulte [Migrar um programa do WPF ou do Windows Forms](../ui-framework/migrating.md).
 - **O projeto usa um OpenAvalon mais recente do que o IDE.** O modo de design então pede que você atualize o OpenDevelop. Compilar e executar o programa continua funcionando.
   Consulte [Atualizações](installation.md#updates).
 - **Um formulário do Windows Forms mostra caixas em vez dos controles.** Em um computador lento, o primeiro formulário que você abre depois de iniciar
@@ -53,7 +53,7 @@ Com X11, uma caixa de mensagem sobre uma caixa de diálogo pode continuar visív
 ## O painel Testes de unidade não mostra testes ou não consegue executá-los {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 O painel executa testes somente por meio do Microsoft.Testing.Platform. Um projeto criado com o modelo do xUnit, do MSTest ou do NUnit do .NET 10
-usa o executor VSTest, mais antigo. Consulte [Usar o Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).
+usa o executor VSTest, mais antigo. Consulte [Usar o Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).
 
 ## Um ponto de interrupção nunca é atingido {#a-breakpoint-is-never-hit}
 
@@ -63,7 +63,7 @@ Compile a configuração Debug, e compile de novo se o código mudou desde a úl
 ## Um arquivo não tem sugestões ou cores {#no-suggestions-or-no-colors-in-a-file}
 
 A linguagem de um arquivo é reconhecida pela extensão. Verifique isso primeiro. Uma solução no Modo Restrito tem somente cores
-básicas. Consulte [Fontes, cores e temas](../../manual/appearance.md) e [IntelliSense de HTML](../../manual/html-intellisense.md).
+básicas. Consulte [Fontes, cores e temas](appearance.md) e [IntelliSense de HTML](html-intellisense.md).
 
 <a id="known-problems-in-60-rc2"></a>
 

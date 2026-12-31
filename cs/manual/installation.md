@@ -4,7 +4,7 @@ description: Stáhněte a nainstalujte OpenDevelop ve Windows, macOS nebo Ubuntu
 
 # Instalace OpenDevelopu
 
-Chcete-li OpenDevelop vyzkoušet bez instalace, otevřete [webovou verzi](../../manual/web.md) v prohlížeči Chrome nebo Edge. Je to verze Preview a není tak stabilní jako verze, kterou si nainstalujete.
+Chcete-li OpenDevelop vyzkoušet bez instalace, otevřete [webovou verzi](web.md) v prohlížeči Chrome nebo Edge. Je to verze Preview a není tak stabilní jako verze, kterou si nainstalujete.
 
 ## Co potřebujete {#what-you-need}
 
@@ -61,7 +61,7 @@ Ve Windows má stejná stránka skupinu **Nástroje sestavení**. Určuje, kter�
 - **Sestavovat projekty .NET pomocí rozhraní příkazového řádku .NET**, výchozí volba.
 - **Sestavovat projekty .NET pomocí nástroje MSBuild sady Visual Studio**. Obnovení, sestavení, opětovné sestavení, vyčištění a publikování pak probíhají tímto programem se sadou SDK vybranou výše. Publikování s touto volbou nebylo vyzkoušeno.
 
-Pod tím vyberete, které Visual Studio nebo Build Tools použít: **Automaticky**, tedy nejnovější, jedno ze seznamu nebo složku, kterou zvolíte. [Projekty C++](../../manual/cpp-projects.md) a projekty, které se na ně odkazují, je potřebují vždy, ať je výše vybráno cokoli. Pokud vybrané už neexistuje, zobrazí se zpráva. OpenDevelop místo něj nepoužije jiné. Změna platí okamžitě, bez restartu.
+Pod tím vyberete, které Visual Studio nebo Build Tools použít: **Automaticky**, tedy nejnovější, jedno ze seznamu nebo složku, kterou zvolíte. [Projekty C++](cpp-projects.md) a projekty, které se na ně odkazují, je potřebují vždy, ať je výše vybráno cokoli. Pokud vybrané už neexistuje, zobrazí se zpráva. OpenDevelop místo něj nepoužije jiné. Změna platí okamžitě, bez restartu.
 
 Při použití MSBuild mějte na paměti:
 

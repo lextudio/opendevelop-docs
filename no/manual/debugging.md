@@ -92,7 +92,7 @@ Begge virker på alle programmene som du feilsøker. Et tilknyttet program kjør
 
 ## Feilsøke flere programmer {#debug-several-programs}
 
-Feilsøkeren kan feilsøke mer enn ett program om gangen, for eksempel flere [oppstartsprosjekter](projects.md#the-startup-project), tjenestene i en [Aspire](../../manual/aspire.md)-app eller en prosess som du knytter til mens du feilsøker. Når ett program stopper, settes også de andre på pause, og **Fortsett** kjører alle videre. Hvis du vil la de andre kjøre, fjerner du merket for **Stopp alle programmer når ett av dem stopper** i **Verktøy > Alternativer > Feilsøking**. Jeg har ikke prøvd denne pausen.
+Feilsøkeren kan feilsøke mer enn ett program om gangen, for eksempel flere [oppstartsprosjekter](projects.md#the-startup-project), tjenestene i en [Aspire](aspire.md)-app eller en prosess som du knytter til mens du feilsøker. Når ett program stopper, settes også de andre på pause, og **Fortsett** kjører alle videre. Hvis du vil la de andre kjøre, fjerner du merket for **Stopp alle programmer når ett av dem stopper** i **Verktøy > Alternativer > Feilsøking**. Jeg har ikke prøvd denne pausen.
 
 Feilsøkingspanelene, **Fortsett** og kommandoene for trinnvis kjøring følger ett program. Du velger det i listen over prosesser på verktøylinjen for feilsøking, eller ved å dobbeltklikke på det i vinduet **Prosesser**. Hvis et annet program stopper mens du ser på et som er stoppet, viser utviklingsmiljøet det etter at du fortsetter.
 
@@ -115,7 +115,7 @@ Du kan feilsøke et bibliotek uten kildekoden. OpenDevelop dekompilerer det til 
 
 Fanen har en lås og **[dekompilert]** etter navnet, og biblioteket vises i panelet **Prosjekter**. Du kan lese koden, men ikke endre den. Stoppunktene treffes også når du starter programmet på nytt. Når feilsøkeren finner de opprinnelige symbolene og den opprinnelige kildekoden til biblioteket, viser den dem og dekompilerer ikke.
 
-Du kan også høyreklikke på et bibliotek i vinduet **Innlastede moduler** og velge **Åpne dekompilert kode**. Se [Lese en assembly uten kildekoden](../../manual/assemblies.md).
+Du kan også høyreklikke på et bibliotek i vinduet **Innlastede moduler** og velge **Åpne dekompilert kode**. Se [Lese en assembly uten kildekoden](assemblies.md).
 
 **Gå inn** går inn i koden til et bibliotek bare når **Bruk 'Kun min kode' for trinnvis kjøring** er av i **Verktøy > Alternativer > Feilsøking**. Det er på som standard, og da blir **Gå inn** i din egen kode. Når alternativet er av, stopper feilsøkeren også i små hjelpemetoder i .NET; **Gå ut** tar deg tilbake.
 
@@ -165,13 +165,13 @@ C++/CLI-biblioteker, som bygges med `/clr`, trenger ikke alternativet: Den admin
 
 Utviklerne prøvde dette i utviklingsmiljøet på Windows x64, med en testversjon av 6.0.0 og feilsøkeren som følger med. Jeg har ikke prøvd det.
 
-Se [C++-prosjekter](../../manual/cpp-projects.md) hvis du også vil åpne og bygge C++-biblioteket i OpenDevelop.
+Se [C++-prosjekter](cpp-projects.md) hvis du også vil åpne og bygge C++-biblioteket i OpenDevelop.
 
 ## Endre kode mens den kjører {#change-code-while-it-runs}
 
 **Feilsøking > Start Hot Reload** starter programmet med Hot Reload hvis prosjekttypen støtter det. Rediger koden, og velg deretter **Feilsøking > Bruk Hot Reload-endringer**. Under **Verktøy > Alternativer > Feilsøking > Generelt** kan du velge at endringer brukes hver gang du lagrer. Hot Reload er av mens du [også feilsøker C++-kode](#native-code).
 
-C# Hot Reload virker også etter **Feilsøking > Koble til prosess** hvis programmet ble startet med miljøvariabelen `DOTNET_MODIFIABLE_ASSEMBLIES=debug` og er versjonen som ligger i resultatmappen til prosjektet ditt. Jeg prøvde det på macOS med en konsollapp: En endring som ikke var lagret, ble tatt i bruk. Det har ikke vært kjørt på Linux. Når programmet ikke kan ta imot endringer, for eksempel fordi variabelen mangler, har utdataene **Feilsøking** en linje som begynner med «No Hot Reload:» og oppgir årsaken. For containere kan du se [Container Manager](../../manual/extra-addins.md#container-manager).
+C# Hot Reload virker også etter **Feilsøking > Koble til prosess** hvis programmet ble startet med miljøvariabelen `DOTNET_MODIFIABLE_ASSEMBLIES=debug` og er versjonen som ligger i resultatmappen til prosjektet ditt. Jeg prøvde det på macOS med en konsollapp: En endring som ikke var lagret, ble tatt i bruk. Det har ikke vært kjørt på Linux. Når programmet ikke kan ta imot endringer, for eksempel fordi variabelen mangler, har utdataene **Feilsøking** en linje som begynner med «No Hot Reload:» og oppgir årsaken. For containere kan du se [Container Manager](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

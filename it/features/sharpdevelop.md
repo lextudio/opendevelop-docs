@@ -20,11 +20,11 @@ L'ambiente di lavoro con i suoi riquadri, l'editor AvalonEdit, i designer WPF e 
 | C# e Visual Basic | NRefactory | Roslyn |
 | Debugger | Uno proprio, per .NET Framework | SharpDbg, per .NET |
 | Designer | All'interno dell'IDE | In processi separati, così un errore non arresta l'IDE |
-| API per i componenti aggiuntivi | L'albero AddIn | [OpenDevelop.Extensibility](../../extensibility/README.md); l'albero AddIn è deprecato |
+| API per i componenti aggiuntivi | L'albero AddIn | [OpenDevelop.Extensibility](../extensibility/README.md); l'albero AddIn è deprecato |
 
 ## Prima di passare {#before-you-switch}
 
 - Converti prima il progetto di SharpDevelop allo stile SDK e al .NET attuale. OpenDevelop supporta solo i [progetti in stile SDK](../manual/projects.md#sdk-style) e non esegue il debug di programmi .NET Framework.
-- Un componente aggiuntivo per SharpDevelop richiede modifiche. Vedi [Passare dall'API dell'albero AddIn](../../extensibility/from-addin-tree.md).
+- Un componente aggiuntivo per SharpDevelop richiede modifiche. Vedi [Passare dall'API dell'albero AddIn](../extensibility/from-addin-tree.md).
 
-La [storia](../../history/README.md) racconta tutto dall'inizio. Passaggio successivo: [installa OpenDevelop](../manual/installation.md).
+La [storia](../history/README.md) racconta tutto dall'inizio. Passaggio successivo: [installa OpenDevelop](../manual/installation.md).

@@ -26,21 +26,21 @@ hero:
       link: https://ide.opendevelop.net/
     - theme: alt
       text: Veiledning for nettleseren
-      link: /manual/web
+      link: /no/manual/web
 
 features:
   - title: WPF-designer
     details: Dra kontroller til et vindu og se XAML-koden endre seg samtidig, også på macOS og Linux.
-    link: /features/wpf-designer
+    link: /no/features/wpf-designer
   - title: Windows Forms-designer
     details: Tegn et skjema, angi egenskapene og hendelsene, og behold koden i designerfilen.
-    link: /features/windows-forms-designer
+    link: /no/features/windows-forms-designer
   - title: Feilsøker
     details: Betingede stoppunkter, loggmeldinger, tilknytning til en prosess og flere programmer samtidig.
-    link: /features/debugging
+    link: /no/features/debugging
   - title: Android og iOS
     details: Bygg en app og feilsøk den i en emulator eller simulator.
-    link: /features/mobile
+    link: /no/features/mobile
   - title: 'Kommer snart: Android-nettbrett'
     details: Rediger, bygg og design WPF-vinduer på et nettbrett, med det virkelige utviklingsmiljøet.
     link: /no/features/mobile-and-web#on-an-android-tablet
@@ -49,23 +49,23 @@ features:
     link: /no/features/mobile-and-web#on-the-ipad
   - title: 'Forhåndsversjon: i nettleseren'
     details: Åpne et GitHub-repositorium i Chrome eller Edge, og rediger, bygg, feilsøk og push, uten å installere noe.
-    link: /manual/web
+    link: /no/manual/web
   - title: 'Lær C# i nettleseren'
     details: Lag et prosjekt, og skriv, kjør og feilsøk det, uten å installere Visual Studio, VS Code eller en .NET SDK.
-    link: /manual/web#learn-csharp
+    link: /no/manual/web#learn-csharp
   - title: Fra SharpDevelop
     details: Den samme arbeidsbenken, ført over til dagens .NET og til tre systemer.
     link: /no/features/sharpdevelop
   - title: Tillegg
     details: Skriv dine egne med et dokumentert API, og installer flere fra Tilleggsadministrasjon.
-    link: /extensibility/
+    link: /no/extensibility/
 ---
 
 ## Dokumentasjon {#documentation}
 
 - [Brukerhåndbok](manual/README.md): Installer utviklingsmiljøet, og rediger, bygg og feilsøk programmene dine.
-- [Utvidelser](../extensibility/README.md): veiledninger, eksempler og API-referansen for å skrive tillegg.
-- [OpenAvalon](/openavalon/): Utforsk UI-rammeverket med åpen kildekode som OpenDevelop bygger på.
-- [UI-rammeverk](../ui-framework/README.md): veiledninger for WPF- og Windows Forms-programmer.
-- [DevFlow](../devflow/README.md): La et skript se på et skrivebordsprogram som kjører, og betjene det for å teste det.
-- [Historie](../history/README.md): SharpDevelop siden 2000 og OpenDevelop siden 2026.
+- [Utvidelser](extensibility/README.md): veiledninger, eksempler og API-referansen for å skrive tillegg.
+- [OpenAvalon](/no/openavalon/): Utforsk UI-rammeverket med åpen kildekode som OpenDevelop bygger på.
+- [UI-rammeverk](ui-framework/README.md): veiledninger for WPF- og Windows Forms-programmer.
+- [DevFlow](devflow/README.md): La et skript se på et skrivebordsprogram som kjører, og betjene det for å teste det.
+- [Historie](history/README.md): SharpDevelop siden 2000 og OpenDevelop siden 2026.

@@ -12,7 +12,7 @@ A lap a dokumentumterület egyik fülén jelenik meg, és a következő részekb
 
 - Egy szalagcím az emblémával, a termék nevével, a **The .NET Workbench** felirattal és a jobb oldalon a verzióval.
 - A **Projekt kiválasztása** mező. A legutóbbi megoldásait sorolja fel. Minden bejegyzés mutatja a nevet, az utolsó módosítás dátumát és az elérési utat. A lemezen már nem létező megoldások kimaradnak.
-- A lista alatt a **Megoldás megnyitása**, az **Új megoldás** és a **GitHub-tárház megnyitása...** gomb. Ha bejelentkezett a [GitHubra](../../manual/github.md), a neve mellettük látható.
+- A lista alatt a **Megoldás megnyitása**, az **Új megoldás** és a **GitHub-tárház megnyitása...** gomb. Ha bejelentkezett a [GitHubra](github.md), a neve mellettük látható.
 - A **Tanulás** szakasz. Az első olyan [útmutatókat](walkthroughs.md) mutatja, amelyeket még nem fejezett be, annyit, amennyi az ablakban elfér. Válasszon egyet, ha a lépéseit az **Útmutatók** panelen szeretné megnyitni, vagy válassza a **Minden útmutató** hivatkozást a teljes listához. Az **Elrejtés** gomb eltávolítja a szakaszt. Ha vissza szeretné hozni, válassza a **Súgó > Útmutatók** parancsot, és jelölje be a panel alján a **Megjelenítés a kezdőlapon** jelölőnégyzetet.
 - Alul a szerzői jogi megjegyzés és az a közlés, hogy az OpenDevelop az MIT-licenc alatt érhető el.
 
@@ -22,7 +22,7 @@ Válassza a **Nézet > Kezdőlap megjelenítése** parancsot. A lap indításkor
 
 ### Legutóbbi megoldás megnyitása {#open-a-recent-solution}
 
-Kattintson a megoldás nevére, vagy jelölje ki a bejegyzését, és nyomja le az Enter billentyűt. A megoldás megnyílik, és a Kezdőlap magától bezárul. Ha még nem jelölte megbízhatónak a mappát, az OpenDevelop először megkérdezi, [megbízik-e a szerzőiben](../../manual/workspace-trust.md).
+Kattintson a megoldás nevére, vagy jelölje ki a bejegyzését, és nyomja le az Enter billentyűt. A megoldás megnyílik, és a Kezdőlap magától bezárul. Ha még nem jelölte megbízhatónak a mappát, az OpenDevelop először megkérdezi, [megbízik-e a szerzőiben](workspace-trust.md).
 
 A jobb gombbal egy bejegyzésre kattintva két parancsot tartalmazó menü nyílik meg:
 

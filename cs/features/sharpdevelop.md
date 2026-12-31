@@ -20,11 +20,11 @@ Pracovní prostředí s panely, editor AvalonEdit, návrháři WPF a Windows For
 | C# a Visual Basic | NRefactory | Roslyn |
 | Ladicí program | Vlastní, pro .NET Framework | SharpDbg, pro .NET |
 | Návrháři | Uvnitř IDE | Ve vlastních procesech, takže jejich chyba nezastaví IDE |
-| Rozhraní API pro doplňky | Strom AddIn | [OpenDevelop.Extensibility](../../extensibility/README.md); strom AddIn je zastaralý |
+| Rozhraní API pro doplňky | Strom AddIn | [OpenDevelop.Extensibility](../extensibility/README.md); strom AddIn je zastaralý |
 
 ## Než přejdete {#before-you-switch}
 
 - Projekt ze SharpDevelopu nejdřív převeďte na styl SDK a na současný .NET. OpenDevelop podporuje jen [projekty ve stylu SDK](../manual/projects.md#sdk-style) a programy pro .NET Framework neladí.
-- Doplněk pro SharpDevelop vyžaduje změny. Viz [Přechod z rozhraní API stromu AddIn](../../extensibility/from-addin-tree.md).
+- Doplněk pro SharpDevelop vyžaduje změny. Viz [Přechod z rozhraní API stromu AddIn](../extensibility/from-addin-tree.md).
 
-Celý příběh najdete na stránce [Historie](../../history/README.md). Další krok: [nainstalujte OpenDevelop](../manual/installation.md).
+Celý příběh najdete na stránce [Historie](../history/README.md). Další krok: [nainstalujte OpenDevelop](../manual/installation.md).

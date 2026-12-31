@@ -92,7 +92,7 @@ A **Hibakeresés > Újracsatlakozás a folyamathoz** parancs ismét a legutóbbi
 
 ## Hibakeresés több programban {#debug-several-programs}
 
-A hibakereső egyszerre több programot is kezelhet, például több [indítási projektet](projects.md#the-startup-project), egy [Aspire](../../manual/aspire.md)-alkalmazás szolgáltatásait vagy egy olyan folyamatot, amelyhez hibakeresés közben csatlakozik. Ha az egyik program megáll, a többi is szünetel, a **Folytatás** parancs pedig mindegyiket továbbfuttatja. Ha azt szeretné, hogy a többi tovább fusson, törölje a jelölést a **Minden program megállítása, ha az egyik megáll** jelölőnégyzetből az **Eszközök > Beállítások > Hibakeresés** lapon. Ezt a szüneteltetést nem próbáltam ki.
+A hibakereső egyszerre több programot is kezelhet, például több [indítási projektet](projects.md#the-startup-project), egy [Aspire](aspire.md)-alkalmazás szolgáltatásait vagy egy olyan folyamatot, amelyhez hibakeresés közben csatlakozik. Ha az egyik program megáll, a többi is szünetel, a **Folytatás** parancs pedig mindegyiket továbbfuttatja. Ha azt szeretné, hogy a többi tovább fusson, törölje a jelölést a **Minden program megállítása, ha az egyik megáll** jelölőnégyzetből az **Eszközök > Beállítások > Hibakeresés** lapon. Ezt a szüneteltetést nem próbáltam ki.
 
 A hibakereső paneljei, a **Folytatás** parancs és a léptetőparancsok egyetlen programot követnek. A programot a Hibakeresés eszköztáron lévő folyamatlistában választhatja ki, vagy a **Folyamatok** ablakban duplán rákattintva. Ha egy másik program akkor áll meg, amikor egy már megállított programot vizsgál, az IDE a folytatás után jeleníti meg.
 
@@ -115,7 +115,7 @@ Egy kódtárban a forráskódja nélkül is végezhet hibakeresést. Az OpenDeve
 
 A lapon egy lakat látható, a név után pedig a **[visszafejtett]** felirat, és a kódtár megjelenik a **Projektek** panelen. A kódot olvashatja, de nem módosíthatja. A töréspontok akkor is működnek, ha újra elindítja a programot. Ha a hibakereső megtalálja a kódtár eredeti szimbólumait és forráskódját, azokat jeleníti meg, és nem végez visszafejtést.
 
-A **Betöltött modulok** ablakban is kattinthat a jobb gombbal egy kódtárra, majd kiválaszthatja a **Visszafejtett kód megnyitása** parancsot. Lásd: [Szerelvény olvasása a forráskódja nélkül](../../manual/assemblies.md).
+A **Betöltött modulok** ablakban is kattinthat a jobb gombbal egy kódtárra, majd kiválaszthatja a **Visszafejtett kód megnyitása** parancsot. Lásd: [Szerelvény olvasása a forráskódja nélkül](assemblies.md).
 
 A **Belépés** parancs csak akkor lép be egy kódtár kódjába, ha **A „Csak a saját kód” funkció használata a lépésenkénti végrehajtáskor** beállítás ki van kapcsolva az **Eszközök > Beállítások > Hibakeresés** lapon. Alapértelmezés szerint be van kapcsolva, és ekkor a **Belépés** parancs a saját kódjában marad. Ha a beállítás ki van kapcsolva, a hibakereső a .NET kis segédmetódusaiban is megáll; a **Kilépés** paranccsal térhet vissza.
 
@@ -165,13 +165,13 @@ A `/clr` kapcsolóval készült C++/CLI-kódtárakhoz nincs szükség a beállí
 
 A fejlesztők Windows x64 rendszeren próbálták ki ezt az IDE-ben, a 6.0.0 egyik tesztverziójával és a hozzá tartozó hibakeresővel. Én nem próbáltam ki.
 
-Ha a C++-kódtárat is az OpenDevelopban szeretné megnyitni és összeállítani, lásd: [C++-projektek](../../manual/cpp-projects.md).
+Ha a C++-kódtárat is az OpenDevelopban szeretné megnyitni és összeállítani, lásd: [C++-projektek](cpp-projects.md).
 
 ## A kód módosítása futás közben {#change-code-while-it-runs}
 
 A **Hibakeresés > Hot Reload indítása** parancs a Hot Reload funkcióval indítja el a programot, ha a projekt típusa támogatja. Szerkessze a kódot, majd válassza a **Hibakeresés > Hot Reload-módosítások alkalmazása** parancsot. Az **Eszközök > Beállítások > Hibakeresés > Általános** lapon beállíthatja, hogy a módosítások minden mentéskor érvénybe lépjenek. A Hot Reload ki van kapcsolva, amíg [C++-kódban is hibakeresést végez](#native-code).
 
-A C# Hot Reload a **Hibakeresés > Csatlakozás folyamathoz** parancs után is működik, ha a program a `DOTNET_MODIFIABLE_ASSEMBLIES=debug` környezeti változóval indult, és megegyezik a projekt kimeneti mappájában lévő builddel. macOS-en próbáltam ki egy konzolalkalmazással: egy nem mentett módosítás is érvénybe lépett. Linuxon még nem futott. Ha a program nem tud módosításokat fogadni, például mert hiányzik a változó, a **Hibakeresés** kimenetben megjelenik egy „No Hot Reload:” kezdetű sor, amely megadja az okot. A tárolókról lásd: [Container Manager](../../manual/extra-addins.md#container-manager).
+A C# Hot Reload a **Hibakeresés > Csatlakozás folyamathoz** parancs után is működik, ha a program a `DOTNET_MODIFIABLE_ASSEMBLIES=debug` környezeti változóval indult, és megegyezik a projekt kimeneti mappájában lévő builddel. macOS-en próbáltam ki egy konzolalkalmazással: egy nem mentett módosítás is érvénybe lépett. Linuxon még nem futott. Ha a program nem tud módosításokat fogadni, például mert hiányzik a változó, a **Hibakeresés** kimenetben megjelenik egy „No Hot Reload:” kezdetű sor, amely megadja az okot. A tárolókról lásd: [Container Manager](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

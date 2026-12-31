@@ -12,7 +12,7 @@ De pagina is een tabblad in het documentgebied met deze onderdelen:
 
 - Een banner met het logo, de productnaam, de woorden **The .NET Workbench** en rechts de versie.
 - Het vak **Project selecteren**. Dit bevat uw recente oplossingen. Elke vermelding toont de naam, de datum van de laatste wijziging en het pad. Oplossingen die niet meer op de schijf staan, worden weggelaten.
-- De knoppen **Oplossing openen**, **Nieuwe oplossing** en **GitHub-opslagplaats openen...** onder de lijst. Als u zich bij [GitHub](../../manual/github.md) hebt aangemeld, staat uw naam ernaast.
+- De knoppen **Oplossing openen**, **Nieuwe oplossing** en **GitHub-opslagplaats openen...** onder de lijst. Als u zich bij [GitHub](github.md) hebt aangemeld, staat uw naam ernaast.
 - De sectie **Leren**. Deze toont de eerste [rondleidingen](walkthroughs.md) die u nog niet hebt voltooid, zoveel als er in het venster passen. Kies er een om de stappen ervan in het venster **Rondleidingen** te openen, of **Alle rondleidingen** voor de hele lijst. **Verbergen** verwijdert de sectie. Wilt u deze terug, kies dan **Help > Rondleidingen** en schakel **Op de startpagina weergeven** onder in het venster in.
 - Onderaan de copyrightvermelding en de mededeling dat OpenDevelop onder de MIT-licentie valt.
 
@@ -22,7 +22,7 @@ Kies **Weergave > Startpagina weergeven**. De pagina wordt bij het opstarten all
 
 ### Een recente oplossing openen {#open-a-recent-solution}
 
-Klik op de naam van de oplossing, of selecteer de vermelding en druk op Enter. De oplossing wordt geopend en de startpagina wordt vanzelf gesloten. Als u de map nog niet hebt vertrouwd, vraagt OpenDevelop eerst of u [de auteurs ervan vertrouwt](../../manual/workspace-trust.md).
+Klik op de naam van de oplossing, of selecteer de vermelding en druk op Enter. De oplossing wordt geopend en de startpagina wordt vanzelf gesloten. Als u de map nog niet hebt vertrouwd, vraagt OpenDevelop eerst of u [de auteurs ervan vertrouwt](workspace-trust.md).
 
 Als u met de rechtermuisknop op een vermelding klikt, wordt een menu met twee opdrachten geopend:
 

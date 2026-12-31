@@ -7,7 +7,7 @@ description: Probeer de gratis IDE OpenDevelop in Chrome of Edge, zonder iets te
 
 <a id="android-平板版和网页版"></a><a id="android-平板版與網頁版"></a>
 
-OpenDevelop werkt ook **in een webpagina**: op [ide.opendevelop.net](https://ide.opendevelop.net/) staat een preview van de volgende versie. Versies voor **Android-tablets** en voor de **iPad** komen binnenkort. Ze zijn allemaal de echte IDE en geen kleinere kopie: dezelfde werkomgeving, editor en C#-service als op de desktop, getekend door [OpenAvalon](/openavalon/).
+OpenDevelop werkt ook **in een webpagina**: op [ide.opendevelop.net](https://ide.opendevelop.net/) staat een preview van de volgende versie. Versies voor **Android-tablets** en voor de **iPad** komen binnenkort. Ze zijn allemaal de echte IDE en geen kleinere kopie: dezelfde werkomgeving, editor en C#-service als op de desktop, getekend door [OpenAvalon](/nl/openavalon/).
 
 ::: info De versies voor Android en iPad zijn nog niet beschikbaar
 Ze kunnen nu nog niet worden gedownload en er is nog geen datum. Deze pagina beschrijft wat de ontwikkelversies doen. Dat kan vóór de eerste release nog veranderen.
@@ -24,31 +24,31 @@ Ze kunnen nu nog niet worden gedownload en er is nog geen datum. Deze pagina bes
 | WPF-designer | Ja | Ja | Ja | Nee |
 | Windows Forms-designer | Ja | Ja | Nee | Nee |
 | Console-, WPF- en Windows Forms-programma’s uitvoeren en debuggen | Ja | Ja | Ja | Ja |
-| ASP.NET Core-programma’s uitvoeren en debuggen | [Ja](../../manual/web-projects.md) | Nee | Ja | Ja |
+| ASP.NET Core-programma’s uitvoeren en debuggen | [Ja](../manual/web-projects.md) | Nee | Ja | Ja |
 | Hot Reload | [Ja](../manual/debugging.md#change-code-while-it-runs) | Nee | Nee | Nee |
-| Unittests | [Ja](../../manual/unit-testing.md) | Nee | xUnit.net v3 en MSTest | Nee |
-| Een programma publiceren | [Ja](../../manual/publishing.md) | Nee | Niet geprobeerd | Niet geprobeerd |
+| Unittests | [Ja](../manual/unit-testing.md) | Nee | xUnit.net v3 en MSTest | Nee |
+| Een programma publiceren | [Ja](../manual/publishing.md) | Nee | Niet geprobeerd | Niet geprobeerd |
 | Git | Ja, met de Git van uw computer en elke server | Ja, Git zelf, met opslagplaatsen van GitHub | Ja, Git zelf | Ja, een Git die deel uitmaakt van de app |
-| Chat met codeeragents | [Ja](../../manual/chat.md) | Nee | Nee | Nee |
+| Chat met codeeragents | [Ja](../manual/chat.md) | Nee | Nee | Nee |
 | Terminal | Ja, met de shell van uw systeem | Ja, met een kleine set opdrachten | Ja, met de shell van Android | Ja, met een kleine set opdrachten |
 
 ## In de browser {#in-the-browser}
 
 Open [ide.opendevelop.net](https://ide.opendevelop.net/) en de IDE is er. U hoeft niets te installeren, zelfs .NET niet: bij de pagina hoort een .NET SDK.
 
-- **Probeer op elk moment een idee uit** in een nieuw project: een consoleprogramma, een WPF-venster, een Windows Forms-formulier of een bibliotheek, in C#, Visual Basic of F#. U hebt daarvoor [geen aanmelding en geen voorbereiding](../../manual/web.md#make-a-project) nodig.
-- **Leer C# zonder een computer in te richten.** Beginners kunnen [een eerste programma schrijven, uitvoeren en debuggen](../../manual/web.md#learn-csharp) zonder Visual Studio, zonder Visual Studio Code en zonder .NET SDK.
+- **Probeer op elk moment een idee uit** in een nieuw project: een consoleprogramma, een WPF-venster, een Windows Forms-formulier of een bibliotheek, in C#, Visual Basic of F#. U hebt daarvoor [geen aanmelding en geen voorbereiding](../manual/web.md#make-a-project) nodig.
+- **Leer C# zonder een computer in te richten.** Beginners kunnen [een eerste programma schrijven, uitvoeren en debuggen](../manual/web.md#learn-csharp) zonder Visual Studio, zonder Visual Studio Code en zonder .NET SDK.
 - **Het is open source,** net als heel OpenDevelop, onder de MIT-licentie. Iedereen kan [de code](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser) ophalen, wijzigen en een eigen kopie uitvoeren.
-- **Het werkt in de pagina, niet op een server.** De IDE, de compilers en uw programma zijn WebAssembly in de sandbox van Chrome of Edge. De server verstuurt bestanden en geeft de verzoeken van Git door aan GitHub wanneer u Git gebruikt. De server [slaat niets op](../../manual/web.md#open-source). NuGet-pakketten komen rechtstreeks van nuget.org.
+- **Het werkt in de pagina, niet op een server.** De IDE, de compilers en uw programma zijn WebAssembly in de sandbox van Chrome of Edge. De server verstuurt bestanden en geeft de verzoeken van Git door aan GitHub wanneer u Git gebruikt. De server [slaat niets op](../manual/web.md#open-source). NuGet-pakketten komen rechtstreeks van nuget.org.
 - **Het is gemaakt voor al het werk aan een programma:** maken, bewerken, ontwerpen, bouwen, uitvoeren en debuggen.
-- **Open een opslagplaats van GitHub via het adres:** `https://ide.opendevelop.net/open/<owner>/<repository>` kloont de opslagplaats en opent de oplossing. U kunt uw wijzigingen met Git committen en pushen. Voor Git moet u zich [aanmelden bij GitHub](../../manual/web.md#github-sign-in); al het andere werkt zonder aanmelding.
+- **Open een opslagplaats van GitHub via het adres:** `https://ide.opendevelop.net/open/<owner>/<repository>` kloont de opslagplaats en opent de oplossing. U kunt uw wijzigingen met Git committen en pushen. Voor Git moet u zich [aanmelden bij GitHub](../manual/web.md#github-sign-in); al het andere werkt zonder aanmelding.
 - **Bouw, voer uit en debug consoleprogramma’s** in C#, Visual Basic en F#. Onderbrekingspunten met voorwaarden, stappen, de aanroepstack, variabelen en uitzonderingen werken.
 - **Open een map van uw computer.** Wijzigingen gaan in beide richtingen. Bestanden die u niet in zo’n map bewaart, blijven in de browser, ook nadat u de pagina hebt gesloten, totdat u de gegevens van de site wist.
-- **Ontwerp WPF-vensters en Windows Forms** van projecten die [OpenAvalon](/openavalon/) gebruiken, en voer het programma uit en debug het in een eigen tabblad of venster.
+- **Ontwerp WPF-vensters en Windows Forms** van projecten die [OpenAvalon](/nl/openavalon/) gebruiken, en voer het programma uit en debug het in een eigen tabblad of venster.
 
 Wat ontbreekt: Chat, Hot Reload, `dotnet publish` en het uitvoeren van ASP.NET Core-programma’s. F#-bestanden hebben kleuren, maar geen voltooiing. Firefox en Safari worden niet ondersteund. Het eerste bezoek is een grote download en de SDK volgt wanneer u een project opent; de browser bewaart beide voor het volgende bezoek.
 
-In de handleiding leest u bij [OpenDevelop in de browser](../../manual/web.md) hoe u begint, welke projecten kunnen worden uitgevoerd en waar uw bestanden staan. Wilt u zelf bepalen wanneer de webversie verandert, [zet deze dan op uw eigen server](../../manual/web-server.md).
+In de handleiding leest u bij [OpenDevelop in de browser](../manual/web.md) hoe u begint, welke projecten kunnen worden uitgevoerd en waar uw bestanden staan. Wilt u zelf bepalen wanneer de webversie verandert, [zet deze dan op uw eigen server](../manual/web-server.md).
 
 ## Op een Android-tablet {#on-an-android-tablet}
 
@@ -60,7 +60,7 @@ In de handleiding leest u bij [OpenDevelop in de browser](../../manual/web.md) h
 
 Wat ontbreekt: de Windows Forms-designer, F#-projecten, Hot Reload, Chat, en C# en F# Interactive.
 
-Dit gaat over de IDE op een tablet. Wilt u met de desktop-IDE apps **voor** Android maken, zie dan [Android- en iOS-apps](../../features/mobile.md).
+Dit gaat over de IDE op een tablet. Wilt u met de desktop-IDE apps **voor** Android maken, zie dan [Android- en iOS-apps](mobile.md).
 
 ## Op de iPad {#on-the-ipad}
 

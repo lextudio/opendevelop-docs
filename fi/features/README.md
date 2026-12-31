@@ -9,28 +9,28 @@ OpenDevelop on ilmainen, avoimen lähdekoodin IDE C#:lle ja .NETille. [Virallise
 
 | Ominaisuus | Mitä voit tehdä |
 |---|---|
-| [WPF-suunnittelija](../../features/wpf-designer.md) | Suunnittele WPF-ikkuna käsin sen XAMLin rinnalla |
-| [Windows Forms -suunnittelija](../../features/windows-forms-designer.md) | Suunnittele lomake sen koodin rinnalla |
-| [Ominaisuuseditorit](../../features/properties-pad.md) | Aseta fontit, värit ja marginaalit kirjoittamatta arvoja käsin |
-| [Virheenkorjaus](../../features/debugging.md) | Selvitä, mitä yksi ohjelma tai useampi yhtä aikaa tekee |
-| [Takaisinkääntäjä](../../features/decompiler.md) | Avaa DLL projektina ja tee sille virheenkorjaus ilman lähdekoodia |
-| [C#-tiedostot ilman projektia](../../features/csharp-scripts.md) | Suorita yksi tiedosto ja korjaa sen virheet, tai kokeile muutamaa riviä |
-| [Android- ja iOS-sovellukset](../../features/mobile.md) | Koosta sovellus ja korjaa sen virheet emulaattorissa tai simulaattorissa |
+| [WPF-suunnittelija](wpf-designer.md) | Suunnittele WPF-ikkuna käsin sen XAMLin rinnalla |
+| [Windows Forms -suunnittelija](windows-forms-designer.md) | Suunnittele lomake sen koodin rinnalla |
+| [Ominaisuuseditorit](properties-pad.md) | Aseta fontit, värit ja marginaalit kirjoittamatta arvoja käsin |
+| [Virheenkorjaus](debugging.md) | Selvitä, mitä yksi ohjelma tai useampi yhtä aikaa tekee |
+| [Takaisinkääntäjä](decompiler.md) | Avaa DLL projektina ja tee sille virheenkorjaus ilman lähdekoodia |
+| [C#-tiedostot ilman projektia](csharp-scripts.md) | Suorita yksi tiedosto ja korjaa sen virheet, tai kokeile muutamaa riviä |
+| [Android- ja iOS-sovellukset](mobile.md) | Koosta sovellus ja korjaa sen virheet emulaattorissa tai simulaattorissa |
 | [Selaimessa, Android-tableteissa ja iPadissa](mobile-and-web.md) | Kokeile IDE:n esiversiota verkkosivulla; versiot Android-tableteille ja iPadille ovat tulossa pian |
 | [Siirtyminen SharpDevelopista](sharpdevelop.md) | Katso, mikä säilyi ja mikä muuttui |
 
 ## Mukana myös {#also-in-the-box}
 
-- **Muokkaus:** täydennys, siirtyminen, pikakorjaukset ja refaktoroinnit. C# ja Visual Basic käyttävät Roslynia. Katso [editori](../../manual/editor.md).
-- **Projektit:** SDK-tyyliset projektit, `.slnx`-ratkaisut ja [NuGet-paketit](../../manual/packages.md).
-- **Verkko:** [ASP.NET Core- ja Blazor-projektit](../../manual/web-projects.md).
-- **Testit:** etsi ja suorita [yksikkötestejä](../../manual/unit-testing.md) ja tee niille virheenkorjaus.
-- **Työkalut:** [Git](../../manual/git.md), [terminaali](../../manual/terminal.md) ja [takaisinkääntäjä](../../manual/assemblies.md).
+- **Muokkaus:** täydennys, siirtyminen, pikakorjaukset ja refaktoroinnit. C# ja Visual Basic käyttävät Roslynia. Katso [editori](../manual/editor.md).
+- **Projektit:** SDK-tyyliset projektit, `.slnx`-ratkaisut ja [NuGet-paketit](../manual/packages.md).
+- **Verkko:** [ASP.NET Core- ja Blazor-projektit](../manual/web-projects.md).
+- **Testit:** etsi ja suorita [yksikkötestejä](../manual/unit-testing.md) ja tee niille virheenkorjaus.
+- **Työkalut:** [Git](../manual/git.md), [terminaali](../manual/terminal.md) ja [takaisinkääntäjä](../manual/assemblies.md).
 - **Kielet:** valikot ja ikkunat [englanniksi ja 21 muulla kielellä](../manual/installation.md#language-of-the-ide).
 
 ## Erillisinä apuohjelmina {#as-separate-add-ins}
 
-Profiloija, koodikattavuus, luokkakaaviot, HTTP-asiakas ja paljon muuta ovat [ylimääräisiä apuohjelmia](../../manual/extra-addins.md). Ne eivät ole yhtä vakaita kuin mukana tulevat osat; sivu kertoo, mikä toimii.
+Profiloija, koodikattavuus, luokkakaaviot, HTTP-asiakas ja paljon muuta ovat [ylimääräisiä apuohjelmia](../manual/extra-addins.md). Ne eivät ole yhtä vakaita kuin mukana tulevat osat; sivu kertoo, mikä toimii.
 
 ## Mitä se ei ole {#what-it-is-not}
 

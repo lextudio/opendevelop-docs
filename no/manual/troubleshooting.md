@@ -5,7 +5,7 @@ Finn symptomet, og følg lenken. Hver oppføring beskriver noe som skjer i OpenD
 ## Byggingen starter ikke, eller den mislykkes med en gang {#the-build-does-not-start-or-it-fails-at-once}
 
 - **Løsningen er i begrenset modus.** En løsning som OpenDevelop ikke stoler på, kan leses og redigeres, men ikke bygges, kjøres, feilsøkes eller testes. Velg **Verktøy > Arbeidsområdetillit** for å stole på mappen. Se [Ditt første prosjekt](first-project.md#open-a-project-you-already-have).
-- **Prosjektet trenger en nyere .NET.** Byggingen bruker SDK-en som er valgt i **Verktøy > Alternativer > Generelt > .NET SDK**. Hvis prosjektet har en .NET-versjon som mål som denne SDK-en ikke støtter, velger du en annen SDK, eller du velger **Legg til egendefinert bane** for en SDK i en mappe. Se [Installere OpenDevelop](installation.md#choose-the-net-sdk) og [Bygging](../../manual/building.md).
+- **Prosjektet trenger en nyere .NET.** Byggingen bruker SDK-en som er valgt i **Verktøy > Alternativer > Generelt > .NET SDK**. Hvis prosjektet har en .NET-versjon som mål som denne SDK-en ikke støtter, velger du en annen SDK, eller du velger **Legg til egendefinert bane** for en SDK i en mappe. Se [Installere OpenDevelop](installation.md#choose-the-net-sdk) og [Bygging](building.md).
 - **Prosjektfilen er av den gamle typen.** OpenDevelop støtter bare prosjekter i SDK-stil. Se [hvordan du kjenner igjen og konverterer et gammelt prosjekt](projects.md#sdk-style).
 
 ## Byggingen stopper med MSB3086 og al.exe {#al-exe}
@@ -23,16 +23,16 @@ På Windows kan et prosjekt med ressurser på et andre språk, for eksempel `Str
 
 ## Den første byggingen tar lang tid {#the-first-build-takes-a-long-time}
 
-Den første byggingen av et prosjekt laster ned NuGet-pakkene, noe som kan ta noen minutter. Et prosjekt som bruker OpenAvalon, laster også ned det. Senere bygginger er raske. Se [Bygging](../../manual/building.md#packages).
+Den første byggingen av et prosjekt laster ned NuGet-pakkene, noe som kan ta noen minutter. Et prosjekt som bruker OpenAvalon, laster også ned det. Senere bygginger er raske. Se [Bygging](building.md#packages).
 
 ## Redigeringsprogrammet markerer feil som byggingen ikke har {#the-editor-marks-errors-that-the-build-does-not-have}
 
-Før den første byggingen kan redigeringsprogrammet markere typer og andre navn som det ikke finner ennå. Byggingen laster ned pakkene og lager koden som mangler, og da forsvinner markeringene. Bygg løsningen. Se [Ditt første OpenAvalon-program](../../ui-framework/first-program.md).
+Før den første byggingen kan redigeringsprogrammet markere typer og andre navn som det ikke finner ennå. Byggingen laster ned pakkene og lager koden som mangler, og da forsvinner markeringene. Bygg løsningen. Se [Ditt første OpenAvalon-program](../ui-framework/first-program.md).
 
 ## Designvisningen er tom eller sier at den ikke kan tegne {#the-design-view-is-empty-or-says-it-cannot-draw}
 
-- **Et program som aldri er bygd, har ingenting å vise.** Bygg løsningen først. Se [Visuelle designere](../../manual/designers.md).
-- **På macOS og Linux kan et program som bruker Microsoft WPF, ikke tegnes.** Designvisningen sier fra om det. Endre prosjektet til OpenAvalon. Se [Overføre et WPF- eller Windows Forms-program](../../ui-framework/migrating.md).
+- **Et program som aldri er bygd, har ingenting å vise.** Bygg løsningen først. Se [Visuelle designere](designers.md).
+- **På macOS og Linux kan et program som bruker Microsoft WPF, ikke tegnes.** Designvisningen sier fra om det. Endre prosjektet til OpenAvalon. Se [Overføre et WPF- eller Windows Forms-program](../ui-framework/migrating.md).
 - **Prosjektet bruker en nyere OpenAvalon enn utviklingsmiljøet.** Designvisningen ber deg da om å oppdatere OpenDevelop. Du kan fortsatt bygge og kjøre programmet. Se [Oppdateringer](installation.md#updates).
 - **Et Windows-skjema viser bokser i stedet for kontrollene.** På en treg datamaskin kan det første skjemaet som du åpner etter at utviklingsmiljøet har startet, forbli en trådramme, i et prosjekt som bruker OpenAvalon. Designvisningen tegner skjemaet av seg selv når bildet er klart. Koden din påvirkes ikke.
 
@@ -42,7 +42,7 @@ Med X11 kan en meldingsboks over en dialogboks bli stående synlig etter at du h
 
 ## Panelet Enhetstester viser ingen tester eller kan ikke kjøre dem {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
-Panelet kjører tester bare gjennom Microsoft.Testing.Platform. Et prosjekt laget fra malen for xUnit, MSTest eller NUnit i .NET 10 bruker den eldre VSTest-kjøreren. Se [Bruke Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).
+Panelet kjører tester bare gjennom Microsoft.Testing.Platform. Et prosjekt laget fra malen for xUnit, MSTest eller NUnit i .NET 10 bruker den eldre VSTest-kjøreren. Se [Bruke Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).
 
 ## Et stoppunkt treffes aldri {#a-breakpoint-is-never-hit}
 
@@ -50,7 +50,7 @@ Bygg konfigurasjonen Debug, og bygg på nytt hvis koden er endret siden forrige 
 
 ## Ingen forslag eller ingen farger i en fil {#no-suggestions-or-no-colors-in-a-file}
 
-Språket i en fil gjenkjennes på filtypen. Kontroller den først. En løsning i begrenset modus har bare enkel fargelegging. Se [Skrifter, farger og temaer](../../manual/appearance.md) og [HTML IntelliSense](../../manual/html-intellisense.md).
+Språket i en fil gjenkjennes på filtypen. Kontroller den først. En løsning i begrenset modus har bare enkel fargelegging. Se [Skrifter, farger og temaer](appearance.md) og [HTML IntelliSense](html-intellisense.md).
 
 <a id="known-problems-in-60-rc2"></a>
 

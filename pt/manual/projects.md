@@ -25,7 +25,7 @@ Um ficheiro de projeto antigo tem um `ToolsVersion`, importa ele próprio fichei
 
 Não experimentei a ferramenta.
 
-Os projetos C++ (`.vcxproj`) são a exceção. Precisam de um suplemento e só funcionam em Windows: consulte [Projetos C++](../../manual/cpp-projects.md).
+Os projetos C++ (`.vcxproj`) são a exceção. Precisam de um suplemento e só funcionam em Windows: consulte [Projetos C++](cpp-projects.md).
 
 ## Abrir uma pasta {#open-a-folder}
 
@@ -97,7 +97,7 @@ Selecione um ficheiro no painel **Projetos**. O painel **Propriedades** tem esta
 
 - **Ação de compilação** indica o que a compilação faz com o ficheiro, por exemplo `Compile`, `Content`, `Resource` ou `None`. A lista contém as ações do projeto.
 - **Copiar para a pasta de saída** indica se o ficheiro é copiado para junto do programa.
-- **Ferramenta personalizada** e **Espaço de nomes da ferramenta personalizada** indicam a ferramenta que gera código a partir do ficheiro, como nos [modelos de texto](../../manual/text-templates.md).
+- **Ferramenta personalizada** e **Espaço de nomes da ferramenta personalizada** indicam a ferramenta que gera código a partir do ficheiro, como nos [modelos de texto](text-templates.md).
 
 Uma alteração é escrita de imediato no ficheiro de projeto. Isto não se aplica a projetos C++. Ainda não o experimentei.
 
@@ -113,7 +113,7 @@ A lista acompanha o editor: quando altera o código, fica atualizada um momento 
 
 O código que `#if` exclui na configuração atual do projeto não está na lista. Um ficheiro só com instruções de nível superior não tem tipos para mostrar. Os ficheiros que pertencem a outro, como `Form1.Designer.cs`, ficam por baixo do ficheiro principal, acima dos tipos.
 
-Experimentei isto com classes, registos (record), enumerações e interfaces numa versão de teste da 6.0.0 em macOS com Apple silicon, através da automatização do IDE. Os programadores do OpenDevelop experimentaram-no em Windows. Para uma assemblagem compilada, consulte [Procurar um tipo ou um membro](../../manual/assemblies.md#find-a-type).
+Experimentei isto com classes, registos (record), enumerações e interfaces numa versão de teste da 6.0.0 em macOS com Apple silicon, através da automatização do IDE. Os programadores do OpenDevelop experimentaram-no em Windows. Para uma assemblagem compilada, consulte [Procurar um tipo ou um membro](assemblies.md#find-a-type).
 
 ## Apagar ficheiros {#delete}
 
@@ -135,7 +135,7 @@ Um projeto pode indicar um ficheiro que já não está no disco. Para o retirar 
 
 ## Referências e pacotes {#references-and-packages}
 
-**Projeto > Adicionar referência** adiciona outro projeto ou uma assemblagem ao projeto selecionado. **Projeto > Gerir pacotes** instala pacotes NuGet; consulte [Compilação](../../manual/building.md#packages).
+**Projeto > Adicionar referência** adiciona outro projeto ou uma assemblagem ao projeto selecionado. **Projeto > Gerir pacotes** instala pacotes NuGet; consulte [Compilação](building.md#packages).
 
 ## O projeto de arranque {#the-startup-project}
 
@@ -163,7 +163,7 @@ Um projeto partilhado (`.shproj`) contém ficheiros de código-fonte que outros 
 
 ## Editar o ficheiro de projeto {#edit-the-project-file}
 
-Clique com o botão direito num projeto e escolha **Editar ficheiro de projeto** para alterar o respetivo `.csproj` no editor. **Projeto > Opções do projeto** apresenta as definições do projeto numa janela; consulte [Opções de um projeto](../../manual/building.md#project-options). Escolha **Propriedades** para ver as propriedades do item selecionado.
+Clique com o botão direito num projeto e escolha **Editar ficheiro de projeto** para alterar o respetivo `.csproj` no editor. **Projeto > Opções do projeto** apresenta as definições do projeto numa janela; consulte [Opções de um projeto](building.md#project-options). Escolha **Propriedades** para ver as propriedades do item selecionado.
 
 ## Encontrar os ficheiros no disco {#find-the-files-on-disk}
 
@@ -189,6 +189,6 @@ Ainda não experimentei escrever aí.
 
 Um ficheiro aberto no editor continua aberto com o novo nome, com as alterações que não guardou. Um novo nome que outro ficheiro já tem não altera nada.
 
-Só o ficheiro recebe o novo nome. Para mudar o nome de uma classe em todos os ficheiros que a utilizam, consulte [o editor](../../manual/editor.md#rename).
+Só o ficheiro recebe o novo nome. Para mudar o nome de uma classe em todos os ficheiros que a utilizam, consulte [o editor](editor.md#rename).
 
 Com versões de teste da 6.0.0, mudei o nome de uma solução, de um ficheiro, de um ficheiro aberto com alterações por guardar e de uma pasta em macOS com Apple silicon, através da automatização do IDE. Não experimentei Linux.

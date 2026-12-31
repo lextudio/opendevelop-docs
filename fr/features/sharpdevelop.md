@@ -22,12 +22,12 @@ add-ins. Il est toujours gratuit et open source.
 | C# et Visual Basic | NRefactory | Roslyn |
 | Débogueur | Le sien, pour .NET Framework | SharpDbg, pour .NET |
 | Concepteurs | Dans l'IDE | Dans leurs propres processus, de sorte qu'un défaut n'arrête pas l'IDE |
-| API des add-ins | L'arborescence AddIn | [OpenDevelop.Extensibility](../../extensibility/README.md) ; l'arborescence AddIn est dépréciée |
+| API des add-ins | L'arborescence AddIn | [OpenDevelop.Extensibility](../extensibility/README.md) ; l'arborescence AddIn est dépréciée |
 
 ## Avant de changer {#before-you-switch}
 
 - Faites d'abord passer un projet SharpDevelop au type SDK et au .NET actuel. OpenDevelop ne prend en charge que
   les [projets de type SDK](../manual/projects.md#sdk-style), et il ne débogue pas les programmes .NET Framework.
-- Un add-in pour SharpDevelop doit être modifié. Consultez [Quitter l'API de l'arborescence AddIn](../../extensibility/from-addin-tree.md).
+- Un add-in pour SharpDevelop doit être modifié. Consultez [Quitter l'API de l'arborescence AddIn](../extensibility/from-addin-tree.md).
 
-L'[histoire](../../history/README.md) raconte tout. Étape suivante : [installer OpenDevelop](../manual/installation.md).
+L'[histoire](../history/README.md) raconte tout. Étape suivante : [installer OpenDevelop](../manual/installation.md).

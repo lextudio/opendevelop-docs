@@ -7,7 +7,7 @@ description: Prøv det gratis utviklingsmiljøet OpenDevelop i Chrome eller Edge
 
 <a id="android-平板版和网页版"></a><a id="android-平板版與網頁版"></a>
 
-OpenDevelop kjører også **på en nettside**: På [ide.opendevelop.net](https://ide.opendevelop.net/) finner du en forhåndsversjon av neste versjon. Versjoner for **Android-nettbrett** og for **iPad** kommer snart. Alle er det virkelige utviklingsmiljøet og ikke en mindre kopi: den samme arbeidsbenken, det samme redigeringsprogrammet og den samme C#-tjenesten som på skrivebordet, tegnet av [OpenAvalon](/openavalon/).
+OpenDevelop kjører også **på en nettside**: På [ide.opendevelop.net](https://ide.opendevelop.net/) finner du en forhåndsversjon av neste versjon. Versjoner for **Android-nettbrett** og for **iPad** kommer snart. Alle er det virkelige utviklingsmiljøet og ikke en mindre kopi: den samme arbeidsbenken, det samme redigeringsprogrammet og den samme C#-tjenesten som på skrivebordet, tegnet av [OpenAvalon](/no/openavalon/).
 
 ::: info Versjonene for Android og iPad er ikke tilgjengelige ennå
 De kan ikke lastes ned i dag, og det er ikke satt noen dato ennå. Denne siden beskriver hva utviklingsversjonene gjør. Det kan endre seg før den første utgivelsen.
@@ -24,31 +24,31 @@ De kan ikke lastes ned i dag, og det er ikke satt noen dato ennå. Denne siden b
 | WPF-designer | Ja | Ja | Ja | Nei |
 | Windows Forms-designer | Ja | Ja | Nei | Nei |
 | Kjøre og feilsøke konsoll-, WPF- og Windows Forms-programmer | Ja | Ja | Ja | Ja |
-| Kjøre og feilsøke ASP.NET Core-programmer | [Ja](../../manual/web-projects.md) | Nei | Ja | Ja |
+| Kjøre og feilsøke ASP.NET Core-programmer | [Ja](../manual/web-projects.md) | Nei | Ja | Ja |
 | Hot Reload | [Ja](../manual/debugging.md#change-code-while-it-runs) | Nei | Nei | Nei |
-| Enhetstester | [Ja](../../manual/unit-testing.md) | Nei | xUnit.net v3 og MSTest | Nei |
-| Publisere et program | [Ja](../../manual/publishing.md) | Nei | Ikke prøvd | Ikke prøvd |
+| Enhetstester | [Ja](../manual/unit-testing.md) | Nei | xUnit.net v3 og MSTest | Nei |
+| Publisere et program | [Ja](../manual/publishing.md) | Nei | Ikke prøvd | Ikke prøvd |
 | Git | Ja, med Git på datamaskinen din og en hvilken som helst server | Ja, selve Git, med repositorier på GitHub | Ja, selve Git | Ja, en Git som er en del av appen |
-| Chat med kodeagenter | [Ja](../../manual/chat.md) | Nei | Nei | Nei |
+| Chat med kodeagenter | [Ja](../manual/chat.md) | Nei | Nei | Nei |
 | Terminal | Ja, med skallet i systemet ditt | Ja, med et lite sett kommandoer | Ja, med skallet i Android | Ja, med et lite sett kommandoer |
 
 ## I nettleseren {#in-the-browser}
 
 Åpne [ide.opendevelop.net](https://ide.opendevelop.net/), så er utviklingsmiljøet der. Du trenger ikke å installere noe, ikke engang .NET: En .NET SDK følger med siden.
 
-- **Prøv en idé når som helst** i et nytt prosjekt: et konsollprogram, et WPF-vindu, et Windows Forms-skjema eller et bibliotek, i C#, Visual Basic eller F#. Det krever [ingen pålogging og ingen forberedelser](../../manual/web.md#make-a-project).
-- **Lær C# uten å klargjøre en datamaskin.** Nybegynnere kan [skrive, kjøre og feilsøke sitt første program](../../manual/web.md#learn-csharp) uten Visual Studio, Visual Studio Code eller .NET SDK.
+- **Prøv en idé når som helst** i et nytt prosjekt: et konsollprogram, et WPF-vindu, et Windows Forms-skjema eller et bibliotek, i C#, Visual Basic eller F#. Det krever [ingen pålogging og ingen forberedelser](../manual/web.md#make-a-project).
+- **Lær C# uten å klargjøre en datamaskin.** Nybegynnere kan [skrive, kjøre og feilsøke sitt første program](../manual/web.md#learn-csharp) uten Visual Studio, Visual Studio Code eller .NET SDK.
 - **Det er åpen kildekode,** som alt i OpenDevelop, under MIT-lisensen. Alle kan hente [koden](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser), endre den og kjøre en kopi.
-- **Det arbeider på siden, ikke på en server.** Utviklingsmiljøet, kompilatorene og programmet ditt er WebAssembly i sandkassen til Chrome eller Edge. Serveren sender filer, og den sender forespørslene fra Git videre til GitHub når du bruker Git. Den [lagrer ingenting](../../manual/web.md#open-source). NuGet-pakker kommer direkte fra nuget.org.
+- **Det arbeider på siden, ikke på en server.** Utviklingsmiljøet, kompilatorene og programmet ditt er WebAssembly i sandkassen til Chrome eller Edge. Serveren sender filer, og den sender forespørslene fra Git videre til GitHub når du bruker Git. Den [lagrer ingenting](../manual/web.md#open-source). NuGet-pakker kommer direkte fra nuget.org.
 - **Det er laget for hele arbeidet med et program:** opprette, redigere, designe, bygge, kjøre og feilsøke.
-- **Åpne et GitHub-repositorium med adressen:** `https://ide.opendevelop.net/open/<owner>/<repository>` kloner det og åpner løsningen i det. Commit og push endringene dine med Git. Git krever [pålogging på GitHub](../../manual/web.md#github-sign-in); alt annet virker uten.
+- **Åpne et GitHub-repositorium med adressen:** `https://ide.opendevelop.net/open/<owner>/<repository>` kloner det og åpner løsningen i det. Commit og push endringene dine med Git. Git krever [pålogging på GitHub](../manual/web.md#github-sign-in); alt annet virker uten.
 - **Bygg, kjør og feilsøk konsollprogrammer** i C#, Visual Basic og F#. Stoppunkter med betingelser, trinnvis kjøring, kallstakken, variabler og unntak virker.
 - **Åpne en mappe på datamaskinen din.** Endringer går begge veier. Filer som du ikke har i en slik mappe, blir værende i nettleseren, også etter at du lukker siden, helt til du sletter dataene for nettstedet.
-- **Design WPF-vinduer og Windows Forms-skjemaer** i prosjekter som bruker [OpenAvalon](/openavalon/), og kjør og feilsøk programmet i en egen fane eller et eget vindu.
+- **Design WPF-vinduer og Windows Forms-skjemaer** i prosjekter som bruker [OpenAvalon](/no/openavalon/), og kjør og feilsøk programmet i en egen fane eller et eget vindu.
 
 Dette mangler: Chat, Hot Reload, `dotnet publish` og kjøring av ASP.NET Core-programmer. F#-filer har farger, men ingen fullføring. Firefox og Safari støttes ikke. Det første besøket er en stor nedlasting, og SDK-en følger når du åpner et prosjekt. Nettleseren beholder begge til neste besøk.
 
-[OpenDevelop i nettleseren](../../manual/web.md) i håndboken forteller hvordan du begynner, hvilke prosjekter den kan kjøre, og hvor filene dine er. Hvis du selv vil bestemme når den endres, kan du [legge nettversjonen på din egen server](../../manual/web-server.md).
+[OpenDevelop i nettleseren](../manual/web.md) i håndboken forteller hvordan du begynner, hvilke prosjekter den kan kjøre, og hvor filene dine er. Hvis du selv vil bestemme når den endres, kan du [legge nettversjonen på din egen server](../manual/web-server.md).
 
 ## På et Android-nettbrett {#on-an-android-tablet}
 
@@ -60,7 +60,7 @@ Dette mangler: Chat, Hot Reload, `dotnet publish` og kjøring av ASP.NET Core-pr
 
 Dette mangler: Windows Forms-designeren, F#-prosjekter, Hot Reload, Chat og C# og F# Interactive.
 
-Dette handler om utviklingsmiljøet på et nettbrett. Hvis du vil lage apper **for** Android med utviklingsmiljøet på skrivebordet, kan du se [Android- og iOS-apper](../../features/mobile.md).
+Dette handler om utviklingsmiljøet på et nettbrett. Hvis du vil lage apper **for** Android med utviklingsmiljøet på skrivebordet, kan du se [Android- og iOS-apper](mobile.md).
 
 ## På iPad {#on-the-ipad}
 

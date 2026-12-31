@@ -92,7 +92,7 @@ Molemmat vaikuttavat kaikkiin ohjelmiin, joille teet virheenkorjausta. Ohjelma, 
 
 ## Tee virheenkorjaus usealle ohjelmalle {#debug-several-programs}
 
-Virheenkorjain voi käsitellä useaa ohjelmaa yhtä aikaa, esimerkiksi useaa [käynnistysprojektia](projects.md#the-startup-project), [Aspire](../../manual/aspire.md)-sovelluksen palveluita tai prosessia, johon liityt kesken virheenkorjauksen. Kun yksi ohjelma pysähtyy, myös muut keskeytetään, ja **Jatka** jatkaa niitä kaikkia. Jos haluat muiden jatkavan, poista valinta **Keskeytä kaikki ohjelmat, kun yksi niistä pysähtyy** kohdassa **Työkalut > Asetukset > Virheenkorjaus**. En kokeillut tätä keskeytystä.
+Virheenkorjain voi käsitellä useaa ohjelmaa yhtä aikaa, esimerkiksi useaa [käynnistysprojektia](projects.md#the-startup-project), [Aspire](aspire.md)-sovelluksen palveluita tai prosessia, johon liityt kesken virheenkorjauksen. Kun yksi ohjelma pysähtyy, myös muut keskeytetään, ja **Jatka** jatkaa niitä kaikkia. Jos haluat muiden jatkavan, poista valinta **Keskeytä kaikki ohjelmat, kun yksi niistä pysähtyy** kohdassa **Työkalut > Asetukset > Virheenkorjaus**. En kokeillut tätä keskeytystä.
 
 Virheenkorjaimen paneelit, **Jatka** ja askelluskomennot seuraavat yhtä ohjelmaa. Valitse ohjelma virheenkorjauksen työkalurivin prosessiluettelosta tai kaksoisnapsauta sitä **Prosessit**-ikkunassa. Jos toinen ohjelma pysähtyy, kun tutkit jo pysähtynyttä ohjelmaa, IDE näyttää sen, kun olet jatkanut.
 
@@ -115,7 +115,7 @@ Voit tehdä kirjastolle virheenkorjauksen ilman sen lähdekoodia. OpenDevelop ta
 
 Välilehdessä on lukko ja nimen perässä **[käänteiskäännetty]**, ja kirjasto ilmestyy **Projektit**-paneeliin. Voit lukea koodia mutta et muuttaa sitä. Ohjelma pysähtyy keskeytyskohtiin myös, kun käynnistät sen uudelleen. Jos virheenkorjain löytää kirjaston alkuperäiset symbolit ja lähdekoodin, se näyttää ne eikä takaisinkäännä.
 
-Voit myös napsauttaa kirjastoa **Ladatut moduulit**-ikkunassa hiiren kakkospainikkeella ja valita **Avaa takaisinkäännetty koodi**. Katso [Lue kokoonpanoa ilman sen lähdekoodia](../../manual/assemblies.md).
+Voit myös napsauttaa kirjastoa **Ladatut moduulit**-ikkunassa hiiren kakkospainikkeella ja valita **Avaa takaisinkäännetty koodi**. Katso [Lue kokoonpanoa ilman sen lähdekoodia](assemblies.md).
 
 **Askella sisään** siirtyy kirjaston koodiin vain, kun **Käytä askelluksessa Just My Code -ominaisuutta** on poissa käytöstä kohdassa **Työkalut > Asetukset > Virheenkorjaus**. Se on oletuksena käytössä, ja silloin **Askella sisään** pysyy omassa koodissasi. Kun asetus on poissa käytöstä, virheenkorjain pysähtyy myös .NETin pieniin apumetodeihin; **Askella ulos** tuo sinut takaisin.
 
@@ -165,13 +165,13 @@ C++/CLI-kirjastot, jotka koostetaan valitsimella `/clr`, eivät tarvitse tätä 
 
 Kehittäjät kokeilivat tätä IDE:ssä Windows x64:ssä version 6.0.0 testiversiolla ja sen mukana tulevalla virheenkorjaimella. Minä en ole kokeillut sitä.
 
-Jos haluat avata ja koostaa myös C++-kirjaston OpenDevelopissa, katso [C++-projektit](../../manual/cpp-projects.md).
+Jos haluat avata ja koostaa myös C++-kirjaston OpenDevelopissa, katso [C++-projektit](cpp-projects.md).
 
 ## Muuta koodia ohjelman ollessa käynnissä {#change-code-while-it-runs}
 
 **Virheenkorjaus > Käynnistä Hot Reload** käynnistää ohjelman Hot Reloadin kanssa, jos projektin tyyppi tukee sitä. Muokkaa koodia ja valitse sitten **Virheenkorjaus > Ota Hot Reload -muutokset käyttöön**. Kohdassa **Työkalut > Asetukset > Virheenkorjaus > Yleiset** voit määrittää, että muutokset otetaan käyttöön aina, kun tallennat. Hot Reload on poissa käytöstä, kun [teet virheenkorjausta myös C++-koodille](#native-code).
 
-C#:n Hot Reload toimii myös komennon **Virheenkorjaus > Liity prosessiin** jälkeen, jos ohjelma käynnistettiin ympäristömuuttujalla `DOTNET_MODIFIABLE_ASSEMBLIES=debug` ja se on projektisi tulostekansiossa oleva koontiversio. Kokeilin tätä macOS:ssä konsolisovelluksella: tallentamaton muutos otettiin käyttöön. Linuxissa sitä ei ole suoritettu. Jos ohjelma ei voi ottaa muutoksia vastaan esimerkiksi siksi, että muuttuja puuttuu, **Virheenkorjaus**-tulosteessa on rivi, jonka alussa on ”No Hot Reload:” ja joka kertoo syyn. Konttien osalta katso [Container Manager](../../manual/extra-addins.md#container-manager).
+C#:n Hot Reload toimii myös komennon **Virheenkorjaus > Liity prosessiin** jälkeen, jos ohjelma käynnistettiin ympäristömuuttujalla `DOTNET_MODIFIABLE_ASSEMBLIES=debug` ja se on projektisi tulostekansiossa oleva koontiversio. Kokeilin tätä macOS:ssä konsolisovelluksella: tallentamaton muutos otettiin käyttöön. Linuxissa sitä ei ole suoritettu. Jos ohjelma ei voi ottaa muutoksia vastaan esimerkiksi siksi, että muuttuja puuttuu, **Virheenkorjaus**-tulosteessa on rivi, jonka alussa on ”No Hot Reload:” ja joka kertoo syyn. Konttien osalta katso [Container Manager](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

@@ -12,7 +12,7 @@ Stránka je karta v oblasti dokumentů a má tyto části:
 
 - Záhlaví s logem, názvem produktu, slovy **The .NET Workbench** a vpravo s číslem verze.
 - Pole **Vyberte projekt**. Uvádí vaše poslední řešení. Každá položka zobrazuje název, datum poslední změny a cestu. Řešení, která už na disku neexistují, jsou vynechána.
-- Tlačítka **Otevřít řešení**, **Nové řešení** a **Otevřít repozitář GitHub...** pod seznamem. Pokud jste se přihlásili ke [GitHubu](../../manual/github.md), je vedle nich vaše jméno.
+- Tlačítka **Otevřít řešení**, **Nové řešení** a **Otevřít repozitář GitHub...** pod seznamem. Pokud jste se přihlásili ke [GitHubu](github.md), je vedle nich vaše jméno.
 - Část **Učit se**. Zobrazuje první [průvodce](walkthroughs.md), které jste ještě nedokončili, a to tolik, kolik se jich do okna vejde. Výběrem průvodce otevřete jeho kroky v panelu **Průvodci**, volbou **Všichni průvodci** celý seznam. Tlačítko **Skrýt** tuto část odebere. Chcete-li ji vrátit, zvolte **Nápověda > Průvodci** a dole v panelu zaškrtněte **Zobrazit na úvodní stránce**.
 - Dole je oznámení o autorských právech a sdělení, že OpenDevelop je licencován pod licencí MIT.
 
@@ -22,7 +22,7 @@ Zvolte **Zobrazení > Zobrazit úvodní stránku**. Při spuštění se stránka
 
 ### Otevření posledního řešení {#open-a-recent-solution}
 
-Klikněte na název řešení nebo vyberte jeho položku a stiskněte Enter. Řešení se otevře a úvodní stránka se sama zavře. Pokud složce ještě nedůvěřujete, OpenDevelop se nejdřív zeptá, zda [důvěřujete jejím autorům](../../manual/workspace-trust.md).
+Klikněte na název řešení nebo vyberte jeho položku a stiskněte Enter. Řešení se otevře a úvodní stránka se sama zavře. Pokud složce ještě nedůvěřujete, OpenDevelop se nejdřív zeptá, zda [důvěřujete jejím autorům](workspace-trust.md).
 
 Kliknutím pravým tlačítkem na položku otevřete nabídku se dvěma příkazy:
 

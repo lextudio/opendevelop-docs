@@ -20,11 +20,11 @@ Panelleriyle çalışma alanı, AvalonEdit düzenleyicisi, WPF ve Windows Forms 
 | C# ve Visual Basic | NRefactory | Roslyn |
 | Hata ayıklayıcı | .NET Framework için kendi hata ayıklayıcısı | .NET için SharpDbg |
 | Tasarımcılar | IDE'nin içinde | Kendi işlemlerinde; böylece bir hata IDE'yi durdurmaz |
-| Eklenti API'si | AddIn ağacı | [OpenDevelop.Extensibility](../../extensibility/README.md); AddIn ağacı kullanım dışıdır |
+| Eklenti API'si | AddIn ağacı | [OpenDevelop.Extensibility](../extensibility/README.md); AddIn ağacı kullanım dışıdır |
 
 ## Geçmeden önce {#before-you-switch}
 
 - Bir SharpDevelop projesini önce SDK stiline ve güncel .NET'e taşıyın. OpenDevelop yalnızca [SDK stilindeki projeleri](../manual/projects.md#sdk-style) destekler ve .NET Framework programlarında hata ayıklamaz.
-- SharpDevelop için yazılmış bir eklentide değişiklik yapmak gerekir. [AddIn ağacı API'sinden geçiş](../../extensibility/from-addin-tree.md) sayfasına bakın.
+- SharpDevelop için yazılmış bir eklentide değişiklik yapmak gerekir. [AddIn ağacı API'sinden geçiş](../extensibility/from-addin-tree.md) sayfasına bakın.
 
-[Tarihçe](../../history/README.md) bütün öyküyü anlatır. Sonraki adım: [OpenDevelop'u yükleyin](../manual/installation.md).
+[Tarihçe](../history/README.md) bütün öyküyü anlatır. Sonraki adım: [OpenDevelop'u yükleyin](../manual/installation.md).

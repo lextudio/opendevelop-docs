@@ -20,11 +20,11 @@ Spațiul de lucru cu panourile lui, editorul AvalonEdit, designerele WPF și Win
 | C# și Visual Basic | NRefactory | Roslyn |
 | Depanator | Unul propriu, pentru .NET Framework | SharpDbg, pentru .NET |
 | Designere | În interiorul IDE-ului | În procese proprii, astfel încât o defecțiune nu oprește IDE-ul |
-| API pentru suplimente | Arborele AddIn | [OpenDevelop.Extensibility](../../extensibility/README.md); arborele AddIn este depreciat |
+| API pentru suplimente | Arborele AddIn | [OpenDevelop.Extensibility](../extensibility/README.md); arborele AddIn este depreciat |
 
 ## Înainte de trecere {#before-you-switch}
 
 - Treceți mai întâi proiectul SharpDevelop la stilul SDK și la .NET actual. OpenDevelop acceptă numai [proiecte în stil SDK](../manual/projects.md#sdk-style) și nu depanează programe .NET Framework.
-- Un supliment pentru SharpDevelop trebuie modificat. Consultați [Trecerea de la API-ul arborelui AddIn](../../extensibility/from-addin-tree.md).
+- Un supliment pentru SharpDevelop trebuie modificat. Consultați [Trecerea de la API-ul arborelui AddIn](../extensibility/from-addin-tree.md).
 
-[Istoria](../../history/README.md) spune întreaga poveste. Urmează: [instalați OpenDevelop](../manual/installation.md).
+[Istoria](../history/README.md) spune întreaga poveste. Urmează: [instalați OpenDevelop](../manual/installation.md).

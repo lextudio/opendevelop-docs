@@ -4,7 +4,7 @@ description: OpenDevelop unter Windows, macOS oder Ubuntu herunterladen und inst
 
 # OpenDevelop installieren
 
-Um OpenDevelop ohne Installation auszuprobieren, öffnen Sie die [Webversion](../../manual/web.md) in Chrome oder Edge. Sie ist eine Vorschau und
+Um OpenDevelop ohne Installation auszuprobieren, öffnen Sie die [Webversion](web.md) in Chrome oder Edge. Sie ist eine Vorschau und
 nicht so stabil wie die Version, die Sie installieren.
 
 ## Was Sie brauchen {#what-you-need}
@@ -74,7 +74,7 @@ Unter Windows hat dieselbe Seite die Gruppe **Buildtools**. Sie legt fest, welch
 - **.NET-Projekte mit der .NET-CLI erstellen**, die Voreinstellung.
 - **.NET-Projekte mit dem MSBuild von Visual Studio erstellen**. Wiederherstellen, Erstellen, Neu erstellen, Bereinigen und Veröffentlichen laufen dann mit diesem Programm, mit dem SDK, das Sie oben gewählt haben. Das Veröffentlichen wurde mit dieser Einstellung noch nicht ausprobiert.
 
-Darunter wählen Sie das zu verwendende Visual Studio oder die Build Tools: **Automatisch**, was das neueste nimmt, einen Eintrag aus der Liste oder einen Ordner, den Sie auswählen. [C++-Projekte](../../manual/cpp-projects.md) und Projekte, die auf eines verweisen, benötigen es immer, unabhängig von der Wahl oben. Ist das ausgewählte nicht mehr vorhanden, erhalten Sie eine Meldung. OpenDevelop nimmt nicht stattdessen ein anderes. Eine Änderung gilt sofort, ohne Neustart.
+Darunter wählen Sie das zu verwendende Visual Studio oder die Build Tools: **Automatisch**, was das neueste nimmt, einen Eintrag aus der Liste oder einen Ordner, den Sie auswählen. [C++-Projekte](cpp-projects.md) und Projekte, die auf eines verweisen, benötigen es immer, unabhängig von der Wahl oben. Ist das ausgewählte nicht mehr vorhanden, erhalten Sie eine Meldung. OpenDevelop nimmt nicht stattdessen ein anderes. Eine Änderung gilt sofort, ohne Neustart.
 
 Beachten Sie mit MSBuild Folgendes:
 

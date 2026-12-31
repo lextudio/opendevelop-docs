@@ -6,7 +6,7 @@ description: Cree, compile y ejecute su primera aplicación de consola en C# con
 
 En esta página se crea una aplicación de consola, se compila y se ejecuta.
 
-Trata de la versión que se instala. La [versión web](../../manual/web.md) ejecuta menos tipos de proyectos y tiene [sus propios pasos](../../manual/web.md#make-a-project).
+Trata de la versión que se instala. La [versión web](web.md) ejecuta menos tipos de proyectos y tiene [sus propios pasos](web.md#make-a-project).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Para seguir los pasos en el IDE, use una guía paso a paso: [Abrir un proyecto que ya tiene](walkthroughs/open-existing-project.md), [Aprender C#](walkthroughs/learn-csharp.md), [Su primer programa de consola](walkthroughs/first-console-program.md), [Aprender Visual Basic](walkthroughs/learn-visual-basic.md).
@@ -27,7 +27,7 @@ OpenDevelop crea un archivo de solución, `HelloWorld.slnx`, y una carpeta para 
 ![La nueva solución en el panel Proyectos y Program.cs en el editor](../../manual/images/first-project.png)
 
 Una plantilla puede tener opciones propias, como la plataforma de destino. Están en el segundo paso de la
-ventana, junto al nombre. [Tipos de proyecto y lenguajes](../../manual/templates.md) describe ambos pasos.
+ventana, junto al nombre. [Tipos de proyecto y lenguajes](templates.md) describe ambos pasos.
 
 ## Compilar y ejecutar {#build-and-run}
 

@@ -12,7 +12,7 @@ A página é um separador na área de documentos com estas partes:
 
 - Uma faixa com o logótipo, o nome do produto, as palavras **The .NET Workbench** e, à direita, a versão.
 - A caixa **Escolher projeto**. Lista as suas soluções recentes. Cada entrada mostra o nome, a data da última alteração e o caminho. As soluções que já não existem no disco são omitidas.
-- Os botões **Abrir solução**, **Nova solução** e **Abrir repositório do GitHub...** por baixo da lista. Se tiver iniciado sessão no [GitHub](../../manual/github.md), o seu nome está ao lado deles.
+- Os botões **Abrir solução**, **Nova solução** e **Abrir repositório do GitHub...** por baixo da lista. Se tiver iniciado sessão no [GitHub](github.md), o seu nome está ao lado deles.
 - A secção **Aprender**. Mostra os primeiros [guias passo a passo](walkthroughs.md) que ainda não concluiu, tantos quantos cabem na janela. Escolha um para abrir os respetivos passos no painel **Guias passo a passo**, ou **Todos os guias** para ver a lista completa. **Ocultar** remove a secção. Para a voltar a mostrar, escolha **Ajuda > Guias passo a passo** e marque **Mostrar na página inicial** ao fundo do painel.
 - Ao fundo, o aviso de direitos de autor e a indicação de que o OpenDevelop está licenciado com a Licença MIT.
 
@@ -22,7 +22,7 @@ Escolha **Ver > Mostrar página inicial**. A página só se abre no arranque qua
 
 ### Abrir uma solução recente {#open-a-recent-solution}
 
-Clique no nome da solução, ou selecione a respetiva entrada e prima Enter. A solução abre-se e a Página inicial fecha-se por si só. Se ainda não confiou na pasta, o OpenDevelop pergunta primeiro se [confia nos seus autores](../../manual/workspace-trust.md).
+Clique no nome da solução, ou selecione a respetiva entrada e prima Enter. A solução abre-se e a Página inicial fecha-se por si só. Se ainda não confiou na pasta, o OpenDevelop pergunta primeiro se [confia nos seus autores](workspace-trust.md).
 
 Um clique com o botão direito numa entrada abre um menu com dois comandos:
 

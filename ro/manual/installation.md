@@ -4,7 +4,7 @@ description: Descărcați și instalați OpenDevelop pe Windows, macOS sau Ubunt
 
 # Instalarea OpenDevelop
 
-Pentru a încerca OpenDevelop fără să instalați nimic, deschideți [versiunea web](../../manual/web.md) în Chrome sau Edge. Este o previzualizare și nu este la fel de stabilă ca versiunea pe care o instalați.
+Pentru a încerca OpenDevelop fără să instalați nimic, deschideți [versiunea web](web.md) în Chrome sau Edge. Este o previzualizare și nu este la fel de stabilă ca versiunea pe care o instalați.
 
 ## De ce aveți nevoie {#what-you-need}
 
@@ -61,7 +61,7 @@ Pagina listează SDK-urile pe care le găsește OpenDevelop, până la SDK-ul .N
 - **Compilează proiectele .NET cu .NET CLI**, opțiunea implicită.
 - **Compilează proiectele .NET cu MSBuild din Visual Studio**. Restaurarea, compilarea, recompilarea, curățarea și publicarea rulează atunci cu acel program, cu SDK-ul ales mai sus. Publicarea nu a fost încercată cu această opțiune.
 
-Dedesubt alegeți Visual Studio sau Build Tools de folosit: **Automată**, care ia cea mai nouă versiune, una din listă sau un folder pe care îl selectați. [Proiectele C++](../../manual/cpp-projects.md) și proiectele care fac referire la unul au nevoie întotdeauna de ea, indiferent de alegerea de mai sus. Dacă cea selectată nu mai există, primiți un mesaj. OpenDevelop nu folosește alta în loc. Modificarea se aplică imediat, fără repornire.
+Dedesubt alegeți Visual Studio sau Build Tools de folosit: **Automată**, care ia cea mai nouă versiune, una din listă sau un folder pe care îl selectați. [Proiectele C++](cpp-projects.md) și proiectele care fac referire la unul au nevoie întotdeauna de ea, indiferent de alegerea de mai sus. Dacă cea selectată nu mai există, primiți un mesaj. OpenDevelop nu folosește alta în loc. Modificarea se aplică imediat, fără repornire.
 
 Cu MSBuild, rețineți următoarele:
 

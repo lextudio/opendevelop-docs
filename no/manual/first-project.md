@@ -6,7 +6,7 @@ description: Opprett, bygg og kjør din første konsollapp i C# i OpenDevelop, o
 
 På denne siden oppretter du en konsollapp, bygger den og kjører den.
 
-Den handler om versjonen som du installerer. [Nettversjonen](../../manual/web.md) kjører færre prosjekttyper og har [egne trinn](../../manual/web.md#make-a-project).
+Den handler om versjonen som du installerer. [Nettversjonen](web.md) kjører færre prosjekttyper og har [egne trinn](web.md#make-a-project).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Bruk en gjennomgang for å følge trinnene i IDE-en: [Åpne et prosjekt du allerede har](walkthroughs/open-existing-project.md), [Lær C#](walkthroughs/learn-csharp.md), [Ditt første konsollprogram](walkthroughs/first-console-program.md), [Lær Visual Basic](walkthroughs/learn-visual-basic.md).
@@ -23,7 +23,7 @@ OpenDevelop oppretter en løsningsfil, `HelloWorld.slnx`, og en mappe for prosje
 
 ![Den nye løsningen i panelet Prosjekter, og Program.cs i redigeringsprogrammet](../../manual/images/first-project.png)
 
-En mal kan ha egne alternativer, for eksempel hvilket målrammeverk som skal brukes. De er i det andre trinnet i vinduet, ved siden av navnet. [Prosjekttyper og språk](../../manual/templates.md) beskriver begge trinnene.
+En mal kan ha egne alternativer, for eksempel hvilket målrammeverk som skal brukes. De er i det andre trinnet i vinduet, ved siden av navnet. [Prosjekttyper og språk](templates.md) beskriver begge trinnene.
 
 ## Bygge og kjøre {#build-and-run}
 

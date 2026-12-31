@@ -5,7 +5,7 @@ Hitta symptomet och följ sedan länken. Varje post beskriver något som händer
 ## Bygget startar inte, eller misslyckas direkt {#the-build-does-not-start-or-it-fails-at-once}
 
 - **Lösningen är i begränsat läge.** En lösning som OpenDevelop inte litar på kan läsas och redigeras, men inte byggas, köras, felsökas eller testas. Välj **Verktyg > Förtroende för arbetsyta** för att lita på dess mapp. Se [Ditt första projekt](first-project.md#open-a-project-you-already-have).
-- **Projektet behöver en nyare .NET.** Bygget använder den SDK som är vald i **Verktyg > Inställningar > Allmänt > .NET SDK**. Om projektet har en .NET-version som mål som den här SDK:n inte stöder väljer du en annan SDK, eller väljer **Lägg till anpassad sökväg** för en som finns i en mapp. Se [Installera OpenDevelop](installation.md#choose-the-net-sdk) och [Bygga](../../manual/building.md).
+- **Projektet behöver en nyare .NET.** Bygget använder den SDK som är vald i **Verktyg > Inställningar > Allmänt > .NET SDK**. Om projektet har en .NET-version som mål som den här SDK:n inte stöder väljer du en annan SDK, eller väljer **Lägg till anpassad sökväg** för en som finns i en mapp. Se [Installera OpenDevelop](installation.md#choose-the-net-sdk) och [Bygga](building.md).
 - **Projektfilen är gammal.** OpenDevelop stöder endast projekt i SDK-stil. Se [hur du känner igen och konverterar ett gammalt projekt](projects.md#sdk-style).
 
 ## Bygget stannar med MSB3086 och al.exe {#al-exe}
@@ -23,16 +23,16 @@ I Windows kan ett projekt med resurser på ett andra språk, till exempel `Strin
 
 ## Det första bygget tar lång tid {#the-first-build-takes-a-long-time}
 
-Det första bygget av ett projekt laddar ned dess NuGet-paket, vilket kan ta några minuter. Ett projekt som använder OpenAvalon laddar ned även det. Senare byggen är snabba. Se [Bygga](../../manual/building.md#packages).
+Det första bygget av ett projekt laddar ned dess NuGet-paket, vilket kan ta några minuter. Ett projekt som använder OpenAvalon laddar ned även det. Senare byggen är snabba. Se [Bygga](building.md#packages).
 
 ## Redigeraren markerar fel som bygget inte har {#the-editor-marks-errors-that-the-build-does-not-have}
 
-Före det första bygget kan redigeraren markera typer och andra namn som den inte hittar än. Bygget laddar ned paketen och skapar koden som saknas, och sedan försvinner markeringarna. Bygg lösningen. Se [Ditt första OpenAvalon-program](../../ui-framework/first-program.md).
+Före det första bygget kan redigeraren markera typer och andra namn som den inte hittar än. Bygget laddar ned paketen och skapar koden som saknas, och sedan försvinner markeringarna. Bygg lösningen. Se [Ditt första OpenAvalon-program](../ui-framework/first-program.md).
 
 ## Designvyn är tom eller visar att den inte kan rita {#the-design-view-is-empty-or-says-it-cannot-draw}
 
-- **Ett program som aldrig har byggts har inget att visa.** Bygg lösningen först. Se [Visuella designers](../../manual/designers.md).
-- **På macOS och Linux kan ett program som använder Microsoft WPF inte ritas.** Designvyn visar det. Ändra projektet till OpenAvalon. Se [Migrera ett WPF- eller Windows Forms-program](../../ui-framework/migrating.md).
+- **Ett program som aldrig har byggts har inget att visa.** Bygg lösningen först. Se [Visuella designers](designers.md).
+- **På macOS och Linux kan ett program som använder Microsoft WPF inte ritas.** Designvyn visar det. Ändra projektet till OpenAvalon. Se [Migrera ett WPF- eller Windows Forms-program](../ui-framework/migrating.md).
 - **Projektet använder en nyare OpenAvalon än utvecklingsmiljön.** Designvyn ber dig då att uppdatera OpenDevelop. Det går fortfarande att bygga och köra programmet. Se [Uppdateringar](installation.md#updates).
 - **Ett Windows Forms-formulär visar rutor i stället för sina kontroller.** På en långsam dator kan det första formuläret som du öppnar efter att utvecklingsmiljön har startat förbli en trådmodell, i ett projekt som använder OpenAvalon. Designvyn ritar formuläret av sig själv när dess bild är klar. Din kod påverkas inte.
 
@@ -42,7 +42,7 @@ Med X11 kan en meddelanderuta ovanpå en dialogruta förbli synlig när du har v
 
 ## Panelen Enhetstester visar inga tester, eller kan inte köra dem {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
-Panelen kör tester endast med Microsoft.Testing.Platform. Ett projekt som har skapats från .NET 10-mallen för xUnit, MSTest eller NUnit använder den äldre testköraren VSTest. Se [Använd Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).
+Panelen kör tester endast med Microsoft.Testing.Platform. Ett projekt som har skapats från .NET 10-mallen för xUnit, MSTest eller NUnit använder den äldre testköraren VSTest. Se [Använd Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).
 
 ## En brytpunkt nås aldrig {#a-breakpoint-is-never-hit}
 
@@ -50,7 +50,7 @@ Bygg konfigurationen Debug, och bygg igen om koden har ändrats sedan det senast
 
 ## Inga förslag, eller inga färger, i en fil {#no-suggestions-or-no-colors-in-a-file}
 
-En fils språk identifieras med filnamnstillägget. Kontrollera det först. En lösning i begränsat läge har endast enkel färgning. Se [Teckensnitt, färger och teman](../../manual/appearance.md) och [IntelliSense för HTML](../../manual/html-intellisense.md).
+En fils språk identifieras med filnamnstillägget. Kontrollera det först. En lösning i begränsat läge har endast enkel färgning. Se [Teckensnitt, färger och teman](appearance.md) och [IntelliSense för HTML](html-intellisense.md).
 
 <a id="known-problems-in-60-rc2"></a>
 

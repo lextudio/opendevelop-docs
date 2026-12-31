@@ -92,7 +92,7 @@ Ambos atuam sobre todos os programas que está a depurar. Um programa anexado ta
 
 ## Depurar vários programas {#debug-several-programs}
 
-O depurador pode depurar mais do que um programa de cada vez, por exemplo vários [projetos de arranque](projects.md#the-startup-project), os serviços de uma aplicação [Aspire](../../manual/aspire.md), ou um processo ao qual anexa o depurador durante a depuração. Quando um programa para, os outros também são colocados em pausa, e **Continuar** retoma-os a todos. Para deixar os outros continuar, desmarque **Interromper todos os programas quando um deles parar** em **Ferramentas > Opções > Depuração**. Não experimentei esta pausa.
+O depurador pode depurar mais do que um programa de cada vez, por exemplo vários [projetos de arranque](projects.md#the-startup-project), os serviços de uma aplicação [Aspire](aspire.md), ou um processo ao qual anexa o depurador durante a depuração. Quando um programa para, os outros também são colocados em pausa, e **Continuar** retoma-os a todos. Para deixar os outros continuar, desmarque **Interromper todos os programas quando um deles parar** em **Ferramentas > Opções > Depuração**. Não experimentei esta pausa.
 
 Os painéis do depurador, **Continuar** e os comandos de execução passo a passo seguem um único programa. Para o escolher, utilize a lista de processos na barra de ferramentas Depurar, ou faça duplo clique nele na janela **Processos**. Se outro programa parar enquanto observa um que está parado, o IDE mostra-o depois de continuar.
 
@@ -115,7 +115,7 @@ Pode depurar uma biblioteca sem o código-fonte. O OpenDevelop descompila-a para
 
 O separador tem um cadeado e **[descompilado]** a seguir ao nome, e a biblioteca aparece no painel **Projetos**. Pode ler o código, mas não alterá-lo. Os pontos de interrupção também são atingidos quando inicia o programa de novo. Quando o depurador encontra os símbolos e o código-fonte originais da biblioteca, mostra-os e não descompila.
 
-Também pode clicar com o botão direito numa biblioteca na janela **Módulos carregados** e escolher **Abrir código descompilado**. Consulte [Ler uma assemblagem sem o código-fonte](../../manual/assemblies.md).
+Também pode clicar com o botão direito numa biblioteca na janela **Módulos carregados** e escolher **Abrir código descompilado**. Consulte [Ler uma assemblagem sem o código-fonte](assemblies.md).
 
 **Entrar na função** só entra no código de uma biblioteca quando **Utilizar a funcionalidade 'Apenas o meu código' na execução passo a passo** está desativada em **Ferramentas > Opções > Depuração**. Está ativada por predefinição e, nesse caso, **Entrar na função** fica no seu próprio código. Com a opção desativada, o depurador também para em pequenos métodos auxiliares do .NET; **Sair da função** leva-o de volta.
 
@@ -165,13 +165,13 @@ As bibliotecas C++/CLI, compiladas com `/clr`, não precisam da opção: o seu c
 
 Os programadores experimentaram isto no IDE em Windows x64, com uma versão de teste da 6.0.0 e o depurador que a acompanha. Eu não o experimentei.
 
-Para abrir e compilar também a biblioteca C++ no OpenDevelop, consulte [Projetos C++](../../manual/cpp-projects.md).
+Para abrir e compilar também a biblioteca C++ no OpenDevelop, consulte [Projetos C++](cpp-projects.md).
 
 ## Alterar código durante a execução {#change-code-while-it-runs}
 
 **Depurar > Iniciar o Hot Reload** inicia o programa com Hot Reload, se o tipo de projeto o suportar. Edite o código e depois escolha **Depurar > Aplicar alterações do Hot Reload**. Em **Ferramentas > Opções > Depuração > Geral** pode fazer com que as alterações sejam aplicadas sempre que guarda. O Hot Reload está desativado enquanto [depura também código C++](#native-code).
 
-O Hot Reload de C# também funciona depois de **Depurar > Anexar ao processo**, se o programa tiver sido iniciado com a variável de ambiente `DOTNET_MODIFIABLE_ASSEMBLIES=debug` e for a compilação que está na pasta de saída do seu projeto. Experimentei-o em macOS com uma aplicação de consola: foi aplicada uma alteração que não estava guardada. Não foi executado em Linux. Quando o programa não pode receber edições, por exemplo porque falta a variável, a saída **Depurar** tem uma linha que começa por “No Hot Reload:” e indica o motivo. Para contentores, consulte [Gestor de contentores](../../manual/extra-addins.md#container-manager).
+O Hot Reload de C# também funciona depois de **Depurar > Anexar ao processo**, se o programa tiver sido iniciado com a variável de ambiente `DOTNET_MODIFIABLE_ASSEMBLIES=debug` e for a compilação que está na pasta de saída do seu projeto. Experimentei-o em macOS com uma aplicação de consola: foi aplicada uma alteração que não estava guardada. Não foi executado em Linux. Quando o programa não pode receber edições, por exemplo porque falta a variável, a saída **Depurar** tem uma linha que começa por “No Hot Reload:” e indica o motivo. Para contentores, consulte [Gestor de contentores](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

@@ -14,7 +14,7 @@ Die Seite ist eine Registerkarte im Dokumentbereich mit diesen Teilen:
 - Ein Banner mit dem Logo, dem Produktnamen, den Worten **The .NET Workbench** und rechts der Version.
 - Das Feld **Projekt auswählen**. Es listet Ihre zuletzt verwendeten Projektmappen auf. Jeder Eintrag zeigt den Namen, das Datum der letzten Änderung und den Pfad. Projektmappen, die auf dem
   Datenträger nicht mehr vorhanden sind, werden weggelassen.
-- Die Schaltflächen **Projektmappe öffnen**, **Neue Projektmappe** und **GitHub-Repository öffnen...** unter der Liste. Wenn Sie sich bei [GitHub](../../manual/github.md) angemeldet haben, steht Ihr Name daneben.
+- Die Schaltflächen **Projektmappe öffnen**, **Neue Projektmappe** und **GitHub-Repository öffnen...** unter der Liste. Wenn Sie sich bei [GitHub](github.md) angemeldet haben, steht Ihr Name daneben.
 - Der Abschnitt **Lernen**. Er zeigt die ersten [Einführungen](walkthroughs.md), die Sie noch nicht abgeschlossen haben, so viele, wie das Fenster Platz bietet. Wählen Sie eine aus, um ihre Schritte im Bereich **Einführungen** zu öffnen, oder **Alle Einführungen** für die ganze Liste. **Ausblenden** entfernt den Abschnitt. Um ihn zurückzuholen, wählen Sie **Hilfe > Einführungen**, und aktivieren Sie unten im Bereich **Auf der Startseite anzeigen**.
 - Unten der Copyrighthinweis und die Angabe, dass OpenDevelop unter der MIT-Lizenz steht.
 
@@ -25,7 +25,7 @@ Sie auf der Befehlszeile übergeben, als geladen, und dann gibt es keine Startse
 
 ### Eine zuletzt verwendete Projektmappe öffnen {#open-a-recent-solution}
 
-Klicken Sie auf den Namen der Projektmappe, oder wählen Sie den Eintrag aus und drücken Sie die Eingabetaste. Die Projektmappe wird geöffnet, und die Startseite schließt sich von selbst. Wenn Sie dem Ordner noch nicht vertrauen, fragt OpenDevelop zuerst, ob Sie [seinen Autoren vertrauen](../../manual/workspace-trust.md).
+Klicken Sie auf den Namen der Projektmappe, oder wählen Sie den Eintrag aus und drücken Sie die Eingabetaste. Die Projektmappe wird geöffnet, und die Startseite schließt sich von selbst. Wenn Sie dem Ordner noch nicht vertrauen, fragt OpenDevelop zuerst, ob Sie [seinen Autoren vertrauen](workspace-trust.md).
 
 Ein Rechtsklick auf einen Eintrag öffnet ein Menü mit zwei Befehlen:
 

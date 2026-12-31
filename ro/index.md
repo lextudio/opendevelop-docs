@@ -26,21 +26,21 @@ hero:
       link: https://ide.opendevelop.net/
     - theme: alt
       text: Ghid pentru browser
-      link: /manual/web
+      link: /ro/manual/web
 
 features:
   - title: Designer WPF
     details: Trageți controale pe o fereastră și vedeți cum se schimbă XAML-ul odată cu ea, și pe macOS și Linux.
-    link: /features/wpf-designer
+    link: /ro/features/wpf-designer
   - title: Designer Windows Forms
     details: Desenați un formular, setați-i proprietățile și evenimentele și păstrați codul în fișierul designerului.
-    link: /features/windows-forms-designer
+    link: /ro/features/windows-forms-designer
   - title: Depanator
     details: Puncte de întrerupere condiționale, mesaje în jurnal, atașare la un proces și mai multe programe deodată.
-    link: /features/debugging
+    link: /ro/features/debugging
   - title: Android și iOS
     details: Compilați o aplicație și depanați-o într-un emulator sau simulator.
-    link: /features/mobile
+    link: /ro/features/mobile
   - title: 'În curând: tablete Android'
     details: Editați, compilați și proiectați ferestre WPF pe o tabletă, cu IDE-ul adevărat.
     link: /ro/features/mobile-and-web#on-an-android-tablet
@@ -49,23 +49,23 @@ features:
     link: /ro/features/mobile-and-web#on-the-ipad
   - title: 'Previzualizare: în browser'
     details: Deschideți un depozit GitHub în Chrome sau Edge, apoi editați, compilați, depanați și faceți push, fără să instalați nimic.
-    link: /manual/web
+    link: /ro/manual/web
   - title: 'Învățați C# în browser'
     details: Creați un proiect, apoi scrieți, rulați și depanați programul, fără să instalați Visual Studio, VS Code sau un SDK .NET.
-    link: /manual/web#learn-csharp
+    link: /ro/manual/web#learn-csharp
   - title: De la SharpDevelop
     details: Același spațiu de lucru, adus la .NET actual și pe trei sisteme.
     link: /ro/features/sharpdevelop
   - title: Suplimente
     details: Scrieți propriile suplimente cu un API documentat și instalați altele din Managerul de suplimente.
-    link: /extensibility/
+    link: /ro/extensibility/
 ---
 
 ## Documentație {#documentation}
 
 - [Manualul utilizatorului](manual/README.md): instalați IDE-ul, apoi editați, compilați și depanați programele dumneavoastră.
-- [Extensibilitate](../extensibility/README.md): ghiduri, exemple și referința API pentru scrierea de suplimente.
-- [OpenAvalon](/openavalon/): explorați framework-ul de UI open source din spatele OpenDevelop.
-- [Framework-ul de UI](../ui-framework/README.md): ghiduri pentru programe WPF și Windows Forms.
-- [DevFlow](../devflow/README.md): lăsați un script să examineze și să opereze o aplicație desktop care rulează, pentru a o testa.
-- [Istoria](../history/README.md): SharpDevelop din 2000 și OpenDevelop din 2026.
+- [Extensibilitate](extensibility/README.md): ghiduri, exemple și referința API pentru scrierea de suplimente.
+- [OpenAvalon](/ro/openavalon/): explorați framework-ul de UI open source din spatele OpenDevelop.
+- [Framework-ul de UI](ui-framework/README.md): ghiduri pentru programe WPF și Windows Forms.
+- [DevFlow](devflow/README.md): lăsați un script să examineze și să opereze o aplicație desktop care rulează, pentru a o testa.
+- [Istoria](history/README.md): SharpDevelop din 2000 și OpenDevelop din 2026.

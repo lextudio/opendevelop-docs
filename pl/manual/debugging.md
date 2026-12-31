@@ -92,7 +92,7 @@ Polecenie **Debugowanie > Ponownie dołącz do procesu** dołącza debuger jeszc
 
 ## Debugowanie kilku programów {#debug-several-programs}
 
-Debuger może debugować więcej niż jeden program naraz, na przykład kilka [projektów startowych](projects.md#the-startup-project), usługi aplikacji [Aspire](../../manual/aspire.md) lub proces, do którego dołączasz podczas debugowania. Gdy jeden program się zatrzyma, pozostałe też są wstrzymywane, a polecenie **Kontynuuj** wznawia wszystkie. Aby pozostałe programy działały dalej, wyczyść pole wyboru **Przerwij wszystkie programy, gdy jeden z nich się zatrzyma** na stronie **Narzędzia > Opcje > Debugowanie**. Tego wstrzymywania nie wypróbowano.
+Debuger może debugować więcej niż jeden program naraz, na przykład kilka [projektów startowych](projects.md#the-startup-project), usługi aplikacji [Aspire](aspire.md) lub proces, do którego dołączasz podczas debugowania. Gdy jeden program się zatrzyma, pozostałe też są wstrzymywane, a polecenie **Kontynuuj** wznawia wszystkie. Aby pozostałe programy działały dalej, wyczyść pole wyboru **Przerwij wszystkie programy, gdy jeden z nich się zatrzyma** na stronie **Narzędzia > Opcje > Debugowanie**. Tego wstrzymywania nie wypróbowano.
 
 Panele debugera, polecenie **Kontynuuj** i polecenia krokowania dotyczą jednego programu. Aby go wybrać, użyj listy procesów na pasku narzędzi debugowania albo kliknij go dwukrotnie w oknie **Procesy**. Jeśli inny program zatrzyma się, gdy oglądasz już zatrzymany program, środowisko IDE pokaże go, gdy wznowisz działanie.
 
@@ -115,7 +115,7 @@ Bibliotekę możesz debugować bez jej kodu źródłowego. OpenDevelop dekompilu
 
 Karta ma kłódkę i napis **[zdekompilowane]** po nazwie, a biblioteka pojawia się w panelu **Projekty**. Kod możesz czytać, ale nie możesz go zmieniać. Punkty przerwania działają także po ponownym uruchomieniu programu. Gdy debuger znajdzie oryginalne symbole i kod źródłowy biblioteki, pokazuje je i nie dekompiluje kodu.
 
-Możesz także kliknąć bibliotekę prawym przyciskiem myszy w oknie **Załadowane moduły** i wybrać polecenie **Otwórz zdekompilowany kod**. Zobacz stronę [Czytanie zestawu bez kodu źródłowego](../../manual/assemblies.md).
+Możesz także kliknąć bibliotekę prawym przyciskiem myszy w oknie **Załadowane moduły** i wybrać polecenie **Otwórz zdekompilowany kod**. Zobacz stronę [Czytanie zestawu bez kodu źródłowego](assemblies.md).
 
 Polecenie **Wkrocz** wchodzi do kodu biblioteki tylko wtedy, gdy opcja **Używaj funkcji "Tylko mój kod" podczas krokowania** na stronie **Narzędzia > Opcje > Debugowanie** jest wyłączona. Domyślnie jest włączona i wtedy polecenie **Wkrocz** pozostaje w Twoim kodzie. Gdy opcja jest wyłączona, debuger zatrzymuje się także w małych metodach pomocniczych .NET; polecenie **Wyjdź** pozwala z nich wrócić.
 
@@ -165,13 +165,13 @@ Biblioteki C++/CLI, budowane z opcją `/clr`, nie potrzebują tej opcji: ich kod
 
 Deweloperzy wypróbowali to w środowisku IDE w systemie Windows x64, z testową wersją 6.0.0 i dostarczanym z nią debugerem. Na potrzeby tego podręcznika nie wypróbowano tego.
 
-Informacje o otwieraniu i budowaniu także biblioteki C++ w OpenDevelop zawiera strona [Projekty C++](../../manual/cpp-projects.md).
+Informacje o otwieraniu i budowaniu także biblioteki C++ w OpenDevelop zawiera strona [Projekty C++](cpp-projects.md).
 
 ## Zmienianie kodu podczas działania programu {#change-code-while-it-runs}
 
 Polecenie **Debugowanie > Uruchom Hot Reload** uruchamia program z Hot Reload, jeśli ten rodzaj projektu to obsługuje. Edytuj kod, a potem wybierz polecenie **Debugowanie > Zastosuj zmiany Hot Reload**. Na stronie **Narzędzia > Opcje > Debugowanie > Ogólne** możesz włączyć stosowanie zmian przy każdym zapisie. Hot Reload jest wyłączony, gdy [debugujesz także kod C++](#native-code).
 
-Hot Reload dla C# działa także po użyciu polecenia **Debugowanie > Dołącz do procesu**, jeśli program uruchomiono ze zmienną środowiskową `DOTNET_MODIFIABLE_ASSEMBLIES=debug` i jest to kompilacja z folderu wyjściowego Twojego projektu. Wypróbowano to w systemie macOS z aplikacją konsolową: zastosowana została zmiana, której nie zapisano. W systemie Linux jeszcze tego nie uruchamiano. Gdy program nie może przyjąć zmian, na przykład dlatego, że brakuje tej zmiennej, dane wyjściowe **Debugowanie** zawierają wiersz, który zaczyna się od „No Hot Reload:” i podaje przyczynę. Informacje o kontenerach zawiera sekcja [Container Manager](../../manual/extra-addins.md#container-manager).
+Hot Reload dla C# działa także po użyciu polecenia **Debugowanie > Dołącz do procesu**, jeśli program uruchomiono ze zmienną środowiskową `DOTNET_MODIFIABLE_ASSEMBLIES=debug` i jest to kompilacja z folderu wyjściowego Twojego projektu. Wypróbowano to w systemie macOS z aplikacją konsolową: zastosowana została zmiana, której nie zapisano. W systemie Linux jeszcze tego nie uruchamiano. Gdy program nie może przyjąć zmian, na przykład dlatego, że brakuje tej zmiennej, dane wyjściowe **Debugowanie** zawierają wiersz, który zaczyna się od „No Hot Reload:” i podaje przyczynę. Informacje o kontenerach zawiera sekcja [Container Manager](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

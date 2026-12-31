@@ -26,21 +26,21 @@ hero:
       link: https://ide.opendevelop.net/
     - theme: alt
       text: Przewodnik po wersji przeglądarkowej
-      link: /manual/web
+      link: /pl/manual/web
 
 features:
   - title: Projektant WPF
     details: Przeciągaj kontrolki do okna i obserwuj, jak razem z nim zmienia się XAML, także w systemach macOS i Linux.
-    link: /features/wpf-designer
+    link: /pl/features/wpf-designer
   - title: Projektant Windows Forms
     details: Narysuj formularz, ustaw jego właściwości i zdarzenia, a kod pozostanie w pliku projektanta.
-    link: /features/windows-forms-designer
+    link: /pl/features/windows-forms-designer
   - title: Debuger
     details: Warunkowe punkty przerwania, komunikaty dziennika, dołączanie do procesu i kilka programów naraz.
-    link: /features/debugging
+    link: /pl/features/debugging
   - title: Android i iOS
     details: Zbuduj aplikację i debuguj ją w emulatorze lub symulatorze.
-    link: /features/mobile
+    link: /pl/features/mobile
   - title: 'Wkrótce: tablety z Androidem'
     details: Edytuj, buduj i projektuj okna WPF na tablecie, w prawdziwym środowisku IDE.
     link: /pl/features/mobile-and-web#on-an-android-tablet
@@ -49,23 +49,23 @@ features:
     link: /pl/features/mobile-and-web#on-the-ipad
   - title: 'Wersja zapoznawcza: w przeglądarce'
     details: Otwórz repozytorium GitHub w przeglądarce Chrome lub Edge, a potem edytuj, buduj, debuguj i wypychaj zmiany, bez instalowania czegokolwiek.
-    link: /manual/web
+    link: /pl/manual/web
   - title: 'Ucz się C# w przeglądarce'
     details: Utwórz projekt, a potem pisz, uruchamiaj i debuguj kod, bez instalowania Visual Studio, VS Code ani zestawu .NET SDK.
-    link: /manual/web#learn-csharp
+    link: /pl/manual/web#learn-csharp
   - title: Z SharpDevelop
     details: To samo środowisko pracy, przeniesione na aktualną platformę .NET i do trzech systemów.
     link: /pl/features/sharpdevelop
   - title: Dodatki
     details: Napisz własne za pomocą udokumentowanego interfejsu API, a kolejne zainstaluj w oknie Menedżer dodatków.
-    link: /extensibility/
+    link: /pl/extensibility/
 ---
 
 ## Dokumentacja {#documentation}
 
 - [Podręcznik użytkownika](manual/README.md): zainstaluj środowisko IDE, a potem edytuj, buduj i debuguj swoje programy.
-- [Rozszerzalność](../extensibility/README.md): przewodniki, przykłady i dokumentacja interfejsu API do pisania dodatków.
-- [OpenAvalon](/openavalon/): poznaj platformę interfejsu użytkownika z otwartym kodem źródłowym, na której opiera się OpenDevelop.
-- [Platforma interfejsu użytkownika](../ui-framework/README.md): przewodniki dla programów WPF i Windows Forms.
-- [DevFlow](../devflow/README.md): pozwól skryptowi odczytywać stan działającej aplikacji klasycznej i obsługiwać ją, aby ją przetestować.
-- [Historia](../history/README.md): SharpDevelop od 2000 r. i OpenDevelop od 2026 r.
+- [Rozszerzalność](extensibility/README.md): przewodniki, przykłady i dokumentacja interfejsu API do pisania dodatków.
+- [OpenAvalon](/pl/openavalon/): poznaj platformę interfejsu użytkownika z otwartym kodem źródłowym, na której opiera się OpenDevelop.
+- [Platforma interfejsu użytkownika](ui-framework/README.md): przewodniki dla programów WPF i Windows Forms.
+- [DevFlow](devflow/README.md): pozwól skryptowi odczytywać stan działającej aplikacji klasycznej i obsługiwać ją, aby ją przetestować.
+- [Historia](history/README.md): SharpDevelop od 2000 r. i OpenDevelop od 2026 r.

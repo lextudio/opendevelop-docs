@@ -12,7 +12,7 @@ Sivu on asiakirja-alueen välilehti, jossa on nämä osat:
 
 - Yläpalkki, jossa ovat logo, tuotteen nimi, sanat **The .NET Workbench** ja oikealla versio.
 - **Valitse projekti** -ruutu. Se luettelee viimeaikaiset ratkaisusi. Jokaisessa rivissä on nimi, viimeisimmän muutoksen päivämäärä ja polku. Ratkaisut, joita ei enää ole levyllä, jätetään pois.
-- Luettelon alla olevat painikkeet **Avaa ratkaisu**, **Uusi ratkaisu** ja **Avaa GitHub-säilö...**. Jos olet kirjautunut [GitHubiin](../../manual/github.md), nimesi on niiden vieressä.
+- Luettelon alla olevat painikkeet **Avaa ratkaisu**, **Uusi ratkaisu** ja **Avaa GitHub-säilö...**. Jos olet kirjautunut [GitHubiin](github.md), nimesi on niiden vieressä.
 - Osio **Opi**. Se näyttää ensimmäiset [opastukset](walkthroughs.md), joita et ole suorittanut loppuun, niin monta kuin ikkunaan mahtuu. Valitse niistä yksi, niin sen vaiheet avautuvat **Opastukset**-paneeliin, tai valitse **Kaikki opastukset**, jos haluat koko luettelon. **Piilota** poistaa osion. Saat sen takaisin valitsemalla **Ohje > Opastukset** ja sitten paneelin alareunasta **Näytä aloitussivulla**.
 - Alareunassa tekijänoikeusilmoitus ja maininta siitä, että OpenDevelop on lisensoitu MIT-lisenssillä.
 
@@ -22,7 +22,7 @@ Valitse **Näytä > Näytä aloitussivu**. Sivu avautuu käynnistyksen yhteydess
 
 ### Avaa viimeaikainen ratkaisu {#open-a-recent-solution}
 
-Napsauta ratkaisun nimeä, tai valitse sen rivi ja paina Enter. Ratkaisu avautuu, ja aloitussivu sulkeutuu itsestään. Jos et ole vielä luottanut kansioon, OpenDevelop kysyy ensin, [luotatko sen tekijöihin](../../manual/workspace-trust.md).
+Napsauta ratkaisun nimeä, tai valitse sen rivi ja paina Enter. Ratkaisu avautuu, ja aloitussivu sulkeutuu itsestään. Jos et ole vielä luottanut kansioon, OpenDevelop kysyy ensin, [luotatko sen tekijöihin](workspace-trust.md).
 
 Rivin napsauttaminen hiiren kakkospainikkeella avaa valikon, jossa on kaksi komentoa:
 

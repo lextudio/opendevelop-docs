@@ -32,7 +32,7 @@ Um arquivo de projeto antigo tem um `ToolsVersion`, importa ele mesmo arquivos c
 
 Não testei a ferramenta.
 
-Os projetos C++ (`.vcxproj`) são a exceção. Eles precisam de um suplemento e funcionam somente no Windows: consulte [Projetos C++](../../manual/cpp-projects.md).
+Os projetos C++ (`.vcxproj`) são a exceção. Eles precisam de um suplemento e funcionam somente no Windows: consulte [Projetos C++](cpp-projects.md).
 
 ## Abrir uma pasta {#open-a-folder}
 
@@ -111,7 +111,7 @@ Selecione um arquivo no painel **Projetos**. O painel **Propriedades** tem estas
 
 - **Ação de compilação** diz o que a compilação faz com o arquivo, como `Compile`, `Content`, `Resource` ou `None`. A lista contém as ações do projeto.
 - **Copiar para o diretório de saída** diz se o arquivo é copiado para junto do programa.
-- **Ferramenta Personalizada** e **Namespace da ferramenta personalizada** indicam a ferramenta que gera código a partir do arquivo, como nos [modelos de texto](../../manual/text-templates.md).
+- **Ferramenta Personalizada** e **Namespace da ferramenta personalizada** indicam a ferramenta que gera código a partir do arquivo, como nos [modelos de texto](text-templates.md).
 
 Uma alteração é gravada imediatamente no arquivo de projeto. Isso não se aplica a projetos C++. Ainda não testei isso.
 
@@ -129,7 +129,7 @@ O código que `#if` deixa de fora na configuração atual do projeto não está 
 ficam abaixo do arquivo principal, acima dos tipos.
 
 Testei isso com classes, registros, enumerações e interfaces em uma versão de teste da 6.0.0 no macOS com Apple silicon, por meio da automação do IDE. Os desenvolvedores do OpenDevelop
-o testaram no Windows. Para um assembly compilado, consulte [Localizar um tipo ou membro](../../manual/assemblies.md#find-a-type).
+o testaram no Windows. Para um assembly compilado, consulte [Localizar um tipo ou membro](assemblies.md#find-a-type).
 
 ## Excluir arquivos {#delete}
 
@@ -159,7 +159,7 @@ Um projeto pode citar um arquivo que não está mais no disco. Para tirá-lo do 
 ## Referências e pacotes {#references-and-packages}
 
 **Projeto > Adicionar Referência** adiciona outro projeto ou um assembly ao projeto selecionado. **Projeto > Gerenciar Pacotes**
-instala pacotes NuGet; consulte [Compilar](../../manual/building.md#packages).
+instala pacotes NuGet; consulte [Compilar](building.md#packages).
 
 ## O projeto de inicialização {#the-startup-project}
 
@@ -198,7 +198,7 @@ no IDE.
 ## Editar o arquivo de projeto {#edit-the-project-file}
 
 Clique com o botão direito em um projeto e escolha **Editar Arquivo de Projeto** para alterar o `.csproj` dele no editor. **Projeto > Opções do Projeto**
-tem as configurações do projeto em uma janela; consulte [Opções de um projeto](../../manual/building.md#project-options). Escolha **Propriedades** para ver as propriedades do item selecionado.
+tem as configurações do projeto em uma janela; consulte [Opções de um projeto](building.md#project-options). Escolha **Propriedades** para ver as propriedades do item selecionado.
 
 ## Encontrar os arquivos no disco {#find-the-files-on-disk}
 
@@ -226,6 +226,6 @@ Ainda não testei digitar ali.
 
 Um arquivo que está aberto no editor continua aberto com o novo nome, com as alterações que você não salvou. Um novo nome que outro arquivo já tem não altera nada.
 
-Somente o arquivo recebe o novo nome. Para renomear uma classe em todos os arquivos que a usam, consulte [o editor](../../manual/editor.md#rename).
+Somente o arquivo recebe o novo nome. Para renomear uma classe em todos os arquivos que a usam, consulte [o editor](editor.md#rename).
 
 Com versões de teste da 6.0.0, renomeei uma solução, um arquivo, um arquivo aberto com alterações não salvas e uma pasta no macOS com Apple silicon, por meio da automação do IDE. Não testei o Linux.

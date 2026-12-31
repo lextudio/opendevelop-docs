@@ -4,7 +4,7 @@ description: Pobierz i zainstaluj OpenDevelop w systemie Windows, macOS lub Ubun
 
 # Instalowanie OpenDevelop
 
-Aby wypróbować OpenDevelop bez instalowania czegokolwiek, otwórz [wersję przeglądarkową](../../manual/web.md) w przeglądarce Chrome lub Edge. Jest to wersja zapoznawcza, nie tak stabilna jak wersja instalowana na komputerze.
+Aby wypróbować OpenDevelop bez instalowania czegokolwiek, otwórz [wersję przeglądarkową](web.md) w przeglądarce Chrome lub Edge. Jest to wersja zapoznawcza, nie tak stabilna jak wersja instalowana na komputerze.
 
 ## Czego potrzebujesz {#what-you-need}
 
@@ -61,7 +61,7 @@ W systemie Windows ta sama strona ma grupę **Narzędzia kompilacji**. Określa 
 - **Kompiluj projekty .NET za pomocą interfejsu wiersza polecenia platformy .NET** — ustawienie domyślne.
 - **Kompiluj projekty .NET za pomocą programu MSBuild z Visual Studio**. Przywracanie, kompilacja, ponowna kompilacja, czyszczenie i publikowanie są wtedy wykonywane tym programem, z wybranym wyżej zestawem SDK. Publikowania z tym ustawieniem nie sprawdzano.
 
-Niżej wybiera się używany program Visual Studio lub Build Tools: **Automatycznie**, czyli najnowszy, jeden z listy albo wskazany folder. [Projekty C++](../../manual/cpp-projects.md) i projekty, które się do nich odwołują, zawsze go wymagają, niezależnie od wyboru powyżej. Jeśli wybranego już nie ma, pojawia się komunikat. OpenDevelop nie bierze zamiast niego innego. Zmiana działa od razu, bez ponownego uruchamiania.
+Niżej wybiera się używany program Visual Studio lub Build Tools: **Automatycznie**, czyli najnowszy, jeden z listy albo wskazany folder. [Projekty C++](cpp-projects.md) i projekty, które się do nich odwołują, zawsze go wymagają, niezależnie od wyboru powyżej. Jeśli wybranego już nie ma, pojawia się komunikat. OpenDevelop nie bierze zamiast niego innego. Zmiana działa od razu, bez ponownego uruchamiania.
 
 Przy użyciu MSBuild należy pamiętać, że:
 

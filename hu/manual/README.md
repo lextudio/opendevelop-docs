@@ -13,7 +13,7 @@ Az alábbi lapok aszerint vannak csoportosítva, hogy mire van szüksége: az ok
 ## Oktatóanyagok {#tutorials}
 
 - [Az első projekt](first-project.md): hozzon létre, állítson össze és futtasson egy konzolalkalmazást.
-- [Több projekt egy megoldásban](../../manual/several-projects.md): adjon hozzá egy osztálykódtárat, hivatkozzon rá, és futtassa a programot.
+- [Több projekt egy megoldásban](several-projects.md): adjon hozzá egy osztálykódtárat, hivatkozzon rá, és futtassa a programot.
 - [Útmutatók](walkthroughs.md): rövid leírások C#-hoz, asztali, webes és mobilprogramokhoz, hibakereséshez, Githez, csevegéshez és kiegészítőkhöz.
 
 ## Gyakorlati útmutatók {#everyday-work}
@@ -21,54 +21,54 @@ Az alábbi lapok aszerint vannak csoportosítva, hogy mire van szüksége: az ok
 ### Beállítás {#setting-up-the-ide}
 
 - [Az OpenDevelop telepítése](installation.md): töltse le, indítsa el, és válasszon .NET SDK-t.
-- [OpenDevelop böngészőben](../../manual/web.md): használja az IDE-t Chrome-ban vagy Edge-ben telepítés nélkül (előzetes verzió), és tudja meg, hol vannak a fájljai.
-- [A webes verzió elhelyezése saját kiszolgálón](../../manual/web-server.md): tegye elérhetővé egy saját címen.
-- [Betűtípusok, színek és témák](../../manual/appearance.md): az IDE témája, a szerkesztő betűtípusa és a kód színei.
-- [Ablakok, panelek és elrendezések](../../manual/windows.md): panelek megjelenítése és elrejtése, elrendezések mentése és alkalmazása, valamint a tárolásuk helye.
-- [Kiegészítők](../../manual/addins.md): kiegészítők telepítése, frissítése és eltávolítása a Kiegészítőkezelővel.
-- [Extra kiegészítők (előzetes verzió)](../../manual/extra-addins.md): az opendevelop-addins tárház kiegészítői.
-- [HTML IntelliSense](../../manual/html-intellisense.md): a HTML-fájlok nyelvi kiszolgálójának telepítése.
-- [Dockerfile-kiemelés és -kiegészítés](../../manual/dockerfile.md): a Dockerfile-ok színezése és a nyelvi kiszolgálójuk telepítése.
+- [OpenDevelop böngészőben](web.md): használja az IDE-t Chrome-ban vagy Edge-ben telepítés nélkül (előzetes verzió), és tudja meg, hol vannak a fájljai.
+- [A webes verzió elhelyezése saját kiszolgálón](web-server.md): tegye elérhetővé egy saját címen.
+- [Betűtípusok, színek és témák](appearance.md): az IDE témája, a szerkesztő betűtípusa és a kód színei.
+- [Ablakok, panelek és elrendezések](windows.md): panelek megjelenítése és elrejtése, elrendezések mentése és alkalmazása, valamint a tárolásuk helye.
+- [Kiegészítők](addins.md): kiegészítők telepítése, frissítése és eltávolítása a Kiegészítőkezelővel.
+- [Extra kiegészítők (előzetes verzió)](extra-addins.md): az opendevelop-addins tárház kiegészítői.
+- [HTML IntelliSense](html-intellisense.md): a HTML-fájlok nyelvi kiszolgálójának telepítése.
+- [Dockerfile-kiemelés és -kiegészítés](dockerfile.md): a Dockerfile-ok színezése és a nyelvi kiszolgálójuk telepítése.
 
 ### Kódírás {#write-code}
 
 - [Projektek és megoldások](projects.md): nyisson meg egy megoldást, adjon hozzá fájlokat és hivatkozásokat, és válassza ki az indítási projektet.
-- [Kód szerkesztése](../../manual/editor.md): kódkiegészítés, navigáció, keresés, refaktorálás és formázás.
-- [Könyvjelzők](../../manual/bookmarks.md): sorok megjelölése és ugrás közöttük.
-- [Csevegés és AI-kódkiegészítés](../../manual/chat.md): munka egy Ön által telepített kódolóügynökkel.
-- [.resx-fájlok fordítása](../../manual/translator.md): fordítások szerkesztése és ellenőrzése.
-- [Sok fájl fordítása együtt](../../manual/translation-projects.md): egyetlen lista, azonos kifejezésekkel, az alkalmazás összes fájljához.
-- [Keresés](../../manual/search.md): szöveg keresése fájlokban és a Keresési eredmények panel értelmezése.
-- [NuGet-csomagok](../../manual/packages.md): egy projekt csomagjainak hozzáadása, eltávolítása és visszaállítása.
-- [Szövegsablonok (T4)](../../manual/text-templates.md): kódot vagy szöveget író `.tt` sablonok futtatása.
-- [Vizuális tervezők](../../manual/designers.md): az XAML-fájlok és az űrlapok tervezőnézete.
-- [F#-projektek](../../manual/fsharp.md): mi működik F#-ban, a fájlok sorrendje, a parancsfájlok, a tesztek és a hibakeresés.
-- [Visual Basic és F# WPF-fel és Windows Formsszal](../../manual/vb-fsharp-desktop.md): sablonok, a tervező és egy összeállítási korlát.
-- [C++-projektek](../../manual/cpp-projects.md): mit kell telepíteni Windowson, és mit jelentenek a hibaüzenetek.
+- [Kód szerkesztése](editor.md): kódkiegészítés, navigáció, keresés, refaktorálás és formázás.
+- [Könyvjelzők](bookmarks.md): sorok megjelölése és ugrás közöttük.
+- [Csevegés és AI-kódkiegészítés](chat.md): munka egy Ön által telepített kódolóügynökkel.
+- [.resx-fájlok fordítása](translator.md): fordítások szerkesztése és ellenőrzése.
+- [Sok fájl fordítása együtt](translation-projects.md): egyetlen lista, azonos kifejezésekkel, az alkalmazás összes fájljához.
+- [Keresés](search.md): szöveg keresése fájlokban és a Keresési eredmények panel értelmezése.
+- [NuGet-csomagok](packages.md): egy projekt csomagjainak hozzáadása, eltávolítása és visszaállítása.
+- [Szövegsablonok (T4)](text-templates.md): kódot vagy szöveget író `.tt` sablonok futtatása.
+- [Vizuális tervezők](designers.md): az XAML-fájlok és az űrlapok tervezőnézete.
+- [F#-projektek](fsharp.md): mi működik F#-ban, a fájlok sorrendje, a parancsfájlok, a tesztek és a hibakeresés.
+- [Visual Basic és F# WPF-fel és Windows Formsszal](vb-fsharp-desktop.md): sablonok, a tervező és egy összeállítási korlát.
+- [C++-projektek](cpp-projects.md): mit kell telepíteni Windowson, és mit jelentenek a hibaüzenetek.
 
 ### Összeállítás, futtatás és tesztelés {#build-run-and-test}
 
-- [Összeállítás](../../manual/building.md): összeállítási parancsok, konfigurációk, hibák és csomagok.
-- [Hibák és tennivalók](../../manual/problems.md): a Hibalista és a Feladatlista panel.
+- [Összeállítás](building.md): összeállítási parancsok, konfigurációk, hibák és csomagok.
+- [Hibák és tennivalók](problems.md): a Hibalista és a Feladatlista panel.
 - [Hibakeresés](debugging.md): töréspontok, lépésenkénti végrehajtás, változók és indítási profilok.
-- [Egységtesztelés](../../manual/unit-testing.md): tesztek keresése, futtatása és hibakeresése az Egységtesztek panelen.
-- [Webes projektek](../../manual/web-projects.md): ASP.NET Core-projektek létrehozása és futtatása: Web API, Razor Pages, MVC, Blazor, gRPC.
-- [Android SDK és emulátorok](../../manual/android.md): az Android SDK-kezelő és az Eszközkezelő.
-- [Android-alkalmazások](../../manual/android-apps.md): Android-alkalmazás összeállítása és futtatása az emulátorban, parancssorból és hibakereséssel.
-- [iOS-alkalmazások](../../manual/ios-apps.md): iOS-alkalmazás összeállítása és futtatása a szimulátorban, parancssorból és hibakereséssel.
-- [Program közzététele](../../manual/publishing.md): lemezkép, csomag, Android-alkalmazás vagy webkiszolgálóra szánt mappa készítése.
-- [Szerelvény olvasása a forráskódja nélkül](../../manual/assemblies.md): .dll vagy .exe megnyitása C#-fájlokból álló, írásvédett projektként.
-- [Az OpenDevelop használata az ILSpy helyett](../../manual/ilspy.md): keresés, elemzés, metaadatok, IL, összehasonlítás és PDB-fájlok.
+- [Egységtesztelés](unit-testing.md): tesztek keresése, futtatása és hibakeresése az Egységtesztek panelen.
+- [Webes projektek](web-projects.md): ASP.NET Core-projektek létrehozása és futtatása: Web API, Razor Pages, MVC, Blazor, gRPC.
+- [Android SDK és emulátorok](android.md): az Android SDK-kezelő és az Eszközkezelő.
+- [Android-alkalmazások](android-apps.md): Android-alkalmazás összeállítása és futtatása az emulátorban, parancssorból és hibakereséssel.
+- [iOS-alkalmazások](ios-apps.md): iOS-alkalmazás összeállítása és futtatása a szimulátorban, parancssorból és hibakereséssel.
+- [Program közzététele](publishing.md): lemezkép, csomag, Android-alkalmazás vagy webkiszolgálóra szánt mappa készítése.
+- [Szerelvény olvasása a forráskódja nélkül](assemblies.md): .dll vagy .exe megnyitása C#-fájlokból álló, írásvédett projektként.
+- [Az OpenDevelop használata az ILSpy helyett](ilspy.md): keresés, elemzés, metaadatok, IL, összehasonlítás és PDB-fájlok.
 
 ### További eszközök {#other-tools}
 
-- [Git](../../manual/git.md): a módosított fájlok és sorok megtekintése, commit készítése, összehasonlítás és az előzmények olvasása.
-- [GitHub](../../manual/github.md): bejelentkezés, valamint tárház klónozása és megnyitása.
-- [A terminál](../../manual/terminal.md): parancssor az IDE-n belül.
-- [C# és F# Interactive](../../manual/interactive.md): kód futtatása beírás közben, projekt nélkül.
-- [Google Cloud](../../manual/google-cloud.md): Cloud Run-szolgáltatások és -naplók megtekintése, valamint üzembe helyezés a Cloud Runban a `gcloud` segítségével (előzetes kiegészítő).
-- [AWS Lambda](../../manual/aws-lambda.md): Lambda-függvények és -naplók megtekintése, valamint üzembe helyezés a Lambdában a `dotnet lambda` segítségével (előzetes kiegészítő).
-- [Azure Functions](../../manual/azure-functions.md): Azure Functions-projektek létrehozása és helyi futtatása a Core Tools segítségével (előzetes kiegészítő).
+- [Git](git.md): a módosított fájlok és sorok megtekintése, commit készítése, összehasonlítás és az előzmények olvasása.
+- [GitHub](github.md): bejelentkezés, valamint tárház klónozása és megnyitása.
+- [A terminál](terminal.md): parancssor az IDE-n belül.
+- [C# és F# Interactive](interactive.md): kód futtatása beírás közben, projekt nélkül.
+- [Google Cloud](google-cloud.md): Cloud Run-szolgáltatások és -naplók megtekintése, valamint üzembe helyezés a Cloud Runban a `gcloud` segítségével (előzetes kiegészítő).
+- [AWS Lambda](aws-lambda.md): Lambda-függvények és -naplók megtekintése, valamint üzembe helyezés a Lambdában a `dotnet lambda` segítségével (előzetes kiegészítő).
+- [Azure Functions](azure-functions.md): Azure Functions-projektek létrehozása és helyi futtatása a Core Tools segítségével (előzetes kiegészítő).
 
 ### Problémák megoldása {#fix-problems}
 
@@ -76,16 +76,16 @@ Az alábbi lapok aszerint vannak csoportosítva, hogy mire van szüksége: az ok
 
 ## Referencia {#reference}
 
-- [Projekttípusok és nyelvek](../../manual/templates.md): az Új projekt ablak, és hogy melyik sablon melyik feladathoz való.
-- [Billentyűparancsok](../../manual/shortcuts.md): a menük billentyűparancsai egy helyen.
-- [A Beállítások ablak](../../manual/options.md): mire valók az Eszközök > Beállítások egyes lapjai, hivatkozásokkal az azokat ismertető lapokra.
+- [Projekttípusok és nyelvek](templates.md): az Új projekt ablak, és hogy melyik sablon melyik feladathoz való.
+- [Billentyűparancsok](shortcuts.md): a menük billentyűparancsai egy helyen.
+- [A Beállítások ablak](options.md): mire valók az Eszközök > Beállítások egyes lapjai, hivatkozásokkal az azokat ismertető lapokra.
 - [A Kezdőlap és a Súgó menü](start-page.md): legutóbbi megoldások újbóli megnyitása, a Web hivatkozásai és a Névjegy ablak.
 
 ## Magyarázatok {#explanation}
 
-- [A .NET-futtatókörnyezet és a .NET SDK](../../manual/dotnet-sdks.md): melyik .NET futtatja az IDE-t, és melyik állítja össze a projektjeit.
-- [Miért kérdezi meg az OpenDevelop, hogy megbízik-e egy mappában](../../manual/workspace-trust.md): mit akadályoz meg a Korlátozott mód, és miért.
-- [Hogyan kapja a kód a színeit](../../manual/coloring.md): a nyelvtan, a nyelvi szolgáltatás és a hozzájuk tartozó beállítások.
+- [A .NET-futtatókörnyezet és a .NET SDK](dotnet-sdks.md): melyik .NET futtatja az IDE-t, és melyik állítja össze a projektjeit.
+- [Miért kérdezi meg az OpenDevelop, hogy megbízik-e egy mappában](workspace-trust.md): mit akadályoz meg a Korlátozott mód, és miért.
+- [Hogyan kapja a kód a színeit](coloring.md): a nyelvtan, a nyelvi szolgáltatás és a hozzájuk tartozó beállítások.
 
 ## Lap írása {#write-a-page}
 

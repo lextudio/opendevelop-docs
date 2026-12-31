@@ -8,7 +8,7 @@ Busque el síntoma y siga el vínculo. Cada entrada describe algo que ocurre en 
   depurar ni probar. Elija **Herramientas > Confianza del área de trabajo** para confiar en su carpeta. Consulte [Su primer proyecto](first-project.md#open-a-project-you-already-have).
 - **El proyecto necesita un .NET más reciente.** La compilación usa el SDK seleccionado en **Herramientas > Opciones > General > .NET SDK**. Si el proyecto
   tiene como destino una versión de .NET que ese SDK no admite, seleccione otro SDK o elija **Agregar ruta personalizada** para usar uno que esté en una
-  carpeta. Consulte [Instalar OpenDevelop](installation.md#choose-the-net-sdk) y [Compilar](../../manual/building.md).
+  carpeta. Consulte [Instalar OpenDevelop](installation.md#choose-the-net-sdk) y [Compilar](building.md).
 - **El archivo de proyecto es antiguo.** OpenDevelop solo admite proyectos de estilo SDK. Consulte
   [cómo reconocer y convertir un proyecto antiguo](projects.md#sdk-style).
 
@@ -28,19 +28,19 @@ En Windows, con el [MSBuild de Visual Studio](installation.md#build-tools), un p
 ## La primera compilación tarda mucho {#the-first-build-takes-a-long-time}
 
 La primera compilación de un proyecto descarga sus paquetes NuGet, lo que puede tardar unos minutos. Un proyecto que usa OpenAvalon
-también lo descarga. Las compilaciones posteriores son rápidas. Consulte [Compilar](../../manual/building.md#packages).
+también lo descarga. Las compilaciones posteriores son rápidas. Consulte [Compilar](building.md#packages).
 
 ## El editor marca errores que la compilación no tiene {#the-editor-marks-errors-that-the-build-does-not-have}
 
 Antes de la primera compilación, el editor puede marcar tipos y otros nombres que todavía no encuentra. La compilación
 descarga los paquetes y crea el código que falta, y entonces las marcas desaparecen. Compile la solución. Consulte
-[Su primer programa con OpenAvalon](../../ui-framework/first-program.md).
+[Su primer programa con OpenAvalon](../ui-framework/first-program.md).
 
 ## La vista de diseño está vacía o dice que no puede dibujar {#the-design-view-is-empty-or-says-it-cannot-draw}
 
-- **Un programa que nunca se ha compilado no tiene nada que mostrar.** Compile primero la solución. Consulte [Diseñadores visuales](../../manual/designers.md).
+- **Un programa que nunca se ha compilado no tiene nada que mostrar.** Compile primero la solución. Consulte [Diseñadores visuales](designers.md).
 - **En macOS y Linux no se puede dibujar un programa que usa WPF de Microsoft.** La vista de diseño lo indica. Cambie el proyecto a
-  OpenAvalon. Consulte [Migrar un programa de WPF o Windows Forms](../../ui-framework/migrating.md).
+  OpenAvalon. Consulte [Migrar un programa de WPF o Windows Forms](../ui-framework/migrating.md).
 - **El proyecto usa un OpenAvalon más reciente que el IDE.** La vista de diseño le pide entonces que actualice OpenDevelop. Compilar y ejecutar el programa sigue funcionando.
   Consulte [Actualizaciones](installation.md#updates).
 - **Un formulario de Windows Forms muestra recuadros en lugar de sus controles.** En un equipo lento, el primer formulario que abre después de iniciar
@@ -53,7 +53,7 @@ Con X11, un cuadro de mensaje sobre un diálogo puede seguir visible después de
 ## El panel Pruebas unitarias no muestra pruebas o no puede ejecutarlas {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
 El panel solo ejecuta pruebas mediante Microsoft.Testing.Platform. Un proyecto creado con la plantilla de xUnit, MSTest o NUnit de .NET 10
-usa el ejecutor VSTest, más antiguo. Consulte [Usar Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).
+usa el ejecutor VSTest, más antiguo. Consulte [Usar Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).
 
 ## Nunca se llega a un punto de interrupción {#a-breakpoint-is-never-hit}
 
@@ -63,7 +63,7 @@ Compile la configuración Debug, y compile de nuevo si el código cambió desde 
 ## Un archivo no tiene sugerencias o colores {#no-suggestions-or-no-colors-in-a-file}
 
 El lenguaje de un archivo se reconoce por su extensión. Compruébela primero. Una solución en modo restringido solo tiene colores
-básicos. Consulte [Fuentes, colores y temas](../../manual/appearance.md) e [IntelliSense de HTML](../../manual/html-intellisense.md).
+básicos. Consulte [Fuentes, colores y temas](appearance.md) e [IntelliSense de HTML](html-intellisense.md).
 
 <a id="known-problems-in-60-rc2"></a>
 

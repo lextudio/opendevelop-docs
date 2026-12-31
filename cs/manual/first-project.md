@@ -6,7 +6,7 @@ description: Vytvořte, sestavte a spusťte v OpenDevelopu svou první konzolovo
 
 Na této stránce vytvoříte konzolovou aplikaci, sestavíte ji a spustíte.
 
-Týká se verze, kterou si nainstalujete. [Webová verze](../../manual/web.md) umí spouštět méně typů projektů a má [vlastní postup](../../manual/web.md#make-a-project).
+Týká se verze, kterou si nainstalujete. [Webová verze](web.md) umí spouštět méně typů projektů a má [vlastní postup](web.md#make-a-project).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Otevřete projekt, který už máte](walkthroughs/open-existing-project.md), [Naučte se C#](walkthroughs/learn-csharp.md), [Váš první konzolový program](walkthroughs/first-console-program.md), [Naučte se Visual Basic](walkthroughs/learn-visual-basic.md).
@@ -23,7 +23,7 @@ OpenDevelop vytvoří soubor řešení `HelloWorld.slnx` a složku projektu a ř
 
 ![Nové řešení v panelu Projekty a soubor Program.cs v editoru](../../manual/images/first-project.png)
 
-Šablona může mít vlastní možnosti, například cílovou architekturu. Najdete je ve druhém kroku okna vedle názvu. Oba kroky popisuje stránka [Typy projektů a jazyky](../../manual/templates.md).
+Šablona může mít vlastní možnosti, například cílovou architekturu. Najdete je ve druhém kroku okna vedle názvu. Oba kroky popisuje stránka [Typy projektů a jazyky](templates.md).
 
 ## Sestavení a spuštění {#build-and-run}
 

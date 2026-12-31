@@ -26,21 +26,21 @@ hero:
       link: https://ide.opendevelop.net/
     - theme: alt
       text: Handleiding voor de browser
-      link: /manual/web
+      link: /nl/manual/web
 
 features:
   - title: WPF-designer
     details: Sleep besturingselementen naar een venster en zie de XAML mee veranderen, ook op macOS en Linux.
-    link: /features/wpf-designer
+    link: /nl/features/wpf-designer
   - title: Windows Forms-designer
     details: Teken een formulier, stel de eigenschappen en gebeurtenissen in en bewaar de code in het designerbestand.
-    link: /features/windows-forms-designer
+    link: /nl/features/windows-forms-designer
   - title: Debugger
     details: Voorwaardelijke onderbrekingspunten, logboekberichten, koppelen aan een proces en meerdere programma’s tegelijk.
-    link: /features/debugging
+    link: /nl/features/debugging
   - title: Android en iOS
     details: Bouw een app en debug deze in een emulator of simulator.
-    link: /features/mobile
+    link: /nl/features/mobile
   - title: 'Binnenkort: Android-tablets'
     details: Bewerk, bouw en ontwerp WPF-vensters op een tablet, met de echte IDE.
     link: /nl/features/mobile-and-web#on-an-android-tablet
@@ -49,23 +49,23 @@ features:
     link: /nl/features/mobile-and-web#on-the-ipad
   - title: 'Preview: in de browser'
     details: Open een GitHub-opslagplaats in Chrome of Edge en bewerk, bouw, debug en push, zonder iets te installeren.
-    link: /manual/web
+    link: /nl/manual/web
   - title: 'C# leren in de browser'
     details: Maak een project en schrijf, voer uit en debug het, zonder Visual Studio, VS Code of een .NET SDK te installeren.
-    link: /manual/web#learn-csharp
+    link: /nl/manual/web#learn-csharp
   - title: Van SharpDevelop
     details: Dezelfde werkomgeving, overgebracht naar het huidige .NET en naar drie systemen.
     link: /nl/features/sharpdevelop
   - title: Invoegtoepassingen
     details: Schrijf er zelf een met een gedocumenteerde API en installeer er meer via Beheer van invoegtoepassingen.
-    link: /extensibility/
+    link: /nl/extensibility/
 ---
 
 ## Documentatie {#documentation}
 
 - [Gebruikershandleiding](manual/README.md): installeer de IDE en bewerk, bouw en debug daarna uw programma’s.
-- [Uitbreidbaarheid](../extensibility/README.md): handleidingen, voorbeelden en de API-referentie voor het schrijven van invoegtoepassingen.
-- [OpenAvalon](/openavalon/): maak kennis met het open-source UI-framework achter OpenDevelop.
-- [UI-framework](../ui-framework/README.md): handleidingen voor WPF- en Windows Forms-programma’s.
-- [DevFlow](../devflow/README.md): laat een script een actieve desktoptoepassing bekijken en bedienen, om deze te testen.
-- [Geschiedenis](../history/README.md): SharpDevelop sinds 2000 en OpenDevelop sinds 2026.
+- [Uitbreidbaarheid](extensibility/README.md): handleidingen, voorbeelden en de API-referentie voor het schrijven van invoegtoepassingen.
+- [OpenAvalon](/nl/openavalon/): maak kennis met het open-source UI-framework achter OpenDevelop.
+- [UI-framework](ui-framework/README.md): handleidingen voor WPF- en Windows Forms-programma’s.
+- [DevFlow](devflow/README.md): laat een script een actieve desktoptoepassing bekijken en bedienen, om deze te testen.
+- [Geschiedenis](history/README.md): SharpDevelop sinds 2000 en OpenDevelop sinds 2026.

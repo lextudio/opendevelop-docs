@@ -4,7 +4,7 @@ description: Téléchargez et installez OpenDevelop sous Windows, macOS ou Ubunt
 
 # Installer OpenDevelop
 
-Pour essayer OpenDevelop sans rien installer, ouvrez la [version web](../../manual/web.md) dans Chrome ou Edge. C'est une préversion, qui
+Pour essayer OpenDevelop sans rien installer, ouvrez la [version web](web.md) dans Chrome ou Edge. C'est une préversion, qui
 n'est pas aussi stable que la version à installer.
 
 ## Ce dont vous avez besoin {#what-you-need}
@@ -74,7 +74,7 @@ Sous Windows, la même page comporte le groupe **Outils de génération**. Il in
 - **Générer les projets .NET avec l'interface CLI .NET**, la valeur par défaut.
 - **Générer les projets .NET avec le MSBuild de Visual Studio**. La restauration, la génération, la régénération, le nettoyage et la publication s'exécutent alors avec ce programme, avec le SDK choisi ci-dessus. La publication n'a pas été essayée avec ce choix.
 
-En dessous, vous choisissez le Visual Studio ou les Build Tools à utiliser : **Automatique**, qui prend le plus récent, une entrée de la liste, ou un dossier que vous sélectionnez. Les [projets C++](../../manual/cpp-projects.md), et les projets qui en référencent un, en ont toujours besoin, quel que soit le choix fait plus haut. Si celui que vous avez sélectionné n'existe plus, un message s'affiche. OpenDevelop n'en prend pas un autre à la place. Un changement s'applique immédiatement, sans redémarrage.
+En dessous, vous choisissez le Visual Studio ou les Build Tools à utiliser : **Automatique**, qui prend le plus récent, une entrée de la liste, ou un dossier que vous sélectionnez. Les [projets C++](cpp-projects.md), et les projets qui en référencent un, en ont toujours besoin, quel que soit le choix fait plus haut. Si celui que vous avez sélectionné n'existe plus, un message s'affiche. OpenDevelop n'en prend pas un autre à la place. Un changement s'applique immédiatement, sans redémarrage.
 
 Avec MSBuild, notez ce qui suit :
 

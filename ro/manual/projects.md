@@ -25,7 +25,7 @@ Un fișier de proiect vechi are un `ToolsVersion`, importă el însuși fișiere
 
 Nu am încercat instrumentul.
 
-Proiectele C++ (`.vcxproj`) sunt excepția. Ele au nevoie de un supliment și funcționează numai pe Windows: consultați [Proiecte C++](../../manual/cpp-projects.md).
+Proiectele C++ (`.vcxproj`) sunt excepția. Ele au nevoie de un supliment și funcționează numai pe Windows: consultați [Proiecte C++](cpp-projects.md).
 
 ## Deschideți un folder {#open-a-folder}
 
@@ -97,7 +97,7 @@ Selectați un fișier în panoul **Proiecte**. Panoul **Proprietăți** are aces
 
 - **Acțiune de compilare** arată ce face compilarea cu fișierul, de exemplu `Compile`, `Content`, `Resource` sau `None`. Lista conține acțiunile proiectului.
 - **Copiază în directorul de ieșire** arată dacă fișierul este copiat lângă program.
-- **Instrument personalizat** și **Spațiu de nume al instrumentului personalizat** numesc instrumentul care generează cod din fișier, ca în cazul [șabloanelor text](../../manual/text-templates.md).
+- **Instrument personalizat** și **Spațiu de nume al instrumentului personalizat** numesc instrumentul care generează cod din fișier, ca în cazul [șabloanelor text](text-templates.md).
 
 O modificare este scrisă imediat în fișierul de proiect. Acest lucru nu este valabil pentru proiectele C++. Nu am încercat încă.
 
@@ -113,7 +113,7 @@ Lista urmează editorul: când modificați codul, ea este actualizată la o clip
 
 Codul pe care `#if` îl exclude în configurația curentă a proiectului nu apare în listă. Un fișier care are doar instrucțiuni de nivel superior nu are tipuri de afișat. Fișierele care țin de altul, de exemplu `Form1.Designer.cs`, rămân sub fișierul lor principal, deasupra tipurilor.
 
-Am încercat acest lucru cu clase, înregistrări (records), enumerări și interfețe într-o versiune de test 6.0.0 pe macOS cu Apple silicon, prin automatizarea IDE-ului. Dezvoltatorii OpenDevelop l-au încercat pe Windows. Pentru un ansamblu compilat, consultați [Găsiți un tip sau un membru](../../manual/assemblies.md#find-a-type).
+Am încercat acest lucru cu clase, înregistrări (records), enumerări și interfețe într-o versiune de test 6.0.0 pe macOS cu Apple silicon, prin automatizarea IDE-ului. Dezvoltatorii OpenDevelop l-au încercat pe Windows. Pentru un ansamblu compilat, consultați [Găsiți un tip sau un membru](assemblies.md#find-a-type).
 
 ## Ștergeți fișiere {#delete}
 
@@ -135,7 +135,7 @@ Un proiect poate numi un fișier care nu mai există pe disc. Pentru a-l scoate 
 
 ## Referințe și pachete {#references-and-packages}
 
-**Proiect > Adaugă referință** adaugă la proiectul selectat alt proiect sau un ansamblu. **Proiect > Gestionează pachetele** instalează pachete NuGet; consultați [Compilarea](../../manual/building.md#packages).
+**Proiect > Adaugă referință** adaugă la proiectul selectat alt proiect sau un ansamblu. **Proiect > Gestionează pachetele** instalează pachete NuGet; consultați [Compilarea](building.md#packages).
 
 ## Proiectul de pornire {#the-startup-project}
 
@@ -163,7 +163,7 @@ Un proiect partajat (`.shproj`) conține fișiere sursă pe care alte proiecte l
 
 ## Editați fișierul de proiect {#edit-the-project-file}
 
-Faceți clic dreapta pe un proiect și alegeți **Editează fișierul de proiect** pentru a-i modifica fișierul `.csproj` în editor. **Proiect > Opțiuni proiect** are setările proiectului într-o fereastră; consultați [Opțiunile unui proiect](../../manual/building.md#project-options). Alegeți **Proprietăți** pentru a vedea proprietățile elementului selectat.
+Faceți clic dreapta pe un proiect și alegeți **Editează fișierul de proiect** pentru a-i modifica fișierul `.csproj` în editor. **Proiect > Opțiuni proiect** are setările proiectului într-o fereastră; consultați [Opțiunile unui proiect](building.md#project-options). Alegeți **Proprietăți** pentru a vedea proprietățile elementului selectat.
 
 ## Găsiți fișierele pe disc {#find-the-files-on-disk}
 
@@ -189,6 +189,6 @@ Nu am încercat încă tastarea acolo.
 
 Un fișier deschis în editor rămâne deschis sub noul lui nume, cu modificările pe care nu le-ați salvat. Dacă alt fișier are deja numele nou, nu se schimbă nimic.
 
-Numai fișierul primește numele nou. Pentru a redenumi o clasă în toate fișierele care o folosesc, consultați [editorul](../../manual/editor.md#rename).
+Numai fișierul primește numele nou. Pentru a redenumi o clasă în toate fișierele care o folosesc, consultați [editorul](editor.md#rename).
 
 Cu versiuni de test 6.0.0, am redenumit o soluție, un fișier, un fișier deschis cu modificări nesalvate și un folder pe macOS cu Apple silicon, prin automatizarea IDE-ului. Nu am încercat Linux.

@@ -22,12 +22,12 @@ Add-Ins wächst. Es ist weiterhin kostenlos und Open Source.
 | C# und Visual Basic | NRefactory | Roslyn |
 | Debugger | Ein eigener, für .NET Framework | SharpDbg, für .NET |
 | Designer | In der IDE | In eigenen Prozessen, sodass ein Fehler die IDE nicht beendet |
-| Add-In-API | Der AddIn-Baum | [OpenDevelop.Extensibility](../../extensibility/README.md); der AddIn-Baum ist veraltet |
+| Add-In-API | Der AddIn-Baum | [OpenDevelop.Extensibility](../extensibility/README.md); der AddIn-Baum ist veraltet |
 
 ## Vor dem Umstieg {#before-you-switch}
 
 - Stellen Sie ein Projekt aus SharpDevelop zuerst auf den SDK-Stil und auf das heutige .NET um. OpenDevelop unterstützt nur
   [Projekte im SDK-Stil](../manual/projects.md#sdk-style) und debuggt keine Programme für .NET Framework.
-- Ein Add-In für SharpDevelop muss angepasst werden. Siehe [Umstieg von der API des AddIn-Baums](../../extensibility/from-addin-tree.md).
+- Ein Add-In für SharpDevelop muss angepasst werden. Siehe [Umstieg von der API des AddIn-Baums](../extensibility/from-addin-tree.md).
 
-Die [Geschichte](../../history/README.md) erzählt alles ausführlich. Weiter: [OpenDevelop installieren](../manual/installation.md).
+Die [Geschichte](../history/README.md) erzählt alles ausführlich. Weiter: [OpenDevelop installieren](../manual/installation.md).

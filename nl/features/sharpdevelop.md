@@ -20,11 +20,11 @@ De werkomgeving met haar hulpvensters, de editor AvalonEdit, de designers voor W
 | C# en Visual Basic | NRefactory | Roslyn |
 | Debugger | Een eigen debugger, voor .NET Framework | SharpDbg, voor .NET |
 | Designers | Binnen de IDE | In eigen processen, zodat een fout de IDE niet stopt |
-| API voor invoegtoepassingen | De AddIn-structuur | [OpenDevelop.Extensibility](../../extensibility/README.md); de AddIn-structuur is verouderd |
+| API voor invoegtoepassingen | De AddIn-structuur | [OpenDevelop.Extensibility](../extensibility/README.md); de AddIn-structuur is verouderd |
 
 ## Voordat u overstapt {#before-you-switch}
 
 - Zet een SharpDevelop-project eerst over naar SDK-stijl en naar het huidige .NET. OpenDevelop ondersteunt alleen [projecten in SDK-stijl](../manual/projects.md#sdk-style) en kan geen .NET Framework-programma’s debuggen.
-- Een invoegtoepassing voor SharpDevelop moet worden aangepast. Zie [Overstappen van de API met de AddIn-structuur](../../extensibility/from-addin-tree.md).
+- Een invoegtoepassing voor SharpDevelop moet worden aangepast. Zie [Overstappen van de API met de AddIn-structuur](../extensibility/from-addin-tree.md).
 
-De [geschiedenis](../../history/README.md) vertelt het hele verhaal. Volgende stap: [OpenDevelop installeren](../manual/installation.md).
+De [geschiedenis](../history/README.md) vertelt het hele verhaal. Volgende stap: [OpenDevelop installeren](../manual/installation.md).

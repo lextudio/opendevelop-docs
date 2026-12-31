@@ -25,7 +25,7 @@ Vanhassa projektitiedostossa on `ToolsVersion`, se tuo itse tiedostoja, kuten `M
 
 En ole kokeillut työkalua.
 
-C++-projektit (`.vcxproj`) ovat poikkeus. Ne tarvitsevat apuohjelman ja toimivat vain Windowsissa: katso [C++-projektit](../../manual/cpp-projects.md).
+C++-projektit (`.vcxproj`) ovat poikkeus. Ne tarvitsevat apuohjelman ja toimivat vain Windowsissa: katso [C++-projektit](cpp-projects.md).
 
 ## Avaa kansio {#open-a-folder}
 
@@ -97,7 +97,7 @@ Valitse tiedosto **Projektit**-paneelissa. **Ominaisuudet**-paneelissa on nämä
 
 - **Koontitoiminto** kertoo, mitä koonti tekee tiedostolle, esimerkiksi `Compile`, `Content`, `Resource` tai `None`. Luettelossa ovat projektin toiminnot.
 - **Kopioi tulostekansioon** kertoo, kopioidaanko tiedosto ohjelman viereen.
-- **Mukautettu työkalu** ja **Mukautetun työkalun nimitila** nimeävät työkalun, joka tekee tiedostosta koodia, kuten [tekstimalleissa](../../manual/text-templates.md).
+- **Mukautettu työkalu** ja **Mukautetun työkalun nimitila** nimeävät työkalun, joka tekee tiedostosta koodia, kuten [tekstimalleissa](text-templates.md).
 
 Muutos kirjoitetaan projektitiedostoon heti. Tämä ei koske C++-projekteja. En ole vielä kokeillut tätä.
 
@@ -113,7 +113,7 @@ Luettelo seuraa editoria: kun muutat koodia, luettelo on ajan tasalla hetken kul
 
 Koodi, jonka `#if` jättää pois projektin nykyisessä kokoonpanossa, ei ole luettelossa. Tiedostossa, jossa on vain ylätason lauseita, ei ole näytettäviä tyyppejä. Yhteen kuuluvat tiedostot, kuten `Form1.Designer.cs`, pysyvät päätiedostonsa alla, tyyppien yläpuolella.
 
-Kokeilin tätä luokilla, tietueilla, luetteloinneilla ja rajapinnoilla version 6.0.0 testiversiossa macOS:ssä Apple-sirulla, IDE:n automaation kautta. OpenDevelopin kehittäjät kokeilivat sitä Windowsissa. Käännetyn kokoonpanon osalta katso [Etsi tyyppi tai jäsen](../../manual/assemblies.md#find-a-type).
+Kokeilin tätä luokilla, tietueilla, luetteloinneilla ja rajapinnoilla version 6.0.0 testiversiossa macOS:ssä Apple-sirulla, IDE:n automaation kautta. OpenDevelopin kehittäjät kokeilivat sitä Windowsissa. Käännetyn kokoonpanon osalta katso [Etsi tyyppi tai jäsen](assemblies.md#find-a-type).
 
 ## Poista tiedostoja {#delete}
 
@@ -135,7 +135,7 @@ Projektissa voi olla mainittuna tiedosto, jota ei enää ole levyllä. Poista se
 
 ## Viittaukset ja paketit {#references-and-packages}
 
-**Projekti > Lisää viittaus** lisää valittuun projektiin toisen projektin tai kokoonpanon. **Projekti > Hallitse paketteja** asentaa NuGet-paketteja; katso [Koostaminen](../../manual/building.md#packages).
+**Projekti > Lisää viittaus** lisää valittuun projektiin toisen projektin tai kokoonpanon. **Projekti > Hallitse paketteja** asentaa NuGet-paketteja; katso [Koostaminen](building.md#packages).
 
 ## Käynnistysprojekti {#the-startup-project}
 
@@ -163,7 +163,7 @@ Jaettu projekti (`.shproj`) sisältää lähdetiedostoja, jotka muut projektit k
 
 ## Muokkaa projektitiedostoa {#edit-the-project-file}
 
-Napsauta projektia hiiren kakkospainikkeella ja valitse **Muokkaa projektitiedostoa**, niin voit muuttaa sen `.csproj`-tiedostoa editorissa. **Projekti > Projektin asetukset** näyttää projektin asetukset ikkunassa; katso [Projektin asetukset](../../manual/building.md#project-options). Valitse **Ominaisuudet**, jos haluat nähdä valitun kohteen ominaisuudet.
+Napsauta projektia hiiren kakkospainikkeella ja valitse **Muokkaa projektitiedostoa**, niin voit muuttaa sen `.csproj`-tiedostoa editorissa. **Projekti > Projektin asetukset** näyttää projektin asetukset ikkunassa; katso [Projektin asetukset](building.md#project-options). Valitse **Ominaisuudet**, jos haluat nähdä valitun kohteen ominaisuudet.
 
 ## Etsi tiedostot levyltä {#find-the-files-on-disk}
 
@@ -189,6 +189,6 @@ En ole vielä kokeillut kirjoittamista riville.
 
 Editorissa avoinna oleva tiedosto pysyy avoinna uudella nimellään, samoin kuin muutokset, joita et ole tallentanut. Jos uusi nimi on jo toisella tiedostolla, mikään ei muutu.
 
-Vain tiedosto saa uuden nimen. Jos haluat nimetä luokan uudelleen kaikissa sitä käyttävissä tiedostoissa, katso [editori](../../manual/editor.md#rename).
+Vain tiedosto saa uuden nimen. Jos haluat nimetä luokan uudelleen kaikissa sitä käyttävissä tiedostoissa, katso [editori](editor.md#rename).
 
 Nimesin version 6.0.0 testiversioilla uudelleen ratkaisun, tiedoston, avoimen tiedoston, jossa oli tallentamattomia muutoksia, ja kansion macOS:ssä Apple-sirulla, IDE:n automaation kautta. En kokeillut Linuxia.

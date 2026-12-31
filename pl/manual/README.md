@@ -13,7 +13,7 @@ Poniższe strony są pogrupowane według potrzeb: samouczki uczą przez działan
 ## Samouczki {#tutorials}
 
 - [Twój pierwszy projekt](first-project.md): utwórz, zbuduj i uruchom aplikację konsolową.
-- [Kilka projektów w jednym rozwiązaniu](../../manual/several-projects.md): dodaj bibliotekę klas, utwórz do niej odwołanie i uruchom program.
+- [Kilka projektów w jednym rozwiązaniu](several-projects.md): dodaj bibliotekę klas, utwórz do niej odwołanie i uruchom program.
 - [Przewodniki](walkthroughs.md): krótkie instrukcje dotyczące C#, programów klasycznych, internetowych i mobilnych, debugowania, Git, czatu i dodatków.
 
 ## Poradniki {#everyday-work}
@@ -21,54 +21,54 @@ Poniższe strony są pogrupowane według potrzeb: samouczki uczą przez działan
 ### Konfigurowanie {#setting-up-the-ide}
 
 - [Instalowanie OpenDevelop](installation.md): pobierz i uruchom program oraz wybierz zestaw .NET SDK.
-- [OpenDevelop w przeglądarce](../../manual/web.md): używaj środowiska IDE w przeglądarce Chrome lub Edge bez instalowania (wersja zapoznawcza) i sprawdź, gdzie są Twoje pliki.
-- [Umieszczanie wersji przeglądarkowej na własnym serwerze](../../manual/web-server.md): udostępniaj ją pod własnym adresem.
-- [Czcionki, kolory i motywy](../../manual/appearance.md): motyw środowiska IDE, czcionka edytora i kolory kodu.
-- [Okna, panele i układy](../../manual/windows.md): pokazuj i ukrywaj panele, zapisuj i stosuj układy i sprawdź, gdzie są przechowywane.
-- [Dodatki](../../manual/addins.md): instaluj, aktualizuj i usuwaj dodatki w oknie Menedżer dodatków.
-- [Dodatki opcjonalne (wersja zapoznawcza)](../../manual/extra-addins.md): dodatki z repozytorium opendevelop-addins.
-- [HTML IntelliSense](../../manual/html-intellisense.md): zainstaluj serwer języka dla plików HTML.
-- [Wyróżnianie i uzupełnianie plików Dockerfile](../../manual/dockerfile.md): koloruj pliki Dockerfile i zainstaluj ich serwer języka.
+- [OpenDevelop w przeglądarce](web.md): używaj środowiska IDE w przeglądarce Chrome lub Edge bez instalowania (wersja zapoznawcza) i sprawdź, gdzie są Twoje pliki.
+- [Umieszczanie wersji przeglądarkowej na własnym serwerze](web-server.md): udostępniaj ją pod własnym adresem.
+- [Czcionki, kolory i motywy](appearance.md): motyw środowiska IDE, czcionka edytora i kolory kodu.
+- [Okna, panele i układy](windows.md): pokazuj i ukrywaj panele, zapisuj i stosuj układy i sprawdź, gdzie są przechowywane.
+- [Dodatki](addins.md): instaluj, aktualizuj i usuwaj dodatki w oknie Menedżer dodatków.
+- [Dodatki opcjonalne (wersja zapoznawcza)](extra-addins.md): dodatki z repozytorium opendevelop-addins.
+- [HTML IntelliSense](html-intellisense.md): zainstaluj serwer języka dla plików HTML.
+- [Wyróżnianie i uzupełnianie plików Dockerfile](dockerfile.md): koloruj pliki Dockerfile i zainstaluj ich serwer języka.
 
 ### Pisanie kodu {#write-code}
 
 - [Projekty i rozwiązania](projects.md): otwórz rozwiązanie, dodaj pliki i odwołania i wybierz projekt startowy.
-- [Edytowanie kodu](../../manual/editor.md): uzupełnianie, nawigacja, wyszukiwanie, refaktoryzacja i formatowanie.
-- [Zakładki](../../manual/bookmarks.md): oznaczaj wiersze i przeskakuj między nimi.
-- [Czat i uzupełnianie kodu przez sztuczną inteligencję](../../manual/chat.md): pracuj z agentem kodowania, którego samodzielnie instalujesz.
-- [Tłumaczenie plików .resx](../../manual/translator.md): edytuj tłumaczenia i sprawdzaj je.
-- [Wspólne tłumaczenie wielu plików](../../manual/translation-projects.md): jedna lista, z tymi samymi terminami, dla wszystkich plików aplikacji.
-- [Wyszukiwanie](../../manual/search.md): znajdź tekst w plikach i korzystaj z panelu Wyniki wyszukiwania.
-- [Pakiety NuGet](../../manual/packages.md): dodawaj, usuwaj i przywracaj pakiety projektu.
-- [Szablony tekstowe (T4)](../../manual/text-templates.md): uruchamiaj szablony `.tt`, które tworzą kod lub tekst.
-- [Projektanci wizualni](../../manual/designers.md): widok projektanta dla plików XAML i formularzy.
-- [Projekty F#](../../manual/fsharp.md): co działa w F#, kolejność plików, skrypty, testy i debugowanie.
-- [Visual Basic i F# z WPF i Windows Forms](../../manual/vb-fsharp-desktop.md): szablony, projektant i ograniczenie budowania.
-- [Projekty C++](../../manual/cpp-projects.md): co zainstalować w systemie Windows i co oznaczają komunikaty o błędach.
+- [Edytowanie kodu](editor.md): uzupełnianie, nawigacja, wyszukiwanie, refaktoryzacja i formatowanie.
+- [Zakładki](bookmarks.md): oznaczaj wiersze i przeskakuj między nimi.
+- [Czat i uzupełnianie kodu przez sztuczną inteligencję](chat.md): pracuj z agentem kodowania, którego samodzielnie instalujesz.
+- [Tłumaczenie plików .resx](translator.md): edytuj tłumaczenia i sprawdzaj je.
+- [Wspólne tłumaczenie wielu plików](translation-projects.md): jedna lista, z tymi samymi terminami, dla wszystkich plików aplikacji.
+- [Wyszukiwanie](search.md): znajdź tekst w plikach i korzystaj z panelu Wyniki wyszukiwania.
+- [Pakiety NuGet](packages.md): dodawaj, usuwaj i przywracaj pakiety projektu.
+- [Szablony tekstowe (T4)](text-templates.md): uruchamiaj szablony `.tt`, które tworzą kod lub tekst.
+- [Projektanci wizualni](designers.md): widok projektanta dla plików XAML i formularzy.
+- [Projekty F#](fsharp.md): co działa w F#, kolejność plików, skrypty, testy i debugowanie.
+- [Visual Basic i F# z WPF i Windows Forms](vb-fsharp-desktop.md): szablony, projektant i ograniczenie budowania.
+- [Projekty C++](cpp-projects.md): co zainstalować w systemie Windows i co oznaczają komunikaty o błędach.
 
 ### Budowanie, uruchamianie i testowanie {#build-run-and-test}
 
-- [Budowanie](../../manual/building.md): polecenia budowania, konfiguracje, błędy i pakiety.
-- [Błędy i zadania](../../manual/problems.md): panele Lista błędów i Lista zadań.
+- [Budowanie](building.md): polecenia budowania, konfiguracje, błędy i pakiety.
+- [Błędy i zadania](problems.md): panele Lista błędów i Lista zadań.
 - [Debugowanie](debugging.md): punkty przerwania, krokowanie, zmienne i profile uruchamiania.
-- [Testy jednostkowe](../../manual/unit-testing.md): znajduj, uruchamiaj i debuguj testy w panelu Testy jednostkowe.
-- [Projekty internetowe](../../manual/web-projects.md): twórz i uruchamiaj projekty ASP.NET Core: internetowy interfejs API, Razor Pages, MVC, Blazor, gRPC.
-- [Zestaw Android SDK i emulatory](../../manual/android.md): okna Menedżer Android SDK i Device Manager.
-- [Aplikacje dla Androida](../../manual/android-apps.md): zbuduj aplikację dla Androida i uruchom ją w emulatorze, z wiersza polecenia i z debugowaniem.
-- [Aplikacje dla systemu iOS](../../manual/ios-apps.md): zbuduj aplikację dla systemu iOS i uruchom ją w symulatorze, z wiersza polecenia i z debugowaniem.
-- [Publikowanie programu](../../manual/publishing.md): utwórz obraz dysku, pakiet, aplikację dla Androida lub folder dla serwera internetowego.
-- [Czytanie zestawu bez kodu źródłowego](../../manual/assemblies.md): otwórz plik .dll lub .exe jako projekt tylko do odczytu złożony z plików C#.
-- [OpenDevelop zamiast ILSpy](../../manual/ilspy.md): wyszukiwanie, Analizuj, metadane, IL, porównywanie i pliki PDB.
+- [Testy jednostkowe](unit-testing.md): znajduj, uruchamiaj i debuguj testy w panelu Testy jednostkowe.
+- [Projekty internetowe](web-projects.md): twórz i uruchamiaj projekty ASP.NET Core: internetowy interfejs API, Razor Pages, MVC, Blazor, gRPC.
+- [Zestaw Android SDK i emulatory](android.md): okna Menedżer Android SDK i Device Manager.
+- [Aplikacje dla Androida](android-apps.md): zbuduj aplikację dla Androida i uruchom ją w emulatorze, z wiersza polecenia i z debugowaniem.
+- [Aplikacje dla systemu iOS](ios-apps.md): zbuduj aplikację dla systemu iOS i uruchom ją w symulatorze, z wiersza polecenia i z debugowaniem.
+- [Publikowanie programu](publishing.md): utwórz obraz dysku, pakiet, aplikację dla Androida lub folder dla serwera internetowego.
+- [Czytanie zestawu bez kodu źródłowego](assemblies.md): otwórz plik .dll lub .exe jako projekt tylko do odczytu złożony z plików C#.
+- [OpenDevelop zamiast ILSpy](ilspy.md): wyszukiwanie, Analizuj, metadane, IL, porównywanie i pliki PDB.
 
 ### Inne narzędzia {#other-tools}
 
-- [Git](../../manual/git.md): zobacz zmienione pliki i wiersze, zatwierdzaj zmiany, porównuj i czytaj historię.
-- [GitHub](../../manual/github.md): zaloguj się, sklonuj repozytorium i otwórz je.
-- [Terminal](../../manual/terminal.md): wiersz polecenia wewnątrz środowiska IDE.
-- [C# Interactive i F# Interactive](../../manual/interactive.md): uruchamiaj kod zaraz po wpisaniu, bez projektu.
-- [Google Cloud](../../manual/google-cloud.md): zobacz usługi i dzienniki Cloud Run i wdrażaj do Cloud Run za pomocą `gcloud` (dodatek w wersji zapoznawczej).
-- [AWS Lambda](../../manual/aws-lambda.md): zobacz funkcje i dzienniki Lambda i wdrażaj do Lambda za pomocą `dotnet lambda` (dodatek w wersji zapoznawczej).
-- [Azure Functions](../../manual/azure-functions.md): twórz projekty Azure Functions i uruchamiaj je lokalnie za pomocą Core Tools (dodatek w wersji zapoznawczej).
+- [Git](git.md): zobacz zmienione pliki i wiersze, zatwierdzaj zmiany, porównuj i czytaj historię.
+- [GitHub](github.md): zaloguj się, sklonuj repozytorium i otwórz je.
+- [Terminal](terminal.md): wiersz polecenia wewnątrz środowiska IDE.
+- [C# Interactive i F# Interactive](interactive.md): uruchamiaj kod zaraz po wpisaniu, bez projektu.
+- [Google Cloud](google-cloud.md): zobacz usługi i dzienniki Cloud Run i wdrażaj do Cloud Run za pomocą `gcloud` (dodatek w wersji zapoznawczej).
+- [AWS Lambda](aws-lambda.md): zobacz funkcje i dzienniki Lambda i wdrażaj do Lambda za pomocą `dotnet lambda` (dodatek w wersji zapoznawczej).
+- [Azure Functions](azure-functions.md): twórz projekty Azure Functions i uruchamiaj je lokalnie za pomocą Core Tools (dodatek w wersji zapoznawczej).
 
 ### Rozwiązywanie problemów {#fix-problems}
 
@@ -76,16 +76,16 @@ Poniższe strony są pogrupowane według potrzeb: samouczki uczą przez działan
 
 ## Informacje {#reference}
 
-- [Typy projektów i języki](../../manual/templates.md): okno Nowy projekt i to, który szablon pasuje do którego zadania.
-- [Skróty klawiszowe](../../manual/shortcuts.md): skróty poleceń menu w jednym miejscu.
-- [Okno Opcje](../../manual/options.md): do czego służy każda strona okna Narzędzia > Opcje, z linkami do stron, które je objaśniają.
+- [Typy projektów i języki](templates.md): okno Nowy projekt i to, który szablon pasuje do którego zadania.
+- [Skróty klawiszowe](shortcuts.md): skróty poleceń menu w jednym miejscu.
+- [Okno Opcje](options.md): do czego służy każda strona okna Narzędzia > Opcje, z linkami do stron, które je objaśniają.
 - [Strona startowa i menu Pomoc](start-page.md): ponownie otwieraj ostatnie rozwiązania, linki WWW i okno O programie.
 
 ## Wyjaśnienia {#explanation}
 
-- [Środowisko uruchomieniowe .NET i zestaw .NET SDK](../../manual/dotnet-sdks.md): w której wersji .NET działa środowisko IDE, a która buduje Twoje projekty.
-- [Dlaczego OpenDevelop pyta, czy ufasz folderowi](../../manual/workspace-trust.md): co blokuje tryb ograniczony i dlaczego.
-- [Skąd biorą się kolory kodu](../../manual/coloring.md): gramatyka, usługa języka i ustawienia każdej z nich.
+- [Środowisko uruchomieniowe .NET i zestaw .NET SDK](dotnet-sdks.md): w której wersji .NET działa środowisko IDE, a która buduje Twoje projekty.
+- [Dlaczego OpenDevelop pyta, czy ufasz folderowi](workspace-trust.md): co blokuje tryb ograniczony i dlaczego.
+- [Skąd biorą się kolory kodu](coloring.md): gramatyka, usługa języka i ustawienia każdej z nich.
 
 ## Pisanie strony {#write-a-page}
 

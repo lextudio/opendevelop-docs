@@ -4,7 +4,7 @@ description: OpenDevelop'u Windows, macOS veya Ubuntu'da indirip yükleyin; gere
 
 # OpenDevelop'u yükleme
 
-OpenDevelop'u hiçbir şey yüklemeden denemek için [web sürümünü](../../manual/web.md) Chrome veya Edge'de açın. Bu bir önizlemedir ve yüklediğiniz sürüm kadar kararlı değildir.
+OpenDevelop'u hiçbir şey yüklemeden denemek için [web sürümünü](web.md) Chrome veya Edge'de açın. Bu bir önizlemedir ve yüklediğiniz sürüm kadar kararlı değildir.
 
 ## Gerekenler {#what-you-need}
 
@@ -61,7 +61,7 @@ Windows'ta aynı sayfada **Derleme Araçları** grubu bulunur. .NET projeleriniz
 - **.NET projelerini .NET CLI ile derle**, varsayılan seçenektir.
 - **.NET projelerini Visual Studio MSBuild'i ile derle**. Geri yükleme, derleme, yeniden derleme, temizleme ve yayımlama bu durumda o programla, yukarıda seçtiğiniz SDK ile çalışır. Yayımlama bu seçenekle denenmedi.
 
-Altında kullanılacak Visual Studio veya Build Tools seçilir: en yenisini alan **Otomatik**, listeden biri veya seçtiğiniz bir klasör. [C++ projeleri](../../manual/cpp-projects.md) ve bunlara başvuran projeler, yukarıda ne seçerseniz seçin her zaman buna ihtiyaç duyar. Seçtiğiniz artık yoksa bir ileti görürsünüz. OpenDevelop onun yerine başkasını almaz. Değişiklik yeniden başlatmadan hemen uygulanır.
+Altında kullanılacak Visual Studio veya Build Tools seçilir: en yenisini alan **Otomatik**, listeden biri veya seçtiğiniz bir klasör. [C++ projeleri](cpp-projects.md) ve bunlara başvuran projeler, yukarıda ne seçerseniz seçin her zaman buna ihtiyaç duyar. Seçtiğiniz artık yoksa bir ileti görürsünüz. OpenDevelop onun yerine başkasını almaz. Değişiklik yeniden başlatmadan hemen uygulanır.
 
 MSBuild ile şunlara dikkat edin:
 

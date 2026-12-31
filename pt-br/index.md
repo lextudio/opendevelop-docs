@@ -26,21 +26,21 @@ hero:
       link: https://ide.opendevelop.net/
     - theme: alt
       text: Guia para o navegador
-      link: /manual/web
+      link: /pt-br/manual/web
 
 features:
   - title: Designer do WPF
     details: Arraste controles para uma janela e veja o XAML mudar com ela, também no macOS e no Linux.
-    link: /features/wpf-designer
+    link: /pt-br/features/wpf-designer
   - title: Designer do Windows Forms
     details: Desenhe um formulário, defina suas propriedades e eventos e mantenha o código no arquivo do designer.
-    link: /features/windows-forms-designer
+    link: /pt-br/features/windows-forms-designer
   - title: Depurador
     details: Pontos de interrupção condicionais, mensagens de log, anexação a um processo e vários programas ao mesmo tempo.
-    link: /features/debugging
+    link: /pt-br/features/debugging
   - title: Android e iOS
     details: Compile um aplicativo e depure-o em um emulador ou simulador.
-    link: /features/mobile
+    link: /pt-br/features/mobile
   - title: 'Em breve: tablets Android'
     details: Edite, compile e projete janelas do WPF em um tablet, com o IDE de verdade.
     link: /pt-br/features/mobile-and-web#on-an-android-tablet
@@ -49,23 +49,23 @@ features:
     link: /pt-br/features/mobile-and-web#on-the-ipad
   - title: 'Versão prévia: no navegador'
     details: Abra um repositório do GitHub no Chrome ou no Edge e depois edite, compile, depure e envie suas alterações, sem instalar nada.
-    link: /manual/web
+    link: /pt-br/manual/web
   - title: 'Aprenda C# no navegador'
     details: Crie um projeto e depois escreva, execute e depure o código, sem instalar o Visual Studio, o VS Code nem um SDK do .NET.
-    link: /manual/web#learn-csharp
+    link: /pt-br/manual/web#learn-csharp
   - title: Do SharpDevelop
     details: A mesma área de trabalho, trazida para o .NET atual e para três sistemas.
     link: /pt-br/features/sharpdevelop
   - title: Suplementos
     details: Escreva os seus com uma API documentada e instale mais pelo Gerenciador de Suplementos.
-    link: /extensibility/
+    link: /pt-br/extensibility/
 ---
 
 ## Documentação {#documentation}
 
 - [Manual do usuário](manual/README.md): instale o IDE e depois edite, compile e depure seus programas.
-- [Extensibilidade](../extensibility/README.md): guias, exemplos e a referência da API para escrever suplementos.
-- [OpenAvalon](/openavalon/): conheça a estrutura de interface do usuário de código aberto que é a base do OpenDevelop.
-- [Estrutura de interface do usuário](../ui-framework/README.md): guias para programas do WPF e do Windows Forms.
-- [DevFlow](../devflow/README.md): deixe um script examinar e operar um aplicativo da área de trabalho em execução, para testá-lo.
-- [História](../history/README.md): o SharpDevelop desde 2000 e o OpenDevelop desde 2026.
+- [Extensibilidade](extensibility/README.md): guias, exemplos e a referência da API para escrever suplementos.
+- [OpenAvalon](/pt-br/openavalon/): conheça a estrutura de interface do usuário de código aberto que é a base do OpenDevelop.
+- [Estrutura de interface do usuário](ui-framework/README.md): guias para programas do WPF e do Windows Forms.
+- [DevFlow](devflow/README.md): deixe um script examinar e operar um aplicativo da área de trabalho em execução, para testá-lo.
+- [História](history/README.md): o SharpDevelop desde 2000 e o OpenDevelop desde 2026.

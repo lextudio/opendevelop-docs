@@ -12,7 +12,7 @@ Sayfa, belge alanında şu bölümleri olan bir sekmedir:
 
 - Logoyu, ürün adını, **The .NET Workbench** sözcüklerini ve sağda sürümü gösteren bir başlık şeridi.
 - **Proje Seç** kutusu. Son çözümlerinizi listeler. Her girdi adı, son değişikliğin tarihini ve yolu gösterir. Artık diskte olmayan çözümler gösterilmez.
-- Listenin altındaki **Çözüm aç**, **Yeni Çözüm** ve **GitHub Deposu Aç...** düğmeleri. [GitHub](../../manual/github.md) hesabınızla oturum açtıysanız adınız bunların yanındadır.
+- Listenin altındaki **Çözüm aç**, **Yeni Çözüm** ve **GitHub Deposu Aç...** düğmeleri. [GitHub](github.md) hesabınızla oturum açtıysanız adınız bunların yanındadır.
 - **Öğrenin** bölümü. Tamamlamadığınız ilk [adım adım kılavuzları](walkthroughs.md), pencerede yer olduğu kadar gösterir. Adımlarını **Adım Adım Kılavuzlar** panelinde açmak için birini, listenin tamamı için **Tüm kılavuzlar** seçeneğini belirleyin. **Gizle** bölümü kaldırır. Geri getirmek için **Yardım > Adım Adım Kılavuzlar** komutunu seçin ve panelin altındaki **Başlangıç sayfasında göster** seçeneğini işaretleyin.
 - En altta telif hakkı bildirimi ve OpenDevelop'un MIT Lisansı ile lisanslandığını belirten ifade.
 
@@ -22,7 +22,7 @@ Sayfa, belge alanında şu bölümleri olan bir sekmedir:
 
 ### Son çözümlerden birini açma {#open-a-recent-solution}
 
-Çözümün adına tıklayın veya girdisini seçip Enter tuşuna basın. Çözüm açılır ve Başlangıç Sayfası kendiliğinden kapanır. Klasöre henüz güvenmediyseniz OpenDevelop önce [yazarlarına güvenip güvenmediğinizi](../../manual/workspace-trust.md) sorar.
+Çözümün adına tıklayın veya girdisini seçip Enter tuşuna basın. Çözüm açılır ve Başlangıç Sayfası kendiliğinden kapanır. Klasöre henüz güvenmediyseniz OpenDevelop önce [yazarlarına güvenip güvenmediğinizi](workspace-trust.md) sorar.
 
 Bir girdiye sağ tıklamak, iki komutlu bir menü açar:
 

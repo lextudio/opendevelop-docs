@@ -92,7 +92,7 @@ Příkaz **Ladění > Znovu připojit k procesu** se znovu připojí k poslední
 
 ## Ladění několika programů {#debug-several-programs}
 
-Ladicí program umí ladit více programů najednou, například několik [spouštěných projektů](projects.md#the-startup-project), služby aplikace [Aspire](../../manual/aspire.md) nebo proces, ke kterému se připojíte během ladění. Když se jeden program zastaví, ostatní se také pozastaví a příkaz **Pokračovat** je všechny znovu rozběhne. Chcete-li nechat ostatní běžet, zrušte zaškrtnutí možnosti **Přerušit všechny programy, když se jeden z nich zastaví** v části **Nástroje > Možnosti > Ladění**. Toto pozastavení vyzkoušeno nebylo.
+Ladicí program umí ladit více programů najednou, například několik [spouštěných projektů](projects.md#the-startup-project), služby aplikace [Aspire](aspire.md) nebo proces, ke kterému se připojíte během ladění. Když se jeden program zastaví, ostatní se také pozastaví a příkaz **Pokračovat** je všechny znovu rozběhne. Chcete-li nechat ostatní běžet, zrušte zaškrtnutí možnosti **Přerušit všechny programy, když se jeden z nich zastaví** v části **Nástroje > Možnosti > Ladění**. Toto pozastavení vyzkoušeno nebylo.
 
 Panely ladění, příkaz **Pokračovat** a příkazy pro krokování se vztahují k jednomu programu. Vyberete ho v seznamu procesů na panelu nástrojů Ladění nebo dvojitým kliknutím v okně **Procesy**. Pokud se během prohlížení zastaveného programu zastaví jiný program, IDE ho zobrazí, až budete pokračovat.
 
@@ -115,7 +115,7 @@ Knihovnu můžete ladit i bez jejího zdrojového kódu. OpenDevelop ji dekompil
 
 Karta má symbol zámku a za názvem text **[dekompilováno]** a knihovna se objeví v panelu **Projekty**. Kód můžete číst, ale ne měnit. Program se na zarážkách zastaví i po novém spuštění. Pokud ladicí program najde původní symboly a zdrojový kód knihovny, zobrazí je a nic nedekompiluje.
 
-Můžete také kliknout pravým tlačítkem na knihovnu v okně **Načtené moduly** a vybrat **Otevřít dekompilovaný kód**. Viz [Čtení sestavení bez zdrojového kódu](../../manual/assemblies.md).
+Můžete také kliknout pravým tlačítkem na knihovnu v okně **Načtené moduly** a vybrat **Otevřít dekompilovaný kód**. Viz [Čtení sestavení bez zdrojového kódu](assemblies.md).
 
 Příkaz **Krokovat s vnořením** vstoupí do kódu knihovny jen tehdy, když je v části **Nástroje > Možnosti > Ladění** vypnutá možnost **Při krokování používat funkci Pouze můj kód**. Ve výchozím nastavení je zapnutá a příkaz **Krokovat s vnořením** pak zůstává ve vašem vlastním kódu. Když je vypnutá, ladicí program se zastavuje i v malých pomocných metodách .NET; příkaz **Krokovat s vystoupením** vás vrátí zpět.
 
@@ -165,13 +165,13 @@ Knihovny C++/CLI, které se sestavují s `/clr`, tuto možnost nepotřebují: je
 
 Vývojáři to vyzkoušeli v IDE ve Windows x64, s testovací verzí 6.0.0 a s ladicím programem, který je její součástí. Pro tuto příručku to vyzkoušeno nebylo.
 
-Chcete-li v OpenDevelopu otevřít a sestavit i knihovnu C++, přečtěte si stránku [Projekty C++](../../manual/cpp-projects.md).
+Chcete-li v OpenDevelopu otevřít a sestavit i knihovnu C++, přečtěte si stránku [Projekty C++](cpp-projects.md).
 
 ## Změna kódu za běhu {#change-code-while-it-runs}
 
 Příkaz **Ladění > Spustit Hot Reload** spustí program s funkcí Hot Reload, pokud ji daný druh projektu podporuje. Upravte kód a potom vyberte **Ladění > Použít změny Hot Reload**. V části **Nástroje > Možnosti > Ladění > Obecné** lze nastavit, aby se změny použily při každém uložení. Když [ladíte i kód C++](#native-code), je Hot Reload vypnutý.
 
-Hot Reload pro C# funguje i po použití příkazu **Ladění > Připojit k procesu**, pokud byl program spuštěn s proměnnou prostředí `DOTNET_MODIFIABLE_ASSEMBLIES=debug` a jde o sestavení z výstupní složky vašeho projektu. Vyzkoušeno v macOS s konzolovou aplikací: použila se i změna, která nebyla uložena. V Linuxu to zatím neběželo. Když program úpravy přijmout nemůže, například proto, že chybí tato proměnná, je ve výstupu **Ladění** řádek, který začíná textem „No Hot Reload:“ a uvádí důvod. Informace o kontejnerech najdete v části [Správce kontejnerů](../../manual/extra-addins.md#container-manager).
+Hot Reload pro C# funguje i po použití příkazu **Ladění > Připojit k procesu**, pokud byl program spuštěn s proměnnou prostředí `DOTNET_MODIFIABLE_ASSEMBLIES=debug` a jde o sestavení z výstupní složky vašeho projektu. Vyzkoušeno v macOS s konzolovou aplikací: použila se i změna, která nebyla uložena. V Linuxu to zatím neběželo. Když program úpravy přijmout nemůže, například proto, že chybí tato proměnná, je ve výstupu **Ladění** řádek, který začíná textem „No Hot Reload:“ a uvádí důvod. Informace o kontejnerech najdete v části [Správce kontejnerů](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

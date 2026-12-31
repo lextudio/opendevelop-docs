@@ -6,7 +6,7 @@ description: Ihre erste C#-Konsolen-App in OpenDevelop anlegen, erstellen und au
 
 Auf dieser Seite wird eine Konsolen-App angelegt, erstellt und ausgeführt.
 
-Sie behandelt die Version, die Sie installieren. Die [Webversion](../../manual/web.md) führt weniger Projekttypen aus und hat [eigene Schritte](../../manual/web.md#make-a-project).
+Sie behandelt die Version, die Sie installieren. Die [Webversion](web.md) führt weniger Projekttypen aus und hat [eigene Schritte](web.md#make-a-project).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Ein vorhandenes Projekt öffnen](walkthroughs/open-existing-project.md), [C# lernen](walkthroughs/learn-csharp.md), [Ihr erstes Konsolenprogramm](walkthroughs/first-console-program.md), [Visual Basic lernen](walkthroughs/learn-visual-basic.md).
@@ -27,7 +27,7 @@ OpenDevelop legt eine Projektmappendatei, `HelloWorld.slnx`, und einen Ordner f�
 ![Die neue Projektmappe im Bereich „Projekte“ und Program.cs im Editor](../../manual/images/first-project.png)
 
 Eine Vorlage kann eigene Optionen haben, etwa das Zielframework. Sie stehen im zweiten Schritt des
-Fensters, neben dem Namen. [Projekttypen und Sprachen](../../manual/templates.md) beschreibt beide Schritte.
+Fensters, neben dem Namen. [Projekttypen und Sprachen](templates.md) beschreibt beide Schritte.
 
 ## Erstellen und ausführen {#build-and-run}
 

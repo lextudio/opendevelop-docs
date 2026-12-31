@@ -5,7 +5,7 @@ Znajdź objaw, a potem skorzystaj z linku. Każda pozycja opisuje coś, co zdarz
 ## Budowanie się nie rozpoczyna lub od razu kończy się niepowodzeniem {#the-build-does-not-start-or-it-fails-at-once}
 
 - **Rozwiązanie jest w trybie ograniczonym.** Rozwiązanie, któremu OpenDevelop nie ufa, można czytać i edytować, ale nie można go budować, uruchamiać, debugować ani testować. Wybierz polecenie **Narzędzia > Zaufanie obszaru roboczego**, aby zaufać jego folderowi. Zobacz stronę [Twój pierwszy projekt](first-project.md#open-a-project-you-already-have).
-- **Projekt wymaga nowszej wersji .NET.** Do budowania używany jest zestaw SDK wybrany na stronie **Narzędzia > Opcje > Ogólne > .NET SDK**. Jeśli projekt jest przeznaczony dla wersji .NET, której ten zestaw SDK nie obsługuje, wybierz inny zestaw SDK albo użyj przycisku **Dodaj ścieżkę niestandardową**, aby wskazać zestaw w folderze. Zobacz strony [Instalowanie OpenDevelop](installation.md#choose-the-net-sdk) i [Budowanie](../../manual/building.md).
+- **Projekt wymaga nowszej wersji .NET.** Do budowania używany jest zestaw SDK wybrany na stronie **Narzędzia > Opcje > Ogólne > .NET SDK**. Jeśli projekt jest przeznaczony dla wersji .NET, której ten zestaw SDK nie obsługuje, wybierz inny zestaw SDK albo użyj przycisku **Dodaj ścieżkę niestandardową**, aby wskazać zestaw w folderze. Zobacz strony [Instalowanie OpenDevelop](installation.md#choose-the-net-sdk) i [Budowanie](building.md).
 - **Plik projektu jest stary.** OpenDevelop obsługuje tylko projekty w stylu SDK. Zobacz, [jak rozpoznać i przekonwertować stary projekt](projects.md#sdk-style).
 
 ## Kompilacja zatrzymuje się z błędem MSB3086 i al.exe {#al-exe}
@@ -23,16 +23,16 @@ W systemie Windows przy użyciu [programu MSBuild z Visual Studio](installation.
 
 ## Pierwsze budowanie trwa długo {#the-first-build-takes-a-long-time}
 
-Pierwsze budowanie projektu pobiera jego pakiety NuGet, co może potrwać kilka minut. Projekt używający OpenAvalon pobiera także OpenAvalon. Kolejne budowania są szybkie. Zobacz stronę [Budowanie](../../manual/building.md#packages).
+Pierwsze budowanie projektu pobiera jego pakiety NuGet, co może potrwać kilka minut. Projekt używający OpenAvalon pobiera także OpenAvalon. Kolejne budowania są szybkie. Zobacz stronę [Budowanie](building.md#packages).
 
 ## Edytor oznacza błędy, których nie ma podczas budowania {#the-editor-marks-errors-that-the-build-does-not-have}
 
-Przed pierwszym budowaniem edytor może oznaczać typy i inne nazwy, których jeszcze nie znajduje. Budowanie pobiera pakiety i tworzy brakujący kod, a oznaczenia znikają. Zbuduj rozwiązanie. Zobacz stronę [Twój pierwszy program OpenAvalon](../../ui-framework/first-program.md).
+Przed pierwszym budowaniem edytor może oznaczać typy i inne nazwy, których jeszcze nie znajduje. Budowanie pobiera pakiety i tworzy brakujący kod, a oznaczenia znikają. Zbuduj rozwiązanie. Zobacz stronę [Twój pierwszy program OpenAvalon](../ui-framework/first-program.md).
 
 ## Widok projektanta jest pusty lub informuje, że nie może nic narysować {#the-design-view-is-empty-or-says-it-cannot-draw}
 
-- **Program, którego nigdy nie zbudowano, nie ma nic do pokazania.** Najpierw zbuduj rozwiązanie. Zobacz stronę [Projektanci wizualni](../../manual/designers.md).
-- **W systemach macOS i Linux nie można narysować programu, który używa WPF firmy Microsoft.** Widok projektanta informuje o tym. Zmień projekt tak, aby używał OpenAvalon. Zobacz stronę [Migrowanie programu WPF lub Windows Forms](../../ui-framework/migrating.md).
+- **Program, którego nigdy nie zbudowano, nie ma nic do pokazania.** Najpierw zbuduj rozwiązanie. Zobacz stronę [Projektanci wizualni](designers.md).
+- **W systemach macOS i Linux nie można narysować programu, który używa WPF firmy Microsoft.** Widok projektanta informuje o tym. Zmień projekt tak, aby używał OpenAvalon. Zobacz stronę [Migrowanie programu WPF lub Windows Forms](../ui-framework/migrating.md).
 - **Projekt używa nowszej wersji OpenAvalon niż środowisko IDE.** Widok projektanta prosi wtedy o zaktualizowanie OpenDevelop. Budowanie i uruchamianie programu nadal działa. Zobacz sekcję [Aktualizacje](installation.md#updates).
 - **Formularz Windows Forms pokazuje ramki zamiast kontrolek.** Na wolnym komputerze pierwszy formularz otwarty po uruchomieniu środowiska IDE może pozostać modelem szkieletowym, jeśli projekt używa OpenAvalon. Projektant sam narysuje formularz, gdy jego obraz będzie gotowy. Nie ma to wpływu na Twój kod.
 
@@ -42,7 +42,7 @@ W X11 okno komunikatu nad oknem dialogowym może pozostać widoczne po wybraniu 
 
 ## Panel Testy jednostkowe nie pokazuje testów lub nie może ich uruchomić {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
-Panel uruchamia testy tylko za pomocą Microsoft.Testing.Platform. Projekt utworzony z szablonu xUnit, MSTest lub NUnit z .NET 10 używa starszego modułu uruchamiającego VSTest. Zobacz sekcję [Używanie Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).
+Panel uruchamia testy tylko za pomocą Microsoft.Testing.Platform. Projekt utworzony z szablonu xUnit, MSTest lub NUnit z .NET 10 używa starszego modułu uruchamiającego VSTest. Zobacz sekcję [Używanie Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).
 
 ## Program nigdy nie zatrzymuje się w punkcie przerwania {#a-breakpoint-is-never-hit}
 
@@ -50,7 +50,7 @@ Zbuduj konfigurację Debug i zbuduj program ponownie, jeśli kod zmienił się o
 
 ## Brak podpowiedzi lub kolorów w pliku {#no-suggestions-or-no-colors-in-a-file}
 
-Język pliku jest rozpoznawany po rozszerzeniu. Sprawdź je najpierw. Rozwiązanie w trybie ograniczonym ma tylko podstawowe kolorowanie. Zobacz strony [Czcionki, kolory i motywy](../../manual/appearance.md) i [HTML IntelliSense](../../manual/html-intellisense.md).
+Język pliku jest rozpoznawany po rozszerzeniu. Sprawdź je najpierw. Rozwiązanie w trybie ograniczonym ma tylko podstawowe kolorowanie. Zobacz strony [Czcionki, kolory i motywy](appearance.md) i [HTML IntelliSense](html-intellisense.md).
 
 <a id="known-problems-in-60-rc2"></a>
 

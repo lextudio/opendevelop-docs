@@ -6,7 +6,7 @@ description: OpenDevelop で最初の C# コンソール アプリを作成、�
 
 このページでは、コンソール アプリを作成し、ビルドして実行します。
 
-ここで説明するのは、インストールするバージョンです。[Web 版](../../manual/web.md)で実行できるプロジェクトの種類はこれより少なく、[別の手順](../../manual/web.md#make-a-project)があります。
+ここで説明するのは、インストールするバージョンです。[Web 版](web.md)で実行できるプロジェクトの種類はこれより少なく、[別の手順](web.md#make-a-project)があります。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 IDE の中で手順に沿って進めるには、チュートリアルを使います: [既存のプロジェクトを開く](walkthroughs/open-existing-project.md)、[C# を学ぶ](walkthroughs/learn-csharp.md)、[はじめてのコンソール プログラム](walkthroughs/first-console-program.md)、[Visual Basic を学ぶ](walkthroughs/learn-visual-basic.md)。
@@ -23,7 +23,7 @@ OpenDevelop は、ソリューション ファイル `HelloWorld.slnx` とプロ
 
 ![[プロジェクト] パッドに表示された新しいソリューションと、エディターで開いた Program.cs](../../manual/images/first-project.png)
 
-テンプレートには、ターゲット フレームワークなど、独自のオプションがある場合があります。オプションはウィンドウの 2 番目の手順で、名前の隣にあります。両方の手順については、[プロジェクトの種類と言語](../../manual/templates.md)で説明しています。
+テンプレートには、ターゲット フレームワークなど、独自のオプションがある場合があります。オプションはウィンドウの 2 番目の手順で、名前の隣にあります。両方の手順については、[プロジェクトの種類と言語](templates.md)で説明しています。
 
 ## ビルドと実行 {#build-and-run}
 

@@ -1,0 +1,210 @@
+# Suplimente adiționale (previzualizare)
+
+Depozitul [lextudio/opendevelop-addins](https://github.com/lextudio/opendevelop-addins) publică suplimente care nu sunt livrate în pachetul OpenDevelop. Instalați-le din **Managerul de suplimente** când aveți nevoie de ele.
+
+> **Mai puțin stabile, mai puțin suport.** Aceste suplimente sunt mai puțin stabile decât suplimentele care vin cu OpenDevelop. Au și mai puțin suport. Așteptați-vă la părți lipsă, etichete netraduse și funcții care nu funcționează pe toate platformele. Raportați problemele în [problemele (issues) OpenDevelop](https://github.com/lextudio/OpenDevelop/issues).
+
+## Instalați-le {#install-them}
+
+OpenDevelop 6.0 are încredere în `lextudio/opendevelop-addins` din start. Suplimentele sale sunt listate sub **Disponibile** în **Instrumente > Managerul de suplimente**. Vin din lansările GitHub ale acelui depozit, ca fișiere `.odaddin`.
+
+1. Deschideți **Instrumente > Managerul de suplimente**.
+2. Selectați un supliment în **Disponibile** și alegeți **Instalează**. Nu apare nicio casetă de confirmare.
+3. Reporniți OpenDevelop. Suplimentul se încarcă după repornire.
+
+Managerul oferă cea mai nouă lansare a depozitului. Dacă încă arată una mai veche, alegeți **Reîmprospătează**: lista poate proveni de la o vizită anterioară.
+
+::: warning Lista poate fi goală în OpenDevelop 6.0.0
+Nu există o lansare a suplimentelor pentru 6.0.0. Următoarea este planificată pentru 6.0.1, împreună cu OpenDevelop 6.0.1. Până atunci, cea mai nouă lansare este `v6.0.0-rc12`, care este marcată ca versiune preliminară, iar OpenDevelop 6.0.0 nu listează la început versiunile preliminare. Pentru a o vedea, selectați **Afișează versiunile preliminare** în manager. Că aceste suplimente funcționează în 6.0.0 nu s-a încercat încă.
+:::
+
+Suplimentele din lansarea `v6.0.0-rc12` pot să nu funcționeze în versiunile anterioare 6.0.0.
+
+Un supliment care nu acceptă sistemul dumneavoastră nu se instalează. Pe macOS, **C++ Binding** arată „Cpp Binding cannot be installed here: it supports only windows, and this is macos.” Nici **File Type Registerer** nu se instalează pe macOS.
+
+Cele 19 suplimente din `v6.0.0-rc12` au împreună o descărcare de aproximativ 123 MB. Numai Stride Game Studio are 70 MB din ea.
+
+## Suplimentele {#the-addins}
+
+Notele spun ce s-a întâmplat pe macOS (Apple silicon) cu o versiune de test timpurie a OpenDevelop 6.0, dacă nu numesc altceva. Pe Windows, dezvoltatorii au instalat cu Managerul de suplimente trei suplimente din lansarea `v6.0.0-rc12`, într-o versiune de test târzie 6.0.0: C++ Binding, Reporting și Workflow Designer. Toate trei s-au încărcat. Compilări puțin mai vechi ale celorlalte s-au încărcat și ele acolo. Nimeni nu a încercat Linux.
+
+| Supliment | Ce face | Unde îl găsiți | Ce s-a observat |
+|---|---|---|---|
+| HTTP Client | Trimite cereri din fișiere `.http` | **Instrumente > HTTP Client** | Funcționează |
+| Resource Editor | Editează fișiere `.resx` | Deschideți un fișier `.resx` | Funcționează |
+| Regular Expressions Toolkit | Testează expresii regulate | **Instrumente > Regular Expressions Toolkit** | Funcționează |
+| Hex Editor | Arată fișierele binare în format hex | Deschideți un fișier binar | Funcționează |
+| [Workflow Designer](#workflow-designer-and-mewui-designer) | Proiectează activități Windows Workflow Foundation (CoreWF) | Deschideți un fișier `.xaml` de flux de lucru | Funcționează |
+| MewUI Designer | Proiectează ferestre Aprillz.MewUI | Deschideți un fișier `.mxaml` | Funcționează |
+| [GTK Designer](#gtk-designer) | Proiectează ferestre pentru GTK 4 | Deschideți un fișier `.ui` pentru GTK 4 | Funcționează pe Windows |
+| Class Diagram | Desenează tipurile unui proiect | **Class Diagram** în meniul contextual al proiectului | Funcționează, cu lipsuri |
+| Profiler | Înregistrează profiluri de CPU și de alocare | **Analiză > Profiler** | Funcționează, cu lipsuri |
+| Code Coverage | Arată ce cod au rulat testele | **Analiză > Test > Rulează toate testele cu acoperire de cod** | Funcționează, cu lipsuri |
+| Container Manager | Listează containere și imagini | **Vizualizare > Containere** | Parțial |
+| [Google Cloud](google-cloud.md) | Arată `gcloud`, serviciile și jurnalele Cloud Run și implementează în Cloud Run | **Instrumente > Google Cloud...** | Se deschide (nelansat încă) |
+| [AWS Lambda](aws-lambda.md) | Arată `aws`, funcțiile și jurnalele Lambda și implementează în Lambda | **Instrumente > AWS Lambda...** | Se deschide (nelansat încă) |
+| [Azure Functions](azure-functions.md) | Creează și rulează local proiecte Azure Functions | **Instrumente > Azure Functions...** | Se deschide (nelansat încă) |
+| [Aspire](aspire.md) | Creează aplicații Aspire, rulează AppHost și atașează depanatorul | **Instrumente > Aspire...** | Funcționează, cu lipsuri (nelansat încă) |
+| Database Explorer | Răsfoiește conexiuni la baze de date | **Vizualizare > Explorator de baze de date** | Panoul se deschide |
+| Code Quality | Arată matricile de dependențe ale ansamblurilor | **Analiză > Analizează calitatea codului** | Se deschide |
+| Icon Editor | Editează fișiere `.ico` | Deschideți un fișier `.ico` | Funcționează pe Windows |
+| AddIn Scout | Răsfoiește arborele AddIn încărcat | **Instrumente > AddIn Scout** | Text lipsă |
+| File Type Registerer | Înregistrează tipurile de fișiere OpenDevelop | **Instrumente > Opțiuni > General > Tipuri de fișiere** | Numai Windows |
+| [Reporting](#report-designer) | Proiectează rapoarte | Deschideți un fișier `.srd` | Funcționează pe Windows, cu lipsuri |
+| [Stride Game Studio](#stride-game-studio) | Găzduiește editoarele de resurse și scene Stride | Deschideți fișierul `.sdpkg` al unui joc Stride | Funcționează, cu lipsuri |
+| [C++ Binding](cpp-projects.md) | Deschide și compilează proiecte C++ | Deschideți un fișier `.vcxproj` | Funcționează pe Windows, cu lipsuri. Numai Windows |
+
+## Note pentru fiecare supliment {#notes-per-addin}
+
+### HTTP Client {#http-client}
+
+Fișierele `.http` primesc colorarea sintaxei. Puneți cursorul pe o cerere și alegeți **Instrumente > HTTP Client > Send HTTP Request** sau aceeași comandă din meniul clic dreapta. Răspunsul se deschide într-un document nou, cu linia de stare, antetele și corpul.
+
+Toate comenzile acestui supliment sunt în **Instrumente > HTTP Client**.
+
+Funcționează bine cu un proiect ASP.NET Core. Șablonul `webapi` creează `Api.http` cu o cerere `GET {{Api_HostAddress}}/weatherforecast/`:
+
+1. Rulați proiectul cu **Rulează proiectul fără depanator**. Fereastra Ieșire arată adresa, de exemplu `Now listening on: http://localhost:5104`. `@Api_HostAddress` de la începutul `Api.http` are aceeași adresă.
+2. Puneți cursorul pe linia `GET` și trimiteți-o. Răspunsul arată `HTTP/1.1 200 OK` și prognoza în format JSON.
+
+Documentul de răspuns se deschide nemodificat, așa că **Salvează tot** și compilările nu vă cer să îl salvați.
+
+O cerere care eșuează arată o fereastră de eroare cu motivul, cum ar fi „Request failed: Connection refused (127.0.0.1:18766)”. Alegeți **Continuă** pentru a o închide.
+
+### Resource Editor {#resource-editor}
+
+Arată **Nume**, **Tip**, **Conținut** și **Comentariu** pentru fiecare resursă, cu o casetă **Filtru**.
+
+### Hex Editor {#hex-editor}
+
+Arată decalajul, octeții și textul, câte 16 octeți pe rând, cu etichetele de coloană de la `0` la `F`. Când editorul este îngust, o bară de derulare orizontală mută octeții și textul, iar coloana decalajului rămâne pe loc.
+
+Coloana de text arată câte un caracter pentru fiecare octet: caracterele ASCII imprimabile așa cum sunt și un punct pentru orice alt octet.
+
+Trageți peste octeți în oricare coloană pentru a-i selecta. Selecția este evidențiată în acea coloană și conturată în cealaltă. Un clic pe un octet pune cursorul pe el, iar un dreptunghi punctat marchează același octet în cealaltă coloană. Ambele funcționează când vizualizarea este derulată. Copierea octeților nu a fost încercată.
+
+### Workflow Designer și MewUI Designer {#workflow-designer-and-mewui-designer}
+
+Ambele se deschid cu o vizualizare **Proiectare** și una de sursă alături și cu o casetă de instrumente.
+
+- **Workflow Designer:** nu există un șablon pentru un flux de lucru, așa că deschideți un fișier `.xaml` care are unul. Caseta de instrumente listează 60 de activități, iar linia de stare raportează numărul de activități din fluxul de lucru.
+- **MewUI Designer:** previzualizarea desenează fereastra.
+
+**Găsiți un defect într-un flux de lucru.** Selectați o activitate și alegeți butonul **Punct de întrerupere** de deasupra designului (Ctrl+E, B), apoi **Rulează**. Butoanele de alături continuă:
+
+| Buton | Ce face | Taste |
+|---|---|---|
+| **Continuă** | Rulează până la următorul punct de întrerupere | Ctrl+E, D |
+| **Step** | Trece la următoarea activitate, și una interioară | Ctrl+E, S |
+| **Step Over** | Trece la următoarea activitate de pe același nivel și rulează cele interioare fără oprire | |
+| **Step Out** | Rulează până când se părăsește activitatea din jurul celei curente | |
+
+Un punct de întrerupere oprește înainte ca activitatea lui să ruleze și rămâne la activitate când modificați fluxul de lucru. Se arată și pașii unei diagrame de flux care nu sunt conectați. Dezvoltatorii au încercat un punct de întrerupere și **Step Over** cu lansarea `v6.0.0-rc12` pe Windows. Celelalte butoane și restul acestui paragraf urmează notele lansării și sursa.
+
+Când fluxul de lucru se oprește, designul nu derulează la activitatea curentă. Linia de sub design o numește.
+
+Motorul care rulează fluxul de lucru provine din [Rehosted Workflow Designer](/ro/openavalon/showcase#rehosted-workflow-designer) de Andrei Oros.
+
+### GTK Designer {#gtk-designer}
+
+Adaugă o filă **Proiectare** la fișierele `.ui` făcute pentru GTK 4. Fișierele pentru GTK 3 se deschid numai în editorul de text. GTK 4 trebuie să fie instalat pe calculator.
+
+Un obiect pe care îl redenumiți în designer primește noul nume și în cod, iar **Anulează** le retrage pe amândouă. Dezvoltatorii au deschis o fereastră cu designerul pe Windows. Eu nu am încercat.
+
+### Designerul de rapoarte {#report-designer}
+
+Suplimentul **Reporting** proiectează rapoarte, care sunt fișiere `.srd`. Alegeți **Fișier > Nou > Fișier** și căutați `report` pentru a crea unul gol. Un raport are trei file: designul, XML-ul lui în **XmlView** și o previzualizare în **WpfPreview**.
+
+Lucrați cu mouse-ul:
+
+- **Adăugați un element:** trageți-l din panoul **Casetă de instrumente** pe o secțiune sau selectați-l acolo și desenați-l. Există `Label`, `DataField`, `Line`, `Rectangle`, `Circle`, `GroupHeader`, `DataRow` și `Image`.
+- **Modificați-l:** mutați-l, și în altă secțiune, sau trageți-i mânerele. Desenați un chenar în jurul mai multor elemente pentru a le selecta. Panoul **Proprietăți** arată ce au în comun.
+- **Mai multe comenzi:** faceți clic dreapta pe un element pentru **Decupează**, **Copiază**, **Lipește**, **Șterge** și **Vizualizează codul**. Pe un loc gol al unei secțiuni există numai **Lipește**. Secțiunile în sine nu pot fi șterse.
+
+Un raport din SharpDevelop 4 păstrează la salvare ceea ce acest designer nu cunoaște.
+
+Ce nu funcționează încă:
+
+- IDE-ul nu poate exporta un raport în PDF. Este planificat pentru următoarea lansare a suplimentelor.
+- Nu puteți alege un fișier pentru o imagine. Și acest lucru este planificat. Într-un raport care are una, fișierul rămâne în raport.
+- Dacă un font al raportului nu se află pe calculator, salvarea scrie alt font în fișier.
+- Un element cu un text de peste 200 de caractere poate să nu poată fi șters.
+- **Fișier > Deschide** cu tastele sale, Ctrl+O, nu face nimic cât timp designul are focalizarea. Faceți mai întâi clic pe alt panou.
+
+Dezvoltatorii au încercat acest lucru pe Windows cu propriile compilări ale OpenDevelop și ale suplimentului. Cu lansarea `v6.0.0-rc12`, au mutat un element, au salvat raportul și au deschis meniul clic dreapta.
+
+### Stride Game Studio {#stride-game-studio}
+
+Dezvoltatorii OpenDevelop au deschis scene cu lansarea `v6.0.0-rc9` pe macOS. Poate fi deschis un singur joc Stride în același timp.
+
+Un joc făcut cu o versiune mai veche de Stride are nevoie de o actualizare, de exemplu de la 4.3 la 4.4. OpenDevelop întreabă mai întâi și listează ce se schimbă:
+
+- **Omite** nu schimbă nimic. Jocul nu se deschide.
+- **Upgrade** modifică proiectul și deschide jocul. Fișierul de proiect original este păstrat într-un folder `.stride-backup-` cu data și ora, lângă joc.
+
+O actualizare poate strica resurse, așa că faceți commit sau copiați jocul înainte. Reporniți OpenDevelop după **Omite**: în lansarea `v6.0.0-rc9`, până atunci nu se deschide niciun joc Stride, deși mesajul spune că puteți închide fișierul și îl puteți deschide din nou.
+
+Am încercat ambele răspunsuri cu un joc mic fără resurse, într-o versiune de test OpenDevelop 6.0.0 pe macOS cu Apple silicon.
+
+### Class Diagram {#class-diagram}
+
+Alegeți **Class Diagram** în meniul contextual al unui proiect în panoul **Proiecte**. Creează `<project>.cd` și desenează tipurile proiectului. Linia de stare numără tipurile și relațiile lor.
+
+Proprietățile pe care un `record` le declară în constructorul primar nu sunt arătate. Apar numai proprietățile din corpul record-ului.
+
+### Profiler {#profiler}
+
+**Analiză > Profiler > Profilează proiectul curent (CPU)** pornește proiectul de pornire și arată o fereastră mică, „Se colectează eșantioanele...”. Folosiți programul, apoi alegeți **Oprește și afișează raportul**. Raportul se deschide ca `cpu.nettrace`, cu o cronologie și un **Arbore de apeluri**. Fișierele lui sunt păstrate în folderul `.od/profiling` al soluției.
+
+Pentru un proiect ASP.NET Core, cea mai mare parte a arborelui de apeluri a fost procesul `dotnet run` (`Microsoft.DotNet.Cli...`), nu aplicația web. Profiler-ul nu a fost încercat cu un proiect de consolă sau desktop.
+
+### Code Coverage {#code-coverage}
+
+**Analiză > Test > Rulează toate testele cu acoperire de cod** compilează testele, le rulează cu AltCover și deschide panoul **Acoperire de cod**.
+
+Cu un proiect xUnit făcut din șablonul `xunit`, panoul a listat ansamblurile framework-ului de testare (`xunit.core`, `Microsoft.TestPlatform...`) și a raportat că niciun cod al lor nu a fost vizitat. Șablonul nu are un proiect testat. Acoperirea unui proiect separat testat nu a fost încercată.
+
+### Container Manager {#container-manager}
+
+Panoul **Containere** a găsit instrumentul din linia de comandă `container` de la Apple și a arătat versiunea lui și un număr, de exemplu „1 containers (1 running), 8 images”. Lista în sine a rămas goală. **Instrumente > Container Manager...** nu a fost încercat.
+
+Suplimentul colorează și fișierele Dockerfile. Consultați [Evidențiere și completare pentru Dockerfile](dockerfile.md).
+
+**Depanați un proiect .NET într-un container.** Nu am încercat acest lucru. Proiectul trebuie să vizeze .NET 10 sau mai nou.
+
+- **Add Container Launch Profile** din meniul contextual al unui proiect scrie un profil de lansare cu `"commandName": "Docker"`. Cu acel profil, F5 depanează proiectul într-un container Linux nou, iar Ctrl+F5 îl rulează acolo. Containerul este eliminat când programul se încheie.
+- **Attach Debugger** din lista containerelor conectează depanatorul la un program .NET dintr-un container care rulează.
+- [Hot Reload](debugging.md#change-code-while-it-runs) pentru C# funcționează într-un container. Cu F5 nu are nevoie de nimic în plus. Cu **Attach Debugger**, containerul trebuie să fi fost pornit cu `-e DOTNET_MODIFIABLE_ASSEMBLIES=debug` și trebuie să ruleze aceeași compilare care se află în folderul de ieșire al proiectului. Dacă nu, ieșirea **Depanare** are o linie care începe cu „No Hot Reload:” și dă motivul, iar dumneavoastră puteți depana fără el.
+- Imediat după ce deschideți un proiect, referințele lui încă se încarcă. OpenDevelop vă poate cere atunci să aplicați din nou modificarea peste puțin timp.
+
+Hot Reload a fost testat cu o aplicație de consolă .NET 10 în `container` de la Apple pe macOS cu Apple silicon. Proiectele web, Docker, Podman, Windows și Linux nu au fost testate.
+
+### Database Explorer {#database-explorer-and-chat}
+
+Panoul arată **Adaugă conexiune** și un nod **Baze de date**. Nu s-a încercat nicio conexiune.
+
+[Chat](chat.md) face parte din OpenDevelop și nu este un supliment pe care îl instalați.
+
+### Code Quality {#code-quality}
+
+Deschide **Code Quality Analyzer** cu o filă **Matricea dependențelor**, butoanele **Adaugă ansamblu** și **Adaugă ansamblul proiectului curent** și „Selectați un ansamblu”. Încărcarea unui ansamblu nu a fost încercată.
+
+### Regular Expressions Toolkit {#regular-expressions-toolkit}
+
+Se deschide ca o filă de document. Tastați un model în **Regex** și un text în caseta de dedesubt, apoi alegeți **Caută**. Potrivirile sunt listate cu **Valoare**, **Index**, **Sfârșit**, **Lungime** și **Grupuri**. S-a încercat numai **Caută**.
+
+### AddIn Scout {#addin-scout}
+
+Fila se deschide cu arborele în stânga și detaliile în dreapta, dar pe macOS elementele arborelui și etichetele nu au text, așa că nu poate fi folosită.
+
+### Icon Editor {#addins-that-did-not-work}
+
+Arată imaginile unei pictograme în toate adâncimile de culoare. Dezvoltatorii l-au încercat pe Windows.
+
+### Reguli StyleCop {#stylecop}
+
+Suplimentul Source Analysis, care verifica codul cu StyleCop, nu se mai lansează. Dacă îl aveți, eliminați-l din **Managerul de suplimente**. Nu este necesar: [adăugați pachetul NuGet](packages.md#add-a-package) `StyleCop.Analyzers` la proiectul C#. Când compilați, compilatorul raportează regulile ca avertismente cu numere precum SA1300. Am încercat versiunea 1.2.0-beta.556 a pachetului cu un mic proiect de consolă pe macOS și cu `dotnet build`, nu în IDE.
+
+## Eliminați un supliment {#remove-an-addin}
+
+Selectați-l în **Instalate** și alegeți **Dezinstalează** sau **Dezactivează**, apoi reporniți. Consultați [Suplimente](addins.md).

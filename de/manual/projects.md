@@ -32,7 +32,7 @@ Eine alte Projektdatei hat eine `ToolsVersion`, importiert Dateien wie `Microsof
 
 Ich habe das Werkzeug nicht ausprobiert.
 
-C++-Projekte (`.vcxproj`) sind die Ausnahme. Sie brauchen ein Add-In und funktionieren nur unter Windows: siehe [C++-Projekte](../../manual/cpp-projects.md).
+C++-Projekte (`.vcxproj`) sind die Ausnahme. Sie brauchen ein Add-In und funktionieren nur unter Windows: siehe [C++-Projekte](cpp-projects.md).
 
 ## Einen Ordner öffnen {#open-a-folder}
 
@@ -111,7 +111,7 @@ Wählen Sie eine Datei im Bereich **Projekte** aus. Der Bereich **Eigenschaften*
 
 - **Erstellungsaktion** sagt, was beim Erstellen mit der Datei geschieht, etwa `Compile`, `Content`, `Resource` oder `None`. Die Liste enthält die Aktionen des Projekts.
 - **Ins Ausgabeverzeichnis kopieren** sagt, ob die Datei neben das Programm kopiert wird.
-- **Benutzerdefiniertes Tool** und **Namespace des benutzerdefinierten Tools** nennen das Tool, das aus der Datei Code erzeugt, wie bei [Textvorlagen](../../manual/text-templates.md).
+- **Benutzerdefiniertes Tool** und **Namespace des benutzerdefinierten Tools** nennen das Tool, das aus der Datei Code erzeugt, wie bei [Textvorlagen](text-templates.md).
 
 Eine Änderung wird sofort in die Projektdatei geschrieben. Das gilt nicht für C++-Projekte. Ich habe es noch nicht ausprobiert.
 
@@ -129,7 +129,7 @@ Code, den `#if` in der aktuellen Konfiguration des Projekts weglässt, steht nic
 bleiben unter ihrer Hauptdatei, über den Typen.
 
 Ich habe das mit Klassen, Records, Enumerationen und Schnittstellen in einer Testversion von 6.0.0 unter macOS mit Apple Silicon über die Automatisierung der IDE ausprobiert. Die Entwickler von OpenDevelop
-haben es unter Windows ausprobiert. Für eine kompilierte Assembly siehe [Einen Typ oder ein Member finden](../../manual/assemblies.md#find-a-type).
+haben es unter Windows ausprobiert. Für eine kompilierte Assembly siehe [Einen Typ oder ein Member finden](assemblies.md#find-a-type).
 
 ## Dateien löschen {#delete}
 
@@ -159,7 +159,7 @@ Ein Projekt kann eine Datei nennen, die nicht mehr auf dem Datenträger liegt. U
 ## Verweise und Pakete {#references-and-packages}
 
 **Projekt > Verweis hinzufügen** fügt dem ausgewählten Projekt ein anderes Projekt oder eine Assembly hinzu. **Projekt > Pakete verwalten**
-installiert NuGet-Pakete; siehe [Erstellen](../../manual/building.md#packages).
+installiert NuGet-Pakete; siehe [Erstellen](building.md#packages).
 
 ## Das Startprojekt {#the-startup-project}
 
@@ -198,7 +198,7 @@ der IDE angelegt.
 ## Die Projektdatei bearbeiten {#edit-the-project-file}
 
 Klicken Sie mit der rechten Maustaste auf ein Projekt und wählen Sie **Projektdatei bearbeiten**, um seine `.csproj` im Editor zu ändern. **Projekt > Projektoptionen**
-zeigt die Einstellungen des Projekts in einem Fenster; siehe [Optionen eines Projekts](../../manual/building.md#project-options). Wählen Sie **Eigenschaften**, um die Eigenschaften des ausgewählten Elements zu sehen.
+zeigt die Einstellungen des Projekts in einem Fenster; siehe [Optionen eines Projekts](building.md#project-options). Wählen Sie **Eigenschaften**, um die Eigenschaften des ausgewählten Elements zu sehen.
 
 ## Die Dateien auf dem Datenträger finden {#find-the-files-on-disk}
 
@@ -226,6 +226,6 @@ Die Eingabe dort habe ich noch nicht ausprobiert.
 
 Eine im Editor geöffnete Datei bleibt unter ihrem neuen Namen geöffnet, mit den noch nicht gespeicherten Änderungen. Ein neuer Name, den schon eine andere Datei hat, ändert nichts.
 
-Nur die Datei bekommt den neuen Namen. Wie Sie eine Klasse in allen Dateien umbenennen, die sie verwenden, steht unter [Code bearbeiten](../../manual/editor.md#rename).
+Nur die Datei bekommt den neuen Namen. Wie Sie eine Klasse in allen Dateien umbenennen, die sie verwenden, steht unter [Code bearbeiten](editor.md#rename).
 
 Mit Testversionen von 6.0.0 habe ich unter macOS mit Apple Silicon eine Projektmappe, eine Datei, eine geöffnete Datei mit nicht gespeicherten Änderungen und einen Ordner über die Automatisierung der IDE umbenannt. Linux habe ich nicht ausprobiert.

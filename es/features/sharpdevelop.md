@@ -22,12 +22,12 @@ complementos. Sigue siendo gratuito y de código abierto.
 | C# y Visual Basic | NRefactory | Roslyn |
 | Depurador | Uno propio, para .NET Framework | SharpDbg, para .NET |
 | Diseñadores | Dentro del IDE | En procesos propios, de modo que un fallo no detiene el IDE |
-| API de complementos | El árbol de complementos | [OpenDevelop.Extensibility](../../extensibility/README.md); el árbol de complementos está en desuso |
+| API de complementos | El árbol de complementos | [OpenDevelop.Extensibility](../extensibility/README.md); el árbol de complementos está en desuso |
 
 ## Antes de cambiar {#before-you-switch}
 
 - Pase primero los proyectos de SharpDevelop al estilo SDK y al .NET actual. OpenDevelop solo admite
   [proyectos de estilo SDK](../manual/projects.md#sdk-style) y no depura programas de .NET Framework.
-- Un complemento para SharpDevelop necesita cambios. Consulte [Pasar de la API del árbol de complementos](../../extensibility/from-addin-tree.md).
+- Un complemento para SharpDevelop necesita cambios. Consulte [Pasar de la API del árbol de complementos](../extensibility/from-addin-tree.md).
 
-La [historia](../../history/README.md) lo cuenta todo. Siguiente: [instalar OpenDevelop](../manual/installation.md).
+La [historia](../history/README.md) lo cuenta todo. Siguiente: [instalar OpenDevelop](../manual/installation.md).

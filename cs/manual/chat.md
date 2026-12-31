@@ -1,0 +1,23 @@
+# Chat a doplňování kódu pomocí AI
+
+Okno Chat je součástí OpenDevelopu. Žádný model umělé inteligence nedodává. Pracuje s nástroji příkazového řádku Codex, Claude Code a OpenCode, které si sami nainstalujete a přihlásíte se do nich. To, co pošlete, i okolní kód, jde do služby nástroje, který používáte, za jejích podmínek.
+
+<!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
+To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+<!-- /walkthroughs -->
+
+## Chat {#chat}
+
+Otevřete ho pomocí **Zobrazení > Chat**. Můžete zvolit model a u modelů, které je mají, i úroveň uvažování a rychlý režim. Zatímco agent pracuje, můžete poslat další zprávu: může usměrnit odpověď, čekat ve frontě nebo odpověď zastavit a odejít hned.
+
+Agenti mohou číst to, co ví IDE: otevřený dokument včetně neuložených změn, **Seznam chyb**, řešení, zásobník volání a proměnné pozastaveného programu a poslední výsledky testů. Tímto způsobem nemohou spustit sestavení ani testovací běh. To, co agent přečte, jde do služby jeho nástroje, stejně jako vaše zprávy.
+
+Agentům můžete také dát vlastní servery MCP, jednou pro všechny, v části **Nástroje > Možnosti > Nástroje > Servery MCP**. Soubor `.mcp.json` ve složce otevřeného řešení přidá své servery, když [složce důvěřujete](workspace-trust.md). To jsem nezkoušel.
+
+## Doplňování kódu pomocí AI {#ai-code-completion}
+
+Agent, kterého zvolíte v Chatu, může navrhovat kód v místě kurzoru. O návrh požádáte stisknutím **Alt+\\** a přijmete ho klávesou **Tab**. Návrhy během psaní jsou ve výchozím nastavení vypnuté. Chcete-li pro doplňování použít jiného agenta nebo model, otevřete **Nástroje > Možnosti > Textový editor > Doplňování pomocí AI**.
+
+## Co bylo vyzkoušeno {#what-was-tried}
+
+V macOS s čipem Apple s testovací verzí 6.0.0 prostřednictvím automatizace IDE: **Zobrazení > Chat** tam je a editor souboru C# nabízí zdroj doplňování z Chatu. Neposlal jsem zprávu ani nepožádal o návrh, takže vše ostatní na této stránce pochází z poznámek k vydání. Windows a Linux vyzkoušeny nebyly.

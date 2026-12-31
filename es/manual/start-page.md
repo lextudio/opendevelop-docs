@@ -14,7 +14,7 @@ La página es una pestaña del área de documentos con estas partes:
 - Una franja con el logotipo, el nombre del producto, las palabras **The .NET Workbench** y, a la derecha, la versión.
 - El cuadro **Elegir proyecto**. Enumera sus soluciones recientes. Cada entrada muestra el nombre, la fecha del último cambio y la ruta. Las soluciones que ya no existen
   en el disco no aparecen.
-- Los botones **Abrir solución**, **Nueva solución** y **Abrir repositorio de GitHub...** debajo de la lista. Si ha iniciado sesión en [GitHub](../../manual/github.md), su nombre está junto a ellos.
+- Los botones **Abrir solución**, **Nueva solución** y **Abrir repositorio de GitHub...** debajo de la lista. Si ha iniciado sesión en [GitHub](github.md), su nombre está junto a ellos.
 - La sección **Aprender**. Muestra las primeras [guías paso a paso](walkthroughs.md) que no ha terminado, tantas como quepan en la ventana. Elija una para abrir sus pasos en el panel **Guías paso a paso**, o **Todas las guías** para ver la lista completa. **Ocultar** quita la sección. Para recuperarla, elija **Ayuda > Guías paso a paso** y active **Mostrar en la página de inicio** en la parte inferior del panel.
 - Abajo, el aviso de copyright y la indicación de que OpenDevelop se distribuye con la licencia MIT.
 
@@ -25,7 +25,7 @@ se pasa en la línea de comandos cuenta como cargado, y entonces no hay página 
 
 ### Abrir una solución reciente {#open-a-recent-solution}
 
-Haga clic en el nombre de la solución, o seleccione su entrada y pulse Entrar. La solución se abre y la página de inicio se cierra sola. Si todavía no confía en la carpeta, OpenDevelop pregunta primero si [confía en sus autores](../../manual/workspace-trust.md).
+Haga clic en el nombre de la solución, o seleccione su entrada y pulse Entrar. La solución se abre y la página de inicio se cierra sola. Si todavía no confía en la carpeta, OpenDevelop pregunta primero si [confía en sus autores](workspace-trust.md).
 
 Al hacer clic con el botón derecho en una entrada se abre un menú con dos comandos:
 

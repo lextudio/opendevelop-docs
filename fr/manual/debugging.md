@@ -102,7 +102,7 @@ application console sous macOS.
 ## Déboguer plusieurs programmes {#debug-several-programs}
 
 Le débogueur peut déboguer plus d'un programme à la fois, par exemple plusieurs [projets de démarrage](projects.md#the-startup-project),
-les services d'une application [Aspire](../../manual/aspire.md), ou un processus auquel vous vous attachez pendant le débogage. Quand un programme s'arrête, les autres sont mis en pause eux aussi, et **Continuer** les relance tous. Pour laisser les autres s'exécuter, décochez
+les services d'une application [Aspire](aspire.md), ou un processus auquel vous vous attachez pendant le débogage. Quand un programme s'arrête, les autres sont mis en pause eux aussi, et **Continuer** les relance tous. Pour laisser les autres s'exécuter, décochez
 **Interrompre tous les programmes quand l'un d'eux s'arrête** dans **Outils > Options > Débogage**. Je n'ai pas essayé cette mise en pause.
 
 Les volets du débogueur, **Continuer** et les commandes de pas-à-pas suivent un seul programme. Pour le choisir, utilisez la liste des processus de la
@@ -135,7 +135,7 @@ le modifier. Les points d'arrêt sont aussi atteints quand vous redémarrez le p
 bibliothèque, il les montre et ne décompile pas.
 
 Vous pouvez aussi cliquer avec le bouton droit sur une bibliothèque dans la fenêtre **Modules chargés** et choisir **Ouvrir le code décompilé**. Consultez
-[Lire un assembly sans son code source](../../manual/assemblies.md).
+[Lire un assembly sans son code source](assemblies.md).
 
 **Pas-à-pas détaillé** n'entre dans le code d'une bibliothèque que si **Utiliser 'Seulement mon code' pour le pas-à-pas** est désactivé dans **Outils >
 Options > Débogage**. L'option est activée par défaut, et **Pas-à-pas détaillé** reste alors dans votre propre code. Quand elle est désactivée, le débogueur s'arrête aussi dans de petites méthodes auxiliaires de .NET ; **Pas-à-pas sortant** vous ramène en arrière.
@@ -189,7 +189,7 @@ Les bibliothèques C++/CLI, générées avec `/clr`, n'ont pas besoin de cette o
 
 Les développeurs ont essayé cela dans l'IDE sous Windows x64, avec une version de test de 6.0.0 et le débogueur qui l'accompagne. Je ne l'ai pas essayé.
 
-Pour ouvrir et générer aussi la bibliothèque C++ dans OpenDevelop, consultez [Projets C++](../../manual/cpp-projects.md).
+Pour ouvrir et générer aussi la bibliothèque C++ dans OpenDevelop, consultez [Projets C++](cpp-projects.md).
 
 ## Modifier le code pendant l'exécution {#change-code-while-it-runs}
 
@@ -200,7 +200,7 @@ Hot Reload est désactivé pendant que vous [déboguez aussi du code C++](#nativ
 Hot Reload pour C# fonctionne aussi après **Déboguer > Attacher au processus** si le programme a été démarré avec la variable d'environnement
 `DOTNET_MODIFIABLE_ASSEMBLIES=debug` et s'il s'agit de la version générée qui se trouve dans le dossier de sortie de votre projet. Je l'ai essayé
 sous macOS avec une application console : une modification non enregistrée a été appliquée. Cela n'a pas été exécuté sous Linux. Quand le programme ne peut pas recevoir de modifications, par exemple parce que
-la variable manque, la sortie **Déboguer** contient une ligne qui commence par « No Hot Reload: » et donne la raison. Pour les conteneurs, consultez [Container Manager](../../manual/extra-addins.md#container-manager).
+la variable manque, la sortie **Déboguer** contient une ligne qui commence par « No Hot Reload: » et donne la raison. Pour les conteneurs, consultez [Container Manager](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

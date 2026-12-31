@@ -26,21 +26,21 @@ hero:
       link: https://ide.opendevelop.net/
     - theme: alt
       text: Selainversion opas
-      link: /manual/web
+      link: /fi/manual/web
 
 features:
   - title: WPF-suunnittelija
     details: Vedä ohjausobjekteja ikkunaan ja näe, miten XAML muuttuu niiden mukana, myös macOS:ssä ja Linuxissa.
-    link: /features/wpf-designer
+    link: /fi/features/wpf-designer
   - title: Windows Forms -suunnittelija
     details: Piirrä lomake, aseta sen ominaisuudet ja tapahtumat ja pidä koodi suunnittelijan tiedostossa.
-    link: /features/windows-forms-designer
+    link: /fi/features/windows-forms-designer
   - title: Virheenkorjain
     details: Ehdolliset keskeytyskohdat, lokiviestit, prosessiin liittyminen ja useita ohjelmia yhtä aikaa.
-    link: /features/debugging
+    link: /fi/features/debugging
   - title: Android ja iOS
     details: Koosta sovellus ja korjaa sen virheet emulaattorissa tai simulaattorissa.
-    link: /features/mobile
+    link: /fi/features/mobile
   - title: 'Tulossa pian: Android-tabletit'
     details: Muokkaa, koosta ja suunnittele WPF-ikkunoita tabletissa oikealla IDE:llä.
     link: /fi/features/mobile-and-web#on-an-android-tablet
@@ -49,23 +49,23 @@ features:
     link: /fi/features/mobile-and-web#on-the-ipad
   - title: 'Esiversio: selaimessa'
     details: Avaa GitHub-säilö Chromessa tai Edgessä. Muokkaa, koosta, korjaa virheet ja lähetä muutokset ilman asennusta.
-    link: /manual/web
+    link: /fi/manual/web
   - title: 'Opi C#:a selaimessa'
     details: Luo projekti, kirjoita ja suorita ohjelma ja korjaa sen virheet asentamatta Visual Studiota, VS Codea tai .NET SDK:ta.
-    link: /manual/web#learn-csharp
+    link: /fi/manual/web#learn-csharp
   - title: SharpDevelopista
     details: Sama työympäristö, tuotuna nykyiselle .NETille ja kolmeen järjestelmään.
     link: /fi/features/sharpdevelop
   - title: Apuohjelmat
     details: Kirjoita omia apuohjelmia dokumentoidulla ohjelmointirajapinnalla ja asenna lisää Apuohjelmien hallinnasta.
-    link: /extensibility/
+    link: /fi/extensibility/
 ---
 
 ## Dokumentaatio {#documentation}
 
 - [Käyttöohje](manual/README.md): asenna IDE ja sitten muokkaa ja koosta ohjelmiasi ja korjaa niiden virheet.
-- [Laajennettavuus](../extensibility/README.md): oppaita, esimerkkejä ja rajapintaviite apuohjelmien kirjoittamiseen.
-- [OpenAvalon](/openavalon/): tutustu avoimen lähdekoodin käyttöliittymäkehykseen, johon OpenDevelop perustuu.
-- [Käyttöliittymäkehys](../ui-framework/README.md): oppaita WPF- ja Windows Forms -ohjelmille.
-- [DevFlow](../devflow/README.md): anna komentosarjan tarkastella käynnissä olevaa työpöytäsovellusta ja käyttää sitä testausta varten.
-- [Historia](../history/README.md): SharpDevelop vuodesta 2000 ja OpenDevelop vuodesta 2026.
+- [Laajennettavuus](extensibility/README.md): oppaita, esimerkkejä ja rajapintaviite apuohjelmien kirjoittamiseen.
+- [OpenAvalon](/fi/openavalon/): tutustu avoimen lähdekoodin käyttöliittymäkehykseen, johon OpenDevelop perustuu.
+- [Käyttöliittymäkehys](ui-framework/README.md): oppaita WPF- ja Windows Forms -ohjelmille.
+- [DevFlow](devflow/README.md): anna komentosarjan tarkastella käynnissä olevaa työpöytäsovellusta ja käyttää sitä testausta varten.
+- [Historia](history/README.md): SharpDevelop vuodesta 2000 ja OpenDevelop vuodesta 2026.

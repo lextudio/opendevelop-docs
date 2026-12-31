@@ -22,12 +22,12 @@ OpenDevelop — это форк SharpDevelop, созданный в июле 202
 | C# и Visual Basic | NRefactory | Roslyn |
 | Отладчик | Собственный, для .NET Framework | SharpDbg, для .NET |
 | Конструкторы | Внутри IDE | В собственных процессах, поэтому сбой не останавливает IDE |
-| API для плагинов | Дерево плагинов | [OpenDevelop.Extensibility](../../extensibility/README.md); дерево плагинов устарело |
+| API для плагинов | Дерево плагинов | [OpenDevelop.Extensibility](../extensibility/README.md); дерево плагинов устарело |
 
 ## Перед переходом {#before-you-switch}
 
 - Сначала переведите проект SharpDevelop на стиль SDK и на современный .NET. OpenDevelop поддерживает только
   [проекты в стиле SDK](../manual/projects.md#sdk-style) и не отлаживает программы .NET Framework.
-- Плагин для SharpDevelop нужно изменить. См. [Переход с API дерева плагинов](../../extensibility/from-addin-tree.md).
+- Плагин для SharpDevelop нужно изменить. См. [Переход с API дерева плагинов](../extensibility/from-addin-tree.md).
 
-Всё целиком рассказывает [история](../../history/README.md). Далее: [установите OpenDevelop](../manual/installation.md).
+Всё целиком рассказывает [история](../history/README.md). Далее: [установите OpenDevelop](../manual/installation.md).

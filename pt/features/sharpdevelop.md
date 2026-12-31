@@ -20,11 +20,11 @@ A área de trabalho com os seus painéis, o editor AvalonEdit, os designers de W
 | C# e Visual Basic | NRefactory | Roslyn |
 | Depurador | Próprio, para o .NET Framework | SharpDbg, para o .NET |
 | Designers | Dentro do IDE | Em processos próprios, para que uma falha não pare o IDE |
-| API de suplementos | A árvore AddIn | [OpenDevelop.Extensibility](../../extensibility/README.md); a árvore AddIn foi preterida |
+| API de suplementos | A árvore AddIn | [OpenDevelop.Extensibility](../extensibility/README.md); a árvore AddIn foi preterida |
 
 ## Antes de mudar {#before-you-switch}
 
 - Passe primeiro o projeto do SharpDevelop para o estilo SDK e para o .NET atual. O OpenDevelop só suporta [projetos do estilo SDK](../manual/projects.md#sdk-style) e não depura programas do .NET Framework.
-- Um suplemento para o SharpDevelop precisa de alterações. Consulte [Mudar da API da árvore AddIn](../../extensibility/from-addin-tree.md).
+- Um suplemento para o SharpDevelop precisa de alterações. Consulte [Mudar da API da árvore AddIn](../extensibility/from-addin-tree.md).
 
-A [história](../../history/README.md) conta tudo. A seguir: [instale o OpenDevelop](../manual/installation.md).
+A [história](../history/README.md) conta tudo. A seguir: [instale o OpenDevelop](../manual/installation.md).

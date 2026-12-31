@@ -6,7 +6,7 @@ description: Maak, bouw en voer uw eerste C#-console-app uit in OpenDevelop, en 
 
 Op deze pagina maakt u een console-app, bouwt u deze en voert u deze uit.
 
-De pagina gaat over de versie die u installeert. De [webversie](../../manual/web.md) kan minder projecttypen uitvoeren en heeft [eigen stappen](../../manual/web.md#make-a-project).
+De pagina gaat over de versie die u installeert. De [webversie](web.md) kan minder projecttypen uitvoeren en heeft [eigen stappen](web.md#make-a-project).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Gebruik een rondleiding om de stappen in de IDE te volgen: [Een project openen dat u al hebt](walkthroughs/open-existing-project.md), [C# leren](walkthroughs/learn-csharp.md), [Uw eerste consoleprogramma](walkthroughs/first-console-program.md), [Visual Basic leren](walkthroughs/learn-visual-basic.md).
@@ -23,7 +23,7 @@ OpenDevelop maakt een oplossingsbestand, `HelloWorld.slnx`, en een map voor het 
 
 ![De nieuwe oplossing in het venster Projecten en Program.cs in de editor](../../manual/images/first-project.png)
 
-Een sjabloon kan eigen opties hebben, zoals het doelframework. Deze staan in de tweede stap van het venster, naast de naam. [Projecttypen en talen](../../manual/templates.md) beschrijft beide stappen.
+Een sjabloon kan eigen opties hebben, zoals het doelframework. Deze staan in de tweede stap van het venster, naast de naam. [Projecttypen en talen](templates.md) beschrijft beide stappen.
 
 ## Bouwen en uitvoeren {#build-and-run}
 

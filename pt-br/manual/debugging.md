@@ -102,7 +102,7 @@ aplicativo de console no macOS.
 ## Depurar vários programas {#debug-several-programs}
 
 O depurador pode depurar mais de um programa ao mesmo tempo, por exemplo vários [projetos de inicialização](projects.md#the-startup-project),
-os serviços de um aplicativo do [Aspire](../../manual/aspire.md) ou um processo ao qual você se anexa enquanto depura. Quando um programa para, os outros também são pausados, e **Continuar** retoma todos eles. Para deixar os outros em execução, desmarque
+os serviços de um aplicativo do [Aspire](aspire.md) ou um processo ao qual você se anexa enquanto depura. Quando um programa para, os outros também são pausados, e **Continuar** retoma todos eles. Para deixar os outros em execução, desmarque
 **Interromper todos os programas quando um deles parar** em **Ferramentas > Opções > Depuração**. Não testei essa pausa.
 
 Os painéis do depurador, **Continuar** e os comandos de passo a passo seguem um só programa. Para escolhê-lo, use a lista de processos na
@@ -135,7 +135,7 @@ alterá-lo. Os pontos de interrupção também são atingidos quando você inici
 biblioteca, ele os mostra e não descompila.
 
 Você também pode clicar com o botão direito em uma biblioteca na janela **Módulos carregados** e escolher **Abrir código descompilado**. Consulte
-[Ler um assembly sem o código-fonte](../../manual/assemblies.md).
+[Ler um assembly sem o código-fonte](assemblies.md).
 
 **Intervir** entra no código de uma biblioteca somente quando **Usar o recurso 'Just My Code' para passo a passo** está desativado em **Ferramentas >
 Opções > Depuração**. Ele fica ativado por padrão, e então **Intervir** permanece no seu próprio código. Com a opção desativada, o depurador também para em pequenas funções auxiliares do .NET; **Sair** traz você de volta.
@@ -189,7 +189,7 @@ As bibliotecas C++/CLI, que são compiladas com `/clr`, não precisam da opção
 
 Os desenvolvedores testaram isso no IDE no Windows x64, com uma versão de teste da 6.0.0 e o depurador que vem com ela. Eu não testei.
 
-Para abrir e compilar também a biblioteca C++ no OpenDevelop, consulte [Projetos C++](../../manual/cpp-projects.md).
+Para abrir e compilar também a biblioteca C++ no OpenDevelop, consulte [Projetos C++](cpp-projects.md).
 
 ## Alterar código durante a execução {#change-code-while-it-runs}
 
@@ -200,7 +200,7 @@ O Hot Reload fica desativado enquanto você [depura também código C++](#native
 O Hot Reload de C# também funciona depois de **Depurar > Anexar ao processo** se o programa foi iniciado com a variável de ambiente
 `DOTNET_MODIFIABLE_ASSEMBLIES=debug` e é a compilação que está na pasta de saída do seu projeto. Testei isso
 no macOS com um aplicativo de console: uma alteração não salva foi aplicada. Isso não foi executado no Linux. Quando o programa não pode aceitar alterações, por exemplo porque
-falta a variável, a saída **Depurar** tem uma linha que começa com "No Hot Reload:" e dá o motivo. Para contêineres, consulte [Container Manager](../../manual/extra-addins.md#container-manager).
+falta a variável, a saída **Depurar** tem uma linha que começa com "No Hot Reload:" e dá o motivo. Para contêineres, consulte [Container Manager](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

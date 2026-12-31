@@ -7,7 +7,7 @@ description: 無料の IDE である OpenDevelop を、何もインストール�
 
 <a id="android-平板版和网页版"></a><a id="android-平板版與網頁版"></a>
 
-OpenDevelop は **Web ページ**でも動作します。[ide.opendevelop.net](https://ide.opendevelop.net/) に、次のバージョンのプレビューがあります。**Android タブレット**版と **iPad** 版は近日公開予定です。いずれも機能を絞った縮小版ではなく、本物の IDE です。ワークベンチ、エディター、C# サービスはデスクトップ版と同じで、[OpenAvalon](/openavalon/) が描画します。
+OpenDevelop は **Web ページ**でも動作します。[ide.opendevelop.net](https://ide.opendevelop.net/) に、次のバージョンのプレビューがあります。**Android タブレット**版と **iPad** 版は近日公開予定です。いずれも機能を絞った縮小版ではなく、本物の IDE です。ワークベンチ、エディター、C# サービスはデスクトップ版と同じで、[OpenAvalon](/ja/openavalon/) が描画します。
 
 ::: info Android 版と iPad 版はまだ提供されていません
 現在はダウンロードできず、公開日も決まっていません。このページでは、開発ビルドでできることを説明します。最初のリリースまでに変わる可能性があります。
@@ -24,31 +24,31 @@ OpenDevelop は **Web ページ**でも動作します。[ide.opendevelop.net](h
 | WPF デザイナー | はい | はい | はい | いいえ |
 | Windows フォーム デザイナー | はい | はい | いいえ | いいえ |
 | コンソール、WPF、Windows フォームのプログラムの実行とデバッグ | はい | はい | はい | はい |
-| ASP.NET Core プログラムの実行とデバッグ | [はい](../../manual/web-projects.md) | いいえ | はい | はい |
+| ASP.NET Core プログラムの実行とデバッグ | [はい](../manual/web-projects.md) | いいえ | はい | はい |
 | ホット リロード | [はい](../manual/debugging.md#change-code-while-it-runs) | いいえ | いいえ | いいえ |
-| 単体テスト | [はい](../../manual/unit-testing.md) | いいえ | xUnit.net v3 と MSTest | いいえ |
-| プログラムの発行 | [はい](../../manual/publishing.md) | いいえ | 未確認 | 未確認 |
+| 単体テスト | [はい](../manual/unit-testing.md) | いいえ | xUnit.net v3 と MSTest | いいえ |
+| プログラムの発行 | [はい](../manual/publishing.md) | いいえ | 未確認 | 未確認 |
 | Git | はい。コンピューターの Git を使い、どのサーバーにも対応 | はい。Git そのものを使い、GitHub のリポジトリに対応 | はい。Git そのもの | はい。アプリに組み込まれた Git |
-| コーディング エージェントとのチャット | [はい](../../manual/chat.md) | いいえ | いいえ | いいえ |
+| コーディング エージェントとのチャット | [はい](../manual/chat.md) | いいえ | いいえ | いいえ |
 | ターミナル | はい。システムのシェル | はい。少数のコマンド | はい。Android のシェル | はい。少数のコマンド |
 
 ## ブラウザーで使う {#in-the-browser}
 
 [ide.opendevelop.net](https://ide.opendevelop.net/) を開くだけで IDE を使えます。インストールするものは何もなく、.NET も不要です。.NET SDK はページに含まれています。
 
-- 新しいプロジェクトで、**アイデアをいつでも試せます**。C#、Visual Basic、F# で、コンソール プログラム、WPF ウィンドウ、Windows フォーム、ライブラリを作成できます。[サインインも準備も不要](../../manual/web.md#make-a-project)です。
-- **コンピューターの環境を整えずに C# を学べます。** 初めての方も、Visual Studio、Visual Studio Code、.NET SDK なしで、[最初のプログラムを書いて、実行し、デバッグ](../../manual/web.md#learn-csharp)できます。
+- 新しいプロジェクトで、**アイデアをいつでも試せます**。C#、Visual Basic、F# で、コンソール プログラム、WPF ウィンドウ、Windows フォーム、ライブラリを作成できます。[サインインも準備も不要](../manual/web.md#make-a-project)です。
+- **コンピューターの環境を整えずに C# を学べます。** 初めての方も、Visual Studio、Visual Studio Code、.NET SDK なしで、[最初のプログラムを書いて、実行し、デバッグ](../manual/web.md#learn-csharp)できます。
 - **オープンソースです。** OpenDevelop 全体と同じく、MIT ライセンスで提供されています。だれでも[コード](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser)を入手し、変更して、自分で動かすことができます。
-- **サーバーではなく、ページの中で動作します。** IDE、コンパイラ、作成したプログラムは、Chrome または Edge のサンドボックス内の WebAssembly です。サーバーはファイルを送り、Git を使うときには Git の要求を GitHub に中継します。サーバーは[何も保存しません](../../manual/web.md#open-source)。NuGet パッケージは nuget.org から直接取得されます。
+- **サーバーではなく、ページの中で動作します。** IDE、コンパイラ、作成したプログラムは、Chrome または Edge のサンドボックス内の WebAssembly です。サーバーはファイルを送り、Git を使うときには Git の要求を GitHub に中継します。サーバーは[何も保存しません](../manual/web.md#open-source)。NuGet パッケージは nuget.org から直接取得されます。
 - **プログラム開発の作業全体のために作られています。** 作成、編集、デザイン、ビルド、実行、デバッグができます。
-- **GitHub のリポジトリをアドレスで開けます。** `https://ide.opendevelop.net/open/<owner>/<repository>` を開くと、リポジトリがクローンされ、ソリューションが開きます。変更は Git でコミットし、プッシュします。Git には [GitHub へのサインイン](../../manual/web.md#github-sign-in)が必要です。それ以外の機能はサインインなしで使えます。
+- **GitHub のリポジトリをアドレスで開けます。** `https://ide.opendevelop.net/open/<owner>/<repository>` を開くと、リポジトリがクローンされ、ソリューションが開きます。変更は Git でコミットし、プッシュします。Git には [GitHub へのサインイン](../manual/web.md#github-sign-in)が必要です。それ以外の機能はサインインなしで使えます。
 - C#、Visual Basic、F# の**コンソール プログラムをビルド、実行、デバッグできます**。条件付きのブレークポイント、ステップ実行、コール スタック、変数、例外が使えます。
 - **コンピューターのフォルダーを開けます。** 変更は双方向に反映されます。このようなフォルダーに置かないファイルは、ページを閉じた後も、サイトのデータを消去するまでブラウザーに残ります。
-- [OpenAvalon](/openavalon/) を使うプロジェクトの **WPF ウィンドウと Windows フォームをデザイン**し、プログラムを専用のタブまたはウィンドウで実行してデバッグできます。
+- [OpenAvalon](/ja/openavalon/) を使うプロジェクトの **WPF ウィンドウと Windows フォームをデザイン**し、プログラムを専用のタブまたはウィンドウで実行してデバッグできます。
 
 使えないのは、チャット、ホット リロード、`dotnet publish`、ASP.NET Core プログラムの実行です。F# のファイルには色が付きますが、入力候補は表示されません。Firefox と Safari はサポートされません。最初のアクセスではダウンロードの量が多く、プロジェクトを開くと SDK もダウンロードされます。どちらもブラウザーに保存され、次回のアクセスで使われます。
 
-始め方、実行できるプロジェクト、ファイルの保存場所については、マニュアルの[ブラウザーで使う OpenDevelop](../../manual/web.md) をご覧ください。更新の時期を自分で決めたい場合は、[Web 版を自分のサーバーに置く](../../manual/web-server.md)ことができます。
+始め方、実行できるプロジェクト、ファイルの保存場所については、マニュアルの[ブラウザーで使う OpenDevelop](../manual/web.md) をご覧ください。更新の時期を自分で決めたい場合は、[Web 版を自分のサーバーに置く](../manual/web-server.md)ことができます。
 
 ## Android タブレットで使う {#on-an-android-tablet}
 
@@ -60,7 +60,7 @@ OpenDevelop は **Web ページ**でも動作します。[ide.opendevelop.net](h
 
 Windows フォーム デザイナー、F# プロジェクト、ホット リロード、チャット、C# と F# の対話ウィンドウは使えません。
 
-ここで説明したのは、タブレット上の IDE です。デスクトップ版の IDE で Android **向けの**アプリを作成する方法は、[Android と iOS のアプリ](../../features/mobile.md)をご覧ください。
+ここで説明したのは、タブレット上の IDE です。デスクトップ版の IDE で Android **向けの**アプリを作成する方法は、[Android と iOS のアプリ](mobile.md)をご覧ください。
 
 ## iPad で使う {#on-the-ipad}
 

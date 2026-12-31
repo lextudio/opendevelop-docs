@@ -6,7 +6,7 @@ description: Hozza létre, állítsa össze és futtassa az első C#-konzolalkal
 
 Ezen a lapon létrehoz egy konzolalkalmazást, összeállítja, és futtatja.
 
-A telepített verzióról szól. A [webes verzió](../../manual/web.md) kevesebb projekttípust futtat, és [saját lépései vannak](../../manual/web.md#make-a-project).
+A telepített verzióról szól. A [webes verzió](web.md) kevesebb projekttípust futtat, és [saját lépései vannak](web.md#make-a-project).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Meglévő projekt megnyitása](walkthroughs/open-existing-project.md), [C# tanulása](walkthroughs/learn-csharp.md), [Az első konzolprogram](walkthroughs/first-console-program.md), [Ismerkedés a Visual Basickel](walkthroughs/learn-visual-basic.md).
@@ -23,7 +23,7 @@ Az OpenDevelop létrehoz egy `HelloWorld.slnx` megoldásfájlt és egy mappát a
 
 ![Az új megoldás a Projektek panelen és a Program.cs a szerkesztőben](../../manual/images/first-project.png)
 
-Egy sablonnak saját beállításai is lehetnek, például a célkeretrendszer. Ezek az ablak második lépésében, a név mellett találhatók. Mindkét lépést a [Projekttípusok és nyelvek](../../manual/templates.md) lap írja le.
+Egy sablonnak saját beállításai is lehetnek, például a célkeretrendszer. Ezek az ablak második lépésében, a név mellett találhatók. Mindkét lépést a [Projekttípusok és nyelvek](templates.md) lap írja le.
 
 ## Összeállítás és futtatás {#build-and-run}
 

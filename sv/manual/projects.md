@@ -25,7 +25,7 @@ En gammal projektfil har en `ToolsVersion`, importerar själv filer som `Microso
 
 Jag har inte provat verktyget.
 
-C++-projekt (`.vcxproj`) är undantaget. De kräver ett tillägg och fungerar endast på Windows: se [C++-projekt](../../manual/cpp-projects.md).
+C++-projekt (`.vcxproj`) är undantaget. De kräver ett tillägg och fungerar endast på Windows: se [C++-projekt](cpp-projects.md).
 
 ## Öppna en mapp {#open-a-folder}
 
@@ -97,7 +97,7 @@ Markera en fil i panelen **Projekt**. Panelen **Egenskaper** har de här instäl
 
 - **Byggåtgärd** anger vad bygget gör med filen, till exempel `Compile`, `Content`, `Resource` eller `None`. Listan innehåller projektets åtgärder.
 - **Kopiera till utdatamapp** anger om filen kopieras till platsen bredvid programmet.
-- **Anpassat verktyg** och **Namnrymd för anpassat verktyg** anger verktyget som skapar kod från filen, till exempel för [textmallar](../../manual/text-templates.md).
+- **Anpassat verktyg** och **Namnrymd för anpassat verktyg** anger verktyget som skapar kod från filen, till exempel för [textmallar](text-templates.md).
 
 En ändring skrivs direkt till projektfilen. Detta gäller inte C++-projekt. Jag har inte provat det än.
 
@@ -113,7 +113,7 @@ Listan följer redigeraren: när du ändrar koden är den uppdaterad en kort stu
 
 Kod som `#if` utelämnar i projektets aktuella konfiguration finns inte i listan. En fil med endast instruktioner på toppnivå har inga typer att visa. Filer som hör ihop, till exempel `Form1.Designer.cs`, ligger kvar under sin huvudfil, ovanför typerna.
 
-Jag provade detta med klasser, poster (records), uppräkningar och gränssnitt i en testversion av 6.0.0 på macOS med Apple Silicon, med utvecklingsmiljöns automatisering. OpenDevelop-utvecklarna provade det på Windows. För en kompilerad sammansättning, se [Hitta en typ eller en medlem](../../manual/assemblies.md#find-a-type).
+Jag provade detta med klasser, poster (records), uppräkningar och gränssnitt i en testversion av 6.0.0 på macOS med Apple Silicon, med utvecklingsmiljöns automatisering. OpenDevelop-utvecklarna provade det på Windows. För en kompilerad sammansättning, se [Hitta en typ eller en medlem](assemblies.md#find-a-type).
 
 ## Ta bort filer {#delete}
 
@@ -135,7 +135,7 @@ Ett projekt kan ange en fil som inte längre finns på disken. Om du vill ta ut 
 
 ## Referenser och paket {#references-and-packages}
 
-**Projekt > Lägg till referens** lägger till ett annat projekt eller en sammansättning i det markerade projektet. **Projekt > Hantera paket** installerar NuGet-paket; se [Bygga](../../manual/building.md#packages).
+**Projekt > Lägg till referens** lägger till ett annat projekt eller en sammansättning i det markerade projektet. **Projekt > Hantera paket** installerar NuGet-paket; se [Bygga](building.md#packages).
 
 ## Startprojektet {#the-startup-project}
 
@@ -163,7 +163,7 @@ Ett delat projekt (`.shproj`) innehåller källfiler som andra projekt kompilera
 
 ## Redigera projektfilen {#edit-the-project-file}
 
-Högerklicka på ett projekt och välj **Redigera projektfil** för att ändra dess `.csproj` i redigeraren. **Projekt > Projektalternativ** visar projektets inställningar i ett fönster; se [Alternativ för ett projekt](../../manual/building.md#project-options). Välj **Egenskaper** för att se det markerade objektets egenskaper.
+Högerklicka på ett projekt och välj **Redigera projektfil** för att ändra dess `.csproj` i redigeraren. **Projekt > Projektalternativ** visar projektets inställningar i ett fönster; se [Alternativ för ett projekt](building.md#project-options). Välj **Egenskaper** för att se det markerade objektets egenskaper.
 
 ## Hitta filerna på disken {#find-the-files-on-disk}
 
@@ -189,6 +189,6 @@ Jag har inte provat att skriva där än.
 
 En fil som är öppen i redigeraren förblir öppen under sitt nya namn, med de ändringar som du inte har sparat. Ett nytt namn som en annan fil redan har ändrar ingenting.
 
-Endast filen får det nya namnet. Hur du byter namn på en klass i alla filer som använder den beskrivs i [redigeraren](../../manual/editor.md#rename).
+Endast filen får det nya namnet. Hur du byter namn på en klass i alla filer som använder den beskrivs i [redigeraren](editor.md#rename).
 
 Med testversioner av 6.0.0 bytte jag namn på en lösning, en fil, en öppen fil med osparade ändringar och en mapp på macOS med Apple Silicon, med utvecklingsmiljöns automatisering. Jag provade inte Linux.

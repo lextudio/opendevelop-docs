@@ -5,7 +5,7 @@ Encontre o sintoma e siga a ligação. Cada entrada descreve algo que acontece n
 ## A compilação não arranca ou falha logo {#the-build-does-not-start-or-it-fails-at-once}
 
 - **A solução está em Modo restrito.** Uma solução em que o OpenDevelop não confia pode ser lida e editada, mas não compilada, executada, depurada nem testada. Escolha **Ferramentas > Confiança na área de trabalho** para confiar na respetiva pasta. Consulte [O seu primeiro projeto](first-project.md#open-a-project-you-already-have).
-- **O projeto precisa de um .NET mais recente.** A compilação utiliza o SDK selecionado em **Ferramentas > Opções > Geral > .NET SDK**. Se o projeto tiver como destino uma versão do .NET que este SDK não suporta, selecione outro SDK, ou escolha **Adicionar caminho personalizado** para um que esteja numa pasta. Consulte [Instalar o OpenDevelop](installation.md#choose-the-net-sdk) e [Compilação](../../manual/building.md).
+- **O projeto precisa de um .NET mais recente.** A compilação utiliza o SDK selecionado em **Ferramentas > Opções > Geral > .NET SDK**. Se o projeto tiver como destino uma versão do .NET que este SDK não suporta, selecione outro SDK, ou escolha **Adicionar caminho personalizado** para um que esteja numa pasta. Consulte [Instalar o OpenDevelop](installation.md#choose-the-net-sdk) e [Compilação](building.md).
 - **O ficheiro de projeto é antigo.** O OpenDevelop só suporta projetos do estilo SDK. Consulte [como reconhecer e converter um projeto antigo](projects.md#sdk-style).
 
 ## A compilação para com MSB3086 e al.exe {#al-exe}
@@ -23,16 +23,16 @@ No Windows, com o [MSBuild do Visual Studio](installation.md#build-tools), um pr
 
 ## A primeira compilação demora muito {#the-first-build-takes-a-long-time}
 
-A primeira compilação de um projeto transfere os respetivos pacotes NuGet, o que pode demorar alguns minutos. Um projeto que utiliza o OpenAvalon transfere-o também. As compilações seguintes são rápidas. Consulte [Compilação](../../manual/building.md#packages).
+A primeira compilação de um projeto transfere os respetivos pacotes NuGet, o que pode demorar alguns minutos. Um projeto que utiliza o OpenAvalon transfere-o também. As compilações seguintes são rápidas. Consulte [Compilação](building.md#packages).
 
 ## O editor marca erros que a compilação não tem {#the-editor-marks-errors-that-the-build-does-not-have}
 
-Antes da primeira compilação, o editor pode marcar tipos e outros nomes que ainda não encontra. A compilação transfere os pacotes e cria o código em falta, e então as marcas desaparecem. Compile a solução. Consulte [O seu primeiro programa OpenAvalon](../../ui-framework/first-program.md).
+Antes da primeira compilação, o editor pode marcar tipos e outros nomes que ainda não encontra. A compilação transfere os pacotes e cria o código em falta, e então as marcas desaparecem. Compile a solução. Consulte [O seu primeiro programa OpenAvalon](../ui-framework/first-program.md).
 
 ## A vista de design está vazia ou diz que não pode desenhar {#the-design-view-is-empty-or-says-it-cannot-draw}
 
-- **Um programa que nunca foi compilado não tem nada para mostrar.** Compile primeiro a solução. Consulte [Designers visuais](../../manual/designers.md).
-- **Em macOS e Linux, não é possível desenhar um programa que utiliza o WPF da Microsoft.** A vista de design indica-o. Mude o projeto para o OpenAvalon. Consulte [Migrar um programa WPF ou Windows Forms](../../ui-framework/migrating.md).
+- **Um programa que nunca foi compilado não tem nada para mostrar.** Compile primeiro a solução. Consulte [Designers visuais](designers.md).
+- **Em macOS e Linux, não é possível desenhar um programa que utiliza o WPF da Microsoft.** A vista de design indica-o. Mude o projeto para o OpenAvalon. Consulte [Migrar um programa WPF ou Windows Forms](../ui-framework/migrating.md).
 - **O projeto utiliza um OpenAvalon mais recente do que o IDE.** A vista de design pede-lhe então que atualize o OpenDevelop. Compilar e executar o programa continua a funcionar. Consulte [Atualizações](installation.md#updates).
 - **Um formulário Windows mostra caixas em vez dos seus controlos.** Num computador lento, o primeiro formulário que abre depois do arranque do IDE pode ficar apenas em contornos, num projeto que utiliza o OpenAvalon. O designer desenha o formulário por si só quando a respetiva imagem está pronta. O seu código não é afetado.
 
@@ -42,7 +42,7 @@ Com X11, uma caixa de mensagem sobre uma caixa de diálogo pode continuar visív
 
 ## O painel Testes de unidade não mostra testes ou não os consegue executar {#the-unit-tests-pad-shows-no-tests-or-cannot-run-them}
 
-O painel só executa testes através da Microsoft.Testing.Platform. Um projeto criado a partir do modelo xUnit, MSTest ou NUnit do .NET 10 utiliza o executor VSTest, mais antigo. Consulte [Utilizar a Microsoft.Testing.Platform](../../manual/unit-testing.md#microsoft-testing-platform).
+O painel só executa testes através da Microsoft.Testing.Platform. Um projeto criado a partir do modelo xUnit, MSTest ou NUnit do .NET 10 utiliza o executor VSTest, mais antigo. Consulte [Utilizar a Microsoft.Testing.Platform](unit-testing.md#microsoft-testing-platform).
 
 ## Um ponto de interrupção nunca é atingido {#a-breakpoint-is-never-hit}
 
@@ -50,7 +50,7 @@ Compile a configuração Debug, e compile de novo se o código tiver mudado desd
 
 ## Sem sugestões ou sem cores num ficheiro {#no-suggestions-or-no-colors-in-a-file}
 
-A linguagem de um ficheiro é reconhecida pela extensão. Verifique-a primeiro. Uma solução em Modo restrito só tem coloração básica. Consulte [Tipos de letra, cores e temas](../../manual/appearance.md) e [IntelliSense de HTML](../../manual/html-intellisense.md).
+A linguagem de um ficheiro é reconhecida pela extensão. Verifique-a primeiro. Uma solução em Modo restrito só tem coloração básica. Consulte [Tipos de letra, cores e temas](appearance.md) e [IntelliSense de HTML](html-intellisense.md).
 
 <a id="known-problems-in-60-rc2"></a>
 

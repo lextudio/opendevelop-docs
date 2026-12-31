@@ -20,11 +20,11 @@ Arbetsmiljön med sina paneler, redigeraren AvalonEdit, WPF- och Windows Forms-d
 | C# och Visual Basic | NRefactory | Roslyn |
 | Felsökare | En egen, för .NET Framework | SharpDbg, för .NET |
 | Designers | Inuti utvecklingsmiljön | I egna processer, så att ett fel inte stoppar utvecklingsmiljön |
-| API för tillägg | AddIn-trädet | [OpenDevelop.Extensibility](../../extensibility/README.md); AddIn-trädet är inaktuellt |
+| API för tillägg | AddIn-trädet | [OpenDevelop.Extensibility](../extensibility/README.md); AddIn-trädet är inaktuellt |
 
 ## Innan du byter {#before-you-switch}
 
 - Flytta först ett SharpDevelop-projekt till SDK-stil och till aktuell .NET. OpenDevelop stöder endast [projekt i SDK-stil](../manual/projects.md#sdk-style), och det felsöker inte .NET Framework-program.
-- Ett tillägg för SharpDevelop behöver ändras. Se [Flytta från AddIn-trädets API](../../extensibility/from-addin-tree.md).
+- Ett tillägg för SharpDevelop behöver ändras. Se [Flytta från AddIn-trädets API](../extensibility/from-addin-tree.md).
 
-[Historiken](../../history/README.md) berättar hela historien. Nästa: [installera OpenDevelop](../manual/installation.md).
+[Historiken](../history/README.md) berättar hela historien. Nästa: [installera OpenDevelop](../manual/installation.md).

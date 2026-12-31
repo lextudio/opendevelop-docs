@@ -92,7 +92,7 @@ Entrambi agiscono su tutti i programmi di cui esegui il debug. Un programma coll
 
 ## Eseguire il debug di più programmi {#debug-several-programs}
 
-Il debugger può gestire più programmi alla volta, ad esempio più [progetti di avvio](projects.md#the-startup-project), i servizi di un'app [Aspire](../../manual/aspire.md) o un processo a cui ti colleghi durante il debug. Quando un programma si ferma, anche gli altri vengono messi in pausa e **Continua** li fa proseguire tutti. Per lasciare gli altri in esecuzione, deseleziona **Interrompi tutti i programmi quando uno di essi si arresta** in **Strumenti > Opzioni > Debug**. Non ho provato questa pausa.
+Il debugger può gestire più programmi alla volta, ad esempio più [progetti di avvio](projects.md#the-startup-project), i servizi di un'app [Aspire](aspire.md) o un processo a cui ti colleghi durante il debug. Quando un programma si ferma, anche gli altri vengono messi in pausa e **Continua** li fa proseguire tutti. Per lasciare gli altri in esecuzione, deseleziona **Interrompi tutti i programmi quando uno di essi si arresta** in **Strumenti > Opzioni > Debug**. Non ho provato questa pausa.
 
 I riquadri del debugger, **Continua** e i comandi di esecuzione passo passo seguono un solo programma. Per sceglierlo, usa l'elenco dei processi sulla barra degli strumenti Debug, oppure fai doppio clic sul programma nella finestra **Processi**. Se un altro programma si ferma mentre ne esamini uno già fermo, l'IDE lo mostra dopo che hai continuato.
 
@@ -115,7 +115,7 @@ Puoi eseguire il debug di una libreria senza il suo codice sorgente. OpenDevelop
 
 La scheda ha un lucchetto e **[decompiled]** dopo il nome, e la libreria compare nel riquadro **Progetti**. Puoi leggere il codice ma non modificarlo. I punti di interruzione vengono raggiunti anche quando avvii di nuovo il programma. Se il debugger trova i simboli e il codice sorgente originali della libreria, mostra quelli e non decompila.
 
-Puoi anche fare clic con il pulsante destro su una libreria nella finestra **Moduli caricati** e scegliere **Apri codice decompilato**. Vedi [Leggere un assembly senza il codice sorgente](../../manual/assemblies.md).
+Puoi anche fare clic con il pulsante destro su una libreria nella finestra **Moduli caricati** e scegliere **Apri codice decompilato**. Vedi [Leggere un assembly senza il codice sorgente](assemblies.md).
 
 **Esegui istruzione** entra nel codice di una libreria solo quando **Usa 'Just My Code' per il debug passo passo** è disattivata in **Strumenti > Opzioni > Debug**. Per impostazione predefinita è attiva, e allora **Esegui istruzione** resta nel tuo codice. Con l'opzione disattivata, il debugger si ferma anche in piccole funzioni di supporto di .NET; **Esci da istruzione/routine** ti riporta indietro.
 
@@ -165,13 +165,13 @@ Le librerie C++/CLI, compilate con `/clr`, non richiedono l'opzione: il debug de
 
 Gli sviluppatori l'hanno provato nell'IDE su Windows x64, con una versione di test della 6.0.0 e il debugger incluso. Io non l'ho provato.
 
-Per aprire e compilare in OpenDevelop anche la libreria C++, vedi [Progetti C++](../../manual/cpp-projects.md).
+Per aprire e compilare in OpenDevelop anche la libreria C++, vedi [Progetti C++](cpp-projects.md).
 
 ## Modificare il codice durante l'esecuzione {#change-code-while-it-runs}
 
 **Debug > Avvia Hot Reload** avvia il programma con Hot Reload, se il tipo di progetto lo supporta. Modifica il codice, poi scegli **Debug > Applica modifiche Hot Reload**. In **Strumenti > Opzioni > Debug > Generale** puoi impostare l'applicazione delle modifiche a ogni salvataggio. Hot Reload è disattivato quando [esegui il debug anche del codice C++](#native-code).
 
-Hot Reload per C# funziona anche dopo **Debug > Collega al processo**, se il programma è stato avviato con la variabile di ambiente `DOTNET_MODIFIABLE_ASSEMBLIES=debug` ed è la build che si trova nella cartella di output del progetto. L'ho provato su macOS con un'app console: è stata applicata una modifica non salvata. Non è stato eseguito su Linux. Quando il programma non può accettare modifiche, ad esempio perché la variabile manca, l'output **Debug** contiene una riga che inizia con «No Hot Reload:» e indica il motivo. Per i contenitori, vedi [Container Manager](../../manual/extra-addins.md#container-manager).
+Hot Reload per C# funziona anche dopo **Debug > Collega al processo**, se il programma è stato avviato con la variabile di ambiente `DOTNET_MODIFIABLE_ASSEMBLIES=debug` ed è la build che si trova nella cartella di output del progetto. L'ho provato su macOS con un'app console: è stata applicata una modifica non salvata. Non è stato eseguito su Linux. Quando il programma non può accettare modifiche, ad esempio perché la variabile manca, l'output **Debug** contiene una riga che inizia con «No Hot Reload:» e indica il motivo. Per i contenitori, vedi [Container Manager](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 

@@ -20,11 +20,11 @@ OpenDevelop は、2026 年 7 月にコードの全履歴とともに作られた
 | C# と Visual Basic | NRefactory | Roslyn |
 | デバッガー | .NET Framework 用の独自のもの | .NET 用の SharpDbg |
 | デザイナー | IDE の内部 | 独立したプロセス。そのため、不具合が起きても IDE は停止しない |
-| アドイン API | アドイン ツリー | [OpenDevelop.Extensibility](../../extensibility/README.md)。アドイン ツリーは非推奨 |
+| アドイン API | アドイン ツリー | [OpenDevelop.Extensibility](../extensibility/README.md)。アドイン ツリーは非推奨 |
 
 ## 移行する前に {#before-you-switch}
 
 - 先に、SharpDevelop のプロジェクトを SDK 形式と現在の .NET に移行してください。OpenDevelop は [SDK 形式のプロジェクト](../manual/projects.md#sdk-style)だけをサポートし、.NET Framework のプログラムはデバッグできません。
-- SharpDevelop 用のアドインには変更が必要です。[アドイン ツリー API からの移行](../../extensibility/from-addin-tree.md)をご覧ください。
+- SharpDevelop 用のアドインには変更が必要です。[アドイン ツリー API からの移行](../extensibility/from-addin-tree.md)をご覧ください。
 
-全体の経緯は[歴史](../../history/README.md)で紹介しています。次へ: [OpenDevelop をインストールする](../manual/installation.md)。
+全体の経緯は[歴史](../history/README.md)で紹介しています。次へ: [OpenDevelop をインストールする](../manual/installation.md)。

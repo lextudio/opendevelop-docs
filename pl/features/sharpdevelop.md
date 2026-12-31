@@ -20,11 +20,11 @@ OpenDevelop to rozwidlenie (fork) SharpDevelop, utworzone w lipcu 2026 r. z cał
 | C# i Visual Basic | NRefactory | Roslyn |
 | Debuger | Własny, dla .NET Framework | SharpDbg, dla .NET |
 | Projektanci | Wewnątrz środowiska IDE | W osobnych procesach, więc awaria nie zatrzymuje środowiska IDE |
-| API dodatków | Drzewo AddIn | [OpenDevelop.Extensibility](../../extensibility/README.md); drzewo AddIn jest przestarzałe |
+| API dodatków | Drzewo AddIn | [OpenDevelop.Extensibility](../extensibility/README.md); drzewo AddIn jest przestarzałe |
 
 ## Przed przejściem {#before-you-switch}
 
 - Najpierw przenieś projekt SharpDevelop do stylu SDK i na aktualną platformę .NET. OpenDevelop obsługuje tylko [projekty w stylu SDK](../manual/projects.md#sdk-style) i nie debuguje programów .NET Framework.
-- Dodatek dla SharpDevelop wymaga zmian. Zobacz stronę [Przejście z interfejsu API drzewa AddIn](../../extensibility/from-addin-tree.md).
+- Dodatek dla SharpDevelop wymaga zmian. Zobacz stronę [Przejście z interfejsu API drzewa AddIn](../extensibility/from-addin-tree.md).
 
-Całą historię opisuje strona [Historia](../../history/README.md). Dalej: [zainstaluj OpenDevelop](../manual/installation.md).
+Całą historię opisuje strona [Historia](../history/README.md). Dalej: [zainstaluj OpenDevelop](../manual/installation.md).

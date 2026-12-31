@@ -6,7 +6,7 @@ description: Créez, générez et exécutez votre première application console 
 
 Cette page crée une application console, la génère et l'exécute.
 
-Elle concerne la version à installer. La [version web](../../manual/web.md) exécute moins de types de projets et a [ses propres étapes](../../manual/web.md#make-a-project).
+Elle concerne la version à installer. La [version web](web.md) exécute moins de types de projets et a [ses propres étapes](web.md#make-a-project).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Ouvrir un projet que vous avez déjà](walkthroughs/open-existing-project.md), [Apprendre C#](walkthroughs/learn-csharp.md), [Votre premier programme console](walkthroughs/first-console-program.md), [Apprendre Visual Basic](walkthroughs/learn-visual-basic.md).
@@ -27,7 +27,7 @@ volet **Projets** en montre le contenu, et `Program.cs` s'ouvre dans l'éditeur.
 ![La nouvelle solution dans le volet Projets, et Program.cs dans l'éditeur](../../manual/images/first-project.png)
 
 Un modèle peut avoir ses propres options, comme le framework à cibler. Elles se trouvent à la deuxième étape de la
-fenêtre, à côté du nom. [Types de projets et langages](../../manual/templates.md) décrit les deux étapes.
+fenêtre, à côté du nom. [Types de projets et langages](templates.md) décrit les deux étapes.
 
 ## Générer et exécuter {#build-and-run}
 

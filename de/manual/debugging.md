@@ -102,7 +102,7 @@ Konsolen-App unter macOS ausprobiert.
 ## Mehrere Programme debuggen {#debug-several-programs}
 
 Der Debugger kann mehr als ein Programm gleichzeitig debuggen, zum Beispiel mehrere [Startprojekte](projects.md#the-startup-project),
-die Dienste einer [Aspire](../../manual/aspire.md)-App oder einen Prozess, an den Sie sich beim Debuggen anhängen. Wenn ein Programm anhält, werden auch die anderen angehalten, und **Fortsetzen** lässt alle weiterlaufen. Damit die anderen weiterlaufen, deaktivieren Sie
+die Dienste einer [Aspire](aspire.md)-App oder einen Prozess, an den Sie sich beim Debuggen anhängen. Wenn ein Programm anhält, werden auch die anderen angehalten, und **Fortsetzen** lässt alle weiterlaufen. Damit die anderen weiterlaufen, deaktivieren Sie
 **Alle Programme anhalten, wenn eines von ihnen anhält** unter **Extras > Optionen > Debugger**. Dieses gemeinsame Anhalten habe ich nicht ausprobiert.
 
 Die Bereiche des Debuggers, **Fortsetzen** und die Schrittbefehle beziehen sich auf ein Programm. Um es zu wählen, verwenden Sie die Liste der Prozesse in der
@@ -135,7 +135,7 @@ Die Registerkarte hat ein Schloss und **[decompiled]** hinter dem Namen, und die
 Bibliothek, zeigt er diese und dekompiliert nicht.
 
 Sie können auch im Fenster **Module** mit der rechten Maustaste auf eine Bibliothek klicken und **Dekompilierten Code öffnen** wählen. Siehe
-[Eine Assembly ohne ihren Quellcode lesen](../../manual/assemblies.md).
+[Eine Assembly ohne ihren Quellcode lesen](assemblies.md).
 
 **Einzelschritt** geht nur dann in den Code einer Bibliothek, wenn **"Nur eigenen Code"-Feature aktivieren** unter **Extras >
 Optionen > Debugger** ausgeschaltet ist. Voreingestellt ist es eingeschaltet, und dann bleibt **Einzelschritt** in Ihrem eigenen Code. Ist die Option aus, hält der Debugger auch in kleinen Hilfsmethoden von .NET an; **Ausführen bis Rücksprung** bringt Sie zurück.
@@ -189,7 +189,7 @@ C++/CLI-Bibliotheken, die mit `/clr` erstellt werden, brauchen die Option nicht:
 
 Die Entwickler haben das in der IDE unter Windows x64 ausprobiert, mit einer Testversion von 6.0.0 und dem mitgelieferten Debugger. Ich habe es nicht ausprobiert.
 
-Wie Sie auch die C++-Bibliothek in OpenDevelop öffnen und erstellen, steht unter [C++-Projekte](../../manual/cpp-projects.md).
+Wie Sie auch die C++-Bibliothek in OpenDevelop öffnen und erstellen, steht unter [C++-Projekte](cpp-projects.md).
 
 ## Code ändern, während er läuft {#change-code-while-it-runs}
 
@@ -200,7 +200,7 @@ Hot Reload ist ausgeschaltet, während Sie [auch C++-Code debuggen](#native-code
 C# Hot Reload funktioniert auch nach **Debuggen > An Prozess anhängen**, wenn das Programm mit der Umgebungsvariablen
 `DOTNET_MODIFIABLE_ASSEMBLIES=debug` gestartet wurde und das im Ausgabeordner Ihres Projekts erstellte ist. Ich habe es
 unter macOS mit einer Konsolen-App ausprobiert: Eine nicht gespeicherte Änderung wurde angewendet. Unter Linux ist es noch nicht gelaufen. Wenn das Programm keine Änderungen annehmen kann, zum Beispiel weil
-die Variable fehlt, enthält die Ausgabe **Debuggen** eine Zeile, die mit „No Hot Reload:“ beginnt und den Grund nennt. Für Container siehe [Container Manager](../../manual/extra-addins.md#container-manager).
+die Variable fehlt, enthält die Ausgabe **Debuggen** eine Zeile, die mit „No Hot Reload:“ beginnt und den Grund nennt. Für Container siehe [Container Manager](extra-addins.md#container-manager).
 
 <a id="new-in-600-rc8"></a><a id="new-in-6-0-0-rc8"></a>
 
