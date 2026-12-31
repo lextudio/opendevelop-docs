@@ -20,7 +20,7 @@ Använd en genomgång för att följa stegen i IDE:n: [Använd ett NuGet-paket](
 OpenDevelop lägger till en rad i projektfilen, till exempel:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 Paketet återställs nästa gång du bygger. **Projekt > Återställ paket** laddar ned de paket som ett projekt refererar till utan att bygga. Fram till dess säger fliken **Installerade** ”Not restored yet” för paketet.

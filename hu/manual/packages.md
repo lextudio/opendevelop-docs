@@ -20,7 +20,7 @@ Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Haszn�
 Az OpenDevelop sort ad a projektfájlhoz, például:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 A csomag a következő összeállításkor lesz visszaállítva. A **Projekt > Csomagok visszaállítása** a projekt által hivatkozott csomagokat összeállítás nélkül tölti le. Addig a **Telepített** lap a csomagnál a „Not restored yet” (még nincs visszaállítva) szöveget mutatja.

@@ -20,7 +20,7 @@ IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [NuGet 패
 OpenDevelop은 예를 들어 다음과 같은 줄을 프로젝트 파일에 추가합니다.
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 패키지는 다음에 빌드할 때 복원됩니다. **프로젝트 > 패키지 복원**은 빌드하지 않고 프로젝트가 참조하는 패키지를 다운로드합니다. 그때까지 **설치됨** 탭에는 패키지에 "Not restored yet"이 표시됩니다.

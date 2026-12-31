@@ -20,7 +20,7 @@ Gebruik een rondleiding om de stappen in de IDE te volgen: [Gebruik een NuGet-pa
 OpenDevelop voegt een regel aan het projectbestand toe, bijvoorbeeld:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 Het pakket wordt hersteld bij de volgende build. **Project > Pakketten herstellen** downloadt de pakketten waarnaar een project verwijst zonder te bouwen. Tot die tijd zegt het tabblad **Geïnstalleerd** "Not restored yet" bij het pakket.

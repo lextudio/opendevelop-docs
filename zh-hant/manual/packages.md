@@ -20,7 +20,7 @@ NuGet 套件是你加入專案的程式庫。OpenDevelop 在**管理套件**視�
 OpenDevelop 會在專案檔中加入一行，例如：
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 下次建置時會還原套件。**專案 > 還原套件**只下載專案參考的套件，不建置。在那之前，**已安裝**索引標籤會顯示該套件「Not restored yet」。

@@ -20,7 +20,7 @@ Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Ein NuGe
 OpenDevelop fügt der Projektdatei eine Zeile hinzu, zum Beispiel:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 Das Paket wird beim nächsten Erstellen wiederhergestellt. **Projekt > Pakete wiederherstellen** lädt die Pakete, auf die ein Projekt verweist, herunter, ohne zu erstellen. Bis dahin steht auf der Registerkarte **Installiert** beim Paket „Not restored yet“.

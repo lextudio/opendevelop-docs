@@ -20,7 +20,7 @@ Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Použijte balí�
 OpenDevelop přidá do souboru projektu řádek, například:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 Balíček se obnoví při dalším sestavení. **Projekt > Obnovit balíčky** stáhne balíčky, na které projekt odkazuje, bez sestavování. Do té doby karta **Nainstalované** u balíčku uvádí „Not restored yet“.

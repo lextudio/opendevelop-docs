@@ -20,7 +20,7 @@ Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Użyj pakietu NuGet]
 OpenDevelop dodaje wiersz do pliku projektu, na przykład:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 Pakiet jest przywracany przy następnym budowaniu. **Projekt > Przywróć pakiety** pobiera pakiety, do których odwołuje się projekt, bez budowania. Do tego czasu karta **Zainstalowane** mówi przy pakiecie „Jeszcze nie przywrócono”.

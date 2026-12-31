@@ -20,7 +20,7 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Folosiți un pachet
 OpenDevelop adaugă o linie în fișierul de proiect, de exemplu:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 Pachetul este restaurat data viitoare când compilați. **Proiect > Restaurează pachetele** descarcă pachetele la care face referire un proiect fără să compileze. Până atunci, fila **Instalate** spune „Încă nerestaurat” pentru pachet.

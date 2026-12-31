@@ -22,7 +22,7 @@ To follow the steps in the IDE, use a walkthrough: [Use a NuGet package](walkthr
 OpenDevelop adds a line to the project file, for example:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 The package is restored the next time you build. **Project > Restore Packages** downloads the packages that a project refers to

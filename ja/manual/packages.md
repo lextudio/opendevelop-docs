@@ -20,7 +20,7 @@ IDE の中で手順に沿って進めるには、チュートリアルを使い�
 OpenDevelop は、たとえば次のような行をプロジェクト ファイルに追加します。
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 パッケージは次のビルド時に復元されます。**[プロジェクト] > [パッケージの復元]** は、ビルドせずに、プロジェクトが参照するパッケージをダウンロードします。それまで、**[インストール済み]** タブではパッケージに "Not restored yet" と表示されます。

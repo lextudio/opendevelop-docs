@@ -20,7 +20,7 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Käytä NuGet-pakettia
 OpenDevelop lisää projektitiedostoon rivin, esimerkiksi:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 Paketti palautetaan, kun koostat seuraavan kerran. **Projekti > Palauta paketit** lataa projektin viittaamat paketit koostamatta. Siihen asti **Asennetut**-välilehti näyttää paketille "Not restored yet".

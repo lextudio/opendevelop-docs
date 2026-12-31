@@ -20,7 +20,7 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Bir NuGet pak
 OpenDevelop proje dosyasına bir satır ekler, örneğin:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 Paket, bir sonraki derlemenizde geri yüklenir. **Proje > Paketleri Geri Yükle**, derlemeden bir projenin başvurduğu paketleri indirir. O zamana kadar **Yüklü** sekmesi paket için "Not restored yet" der.

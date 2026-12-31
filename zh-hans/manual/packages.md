@@ -20,7 +20,7 @@ NuGet 包是可以添加到项目中的库。OpenDevelop 在**管理包**窗口�
 OpenDevelop 会在项目文件中添加一行，例如：
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 下次生成时会还原这个包。**项目 > 还原包**只下载项目引用的包，不进行生成。在此之前，**已安装**选项卡会显示该包 “Not restored yet”。

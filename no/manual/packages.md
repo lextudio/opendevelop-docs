@@ -20,7 +20,7 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [Bruk en NuGet-pakke](walkt
 OpenDevelop legger til en linje i prosjektfilen, for eksempel:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 Pakken gjenopprettes neste gang du bygger. **Prosjekt > Gjenopprett pakker** laster ned pakkene et prosjekt refererer til, uten å bygge. Inntil da sier fanen **Installerte** «Not restored yet» for pakken.

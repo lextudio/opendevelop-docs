@@ -20,7 +20,7 @@ Para seguir as etapas no IDE, use um guia passo a passo: [Use um pacote NuGet](w
 O OpenDevelop adiciona uma linha ao arquivo de projeto, por exemplo:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 O pacote é restaurado na próxima vez que você compilar. **Projeto > Restaurar Pacotes** baixa os pacotes que um projeto referencia sem compilar. Até lá, a guia **Instalados** diz "Not restored yet" para o pacote.

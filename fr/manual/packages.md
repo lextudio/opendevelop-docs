@@ -20,7 +20,7 @@ Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Utiliser un 
 OpenDevelop ajoute une ligne au fichier projet, par exemple :
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 Le package est restauré à la prochaine génération. **Projet > Restaurer les packages** télécharge les packages auxquels un projet fait référence, sans générer. D'ici là, l'onglet **Installé** indique « Not restored yet » pour le package.

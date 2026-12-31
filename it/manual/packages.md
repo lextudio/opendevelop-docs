@@ -20,7 +20,7 @@ Per seguire i passaggi nell’IDE, usa una guida passo passo: [Usa un pacchetto 
 OpenDevelop aggiunge una riga al file di progetto, ad esempio:
 
 ```xml
-<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+<PackageReference Include="Serilog" Version="4.4.2" />
 ```
 
 Il pacchetto viene ripristinato alla compilazione successiva. **Progetto > Ripristina pacchetti** scarica i pacchetti a cui un progetto fa riferimento senza compilare. Fino ad allora la scheda **Installati** indica "Not restored yet" per il pacchetto.

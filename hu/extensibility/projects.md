@@ -50,7 +50,7 @@ Az `UpdateAsync` módosítások kötegét fogadja. Mindegyiket ellenőrzi, miel�
 ```csharp
 await Extensibility.Workspaces().UpdateAsync(batch => batch
 	.CreateFile(project.Path, "/work/App/Greeter.cs", "class Greeter { }")
-	.SetPackageReference(project.Path, "Newtonsoft.Json", "13.0.4")
+	.SetPackageReference(project.Path, "Serilog", "4.4.2")
 	.SetProperty(project.Path, "Nullable", "enable"), cancellationToken);
 ```
 
