@@ -42,4 +42,6 @@ Başlık şablonu ve dilini adlandırır, örneğin "Configure your new project:
 | Testler | **xUnit**, **MSTest** veya **NUnit** test projeleri; [Birim testi](unit-testing.md) sayfasına bakın |
 | Telefon veya platformlar arası uygulama | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+6.0.1'den itibaren macOS ve Linux'ta Microsoft'un WPF ve Windows Forms şablonları listenin sonunda yer alır, **Yalnızca Windows** olarak işaretlenir ve her yerde çalışan OpenAvalon şablonunun adını verir. Orada böyle bir proje oluşturduğunuzda OpenDevelop, projenin Windows dışında derlenmesi için gereken `EnableWindowsTargeting` ayarının eklenip eklenmeyeceğini sorar. **İptal** pencereye geri döner.
+
 WPF ve Windows Forms tasarımcıları [Görsel tasarımcılar](designers.md) sayfasında anlatılır.

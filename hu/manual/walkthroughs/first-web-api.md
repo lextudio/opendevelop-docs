@@ -30,7 +30,7 @@ Gomb az IDE-ben: **Hibakeresés indítása**
 
 ## 4. Hibakeresés egy kérésben {#breakpoint}
 
-Hagyja futni a programot. A saját sorában kattintson a new szóra, és állítson be ott töréspontot az F7 billentyűvel. Töltse be újra a címet a böngészőben: a program megáll, és a „Helyi változók” panel mutatja a nevet. Az F5 elküldi a választ.
+Hagyja futni a programot. A saját sorában kattintson a new szóra, és állítson be ott töréspontot az F9 billentyűvel. Töltse be újra a címet a böngészőben: a program megáll, és a „Helyi változók” panel mutatja a nevet. Az F5 elküldi a választ.
 
 ## 5. Az API leírása mások számára {#openapi}
 

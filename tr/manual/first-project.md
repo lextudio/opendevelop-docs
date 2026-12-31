@@ -27,8 +27,8 @@ Bir şablonun, hedeflenecek çerçeve gibi kendi seçenekleri olabilir. Bunlar p
 
 ## Derleme ve çalıştırma {#build-and-run}
 
-1. **Derle > Çözümü Derle** komutunu seçin veya F8 tuşuna basın. **Çıktı** paneli derlemenin ne yaptığını gösterir. Derleme kodda hata bulursa **Hata Listesi** paneli bunları listeler; bir hataya gitmek için ona çift tıklayın.
-2. **Hata Ayıkla > Hata Ayıklayıcı Olmadan Çalıştır** komutunu seçin veya Ctrl+F5 tuşlarına basın. Program başlar.
+1. **Derle > Çözümü Derle** komutunu seçin veya Ctrl+Shift+B tuşlarına basın. **Çıktı** paneli derlemenin ne yaptığını gösterir. Derleme kodda hata bulursa **Hata Listesi** paneli bunları listeler; bir hataya gitmek için ona çift tıklayın.
+2. **Hata Ayıkla > Hata Ayıklayıcı Olmadan Çalıştır** komutunu seçin veya Ctrl+F5 (macOS'ta Alt+F5) tuşlarına basın. Program başlar.
 3. Programı bunun yerine hata ayıklayıcıda çalıştırmak için F5 tuşuna basın. [Hata ayıklama](debugging.md) sayfası orada neler yapabileceğinizi gösterir.
 
 ## Elinizdeki bir projeyi açma {#open-a-project-you-already-have}

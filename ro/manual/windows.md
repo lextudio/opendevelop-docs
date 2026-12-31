@@ -22,7 +22,7 @@ Citind codul sursă, bara de titlu a unui panou are trei butoane:
 
 Trageți un panou în altă parte a ferestrei sau lăsați-l să plutească. Biblioteca de andocare permite acest lucru și nimic din OpenDevelop nu îl dezactivează; nu a fost încercat. Nu există o comandă care să reseteze un singur panou.
 
-Pe macOS și Linux, puteți și să trageți un panou sau un document afară într-o fereastră flotantă, să mutați acea fereastră de singura ei filă și să o andocați din nou, inclusiv într-o altă fereastră flotantă. Cu Wayland pe Linux, un program nu poate alege unde sunt ferestrele sale.
+Pe macOS și Linux, puteți și să trageți un panou sau un document afară într-o fereastră flotantă, să mutați acea fereastră de singura ei filă și să o andocați din nou, inclusiv într-o altă fereastră flotantă. Cu Wayland pe Linux, un program nu poate alege unde sunt ferestrele sale. De aceea un panou flotant se deschide din nou într-un loc ales de sistem; dimensiunea, andocarea și ascunderea automată se păstrează.
 
 Când închideți ultima filă a unui grup sau a unei ferestre, documentul folosit înainte devine activ, astfel încât comenzile din meniul **Ferestre** rămân disponibile.
 
@@ -36,6 +36,8 @@ Un aranjament este dispunerea panourilor, salvată sub un nume. Aranjamentele su
 | **Aplică aranjamentul ferestrelor** | Un submeniu. Listează **Aranjament implicit**, **Aranjament decompilator** și **Doar documente**, apoi aranjamentele salvate de dumneavoastră. |
 | **Gestionează aranjamentele ferestrelor** | Deschide o fereastră pentru aranjamentele salvate. |
 | **Resetează aranjamentul ferestrelor** | Revine la dispunerea standard. |
+
+Începând cu 6.0.1, pentru a recăpăta propriul aranjament după **Doar documente** sau după un aspect salvat, alegeți din nou aspectul bifat. Modificările făcute între timp în panouri se pierd.
 
 Lista mai veche din bara de instrumente care spunea **Default layout** și intrarea **&lt;Edit&gt;** cu fereastra ei **Edit layouts** nu sunt în această versiune.
 

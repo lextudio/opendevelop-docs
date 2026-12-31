@@ -4,14 +4,14 @@
 
 | Yapılacak iş | Komut | Kısayol |
 |---|---|---|
-| Değişenleri derleme | **Derle > Çözümü Derle** | F8 |
+| Değişenleri derleme | **Derle > Çözümü Derle** | Ctrl+Shift+B |
 | Her şeyi yeniden derleme | **Derle > Çözümü Yeniden Derle** | Alt+F8 |
 | Derleme çıktısını silme | **Derle > Çözümü Temizle** | |
 | Çalışan bir derlemeyi durdurma | **Derle > Derlemeyi İptal Et** | |
 
 **Derlemeyi İptal Et**, `dotnet build` komutunu ve başlattığı her şeyi sonlandırır. Bu sayfa için komutu denemedim.
 
-Bir proje seçiliyken **Derle** menüsünde yalnızca o projeye ait komutlar da vardır: F9 onu derler, Alt+F9 yeniden derler.
+Bir proje seçiliyken **Derle** menüsünde yalnızca o projeye ait komutlar da vardır: Ctrl+B onu derler, Alt+F9 yeniden derler.
 
 Derleme, **Araçlar > Seçenekler > Genel > .NET SDK** altında seçili .NET SDK'nın MSBuild'ini kullanır. Bir proje bu SDK'nın desteklemediği bir .NET sürümünü hedefliyorsa başka birini seçin. Windows'ta bunun yerine Visual Studio'nun MSBuild'iyle derleyebilirsiniz; [Windows'ta Build Tools](installation.md#build-tools) bölümüne bakın.
 

@@ -30,7 +30,7 @@ Buton în IDE: **Pornește depanarea**
 
 ## 4. Depanați o cerere {#breakpoint}
 
-Lăsați programul să ruleze. Faceți clic pe new în linia dumneavoastră și apăsați F7 pentru a pune acolo un punct de întrerupere. Încărcați din nou adresa în browser: programul se oprește, iar panoul „Variabile locale” arată numele. F5 trimite răspunsul.
+Lăsați programul să ruleze. Faceți clic pe new în linia dumneavoastră și apăsați F9 pentru a pune acolo un punct de întrerupere. Încărcați din nou adresa în browser: programul se oprește, iar panoul „Variabile locale” arată numele. F5 trimite răspunsul.
 
 ## 5. Descrieți API-ul pentru alții {#openapi}
 

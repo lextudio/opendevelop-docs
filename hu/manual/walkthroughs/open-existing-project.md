@@ -18,7 +18,7 @@ Egy projekt összeállítása kódot futtathat a mappájából, ezért az OpenDe
 
 ## 3. Összeállítás {#build}
 
-Nyomja le az F8 billentyűt. Ha valami nincs rendben, a „Hibalista” panel felsorolja; egy bejegyzésre duplán kattintva a megfelelő helyre jut. Ha a .NET SDK hiányzik vagy nem a megfelelő, válasszon másikat itt: Eszközök > Beállítások > .NET SDK. Ezután jelölje késznek ezt a lépést.
+Nyomja le az Ctrl+Shift+B billentyűt. Ha valami nincs rendben, a „Hibalista” panel felsorolja; egy bejegyzésre duplán kattintva a megfelelő helyre jut. Ha a .NET SDK hiányzik vagy nem a megfelelő, válasszon másikat itt: Eszközök > Beállítások > .NET SDK. Ezután jelölje késznek ezt a lépést.
 
 ## 4. Futtassa {#run}
 

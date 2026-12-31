@@ -21,7 +21,7 @@ Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [C# tan
 
 ## Megállás egy sornál {#stop-at-a-line}
 
-1. Kattintson a margóra a `total += i;` sortól balra, vagy vigye a kurzort a sorra, és nyomja le az F7 billentyűt. A töréspontot piros jel mutatja.
+1. Kattintson a margóra a `total += i;` sortól balra, vagy vigye a kurzort a sorra, és nyomja le az F9 billentyűt. A töréspontot piros jel mutatja.
 2. Nyomja le az F5 billentyűt. A program elindul, és a sor futtatása előtt megáll.
 3. Nézze meg a **Helyi változók** panelt: a `total` értéke 0, az `i` értéke 1.
    ![A program a töréspontnál áll, és a panel mutatja a változókat](../../manual/images/debugging.png)
@@ -34,8 +34,8 @@ Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [C# tan
 | Művelet | Parancs | Billentyűparancs |
 |---|---|---|
 | Indítás a hibakeresőben | **Hibakeresés > Futtatás** | F5 |
-| Indítás a hibakereső nélkül | **Hibakeresés > Futtatás hibakereső nélkül** | Ctrl+F5 |
-| Töréspont beállítása vagy eltávolítása | **Hibakeresés > Töréspont elhelyezése/törlése** | F7 |
+| Indítás a hibakereső nélkül | **Hibakeresés > Futtatás hibakereső nélkül** | Ctrl+F5 (macOS-en Alt+F5) |
+| Töréspont beállítása vagy eltávolítása | **Hibakeresés > Töréspont elhelyezése/törlése** | F9 |
 | A sor futtatása | **Hibakeresés > Átlépés** | F10 |
 | Belépés a sorban hívott metódusba | **Hibakeresés > Belépés** | F11 |
 | A metódus befejezése és megállás a hívójában | **Hibakeresés > Kilépés** | Shift+F11 |
@@ -188,11 +188,13 @@ Ezt a részt a 6.0.0 egyik tesztverzióján próbáltam ki Apple-chipes macOS-en
 - A **Veremkövetés-kezelő** ablakba beilleszthet egy veremkivonatot, például egy naplóból. Kattintson duplán egy sorra, hogy a megnyitott megoldásban a kódjához ugorjon. A más számítógépről származó elérési utat a fájl neve alapján egyezteti.
 - Az **Élő vizuális fa** és az **Élő tulajdonságkezelő** ablak egy futó WPF-program elemeit és azok tulajdonságait mutatja. A programot a Hot Reload funkcióval indítsa el. Az **Elem kijelölése** paranccsal rákattinthat egy elemre a programban, hogy megtalálja a fában, és ott módosíthat egy helyi értéket. Amíg a program szünetel, az ablakok nem mutatnak újat. Ezt a kettőt nem próbáltam ki.
 
+  A 6.0.1-es verziótól, ha a futó program címsorában a Hot Reload jelvényre mutat, két gomb jelenik meg hozzájuk. Az **Élő vizuális fa** az adott ablakkal együtt előtérbe hozza az IDE-t, az **Elem kijelölése** pedig elindítja vagy befejezi egy elem kiválasztását.
+
 A **Regiszterek** ablak a vektorregisztereket és a lebegőpontos vezérlőregisztereket is tartalmazza: ARM64-en a `V0`–`V31`, x64-en az `XMM0`–`XMM15` regisztereket. A 32 bites x86-programoknál nincsenek ilyenek. Csak akkor láthatók, ha a hívási verem legfelső kerete van kijelölve. A vektorregiszterek elemleírása double, float és egész értékként is megjeleníti a tartalmat. A `V0`–`V31` regisztereket Apple-chipes macOS-en láttam; az x64-et nem próbáltam ki.
 
 **Konzolos programok a terminálban.** A hibakereséssel futtatott konzolos program a **Terminál** panelen fut, ahol beírhatja a bemenetét. A panel a hibakeresés közben és a program befejeződése után is elöl marad. Ha a kimenetet inkább a **Hibakeresés** kimenetben szeretné látni, kapcsolja ki a **Konzolos programok futtatása a Terminál ablakban, amely fogadja a bemenetüket** beállítást az **Eszközök > Beállítások > Hibakeresés** lapon. Ha a program nem indítható el, helyette a **Hibakeresés** kimenet kerül előtérbe, az okkal együtt. Olyan programot, amely nem indítható el, nem próbáltam ki.
 
-macOS és Linux rendszeren a hibakereső nélkül indított (Ctrl+F5) konzolos program is a **Terminál** panelen fut, ugyanennek a beállításnak megfelelően. Windows rendszeren megtartja a saját konzolablakát. Az ilyen programnál a **Folyamat leállítása** (Shift+F5) nem érhető el: nyomja meg a Ctrl+C billentyűt a lapján, vagy zárja be a lapot.
+macOS és Linux rendszeren a hibakereső nélkül indított (Ctrl+F5, macOS-en Alt+F5) konzolos program is a **Terminál** panelen fut, ugyanennek a beállításnak megfelelően. Windows rendszeren megtartja a saját konzolablakát. Az ilyen programnál a **Folyamat leállítása** (Shift+F5) nem érhető el: nyomja meg a Ctrl+C billentyűt a lapján, vagy zárja be a lapot.
 
 **Érték módosítása.** A **Helyi változók** ablakban új értéket adhat egy helyi változónak. Egy kibontott érték tagjait és tömbelemeit is módosíthatja ott. A **Figyelő** és a **Gyorsfigyelés** ablakban, valamint az elemleírásban végzett módosítást nem próbáltam ki.
 

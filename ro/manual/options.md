@@ -12,10 +12,10 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Faceți cunoștinț
 
 | Pagină | Ce setează |
 |---|---|
-| **Limba interfeței** | Limba meniurilor și ferestrelor. |
+| **Limba interfeței** | Limba meniurilor și ferestrelor. Începând cu 6.0.1, fiecare limbă apare în listă cu propriul nume. |
 | **Aspect** | Stilul vizual, bara de stare și barele de instrumente și locul filelor de documente. |
 | **Temă IDE** | Tema deschisă, închisă sau albastră a ferestrelor. Consultați [Fonturi, culori și teme](appearance.md). |
-| **Tastatură** | Comenzile rapide. Consultați [Comenzi rapide de la tastatură](shortcuts.md). |
+| **Tastatură** | Comenzile rapide și, începând cu 6.0.1, schema de taste. Consultați [Comenzi rapide de la tastatură](shortcuts.md). |
 | **Proiecte și soluții** | Cum se compilează proiectele. Consultați [Compilarea](building.md#build-options). |
 | **.NET SDK** | SDK-ul care compilează, depanează și testează proiectele. Consultați [Instalarea OpenDevelop](installation.md#choose-the-net-sdk). |
 | **Încărcare/Salvare** | Încărcarea datelor utilizatorului, detectarea modificărilor făcute în afara IDE-ului, codificarea implicită a fișierelor și dacă fișierele șterse ajung în [coșul de reciclare](projects.md#delete). |

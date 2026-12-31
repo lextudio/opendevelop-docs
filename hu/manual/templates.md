@@ -42,4 +42,6 @@ Amikor a **Létrehozás** gombot választottam, az OpenDevelop megírta a `Hello
 | Tesztek | **xUnit**, **MSTest** vagy **NUnit** tesztprojektek; lásd: [Egységtesztelés](unit-testing.md) |
 | Telefonos vagy platformfüggetlen alkalmazás | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+A 6.0.1-es verziótól macOS-en és Linuxon a Microsoft WPF- és Windows Forms-sablonjai a lista végén állnak, **Csak Windows** jelölést kapnak, és megnevezik azt az OpenAvalon-sablont, amely mindenhol fut. Ha ott ilyen projektet hoz létre, az OpenDevelop megkérdezi, hozzáadja-e az `EnableWindowsTargeting` beállítást, amelyre a projektnek a Windowson kívüli összeállításhoz szüksége van. A **Mégse** visszatér az ablakhoz.
+
 A WPF és a Windows Forms tervezőit a [Vizuális tervezők](designers.md) lap írja le.

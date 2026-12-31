@@ -8,12 +8,7 @@ Acesta este ghidul pas cu pas **Păstrați versiuni cu Git** din IDE. Acolo, **A
 
 ## 1. Deschideți un depozit {#open}
 
-Deschideți o soluție al cărei folder este un depozit Git. Pentru o soluție nouă, rulați întâi aceste comenzi în panoul „Terminal”:
-
-```bash
-git init
-dotnet new gitignore
-```
+Deschideți o soluție al cărei folder este un depozit Git. Pentru o soluție nouă, alegeți „Creează depozit Git” în panoul „Modificări Git”.
 
 ## 2. Modificați un fișier {#change}
 

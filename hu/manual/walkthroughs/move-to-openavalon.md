@@ -20,7 +20,7 @@ Nyissa meg a megoldást. A „Projektek” panelen kattintson a jobb gombbal a p
 
 ## 3. Összeállítás {#build}
 
-Nyomja le az F8 billentyűt. Az első összeállítás letölti az OpenAvalont. Az XAML és a kód változatlan marad. Ha az összeállítás hibát jelez, keresse meg az utolsó lépés útmutatójában. Ezután jelölje késznek ezt a lépést.
+Nyomja le az Ctrl+Shift+B billentyűt. Az első összeállítás letölti az OpenAvalont. Az XAML és a kód változatlan marad. Ha az összeállítás hibát jelez, keresse meg az utolsó lépés útmutatójában. Ezután jelölje késznek ezt a lépést.
 
 ## 4. A terv megtekintése {#design}
 

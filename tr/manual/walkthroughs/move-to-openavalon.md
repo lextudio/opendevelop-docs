@@ -20,7 +20,7 @@ Geri dönebilmek için çalışmanızı commit edin. Proje SDK stilinde olmalı 
 
 ## 3. Derleyin {#build}
 
-F8 tuşuna basın. İlk derleme OpenAvalon'u indirir. XAML'niz ve kodunuz olduğu gibi kalır. Derleme bir hata bildirirse hatayı son adımdaki kılavuzda arayın. Ardından bu adımı tamamlandı olarak işaretleyin.
+Ctrl+Shift+B tuşuna basın. İlk derleme OpenAvalon'u indirir. XAML'niz ve kodunuz olduğu gibi kalır. Derleme bir hata bildirirse hatayı son adımdaki kılavuzda arayın. Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## 4. Tasarıma bakın {#design}
 

@@ -8,12 +8,7 @@ Bu, IDE’deki **Git ile sürümleri saklayın** adım adım kılavuzudur. IDE�
 
 ## 1. Bir depo açın {#open}
 
-Klasörü bir Git deposu olan bir çözüm açın. Yeni bir çözüm için önce "Terminal" panelinde bu komutları çalıştırın:
-
-```bash
-git init
-dotnet new gitignore
-```
+Klasörü bir Git deposu olan bir çözüm açın. Yeni bir çözüm için "Git Değişiklikleri" panelinde "Git Deposu Oluştur" seçeneğini kullanın.
 
 ## 2. Bir dosyayı değiştirin {#change}
 

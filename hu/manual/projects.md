@@ -46,7 +46,7 @@ A fájlhoz nem kell direktíva: a felső szintű utasításokat vagy statikus `M
 | Művelet | Parancs |
 |---|---|
 | A fájl hibakeresése töréspontokkal | F5, vagy a szerkesztő helyi menüjében a **Fájlalapú alkalmazás hibakeresése** parancs |
-| A fájl futtatása a **Terminál** panelen | Ctrl+F5, vagy a szerkesztő helyi menüjében a **Fájlalapú alkalmazás futtatása** parancs |
+| A fájl futtatása a **Terminál** panelen | Ctrl+F5 (macOS-en Alt+F5), vagy a szerkesztő helyi menüjében a **Fájlalapú alkalmazás futtatása** parancs |
 
 A helyi menü két parancsa megnyitott mappa nélkül, illetve megnyitott megoldás mellett is működik. Ha meg van nyitva egy megoldás, az F5 a megoldást indítja el.
 
@@ -175,7 +175,7 @@ A 6.0.1-es verziótól, ha módosít egy olyan fájlt, amelyet egy projekt impor
 
 Kattintson a jobb gombbal egy projektre vagy fájlra a következő parancsokhoz:
 
-- A **Mappa megnyitása az Intézőben** parancs a fájlkezelőben mutatja meg a mappát.
+- A **Mappa megnyitása az Intézőben** parancs a fájlkezelőben mutatja meg a mappát. A 6.0.1-es verziótól macOS-en a neve **Mappa megnyitása a Finderben**, Linuxon pedig **Mappa megnyitása a fájlkezelőben**.
 - A **Kimeneti mappa megnyitása** parancs megmutatja, hová írja az összeállítás a programot.
 - A **Megnyitás a Terminálban** parancs terminált indít abban a mappában.
 

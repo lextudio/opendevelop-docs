@@ -72,7 +72,7 @@ Egy F#-projekt hivatkozhat C#-projektre. Egy F#-fájlban a kódkiegészítés, a
 
 ## Kód formázása {#format-code}
 
-A **Szerkesztés > Formátum > Újraformázás** (Ctrl+Shift+I) parancshoz [Fantomas](https://fsprojects.github.io/fantomas/) szükséges, az F# formázója. Enélkül semmi sem változik, és egy üzenet felajánlja a telepítését. Saját maga is telepítheti egy megoldáshoz, a megoldás mappájában:
+A **Szerkesztés > Formátum > Újraformázás** (Ctrl+K, Ctrl+D) parancshoz [Fantomas](https://fsprojects.github.io/fantomas/) szükséges, az F# formázója. Enélkül semmi sem változik, és egy üzenet felajánlja a telepítését. Saját maga is telepítheti egy megoldáshoz, a megoldás mappájában:
 
 ```bash
 dotnet new tool-manifest

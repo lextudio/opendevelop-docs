@@ -21,7 +21,7 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [C# öğrenin]
 
 ## Bir satırda durma {#stop-at-a-line}
 
-1. `total += i;` satırının solundaki kenar boşluğuna tıklayın veya imleci satıra getirip F7 tuşuna basın. Kırmızı bir işaret kesme noktasını gösterir.
+1. `total += i;` satırının solundaki kenar boşluğuna tıklayın veya imleci satıra getirip F9 tuşuna basın. Kırmızı bir işaret kesme noktasını gösterir.
 2. F5 tuşuna basın. Program başlar ve o satırı çalıştırmadan önce durur.
 3. **Yerel Değişkenler** paneline bakın: `total` 0, `i` ise 1 değerindedir.
    ![Program kesme noktasında durmuş, panel değişkenleri gösteriyor](../../manual/images/debugging.png)
@@ -34,8 +34,8 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [C# öğrenin]
 | Yapılacak iş | Komut | Kısayol |
 |---|---|---|
 | Hata ayıklayıcıda başlatma | **Hata Ayıkla > Çalıştır** | F5 |
-| Hata ayıklayıcı olmadan başlatma | **Hata Ayıkla > Hata Ayıklayıcı Olmadan Çalıştır** | Ctrl+F5 |
-| Kesme noktası koyma veya kaldırma | **Hata Ayıkla > Kesme Noktası Ekle/Kaldır** | F7 |
+| Hata ayıklayıcı olmadan başlatma | **Hata Ayıkla > Hata Ayıklayıcı Olmadan Çalıştır** | Ctrl+F5 (macOS'ta Alt+F5) |
+| Kesme noktası koyma veya kaldırma | **Hata Ayıkla > Kesme Noktası Ekle/Kaldır** | F9 |
 | Satırı çalıştırma | **Hata Ayıkla > Üzerinden Adımla** | F10 |
 | Satırın çağırdığı yönteme girme | **Hata Ayıkla > İçine Adımla** | F11 |
 | Yöntemi tamamlayıp çağıranında durma | **Hata Ayıkla > Dışına Adımla** | Shift+F11 |
@@ -188,11 +188,13 @@ Bu bölümü 6.0.0'ın bir test sürümünde, Apple silicon işlemcili macOS'ta,
 - **Yığın İzleme Gezgini**, örneğin bir günlükten yapıştırdığınız yığın izlemesini alır. Açık çözümdeki koduna gitmek için bir satıra çift tıklayın. Başka bir bilgisayardan gelen yol, dosyanın adına göre eşleştirilir.
 - **Canlı Görsel Ağaç** ve **Canlı Özellik Gezgini**, çalışan bir WPF programının öğelerini ve özelliklerini gösterir. Programı Hot Reload ile başlatın. **Öğe seç**, ağaçta bulmak istediğiniz öğeye programda tıklamanızı sağlar; yerel bir değeri orada değiştirebilirsiniz. Program duraklatılmışken bu pencereler yeni bir şey göstermez. Bu ikisini denemedim.
 
+  6.0.1'den itibaren, çalışan programın başlık çubuğundaki Hot Reload rozetinin üzerine geldiğinizde bunlar için iki düğme görünür. **Canlı Görsel Ağaç** IDE'yi o pencereyle birlikte öne getirir, **Öğe seç** ise bir öğe seçmeyi başlatır veya bitirir.
+
 **Yazmaçlar** penceresinde vektör yazmaçları ve kayan nokta denetim yazmaçları da vardır: ARM64'te `V0` ile `V31` arası, x64'te `XMM0` ile `XMM15` arası. 32 bit x86 programında bunlar yoktur. Yalnızca çağrı yığınının en üst çerçevesi seçiliyken görünürler. Bir vektör yazmacının ipucu, yazmacı double, float ve tamsayı değerleri olarak okur. `V0` ile `V31` arasını Apple silicon işlemcili macOS'ta gördüm; x64 denenmedi.
 
 **Terminalde konsol programları.** Hata ayıkladığınız bir konsol programı, girdisini yazabileceğiniz **Terminal** panelinde çalışır. Panel, siz hata ayıklarken ve program sona erdikten sonra önde kalır. Çıktının bunun yerine **Hata Ayıkla** çıktısında görünmesi için **Araçlar > Seçenekler > Hata Ayıklama** sayfasında **Konsol programlarını girdilerini alan Terminal penceresinde çalıştır** seçeneğini kapatın. Program başlatılamadıysa bunun yerine **Hata Ayıkla** çıktısı, nedeniyle birlikte öne gelir. Başlatılamayan bir programı denemedim.
 
-macOS ve Linux'ta hata ayıklayıcı olmadan başlattığınız (Ctrl+F5) bir konsol programı da aynı seçeneğe göre **Terminal** panelinde çalışır. Windows'ta kendi konsol penceresini korur. Böyle bir program için **İşlemi Durdur** (Shift+F5) kullanılamaz: sekmesinde Ctrl+C tuşlarına basın veya sekmeyi kapatın.
+macOS ve Linux'ta hata ayıklayıcı olmadan başlattığınız (Ctrl+F5, macOS'ta Alt+F5) bir konsol programı da aynı seçeneğe göre **Terminal** panelinde çalışır. Windows'ta kendi konsol penceresini korur. Böyle bir program için **İşlemi Durdur** (Shift+F5) kullanılamaz: sekmesinde Ctrl+C tuşlarına basın veya sekmeyi kapatın.
 
 **Bir değeri değiştirme.** **Yerel Değişkenler** penceresinde bir yerel değişkene yeni bir değer verin. Genişletilmiş bir değerin üyelerini ve dizi öğelerini de orada değiştirebilirsiniz. Bunları **İzleme** ve **Hızlı İzleme** pencerelerinde ve ipucunda değiştirmek denenmedi.
 

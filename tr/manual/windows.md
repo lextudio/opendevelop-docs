@@ -22,7 +22,7 @@ Kaynaktan okunduğuna göre bir panelin başlık çubuğunda üç düğme vardı
 
 Bir paneli pencerenin başka bir tarafına sürükleyin veya serbest bırakın. Yerleştirme kitaplığı bunu destekler ve OpenDevelop'ta hiçbir şey onu kapatmaz; denenmedi. Tek bir paneli sıfırlayan komut yoktur.
 
-macOS ve Linux'ta bir paneli veya belgeyi sürükleyip kayan bir pencereye de çıkarabilir, o pencereyi tek sekmesinden taşıyabilir ve başka bir kayan pencerenin içine de olmak üzere yeniden yerleştirebilirsiniz. Linux'ta Wayland ile bir program, pencerelerinin nerede olacağını seçemez.
+macOS ve Linux'ta bir paneli veya belgeyi sürükleyip kayan bir pencereye de çıkarabilir, o pencereyi tek sekmesinden taşıyabilir ve başka bir kayan pencerenin içine de olmak üzere yeniden yerleştirebilirsiniz. Linux'ta Wayland ile bir program, pencerelerinin nerede olacağını seçemez. Bu yüzden kayan bir panel, sistemin seçtiği bir yerde yeniden açılır; boyutu, yerleştirilmesi ve otomatik gizlenmesi korunur.
 
 Bir grubun veya pencerenin son sekmesini kapattığınızda, daha önce kullandığınız belge etkin olur; böylece **Pencere** menüsünün komutları kullanılabilir kalır.
 
@@ -36,6 +36,8 @@ Düzen, panellerin bir adla kaydedilmiş yerleşimidir. Düzenler OpenDevelop 6.
 | **Pencere Düzenini Uygula** | Bir alt menü. **Varsayılan düzen**, **Kaynak koda dönüştürücü düzeni** ve **Yalnızca belgeler** öğelerini, ardından kaydettiğiniz düzenleri listeler. |
 | **Pencere Düzenlerini Yönet...** | Kaydettiğiniz düzenler için bir pencere açar. |
 | **Pencere Düzenini Sıfırla** | Standart yerleşime döner. |
+
+6.0.1'den itibaren, **Yalnızca belgeler** veya kayıtlı bir düzenden sonra kendi yerleşiminizi geri almak için işaretli düzeni yeniden seçin. Bu arada panellerde yaptığınız değişiklikler kaybolur.
 
 **Varsayılan düzen** yazan eski araç çubuğu listesi ve **Düzenleri Düzenle** penceresiyle **&lt;Edit&gt;** girdisi bu sürümde yoktur.
 

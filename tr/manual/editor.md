@@ -50,15 +50,15 @@ OpenDevelop imleçteki kodu düzeltebildiğinde veya iyileştirebildiğinde bir 
 | Gidilecek yer | Komut | Kısayol |
 |---|---|---|
 | Bir satır, tür veya dosya | **Arama > Git** | Ctrl+G |
-| Bir sembolün tanımı | **Arama > Tanıma Git** | Ctrl+Enter veya Ctrl+tıklama |
+| Bir sembolün tanımı | **Arama > Tanıma Git** | F12 veya Ctrl+tıklama |
 | Bir arabirim üyesinin uygulaması | **Arama > Uygulamaya Git** | Ctrl+F12 |
 | Bir değişkenin veya üyenin türü | **Arama > Tür Tanımına Git** | |
-| Bir sembolün bütün kullanımları | **Arama > Başvuruları Bul** | F12 |
+| Bir sembolün bütün kullanımları | **Arama > Başvuruları Bul** | Shift+F12 |
 | Bir yöntemi çağıran yerler | **Arama > Çağıranları Bul** | |
 | Bir yöntemin çağırdığı yöntemler | **Arama > Çağrılan İşlevleri Bul** | |
 | Türetilmiş türler ve geçersiz kılmalar | **Arama > Türetilmiş Sembolleri Bul** | F6 |
-| Temel türler ve üyeler | **Arama > Temel Sembolleri Bul** | Shift+F6 |
-| Eşleşen parantez | **Arama > Eşleşen Paranteze Git** | Ctrl+B |
+| Temel türler ve üyeler | **Arama > Temel Sembolleri Bul** | Alt+Home |
+| Eşleşen parantez | **Arama > Eşleşen Paranteze Git** | Ctrl+] |
 | Sonraki sekme | **Pencere > Sonraki Pencere** | Ctrl+Tab |
 
 **Arama > Git** (Ctrl+G), siz yazdıktan kısa süre sonra çözümün türleri ve yöntemleri gibi sembollerini de listeler. Çağıranlar ve çağrılan yöntemler **Arama Sonuçları** panelinde gösterilir. Uygulamaya Git ve Tür Tanımına Git yere atlar. Birkaç yer olduğunda ne yaptıkları denenmedi.
@@ -69,9 +69,7 @@ Büyük bir çözümde **Başvuruları Bul** bir dakika veya daha uzun sürebili
 
 C# ve Visual Basic'te her tür ve üyenin üstündeki bir satır, "3 references" gibi ne kadar kullanıldığını söyler. Bu OpenLens'tir. Yerlerin listesi için ona tıklayın. Sayı, Visual Studio'daki gibi "99+ references" ile biter. Liste yine hepsini içerir, ancak büyük bir çözümde açılması bir dakika veya daha uzun sürebilir; durum çubuğu aramanın çalıştığını gösterir.
 
-**Temel Sembolleri Bul** komutunun eski tuşu Ctrl+F6 Windows ve Linux'ta hâlâ çalışır, ancak macOS onu kendine ayırır.
-
-Yer imi, geri dönmek istediğiniz bir satırı işaretler. Ctrl+M yer imi koyar veya kaldırır; Ctrl+. ve Ctrl+, sonraki ve önceki yer imine gider. **Yer İmleri** paneli hepsini listeler.
+Yer imi, geri dönmek istediğiniz bir satırı işaretler. Ctrl+K, Ctrl+K bir yer imi ekler veya kaldırır; Ctrl+K, Ctrl+N ve Ctrl+K, Ctrl+P sonraki ve önceki yer imine gider. **Yer İmleri** paneli hepsini listeler.
 
 ## Sürükle ve bırak {#drag-and-drop}
 
@@ -92,13 +90,13 @@ Durum çubuğu, yazma metin eklerken **INS**, imleçten sonraki metnin üzerine 
 
 ## Yeniden adlandırma {#rename}
 
-İmleci bir sembole getirin ve **Arama > Yeniden Adlandır** komutunu seçin veya Ctrl+R tuşlarına basın. Bu, yalnızca metni karşılaştıran bul ve değiştirden farklı olarak sembolü çözümün her yerinde değiştirir.
+İmleci bir sembole getirin ve **Arama > Yeniden Adlandır** komutunu seçin veya Ctrl+R, Ctrl+R tuşlarına basın. Bu, yalnızca metni karşılaştıran bul ve değiştirden farklı olarak sembolü çözümün her yerinde değiştirir.
 
 ## Biçimlendirme {#formatting}
 
 **Düzen > Biçim** menüsü kodu girintiler, yeniden biçimlendirir ve açıklama satırı yapar, büyük/küçük harfi değiştirir, satırları sıralar ve sekmeler ile boşluklar arasında dönüştürür. Düzenleyicinin bağlam menüsünde de kodu açıklama satırı yapma, girintileme ve yeniden biçimlendirme komutları vardır.
 
-**Yeniden Biçimlendir** (Ctrl+Shift+I) proje dosyalarında ve diğer XML dosyalarında da çalışır. Seçimi veya hiçbir şey seçili değilse bütün dosyayı biçimlendirir. Yalnızca işaretleme arasındaki boşlukları değiştirir. İyi biçimlendirilmiş XML olmayan bir dosya olduğu gibi kalır ve Hatalar paneli nedenini söyler. Bütün dosya durumunu Apple silicon işlemcili macOS'ta bir `.xml` dosyasında bağlam menüsünden denedim, ancak bir seçimi, proje dosyasını veya kısayolu denemedim.
+**Yeniden Biçimlendir** (Ctrl+K, Ctrl+D) proje dosyalarında ve diğer XML dosyalarında da çalışır. Seçimi veya hiçbir şey seçili değilse bütün dosyayı biçimlendirir. Yalnızca işaretleme arasındaki boşlukları değiştirir. İyi biçimlendirilmiş XML olmayan bir dosya olduğu gibi kalır ve Hatalar paneli nedenini söyler. Bütün dosya durumunu Apple silicon işlemcili macOS'ta bir `.xml` dosyasında bağlam menüsünden denedim, ancak bir seçimi, proje dosyasını veya kısayolu denemedim.
 
 Düzenleyici bunu kaydettiğinizde yapabilir. **Araçlar > Seçenekler > Metin Düzenleyicisi > Davranış** altında **Kaydetme** başlığında **Kaydet ve Tümünü Kaydet sırasında belgeyi biçimlendir** seçeneğini seçin. Yanındaki seçenek kaydederken `using` yönergelerini kaldırır ve sıralar. İkisi de başlangıçta kapalıdır. Bir C# dosyasında **Dosya > Kaydet** ile biçimlendirmeyi denedim; `using` seçeneğini denemedim.
 
@@ -129,7 +127,7 @@ OpenDevelop kapatırken, hiçbir açık çözüme ait olmayan bir dosya dahil, d
 
 ## Katlama {#folding}
 
-Bir bloğu daraltmak için solundaki işarete tıklayın. Ctrl+Shift+M imleçteki blok için, Ctrl+Shift+L bütün bloklar için aynısını yapar. **Düzen > Katlama > Yalnızca Tanımları Göster** yöntem gövdelerini daraltır.
+Bir bloğu daraltmak için solundaki işarete tıklayın. Ctrl+M, Ctrl+M imleçteki blok için, Ctrl+M, Ctrl+L bütün bloklar için aynısını yapar. **Düzen > Katlama > Yalnızca Tanımları Göster** yöntem gövdelerini daraltır.
 
 ## Kod şablonları {#code-templates}
 

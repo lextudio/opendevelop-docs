@@ -46,6 +46,8 @@ Faceți clic dreapta pe o soluție, un proiect, un folder sau un fișier în pan
 
 Deschideți **Vizualizare > Modificări Git**. Panoul este în dreapta.
 
+Începând cu 6.0.1, dacă soluția sau folderul deschis nu se află într-un depozit Git, alegeți în panou **Creează depozit Git**. Acesta creează depozitul în folderul respectiv, adaugă un `.gitignore` pentru .NET dacă nu există și nu comite nimic. Prima ramură este numită conform setării Git `init.defaultBranch`. Spațiul de lucru trebuie să fie [de încredere](first-project.md#open-a-project-you-already-have).
+
 1. Indicați un fișier în **În afara stage-ului** și alegeți **Adaugă în stage** sau **Adaugă tot în stage** deasupra listei.
 2. Scrieți mesajul de commit.
 3. Alegeți **Commit** sau apăsați Ctrl+Enter în mesaj.
@@ -55,6 +57,8 @@ Pentru a corecta ultimul commit, selectați mai întâi **Amend**. Dacă mesajul
 **Renunță la modificări** aruncă ce nu este în stage. OpenDevelop vă întreabă de două ori. Fișierele noi sunt șterse. Nu puteți anula aceasta.
 
 Butoanele de sus fac fetch, pull, push și stash. Un număr pe **Pull** sau **Push** spune câte commit-uri așteaptă.
+
+Începând cu 6.0.1, după un commit panoul arată hash-ul și subiectul acestuia. Într-un depozit fără depozit la distanță, **Fetch**, **Pull** și **Push** sunt gri.
 
 Un fișier apare în listă imediat ce îl salvați, creați, ștergeți sau redenumiți în OpenDevelop.
 

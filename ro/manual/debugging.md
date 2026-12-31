@@ -21,7 +21,7 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Învățați C#](wa
 
 ## Opriți programul la o linie {#stop-at-a-line}
 
-1. Faceți clic pe marginea din stânga liniei `total += i;` sau puneți cursorul pe linie și apăsați F7. Un marcaj roșu arată punctul de întrerupere.
+1. Faceți clic pe marginea din stânga liniei `total += i;` sau puneți cursorul pe linie și apăsați F9. Un marcaj roșu arată punctul de întrerupere.
 2. Apăsați F5. Programul pornește și se oprește înainte de a rula acea linie.
 3. Priviți panoul **Variabile locale**: `total` este 0, iar `i` este 1.
    ![Programul este oprit la punctul de întrerupere, iar panoul arată variabilele](../../manual/images/debugging.png)
@@ -34,8 +34,8 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Învățați C#](wa
 | Ce doriți să faceți | Comandă | Tastă rapidă |
 |---|---|---|
 | Porniți în depanator | **Depanare > Rulează** | F5 |
-| Porniți fără depanator | **Depanare > Rulează fără depanator** | Ctrl+F5 |
-| Puneți sau eliminați un punct de întrerupere | **Depanare > Comută punctul de întrerupere** | F7 |
+| Porniți fără depanator | **Depanare > Rulează fără depanator** | Ctrl+F5 (Alt+F5 pe macOS) |
+| Puneți sau eliminați un punct de întrerupere | **Depanare > Comută punctul de întrerupere** | F9 |
 | Rulați linia | **Depanare > Pas peste** | F10 |
 | Intrați în metoda pe care o apelează linia | **Depanare > Pas în interior** | F11 |
 | Terminați metoda și opriți-vă în apelantul ei | **Depanare > Pas în afară** | Shift+F11 |
@@ -188,11 +188,13 @@ Am încercat această parte pe o versiune de test 6.0.0 pe macOS cu Apple silico
 - **Explorator de urmărire a stivei** primește o urmă a stivei pe care o lipiți, de exemplu dintr-un jurnal. Faceți dublu clic pe o linie pentru a merge la codul ei din soluția deschisă. O cale de pe un alt computer este potrivită după numele fișierului.
 - **Arbore vizual live** și **Explorator de proprietăți live** arată elementele unui program WPF care rulează și proprietățile lor. Porniți programul cu Hot Reload. Cu **Selectează un element** puteți face clic pe un element din program pentru a-l găsi în arbore, iar acolo puteți schimba o valoare locală. Cât timp programul este în pauză, ferestrele nu arată nimic nou. Nu le-am încercat pe acestea două.
 
+  Începând cu 6.0.1, când treceți cu indicatorul peste insigna Hot Reload din bara de titlu a programului care rulează, aceasta arată două butoane pentru ele. **Arbore vizual live** aduce IDE-ul în prim-plan cu acea fereastră, iar **Selectează un element** începe sau încheie alegerea unui element.
+
 Fereastra **Registre** conține și registrele vectoriale și registrele de control pentru virgulă mobilă: `V0` până la `V31` pe ARM64 și `XMM0` până la `XMM15` pe x64. Un program x86 pe 32 de biți nu are niciunul. Ele apar numai cât timp este selectat cadrul de sus al stivei de apeluri. Sugestia unui registru vectorial îl interpretează ca valori double, float și întregi. Am văzut `V0` până la `V31` pe macOS cu Apple silicon; x64 nu a fost încercat.
 
 **Programe de consolă în terminal.** Un program de consolă pe care îl depanați rulează în panoul **Terminal**, unde puteți tasta datele lui de intrare. Panoul rămâne în față în timpul depanării și după încheierea programului. Pentru a avea rezultatul în ieșirea **Depanare**, dezactivați **Rulează programele de consolă în fereastra Terminal, care le preia intrarea** în **Instrumente > Opțiuni > Depanare**. Dacă programul nu a putut fi pornit, în față apare ieșirea **Depanare**, cu motivul. Nu am încercat un program care nu poate fi pornit.
 
-Pe macOS și Linux, și un program de consolă pornit fără depanator (Ctrl+F5) rulează în panoul **Terminal**, conform aceleiași opțiuni. Pe Windows își păstrează propria fereastră de consolă. **Oprește procesul** (Shift+F5) nu este disponibil pentru un astfel de program: apăsați Ctrl+C în fila sa sau închideți fila.
+Pe macOS și Linux, și un program de consolă pornit fără depanator (Ctrl+F5, pe macOS Alt+F5) rulează în panoul **Terminal**, conform aceleiași opțiuni. Pe Windows își păstrează propria fereastră de consolă. **Oprește procesul** (Shift+F5) nu este disponibil pentru un astfel de program: apăsați Ctrl+C în fila sa sau închideți fila.
 
 **Modificați o valoare.** În fereastra **Variabile locale**, dați unei variabile locale o valoare nouă. Tot acolo puteți modifica și membrii și elementele de tablou ale unei valori extinse. Modificarea lor în **Urmărire**, în **Urmărire rapidă** și în sugestie nu a fost încercată.
 

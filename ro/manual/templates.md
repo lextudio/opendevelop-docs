@@ -42,4 +42,6 @@ Când am ales **Creează**, OpenDevelop a scris `HelloWorld.slnx` și folderul p
 | Teste | Proiecte de test **xUnit**, **MSTest** sau **NUnit**; consultați [Testarea unitară](unit-testing.md) |
 | O aplicație pentru telefon sau multiplatformă | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+Începând cu 6.0.1, pe macOS și Linux șabloanele WPF și Windows Forms de la Microsoft stau ultimele în listă, sunt marcate **Doar Windows** și numesc șablonul OpenAvalon care rulează peste tot. Când creați acolo un astfel de proiect, OpenDevelop întreabă dacă să adauge `EnableWindowsTargeting`, de care proiectul are nevoie pentru a se compila în afara Windows. **Anulează** revine la fereastră.
+
 Designerele pentru WPF și Windows Forms sunt descrise în [Designere vizuale](designers.md).

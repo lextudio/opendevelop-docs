@@ -99,4 +99,6 @@ Sorularınızı, fikirlerinizi ve hata bildirimlerinizi [GitHub sorun kayıtlar�
 
 **Derle > Çözümü Derle** şu anlama gelir: **Derle** menüsünü açın ve **Çözümü Derle** komutunu seçin. **Araçlar > Seçenekler** seçenekler penceresini açar; ardından gelen adlar, o penceredeki kategori ve sayfadır.
 
-Kısayollar Windows ve Linux için yazılmıştır. macOS'ta Ctrl yerine Command kullanılır; yani Ctrl+S aynı zamanda Command+S'dir. macOS bazı kısayolları kendisi için ayırır. Her kısayolu **Araçlar > Seçenekler > Genel > Klavye** sayfasında değiştirebilirsiniz.
+Kısayollar Windows ve Linux için yazılmıştır. macOS'ta Ctrl yerine Command kullanılır; yani Ctrl+S aynı zamanda Command+S'dir. macOS bazı kısayolları kendisi için ayırır, bu yüzden birkaç komutun orada başka bir tuşu vardır: **Hata Ayıklayıcı Olmadan Çalıştır** Alt+F5'tir. Her kısayolu **Araçlar > Seçenekler > Genel > Klavye** sayfasında değiştirebilirsiniz.
+
+6.0.1'den itibaren, başka bir [tuş şeması](shortcuts.md) seçmediğiniz sürece tuşlar Visual Studio'nunkilerdir.

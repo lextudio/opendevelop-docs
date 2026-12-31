@@ -50,15 +50,15 @@ Când OpenDevelop poate repara sau îmbunătăți codul de la cursor, arată un 
 | Mergeți la | Comandă | Tastă rapidă |
 |---|---|---|
 | O linie, un tip sau un fișier | **Căutare > Mergi la** | Ctrl+G |
-| Definiția unui simbol | **Căutare > Mergi la definiție** | Ctrl+Enter sau Ctrl+clic |
+| Definiția unui simbol | **Căutare > Mergi la definiție** | F12 sau Ctrl+clic |
 | Implementarea unui membru de interfață | **Căutare > Mergi la implementare** | Ctrl+F12 |
 | Tipul unei variabile sau al unui membru | **Căutare > Mergi la definiția tipului** | |
-| Toate utilizările unui simbol | **Căutare > Găsește referințele** | F12 |
+| Toate utilizările unui simbol | **Căutare > Găsește referințele** | Shift+F12 |
 | Locurile care apelează o metodă | **Căutare > Găsește apelanții** | |
 | Metodele pe care le apelează o metodă | **Căutare > Găsește funcțiile apelate** | |
 | Tipurile derivate și suprascrierile | **Căutare > Găsește simbolurile derivate** | F6 |
-| Tipurile și membrii de bază | **Căutare > Găsește simbolurile de bază** | Shift+F6 |
-| Acolada pereche | **Căutare > Mergi la paranteza pereche** | Ctrl+B |
+| Tipurile și membrii de bază | **Căutare > Găsește simbolurile de bază** | Alt+Home |
+| Acolada pereche | **Căutare > Mergi la paranteza pereche** | Ctrl+] |
 | Fila următoare | **Ferestre > Următoarea fereastră** | Ctrl+Tab |
 
 **Căutare > Mergi la** (Ctrl+G) listează și simbolurile soluției, cum ar fi tipurile și metodele, la scurt timp după ce tastați. Apelanții și metodele apelate sunt arătate în panoul **Rezultatele căutării**. Mergi la implementare și Mergi la definiția tipului sar la loc. Ce fac când există mai multe locuri nu a fost încercat.
@@ -69,9 +69,7 @@ Când OpenDevelop poate repara sau îmbunătăți codul de la cursor, arată un 
 
 În C# și Visual Basic, o linie deasupra fiecărui tip și membru spune cât de des este folosit, de exemplu „3 referințe”. Aceasta este OpenLens. Faceți clic pe ea pentru lista locurilor. O numărătoare se oprește la „99+ referințe”, ca în Visual Studio. Lista le are în continuare pe toate, dar într-o soluție mare deschiderea ei poate dura un minut sau mai mult; bara de stare arată că rulează căutarea.
 
-Vechea tastă Ctrl+F6 pentru **Găsește simbolurile de bază** încă funcționează pe Windows și Linux, dar macOS o păstrează pentru sine.
-
-Un marcaj semnalează o linie la care doriți să reveniți. Ctrl+M pune sau elimină unul, iar Ctrl+. și Ctrl+, merg la următorul și la cel anterior. Panoul **Marcaje** le listează pe toate.
+Un marcaj însemnează o linie la care vreți să reveniți. Ctrl+K, Ctrl+K pune sau elimină unul, iar Ctrl+K, Ctrl+N și Ctrl+K, Ctrl+P merg la următorul și la cel anterior. Panoul **Marcaje** le listează pe toate.
 
 ## Glisare și fixare {#drag-and-drop}
 
@@ -92,13 +90,13 @@ Bara de stare arată **INS** când tastarea inserează text și **OVR** când su
 
 ## Redenumire {#rename}
 
-Puneți cursorul pe un simbol și alegeți **Căutare > Redenumește** sau apăsați Ctrl+R. Aceasta modifică simbolul peste tot în soluție, spre deosebire de găsire și înlocuire, care compară numai text.
+Puneți cursorul pe un simbol și alegeți **Căutare > Redenumește** sau apăsați Ctrl+R, Ctrl+R. Aceasta modifică simbolul peste tot în soluție, spre deosebire de găsire și înlocuire, care compară numai text.
 
 ## Formatare {#formatting}
 
 Meniul **Editare > Format** indentează, reformatează și comentează codul, schimbă literele mari și mici, sortează liniile și convertește între tabulatori și spații. Meniul contextual al editorului are și el comenzi pentru comentarea, indentarea și reformatarea codului.
 
-**Reformatează** (Ctrl+Shift+I) funcționează și în fișierele de proiect și în alte fișiere XML. Formatează selecția sau întregul fișier dacă nu este selectat nimic. Modifică numai spațiile albe dintre marcaje. Un fișier care nu este XML bine format rămâne așa cum este, iar panoul Erori spune de ce. Am încercat cazul întregului fișier din meniul contextual într-un fișier `.xml`, pe macOS cu Apple silicon, dar nu o selecție, un fișier de proiect sau comanda rapidă.
+**Reformatează** (Ctrl+K, Ctrl+D) funcționează și în fișierele de proiect și în alte fișiere XML. Formatează selecția sau întregul fișier dacă nu este selectat nimic. Modifică numai spațiile albe dintre marcaje. Un fișier care nu este XML bine format rămâne așa cum este, iar panoul Erori spune de ce. Am încercat cazul întregului fișier din meniul contextual într-un fișier `.xml`, pe macOS cu Apple silicon, dar nu o selecție, un fișier de proiect sau comanda rapidă.
 
 Editorul poate face acest lucru la salvare. În **Instrumente > Opțiuni > Editor de text > Comportament**, la **Salvare**, alegeți **Formatează documentul la „Salvează” și „Salvează tot”**. Opțiunea de alături elimină și sortează directivele `using` la salvare. Ambele sunt dezactivate la început. Am încercat formatarea cu **Fișier > Salvează** pe un fișier C#; nu am încercat opțiunea `using`.
 
@@ -129,7 +127,7 @@ OpenDevelop întreabă despre fiecare fișier modificat când îl închideți, �
 
 ## Pliere {#folding}
 
-Faceți clic pe marcajul din stânga unui bloc pentru a-l restrânge. Ctrl+Shift+M face același lucru pentru blocul de la cursor, iar Ctrl+Shift+L pentru toate blocurile. **Editare > Pliere > Arată doar definițiile** restrânge corpurile metodelor.
+Faceți clic pe marcajul din stânga unui bloc pentru a-l restrânge. Ctrl+M, Ctrl+M face același lucru pentru blocul de la cursor, iar Ctrl+M, Ctrl+L pentru toate blocurile. **Editare > Pliere > Arată doar definițiile** restrânge corpurile metodelor.
 
 ## Șabloane de cod {#code-templates}
 

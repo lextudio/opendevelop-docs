@@ -99,4 +99,6 @@ Dacă o pagină lipsește sau este greșită, consultați [CONTRIBUTING.md](../.
 
 **Compilare > Compilează soluția** înseamnă: deschideți meniul **Compilare** și alegeți **Compilează soluția**. **Instrumente > Opțiuni** deschide fereastra de opțiuni; numele de după acestea sunt categoria și pagina din acea fereastră.
 
-Comenzile rapide sunt scrise pentru Windows și Linux. Pe macOS, Command funcționează în locul tastei Ctrl, deci Ctrl+S este și Command+S. macOS păstrează unele comenzi rapide pentru sine. Puteți schimba orice comandă rapidă în **Instrumente > Opțiuni > General > Tastatură**.
+Comenzile rapide sunt scrise pentru Windows și Linux. Pe macOS, Command funcționează în locul tastei Ctrl, deci Ctrl+S este și Command+S. macOS păstrează unele comenzi rapide pentru sine, așa că unele comenzi au acolo altă tastă: **Rulează fără depanator** este Alt+F5. Puteți schimba orice comandă rapidă în **Instrumente > Opțiuni > General > Tastatură**.
+
+Începând cu 6.0.1, tastele sunt cele din Visual Studio, dacă nu alegeți altă [schemă de taste](shortcuts.md).

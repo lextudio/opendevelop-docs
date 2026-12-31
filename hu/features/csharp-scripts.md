@@ -25,7 +25,7 @@ Nyissa meg a fájl mappáját, majd a fájlt.
 | Teendő | Nyomja le |
 |---|---|
 | A fájl hibakeresése töréspontokkal és változókkal | F5 |
-| Futtatás a **Terminál** panelen | Ctrl+F5 |
+| Futtatás a **Terminál** panelen | Ctrl+F5 (macOS-en Alt+F5) |
 
 A fájlnak felső szintű utasításokra vagy statikus `Main` metódusra van szüksége, és sem a mappájában, sem afölötti mappában nem lehet C#-projekt. Úgy fut, ahogyan a `dotnet run` futtat egy fájlt, ezért .NET SDK 10 vagy újabb szükséges.
 

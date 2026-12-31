@@ -18,7 +18,7 @@ Bir projeyi derlemek, klasöründeki kodu çalıştırabilir; bu yüzden OpenDev
 
 ## 3. Derleyin {#build}
 
-F8 tuşuna basın. Bir sorun varsa "Hata Listesi" panelinde görünür; ilgili yere gitmek için girdiye çift tıklayın. .NET SDK eksikse veya yanlışsa "Araçlar > Seçenekler > .NET SDK" altında başka birini seçin. Ardından bu adımı tamamlandı olarak işaretleyin.
+Ctrl+Shift+B tuşuna basın. Bir sorun varsa "Hata Listesi" panelinde görünür; ilgili yere gitmek için girdiye çift tıklayın. .NET SDK eksikse veya yanlışsa "Araçlar > Seçenekler > .NET SDK" altında başka birini seçin. Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## 4. Çalıştırın {#run}
 

@@ -18,7 +18,7 @@ Compilarea unui proiect poate rula cod din folderul lui, așa că OpenDevelop î
 
 ## 3. Compilați {#build}
 
-Apăsați F8. Dacă ceva este greșit, apare în panoul „Lista erorilor”; faceți dublu clic pe o intrare pentru a merge la locul respectiv. Dacă .NET SDK lipsește sau nu este cel potrivit, alegeți altul în „Instrumente > Opțiuni > .NET SDK”. Apoi marcați acest pas ca terminat.
+Apăsați Ctrl+Shift+B. Dacă ceva este greșit, apare în panoul „Lista erorilor”; faceți dublu clic pe o intrare pentru a merge la locul respectiv. Dacă .NET SDK lipsește sau nu este cel potrivit, alegeți altul în „Instrumente > Opțiuni > .NET SDK”. Apoi marcați acest pas ca terminat.
 
 ## 4. Rulați-l {#run}
 

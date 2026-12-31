@@ -46,7 +46,7 @@ Dosyanın yönerge içermesi gerekmez: üst düzey deyimleri veya statik bir `Ma
 | Yapılacak iş | Komut |
 |---|---|
 | Dosyada kesme noktalarıyla hata ayıklama | F5 veya düzenleyicinin sağ tıklama menüsündeki **Dosya Tabanlı Uygulamada Hata Ayıkla** |
-| Dosyayı **Terminal** panelinde çalıştırma | Ctrl+F5 veya düzenleyicinin sağ tıklama menüsündeki **Dosya Tabanlı Uygulamayı Çalıştır** |
+| Dosyayı **Terminal** panelinde çalıştırma | Ctrl+F5 (macOS'ta Alt+F5) veya düzenleyicinin sağ tıklama menüsündeki **Dosya Tabanlı Uygulamayı Çalıştır** |
 
 Sağ tıklama menüsündeki iki komut, açık bir klasör yokken veya bir çözüm açıkken de çalışır. Bir çözüm açıkken F5 çözümü başlatır.
 
@@ -175,7 +175,7 @@ Bir projenin `.csproj` dosyasını düzenleyicide değiştirmek için projeye sa
 
 Şu komutlar için bir projeye veya dosyaya sağ tıklayın:
 
-- **Klasörü Explorer'da Aç** klasörü dosya yöneticinizde gösterir.
+- **Klasörü Explorer'da Aç** klasörü dosya yöneticinizde gösterir. 6.0.1'den itibaren macOS'ta adı **Klasörü Finder'da Aç**, Linux'ta ise **Klasörü Dosya Yöneticisinde Aç** olur.
 - **Çıktı Klasörünü Aç** derlemenin programı nereye yazdığını gösterir.
 - **Terminalde Aç** o klasörde bir terminal başlatır.
 

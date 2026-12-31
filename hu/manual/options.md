@@ -12,10 +12,10 @@ Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Ismerk
 
 | Lap | Mit állít be |
 |---|---|
-| **Felhasználói felület nyelve** | A menük és ablakok nyelvét. |
+| **Felhasználói felület nyelve** | A menük és ablakok nyelvét. A 6.0.1-es verziótól a listában minden nyelv a saját nevén szerepel. |
 | **Megjelenés** | A vizuális stílust, az állapotsort és az eszköztárakat, valamint a dokumentumfülek helyét. |
 | **IDE-téma** | Az ablakok világos, sötét vagy kék témáját. Lásd: [Betűtípusok, színek és témák](appearance.md). |
-| **Billentyűzet** | A billentyűparancsokat. Lásd: [Billentyűparancsok](shortcuts.md). |
+| **Billentyűzet** | A billentyűparancsokat, a 6.0.1-es verziótól pedig a billentyűsémát is. Lásd: [Billentyűparancsok](shortcuts.md). |
 | **Projektek és megoldások** | A projektek összeállításának módját. Lásd: [Összeállítás](building.md#build-options). |
 | **.NET SDK** | A projekteket összeállító, hibakereső és tesztelő SDK-t. Lásd: [Az OpenDevelop telepítése](installation.md#choose-the-net-sdk). |
 | **Betöltés/mentés** | A felhasználói adatok betöltését, az IDE-n kívül végzett módosítások észlelését, az alapértelmezett fájlkódolást és azt, hogy a törölt fájlok a [lomtárba](projects.md#delete) kerüljenek-e. |

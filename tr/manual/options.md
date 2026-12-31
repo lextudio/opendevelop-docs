@@ -12,10 +12,10 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [OpenDevelop'u
 
 | Sayfa | Ne ayarlar |
 |---|---|
-| **Arabirim Dili** | Menülerin ve pencerelerin dili. |
+| **Arabirim Dili** | Menülerin ve pencerelerin dili. 6.0.1'den itibaren her dil listede kendi adıyla yer alır. |
 | **Görünüm** | Görsel stil, durum çubuğu ve araç çubukları ile belge sekmelerinin yeri. |
 | **IDE Teması** | Pencerelerin açık, koyu veya mavi teması. [Yazı tipleri, renkler ve temalar](appearance.md) sayfasına bakın. |
-| **Klavye** | Kısayollar. [Klavye kısayolları](shortcuts.md) sayfasına bakın. |
+| **Klavye** | Kısayollar ve 6.0.1'den itibaren tuş şeması. [Klavye kısayolları](shortcuts.md) sayfasına bakın. |
 | **Projeler ve Çözümler** | Projelerin nasıl derlendiği. [Derleme](building.md#build-options) sayfasına bakın. |
 | **.NET SDK** | Projelerinizi derleyen, hatalarını ayıklayan ve sınayan SDK. [OpenDevelop'u yükleme](installation.md#choose-the-net-sdk) sayfasına bakın. |
 | **Yükle/Kaydet** | Kullanıcı verilerinin yüklenmesi, IDE dışında yapılan değişikliklerin algılanması, varsayılan dosya kodlaması ve silinen dosyaların [geri dönüşüm kutusuna](projects.md#delete) gidip gitmeyeceği. |

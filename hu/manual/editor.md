@@ -50,15 +50,15 @@ Ha az OpenDevelop ki tudja javítani vagy jobbá tudja tenni a kurzornál lévő
 | Ugrás ide | Parancs | Billentyűparancs |
 |---|---|---|
 | Egy sor, típus vagy fájl | **Keresés > Ugrás** | Ctrl+G |
-| Egy szimbólum definíciója | **Keresés > Ugrás a definícióra** | Ctrl+Enter, vagy Ctrl+kattintás |
+| Egy szimbólum definíciója | **Keresés > Ugrás a definícióra** | F12, vagy Ctrl+kattintás |
 | Egy illesztőtag megvalósítása | **Keresés > Ugrás a megvalósításra** | Ctrl+F12 |
 | Egy változó vagy tag típusa | **Keresés > Ugrás a típusdefinícióra** | |
-| Egy szimbólum összes felhasználása | **Keresés > Hivatkozások keresése** | F12 |
+| Egy szimbólum összes felhasználása | **Keresés > Hivatkozások keresése** | Shift+F12 |
 | Egy metódust hívó helyek | **Keresés > Hívók keresése** | |
 | A metódus által hívott metódusok | **Keresés > Meghívott függvények keresése** | |
 | Származtatott típusok és felülírások | **Keresés > Származtatott szimbólumok keresése** | F6 |
-| Őstípusok és őstagok | **Keresés > Alapszimbólumok keresése** | Shift+F6 |
-| A zárójel párja | **Keresés > Ugrás a zárójel párjára** | Ctrl+B |
+| Őstípusok és őstagok | **Keresés > Alapszimbólumok keresése** | Alt+Home |
+| A zárójel párja | **Keresés > Ugrás a zárójel párjára** | Ctrl+] |
 | A következő fül | **Ablak > Következő ablak** | Ctrl+Tab |
 
 A **Keresés > Ugrás** (Ctrl+G) a megoldás szimbólumait, például a típusokat és metódusokat is felsorolja, pillanatokkal a gépelés után. A hívók és a hívott metódusok a **Keresési eredmények** panelen jelennek meg. Az Ugrás a megvalósításra és az Ugrás a típusdefinícióra a helyre ugrik. Hogy több hely esetén mit tesznek, azt nem próbáltuk ki.
@@ -69,9 +69,7 @@ Nagy megoldásban a **Hivatkozások keresése** egy percig vagy tovább is tarth
 
 C#-ban és Visual Basicben minden típus és tag fölött egy sor megmondja, milyen gyakran használják, például „3 references”. Ez az OpenLens. Kattintson rá a helyek listájáért. A számlálás a „99+ references” értéknél ér véget, mint a Visual Studióban. A lista továbbra is mindet tartalmazza, de nagy megoldásban egy percig vagy tovább is tarthat a megnyitása; az állapotsor jelzi, hogy a keresés fut.
 
-Az **Alapszimbólumok keresése** régebbi billentyűje, a Ctrl+F6 Windowson és Linuxon még működik, de macOS-en a rendszer megtartja magának.
-
-A könyvjelző megjelöl egy sort, amelyhez vissza szeretne térni. A Ctrl+M elhelyez vagy eltávolít egyet, a Ctrl+. és a Ctrl+, pedig a következőre és az előzőre ugrik. A **Könyvjelzők** panel mindet felsorolja.
+A könyvjelző egy olyan sort jelöl meg, amelyhez vissza szeretne térni. A Ctrl+K, Ctrl+K elhelyez vagy eltávolít egyet, a Ctrl+K, Ctrl+N és a Ctrl+K, Ctrl+P pedig a következőre és az előzőre ugrik. A **Könyvjelzők** panel mindet felsorolja.
 
 ## Fogd és vidd {#drag-and-drop}
 
@@ -92,13 +90,13 @@ A **Keresés > Keresés** (Ctrl+Shift+F) és a **Keresés > Csere** (Ctrl+H) a k
 
 ## Átnevezés {#rename}
 
-Vigye a kurzort egy szimbólumra, és válassza a **Keresés > Átnevezés** parancsot, vagy nyomja le a Ctrl+R billentyűkombinációt. Ez a szimbólumot a megoldásban mindenhol módosítja, ellentétben a kereséssel és cserével, amely csak szöveget hasonlít össze.
+Vigye a kurzort egy szimbólumra, és válassza a **Keresés > Átnevezés** parancsot, vagy nyomja le a Ctrl+R, Ctrl+R billentyűkombinációt. Ez a szimbólumot a megoldásban mindenhol módosítja, ellentétben a kereséssel és cserével, amely csak szöveget hasonlít össze.
 
 ## Formázás {#formatting}
 
 A **Szerkesztés > Formátum** menü behúzza, újraformázza és megjegyzésbe teszi a kódot, módosítja a kis- és nagybetűket, rendezi a sorokat, és átalakít tabulátorok és szóközök között. A szerkesztő helyi menüjében is vannak parancsok a kód megjegyzésbe tételére, behúzására és újraformázására.
 
-Az **Újraformázás** (Ctrl+Shift+I) projektfájlokban és más XML-fájlokban is működik. A kijelölést formázza, vagy ha nincs semmi kijelölve, az egész fájlt. Csak a jelölők közötti üres helyet módosítja. A nem jól formált XML-fájl változatlan marad, és a Hibák panel megmondja, miért. Az egész fájlra vonatkozó esetet a helyi menüből, egy `.xml` fájlban, Apple-chipes macOS-en próbáltam ki, a kijelölést, projektfájlt és a billentyűparancsot nem.
+Az **Újraformázás** (Ctrl+K, Ctrl+D) projektfájlokban és más XML-fájlokban is működik. A kijelölést formázza, vagy ha nincs semmi kijelölve, az egész fájlt. Csak a jelölők közötti üres helyet módosítja. A nem jól formált XML-fájl változatlan marad, és a Hibák panel megmondja, miért. Az egész fájlra vonatkozó esetet a helyi menüből, egy `.xml` fájlban, Apple-chipes macOS-en próbáltam ki, a kijelölést, projektfájlt és a billentyűparancsot nem.
 
 A szerkesztő mentéskor is elvégezheti. Az **Eszközök > Beállítások > Szövegszerkesztő > Viselkedés** lap **Mentés** része alatt válassza **A dokumentum formázása a Mentés és az Összes mentése parancsnál** beállítást. A mellette lévő beállítás mentéskor eltávolítja és rendezi a `using` direktívákat. Eleinte mindkettő ki van kapcsolva. A formázást a **Fájl > Mentés** paranccsal egy C#-fájlon próbáltam ki; a `using` beállítást nem.
 
@@ -129,7 +127,7 @@ Az OpenDevelop minden módosított fájlról rákérdez, amikor bezárja, arról
 
 ## Összecsukás {#folding}
 
-Kattintson a blokk bal oldalán lévő jelre az összecsukásához. A Ctrl+Shift+M ugyanezt teszi a kurzornál lévő blokkal, a Ctrl+Shift+L pedig az összes blokkal. A **Szerkesztés > Összecsukás > Csak a definíciók megjelenítése** a metódustörzseket csukja össze.
+Kattintson a blokk bal oldalán lévő jelre az összecsukásához. A Ctrl+M, Ctrl+M ugyanezt teszi a kurzornál lévő blokkal, a Ctrl+M, Ctrl+L pedig az összes blokkal. A **Szerkesztés > Összecsukás > Csak a definíciók megjelenítése** a metódustörzseket csukja össze.
 
 ## Kódsablonok {#code-templates}
 

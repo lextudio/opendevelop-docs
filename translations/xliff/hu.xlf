@@ -2945,10 +2945,10 @@
         <target>| A fájl hibakeresése töréspontokkal és változókkal | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-e8b162d0180c" name="run/a0f085d6dde9" its:tool="Claude Sonnet 5.6" lx:written="ce58eb397c2c">
+    <unit id="u-e8b162d0180c" name="run/a0f085d6dde9" its:tool="Claude Sonnet 5.6" lx:written="bd227361f927">
       <segment state="translated">
-        <source>| Run it in the **Terminal** pad | Ctrl+F5 |</source>
-        <target>| Futtatás a **Terminál** panelen | Ctrl+F5 |</target>
+        <source>| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS) |</source>
+        <target>| Futtatás a **Terminál** panelen | Ctrl+F5 (macOS-en Alt+F5) |</target>
       </segment>
     </unit>
     <unit id="u-38b48cdffc00" name="run/3fd6245a0dd5" its:tool="Claude Sonnet 5.6" lx:written="35acac16a737">
@@ -5791,10 +5791,16 @@
         <target>Az **Összeállítás &gt; Megoldás összeállítása** jelentése: nyissa meg az **Összeállítás** menüt, és válassza a **Megoldás összeállítása** parancsot. Az **Eszközök &gt; Beállítások** parancs a beállítások ablakát nyitja meg; az utána álló nevek az ablakban lévő kategóriát és lapot jelölik.</target>
       </segment>
     </unit>
-    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Opus 5.6" lx:written="ae733af18444">
+    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Sonnet 5.6" lx:written="73fddb66ced7">
       <segment state="translated">
-        <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
-        <target>A billentyűparancsok a Windowsra és a Linuxra vonatkoznak. macOS-en a Command billentyű használható a Ctrl helyett, így a Ctrl+S egyben Command+S is. A macOS néhány billentyűparancsot magának tart fenn. Bármelyik billentyűparancsot módosíthatja az **Eszközök &gt; Beállítások &gt; Általános &gt; Billentyűzet** lapon.</target>
+        <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself, so a few commands have another key there: **Run without debugger** is Alt+F5. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
+        <target>A billentyűparancsok a Windowsra és a Linuxra vonatkoznak. macOS-en a Command billentyű használható a Ctrl helyett, így a Ctrl+S egyben Command+S is. A macOS néhány billentyűparancsot magának tart fenn, ezért ott néhány parancsnak más a billentyűje: a **Futtatás hibakereső nélkül** billentyűje az Alt+F5. Bármelyik billentyűparancsot módosíthatja az **Eszközök &gt; Beállítások &gt; Általános &gt; Billentyűzet** lapon.</target>
+      </segment>
+    </unit>
+    <unit id="u-fffd29604e25" name="conventions/262a0123fa5f" its:tool="Claude Sonnet 5.6" lx:written="62c874190c0e">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, the keys are those of Visual Studio, unless you choose another [key scheme](<mrk id="m2" translate="no">shortcuts.md</mrk>).</source>
+        <target>A <mrk id="m1" translate="no">6.0.1</mrk>-es verziótól a billentyűk a Visual Studio billentyűi, hacsak nem választ másik [billentyűsémát](<mrk id="m2" translate="no">shortcuts.md</mrk>).</target>
       </segment>
     </unit>
   </file>
@@ -7327,10 +7333,10 @@
         <target>Könyvjelző elhelyezése</target>
       </segment>
     </unit>
-    <unit id="u-59f5fe6993e0" name="set-a-bookmark/0933f1602b1d" its:tool="Claude Sonnet 5.6" lx:written="cda6c980c82f">
+    <unit id="u-59f5fe6993e0" name="set-a-bookmark/0933f1602b1d" its:tool="Claude Sonnet 5.6" lx:written="e22f6427192f">
       <segment state="translated">
-        <source>Put the caret on a line and press Ctrl+M, or choose **Search &gt; Toggle Bookmark**. A bookmark icon appears in the margin left of the line number. Press Ctrl+M again on the same line to remove it.</source>
-        <target>Vigye a kurzort egy sorra, és nyomja le a Ctrl+M billentyűkombinációt, vagy válassza a **Keresés &gt; Könyvjelző elhelyezése/törlése** parancsot. A sorszámtól balra, a margón egy könyvjelzőikon jelenik meg. Ugyanazon a soron a Ctrl+M újbóli lenyomásával eltávolíthatja.</target>
+        <source>Put the caret on a line and press Ctrl+K, Ctrl+K, or choose **Search &gt; Toggle Bookmark**. A bookmark icon appears in the margin left of the line number. Press the two keys again on the same line to remove it.</source>
+        <target>Vigye a kurzort egy sorra, és nyomja le a Ctrl+K, Ctrl+K billentyűkombinációt, vagy válassza a **Keresés &gt; Könyvjelző elhelyezése/törlése** parancsot. A sorszámtól balra, a margón egy könyvjelzőikon jelenik meg. Ugyanazon a soron a két billentyű újbóli lenyomásával eltávolíthatja.</target>
       </segment>
     </unit>
     <unit id="u-8d0a4e02231e" name="set-a-bookmark/464ea25622d1" its:tool="Claude Sonnet 5.6" lx:written="f3dcfcd3624b">
@@ -7339,10 +7345,10 @@
         <target>![Két könyvjelző a <mrk id="m1" translate="no">Tip.cs</mrk> fájlban és a Könyvjelzők panel](<mrk id="m2" translate="no">images/bookmarks.png</mrk>)</target>
       </segment>
     </unit>
-    <unit id="u-bfb3bcd9f9c6" name="set-a-bookmark/f32152688225" its:tool="Claude Sonnet 5.6" lx:written="682e5c92b5ac">
+    <unit id="u-bfb3bcd9f9c6" name="set-a-bookmark/f32152688225" its:tool="Claude Sonnet 5.6" lx:written="4dcaf236001d">
       <segment state="translated">
-        <source>In the test, bookmarks were set on lines 10 and 21 of `<mrk id="m1" translate="no">Tip.cs</mrk>` with Ctrl+M. The icon showed on line 10 and the **Bookmarks** pad listed `<mrk id="m2" translate="no">Tip.cs</mrk> <mrk id="m3" translate="no">@line</mrk> 10` and `<mrk id="m4" translate="no">Tip.cs</mrk> <mrk id="m5" translate="no">@line</mrk> 21`.</source>
-        <target>A tesztben a `<mrk id="m1" translate="no">Tip.cs</mrk>` 10. és 21. sorára helyeztünk könyvjelzőt a Ctrl+M billentyűkombinációval. A 10. soron megjelent az ikon, a **Könyvjelzők** panel pedig a `<mrk id="m2" translate="no">Tip.cs</mrk> <mrk id="m3" translate="no">@line</mrk> 10` és a `<mrk id="m4" translate="no">Tip.cs</mrk> <mrk id="m5" translate="no">@line</mrk> 21` bejegyzést sorolta fel.</target>
+        <source>In the test, bookmarks were set on lines 10 and 21 of `<mrk id="m1" translate="no">Tip.cs</mrk>` with Ctrl+M, the key of <mrk id="m2" translate="no">6.0.0</mrk>. The icon showed on line 10 and the **Bookmarks** pad listed `<mrk id="m3" translate="no">Tip.cs</mrk> <mrk id="m4" translate="no">@line</mrk> 10` and `<mrk id="m5" translate="no">Tip.cs</mrk> <mrk id="m6" translate="no">@line</mrk> 21`.</source>
+        <target>A tesztben a `<mrk id="m1" translate="no">Tip.cs</mrk>` 10. és 21. sorára helyeztünk könyvjelzőt a Ctrl+M billentyűkombinációval, amely a <mrk id="m2" translate="no">6.0.0</mrk> billentyűje. A 10. soron megjelent az ikon, a **Könyvjelzők** panel pedig a `<mrk id="m3" translate="no">Tip.cs</mrk> <mrk id="m4" translate="no">@line</mrk> 10` és a `<mrk id="m5" translate="no">Tip.cs</mrk> <mrk id="m6" translate="no">@line</mrk> 21` bejegyzést sorolta fel.</target>
       </segment>
     </unit>
     <unit id="u-469489634282" name="#the-bookmarks-pad" its:tool="Claude Sonnet 5.6" lx:written="b871d6611477">
@@ -7363,10 +7369,10 @@
         <target>| Gomb | Mit tesz |</target>
       </segment>
     </unit>
-    <unit id="u-3570f082337e" name="the-bookmarks-pad/59985c68c424" its:tool="Claude Sonnet 5.6" lx:written="9416bc4f4ff5">
+    <unit id="u-3570f082337e" name="the-bookmarks-pad/59985c68c424" its:tool="Claude Sonnet 5.6" lx:written="c6ed40b324ce">
       <segment state="translated">
-        <source>| Set/unset bookmark at current line | The same as Ctrl+M. |</source>
-        <target>| Könyvjelző elhelyezése/törlése az aktuális sorban | Ugyanaz, mint a Ctrl+M. |</target>
+        <source>| Set/unset bookmark at current line | The same as Ctrl+K, Ctrl+K. |</source>
+        <target>| Könyvjelző elhelyezése/törlése az aktuális sorban | Ugyanaz, mint a Ctrl+K, Ctrl+K. |</target>
       </segment>
     </unit>
     <unit id="u-a2108a579f10" name="the-bookmarks-pad/d74c187b6609" its:tool="Claude Sonnet 5.6" lx:written="483c46db02dd">
@@ -7390,13 +7396,13 @@
     <unit id="u-5078292578f6" name="the-bookmarks-pad/44a54b7bfa75" its:tool="Claude Sonnet 5.6" lx:written="e2df583589d9">
       <segment state="translated">
         <source>| Delete all bookmarks in all buffers | Removes every bookmark, in all open files. |</source>
-        <target>| Delete all bookmarks in all buffers (minden könyvjelző törlése minden pufferben) | Minden megnyitott fájlban eltávolítja az összes könyvjelzőt. |</target>
+        <target>| Az összes könyvjelző törlése az összes pufferben | Minden megnyitott fájlban eltávolítja az összes könyvjelzőt. |</target>
       </segment>
     </unit>
-    <unit id="u-be5bccc5bb17" name="the-bookmarks-pad/befc5530ed77" its:tool="Claude Sonnet 5.6" lx:written="c96e6123c436">
+    <unit id="u-be5bccc5bb17" name="the-bookmarks-pad/befc5530ed77" its:tool="Claude Sonnet 5.6" lx:written="83c10df6d281">
       <segment state="translated">
-        <source>With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to line 21, and **Goto previous bookmark** moved it back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other. **Delete all bookmarks in all buffers** emptied the list. Ctrl+M on a line that already has a bookmark removed it.</source>
-        <target>Amikor a kurzor az 1. soron volt, a **Következő könyvjelzőre ugrás** a 10., majd a 21. sorra vitte, az **Előző könyvjelzőre ugrás** pedig vissza a 10. sorra. Az állapotsor mutatta a sort. A **Könyvjelző törlése** eltávolította a kijelölt könyvjelzőt, a másikat megtartotta. A **Delete all bookmarks in all buffers** kiürítette a listát. A Ctrl+M egy már könyvjelzővel ellátott soron eltávolította azt.</target>
+        <source>With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to line 21, and **Goto previous bookmark** moved it back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other. **Delete all bookmarks in all buffers** emptied the list. The key on a line that already has a bookmark removed it.</source>
+        <target>Amikor a kurzor az 1. soron volt, a **Következő könyvjelzőre ugrás** a 10., majd a 21. sorra vitte, az **Előző könyvjelzőre ugrás** pedig vissza a 10. sorra. Az állapotsor mutatta a sort. A **Könyvjelző törlése** eltávolította a kijelölt könyvjelzőt, a másikat megtartotta. **Az összes könyvjelző törlése az összes pufferben** kiürítette a listát. A billentyű egy már könyvjelzővel ellátott soron eltávolította azt.</target>
       </segment>
     </unit>
     <unit id="u-b79a78995390" name="the-bookmarks-pad/f37b5fa1df6d" its:tool="Claude Sonnet 5.6" lx:written="4e071dd8a6ad">
@@ -7405,10 +7411,10 @@
         <target>Amikor a <mrk id="m1" translate="no">6.0</mrk>-ban három sort szúrtam be a fájl elejére, a margón lévő ikon a sorával együtt lejjebb került. A **Könyvjelzők** panel követte: a 12. és a 21. soron lévő könyvjelzők a módosítás után `<mrk id="m2" translate="no">@line</mrk> 15` és `<mrk id="m3" translate="no">@line</mrk> 24` néven szerepeltek. Az <mrk id="m4" translate="no">5.9.8</mrk>-ban a panel megtartotta a régi sorszámokat. A tesztben a panel a későbbi sort sorolta fel előbb: a `<mrk id="m5" translate="no">@line</mrk> 21` a `<mrk id="m6" translate="no">@line</mrk> 12` előtt, a `<mrk id="m7" translate="no">@line</mrk> 24` a `<mrk id="m8" translate="no">@line</mrk> 15` előtt. Ilyen módosítás után a panel egy bejegyzésére való dupla kattintást nem próbáltuk ki.</target>
       </segment>
     </unit>
-    <unit id="u-8fea8ff17997" name="the-bookmarks-pad/860ff01f90cf" its:tool="Claude Sonnet 5.6" lx:written="95e92dd7c918">
+    <unit id="u-31287a534200" name="the-bookmarks-pad/3765a9436dad" its:tool="Claude Sonnet 5.6" lx:written="8597ece64169">
       <segment state="translated">
-        <source>The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All Bookmarks**. The menu shows Ctrl+comma and Ctrl+period for the previous and the next bookmark. In 6.0 I sent Ctrl+period twice and Ctrl+comma once as keystrokes from a test tool, with the caret on a line that had a bookmark and another bookmark below it. The caret did not move to the other bookmark; the characters `.` and `,` were typed into the file. I cannot say whether the keys work on a real keyboard, because the test tool may not send them the way a keyboard does.</source>
-        <target>A **Keresés** menüben ugyanezek a parancsok szerepelnek: **Könyvjelző elhelyezése/törlése**, **Előző könyvjelző**, **Következő könyvjelző** és **Minden könyvjelző törlése**. A menü a Ctrl+vessző és a Ctrl+pont billentyűkombinációt mutatja az előző és a következő könyvjelzőhöz. A 6.0-ban egy teszteszközből billentyűleütésként kétszer küldtem Ctrl+pontot és egyszer Ctrl+vesszőt úgy, hogy a kurzor egy könyvjelzős soron állt, alatta pedig volt egy másik könyvjelző. A kurzor nem ugrott a másik könyvjelzőre; a `.` és a `,` karakter beíródott a fájlba. Nem tudom megmondani, hogy a billentyűk működnek-e valódi billentyűzeten, mert lehet, hogy a teszteszköz nem úgy küldi őket, ahogyan egy billentyűzet.</target>
+        <source>The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All Bookmarks**. With the default key scheme of <mrk id="m1" translate="no">6.0.1</mrk>, the previous bookmark is Ctrl+K, Ctrl+P and the next one Ctrl+K, Ctrl+N. I have not tried these two keys.</source>
+        <target>A **Keresés** menüben ugyanezek a parancsok találhatók: **Könyvjelző elhelyezése/törlése**, **Előző könyvjelző**, **Következő könyvjelző** és **Minden könyvjelző törlése**. A <mrk id="m1" translate="no">6.0.1</mrk> alapértelmezett billentyűsémájában az előző könyvjelző a Ctrl+K, Ctrl+P, a következő pedig a Ctrl+K, Ctrl+N. Ezt a két billentyűt nem próbáltam ki.</target>
       </segment>
     </unit>
   </file>
@@ -7431,10 +7437,10 @@
         <target>| Teendő | Parancs | Billentyűparancs |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="011eb5f8db83">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="0532ba9e5aba">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | F8 |</source>
-        <target>| A módosítások fordítása | **Összeállítás &gt; Megoldás összeállítása** | F8 |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
+        <target>| A módosítások fordítása | **Összeállítás &gt; Megoldás összeállítása** | Ctrl+Shift+B |</target>
       </segment>
     </unit>
     <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="ce23377c9b76">
@@ -7461,10 +7467,10 @@
         <target>Az **Összeállítás megszakítása** leállítja a `dotnet build` parancsot és mindazt, amit elindított. A parancsot ehhez a laphoz nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="5c78e06f3efa">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="d3f54fc02db7">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: F9 builds it and Alt+F9 rebuilds it.</source>
-        <target>Ha egy projekt ki van jelölve, az **Összeállítás** menüben a kizárólag arra a projektre vonatkozó parancsok is megjelennek: az F9 összeállítja, az Alt+F9 újra összeállítja.</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
+        <target>Ha egy projekt ki van jelölve, az **Összeállítás** menüben a kizárólag arra a projektre vonatkozó parancsok is megjelennek: a Ctrl+B összeállítja, az Alt+F9 újra összeállítja.</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="4e45ee7f2b31">
@@ -8425,10 +8431,10 @@
         <target>Megállás egy sornál</target>
       </segment>
     </unit>
-    <unit id="u-019d511148eb" name="stop-at-a-line/6747fb6ead65" its:tool="Claude Opus 5.6" lx:written="c5a375024443">
+    <unit id="u-019d511148eb" name="stop-at-a-line/6747fb6ead65" its:tool="Claude Sonnet 5.6" lx:written="7e7cb6e609c3">
       <segment state="translated">
-        <source>Click in the margin at the left of `total += i;`, or put the caret on the line and press F7. A red mark shows the breakpoint.</source>
-        <target>Kattintson a margóra a `total += i;` sortól balra, vagy vigye a kurzort a sorra, és nyomja le az F7 billentyűt. A töréspontot piros jel mutatja.</target>
+        <source>Click in the margin at the left of `total += i;`, or put the caret on the line and press F9. A red mark shows the breakpoint.</source>
+        <target>Kattintson a margóra a `total += i;` sortól balra, vagy vigye a kurzort a sorra, és nyomja le az F9 billentyűt. A töréspontot piros jel mutatja.</target>
       </segment>
     </unit>
     <unit id="u-4b963cf3ed8f" name="stop-at-a-line/884ce9fcaa71" its:tool="Claude Opus 5.6" lx:written="c71b3be50db4">
@@ -8475,16 +8481,16 @@
         <target>| Indítás a hibakeresőben | **Hibakeresés &gt; Futtatás** | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="1e5a34b03cb1">
+    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Sonnet 5.6" lx:written="eabaf003114e">
       <segment state="translated">
-        <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
-        <target>| Indítás a hibakereső nélkül | **Hibakeresés &gt; Futtatás hibakereső nélkül** | Ctrl+F5 |</target>
+        <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 (Alt+F5 on macOS) |</source>
+        <target>| Indítás a hibakereső nélkül | **Hibakeresés &gt; Futtatás hibakereső nélkül** | Ctrl+F5 (macOS-en Alt+F5) |</target>
       </segment>
     </unit>
-    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="b582e501add5">
+    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Sonnet 5.6" lx:written="f4d77362bf4c">
       <segment state="translated">
-        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
-        <target>| Töréspont beállítása vagy eltávolítása | **Hibakeresés &gt; Töréspont elhelyezése/törlése** | F7 |</target>
+        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F9 |</source>
+        <target>| Töréspont beállítása vagy eltávolítása | **Hibakeresés &gt; Töréspont elhelyezése/törlése** | F9 |</target>
       </segment>
     </unit>
     <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="6e803af4f083">
@@ -8991,6 +8997,12 @@
         <target>Az **Élő vizuális fa** és az **Élő tulajdonságkezelő** ablak egy futó WPF-program elemeit és azok tulajdonságait mutatja. A programot a Hot Reload funkcióval indítsa el. Az **Elem kijelölése** paranccsal rákattinthat egy elemre a programban, hogy megtalálja a fában, és ott módosíthat egy helyi értéket. Amíg a program szünetel, az ablakok nem mutatnak újat. Ezt a kettőt nem próbáltam ki.</target>
       </segment>
     </unit>
+    <unit id="u-c0915acbf4e3" name="more-debugger-windows/056993ccfc87" its:tool="Claude Sonnet 5.6" lx:written="f920b6394d84">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, when you point at the Hot Reload badge in the title bar of the running program, it shows two buttons for them. **Live Visual Tree** brings the IDE to the front with that window, and **Select Element** starts or ends picking an element.</source>
+        <target>A <mrk id="m1" translate="no">6.0.1</mrk>-es verziótól, ha a futó program címsorában a Hot Reload jelvényre mutat, két gomb jelenik meg hozzájuk. Az **Élő vizuális fa** az adott ablakkal együtt előtérbe hozza az IDE-t, az **Elem kijelölése** pedig elindítja vagy befejezi egy elem kiválasztását.</target>
+      </segment>
+    </unit>
     <unit id="u-09c7df64148d" name="more-debugger-windows/c848661b03a9" its:tool="Claude Opus 5.6" lx:written="cf6abde4a88b">
       <segment state="translated">
         <source>The **Registers** window also has the vector and floating point control registers: `V0` to `V31` on ARM64, and `XMM0` to `XMM15` on x64. A 32-bit x86 program has none. They show only while the top frame of the call stack is selected. The tooltip of a vector register reads it as doubles, floats and integers. I saw `V0` to `V31` on macOS with Apple silicon; x64 was not tried.</source>
@@ -9003,10 +9015,10 @@
         <target>**Konzolos programok a terminálban.** A hibakereséssel futtatott konzolos program a **Terminál** panelen fut, ahol beírhatja a bemenetét. A panel a hibakeresés közben és a program befejeződése után is elöl marad. Ha a kimenetet inkább a **Hibakeresés** kimenetben szeretné látni, kapcsolja ki a **Konzolos programok futtatása a Terminál ablakban, amely fogadja a bemenetüket** beállítást az **Eszközök &gt; Beállítások &gt; Hibakeresés** lapon. Ha a program nem indítható el, helyette a **Hibakeresés** kimenet kerül előtérbe, az okkal együtt. Olyan programot, amely nem indítható el, nem próbáltam ki.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="c8a77417c6a3">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="53c9f25f4754">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
-        <target>macOS és Linux rendszeren a hibakereső nélkül indított (Ctrl+F5) konzolos program is a **Terminál** panelen fut, ugyanennek a beállításnak megfelelően. Windows rendszeren megtartja a saját konzolablakát. Az ilyen programnál a **Folyamat leállítása** (Shift+F5) nem érhető el: nyomja meg a Ctrl+C billentyűt a lapján, vagy zárja be a lapot.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5, on macOS Alt+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>macOS és Linux rendszeren a hibakereső nélkül indított (Ctrl+F5, macOS-en Alt+F5) konzolos program is a **Terminál** panelen fut, ugyanennek a beállításnak megfelelően. Windows rendszeren megtartja a saját konzolablakát. Az ilyen programnál a **Folyamat leállítása** (Shift+F5) nem érhető el: nyomja meg a Ctrl+C billentyűt a lapján, vagy zárja be a lapot.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="cf68d7fa6aa2">
@@ -10355,10 +10367,10 @@
         <target>| Egy sor, típus vagy fájl | **Keresés &gt; Ugrás** | Ctrl+G |</target>
       </segment>
     </unit>
-    <unit id="u-63ef7ee69d01" name="moving-around/950c2eae744a" its:tool="Claude Sonnet 5.6" lx:written="e2bd2994e94a">
+    <unit id="u-63ef7ee69d01" name="moving-around/950c2eae744a" its:tool="Claude Sonnet 5.6" lx:written="551dd524730f">
       <segment state="translated">
-        <source>| The definition of a symbol | **Search &gt; Goto Definition** | Ctrl+Enter, or Ctrl+click |</source>
-        <target>| Egy szimbólum definíciója | **Keresés &gt; Ugrás a definícióra** | Ctrl+Enter, vagy Ctrl+kattintás |</target>
+        <source>| The definition of a symbol | **Search &gt; Goto Definition** | F12, or Ctrl+click |</source>
+        <target>| Egy szimbólum definíciója | **Keresés &gt; Ugrás a definícióra** | F12, vagy Ctrl+kattintás |</target>
       </segment>
     </unit>
     <unit id="u-44bb8a4703d8" name="moving-around/92c44b440680" its:tool="Claude Sonnet 5.6" lx:written="27fbe2984a1f">
@@ -10373,10 +10385,10 @@
         <target>| Egy változó vagy tag típusa | **Keresés &gt; Ugrás a típusdefinícióra** | |</target>
       </segment>
     </unit>
-    <unit id="u-ae4c43050c8f" name="moving-around/e4456a75912a" its:tool="Claude Sonnet 5.6" lx:written="75bbf14d434d">
+    <unit id="u-ae4c43050c8f" name="moving-around/e4456a75912a" its:tool="Claude Sonnet 5.6" lx:written="2cdec6755067">
       <segment state="translated">
-        <source>| All uses of a symbol | **Search &gt; Find References** | F12 |</source>
-        <target>| Egy szimbólum összes felhasználása | **Keresés &gt; Hivatkozások keresése** | F12 |</target>
+        <source>| All uses of a symbol | **Search &gt; Find References** | Shift+F12 |</source>
+        <target>| Egy szimbólum összes felhasználása | **Keresés &gt; Hivatkozások keresése** | Shift+F12 |</target>
       </segment>
     </unit>
     <unit id="u-868f4e2bc071" name="moving-around/e9e618d8cd49" its:tool="Claude Sonnet 5.6" lx:written="3d9a83b3d1a8">
@@ -10397,16 +10409,16 @@
         <target>| Származtatott típusok és felülírások | **Keresés &gt; Származtatott szimbólumok keresése** | F6 |</target>
       </segment>
     </unit>
-    <unit id="u-5fce9d143710" name="moving-around/150a4e268d52" its:tool="Claude Sonnet 5.6" lx:written="b65d3aaec465">
+    <unit id="u-5fce9d143710" name="moving-around/150a4e268d52" its:tool="Claude Sonnet 5.6" lx:written="d07e4bdafbe9">
       <segment state="translated">
-        <source>| Base types and members | **Search &gt; Find base symbols** | Shift+F6 |</source>
-        <target>| Őstípusok és őstagok | **Keresés &gt; Alapszimbólumok keresése** | Shift+F6 |</target>
+        <source>| Base types and members | **Search &gt; Find base symbols** | Alt+Home |</source>
+        <target>| Őstípusok és őstagok | **Keresés &gt; Alapszimbólumok keresése** | Alt+Home |</target>
       </segment>
     </unit>
-    <unit id="u-6253c9168d0d" name="moving-around/d20dd2bd300d" its:tool="Claude Sonnet 5.6" lx:written="161b4ab4466d">
+    <unit id="u-6253c9168d0d" name="moving-around/d20dd2bd300d" its:tool="Claude Sonnet 5.6" lx:written="0ad4399bac90">
       <segment state="translated">
-        <source>| The matching brace | **Search &gt; Goto Matching Brace** | Ctrl+B |</source>
-        <target>| A zárójel párja | **Keresés &gt; Ugrás a zárójel párjára** | Ctrl+B |</target>
+        <source>| The matching brace | **Search &gt; Goto Matching Brace** | Ctrl+] |</source>
+        <target>| A zárójel párja | **Keresés &gt; Ugrás a zárójel párjára** | Ctrl+] |</target>
       </segment>
     </unit>
     <unit id="u-769b952593f1" name="moving-around/f606edb82a9d" its:tool="Claude Sonnet 5.6" lx:written="2c6a2fd5c106">
@@ -10439,16 +10451,10 @@
         <target>C#-ban és Visual Basicben minden típus és tag fölött egy sor megmondja, milyen gyakran használják, például „3 references”. Ez az OpenLens. Kattintson rá a helyek listájáért. A számlálás a „99+ references” értéknél ér véget, mint a Visual Studióban. A lista továbbra is mindet tartalmazza, de nagy megoldásban egy percig vagy tovább is tarthat a megnyitása; az állapotsor jelzi, hogy a keresés fut.</target>
       </segment>
     </unit>
-    <unit id="u-2987d28dc038" name="moving-around/641fae92445e" its:tool="Claude Sonnet 5.6" lx:written="ed74995bf5d7">
+    <unit id="u-07e2440218b2" name="openlens/de0d274bf1ec" its:tool="Claude Sonnet 5.6" lx:written="a83df9cf2ffd">
       <segment state="translated">
-        <source>The older key Ctrl+F6 of **Find base symbols** still works on Windows and Linux, but macOS keeps it for itself.</source>
-        <target>Az **Alapszimbólumok keresése** régebbi billentyűje, a Ctrl+F6 Windowson és Linuxon még működik, de macOS-en a rendszer megtartja magának.</target>
-      </segment>
-    </unit>
-    <unit id="u-96323a4c5282" name="moving-around/0f4d81ef2a59" its:tool="Claude Sonnet 5.6" lx:written="3989513aa277">
-      <segment state="translated">
-        <source>A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and the previous one. The **Bookmarks** pad lists them all.</source>
-        <target>A könyvjelző megjelöl egy sort, amelyhez vissza szeretne térni. A Ctrl+M elhelyez vagy eltávolít egyet, a Ctrl+. és a Ctrl+, pedig a következőre és az előzőre ugrik. A **Könyvjelzők** panel mindet felsorolja.</target>
+        <source>A bookmark marks a line that you want to come back to. Ctrl+K, Ctrl+K sets or removes one, and Ctrl+K, Ctrl+N and Ctrl+K, Ctrl+P go to the next and the previous one. The **Bookmarks** pad lists them all.</source>
+        <target>A könyvjelző egy olyan sort jelöl meg, amelyhez vissza szeretne térni. A Ctrl+K, Ctrl+K elhelyez vagy eltávolít egyet, a Ctrl+K, Ctrl+N és a Ctrl+K, Ctrl+P pedig a következőre és az előzőre ugrik. A **Könyvjelzők** panel mindet felsorolja.</target>
       </segment>
     </unit>
     <unit id="u-c7f526855267" name="#drag-and-drop" its:tool="Claude Sonnet 5.6" lx:written="2b376bc68ef7">
@@ -10511,10 +10517,10 @@
         <target>Átnevezés</target>
       </segment>
     </unit>
-    <unit id="u-6a0847174ed7" name="rename/e35a72a8fefd" its:tool="Claude Sonnet 5.6" lx:written="7378685a1edb">
+    <unit id="u-6a0847174ed7" name="rename/e35a72a8fefd" its:tool="Claude Sonnet 5.6" lx:written="512b814b7e82">
       <segment state="translated">
-        <source>Put the caret on a symbol and choose **Search &gt; Rename**, or press Ctrl+R. This changes the symbol everywhere in the solution, unlike find and replace, which only compares text.</source>
-        <target>Vigye a kurzort egy szimbólumra, és válassza a **Keresés &gt; Átnevezés** parancsot, vagy nyomja le a Ctrl+R billentyűkombinációt. Ez a szimbólumot a megoldásban mindenhol módosítja, ellentétben a kereséssel és cserével, amely csak szöveget hasonlít össze.</target>
+        <source>Put the caret on a symbol and choose **Search &gt; Rename**, or press Ctrl+R, Ctrl+R. This changes the symbol everywhere in the solution, unlike find and replace, which only compares text.</source>
+        <target>Vigye a kurzort egy szimbólumra, és válassza a **Keresés &gt; Átnevezés** parancsot, vagy nyomja le a Ctrl+R, Ctrl+R billentyűkombinációt. Ez a szimbólumot a megoldásban mindenhol módosítja, ellentétben a kereséssel és cserével, amely csak szöveget hasonlít össze.</target>
       </segment>
     </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="f69549cfa8a4">
@@ -10529,10 +10535,10 @@
         <target>A **Szerkesztés &gt; Formátum** menü behúzza, újraformázza és megjegyzésbe teszi a kódot, módosítja a kis- és nagybetűket, rendezi a sorokat, és átalakít tabulátorok és szóközök között. A szerkesztő helyi menüjében is vannak parancsok a kód megjegyzésbe tételére, behúzására és újraformázására.</target>
       </segment>
     </unit>
-    <unit id="u-ce99f5cf9ae2" name="formatting/950708d35448" its:tool="Claude Sonnet 5.6" lx:written="e280852f88f8">
+    <unit id="u-ce99f5cf9ae2" name="formatting/950708d35448" its:tool="Claude Sonnet 5.6" lx:written="480c76caabcd">
       <segment state="translated">
-        <source>**Reformat** (Ctrl+Shift+I) also works in project files and other XML files. It formats the selection, or the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `<mrk id="m1" translate="no">.xml</mrk>` file, on macOS with Apple silicon, but not a selection, a project file or the shortcut.</source>
-        <target>Az **Újraformázás** (Ctrl+Shift+I) projektfájlokban és más XML-fájlokban is működik. A kijelölést formázza, vagy ha nincs semmi kijelölve, az egész fájlt. Csak a jelölők közötti üres helyet módosítja. A nem jól formált XML-fájl változatlan marad, és a Hibák panel megmondja, miért. Az egész fájlra vonatkozó esetet a helyi menüből, egy `<mrk id="m1" translate="no">.xml</mrk>` fájlban, Apple-chipes macOS-en próbáltam ki, a kijelölést, projektfájlt és a billentyűparancsot nem.</target>
+        <source>**Reformat** (Ctrl+K, Ctrl+D) also works in project files and other XML files. It formats the selection, or the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `<mrk id="m1" translate="no">.xml</mrk>` file, on macOS with Apple silicon, but not a selection, a project file or the shortcut.</source>
+        <target>Az **Újraformázás** (Ctrl+K, Ctrl+D) projektfájlokban és más XML-fájlokban is működik. A kijelölést formázza, vagy ha nincs semmi kijelölve, az egész fájlt. Csak a jelölők közötti üres helyet módosítja. A nem jól formált XML-fájl változatlan marad, és a Hibák panel megmondja, miért. Az egész fájlra vonatkozó esetet a helyi menüből, egy `<mrk id="m1" translate="no">.xml</mrk>` fájlban, Apple-chipes macOS-en próbáltam ki, a kijelölést, projektfájlt és a billentyűparancsot nem.</target>
       </segment>
     </unit>
     <unit id="u-ba7eb5d6cde6" name="formatting/4c3722fed9b4" its:tool="Claude Sonnet 5.6" lx:written="5cf2311018dd">
@@ -10625,10 +10631,10 @@
         <target>Összecsukás</target>
       </segment>
     </unit>
-    <unit id="u-61e8c5a372d7" name="folding/3c6bbe2657f9" its:tool="Claude Sonnet 5.6" lx:written="4d998719c76c">
+    <unit id="u-61e8c5a372d7" name="folding/3c6bbe2657f9" its:tool="Claude Sonnet 5.6" lx:written="43d30cc4df50">
       <segment state="translated">
-        <source>Click the marker at the left of a block to collapse it. Ctrl+Shift+M does the same for the block at the caret, and Ctrl+Shift+L for all blocks. **Edit &gt; Folding &gt; Show definitions only** collapses the method bodies.</source>
-        <target>Kattintson a blokk bal oldalán lévő jelre az összecsukásához. A Ctrl+Shift+M ugyanezt teszi a kurzornál lévő blokkal, a Ctrl+Shift+L pedig az összes blokkal. A **Szerkesztés &gt; Összecsukás &gt; Csak a definíciók megjelenítése** a metódustörzseket csukja össze.</target>
+        <source>Click the marker at the left of a block to collapse it. Ctrl+M, Ctrl+M does the same for the block at the caret, and Ctrl+M, Ctrl+L for all blocks. **Edit &gt; Folding &gt; Show definitions only** collapses the method bodies.</source>
+        <target>Kattintson a blokk bal oldalán lévő jelre az összecsukásához. A Ctrl+M, Ctrl+M ugyanezt teszi a kurzornál lévő blokkal, a Ctrl+M, Ctrl+L pedig az összes blokkal. A **Szerkesztés &gt; Összecsukás &gt; Csak a definíciók megjelenítése** a metódustörzseket csukja össze.</target>
       </segment>
     </unit>
     <unit id="u-ec76b4fd0f5a" name="#code-templates" its:tool="Claude Sonnet 5.6" lx:written="816e08c0e78b">
@@ -11583,16 +11589,16 @@
         <target>Összeállítás és futtatás</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="bf4dd3bcef74">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="c23c20466a3e">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Válassza az **Összeállítás &gt; Megoldás összeállítása** parancsot, vagy nyomja le az F8 billentyűt. A **Kimenet** panel mutatja, mit csinál az összeállítás. Ha hibákat talál a kódban, a **Hibalista** panel felsorolja őket; duplán kattintva egy hibára odaugorhat.</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>Válassza az **Összeállítás &gt; Megoldás összeállítása** parancsot, vagy nyomja le a Ctrl+Shift+B billentyűkombinációt. A **Kimenet** panel mutatja, mit csinál az összeállítás. Ha hibákat talál a kódban, a **Hibalista** panel felsorolja őket; duplán kattintva egy hibára odaugorhat.</target>
       </segment>
     </unit>
-    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="652efd7fccb1">
+    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="261c524c77ac">
       <segment state="translated">
-        <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5. The program starts.</source>
-        <target>Válassza a **Hibakeresés &gt; Futtatás hibakereső nélkül** parancsot, vagy nyomja le a Ctrl+F5 billentyűkombinációt. A program elindul.</target>
+        <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5 (Alt+F5 on macOS). The program starts.</source>
+        <target>Válassza a **Hibakeresés &gt; Futtatás hibakereső nélkül** parancsot, vagy nyomja le a Ctrl+F5 (macOS-en Alt+F5) billentyűkombinációt. A program elindul.</target>
       </segment>
     </unit>
     <unit id="u-1e5163a8914e" name="build-and-run/8a26ad2cc7d9" its:tool="Claude Opus 5.6" lx:written="ee5d7b58d1e9">
@@ -11945,10 +11951,10 @@
         <target>Kód formázása</target>
       </segment>
     </unit>
-    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Sonnet 5.6" lx:written="2c04adce78b5">
+    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Sonnet 5.6" lx:written="3b7817bd9fad">
       <segment state="translated">
-        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+Shift+I) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
-        <target>A **Szerkesztés &gt; Formátum &gt; Újraformázás** (Ctrl+Shift+I) parancshoz [Fantomas](https://fsprojects.github.io/fantomas/) szükséges, az F# formázója. Enélkül semmi sem változik, és egy üzenet felajánlja a telepítését. Saját maga is telepítheti egy megoldáshoz, a megoldás mappájában:</target>
+        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+K, Ctrl+D) needs [Fantomas](https://fsprojects.github.io/fantomas/), the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
+        <target>A **Szerkesztés &gt; Formátum &gt; Újraformázás** (Ctrl+K, Ctrl+D) parancshoz [Fantomas](https://fsprojects.github.io/fantomas/) szükséges, az F# formázója. Enélkül semmi sem változik, és egy üzenet felajánlja a telepítését. Saját maga is telepítheti egy megoldáshoz, a megoldás mappájában:</target>
       </segment>
     </unit>
     <unit id="u-d59ef8ba8307" name="format-code/9a91ef185951" its:tool="Claude Sonnet 5.6" lx:written="3f5ccee42f8a">
@@ -12325,6 +12331,12 @@
         <target>Nyissa meg a **Nézet &gt; Git-módosítások** panelt. A panel jobb oldalon van.</target>
       </segment>
     </unit>
+    <unit id="u-b89dd178694d" name="stage-and-commit/66ef1e4a953c" its:tool="Claude Sonnet 5.6" lx:written="63bc0321a307">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, if the solution or the open folder is not in a Git repository, choose **Create Git Repository** in the pad. It makes the repository in that folder, adds a `<mrk id="m2" translate="no">.gitignore</mrk>` for <mrk id="m3" translate="no">.NET</mrk> if there is none, and commits nothing. The first branch is named as your Git setting `<mrk id="m4" translate="no">init.defaultBranch</mrk>` says. The workspace must be [trusted](first-<mrk id="m5" translate="no">project.md</mrk>#open-a-project-you-already-have).</source>
+        <target>A <mrk id="m1" translate="no">6.0.1</mrk>-es verziótól, ha a megoldás vagy a megnyitott mappa nincs Git-tárolóban, válassza a panelen a **Git-tároló létrehozása** lehetőséget. Ez létrehozza a tárolót abban a mappában, hozzáad egy <mrk id="m3" translate="no">.NET</mrk>-hez való `<mrk id="m2" translate="no">.gitignore</mrk>` fájlt, ha még nincs, és semmit sem véglegesít. Az első ág neve a Git `<mrk id="m4" translate="no">init.defaultBranch</mrk>` beállítása szerinti. A munkaterületnek [megbízhatónak](first-<mrk id="m5" translate="no">project.md</mrk>#open-a-project-you-already-have) kell lennie.</target>
+      </segment>
+    </unit>
     <unit id="u-7b16cfd44a72" name="stage-and-commit/1cb6bbabf942" its:tool="Claude Sonnet 5.6" lx:written="e5930cce9a9a">
       <segment state="translated">
         <source>Point at a file in **Not staged** and choose **Stage**, or **Stage All** above the list.</source>
@@ -12359,6 +12371,12 @@
       <segment state="translated">
         <source>The buttons at the top fetch, pull, push and stash. A number on **Pull** or **Push** says how many commits wait.</source>
         <target>A fenti gombok lekérik (fetch), pullolják, pusholják és stasholják a változásokat. A **Pull** vagy a **Push** melletti szám megmutatja, hány commit vár.</target>
+      </segment>
+    </unit>
+    <unit id="u-ad32bd8b7bb2" name="stage-and-commit/77f4083f641e" its:tool="Claude Sonnet 5.6" lx:written="fa845d99a011">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, after a commit the pad shows its hash and subject. In a repository without a remote, **Fetch**, **Pull** and **Push** are gray.</source>
+        <target>A <mrk id="m1" translate="no">6.0.1</mrk>-es verziótól a panel egy véglegesítés után megjeleníti annak kivonatát és tárgyát. Távoli tároló nélküli tárolóban a **Fetch**, a **Pull** és a **Push** szürke.</target>
       </segment>
     </unit>
     <unit id="u-9e4eaa65ec87" name="stage-and-commit/9007c4454ee7" its:tool="Claude Sonnet 5.6" lx:written="e9d0afd57417">
@@ -14393,10 +14411,10 @@
         <target>| Lap | Mit állít be |</target>
       </segment>
     </unit>
-    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="43a16501b99b">
+    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="ab34c0251b23">
       <segment state="translated">
-        <source>| **UI Language** | The language of the menus and windows. |</source>
-        <target>| **Felhasználói felület nyelve** | A menük és ablakok nyelvét. |</target>
+        <source>| **UI Language** | The language of the menus and windows. From <mrk id="m1" translate="no">6.0.1</mrk>, each language has its own name in the list. |</source>
+        <target>| **Felhasználói felület nyelve** | A menük és ablakok nyelvét. A <mrk id="m1" translate="no">6.0.1</mrk>-es verziótól a listában minden nyelv a saját nevén szerepel. |</target>
       </segment>
     </unit>
     <unit id="u-8b088231bce9" name="general/d61849e33e0d" its:tool="Claude Sonnet 5.6" lx:written="8e191784ffb6">
@@ -14411,10 +14429,10 @@
         <target>| **IDE-téma** | Az ablakok világos, sötét vagy kék témáját. Lásd: [Betűtípusok, színek és témák](<mrk id="m1" translate="no">appearance.md</mrk>). |</target>
       </segment>
     </unit>
-    <unit id="u-ea383abe009d" name="general/4477c8b2383d" its:tool="Claude Sonnet 5.6" lx:written="a9748ab96f56">
+    <unit id="u-ea383abe009d" name="general/4477c8b2383d" its:tool="Claude Sonnet 5.6" lx:written="c1f565e8614d">
       <segment state="translated">
-        <source>| **Keyboard** | The shortcuts. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>). |</source>
-        <target>| **Billentyűzet** | A billentyűparancsokat. Lásd: [Billentyűparancsok](<mrk id="m1" translate="no">shortcuts.md</mrk>). |</target>
+        <source>| **Keyboard** | The shortcuts, and from <mrk id="m1" translate="no">6.0.1</mrk> the key scheme. See [Keyboard shortcuts](<mrk id="m2" translate="no">shortcuts.md</mrk>). |</source>
+        <target>| **Billentyűzet** | A billentyűparancsokat, a <mrk id="m1" translate="no">6.0.1</mrk>-es verziótól pedig a billentyűsémát is. Lásd: [Billentyűparancsok](<mrk id="m2" translate="no">shortcuts.md</mrk>). |</target>
       </segment>
     </unit>
     <unit id="u-eb8e436399af" name="general/f180bf8837fe" its:tool="Claude Sonnet 5.6" lx:written="2b2a4b10584d">
@@ -14823,7 +14841,7 @@
         <target>Egy hibás sort írtam a `<mrk id="m1" translate="no">Tip.cs</mrk>` fájlba:</target>
       </segment>
     </unit>
-    <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude Sonnet 5.6" lx:written="bd0ad4b66067">
+    <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude Sonnet 5.6" lx:written="657ae048c9c0">
       <segment state="translated">
         <source>The editor underlines it in red as you type. After a build the pad showed in 6.0 "1 Error, 0 Warnings, 0 Messages" and one row: "Cannot implicitly convert type 'string' to 'int' (CS0029)" with its line and column. In 5.9.8 the same mistake was listed twice, because `dotnet build` prints every diagnostic again in its closing summary and the IDE read both lines; 6.0 lists it once. The first try used a project that targets Windows on macOS; there the build stopped early with a NETSDK1100 warning, and I added `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` to the project to reach the compiler.</source>
         <target>A szerkesztő gépelés közben pirossal aláhúzza. Egy összeállítás után a 6.0-ban a panel „1 Error, 0 Warnings, 0 Messages” feliratot és egyetlen sort mutatott: „Cannot implicitly convert type 'string' to 'int' (CS0029)” a sorával és oszlopával. Az 5.9.8-ban ugyanez a hiba kétszer szerepelt, mert a `dotnet build` a záró összegzésben minden diagnosztikát újra kiír, és az IDE mindkét sort beolvasta; a 6.0 egyszer sorolja fel. Az első próba egy macOS-en Windowst célzó projekttel történt; ott az összeállítás korán leállt egy NETSDK1100 figyelmeztetéssel, és a fordító eléréséhez hozzáadtam a projekthez az `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` elemet.</target>
@@ -15131,10 +15149,10 @@
         <target>| A fájl hibakeresése töréspontokkal | F5, vagy a szerkesztő helyi menüjében a **Fájlalapú alkalmazás hibakeresése** parancs |</target>
       </segment>
     </unit>
-    <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude Opus 5.6" lx:written="9a3047dbcf66">
+    <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude Sonnet 5.6" lx:written="1c2963fa3cfc">
       <segment state="translated">
-        <source>| Run it in the **Terminal** pad | Ctrl+F5, or **Run File-Based App** in the right-click menu of the editor |</source>
-        <target>| A fájl futtatása a **Terminál** panelen | Ctrl+F5, vagy a szerkesztő helyi menüjében a **Fájlalapú alkalmazás futtatása** parancs |</target>
+        <source>| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS), or **Run File-Based App** in the right-click menu of the editor |</source>
+        <target>| A fájl futtatása a **Terminál** panelen | Ctrl+F5 (macOS-en Alt+F5), vagy a szerkesztő helyi menüjében a **Fájlalapú alkalmazás futtatása** parancs |</target>
       </segment>
     </unit>
     <unit id="u-30f6223392fc" name="file-based-apps/6518cf596c1f" its:tool="Claude Opus 5.6" lx:written="78f7a5ff28b4">
@@ -15527,7 +15545,7 @@
         <target>Kattintson a jobb gombbal egy projektre, és válassza a **Projektfájl szerkesztése** parancsot, hogy a `.csproj` fájlját a szerkesztőben módosítsa. A **Projekt &gt; Projektbeállítások** parancs egy ablakban jeleníti meg a projekt beállításait; lásd: [Projekt beállításai](building.md#project-options). A kijelölt elem tulajdonságainak megtekintéséhez válassza a **Tulajdonságok** parancsot.</target>
       </segment>
     </unit>
-    <unit id="u-05720ae8fc91" name="edit-the-project-file/3ed2a0bb1dcf" its:tool="Claude Sonnet 5.6" lx:written="1ae6d5b21112">
+    <unit id="u-05720ae8fc91" name="edit-the-project-file/3ed2a0bb1dcf" lx:written="10096295f9fb">
       <segment state="translated">
         <source>When you change a file that a project imports, such as `<mrk id="m1" translate="no">Directory.Build.props</mrk>`, `<mrk id="m2" translate="no">Directory.Build.targets</mrk>` or `<mrk id="m3" translate="no">Directory.Packages.props</mrk>`, the change takes effect without a restart from <mrk id="m4" translate="no">6.0.1</mrk>. This also works for a new file of these names, and for a change by Git or another editor. OpenDevelop looks at these files when you return to its window, when you save one, and after a Git command in the IDE. For changes from outside, **Detect external changes to files** in **Tools &gt; Options &gt; General &gt; Load/Save** has to be on, as it is by default.</source>
         <target>A <mrk id="m4" translate="no">6.0.1</mrk>-es verziótól, ha módosít egy olyan fájlt, amelyet egy projekt importál, például a `<mrk id="m1" translate="no">Directory.Build.props</mrk>`, a `<mrk id="m2" translate="no">Directory.Build.targets</mrk>` vagy a `<mrk id="m3" translate="no">Directory.Packages.props</mrk>` fájlt, a módosítás újraindítás nélkül érvénybe lép. Ez az ilyen nevű új fájlokra, valamint a Git vagy egy másik szerkesztő által végzett módosításokra is érvényes. Az OpenDevelop akkor nézi meg ezeket a fájlokat, amikor visszatér az ablakához, amikor elmenti valamelyiket, és az IDE-ben futtatott Git-parancs után. A kívülről érkező módosításokhoz az **Eszközök &gt; Beállítások &gt; Általános &gt; Betöltés/mentés** helyen lévő **A fájlok külső módosításainak észlelése** beállításnak bekapcsolva kell lennie, ahogy alapértelmezés szerint van.</target>
@@ -15545,10 +15563,10 @@
         <target>Kattintson a jobb gombbal egy projektre vagy fájlra a következő parancsokhoz:</target>
       </segment>
     </unit>
-    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Opus 5.6" lx:written="0c001e6f3c8b">
+    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Sonnet 5.6" lx:written="46f74d377444">
       <segment state="translated">
-        <source>**Open Folder in Explorer** shows the folder in your file manager.</source>
-        <target>A **Mappa megnyitása az Intézőben** parancs a fájlkezelőben mutatja meg a mappát.</target>
+        <source>**Open Folder in Explorer** shows the folder in your file manager. From <mrk id="m1" translate="no">6.0.1</mrk>, on macOS it is called **Open Folder in Finder**, and on Linux **Open Folder in File Manager**.</source>
+        <target>A **Mappa megnyitása az Intézőben** parancs a fájlkezelőben mutatja meg a mappát. A <mrk id="m1" translate="no">6.0.1</mrk>-es verziótól macOS-en a neve **Mappa megnyitása a Finderben**, Linuxon pedig **Mappa megnyitása a fájlkezelőben**.</target>
       </segment>
     </unit>
     <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="6dee53ea2609">
@@ -17031,6 +17049,12 @@
       <segment state="translated">
         <source>| A phone or cross-platform app | **<mrk id="m1" translate="no">.NET</mrk> MAUI**, **Avalonia**, **Uno Platform** |</source>
         <target>| Telefonos vagy platformfüggetlen alkalmazás | **<mrk id="m1" translate="no">.NET</mrk> MAUI**, **Avalonia**, **Uno Platform** |</target>
+      </segment>
+    </unit>
+    <unit id="u-f72393678aea" name="which-template-for-which-job/cf8a1b4688f4" its:tool="Claude Sonnet 5.6" lx:written="d59ed9a44944">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, on macOS and Linux the templates of Microsoft's WPF and Windows Forms stand last in the list, are marked **Windows only**, and name the OpenAvalon template that runs everywhere. When you create such a project there, OpenDevelop asks whether to add `<mrk id="m2" translate="no">EnableWindowsTargeting</mrk>`, which the project needs to build outside Windows. **Cancel** goes back to the window.</source>
+        <target>A <mrk id="m1" translate="no">6.0.1</mrk>-es verziótól macOS-en és Linuxon a Microsoft WPF- és Windows Forms-sablonjai a lista végén állnak, **Csak Windows** jelölést kapnak, és megnevezik azt az OpenAvalon-sablont, amely mindenhol fut. Ha ott ilyen projektet hoz létre, az OpenDevelop megkérdezi, hozzáadja-e az `<mrk id="m2" translate="no">EnableWindowsTargeting</mrk>` beállítást, amelyre a projektnek a Windowson kívüli összeállításhoz szüksége van. A **Mégse** visszatér az ablakhoz.</target>
       </segment>
     </unit>
     <unit id="u-8f67874470c7" name="which-template-for-which-job/c6e3e088f8d7" its:tool="Claude Sonnet 5.6" lx:written="ac99f79e1982">
@@ -20105,10 +20129,10 @@
         <target>Húzzon egy panelt az ablak másik oldalára, vagy hagyja lebegni. A dokkoló kódtár ezt támogatja, és az OpenDevelopban semmi sem kapcsolja ki; nem próbáltuk ki. Nincs olyan parancs, amely egyetlen panelt állítana vissza.</target>
       </segment>
     </unit>
-    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="b0259ffa3bd3">
+    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="90595cef1c55">
       <segment state="translated">
-        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are.</source>
-        <target>macOS-en és Linuxon a paneleket és dokumentumokat lebegő ablakba is kihúzhatja, az ablakot az egyetlen fülénél fogva mozgathatja, majd újra dokkolhatja, akár egy másik lebegő ablakba is. Linuxon Waylanddel a programok nem választhatják meg, hol legyenek az ablakaik.</target>
+        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are. So a floating pad opens again at a place that the system chooses; its size, docking and auto-hide are kept.</source>
+        <target>macOS-en és Linuxon a paneleket és dokumentumokat lebegő ablakba is kihúzhatja, az ablakot az egyetlen fülénél fogva mozgathatja, majd újra dokkolhatja, akár egy másik lebegő ablakba is. Linuxon Waylanddel a programok nem választhatják meg, hol legyenek az ablakaik. Ezért a lebegő panel a rendszer által választott helyen nyílik meg újra; a mérete, a dokkolása és az automatikus elrejtése megmarad.</target>
       </segment>
     </unit>
     <unit id="u-e56550827b3f" name="show-and-hide-a-pad/44c9b32d6a19" its:tool="Claude Sonnet 5.6" lx:written="96dd55f3d2d3">
@@ -20157,6 +20181,12 @@
       <segment state="translated">
         <source>| **Reset Window Layout** | Goes back to the standard arrangement. |</source>
         <target>| **Ablakelrendezés visszaállítása** | Visszatér a szabványos elrendezéshez. |</target>
+      </segment>
+    </unit>
+    <unit id="u-81fc95521eec" name="layouts/df2f1d8ddfbb" its:tool="Claude Sonnet 5.6" lx:written="65f8c78b3399">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, to get your own arrangement back after **Documents only** or a saved layout, choose the ticked layout again. Changes that you made to the pads in between are lost.</source>
+        <target>A <mrk id="m1" translate="no">6.0.1</mrk>-es verziótól, ha a **Csak dokumentumok** vagy egy mentett elrendezés után vissza szeretné kapni a saját elrendezését, válassza ki újra a bepipált elrendezést. A közben a paneleken végzett módosítások elvesznek.</target>
       </segment>
     </unit>
     <unit id="u-c83a177fd283" name="layouts/c6acc6e71f8e" its:tool="Claude Sonnet 5.6" lx:written="06cadbb6319d">

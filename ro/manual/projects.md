@@ -46,7 +46,7 @@ Fișierul nu are nevoie de nicio directivă: funcționează și un fișier `.cs`
 | Ce doriți să faceți | Comandă |
 |---|---|
 | Depanați fișierul, cu puncte de întrerupere | F5 sau **Depanează aplicația bazată pe fișier** din meniul clic dreapta al editorului |
-| Rulați-l în panoul **Terminal** | Ctrl+F5 sau **Rulează aplicația bazată pe fișier** din meniul clic dreapta al editorului |
+| Rulați-l în panoul **Terminal** | Ctrl+F5 (Alt+F5 pe macOS) sau **Rulează aplicația bazată pe fișier** din meniul clic dreapta al editorului |
 
 Cele două comenzi din meniul clic dreapta funcționează și fără un folder deschis sau cu o soluție deschisă. Când este deschisă o soluție, F5 pornește soluția.
 
@@ -175,7 +175,7 @@ Când modificați un fișier pe care îl importă un proiect, cum ar fi `Directo
 
 Faceți clic dreapta pe un proiect sau pe un fișier pentru aceste comenzi:
 
-- **Deschide folderul în Explorer** arată folderul în managerul dumneavoastră de fișiere.
+- **Deschide folderul în Explorer** arată folderul în managerul dumneavoastră de fișiere. Începând cu 6.0.1, pe macOS comanda se numește **Deschide folderul în Finder**, iar pe Linux **Deschide folderul în managerul de fișiere**.
 - **Deschide folderul de ieșire** arată unde scrie compilarea programul.
 - **Deschide în terminal** pornește un terminal în acel folder.
 

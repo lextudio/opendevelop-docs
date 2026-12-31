@@ -30,7 +30,7 @@ IDE’deki düğme: **Hata ayıklamayı başlat**
 
 ## 4. Bir istekte hata ayıklayın {#breakpoint}
 
-Programı çalışır durumda bırakın. Kendi satırınızda new sözcüğüne tıklayın ve oraya bir kesme noktası koymak için F7 tuşuna basın. Adresi tarayıcıda yeniden yükleyin: program durur ve "Yerel Değişkenler" paneli adı gösterir. F5 yanıtı gönderir.
+Programı çalışır durumda bırakın. Kendi satırınızda new sözcüğüne tıklayın ve oraya bir kesme noktası koymak için F9 tuşuna basın. Adresi tarayıcıda yeniden yükleyin: program durur ve "Yerel Değişkenler" paneli adı gösterir. F5 yanıtı gönderir.
 
 ## 5. API'yi başkalarına tanımlayın {#openapi}
 

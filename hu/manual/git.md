@@ -46,6 +46,8 @@ Kattintson a jobb gombbal egy megoldásra, projektre, mappára vagy fájlra a **
 
 Nyissa meg a **Nézet > Git-módosítások** panelt. A panel jobb oldalon van.
 
+A 6.0.1-es verziótól, ha a megoldás vagy a megnyitott mappa nincs Git-tárolóban, válassza a panelen a **Git-tároló létrehozása** lehetőséget. Ez létrehozza a tárolót abban a mappában, hozzáad egy .NET-hez való `.gitignore` fájlt, ha még nincs, és semmit sem véglegesít. Az első ág neve a Git `init.defaultBranch` beállítása szerinti. A munkaterületnek [megbízhatónak](first-project.md#open-a-project-you-already-have) kell lennie.
+
 1. Mutasson egy fájlra a **Nincs előkészítve** listában, és válassza az **Előkészítés** parancsot, vagy a lista fölötti **Összes előkészítése** parancsot.
 2. Írja meg a commitüzenetet.
 3. Válassza a **Commit** gombot, vagy nyomja le a Ctrl+Enter billentyűkombinációt az üzenetben.
@@ -55,6 +57,8 @@ A legutóbbi commit javításához előbb jelölje be a **Javítás** lehetősé
 A **Módosítások elvetése** eldobja a nem előkészített változásokat. Az OpenDevelop kétszer rákérdez. Az új fájlok törlődnek. Ez nem vonható vissza.
 
 A fenti gombok lekérik (fetch), pullolják, pusholják és stasholják a változásokat. A **Pull** vagy a **Push** melletti szám megmutatja, hány commit vár.
+
+A 6.0.1-es verziótól a panel egy véglegesítés után megjeleníti annak kivonatát és tárgyát. Távoli tároló nélküli tárolóban a **Fetch**, a **Pull** és a **Push** szürke.
 
 Egy fájl azonnal megjelenik a listában, amint az OpenDevelopban menti, létrehozza, törli vagy átnevezi.
 

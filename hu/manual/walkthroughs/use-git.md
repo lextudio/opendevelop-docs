@@ -8,12 +8,7 @@ Ez az IDE **Verziók kezelése Gittel** című útmutatója. Az IDE-ben a **Súg
 
 ## 1. Tárház megnyitása {#open}
 
-Nyisson meg egy megoldást, amelynek mappája Git-tárház. Új megoldásnál előbb futtassa ezeket a parancsokat a „Terminál” panelen:
-
-```bash
-git init
-dotnet new gitignore
-```
+Nyisson meg egy megoldást, amelynek mappája Git-tároló. Új megoldásnál válassza a „Git-módosítások” panelen a „Git-tároló létrehozása” gombot.
 
 ## 2. Fájl módosítása {#change}
 

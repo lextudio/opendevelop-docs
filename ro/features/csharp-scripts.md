@@ -25,7 +25,7 @@ Deschideți folderul fișierului, apoi fișierul.
 | Ce doriți să faceți | Apăsați |
 |---|---|
 | Depanați fișierul, cu puncte de întrerupere și variabile | F5 |
-| Rulați-l în panoul **Terminal** | Ctrl+F5 |
+| Rulați-l în panoul **Terminal** | Ctrl+F5 (Alt+F5 pe macOS) |
 
 Fișierul are nevoie de instrucțiuni de nivel superior sau de o metodă statică `Main` și de niciun proiect C# în folderul lui sau într-un folder de deasupra. Rulează așa cum rulează `dotnet run` un fișier, deci aveți nevoie de SDK-ul .NET 10 sau mai nou.
 

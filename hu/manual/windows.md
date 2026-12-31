@@ -22,7 +22,7 @@ A forráskód szerint a panel címsorában három gomb van:
 
 Húzzon egy panelt az ablak másik oldalára, vagy hagyja lebegni. A dokkoló kódtár ezt támogatja, és az OpenDevelopban semmi sem kapcsolja ki; nem próbáltuk ki. Nincs olyan parancs, amely egyetlen panelt állítana vissza.
 
-macOS-en és Linuxon a paneleket és dokumentumokat lebegő ablakba is kihúzhatja, az ablakot az egyetlen fülénél fogva mozgathatja, majd újra dokkolhatja, akár egy másik lebegő ablakba is. Linuxon Waylanddel a programok nem választhatják meg, hol legyenek az ablakaik.
+macOS-en és Linuxon a paneleket és dokumentumokat lebegő ablakba is kihúzhatja, az ablakot az egyetlen fülénél fogva mozgathatja, majd újra dokkolhatja, akár egy másik lebegő ablakba is. Linuxon Waylanddel a programok nem választhatják meg, hol legyenek az ablakaik. Ezért a lebegő panel a rendszer által választott helyen nyílik meg újra; a mérete, a dokkolása és az automatikus elrejtése megmarad.
 
 Amikor bezárja egy csoport vagy ablak utolsó lapját, a korábban használt dokumentum lesz aktív, így az **Ablak** menü parancsai elérhetők maradnak.
 
@@ -36,6 +36,8 @@ Az elrendezés a panelek névvel elmentett elhelyezése. Az elrendezések az Ope
 | **Ablakelrendezés alkalmazása** | Almenü. Felsorolja az **Alapértelmezett elrendezés**, a **Visszafejtő-elrendezés** és a **Csak dokumentumok** elemet, majd a mentett elrendezéseit. |
 | **Ablakelrendezések kezelése** | Ablakot nyit a mentett elrendezéseihez. |
 | **Ablakelrendezés visszaállítása** | Visszatér a szabványos elrendezéshez. |
+
+A 6.0.1-es verziótól, ha a **Csak dokumentumok** vagy egy mentett elrendezés után vissza szeretné kapni a saját elrendezését, válassza ki újra a bepipált elrendezést. A közben a paneleken végzett módosítások elvesznek.
 
 A régebbi eszköztári lista, amely az **Alapértelmezett elrendezés** feliratot mutatta, valamint az **&lt;Edit&gt;** bejegyzés az **Edit layouts** ablakával ebben a verzióban nincs meg.
 

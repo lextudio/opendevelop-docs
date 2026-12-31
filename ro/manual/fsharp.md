@@ -72,7 +72,7 @@ Un proiect F# poate face referire la un proiect C#. Într-un fișier F#, complet
 
 ## Formatați codul {#format-code}
 
-**Editare > Format > Reformatează** (Ctrl+Shift+I) are nevoie de [Fantomas](https://fsprojects.github.io/fantomas/), formatatorul pentru F#. Fără el, nimic nu se schimbă, iar un mesaj se oferă să îl instaleze. Îl puteți instala și singur pentru o soluție, în folderul soluției:
+**Editare > Format > Reformatează** (Ctrl+K, Ctrl+D) are nevoie de [Fantomas](https://fsprojects.github.io/fantomas/), formatatorul pentru F#. Fără el, nimic nu se schimbă, iar un mesaj se oferă să îl instaleze. Îl puteți instala și singur pentru o soluție, în folderul soluției:
 
 ```bash
 dotnet new tool-manifest

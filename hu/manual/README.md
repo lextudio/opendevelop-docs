@@ -99,4 +99,6 @@ Kérdéseket, ötleteket és hibajelentéseket egyaránt szívesen fogadunk [Git
 
 Az **Összeállítás > Megoldás összeállítása** jelentése: nyissa meg az **Összeállítás** menüt, és válassza a **Megoldás összeállítása** parancsot. Az **Eszközök > Beállítások** parancs a beállítások ablakát nyitja meg; az utána álló nevek az ablakban lévő kategóriát és lapot jelölik.
 
-A billentyűparancsok a Windowsra és a Linuxra vonatkoznak. macOS-en a Command billentyű használható a Ctrl helyett, így a Ctrl+S egyben Command+S is. A macOS néhány billentyűparancsot magának tart fenn. Bármelyik billentyűparancsot módosíthatja az **Eszközök > Beállítások > Általános > Billentyűzet** lapon.
+A billentyűparancsok a Windowsra és a Linuxra vonatkoznak. macOS-en a Command billentyű használható a Ctrl helyett, így a Ctrl+S egyben Command+S is. A macOS néhány billentyűparancsot magának tart fenn, ezért ott néhány parancsnak más a billentyűje: a **Futtatás hibakereső nélkül** billentyűje az Alt+F5. Bármelyik billentyűparancsot módosíthatja az **Eszközök > Beállítások > Általános > Billentyűzet** lapon.
+
+A 6.0.1-es verziótól a billentyűk a Visual Studio billentyűi, hacsak nem választ másik [billentyűsémát](shortcuts.md).

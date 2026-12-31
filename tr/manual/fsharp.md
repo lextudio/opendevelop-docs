@@ -72,7 +72,7 @@ Bir F# projesi bir C# projesine başvurabilir. Bir F# dosyasında tamamlama, üz
 
 ## Kod biçimlendirme {#format-code}
 
-**Düzen > Biçim > Yeniden Biçimlendir** (Ctrl+Shift+I), F#'ın biçimlendiricisi olan [Fantomas](https://fsprojects.github.io/fantomas/) gerektirir. O olmadan hiçbir şey değişmez ve bir ileti onu yüklemeyi önerir. Bir çözüm için çözüm klasöründe kendiniz de yükleyebilirsiniz:
+**Düzen > Biçim > Yeniden Biçimlendir** (Ctrl+K, Ctrl+D), F#'ın biçimlendiricisi olan [Fantomas](https://fsprojects.github.io/fantomas/) gerektirir. O olmadan hiçbir şey değişmez ve bir ileti onu yüklemeyi önerir. Bir çözüm için çözüm klasöründe kendiniz de yükleyebilirsiniz:
 
 ```bash
 dotnet new tool-manifest

@@ -25,7 +25,7 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Tek dosyada C
 | Yapılacak iş | Basılacak tuş |
 |---|---|
 | Dosyada kesme noktaları ve değişkenlerle hata ayıklama | F5 |
-| Dosyayı **Terminal** panelinde çalıştırma | Ctrl+F5 |
+| Dosyayı **Terminal** panelinde çalıştırma | Ctrl+F5 (macOS'ta Alt+F5) |
 
 Dosyanın üst düzey deyimleri veya statik bir `Main` yöntemi olması ve klasöründe veya üstündeki bir klasörde C# projesi bulunmaması gerekir. `dotnet run` bir dosyayı nasıl çalıştırıyorsa öyle çalışır; bu yüzden .NET SDK 10 veya sonrasına gereksiniminiz vardır.
 

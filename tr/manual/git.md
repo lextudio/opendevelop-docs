@@ -46,6 +46,8 @@ Bir çubuğun üzerine gelmek o satırların commit edilmiş sürümünü açıl
 
 **Görünüm > Git Değişiklikleri**'ni açın. Panel sağdadır.
 
+6.0.1'den itibaren, çözüm veya açık klasör bir Git deposunda değilse panelde **Git Deposu Oluştur** seçeneğini belirleyin. Bu, depoyu o klasörde oluşturur, yoksa .NET için bir `.gitignore` ekler ve hiçbir şey işlemez. İlk dal, Git ayarınız `init.defaultBranch` ne diyorsa o adı alır. Çalışma alanı [güvenilir](first-project.md#open-a-project-you-already-have) olmalıdır.
+
 1. **Not staged** içinde bir dosyanın üzerine gelin ve **Hazırla**'yı veya listenin üstünde **Tümünü Hazırla**'yı seçin.
 2. Commit iletisini yazın.
 3. **Commit**'i seçin veya iletide Ctrl+Enter tuşlarına basın.
@@ -55,6 +57,8 @@ Son commit'i düzeltmek için önce **Düzelt**'i seçin. İleti boşsa OpenDeve
 **Değişiklikleri At**, hazırlanmamış olanı atar. OpenDevelop size iki kez sorar. Yeni dosyalar silinir. Bunu geri alamazsınız.
 
 Üstteki düğmeler getirme, çekme, gönderme ve stash işlemlerini yapar. **Çek** veya **Gönder** üzerindeki sayı kaç commit beklediğini söyler.
+
+6.0.1'den itibaren, bir işlemeden sonra panel onun karmasını ve konusunu gösterir. Uzak deposu olmayan bir depoda **Fetch**, **Çek** ve **Gönder** gridir.
 
 Bir dosya, OpenDevelop'ta kaydettiğiniz, oluşturduğunuz, sildiğiniz veya yeniden adlandırdığınız anda listede görünür.
 
