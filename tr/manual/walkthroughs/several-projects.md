@@ -81,5 +81,5 @@ IDE’deki düğme: **Hata ayıklamayı başlat**
 
 ## Daha fazla bilgi {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Bir çözümde birkaç proje](../several-projects.md)
 - [Projeler ve çözümler](../projects.md)

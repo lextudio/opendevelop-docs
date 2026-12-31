@@ -41,4 +41,4 @@ En una rama puede probar algo sin tocar la versión principal. En Git Workbench,
 
 ## Más información {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

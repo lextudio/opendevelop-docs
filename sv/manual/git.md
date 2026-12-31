@@ -8,7 +8,7 @@ OpenDevelop visar Git-status för dina filer. Det har också två vyer för en l
 De använder `git` på din dator, med dina inställningar, din inloggning och dina hookar. Om OpenDevelop inte hittar det, [ange dess sökväg](#options).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Keep versions with Git](walkthroughs/use-git.md), [Merge branches in Git](walkthroughs/git-branches.md), [Work with GitHub](walkthroughs/use-github.md).
+Använd en genomgång för att följa stegen i IDE:n: [Spara versioner med Git](walkthroughs/use-git.md), [Merga grenar i Git](walkthroughs/git-branches.md), [Arbeta med GitHub](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Vad panelen Projekt visar {#what-the-projects-pad-shows}

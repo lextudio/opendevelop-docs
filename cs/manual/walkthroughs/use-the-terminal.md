@@ -42,4 +42,4 @@ Potom tento krok označte jako hotový.
 
 ## Další informace {#read-more}
 
-- [The terminal](../../../manual/terminal.md)
+- [Terminál](../terminal.md)

@@ -5,7 +5,7 @@ NuGet 패키지는 프로젝트에 추가하는 라이브러리입니다. OpenDe
 이 단계는 macOS에서 Windows Forms 프로젝트와 패키지 소스 nuget.org로 시험했습니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use a NuGet package](walkthroughs/use-a-package.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [NuGet 패키지 사용](walkthroughs/use-a-package.md).
 <!-- /walkthroughs -->
 
 ## 패키지 추가 {#add-a-package}

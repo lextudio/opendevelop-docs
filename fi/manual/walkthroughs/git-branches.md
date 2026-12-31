@@ -48,4 +48,4 @@ Painike IDE:ssä: **Avaa Git Workbench**
 
 ## Lue lisää {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

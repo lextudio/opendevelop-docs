@@ -7,7 +7,7 @@ Začněte stránkou [Čtení sestavení bez zdrojového kódu](assemblies.md): u
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Nahlédněte do kódu bez zdrojového textu](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Co se ve verzi 6.0 přesunulo {#moved}

@@ -5,7 +5,7 @@ IDE penceresi, düzenleyicinin çevresindeki **panellerden** oluşur. Projeler p
 Bu sayfanın bazı kısımları OpenDevelop'un kaynağını okumaktan gelir ve IDE'de denenmedi. Bu kısımlar bunu söyler.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [OpenDevelop'u tanıyın](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Paneli gösterme ve gizleme {#show-and-hide-a-pad}

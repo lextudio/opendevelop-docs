@@ -5,7 +5,7 @@ IDE:n ikkuna koostuu **paneeleista** editorin ympärillä. Projektit-paneeli, Om
 Osa tästä sivusta on peräisin OpenDevelopin lähdekoodin lukemisesta eikä sitä kokeiltu IDE:ssä. Ne kohdat kertovat sen.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Tutustu OpenDevelopiin](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Näytä ja piilota paneeli {#show-and-hide-a-pad}

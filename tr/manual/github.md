@@ -5,7 +5,7 @@ OpenDevelop GitHub'daki depolarınızı gösterebilir, birini klonlayıp açabil
 OpenDevelop'u kullanmak için GitHub hesabı gerekmez ve asla kendiliğinden oturum açmanızı istemez.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [GitHub ile çalışın](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Oturum açmanın kattıkları {#what-a-sign-in-adds}

@@ -3,7 +3,7 @@
 Cuando abre una solución de una carpeta que es nueva para él, OpenDevelop pregunta si confía en esa carpeta. Esta página explica por qué. Cómo responder está en [Su primer proyecto](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Abrir un proyecto que ya tiene](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Abrir un proyecto puede ejecutar su código {#opening-a-project-can-run-its-code}

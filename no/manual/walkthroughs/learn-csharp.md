@@ -53,4 +53,4 @@ Microsofts omvisning i C# forklarer språket trinn for trinn. Du kan prøve ekse
 
 - [Ditt første prosjekt](../first-project.md)
 - [Feilsøking](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [OpenDevelop i nettleseren](../web.md#learn-csharp)

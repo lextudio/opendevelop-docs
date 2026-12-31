@@ -44,5 +44,5 @@ IDE のボタン: **オプションを開く**
 
 ## 関連項目 {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [ウィンドウ、パッド、レイアウト](../windows.md)
+- [[オプション] ウィンドウ](../options.md)

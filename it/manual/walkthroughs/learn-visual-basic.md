@@ -66,7 +66,7 @@ Apri Form1.vb e trascina un Button dal riquadro "Casella degli strumenti" sul fo
 
 Il manuale dice di più su Visual Basic con WPF e Windows Forms.
 
-[Apri il manuale](../../../manual/vb-fsharp-desktop.md)
+[Apri il manuale](../vb-fsharp-desktop.md)
 
 ## Altre informazioni {#read-more}
 

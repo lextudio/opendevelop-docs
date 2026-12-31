@@ -28,5 +28,5 @@ Choisissez « Push » dans la barre d'outils du volet « Modifications Git ». S
 
 ## En savoir plus {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

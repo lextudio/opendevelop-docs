@@ -5,7 +5,7 @@
 Näkyvät sivut riippuvat järjestelmästäsi ja asennetuista [apuohjelmista](addins.md). Esimerkiksi **macOS Window** on vain macOS:ssä.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Tutustu OpenDevelopiin](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Yleiset {#general}

@@ -8,7 +8,7 @@ OpenDevelop näyttää tiedostojesi Git-tilan. Siinä on myös kaksi näkymää 
 Ne käyttävät tietokoneesi `git`-ohjelmaa asetuksineen, kirjautumisineen ja koukkuineen. Jos OpenDevelop ei löydä sitä, [aseta sen polku](#options).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Keep versions with Git](walkthroughs/use-git.md), [Merge branches in Git](walkthroughs/git-branches.md), [Work with GitHub](walkthroughs/use-github.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Säilytä versiot Gitillä](walkthroughs/use-git.md), [Yhdistä haaroja Gitissä](walkthroughs/git-branches.md), [Käytä GitHubia](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Mitä Projektit-paneeli näyttää {#what-the-projects-pad-shows}

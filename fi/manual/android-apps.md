@@ -5,7 +5,7 @@ Tämä sivu käy läpi pienen Android-sovelluksen mallista Android-emulaattoriin
 ![Mallisovellus käynnissä Android-emulaattorissa](../../manual/images/android-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Ensimmäinen mobiilisovelluksesi](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Mitä tarvitset ensin {#what-you-need-first}

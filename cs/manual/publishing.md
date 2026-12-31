@@ -3,7 +3,7 @@
 Když je váš program připraven pro ostatní, OpenDevelop umí vytvořit to, co si nainstalují: obraz disku pro macOS, balíček pro Windows nebo Linux, aplikaci pro Android nebo složku pro webový server.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an OpenAvalon app](walkthroughs/publish-program.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Publikujte aplikaci OpenAvalon](walkthroughs/publish-program.md).
 <!-- /walkthroughs -->
 
 ## Co můžete vytvořit {#formats}

@@ -50,8 +50,8 @@ gh release create v1.0.0 bin/odaddin/MyExtension.odaddin
 
 가이드에는 버전 규칙과 다른 게시 방법이 나와 있습니다.
 
-[가이드 열기](../../../extensibility/publishing.md)
+[가이드 열기](../../extensibility/publishing.md)
 
 ## 더 읽을거리 {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [추가 기능](../addins.md)

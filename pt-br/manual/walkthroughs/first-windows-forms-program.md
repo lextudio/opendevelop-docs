@@ -42,5 +42,5 @@ Clique na margem à esquerda da linha com MessageBox.Show para definir um ponto 
 
 ## Saiba mais {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
+- [Designers visuais](../designers.md)
+- [Visual Basic e F# com WPF e Windows Forms](../vb-fsharp-desktop.md)

@@ -95,4 +95,4 @@ Ezután jelölje késznek ezt a lépést.
 
 A kézikönyv leírja, hogyan használhatja a panelt az MSTest és az NUnit keretrendszerrel, és hogyan alakíthat át egy régebbi tesztprojektet.
 
-[Kézikönyv megnyitása](../../../manual/unit-testing.md)
+[Kézikönyv megnyitása](../unit-testing.md)

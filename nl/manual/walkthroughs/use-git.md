@@ -41,4 +41,4 @@ Op een branch kunt u iets proberen zonder de hoofdversie aan te raken. Klik in G
 
 ## Meer lezen {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

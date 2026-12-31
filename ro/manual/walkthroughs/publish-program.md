@@ -38,4 +38,4 @@ Instalați pachetul pe un computer fără .NET SDK. Înainte de a publica din no
 
 ## Mai multe informații {#read-more}
 
-- [Publish a program](../../../manual/publishing.md)
+- [Publicarea unui program](../publishing.md)

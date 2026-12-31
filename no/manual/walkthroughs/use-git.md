@@ -41,4 +41,4 @@ På en gren kan du prøve noe uten å røre hovedversjonen. Høyreklikk på den 
 
 ## Les mer {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

@@ -62,4 +62,4 @@ F5 키를 누릅니다. 프로그램이 "3 hours ago"와 "5 cases"를 출력합�
 
 ## 더 읽을거리 {#read-more}
 
-- [NuGet packages](../../../manual/packages.md)
+- [NuGet 패키지](../packages.md)

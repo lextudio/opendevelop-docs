@@ -64,4 +64,4 @@ foreach にカーソルを置きます。電球が表示されるのでクリッ
 
 ## 関連項目 {#read-more}
 
-- [Editing code](../../../manual/editor.md)
+- [コードの編集](../editor.md)

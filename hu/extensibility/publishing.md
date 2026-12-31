@@ -5,7 +5,7 @@ A bővítményeket `.odaddin` fájlként teszik közzé a GitHub Releases szolg�
 A bővítményekhez OpenDevelop 6.0.0 vagy újabb szükséges, ezért ezt írja le a README-fájlban és a kiadási megjegyzésekben.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](../manual/walkthroughs/publish-extension.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Kiegészítő közzététele](../manual/walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## A csomag létrehozása {#create-the-package}

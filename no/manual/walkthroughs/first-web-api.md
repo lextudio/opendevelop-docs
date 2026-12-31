@@ -40,4 +40,4 @@ Merk deretter trinnet som fullført.
 
 ## Les mer {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Nettprosjekter](../web-projects.md)

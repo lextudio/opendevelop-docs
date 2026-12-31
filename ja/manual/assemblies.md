@@ -7,7 +7,7 @@ OpenDevelop は、コンパイル済みの .NET プログラムやライブラ�
 アセンブリは、**[プロジェクト]** パッドに読み取り専用のプロジェクトとして開きます。以前のバージョンの **[アセンブリ]** パッドはなくなりました。**分析**、メタデータ テーブル、比較など、ILSpy 独自の機能については、[OpenDevelop を ILSpy の代わりに使う](ilspy.md)を参照してください。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [ソースのないコードの中を見る](walkthroughs/code-without-source.md)。
 <!-- /walkthroughs -->
 
 ## アセンブリを開く {#open-an-assembly}

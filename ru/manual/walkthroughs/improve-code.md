@@ -64,4 +64,4 @@ class Cart
 
 ## Дополнительные сведения {#read-more}
 
-- [Editing code](../../../manual/editor.md)
+- [Редактирование кода](../editor.md)

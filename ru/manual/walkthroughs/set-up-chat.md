@@ -56,4 +56,4 @@ opencode auth login
 
 ## Дополнительные сведения {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [Чат и дополнение кода с помощью ИИ](../chat.md)

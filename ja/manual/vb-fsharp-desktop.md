@@ -3,7 +3,7 @@
 WPF や Windows フォームのプログラムは、Visual Basic や F# でも書くことができ、[OpenAvalon](../ui-framework/openavalon.md) を使えば Windows、macOS、Linux で動きます。このページでは、各言語でできることを説明します。F# のその他すべては、[F# プロジェクト](fsharp.md)を参照してください。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md), [Learn Visual Basic](walkthroughs/learn-visual-basic.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [はじめての WPF プログラム](walkthroughs/first-wpf-program.md)、[はじめての Windows Forms プログラム](walkthroughs/first-windows-forms-program.md)、[Visual Basic を学ぶ](walkthroughs/learn-visual-basic.md)。
 <!-- /walkthroughs -->
 
 ## テンプレート {#templates}

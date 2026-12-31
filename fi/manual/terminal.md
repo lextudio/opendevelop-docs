@@ -5,7 +5,7 @@
 ![Editorin alla oleva Terminaali-paneeli, käynnistetty projektikansiossa](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Käytä terminaalia](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## Käynnistä terminaali kansiossa {#start-a-terminal-in-a-folder}

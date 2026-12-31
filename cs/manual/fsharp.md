@@ -24,7 +24,7 @@ OpenDevelop otevírá, upravuje, sestavuje, spouští a ladí projekty F#. Podpo
 | Hot Reload kódu F# | Ne |
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn F#](walkthroughs/learn-fsharp.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Naučte se F#](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Vytvoření projektu {#create-a-project}

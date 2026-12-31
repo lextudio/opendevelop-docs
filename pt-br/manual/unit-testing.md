@@ -3,7 +3,7 @@
 O painel **Testes de unidade** encontra os testes na sua solução, executa-os e mostra quais passaram. Ele fica à esquerda, ao lado do painel **Projetos**. Se não estiver visível, abra-o pelo menu **Exibir**.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Para seguir as etapas no IDE, use um guia passo a passo: [Testar seu código](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Usar o Microsoft.Testing.Platform {#microsoft-testing-platform}

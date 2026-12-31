@@ -5,7 +5,7 @@
 ![エディターの下にある、プロジェクト フォルダーで起動した [ターミナル] パッド](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [ターミナルを使う](walkthroughs/use-the-terminal.md)。
 <!-- /walkthroughs -->
 
 ## フォルダーでターミナルを起動する {#start-a-terminal-in-a-folder}

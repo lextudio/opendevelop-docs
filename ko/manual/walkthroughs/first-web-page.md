@@ -38,4 +38,4 @@ F5 키를 다시 누르고 브라우저의 주소 끝에 /time을 붙입니다. 
 
 ## 더 읽을거리 {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [웹 프로젝트](../web-projects.md)

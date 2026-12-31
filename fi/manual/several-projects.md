@@ -3,7 +3,7 @@
 Oikea ohjelma on usein enemmän kuin yksi projekti: sovellus ja sen käyttämä luokkakirjasto. Tämä sivu koostaa juuri sellaisen ja suorittaa sen. **Projektit**-paneelin muista komennoista katso [Projektit ja ratkaisut](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Työskentele usean projektin kanssa](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Aloita sovelluksesta {#start-with-the-app}

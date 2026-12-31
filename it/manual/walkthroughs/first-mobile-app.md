@@ -62,9 +62,9 @@ iOS: abbina l'iPhone o l'iPad al Mac. Al progetto servono anche un'identità di 
 
 Il telefono compare poi nell'elenco accanto al pulsante Esegui.
 
-[Altro sui dispositivi iOS](../../../manual/ios-apps.md)
+[Altro sui dispositivi iOS](../ios-apps.md)
 
 ## Altre informazioni {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [App Android: compilare ed eseguire nell'emulatore](../android-apps.md)
+- [Android SDK ed emulatori](../android.md)

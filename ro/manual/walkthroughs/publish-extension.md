@@ -50,8 +50,8 @@ Apoi marcați acest pas ca terminat.
 
 Ghidul conține regulile pentru versiuni și celelalte moduri de publicare.
 
-[Deschide ghidul](../../../extensibility/publishing.md)
+[Deschide ghidul](../../extensibility/publishing.md)
 
 ## Mai multe informații {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [Suplimente](../addins.md)

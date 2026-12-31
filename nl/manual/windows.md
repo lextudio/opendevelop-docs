@@ -5,7 +5,7 @@ Het IDE-venster bestaat uit **vensters** rond de editor. Het venster Projecten, 
 Delen van deze pagina komen uit het lezen van de broncode van OpenDevelop en zijn niet in de IDE uitgeprobeerd. Die delen vermelden dat.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [OpenDevelop leren kennen](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Een venster weergeven en verbergen {#show-and-hide-a-pad}

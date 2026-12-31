@@ -3,7 +3,7 @@
 OpenDevelop używa .NET w dwóch oddzielnych rolach. Ta strona je wyjaśnia, abyś wiedział, z której instalacji pochodzi problem. Aby wybrać zestaw SDK, zobacz [Instalowanie OpenDevelop](installation.md#choose-the-net-sdk).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Otwórz projekt, który już masz](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Środowisko uruchomieniowe uruchamia środowisko IDE {#the-runtime-runs-the-ide}

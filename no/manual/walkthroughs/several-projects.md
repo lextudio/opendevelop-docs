@@ -81,5 +81,5 @@ Knapp i IDE-en: **Start feilsøking**
 
 ## Les mer {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Flere prosjekter i én løsning](../several-projects.md)
 - [Prosjekter og løsninger](../projects.md)

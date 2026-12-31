@@ -3,7 +3,7 @@
 Amikor a programja készen áll mások számára, az OpenDevelop elkészítheti, amit ők telepítenek: macOS-re lemezképet, Windowsra vagy Linuxra csomagot, Android-alkalmazást vagy egy mappát webkiszolgálóra.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an OpenAvalon app](walkthroughs/publish-program.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [OpenAvalon-alkalmazás közzététele](walkthroughs/publish-program.md).
 <!-- /walkthroughs -->
 
 ## Mit készíthet {#formats}

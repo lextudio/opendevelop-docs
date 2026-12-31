@@ -44,5 +44,5 @@ Die anderen Einführungen zeigen, wie Sie ein Programm schreiben, debuggen und t
 
 ## Mehr dazu {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Fenster, Bereiche und Layouts](../windows.md)
+- [Das Fenster „Optionen“](../options.md)

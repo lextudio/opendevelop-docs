@@ -3,7 +3,7 @@
 Панель **Тесты** находит тесты в вашем решении, запускает их и показывает, какие прошли. Она находится слева, рядом с панелью **Проекты**. Если её не видно, откройте её из меню **Вид**.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Протестируйте свой код](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Используйте Microsoft.Testing.Platform {#microsoft-testing-platform}

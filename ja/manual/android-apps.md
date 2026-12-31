@@ -5,7 +5,7 @@
 ![Android エミュレーターで実行中のテンプレート アプリ](../../manual/images/android-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [はじめてのモバイル アプリ](walkthroughs/first-mobile-app.md)。
 <!-- /walkthroughs -->
 
 ## 最初に必要なもの {#what-you-need-first}

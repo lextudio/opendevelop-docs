@@ -7,7 +7,7 @@ OpenDevelop zeigt ein kompiliertes .NET-Programm oder eine Bibliothek als C#-Cod
 Eine Assembly wird als schreibgeschütztes Projekt im Bereich **Projekte** geöffnet. Den Bereich **Assemblies** früherer Versionen gibt es nicht mehr. Für die eigenen Funktionen von ILSpy, etwa **Analysieren**, Metadatentabellen und Vergleichen, siehe [OpenDevelop als Ersatz für ILSpy verwenden](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [In Code ohne Quelltext hineinsehen](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Eine Assembly öffnen {#open-an-assembly}

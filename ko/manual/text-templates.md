@@ -5,7 +5,7 @@ T4 템플릿은 다른 파일(클래스, 상수 목록, 텍스트 파일)을 쓰
 이 단계는 macOS(Apple Silicon)의 6.0.0 테스트 버전에서 Console App 프로젝트로 시험했습니다. 5.9.8은 시험하지 않았습니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [템플릿으로 코드 생성하기](walkthroughs/text-templates.md).
 <!-- /walkthroughs -->
 
 ## 템플릿 설정 {#set-up-a-template}

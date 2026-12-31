@@ -91,8 +91,8 @@ Fai clic nel margine a sinistra della riga con \| Circle radius per impostare un
 
 Il manuale dice che cosa funziona nei progetti F# e come testare e formattare il codice.
 
-[Apri il manuale](../../../manual/fsharp.md)
+[Apri il manuale](../fsharp.md)
 
 ## Altre informazioni {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# e F# Interactive](../interactive.md)

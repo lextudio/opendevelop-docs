@@ -5,7 +5,7 @@ OpenDevelop umí zobrazit vaše repozitáře na GitHubu a některý naklonovat a
 K používání OpenDevelopu nepotřebujete účet na GitHubu a sám od sebe vás nikdy nežádá o přihlášení.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Pracujte s GitHubem](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Co přidá přihlášení {#what-a-sign-in-adds}

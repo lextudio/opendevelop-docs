@@ -95,4 +95,4 @@ Ardından bu adımı tamamlandı olarak işaretleyin.
 
 El kitabı, panelin MSTest ve NUnit ile nasıl kullanılacağını ve daha eski bir test projesinin nasıl değiştirileceğini anlatır.
 
-[El kitabını aç](../../../manual/unit-testing.md)
+[El kitabını aç](../unit-testing.md)

@@ -7,7 +7,7 @@ Abra-o com **Ferramentas > Gerenciador de Suplementos**.
 ![O Gerenciador de Suplementos](../../manual/images/addin-manager.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](walkthroughs/publish-extension.md).
+Para seguir as etapas no IDE, use um guia passo a passo: [Publicar um suplemento](walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## As listas {#the-lists}

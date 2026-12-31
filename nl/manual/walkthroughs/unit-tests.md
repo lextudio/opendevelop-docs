@@ -95,4 +95,4 @@ Markeer deze stap daarna als voltooid.
 
 De handleiding vertelt hoe u het venster met MSTest en NUnit gebruikt en hoe u een ouder testproject aanpast.
 
-[Handleiding openen](../../../manual/unit-testing.md)
+[Handleiding openen](../unit-testing.md)

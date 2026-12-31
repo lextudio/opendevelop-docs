@@ -3,7 +3,7 @@
 Az OpenDevelop két külön szerepben használja a .NET-et. Ez a lap elmagyarázza őket, hogy tudja, melyik telepítésből ered egy probléma. SDK választásáról lásd: [Az OpenDevelop telepítése](installation.md#choose-the-net-sdk).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Meglévő projekt megnyitása](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## A futtatókörnyezet futtatja az IDE-t {#the-runtime-runs-the-ide}

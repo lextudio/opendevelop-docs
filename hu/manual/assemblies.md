@@ -7,7 +7,7 @@ Az OpenDevelop C#-kódként jeleníti meg a lefordított .NET-programokat és -k
 A szerelvény csak olvasható projektként nyílik meg a **Projektek** panelen. A korábbi verziók **Szerelvények** panelje megszűnt. Az ILSpy saját funkcióiról, például az **Elemzés**, a metaadattáblák és az összehasonlítás funkcióról lásd: [Az OpenDevelop használata az ILSpy helyett](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Betekintés kódba a forrása nélkül](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Szerelvény megnyitása {#open-an-assembly}

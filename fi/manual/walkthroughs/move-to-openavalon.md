@@ -36,8 +36,8 @@ Painike IDE:ssä: **Aloita virheenkorjaus**
 
 Opas luettelee, mikä vaatii enemmän työtä, kuten suorat Windows-kutsut ja muiden yritysten ohjausobjektit.
 
-[Avaa opas](../../../ui-framework/migrating.md)
+[Avaa opas](../../ui-framework/migrating.md)
 
 ## Lue lisää {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

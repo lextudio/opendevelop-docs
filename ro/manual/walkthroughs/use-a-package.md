@@ -62,4 +62,4 @@ Apoi marcați acest pas ca terminat.
 
 ## Mai multe informații {#read-more}
 
-- [NuGet packages](../../../manual/packages.md)
+- [Pachete NuGet](../packages.md)

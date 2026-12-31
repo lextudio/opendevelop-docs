@@ -3,7 +3,7 @@
 Fereastra Chat face parte din OpenDevelop. Nu vine cu un model AI. Funcționează cu instrumentele din linia de comandă Codex, Claude Code și OpenCode, pe care le instalați și în care vă autentificați dumneavoastră. Ce trimiteți, împreună cu codul din jur, ajunge la serviciul instrumentului pe care îl folosiți, în condițiile acestuia.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Configurați Chat](walkthroughs/set-up-chat.md).
 <!-- /walkthroughs -->
 
 ## Chat {#chat}

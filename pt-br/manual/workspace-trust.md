@@ -3,7 +3,7 @@
 Quando você abre uma solução de uma pasta que é nova para ele, o OpenDevelop pergunta se você confia nessa pasta. Esta página explica o motivo. Como responder está em [Seu primeiro projeto](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Para seguir as etapas no IDE, use um guia passo a passo: [Abrir um projeto que você já tem](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Abrir um projeto pode executar o código dele {#opening-a-project-can-run-its-code}

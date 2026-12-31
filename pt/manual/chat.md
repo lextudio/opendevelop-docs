@@ -3,7 +3,7 @@
 A janela Chat faz parte do OpenDevelop. Não vem com um modelo de IA. Funciona com as ferramentas de linha de comandos Codex, Claude Code e OpenCode, que instala e nas quais inicia sessão você mesmo. O que envia, e o código à volta, vai para o serviço da ferramenta que utilizar, ao abrigo dos respetivos termos.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+Para seguir os passos no IDE, utilize um guia passo a passo: [Configurar o Chat](walkthroughs/set-up-chat.md).
 <!-- /walkthroughs -->
 
 ## Chat {#chat}

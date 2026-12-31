@@ -53,4 +53,4 @@ La visite guidée de C# par Microsoft explique le langage pas à pas. Vous pouve
 
 - [Votre premier projet](../first-project.md)
 - [Débogage](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [OpenDevelop dans le navigateur](../web.md#learn-csharp)

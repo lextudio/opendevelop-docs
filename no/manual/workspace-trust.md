@@ -3,7 +3,7 @@
 Når du åpner en løsning fra en mappe som er ny for det, spør OpenDevelop om du stoler på den mappen. Denne siden forklarer hvorfor. Hvordan du svarer, står i [Ditt første prosjekt](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Åpne et prosjekt du allerede har](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Å åpne et prosjekt kan kjøre koden i det {#opening-a-project-can-run-its-code}

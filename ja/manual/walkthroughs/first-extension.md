@@ -34,4 +34,4 @@ IDE のボタン: **デバッグの開始**
 
 ガイドでは、ツール ウィンドウ、オプション、エディター機能、多言語のテキストを追加する方法と、アドインを公開する方法を説明しています。
 
-[ガイドを開く](../../../extensibility/getting-started.md)
+[ガイドを開く](../../extensibility/getting-started.md)

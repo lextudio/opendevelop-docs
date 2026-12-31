@@ -7,7 +7,7 @@ Comece por [Ler uma assemblagem sem o código-fonte](assemblies.md): diz como ab
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Para seguir os passos no IDE, utilize um guia passo a passo: [Ver código sem ter o código-fonte](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## O que mudou de sítio na 6.0 {#moved}

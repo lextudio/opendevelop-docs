@@ -48,4 +48,4 @@ Buton în IDE: **Deschide Git Workbench**
 
 ## Mai multe informații {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

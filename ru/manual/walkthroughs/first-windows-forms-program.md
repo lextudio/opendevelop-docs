@@ -42,5 +42,5 @@ MessageBox.Show("Hello!")
 
 ## Дополнительные сведения {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
+- [Визуальные конструкторы](../designers.md)
+- [Visual Basic и F# с WPF и Windows Forms](../vb-fsharp-desktop.md)

@@ -7,7 +7,7 @@ Această pagină creează o mică fereastră și o rulează. Pașii sunt aceiaș
 Aveți nevoie de OpenDevelop 6.0.0 sau mai nou și de SDK-ul .NET 10 sau unul ulterior; consultați [Instalarea OpenDevelop](../manual/installation.md). Pachetele provin de pe nuget.org, așa că nu mai trebuie configurat nimic. [OpenAvalon](openavalon.md) spune ce este framework-ul.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md), [Show data in a WPF window](../manual/walkthroughs/wpf-data-and-styles.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Primul dumneavoastră program WPF](../manual/walkthroughs/first-wpf-program.md), [Afișați date într-o fereastră WPF](../manual/walkthroughs/wpf-data-and-styles.md).
 <!-- /walkthroughs -->
 
 ## Creați proiectul {#create-the-project}

@@ -62,9 +62,9 @@ iOS: koppel de iPhone of iPad aan de Mac. Het project heeft ook een ondertekenin
 
 De telefoon verschijnt dan in de lijst naast de knop Uitvoeren.
 
-[Meer over iOS-apparaten](../../../manual/ios-apps.md)
+[Meer over iOS-apparaten](../ios-apps.md)
 
 ## Meer lezen {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Android-apps: bouwen en in de emulator uitvoeren](../android-apps.md)
+- [Android SDK en emulators](../android.md)

@@ -142,5 +142,5 @@ Pulsante nell’IDE: **Avvia debug**
 
 ## Altre informazioni {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Designer visuali](../designers.md)
+- [Il tuo primo programma OpenAvalon](../../ui-framework/first-program.md)

@@ -5,7 +5,7 @@ Două ferestre ale OpenDevelop se ocupă de instrumentele Android: **Manager SDK
 Aceste ferestre au fost încercate pe macOS (Apple silicon) cu un SDK Android deja instalat în `~/Library/Android/sdk` și cu OpenDevelop 5.9.8 și o versiune de test 6.0.0, după cum se notează mai jos. Windows și Linux nu au fost încercate.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Prima dumneavoastră aplicație mobilă](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Deschideți ferestrele {#open-the-windows}

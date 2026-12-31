@@ -3,7 +3,7 @@
 OpenDevelop creează, compilează și rulează tipurile de proiecte ASP.NET Core ale SDK-ului .NET. Această pagină arată ce vă oferă fiecare și cum se rulează. Pașii sunt aceiași pentru toate, așa că vin primii.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first web page](walkthroughs/first-web-page.md), [Write a web app with Blazor](walkthroughs/first-blazor-app.md), [Write a web API](walkthroughs/first-web-api.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Prima dumneavoastră pagină web](walkthroughs/first-web-page.md), [Scrieți o aplicație web cu Blazor](walkthroughs/first-blazor-app.md), [Scrieți un API web](walkthroughs/first-web-api.md).
 <!-- /walkthroughs -->
 
 ## Creați, rulați și opriți {#create-run-and-stop}

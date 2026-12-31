@@ -3,7 +3,7 @@
 Un concepteur montre une fenêtre ou un formulaire tels qu'ils apparaissent, à côté de leur code. OpenDevelop en a un pour les fichiers XAML des programmes WPF et un pour Windows Forms.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Votre premier programme WPF](walkthroughs/first-wpf-program.md), [Afficher des données dans une fenêtre WPF](walkthroughs/wpf-data-and-styles.md), [Votre premier programme Windows Forms](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## La vue de conception {#the-design-view}

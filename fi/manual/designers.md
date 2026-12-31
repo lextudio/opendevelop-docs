@@ -3,7 +3,7 @@
 Suunnittelija näyttää ikkunan tai lomakkeen sellaisena kuin se näyttää, koodinsa vieressä. OpenDevelopissa on yksi WPF-ohjelmien XAML-tiedostoille ja yksi Windows Formsille.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Ensimmäinen WPF-ohjelmasi](walkthroughs/first-wpf-program.md), [Näytä tietoja WPF-ikkunassa](walkthroughs/wpf-data-and-styles.md), [Ensimmäinen Windows Forms -ohjelmasi](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## Suunnittelunäkymä {#the-design-view}

@@ -66,7 +66,7 @@ Otwórz Form1.vb i przeciągnij Button z panelu „Przybornik” na formularz. K
 
 Podręcznik mówi więcej o Visual Basic z WPF i Windows Forms.
 
-[Otwórz podręcznik](../../../manual/vb-fsharp-desktop.md)
+[Otwórz podręcznik](../vb-fsharp-desktop.md)
 
 ## Więcej informacji {#read-more}
 

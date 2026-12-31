@@ -66,7 +66,7 @@ Nyissa meg a Form1.vb fájlt, és húzzon egy Button elemet az „Eszközkészle
 
 A kézikönyv többet mond a Visual Basicről a WPF és a Windows Forms használatával.
 
-[Kézikönyv megnyitása](../../../manual/vb-fsharp-desktop.md)
+[Kézikönyv megnyitása](../vb-fsharp-desktop.md)
 
 ## További információ {#read-more}
 

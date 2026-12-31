@@ -5,7 +5,7 @@ Duas janelas do OpenDevelop lidam com as ferramentas do Android: o **Gerenciador
 Essas janelas foram testadas no macOS (Apple silicon) com um SDK do Android que já estava instalado em `~/Library/Android/sdk`, e com o OpenDevelop 5.9.8 e uma versão de teste da 6.0.0, como indicado abaixo. O Windows e o Linux não foram testados.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Para seguir as etapas no IDE, use um guia passo a passo: [Seu primeiro aplicativo móvel](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Abrir as janelas {#open-the-windows}

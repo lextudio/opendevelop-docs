@@ -5,7 +5,7 @@ En T4-mall är en fil med tillägget `.tt` som skriver en annan fil: en klass, e
 Dessa steg provades på macOS (Apple silicon) med ett Console App-projekt i en testversion av 6.0.0. Jag har inte provat 5.9.8.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+Använd en genomgång för att följa stegen i IDE:n: [Generera kod med en mall](walkthroughs/text-templates.md).
 <!-- /walkthroughs -->
 
 ## Konfigurera en mall {#set-up-a-template}

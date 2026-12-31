@@ -142,5 +142,5 @@ Tlačítko v IDE: **Spustit ladění**
 
 ## Další informace {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Vizuální návrháři](../designers.md)
+- [Váš první program s OpenAvalon](../../ui-framework/first-program.md)

@@ -1,7 +1,7 @@
 # Editar código
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Read and improve code](walkthroughs/improve-code.md).
+Para seguir os passos no IDE, utilize um guia passo a passo: [Ler e melhorar código](walkthroughs/improve-code.md).
 <!-- /walkthroughs -->
 
 ## Conclusão {#completion}

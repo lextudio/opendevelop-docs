@@ -3,7 +3,7 @@
 När du öppnar en lösning från en mapp som är ny för OpenDevelop frågar det om du litar på mappen. Den här sidan förklarar varför. Hur du svarar beskrivs i [Ditt första projekt](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Använd en genomgång för att följa stegen i IDE:n: [Öppna ett projekt som du redan har](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Att öppna ett projekt kan köra dess kod {#opening-a-project-can-run-its-code}

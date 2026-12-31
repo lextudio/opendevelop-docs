@@ -5,7 +5,7 @@ Etkileşimli bir pencere, kodu proje olmadan girdiğiniz anda çalıştırır. B
 İkisi de 6.0.0'dan itibaren OpenDevelop'un parçasıdır. Eski sürümlerde C# Interactive yoktur ve F# Interactive'leri .NET Framework'ün `fsi.exe` dosyasını gerektirir; bu yüzden macOS ve Linux'ta çalışmaz.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Try C# at once](walkthroughs/csharp-interactive.md), [Learn F#](walkthroughs/learn-fsharp.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [C#'ı hemen deneyin](walkthroughs/csharp-interactive.md), [F# öğrenin](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Birini açma {#open}

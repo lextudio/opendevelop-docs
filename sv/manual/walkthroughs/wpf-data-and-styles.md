@@ -142,5 +142,5 @@ Knapp i IDE:n: **Starta felsökning**
 
 ## Läs mer {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Visuella designers](../designers.md)
+- [Ditt första OpenAvalon-program](../../ui-framework/first-program.md)

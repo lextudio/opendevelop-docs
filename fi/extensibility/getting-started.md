@@ -3,7 +3,7 @@
 Tässä oppaassa luodaan yhden komennon laajennus, suoritetaan se ja kerrotaan, mistä jatkaa.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Kirjoita yksinkertainen apuohjelma](../manual/walkthroughs/first-extension.md).
 <!-- /walkthroughs -->
 
 ## Ennen kuin aloitat {#before-you-start}

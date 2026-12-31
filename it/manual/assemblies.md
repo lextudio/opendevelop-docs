@@ -7,7 +7,7 @@ OpenDevelop mostra un programma o una libreria .NET compilati come codice C#. Us
 Un assembly si apre come progetto di sola lettura nel riquadro **Progetti**. Il riquadro **Assembly** delle versioni precedenti non c'è più. Per le funzioni proprie di ILSpy, come **Analizza**, le tabelle dei metadati e il confronto, vedi [Usare OpenDevelop al posto di ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Per seguire i passaggi nell’IDE, usa una guida passo passo: [Guarda dentro il codice senza sorgente](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Aprire un assembly {#open-an-assembly}

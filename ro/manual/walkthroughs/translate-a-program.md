@@ -78,8 +78,8 @@ Fără linia cu CurrentUICulture, un program folosește limba sistemului.
 
 Un proiect de traducere arată textele din multe fișiere într-o singură listă, păstrează termenii la fel și notează cine a verificat un text.
 
-[Deschide manualul](../../../manual/translation-projects.md)
+[Deschide manualul](../translation-projects.md)
 
 ## Mai multe informații {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [Traducerea fișierelor .resx](../translator.md)

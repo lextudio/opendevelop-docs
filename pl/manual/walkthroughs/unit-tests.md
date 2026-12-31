@@ -95,4 +95,4 @@ Następnie oznacz ten krok jako wykonany.
 
 Podręcznik mówi, jak używać panelu z MSTest i NUnit oraz jak zmienić starszy projekt testowy.
 
-[Otwórz podręcznik](../../../manual/unit-testing.md)
+[Otwórz podręcznik](../unit-testing.md)

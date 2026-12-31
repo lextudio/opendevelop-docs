@@ -3,7 +3,7 @@
 번역 프로젝트는 텍스트가 있는 모든 파일을 하나의 작업 영역에 모읍니다. 한 언어의 모든 텍스트를 속한 파일과 함께 한 목록에서 보며, 어디에서나 같은 용어를 사용합니다. OpenDevelop 자체도 이것으로 번역합니다. 파일 하나를 편집하려면 [.resx 파일 번역](translator.md)을 참조하세요.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [프로그램 번역하기](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## OpenDevelop 번역하기 {#translate-opendevelop}

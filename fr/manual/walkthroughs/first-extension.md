@@ -34,4 +34,4 @@ Cliquez dans la marge à gauche de la ligne qui commence par "string document" p
 
 Le guide montre comment ajouter des fenêtres d'outils, des options, des fonctions de l'éditeur et des textes en plusieurs langues, et comment publier votre complément.
 
-[Ouvrir le guide](../../../extensibility/getting-started.md)
+[Ouvrir le guide](../../extensibility/getting-started.md)

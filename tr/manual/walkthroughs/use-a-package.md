@@ -62,4 +62,4 @@ Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## Daha fazla bilgi {#read-more}
 
-- [NuGet packages](../../../manual/packages.md)
+- [NuGet paketleri](../packages.md)

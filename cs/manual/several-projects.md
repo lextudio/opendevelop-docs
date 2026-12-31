@@ -3,7 +3,7 @@
 Skutečný program často tvoří víc než jeden projekt: aplikace a knihovna tříd, kterou používá. Tato stránka právě to sestaví a spustí. Ostatní příkazy panelu **Projekty** popisuje stránka [Projekty a řešení](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Pracujte s několika projekty](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Začněte aplikací {#start-with-the-app}

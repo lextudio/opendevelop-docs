@@ -5,7 +5,7 @@
 ![프로젝트 폴더에서 시작한, 편집기 아래의 터미널 패널](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [터미널 사용하기](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## 폴더에서 터미널 시작 {#start-a-terminal-in-a-folder}

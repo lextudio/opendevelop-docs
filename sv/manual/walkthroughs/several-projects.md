@@ -81,5 +81,5 @@ Knapp i IDE:n: **Starta felsökning**
 
 ## Läs mer {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Flera projekt i en lösning](../several-projects.md)
 - [Projekt och lösningar](../projects.md)

@@ -7,7 +7,7 @@
 ![アドイン マネージャー](../../manual/images/addin-manager.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](walkthroughs/publish-extension.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [アドインを公開する](walkthroughs/publish-extension.md)。
 <!-- /walkthroughs -->
 
 ## 一覧 {#the-lists}

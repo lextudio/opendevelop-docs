@@ -66,7 +66,7 @@ Form1.vb dosyasını açın ve "Araç Kutusu" panelinden forma bir Button sürü
 
 El kitabı, WPF ve Windows Forms ile Visual Basic hakkında daha fazla bilgi verir.
 
-[El kitabını aç](../../../manual/vb-fsharp-desktop.md)
+[El kitabını aç](../vb-fsharp-desktop.md)
 
 ## Daha fazla bilgi {#read-more}
 

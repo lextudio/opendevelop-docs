@@ -24,7 +24,7 @@ Az OpenDevelop F#-projekteket nyit meg, szerkeszt, állít össze, futtat és vi
 | F#-kód Hot Reloadja | Nem |
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn F#](walkthroughs/learn-fsharp.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Ismerkedés az F# nyelvvel](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Projekt létrehozása {#create-a-project}

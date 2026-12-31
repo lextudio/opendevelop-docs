@@ -5,7 +5,7 @@ A T4-sablon egy `.tt` kiterjesztésű fájl, amely egy másik fájlt ír: egy os
 Ezeket a lépéseket macOS-en (Apple-chip), egy Console App projekttel, a 6.0.0 egyik tesztverziójában próbáltuk ki. Az 5.9.8-at nem próbáltam ki.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Kód generálása sablonnal](walkthroughs/text-templates.md).
 <!-- /walkthroughs -->
 
 ## Sablon beállítása {#set-up-a-template}

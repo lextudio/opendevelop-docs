@@ -42,5 +42,5 @@ Klikk i margen til venstre for linjen med MessageBox.Show for å sette et stoppu
 
 ## Les mer {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
+- [Visuelle designere](../designers.md)
+- [Visual Basic og F# med WPF og Windows Forms](../vb-fsharp-desktop.md)

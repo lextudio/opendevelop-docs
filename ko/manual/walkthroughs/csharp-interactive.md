@@ -55,4 +55,4 @@ C# 파일을 열고 몇 줄을 선택한 다음 Alt+Enter 키를 누릅니다. C
 
 ## 더 읽을거리 {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# Interactive 및 F# Interactive](../interactive.md)

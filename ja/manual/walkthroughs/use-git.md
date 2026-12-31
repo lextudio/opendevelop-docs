@@ -41,4 +41,4 @@ IDE のボタン: **Git Workbench を開く**
 
 ## 関連項目 {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

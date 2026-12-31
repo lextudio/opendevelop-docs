@@ -5,7 +5,7 @@ IDE 창은 편집기를 둘러싼 **패널**로 이루어집니다. 프로젝트
 이 페이지의 일부는 OpenDevelop의 소스를 읽은 것이며 IDE에서 시험하지 않았습니다. 그 부분에는 그렇게 적었습니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [OpenDevelop 알아보기](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## 패널 표시 및 숨기기 {#show-and-hide-a-pad}

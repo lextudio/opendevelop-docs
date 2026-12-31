@@ -3,7 +3,7 @@
 많은 프로그램은 프로젝트 파일 한 줄로 [OpenAvalon](openavalon.md)으로 마이그레이션됩니다. 이 페이지는 작은 샘플 두 개로 OpenDevelop에서 그렇게 합니다. 그림은 macOS의 것입니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Run a WPF or Windows Forms program on every system](../manual/walkthroughs/move-to-openavalon.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [WPF 또는 Windows Forms 프로그램을 모든 시스템에서 실행하기](../manual/walkthroughs/move-to-openavalon.md).
 <!-- /walkthroughs -->
 
 ## 시작하기 전에 {#before-you-start}

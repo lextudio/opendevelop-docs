@@ -36,8 +36,8 @@ Gomb az IDE-ben: **Hibakeresés indítása**
 
 Az útmutató felsorolja, mi igényel több munkát, például a közvetlen Windows-hívások és más cégek vezérlői.
 
-[Útmutató megnyitása](../../../ui-framework/migrating.md)
+[Útmutató megnyitása](../../ui-framework/migrating.md)
 
 ## További információ {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

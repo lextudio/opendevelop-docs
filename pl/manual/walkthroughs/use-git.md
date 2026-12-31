@@ -41,4 +41,4 @@ Na gałęzi możesz coś wypróbować bez naruszania głównej wersji. W Git Wor
 
 ## Więcej informacji {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

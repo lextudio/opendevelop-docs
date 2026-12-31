@@ -50,8 +50,8 @@ Następnie oznacz ten krok jako wykonany.
 
 Przewodnik wymienia zasady dotyczące wersji i inne sposoby publikowania.
 
-[Otwórz przewodnik](../../../extensibility/publishing.md)
+[Otwórz przewodnik](../../extensibility/publishing.md)
 
 ## Więcej informacji {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [Dodatki](../addins.md)

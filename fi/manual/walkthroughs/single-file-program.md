@@ -65,5 +65,5 @@ Painike IDE:ssä: **Muunna tiedostopohjainen sovellus projektiksi**
 
 ## Lue lisää {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [C#-tiedostot ilman projektia](../../features/csharp-scripts.md)
 - [Projektit ja ratkaisut](../projects.md#file-based-apps)

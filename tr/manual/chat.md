@@ -3,7 +3,7 @@
 Sohbet penceresi OpenDevelop'un bir parçasıdır. Bir yapay zekâ modeliyle birlikte gelmez. Kendiniz yükleyip oturum açtığınız Codex, Claude Code ve OpenCode komut satırı araçlarıyla çalışır. Gönderdiğiniz şey ve çevresindeki kod, kullandığınız aracın hizmetine, onun koşulları altında gider.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Sohbeti ayarlayın](walkthroughs/set-up-chat.md).
 <!-- /walkthroughs -->
 
 ## Sohbet {#chat}

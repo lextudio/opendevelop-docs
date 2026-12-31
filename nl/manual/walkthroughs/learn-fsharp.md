@@ -91,8 +91,8 @@ Klik in de marge links van de regel met \| Circle radius om een onderbrekingspun
 
 De handleiding vertelt wat er in F#-projecten werkt en hoe u de code test en opmaakt.
 
-[Handleiding openen](../../../manual/fsharp.md)
+[Handleiding openen](../fsharp.md)
 
 ## Meer lezen {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# en F# Interactive](../interactive.md)

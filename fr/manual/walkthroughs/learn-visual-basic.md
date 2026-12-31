@@ -66,7 +66,7 @@ Ouvrez Form1.vb et faites glisser un Button du volet « Boîte à outils » vers
 
 Le manuel en dit plus sur Visual Basic avec WPF et Windows Forms.
 
-[Ouvrir le manuel](../../../manual/vb-fsharp-desktop.md)
+[Ouvrir le manuel](../vb-fsharp-desktop.md)
 
 ## En savoir plus {#read-more}
 

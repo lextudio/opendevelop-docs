@@ -28,5 +28,5 @@ Wybierz „Wypchnij” na pasku narzędzi panelu „Zmiany Git”. Jeśli Git o 
 
 ## Więcej informacji {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

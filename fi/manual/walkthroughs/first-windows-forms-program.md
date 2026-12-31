@@ -42,5 +42,5 @@ Aseta keskeytyskohta napsauttamalla marginaalia sen rivin vasemmalla puolella, j
 
 ## Lue lisää {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
+- [Visuaaliset suunnittelijat](../designers.md)
+- [Visual Basic ja F# sekä WPF ja Windows Forms](../vb-fsharp-desktop.md)

@@ -28,5 +28,5 @@ Válassza a „Push” gombot a „Git-módosítások” panel eszköztárán. H
 
 ## További információ {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

@@ -62,4 +62,4 @@ Merk deretter trinnet som fullført.
 
 ## Les mer {#read-more}
 
-- [NuGet packages](../../../manual/packages.md)
+- [NuGet-pakker](../packages.md)

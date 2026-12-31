@@ -40,4 +40,4 @@ app.MapGet("/hello/{name}", (string name) => new { Greeting = $"Hello, {name}!",
 
 ## Дополнительные сведения {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Веб-проекты](../web-projects.md)

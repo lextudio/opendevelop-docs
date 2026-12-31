@@ -78,8 +78,8 @@ Utan raden med CurrentUICulture följer ett program systemets språk.
 
 Ett översättningsprojekt visar texterna från många filer i en lista, håller termerna enhetliga och registrerar vem som har granskat en text.
 
-[Öppna handboken](../../../manual/translation-projects.md)
+[Öppna handboken](../translation-projects.md)
 
 ## Läs mer {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [Översätt .resx-filer](../translator.md)

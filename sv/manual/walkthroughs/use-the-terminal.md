@@ -42,4 +42,4 @@ Markera sedan steget som klart.
 
 ## Läs mer {#read-more}
 
-- [The terminal](../../../manual/terminal.md)
+- [Terminalen](../terminal.md)

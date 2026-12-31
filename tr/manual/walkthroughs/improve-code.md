@@ -64,4 +64,4 @@ Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## Daha fazla bilgi {#read-more}
 
-- [Editing code](../../../manual/editor.md)
+- [Kod düzenleme](../editor.md)

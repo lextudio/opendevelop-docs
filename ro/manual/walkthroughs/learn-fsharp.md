@@ -91,8 +91,8 @@ Faceți clic pe marginea din stânga liniei cu \| Circle radius pentru a pune un
 
 Manualul spune ce funcționează în proiectele F# și cum se testează și se formatează codul.
 
-[Deschide manualul](../../../manual/fsharp.md)
+[Deschide manualul](../fsharp.md)
 
 ## Mai multe informații {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# Interactive și F# Interactive](../interactive.md)

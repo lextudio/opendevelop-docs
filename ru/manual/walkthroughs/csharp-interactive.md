@@ -55,4 +55,4 @@ Reverse("abc")
 
 ## Дополнительные сведения {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# и F# Interactive](../interactive.md)

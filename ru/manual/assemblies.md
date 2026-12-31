@@ -7,7 +7,7 @@ OpenDevelop показывает скомпилированную програм
 Сборка открывается как проект только для чтения на панели **Проекты**. Панели **Сборки** из предыдущих версий больше нет. О функциях самого ILSpy, таких как **Анализировать**, таблицы метаданных и сравнение, см. [Использование OpenDevelop вместо ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Загляните в код без исходных файлов](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Открытие сборки {#open-an-assembly}

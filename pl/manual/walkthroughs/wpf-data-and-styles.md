@@ -142,5 +142,5 @@ Przycisk w środowisku IDE: **Rozpocznij debugowanie**
 
 ## Więcej informacji {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Projektanci wizualni](../designers.md)
+- [Twój pierwszy program OpenAvalon](../../ui-framework/first-program.md)

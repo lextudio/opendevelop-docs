@@ -62,9 +62,9 @@ iOS: enlace el iPhone o iPad con el Mac. El proyecto necesita además una identi
 
 El teléfono aparece entonces en la lista junto al botón Ejecutar.
 
-[Más sobre dispositivos iOS](../../../manual/ios-apps.md)
+[Más sobre dispositivos iOS](../ios-apps.md)
 
 ## Más información {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Aplicaciones para Android: compilar y ejecutar en el emulador](../android-apps.md)
+- [SDK de Android y emuladores](../android.md)

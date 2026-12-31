@@ -62,9 +62,9 @@ iOS: emparelhe o iPhone ou iPad com o Mac. O projeto também precisa de uma iden
 
 O celular aparece então na lista ao lado do botão Executar.
 
-[Mais sobre dispositivos iOS](../../../manual/ios-apps.md)
+[Mais sobre dispositivos iOS](../ios-apps.md)
 
 ## Saiba mais {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Aplicativos para Android: compilar e executar no emulador](../android-apps.md)
+- [SDK do Android e emuladores](../android.md)

@@ -3,7 +3,7 @@
 Käännösprojekti kokoaa kaikki tekstejä sisältävät tiedostot yhdelle työalueelle. Näet kielen jokaisen tekstin yhdessä luettelossa tiedostoineen, ja samoja termejä käytetään kaikkialla. Itse OpenDevelop käännetään sellaisella. Yksittäisen tiedoston muokkaamisesta katso [Käännä .resx-tiedostoja](translator.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Käännä ohjelma](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Käännä OpenDevelopia {#translate-opendevelop}

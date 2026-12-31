@@ -5,7 +5,7 @@ Il riquadro **Terminale** è una riga di comando dentro OpenDevelop, così puoi 
 ![Il riquadro Terminale sotto l'editor, avviato nella cartella del progetto](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+Per seguire i passaggi nell’IDE, usa una guida passo passo: [Usa il terminale](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## Avviare un terminale in una cartella {#start-a-terminal-in-a-folder}

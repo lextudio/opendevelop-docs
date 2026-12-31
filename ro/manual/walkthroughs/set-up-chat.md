@@ -56,4 +56,4 @@ Deschideți o soluție, introduceți o întrebare precum „Ce face acest proiec
 
 ## Mai multe informații {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [Chat și completarea codului cu AI](../chat.md)

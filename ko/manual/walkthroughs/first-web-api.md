@@ -40,4 +40,4 @@ IDE의 단추: **디버깅 시작**
 
 ## 더 읽을거리 {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [웹 프로젝트](../web-projects.md)

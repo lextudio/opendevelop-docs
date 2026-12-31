@@ -5,7 +5,7 @@ Această pagină parcurge o mică aplicație Android, de la șablon până la un
 ![Aplicația șablonului rulând în emulatorul Android](../../manual/images/android-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Prima dumneavoastră aplicație mobilă](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Ce vă trebuie mai întâi {#what-you-need-first}

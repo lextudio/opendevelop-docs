@@ -5,7 +5,7 @@ OpenDevelop voi näyttää GitHub-säilösi sekä kloonata ja avata jonkin niist
 Et tarvitse GitHub-tiliä OpenDevelopin käyttämiseen, eikä se koskaan pyydä sinua kirjautumaan omia aikojaan.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Käytä GitHubia](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Mitä kirjautuminen tuo lisää {#what-a-sign-in-adds}

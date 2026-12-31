@@ -3,7 +3,7 @@
 Program WPF nebo Windows Forms lze napsat také ve Visual Basic nebo F# a s [OpenAvalon](../ui-framework/openavalon.md) běží ve Windows, macOS a Linuxu. Tato stránka říká, co v kterém jazyce funguje. Vše ostatní o F# najdete na stránce [Projekty F#](fsharp.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md), [Learn Visual Basic](walkthroughs/learn-visual-basic.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Váš první program WPF](walkthroughs/first-wpf-program.md), [Váš první program Windows Forms](walkthroughs/first-windows-forms-program.md), [Naučte se Visual Basic](walkthroughs/learn-visual-basic.md).
 <!-- /walkthroughs -->
 
 ## Šablony {#templates}

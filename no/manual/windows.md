@@ -5,7 +5,7 @@ IDE-vinduet består av **paneler** rundt redigeringsprogrammet. Panelet Prosjekt
 Deler av denne siden kommer fra lesing av kildekoden til OpenDevelop og ble ikke prøvd i IDE-en. De delene sier det.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Bli kjent med OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Vise og skjule et panel {#show-and-hide-a-pad}

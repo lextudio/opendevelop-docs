@@ -55,4 +55,4 @@ Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## Daha fazla bilgi {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# ve F# Interactive](../interactive.md)

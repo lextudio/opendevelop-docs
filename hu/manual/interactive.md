@@ -5,7 +5,7 @@ Egy interaktív ablak beírás közben futtatja a kódot, projekt nélkül. Hasz
 Mindkettő a 6.0.0-tól része az OpenDevelopnak. A régebbi verziókban nincs C# Interactive, az F# Interactive pedig a .NET Framework `fsi.exe` programját igényli, ezért macOS-en és Linuxon nem működik.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Try C# at once](walkthroughs/csharp-interactive.md), [Learn F#](walkthroughs/learn-fsharp.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [A C# azonnali kipróbálása](walkthroughs/csharp-interactive.md), [Ismerkedés az F# nyelvvel](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Megnyitás {#open}

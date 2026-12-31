@@ -7,7 +7,7 @@ OpenDevelop, derlenmiş bir .NET programını veya kitaplığını C# kodu olara
 Bir bütünleştirilmiş kod **Projeler** panelinde salt okunur bir proje olarak açılır. Önceki sürümlerin **Bütünleştirilmiş Kodlar** paneli artık yoktur. **Çözümle**, meta veri tabloları ve karşılaştırma gibi ILSpy'ın kendi işlevleri için [OpenDevelop'u ILSpy yerine kullanma](ilspy.md) sayfasına bakın.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Kaynağı olmayan kodun içine bakın](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Bir bütünleştirilmiş kodu açma {#open-an-assembly}

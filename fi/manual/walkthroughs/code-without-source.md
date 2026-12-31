@@ -60,6 +60,6 @@ Painike IDE:ssä: **Avaa kokoonpano**
 
 ## Lue lisää {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [Lue kokoonpanoa ilman sen lähdekoodia](../assemblies.md)
 - [Virheenkorjaus](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [Käytä OpenDevelopia ILSpyn korvaajana](../ilspy.md)

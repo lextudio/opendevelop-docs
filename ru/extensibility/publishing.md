@@ -5,7 +5,7 @@
 Расширениям нужна OpenDevelop 6.0.0 или новее, поэтому укажите это в README и заметках о выпуске.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](../manual/walkthroughs/publish-extension.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Опубликуйте расширение](../manual/walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Создайте пакет {#create-the-package}

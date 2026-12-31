@@ -7,7 +7,7 @@ O OpenDevelop mostra um programa ou biblioteca .NET compilado como código C#. U
 Uma assemblagem abre-se como um projeto só de leitura no painel **Projetos**. O painel **Assemblagens** das versões anteriores já não existe. Para as funções próprias do ILSpy, como **Analisar**, as tabelas de metadados e a comparação, consulte [Utilizar o OpenDevelop como substituto do ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Para seguir os passos no IDE, utilize um guia passo a passo: [Ver código sem ter o código-fonte](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Abrir uma assemblagem {#open-an-assembly}

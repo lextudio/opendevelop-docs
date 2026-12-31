@@ -5,7 +5,7 @@ As extensões são publicadas como ficheiros `.odaddin` nas GitHub Releases. Nã
 As extensões precisam do OpenDevelop 6.0.0 ou posterior, por isso indique-o no README e nas notas de lançamento.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](../manual/walkthroughs/publish-extension.md).
+Para seguir os passos no IDE, utilize um guia passo a passo: [Publicar um suplemento](../manual/walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Criar o pacote {#create-the-package}

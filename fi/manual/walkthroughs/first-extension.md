@@ -34,4 +34,4 @@ Aseta keskeytyskohta napsauttamalla marginaalia sen rivin vasemmalla puolella, j
 
 Opas näyttää, miten lisätään työkaluikkunoita, asetuksia, editorin toimintoja ja tekstejä usealla kielellä ja miten apuohjelma julkaistaan.
 
-[Avaa opas](../../../extensibility/getting-started.md)
+[Avaa opas](../../extensibility/getting-started.md)

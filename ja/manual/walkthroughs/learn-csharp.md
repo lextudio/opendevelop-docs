@@ -53,4 +53,4 @@ Microsoft の C# ツアーは、言語を順を追って説明します。例は
 
 - [最初のプロジェクト](../first-project.md)
 - [デバッグ](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [ブラウザーの OpenDevelop](../web.md#learn-csharp)

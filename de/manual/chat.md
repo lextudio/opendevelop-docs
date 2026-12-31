@@ -3,7 +3,7 @@
 Das Chatfenster ist Teil von OpenDevelop. Ein KI-Modell bringt es nicht mit. Es arbeitet mit den Befehlszeilentools Codex, Claude Code und OpenCode, die Sie selbst installieren und bei denen Sie sich selbst anmelden. Was Sie senden, und der Code drumherum, geht an den Dienst des verwendeten Tools, zu dessen Bedingungen.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Chat einrichten](walkthroughs/set-up-chat.md).
 <!-- /walkthroughs -->
 
 ## Chat {#chat}

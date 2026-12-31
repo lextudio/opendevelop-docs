@@ -39,5 +39,5 @@ Käyttöohje kertoo lisää ratkaisuista, kansioista ja vanhemmista projekteista
 ## Lue lisää {#read-more}
 
 - [Ensimmäinen projektisi](../first-project.md)
-- [Why OpenDevelop asks whether you trust a folder](../../../manual/workspace-trust.md)
-- [The .NET runtime and the .NET SDK](../../../manual/dotnet-sdks.md)
+- [Miksi OpenDevelop kysyy, luotatko kansioon](../workspace-trust.md)
+- [.NET-suoritusympäristö ja .NET SDK](../dotnet-sdks.md)

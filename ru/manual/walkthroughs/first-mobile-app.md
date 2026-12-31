@@ -62,9 +62,9 @@ iOS: создайте пару между iPhone или iPad и Mac. Проек�
 
 После этого телефон появится в списке рядом с кнопкой запуска.
 
-[Подробнее об устройствах iOS](../../../manual/ios-apps.md)
+[Подробнее об устройствах iOS](../ios-apps.md)
 
 ## Дополнительные сведения {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Приложения для Android: сборка и запуск в эмуляторе](../android-apps.md)
+- [Android SDK и эмуляторы](../android.md)

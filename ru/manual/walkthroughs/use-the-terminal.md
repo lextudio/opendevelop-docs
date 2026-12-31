@@ -42,4 +42,4 @@ dotnet --list-sdks
 
 ## Дополнительные сведения {#read-more}
 
-- [The terminal](../../../manual/terminal.md)
+- [Терминал](../terminal.md)

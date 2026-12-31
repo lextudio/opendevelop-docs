@@ -36,8 +36,8 @@ Knapp i IDE:n: **Starta felsökning**
 
 Guiden tar upp det som kräver mer arbete, till exempel anrop till själva Windows och kontroller från andra företag.
 
-[Öppna guiden](../../../ui-framework/migrating.md)
+[Öppna guiden](../../ui-framework/migrating.md)
 
 ## Läs mer {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

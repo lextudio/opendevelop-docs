@@ -5,7 +5,7 @@ Twee vensters van OpenDevelop gaan over Android-hulpprogramma’s: de **Android 
 Deze vensters zijn uitgeprobeerd op macOS (Apple silicon) met een Android SDK die al in `~/Library/Android/sdk` was geïnstalleerd, en met OpenDevelop 5.9.8 en een testversie van 6.0.0, zoals hieronder vermeld. Windows en Linux zijn niet uitgeprobeerd.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Uw eerste mobiele app](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## De vensters openen {#open-the-windows}

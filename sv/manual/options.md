@@ -5,7 +5,7 @@
 Vilka sidor du ser beror på ditt system och på vilka [tillägg](addins.md) du har. **macOS-fönster** finns till exempel bara på macOS.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Använd en genomgång för att följa stegen i IDE:n: [Lär känna OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Allmänt {#general}

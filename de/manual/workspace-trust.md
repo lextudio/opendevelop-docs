@@ -3,7 +3,7 @@
 Wenn Sie eine Projektmappe aus einem Ordner öffnen, der für OpenDevelop neu ist, fragt es, ob Sie diesem Ordner vertrauen. Diese Seite erklärt, warum. Wie Sie antworten, steht in [Ihr erstes Projekt](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Ein vorhandenes Projekt öffnen](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Das Öffnen eines Projekts kann seinen Code ausführen {#opening-a-project-can-run-its-code}

@@ -62,9 +62,9 @@ iOS: iPhone 또는 iPad를 Mac과 페어링합니다. 프로젝트에는 서명 
 
 그러면 휴대폰이 실행 단추 옆 목록에 나타납니다.
 
-[iOS 장치 자세히 알아보기](../../../manual/ios-apps.md)
+[iOS 장치 자세히 알아보기](../ios-apps.md)
 
 ## 더 읽을거리 {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Android 앱: 빌드하고 에뮬레이터에서 실행하기](../android-apps.md)
+- [Android SDK와 에뮬레이터](../android.md)

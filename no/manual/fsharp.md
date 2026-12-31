@@ -24,7 +24,7 @@ OpenDevelop åpner, redigerer, bygger, kjører og feilsøker F#-prosjekter. F#-s
 | Hot Reload av F#-kode | Nei |
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn F#](walkthroughs/learn-fsharp.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Lær F#](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Opprette et prosjekt {#create-a-project}

@@ -44,6 +44,6 @@ Haga clic en el margen a la izquierda de la línea con MessageBox.Show para pone
 
 ## Más información {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Diseñadores visuales](../designers.md)
+- [Visual Basic y F# con WPF y Windows Forms](../vb-fsharp-desktop.md)
+- [Su primer programa de OpenAvalon](../../ui-framework/first-program.md)

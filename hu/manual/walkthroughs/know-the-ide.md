@@ -44,5 +44,5 @@ A többi útmutató bemutatja, hogyan írhat programot, hogyan kereshet benne hi
 
 ## További információ {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Ablakok, panelek és elrendezések](../windows.md)
+- [A Beállítások ablak](../options.md)

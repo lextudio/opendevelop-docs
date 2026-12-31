@@ -50,8 +50,8 @@ Markeer deze stap daarna als voltooid.
 
 De handleiding vermeldt de regels voor versies en de andere manieren om te publiceren.
 
-[Handleiding openen](../../../extensibility/publishing.md)
+[Handleiding openen](../../extensibility/publishing.md)
 
 ## Meer lezen {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [Invoegtoepassingen](../addins.md)

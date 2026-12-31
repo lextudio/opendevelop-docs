@@ -44,5 +44,5 @@ IDE의 단추: **옵션 열기**
 
 ## 더 읽을거리 {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [창, 패널, 레이아웃](../windows.md)
+- [옵션 창](../options.md)

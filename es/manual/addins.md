@@ -7,7 +7,7 @@ Los complementos agregan características a OpenDevelop, como un diseñador o un
 ![El Administrador de Complementos](../../manual/images/addin-manager.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](walkthroughs/publish-extension.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Publicar un complemento](walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Las listas {#the-lists}

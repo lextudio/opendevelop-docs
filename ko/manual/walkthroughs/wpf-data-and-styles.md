@@ -142,5 +142,5 @@ IDE의 단추: **디버깅 시작**
 
 ## 더 읽을거리 {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [시각적 디자이너](../designers.md)
+- [첫 번째 OpenAvalon 프로그램](../../ui-framework/first-program.md)

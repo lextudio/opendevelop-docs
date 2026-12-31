@@ -50,8 +50,8 @@ Marquez ensuite cette étape comme terminée.
 
 Le guide liste les règles pour les versions et les autres façons de publier.
 
-[Ouvrir le guide](../../../extensibility/publishing.md)
+[Ouvrir le guide](../../extensibility/publishing.md)
 
 ## En savoir plus {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [AddIns](../addins.md)

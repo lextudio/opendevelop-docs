@@ -7,7 +7,7 @@ Kezdje a [Szerelvény olvasása a forráskódja nélkül](assemblies.md) lappal:
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Betekintés kódba a forrása nélkül](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Mi költözött el a 6.0-ban {#moved}

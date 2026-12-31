@@ -81,5 +81,5 @@ Przycisk w środowisku IDE: **Rozpocznij debugowanie**
 
 ## Więcej informacji {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Kilka projektów w jednym rozwiązaniu](../several-projects.md)
 - [Projekty i rozwiązania](../projects.md)

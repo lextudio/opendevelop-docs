@@ -5,7 +5,7 @@ A janela do IDE é composta por **painéis** à volta do editor. O painel Projet
 Partes desta página vêm da leitura do código-fonte do OpenDevelop e não foram experimentadas no IDE. Essas partes dizem-no.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Para seguir os passos no IDE, utilize um guia passo a passo: [Conhecer o OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Mostrar e ocultar um painel {#show-and-hide-a-pad}

@@ -50,8 +50,8 @@ Markera sedan steget som klart.
 
 Guiden tar upp reglerna för versioner och de andra sätten att publicera.
 
-[Öppna guiden](../../../extensibility/publishing.md)
+[Öppna guiden](../../extensibility/publishing.md)
 
 ## Läs mer {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [Tillägg](../addins.md)

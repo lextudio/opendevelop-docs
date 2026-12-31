@@ -40,4 +40,4 @@ Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## Daha fazla bilgi {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Web projeleri](../web-projects.md)

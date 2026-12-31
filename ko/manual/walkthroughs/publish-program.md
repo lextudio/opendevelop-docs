@@ -38,4 +38,4 @@ IDE의 단추: **게시**
 
 ## 더 읽을거리 {#read-more}
 
-- [Publish a program](../../../manual/publishing.md)
+- [프로그램 게시](../publishing.md)

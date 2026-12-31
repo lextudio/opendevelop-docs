@@ -5,7 +5,7 @@ Le volet **Terminal** est une ligne de commande dans OpenDevelop ; vous pouvez d
 ![Le volet Terminal sous l'éditeur, démarré dans le dossier du projet](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Utiliser le terminal](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## Démarrer un terminal dans un dossier {#start-a-terminal-in-a-folder}

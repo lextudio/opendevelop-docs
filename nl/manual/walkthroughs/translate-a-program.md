@@ -78,8 +78,8 @@ Zonder de regel met CurrentUICulture volgt een programma de taal van het systeem
 
 Een vertaalproject toont de teksten van veel bestanden in één lijst, houdt termen gelijk en legt vast wie een tekst heeft gecontroleerd.
 
-[Handleiding openen](../../../manual/translation-projects.md)
+[Handleiding openen](../translation-projects.md)
 
 ## Meer lezen {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [.resx-bestanden vertalen](../translator.md)

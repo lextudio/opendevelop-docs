@@ -5,7 +5,7 @@ OpenDevelop kan uw opslagplaatsen op GitHub tonen en er een klonen en openen. De
 U hebt geen account bij GitHub nodig om OpenDevelop te gebruiken, en het vraagt u nooit uit zichzelf om aan te melden.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Werken met GitHub](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Wat aanmelden toevoegt {#what-a-sign-in-adds}

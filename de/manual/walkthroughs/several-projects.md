@@ -81,5 +81,5 @@ Schaltfläche in der IDE: **Debuggen starten**
 
 ## Mehr dazu {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Mehrere Projekte in einer Projektmappe](../several-projects.md)
 - [Projekte und Projektmappen](../projects.md)

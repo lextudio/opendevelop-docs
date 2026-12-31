@@ -95,4 +95,4 @@ Poi segna questo passaggio come completato.
 
 Il manuale spiega come usare il riquadro con MSTest e NUnit e come modificare un progetto di test più vecchio.
 
-[Apri il manuale](../../../manual/unit-testing.md)
+[Apri il manuale](../unit-testing.md)

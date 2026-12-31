@@ -91,8 +91,8 @@ Aseta keskeytyskohta napsauttamalla marginaalia sen rivin vasemmalla puolella, j
 
 Käyttöohje kertoo, mikä toimii F#-projekteissa ja miten koodia testataan ja muotoillaan.
 
-[Avaa käyttöohje](../../../manual/fsharp.md)
+[Avaa käyttöohje](../fsharp.md)
 
 ## Lue lisää {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# Interactive ja F# Interactive](../interactive.md)

@@ -44,5 +44,5 @@ Ostatní průvodci ukazují, jak program psát, ladit a testovat. Najdete je v n
 
 ## Další informace {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Okna, panely a rozložení](../windows.md)
+- [Okno Možnosti](../options.md)

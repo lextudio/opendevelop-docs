@@ -3,7 +3,7 @@
 Ein WPF- oder Windows Forms-Programm kann auch in Visual Basic oder F# geschrieben werden, und mit [OpenAvalon](../ui-framework/openavalon.md) läuft es unter Windows, macOS und Linux. Diese Seite sagt, was in jeder Sprache funktioniert. Zu allem anderen über F# siehe [F#-Projekte](fsharp.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md), [Learn Visual Basic](walkthroughs/learn-visual-basic.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Ihr erstes WPF-Programm](walkthroughs/first-wpf-program.md), [Ihr erstes Windows Forms-Programm](walkthroughs/first-windows-forms-program.md), [Visual Basic lernen](walkthroughs/learn-visual-basic.md).
 <!-- /walkthroughs -->
 
 ## Vorlagen {#templates}

@@ -39,5 +39,5 @@
 ## Дополнительные сведения {#read-more}
 
 - [Ваш первый проект](../first-project.md)
-- [Why OpenDevelop asks whether you trust a folder](../../../manual/workspace-trust.md)
-- [The .NET runtime and the .NET SDK](../../../manual/dotnet-sdks.md)
+- [Почему OpenDevelop спрашивает, доверяете ли вы папке](../workspace-trust.md)
+- [Среда выполнения .NET и .NET SDK](../dotnet-sdks.md)

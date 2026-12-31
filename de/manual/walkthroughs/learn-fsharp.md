@@ -91,8 +91,8 @@ Klicken Sie in den Rand links neben der Zeile mit \| Circle radius, um einen Hal
 
 Das Handbuch beschreibt, was in F#-Projekten funktioniert und wie Sie den Code testen und formatieren.
 
-[Handbuch öffnen](../../../manual/fsharp.md)
+[Handbuch öffnen](../fsharp.md)
 
 ## Mehr dazu {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# und F# Interactive](../interactive.md)

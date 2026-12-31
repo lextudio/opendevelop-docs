@@ -5,7 +5,7 @@ Eklentiler GitHub Releases üzerinde `.odaddin` dosyaları olarak yayımlanır. 
 Eklentiler OpenDevelop 6.0.0 veya sonrasını gerektirir; bunu README dosyanızda ve sürüm notlarınızda belirtin.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](../manual/walkthroughs/publish-extension.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Bir eklenti yayımlayın](../manual/walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Paketi oluşturma {#create-the-package}

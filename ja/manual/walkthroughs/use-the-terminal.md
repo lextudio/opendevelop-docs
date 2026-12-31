@@ -42,4 +42,4 @@ README などのファイルでコマンドを選択し、右クリックして�
 
 ## 関連項目 {#read-more}
 
-- [The terminal](../../../manual/terminal.md)
+- [ターミナル](../terminal.md)

@@ -5,7 +5,7 @@ Een NuGet-pakket is een bibliotheek die u aan een project toevoegt. OpenDevelop 
 Deze stappen zijn op macOS uitgeprobeerd met een Windows Forms-project en de pakketbron nuget.org.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use a NuGet package](walkthroughs/use-a-package.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Gebruik een NuGet-pakket](walkthroughs/use-a-package.md).
 <!-- /walkthroughs -->
 
 ## Een pakket toevoegen {#add-a-package}

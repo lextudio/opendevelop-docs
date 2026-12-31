@@ -24,7 +24,7 @@ OpenDevelop abre, edita, compila, ejecuta y depura proyectos de F#. La compatibi
 | Recarga activa de código F# | No |
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn F#](walkthroughs/learn-fsharp.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Aprender F#](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Crear un proyecto {#create-a-project}

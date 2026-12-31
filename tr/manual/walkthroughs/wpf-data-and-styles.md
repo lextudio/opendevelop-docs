@@ -142,5 +142,5 @@ IDE’deki düğme: **Hata ayıklamayı başlat**
 
 ## Daha fazla bilgi {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Görsel tasarımcılar](../designers.md)
+- [İlk OpenAvalon programınız](../../ui-framework/first-program.md)

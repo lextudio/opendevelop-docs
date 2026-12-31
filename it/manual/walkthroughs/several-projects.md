@@ -81,5 +81,5 @@ Pulsante nell’IDE: **Avvia debug**
 
 ## Altre informazioni {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Più progetti in una soluzione](../several-projects.md)
 - [Progetti e soluzioni](../projects.md)

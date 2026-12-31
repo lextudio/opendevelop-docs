@@ -28,5 +28,5 @@ Välj "Push" i verktygsfältet i panelen "Git-ändringar". Logga in där också 
 
 ## Läs mer {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

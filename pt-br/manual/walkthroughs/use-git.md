@@ -41,4 +41,4 @@ Em um branch você pode experimentar sem mexer na versão principal. No Git Work
 
 ## Saiba mais {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

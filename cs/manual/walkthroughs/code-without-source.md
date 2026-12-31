@@ -60,6 +60,6 @@ Tlačítko v IDE: **Otevřít sestavení**
 
 ## Další informace {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [Čtení sestavení bez zdrojového kódu](../assemblies.md)
 - [Ladění](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [OpenDevelop jako náhrada za ILSpy](../ilspy.md)

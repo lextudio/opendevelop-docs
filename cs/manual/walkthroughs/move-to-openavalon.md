@@ -36,8 +36,8 @@ Tlačítko v IDE: **Spustit ladění**
 
 Příručka uvádí, co vyžaduje víc práce, například přímá volání Windows a ovládací prvky jiných firem.
 
-[Otevřít příručku](../../../ui-framework/migrating.md)
+[Otevřít příručku](../../ui-framework/migrating.md)
 
 ## Další informace {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

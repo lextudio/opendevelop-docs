@@ -40,4 +40,4 @@ Markera sedan steget som klart.
 
 ## Läs mer {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Webbprojekt](../web-projects.md)

@@ -38,4 +38,4 @@ Paketi .NET SDK bulunmayan bir bilgisayara yükleyin. Yeniden yayımlamadan önc
 
 ## Daha fazla bilgi {#read-more}
 
-- [Publish a program](../../../manual/publishing.md)
+- [Program yayımlama](../publishing.md)

@@ -5,7 +5,7 @@ Het venster **Terminal** is een opdrachtregel binnen OpenDevelop, zodat u `dotne
 ![Het venster Terminal onder de editor, gestart in de projectmap](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [De terminal gebruiken](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## Een terminal in een map starten {#start-a-terminal-in-a-folder}

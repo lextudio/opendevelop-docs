@@ -91,8 +91,8 @@ Kliknutím na okraj vlevo od řádku s \| Circle radius nastavte zarážku a sti
 
 Manuál říká, co funguje v projektech F# a jak kód testovat a formátovat.
 
-[Otevřít manuál](../../../manual/fsharp.md)
+[Otevřít manuál](../fsharp.md)
 
 ## Další informace {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# Interactive a F# Interactive](../interactive.md)

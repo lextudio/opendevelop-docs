@@ -3,7 +3,7 @@
 Kun ohjelmasi on valmis muille, OpenDevelop voi tehdä sen, mitä he asentavat: levykuvan macOS:lle, paketin Windowsille tai Linuxille, Android-sovelluksen tai kansion verkkopalvelimelle.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an OpenAvalon app](walkthroughs/publish-program.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Julkaise OpenAvalon-sovellus](walkthroughs/publish-program.md).
 <!-- /walkthroughs -->
 
 ## Mitä voit tehdä {#formats}

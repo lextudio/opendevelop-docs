@@ -53,4 +53,4 @@ Microsoft'un C# turu dili adım adım anlatır. Örneklerini bu projede deneyebi
 
 - [İlk projeniz](../first-project.md)
 - [Hata ayıklama](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [Tarayıcıda OpenDevelop](../web.md#learn-csharp)

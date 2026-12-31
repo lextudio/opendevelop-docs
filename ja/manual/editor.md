@@ -1,7 +1,7 @@
 # コードの編集
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Read and improve code](walkthroughs/improve-code.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [コードを読んで改善する](walkthroughs/improve-code.md)。
 <!-- /walkthroughs -->
 
 ## 入力候補 {#completion}

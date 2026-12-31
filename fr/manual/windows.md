@@ -5,7 +5,7 @@ La fenêtre de l'IDE est faite de **volets** autour de l'éditeur. Le volet Proj
 Certaines parties de cette page proviennent de la lecture du code source d'OpenDevelop et n'ont pas été essayées dans l'IDE. Ces parties le signalent.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Découvrir OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Afficher et masquer un volet {#show-and-hide-a-pad}

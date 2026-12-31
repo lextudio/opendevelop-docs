@@ -3,7 +3,7 @@
 Een designer toont een venster of formulier zoals het eruitziet, naast de code. OpenDevelop heeft er een voor XAML-bestanden van WPF-programma’s en een voor Windows Forms.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Uw eerste WPF-programma](walkthroughs/first-wpf-program.md), [Gegevens tonen in een WPF-venster](walkthroughs/wpf-data-and-styles.md), [Uw eerste Windows Forms-programma](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## De ontwerpweergave {#the-design-view}

@@ -60,6 +60,6 @@ Botão no IDE: **Abrir uma assemblagem**
 
 ## Saber mais {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [Ler uma assemblagem sem o código-fonte](../assemblies.md)
 - [Depuração](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [Utilizar o OpenDevelop como substituto do ILSpy](../ilspy.md)

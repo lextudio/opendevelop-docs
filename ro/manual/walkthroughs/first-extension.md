@@ -34,4 +34,4 @@ Faceți clic pe marginea din stânga liniei care începe cu "string document" pe
 
 Ghidul arată cum să adăugați ferestre de instrumente, opțiuni, funcții ale editorului și texte în mai multe limbi și cum să vă publicați suplimentul.
 
-[Deschide ghidul](../../../extensibility/getting-started.md)
+[Deschide ghidul](../../extensibility/getting-started.md)

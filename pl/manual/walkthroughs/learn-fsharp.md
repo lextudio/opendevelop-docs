@@ -91,8 +91,8 @@ Kliknij margines po lewej stronie wiersza z \| Circle radius, aby ustawić punkt
 
 Podręcznik mówi, co działa w projektach F# oraz jak testować i formatować kod.
 
-[Otwórz podręcznik](../../../manual/fsharp.md)
+[Otwórz podręcznik](../fsharp.md)
 
 ## Więcej informacji {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# Interactive i F# Interactive](../interactive.md)

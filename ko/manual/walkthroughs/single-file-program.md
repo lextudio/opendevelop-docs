@@ -65,5 +65,5 @@ IDE의 단추: **파일 기반 앱을 프로젝트로 변환**
 
 ## 더 읽을거리 {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [프로젝트 없는 C# 파일](../../features/csharp-scripts.md)
 - [프로젝트와 솔루션](../projects.md#file-based-apps)

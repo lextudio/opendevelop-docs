@@ -3,7 +3,7 @@
 Panel **Testy jednostkowe** znajduje testy w Twoim rozwiązaniu, uruchamia je i pokazuje, które przeszły. Jest po lewej, obok panelu **Projekty**. Jeśli nie jest widoczny, otwórz go z menu **Widok**.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Przetestuj swój kod](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Użyj Microsoft.Testing.Platform {#microsoft-testing-platform}

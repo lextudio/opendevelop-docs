@@ -60,6 +60,6 @@ End Module
 
 ## Дополнительные сведения {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [Чтение сборки без исходного кода](../assemblies.md)
 - [Отладка](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [Использование OpenDevelop вместо ILSpy](../ilspy.md)

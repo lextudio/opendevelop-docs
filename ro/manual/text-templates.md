@@ -5,7 +5,7 @@ Un șablon T4 este un fișier cu extensia `.tt` care scrie alt fișier: o clasă
 Acești pași au fost încercați pe macOS (Apple silicon) cu un proiect Console App într-o versiune de test 6.0.0. Nu am încercat 5.9.8.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Generați cod cu un șablon](walkthroughs/text-templates.md).
 <!-- /walkthroughs -->
 
 ## Configurați un șablon {#set-up-a-template}

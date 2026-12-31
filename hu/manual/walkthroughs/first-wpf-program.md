@@ -44,6 +44,6 @@ Kattintson a margóra a MessageBox.Show sorától balra, hogy töréspontot áll
 
 ## További információ {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Vizuális tervezők](../designers.md)
+- [Visual Basic és F# WPF-fel és Windows Forms-szal](../vb-fsharp-desktop.md)
+- [Az első OpenAvalon-program](../../ui-framework/first-program.md)

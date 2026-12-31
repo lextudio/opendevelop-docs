@@ -56,4 +56,4 @@ Drücken Sie in einem Editor Alt+\\, um einen Vorschlag anzufordern, und Tab, um
 
 ## Mehr dazu {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [Chat und KI-Codevervollständigung](../chat.md)

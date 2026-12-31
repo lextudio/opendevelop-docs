@@ -7,7 +7,7 @@ OpenDevelop muestra un programa o una biblioteca .NET compilados como código C#
 Un ensamblado se abre como un proyecto de solo lectura en el panel **Proyectos**. El panel **Ensamblados** de las versiones anteriores ya no existe. Para las funciones propias de ILSpy, como **Analizar**, las tablas de metadatos y la comparación, consulte [Usar OpenDevelop en lugar de ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Mirar dentro de código sin su fuente](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Abrir un ensamblado {#open-an-assembly}

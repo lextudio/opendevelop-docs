@@ -34,4 +34,4 @@ Klicka i marginalen till vänster om raden som börjar med "string document" fö
 
 Guiden visar hur du lägger till verktygsfönster, inställningar, redigeringsfunktioner och texter på flera språk och hur du publicerar ditt tillägg.
 
-[Öppna guiden](../../../extensibility/getting-started.md)
+[Öppna guiden](../../extensibility/getting-started.md)

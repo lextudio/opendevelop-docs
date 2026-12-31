@@ -5,7 +5,7 @@ Rozšíření se publikují jako soubory `.odaddin` v GitHub Releases. Neexistuj
 Rozšíření vyžadují OpenDevelop 6.0.0 nebo novější, proto to uveďte ve svém souboru README a v poznámkách k vydání.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](../manual/walkthroughs/publish-extension.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Publikujte doplněk](../manual/walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Vytvoření balíčku {#create-the-package}

@@ -60,6 +60,6 @@ Buton în IDE: **Deschide un ansamblu**
 
 ## Mai multe informații {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [Citirea unui ansamblu fără codul sursă](../assemblies.md)
 - [Depanarea](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [OpenDevelop ca înlocuitor pentru ILSpy](../ilspy.md)

@@ -53,4 +53,4 @@ De rondleiding door C# van Microsoft legt de taal stap voor stap uit. U kunt de 
 
 - [Uw eerste project](../first-project.md)
 - [Foutopsporing](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [OpenDevelop in de browser](../web.md#learn-csharp)

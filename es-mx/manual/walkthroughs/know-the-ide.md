@@ -44,5 +44,5 @@ Las demás guías muestran cómo escribir, depurar y probar un programa. Las enc
 
 ## Más información {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Ventanas, paneles y diseños](../windows.md)
+- [La ventana Opciones](../options.md)

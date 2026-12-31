@@ -142,5 +142,5 @@ IDE のボタン: **デバッグの開始**
 
 ## 関連項目 {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [ビジュアル デザイナー](../designers.md)
+- [はじめての OpenAvalon プログラム](../../ui-framework/first-program.md)

@@ -62,9 +62,9 @@ iOS: sparuj iPhone'a lub iPada z Makiem. Projekt potrzebuje też tożsamości po
 
 Telefon pojawi się wtedy na liście obok przycisku uruchamiania.
 
-[Więcej o urządzeniach iOS](../../../manual/ios-apps.md)
+[Więcej o urządzeniach iOS](../ios-apps.md)
 
 ## Więcej informacji {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Aplikacje na Androida: budowanie i uruchamianie w emulatorze](../android-apps.md)
+- [Android SDK i emulatory](../android.md)

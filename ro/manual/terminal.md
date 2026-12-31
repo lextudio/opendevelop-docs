@@ -5,7 +5,7 @@ Panoul **Terminal** este o linie de comandă în interiorul OpenDevelop, așa c�
 ![Panoul Terminal sub editor, pornit în folderul proiectului](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Folosiți terminalul](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## Porniți un terminal într-un folder {#start-a-terminal-in-a-folder}

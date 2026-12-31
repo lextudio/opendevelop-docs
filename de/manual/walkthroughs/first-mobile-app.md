@@ -62,9 +62,9 @@ iOS: Koppeln Sie das iPhone oder iPad mit dem Mac. Das Projekt benötigt außerd
 
 Das Telefon erscheint dann in der Liste neben der Schaltfläche „Ausführen“.
 
-[Mehr zu iOS-Geräten](../../../manual/ios-apps.md)
+[Mehr zu iOS-Geräten](../ios-apps.md)
 
 ## Mehr dazu {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Android-Apps: im Emulator erstellen und ausführen](../android-apps.md)
+- [Android SDK und Emulatoren](../android.md)

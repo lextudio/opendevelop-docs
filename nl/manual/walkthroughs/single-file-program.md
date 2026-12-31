@@ -65,5 +65,5 @@ Knop in de IDE: **Op bestanden gebaseerde app naar project converteren**
 
 ## Meer lezen {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [C#-bestanden zonder project](../../features/csharp-scripts.md)
 - [Projecten en oplossingen](../projects.md#file-based-apps)

@@ -47,4 +47,4 @@ Lägg till en planet i mallen och spara den, så har klassen den också. Ändra 
 
 ## Läs mer {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Textmallar (T4)](../text-templates.md)

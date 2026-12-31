@@ -3,7 +3,7 @@
 Traducătorul editează traducerile unei aplicații. Deschide un fișier de cultură, cum ar fi `Text.fr.resx`, aflat lângă fișierul cu textele originale, `Text.resx`. Alegeți fila **Traducător** a fișierului. Editează și fișierele gettext `.po`.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Traduceți un program](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Ce arată {#what-it-shows}

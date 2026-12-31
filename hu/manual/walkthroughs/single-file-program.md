@@ -65,5 +65,5 @@ Gomb az IDE-ben: **Fájlalapú alkalmazás átalakítása projektté**
 
 ## További információ {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [C#-fájlok projekt nélkül](../../features/csharp-scripts.md)
 - [Projektek és megoldások](../projects.md#file-based-apps)

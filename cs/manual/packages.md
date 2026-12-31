@@ -5,7 +5,7 @@ Balíček NuGet je knihovna, kterou přidáte do projektu. OpenDevelop přidáv�
 Tyto kroky byly vyzkoušeny v macOS s projektem Windows Forms a zdrojem balíčků nuget.org.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use a NuGet package](walkthroughs/use-a-package.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Použijte balíček NuGet](walkthroughs/use-a-package.md).
 <!-- /walkthroughs -->
 
 ## Přidání balíčku {#add-a-package}

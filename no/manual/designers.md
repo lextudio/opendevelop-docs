@@ -3,7 +3,7 @@
 En designer viser et vindu eller et skjema slik det ser ut, ved siden av koden. OpenDevelop har en for XAML-filer i WPF-programmer og en for Windows Forms.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Ditt første WPF-program](walkthroughs/first-wpf-program.md), [Vis data i et WPF-vindu](walkthroughs/wpf-data-and-styles.md), [Ditt første Windows Forms-program](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## Designvisningen {#the-design-view}

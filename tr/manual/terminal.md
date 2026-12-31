@@ -5,7 +5,7 @@
 ![Proje klasöründe başlatılmış, düzenleyicinin altındaki Terminal paneli](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Terminali kullanın](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## Bir klasörde terminal başlatma {#start-a-terminal-in-a-folder}

@@ -66,7 +66,7 @@ Open Form1.vb en sleep een Button uit het venster "Werkset" naar het formulier. 
 
 De handleiding vertelt meer over Visual Basic met WPF en Windows Forms.
 
-[Handleiding openen](../../../manual/vb-fsharp-desktop.md)
+[Handleiding openen](../vb-fsharp-desktop.md)
 
 ## Meer lezen {#read-more}
 

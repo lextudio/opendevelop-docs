@@ -8,7 +8,7 @@ Az OpenDevelop megmutatja a fájljai Git-állapotát. Két nézete is van a tár
 A számítógépe `git` programját használják, az Ön beállításaival, bejelentkezésével és hookjaival. Ha az OpenDevelop nem találja, [adja meg az elérési útját](#options).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Keep versions with Git](walkthroughs/use-git.md), [Merge branches in Git](walkthroughs/git-branches.md), [Work with GitHub](walkthroughs/use-github.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Verziók kezelése Gittel](walkthroughs/use-git.md), [Ágak egyesítése a Gitben](walkthroughs/git-branches.md), [Munka a GitHubbal](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Mit mutat a Projektek panel {#what-the-projects-pad-shows}

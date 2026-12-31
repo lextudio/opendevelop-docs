@@ -78,8 +78,8 @@ A CurrentUICulture sora nélkül a program a rendszer nyelvét követi.
 
 Egy fordítási projekt egyetlen listában mutatja sok fájl szövegeit, egységesen tartja a kifejezéseket, és rögzíti, ki ellenőrzött egy szöveget.
 
-[Kézikönyv megnyitása](../../../manual/translation-projects.md)
+[Kézikönyv megnyitása](../translation-projects.md)
 
 ## További információ {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [.resx fájlok fordítása](../translator.md)

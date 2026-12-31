@@ -65,5 +65,5 @@ Knapp i IDE-en: **Konverter filbasert app til prosjekt**
 
 ## Les mer {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [C#-filer uten prosjekt](../../features/csharp-scripts.md)
 - [Prosjekter og løsninger](../projects.md#file-based-apps)

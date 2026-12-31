@@ -3,7 +3,7 @@
 Para muchos programas, la migración a [OpenAvalon](openavalon.md) es una línea del archivo de proyecto. Esta página la realiza en OpenDevelop con dos ejemplos pequeños. Las imágenes son de macOS.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Run a WPF or Windows Forms program on every system](../manual/walkthroughs/move-to-openavalon.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Ejecutar un programa WPF o Windows Forms en todos los sistemas](../manual/walkthroughs/move-to-openavalon.md).
 <!-- /walkthroughs -->
 
 ## Antes de empezar {#before-you-start}

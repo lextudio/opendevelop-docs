@@ -142,5 +142,5 @@ Knop in de IDE: **Foutopsporing starten**
 
 ## Meer lezen {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Visuele designers](../designers.md)
+- [Uw eerste OpenAvalon-programma](../../ui-framework/first-program.md)

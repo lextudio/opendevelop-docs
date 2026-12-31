@@ -38,4 +38,4 @@ Znovu stiskněte F5 a v prohlížeči přidejte k adrese /time. Při každém na
 
 ## Další informace {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Webové projekty](../web-projects.md)

@@ -3,7 +3,7 @@
 Gerçek bir program çoğu zaman birden fazla projedir: bir uygulama ve kullandığı bir sınıf kitaplığı. Bu sayfa tam olarak bunu oluşturur ve çalıştırır. **Projeler** panelinin diğer komutları için [Projeler ve çözümler](projects.md) sayfasına bakın.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Birkaç projeyle çalışın](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Uygulamayla başlayın {#start-with-the-app}

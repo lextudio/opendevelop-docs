@@ -5,7 +5,7 @@
 Части этой страницы взяты из чтения исходного кода OpenDevelop и не проверялись в IDE. В этих частях так и сказано.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Познакомьтесь с OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Показать и скрыть панель {#show-and-hide-a-pad}

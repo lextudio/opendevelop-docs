@@ -62,9 +62,9 @@ iOS : jumelez l'iPhone ou l'iPad avec le Mac. Le projet a aussi besoin d'une ide
 
 Le téléphone apparaît alors dans la liste à côté du bouton Exécuter.
 
-[En savoir plus sur les appareils iOS](../../../manual/ios-apps.md)
+[En savoir plus sur les appareils iOS](../ios-apps.md)
 
 ## En savoir plus {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Applications Android : générer et exécuter dans l'émulateur](../android-apps.md)
+- [SDK Android et émulateurs](../android.md)

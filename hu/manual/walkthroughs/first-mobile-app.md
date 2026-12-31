@@ -62,9 +62,9 @@ iOS: párosítsa az iPhone-t vagy iPadet a Mackel. A projektnek aláírási iden
 
 A telefon ezután megjelenik a Futtatás gomb melletti listában.
 
-[További tudnivalók az iOS-eszközökről](../../../manual/ios-apps.md)
+[További tudnivalók az iOS-eszközökről](../ios-apps.md)
 
 ## További információ {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Android-alkalmazások: összeállítás és futtatás az emulátorban](../android-apps.md)
+- [Android SDK és emulátorok](../android.md)

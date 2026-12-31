@@ -44,5 +44,5 @@ Diğer kılavuzlar bir programın nasıl yazılacağını, hatalarının nasıl 
 
 ## Daha fazla bilgi {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Pencereler, paneller ve düzenler](../windows.md)
+- [Seçenekler penceresi](../options.md)

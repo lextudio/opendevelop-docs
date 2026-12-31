@@ -5,7 +5,7 @@ Dwa okna OpenDevelop zajmują się narzędziami Androida: **Menedżer Android SD
 Okna te wypróbowano w systemie macOS (Apple silicon) z Android SDK już zainstalowanym w `~/Library/Android/sdk` oraz z OpenDevelop 5.9.8 i testową wersją 6.0.0, jak zaznaczono niżej. Systemów Windows i Linux nie wypróbowano.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Twoja pierwsza aplikacja mobilna](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Otwieranie okien {#open-the-windows}

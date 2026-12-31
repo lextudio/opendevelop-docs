@@ -40,4 +40,4 @@ Depois marque este passo como concluído.
 
 ## Saber mais {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Projetos Web](../web-projects.md)

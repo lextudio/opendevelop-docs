@@ -3,7 +3,7 @@
 OpenDevelop folosește .NET în două roluri separate. Această pagină le explică, ca să știți din ce instalare provine o problemă. Pentru a alege un SDK, consultați [Instalarea OpenDevelop](installation.md#choose-the-net-sdk).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Deschideți un proiect pe care îl aveți deja](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Runtime-ul rulează IDE-ul {#the-runtime-runs-the-ide}

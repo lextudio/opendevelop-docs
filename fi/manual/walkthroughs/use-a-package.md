@@ -62,4 +62,4 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 ## Lue lisää {#read-more}
 
-- [NuGet packages](../../../manual/packages.md)
+- [NuGet-paketit](../packages.md)

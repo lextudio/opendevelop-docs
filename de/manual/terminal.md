@@ -5,7 +5,7 @@ Der Bereich **Terminal** ist eine Befehlszeile innerhalb von OpenDevelop, sodass
 ![Der Bereich „Terminal“ unter dem Editor, im Projektordner gestartet](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Das Terminal verwenden](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## Ein Terminal in einem Ordner starten {#start-a-terminal-in-a-folder}

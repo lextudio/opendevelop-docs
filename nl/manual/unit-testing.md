@@ -3,7 +3,7 @@
 Het venster **Unittests** vindt de tests in uw oplossing, voert ze uit en toont welke geslaagd zijn. Het staat links, naast het venster **Projecten**. Als het niet zichtbaar is, opent u het via het menu **Weergave**.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Uw code testen](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Microsoft.Testing.Platform gebruiken {#microsoft-testing-platform}

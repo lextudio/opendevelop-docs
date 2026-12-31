@@ -58,4 +58,4 @@ V Counter.razor nastavte zarážku kliknutím na okraj vlevo od řádku s curren
 
 ## Další informace {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Webové projekty](../web-projects.md)

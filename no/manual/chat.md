@@ -3,7 +3,7 @@
 Chat-vinduet er en del av OpenDevelop. Det følger ikke med noen KI-modell. Det virker med kommandolinjeverktøyene Codex, Claude Code og OpenCode, som du installerer og logger på selv. Det du sender, og koden rundt, går til tjenesten til det verktøyet du bruker, under vilkårene der.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Sett opp Chat](walkthroughs/set-up-chat.md).
 <!-- /walkthroughs -->
 
 ## Chat {#chat}

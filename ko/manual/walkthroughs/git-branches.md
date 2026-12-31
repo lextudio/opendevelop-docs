@@ -48,4 +48,4 @@ IDE의 단추: **Git Workbench 열기**
 
 ## 더 읽을거리 {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

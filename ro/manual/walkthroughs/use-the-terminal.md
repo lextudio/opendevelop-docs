@@ -42,4 +42,4 @@ Apoi marcați acest pas ca terminat.
 
 ## Mai multe informații {#read-more}
 
-- [The terminal](../../../manual/terminal.md)
+- [Terminalul](../terminal.md)

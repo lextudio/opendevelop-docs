@@ -38,4 +38,4 @@ Trykk på F5 igjen, og legg til /time i adressen i nettleseren. Hver gang du las
 
 ## Les mer {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Nettprosjekter](../web-projects.md)

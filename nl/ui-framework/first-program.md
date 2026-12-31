@@ -7,7 +7,7 @@ Deze pagina maakt een klein venster en voert het uit. De stappen zijn gelijk op 
 U hebt OpenDevelop 6.0.0 of nieuwer en de .NET 10 SDK of een latere nodig; zie [OpenDevelop installeren](../manual/installation.md). De pakketten komen van nuget.org, dus er is niets anders in te stellen. [OpenAvalon](openavalon.md) vertelt wat het framework is.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md), [Show data in a WPF window](../manual/walkthroughs/wpf-data-and-styles.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Uw eerste WPF-programma](../manual/walkthroughs/first-wpf-program.md), [Gegevens tonen in een WPF-venster](../manual/walkthroughs/wpf-data-and-styles.md).
 <!-- /walkthroughs -->
 
 ## Het project maken {#create-the-project}

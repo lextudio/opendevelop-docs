@@ -78,8 +78,8 @@ CurrentUICulture bulunan satır olmadan program, sistemin dilini kullanır.
 
 Bir çeviri projesi birçok dosyanın metinlerini tek bir listede gösterir, terimleri tutarlı tutar ve bir metni kimin denetlediğini kaydeder.
 
-[El kitabını aç](../../../manual/translation-projects.md)
+[El kitabını aç](../translation-projects.md)
 
 ## Daha fazla bilgi {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [.resx dosyalarını çevirme](../translator.md)

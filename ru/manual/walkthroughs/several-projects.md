@@ -81,5 +81,5 @@ End Module
 
 ## Дополнительные сведения {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Несколько проектов в одном решении](../several-projects.md)
 - [Проекты и решения](../projects.md)

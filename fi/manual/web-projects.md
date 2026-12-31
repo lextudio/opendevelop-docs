@@ -3,7 +3,7 @@
 OpenDevelop luo, koostaa ja suorittaa .NET SDK:n ASP.NET Core -projektityypit. Tämä sivu näyttää, mitä kukin antaa ja miten se suoritetaan. Vaiheet ovat kaikille samat, joten ne tulevat ensin.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first web page](walkthroughs/first-web-page.md), [Write a web app with Blazor](walkthroughs/first-blazor-app.md), [Write a web API](walkthroughs/first-web-api.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Ensimmäinen verkkosivusi](walkthroughs/first-web-page.md), [Kirjoita verkkosovellus Blazorilla](walkthroughs/first-blazor-app.md), [Kirjoita verkko-API](walkthroughs/first-web-api.md).
 <!-- /walkthroughs -->
 
 ## Luo, suorita ja pysäytä {#create-run-and-stop}

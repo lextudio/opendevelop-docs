@@ -58,4 +58,4 @@ A Counter.razor fájlban kattintson a margóra a currentCount++ sorától balra,
 
 ## További információ {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Webprojektek](../web-projects.md)

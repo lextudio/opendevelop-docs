@@ -3,7 +3,7 @@
 Проект перевода собирает все файлы с текстами в одну рабочую область. Вы видите все тексты одного языка в одном списке, с файлом, в котором они находятся, и везде используются одни и те же термины. Сама OpenDevelop переводится с помощью такого проекта. Чтобы редактировать один файл, см. [Перевод файлов .resx](translator.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Переведите программу](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Перевод OpenDevelop {#translate-opendevelop}

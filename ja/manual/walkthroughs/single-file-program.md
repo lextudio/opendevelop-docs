@@ -65,5 +65,5 @@ IDE のボタン: **ファイルベースのアプリをプロジェクトに変
 
 ## 関連項目 {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [プロジェクトのない C# ファイル](../../features/csharp-scripts.md)
 - [プロジェクトとソリューション](../projects.md#file-based-apps)

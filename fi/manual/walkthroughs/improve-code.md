@@ -64,4 +64,4 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 ## Lue lisää {#read-more}
 
-- [Editing code](../../../manual/editor.md)
+- [Koodin muokkaaminen](../editor.md)

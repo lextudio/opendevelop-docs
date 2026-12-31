@@ -39,5 +39,5 @@ Manualul spune mai multe despre soluții, foldere și proiecte mai vechi.
 ## Mai multe informații {#read-more}
 
 - [Primul dumneavoastră proiect](../first-project.md)
-- [Why OpenDevelop asks whether you trust a folder](../../../manual/workspace-trust.md)
-- [The .NET runtime and the .NET SDK](../../../manual/dotnet-sdks.md)
+- [De ce OpenDevelop întreabă dacă aveți încredere într-un folder](../workspace-trust.md)
+- [Runtime-ul .NET și SDK-ul .NET](../dotnet-sdks.md)

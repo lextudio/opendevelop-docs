@@ -5,7 +5,7 @@
 Hangi sayfaları gördüğünüz sisteminize ve sahip olduğunuz [eklentilere](addins.md) bağlıdır. Örneğin **macOS Window** yalnızca macOS'ta vardır.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [OpenDevelop'u tanıyın](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Genel {#general}

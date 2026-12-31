@@ -5,7 +5,7 @@ Kaksi OpenDevelopin ikkunaa käsittelee Android-työkaluja: **Android SDK Manage
 Näitä ikkunoita kokeiltiin macOS:ssä (Apple-siru) kansioon `~/Library/Android/sdk` valmiiksi asennetulla Android SDK:lla sekä OpenDevelop 5.9.8:lla ja version 6.0.0 testiversiolla, kuten alla kerrotaan. Windowsia ja Linuxia ei kokeiltu.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Ensimmäinen mobiilisovelluksesi](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Avaa ikkunat {#open-the-windows}

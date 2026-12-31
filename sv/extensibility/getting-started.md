@@ -3,7 +3,7 @@
 Den här guiden skapar ett tillägg med ett kommando, kör det och visar vart du går härnäst.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+Använd en genomgång för att följa stegen i IDE:n: [Skriv ett enkelt tillägg](../manual/walkthroughs/first-extension.md).
 <!-- /walkthroughs -->
 
 ## Innan du börjar {#before-you-start}

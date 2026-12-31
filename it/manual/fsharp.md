@@ -24,7 +24,7 @@ OpenDevelop apre, modifica, compila, esegue e fa il debug di progetti F#. Il sup
 | Hot Reload del codice F# | No |
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn F#](walkthroughs/learn-fsharp.md).
+Per seguire i passaggi nell’IDE, usa una guida passo passo: [Impara F#](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Creare un progetto {#create-a-project}

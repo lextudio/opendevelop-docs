@@ -3,7 +3,7 @@
 Az **Egységtesztek** panel megkeresi a megoldás tesztjeit, lefuttatja őket, és megmutatja, melyek sikeresek. A bal oldalon van, a **Projektek** panel mellett. Ha nem látható, a **Nézet** menüből nyissa meg.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [A kód tesztelése](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Használja a Microsoft.Testing.Platformot {#microsoft-testing-platform}

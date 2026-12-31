@@ -34,4 +34,4 @@ Kliknutím na okraj vlevo od řádku, který začíná na "string document", nas
 
 Příručka ukazuje, jak přidat okna nástrojů, možnosti, funkce editoru a texty v několika jazycích a jak doplněk publikovat.
 
-[Otevřít příručku](../../../extensibility/getting-started.md)
+[Otevřít příručku](../../extensibility/getting-started.md)

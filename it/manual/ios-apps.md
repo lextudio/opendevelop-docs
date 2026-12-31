@@ -5,7 +5,7 @@ Questa pagina percorre una piccola app iOS, dal modello al simulatore iOS, prima
 ![L'app del modello in esecuzione nel simulatore iOS](../../manual/images/ios-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Per seguire i passaggi nell’IDE, usa una guida passo passo: [La tua prima app mobile](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Che cosa serve prima di tutto {#what-you-need-first}

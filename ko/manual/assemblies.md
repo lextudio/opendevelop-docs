@@ -7,7 +7,7 @@ OpenDevelop은 컴파일된 .NET 프로그램이나 라이브러리를 C# 코드
 어셈블리는 **프로젝트** 패널에서 읽기 전용 프로젝트로 열립니다. 이전 버전의 **어셈블리** 패널은 없어졌습니다. **분석**, 메타데이터 테이블, 비교 같은 ILSpy 고유 기능은 [OpenDevelop을 ILSpy 대체품으로 사용하기](ilspy.md)를 참조하세요.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [소스 없이 코드 들여다보기](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## 어셈블리 열기 {#open-an-assembly}

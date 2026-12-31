@@ -47,4 +47,4 @@ Fügen Sie der Vorlage einen Planeten hinzu und speichern Sie sie, dann hat ihn 
 
 ## Mehr dazu {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Textvorlagen (T4)](../text-templates.md)

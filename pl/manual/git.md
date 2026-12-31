@@ -8,7 +8,7 @@ OpenDevelop pokazuje stan Git Twoich plików. Ma też dwa widoki repozytorium:
 Używają programu `git` z Twojego komputera, z Twoimi ustawieniami, logowaniem i hookami. Jeśli OpenDevelop go nie znajdzie, [ustaw jego ścieżkę](#options).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Keep versions with Git](walkthroughs/use-git.md), [Merge branches in Git](walkthroughs/git-branches.md), [Work with GitHub](walkthroughs/use-github.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Przechowuj wersje w Git](walkthroughs/use-git.md), [Scalaj gałęzie w Git](walkthroughs/git-branches.md), [Pracuj z GitHubem](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Co pokazuje panel Projekty {#what-the-projects-pad-shows}

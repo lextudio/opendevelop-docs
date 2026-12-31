@@ -36,8 +36,8 @@ Pulsante nell’IDE: **Avvia debug**
 
 La guida elenca ciò che richiede più lavoro, come le chiamate dirette a Windows e i controlli di altre aziende.
 
-[Apri la guida](../../../ui-framework/migrating.md)
+[Apri la guida](../../ui-framework/migrating.md)
 
 ## Altre informazioni {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

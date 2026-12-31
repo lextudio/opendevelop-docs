@@ -3,7 +3,7 @@
 Конструктор показывает окно или форму так, как они выглядят, рядом с их кодом. В OpenDevelop есть конструктор для файлов XAML программ WPF и конструктор для Windows Forms.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Ваша первая программа WPF](walkthroughs/first-wpf-program.md), [Покажите данные в окне WPF](walkthroughs/wpf-data-and-styles.md), [Ваша первая программа Windows Forms](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## Представление конструктора {#the-design-view}

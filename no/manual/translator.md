@@ -3,7 +3,7 @@
 Oversetteren redigerer oversettelsene i en app. Den åpner en kulturfil, for eksempel `Text.fr.resx`, som ligger ved siden av filen med de opprinnelige tekstene, `Text.resx`. Velg fanen **Oversetter** i filen. Den redigerer også `.po`-filer fra gettext.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Oversett et program](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Hva den viser {#what-it-shows}

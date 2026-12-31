@@ -62,9 +62,9 @@ iOS: asociați iPhone-ul sau iPad-ul cu Mac-ul. Proiectul are nevoie și de o id
 
 Telefonul apare apoi în lista de lângă butonul de rulare.
 
-[Mai multe despre dispozitivele iOS](../../../manual/ios-apps.md)
+[Mai multe despre dispozitivele iOS](../ios-apps.md)
 
 ## Mai multe informații {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Aplicații Android: compilați și rulați în emulator](../android-apps.md)
+- [SDK Android și emulatoare](../android.md)

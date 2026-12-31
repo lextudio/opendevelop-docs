@@ -39,5 +39,5 @@ El kitabı çözümler, klasörler ve daha eski projeler hakkında daha fazla bi
 ## Daha fazla bilgi {#read-more}
 
 - [İlk projeniz](../first-project.md)
-- [Why OpenDevelop asks whether you trust a folder](../../../manual/workspace-trust.md)
-- [The .NET runtime and the .NET SDK](../../../manual/dotnet-sdks.md)
+- [OpenDevelop neden bir klasöre güvenip güvenmediğinizi sorar](../workspace-trust.md)
+- [.NET çalışma zamanı ve .NET SDK](../dotnet-sdks.md)

@@ -58,4 +58,4 @@ Dans Counter.razor, cliquez dans la marge à gauche de la ligne contenant curren
 
 ## En savoir plus {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Projets web](../web-projects.md)

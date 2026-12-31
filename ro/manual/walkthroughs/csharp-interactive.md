@@ -55,4 +55,4 @@ Apoi marcați acest pas ca terminat.
 
 ## Mai multe informații {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# Interactive și F# Interactive](../interactive.md)

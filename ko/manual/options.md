@@ -5,7 +5,7 @@
 어떤 페이지가 보이는지는 시스템과 설치된 [추가 기능](addins.md)에 따라 다릅니다. 예를 들어 **macOS Window**는 macOS에만 있습니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [OpenDevelop 알아보기](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## 일반 {#general}

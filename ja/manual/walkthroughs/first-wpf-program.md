@@ -44,6 +44,6 @@ MessageBox.Show の行の左の余白をクリックしてブレークポイン�
 
 ## 関連項目 {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [ビジュアル デザイナー](../designers.md)
+- [WPF と Windows フォームでの Visual Basic と F#](../vb-fsharp-desktop.md)
+- [はじめての OpenAvalon プログラム](../../ui-framework/first-program.md)

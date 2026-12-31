@@ -3,7 +3,7 @@
 A Csevegés ablak az OpenDevelop része. Nem tartalmaz MI-modellt. A Codex, a Claude Code és az OpenCode parancssori eszközökkel működik, amelyeket Ön telepít, és amelyekbe Ön jelentkezik be. Amit elküld, és a körülötte lévő kód, a használt eszköz szolgáltatásához kerül, annak feltételei szerint.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [A Csevegés beállítása](walkthroughs/set-up-chat.md).
 <!-- /walkthroughs -->
 
 ## Csevegés {#chat}

@@ -47,4 +47,4 @@ Aggiungi un pianeta al modello e salvalo, e anche la classe lo avrà. Non modifi
 
 ## Altre informazioni {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Modelli di testo (T4)](../text-templates.md)

@@ -3,7 +3,7 @@
 Это руководство создаёт расширение с одной командой, запускает его и показывает, куда двигаться дальше.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Напишите простое расширение](../manual/walkthroughs/first-extension.md).
 <!-- /walkthroughs -->
 
 ## Прежде чем начать {#before-you-start}

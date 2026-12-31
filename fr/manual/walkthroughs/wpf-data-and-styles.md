@@ -142,5 +142,5 @@ Bouton dans l'IDE : **Démarrer le débogage**
 
 ## En savoir plus {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Concepteurs visuels](../designers.md)
+- [Votre premier programme OpenAvalon](../../ui-framework/first-program.md)

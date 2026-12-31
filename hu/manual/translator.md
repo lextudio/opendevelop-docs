@@ -3,7 +3,7 @@
 A „Fordítások” lap egy alkalmazás fordításait szerkeszti. Megnyit egy kultúrafájlt, például a `Text.fr.resx` fájlt, amely az eredeti szövegeket tartalmazó `Text.resx` fájl mellett van. Válassza a fájl **Fordítások** lapját. A gettext `.po` fájlokat is szerkeszti.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Program fordítása más nyelvre](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Mit mutat {#what-it-shows}

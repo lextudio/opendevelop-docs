@@ -55,4 +55,4 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 ## Lue lisää {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# Interactive ja F# Interactive](../interactive.md)

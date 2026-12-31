@@ -7,7 +7,7 @@ Börja med [Läs en sammansättning utan dess källkod](assemblies.md): den besk
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Använd en genomgång för att följa stegen i IDE:n: [Titta in i kod utan källkoden](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Vad som har flyttats i 6.0 {#moved}

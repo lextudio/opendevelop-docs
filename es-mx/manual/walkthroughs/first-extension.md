@@ -34,4 +34,4 @@ Haga clic en el margen a la izquierda de la línea que empieza con "string docum
 
 La guía muestra cómo agregar ventanas de herramientas, opciones, funciones del editor y textos en varios idiomas, y cómo publicar su complemento.
 
-[Abrir la guía](../../../extensibility/getting-started.md)
+[Abrir la guía](../../extensibility/getting-started.md)

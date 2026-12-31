@@ -7,7 +7,7 @@ OpenDevelop näyttää käännetyn .NET-ohjelman tai -kirjaston C#-koodina. Sen 
 Kokoonpano avautuu vain luku -projektina **Projektit**-paneeliin. Aiempien versioiden **Kokoonpanot**-paneelia ei enää ole. ILSpyn omista toiminnoista, kuten **Analysoi**, metatietotaulukot ja vertailu, katso [Käytä OpenDevelopia ILSpyn korvaajana](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Katso koodia, jonka lähdettä sinulla ei ole](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Avaa kokoonpano {#open-an-assembly}

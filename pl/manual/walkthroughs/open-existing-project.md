@@ -39,5 +39,5 @@ Podręcznik mówi więcej o rozwiązaniach, folderach i starszych projektach.
 ## Więcej informacji {#read-more}
 
 - [Twój pierwszy projekt](../first-project.md)
-- [Why OpenDevelop asks whether you trust a folder](../../../manual/workspace-trust.md)
-- [The .NET runtime and the .NET SDK](../../../manual/dotnet-sdks.md)
+- [Dlaczego OpenDevelop pyta, czy ufasz folderowi](../workspace-trust.md)
+- [Środowisko uruchomieniowe .NET i zestaw .NET SDK](../dotnet-sdks.md)

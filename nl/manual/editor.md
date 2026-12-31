@@ -1,7 +1,7 @@
 # Code bewerken
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Read and improve code](walkthroughs/improve-code.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Code lezen en verbeteren](walkthroughs/improve-code.md).
 <!-- /walkthroughs -->
 
 ## Voltooiing {#completion}

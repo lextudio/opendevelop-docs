@@ -7,7 +7,7 @@ OpenDevelop pokazuje skompilowany program lub bibliotekę .NET jako kod C#. Uży
 Zestaw otwiera się jako projekt tylko do odczytu w panelu **Projekty**. Panelu **Zestawy** z wcześniejszych wersji już nie ma. Własne funkcje ILSpy, takie jak **Analizuj**, tabele metadanych i porównywanie, opisuje strona [Używanie OpenDevelop zamiast ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Zajrzyj do kodu bez jego źródeł](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Otwieranie zestawu {#open-an-assembly}

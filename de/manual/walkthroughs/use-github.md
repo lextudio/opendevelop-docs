@@ -28,5 +28,5 @@ Wählen Sie „Push“ in der Symbolleiste des Bereichs „Git-Änderungen“. W
 
 ## Mehr dazu {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

@@ -3,7 +3,7 @@
 Een vertaalproject brengt alle bestanden met teksten in één werkgebied. U ziet elke tekst van een taal in één lijst, met het bestand waarin die staat, en overal worden dezelfde termen gebruikt. OpenDevelop zelf wordt er met een vertaald. Zie [.resx-bestanden vertalen](translator.md) om één bestand te bewerken.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Een programma vertalen](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## OpenDevelop vertalen {#translate-opendevelop}

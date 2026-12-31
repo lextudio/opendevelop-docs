@@ -60,6 +60,6 @@ IDE’deki düğme: **Bütünleştirilmiş kod aç**
 
 ## Daha fazla bilgi {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [Kaynağı olmadan bir bütünleştirilmiş kodu okuma](../assemblies.md)
 - [Hata ayıklama](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [OpenDevelop'u ILSpy yerine kullanma](../ilspy.md)

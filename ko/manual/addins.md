@@ -7,7 +7,7 @@
 ![추가 기능 관리자](../../manual/images/addin-manager.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](walkthroughs/publish-extension.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [추가 기능 게시하기](walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## 목록 {#the-lists}

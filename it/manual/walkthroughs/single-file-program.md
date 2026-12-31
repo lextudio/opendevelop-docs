@@ -65,5 +65,5 @@ Pulsante nell’IDE: **Converti app basata su file in progetto**
 
 ## Altre informazioni {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [File C# senza progetto](../../features/csharp-scripts.md)
 - [Progetti e soluzioni](../projects.md#file-based-apps)

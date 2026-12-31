@@ -3,7 +3,7 @@
 Panoul **Teste unitare** găsește testele din soluție, le rulează și arată care au trecut. Este în stânga, lângă panoul **Proiecte**. Dacă nu este vizibil, deschideți-l din meniul **Vizualizare**.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Testați codul](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Folosiți Microsoft.Testing.Platform {#microsoft-testing-platform}

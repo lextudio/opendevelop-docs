@@ -5,7 +5,7 @@
 Эти шаги проверены в macOS с проектом Windows Forms и источником пакетов nuget.org.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use a NuGet package](walkthroughs/use-a-package.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Используйте пакет NuGet](walkthroughs/use-a-package.md).
 <!-- /walkthroughs -->
 
 ## Добавление пакета {#add-a-package}

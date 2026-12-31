@@ -39,5 +39,5 @@ Das Handbuch enthält mehr über Projektmappen, Ordner und ältere Projekte.
 ## Mehr dazu {#read-more}
 
 - [Ihr erstes Projekt](../first-project.md)
-- [Why OpenDevelop asks whether you trust a folder](../../../manual/workspace-trust.md)
-- [The .NET runtime and the .NET SDK](../../../manual/dotnet-sdks.md)
+- [Warum OpenDevelop fragt, ob Sie einem Ordner vertrauen](../workspace-trust.md)
+- [Die .NET-Laufzeit und das .NET SDK](../dotnet-sdks.md)

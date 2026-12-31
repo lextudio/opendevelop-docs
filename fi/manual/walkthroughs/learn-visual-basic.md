@@ -66,7 +66,7 @@ Avaa Form1.vb ja vedä Button Työkalupakki-paneelista lomakkeelle. Kaksoisnapsa
 
 Käyttöohje kertoo lisää Visual Basicista WPF:n ja Windows Formsin kanssa.
 
-[Avaa käyttöohje](../../../manual/vb-fsharp-desktop.md)
+[Avaa käyttöohje](../vb-fsharp-desktop.md)
 
 ## Lue lisää {#read-more}
 

@@ -5,7 +5,7 @@ Fereastra IDE-ului este formată din **panouri** în jurul editorului. Panoul Pr
 Părți ale acestei pagini provin din citirea codului sursă OpenDevelop și nu au fost încercate în IDE. Acele părți o spun.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Faceți cunoștință cu OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Afișați și ascundeți un panou {#show-and-hide-a-pad}

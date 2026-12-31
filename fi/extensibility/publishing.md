@@ -5,7 +5,7 @@ Laajennukset julkaistaan `.odaddin`-tiedostoina GitHub Releases -julkaisuissa. R
 Laajennukset vaativat OpenDevelop 6.0.0:n tai uudemman, joten mainitse se README-tiedostossasi ja julkaisutiedotteessasi.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](../manual/walkthroughs/publish-extension.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Julkaise apuohjelma](../manual/walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Luo paketti {#create-the-package}

@@ -7,7 +7,7 @@
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Kaynağı olmayan kodun içine bakın](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## 6.0'da taşınanlar {#moved}

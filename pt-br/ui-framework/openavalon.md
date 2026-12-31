@@ -5,7 +5,7 @@ O [OpenAvalon](/pt-br/openavalon/) é uma distribuição de código aberto do WP
 O OpenAvalon reúne o código de três projetos de código aberto de Wiesław Šoltés, LibreWPF, LibreWinForms e ProGPU, e acrescenta o nosso próprio trabalho de design e patches. Somos gratos por esses projetos: incorporamos o trabalho novo deles e oferecemos a eles as nossas alterações. Os pacotes se chamam `OpenAvalon.*` e se encaixam entre si, de modo que o seu programa faz referência apenas a eles.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Run a WPF or Windows Forms program on every system](../manual/walkthroughs/move-to-openavalon.md).
+Para seguir as etapas no IDE, use um guia passo a passo: [Executar um programa WPF ou Windows Forms em todos os sistemas](../manual/walkthroughs/move-to-openavalon.md).
 <!-- /walkthroughs -->
 
 ## Como o texto é desenhado {#how-text-is-drawn}

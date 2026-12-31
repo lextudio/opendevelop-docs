@@ -34,4 +34,4 @@ IDE의 단추: **디버깅 시작**
 
 가이드에서는 도구 창, 옵션, 편집기 기능, 여러 언어의 텍스트를 추가하는 방법과 추가 기능을 게시하는 방법을 설명합니다.
 
-[가이드 열기](../../../extensibility/getting-started.md)
+[가이드 열기](../../extensibility/getting-started.md)

@@ -1,7 +1,7 @@
 # Redigere kode
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Read and improve code](walkthroughs/improve-code.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Les og forbedre kode](walkthroughs/improve-code.md).
 <!-- /walkthroughs -->
 
 ## Fullføring {#completion}

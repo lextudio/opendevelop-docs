@@ -3,7 +3,7 @@
 Amikor egy számára új mappából nyit meg megoldást, az OpenDevelop megkérdezi, megbízik-e abban a mappában. Ez a lap elmagyarázza, miért. A válaszadás módja [Az első projekt](first-project.md#open-a-project-you-already-have) lapon található.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Meglévő projekt megnyitása](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Egy projekt megnyitása futtathatja a kódját {#opening-a-project-can-run-its-code}

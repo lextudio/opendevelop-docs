@@ -3,7 +3,7 @@
 Panelet **Enhetstester** finner testene i løsningen din, kjører dem og viser hvilke som besto. Det er til venstre, ved siden av panelet **Prosjekter**. Hvis det ikke er synlig, åpner du det fra **Vis**-menyen.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Test koden din](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Bruke Microsoft.Testing.Platform {#microsoft-testing-platform}

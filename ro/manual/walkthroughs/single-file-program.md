@@ -65,5 +65,5 @@ Buton în IDE: **Convertește aplicația bazată pe fișier în proiect**
 
 ## Mai multe informații {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [Fișiere C# fără proiect](../../features/csharp-scripts.md)
 - [Proiecte și soluții](../projects.md#file-based-apps)

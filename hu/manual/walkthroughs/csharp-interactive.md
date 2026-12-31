@@ -55,4 +55,4 @@ Ezután jelölje késznek ezt a lépést.
 
 ## További információ {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# és F# Interactive](../interactive.md)

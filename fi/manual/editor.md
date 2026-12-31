@@ -1,7 +1,7 @@
 # Koodin muokkaaminen
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Read and improve code](walkthroughs/improve-code.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Lue ja paranna koodia](walkthroughs/improve-code.md).
 <!-- /walkthroughs -->
 
 ## Täydennys {#completion}

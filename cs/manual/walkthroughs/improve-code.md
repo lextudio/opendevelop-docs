@@ -64,4 +64,4 @@ Potom tento krok označte jako hotový.
 
 ## Další informace {#read-more}
 
-- [Editing code](../../../manual/editor.md)
+- [Úpravy kódu](../editor.md)

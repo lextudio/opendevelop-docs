@@ -39,5 +39,5 @@ Handboken berättar mer om lösningar, mappar och äldre projekt.
 ## Läs mer {#read-more}
 
 - [Ditt första projekt](../first-project.md)
-- [Why OpenDevelop asks whether you trust a folder](../../../manual/workspace-trust.md)
-- [The .NET runtime and the .NET SDK](../../../manual/dotnet-sdks.md)
+- [Varför OpenDevelop frågar om du litar på en mapp](../workspace-trust.md)
+- [.NET-körmiljön och .NET SDK](../dotnet-sdks.md)

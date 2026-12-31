@@ -5,7 +5,7 @@ Tato stránka projde malou aplikaci pro Android od šablony po emulátor Android
 ![Aplikace ze šablony běžící v emulátoru Androidu](../../manual/images/android-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Vaše první mobilní aplikace](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Co nejdřív potřebujete {#what-you-need-first}

@@ -56,4 +56,4 @@ Num editor, prima Alt+\\ para pedir uma sugestão e Tab para a aceitar. O agente
 
 ## Saber mais {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [Chat e conclusão de código por IA](../chat.md)

@@ -66,7 +66,7 @@ Schaltfläche in der IDE: **Neue Projektmappe**
 
 Das Handbuch enthält mehr über Visual Basic mit WPF und Windows Forms.
 
-[Handbuch öffnen](../../../manual/vb-fsharp-desktop.md)
+[Handbuch öffnen](../vb-fsharp-desktop.md)
 
 ## Mehr dazu {#read-more}
 

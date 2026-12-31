@@ -5,7 +5,7 @@ OpenDevelop может показывать ваши репозитории на
 Для использования OpenDevelop учётная запись GitHub не нужна, и она никогда не просит войти сама.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Работайте с GitHub](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Что даёт вход {#what-a-sign-in-adds}

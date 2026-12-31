@@ -34,4 +34,4 @@ Klicken Sie in den Rand links neben der Zeile, die mit "string document" beginnt
 
 Die Anleitung zeigt, wie Sie Toolfenster, Optionen, Editorfunktionen und Texte in mehreren Sprachen hinzufügen und wie Sie Ihr Add-In veröffentlichen.
 
-[Anleitung öffnen](../../../extensibility/getting-started.md)
+[Anleitung öffnen](../../extensibility/getting-started.md)

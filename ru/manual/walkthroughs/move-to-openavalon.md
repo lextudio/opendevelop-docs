@@ -36,8 +36,8 @@
 
 В руководстве перечислено то, что требует больше работы, например прямые вызовы Windows и элементы управления других компаний.
 
-[Открыть руководство](../../../ui-framework/migrating.md)
+[Открыть руководство](../../ui-framework/migrating.md)
 
 ## Дополнительные сведения {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

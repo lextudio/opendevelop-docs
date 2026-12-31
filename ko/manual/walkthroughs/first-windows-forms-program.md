@@ -42,5 +42,5 @@ MessageBox.Show가 있는 줄의 왼쪽 여백을 클릭해 중단점을 설정�
 
 ## 더 읽을거리 {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
+- [시각적 디자이너](../designers.md)
+- [WPF와 Windows Forms에서 Visual Basic 및 F# 사용](../vb-fsharp-desktop.md)

@@ -48,4 +48,4 @@ IDE’deki düğme: **Git Workbench'i aç**
 
 ## Daha fazla bilgi {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

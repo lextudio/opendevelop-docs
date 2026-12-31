@@ -47,4 +47,4 @@ Přidejte do šablony planetu a uložte ji, a třída ji bude mít také. Soubor
 
 ## Další informace {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Textové šablony (T4)](../text-templates.md)

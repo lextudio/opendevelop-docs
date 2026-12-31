@@ -44,5 +44,5 @@ Celelalte ghiduri arată cum să scrieți, să depanați și să testați un pro
 
 ## Mai multe informații {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Ferestre, panouri și aranjamente](../windows.md)
+- [Fereastra Opțiuni](../options.md)

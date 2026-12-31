@@ -53,4 +53,4 @@ O tour do C# da Microsoft explica a linguagem passo a passo. Você pode testar o
 
 - [Seu primeiro projeto](../first-project.md)
 - [Depuração](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [OpenDevelop no navegador](../web.md#learn-csharp)

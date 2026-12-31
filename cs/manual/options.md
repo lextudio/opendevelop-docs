@@ -5,7 +5,7 @@
 Které stránky vidíte, závisí na vašem systému a na [doplňcích](addins.md), které máte. Například **Okno macOS** je jen v macOS.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Seznamte se s OpenDevelopem](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Obecné {#general}

@@ -3,7 +3,7 @@
 OpenDevelop は、.NET を 2 つの別々の役割で使います。このページでは、問題がどちらのインストールから来ているかがわかるように、その役割を説明します。SDK の選び方は、[OpenDevelop のインストール](installation.md#choose-the-net-sdk)を参照してください。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [既存のプロジェクトを開く](walkthroughs/open-existing-project.md)。
 <!-- /walkthroughs -->
 
 ## ランタイムは IDE を動かす {#the-runtime-runs-the-ide}

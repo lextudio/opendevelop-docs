@@ -3,7 +3,7 @@
 번역 편집기는 앱의 번역을 편집합니다. 원문 텍스트 파일 `Text.resx` 옆의 `Text.fr.resx` 같은 문화권 파일을 엽니다. 파일의 **번역 편집기** 탭을 선택하세요. gettext `.po` 파일도 편집합니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [프로그램 번역하기](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## 표시 내용 {#what-it-shows}

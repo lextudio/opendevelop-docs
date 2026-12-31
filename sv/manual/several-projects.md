@@ -3,7 +3,7 @@
 Ett riktigt program består ofta av mer än ett projekt: en app och ett klassbibliotek som den använder. Den här sidan bygger precis det och kör det. För de andra kommandona i panelen **Projekt**, se [Projekt och lösningar](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Använd en genomgång för att följa stegen i IDE:n: [Arbeta med flera projekt](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Börja med appen {#start-with-the-app}

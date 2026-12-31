@@ -3,7 +3,7 @@
 Egy valódi program gyakran több projektből áll: egy alkalmazásból és az általa használt osztálykönyvtárból. Ez a lap pontosan ezt építi fel és futtatja. A **Projektek** panel további parancsairól lásd: [Projektek és megoldások](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Munka több projekttel](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Kezdje az alkalmazással {#start-with-the-app}

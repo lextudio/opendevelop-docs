@@ -5,7 +5,7 @@ Esta página percorre uma pequena aplicação Android, desde o modelo até um em
 ![A aplicação do modelo em execução no emulador Android](../../manual/images/android-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Para seguir os passos no IDE, utilize um guia passo a passo: [A sua primeira aplicação móvel](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## O que precisa primeiro {#what-you-need-first}

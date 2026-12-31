@@ -95,4 +95,4 @@ Potom tento krok označte jako hotový.
 
 Manuál říká, jak panel používat s MSTest a NUnit a jak upravit starší testovací projekt.
 
-[Otevřít manuál](../../../manual/unit-testing.md)
+[Otevřít manuál](../unit-testing.md)

@@ -62,4 +62,4 @@ Potom tento krok označte jako hotový.
 
 ## Další informace {#read-more}
 
-- [NuGet packages](../../../manual/packages.md)
+- [Balíčky NuGet](../packages.md)

@@ -5,7 +5,7 @@ Tillägg publiceras som `.odaddin`-filer på GitHub Releases. Det finns ingen re
 Tillägg kräver OpenDevelop 6.0.0 eller senare, så ange det i din README och i versionsinformationen.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](../manual/walkthroughs/publish-extension.md).
+Använd en genomgång för att följa stegen i IDE:n: [Publicera ett tillägg](../manual/walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Skapa paketet {#create-the-package}

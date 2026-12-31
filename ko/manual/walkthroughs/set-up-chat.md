@@ -56,4 +56,4 @@ IDE의 단추: **채팅 열기**
 
 ## 더 읽을거리 {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [채팅과 AI 코드 완성](../chat.md)

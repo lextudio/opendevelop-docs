@@ -5,7 +5,7 @@ Okno IDE tvoří **panely** kolem editoru. Panel Projekty, panel Vlastnosti a pa
 Části této stránky vycházejí ze čtení zdrojového kódu OpenDevelopu a v IDE vyzkoušeny nebyly. Tyto části to uvádějí.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Seznamte se s OpenDevelopem](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Zobrazení a skrytí panelu {#show-and-hide-a-pad}

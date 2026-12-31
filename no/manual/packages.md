@@ -5,7 +5,7 @@ En NuGet-pakke er et bibliotek du legger til i et prosjekt. OpenDevelop legger t
 Disse trinnene ble prøvd på macOS med et Windows Forms-prosjekt og pakkekilden nuget.org.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use a NuGet package](walkthroughs/use-a-package.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Bruk en NuGet-pakke](walkthroughs/use-a-package.md).
 <!-- /walkthroughs -->
 
 ## Legge til en pakke {#add-a-package}

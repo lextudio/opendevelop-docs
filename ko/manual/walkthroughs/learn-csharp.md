@@ -53,4 +53,4 @@ Microsoft의 C# 둘러보기는 언어를 단계별로 설명합니다. 예제�
 
 - [첫 번째 프로젝트](../first-project.md)
 - [디버깅](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [브라우저의 OpenDevelop](../web.md#learn-csharp)

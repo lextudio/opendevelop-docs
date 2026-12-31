@@ -1,7 +1,7 @@
 # Úpravy kódu
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Read and improve code](walkthroughs/improve-code.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Čtěte a vylepšujte kód](walkthroughs/improve-code.md).
 <!-- /walkthroughs -->
 
 ## Doplňování {#completion}

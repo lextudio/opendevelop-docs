@@ -3,7 +3,7 @@
 Un proiect de traducere pune toate fișierele cu texte într-o singură zonă de lucru. Vedeți fiecare text dintr-o limbă într-o singură listă, cu fișierul în care se află, iar aceiași termeni sunt folosiți peste tot. OpenDevelop însuși este tradus cu unul. Pentru a edita un singur fișier, consultați [Traducerea fișierelor .resx](translator.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Traduceți un program](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Traduceți OpenDevelop {#translate-opendevelop}

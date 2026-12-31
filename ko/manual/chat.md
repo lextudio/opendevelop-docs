@@ -3,7 +3,7 @@
 채팅 창은 OpenDevelop의 일부입니다. AI 모델은 포함되어 있지 않습니다. 직접 설치하고 로그인하는 Codex, Claude Code, OpenCode 명령줄 도구와 함께 작동합니다. 여러분이 보내는 내용과 그 주변의 코드는 사용하는 도구의 서비스로, 해당 약관에 따라 전송됩니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [채팅 설정](walkthroughs/set-up-chat.md).
 <!-- /walkthroughs -->
 
 ## 채팅 {#chat}

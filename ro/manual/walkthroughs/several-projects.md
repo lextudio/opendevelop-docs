@@ -81,5 +81,5 @@ Buton în IDE: **Pornește depanarea**
 
 ## Mai multe informații {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Mai multe proiecte într-o soluție](../several-projects.md)
 - [Proiecte și soluții](../projects.md)

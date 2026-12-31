@@ -34,4 +34,4 @@ Klikk i margen til venstre for linjen som begynner med "string document" for å 
 
 Veiledningen viser hvordan du legger til verktøyvinduer, alternativer, redigeringsfunksjoner og tekster på flere språk, og hvordan du publiserer tillegget ditt.
 
-[Åpne veiledningen](../../../extensibility/getting-started.md)
+[Åpne veiledningen](../../extensibility/getting-started.md)

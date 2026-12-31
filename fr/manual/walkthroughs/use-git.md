@@ -41,4 +41,4 @@ Sur une branche, vous pouvez faire un essai sans toucher à la version principal
 
 ## En savoir plus {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

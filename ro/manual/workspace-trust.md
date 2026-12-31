@@ -3,7 +3,7 @@
 Când deschideți o soluție dintr-un folder nou pentru el, OpenDevelop întreabă dacă aveți încredere în acel folder. Această pagină explică de ce. Cum să răspundeți se află în [Primul dumneavoastră proiect](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Deschideți un proiect pe care îl aveți deja](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Deschiderea unui proiect poate rula codul lui {#opening-a-project-can-run-its-code}

@@ -66,7 +66,7 @@ Knapp i IDE:n: **Ny lösning**
 
 Handboken berättar mer om Visual Basic med WPF och Windows Forms.
 
-[Öppna handboken](../../../manual/vb-fsharp-desktop.md)
+[Öppna handboken](../vb-fsharp-desktop.md)
 
 ## Läs mer {#read-more}
 

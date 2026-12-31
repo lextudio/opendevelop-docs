@@ -5,7 +5,7 @@ Interaktivní okno spouští kód tak, jak ho zadáváte, bez projektu. Použijt
 Obě jsou součástí OpenDevelopu od verze 6.0.0. Starší verze nemají C# Interactive a jejich F# Interactive potřebuje `fsi.exe` z .NET Framework, takže v macOS a Linuxu nefunguje.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Try C# at once](walkthroughs/csharp-interactive.md), [Learn F#](walkthroughs/learn-fsharp.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Vyzkoušejte C# hned](walkthroughs/csharp-interactive.md), [Naučte se F#](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Otevření {#open}

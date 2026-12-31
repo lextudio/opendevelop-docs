@@ -91,8 +91,8 @@ Kattintson a margóra a \| Circle radius sorától balra, hogy töréspontot ál
 
 A kézikönyv leírja, mi működik az F#-projektekben, és hogyan tesztelheti és formázhatja a kódot.
 
-[Kézikönyv megnyitása](../../../manual/fsharp.md)
+[Kézikönyv megnyitása](../fsharp.md)
 
 ## További információ {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# és F# Interactive](../interactive.md)

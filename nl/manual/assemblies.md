@@ -7,7 +7,7 @@ OpenDevelop toont een gecompileerd .NET-programma of -bibliotheek als C#-code. G
 Een assembly wordt geopend als alleen-lezen project in het venster **Projecten**. Het venster **Assembly's** van eerdere versies is verdwenen. Zie [OpenDevelop gebruiken als vervanging van ILSpy](ilspy.md) voor de eigen functies van ILSpy, zoals **Analyseren**, metagegevenstabellen en vergelijken.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [In code kijken zonder de broncode](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Een assembly openen {#open-an-assembly}

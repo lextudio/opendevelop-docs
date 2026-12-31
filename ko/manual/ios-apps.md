@@ -5,7 +5,7 @@
 ![iOS 시뮬레이터에서 실행 중인 템플릿 앱](../../manual/images/ios-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [첫 모바일 앱](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## 먼저 필요한 것 {#what-you-need-first}

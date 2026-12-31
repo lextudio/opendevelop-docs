@@ -58,4 +58,4 @@ Counter.razor에서 currentCount++가 있는 줄 왼쪽 여백을 클릭해 중�
 
 ## 더 읽을거리 {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [웹 프로젝트](../web-projects.md)

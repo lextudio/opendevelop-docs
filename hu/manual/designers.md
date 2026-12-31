@@ -3,7 +3,7 @@
 A tervező egy ablakot vagy űrlapot úgy mutat meg, ahogyan kinéz, a kódja mellett. Az OpenDevelopban van egy a WPF-programok XAML-fájljaihoz és egy a Windows Formshoz.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Az első WPF-program](walkthroughs/first-wpf-program.md), [Adatok megjelenítése WPF-ablakban](walkthroughs/wpf-data-and-styles.md), [Az első Windows Forms-program](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## A tervezőnézet {#the-design-view}

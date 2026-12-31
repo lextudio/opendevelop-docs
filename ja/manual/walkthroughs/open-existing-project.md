@@ -39,5 +39,5 @@ IDE のボタン: **デバッグの開始**
 ## 関連項目 {#read-more}
 
 - [最初のプロジェクト](../first-project.md)
-- [Why OpenDevelop asks whether you trust a folder](../../../manual/workspace-trust.md)
-- [The .NET runtime and the .NET SDK](../../../manual/dotnet-sdks.md)
+- [OpenDevelop がフォルダーを信頼するかを尋ねる理由](../workspace-trust.md)
+- [.NET ランタイムと .NET SDK](../dotnet-sdks.md)

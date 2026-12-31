@@ -47,4 +47,4 @@ Adjon egy bolygót a sablonhoz, és mentse; ekkor az osztályban is szerepelni f
 
 ## További információ {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Szövegsablonok (T4)](../text-templates.md)

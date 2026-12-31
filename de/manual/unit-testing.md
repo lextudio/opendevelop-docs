@@ -3,7 +3,7 @@
 Der Bereich **Unit-Tests** findet die Tests in Ihrer Projektmappe, führt sie aus und zeigt, welche erfolgreich waren. Er ist links, neben dem Bereich **Projekte**. Ist er nicht sichtbar, öffnen Sie ihn über das Menü **Ansicht**.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Ihren Code testen](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Microsoft.Testing.Platform verwenden {#microsoft-testing-platform}

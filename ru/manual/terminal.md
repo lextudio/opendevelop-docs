@@ -5,7 +5,7 @@
 ![Панель «Терминал» под редактором, запущенная в папке проекта](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Используйте терминал](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## Запуск терминала в папке {#start-a-terminal-in-a-folder}

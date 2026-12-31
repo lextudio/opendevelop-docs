@@ -47,4 +47,4 @@ Voeg een planeet toe aan het sjabloon en sla het op: de klasse bevat de planeet 
 
 ## Meer lezen {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Tekstsjablonen (T4)](../text-templates.md)

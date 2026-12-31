@@ -44,5 +44,5 @@
 
 ## Дополнительные сведения {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Окна, панели и макеты](../windows.md)
+- [Окно «Параметры»](../options.md)

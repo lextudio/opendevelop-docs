@@ -3,7 +3,7 @@
 OpenDevelop은 .NET SDK의 ASP.NET Core 프로젝트 형식을 만들고, 빌드하고, 실행합니다. 이 페이지는 각각이 무엇을 제공하고 어떻게 실행하는지 보여 줍니다. 단계는 모두 같으므로 먼저 설명합니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first web page](walkthroughs/first-web-page.md), [Write a web app with Blazor](walkthroughs/first-blazor-app.md), [Write a web API](walkthroughs/first-web-api.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [첫 번째 웹 페이지](walkthroughs/first-web-page.md), [Blazor로 웹앱 만들기](walkthroughs/first-blazor-app.md), [웹 API 만들기](walkthroughs/first-web-api.md).
 <!-- /walkthroughs -->
 
 ## 만들기, 실행, 중지 {#create-run-and-stop}

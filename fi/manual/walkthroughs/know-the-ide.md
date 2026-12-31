@@ -44,5 +44,5 @@ Muut opastukset näyttävät, miten ohjelma kirjoitetaan, tutkitaan virheenkorja
 
 ## Lue lisää {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Ikkunat, paneelit ja asettelut](../windows.md)
+- [Asetukset-ikkuna](../options.md)

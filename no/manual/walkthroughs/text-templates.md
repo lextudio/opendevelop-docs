@@ -47,4 +47,4 @@ Legg til en planet i malen og lagre den, så har klassen den også. Endre aldri 
 
 ## Les mer {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Tekstmaler (T4)](../text-templates.md)

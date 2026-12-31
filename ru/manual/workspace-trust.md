@@ -3,7 +3,7 @@
 Когда вы открываете решение из новой для неё папки, OpenDevelop спрашивает, доверяете ли вы этой папке. На этой странице объясняется почему. Как ответить, сказано в статье [Ваш первый проект](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Откройте проект, который у вас уже есть](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Открытие проекта может выполнить его код {#opening-a-project-can-run-its-code}

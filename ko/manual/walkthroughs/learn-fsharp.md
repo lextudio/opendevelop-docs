@@ -91,8 +91,8 @@ F#은 "프로젝트" 패널의 순서대로 파일을 컴파일하므로 Shapes.
 
 설명서에는 F# 프로젝트에서 작동하는 기능과 코드를 테스트하고 서식을 지정하는 방법이 나와 있습니다.
 
-[설명서 열기](../../../manual/fsharp.md)
+[설명서 열기](../fsharp.md)
 
 ## 더 읽을거리 {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# Interactive 및 F# Interactive](../interactive.md)

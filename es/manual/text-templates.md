@@ -5,7 +5,7 @@ Una plantilla T4 es un archivo con la extensión `.tt` que escribe otro archivo:
 Estos pasos se probaron en macOS (Apple silicon) con un proyecto de Console App en una versión de prueba de 6.0.0. No probé 5.9.8.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Generar código con una plantilla](walkthroughs/text-templates.md).
 <!-- /walkthroughs -->
 
 ## Configurar una plantilla {#set-up-a-template}

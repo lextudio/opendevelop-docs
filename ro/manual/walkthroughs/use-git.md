@@ -41,4 +41,4 @@ Pe o ramură puteți încerca ceva fără să atingeți versiunea principală. �
 
 ## Mai multe informații {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

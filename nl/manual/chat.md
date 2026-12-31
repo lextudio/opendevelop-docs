@@ -3,7 +3,7 @@
 Het venster Chat is onderdeel van OpenDevelop. Er wordt geen AI-model meegeleverd. Het werkt met de opdrachtregelprogramma’s Codex, Claude Code en OpenCode, die u zelf installeert en waarbij u zich zelf aanmeldt. Wat u verzendt, en de code eromheen, gaat naar de service van het programma dat u gebruikt, onder de voorwaarden ervan.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Chat instellen](walkthroughs/set-up-chat.md).
 <!-- /walkthroughs -->
 
 ## Chat {#chat}

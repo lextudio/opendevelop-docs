@@ -34,4 +34,4 @@ Fai clic nel margine a sinistra della riga che inizia con "string document" per 
 
 La guida mostra come aggiungere finestre degli strumenti, opzioni, funzioni dell'editor e testi in più lingue, e come pubblicare il tuo componente aggiuntivo.
 
-[Apri la guida](../../../extensibility/getting-started.md)
+[Apri la guida](../../extensibility/getting-started.md)

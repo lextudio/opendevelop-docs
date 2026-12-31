@@ -7,7 +7,7 @@ Zacznij od [Czytania zestawu bez jego kodu źródłowego](assemblies.md): mówi,
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Zajrzyj do kodu bez jego źródeł](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Co przeniesiono w 6.0 {#moved}

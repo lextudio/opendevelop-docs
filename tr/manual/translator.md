@@ -3,7 +3,7 @@
 Çevirmen bir uygulamanın çevirilerini düzenler. Özgün metinleri içeren `Text.resx` dosyasının yanındaki `Text.fr.resx` gibi bir kültür dosyasını açar. Dosyanın **Çevirmen** sekmesini seçin. gettext `.po` dosyalarını da düzenler.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Bir programı çevirin](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Ne gösterir {#what-it-shows}

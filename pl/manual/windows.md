@@ -5,7 +5,7 @@ Okno środowiska IDE składa się z **paneli** wokół edytora. Panel Projekty, 
 Części tej strony powstały z czytania źródeł OpenDevelop i nie zostały wypróbowane w środowisku IDE. Te części o tym mówią.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Poznaj OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Pokazywanie i ukrywanie panelu {#show-and-hide-a-pad}

@@ -3,7 +3,7 @@
 Quand vous ouvrez une solution depuis un dossier nouveau pour lui, OpenDevelop demande si vous faites confiance à ce dossier. Cette page explique pourquoi. La manière de répondre est dans [Votre premier projet](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Ouvrir un projet que vous avez déjà](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Ouvrir un projet peut exécuter son code {#opening-a-project-can-run-its-code}

@@ -142,5 +142,5 @@ Buton în IDE: **Pornește depanarea**
 
 ## Mai multe informații {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Designere vizuale](../designers.md)
+- [Primul dumneavoastră program OpenAvalon](../../ui-framework/first-program.md)

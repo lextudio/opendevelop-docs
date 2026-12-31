@@ -41,4 +41,4 @@ Bir dalda, ana sürüme dokunmadan bir şey deneyebilirsiniz. Git Workbench'te e
 
 ## Daha fazla bilgi {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

@@ -56,4 +56,4 @@ Em um editor, pressione Alt+\\ para pedir uma sugestão e Tab para aceitá-la. O
 
 ## Saiba mais {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [Chat e conclusão de código com IA](../chat.md)

@@ -3,7 +3,7 @@
 Ein echtes Programm ist oft mehr als ein Projekt: eine App und eine Klassenbibliothek, die sie verwendet. Diese Seite erstellt genau das und führt es aus. Zu den anderen Befehlen des Bereichs **Projekte** siehe [Projekte und Projektmappen](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Mit mehreren Projekten arbeiten](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Mit der App beginnen {#start-with-the-app}

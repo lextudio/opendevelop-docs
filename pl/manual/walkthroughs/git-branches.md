@@ -48,4 +48,4 @@ Przycisk w środowisku IDE: **Otwórz Git Workbench**
 
 ## Więcej informacji {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

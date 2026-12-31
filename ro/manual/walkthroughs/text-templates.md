@@ -47,4 +47,4 @@ Adăugați o planetă în șablon și salvați-l, iar clasa o va avea și ea. Nu
 
 ## Mai multe informații {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Șabloane text (T4)](../text-templates.md)

@@ -44,5 +44,5 @@ Le altre guide mostrano come scrivere, sottoporre a debug e testare un programma
 
 ## Altre informazioni {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Finestre, riquadri e layout](../windows.md)
+- [La finestra Opzioni](../options.md)

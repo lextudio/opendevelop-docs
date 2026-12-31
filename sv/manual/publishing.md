@@ -3,7 +3,7 @@
 När ditt program är redo för andra kan OpenDevelop skapa det som de installerar: en diskavbildning för macOS, ett paket för Windows eller Linux, en Android-app eller en mapp för en webbserver.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an OpenAvalon app](walkthroughs/publish-program.md).
+Använd en genomgång för att följa stegen i IDE:n: [Publicera en OpenAvalon-app](walkthroughs/publish-program.md).
 <!-- /walkthroughs -->
 
 ## Vad du kan skapa {#formats}

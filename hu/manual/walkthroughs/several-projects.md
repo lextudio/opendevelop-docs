@@ -81,5 +81,5 @@ Gomb az IDE-ben: **Hibakeresés indítása**
 
 ## További információ {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Több projekt egy megoldásban](../several-projects.md)
 - [Projektek és megoldások](../projects.md)

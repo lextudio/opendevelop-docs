@@ -3,7 +3,7 @@
 Översättaren redigerar översättningarna för en app. Den öppnar en kulturfil, till exempel `Text.fr.resx`, som ligger bredvid filen med originaltexterna, `Text.resx`. Välj filens flik **Översättare**. Den redigerar även gettext-filer (`.po`).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Använd en genomgång för att följa stegen i IDE:n: [Översätt ett program](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Vad den visar {#what-it-shows}

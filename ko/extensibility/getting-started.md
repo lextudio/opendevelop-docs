@@ -3,7 +3,7 @@
 이 가이드에서는 명령 하나를 가진 확장을 만들어 실행하고, 다음에 어디를 보면 되는지 안내합니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [간단한 추가 기능 만들기](../manual/walkthroughs/first-extension.md).
 <!-- /walkthroughs -->
 
 ## 시작하기 전에 {#before-you-start}

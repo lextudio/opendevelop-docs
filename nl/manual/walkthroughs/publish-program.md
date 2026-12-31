@@ -38,4 +38,4 @@ Installeer het pakket op een computer zonder .NET SDK. Verhoog de versie voordat
 
 ## Meer lezen {#read-more}
 
-- [Publish a program](../../../manual/publishing.md)
+- [Een programma publiceren](../publishing.md)

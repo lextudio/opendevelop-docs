@@ -38,4 +38,4 @@ app.MapGet("/time", () => DateTime.Now.ToString());
 
 ## 関連項目 {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Web プロジェクト](../web-projects.md)

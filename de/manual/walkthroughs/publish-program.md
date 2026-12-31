@@ -38,4 +38,4 @@ Installieren Sie das Paket auf einem Computer ohne .NET SDK. Erhöhen Sie die Ve
 
 ## Mehr dazu {#read-more}
 
-- [Publish a program](../../../manual/publishing.md)
+- [Ein Programm veröffentlichen](../publishing.md)

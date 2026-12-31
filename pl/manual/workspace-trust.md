@@ -3,7 +3,7 @@
 Gdy otwierasz rozwiązanie z folderu, którego jeszcze nie zna, OpenDevelop pyta, czy ufasz temu folderowi. Ta strona wyjaśnia dlaczego. Jak odpowiedzieć, opisuje [Twój pierwszy projekt](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Otwórz projekt, który już masz](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Otwarcie projektu może uruchomić jego kod {#opening-a-project-can-run-its-code}

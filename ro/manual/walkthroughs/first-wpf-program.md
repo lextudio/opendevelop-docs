@@ -44,6 +44,6 @@ Faceți clic pe marginea din stânga liniei cu MessageBox.Show pentru a pune un 
 
 ## Mai multe informații {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Designere vizuale](../designers.md)
+- [Visual Basic și F# cu WPF și Windows Forms](../vb-fsharp-desktop.md)
+- [Primul dumneavoastră program OpenAvalon](../../ui-framework/first-program.md)

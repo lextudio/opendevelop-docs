@@ -5,7 +5,7 @@ Denne siden går gjennom en liten iOS-app, fra malen til iOS-simulatoren, først
 ![Appen fra malen kjører i iOS-simulatoren](../../manual/images/ios-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Din første mobilapp](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Hva du trenger først {#what-you-need-first}

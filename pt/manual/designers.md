@@ -3,7 +3,7 @@
 Um designer mostra uma janela ou um formulário tal como se apresenta, junto ao respetivo código. O OpenDevelop tem um para os ficheiros XAML de programas WPF e outro para Windows Forms.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+Para seguir os passos no IDE, utilize um guia passo a passo: [O seu primeiro programa WPF](walkthroughs/first-wpf-program.md), [Mostrar dados numa janela WPF](walkthroughs/wpf-data-and-styles.md), [O seu primeiro programa Windows Forms](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## A vista de design {#the-design-view}

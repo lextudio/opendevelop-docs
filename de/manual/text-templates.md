@@ -5,7 +5,7 @@ Eine T4-Vorlage ist eine Datei mit der Erweiterung `.tt`, die eine andere Datei 
 Diese Schritte wurden unter macOS (Apple Silicon) mit einem Console-App-Projekt in einer Testversion von 6.0.0 ausprobiert. 5.9.8 habe ich nicht ausprobiert.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Code mit einer Vorlage generieren](walkthroughs/text-templates.md).
 <!-- /walkthroughs -->
 
 ## Eine Vorlage einrichten {#set-up-a-template}

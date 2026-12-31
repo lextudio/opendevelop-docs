@@ -8,7 +8,7 @@ O OpenDevelop mostra o estado Git dos seus ficheiros. Também tem duas vistas pa
 Utilizam o `git` do seu computador, com as suas definições, o seu início de sessão e os seus hooks. Se o OpenDevelop não o encontrar, [defina o respetivo caminho](#options).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Keep versions with Git](walkthroughs/use-git.md), [Merge branches in Git](walkthroughs/git-branches.md), [Work with GitHub](walkthroughs/use-github.md).
+Para seguir os passos no IDE, utilize um guia passo a passo: [Guardar versões com o Git](walkthroughs/use-git.md), [Fazer o merge de ramos no Git](walkthroughs/git-branches.md), [Trabalhar com o GitHub](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## O que o painel Projetos mostra {#what-the-projects-pad-shows}

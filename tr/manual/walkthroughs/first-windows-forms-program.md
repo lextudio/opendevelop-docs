@@ -42,5 +42,5 @@ Kesme noktası koymak için MessageBox.Show satırının solundaki kenar boşlu�
 
 ## Daha fazla bilgi {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
+- [Görsel tasarımcılar](../designers.md)
+- [WPF ve Windows Forms ile Visual Basic ve F#](../vb-fsharp-desktop.md)

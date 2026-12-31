@@ -95,4 +95,4 @@ Markieren Sie diesen Schritt dann als erledigt.
 
 Das Handbuch beschreibt, wie Sie den Bereich mit MSTest und NUnit verwenden und wie Sie ein älteres Testprojekt umstellen.
 
-[Handbuch öffnen](../../../manual/unit-testing.md)
+[Handbuch öffnen](../unit-testing.md)

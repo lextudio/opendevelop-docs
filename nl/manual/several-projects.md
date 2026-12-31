@@ -3,7 +3,7 @@
 Een echt programma is vaak meer dan één project: een app en een klassenbibliotheek die de app gebruikt. Deze pagina bouwt precies dat en voert het uit. Zie [Projecten en oplossingen](projects.md) voor de andere opdrachten van het venster **Projecten**.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Werken met meerdere projecten](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Begin met de app {#start-with-the-app}

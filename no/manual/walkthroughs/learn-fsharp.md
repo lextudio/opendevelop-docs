@@ -91,8 +91,8 @@ Klikk i margen til venstre for linjen med \| Circle radius for å sette et stopp
 
 Håndboken forteller hva som virker i F#-prosjekter, og hvordan du tester og formaterer koden.
 
-[Åpne håndboken](../../../manual/fsharp.md)
+[Åpne håndboken](../fsharp.md)
 
 ## Les mer {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# og F# Interactive](../interactive.md)

@@ -5,7 +5,7 @@ Az **Eszközök > Beállítások** megnyitja az OpenDevelop beállításait tart
 Hogy mely lapokat látja, az a rendszerétől és a meglévő [kiegészítőktől](addins.md) függ. A **macOS Window** például csak macOS-en van meg.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Ismerkedés az OpenDeveloppal](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Általános {#general}

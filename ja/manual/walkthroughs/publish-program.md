@@ -38,4 +38,4 @@ IDE のボタン: **発行**
 
 ## 関連項目 {#read-more}
 
-- [Publish a program](../../../manual/publishing.md)
+- [プログラムを発行する](../publishing.md)

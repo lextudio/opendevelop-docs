@@ -28,5 +28,5 @@ IDE のボタン: **GitHub リポジトリを開く**
 
 ## 関連項目 {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

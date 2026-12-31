@@ -50,8 +50,8 @@ gh release create v1.0.0 bin/odaddin/MyExtension.odaddin
 
 В руководстве перечислены правила для версий и другие способы публикации.
 
-[Открыть руководство](../../../extensibility/publishing.md)
+[Открыть руководство](../../extensibility/publishing.md)
 
 ## Дополнительные сведения {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [Плагины](../addins.md)

@@ -3,7 +3,7 @@
 Der Übersetzer bearbeitet die Übersetzungen einer App. Er öffnet eine Kulturdatei wie `Text.fr.resx`, die neben der Datei mit den Originaltexten, `Text.resx`, liegt. Wählen Sie die Registerkarte **Übersetzer** der Datei. Er bearbeitet auch `.po`-Dateien von gettext.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Ein Programm übersetzen](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Was er zeigt {#what-it-shows}

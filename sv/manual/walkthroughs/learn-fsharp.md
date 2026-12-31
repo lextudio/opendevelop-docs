@@ -91,8 +91,8 @@ Klicka i marginalen till vänster om raden med \| Circle radius för att sätta 
 
 Handboken berättar vad som fungerar i F#-projekt och hur du testar och formaterar koden.
 
-[Öppna handboken](../../../manual/fsharp.md)
+[Öppna handboken](../fsharp.md)
 
 ## Läs mer {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# och F# Interactive](../interactive.md)

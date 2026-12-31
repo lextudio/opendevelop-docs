@@ -5,7 +5,7 @@ Den här sidan går igenom en liten Android-app, från mallen till en Android-em
 ![Mallappen som körs i Android-emulatorn](../../manual/images/android-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Använd en genomgång för att följa stegen i IDE:n: [Din första mobilapp](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Vad du behöver först {#what-you-need-first}

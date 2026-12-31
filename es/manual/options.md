@@ -5,7 +5,7 @@
 Qué páginas ve depende de su sistema y de los [complementos](addins.md) que tenga. **Ventana de macOS**, por ejemplo, solo está en macOS.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Conocer OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## General {#general}

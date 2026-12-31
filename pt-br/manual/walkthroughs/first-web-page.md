@@ -38,4 +38,4 @@ Pressione F5 de novo e acrescente /time ao endereço no navegador. Cada vez que 
 
 ## Saiba mais {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Projetos web](../web-projects.md)

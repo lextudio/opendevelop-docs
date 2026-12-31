@@ -44,6 +44,6 @@ Klicka i marginalen till vänster om raden med MessageBox.Show för att sätta e
 
 ## Läs mer {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Visuella designers](../designers.md)
+- [Visual Basic och F# med WPF och Windows Forms](../vb-fsharp-desktop.md)
+- [Ditt första OpenAvalon-program](../../ui-framework/first-program.md)

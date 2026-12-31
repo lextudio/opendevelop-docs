@@ -42,4 +42,4 @@ Ezután jelölje késznek ezt a lépést.
 
 ## További információ {#read-more}
 
-- [The terminal](../../../manual/terminal.md)
+- [A terminál](../terminal.md)

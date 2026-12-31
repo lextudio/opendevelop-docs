@@ -3,7 +3,7 @@
 Bu kılavuz tek komutlu bir eklenti oluşturur, çalıştırır ve sonra nereye gidileceğini gösterir.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Basit bir eklenti yazın](../manual/walkthroughs/first-extension.md).
 <!-- /walkthroughs -->
 
 ## Başlamadan önce {#before-you-start}

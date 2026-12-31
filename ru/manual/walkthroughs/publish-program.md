@@ -38,4 +38,4 @@
 
 ## Дополнительные сведения {#read-more}
 
-- [Publish a program](../../../manual/publishing.md)
+- [Публикация программы](../publishing.md)

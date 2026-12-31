@@ -58,4 +58,4 @@ Klik in Counter.razor in de marge links van de regel met currentCount++ om een o
 
 ## Meer lezen {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Webprojecten](../web-projects.md)

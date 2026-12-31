@@ -60,6 +60,6 @@ Knapp i IDE:n: **Öppna en sammansättning**
 
 ## Läs mer {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [Läs en sammansättning utan dess källkod](../assemblies.md)
 - [Felsökning](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [Använd OpenDevelop som ersättning för ILSpy](../ilspy.md)

@@ -81,5 +81,5 @@ Botão no IDE: **Iniciar depuração**
 
 ## Saber mais {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Vários projetos numa solução](../several-projects.md)
 - [Projetos e soluções](../projects.md)

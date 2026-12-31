@@ -53,4 +53,4 @@ Die Tour durch C# von Microsoft erklärt die Sprache Schritt für Schritt. Die B
 
 - [Ihr erstes Projekt](../first-project.md)
 - [Debuggen](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [OpenDevelop im Browser](../web.md#learn-csharp)

@@ -5,7 +5,7 @@ Az OpenDevelop két ablaka foglalkozik Android-eszközökkel: az **Android SDK-k
 Ezeket az ablakokat macOS-en (Apple-chip), egy a `~/Library/Android/sdk` mappába már telepített Android SDK-val, az OpenDevelop 5.9.8-cal és a 6.0.0 egyik tesztverziójával próbáltuk ki, az alább jelzettek szerint. A Windowst és a Linuxot nem próbáltuk ki.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Az első mobilalkalmazása](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Az ablakok megnyitása {#open-the-windows}

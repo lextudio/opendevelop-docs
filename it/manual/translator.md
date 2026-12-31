@@ -3,7 +3,7 @@
 Traduttore modifica le traduzioni di un'app. Apre un file di impostazioni cultura, come `Text.fr.resx`, che si trova accanto al file con i testi originali, `Text.resx`. Scegli la scheda **Traduttore** del file. Modifica anche i file gettext `.po`.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Per seguire i passaggi nell’IDE, usa una guida passo passo: [Traduci un programma](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Che cosa mostra {#what-it-shows}

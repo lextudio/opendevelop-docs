@@ -34,4 +34,4 @@ Kesme noktası koymak için "string document" ile başlayan satırın solundaki 
 
 Kılavuz, araç pencerelerinin, seçeneklerin, düzenleyici işlevlerinin ve birkaç dilde metnin nasıl ekleneceğini ve eklentinizin nasıl yayımlanacağını gösterir.
 
-[Kılavuzu aç](../../../extensibility/getting-started.md)
+[Kılavuzu aç](../../extensibility/getting-started.md)

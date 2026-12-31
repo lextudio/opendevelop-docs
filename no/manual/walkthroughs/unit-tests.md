@@ -95,4 +95,4 @@ Merk deretter trinnet som fullført.
 
 Håndboken forteller hvordan du bruker panelet med MSTest og NUnit, og hvordan du endrer et eldre testprosjekt.
 
-[Åpne håndboken](../../../manual/unit-testing.md)
+[Åpne håndboken](../unit-testing.md)

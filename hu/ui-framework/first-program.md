@@ -7,7 +7,7 @@ Ez a lap létrehoz és futtat egy kis ablakot. A lépések Windowson, macOS-en �
 OpenDevelop 6.0.0 vagy újabb és .NET 10 SDK vagy újabb szükséges; lásd: [Az OpenDevelop telepítése](../manual/installation.md). A csomagok a nuget.org-ról származnak, így nincs más beállítandó. Az [OpenAvalon](openavalon.md) lap elmondja, mi a keretrendszer.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md), [Show data in a WPF window](../manual/walkthroughs/wpf-data-and-styles.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Az első WPF-program](../manual/walkthroughs/first-wpf-program.md), [Adatok megjelenítése WPF-ablakban](../manual/walkthroughs/wpf-data-and-styles.md).
 <!-- /walkthroughs -->
 
 ## A projekt létrehozása {#create-the-project}

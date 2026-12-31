@@ -60,6 +60,6 @@ Pulsante nell’IDE: **Apri un assembly**
 
 ## Altre informazioni {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [Leggere un assembly senza il suo codice sorgente](../assemblies.md)
 - [Debug](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [Usare OpenDevelop al posto di ILSpy](../ilspy.md)

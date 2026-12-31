@@ -38,4 +38,4 @@ Asenna paketti tietokoneeseen, jossa ei ole .NET SDK:ta. Nosta versionumeroa, en
 
 ## Lue lisää {#read-more}
 
-- [Publish a program](../../../manual/publishing.md)
+- [Julkaise ohjelma](../publishing.md)

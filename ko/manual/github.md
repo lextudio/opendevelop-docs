@@ -5,7 +5,7 @@ OpenDevelop은 GitHub의 리포지토리를 보여 주고 그중 하나를 복�
 OpenDevelop을 사용하는 데 GitHub 계정은 필요 없으며, 스스로 로그인을 요청하지도 않습니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [GitHub 사용하기](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## 로그인하면 추가되는 것 {#what-a-sign-in-adds}

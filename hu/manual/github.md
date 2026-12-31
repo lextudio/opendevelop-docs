@@ -5,7 +5,7 @@ Az OpenDevelop meg tudja mutatni a GitHubon lévő tárházait, és klónozni é
 Az OpenDevelop használatához nincs szükség GitHub-fiókra, és magától sosem kéri a bejelentkezést.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Munka a GitHubbal](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Mit ad a bejelentkezés {#what-a-sign-in-adds}

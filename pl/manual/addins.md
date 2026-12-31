@@ -7,7 +7,7 @@ Otwórz go poleceniem **Narzędzia > Menedżer dodatków**.
 ![Menedżer dodatków](../../manual/images/addin-manager.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](walkthroughs/publish-extension.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Opublikuj dodatek](walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Listy {#the-lists}

@@ -3,7 +3,7 @@
 OpenDevelop crea, compila y ejecuta los tipos de proyecto de ASP.NET Core del SDK de .NET. Esta página muestra qué le da cada uno y cómo ejecutarlo. Los pasos son los mismos para todos, así que van primero.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first web page](walkthroughs/first-web-page.md), [Write a web app with Blazor](walkthroughs/first-blazor-app.md), [Write a web API](walkthroughs/first-web-api.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Su primera página web](walkthroughs/first-web-page.md), [Escribir una aplicación web con Blazor](walkthroughs/first-blazor-app.md), [Escribir una API web](walkthroughs/first-web-api.md).
 <!-- /walkthroughs -->
 
 ## Crear, ejecutar y detener {#create-run-and-stop}

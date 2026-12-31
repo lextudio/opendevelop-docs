@@ -3,7 +3,7 @@
 Et virkelig program er ofte mer enn ett prosjekt: en app og et klassebibliotek den bruker. Denne siden bygger akkurat det og kjører det. For de andre kommandoene i panelet **Prosjekter**, se [Prosjekter og løsninger](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Arbeid med flere prosjekter](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Begynne med appen {#start-with-the-app}

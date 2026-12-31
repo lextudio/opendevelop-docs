@@ -5,7 +5,7 @@
 OpenAvalon vereint den Code dreier Open-Source-Projekte von Wiesław Šoltés, LibreWPF, LibreWinForms und ProGPU, und fügt unsere eigene Gestaltungsarbeit und Patches hinzu. Wir sind für diese Projekte dankbar: Wir übernehmen ihre neue Arbeit und bieten ihnen unsere Änderungen zurück an. Die Pakete heißen `OpenAvalon.*` und passen zueinander, sodass Ihr Programm nur auf sie verweist.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Run a WPF or Windows Forms program on every system](../manual/walkthroughs/move-to-openavalon.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Ein WPF- oder Windows Forms-Programm auf jedem System ausführen](../manual/walkthroughs/move-to-openavalon.md).
 <!-- /walkthroughs -->
 
 ## Wie Text gezeichnet wird {#how-text-is-drawn}

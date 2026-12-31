@@ -44,6 +44,6 @@ Kliknutím na okraj vlevo od řádku s MessageBox.Show nastavte zarážku. Stisk
 
 ## Další informace {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Vizuální návrháři](../designers.md)
+- [Visual Basic a F# s WPF a Windows Forms](../vb-fsharp-desktop.md)
+- [Váš první program s OpenAvalon](../../ui-framework/first-program.md)

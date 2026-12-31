@@ -55,4 +55,4 @@ Markera sedan steget som klart.
 
 ## Läs mer {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# och F# Interactive](../interactive.md)

@@ -5,7 +5,7 @@ Et interaktivt vindu kjører kode etter hvert som du skriver den inn, uten et pr
 Begge er en del av OpenDevelop fra 6.0.0. Eldre versjoner har ikke C# Interactive, og F# Interactive i dem trenger `fsi.exe` fra .NET Framework, så det virker ikke på macOS og Linux.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Try C# at once](walkthroughs/csharp-interactive.md), [Learn F#](walkthroughs/learn-fsharp.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Prøv C# med en gang](walkthroughs/csharp-interactive.md), [Lær F#](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Åpne et {#open}

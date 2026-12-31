@@ -8,7 +8,7 @@ OpenDevelop показывает состояние Git ваших файлов.
 Они используют `git` вашего компьютера с вашими настройками, входом и хуками. Если OpenDevelop его не находит, [задайте путь к нему](#options).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Keep versions with Git](walkthroughs/use-git.md), [Merge branches in Git](walkthroughs/git-branches.md), [Work with GitHub](walkthroughs/use-github.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Храните версии в Git](walkthroughs/use-git.md), [Объединяйте ветви в Git](walkthroughs/git-branches.md), [Работайте с GitHub](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Что показывает панель «Проекты» {#what-the-projects-pad-shows}

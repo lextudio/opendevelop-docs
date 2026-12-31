@@ -1,7 +1,7 @@
 # 코드 편집
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Read and improve code](walkthroughs/improve-code.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [코드를 읽고 개선하기](walkthroughs/improve-code.md).
 <!-- /walkthroughs -->
 
 ## 완성 {#completion}

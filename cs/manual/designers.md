@@ -3,7 +3,7 @@
 Návrhář ukazuje okno nebo formulář tak, jak vypadá, vedle jeho kódu. OpenDevelop má jeden pro soubory XAML programů WPF a jeden pro Windows Forms.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Váš první program WPF](walkthroughs/first-wpf-program.md), [Zobrazte data v okně WPF](walkthroughs/wpf-data-and-styles.md), [Váš první program Windows Forms](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## Návrhové zobrazení {#the-design-view}

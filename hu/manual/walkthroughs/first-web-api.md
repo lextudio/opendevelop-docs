@@ -40,4 +40,4 @@ Ezután jelölje késznek ezt a lépést.
 
 ## További információ {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Webprojektek](../web-projects.md)

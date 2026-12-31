@@ -44,5 +44,5 @@ De andra genomgångarna visar hur du skriver, felsöker och testar ett program. 
 
 ## Läs mer {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Fönster, paneler och layouter](../windows.md)
+- [Fönstret Inställningar](../options.md)

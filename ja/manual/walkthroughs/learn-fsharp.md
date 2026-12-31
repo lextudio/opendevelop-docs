@@ -91,8 +91,8 @@ F# は「プロジェクト」パッドの順にファイルをコンパイル�
 
 マニュアルでは、F# プロジェクトで使える機能と、コードをテストおよび整形する方法を説明しています。
 
-[マニュアルを開く](../../../manual/fsharp.md)
+[マニュアルを開く](../fsharp.md)
 
 ## 関連項目 {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# と F# の対話ウィンドウ](../interactive.md)

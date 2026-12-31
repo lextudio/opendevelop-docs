@@ -44,5 +44,5 @@ Pozostałe przewodniki pokazują, jak pisać, debugować i testować program. Zn
 
 ## Więcej informacji {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Okna, panele i układy](../windows.md)
+- [Okno Opcje](../options.md)

@@ -60,6 +60,6 @@ Knop in de IDE: **Een assembly openen**
 
 ## Meer lezen {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [Een assembly lezen zonder de broncode](../assemblies.md)
 - [Foutopsporing](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [OpenDevelop gebruiken als vervanging van ILSpy](../ilspy.md)

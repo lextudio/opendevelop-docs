@@ -5,7 +5,7 @@ Az IDE ablaka a szerkesztő körüli **panelekből** áll. A Projektek panel, a 
 A lap egyes részei az OpenDevelop forráskódjának olvasásából származnak, és az IDE-ben nem próbáltuk ki őket. Ezeknél ezt jelezzük.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Ismerkedés az OpenDeveloppal](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Panel megjelenítése és elrejtése {#show-and-hide-a-pad}

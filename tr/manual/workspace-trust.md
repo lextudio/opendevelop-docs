@@ -3,7 +3,7 @@
 Kendisi için yeni olan bir klasörden bir çözüm açtığınızda OpenDevelop o klasöre güvenip güvenmediğinizi sorar. Bu sayfa nedenini açıklar. Nasıl yanıtlanacağı [İlk projeniz](first-project.md#open-a-project-you-already-have) sayfasındadır.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Var olan bir projenizi açın](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Bir projeyi açmak kodunu çalıştırabilir {#opening-a-project-can-run-its-code}

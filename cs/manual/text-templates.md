@@ -5,7 +5,7 @@
 Tyto kroky byly vyzkoušeny v macOS (čip Apple) s projektem Console App v testovací verzi 6.0.0. Verzi 5.9.8 jsem nezkoušel.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Generujte kód pomocí šablony](walkthroughs/text-templates.md).
 <!-- /walkthroughs -->
 
 ## Nastavení šablony {#set-up-a-template}

@@ -3,7 +3,7 @@
 Deze handleiding maakt een extensie met één opdracht, voert deze uit en laat zien waar u verder kunt.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Schrijf een eenvoudige invoegtoepassing](../manual/walkthroughs/first-extension.md).
 <!-- /walkthroughs -->
 
 ## Voordat u begint {#before-you-start}

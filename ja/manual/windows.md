@@ -5,7 +5,7 @@ IDE のウィンドウは、エディターの周りの**パッド**で構成さ
 このページの一部は OpenDevelop のソースを読んで得たもので、IDE では試していません。その部分にはそう記しています。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [OpenDevelop を知る](walkthroughs/know-the-ide.md)。
 <!-- /walkthroughs -->
 
 ## パッドの表示と非表示 {#show-and-hide-a-pad}

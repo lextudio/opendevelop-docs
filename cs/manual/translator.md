@@ -3,7 +3,7 @@
 Překlady upravují překlady aplikace. Otevřou soubor kultury, například `Text.fr.resx`, který je vedle souboru s původními texty `Text.resx`. Zvolte kartu souboru **Překlady**. Upravují také soubory gettext `.po`.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Přeložte program](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Co zobrazují {#what-it-shows}

@@ -3,7 +3,7 @@
 Käännökset-työkalulla muokataan sovelluksen käännöksiä. Se avaa kulttuuritiedoston, kuten `Text.fr.resx`, joka on alkuperäiset tekstit sisältävän `Text.resx`-tiedoston vieressä. Valitse tiedoston **Käännökset**-välilehti. Sillä muokataan myös gettextin `.po`-tiedostoja.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Käännä ohjelma](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Mitä se näyttää {#what-it-shows}

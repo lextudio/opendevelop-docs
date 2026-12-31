@@ -58,4 +58,4 @@ Aseta Counter.razor-tiedostossa keskeytyskohta napsauttamalla marginaalia curren
 
 ## Lue lisää {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Verkkoprojektit](../web-projects.md)

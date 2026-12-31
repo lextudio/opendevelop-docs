@@ -3,7 +3,7 @@
 처음 보는 폴더의 솔루션을 열면 OpenDevelop은 그 폴더를 신뢰하는지 묻습니다. 이 페이지는 그 이유를 설명합니다. 답하는 방법은 [첫 번째 프로젝트](first-project.md#open-a-project-you-already-have)에 있습니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [이미 있는 프로젝트 열기](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## 프로젝트를 여는 것만으로 코드가 실행될 수 있습니다 {#opening-a-project-can-run-its-code}

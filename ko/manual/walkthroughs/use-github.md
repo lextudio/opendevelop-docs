@@ -28,5 +28,5 @@ IDE의 단추: **GitHub 리포지토리 열기**
 
 ## 더 읽을거리 {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

@@ -28,5 +28,5 @@ Bir dosyayı değiştirip kaydedin. "Git Değişiklikleri" panelinde dosyayı ha
 
 ## Daha fazla bilgi {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

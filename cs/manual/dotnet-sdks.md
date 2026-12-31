@@ -3,7 +3,7 @@
 OpenDevelop používá .NET ve dvou samostatných rolích. Tato stránka je vysvětluje, abyste věděli, z které instalace problém pochází. Jak zvolit sadu SDK, popisuje stránka [Instalace OpenDevelopu](installation.md#choose-the-net-sdk).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Otevřete projekt, který už máte](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Modul runtime spouští IDE {#the-runtime-runs-the-ide}

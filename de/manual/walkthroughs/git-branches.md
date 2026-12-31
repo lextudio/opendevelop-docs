@@ -48,4 +48,4 @@ Schaltfläche in der IDE: **Git Workbench öffnen**
 
 ## Mehr dazu {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

@@ -3,7 +3,7 @@
 Pek çok program için [OpenAvalon](openavalon.md)'a taşıma, proje dosyasında tek satırdır. Bu sayfa bunu OpenDevelop'ta iki küçük örnekle yapar. Resimler macOS'tandır.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Run a WPF or Windows Forms program on every system](../manual/walkthroughs/move-to-openavalon.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Bir WPF veya Windows Forms programını her sistemde çalıştırın](../manual/walkthroughs/move-to-openavalon.md).
 <!-- /walkthroughs -->
 
 ## Başlamadan önce {#before-you-start}

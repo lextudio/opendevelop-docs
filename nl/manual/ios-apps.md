@@ -5,7 +5,7 @@ Deze pagina loopt een kleine iOS-app door, van het sjabloon tot de iOS Simulator
 ![De sjabloon-app die in de iOS Simulator draait](../../manual/images/ios-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Uw eerste mobiele app](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Wat u eerst nodig hebt {#what-you-need-first}

@@ -81,5 +81,5 @@ Knop in de IDE: **Foutopsporing starten**
 
 ## Meer lezen {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Meerdere projecten in één oplossing](../several-projects.md)
 - [Projecten en oplossingen](../projects.md)

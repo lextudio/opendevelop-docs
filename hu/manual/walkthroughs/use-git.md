@@ -41,4 +41,4 @@ Egy ágon a fő verzió érintése nélkül próbálhat ki valamit. A Git Workbe
 
 ## További információ {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

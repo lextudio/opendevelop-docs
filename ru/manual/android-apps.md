@@ -5,7 +5,7 @@
 ![Приложение из шаблона, запущенное в эмуляторе Android](../../manual/images/android-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Ваше первое мобильное приложение](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Что нужно сначала {#what-you-need-first}

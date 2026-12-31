@@ -36,8 +36,8 @@ Przycisk w środowisku IDE: **Rozpocznij debugowanie**
 
 Przewodnik wymienia to, co wymaga więcej pracy, na przykład bezpośrednie wywołania systemu Windows i kontrolki innych firm.
 
-[Otwórz przewodnik](../../../ui-framework/migrating.md)
+[Otwórz przewodnik](../../ui-framework/migrating.md)
 
 ## Więcej informacji {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

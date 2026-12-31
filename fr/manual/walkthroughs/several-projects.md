@@ -81,5 +81,5 @@ Bouton dans l'IDE : **Démarrer le débogage**
 
 ## En savoir plus {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Plusieurs projets dans une solution](../several-projects.md)
 - [Projets et solutions](../projects.md)

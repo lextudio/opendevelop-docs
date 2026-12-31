@@ -3,7 +3,7 @@
 OpenDevelop usa .NET en dos funciones distintas. Esta página las explica para que sepa de qué instalación procede un problema. Para elegir un SDK, consulte [Instalar OpenDevelop](installation.md#choose-the-net-sdk).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Abrir un proyecto que ya tiene](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## El runtime ejecuta el IDE {#the-runtime-runs-the-ide}

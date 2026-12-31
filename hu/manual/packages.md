@@ -5,7 +5,7 @@ A NuGet-csomag egy projekthez hozzáadható kódtár. Az OpenDevelop a **Csomago
 Ezeket a lépéseket macOS-en, egy Windows Forms-projekttel és a nuget.org csomagforrással próbáltuk ki.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use a NuGet package](walkthroughs/use-a-package.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Használjon NuGet-csomagot](walkthroughs/use-a-package.md).
 <!-- /walkthroughs -->
 
 ## Csomag hozzáadása {#add-a-package}

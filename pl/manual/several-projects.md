@@ -3,7 +3,7 @@
 Prawdziwy program to często więcej niż jeden projekt: aplikacja i biblioteka klas, której używa. Ta strona buduje właśnie to i uruchamia. Inne polecenia panelu **Projekty** opisuje strona [Projekty i rozwiązania](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Pracuj z kilkoma projektami](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Zacznij od aplikacji {#start-with-the-app}

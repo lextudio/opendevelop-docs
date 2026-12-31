@@ -5,7 +5,7 @@ Panel **Terminal** to wiersz polecenia wewnątrz OpenDevelop, więc można uruch
 ![Panel Terminal pod edytorem, uruchomiony w folderze projektu](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Użyj terminala](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## Uruchamianie terminalu w folderze {#start-a-terminal-in-a-folder}

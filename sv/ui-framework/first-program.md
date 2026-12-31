@@ -7,7 +7,7 @@ Den här sidan skapar ett litet fönster och kör det. Stegen är desamma på Wi
 Du behöver OpenDevelop 6.0.0 eller nyare och .NET 10 SDK eller ett senare; se [Installera OpenDevelop](../manual/installation.md). Paketen kommer från nuget.org, så det finns inget annat att konfigurera. [OpenAvalon](openavalon.md) berättar vad ramverket är.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md), [Show data in a WPF window](../manual/walkthroughs/wpf-data-and-styles.md).
+Använd en genomgång för att följa stegen i IDE:n: [Ditt första WPF-program](../manual/walkthroughs/first-wpf-program.md), [Visa data i ett WPF-fönster](../manual/walkthroughs/wpf-data-and-styles.md).
 <!-- /walkthroughs -->
 
 ## Skapa projektet {#create-the-project}

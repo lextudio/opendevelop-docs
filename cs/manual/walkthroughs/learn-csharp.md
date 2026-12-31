@@ -53,4 +53,4 @@ Prohlídka jazyka C# od Microsoftu vysvětluje jazyk krok za krokem. Příklady 
 
 - [Váš první projekt](../first-project.md)
 - [Ladění](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [OpenDevelop v prohlížeči](../web.md#learn-csharp)

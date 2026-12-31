@@ -36,8 +36,8 @@ Botón en el IDE: **Iniciar depuración**
 
 La guía enumera lo que necesita más trabajo, como las llamadas directas a Windows y los controles de otras empresas.
 
-[Abrir la guía](../../../ui-framework/migrating.md)
+[Abrir la guía](../../ui-framework/migrating.md)
 
 ## Más información {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

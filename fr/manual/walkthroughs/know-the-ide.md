@@ -44,5 +44,5 @@ Les autres visites guidées montrent comment écrire, déboguer et tester un pro
 
 ## En savoir plus {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Fenêtres, volets et dispositions](../windows.md)
+- [La fenêtre Options](../options.md)

@@ -3,7 +3,7 @@
 Okno Czat jest częścią OpenDevelop. Nie zawiera modelu AI. Współpracuje z narzędziami wiersza polecenia Codex, Claude Code i OpenCode, które instalujesz i w których logujesz się samodzielnie. To, co wysyłasz, i otaczający kod trafiają do usługi używanego narzędzia, na jej warunkach.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Skonfiguruj Czat](walkthroughs/set-up-chat.md).
 <!-- /walkthroughs -->
 
 ## Czat {#chat}

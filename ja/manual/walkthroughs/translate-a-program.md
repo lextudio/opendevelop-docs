@@ -78,8 +78,8 @@ CurrentUICulture のある行がなければ、プログラムはシステムの
 
 翻訳プロジェクトでは、多くのファイルのテキストが 1 つの一覧に表示され、用語が統一され、誰がテキストを確認したかが記録されます。
 
-[マニュアルを開く](../../../manual/translation-projects.md)
+[マニュアルを開く](../translation-projects.md)
 
 ## 関連項目 {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [.resx ファイルを翻訳する](../translator.md)

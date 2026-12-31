@@ -53,4 +53,4 @@ A apresentação do C# da Microsoft explica a linguagem passo a passo. Pode expe
 
 - [O seu primeiro projeto](../first-project.md)
 - [Depuração](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [OpenDevelop no browser](../web.md#learn-csharp)

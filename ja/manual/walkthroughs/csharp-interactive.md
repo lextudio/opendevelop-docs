@@ -55,4 +55,4 @@ C# ファイルを開き、いくつかの行を選択して Alt+Enter キーを
 
 ## 関連項目 {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# と F# の対話ウィンドウ](../interactive.md)

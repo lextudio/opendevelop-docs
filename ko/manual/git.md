@@ -8,7 +8,7 @@ OpenDevelop은 파일의 Git 상태를 보여 줍니다. 리포지토리를 위�
 둘 다 컴퓨터의 `git`을 여러분의 설정, 로그인, 훅과 함께 사용합니다. OpenDevelop이 찾지 못하면 [경로를 설정](#options)하세요.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Keep versions with Git](walkthroughs/use-git.md), [Merge branches in Git](walkthroughs/git-branches.md), [Work with GitHub](walkthroughs/use-github.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [Git으로 버전 관리하기](walkthroughs/use-git.md), [Git에서 브랜치 병합하기](walkthroughs/git-branches.md), [GitHub 사용하기](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## 프로젝트 패널에 표시되는 것 {#what-the-projects-pad-shows}

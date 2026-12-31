@@ -5,7 +5,7 @@
 확장에는 OpenDevelop 6.0.0 이상이 필요하므로, README와 릴리스 정보에 이를 명시하세요.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](../manual/walkthroughs/publish-extension.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [추가 기능 게시하기](../manual/walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## 패키지 만들기 {#create-the-package}

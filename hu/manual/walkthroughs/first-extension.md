@@ -34,4 +34,4 @@ Kattintson a margóra a "string document" kezdetű sortól balra, hogy töréspo
 
 Az útmutató bemutatja, hogyan adhat hozzá eszközablakokat, beállításokat, szerkesztőfunkciókat és többnyelvű szövegeket, és hogyan teheti közzé a kiegészítőt.
 
-[Útmutató megnyitása](../../../extensibility/getting-started.md)
+[Útmutató megnyitása](../../extensibility/getting-started.md)

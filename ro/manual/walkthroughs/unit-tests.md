@@ -95,4 +95,4 @@ Apoi marcați acest pas ca terminat.
 
 Manualul spune cum să folosiți panoul cu MSTest și NUnit și cum să modificați un proiect de test mai vechi.
 
-[Deschide manualul](../../../manual/unit-testing.md)
+[Deschide manualul](../unit-testing.md)

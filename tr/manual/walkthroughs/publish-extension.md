@@ -50,8 +50,8 @@ Ardından bu adımı tamamlandı olarak işaretleyin.
 
 Kılavuz, sürümlerle ilgili kuralları ve yayımlamanın diğer yollarını listeler.
 
-[Kılavuzu aç](../../../extensibility/publishing.md)
+[Kılavuzu aç](../../extensibility/publishing.md)
 
 ## Daha fazla bilgi {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [Eklentiler](../addins.md)

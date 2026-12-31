@@ -95,4 +95,4 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 Käyttöohje kertoo, miten paneelia käytetään MSTestin ja NUnitin kanssa ja miten vanhempi testiprojekti muutetaan.
 
-[Avaa käyttöohje](../../../manual/unit-testing.md)
+[Avaa käyttöohje](../unit-testing.md)

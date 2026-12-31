@@ -41,4 +41,4 @@ Haarassa voit kokeilla jotakin koskematta pääversioon. Napsauta Git Workbenchi
 
 ## Lue lisää {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

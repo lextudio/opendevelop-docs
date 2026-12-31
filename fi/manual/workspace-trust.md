@@ -3,7 +3,7 @@
 Kun avaat ratkaisun kansiosta, joka on sille uusi, OpenDevelop kysyy, luotatko kansioon. Tämä sivu selittää, miksi. Vastaamisesta kerrotaan sivulla [Ensimmäinen projektisi](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Avaa projekti, joka sinulla jo on](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Projektin avaaminen voi suorittaa sen koodia {#opening-a-project-can-run-its-code}

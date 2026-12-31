@@ -44,6 +44,6 @@ MessageBox.Show("Hello!")
 
 ## Дополнительные сведения {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Визуальные конструкторы](../designers.md)
+- [Visual Basic и F# с WPF и Windows Forms](../vb-fsharp-desktop.md)
+- [Ваша первая программа OpenAvalon](../../ui-framework/first-program.md)

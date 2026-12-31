@@ -78,8 +78,8 @@ Ohne die Zeile mit CurrentUICulture richtet sich ein Programm nach der Sprache d
 
 Ein Übersetzungsprojekt zeigt die Texte vieler Dateien in einer Liste, hält Begriffe einheitlich und vermerkt, wer einen Text geprüft hat.
 
-[Handbuch öffnen](../../../manual/translation-projects.md)
+[Handbuch öffnen](../translation-projects.md)
 
 ## Mehr dazu {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [.resx-Dateien übersetzen](../translator.md)

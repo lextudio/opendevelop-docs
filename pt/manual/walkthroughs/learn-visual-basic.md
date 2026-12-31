@@ -66,7 +66,7 @@ Abra Form1.vb e arraste um Button do painel "Caixa de ferramentas" para o formul
 
 O manual diz mais sobre o Visual Basic com WPF e Windows Forms.
 
-[Abrir o manual](../../../manual/vb-fsharp-desktop.md)
+[Abrir o manual](../vb-fsharp-desktop.md)
 
 ## Saber mais {#read-more}
 

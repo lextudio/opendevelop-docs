@@ -3,7 +3,7 @@
 Tłumacz edytuje tłumaczenia aplikacji. Otwiera plik kultury, taki jak `Text.fr.resx`, który leży obok pliku z tekstami oryginalnymi, `Text.resx`. Wybierz kartę **Tłumacz** pliku. Edytuje też pliki `.po` systemu gettext.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Przetłumacz program](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Co pokazuje {#what-it-shows}

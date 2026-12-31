@@ -3,7 +3,7 @@
 Chattfönstret ingår i OpenDevelop. Det kommer inte med någon AI-modell. Det fungerar med kommandoradsverktygen Codex, Claude Code och OpenCode, som du själv installerar och loggar in i. Det du skickar, och koden runt det, går till tjänsten för det verktyg som du använder, enligt dess villkor.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+Använd en genomgång för att följa stegen i IDE:n: [Konfigurera Chatt](walkthroughs/set-up-chat.md).
 <!-- /walkthroughs -->
 
 ## Chatt {#chat}

@@ -36,8 +36,8 @@ Botão no IDE: **Iniciar depuração**
 
 O guia indica o que dá mais trabalho, como as chamadas ao próprio Windows e os controlos de outras empresas.
 
-[Abrir o guia](../../../ui-framework/migrating.md)
+[Abrir o guia](../../ui-framework/migrating.md)
 
 ## Saber mais {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

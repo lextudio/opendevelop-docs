@@ -78,8 +78,8 @@ CurrentUICulture가 있는 줄이 없으면 프로그램은 시스템의 언어�
 
 번역 프로젝트는 여러 파일의 텍스트를 한 목록에 표시하고, 용어를 통일하며, 누가 텍스트를 확인했는지 기록합니다.
 
-[설명서 열기](../../../manual/translation-projects.md)
+[설명서 열기](../translation-projects.md)
 
 ## 더 읽을거리 {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [.resx 파일 번역](../translator.md)

@@ -28,5 +28,5 @@ Na panelu nástrojů „Změny Git“ zvolte „Push“. Pokud si to Git vyžád
 
 ## Další informace {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

@@ -62,9 +62,9 @@ iOS: parkoble iPhone eller iPad med Mac-en. Prosjektet trenger også en signerin
 
 Telefonen vises da i listen ved siden av Kjør-knappen.
 
-[Mer om iOS-enheter](../../../manual/ios-apps.md)
+[Mer om iOS-enheter](../ios-apps.md)
 
 ## Les mer {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Android-apper: bygge og kjøre i emulatoren](../android-apps.md)
+- [Android SDK og emulatorer](../android.md)

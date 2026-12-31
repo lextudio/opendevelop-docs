@@ -5,7 +5,7 @@ Ta strona prowadzi przez małą aplikację na iOS, od szablonu do symulatora iOS
 ![Aplikacja z szablonu działająca w symulatorze iOS](../../manual/images/ios-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Twoja pierwsza aplikacja mobilna](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Czego potrzebujesz najpierw {#what-you-need-first}

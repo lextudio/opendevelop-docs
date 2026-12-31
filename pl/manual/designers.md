@@ -3,7 +3,7 @@
 Projektant pokazuje okno lub formularz tak, jak wygląda, obok jego kodu. OpenDevelop ma jednego dla plików XAML programów WPF i jednego dla Windows Forms.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Twój pierwszy program WPF](walkthroughs/first-wpf-program.md), [Pokaż dane w oknie WPF](walkthroughs/wpf-data-and-styles.md), [Twój pierwszy program Windows Forms](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## Widok projektu {#the-design-view}

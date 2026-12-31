@@ -62,9 +62,9 @@ iOS: spárujte iPhone nebo iPad s Macem. Projekt navíc potřebuje podpisovou id
 
 Telefon se potom objeví v seznamu vedle tlačítka Spustit.
 
-[Více o zařízeních iOS](../../../manual/ios-apps.md)
+[Více o zařízeních iOS](../ios-apps.md)
 
 ## Další informace {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Aplikace pro Android: sestavení a spuštění v emulátoru](../android-apps.md)
+- [Android SDK a emulátory](../android.md)

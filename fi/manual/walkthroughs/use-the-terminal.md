@@ -42,4 +42,4 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 ## Lue lisää {#read-more}
 
-- [The terminal](../../../manual/terminal.md)
+- [Terminaali](../terminal.md)

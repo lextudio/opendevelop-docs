@@ -5,7 +5,7 @@ La finestra dell'IDE è composta da **riquadri** attorno all'editor. Il riquadro
 Alcune parti di questa pagina derivano dalla lettura del codice sorgente di OpenDevelop e non sono state provate nell'IDE. Quelle parti lo dicono.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Per seguire i passaggi nell’IDE, usa una guida passo passo: [Scopri OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Mostrare e nascondere un riquadro {#show-and-hide-a-pad}

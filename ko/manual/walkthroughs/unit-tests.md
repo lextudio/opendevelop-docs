@@ -95,4 +95,4 @@ Visual Basic:
 
 설명서에는 MSTest 및 NUnit에서 이 패널을 사용하는 방법과 오래된 테스트 프로젝트를 바꾸는 방법이 나와 있습니다.
 
-[설명서 열기](../../../manual/unit-testing.md)
+[설명서 열기](../unit-testing.md)

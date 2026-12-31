@@ -7,7 +7,7 @@
 ![Менеджер плагинов](../../manual/images/addin-manager.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](walkthroughs/publish-extension.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Опубликуйте расширение](walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Списки {#the-lists}

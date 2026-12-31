@@ -47,4 +47,4 @@ Adicione um planeta ao modelo e salve-o, e a classe também passa a tê-lo. Nunc
 
 ## Saiba mais {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Modelos de texto (T4)](../text-templates.md)

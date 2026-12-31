@@ -5,7 +5,7 @@ Panelen **Terminal** är en kommandorad inuti OpenDevelop, så du kan köra `dot
 ![Panelen Terminal under redigeraren, startad i projektmappen](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+Använd en genomgång för att följa stegen i IDE:n: [Använd terminalen](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## Starta en terminal i en mapp {#start-a-terminal-in-a-folder}

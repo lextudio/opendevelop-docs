@@ -38,4 +38,4 @@ F5 tuşuna yeniden basın ve tarayıcıdaki adresin sonuna /time ekleyin. Sayfa 
 
 ## Daha fazla bilgi {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Web projeleri](../web-projects.md)

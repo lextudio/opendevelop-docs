@@ -65,5 +65,5 @@ Console.WriteLine(TimeSpan.FromMinutes(90).Humanize(2));
 
 ## Дополнительные сведения {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [Файлы C# без проекта](../../features/csharp-scripts.md)
 - [Проекты и решения](../projects.md#file-based-apps)

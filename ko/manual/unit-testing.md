@@ -3,7 +3,7 @@
 **단위 테스트** 패널은 솔루션의 테스트를 찾아 실행하고 무엇이 통과했는지 보여 줍니다. 왼쪽, **프로젝트** 패널 옆에 있습니다. 보이지 않으면 **보기** 메뉴에서 여세요.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [코드 테스트하기](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Microsoft.Testing.Platform 사용 {#microsoft-testing-platform}

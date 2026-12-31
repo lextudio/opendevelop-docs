@@ -3,7 +3,7 @@
 실제 프로그램은 앱과 앱이 사용하는 클래스 라이브러리처럼 두 개 이상의 프로젝트인 경우가 많습니다. 이 페이지에서는 바로 그것을 만들고 실행합니다. **프로젝트** 패널의 다른 명령은 [프로젝트와 솔루션](projects.md)을 참조하세요.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [여러 프로젝트로 작업하기](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## 앱으로 시작하기 {#start-with-the-app}

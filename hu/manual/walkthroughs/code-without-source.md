@@ -60,6 +60,6 @@ Gomb az IDE-ben: **Szerelvény megnyitása**
 
 ## További információ {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [Szerelvény olvasása a forráskódja nélkül](../assemblies.md)
 - [Hibakeresés](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [Az OpenDevelop használata az ILSpy helyett](../ilspy.md)

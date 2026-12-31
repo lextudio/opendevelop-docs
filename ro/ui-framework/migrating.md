@@ -3,7 +3,7 @@
 Pentru multe programe, migrarea la [OpenAvalon](openavalon.md) înseamnă o singură linie în fișierul de proiect. Această pagină o face în OpenDevelop cu două exemple mici. Imaginile sunt de pe macOS.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Run a WPF or Windows Forms program on every system](../manual/walkthroughs/move-to-openavalon.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Rulați un program WPF sau Windows Forms pe orice sistem](../manual/walkthroughs/move-to-openavalon.md).
 <!-- /walkthroughs -->
 
 ## Înainte de a începe {#before-you-start}

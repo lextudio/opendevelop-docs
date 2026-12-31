@@ -142,5 +142,5 @@ Knapp i IDE-en: **Start feilsøking**
 
 ## Les mer {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Visuelle designere](../designers.md)
+- [Ditt første OpenAvalon-program](../../ui-framework/first-program.md)

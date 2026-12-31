@@ -5,7 +5,7 @@ La ventana del IDE está formada por **paneles** alrededor del editor. El panel 
 Partes de esta página proceden de la lectura del código fuente de OpenDevelop y no se probaron en el IDE. Esas partes lo indican.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Conocer OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Mostrar y ocultar un panel {#show-and-hide-a-pad}

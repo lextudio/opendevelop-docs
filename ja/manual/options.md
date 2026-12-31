@@ -5,7 +5,7 @@
 表示されるページは、システムと、お使いの[アドイン](addins.md)によります。たとえば **[macOS Window]** は macOS にのみあります。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [OpenDevelop を知る](walkthroughs/know-the-ide.md)。
 <!-- /walkthroughs -->
 
 ## 全般 {#general}

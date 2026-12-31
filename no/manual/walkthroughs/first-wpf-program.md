@@ -44,6 +44,6 @@ Klikk i margen til venstre for linjen med MessageBox.Show for å sette et stoppu
 
 ## Les mer {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Visuelle designere](../designers.md)
+- [Visual Basic og F# med WPF og Windows Forms](../vb-fsharp-desktop.md)
+- [Ditt første OpenAvalon-program](../../ui-framework/first-program.md)

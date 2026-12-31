@@ -5,7 +5,7 @@ En T4-mal er en fil med filtypen `.tt` som skriver en annen fil: en klasse, en l
 Disse trinnene ble prøvd på macOS (Apple silicon) med et Console App-prosjekt i en testversjon av 6.0.0. Jeg prøvde ikke 5.9.8.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Generer kode med en mal](walkthroughs/text-templates.md).
 <!-- /walkthroughs -->
 
 ## Sette opp en mal {#set-up-a-template}

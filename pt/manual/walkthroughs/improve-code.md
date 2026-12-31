@@ -64,4 +64,4 @@ Depois marque este passo como concluído.
 
 ## Saber mais {#read-more}
 
-- [Editing code](../../../manual/editor.md)
+- [Editar código](../editor.md)

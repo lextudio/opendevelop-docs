@@ -34,4 +34,4 @@ Klik in de marge links van de regel die begint met "string document" om een onde
 
 De handleiding laat zien hoe u hulpvensters, opties, editorfuncties en teksten in meerdere talen toevoegt en hoe u uw invoegtoepassing publiceert.
 
-[Handleiding openen](../../../extensibility/getting-started.md)
+[Handleiding openen](../../extensibility/getting-started.md)

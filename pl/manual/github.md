@@ -5,7 +5,7 @@ OpenDevelop może pokazywać Twoje repozytoria w GitHub oraz sklonować i otworz
 Do używania OpenDevelop nie potrzebujesz konta w GitHub i nigdy sam nie prosi o zalogowanie.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Pracuj z GitHubem](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Co daje zalogowanie {#what-a-sign-in-adds}

@@ -38,4 +38,4 @@ Instale o pacote num computador sem o .NET SDK. Antes de voltar a publicar, aume
 
 ## Saber mais {#read-more}
 
-- [Publish a program](../../../manual/publishing.md)
+- [Publicar um programa](../publishing.md)

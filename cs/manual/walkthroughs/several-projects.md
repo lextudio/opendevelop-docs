@@ -81,5 +81,5 @@ Tlačítko v IDE: **Spustit ladění**
 
 ## Další informace {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Několik projektů v jednom řešení](../several-projects.md)
 - [Projekty a řešení](../projects.md)

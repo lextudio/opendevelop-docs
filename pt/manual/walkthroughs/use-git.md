@@ -41,4 +41,4 @@ Num ramo pode experimentar sem mexer na versão principal. No Git Workbench, cli
 
 ## Saber mais {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

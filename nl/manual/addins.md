@@ -7,7 +7,7 @@ Open het met **Extra > Beheer van invoegtoepassingen**.
 ![Beheer van invoegtoepassingen](../../manual/images/addin-manager.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](walkthroughs/publish-extension.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Een invoegtoepassing publiceren](walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## De lijsten {#the-lists}

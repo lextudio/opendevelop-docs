@@ -7,7 +7,7 @@ Inizia da [Leggere un assembly senza il suo codice sorgente](assemblies.md): spi
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Per seguire i passaggi nell’IDE, usa una guida passo passo: [Guarda dentro il codice senza sorgente](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Che cosa è cambiato di posto nella 6.0 {#moved}

@@ -38,4 +38,4 @@ Appuyez de nouveau sur F5 et ajoutez /time à l'adresse dans le navigateur. Chaq
 
 ## En savoir plus {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Projets web](../web-projects.md)

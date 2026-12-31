@@ -24,7 +24,7 @@ OpenDevelop открывает, редактирует, собирает, зап
 | Hot Reload кода F# | Нет |
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn F#](walkthroughs/learn-fsharp.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Изучите F#](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Создание проекта {#create-a-project}

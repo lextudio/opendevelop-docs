@@ -5,7 +5,7 @@ Das IDE-Fenster besteht aus **Bereichen** um den Editor. Der Bereich „Projekte
 Teile dieser Seite stammen aus dem Lesen des Quellcodes von OpenDevelop und wurden nicht in der IDE ausprobiert. Diese Teile sagen das.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [OpenDevelop kennenlernen](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Einen Bereich anzeigen und ausblenden {#show-and-hide-a-pad}

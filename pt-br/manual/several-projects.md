@@ -3,7 +3,7 @@
 Um programa real muitas vezes tem mais de um projeto: um aplicativo e uma biblioteca de classes que ele usa. Esta página cria exatamente isso e o executa. Para os outros comandos do painel **Projetos**, consulte [Projetos e soluções](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Para seguir as etapas no IDE, use um guia passo a passo: [Trabalhar com vários projetos](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Começar com o aplicativo {#start-with-the-app}

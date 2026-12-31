@@ -5,7 +5,7 @@
 Эти шаги проверены в macOS (Apple silicon) с проектом Console App в тестовой версии 6.0.0. 5.9.8 не проверялась.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Создавайте код по шаблону](walkthroughs/text-templates.md).
 <!-- /walkthroughs -->
 
 ## Настройка шаблона {#set-up-a-template}

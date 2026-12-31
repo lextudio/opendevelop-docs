@@ -7,7 +7,7 @@ OpenDevelop arată un program sau o bibliotecă .NET compilată sub formă de co
 Un ansamblu se deschide ca proiect doar în citire în panoul **Proiecte**. Panoul **Ansambluri** din versiunile anterioare a dispărut. Pentru funcțiile proprii ale ILSpy, cum ar fi **Analizează**, tabelele de metadate și compararea, consultați [OpenDevelop ca înlocuitor pentru ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Priviți codul fără a avea sursa](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Deschideți un ansamblu {#open-an-assembly}

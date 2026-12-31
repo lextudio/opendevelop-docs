@@ -58,4 +58,4 @@ W Counter.razor kliknij margines po lewej stronie wiersza z currentCount++, aby 
 
 ## Więcej informacji {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Projekty internetowe](../web-projects.md)

@@ -78,8 +78,8 @@ End Module
 
 Проект перевода показывает тексты многих файлов в одном списке, следит за единством терминов и записывает, кто проверил текст.
 
-[Открыть справочник](../../../manual/translation-projects.md)
+[Открыть справочник](../translation-projects.md)
 
 ## Дополнительные сведения {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [Перевод файлов .resx](../translator.md)

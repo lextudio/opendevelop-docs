@@ -5,7 +5,7 @@ T4-malli on `.tt`-päätteinen tiedosto, joka kirjoittaa toisen tiedoston: luoka
 Näitä vaiheita kokeiltiin macOS:ssä (Apple-siru) Console App -projektilla version 6.0.0 testiversiossa. En kokeillut versiota 5.9.8.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Luo koodia mallilla](walkthroughs/text-templates.md).
 <!-- /walkthroughs -->
 
 ## Määritä malli {#set-up-a-template}

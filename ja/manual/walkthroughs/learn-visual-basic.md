@@ -66,7 +66,7 @@ Form1.vb を開き、「ツールボックス」パッドから Button をフォ
 
 マニュアルでは、WPF と Windows フォームでの Visual Basic について詳しく説明しています。
 
-[マニュアルを開く](../../../manual/vb-fsharp-desktop.md)
+[マニュアルを開く](../vb-fsharp-desktop.md)
 
 ## 関連項目 {#read-more}
 

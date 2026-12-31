@@ -34,4 +34,4 @@ Clique na margem à esquerda da linha que começa por "string document" para def
 
 O guia mostra como adicionar janelas de ferramentas, opções, funções do editor e textos em vários idiomas, e como publicar o seu suplemento.
 
-[Abrir o guia](../../../extensibility/getting-started.md)
+[Abrir o guia](../../extensibility/getting-started.md)

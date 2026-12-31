@@ -81,5 +81,5 @@ IDE의 단추: **디버깅 시작**
 
 ## 더 읽을거리 {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [한 솔루션의 여러 프로젝트](../several-projects.md)
 - [프로젝트와 솔루션](../projects.md)

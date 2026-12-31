@@ -8,7 +8,7 @@ OpenDevelop arată starea Git a fișierelor. Are și două vizualizări pentru u
 Folosesc `git` de pe calculator, cu setările, autentificarea și hook-urile dumneavoastră. Dacă OpenDevelop nu îl găsește, [setați-i calea](#options).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Keep versions with Git](walkthroughs/use-git.md), [Merge branches in Git](walkthroughs/git-branches.md), [Work with GitHub](walkthroughs/use-github.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Păstrați versiuni cu Git](walkthroughs/use-git.md), [Îmbinați ramuri în Git](walkthroughs/git-branches.md), [Lucrați cu GitHub](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Ce arată panoul Proiecte {#what-the-projects-pad-shows}

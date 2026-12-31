@@ -5,7 +5,7 @@ NuGet paketi, bir projeye eklediğiniz bir kitaplıktır. OpenDevelop paketleri 
 Bu adımlar macOS'ta bir Windows Forms projesi ve nuget.org paket kaynağıyla denendi.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use a NuGet package](walkthroughs/use-a-package.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Bir NuGet paketi kullanın](walkthroughs/use-a-package.md).
 <!-- /walkthroughs -->
 
 ## Paket ekleme {#add-a-package}

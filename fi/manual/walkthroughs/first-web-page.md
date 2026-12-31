@@ -38,4 +38,4 @@ Paina uudelleen F5 ja lisää selaimen osoitteen loppuun /time. Joka kerta kun l
 
 ## Lue lisää {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Verkkoprojektit](../web-projects.md)

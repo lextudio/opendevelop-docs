@@ -5,7 +5,7 @@
 Welke pagina’s u ziet, hangt af van uw systeem en van de [invoegtoepassingen](addins.md) die u hebt. **macOS-venster** bijvoorbeeld is er alleen op macOS.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [OpenDevelop leren kennen](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Algemeen {#general}

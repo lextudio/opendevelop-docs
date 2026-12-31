@@ -65,5 +65,5 @@ Tlačítko v IDE: **Převést aplikaci založenou na souboru na projekt**
 
 ## Další informace {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [Soubory C# bez projektu](../../features/csharp-scripts.md)
 - [Projekty a řešení](../projects.md#file-based-apps)

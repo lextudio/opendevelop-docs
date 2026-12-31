@@ -47,4 +47,4 @@ Añada un planeta a la plantilla y guárdela, y la clase también lo tendrá. No
 
 ## Más información {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Plantillas de texto (T4)](../text-templates.md)

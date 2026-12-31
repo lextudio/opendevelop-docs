@@ -62,4 +62,4 @@ F5 キーを押します。プログラムは "3 hours ago" と "5 cases" を出
 
 ## 関連項目 {#read-more}
 
-- [NuGet packages](../../../manual/packages.md)
+- [NuGet パッケージ](../packages.md)

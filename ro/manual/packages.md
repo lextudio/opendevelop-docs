@@ -5,7 +5,7 @@ Un pachet NuGet este o bibliotecă pe care o adăugați la un proiect. OpenDevel
 Acești pași au fost încercați pe macOS cu un proiect Windows Forms și cu sursa de pachete nuget.org.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use a NuGet package](walkthroughs/use-a-package.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Folosiți un pachet NuGet](walkthroughs/use-a-package.md).
 <!-- /walkthroughs -->
 
 ## Adăugați un pachet {#add-a-package}

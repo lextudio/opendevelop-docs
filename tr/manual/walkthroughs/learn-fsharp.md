@@ -91,8 +91,8 @@ Kesme noktası koymak için \| Circle radius bulunan satırın solundaki kenar b
 
 El kitabı, F# projelerinde nelerin çalıştığını ve kodun nasıl test edilip biçimlendirileceğini anlatır.
 
-[El kitabını aç](../../../manual/fsharp.md)
+[El kitabını aç](../fsharp.md)
 
 ## Daha fazla bilgi {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# ve F# Interactive](../interactive.md)

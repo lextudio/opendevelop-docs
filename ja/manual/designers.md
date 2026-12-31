@@ -3,7 +3,7 @@
 デザイナーは、ウィンドウやフォームを、そのコードの隣に見た目どおりに表示します。OpenDevelop には、WPF プログラムの XAML ファイル用と、Windows フォーム用のデザイナーがあります。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [はじめての WPF プログラム](walkthroughs/first-wpf-program.md)、[WPF ウィンドウにデータを表示する](walkthroughs/wpf-data-and-styles.md)、[はじめての Windows Forms プログラム](walkthroughs/first-windows-forms-program.md)。
 <!-- /walkthroughs -->
 
 ## デザイン ビュー {#the-design-view}

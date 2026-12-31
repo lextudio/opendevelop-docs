@@ -5,7 +5,7 @@ OpenDevelop kan visa dina lagringsplatser på GitHub och klona och öppna en av 
 Du behöver inget konto på GitHub för att använda OpenDevelop, och det ber dig aldrig att logga in av sig självt.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+Använd en genomgång för att följa stegen i IDE:n: [Arbeta med GitHub](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Vad en inloggning ger {#what-a-sign-in-adds}

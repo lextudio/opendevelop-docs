@@ -3,7 +3,7 @@
 Un program real înseamnă adesea mai mult de un proiect: o aplicație și o bibliotecă de clase pe care o folosește. Această pagină construiește exact acest lucru și îl rulează. Pentru celelalte comenzi ale panoului **Proiecte**, consultați [Proiecte și soluții](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Lucrați cu mai multe proiecte](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Începeți cu aplicația {#start-with-the-app}

@@ -7,7 +7,7 @@ OpenDevelop viser et kompilert .NET-program eller -bibliotek som C#-kode. Bruk d
 En assembly åpnes som et skrivebeskyttet prosjekt i panelet **Prosjekter**. Panelet **Samlinger** fra tidligere versjoner er borte. Om ILSpys egne funksjoner, for eksempel **Analyser**, metadatatabeller og sammenligning, se [Bruke OpenDevelop som erstatning for ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Se inn i kode uten kildekoden](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Åpne en assembly {#open-an-assembly}

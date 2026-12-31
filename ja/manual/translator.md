@@ -3,7 +3,7 @@
 翻訳エディターは、アプリの翻訳を編集します。原文のファイル `Text.resx` の隣にある、`Text.fr.resx` のようなカルチャ ファイルを開きます。ファイルの **[翻訳エディター]** タブを選びます。gettext の `.po` ファイルも編集できます。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [プログラムを翻訳する](walkthroughs/translate-a-program.md)。
 <!-- /walkthroughs -->
 
 ## 表示される内容 {#what-it-shows}

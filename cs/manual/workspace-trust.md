@@ -3,7 +3,7 @@
 Když otevřete řešení ze složky, kterou OpenDevelop ještě nezná, zeptá se, zda této složce důvěřujete. Tato stránka vysvětluje proč. Jak odpovědět, popisuje stránka [Váš první projekt](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Otevřete projekt, který už máte](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Otevření projektu může spustit jeho kód {#opening-a-project-can-run-its-code}

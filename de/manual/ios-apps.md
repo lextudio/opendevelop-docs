@@ -5,7 +5,7 @@ Diese Seite führt durch eine kleine iOS-App, von der Vorlage bis zum iOS Simula
 ![Die Vorlagen-App läuft im iOS Simulator](../../manual/images/ios-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Ihre erste mobile App](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Was Sie zuerst brauchen {#what-you-need-first}

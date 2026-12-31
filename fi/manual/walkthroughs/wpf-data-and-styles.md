@@ -142,5 +142,5 @@ Painike IDE:ssä: **Aloita virheenkorjaus**
 
 ## Lue lisää {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Visuaaliset suunnittelijat](../designers.md)
+- [Ensimmäinen OpenAvalon-ohjelmasi](../../ui-framework/first-program.md)

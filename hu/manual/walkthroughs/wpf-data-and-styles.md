@@ -142,5 +142,5 @@ Gomb az IDE-ben: **Hibakeresés indítása**
 
 ## További információ {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Vizuális tervezők](../designers.md)
+- [Az első OpenAvalon-program](../../ui-framework/first-program.md)

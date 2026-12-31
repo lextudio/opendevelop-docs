@@ -3,7 +3,7 @@
 Når programmet ditt er klart for andre, kan OpenDevelop lage det de installerer: et diskavbilde for macOS, en pakke for Windows eller Linux, en Android-app eller en mappe for en webserver.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an OpenAvalon app](walkthroughs/publish-program.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Publiser en OpenAvalon-app](walkthroughs/publish-program.md).
 <!-- /walkthroughs -->
 
 ## Hva du kan lage {#formats}

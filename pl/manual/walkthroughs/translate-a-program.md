@@ -78,8 +78,8 @@ Bez wiersza z CurrentUICulture program używa języka systemu.
 
 Projekt tłumaczenia pokazuje teksty z wielu plików na jednej liście, dba o jednolite terminy i zapisuje, kto sprawdził tekst.
 
-[Otwórz podręcznik](../../../manual/translation-projects.md)
+[Otwórz podręcznik](../translation-projects.md)
 
 ## Więcej informacji {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [Tłumaczenie plików .resx](../translator.md)

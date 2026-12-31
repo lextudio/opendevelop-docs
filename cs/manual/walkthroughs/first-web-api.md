@@ -40,4 +40,4 @@ Potom tento krok označte jako hotový.
 
 ## Další informace {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Webové projekty](../web-projects.md)

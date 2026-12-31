@@ -5,7 +5,7 @@ OpenDevelop의 두 창이 Android 도구를 다룹니다. **Android SDK 관리�
 이 창들은 아래에 적은 대로, 이미 `~/Library/Android/sdk`에 설치된 Android SDK가 있는 macOS(Apple Silicon)에서 OpenDevelop 5.9.8과 6.0.0 테스트 버전으로 시험했습니다. Windows와 Linux는 시험하지 않았습니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [첫 모바일 앱](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## 창 열기 {#open-the-windows}

@@ -3,7 +3,7 @@
 Um programa real é muitas vezes mais do que um projeto: uma aplicação e uma biblioteca de classes que ela utiliza. Esta página compila exatamente isso e executa-o. Para os outros comandos do painel **Projetos**, consulte [Projetos e soluções](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Para seguir os passos no IDE, utilize um guia passo a passo: [Trabalhar com vários projetos](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Comece pela aplicação {#start-with-the-app}

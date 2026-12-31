@@ -78,8 +78,8 @@ Ilman CurrentUICulture-riviä ohjelma noudattaa järjestelmän kieltä.
 
 Käännösprojekti näyttää monen tiedoston tekstit yhdessä luettelossa, pitää termit yhtenäisinä ja kirjaa, kuka tekstin on tarkistanut.
 
-[Avaa käyttöohje](../../../manual/translation-projects.md)
+[Avaa käyttöohje](../translation-projects.md)
 
 ## Lue lisää {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [Käännä .resx-tiedostoja](../translator.md)

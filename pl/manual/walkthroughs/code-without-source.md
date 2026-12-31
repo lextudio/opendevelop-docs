@@ -60,6 +60,6 @@ Przycisk w środowisku IDE: **Otwórz zestaw**
 
 ## Więcej informacji {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [Czytanie zestawu bez jego kodu źródłowego](../assemblies.md)
 - [Debugowanie](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [Używanie OpenDevelop zamiast ILSpy](../ilspy.md)

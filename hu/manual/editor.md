@@ -1,7 +1,7 @@
 # Kód szerkesztése
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Read and improve code](walkthroughs/improve-code.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Kód olvasása és javítása](walkthroughs/improve-code.md).
 <!-- /walkthroughs -->
 
 ## Kódkiegészítés {#completion}

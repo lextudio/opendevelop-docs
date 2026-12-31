@@ -5,7 +5,7 @@ Deux fenêtres d'OpenDevelop concernent les outils Android : le **Gestionnaire d
 Ces fenêtres ont été essayées sous macOS (puce Apple) avec un SDK Android déjà installé dans `~/Library/Android/sdk`, et avec OpenDevelop 5.9.8 et une version de test de 6.0.0, comme indiqué ci-dessous. Windows et Linux n'ont pas été essayés.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Votre première application mobile](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Ouvrir les fenêtres {#open-the-windows}

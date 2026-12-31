@@ -3,7 +3,7 @@
 Un designer arată o fereastră sau un formular așa cum se vede, alături de codul lui. OpenDevelop are unul pentru fișierele XAML ale programelor WPF și unul pentru Windows Forms.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Primul dumneavoastră program WPF](walkthroughs/first-wpf-program.md), [Afișați date într-o fereastră WPF](walkthroughs/wpf-data-and-styles.md), [Primul dumneavoastră program Windows Forms](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## Vizualizarea de design {#the-design-view}

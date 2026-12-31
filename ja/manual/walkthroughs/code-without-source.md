@@ -60,6 +60,6 @@ IDE のボタン: **アセンブリを開く**
 
 ## 関連項目 {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [ソースのないアセンブリを読む](../assemblies.md)
 - [デバッグ](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [OpenDevelop を ILSpy の代わりに使う](../ilspy.md)

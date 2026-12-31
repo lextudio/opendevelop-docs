@@ -3,7 +3,7 @@
 Sok programnál az [OpenAvalonra](openavalon.md) való áttelepítés egy sor a projektfájlban. Ez a lap az OpenDevelopban végzi el két kis mintával. A képek macOS-ről származnak.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Run a WPF or Windows Forms program on every system](../manual/walkthroughs/move-to-openavalon.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [WPF- vagy Windows Forms-program futtatása minden rendszeren](../manual/walkthroughs/move-to-openavalon.md).
 <!-- /walkthroughs -->
 
 ## Mielőtt elkezdi {#before-you-start}

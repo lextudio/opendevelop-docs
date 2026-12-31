@@ -3,7 +3,7 @@
 Um projeto de tradução reúne todos os arquivos com textos em uma única área de trabalho. Você vê todos os textos de um idioma em uma só lista, com o arquivo em que estão, e os mesmos termos são usados em todo lugar. O próprio OpenDevelop é traduzido com um. Para editar um único arquivo, consulte [Traduzir arquivos .resx](translator.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Para seguir as etapas no IDE, use um guia passo a passo: [Traduzir um programa](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Traduzir o OpenDevelop {#translate-opendevelop}

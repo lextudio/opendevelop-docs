@@ -65,5 +65,5 @@ IDE’deki düğme: **Dosya Tabanlı Uygulamayı Projeye Dönüştür**
 
 ## Daha fazla bilgi {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [Projesiz C# dosyaları](../../features/csharp-scripts.md)
 - [Projeler ve çözümler](../projects.md#file-based-apps)

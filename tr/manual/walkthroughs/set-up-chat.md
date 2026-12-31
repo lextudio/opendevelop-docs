@@ -56,4 +56,4 @@ Bir düzenleyicide öneri istemek için Alt+\\ tuşlarına, kabul etmek için Ta
 
 ## Daha fazla bilgi {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [Sohbet ve yapay zekâ ile kod tamamlama](../chat.md)

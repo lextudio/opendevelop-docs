@@ -3,7 +3,7 @@
 OpenDevelop にとって新しいフォルダーからソリューションを開くと、そのフォルダーを信頼するかを尋ねます。このページではその理由を説明します。答え方は[はじめてのプロジェクト](first-project.md#open-a-project-you-already-have)にあります。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [既存のプロジェクトを開く](walkthroughs/open-existing-project.md)。
 <!-- /walkthroughs -->
 
 ## プロジェクトを開くと、そのコードが実行されることがある {#opening-a-project-can-run-its-code}

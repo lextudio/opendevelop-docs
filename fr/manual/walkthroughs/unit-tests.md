@@ -95,4 +95,4 @@ Marquez ensuite cette étape comme terminée.
 
 Le manuel explique comment utiliser le volet avec MSTest et NUnit, et comment modifier un ancien projet de test.
 
-[Ouvrir le manuel](../../../manual/unit-testing.md)
+[Ouvrir le manuel](../unit-testing.md)

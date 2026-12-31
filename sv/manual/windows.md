@@ -5,7 +5,7 @@ Utvecklingsmiljöns fönster består av **paneler** runt redigeraren. Panelen Pr
 Delar av den här sidan kommer från läsning av OpenDevelops källkod och har inte provats i utvecklingsmiljön. De delarna säger det.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Använd en genomgång för att följa stegen i IDE:n: [Lär känna OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Visa och dölj en panel {#show-and-hide-a-pad}

@@ -3,7 +3,7 @@
 Monen ohjelman siirto [OpenAvaloniin](openavalon.md) on yksi rivi projektitiedostossa. Tämä sivu tekee sen OpenDevelopissa kahdella pienellä esimerkillä. Kuvat ovat macOS:stä.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Run a WPF or Windows Forms program on every system](../manual/walkthroughs/move-to-openavalon.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Suorita WPF- tai Windows Forms -ohjelma kaikissa järjestelmissä](../manual/walkthroughs/move-to-openavalon.md).
 <!-- /walkthroughs -->
 
 ## Ennen kuin aloitat {#before-you-start}

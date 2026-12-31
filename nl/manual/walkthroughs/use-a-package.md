@@ -62,4 +62,4 @@ Markeer deze stap daarna als voltooid.
 
 ## Meer lezen {#read-more}
 
-- [NuGet packages](../../../manual/packages.md)
+- [NuGet-pakketten](../packages.md)

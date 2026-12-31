@@ -62,4 +62,4 @@ Ezután jelölje késznek ezt a lépést.
 
 ## További információ {#read-more}
 
-- [NuGet packages](../../../manual/packages.md)
+- [NuGet-csomagok](../packages.md)

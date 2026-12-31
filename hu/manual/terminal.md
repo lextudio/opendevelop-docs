@@ -5,7 +5,7 @@ A **Terminál** panel az OpenDevelopon belüli parancssor, így a `dotnet`, a `g
 ![A Terminál panel a szerkesztő alatt, a projektmappában indítva](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [A terminál használata](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## Terminál indítása egy mappában {#start-a-terminal-in-a-folder}

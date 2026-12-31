@@ -5,7 +5,7 @@
 拡張機能には OpenDevelop 6.0.0 以降が必要なので、README とリリース ノートにそのことを書いてください。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](../manual/walkthroughs/publish-extension.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [アドインを公開する](../manual/walkthroughs/publish-extension.md)。
 <!-- /walkthroughs -->
 
 ## パッケージを作成する {#create-the-package}

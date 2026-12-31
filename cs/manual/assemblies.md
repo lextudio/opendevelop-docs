@@ -7,7 +7,7 @@ OpenDevelop zobrazuje zkompilovaný program nebo knihovnu .NET jako kód C#. Pou
 Sestavení se otevře jako projekt jen pro čtení v panelu **Projekty**. Panel **Sestavení** z dřívějších verzí už není. Vlastní funkce ILSpy, například **Analyzovat**, tabulky metadat a porovnávání, popisuje stránka [OpenDevelop jako náhrada za ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Nahlédněte do kódu bez zdrojového textu](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Otevření sestavení {#open-an-assembly}

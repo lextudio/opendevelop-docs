@@ -3,7 +3,7 @@
 Un vrai programme est souvent plus qu'un projet : une application et une bibliothèque de classes qu'elle utilise. Cette page construit exactement cela et l'exécute. Pour les autres commandes du volet **Projets**, voir [Projets et solutions](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Travailler avec plusieurs projets](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Commencer par l'application {#start-with-the-app}

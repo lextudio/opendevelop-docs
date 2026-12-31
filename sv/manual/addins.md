@@ -7,7 +7,7 @@ Tillägg lägger till funktioner i OpenDevelop, till exempel en designer eller e
 ![Tilläggshanteraren](../../manual/images/addin-manager.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](walkthroughs/publish-extension.md).
+Använd en genomgång för att följa stegen i IDE:n: [Publicera ett tillägg](walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Listorna {#the-lists}

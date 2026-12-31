@@ -47,4 +47,4 @@ Dodaj planetę do szablonu i zapisz go, a pojawi się ona także w klasie. Nigdy
 
 ## Więcej informacji {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Szablony tekstowe (T4)](../text-templates.md)

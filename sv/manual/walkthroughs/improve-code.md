@@ -64,4 +64,4 @@ Markera sedan steget som klart.
 
 ## Läs mer {#read-more}
 
-- [Editing code](../../../manual/editor.md)
+- [Redigera kod](../editor.md)

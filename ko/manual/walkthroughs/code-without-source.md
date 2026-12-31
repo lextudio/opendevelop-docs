@@ -60,6 +60,6 @@ IDE의 단추: **어셈블리 열기**
 
 ## 더 읽을거리 {#read-more}
 
-- [Read an assembly without its source](../../../manual/assemblies.md)
+- [소스 없이 어셈블리 읽기](../assemblies.md)
 - [디버깅](../debugging.md#decompiled-code)
-- [Use OpenDevelop as an ILSpy replacement](../../../manual/ilspy.md)
+- [OpenDevelop을 ILSpy 대체품으로 사용하기](../ilspy.md)

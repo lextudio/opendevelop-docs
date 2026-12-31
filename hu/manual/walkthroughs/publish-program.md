@@ -38,4 +38,4 @@ Telepítse a csomagot olyan számítógépre, amelyen nincs .NET SDK. Mielőtt �
 
 ## További információ {#read-more}
 
-- [Publish a program](../../../manual/publishing.md)
+- [Program közzététele](../publishing.md)

@@ -5,7 +5,7 @@ T4 テンプレートは、拡張子 `.tt` のファイルで、別のファイ�
 これらの手順は、Apple シリコン搭載の macOS で、6.0.0 のテスト版のコンソール アプリ プロジェクトを使って試しました。5.9.8 は試していません。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [テンプレートでコードを生成する](walkthroughs/text-templates.md)。
 <!-- /walkthroughs -->
 
 ## テンプレートを設定する {#set-up-a-template}

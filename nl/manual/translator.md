@@ -3,7 +3,7 @@
 De Vertaler bewerkt de vertalingen van een app. Hij opent een cultuurbestand, zoals `Text.fr.resx`, dat naast het bestand met de originele teksten, `Text.resx`, staat. Kies het tabblad **Vertaler** van het bestand. Hij bewerkt ook gettext-bestanden `.po`.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Een programma vertalen](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Wat het toont {#what-it-shows}

@@ -39,5 +39,5 @@ IDE의 단추: **디버깅 시작**
 ## 더 읽을거리 {#read-more}
 
 - [첫 번째 프로젝트](../first-project.md)
-- [Why OpenDevelop asks whether you trust a folder](../../../manual/workspace-trust.md)
-- [The .NET runtime and the .NET SDK](../../../manual/dotnet-sdks.md)
+- [OpenDevelop이 폴더를 신뢰하는지 묻는 이유](../workspace-trust.md)
+- [.NET 런타임과 .NET SDK](../dotnet-sdks.md)

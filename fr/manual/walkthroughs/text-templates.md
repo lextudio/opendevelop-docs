@@ -47,4 +47,4 @@ Ajoutez une planète au modèle et enregistrez-le, et la classe l'a aussi. Ne mo
 
 ## En savoir plus {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Modèles de texte (T4)](../text-templates.md)

@@ -62,9 +62,9 @@ iOS: muodosta iPhonen tai iPadin ja Macin välille laitepari. Projekti tarvitsee
 
 Puhelin näkyy sitten Suorita-painikkeen viereisessä luettelossa.
 
-[Lisätietoja iOS-laitteista](../../../manual/ios-apps.md)
+[Lisätietoja iOS-laitteista](../ios-apps.md)
 
 ## Lue lisää {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Android-sovellukset: koosta ja suorita emulaattorissa](../android-apps.md)
+- [Android SDK ja emulaattorit](../android.md)

@@ -66,7 +66,7 @@ Deschideți Form1.vb și trageți un Button din panoul „Casetă de instrumente
 
 Manualul spune mai multe despre Visual Basic cu WPF și Windows Forms.
 
-[Deschide manualul](../../../manual/vb-fsharp-desktop.md)
+[Deschide manualul](../vb-fsharp-desktop.md)
 
 ## Mai multe informații {#read-more}
 

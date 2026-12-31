@@ -41,4 +41,4 @@ In einem Branch können Sie etwas ausprobieren, ohne die Hauptversion zu berühr
 
 ## Mehr dazu {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

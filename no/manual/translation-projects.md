@@ -3,7 +3,7 @@
 Et oversettelsesprosjekt samler alle filene med tekster i ett arbeidsområde. Du ser hver tekst for et språk i én liste, med filen den står i, og de samme termene brukes overalt. OpenDevelop selv oversettes med et slikt. For å redigere en enkelt fil, se [Oversette .resx-filer](translator.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Oversett et program](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Oversette OpenDevelop {#translate-opendevelop}

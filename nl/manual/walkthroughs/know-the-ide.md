@@ -44,5 +44,5 @@ De andere rondleidingen laten zien hoe u een programma schrijft, debugt en test.
 
 ## Meer lezen {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Vensters, hulpvensters en indelingen](../windows.md)
+- [Het venster Opties](../options.md)

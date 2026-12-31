@@ -56,4 +56,4 @@ V editoru stiskněte Alt+\\ pro vyžádání návrhu a Tab pro jeho přijetí. A
 
 ## Další informace {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [Chat a doplňování kódu pomocí AI](../chat.md)

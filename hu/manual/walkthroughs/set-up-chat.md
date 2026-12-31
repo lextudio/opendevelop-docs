@@ -56,4 +56,4 @@ Egy szerkesztőben az Alt+\\ lenyomásával kérhet javaslatot, a Tab billentyű
 
 ## További információ {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [Csevegés és MI-alapú kódkiegészítés](../chat.md)

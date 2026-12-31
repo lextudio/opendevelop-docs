@@ -5,7 +5,7 @@ Dos ventanas de OpenDevelop se ocupan de las herramientas de Android: el **Admin
 Estas ventanas se probaron en macOS (Apple silicon) con un SDK de Android que ya estaba instalado en `~/Library/Android/sdk`, y con OpenDevelop 5.9.8 y una versión de prueba de 6.0.0, como se indica más abajo. No se probaron Windows ni Linux.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Su primera aplicación móvil](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Abrir las ventanas {#open-the-windows}

@@ -3,7 +3,7 @@
 Wanneer uw programma klaar is voor anderen, kan OpenDevelop maken wat zij installeren: een schijfkopie voor macOS, een pakket voor Windows of Linux, een Android-app of een map voor een webserver.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an OpenAvalon app](walkthroughs/publish-program.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Een OpenAvalon-app publiceren](walkthroughs/publish-program.md).
 <!-- /walkthroughs -->
 
 ## Wat u kunt maken {#formats}

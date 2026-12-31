@@ -3,7 +3,7 @@
 Настоящая программа — это часто не один проект: приложение и библиотека классов, которую оно использует. На этой странице именно это создаётся и запускается. О других командах панели **Проекты** см. [Проекты и решения](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Работайте с несколькими проектами](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Начните с приложения {#start-with-the-app}

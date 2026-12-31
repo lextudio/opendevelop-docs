@@ -15,7 +15,7 @@ Console.WriteLine($"Hello, {name}!");
 Deze pagina gaat over 6.0.0 en later.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [C# in a single file](../manual/walkthroughs/single-file-program.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [C# in één bestand](../manual/walkthroughs/single-file-program.md).
 <!-- /walkthroughs -->
 
 ## Een bestand uitvoeren en debuggen {#run}

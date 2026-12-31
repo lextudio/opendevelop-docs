@@ -50,8 +50,8 @@ Potom tento krok označte jako hotový.
 
 Příručka uvádí pravidla pro verze a další způsoby publikování.
 
-[Otevřít příručku](../../../extensibility/publishing.md)
+[Otevřít příručku](../../extensibility/publishing.md)
 
 ## Další informace {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [Doplňky](../addins.md)

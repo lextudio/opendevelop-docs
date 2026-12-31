@@ -8,7 +8,7 @@ OpenDevelop zobrazuje stav vašich souborů v Gitu. Má také dvě zobrazení re
 Používají `git` vašeho počítače s vaším nastavením, přihlášením a háčky. Pokud ho OpenDevelop nenajde, [nastavte jeho cestu](#options).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Keep versions with Git](walkthroughs/use-git.md), [Merge branches in Git](walkthroughs/git-branches.md), [Work with GitHub](walkthroughs/use-github.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Uchovávejte verze pomocí Gitu](walkthroughs/use-git.md), [Slučujte větve v Gitu](walkthroughs/git-branches.md), [Pracujte s GitHubem](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Co zobrazuje panel Projekty {#what-the-projects-pad-shows}

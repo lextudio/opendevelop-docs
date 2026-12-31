@@ -3,7 +3,7 @@
 OpenDevelop bruker .NET i to adskilte roller. Denne siden forklarer dem, slik at du vet hvilken installasjon et problem kommer fra. For å velge en SDK, se [Installere OpenDevelop](installation.md#choose-the-net-sdk).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Åpne et prosjekt du allerede har](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Kjøretiden kjører IDE-en {#the-runtime-runs-the-ide}

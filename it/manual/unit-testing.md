@@ -3,7 +3,7 @@
 Il riquadro **Unit test** trova i test nella soluzione, li esegue e mostra quali sono riusciti. Si trova a sinistra, accanto al riquadro **Progetti**. Se non è visibile, aprilo dal menu **Visualizza**.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Per seguire i passaggi nell’IDE, usa una guida passo passo: [Testa il tuo codice](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Usare Microsoft.Testing.Platform {#microsoft-testing-platform}

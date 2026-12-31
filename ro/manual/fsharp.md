@@ -24,7 +24,7 @@ OpenDevelop deschide, editează, compilează, rulează și depanează proiecte F
 | Hot Reload pentru cod F# | Nu |
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn F#](walkthroughs/learn-fsharp.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Învățați F#](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Creați un proiect {#create-a-project}

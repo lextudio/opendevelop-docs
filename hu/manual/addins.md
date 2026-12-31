@@ -7,7 +7,7 @@ Nyissa meg az **Eszközök > Kiegészítőkezelő** paranccsal.
 ![A Kiegészítőkezelő](../../manual/images/addin-manager.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](walkthroughs/publish-extension.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Kiegészítő közzététele](walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## A listák {#the-lists}

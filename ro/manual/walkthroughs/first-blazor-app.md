@@ -58,4 +58,4 @@ Apoi marcați acest pas ca terminat.
 
 ## Mai multe informații {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Proiecte web](../web-projects.md)

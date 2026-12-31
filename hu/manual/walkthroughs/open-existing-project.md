@@ -39,5 +39,5 @@ A kézikönyv többet mond a megoldásokról, a mappákról és a régebbi proje
 ## További információ {#read-more}
 
 - [Az első projekt](../first-project.md)
-- [Why OpenDevelop asks whether you trust a folder](../../../manual/workspace-trust.md)
-- [The .NET runtime and the .NET SDK](../../../manual/dotnet-sdks.md)
+- [Miért kérdezi meg az OpenDevelop, megbízik-e egy mappában](../workspace-trust.md)
+- [A .NET-futtatókörnyezet és a .NET SDK](../dotnet-sdks.md)

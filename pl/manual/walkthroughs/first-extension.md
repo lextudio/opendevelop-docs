@@ -34,4 +34,4 @@ Kliknij margines po lewej stronie wiersza zaczynającego się od "string documen
 
 Przewodnik pokazuje, jak dodawać okna narzędzi, opcje, funkcje edytora i teksty w wielu językach oraz jak opublikować dodatek.
 
-[Otwórz przewodnik](../../../extensibility/getting-started.md)
+[Otwórz przewodnik](../../extensibility/getting-started.md)

@@ -24,7 +24,7 @@ OpenDevelop は、F# プロジェクトを開き、編集し、ビルドし、�
 | F# コードのホット リロード | いいえ |
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn F#](walkthroughs/learn-fsharp.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [F# を学ぶ](walkthroughs/learn-fsharp.md)。
 <!-- /walkthroughs -->
 
 ## プロジェクトを作成する {#create-a-project}

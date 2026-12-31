@@ -3,7 +3,7 @@
 Projekt tłumaczeniowy gromadzi wszystkie pliki z tekstami w jednym obszarze roboczym. Widzisz wszystkie teksty danego języka na jednej liście, wraz z plikiem, w którym są, a wszędzie używane są te same terminy. Sam OpenDevelop jest tak tłumaczony. Aby edytować pojedynczy plik, zobacz [Tłumaczenie plików .resx](translator.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Przetłumacz program](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Tłumaczenie OpenDevelop {#translate-opendevelop}

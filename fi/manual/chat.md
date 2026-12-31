@@ -3,7 +3,7 @@
 Keskustelu-ikkuna on osa OpenDevelopia. Sen mukana ei tule tekoälymallia. Se toimii Codexin, Claude Coden ja OpenCoden komentorivityökalujen kanssa, jotka asennat ja joihin kirjaudut itse. Se, mitä lähetät, ja sen ympärillä oleva koodi menee käyttämäsi työkalun palveluun sen ehtojen mukaisesti.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Ota Keskustelu käyttöön](walkthroughs/set-up-chat.md).
 <!-- /walkthroughs -->
 
 ## Keskustelu {#chat}

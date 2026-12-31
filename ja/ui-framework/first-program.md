@@ -7,7 +7,7 @@
 OpenDevelop 6.0.0 以降と、.NET 10 SDK 以降が必要です。[OpenDevelop のインストール](../manual/installation.md)を参照してください。パッケージは nuget.org から取得するため、他の設定は不要です。フレームワークについては [OpenAvalon](openavalon.md) を参照してください。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md), [Show data in a WPF window](../manual/walkthroughs/wpf-data-and-styles.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [はじめての WPF プログラム](../manual/walkthroughs/first-wpf-program.md)、[WPF ウィンドウにデータを表示する](../manual/walkthroughs/wpf-data-and-styles.md)。
 <!-- /walkthroughs -->
 
 ## プロジェクトを作成する {#create-the-project}

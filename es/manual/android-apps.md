@@ -5,7 +5,7 @@ Esta página recorre una pequeña aplicación para Android, desde la plantilla h
 ![La aplicación de la plantilla ejecutándose en el emulador de Android](../../manual/images/android-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Su primera aplicación móvil](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Lo que necesita primero {#what-you-need-first}

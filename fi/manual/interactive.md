@@ -5,7 +5,7 @@ Interaktiivinen ikkuna suorittaa koodia sitä mukaa kuin kirjoitat sitä, ilman 
 Molemmat kuuluvat OpenDevelopiin versiosta 6.0.0 alkaen. Vanhemmissa versioissa ei ole C# Interactivea, ja niiden F# Interactive tarvitsee .NET Frameworkin `fsi.exe`:n, joten se ei toimi macOS:ssä eikä Linuxissa.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Try C# at once](walkthroughs/csharp-interactive.md), [Learn F#](walkthroughs/learn-fsharp.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Kokeile C#:ää heti](walkthroughs/csharp-interactive.md), [Opi F#:ää](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Avaa ikkuna {#open}

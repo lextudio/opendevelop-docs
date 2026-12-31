@@ -36,8 +36,8 @@ Knop in de IDE: **Foutopsporing starten**
 
 De handleiding vermeldt wat meer werk vraagt, zoals aanroepen van Windows zelf en besturingselementen van andere bedrijven.
 
-[Handleiding openen](../../../ui-framework/migrating.md)
+[Handleiding openen](../../ui-framework/migrating.md)
 
 ## Meer lezen {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

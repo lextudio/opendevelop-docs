@@ -3,7 +3,7 @@
 Wanneer u een oplossing opent uit een map die nieuw is voor OpenDevelop, vraagt het of u die map vertrouwt. Deze pagina legt uit waarom. Hoe u antwoordt, staat in [Uw eerste project](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Een project openen dat u al hebt](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Een project openen kan de code ervan uitvoeren {#opening-a-project-can-run-its-code}

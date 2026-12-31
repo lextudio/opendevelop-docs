@@ -7,7 +7,7 @@ Ta strona tworzy małe okno i je uruchamia. Kroki są takie same w Windows, macO
 Potrzebujesz OpenDevelop 6.0.0 lub nowszego oraz zestawu .NET 10 SDK lub nowszego; zobacz [Instalowanie OpenDevelop](../manual/installation.md). Pakiety pochodzą z nuget.org, więc nie trzeba niczego więcej konfigurować. Czym jest platforma, mówi strona [OpenAvalon](openavalon.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md), [Show data in a WPF window](../manual/walkthroughs/wpf-data-and-styles.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Twój pierwszy program WPF](../manual/walkthroughs/first-wpf-program.md), [Pokaż dane w oknie WPF](../manual/walkthroughs/wpf-data-and-styles.md).
 <!-- /walkthroughs -->
 
 ## Tworzenie projektu {#create-the-project}

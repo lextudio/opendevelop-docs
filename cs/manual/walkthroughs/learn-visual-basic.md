@@ -66,7 +66,7 @@ Otevřete Form1.vb a přetáhněte Button z panelu „Panel nástrojů“ na for
 
 Manuál říká víc o Visual Basicu s WPF a Windows Forms.
 
-[Otevřít manuál](../../../manual/vb-fsharp-desktop.md)
+[Otevřít manuál](../vb-fsharp-desktop.md)
 
 ## Další informace {#read-more}
 

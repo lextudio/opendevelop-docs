@@ -40,4 +40,4 @@ IDE のボタン: **デバッグの開始**
 
 ## 関連項目 {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Web プロジェクト](../web-projects.md)

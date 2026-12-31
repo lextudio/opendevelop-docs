@@ -47,4 +47,4 @@ Console.WriteLine(Planets.Earth);
 
 ## Daha fazla bilgi {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Metin şablonları (T4)](../text-templates.md)

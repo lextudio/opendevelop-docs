@@ -41,4 +41,4 @@ Su un ramo puoi provare qualcosa senza toccare la versione principale. In Git Wo
 
 ## Altre informazioni {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

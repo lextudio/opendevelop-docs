@@ -142,5 +142,5 @@ Schaltfläche in der IDE: **Debuggen starten**
 
 ## Mehr dazu {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Visuelle Designer](../designers.md)
+- [Ihr erstes OpenAvalon-Programm](../../ui-framework/first-program.md)

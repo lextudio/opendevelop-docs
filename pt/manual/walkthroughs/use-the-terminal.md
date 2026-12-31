@@ -42,4 +42,4 @@ Depois marque este passo como concluído.
 
 ## Saber mais {#read-more}
 
-- [The terminal](../../../manual/terminal.md)
+- [O terminal](../terminal.md)

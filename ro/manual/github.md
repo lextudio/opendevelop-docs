@@ -5,7 +5,7 @@ OpenDevelop vă poate arăta depozitele de pe GitHub, poate clona și deschide u
 Nu aveți nevoie de un cont pe GitHub pentru a folosi OpenDevelop, iar el nu vă cere niciodată să vă conectați din proprie inițiativă.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Lucrați cu GitHub](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Ce adaugă conectarea {#what-a-sign-in-adds}

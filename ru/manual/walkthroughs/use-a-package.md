@@ -62,4 +62,4 @@ End Module
 
 ## Дополнительные сведения {#read-more}
 
-- [NuGet packages](../../../manual/packages.md)
+- [Пакеты NuGet](../packages.md)

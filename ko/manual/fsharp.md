@@ -24,7 +24,7 @@ OpenDevelop은 F# 프로젝트를 열고, 편집하고, 빌드하고, 실행하�
 | F# 코드의 Hot Reload | 아니요 |
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn F#](walkthroughs/learn-fsharp.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [F# 배우기](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## 프로젝트 만들기 {#create-a-project}

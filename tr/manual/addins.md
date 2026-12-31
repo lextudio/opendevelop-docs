@@ -7,7 +7,7 @@ Eklentiler OpenDevelop'a tasarımcı veya dil gibi özellikler ekler. OpenDevelo
 ![Eklenti Yöneticisi](../../manual/images/addin-manager.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](walkthroughs/publish-extension.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Bir eklenti yayımlayın](walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Listeler {#the-lists}

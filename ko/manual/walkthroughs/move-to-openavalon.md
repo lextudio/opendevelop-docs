@@ -36,8 +36,8 @@ IDE의 단추: **디버깅 시작**
 
 가이드에는 Windows를 직접 호출하는 코드나 다른 회사의 컨트롤처럼 작업이 더 필요한 항목이 나와 있습니다.
 
-[가이드 열기](../../../ui-framework/migrating.md)
+[가이드 열기](../../ui-framework/migrating.md)
 
 ## 더 읽을거리 {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

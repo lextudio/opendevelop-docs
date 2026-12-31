@@ -5,7 +5,7 @@ Panel **Terminál** je příkazový řádek uvnitř OpenDevelopu, takže můžet
 ![Panel Terminál pod editorem spuštěný ve složce projektu](../../manual/images/git.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use the terminal](walkthroughs/use-the-terminal.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Používejte terminál](walkthroughs/use-the-terminal.md).
 <!-- /walkthroughs -->
 
 ## Spuštění terminálu ve složce {#start-a-terminal-in-a-folder}

@@ -8,7 +8,7 @@ OpenDevelop はファイルの Git の状態を表示します。また、リポ
 これらは、お使いのコンピューターの `git` を、あなたの設定、サインイン、フックとともに使います。OpenDevelop が見つけられない場合は、[パスを設定](#options)してください。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Keep versions with Git](walkthroughs/use-git.md), [Merge branches in Git](walkthroughs/git-branches.md), [Work with GitHub](walkthroughs/use-github.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [Git でバージョンを残す](walkthroughs/use-git.md)、[Git でブランチをマージする](walkthroughs/git-branches.md)、[GitHub を使う](walkthroughs/use-github.md)。
 <!-- /walkthroughs -->
 
 ## [プロジェクト] パッドに表示されるもの {#what-the-projects-pad-shows}

@@ -3,7 +3,7 @@
 Diese Anleitung erstellt eine Erweiterung mit einem Befehl, führt sie aus und zeigt, wie es weitergeht.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Ein einfaches Add-In schreiben](../manual/walkthroughs/first-extension.md).
 <!-- /walkthroughs -->
 
 ## Bevor Sie beginnen {#before-you-start}

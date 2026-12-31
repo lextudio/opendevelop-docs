@@ -3,7 +3,7 @@
 Okno Chat je součástí OpenDevelopu. Žádný model umělé inteligence nedodává. Pracuje s nástroji příkazového řádku Codex, Claude Code a OpenCode, které si sami nainstalujete a přihlásíte se do nich. To, co pošlete, i okolní kód, jde do služby nástroje, který používáte, za jejích podmínek.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Nastavte Chat](walkthroughs/set-up-chat.md).
 <!-- /walkthroughs -->
 
 ## Chat {#chat}

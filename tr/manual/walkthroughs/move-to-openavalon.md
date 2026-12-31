@@ -36,8 +36,8 @@ IDE’deki düğme: **Hata ayıklamayı başlat**
 
 Kılavuz, daha fazla çalışma gerektiren konuları listeler; örneğin doğrudan Windows'a yapılan çağrılar ve başka şirketlerin denetimleri.
 
-[Kılavuzu aç](../../../ui-framework/migrating.md)
+[Kılavuzu aç](../../ui-framework/migrating.md)
 
 ## Daha fazla bilgi {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

@@ -56,4 +56,4 @@ Paina editorissa Alt+\\ pyytääksesi ehdotusta ja Tab hyväksyäksesi sen. Täh
 
 ## Lue lisää {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [Keskustelu ja tekoälyn koodintäydennys](../chat.md)

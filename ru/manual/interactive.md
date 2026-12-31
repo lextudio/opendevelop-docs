@@ -5,7 +5,7 @@
 Оба входят в OpenDevelop начиная с 6.0.0. В более старых версиях нет C# Interactive, а их F# Interactive требует `fsi.exe` из .NET Framework и поэтому не работает в macOS и Linux.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Try C# at once](walkthroughs/csharp-interactive.md), [Learn F#](walkthroughs/learn-fsharp.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Попробуйте C# сразу](walkthroughs/csharp-interactive.md), [Изучите F#](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Открытие {#open}

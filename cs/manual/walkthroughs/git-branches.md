@@ -48,4 +48,4 @@ Tlačítko v IDE: **Otevřít Git Workbench**
 
 ## Další informace {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

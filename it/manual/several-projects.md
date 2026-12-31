@@ -3,7 +3,7 @@
 Un programma reale è spesso più di un progetto: un'app e una libreria di classi che usa. Questa pagina costruisce proprio questo e lo esegue. Per gli altri comandi del riquadro **Progetti**, vedi [Progetti e soluzioni](projects.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+Per seguire i passaggi nell’IDE, usa una guida passo passo: [Lavora con più progetti](walkthroughs/several-projects.md).
 <!-- /walkthroughs -->
 
 ## Iniziare dall'app {#start-with-the-app}

@@ -50,8 +50,8 @@ Merk deretter trinnet som fullført.
 
 Veiledningen viser reglene for versjoner og de andre måtene å publisere på.
 
-[Åpne veiledningen](../../../extensibility/publishing.md)
+[Åpne veiledningen](../../extensibility/publishing.md)
 
 ## Les mer {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [Tillegg](../addins.md)

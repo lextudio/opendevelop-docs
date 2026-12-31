@@ -47,4 +47,4 @@ Lisää malliin planeetta ja tallenna se, niin luokassakin on se. Älä koskaan 
 
 ## Lue lisää {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Tekstimallit (T4)](../text-templates.md)

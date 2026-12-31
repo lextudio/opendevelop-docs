@@ -3,7 +3,7 @@
 Az OpenDevelop a .NET SDK ASP.NET Core projekttípusait hozza létre, állítja össze és futtatja. Ez a lap megmutatja, mit ad mindegyik, és hogyan futtatható. A lépések mindnél ugyanazok, ezért ezek következnek először.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first web page](walkthroughs/first-web-page.md), [Write a web app with Blazor](walkthroughs/first-blazor-app.md), [Write a web API](walkthroughs/first-web-api.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Az első weblap](walkthroughs/first-web-page.md), [Webalkalmazás írása Blazorral](walkthroughs/first-blazor-app.md), [Webes API írása](walkthroughs/first-web-api.md).
 <!-- /walkthroughs -->
 
 ## Létrehozás, futtatás és leállítás {#create-run-and-stop}

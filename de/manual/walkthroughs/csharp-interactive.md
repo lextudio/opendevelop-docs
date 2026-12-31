@@ -55,4 +55,4 @@ Markieren Sie diesen Schritt dann als erledigt.
 
 ## Mehr dazu {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# und F# Interactive](../interactive.md)

@@ -3,7 +3,7 @@
 Tento návod vytvoří rozšíření s jedním příkazem, spustí ho a ukáže, kam pokračovat.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Napište jednoduchý doplněk](../manual/walkthroughs/first-extension.md).
 <!-- /walkthroughs -->
 
 ## Než začnete {#before-you-start}

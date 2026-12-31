@@ -66,7 +66,7 @@ Form1.vb를 열고 "도구 상자" 패널에서 Button을 폼으로 끌어다 �
 
 설명서에는 WPF 및 Windows Forms에서 Visual Basic을 사용하는 방법이 더 자세히 나와 있습니다.
 
-[설명서 열기](../../../manual/vb-fsharp-desktop.md)
+[설명서 열기](../vb-fsharp-desktop.md)
 
 ## 더 읽을거리 {#read-more}
 

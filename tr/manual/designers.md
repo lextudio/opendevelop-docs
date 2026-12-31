@@ -3,7 +3,7 @@
 Tasarımcı, bir pencereyi veya formu görünüşüyle, kodunun yanında gösterir. OpenDevelop'ta WPF programlarının XAML dosyaları için bir, Windows Forms için bir tasarımcı vardır.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [İlk WPF programınız](walkthroughs/first-wpf-program.md), [Verileri bir WPF penceresinde gösterin](walkthroughs/wpf-data-and-styles.md), [İlk Windows Forms programınız](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## Tasarım görünümü {#the-design-view}

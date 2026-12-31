@@ -7,7 +7,7 @@ Aloita sivulta [Lue kokoonpanoa ilman sen lähdekoodia](assemblies.md): se kerto
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Katso koodia, jonka lähdettä sinulla ei ole](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Mitä siirtyi versiossa 6.0 {#moved}

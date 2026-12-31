@@ -5,7 +5,7 @@
 As páginas que vê dependem do seu sistema e dos [suplementos](addins.md) que tem. **macOS Window**, por exemplo, só existe em macOS.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Para seguir os passos no IDE, utilize um guia passo a passo: [Conhecer o OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Geral {#general}

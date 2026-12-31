@@ -53,4 +53,4 @@ A Microsoft C#-bemutatója lépésről lépésre magyarázza el a nyelvet. A pé
 
 - [Az első projekt](../first-project.md)
 - [Hibakeresés](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [OpenDevelop a böngészőben](../web.md#learn-csharp)

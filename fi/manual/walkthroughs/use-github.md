@@ -28,5 +28,5 @@ Valitse "Push" Git-muutokset-paneelin työkaluriviltä. Jos Git pyytää, kirjau
 
 ## Lue lisää {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

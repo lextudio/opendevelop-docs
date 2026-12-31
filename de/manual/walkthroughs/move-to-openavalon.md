@@ -36,8 +36,8 @@ Schaltfläche in der IDE: **Debuggen starten**
 
 Die Anleitung führt auf, was mehr Arbeit braucht, zum Beispiel direkte Aufrufe von Windows und Steuerelemente anderer Hersteller.
 
-[Anleitung öffnen](../../../ui-framework/migrating.md)
+[Anleitung öffnen](../../ui-framework/migrating.md)
 
 ## Mehr dazu {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

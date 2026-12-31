@@ -7,7 +7,7 @@ Begin met [Een assembly lezen zonder de broncode](assemblies.md): daar staat hoe
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [In code kijken zonder de broncode](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Wat in 6.0 is verplaatst {#moved}

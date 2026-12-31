@@ -5,7 +5,7 @@ OpenDevelop'un iki penceresi Android araçlarıyla ilgilenir: **Android SDK Yön
 Bu pencereler, `~/Library/Android/sdk` içinde zaten yüklü bir Android SDK ile macOS'ta (Apple silicon) ve aşağıda belirtildiği gibi OpenDevelop 5.9.8 ve 6.0.0'ın bir test sürümüyle denendi. Windows ve Linux denenmedi.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [İlk mobil uygulamanız](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Pencereleri açma {#open-the-windows}

@@ -3,7 +3,7 @@
 **[単体テスト]** パッドは、ソリューション内のテストを見つけて実行し、どれが成功したかを表示します。左側の **[プロジェクト]** パッドの隣にあります。表示されていない場合は、**[表示]** メニューから開きます。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [コードをテストする](walkthroughs/unit-tests.md)。
 <!-- /walkthroughs -->
 
 ## Microsoft.Testing.Platform を使う {#microsoft-testing-platform}

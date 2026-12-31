@@ -38,4 +38,4 @@ Installer pakken på en datamaskin uten .NET SDK. Øk versjonen før du publiser
 
 ## Les mer {#read-more}
 
-- [Publish a program](../../../manual/publishing.md)
+- [Publisere et program](../publishing.md)

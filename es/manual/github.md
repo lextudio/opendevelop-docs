@@ -5,7 +5,7 @@ OpenDevelop puede mostrar sus repositorios de GitHub, y clonar y abrir uno de el
 No necesita una cuenta de GitHub para usar OpenDevelop, y este nunca le pide que inicie sesión por sí solo.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Trabajar con GitHub](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Qué añade el inicio de sesión {#what-a-sign-in-adds}

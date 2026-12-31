@@ -64,4 +64,4 @@ Ezután jelölje késznek ezt a lépést.
 
 ## További információ {#read-more}
 
-- [Editing code](../../../manual/editor.md)
+- [Kód szerkesztése](../editor.md)

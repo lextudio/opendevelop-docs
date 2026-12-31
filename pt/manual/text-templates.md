@@ -5,7 +5,7 @@ Um modelo T4 é um ficheiro com a extensão `.tt` que escreve outro ficheiro: um
 Estes passos foram experimentados em macOS (Apple silicon) com um projeto Console App numa versão de teste da 6.0.0. Não experimentei a 5.9.8.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+Para seguir os passos no IDE, utilize um guia passo a passo: [Gerar código com um modelo](walkthroughs/text-templates.md).
 <!-- /walkthroughs -->
 
 ## Configurar um modelo {#set-up-a-template}

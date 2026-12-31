@@ -36,8 +36,8 @@ Buton în IDE: **Pornește depanarea**
 
 Ghidul arată ce cere mai multă muncă, de exemplu apelurile către Windows însuși și controalele altor companii.
 
-[Deschide ghidul](../../../ui-framework/migrating.md)
+[Deschide ghidul](../../ui-framework/migrating.md)
 
 ## Mai multe informații {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

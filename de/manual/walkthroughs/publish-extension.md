@@ -50,8 +50,8 @@ Markieren Sie diesen Schritt dann als erledigt.
 
 Die Anleitung enthält die Regeln für Versionen und die anderen Wege der Veröffentlichung.
 
-[Anleitung öffnen](../../../extensibility/publishing.md)
+[Anleitung öffnen](../../extensibility/publishing.md)
 
 ## Mehr dazu {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [Add-Ins](../addins.md)

@@ -95,4 +95,4 @@ Visual Basic:
 
 マニュアルでは、MSTest と NUnit でこのパッドを使う方法と、古いテスト プロジェクトを変更する方法を説明しています。
 
-[マニュアルを開く](../../../manual/unit-testing.md)
+[マニュアルを開く](../unit-testing.md)

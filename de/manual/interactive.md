@@ -5,7 +5,7 @@ Ein interaktives Fenster führt Code aus, während Sie ihn eingeben, ohne Projek
 Beide sind ab 6.0.0 Teil von OpenDevelop. Ältere Versionen haben kein C# Interactive, und ihr F# Interactive braucht `fsi.exe` des .NET Framework, funktioniert also nicht unter macOS und Linux.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Try C# at once](walkthroughs/csharp-interactive.md), [Learn F#](walkthroughs/learn-fsharp.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [C# sofort ausprobieren](walkthroughs/csharp-interactive.md), [F# lernen](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Eines öffnen {#open}

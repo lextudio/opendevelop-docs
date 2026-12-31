@@ -5,7 +5,7 @@ O fereastră interactivă rulează codul pe măsură ce îl introduceți, fără
 Ambele fac parte din OpenDevelop începând cu 6.0.0. Versiunile mai vechi nu au C# Interactive, iar F# Interactive al lor are nevoie de `fsi.exe` din .NET Framework, așa că nu funcționează pe macOS și Linux.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Try C# at once](walkthroughs/csharp-interactive.md), [Learn F#](walkthroughs/learn-fsharp.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Încercați C# imediat](walkthroughs/csharp-interactive.md), [Învățați F#](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Deschideți una {#open}

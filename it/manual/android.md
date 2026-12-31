@@ -5,7 +5,7 @@ Due finestre di OpenDevelop riguardano gli strumenti Android: **Android SDK Mana
 Queste finestre sono state provate su macOS (Apple silicon) con un Android SDK già installato in `~/Library/Android/sdk`, e con OpenDevelop 5.9.8 e una versione di prova della 6.0.0, come indicato di seguito. Windows e Linux non sono stati provati.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Per seguire i passaggi nell’IDE, usa una guida passo passo: [La tua prima app mobile](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Aprire le finestre {#open-the-windows}

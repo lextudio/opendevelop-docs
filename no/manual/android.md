@@ -5,7 +5,7 @@ To vinduer i OpenDevelop har med Android-verktøy å gjøre: **Android SDK Manag
 Disse vinduene ble prøvd på macOS (Apple silicon) med en Android SDK som allerede var installert i `~/Library/Android/sdk`, og med OpenDevelop 5.9.8 og en testversjon av 6.0.0, som nevnt nedenfor. Windows og Linux ble ikke prøvd.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Din første mobilapp](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Åpne vinduene {#open-the-windows}

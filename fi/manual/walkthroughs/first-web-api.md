@@ -40,4 +40,4 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 ## Lue lisää {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Verkkoprojektit](../web-projects.md)

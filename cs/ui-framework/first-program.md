@@ -7,7 +7,7 @@ Tato stránka vytvoří malé okno a spustí ho. Kroky jsou stejné ve Windows, 
 Potřebujete OpenDevelop 6.0.0 nebo novější a sadu .NET 10 SDK nebo novější; viz [Instalace OpenDevelopu](../manual/installation.md). Balíčky pocházejí z nuget.org, takže není potřeba nic dalšího nastavovat. Co je tento framework, říká stránka [OpenAvalon](openavalon.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md), [Show data in a WPF window](../manual/walkthroughs/wpf-data-and-styles.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Váš první program WPF](../manual/walkthroughs/first-wpf-program.md), [Zobrazte data v okně WPF](../manual/walkthroughs/wpf-data-and-styles.md).
 <!-- /walkthroughs -->
 
 ## Vytvoření projektu {#create-the-project}

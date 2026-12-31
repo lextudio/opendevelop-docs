@@ -142,5 +142,5 @@ x:Bind читает из самого окна, а не из его DataContext,
 
 ## Дополнительные сведения {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Визуальные конструкторы](../designers.md)
+- [Ваша первая программа OpenAvalon](../../ui-framework/first-program.md)

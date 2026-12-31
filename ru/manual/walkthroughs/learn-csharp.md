@@ -53,4 +53,4 @@ for (int i = 1; i <= 3; i++)
 
 - [Ваш первый проект](../first-project.md)
 - [Отладка](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [OpenDevelop в браузере](../web.md#learn-csharp)

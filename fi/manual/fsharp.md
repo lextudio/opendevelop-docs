@@ -24,7 +24,7 @@ OpenDevelop avaa, muokkaa, koostaa ja suorittaa F#-projekteja ja tekee niille vi
 | F#-koodin Hot Reload | Ei |
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn F#](walkthroughs/learn-fsharp.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Opi F#:ää](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Luo projekti {#create-a-project}

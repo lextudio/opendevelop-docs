@@ -5,7 +5,7 @@ NuGet-paketti on kirjasto, jonka lisäät projektiin. OpenDevelop lisää, päiv
 Näitä vaiheita kokeiltiin macOS:ssä Windows Forms -projektilla ja pakettilähteellä nuget.org.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use a NuGet package](walkthroughs/use-a-package.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Käytä NuGet-pakettia](walkthroughs/use-a-package.md).
 <!-- /walkthroughs -->
 
 ## Lisää paketti {#add-a-package}

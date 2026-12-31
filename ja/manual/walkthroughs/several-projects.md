@@ -81,5 +81,5 @@ IDE のボタン: **デバッグの開始**
 
 ## 関連項目 {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [1 つのソリューションに複数のプロジェクト](../several-projects.md)
 - [プロジェクトとソリューション](../projects.md)

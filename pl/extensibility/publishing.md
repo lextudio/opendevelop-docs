@@ -5,7 +5,7 @@ Rozszerzenia publikuje się jako pliki `.odaddin` w GitHub Releases. Nie ma reje
 Rozszerzenia wymagają OpenDevelop 6.0.0 lub nowszego, więc napisz o tym w pliku README i informacjach o wydaniu.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](../manual/walkthroughs/publish-extension.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Opublikuj dodatek](../manual/walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Tworzenie pakietu {#create-the-package}

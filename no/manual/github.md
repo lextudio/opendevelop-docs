@@ -5,7 +5,7 @@ OpenDevelop kan vise repositoriene dine på GitHub, og klone og åpne et av dem.
 Du trenger ingen konto på GitHub for å bruke OpenDevelop, og det ber deg aldri om å logge på av seg selv.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Arbeid med GitHub](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Hva en pålogging gir {#what-a-sign-in-adds}

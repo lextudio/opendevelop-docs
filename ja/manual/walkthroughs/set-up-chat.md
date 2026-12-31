@@ -56,4 +56,4 @@ IDE のボタン: **チャットを開く**
 
 ## 関連項目 {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [チャットと AI によるコード補完](../chat.md)

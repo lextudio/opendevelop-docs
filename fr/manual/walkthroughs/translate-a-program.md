@@ -78,8 +78,8 @@ Sans la ligne contenant CurrentUICulture, un programme suit la langue du systèm
 
 Un projet de traduction affiche les textes de nombreux fichiers dans une seule liste, garde les termes identiques et enregistre qui a vérifié un texte.
 
-[Ouvrir le manuel](../../../manual/translation-projects.md)
+[Ouvrir le manuel](../translation-projects.md)
 
 ## En savoir plus {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [Traduire des fichiers .resx](../translator.md)

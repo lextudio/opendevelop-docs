@@ -1,7 +1,7 @@
 # Editarea codului
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Read and improve code](walkthroughs/improve-code.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Citiți și îmbunătățiți codul](walkthroughs/improve-code.md).
 <!-- /walkthroughs -->
 
 ## Completarea {#completion}

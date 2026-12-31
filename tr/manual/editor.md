@@ -1,7 +1,7 @@
 # Kod düzenleme
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Read and improve code](walkthroughs/improve-code.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Kodu okuyun ve iyileştirin](walkthroughs/improve-code.md).
 <!-- /walkthroughs -->
 
 ## Tamamlama {#completion}

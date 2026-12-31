@@ -66,7 +66,7 @@ End Module
 
 В справочном руководстве подробнее рассказано о Visual Basic с WPF и Windows Forms.
 
-[Открыть справочник](../../../manual/vb-fsharp-desktop.md)
+[Открыть справочник](../vb-fsharp-desktop.md)
 
 ## Дополнительные сведения {#read-more}
 

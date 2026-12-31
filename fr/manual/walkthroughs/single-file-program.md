@@ -65,5 +65,5 @@ Bouton dans l'IDE : **Convertir l'application basée sur un fichier en projet**
 
 ## En savoir plus {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [Fichiers C# sans projet](../../features/csharp-scripts.md)
 - [Projets et solutions](../projects.md#file-based-apps)

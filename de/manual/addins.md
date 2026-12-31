@@ -7,7 +7,7 @@ Add-Ins fügen OpenDevelop Funktionen hinzu, etwa einen Designer oder eine Sprac
 ![Der AddIn Manager](../../manual/images/addin-manager.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](walkthroughs/publish-extension.md).
+Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [Ein Add-In veröffentlichen](walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Die Listen {#the-lists}

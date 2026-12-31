@@ -24,7 +24,7 @@ OpenDevelop F# projelerini açar, düzenler, derler, çalıştırır ve hatalar�
 | F# kodunda Çalışırken Yeniden Yükleme | Hayır |
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Learn F#](walkthroughs/learn-fsharp.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [F# öğrenin](walkthroughs/learn-fsharp.md).
 <!-- /walkthroughs -->
 
 ## Proje oluşturma {#create-a-project}

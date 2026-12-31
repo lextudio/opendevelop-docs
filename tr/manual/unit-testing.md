@@ -3,7 +3,7 @@
 **Birim Testleri** paneli çözümünüzdeki testleri bulur, çalıştırır ve hangilerinin geçtiğini gösterir. Solda, **Projeler** panelinin yanındadır. Görünmüyorsa **Görünüm** menüsünden açın.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Kodunuzu test edin](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Microsoft.Testing.Platform kullanma {#microsoft-testing-platform}

@@ -5,7 +5,7 @@ Szablon T4 to plik z rozszerzeniem `.tt`, który zapisuje inny plik: klasę, lis
 Te kroki wypróbowano w macOS (Apple silicon) z projektem Console App w testowej wersji 6.0.0. 5.9.8 nie wypróbowałem.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Generate code with a template](walkthroughs/text-templates.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Generuj kod za pomocą szablonu](walkthroughs/text-templates.md).
 <!-- /walkthroughs -->
 
 ## Konfigurowanie szablonu {#set-up-a-template}

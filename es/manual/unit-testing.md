@@ -3,7 +3,7 @@
 El panel **Pruebas unitarias** encuentra las pruebas de su solución, las ejecuta y muestra cuáles han pasado. Está a la izquierda, junto al panel **Proyectos**. Si no está visible, ábralo desde el menú **Ver**.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Probar su código](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Usar Microsoft.Testing.Platform {#microsoft-testing-platform}

@@ -7,7 +7,7 @@ Bu sayfa küçük bir pencere oluşturur ve çalıştırır. Adımlar Windows, m
 OpenDevelop 6.0.0 veya daha yenisine ve .NET 10 SDK veya sonrasına gereksiniminiz vardır; [OpenDevelop'u yükleme](../manual/installation.md) sayfasına bakın. Paketler nuget.org'dan gelir; bu yüzden ayarlanacak başka bir şey yoktur. Çerçevenin ne olduğunu [OpenAvalon](openavalon.md) söyler.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md), [Show data in a WPF window](../manual/walkthroughs/wpf-data-and-styles.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [İlk WPF programınız](../manual/walkthroughs/first-wpf-program.md), [Verileri bir WPF penceresinde gösterin](../manual/walkthroughs/wpf-data-and-styles.md).
 <!-- /walkthroughs -->
 
 ## Projeyi oluşturma {#create-the-project}

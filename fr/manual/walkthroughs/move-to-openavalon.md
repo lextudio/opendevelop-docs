@@ -36,8 +36,8 @@ Bouton dans l'IDE : **Démarrer le débogage**
 
 Le guide indique ce qui demande plus de travail, comme les appels directs à Windows et les contrôles d'autres éditeurs.
 
-[Ouvrir le guide](../../../ui-framework/migrating.md)
+[Ouvrir le guide](../../ui-framework/migrating.md)
 
 ## En savoir plus {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

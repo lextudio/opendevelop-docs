@@ -5,7 +5,7 @@
 To, które strony widzisz, zależy od systemu i posiadanych [dodatków](addins.md). Na przykład **Okno macOS** jest tylko w macOS.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Poznaj OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## Ogólne {#general}

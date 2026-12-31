@@ -58,4 +58,4 @@ Klicka i Counter.razor i marginalen till vänster om raden med currentCount++ f�
 
 ## Läs mer {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Webbprojekt](../web-projects.md)

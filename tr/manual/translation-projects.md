@@ -3,7 +3,7 @@
 Çeviri projesi, metin içeren tüm dosyaları tek bir çalışma alanına koyar. Bir dilin her metnini, bulunduğu dosyayla birlikte tek bir listede görürsünüz ve her yerde aynı terimler kullanılır. OpenDevelop'un kendisi de böyle bir projeyle çevrilir. Tek bir dosyayı düzenlemek için [.resx dosyalarını çevirme](translator.md) sayfasına bakın.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Bir programı çevirin](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## OpenDevelop'u çevirme {#translate-opendevelop}

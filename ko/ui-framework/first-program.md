@@ -7,7 +7,7 @@
 OpenDevelop 6.0.0 이상과 .NET 10 SDK 이상이 필요합니다. [OpenDevelop 설치](../manual/installation.md)를 참조하세요. 패키지는 nuget.org에서 오므로 따로 설정할 것이 없습니다. 프레임워크가 무엇인지는 [OpenAvalon](openavalon.md)에 있습니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md), [Show data in a WPF window](../manual/walkthroughs/wpf-data-and-styles.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [첫 번째 WPF 프로그램](../manual/walkthroughs/first-wpf-program.md), [WPF 창에 데이터 표시하기](../manual/walkthroughs/wpf-data-and-styles.md).
 <!-- /walkthroughs -->
 
 ## 프로젝트 만들기 {#create-the-project}

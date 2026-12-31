@@ -142,5 +142,5 @@ Botão no IDE: **Iniciar depuração**
 
 ## Saber mais {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Designers visuais](../designers.md)
+- [O seu primeiro programa OpenAvalon](../../ui-framework/first-program.md)

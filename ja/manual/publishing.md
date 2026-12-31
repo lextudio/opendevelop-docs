@@ -3,7 +3,7 @@
 プログラムを他の人に渡せるようになったら、OpenDevelop は、相手がインストールするものを作成できます。macOS 用のディスク イメージ、Windows や Linux 用のパッケージ、Android アプリ、Web サーバー用のフォルダーです。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an OpenAvalon app](walkthroughs/publish-program.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [OpenAvalon アプリを発行する](walkthroughs/publish-program.md)。
 <!-- /walkthroughs -->
 
 ## 作成できるもの {#formats}

@@ -7,7 +7,7 @@ Comece por [Ler um assembly sem o código-fonte](assemblies.md): ele explica com
 <a id="open-an-assembly"></a><a id="read-the-code"></a>
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Para seguir as etapas no IDE, use um guia passo a passo: [Ver código sem ter o código-fonte](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## O que mudou de lugar na 6.0 {#moved}

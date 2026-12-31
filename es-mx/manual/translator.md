@@ -3,7 +3,7 @@
 El Traductor edita las traducciones de una aplicación. Abre un archivo de referencia cultural, como `Text.fr.resx`, que está junto al archivo con los textos originales, `Text.resx`. Elija la pestaña **Traductor** del archivo. También edita archivos `.po` de gettext.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Traducir un programa](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Qué muestra {#what-it-shows}

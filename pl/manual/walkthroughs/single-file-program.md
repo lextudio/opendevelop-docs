@@ -65,5 +65,5 @@ Przycisk w środowisku IDE: **Konwertuj aplikację opartą na pliku na projekt**
 
 ## Więcej informacji {#read-more}
 
-- [C# files without a project](../../../features/csharp-scripts.md)
+- [Pliki C# bez projektu](../../features/csharp-scripts.md)
 - [Projekty i rozwiązania](../projects.md#file-based-apps)

@@ -58,4 +58,4 @@ Kesme noktası koymak için Counter.razor dosyasında currentCount++ bulunan sat
 
 ## Daha fazla bilgi {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Web projeleri](../web-projects.md)

@@ -42,4 +42,4 @@ Merk deretter trinnet som fullført.
 
 ## Les mer {#read-more}
 
-- [The terminal](../../../manual/terminal.md)
+- [Terminalen](../terminal.md)

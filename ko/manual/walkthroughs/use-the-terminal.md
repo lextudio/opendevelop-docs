@@ -42,4 +42,4 @@ README 같은 파일에서 명령을 선택하고 마우스 오른쪽 단추로 
 
 ## 더 읽을거리 {#read-more}
 
-- [The terminal](../../../manual/terminal.md)
+- [터미널](../terminal.md)

@@ -5,7 +5,7 @@ Ez a lap végigvezet egy kis Android-alkalmazáson a sablontól az Android-emul�
 ![A sablonalkalmazás fut az Android-emulátorban](../../manual/images/android-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Az első mobilalkalmazása](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Amire előbb szüksége lesz {#what-you-need-first}

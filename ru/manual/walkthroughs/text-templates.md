@@ -47,4 +47,4 @@ Console.WriteLine(Planets.Earth);
 
 ## Дополнительные сведения {#read-more}
 
-- [Text templates (T4)](../../../manual/text-templates.md)
+- [Текстовые шаблоны (T4)](../text-templates.md)

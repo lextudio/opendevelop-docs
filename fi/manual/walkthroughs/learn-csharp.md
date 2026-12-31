@@ -53,4 +53,4 @@ Microsoftin C#-esittely selittää kielen vaihe vaiheelta. Voit kokeilla sen esi
 
 - [Ensimmäinen projektisi](../first-project.md)
 - [Virheenkorjaus](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [OpenDevelop selaimessa](../web.md#learn-csharp)

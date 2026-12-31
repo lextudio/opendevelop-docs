@@ -7,7 +7,7 @@ OpenDevelop visar ett kompilerat .NET-program eller -bibliotek som C#-kod. Anvä
 En sammansättning öppnas som ett skrivskyddat projekt i panelen **Projekt**. Panelen **Sammansättningar** från tidigare versioner är borta. För ILSpys egna funktioner, såsom **Analysera**, metadatatabeller och jämförelser, se [Använd OpenDevelop som ersättning för ILSpy](ilspy.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Look into code without its source](walkthroughs/code-without-source.md).
+Använd en genomgång för att följa stegen i IDE:n: [Titta in i kod utan källkoden](walkthroughs/code-without-source.md).
 <!-- /walkthroughs -->
 
 ## Öppna en sammansättning {#open-an-assembly}

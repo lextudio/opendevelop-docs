@@ -62,4 +62,4 @@ Depois marque este passo como concluído.
 
 ## Saber mais {#read-more}
 
-- [NuGet packages](../../../manual/packages.md)
+- [Pacotes NuGet](../packages.md)

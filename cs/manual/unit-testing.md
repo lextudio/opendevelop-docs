@@ -3,7 +3,7 @@
 Panel **Testy jednotek** najde testy ve vašem řešení, spustí je a ukáže, které prošly. Je vlevo, vedle panelu **Projekty**. Pokud není vidět, otevřete ho z nabídky **Zobrazení**.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Otestujte svůj kód](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Používejte Microsoft.Testing.Platform {#microsoft-testing-platform}

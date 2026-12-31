@@ -41,4 +41,4 @@ Ve větvi můžete něco vyzkoušet, aniž byste zasáhli do hlavní verze. V Gi
 
 ## Další informace {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

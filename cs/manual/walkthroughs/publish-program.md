@@ -38,4 +38,4 @@ Nainstalujte balíček na počítač, který nemá .NET SDK. Než budete publiko
 
 ## Další informace {#read-more}
 
-- [Publish a program](../../../manual/publishing.md)
+- [Publikování programu](../publishing.md)

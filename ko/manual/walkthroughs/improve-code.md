@@ -64,4 +64,4 @@ Ctrl 키를 누른 채 Console로 시작하는 줄에서 Sum을 클릭합니다.
 
 ## 더 읽을거리 {#read-more}
 
-- [Editing code](../../../manual/editor.md)
+- [코드 편집](../editor.md)

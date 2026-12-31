@@ -7,7 +7,7 @@ Tämä sivu luo pienen ikkunan ja suorittaa sen. Vaiheet ovat samat Windowsissa,
 Tarvitset OpenDevelop 6.0.0:n tai uudemman ja .NET 10 SDK:n tai uudemman; katso [OpenDevelopin asentaminen](../manual/installation.md). Paketit tulevat nuget.orgista, joten muuta ei tarvitse määrittää. [OpenAvalon](openavalon.md) kertoo, mikä kehys on.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](../manual/walkthroughs/first-wpf-program.md), [Show data in a WPF window](../manual/walkthroughs/wpf-data-and-styles.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Ensimmäinen WPF-ohjelmasi](../manual/walkthroughs/first-wpf-program.md), [Näytä tietoja WPF-ikkunassa](../manual/walkthroughs/wpf-data-and-styles.md).
 <!-- /walkthroughs -->
 
 ## Luo projekti {#create-the-project}

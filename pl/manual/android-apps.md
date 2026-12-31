@@ -5,7 +5,7 @@ Ta strona prowadzi przez małą aplikację na Androida, od szablonu do emulatora
 ![Aplikacja z szablonu działająca w emulatorze Androida](../../manual/images/android-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Twoja pierwsza aplikacja mobilna](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Czego potrzebujesz najpierw {#what-you-need-first}

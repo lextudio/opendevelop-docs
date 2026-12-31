@@ -64,4 +64,4 @@ Apoi marcați acest pas ca terminat.
 
 ## Mai multe informații {#read-more}
 
-- [Editing code](../../../manual/editor.md)
+- [Editarea codului](../editor.md)

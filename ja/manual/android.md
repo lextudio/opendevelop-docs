@@ -5,7 +5,7 @@ OpenDevelop の 2 つのウィンドウが Android のツールを扱います�
 これらのウィンドウは、下記のとおり、macOS (Apple シリコン) で、`~/Library/Android/sdk` にすでにインストールされていた Android SDK と、OpenDevelop 5.9.8 および 6.0.0 のテスト版を使って試しました。Windows と Linux は試していません。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [はじめてのモバイル アプリ](walkthroughs/first-mobile-app.md)。
 <!-- /walkthroughs -->
 
 ## ウィンドウを開く {#open-the-windows}

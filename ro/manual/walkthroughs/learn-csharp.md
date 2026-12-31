@@ -53,4 +53,4 @@ Turul C# de la Microsoft explică limbajul pas cu pas. Puteți încerca exemplel
 
 - [Primul dumneavoastră proiect](../first-project.md)
 - [Depanarea](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [OpenDevelop în browser](../web.md#learn-csharp)

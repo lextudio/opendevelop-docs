@@ -81,5 +81,5 @@ Painike IDE:ssä: **Aloita virheenkorjaus**
 
 ## Lue lisää {#read-more}
 
-- [Several projects in one solution](../../../manual/several-projects.md)
+- [Useita projekteja yhdessä ratkaisussa](../several-projects.md)
 - [Projektit ja ratkaisut](../projects.md)

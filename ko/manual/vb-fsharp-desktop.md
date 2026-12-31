@@ -3,7 +3,7 @@
 WPF 또는 Windows Forms 프로그램은 Visual Basic이나 F#으로도 작성할 수 있으며, [OpenAvalon](../ui-framework/openavalon.md)을 사용하면 Windows, macOS, Linux에서 실행됩니다. 이 페이지는 각 언어에서 무엇이 작동하는지 알려 줍니다. F#에 관한 그 밖의 내용은 [F# 프로젝트](fsharp.md)를 참조하세요.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md), [Learn Visual Basic](walkthroughs/learn-visual-basic.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [첫 번째 WPF 프로그램](walkthroughs/first-wpf-program.md), [첫 번째 Windows Forms 프로그램](walkthroughs/first-windows-forms-program.md), [Visual Basic 배우기](walkthroughs/learn-visual-basic.md).
 <!-- /walkthroughs -->
 
 ## 템플릿 {#templates}

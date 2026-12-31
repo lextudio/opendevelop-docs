@@ -3,7 +3,7 @@
 Переводчик редактирует переводы приложения. Он открывает файл культуры, например `Text.fr.resx`, лежащий рядом с файлом исходных текстов `Text.resx`. Выберите вкладку **Переводчик** файла. Он также редактирует файлы `.po` gettext.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Переведите программу](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Что он показывает {#what-it-shows}

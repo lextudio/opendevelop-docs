@@ -36,8 +36,8 @@ IDE のボタン: **デバッグの開始**
 
 ガイドには、Windows を直接呼び出す処理や他社製コントロールなど、さらに作業が必要なものが挙げられています。
 
-[ガイドを開く](../../../ui-framework/migrating.md)
+[ガイドを開く](../../ui-framework/migrating.md)
 
 ## 関連項目 {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

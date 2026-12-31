@@ -62,4 +62,4 @@ Markera sedan steget som klart.
 
 ## Läs mer {#read-more}
 
-- [NuGet packages](../../../manual/packages.md)
+- [NuGet-paket](../packages.md)

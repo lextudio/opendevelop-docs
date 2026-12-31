@@ -3,7 +3,7 @@
 このガイドでは、コマンドを 1 つ持つ拡張機能を作成して実行し、次に何を読めばよいかを示します。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [簡単なアドインを作る](../manual/walkthroughs/first-extension.md)。
 <!-- /walkthroughs -->
 
 ## 始める前に {#before-you-start}

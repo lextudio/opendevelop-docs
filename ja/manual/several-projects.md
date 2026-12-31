@@ -3,7 +3,7 @@
 実際のプログラムは、多くの場合、アプリとそれが使うクラス ライブラリのように、複数のプロジェクトで構成されます。このページでは、まさにそれを作って実行します。**[プロジェクト]** パッドのその他のコマンドは、[プロジェクトとソリューション](projects.md)を参照してください。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with several projects](walkthroughs/several-projects.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [複数のプロジェクトを扱う](walkthroughs/several-projects.md)。
 <!-- /walkthroughs -->
 
 ## アプリから始める {#start-with-the-app}

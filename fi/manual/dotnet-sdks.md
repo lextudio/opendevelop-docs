@@ -3,7 +3,7 @@
 OpenDevelop käyttää .NETiä kahdessa erillisessä roolissa. Tämä sivu selittää ne, jotta tiedät, mistä asennuksesta ongelma johtuu. SDK:n valitsemisesta kerrotaan sivulla [OpenDevelopin asentaminen](installation.md#choose-the-net-sdk).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Avaa projekti, joka sinulla jo on](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Suoritusympäristö suorittaa IDE:n {#the-runtime-runs-the-ide}

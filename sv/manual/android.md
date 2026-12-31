@@ -5,7 +5,7 @@ Två fönster i OpenDevelop hanterar Android-verktygen: **Android SDK-hanteraren
 Fönstren har provats på macOS (Apple silicon) med ett Android SDK som redan var installerat i `~/Library/Android/sdk`, och med OpenDevelop 5.9.8 och en testversion av 6.0.0, enligt vad som anges nedan. Windows och Linux har inte provats.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Använd en genomgång för att följa stegen i IDE:n: [Din första mobilapp](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Öppna fönstren {#open-the-windows}

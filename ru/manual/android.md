@@ -5,7 +5,7 @@
 Эти окна проверялись в macOS (Apple silicon) с Android SDK, уже установленным в `~/Library/Android/sdk`, и с OpenDevelop 5.9.8 и тестовой версией 6.0.0, как отмечено ниже. Windows и Linux не проверялись.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Ваше первое мобильное приложение](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Открытие окон {#open-the-windows}

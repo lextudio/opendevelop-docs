@@ -39,5 +39,5 @@ Manuál říká víc o řešeních, složkách a starších projektech.
 ## Další informace {#read-more}
 
 - [Váš první projekt](../first-project.md)
-- [Why OpenDevelop asks whether you trust a folder](../../../manual/workspace-trust.md)
-- [The .NET runtime and the .NET SDK](../../../manual/dotnet-sdks.md)
+- [Proč se OpenDevelop ptá, zda důvěřujete složce](../workspace-trust.md)
+- [Modul runtime .NET a sada .NET SDK](../dotnet-sdks.md)

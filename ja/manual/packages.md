@@ -5,7 +5,7 @@ NuGet パッケージは、プロジェクトに追加するライブラリで�
 これらの手順は、macOS で Windows フォーム プロジェクトとパッケージ ソース nuget.org を使って試しました。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Use a NuGet package](walkthroughs/use-a-package.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [NuGet パッケージを使う](walkthroughs/use-a-package.md)。
 <!-- /walkthroughs -->
 
 ## パッケージを追加する {#add-a-package}

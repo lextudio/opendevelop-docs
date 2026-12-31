@@ -53,4 +53,4 @@ Przewodnik po C# firmy Microsoft objaśnia język krok po kroku. Przykłady moż
 
 - [Twój pierwszy projekt](../first-project.md)
 - [Debugowanie](../debugging.md)
-- [OpenDevelop in the browser](../../../manual/web.md#learn-csharp)
+- [OpenDevelop w przeglądarce](../web.md#learn-csharp)

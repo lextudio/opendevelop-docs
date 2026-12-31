@@ -3,7 +3,7 @@
 Когда программа готова для других, OpenDevelop может создать то, что они установят: образ диска для macOS, пакет для Windows или Linux, приложение для Android или папку для веб-сервера.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an OpenAvalon app](walkthroughs/publish-program.md).
+Чтобы выполнять шаги в самой IDE, используйте пошаговое руководство: [Публикация приложения OpenAvalon](walkthroughs/publish-program.md).
 <!-- /walkthroughs -->
 
 ## Что можно создать {#formats}

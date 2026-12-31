@@ -7,7 +7,7 @@ Ouvrez-le avec **Outils > Gestionnaire d'AddIns**.
 ![Le Gestionnaire d'AddIns](../../manual/images/addin-manager.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an add-in](walkthroughs/publish-extension.md).
+Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Publier un complément](walkthroughs/publish-extension.md).
 <!-- /walkthroughs -->
 
 ## Les listes {#the-lists}

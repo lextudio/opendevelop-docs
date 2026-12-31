@@ -5,7 +5,7 @@
 Ce pagini vedeți depinde de sistem și de [suplimentele](addins.md) pe care le aveți. **macOS Window**, de exemplu, există numai pe macOS.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](walkthroughs/know-the-ide.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Faceți cunoștință cu OpenDevelop](walkthroughs/know-the-ide.md).
 <!-- /walkthroughs -->
 
 ## General {#general}

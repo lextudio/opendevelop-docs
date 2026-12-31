@@ -3,7 +3,7 @@
 [チャット] ウィンドウは OpenDevelop の一部です。AI モデルは付属していません。Codex、Claude Code、OpenCode のコマンド ライン ツールと連携します。これらは自分でインストールしてサインインします。送った内容とその周りのコードは、使っているツールのサービスに、そのサービスの利用条件のもとで送られます。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Set up Chat](walkthroughs/set-up-chat.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [チャットを設定する](walkthroughs/set-up-chat.md)。
 <!-- /walkthroughs -->
 
 ## チャット {#chat}

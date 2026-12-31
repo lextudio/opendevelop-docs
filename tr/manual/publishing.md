@@ -3,7 +3,7 @@
 Programınız başkaları için hazır olduğunda OpenDevelop onların yükleyeceği şeyi oluşturabilir: macOS için bir disk görüntüsü, Windows veya Linux için bir paket, bir Android uygulaması veya web sunucusu için bir klasör.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Publish an OpenAvalon app](walkthroughs/publish-program.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Bir OpenAvalon uygulaması yayımlayın](walkthroughs/publish-program.md).
 <!-- /walkthroughs -->
 
 ## Neler oluşturabilirsiniz {#formats}

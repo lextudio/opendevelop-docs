@@ -44,6 +44,6 @@ Klicken Sie in den Rand links neben der Zeile mit MessageBox.Show, um einen Halt
 
 ## Mehr dazu {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Visuelle Designer](../designers.md)
+- [Visual Basic und F# mit WPF und Windows Forms](../vb-fsharp-desktop.md)
+- [Ihr erstes OpenAvalon-Programm](../../ui-framework/first-program.md)

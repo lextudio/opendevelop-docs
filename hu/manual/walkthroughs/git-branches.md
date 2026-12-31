@@ -48,4 +48,4 @@ Gomb az IDE-ben: **A Git Workbench megnyitása**
 
 ## További információ {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)

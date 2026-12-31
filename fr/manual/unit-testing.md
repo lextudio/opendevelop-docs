@@ -3,7 +3,7 @@
 Le volet **Tests unitaires** trouve les tests de votre solution, les exécute et montre ceux qui ont réussi. Il est à gauche, à côté du volet **Projets**. S'il n'est pas visible, ouvrez-le depuis le menu **Affichage**.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Tester votre code](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Utiliser Microsoft.Testing.Platform {#microsoft-testing-platform}

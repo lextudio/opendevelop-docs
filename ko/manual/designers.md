@@ -3,7 +3,7 @@
 디자이너는 창이나 폼을 코드 옆에 실제 모습대로 보여 줍니다. OpenDevelop에는 WPF 프로그램의 XAML 파일용과 Windows Forms용 디자이너가 하나씩 있습니다.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [첫 번째 WPF 프로그램](walkthroughs/first-wpf-program.md), [WPF 창에 데이터 표시하기](walkthroughs/wpf-data-and-styles.md), [첫 번째 Windows Forms 프로그램](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## 디자인 보기 {#the-design-view}

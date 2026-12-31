@@ -5,7 +5,7 @@ Această pagină parcurge o mică aplicație iOS, de la șablon până la iOS Si
 ![Aplicația șablonului rulând în iOS Simulator](../../manual/images/ios-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Prima dumneavoastră aplicație mobilă](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Ce vă trebuie mai întâi {#what-you-need-first}

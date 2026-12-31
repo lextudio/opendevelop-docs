@@ -36,8 +36,8 @@ Knapp i IDE-en: **Start feilsøking**
 
 Veiledningen viser hva som krever mer arbeid, for eksempel kall til selve Windows og kontroller fra andre firmaer.
 
-[Åpne veiledningen](../../../ui-framework/migrating.md)
+[Åpne veiledningen](../../ui-framework/migrating.md)
 
 ## Les mer {#read-more}
 
-- [OpenAvalon](../../../ui-framework/openavalon.md)
+- [OpenAvalon](../../ui-framework/openavalon.md)

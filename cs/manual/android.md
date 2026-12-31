@@ -5,7 +5,7 @@ S nástroji Androidu pracují dvě okna OpenDevelopu: **Správce sady Android SD
 Tato okna byla vyzkoušena v macOS (čip Apple) se sadou Android SDK, která už byla nainstalována v `~/Library/Android/sdk`, a s OpenDevelopem 5.9.8 a testovací verzí 6.0.0, jak je uvedeno níže. Windows a Linux vyzkoušeny nebyly.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Vaše první mobilní aplikace](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Otevření oken {#open-the-windows}

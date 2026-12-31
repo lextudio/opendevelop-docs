@@ -55,4 +55,4 @@ Potom tento krok označte jako hotový.
 
 ## Další informace {#read-more}
 
-- [C# and F# Interactive](../../../manual/interactive.md)
+- [C# Interactive a F# Interactive](../interactive.md)

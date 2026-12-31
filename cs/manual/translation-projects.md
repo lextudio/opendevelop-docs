@@ -3,7 +3,7 @@
 Projekt překladu soustředí všechny soubory s texty do jedné pracovní plochy. Vidíte všechny texty jednoho jazyka v jednom seznamu se souborem, ve kterém jsou, a všude se používají stejné termíny. Takovým projektem se překládá i sám OpenDevelop. Jak upravit jeden soubor, popisuje stránka [Překlad souborů .resx](translator.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Přeložte program](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Překlad OpenDevelopu {#translate-opendevelop}

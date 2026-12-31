@@ -3,7 +3,7 @@
 OpenDevelop vytváří, sestavuje a spouští typy projektů ASP.NET Core ze sady .NET SDK. Tato stránka ukazuje, co vám každý z nich dá a jak ho spustit. Kroky jsou pro všechny stejné, proto jsou na začátku.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first web page](walkthroughs/first-web-page.md), [Write a web app with Blazor](walkthroughs/first-blazor-app.md), [Write a web API](walkthroughs/first-web-api.md).
+Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Vaše první webová stránka](walkthroughs/first-web-page.md), [Napište webovou aplikaci s Blazorem](walkthroughs/first-blazor-app.md), [Napište webové API](walkthroughs/first-web-api.md).
 <!-- /walkthroughs -->
 
 ## Vytvoření, spuštění a zastavení {#create-run-and-stop}

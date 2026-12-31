@@ -28,5 +28,5 @@ Escolha "Push" na barra de ferramentas do painel "Alterações do Git". Se o Git
 
 ## Saiba mais {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

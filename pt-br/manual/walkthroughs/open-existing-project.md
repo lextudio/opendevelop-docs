@@ -39,5 +39,5 @@ O manual traz mais informações sobre soluções, pastas e projetos mais antigo
 ## Saiba mais {#read-more}
 
 - [Seu primeiro projeto](../first-project.md)
-- [Why OpenDevelop asks whether you trust a folder](../../../manual/workspace-trust.md)
-- [The .NET runtime and the .NET SDK](../../../manual/dotnet-sdks.md)
+- [Por que o OpenDevelop pergunta se você confia em uma pasta](../workspace-trust.md)
+- [O runtime do .NET e o SDK do .NET](../dotnet-sdks.md)

@@ -28,5 +28,5 @@ Alegeți „Push” în bara de instrumente a panoului „Modificări Git”. Da
 
 ## Mai multe informații {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

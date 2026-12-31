@@ -3,7 +3,7 @@
 OpenDevelop .NET'i iki ayrı rolde kullanır. Bu sayfa bunları açıklar; böylece bir sorunun hangi yüklemeden geldiğini bilirsiniz. SDK seçmek için [OpenDevelop'u yükleme](installation.md#choose-the-net-sdk) sayfasına bakın.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [Var olan bir projenizi açın](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Çalışma zamanı IDE'yi çalıştırır {#the-runtime-runs-the-ide}

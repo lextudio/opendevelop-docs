@@ -62,9 +62,9 @@ iOS: iPhone または iPad を Mac とペアリングします。プロジェク
 
 その後、実行ボタンの横の一覧にスマートフォンが表示されます。
 
-[iOS デバイスの詳細](../../../manual/ios-apps.md)
+[iOS デバイスの詳細](../ios-apps.md)
 
 ## 関連項目 {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Android アプリ: ビルドしてエミュレーターで実行する](../android-apps.md)
+- [Android SDK とエミュレーター](../android.md)

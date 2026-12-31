@@ -3,7 +3,7 @@
 **Yksikkötestit**-paneeli löytää ratkaisusi testit, suorittaa ne ja näyttää, mitkä läpäisivät. Se on vasemmalla **Projektit**-paneelin vieressä. Jos se ei ole näkyvissä, avaa se **Näytä**-valikosta.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Testaa koodisi](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Käytä Microsoft.Testing.Platformia {#microsoft-testing-platform}

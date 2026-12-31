@@ -62,9 +62,9 @@ iOS: parkoppla iPhone eller iPad med din Mac. Projektet behöver också en signe
 
 Telefonen visas sedan i listan bredvid körknappen.
 
-[Mer om iOS-enheter](../../../manual/ios-apps.md)
+[Mer om iOS-enheter](../ios-apps.md)
 
 ## Läs mer {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Android-appar: bygg och kör i emulatorn](../android-apps.md)
+- [Android SDK och emulatorer](../android.md)

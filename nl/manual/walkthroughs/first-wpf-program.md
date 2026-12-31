@@ -44,6 +44,6 @@ Klik in de marge links van de regel met MessageBox.Show om een onderbrekingspunt
 
 ## Meer lezen {#read-more}
 
-- [Visual designers](../../../manual/designers.md)
-- [Visual Basic and F# with WPF and Windows Forms](../../../manual/vb-fsharp-desktop.md)
-- [Your first OpenAvalon program](../../../ui-framework/first-program.md)
+- [Visuele designers](../designers.md)
+- [Visual Basic en F# met WPF en Windows Forms](../vb-fsharp-desktop.md)
+- [Uw eerste OpenAvalon-programma](../../ui-framework/first-program.md)

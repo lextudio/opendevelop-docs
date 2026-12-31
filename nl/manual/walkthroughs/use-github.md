@@ -28,5 +28,5 @@ Kies "Push" op de werkbalk van het venster "Git-wijzigingen". Meld u ook daar aa
 
 ## Meer lezen {#read-more}
 
-- [GitHub](../../../manual/github.md)
-- [Git](../../../manual/git.md)
+- [GitHub](../github.md)
+- [Git](../git.md)

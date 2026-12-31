@@ -38,4 +38,4 @@ Nyomja le újra az F5 billentyűt, és írja a böngészőben a cím végére: /
 
 ## További információ {#read-more}
 
-- [Web projects](../../../manual/web-projects.md)
+- [Webprojektek](../web-projects.md)

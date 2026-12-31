@@ -8,7 +8,7 @@ OpenDevelop toont de Git-status van uw bestanden. Het heeft ook twee weergaven v
 Ze gebruiken de `git` van uw computer, met uw instellingen, uw aanmelding en uw hooks. Als OpenDevelop die niet vindt, [stelt u het pad in](#options).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Keep versions with Git](walkthroughs/use-git.md), [Merge branches in Git](walkthroughs/git-branches.md), [Work with GitHub](walkthroughs/use-github.md).
+Gebruik een rondleiding om de stappen in de IDE te volgen: [Versies bewaren met Git](walkthroughs/use-git.md), [Branches mergen in Git](walkthroughs/git-branches.md), [Werken met GitHub](walkthroughs/use-github.md).
 <!-- /walkthroughs -->
 
 ## Wat het venster Projecten toont {#what-the-projects-pad-shows}

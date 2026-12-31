@@ -50,8 +50,8 @@ Ezután jelölje késznek ezt a lépést.
 
 Az útmutató felsorolja a verziókra vonatkozó szabályokat és a közzététel más módjait.
 
-[Útmutató megnyitása](../../../extensibility/publishing.md)
+[Útmutató megnyitása](../../extensibility/publishing.md)
 
 ## További információ {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [Kiegészítők](../addins.md)

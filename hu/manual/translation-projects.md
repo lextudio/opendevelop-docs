@@ -3,7 +3,7 @@
 A fordítási projekt az összes szöveget tartalmazó fájlt egy munkaterületre gyűjti. Egy listában látja egy nyelv minden szövegét azzal a fájllal, amelyben van, és mindenütt ugyanazokat a szakkifejezéseket használják. Magát az OpenDevelopot is így fordítják. Egyetlen fájl szerkesztéséhez lásd: [.resx fájlok fordítása](translator.md).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Translate a program](walkthroughs/translate-a-program.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Program fordítása más nyelvre](walkthroughs/translate-a-program.md).
 <!-- /walkthroughs -->
 
 ## Az OpenDevelop fordítása {#translate-opendevelop}

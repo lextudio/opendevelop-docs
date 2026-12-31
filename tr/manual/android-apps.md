@@ -5,7 +5,7 @@ Bu sayfa küçük bir Android uygulamasını şablondan bir Android öykünücü
 ![Android öykünücüsünde çalışan şablon uygulama](../../manual/images/android-hello.png)
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first mobile app](walkthroughs/first-mobile-app.md).
+Adımları IDE’de izlemek için adım adım kılavuz kullanın: [İlk mobil uygulamanız](walkthroughs/first-mobile-app.md).
 <!-- /walkthroughs -->
 
 ## Önce gerekenler {#what-you-need-first}

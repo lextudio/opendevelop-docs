@@ -3,7 +3,7 @@
 Acest ghid creează o extensie cu o singură comandă, o rulează și arată ce urmează.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Scrieți un supliment simplu](../manual/walkthroughs/first-extension.md).
 <!-- /walkthroughs -->
 
 ## Înainte de a începe {#before-you-start}

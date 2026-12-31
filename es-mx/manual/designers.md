@@ -3,7 +3,7 @@
 Un diseñador muestra una ventana o un formulario tal como se ve, junto a su código. OpenDevelop tiene uno para los archivos XAML de programas de WPF y otro para Windows Forms.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Your first WPF program](walkthroughs/first-wpf-program.md), [Show data in a WPF window](walkthroughs/wpf-data-and-styles.md), [Your first Windows Forms program](walkthroughs/first-windows-forms-program.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Su primer programa WPF](walkthroughs/first-wpf-program.md), [Mostrar datos en una ventana WPF](walkthroughs/wpf-data-and-styles.md), [Su primer programa de Windows Forms](walkthroughs/first-windows-forms-program.md).
 <!-- /walkthroughs -->
 
 ## La vista de diseño {#the-design-view}

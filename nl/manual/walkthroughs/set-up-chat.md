@@ -56,4 +56,4 @@ Druk in een editor op Alt+\\ om een suggestie te vragen en op Tab om die over te
 
 ## Meer lezen {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [Chat en AI-codevoltooiing](../chat.md)

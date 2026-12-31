@@ -3,7 +3,7 @@
 Denne veiledningen oppretter en utvidelse med én kommando, kjører den og viser hvor du går videre.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+Bruk en gjennomgang for å følge trinnene i IDE-en: [Skriv et enkelt tillegg](../manual/walkthroughs/first-extension.md).
 <!-- /walkthroughs -->
 
 ## Før du begynner {#before-you-start}

@@ -3,7 +3,7 @@
 Quando apri una soluzione da una cartella nuova per OpenDevelop, l'IDE chiede se la consideri attendibile. Questa pagina spiega perché. Come rispondere è spiegato in [Il tuo primo progetto](first-project.md#open-a-project-you-already-have).
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Open a project you already have](walkthroughs/open-existing-project.md).
+Per seguire i passaggi nell’IDE, usa una guida passo passo: [Apri un progetto che hai già](walkthroughs/open-existing-project.md).
 <!-- /walkthroughs -->
 
 ## Aprire un progetto può eseguirne il codice {#opening-a-project-can-run-its-code}

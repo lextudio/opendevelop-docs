@@ -5,7 +5,7 @@ Az [OpenAvalon](/hu/openavalon/) a WPF és a Windows Forms nyílt forráskódú 
 Az OpenAvalon Wiesław Šoltés három nyílt forráskódú projektjének, a LibreWPF-nek, a LibreWinFormsnak és a ProGPU-nak a kódját egyesíti, és hozzáadja saját tervezési munkánkat és javításainkat. Hálásak vagyunk ezekért a projektekért: átvesszük az új munkájukat, és felajánljuk nekik a módosításainkat. A csomagok neve `OpenAvalon.*`, és illeszkednek egymáshoz, ezért a programja csak ezekre hivatkozik.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Run a WPF or Windows Forms program on every system](../manual/walkthroughs/move-to-openavalon.md).
+Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [WPF- vagy Windows Forms-program futtatása minden rendszeren](../manual/walkthroughs/move-to-openavalon.md).
 <!-- /walkthroughs -->
 
 ## Hogyan rajzolódik a szöveg {#how-text-is-drawn}

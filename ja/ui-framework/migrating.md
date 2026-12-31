@@ -3,7 +3,7 @@
 多くのプログラムでは、[OpenAvalon](openavalon.md) への移行はプロジェクト ファイルの 1 行です。このページでは、2 つの小さなサンプルを使って OpenDevelop で移行します。画像は macOS のものです。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Run a WPF or Windows Forms program on every system](../manual/walkthroughs/move-to-openavalon.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [WPF や Windows フォームのプログラムをどのシステムでも動かす](../manual/walkthroughs/move-to-openavalon.md)。
 <!-- /walkthroughs -->
 
 ## 始める前に {#before-you-start}

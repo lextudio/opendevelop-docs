@@ -50,8 +50,8 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 Opas luettelee versioiden säännöt ja muut julkaisutavat.
 
-[Avaa opas](../../../extensibility/publishing.md)
+[Avaa opas](../../extensibility/publishing.md)
 
 ## Lue lisää {#read-more}
 
-- [AddIns](../../../manual/addins.md)
+- [Apuohjelmat](../addins.md)

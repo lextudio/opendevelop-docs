@@ -62,9 +62,9 @@ iOS: iPhone veya iPad'i Mac ile eşleştirin. Projenin ayrıca bir imzalama kiml
 
 Telefon ardından Çalıştır düğmesinin yanındaki listede görünür.
 
-[iOS cihazları hakkında daha fazlası](../../../manual/ios-apps.md)
+[iOS cihazları hakkında daha fazlası](../ios-apps.md)
 
 ## Daha fazla bilgi {#read-more}
 
-- [Android apps: build and run in the emulator](../../../manual/android-apps.md)
-- [Android SDK and emulators](../../../manual/android.md)
+- [Android uygulamaları: öykünücüde derleme ve çalıştırma](../android-apps.md)
+- [Android SDK ve öykünücüler](../android.md)

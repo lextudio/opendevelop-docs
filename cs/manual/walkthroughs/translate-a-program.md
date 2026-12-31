@@ -78,8 +78,8 @@ Bez řádku s CurrentUICulture se program řídí jazykem systému.
 
 Překladový projekt ukazuje texty mnoha souborů v jednom seznamu, udržuje jednotné termíny a zaznamenává, kdo text zkontroloval.
 
-[Otevřít manuál](../../../manual/translation-projects.md)
+[Otevřít manuál](../translation-projects.md)
 
 ## Další informace {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [Překlad souborů .resx](../translator.md)

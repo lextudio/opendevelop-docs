@@ -56,4 +56,4 @@ Tryck på Alt+\\ i en redigerare för att be om ett förslag och på Tabb för a
 
 ## Läs mer {#read-more}
 
-- [Chat and AI code completion](../../../manual/chat.md)
+- [Chatt och AI-kodkomplettering](../chat.md)

@@ -5,7 +5,7 @@ OpenDevelop は、GitHub のリポジトリを一覧表示し、その 1 つを�
 OpenDevelop を使うのに GitHub のアカウントは不要で、自分から勝手にサインインを求めることはありません。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Work with GitHub](walkthroughs/use-github.md).
+IDE の中で手順に沿って進めるには、チュートリアルを使います: [GitHub を使う](walkthroughs/use-github.md)。
 <!-- /walkthroughs -->
 
 ## サインインで増えること {#what-a-sign-in-adds}

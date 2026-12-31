@@ -3,7 +3,7 @@
 Esta guía crea una extensión con un comando, la ejecuta y muestra adónde ir después.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Write a simple add-in](../manual/walkthroughs/first-extension.md).
+Para seguir los pasos en el IDE, use una guía paso a paso: [Escriba un complemento sencillo](../manual/walkthroughs/first-extension.md).
 <!-- /walkthroughs -->
 
 ## Antes de empezar {#before-you-start}

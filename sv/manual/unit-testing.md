@@ -3,7 +3,7 @@
 Panelen **Enhetstester** hittar testerna i din lösning, kör dem och visar vilka som lyckades. Den finns till vänster, bredvid panelen **Projekt**. Om den inte syns öppnar du den från menyn **Visa**.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
-To follow the steps in the IDE, use a walkthrough: [Test your code](walkthroughs/unit-tests.md).
+Använd en genomgång för att följa stegen i IDE:n: [Testa din kod](walkthroughs/unit-tests.md).
 <!-- /walkthroughs -->
 
 ## Använd Microsoft.Testing.Platform {#microsoft-testing-platform}

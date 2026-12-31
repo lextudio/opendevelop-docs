@@ -44,5 +44,5 @@ Os outros guias mostram como escrever, depurar e testar um programa. Encontra-os
 
 ## Saber mais {#read-more}
 
-- [Windows, pads and layouts](../../../manual/windows.md)
-- [The Options window](../../../manual/options.md)
+- [Janelas, painéis e disposições](../windows.md)
+- [A janela Opções](../options.md)

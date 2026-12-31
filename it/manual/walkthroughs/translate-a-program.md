@@ -78,8 +78,8 @@ Senza la riga con CurrentUICulture, un programma segue la lingua del sistema.
 
 Un progetto di traduzione mostra i testi di molti file in un unico elenco, mantiene uguali i termini e registra chi ha controllato un testo.
 
-[Apri il manuale](../../../manual/translation-projects.md)
+[Apri il manuale](../translation-projects.md)
 
 ## Altre informazioni {#read-more}
 
-- [Translate .resx files](../../../manual/translator.md)
+- [Tradurre file .resx](../translator.md)

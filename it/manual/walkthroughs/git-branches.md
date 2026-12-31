@@ -48,4 +48,4 @@ Pulsante nell’IDE: **Apri Git Workbench**
 
 ## Altre informazioni {#read-more}
 
-- [Git](../../../manual/git.md)
+- [Git](../git.md)
