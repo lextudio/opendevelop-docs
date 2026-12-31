@@ -18,7 +18,7 @@ Compilar um projeto pode executar código da pasta dele, por isso o OpenDevelop 
 
 ## 3. Compilar {#build}
 
-Prima F8. Se algo estiver errado, aparece no painel "Lista de erros"; faça duplo clique numa entrada para ir para o local. Se o .NET SDK faltar ou não for o certo, escolha outro em "Ferramentas > Opções > .NET SDK". Depois marque este passo como concluído.
+Prima Ctrl+Shift+B. Se algo estiver errado, aparece no painel "Lista de erros"; faça duplo clique numa entrada para ir para o local. Se o .NET SDK faltar ou não for o certo, escolha outro em "Ferramentas > Opções > .NET SDK". Depois marque este passo como concluído.
 
 ## 4. Executar {#run}
 

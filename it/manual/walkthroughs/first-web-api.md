@@ -30,7 +30,7 @@ Pulsante nell’IDE: **Avvia debug**
 
 ## 4. Esegui il debug di una richiesta {#breakpoint}
 
-Lascia il programma in esecuzione. Fai clic su new nella tua riga e premi F7 per impostarvi un punto di interruzione. Ricarica l'indirizzo nel browser: il programma si ferma e il riquadro "Variabili locali" mostra il nome. F5 invia la risposta.
+Lascia il programma in esecuzione. Fai clic su new nella tua riga e premi F9 per impostarvi un punto di interruzione. Ricarica l'indirizzo nel browser: il programma si ferma e il riquadro "Variabili locali" mostra il nome. F5 invia la risposta.
 
 ## 5. Descrivi l'API agli altri {#openapi}
 

@@ -25,7 +25,7 @@ Abra la carpeta del archivo y, después, el archivo.
 | Para hacer esto | Presione |
 |---|---|
 | Depurar el archivo, con puntos de interrupción y variables | F5 |
-| Ejecutarlo en el panel **Terminal** | Ctrl+F5 |
+| Ejecutarlo en el panel **Terminal** | Ctrl+F5 (Alt+F5 en macOS) |
 
 El archivo necesita instrucciones de nivel superior o un método `Main` estático, y no puede haber ningún proyecto de C# en su carpeta ni en una superior. Se ejecuta como `dotnet run` ejecuta un archivo, por lo que necesita el SDK de .NET 10 o posterior.
 

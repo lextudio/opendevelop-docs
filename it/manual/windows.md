@@ -22,7 +22,7 @@ Secondo il codice sorgente, la barra del titolo di un riquadro ha tre pulsanti:
 
 Trascina un riquadro su un altro lato della finestra o rendilo mobile. La libreria di ancoraggio lo supporta e nulla in OpenDevelop lo disattiva; non è stato provato. Non esiste un comando che reimposti un singolo riquadro.
 
-Su macOS e Linux puoi anche trascinare un riquadro o un documento in una finestra mobile, spostare quella finestra tramite la sua unica scheda e ancorarla di nuovo, anche in un'altra finestra mobile. Con Wayland su Linux, un programma non può scegliere dove si trovano le proprie finestre.
+Su macOS e Linux puoi anche trascinare un riquadro o un documento in una finestra mobile, spostare quella finestra tramite la sua unica scheda e ancorarla di nuovo, anche in un'altra finestra mobile. Con Wayland su Linux, un programma non può scegliere dove si trovano le proprie finestre. Perciò un riquadro mobile si riapre in una posizione scelta dal sistema; dimensioni, ancoraggio e occultamento automatico vengono conservati.
 
 Quando chiudi l'ultima scheda di un gruppo o di una finestra, diventa attivo il documento che hai usato prima, così i comandi del menu **Finestra** restano disponibili.
 
@@ -36,6 +36,8 @@ Un layout è la disposizione dei riquadri, salvata con un nome. I layout sono ne
 | **Applica layout finestra** | Un sottomenu. Elenca **Layout predefinito**, **Layout decompilatore** e **Solo documenti**, poi i layout che hai salvato. |
 | **Gestisci layout finestra** | Apre una finestra per i layout salvati. |
 | **Reimposta layout finestra** | Torna alla disposizione standard. |
+
+Da 6.0.1, per ritrovare la tua disposizione dopo **Solo documenti** o un layout salvato, scegli di nuovo il layout con il segno di spunta. Le modifiche che hai apportato nel frattempo ai riquadri vanno perse.
 
 Il vecchio elenco nella barra degli strumenti con la dicitura **Layout predefinito**, e la voce **&lt;Edit&gt;** con la sua finestra **Edit layouts**, non ci sono in questa versione.
 

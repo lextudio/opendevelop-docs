@@ -46,7 +46,7 @@ El archivo no necesita ninguna directiva: también funciona un archivo `.cs` con
 | Para hacer esto | Comando |
 |---|---|
 | Depurar el archivo, con puntos de interrupción | F5, o **Depurar aplicación basada en archivos** en el menú contextual del editor |
-| Ejecutarlo en el panel **Terminal** | Ctrl+F5, o **Ejecutar aplicación basada en archivos** en el menú contextual del editor |
+| Ejecutarlo en el panel **Terminal** | Ctrl+F5 (Alt+F5 en macOS), o **Ejecutar aplicación basada en archivos** en el menú contextual del editor |
 
 Los dos comandos del menú contextual funcionan también sin una carpeta abierta o con una solución abierta. Con una solución abierta, F5 inicia la solución.
 
@@ -175,7 +175,7 @@ Cuando cambia un archivo que un proyecto importa, como `Directory.Build.props`, 
 
 Haga clic derecho en un proyecto o un archivo para ver estos comandos:
 
-- **Abrir carpeta en el Explorador** muestra la carpeta en su administrador de archivos.
+- **Abrir carpeta en el Explorador** muestra la carpeta en su administrador de archivos. A partir de la 6.0.1, en macOS se llama **Abrir carpeta en Finder**, y en Linux **Abrir carpeta en el administrador de archivos**.
 - **Abrir carpeta de salida** muestra dónde escribe la compilación el programa.
 - **Abrir en terminal** inicia un terminal en esa carpeta.
 

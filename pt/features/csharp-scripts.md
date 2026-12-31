@@ -25,7 +25,7 @@ Abra a pasta do ficheiro e depois o ficheiro.
 | Para fazer isto | Prima |
 |---|---|
 | Depurar o ficheiro, com pontos de interrupção e variáveis | F5 |
-| Executá-lo no painel **Terminal** | Ctrl+F5 |
+| Executá-lo no painel **Terminal** | Ctrl+F5 (Alt+F5 no macOS) |
 
 O ficheiro precisa de instruções de nível superior ou de um método `Main` estático, e não pode haver um projeto C# na sua pasta ou numa pasta superior. É executado da forma como o `dotnet run` executa um ficheiro, pelo que precisa do SDK .NET 10 ou posterior.
 

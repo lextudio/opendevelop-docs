@@ -4,14 +4,14 @@
 
 | Para fazer isto | Comando | Atalho |
 |---|---|---|
-| Compilar o que mudou | **Compilar > Compilar solução** | F8 |
+| Compilar o que mudou | **Compilar > Compilar solução** | Ctrl+Shift+B |
 | Compilar tudo de novo | **Compilar > Recompilar solução** | Alt+F8 |
 | Eliminar o resultado da compilação | **Compilar > Limpar solução** | |
 | Parar uma compilação em curso | **Compilar > Abortar compilação** | |
 
 **Abortar compilação** termina o `dotnet build` e tudo o que este arrancou. Não experimentei o comando para esta página.
 
-Quando há um projeto selecionado, o menu **Compilar** também tem comandos só para esse projeto: F9 compila-o e Alt+F9 recompila-o.
+Quando há um projeto selecionado, o menu **Compilar** também tem comandos só para esse projeto: Ctrl+B compila-o e Alt+F9 recompila-o.
 
 A compilação utiliza o MSBuild do SDK .NET selecionado em **Ferramentas > Opções > Geral > SDK .NET**. Se um projeto tiver como destino uma versão do .NET que este SDK não suporta, selecione outro. Em Windows, pode em alternativa compilar com o MSBuild do Visual Studio, consulte [Ferramentas de compilação em Windows](installation.md#build-tools).
 

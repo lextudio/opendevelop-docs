@@ -99,4 +99,6 @@ Domande, idee e segnalazioni di bug sono tutte benvenute come [issue di GitHub](
 
 **Compila > Compila soluzione** significa: apri il menu **Compila** e scegli **Compila soluzione**. **Strumenti > Opzioni** apre la finestra delle opzioni; i nomi che seguono sono la categoria e la pagina in quella finestra.
 
-Le scorciatoie sono scritte per Windows e Linux. Su macOS si usa Comando al posto di Ctrl, quindi Ctrl+S è anche Comando+S. macOS riserva per sé alcune scorciatoie. Puoi cambiare qualsiasi scorciatoia in **Strumenti > Opzioni > Generale > Tastiera**.
+Le scorciatoie sono scritte per Windows e Linux. Su macOS si usa Comando al posto di Ctrl, quindi Ctrl+S è anche Comando+S. macOS riserva per sé alcune scorciatoie, perciò alcuni comandi lì hanno un altro tasto: **Esegui senza debugger** è Alt+F5. Puoi cambiare qualsiasi scorciatoia in **Strumenti > Opzioni > Generale > Tastiera**.
+
+Da 6.0.1, i tasti sono quelli di Visual Studio, a meno che tu non scelga un altro [schema di tasti](shortcuts.md).

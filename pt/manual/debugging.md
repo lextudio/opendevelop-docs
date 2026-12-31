@@ -21,7 +21,7 @@ Para seguir os passos no IDE, utilize um guia passo a passo: [Aprender C#](walkt
 
 ## Parar numa linha {#stop-at-a-line}
 
-1. Clique na margem à esquerda de `total += i;`, ou ponha o cursor na linha e prima F7. Uma marca vermelha mostra o ponto de interrupção.
+1. Clique na margem à esquerda de `total += i;`, ou ponha o cursor na linha e prima F9. Uma marca vermelha mostra o ponto de interrupção.
 2. Prima F5. O programa arranca e para antes de executar essa linha.
 3. Veja o painel **Variáveis locais**: `total` é 0 e `i` é 1.
    ![O programa está parado no ponto de interrupção e o painel mostra as variáveis](../../manual/images/debugging.png)
@@ -34,8 +34,8 @@ Para seguir os passos no IDE, utilize um guia passo a passo: [Aprender C#](walkt
 | Para fazer isto | Comando | Atalho |
 |---|---|---|
 | Iniciar no depurador | **Depurar > Executar** | F5 |
-| Iniciar sem o depurador | **Depurar > Executar sem depurador** | Ctrl+F5 |
-| Definir ou remover um ponto de interrupção | **Depurar > Alternar ponto de interrupção** | F7 |
+| Iniciar sem o depurador | **Depurar > Executar sem depurador** | Ctrl+F5 (Alt+F5 no macOS) |
+| Definir ou remover um ponto de interrupção | **Depurar > Alternar ponto de interrupção** | F9 |
 | Executar a linha | **Depurar > Passar por cima** | F10 |
 | Entrar no método que a linha chama | **Depurar > Entrar na função** | F11 |
 | Terminar o método e parar em quem o chamou | **Depurar > Sair da função** | Shift+F11 |
@@ -188,11 +188,13 @@ Experimentei esta parte numa versão de teste da 6.0.0 em macOS com Apple silico
 - **Explorador de rastreio de pilha** recebe um rastreio de pilha que cola, por exemplo de um registo. Faça duplo clique numa linha para ir para o respetivo código na solução aberta. Um caminho de outro computador é associado pelo nome do ficheiro.
 - **Árvore visual dinâmica** e **Explorador de propriedades dinâmicas** mostram os elementos de um programa WPF em execução e as suas propriedades. Inicie o programa com Hot Reload. **Selecionar elemento** permite clicar num elemento do programa para o encontrar na árvore, e aí pode alterar um valor local. Enquanto o programa está em pausa, não mostram nada de novo. Não experimentei estas duas janelas.
 
+  A partir da 6.0.1, quando aponta para o distintivo do Hot Reload na barra de título do programa em execução, este mostra dois botões para elas. **Árvore visual dinâmica** traz o IDE para a frente com essa janela, e **Selecionar elemento** inicia ou termina a seleção de um elemento.
+
 A janela **Registos** também tem os registos vetoriais e os registos de controlo de vírgula flutuante: `V0` a `V31` em ARM64 e `XMM0` a `XMM15` em x64. Um programa x86 de 32 bits não tem nenhum. Só aparecem enquanto está selecionada a moldura superior da pilha de chamadas. A descrição de um registo vetorial interpreta-o como valores double, float e inteiros. Vi `V0` a `V31` em macOS com Apple silicon; x64 não foi experimentado.
 
 **Programas de consola no Terminal.** Um programa de consola que está a depurar é executado no painel **Terminal**, onde pode escrever a respetiva entrada. O painel fica à frente durante a depuração e depois de o programa terminar. Para ter a saída do programa na saída **Depurar**, desative **Executar programas de consola na janela Terminal, que recebe a entrada deles** em **Ferramentas > Opções > Depuração**. Se não tiver sido possível iniciar o programa, é a saída **Depurar** que passa para a frente, com o motivo. Não experimentei um programa que não pode ser iniciado.
 
-No macOS e no Linux, um programa de consola que inicia sem o depurador (Ctrl+F5) também é executado no painel **Terminal**, segundo a mesma opção. No Windows, mantém a sua própria janela de consola. **Parar processo** (Shift+F5) não está disponível para um programa assim: prima Ctrl+C no respetivo separador ou feche o separador.
+No macOS e no Linux, um programa de consola que inicia sem o depurador (Ctrl+F5, no macOS Alt+F5) também é executado no painel **Terminal**, segundo a mesma opção. No Windows, mantém a sua própria janela de consola. **Parar processo** (Shift+F5) não está disponível para um programa assim: prima Ctrl+C no respetivo separador ou feche o separador.
 
 **Alterar um valor.** Na janela **Variáveis locais**, dê um novo valor a uma variável local. Aí também pode alterar os membros e os elementos de matriz de um valor expandido. Não foi experimentado alterá-los em **Inspeção**, em **Inspeção rápida** e na descrição.
 

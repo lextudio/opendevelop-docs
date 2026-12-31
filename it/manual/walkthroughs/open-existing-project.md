@@ -18,7 +18,7 @@ La compilazione di un progetto può eseguire codice dalla sua cartella, perciò 
 
 ## 3. Compilalo {#build}
 
-Premi F8. Se qualcosa non va, il riquadro "Elenco errori" lo elenca; fai doppio clic su una voce per andare al punto. Se .NET SDK manca o non è quello giusto, scegline un altro in Strumenti > Opzioni > .NET SDK. Poi segna questo passaggio come completato.
+Premi Ctrl+Maiusc+B. Se qualcosa non va, il riquadro "Elenco errori" lo elenca; fai doppio clic su una voce per andare al punto. Se .NET SDK manca o non è quello giusto, scegline un altro in Strumenti > Opzioni > .NET SDK. Poi segna questo passaggio come completato.
 
 ## 4. Eseguilo {#run}
 

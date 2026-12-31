@@ -12,10 +12,10 @@ Para seguir os passos no IDE, utilize um guia passo a passo: [Conhecer o OpenDev
 
 | Página | O que define |
 |---|---|
-| **Idioma da interface** | A língua dos menus e janelas. |
+| **Idioma da interface** | A língua dos menus e janelas. A partir da 6.0.1, cada língua tem o seu próprio nome na lista. |
 | **Aspeto** | O estilo visual, a barra de estado e as barras de ferramentas, e a posição dos separadores de documentos. |
 | **Tema do IDE** | O tema claro, escuro ou azul das janelas. Consulte [Tipos de letra, cores e temas](appearance.md). |
-| **Teclado** | Os atalhos. Consulte [Atalhos de teclado](shortcuts.md). |
+| **Teclado** | Os atalhos e, a partir da 6.0.1, o esquema de teclado. Consulte [Atalhos de teclado](shortcuts.md). |
 | **Projetos e soluções** | Como os projetos são compilados. Consulte [Compilação](building.md#build-options). |
 | **SDK .NET** | O SDK que compila, depura e testa os seus projetos. Consulte [Instalar o OpenDevelop](installation.md#choose-the-net-sdk). |
 | **Carregar/Guardar** | Carregamento dos dados do utilizador, deteção de alterações feitas fora do IDE, a codificação de ficheiro predefinida e se os ficheiros eliminados vão para a [reciclagem](projects.md#delete). |

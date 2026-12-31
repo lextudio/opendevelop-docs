@@ -25,7 +25,7 @@ Apri la cartella del file, poi il file.
 | Per fare questo | Premi |
 |---|---|
 | Fare il debug del file, con punti di interruzione e variabili | F5 |
-| Eseguirlo nel riquadro **Terminale** | Ctrl+F5 |
+| Eseguirlo nel riquadro **Terminale** | Ctrl+F5 (Alt+F5 su macOS) |
 
 Il file deve contenere istruzioni di primo livello o un metodo statico `Main`, e non deve esserci alcun progetto C# nella sua cartella o in una cartella superiore. Viene eseguito come `dotnet run` esegue un file, quindi serve il .NET SDK 10 o successivo.
 

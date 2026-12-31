@@ -12,10 +12,10 @@ Per seguire i passaggi nell’IDE, usa una guida passo passo: [Scopri OpenDevelo
 
 | Pagina | Che cosa imposta |
 |---|---|
-| **Lingua dell'interfaccia utente** | La lingua di menu e finestre. |
+| **Lingua dell'interfaccia utente** | La lingua di menu e finestre. Da 6.0.1, nell'elenco ogni lingua ha il proprio nome. |
 | **Aspetto** | Lo stile visivo, la barra di stato e le barre degli strumenti, e la posizione delle schede dei documenti. |
 | **Tema dell'IDE** | Il tema chiaro, scuro o blu delle finestre. Vedi [Tipi di carattere, colori e temi](appearance.md). |
-| **Tastiera** | Le scorciatoie. Vedi [Scorciatoie da tastiera](shortcuts.md). |
+| **Tastiera** | Le scorciatoie e, da 6.0.1, lo schema di tasti. Vedi [Scorciatoie da tastiera](shortcuts.md). |
 | **Progetti e soluzioni** | Come vengono compilati i progetti. Vedi [Compilazione](building.md#build-options). |
 | **.NET SDK** | L'SDK che compila, esegue il debug e testa i tuoi progetti. Vedi [Installare OpenDevelop](installation.md#choose-the-net-sdk). |
 | **Carica/Salva** | Caricamento dei dati utente, rilevamento delle modifiche fatte fuori dall'IDE, codifica predefinita dei file e se i file eliminati vanno nel [cestino](projects.md#delete). |

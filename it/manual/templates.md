@@ -42,4 +42,6 @@ Quando ho scelto **Crea**, OpenDevelop ha scritto `HelloWorld.slnx` e la cartell
 | Test | Progetti di test **xUnit**, **MSTest** o **NUnit**; vedi [Unit test](unit-testing.md) |
 | Un'app per telefono o multipiattaforma | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+Da 6.0.1, su macOS e Linux i modelli di WPF e Windows Forms di Microsoft si trovano in fondo all'elenco, sono contrassegnati **Solo Windows** e indicano il modello OpenAvalon che funziona ovunque. Quando crei lì un progetto di questo tipo, OpenDevelop chiede se aggiungere `EnableWindowsTargeting`, di cui il progetto ha bisogno per essere compilato fuori da Windows. **Annulla** torna alla finestra.
+
 I designer per WPF e Windows Forms sono descritti in [Designer visuali](designers.md).

@@ -22,7 +22,7 @@ Pela leitura do código-fonte, a barra de título de um painel tem três botões
 
 Arraste um painel para outro lado da janela ou deixe-o flutuar. A biblioteca de ancoragem suporta isto e nada no OpenDevelop o desativa; não foi experimentado. Não há nenhum comando que reponha um único painel.
 
-No macOS e no Linux, também pode arrastar um painel ou um documento para uma janela flutuante, mover essa janela pelo seu único separador e voltar a ancorá-la, inclusive noutra janela flutuante. Com Wayland no Linux, um programa não pode escolher onde ficam as suas janelas.
+No macOS e no Linux, também pode arrastar um painel ou um documento para uma janela flutuante, mover essa janela pelo seu único separador e voltar a ancorá-la, inclusive noutra janela flutuante. Com Wayland no Linux, um programa não pode escolher onde ficam as suas janelas. Por isso, um painel flutuante volta a abrir num local escolhido pelo sistema; o tamanho, a ancoragem e a ocultação automática são mantidos.
 
 Quando fecha o último separador de um grupo ou de uma janela, o documento que utilizou antes fica ativo, pelo que os comandos do menu **Janela** continuam disponíveis.
 
@@ -36,6 +36,8 @@ Uma disposição é a organização dos painéis, guardada com um nome. As dispo
 | **Aplicar disposição da janela** | Um submenu. Apresenta **Disposição predefinida**, **Disposição do descompilador** e **Apenas documentos**, e depois as disposições que guardou. |
 | **Gerir disposições da janela** | Abre uma janela para as suas disposições guardadas. |
 | **Repor disposição da janela** | Regressa à organização padrão. |
+
+A partir da 6.0.1, para recuperar a sua própria disposição depois de **Apenas documentos** ou de um esquema guardado, escolha novamente o esquema assinalado. As alterações que fez nos painéis entretanto perdem-se.
 
 A antiga lista da barra de ferramentas que dizia **Disposição predefinida**, e a entrada **&lt;Editar&gt;** com a respetiva janela **Edit layouts**, não estão nesta versão.
 

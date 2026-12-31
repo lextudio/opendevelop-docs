@@ -21,7 +21,7 @@ Per seguire i passaggi nell’IDE, usa una guida passo passo: [Impara C#](walkth
 
 ## Fermarsi su una riga {#stop-at-a-line}
 
-1. Fai clic nel margine a sinistra di `total += i;`, oppure porta il cursore sulla riga e premi F7. Un segno rosso indica il punto di interruzione.
+1. Fai clic nel margine a sinistra di `total += i;`, oppure porta il cursore sulla riga e premi F9. Un segno rosso indica il punto di interruzione.
 2. Premi F5. Il programma si avvia e si ferma prima di eseguire quella riga.
 3. Guarda il riquadro **Variabili locali**: `total` è 0 e `i` è 1.
    ![Il programma è fermo al punto di interruzione e il riquadro mostra le variabili](../../manual/images/debugging.png)
@@ -34,8 +34,8 @@ Per seguire i passaggi nell’IDE, usa una guida passo passo: [Impara C#](walkth
 | Per fare questo | Comando | Scorciatoia |
 |---|---|---|
 | Avviare nel debugger | **Debug > Esegui** | F5 |
-| Avviare senza il debugger | **Debug > Esegui senza debugger** | Ctrl+F5 |
-| Impostare o rimuovere un punto di interruzione | **Debug > Attiva/disattiva punto di interruzione** | F7 |
+| Avviare senza il debugger | **Debug > Esegui senza debugger** | Ctrl+F5 (Alt+F5 su macOS) |
+| Impostare o rimuovere un punto di interruzione | **Debug > Attiva/disattiva punto di interruzione** | F9 |
 | Eseguire la riga | **Debug > Esegui istruzione/routine** | F10 |
 | Entrare nel metodo che la riga chiama | **Debug > Esegui istruzione** | F11 |
 | Completare il metodo e fermarsi nel chiamante | **Debug > Esci da istruzione/routine** | Maiusc+F11 |
@@ -188,11 +188,13 @@ Ho provato questa parte con una versione di test della 6.0.0 su macOS con Apple 
 - **Esplora analisi dello stack** accetta un'analisi dello stack che incolli, ad esempio da un log. Fai doppio clic su una riga per raggiungere il suo codice nella soluzione aperta. Un percorso di un altro computer viene associato in base al nome del file.
 - **Struttura ad albero visuale attiva** ed **Esplora proprietà attive** mostrano gli elementi di un programma WPF in esecuzione e le loro proprietà. Avvia il programma con Hot Reload. **Seleziona elemento** ti permette di fare clic su un elemento del programma per trovarlo nell'albero, dove puoi modificare un valore locale. Mentre il programma è in pausa, le due finestre non mostrano nulla di nuovo. Non le ho provate.
 
+  Da 6.0.1, quando punti sul badge di Hot Reload nella barra del titolo del programma in esecuzione, compaiono due pulsanti corrispondenti. **Struttura ad albero visuale attiva** porta in primo piano l'IDE con quella finestra, e **Seleziona elemento** avvia o termina la selezione di un elemento.
+
 La finestra **Registri** contiene anche i registri vettoriali e i registri di controllo a virgola mobile: da `V0` a `V31` su ARM64 e da `XMM0` a `XMM15` su x64. Un programma x86 a 32 bit non ne ha. Compaiono solo mentre è selezionato il primo frame dello stack delle chiamate. La descrizione comando di un registro vettoriale lo interpreta come valori double, float e interi. Ho visto i registri da `V0` a `V31` su macOS con Apple silicon; x64 non è stato provato.
 
 **Programmi console nel terminale.** Un programma console di cui esegui il debug viene eseguito nel riquadro **Terminale**, dove puoi digitarne l'input. Il riquadro resta in primo piano durante il debug e dopo la fine del programma. Per avere invece l'output del programma nell'output **Debug**, disattiva **Esegui i programmi console nella finestra Terminale, che ne riceve l'input** in **Strumenti > Opzioni > Debug**. Se non è stato possibile avviare il programma, passa in primo piano l'output **Debug**, con il motivo. Non ho provato un programma che non può essere avviato.
 
-In macOS e Linux anche un programma console avviato senza il debugger (Ctrl+F5) viene eseguito nel riquadro **Terminale**, in base alla stessa opzione. In Windows mantiene una propria finestra della console. **Arresta processo** (Maiusc+F5) non è disponibile per un programma di questo tipo: premi Ctrl+C nella sua scheda o chiudi la scheda.
+In macOS e Linux anche un programma console avviato senza il debugger (Ctrl+F5, su macOS Alt+F5) viene eseguito nel riquadro **Terminale**, in base alla stessa opzione. In Windows mantiene una propria finestra della console. **Arresta processo** (Maiusc+F5) non è disponibile per un programma di questo tipo: premi Ctrl+C nella sua scheda o chiudi la scheda.
 
 **Modificare un valore.** Nella finestra **Variabili locali**, assegna un nuovo valore a una variabile locale. Lì puoi anche modificare i membri e gli elementi di matrice di un valore espanso. La modifica in **Espressioni di controllo**, in **Controllo immediato** e nella descrizione comando non è stata provata.
 

@@ -46,7 +46,7 @@ Il file non ha bisogno di direttive: funziona anche un file `.cs` con istruzioni
 | Per fare questo | Comando |
 |---|---|
 | Eseguire il debug del file, con punti di interruzione | F5, oppure **Esegui debug app basata su file** nel menu di scelta rapida dell'editor |
-| Eseguirlo nel riquadro **Terminale** | Ctrl+F5, oppure **Esegui app basata su file** nel menu di scelta rapida dell'editor |
+| Eseguirlo nel riquadro **Terminale** | Ctrl+F5 (Alt+F5 su macOS), oppure **Esegui app basata su file** nel menu di scelta rapida dell'editor |
 
 I due comandi del menu di scelta rapida funzionano anche senza una cartella aperta o mentre è aperta una soluzione. Con una soluzione aperta, F5 avvia la soluzione.
 
@@ -175,7 +175,7 @@ Quando modifichi un file importato da un progetto, come `Directory.Build.props`,
 
 Fai clic con il pulsante destro su un progetto o un file per questi comandi:
 
-- **Apri cartella in Esplora file** mostra la cartella nel file manager.
+- **Apri cartella in Esplora file** mostra la cartella nel file manager. Da 6.0.1, su macOS si chiama **Apri cartella nel Finder** e su Linux **Apri cartella nel gestore file**.
 - **Apri cartella di output** mostra dove la compilazione scrive il programma.
 - **Apri nel terminale** avvia un terminale in quella cartella.
 

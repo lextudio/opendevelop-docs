@@ -6,11 +6,11 @@ Questi passaggi sono stati provati su macOS in OpenDevelop 5.9.8 con l'esempio T
 
 ## Impostare un segnalibro {#set-a-bookmark}
 
-Posiziona il cursore su una riga e premi Ctrl+M, oppure scegli **Cerca > Attiva/disattiva segnalibro**. Nel margine a sinistra del numero di riga compare l'icona di un segnalibro. Premi di nuovo Ctrl+M sulla stessa riga per rimuoverlo.
+Posiziona il cursore su una riga e premi Ctrl+K, Ctrl+K, oppure scegli **Cerca > Attiva/disattiva segnalibro**. Nel margine a sinistra del numero di riga compare l'icona di un segnalibro. Premi di nuovo i due tasti sulla stessa riga per rimuoverlo.
 
 ![Due segnalibri in Tip.cs e il riquadro Segnalibri](../../manual/images/bookmarks.png)
 
-Nella prova, i segnalibri sono stati impostati sulle righe 10 e 21 di `Tip.cs` con Ctrl+M. L'icona è comparsa sulla riga 10 e il riquadro **Segnalibri** elencava `Tip.cs @line 10` e `Tip.cs @line 21`.
+Nella prova, i segnalibri sono stati impostati sulle righe 10 e 21 di `Tip.cs` con Ctrl+M, il tasto di 6.0.0. L'icona è comparsa sulla riga 10 e il riquadro **Segnalibri** elencava `Tip.cs @line 10` e `Tip.cs @line 21`.
 
 ## Il riquadro Segnalibri {#the-bookmarks-pad}
 
@@ -18,14 +18,14 @@ Il riquadro si apre dalla voce **Strumenti** del menu Finestra. La sua barra deg
 
 | Pulsante | Che cosa fa |
 |---|---|
-| Imposta/rimuove il segnalibro nella riga corrente | Come Ctrl+M. |
+| Imposta/rimuove il segnalibro nella riga corrente | Come Ctrl+K, Ctrl+K. |
 | Vai al segnalibro precedente | Sposta il cursore al segnalibro precedente. |
 | Vai al segnalibro successivo | Sposta il cursore al segnalibro successivo. |
 | Elimina segnalibro | Rimuove il segnalibro selezionato. |
 | Elimina tutti i segnalibri in tutti i documenti aperti | Rimuove tutti i segnalibri, in tutti i file aperti. |
 
-Con il cursore sulla riga 1, **Vai al segnalibro successivo** lo ha spostato alla riga 10 e poi alla riga 21, e **Vai al segnalibro precedente** lo ha riportato alla riga 10. La barra di stato mostrava la riga. **Elimina segnalibro** ha rimosso il segnalibro selezionato e conservato l'altro. **Elimina tutti i segnalibri in tutti i documenti aperti** ha svuotato l'elenco. Ctrl+M su una riga che ha già un segnalibro lo ha rimosso.
+Con il cursore sulla riga 1, **Vai al segnalibro successivo** lo ha spostato alla riga 10 e poi alla riga 21, e **Vai al segnalibro precedente** lo ha riportato alla riga 10. La barra di stato mostrava la riga. **Elimina segnalibro** ha rimosso il segnalibro selezionato e conservato l'altro. **Elimina tutti i segnalibri in tutti i documenti aperti** ha svuotato l'elenco. Il tasto su una riga che ha già un segnalibro lo ha rimosso.
 
 Quando nella 6.0 ho aggiunto tre righe in cima al file, l'icona nel margine è scesa insieme alla sua riga. Il riquadro **Segnalibri** si è aggiornato di conseguenza: i segnalibri che erano sulle righe 12 e 21 risultavano elencati come `@line 15` e `@line 24` dopo la modifica. Nella 5.9.8 il riquadro conservava i vecchi numeri di riga. Nella prova il riquadro elencava prima la riga successiva, `@line 21` prima di `@line 12`, e `@line 24` prima di `@line 15`. Il doppio clic su una voce del riquadro non è stato provato dopo una modifica di questo tipo.
 
-Il menu **Cerca** ha gli stessi comandi: **Attiva/disattiva segnalibro**, **Segnalibro precedente**, **Segnalibro successivo** ed **Elimina tutti i segnalibri**. Il menu indica Ctrl+virgola e Ctrl+punto per il segnalibro precedente e successivo. Nella 6.0 ho inviato Ctrl+punto due volte e Ctrl+virgola una volta come sequenze di tasti da uno strumento di test, con il cursore su una riga con un segnalibro e un altro segnalibro più in basso. Il cursore non si è spostato sull'altro segnalibro; i caratteri `.` e `,` sono stati digitati nel file. Non posso dire se i tasti funzionino su una tastiera vera, perché lo strumento di test potrebbe non inviarli come fa una tastiera.
+Il menu **Cerca** ha gli stessi comandi: **Attiva/disattiva segnalibro**, **Segnalibro precedente**, **Segnalibro successivo** ed **Elimina tutti i segnalibri**. Con lo schema di tasti predefinito di 6.0.1, il segnalibro precedente è Ctrl+K, Ctrl+P e quello successivo Ctrl+K, Ctrl+N. Non ho provato questi due tasti.

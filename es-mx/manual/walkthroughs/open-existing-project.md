@@ -18,7 +18,7 @@ Al compilar un proyecto se puede ejecutar código de su carpeta, por eso OpenDev
 
 ## 3. Compilarlo {#build}
 
-Presione F8. Si algo está mal, el panel "Lista de errores" lo muestra; haga doble clic en una entrada para ir al lugar. Si falta el SDK de .NET o no es el adecuado, elija otro en Herramientas > Opciones > .NET SDK. Después marque este paso como hecho.
+Presione Ctrl+Mayús+B. Si algo está mal, el panel "Lista de errores" lo muestra; haga doble clic en una entrada para ir al lugar. Si falta el SDK de .NET o no es el adecuado, elija otro en Herramientas > Opciones > .NET SDK. Después marque este paso como hecho.
 
 ## 4. Ejecútelo {#run}
 

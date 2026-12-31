@@ -20,7 +20,7 @@ Apri la soluzione. Nel riquadro "Progetti", fai clic con il pulsante destro sul 
 
 ## 3. Compilalo {#build}
 
-Premi F8. La prima compilazione scarica OpenAvalon. Il tuo XAML e il tuo codice restano come sono. Se la compilazione segnala un errore, cercalo nella guida dell'ultimo passaggio. Poi segna questo passaggio come completato.
+Premi Ctrl+Maiusc+B. La prima compilazione scarica OpenAvalon. Il tuo XAML e il tuo codice restano come sono. Se la compilazione segnala un errore, cercalo nella guida dell'ultimo passaggio. Poi segna questo passaggio come completato.
 
 ## 4. Guarda la progettazione {#design}
 

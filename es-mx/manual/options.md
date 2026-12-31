@@ -12,10 +12,10 @@ Para seguir los pasos en el IDE, use una guía paso a paso: [Conocer OpenDevelop
 
 | Página | Qué establece |
 |---|---|
-| **Idioma de la interfaz** | El idioma de los menús y las ventanas. |
+| **Idioma de la interfaz** | El idioma de los menús y las ventanas. A partir de la 6.0.1, cada idioma tiene su propio nombre en la lista. |
 | **Apariencia** | El estilo visual, la barra de estado y las barras de herramientas, y dónde están las pestañas de los documentos. |
 | **Tema del IDE** | El tema claro, oscuro o azul de las ventanas. Consulte [Fuentes, colores y temas](appearance.md). |
-| **Teclado** | Los métodos abreviados. Consulte [Métodos abreviados de teclado](shortcuts.md). |
+| **Teclado** | Los métodos abreviados y, a partir de la 6.0.1, el esquema de teclado. Consulte [Métodos abreviados de teclado](shortcuts.md). |
 | **Proyectos y soluciones** | Cómo se compilan los proyectos. Consulte [Compilar](building.md#build-options). |
 | **.NET SDK** | El SDK que compila, depura y prueba sus proyectos. Consulte [Instalar OpenDevelop](installation.md#choose-the-net-sdk). |
 | **Cargar/Guardar** | La carga de los datos de usuario, la detección de cambios hechos fuera del IDE, la codificación de archivos predeterminada y si los archivos eliminados van a la [papelera de reciclaje](projects.md#delete). |

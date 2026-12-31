@@ -46,7 +46,7 @@ O ficheiro não precisa de nenhuma diretiva: um ficheiro `.cs` que tenha instru�
 | Para fazer isto | Comando |
 |---|---|
 | Depurar o ficheiro, com pontos de interrupção | F5, ou **Depurar aplicação baseada em ficheiro** no menu de contexto do editor |
-| Executá-lo no painel **Terminal** | Ctrl+F5, ou **Executar aplicação baseada em ficheiro** no menu de contexto do editor |
+| Executá-lo no painel **Terminal** | Ctrl+F5 (Alt+F5 no macOS), ou **Executar aplicação baseada em ficheiro** no menu de contexto do editor |
 
 Os dois comandos do menu de contexto também funcionam sem uma pasta aberta ou enquanto está aberta uma solução. Com uma solução aberta, F5 inicia a solução.
 
@@ -175,7 +175,7 @@ Quando altera um ficheiro que um projeto importa, como `Directory.Build.props`, 
 
 Clique com o botão direito num projeto ou ficheiro para obter estes comandos:
 
-- **Abrir pasta no Explorador** mostra a pasta no seu gestor de ficheiros.
+- **Abrir pasta no Explorador** mostra a pasta no seu gestor de ficheiros. A partir da 6.0.1, no macOS chama-se **Abrir pasta no Finder** e no Linux **Abrir pasta no gestor de ficheiros**.
 - **Abrir pasta de saída** mostra onde a compilação escreve o programa.
 - **Abrir no Terminal** inicia um terminal nessa pasta.
 

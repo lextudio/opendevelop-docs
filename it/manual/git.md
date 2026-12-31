@@ -46,6 +46,8 @@ Fai clic con il pulsante destro su una soluzione, un progetto, una cartella o un
 
 Apri **Visualizza > Modifiche Git**. Il riquadro si trova a destra.
 
+Da 6.0.1, se la soluzione o la cartella aperta non è in un repository Git, scegli **Crea repository Git** nel riquadro. Crea il repository in quella cartella, aggiunge un `.gitignore` per .NET se non ce n'è uno e non esegue alcun commit. Il primo ramo prende il nome indicato dall'impostazione Git `init.defaultBranch`. L'area di lavoro deve essere [attendibile](first-project.md#open-a-project-you-already-have).
+
 1. Posiziona il puntatore su un file in **Non in stage** e scegli **Aggiungi allo stage**, oppure **Aggiungi tutto allo stage** sopra l'elenco.
 2. Scrivi il messaggio di commit.
 3. Scegli **Commit**, oppure premi Ctrl+Invio nel messaggio.
@@ -55,6 +57,8 @@ Per correggere l'ultimo commit, seleziona prima **Amend**. Se il messaggio è vu
 **Scarta modifiche** elimina ciò che non è in stage. OpenDevelop te lo chiede due volte. I file nuovi vengono eliminati. Non si può annullare.
 
 I pulsanti in alto eseguono fetch, pull, push e stash. Un numero su **Pull** o **Push** dice quanti commit sono in attesa.
+
+Da 6.0.1, dopo un commit il riquadro ne mostra l'hash e l'oggetto. In un repository senza remoto, **Fetch**, **Pull** e **Push** sono in grigio.
 
 Un file compare nell'elenco non appena lo salvi, crei, elimini o rinomini in OpenDevelop.
 

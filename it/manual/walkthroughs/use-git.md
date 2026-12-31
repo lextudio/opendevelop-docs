@@ -8,12 +8,7 @@ Questa è la guida passo passo **Conserva le versioni con Git** dell’IDE. Lì 
 
 ## 1. Apri un repository {#open}
 
-Apri una soluzione la cui cartella è un repository Git. Per una soluzione nuova, esegui prima questi comandi nel riquadro "Terminale":
-
-```bash
-git init
-dotnet new gitignore
-```
+Apri una soluzione la cui cartella è un repository Git. Per una soluzione nuova, scegli "Crea repository Git" nel riquadro "Modifiche Git".
 
 ## 2. Modifica un file {#change}
 

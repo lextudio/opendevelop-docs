@@ -50,15 +50,15 @@ Quando OpenDevelop può correggere o migliorare il codice in corrispondenza del 
 | Vai a | Comando | Scorciatoia |
 |---|---|---|
 | Una riga, un tipo o un file | **Cerca > Vai a** | Ctrl+G |
-| La definizione di un simbolo | **Cerca > Vai alla definizione** | Ctrl+Invio, o Ctrl+clic |
+| La definizione di un simbolo | **Cerca > Vai alla definizione** | F12, o Ctrl+clic |
 | L'implementazione di un membro di interfaccia | **Cerca > Vai all'implementazione** | Ctrl+F12 |
 | Il tipo di una variabile o di un membro | **Cerca > Vai alla definizione del tipo** | |
-| Tutti gli usi di un simbolo | **Cerca > Trova riferimenti** | F12 |
+| Tutti gli usi di un simbolo | **Cerca > Trova riferimenti** | Maiusc+F12 |
 | I punti che chiamano un metodo | **Cerca > Trova chiamanti** | |
 | I metodi chiamati da un metodo | **Cerca > Trova funzioni chiamate** | |
 | Tipi derivati e override | **Cerca > Trova simboli derivati** | F6 |
-| Tipi e membri di base | **Cerca > Trova simboli di base** | Maiusc+F6 |
-| La parentesi graffa corrispondente | **Cerca > Vai alla parentesi graffa corrispondente** | Ctrl+B |
+| Tipi e membri di base | **Cerca > Trova simboli di base** | Alt+Home |
+| La parentesi graffa corrispondente | **Cerca > Vai alla parentesi graffa corrispondente** | Ctrl+] |
 | La scheda successiva | **Finestra > Finestra successiva** | Ctrl+Tab |
 
 **Cerca > Vai a** (Ctrl+G) elenca anche i simboli della soluzione, come tipi e metodi, un istante dopo che hai digitato. I chiamanti e i metodi chiamati vengono mostrati nel riquadro **Risultati della ricerca**. Vai all'implementazione e Vai alla definizione del tipo saltano direttamente al punto. Che cosa facciano quando i punti sono più di uno non è stato provato.
@@ -69,9 +69,7 @@ In una soluzione grande, **Trova riferimenti** può richiedere un minuto o più.
 
 In C# e Visual Basic, una riga sopra ogni tipo e membro indica quanto spesso viene usato, ad esempio "3 references". È OpenLens. Fai clic su di essa per l'elenco dei punti. Il conteggio arriva al massimo a "99+ references", come in Visual Studio. L'elenco li contiene comunque tutti, ma in una soluzione grande può richiedere un minuto o più per aprirsi; la barra di stato mostra che la ricerca è in corso.
 
-Il vecchio tasto Ctrl+F6 di **Trova simboli di base** funziona ancora su Windows e Linux, ma macOS lo riserva per sé.
-
-Un segnalibro contrassegna una riga a cui vuoi tornare. Ctrl+M ne imposta o rimuove uno, e Ctrl+. e Ctrl+, vanno al successivo e al precedente. Il riquadro **Segnalibri** li elenca tutti.
+Un segnalibro contrassegna una riga a cui vuoi tornare. Ctrl+K, Ctrl+K ne imposta o rimuove uno, e Ctrl+K, Ctrl+N e Ctrl+K, Ctrl+P passano al successivo e al precedente. Il riquadro **Segnalibri** li elenca tutti.
 
 ## Trascinamento della selezione {#drag-and-drop}
 
@@ -92,13 +90,13 @@ La barra di stato mostra **INS** quando la digitazione inserisce testo e **SSC**
 
 ## Rinomina {#rename}
 
-Posiziona il cursore su un simbolo e scegli **Cerca > Rinomina**, oppure premi Ctrl+R. Il simbolo viene modificato ovunque nella soluzione, a differenza di trova e sostituisci, che confronta solo il testo.
+Posiziona il cursore su un simbolo e scegli **Cerca > Rinomina**, oppure premi Ctrl+R, Ctrl+R. Il simbolo viene modificato ovunque nella soluzione, a differenza di trova e sostituisci, che confronta solo il testo.
 
 ## Formattazione {#formatting}
 
 Il menu **Modifica > Formato** applica rientri, riformatta e commenta il codice, cambia maiuscole e minuscole, ordina le righe e converte tra tabulazioni e spazi. Anche il menu contestuale dell'editor ha comandi per commentare, applicare rientri e riformattare il codice.
 
-**Riformatta** (Ctrl+Maiusc+I) funziona anche nei file di progetto e in altri file XML. Formatta la selezione, o l'intero file se non è selezionato nulla. Cambia solo gli spazi vuoti tra il markup. Un file che non è XML ben formato resta com'è, e il riquadro Errori ne spiega il motivo. Ho provato il caso dell'intero file dal menu contestuale in un file `.xml`, su macOS con Apple silicon, ma non una selezione, un file di progetto né la scorciatoia.
+**Riformatta** (Ctrl+K, Ctrl+D) funziona anche nei file di progetto e in altri file XML. Formatta la selezione, o l'intero file se non è selezionato nulla. Cambia solo gli spazi vuoti tra il markup. Un file che non è XML ben formato resta com'è, e il riquadro Errori ne spiega il motivo. Ho provato il caso dell'intero file dal menu contestuale in un file `.xml`, su macOS con Apple silicon, ma non una selezione, un file di progetto né la scorciatoia.
 
 L'editor può farlo quando salvi. In **Strumenti > Opzioni > Editor di testo > Caratteristiche**, sotto **Salvataggio**, scegli **Formatta il documento con Salva e Salva tutto**. L'opzione accanto rimuove e ordina le direttive `using` al salvataggio. All'inizio sono entrambe disattivate. Ho provato la formattazione con **File > Salva** su un file C#; non ho provato l'opzione per `using`.
 
@@ -129,7 +127,7 @@ Alla chiusura OpenDevelop chiede conferma per ogni file modificato, anche per un
 
 ## Riduzione del codice {#folding}
 
-Fai clic sull'indicatore a sinistra di un blocco per comprimerlo. Ctrl+Maiusc+M fa lo stesso per il blocco in corrispondenza del cursore, e Ctrl+Maiusc+L per tutti i blocchi. **Modifica > Riduzione del codice > Mostra solo le definizioni** comprime i corpi dei metodi.
+Fai clic sull'indicatore a sinistra di un blocco per comprimerlo. Ctrl+M, Ctrl+M fa lo stesso per il blocco in corrispondenza del cursore, e Ctrl+M, Ctrl+L per tutti i blocchi. **Modifica > Riduzione del codice > Mostra solo le definizioni** comprime i corpi dei metodi.
 
 ## Modelli di codice {#code-templates}
 

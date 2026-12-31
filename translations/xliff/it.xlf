@@ -2945,10 +2945,10 @@
         <target>| Fare il debug del file, con punti di interruzione e variabili | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-e8b162d0180c" name="run/a0f085d6dde9" its:tool="Claude Sonnet 5.6" lx:written="f6c8d82ac054">
+    <unit id="u-e8b162d0180c" name="run/a0f085d6dde9" its:tool="Claude Sonnet 5.6" lx:written="2ab7e86efae1">
       <segment state="translated">
-        <source>| Run it in the **Terminal** pad | Ctrl+F5 |</source>
-        <target>| Eseguirlo nel riquadro **Terminale** | Ctrl+F5 |</target>
+        <source>| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS) |</source>
+        <target>| Eseguirlo nel riquadro **Terminale** | Ctrl+F5 (Alt+F5 su macOS) |</target>
       </segment>
     </unit>
     <unit id="u-38b48cdffc00" name="run/3fd6245a0dd5" its:tool="Claude Sonnet 5.6" lx:written="9a97ed4ad2fd">
@@ -5791,10 +5791,16 @@
         <target>**Compila &gt; Compila soluzione** significa: apri il menu **Compila** e scegli **Compila soluzione**. **Strumenti &gt; Opzioni** apre la finestra delle opzioni; i nomi che seguono sono la categoria e la pagina in quella finestra.</target>
       </segment>
     </unit>
-    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Opus 5.6" lx:written="77f5ec535a4b">
+    <unit id="u-791e91454e12" name="conventions/f71ba18e66a9" its:tool="Claude Sonnet 5.6" lx:written="5dfab323ae04">
       <segment state="translated">
-        <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
-        <target>Le scorciatoie sono scritte per Windows e Linux. Su macOS si usa Comando al posto di Ctrl, quindi Ctrl+S è anche Comando+S. macOS riserva per sé alcune scorciatoie. Puoi cambiare qualsiasi scorciatoia in **Strumenti &gt; Opzioni &gt; Generale &gt; Tastiera**.</target>
+        <source>Shortcuts are written for Windows and Linux. On macOS, Command works in place of Ctrl, so Ctrl+S is also Command+S. macOS keeps some shortcuts for itself, so a few commands have another key there: **Run without debugger** is Alt+F5. You can change any shortcut in **Tools &gt; Options &gt; General &gt; Keyboard**.</source>
+        <target>Le scorciatoie sono scritte per Windows e Linux. Su macOS si usa Comando al posto di Ctrl, quindi Ctrl+S è anche Comando+S. macOS riserva per sé alcune scorciatoie, perciò alcuni comandi lì hanno un altro tasto: **Esegui senza debugger** è Alt+F5. Puoi cambiare qualsiasi scorciatoia in **Strumenti &gt; Opzioni &gt; Generale &gt; Tastiera**.</target>
+      </segment>
+    </unit>
+    <unit id="u-fffd29604e25" name="conventions/262a0123fa5f" its:tool="Claude Sonnet 5.6" lx:written="695ac1fea7ee">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, the keys are those of Visual Studio, unless you choose another [key scheme](<mrk id="m2" translate="no">shortcuts.md</mrk>).</source>
+        <target>Da <mrk id="m1" translate="no">6.0.1</mrk>, i tasti sono quelli di Visual Studio, a meno che tu non scelga un altro [schema di tasti](<mrk id="m2" translate="no">shortcuts.md</mrk>).</target>
       </segment>
     </unit>
   </file>
@@ -7327,10 +7333,10 @@
         <target>Impostare un segnalibro</target>
       </segment>
     </unit>
-    <unit id="u-59f5fe6993e0" name="set-a-bookmark/0933f1602b1d" its:tool="Claude Sonnet 5.6" lx:written="78b8987f4022">
+    <unit id="u-59f5fe6993e0" name="set-a-bookmark/0933f1602b1d" its:tool="Claude Sonnet 5.6" lx:written="347f3130b2b9">
       <segment state="translated">
-        <source>Put the caret on a line and press Ctrl+M, or choose **Search &gt; Toggle Bookmark**. A bookmark icon appears in the margin left of the line number. Press Ctrl+M again on the same line to remove it.</source>
-        <target>Posiziona il cursore su una riga e premi Ctrl+M, oppure scegli **Cerca &gt; Attiva/disattiva segnalibro**. Nel margine a sinistra del numero di riga compare l'icona di un segnalibro. Premi di nuovo Ctrl+M sulla stessa riga per rimuoverlo.</target>
+        <source>Put the caret on a line and press Ctrl+K, Ctrl+K, or choose **Search &gt; Toggle Bookmark**. A bookmark icon appears in the margin left of the line number. Press the two keys again on the same line to remove it.</source>
+        <target>Posiziona il cursore su una riga e premi Ctrl+K, Ctrl+K, oppure scegli **Cerca &gt; Attiva/disattiva segnalibro**. Nel margine a sinistra del numero di riga compare l'icona di un segnalibro. Premi di nuovo i due tasti sulla stessa riga per rimuoverlo.</target>
       </segment>
     </unit>
     <unit id="u-8d0a4e02231e" name="set-a-bookmark/464ea25622d1" its:tool="Claude Sonnet 5.6" lx:written="44780044e84f">
@@ -7339,10 +7345,10 @@
         <target>![Due segnalibri in <mrk id="m1" translate="no">Tip.cs</mrk> e il riquadro Segnalibri](<mrk id="m2" translate="no">images/bookmarks.png</mrk>)</target>
       </segment>
     </unit>
-    <unit id="u-bfb3bcd9f9c6" name="set-a-bookmark/f32152688225" its:tool="Claude Sonnet 5.6" lx:written="207d79c36bb5">
+    <unit id="u-bfb3bcd9f9c6" name="set-a-bookmark/f32152688225" its:tool="Claude Sonnet 5.6" lx:written="aee01b4602d4">
       <segment state="translated">
-        <source>In the test, bookmarks were set on lines 10 and 21 of `<mrk id="m1" translate="no">Tip.cs</mrk>` with Ctrl+M. The icon showed on line 10 and the **Bookmarks** pad listed `<mrk id="m2" translate="no">Tip.cs</mrk> <mrk id="m3" translate="no">@line</mrk> 10` and `<mrk id="m4" translate="no">Tip.cs</mrk> <mrk id="m5" translate="no">@line</mrk> 21`.</source>
-        <target>Nella prova, i segnalibri sono stati impostati sulle righe 10 e 21 di `<mrk id="m1" translate="no">Tip.cs</mrk>` con Ctrl+M. L'icona è comparsa sulla riga 10 e il riquadro **Segnalibri** elencava `<mrk id="m2" translate="no">Tip.cs</mrk> <mrk id="m3" translate="no">@line</mrk> 10` e `<mrk id="m4" translate="no">Tip.cs</mrk> <mrk id="m5" translate="no">@line</mrk> 21`.</target>
+        <source>In the test, bookmarks were set on lines 10 and 21 of `<mrk id="m1" translate="no">Tip.cs</mrk>` with Ctrl+M, the key of <mrk id="m2" translate="no">6.0.0</mrk>. The icon showed on line 10 and the **Bookmarks** pad listed `<mrk id="m3" translate="no">Tip.cs</mrk> <mrk id="m4" translate="no">@line</mrk> 10` and `<mrk id="m5" translate="no">Tip.cs</mrk> <mrk id="m6" translate="no">@line</mrk> 21`.</source>
+        <target>Nella prova, i segnalibri sono stati impostati sulle righe 10 e 21 di `<mrk id="m1" translate="no">Tip.cs</mrk>` con Ctrl+M, il tasto di <mrk id="m2" translate="no">6.0.0</mrk>. L'icona è comparsa sulla riga 10 e il riquadro **Segnalibri** elencava `<mrk id="m3" translate="no">Tip.cs</mrk> <mrk id="m4" translate="no">@line</mrk> 10` e `<mrk id="m5" translate="no">Tip.cs</mrk> <mrk id="m6" translate="no">@line</mrk> 21`.</target>
       </segment>
     </unit>
     <unit id="u-469489634282" name="#the-bookmarks-pad" its:tool="Claude Sonnet 5.6" lx:written="06e7e1f6757f">
@@ -7363,10 +7369,10 @@
         <target>| Pulsante | Che cosa fa |</target>
       </segment>
     </unit>
-    <unit id="u-3570f082337e" name="the-bookmarks-pad/59985c68c424" its:tool="Claude Sonnet 5.6" lx:written="74ed0e1fffaa">
+    <unit id="u-3570f082337e" name="the-bookmarks-pad/59985c68c424" its:tool="Claude Sonnet 5.6" lx:written="c122cfa1002e">
       <segment state="translated">
-        <source>| Set/unset bookmark at current line | The same as Ctrl+M. |</source>
-        <target>| Imposta/rimuove il segnalibro nella riga corrente | Come Ctrl+M. |</target>
+        <source>| Set/unset bookmark at current line | The same as Ctrl+K, Ctrl+K. |</source>
+        <target>| Imposta/rimuove il segnalibro nella riga corrente | Come Ctrl+K, Ctrl+K. |</target>
       </segment>
     </unit>
     <unit id="u-a2108a579f10" name="the-bookmarks-pad/d74c187b6609" its:tool="Claude Sonnet 5.6" lx:written="97fbc241b15a">
@@ -7393,10 +7399,10 @@
         <target>| Elimina tutti i segnalibri in tutti i documenti aperti | Rimuove tutti i segnalibri, in tutti i file aperti. |</target>
       </segment>
     </unit>
-    <unit id="u-be5bccc5bb17" name="the-bookmarks-pad/befc5530ed77" its:tool="Claude Sonnet 5.6" lx:written="623fed441576">
+    <unit id="u-be5bccc5bb17" name="the-bookmarks-pad/befc5530ed77" its:tool="Claude Sonnet 5.6" lx:written="a644076677e4">
       <segment state="translated">
-        <source>With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to line 21, and **Goto previous bookmark** moved it back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other. **Delete all bookmarks in all buffers** emptied the list. Ctrl+M on a line that already has a bookmark removed it.</source>
-        <target>Con il cursore sulla riga 1, **Vai al segnalibro successivo** lo ha spostato alla riga 10 e poi alla riga 21, e **Vai al segnalibro precedente** lo ha riportato alla riga 10. La barra di stato mostrava la riga. **Elimina segnalibro** ha rimosso il segnalibro selezionato e conservato l'altro. **Elimina tutti i segnalibri in tutti i documenti aperti** ha svuotato l'elenco. Ctrl+M su una riga che ha già un segnalibro lo ha rimosso.</target>
+        <source>With the caret on line 1, **Goto next bookmark** moved it to line 10 and then to line 21, and **Goto previous bookmark** moved it back to line 10. The status bar showed the line. **Delete bookmark** removed the selected bookmark and kept the other. **Delete all bookmarks in all buffers** emptied the list. The key on a line that already has a bookmark removed it.</source>
+        <target>Con il cursore sulla riga 1, **Vai al segnalibro successivo** lo ha spostato alla riga 10 e poi alla riga 21, e **Vai al segnalibro precedente** lo ha riportato alla riga 10. La barra di stato mostrava la riga. **Elimina segnalibro** ha rimosso il segnalibro selezionato e conservato l'altro. **Elimina tutti i segnalibri in tutti i documenti aperti** ha svuotato l'elenco. Il tasto su una riga che ha già un segnalibro lo ha rimosso.</target>
       </segment>
     </unit>
     <unit id="u-b79a78995390" name="the-bookmarks-pad/f37b5fa1df6d" its:tool="Claude Sonnet 5.6" lx:written="80a2519d214c">
@@ -7405,10 +7411,10 @@
         <target>Quando nella <mrk id="m1" translate="no">6.0</mrk> ho aggiunto tre righe in cima al file, l'icona nel margine è scesa insieme alla sua riga. Il riquadro **Segnalibri** si è aggiornato di conseguenza: i segnalibri che erano sulle righe 12 e 21 risultavano elencati come `<mrk id="m2" translate="no">@line</mrk> 15` e `<mrk id="m3" translate="no">@line</mrk> 24` dopo la modifica. Nella <mrk id="m4" translate="no">5.9.8</mrk> il riquadro conservava i vecchi numeri di riga. Nella prova il riquadro elencava prima la riga successiva, `<mrk id="m5" translate="no">@line</mrk> 21` prima di `<mrk id="m6" translate="no">@line</mrk> 12`, e `<mrk id="m7" translate="no">@line</mrk> 24` prima di `<mrk id="m8" translate="no">@line</mrk> 15`. Il doppio clic su una voce del riquadro non è stato provato dopo una modifica di questo tipo.</target>
       </segment>
     </unit>
-    <unit id="u-8fea8ff17997" name="the-bookmarks-pad/860ff01f90cf" its:tool="Claude Sonnet 5.6" lx:written="338a048995f9">
+    <unit id="u-31287a534200" name="the-bookmarks-pad/3765a9436dad" its:tool="Claude Sonnet 5.6" lx:written="070ac1eda2ce">
       <segment state="translated">
-        <source>The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All Bookmarks**. The menu shows Ctrl+comma and Ctrl+period for the previous and the next bookmark. In 6.0 I sent Ctrl+period twice and Ctrl+comma once as keystrokes from a test tool, with the caret on a line that had a bookmark and another bookmark below it. The caret did not move to the other bookmark; the characters `.` and `,` were typed into the file. I cannot say whether the keys work on a real keyboard, because the test tool may not send them the way a keyboard does.</source>
-        <target>Il menu **Cerca** ha gli stessi comandi: **Attiva/disattiva segnalibro**, **Segnalibro precedente**, **Segnalibro successivo** ed **Elimina tutti i segnalibri**. Il menu indica Ctrl+virgola e Ctrl+punto per il segnalibro precedente e successivo. Nella 6.0 ho inviato Ctrl+punto due volte e Ctrl+virgola una volta come sequenze di tasti da uno strumento di test, con il cursore su una riga con un segnalibro e un altro segnalibro più in basso. Il cursore non si è spostato sull'altro segnalibro; i caratteri `.` e `,` sono stati digitati nel file. Non posso dire se i tasti funzionino su una tastiera vera, perché lo strumento di test potrebbe non inviarli come fa una tastiera.</target>
+        <source>The **Search** menu has the same commands: **Toggle Bookmark**, **Prev Bookmark**, **Next Bookmark** and **Clear All Bookmarks**. With the default key scheme of <mrk id="m1" translate="no">6.0.1</mrk>, the previous bookmark is Ctrl+K, Ctrl+P and the next one Ctrl+K, Ctrl+N. I have not tried these two keys.</source>
+        <target>Il menu **Cerca** ha gli stessi comandi: **Attiva/disattiva segnalibro**, **Segnalibro precedente**, **Segnalibro successivo** ed **Elimina tutti i segnalibri**. Con lo schema di tasti predefinito di <mrk id="m1" translate="no">6.0.1</mrk>, il segnalibro precedente è Ctrl+K, Ctrl+P e quello successivo Ctrl+K, Ctrl+N. Non ho provato questi due tasti.</target>
       </segment>
     </unit>
   </file>
@@ -7431,10 +7437,10 @@
         <target>| Per fare questo | Comando | Scorciatoia |</target>
       </segment>
     </unit>
-    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="268b5bbdb2b3">
+    <unit id="u-1c9afbde3a51" name="build-commands/b742e36e7a95" its:tool="Claude Sonnet 5.6" lx:written="665c0bb3b092">
       <segment state="translated">
-        <source>| Compile what changed | **Build &gt; Build Solution** | F8 |</source>
-        <target>| Compilare ciò che è cambiato | **Compila &gt; Compila soluzione** | F8 |</target>
+        <source>| Compile what changed | **Build &gt; Build Solution** | Ctrl+Shift+B |</source>
+        <target>| Compilare ciò che è cambiato | **Compila &gt; Compila soluzione** | Ctrl+Maiusc+B |</target>
       </segment>
     </unit>
     <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="3aeb89dee57c">
@@ -7461,10 +7467,10 @@
         <target>**Annulla compilazione** termina `dotnet build` e tutto ciò che ha avviato. Non ho provato il comando per questa pagina.</target>
       </segment>
     </unit>
-    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="2921e39bfa60">
+    <unit id="u-67dfb46bb82e" name="build-commands/dec8f4640541" its:tool="Claude Sonnet 5.6" lx:written="c0c041a36326">
       <segment state="translated">
-        <source>When a project is selected, the **Build** menu also has commands for that project alone: F9 builds it and Alt+F9 rebuilds it.</source>
-        <target>Quando è selezionato un progetto, il menu **Compila** ha anche comandi per quel solo progetto: F9 lo compila e Alt+F9 lo ricompila.</target>
+        <source>When a project is selected, the **Build** menu also has commands for that project alone: Ctrl+B builds it and Alt+F9 rebuilds it.</source>
+        <target>Quando è selezionato un progetto, il menu **Compila** ha anche comandi per quel solo progetto: Ctrl+B lo compila e Alt+F9 lo ricompila.</target>
       </segment>
     </unit>
     <unit id="u-b610a395e4e0" name="build-commands/3b4e19e1528a" its:tool="Claude Sonnet 5.6" lx:written="e64b34148033">
@@ -8425,10 +8431,10 @@
         <target>Fermarsi su una riga</target>
       </segment>
     </unit>
-    <unit id="u-019d511148eb" name="stop-at-a-line/6747fb6ead65" its:tool="Claude Opus 5.6" lx:written="7f043c9cd1c9">
+    <unit id="u-019d511148eb" name="stop-at-a-line/6747fb6ead65" its:tool="Claude Sonnet 5.6" lx:written="62d128ee42fe">
       <segment state="translated">
-        <source>Click in the margin at the left of `total += i;`, or put the caret on the line and press F7. A red mark shows the breakpoint.</source>
-        <target>Fai clic nel margine a sinistra di `total += i;`, oppure porta il cursore sulla riga e premi F7. Un segno rosso indica il punto di interruzione.</target>
+        <source>Click in the margin at the left of `total += i;`, or put the caret on the line and press F9. A red mark shows the breakpoint.</source>
+        <target>Fai clic nel margine a sinistra di `total += i;`, oppure porta il cursore sulla riga e premi F9. Un segno rosso indica il punto di interruzione.</target>
       </segment>
     </unit>
     <unit id="u-4b963cf3ed8f" name="stop-at-a-line/884ce9fcaa71" its:tool="Claude Opus 5.6" lx:written="1bc0b2132a67">
@@ -8475,16 +8481,16 @@
         <target>| Avviare nel debugger | **Debug &gt; Esegui** | F5 |</target>
       </segment>
     </unit>
-    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Opus 5.6" lx:written="030c8434eeb6">
+    <unit id="u-f4711649b734" name="commands/f85069cd6356" its:tool="Claude Sonnet 5.6" lx:written="a51a6a5180b9">
       <segment state="translated">
-        <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 |</source>
-        <target>| Avviare senza il debugger | **Debug &gt; Esegui senza debugger** | Ctrl+F5 |</target>
+        <source>| Start without the debugger | **Debug &gt; Run without debugger** | Ctrl+F5 (Alt+F5 on macOS) |</source>
+        <target>| Avviare senza il debugger | **Debug &gt; Esegui senza debugger** | Ctrl+F5 (Alt+F5 su macOS) |</target>
       </segment>
     </unit>
-    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Opus 5.6" lx:written="c88440aad3df">
+    <unit id="u-a5540b673155" name="commands/d028ed8f6ea6" its:tool="Claude Sonnet 5.6" lx:written="769fccb646da">
       <segment state="translated">
-        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F7 |</source>
-        <target>| Impostare o rimuovere un punto di interruzione | **Debug &gt; Attiva/disattiva punto di interruzione** | F7 |</target>
+        <source>| Set or remove a breakpoint | **Debug &gt; Toggle Breakpoint** | F9 |</source>
+        <target>| Impostare o rimuovere un punto di interruzione | **Debug &gt; Attiva/disattiva punto di interruzione** | F9 |</target>
       </segment>
     </unit>
     <unit id="u-e98b361304d2" name="commands/e1b5e2373d9f" its:tool="Claude Opus 5.6" lx:written="1154ab6a0b4d">
@@ -8991,6 +8997,12 @@
         <target>**Struttura ad albero visuale attiva** ed **Esplora proprietà attive** mostrano gli elementi di un programma WPF in esecuzione e le loro proprietà. Avvia il programma con Hot Reload. **Seleziona elemento** ti permette di fare clic su un elemento del programma per trovarlo nell'albero, dove puoi modificare un valore locale. Mentre il programma è in pausa, le due finestre non mostrano nulla di nuovo. Non le ho provate.</target>
       </segment>
     </unit>
+    <unit id="u-c0915acbf4e3" name="more-debugger-windows/056993ccfc87" its:tool="Claude Sonnet 5.6" lx:written="a2a2d70b37ae">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, when you point at the Hot Reload badge in the title bar of the running program, it shows two buttons for them. **Live Visual Tree** brings the IDE to the front with that window, and **Select Element** starts or ends picking an element.</source>
+        <target>Da <mrk id="m1" translate="no">6.0.1</mrk>, quando punti sul badge di Hot Reload nella barra del titolo del programma in esecuzione, compaiono due pulsanti corrispondenti. **Struttura ad albero visuale attiva** porta in primo piano l'IDE con quella finestra, e **Seleziona elemento** avvia o termina la selezione di un elemento.</target>
+      </segment>
+    </unit>
     <unit id="u-09c7df64148d" name="more-debugger-windows/c848661b03a9" its:tool="Claude Opus 5.6" lx:written="326a70f20c23">
       <segment state="translated">
         <source>The **Registers** window also has the vector and floating point control registers: `V0` to `V31` on ARM64, and `XMM0` to `XMM15` on x64. A 32-bit x86 program has none. They show only while the top frame of the call stack is selected. The tooltip of a vector register reads it as doubles, floats and integers. I saw `V0` to `V31` on macOS with Apple silicon; x64 was not tried.</source>
@@ -9003,10 +9015,10 @@
         <target>**Programmi console nel terminale.** Un programma console di cui esegui il debug viene eseguito nel riquadro **Terminale**, dove puoi digitarne l'input. Il riquadro resta in primo piano durante il debug e dopo la fine del programma. Per avere invece l'output del programma nell'output **Debug**, disattiva **Esegui i programmi console nella finestra Terminale, che ne riceve l'input** in **Strumenti &gt; Opzioni &gt; Debug**. Se non è stato possibile avviare il programma, passa in primo piano l'output **Debug**, con il motivo. Non ho provato un programma che non può essere avviato.</target>
       </segment>
     </unit>
-    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="f512545cbf9c">
+    <unit id="u-60709c16c38f" name="more-debugger-windows/0f75bb8f0b64" its:tool="Claude Sonnet 5.6" lx:written="c2bb04bee417">
       <segment state="translated">
-        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
-        <target>In macOS e Linux anche un programma console avviato senza il debugger (Ctrl+F5) viene eseguito nel riquadro **Terminale**, in base alla stessa opzione. In Windows mantiene una propria finestra della console. **Arresta processo** (Maiusc+F5) non è disponibile per un programma di questo tipo: premi Ctrl+C nella sua scheda o chiudi la scheda.</target>
+        <source>On macOS and Linux, a console program that you start without the debugger (Ctrl+F5, on macOS Alt+F5) runs in the **Terminal** pad too, under the same option. On Windows it keeps a console window of its own. **Stop process** (Shift+F5) is not available for such a program: press Ctrl+C in its tab, or close the tab.</source>
+        <target>In macOS e Linux anche un programma console avviato senza il debugger (Ctrl+F5, su macOS Alt+F5) viene eseguito nel riquadro **Terminale**, in base alla stessa opzione. In Windows mantiene una propria finestra della console. **Arresta processo** (Maiusc+F5) non è disponibile per un programma di questo tipo: premi Ctrl+C nella sua scheda o chiudi la scheda.</target>
       </segment>
     </unit>
     <unit id="u-c450ec2018a3" name="more-debugger-windows/7416269a07ed" its:tool="Claude Opus 5.6" lx:written="123db1b16731">
@@ -10355,10 +10367,10 @@
         <target>| Una riga, un tipo o un file | **Cerca &gt; Vai a** | Ctrl+G |</target>
       </segment>
     </unit>
-    <unit id="u-63ef7ee69d01" name="moving-around/950c2eae744a" its:tool="Claude Sonnet 5.6" lx:written="c56b6efd9b2e">
+    <unit id="u-63ef7ee69d01" name="moving-around/950c2eae744a" its:tool="Claude Sonnet 5.6" lx:written="dca0d00c6513">
       <segment state="translated">
-        <source>| The definition of a symbol | **Search &gt; Goto Definition** | Ctrl+Enter, or Ctrl+click |</source>
-        <target>| La definizione di un simbolo | **Cerca &gt; Vai alla definizione** | Ctrl+Invio, o Ctrl+clic |</target>
+        <source>| The definition of a symbol | **Search &gt; Goto Definition** | F12, or Ctrl+click |</source>
+        <target>| La definizione di un simbolo | **Cerca &gt; Vai alla definizione** | F12, o Ctrl+clic |</target>
       </segment>
     </unit>
     <unit id="u-44bb8a4703d8" name="moving-around/92c44b440680" its:tool="Claude Sonnet 5.6" lx:written="9777b289acd9">
@@ -10373,10 +10385,10 @@
         <target>| Il tipo di una variabile o di un membro | **Cerca &gt; Vai alla definizione del tipo** | |</target>
       </segment>
     </unit>
-    <unit id="u-ae4c43050c8f" name="moving-around/e4456a75912a" its:tool="Claude Sonnet 5.6" lx:written="c2f6529acd4d">
+    <unit id="u-ae4c43050c8f" name="moving-around/e4456a75912a" its:tool="Claude Sonnet 5.6" lx:written="263084d7de08">
       <segment state="translated">
-        <source>| All uses of a symbol | **Search &gt; Find References** | F12 |</source>
-        <target>| Tutti gli usi di un simbolo | **Cerca &gt; Trova riferimenti** | F12 |</target>
+        <source>| All uses of a symbol | **Search &gt; Find References** | Shift+F12 |</source>
+        <target>| Tutti gli usi di un simbolo | **Cerca &gt; Trova riferimenti** | Maiusc+F12 |</target>
       </segment>
     </unit>
     <unit id="u-868f4e2bc071" name="moving-around/e9e618d8cd49" its:tool="Claude Sonnet 5.6" lx:written="f0ee2cdb016b">
@@ -10397,16 +10409,16 @@
         <target>| Tipi derivati e override | **Cerca &gt; Trova simboli derivati** | F6 |</target>
       </segment>
     </unit>
-    <unit id="u-5fce9d143710" name="moving-around/150a4e268d52" its:tool="Claude Sonnet 5.6" lx:written="90eac7da515d">
+    <unit id="u-5fce9d143710" name="moving-around/150a4e268d52" its:tool="Claude Sonnet 5.6" lx:written="a59f0246056e">
       <segment state="translated">
-        <source>| Base types and members | **Search &gt; Find base symbols** | Shift+F6 |</source>
-        <target>| Tipi e membri di base | **Cerca &gt; Trova simboli di base** | Maiusc+F6 |</target>
+        <source>| Base types and members | **Search &gt; Find base symbols** | Alt+Home |</source>
+        <target>| Tipi e membri di base | **Cerca &gt; Trova simboli di base** | Alt+Home |</target>
       </segment>
     </unit>
-    <unit id="u-6253c9168d0d" name="moving-around/d20dd2bd300d" its:tool="Claude Sonnet 5.6" lx:written="bf157bae7b7e">
+    <unit id="u-6253c9168d0d" name="moving-around/d20dd2bd300d" its:tool="Claude Sonnet 5.6" lx:written="c670081fd5d0">
       <segment state="translated">
-        <source>| The matching brace | **Search &gt; Goto Matching Brace** | Ctrl+B |</source>
-        <target>| La parentesi graffa corrispondente | **Cerca &gt; Vai alla parentesi graffa corrispondente** | Ctrl+B |</target>
+        <source>| The matching brace | **Search &gt; Goto Matching Brace** | Ctrl+] |</source>
+        <target>| La parentesi graffa corrispondente | **Cerca &gt; Vai alla parentesi graffa corrispondente** | Ctrl+] |</target>
       </segment>
     </unit>
     <unit id="u-769b952593f1" name="moving-around/f606edb82a9d" its:tool="Claude Sonnet 5.6" lx:written="9c9de645fe3e">
@@ -10439,16 +10451,10 @@
         <target>In C# e Visual Basic, una riga sopra ogni tipo e membro indica quanto spesso viene usato, ad esempio "3 references". È OpenLens. Fai clic su di essa per l'elenco dei punti. Il conteggio arriva al massimo a "99+ references", come in Visual Studio. L'elenco li contiene comunque tutti, ma in una soluzione grande può richiedere un minuto o più per aprirsi; la barra di stato mostra che la ricerca è in corso.</target>
       </segment>
     </unit>
-    <unit id="u-2987d28dc038" name="moving-around/641fae92445e" its:tool="Claude Sonnet 5.6" lx:written="28feae530aa3">
+    <unit id="u-07e2440218b2" name="openlens/de0d274bf1ec" its:tool="Claude Sonnet 5.6" lx:written="6ff268da371a">
       <segment state="translated">
-        <source>The older key Ctrl+F6 of **Find base symbols** still works on Windows and Linux, but macOS keeps it for itself.</source>
-        <target>Il vecchio tasto Ctrl+F6 di **Trova simboli di base** funziona ancora su Windows e Linux, ma macOS lo riserva per sé.</target>
-      </segment>
-    </unit>
-    <unit id="u-96323a4c5282" name="moving-around/0f4d81ef2a59" its:tool="Claude Sonnet 5.6" lx:written="aa340f0a50f4">
-      <segment state="translated">
-        <source>A bookmark marks a line that you want to come back to. Ctrl+M sets or removes one, and Ctrl+. and Ctrl+, go to the next and the previous one. The **Bookmarks** pad lists them all.</source>
-        <target>Un segnalibro contrassegna una riga a cui vuoi tornare. Ctrl+M ne imposta o rimuove uno, e Ctrl+. e Ctrl+, vanno al successivo e al precedente. Il riquadro **Segnalibri** li elenca tutti.</target>
+        <source>A bookmark marks a line that you want to come back to. Ctrl+K, Ctrl+K sets or removes one, and Ctrl+K, Ctrl+N and Ctrl+K, Ctrl+P go to the next and the previous one. The **Bookmarks** pad lists them all.</source>
+        <target>Un segnalibro contrassegna una riga a cui vuoi tornare. Ctrl+K, Ctrl+K ne imposta o rimuove uno, e Ctrl+K, Ctrl+N e Ctrl+K, Ctrl+P passano al successivo e al precedente. Il riquadro **Segnalibri** li elenca tutti.</target>
       </segment>
     </unit>
     <unit id="u-c7f526855267" name="#drag-and-drop" its:tool="Claude Sonnet 5.6" lx:written="8f118a89b8ff">
@@ -10511,10 +10517,10 @@
         <target>Rinomina</target>
       </segment>
     </unit>
-    <unit id="u-6a0847174ed7" name="rename/e35a72a8fefd" its:tool="Claude Sonnet 5.6" lx:written="fd3e8651529c">
+    <unit id="u-6a0847174ed7" name="rename/e35a72a8fefd" its:tool="Claude Sonnet 5.6" lx:written="2e6b9b960c89">
       <segment state="translated">
-        <source>Put the caret on a symbol and choose **Search &gt; Rename**, or press Ctrl+R. This changes the symbol everywhere in the solution, unlike find and replace, which only compares text.</source>
-        <target>Posiziona il cursore su un simbolo e scegli **Cerca &gt; Rinomina**, oppure premi Ctrl+R. Il simbolo viene modificato ovunque nella soluzione, a differenza di trova e sostituisci, che confronta solo il testo.</target>
+        <source>Put the caret on a symbol and choose **Search &gt; Rename**, or press Ctrl+R, Ctrl+R. This changes the symbol everywhere in the solution, unlike find and replace, which only compares text.</source>
+        <target>Posiziona il cursore su un simbolo e scegli **Cerca &gt; Rinomina**, oppure premi Ctrl+R, Ctrl+R. Il simbolo viene modificato ovunque nella soluzione, a differenza di trova e sostituisci, che confronta solo il testo.</target>
       </segment>
     </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="ddab7a78a28c">
@@ -10529,10 +10535,10 @@
         <target>Il menu **Modifica &gt; Formato** applica rientri, riformatta e commenta il codice, cambia maiuscole e minuscole, ordina le righe e converte tra tabulazioni e spazi. Anche il menu contestuale dell'editor ha comandi per commentare, applicare rientri e riformattare il codice.</target>
       </segment>
     </unit>
-    <unit id="u-ce99f5cf9ae2" name="formatting/950708d35448" its:tool="Claude Sonnet 5.6" lx:written="e487818a62e4">
+    <unit id="u-ce99f5cf9ae2" name="formatting/950708d35448" its:tool="Claude Sonnet 5.6" lx:written="b46793ea034d">
       <segment state="translated">
-        <source>**Reformat** (Ctrl+Shift+I) also works in project files and other XML files. It formats the selection, or the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `<mrk id="m1" translate="no">.xml</mrk>` file, on macOS with Apple silicon, but not a selection, a project file or the shortcut.</source>
-        <target>**Riformatta** (Ctrl+Maiusc+I) funziona anche nei file di progetto e in altri file XML. Formatta la selezione, o l'intero file se non è selezionato nulla. Cambia solo gli spazi vuoti tra il markup. Un file che non è XML ben formato resta com'è, e il riquadro Errori ne spiega il motivo. Ho provato il caso dell'intero file dal menu contestuale in un file `<mrk id="m1" translate="no">.xml</mrk>`, su macOS con Apple silicon, ma non una selezione, un file di progetto né la scorciatoia.</target>
+        <source>**Reformat** (Ctrl+K, Ctrl+D) also works in project files and other XML files. It formats the selection, or the whole file if nothing is selected. It changes only the white space between the markup. A file that is not well-formed XML stays as it is, and the Errors pad says why. I tried the whole-file case from the context menu in an `<mrk id="m1" translate="no">.xml</mrk>` file, on macOS with Apple silicon, but not a selection, a project file or the shortcut.</source>
+        <target>**Riformatta** (Ctrl+K, Ctrl+D) funziona anche nei file di progetto e in altri file XML. Formatta la selezione, o l'intero file se non è selezionato nulla. Cambia solo gli spazi vuoti tra il markup. Un file che non è XML ben formato resta com'è, e il riquadro Errori ne spiega il motivo. Ho provato il caso dell'intero file dal menu contestuale in un file `<mrk id="m1" translate="no">.xml</mrk>`, su macOS con Apple silicon, ma non una selezione, un file di progetto né la scorciatoia.</target>
       </segment>
     </unit>
     <unit id="u-ba7eb5d6cde6" name="formatting/4c3722fed9b4" its:tool="Claude Sonnet 5.6" lx:written="fa08b7608bf5">
@@ -10625,10 +10631,10 @@
         <target>Riduzione del codice</target>
       </segment>
     </unit>
-    <unit id="u-61e8c5a372d7" name="folding/3c6bbe2657f9" its:tool="Claude Sonnet 5.6" lx:written="45647a78317b">
+    <unit id="u-61e8c5a372d7" name="folding/3c6bbe2657f9" its:tool="Claude Sonnet 5.6" lx:written="293f5f9fea1e">
       <segment state="translated">
-        <source>Click the marker at the left of a block to collapse it. Ctrl+Shift+M does the same for the block at the caret, and Ctrl+Shift+L for all blocks. **Edit &gt; Folding &gt; Show definitions only** collapses the method bodies.</source>
-        <target>Fai clic sull'indicatore a sinistra di un blocco per comprimerlo. Ctrl+Maiusc+M fa lo stesso per il blocco in corrispondenza del cursore, e Ctrl+Maiusc+L per tutti i blocchi. **Modifica &gt; Riduzione del codice &gt; Mostra solo le definizioni** comprime i corpi dei metodi.</target>
+        <source>Click the marker at the left of a block to collapse it. Ctrl+M, Ctrl+M does the same for the block at the caret, and Ctrl+M, Ctrl+L for all blocks. **Edit &gt; Folding &gt; Show definitions only** collapses the method bodies.</source>
+        <target>Fai clic sull'indicatore a sinistra di un blocco per comprimerlo. Ctrl+M, Ctrl+M fa lo stesso per il blocco in corrispondenza del cursore, e Ctrl+M, Ctrl+L per tutti i blocchi. **Modifica &gt; Riduzione del codice &gt; Mostra solo le definizioni** comprime i corpi dei metodi.</target>
       </segment>
     </unit>
     <unit id="u-ec76b4fd0f5a" name="#code-templates" its:tool="Claude Sonnet 5.6" lx:written="d32340189d27">
@@ -11583,16 +11589,16 @@
         <target>Compilare ed eseguire</target>
       </segment>
     </unit>
-    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Opus 5.6" lx:written="a4f2f2fa94cb">
+    <unit id="u-2ec6c5e1e1e0" name="build-and-run/d1c31b439639" its:tool="Claude Sonnet 5.6" lx:written="0c8f4abaac52">
       <segment state="translated">
-        <source>Choose **Build &gt; Build Solution**, or press F8. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
-        <target>Scegli **Compila &gt; Compila soluzione**, oppure premi F8. Il riquadro **Output** mostra che cosa fa la compilazione. Se trova errori nel codice, il riquadro **Elenco errori** li elenca; fai doppio clic su un errore per raggiungerlo.</target>
+        <source>Choose **Build &gt; Build Solution**, or press Ctrl+Shift+B. The **Output** pad shows what the build does. If it finds mistakes in the code, the **Error List** pad lists them; double-click one to go to it.</source>
+        <target>Scegli **Compila &gt; Compila soluzione**, oppure premi Ctrl+Maiusc+B. Il riquadro **Output** mostra che cosa fa la compilazione. Se trova errori nel codice, il riquadro **Elenco errori** li elenca; fai doppio clic su un errore per raggiungerlo.</target>
       </segment>
     </unit>
-    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Opus 5.6" lx:written="1303bf90bdda">
+    <unit id="u-571baf54b105" name="build-and-run/3170c541a21b" its:tool="Claude Sonnet 5.6" lx:written="5a70fb84e78f">
       <segment state="translated">
-        <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5. The program starts.</source>
-        <target>Scegli **Debug &gt; Esegui senza debugger**, oppure premi Ctrl+F5. Il programma si avvia.</target>
+        <source>Choose **Debug &gt; Run without debugger**, or press Ctrl+F5 (Alt+F5 on macOS). The program starts.</source>
+        <target>Scegli **Debug &gt; Esegui senza debugger**, oppure premi Ctrl+F5 (Alt+F5 su macOS). Il programma si avvia.</target>
       </segment>
     </unit>
     <unit id="u-1e5163a8914e" name="build-and-run/8a26ad2cc7d9" its:tool="Claude Opus 5.6" lx:written="9512fa11316a">
@@ -11945,10 +11951,10 @@
         <target>Formattare il codice</target>
       </segment>
     </unit>
-    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Sonnet 5.6" lx:written="0b1f1b3142d8">
+    <unit id="u-3df880d065d2" name="format-code/af05aac96413" its:tool="Claude Sonnet 5.6" lx:written="5b0f83e86947">
       <segment state="translated">
-        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+Shift+I) needs [Fantomas](<mrk id="m1" translate="no">https://fsprojects.github.io/fantomas/),</mrk> the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
-        <target>**Modifica &gt; Formato &gt; Riformatta** (Ctrl+Maiusc+I) richiede [Fantomas](<mrk id="m1" translate="no">https://fsprojects.github.io/fantomas/),</mrk> il formattatore di F#. Senza, non cambia nulla e un messaggio propone di installarlo. Puoi anche installarlo tu per una soluzione, nella cartella della soluzione:</target>
+        <source>**Edit &gt; Format &gt; Reformat** (Ctrl+K, Ctrl+D) needs [Fantomas](<mrk id="m1" translate="no">https://fsprojects.github.io/fantomas/),</mrk> the formatter of F#. Without it, nothing changes, and a message offers to install it. You can also install it yourself for a solution, in the folder of the solution:</source>
+        <target>**Modifica &gt; Formato &gt; Riformatta** (Ctrl+K, Ctrl+D) richiede [Fantomas](<mrk id="m1" translate="no">https://fsprojects.github.io/fantomas/),</mrk> il formattatore di F#. Senza, non cambia nulla e un messaggio propone di installarlo. Puoi anche installarlo tu per una soluzione, nella cartella della soluzione:</target>
       </segment>
     </unit>
     <unit id="u-d59ef8ba8307" name="format-code/9a91ef185951" its:tool="Claude Sonnet 5.6" lx:written="46612c90839c">
@@ -12325,6 +12331,12 @@
         <target>Apri **Visualizza &gt; Modifiche Git**. Il riquadro si trova a destra.</target>
       </segment>
     </unit>
+    <unit id="u-b89dd178694d" name="stage-and-commit/66ef1e4a953c" its:tool="Claude Sonnet 5.6" lx:written="51d5eabbf24e">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, if the solution or the open folder is not in a Git repository, choose **Create Git Repository** in the pad. It makes the repository in that folder, adds a `<mrk id="m2" translate="no">.gitignore</mrk>` for <mrk id="m3" translate="no">.NET</mrk> if there is none, and commits nothing. The first branch is named as your Git setting `<mrk id="m4" translate="no">init.defaultBranch</mrk>` says. The workspace must be [trusted](first-<mrk id="m5" translate="no">project.md</mrk>#open-a-project-you-already-have).</source>
+        <target>Da <mrk id="m1" translate="no">6.0.1</mrk>, se la soluzione o la cartella aperta non è in un repository Git, scegli **Crea repository Git** nel riquadro. Crea il repository in quella cartella, aggiunge un `<mrk id="m2" translate="no">.gitignore</mrk>` per <mrk id="m3" translate="no">.NET</mrk> se non ce n'è uno e non esegue alcun commit. Il primo ramo prende il nome indicato dall'impostazione Git `<mrk id="m4" translate="no">init.defaultBranch</mrk>`. L'area di lavoro deve essere [attendibile](first-<mrk id="m5" translate="no">project.md</mrk>#open-a-project-you-already-have).</target>
+      </segment>
+    </unit>
     <unit id="u-7b16cfd44a72" name="stage-and-commit/1cb6bbabf942" its:tool="Claude Sonnet 5.6" lx:written="4d1b99065150">
       <segment state="translated">
         <source>Point at a file in **Not staged** and choose **Stage**, or **Stage All** above the list.</source>
@@ -12359,6 +12371,12 @@
       <segment state="translated">
         <source>The buttons at the top fetch, pull, push and stash. A number on **Pull** or **Push** says how many commits wait.</source>
         <target>I pulsanti in alto eseguono fetch, pull, push e stash. Un numero su **Pull** o **Push** dice quanti commit sono in attesa.</target>
+      </segment>
+    </unit>
+    <unit id="u-ad32bd8b7bb2" name="stage-and-commit/77f4083f641e" its:tool="Claude Sonnet 5.6" lx:written="e2218bba7482">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, after a commit the pad shows its hash and subject. In a repository without a remote, **Fetch**, **Pull** and **Push** are gray.</source>
+        <target>Da <mrk id="m1" translate="no">6.0.1</mrk>, dopo un commit il riquadro ne mostra l'hash e l'oggetto. In un repository senza remoto, **Fetch**, **Pull** e **Push** sono in grigio.</target>
       </segment>
     </unit>
     <unit id="u-9e4eaa65ec87" name="stage-and-commit/9007c4454ee7" its:tool="Claude Sonnet 5.6" lx:written="7be3409678fe">
@@ -14393,10 +14411,10 @@
         <target>| Pagina | Che cosa imposta |</target>
       </segment>
     </unit>
-    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="ff5e8812c3b8">
+    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="2f88286c0682">
       <segment state="translated">
-        <source>| **UI Language** | The language of the menus and windows. |</source>
-        <target>| **Lingua dell'interfaccia utente** | La lingua di menu e finestre. |</target>
+        <source>| **UI Language** | The language of the menus and windows. From <mrk id="m1" translate="no">6.0.1</mrk>, each language has its own name in the list. |</source>
+        <target>| **Lingua dell'interfaccia utente** | La lingua di menu e finestre. Da <mrk id="m1" translate="no">6.0.1</mrk>, nell'elenco ogni lingua ha il proprio nome. |</target>
       </segment>
     </unit>
     <unit id="u-8b088231bce9" name="general/d61849e33e0d" its:tool="Claude Sonnet 5.6" lx:written="787efaba8175">
@@ -14411,10 +14429,10 @@
         <target>| **Tema dell'IDE** | Il tema chiaro, scuro o blu delle finestre. Vedi [Tipi di carattere, colori e temi](<mrk id="m1" translate="no">appearance.md</mrk>). |</target>
       </segment>
     </unit>
-    <unit id="u-ea383abe009d" name="general/4477c8b2383d" its:tool="Claude Sonnet 5.6" lx:written="8dedd9f76ac5">
+    <unit id="u-ea383abe009d" name="general/4477c8b2383d" its:tool="Claude Sonnet 5.6" lx:written="019c97f05fc1">
       <segment state="translated">
-        <source>| **Keyboard** | The shortcuts. See [Keyboard shortcuts](<mrk id="m1" translate="no">shortcuts.md</mrk>). |</source>
-        <target>| **Tastiera** | Le scorciatoie. Vedi [Scorciatoie da tastiera](<mrk id="m1" translate="no">shortcuts.md</mrk>). |</target>
+        <source>| **Keyboard** | The shortcuts, and from <mrk id="m1" translate="no">6.0.1</mrk> the key scheme. See [Keyboard shortcuts](<mrk id="m2" translate="no">shortcuts.md</mrk>). |</source>
+        <target>| **Tastiera** | Le scorciatoie e, da <mrk id="m1" translate="no">6.0.1</mrk>, lo schema di tasti. Vedi [Scorciatoie da tastiera](<mrk id="m2" translate="no">shortcuts.md</mrk>). |</target>
       </segment>
     </unit>
     <unit id="u-eb8e436399af" name="general/f180bf8837fe" its:tool="Claude Sonnet 5.6" lx:written="c251fefbaa9e">
@@ -14823,7 +14841,7 @@
         <target>Ho inserito una riga sbagliata in `<mrk id="m1" translate="no">Tip.cs</mrk>`:</target>
       </segment>
     </unit>
-    <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude Sonnet 5.6" lx:written="81c3f71391c4">
+    <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude Sonnet 5.6" lx:written="8cc5585cdf56">
       <segment state="translated">
         <source>The editor underlines it in red as you type. After a build the pad showed in 6.0 "1 Error, 0 Warnings, 0 Messages" and one row: "Cannot implicitly convert type 'string' to 'int' (CS0029)" with its line and column. In 5.9.8 the same mistake was listed twice, because `dotnet build` prints every diagnostic again in its closing summary and the IDE read both lines; 6.0 lists it once. The first try used a project that targets Windows on macOS; there the build stopped early with a NETSDK1100 warning, and I added `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` to the project to reach the compiler.</source>
         <target>L'editor la sottolinea in rosso mentre digiti. Dopo una compilazione il riquadro mostrava nella 6.0 "1 Error, 0 Warnings, 0 Messages" e una riga: "Cannot implicitly convert type 'string' to 'int' (CS0029)" con riga e colonna. Nella 5.9.8 lo stesso errore era elencato due volte, perché `dotnet build` stampa di nuovo ogni diagnostica nel riepilogo finale e l'IDE leggeva entrambe le righe; la 6.0 lo elenca una volta. Il primo tentativo usava un progetto destinato a Windows su macOS; lì la compilazione si fermava presto con un avviso NETSDK1100, e ho aggiunto `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` al progetto per arrivare al compilatore.</target>
@@ -15131,10 +15149,10 @@
         <target>| Eseguire il debug del file, con punti di interruzione | F5, oppure **Esegui debug app basata su file** nel menu di scelta rapida dell'editor |</target>
       </segment>
     </unit>
-    <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude Opus 5.6" lx:written="a6ee5522b9a6">
+    <unit id="u-3c9e1272b322" name="file-based-apps/a46f8f019b63" its:tool="Claude Sonnet 5.6" lx:written="30f49bc58642">
       <segment state="translated">
-        <source>| Run it in the **Terminal** pad | Ctrl+F5, or **Run File-Based App** in the right-click menu of the editor |</source>
-        <target>| Eseguirlo nel riquadro **Terminale** | Ctrl+F5, oppure **Esegui app basata su file** nel menu di scelta rapida dell'editor |</target>
+        <source>| Run it in the **Terminal** pad | Ctrl+F5 (Alt+F5 on macOS), or **Run File-Based App** in the right-click menu of the editor |</source>
+        <target>| Eseguirlo nel riquadro **Terminale** | Ctrl+F5 (Alt+F5 su macOS), oppure **Esegui app basata su file** nel menu di scelta rapida dell'editor |</target>
       </segment>
     </unit>
     <unit id="u-30f6223392fc" name="file-based-apps/6518cf596c1f" its:tool="Claude Opus 5.6" lx:written="23babb4f03e9">
@@ -15545,10 +15563,10 @@
         <target>Fai clic con il pulsante destro su un progetto o un file per questi comandi:</target>
       </segment>
     </unit>
-    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Opus 5.6" lx:written="2f65303103ec">
+    <unit id="u-da921c221750" name="find-the-files-on-disk/b870514335d9" its:tool="Claude Sonnet 5.6" lx:written="1808720ff9db">
       <segment state="translated">
-        <source>**Open Folder in Explorer** shows the folder in your file manager.</source>
-        <target>**Apri cartella in Esplora file** mostra la cartella nel file manager.</target>
+        <source>**Open Folder in Explorer** shows the folder in your file manager. From <mrk id="m1" translate="no">6.0.1</mrk>, on macOS it is called **Open Folder in Finder**, and on Linux **Open Folder in File Manager**.</source>
+        <target>**Apri cartella in Esplora file** mostra la cartella nel file manager. Da <mrk id="m1" translate="no">6.0.1</mrk>, su macOS si chiama **Apri cartella nel Finder** e su Linux **Apri cartella nel gestore file**.</target>
       </segment>
     </unit>
     <unit id="u-c83ffe18ffa9" name="find-the-files-on-disk/379de545f000" its:tool="Claude Opus 5.6" lx:written="c0ae00d15d2e">
@@ -17031,6 +17049,12 @@
       <segment state="translated">
         <source>| A phone or cross-platform app | **<mrk id="m1" translate="no">.NET</mrk> MAUI**, **Avalonia**, **Uno Platform** |</source>
         <target>| Un'app per telefono o multipiattaforma | **<mrk id="m1" translate="no">.NET</mrk> MAUI**, **Avalonia**, **Uno Platform** |</target>
+      </segment>
+    </unit>
+    <unit id="u-f72393678aea" name="which-template-for-which-job/cf8a1b4688f4" its:tool="Claude Sonnet 5.6" lx:written="5661cc26b0a2">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, on macOS and Linux the templates of Microsoft's WPF and Windows Forms stand last in the list, are marked **Windows only**, and name the OpenAvalon template that runs everywhere. When you create such a project there, OpenDevelop asks whether to add `<mrk id="m2" translate="no">EnableWindowsTargeting</mrk>`, which the project needs to build outside Windows. **Cancel** goes back to the window.</source>
+        <target>Da <mrk id="m1" translate="no">6.0.1</mrk>, su macOS e Linux i modelli di WPF e Windows Forms di Microsoft si trovano in fondo all'elenco, sono contrassegnati **Solo Windows** e indicano il modello OpenAvalon che funziona ovunque. Quando crei lì un progetto di questo tipo, OpenDevelop chiede se aggiungere `<mrk id="m2" translate="no">EnableWindowsTargeting</mrk>`, di cui il progetto ha bisogno per essere compilato fuori da Windows. **Annulla** torna alla finestra.</target>
       </segment>
     </unit>
     <unit id="u-8f67874470c7" name="which-template-for-which-job/c6e3e088f8d7" its:tool="Claude Sonnet 5.6" lx:written="eb7a1c8859a9">
@@ -20105,10 +20129,10 @@
         <target>Trascina un riquadro su un altro lato della finestra o rendilo mobile. La libreria di ancoraggio lo supporta e nulla in OpenDevelop lo disattiva; non è stato provato. Non esiste un comando che reimposti un singolo riquadro.</target>
       </segment>
     </unit>
-    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="ffc478a7c1e8">
+    <unit id="u-90ae3b39650a" name="show-and-hide-a-pad/43d9a72825b9" its:tool="Claude Sonnet 5.6" lx:written="582e6776e7cb">
       <segment state="translated">
-        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are.</source>
-        <target>Su macOS e Linux puoi anche trascinare un riquadro o un documento in una finestra mobile, spostare quella finestra tramite la sua unica scheda e ancorarla di nuovo, anche in un'altra finestra mobile. Con Wayland su Linux, un programma non può scegliere dove si trovano le proprie finestre.</target>
+        <source>On macOS and Linux, you can also drag a pad or a document out into a floating window, move that window by its only tab, and dock it again, also into another floating window. With Wayland on Linux, a program cannot choose where its windows are. So a floating pad opens again at a place that the system chooses; its size, docking and auto-hide are kept.</source>
+        <target>Su macOS e Linux puoi anche trascinare un riquadro o un documento in una finestra mobile, spostare quella finestra tramite la sua unica scheda e ancorarla di nuovo, anche in un'altra finestra mobile. Con Wayland su Linux, un programma non può scegliere dove si trovano le proprie finestre. Perciò un riquadro mobile si riapre in una posizione scelta dal sistema; dimensioni, ancoraggio e occultamento automatico vengono conservati.</target>
       </segment>
     </unit>
     <unit id="u-e56550827b3f" name="show-and-hide-a-pad/44c9b32d6a19" its:tool="Claude Sonnet 5.6" lx:written="0862f5d6b5df">
@@ -20157,6 +20181,12 @@
       <segment state="translated">
         <source>| **Reset Window Layout** | Goes back to the standard arrangement. |</source>
         <target>| **Reimposta layout finestra** | Torna alla disposizione standard. |</target>
+      </segment>
+    </unit>
+    <unit id="u-81fc95521eec" name="layouts/df2f1d8ddfbb" its:tool="Claude Sonnet 5.6" lx:written="fb481bebc339">
+      <segment state="translated">
+        <source>From <mrk id="m1" translate="no">6.0.1</mrk>, to get your own arrangement back after **Documents only** or a saved layout, choose the ticked layout again. Changes that you made to the pads in between are lost.</source>
+        <target>Da <mrk id="m1" translate="no">6.0.1</mrk>, per ritrovare la tua disposizione dopo **Solo documenti** o un layout salvato, scegli di nuovo il layout con il segno di spunta. Le modifiche che hai apportato nel frattempo ai riquadri vanno perse.</target>
       </segment>
     </unit>
     <unit id="u-c83a177fd283" name="layouts/c6acc6e71f8e" its:tool="Claude Sonnet 5.6" lx:written="8f46b0382bcf">

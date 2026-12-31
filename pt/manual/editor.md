@@ -50,15 +50,15 @@ Quando o OpenDevelop consegue corrigir ou melhorar o código no cursor, mostra u
 | Ir para | Comando | Atalho |
 |---|---|---|
 | Uma linha, um tipo ou um ficheiro | **Procurar > Ir para** | Ctrl+G |
-| A definição de um símbolo | **Procurar > Ir para a definição** | Ctrl+Enter, ou Ctrl+clique |
+| A definição de um símbolo | **Procurar > Ir para a definição** | F12, ou Ctrl+clique |
 | A implementação de um membro de interface | **Procurar > Ir para a implementação** | Ctrl+F12 |
 | O tipo de uma variável ou membro | **Procurar > Ir para a definição do tipo** | |
-| Todas as utilizações de um símbolo | **Procurar > Localizar referências** | F12 |
+| Todas as utilizações de um símbolo | **Procurar > Localizar referências** | Shift+F12 |
 | Os locais que chamam um método | **Procurar > Localizar chamadores** | |
 | Os métodos que um método chama | **Procurar > Localizar funções chamadas** | |
 | Tipos derivados e substituições | **Procurar > Localizar símbolos derivados** | F6 |
-| Tipos e membros base | **Procurar > Localizar símbolos base** | Shift+F6 |
-| A chaveta correspondente | **Procurar > Ir para a chaveta correspondente** | Ctrl+B |
+| Tipos e membros base | **Procurar > Localizar símbolos base** | Alt+Home |
+| A chaveta correspondente | **Procurar > Ir para a chaveta correspondente** | Ctrl+] |
 | O separador seguinte | **Janela > Próxima janela** | Ctrl+Tab |
 
 **Procurar > Ir para** (Ctrl+G) também apresenta os símbolos da solução, como tipos e métodos, um momento após escrever. Os chamadores e os métodos chamados são mostrados no painel **Resultados da pesquisa**. Ir para a implementação e Ir para a definição do tipo saltam para o local. O que fazem quando há vários locais não foi experimentado.
@@ -69,9 +69,7 @@ Numa solução grande, **Localizar referências** pode demorar um minuto ou mais
 
 Em C# e Visual Basic, uma linha acima de cada tipo e membro diz quantas vezes é utilizado, como "3 references". Isto é o OpenLens. Clique para ver a lista dos locais. A contagem termina em "99+ references", como no Visual Studio. A lista continua a tê-los todos, mas numa solução grande pode demorar um minuto ou mais a abrir; a barra de estado mostra que a pesquisa está a ser executada.
 
-A tecla mais antiga Ctrl+F6 de **Localizar símbolos base** continua a funcionar em Windows e Linux, mas o macOS reserva-a para si.
-
-Um marcador assinala uma linha à qual quer regressar. Ctrl+M define ou remove um, e Ctrl+. e Ctrl+, vão para o seguinte e o anterior. O painel **Marcadores** apresenta todos.
+Um marcador assinala uma linha a que quer voltar. Ctrl+K, Ctrl+K define ou remove um, e Ctrl+K, Ctrl+N e Ctrl+K, Ctrl+P vão para o seguinte e para o anterior. O painel **Marcadores** apresenta-os todos.
 
 ## Arrastar e largar {#drag-and-drop}
 
@@ -92,13 +90,13 @@ A barra de estado mostra **INS** enquanto a escrita insere texto e **SUB** enqua
 
 ## Renomear {#rename}
 
-Coloque o cursor num símbolo e escolha **Procurar > Renomear**, ou prima Ctrl+R. Isto altera o símbolo em toda a solução, ao contrário de localizar e substituir, que só compara texto.
+Coloque o cursor num símbolo e escolha **Procurar > Renomear**, ou prima Ctrl+R, Ctrl+R. Isto altera o símbolo em toda a solução, ao contrário de localizar e substituir, que só compara texto.
 
 ## Formatação {#formatting}
 
 O menu **Editar > Formato** indenta, reformata e comenta código, muda maiúsculas e minúsculas, ordena linhas e converte entre tabulações e espaços. O menu de contexto do editor também tem comandos para comentar, indentar e reformatar o código.
 
-**Reformatar** (Ctrl+Shift+I) também funciona em ficheiros de projeto e outros ficheiros XML. Formata a seleção, ou o ficheiro inteiro se nada estiver selecionado. Altera apenas o espaço em branco entre a marcação. Um ficheiro que não seja XML bem formado fica como está, e o painel Erros diz porquê. Experimentei o caso do ficheiro inteiro a partir do menu de contexto num ficheiro `.xml`, em macOS com Apple silicon, mas não uma seleção, um ficheiro de projeto nem o atalho.
+**Reformatar** (Ctrl+K, Ctrl+D) também funciona em ficheiros de projeto e outros ficheiros XML. Formata a seleção, ou o ficheiro inteiro se nada estiver selecionado. Altera apenas o espaço em branco entre a marcação. Um ficheiro que não seja XML bem formado fica como está, e o painel Erros diz porquê. Experimentei o caso do ficheiro inteiro a partir do menu de contexto num ficheiro `.xml`, em macOS com Apple silicon, mas não uma seleção, um ficheiro de projeto nem o atalho.
 
 O editor pode fazer isto quando guarda. Em **Ferramentas > Opções > Editor de texto > Comportamento**, em **Guardar**, escolha **Formatar o documento ao Guardar e Guardar tudo**. A opção ao lado remove e ordena as diretivas `using` ao guardar. Ambas estão inicialmente desativadas. Experimentei a formatação com **Ficheiro > Guardar** num ficheiro C#; não experimentei a opção `using`.
 
@@ -129,7 +127,7 @@ O OpenDevelop pergunta sobre cada ficheiro alterado quando o fecha, também sobr
 
 ## Dobragem {#folding}
 
-Clique no marcador à esquerda de um bloco para o recolher. Ctrl+Shift+M faz o mesmo para o bloco no cursor e Ctrl+Shift+L para todos os blocos. **Editar > Dobragem > Mostrar apenas definições** recolhe os corpos dos métodos.
+Clique no marcador à esquerda de um bloco para o recolher. Ctrl+M, Ctrl+M faz o mesmo para o bloco no cursor e Ctrl+M, Ctrl+L para todos os blocos. **Editar > Dobragem > Mostrar apenas definições** recolhe os corpos dos métodos.
 
 ## Modelos de código {#code-templates}
 
