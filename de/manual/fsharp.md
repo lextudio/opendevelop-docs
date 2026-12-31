@@ -72,7 +72,7 @@ Ein F#-Projekt kann auf ein C#-Projekt verweisen. In einer F#-Datei kennen Vervo
 
 ## Code formatieren {#format-code}
 
-**Bearbeiten > Format > Neu formatieren** (Strg+Umschalt+I) braucht [Fantomas](https://fsprojects.github.io/fantomas/), den Formatierer von F#. Ohne ihn ändert sich nichts, und eine Meldung bietet an, ihn zu installieren. Sie können ihn auch selbst für eine Projektmappe installieren, im Ordner der Projektmappe:
+**Bearbeiten > Format > Neu formatieren** (Strg+K, Strg+D) braucht [Fantomas](https://fsprojects.github.io/fantomas/), den Formatierer von F#. Ohne ihn ändert sich nichts, und eine Meldung bietet an, ihn zu installieren. Sie können ihn auch selbst für eine Projektmappe installieren, im Ordner der Projektmappe:
 
 ```bash
 dotnet new tool-manifest

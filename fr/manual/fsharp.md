@@ -72,7 +72,7 @@ Un projet F# peut référencer un projet C#. Dans un fichier F#, la complétion,
 
 ## Mettre en forme le code {#format-code}
 
-**Editer > Format > Reformater** (Ctrl+Maj+I) a besoin de [Fantomas](https://fsprojects.github.io/fantomas/), l'outil de mise en forme de F#. Sans lui, rien ne change, et un message propose de l'installer. Vous pouvez aussi l'installer vous-même pour une solution, dans le dossier de la solution :
+**Editer > Format > Reformater** (Ctrl+K, Ctrl+D) a besoin de [Fantomas](https://fsprojects.github.io/fantomas/), l'outil de mise en forme de F#. Sans lui, rien ne change, et un message propose de l'installer. Vous pouvez aussi l'installer vous-même pour une solution, dans le dossier de la solution :
 
 ```bash
 dotnet new tool-manifest

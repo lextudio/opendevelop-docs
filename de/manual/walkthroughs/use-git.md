@@ -8,12 +8,7 @@ Dies ist die Einführung **Versionen mit Git verwalten** der IDE. Dort zeigt **H
 
 ## 1. Ein Repository öffnen {#open}
 
-Öffnen Sie eine Projektmappe, deren Ordner ein Git-Repository ist. Führen Sie für eine neue Projektmappe zuerst diese Befehle im Bereich „Terminal“ aus:
-
-```bash
-git init
-dotnet new gitignore
-```
+Öffnen Sie eine Projektmappe, deren Ordner ein Git-Repository ist. Wählen Sie für eine neue Projektmappe „Git-Repository erstellen“ im Bereich „Git-Änderungen“.
 
 ## 2. Eine Datei ändern {#change}
 

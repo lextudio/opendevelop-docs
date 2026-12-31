@@ -12,10 +12,10 @@ Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [OpenDeve
 
 | Seite | Was sie festlegt |
 |---|---|
-| **Sprache der Benutzeroberfläche** | Die Sprache der Menüs und Fenster. |
+| **Sprache der Benutzeroberfläche** | Die Sprache der Menüs und Fenster. Ab 6.0.1 hat jede Sprache in der Liste ihren eigenen Namen. |
 | **Visueller Stil** | Der visuelle Stil, die Statusleiste und die Symbolleisten und wo die Dokumentregisterkarten sind. |
 | **IDE-Design** | Das helle, dunkle oder blaue Design der Fenster. Siehe [Schriftarten, Farben und Designs](appearance.md). |
-| **Tastatur** | Die Tastenkombinationen. Siehe [Tastenkombinationen](shortcuts.md). |
+| **Tastatur** | Die Tastenkombinationen und ab 6.0.1 das Tastaturschema. Siehe [Tastenkombinationen](shortcuts.md). |
 | **Projekte und Projektmappen** | Wie Projekte erstellt werden. Siehe [Erstellen](building.md#build-options). |
 | **.NET SDK** | Das SDK, das Ihre Projekte erstellt, debuggt und testet. Siehe [OpenDevelop installieren](installation.md#choose-the-net-sdk). |
 | **Laden/Speichern** | Laden von Benutzerdaten, Erkennen von Änderungen außerhalb der IDE, die Standarddateicodierung und ob gelöschte Dateien in den [Papierkorb](projects.md#delete) wandern. |

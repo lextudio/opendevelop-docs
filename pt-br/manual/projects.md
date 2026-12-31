@@ -58,7 +58,7 @@ pasta acima tenha um projeto C# (`.csproj` ou `.shproj`). Nesse caso, o arquivo 
 | Para fazer isto | Comando |
 |---|---|
 | Depurar o arquivo, com pontos de interrupção | F5, ou **Depurar Aplicativo Baseado em Arquivo** no menu de contexto do editor |
-| Executá-lo no painel **Terminal** | Ctrl+F5, ou **Executar Aplicativo Baseado em Arquivo** no menu de contexto do editor |
+| Executá-lo no painel **Terminal** | Ctrl+F5 (Alt+F5 no macOS), ou **Executar Aplicativo Baseado em Arquivo** no menu de contexto do editor |
 
 Os dois comandos do menu de contexto também funcionam sem uma pasta aberta ou com uma solução aberta. Com uma solução aberta, F5 inicia a solução.
 
@@ -210,7 +210,7 @@ Quando você altera um arquivo que um projeto importa, como `Directory.Build.pro
 
 Clique com o botão direito em um projeto ou arquivo para ver estes comandos:
 
-- **Abrir pasta no Explorador de Arquivos** mostra a pasta no seu gerenciador de arquivos.
+- **Abrir pasta no Explorador de Arquivos** mostra a pasta no seu gerenciador de arquivos. A partir da 6.0.1, no macOS o nome é **Abrir pasta no Finder**, e no Linux **Abrir pasta no gerenciador de arquivos**.
 - **Abrir Pasta de Saída** mostra onde a compilação grava o programa.
 - **Abrir no Terminal** inicia um terminal nessa pasta.
 

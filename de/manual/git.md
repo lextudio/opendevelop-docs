@@ -46,6 +46,8 @@ Klicken Sie im Bereich **Projekte** mit der rechten Maustaste auf eine Projektma
 
 Öffnen Sie **Ansicht > Git-Änderungen**. Der Bereich ist rechts.
 
+Ab 6.0.1 wählen Sie, wenn die Projektmappe oder der geöffnete Ordner in keinem Git-Repository liegt, im Bereich **Git-Repository erstellen**. Es legt das Repository in diesem Ordner an, fügt eine `.gitignore` für .NET hinzu, falls keine vorhanden ist, und committet nichts. Der erste Branch heißt so, wie es Ihre Git-Einstellung `init.defaultBranch` vorgibt. Der Arbeitsbereich muss [vertrauenswürdig](first-project.md#open-a-project-you-already-have) sein.
+
 1. Zeigen Sie unter **Not staged** auf eine Datei und wählen Sie **Stagen**, oder **Alle stagen** über der Liste.
 2. Schreiben Sie die Commit-Nachricht.
 3. Wählen Sie **Commit**, oder drücken Sie Strg+Enter in der Nachricht.
@@ -55,6 +57,8 @@ Um den letzten Commit zu korrigieren, wählen Sie zuerst **Amend**. Ist die Nach
 **Änderungen verwerfen** verwirft, was nicht gestagt ist. OpenDevelop fragt Sie zweimal. Neue Dateien werden gelöscht. Das lässt sich nicht rückgängig machen.
 
 Die Schaltflächen oben führen Fetch, Pull, Push und Stash aus. Eine Zahl an **Pull** oder **Push** sagt, wie viele Commits warten.
+
+Ab 6.0.1 zeigt der Bereich nach einem Commit dessen Hash und Betreff. In einem Repository ohne Remote sind **Fetch**, **Pull** und **Push** ausgegraut.
 
 Eine Datei erscheint in der Liste, sobald Sie sie in OpenDevelop speichern, anlegen, löschen oder umbenennen.
 

@@ -18,7 +18,7 @@ La génération d'un projet peut exécuter du code de son dossier ; OpenDevelop 
 
 ## 3. Le générer {#build}
 
-Appuyez sur F8. Si quelque chose ne va pas, le volet « Liste d'erreurs » l'indique ; double-cliquez sur une entrée pour aller à l'endroit concerné. Si le SDK .NET est absent ou n'est pas le bon, choisissez-en un autre dans Outils > Options > .NET SDK. Marquez ensuite cette étape comme terminée.
+Appuyez sur Ctrl+Maj+B. Si quelque chose ne va pas, le volet « Liste d'erreurs » l'indique ; double-cliquez sur une entrée pour aller à l'endroit concerné. Si le SDK .NET est absent ou n'est pas le bon, choisissez-en un autre dans Outils > Options > .NET SDK. Marquez ensuite cette étape comme terminée.
 
 ## 4. L'exécuter {#run}
 

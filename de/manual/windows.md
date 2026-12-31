@@ -22,7 +22,7 @@ Dem Quellcode zufolge hat die Titelleiste eines Bereichs drei Schaltflächen:
 
 Ziehen Sie einen Bereich an eine andere Seite des Fensters oder lassen Sie ihn schweben. Die Docking-Bibliothek unterstützt das, und nichts in OpenDevelop schaltet es ab; es wurde nicht ausprobiert. Es gibt keinen Befehl, der einen einzelnen Bereich zurücksetzt.
 
-Unter macOS und Linux können Sie einen Bereich oder ein Dokument auch in ein schwebendes Fenster herausziehen, dieses Fenster an seiner einzigen Registerkarte verschieben und es wieder andocken, auch in ein anderes schwebendes Fenster. Unter Linux mit Wayland kann ein Programm nicht festlegen, wo seine Fenster erscheinen.
+Unter macOS und Linux können Sie einen Bereich oder ein Dokument auch in ein schwebendes Fenster herausziehen, dieses Fenster an seiner einzigen Registerkarte verschieben und es wieder andocken, auch in ein anderes schwebendes Fenster. Unter Linux mit Wayland kann ein Programm nicht festlegen, wo seine Fenster erscheinen. Daher öffnet sich ein schwebender Bereich wieder an einer Stelle, die das System wählt; Größe, Andocken und automatisches Ausblenden bleiben erhalten.
 
 Wenn Sie die letzte Registerkarte einer Gruppe oder eines Fensters schließen, wird das zuvor verwendete Dokument aktiv, sodass die Befehle des Menüs **Fenster** verfügbar bleiben.
 
@@ -36,6 +36,8 @@ Ein Layout ist die Anordnung der Bereiche, unter einem Namen gespeichert. Die La
 | **Fensterlayout anwenden** | Ein Untermenü. Es listet **Standard-Layout**, **Decompiler-Layout** und **Nur Dokumente** auf und dann die von Ihnen gespeicherten Layouts. |
 | **Fensterlayouts verwalten** | Öffnet ein Fenster für Ihre gespeicherten Layouts. |
 | **Fensterlayout zurücksetzen** | Kehrt zur Standardanordnung zurück. |
+
+Ab 6.0.1 wählen Sie nach **Nur Dokumente** oder einem gespeicherten Layout das angehakte Layout erneut, um Ihre eigene Anordnung zurückzubekommen. Änderungen, die Sie dazwischen an den Bereichen vorgenommen haben, gehen verloren.
 
 Die ältere Symbolleistenliste, die **Standard-Layout** anzeigte, und der Eintrag **&lt;Edit&gt;** mit seinem Fenster **Edit layouts** sind in dieser Version nicht vorhanden.
 

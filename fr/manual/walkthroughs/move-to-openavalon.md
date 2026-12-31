@@ -20,7 +20,7 @@ Ouvrez la solution. Dans le volet « Projets », cliquez avec le bouton droit su
 
 ## 3. Le générer {#build}
 
-Appuyez sur F8. La première génération télécharge OpenAvalon. Votre XAML et votre code restent tels quels. Si la génération signale une erreur, cherchez-la dans le guide de la dernière étape. Marquez ensuite cette étape comme terminée.
+Appuyez sur Ctrl+Maj+B. La première génération télécharge OpenAvalon. Votre XAML et votre code restent tels quels. Si la génération signale une erreur, cherchez-la dans le guide de la dernière étape. Marquez ensuite cette étape comme terminée.
 
 ## 4. Regarder la conception {#design}
 

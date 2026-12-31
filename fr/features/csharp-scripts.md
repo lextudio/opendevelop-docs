@@ -25,7 +25,7 @@ Ouvrez le dossier du fichier, puis le fichier.
 | Pour | Appuyez sur |
 |---|---|
 | Déboguer le fichier, avec points d'arrêt et variables | F5 |
-| L'exécuter dans le volet **Terminal** | Ctrl+F5 |
+| L'exécuter dans le volet **Terminal** | Ctrl+F5 (Alt+F5 sous macOS) |
 
 Le fichier a besoin d'instructions de niveau supérieur ou d'une méthode `Main` statique, et il ne doit y avoir aucun projet C# dans son dossier ni dans un dossier parent. Il s'exécute comme `dotnet run` exécute un fichier ; il vous faut donc le SDK .NET 10 ou ultérieur.
 

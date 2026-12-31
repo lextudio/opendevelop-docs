@@ -8,12 +8,7 @@ Este é o guia passo a passo **Guardar versões com o Git** do IDE. Nele, **Ajud
 
 ## 1. Abrir um repositório {#open}
 
-Abra uma solução cuja pasta seja um repositório Git. Para uma solução nova, execute antes estes comandos no painel "Terminal":
-
-```bash
-git init
-dotnet new gitignore
-```
+Abra uma solução cuja pasta seja um repositório Git. Para uma solução nova, escolha "Criar repositório Git" no painel "Alterações do Git".
 
 ## 2. Alterar um arquivo {#change}
 

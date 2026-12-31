@@ -42,4 +42,6 @@ Cuando elegí **Crear**, OpenDevelop escribió `HelloWorld.slnx` y la carpeta de
 | Pruebas | Proyectos de prueba de **xUnit**, **MSTest** o **NUnit**; consulte [Pruebas unitarias](unit-testing.md) |
 | Una aplicación para teléfono o multiplataforma | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+A partir de la 6.0.1, en macOS y Linux las plantillas de WPF y Windows Forms de Microsoft están al final de la lista, llevan la marca **Solo Windows** e indican la plantilla de OpenAvalon que se ejecuta en todas partes. Cuando crea allí un proyecto así, OpenDevelop pregunta si debe añadir `EnableWindowsTargeting`, que el proyecto necesita para compilarse fuera de Windows. **Cancelar** vuelve a la ventana.
+
 Los diseñadores de WPF y Windows Forms se describen en [Diseñadores visuales](designers.md).

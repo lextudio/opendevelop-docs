@@ -22,8 +22,7 @@ Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [C# lerne
 
 ## In einer Zeile anhalten {#stop-at-a-line}
 
-1. Klicken Sie in den Rand links neben `total += i;`, oder setzen Sie den Cursor in die Zeile und drücken Sie F7. Eine rote Markierung zeigt den
-   Haltepunkt.
+1. Klicken Sie in den Rand links neben `total += i;`, oder setzen Sie den Cursor in die Zeile und drücken Sie F9. Eine rote Markierung zeigt den Haltepunkt.
 2. Drücken Sie F5. Das Programm startet und hält an, bevor es diese Zeile ausführt.
 3. Sehen Sie sich den Bereich **Lokale Variablen** an: `total` ist 0 und `i` ist 1.
    ![Das Programm ist am Haltepunkt angehalten, und der Bereich zeigt die Variablen](../../manual/images/debugging.png)
@@ -36,8 +35,8 @@ Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [C# lerne
 | Aufgabe | Befehl | Taste |
 |---|---|---|
 | Im Debugger starten | **Debuggen > Ausführen** | F5 |
-| Ohne Debugger starten | **Debuggen > Ohne Debugger ausführen** | Strg+F5 |
-| Einen Haltepunkt setzen oder entfernen | **Debuggen > Haltepunkt umschalten** | F7 |
+| Ohne Debugger starten | **Debuggen > Ohne Debugger ausführen** | Strg+F5 (unter macOS Alt+F5) |
+| Einen Haltepunkt setzen oder entfernen | **Debuggen > Haltepunkt umschalten** | F9 |
 | Die Zeile ausführen | **Debuggen > Prozedurschritt** | F10 |
 | In die aufgerufene Methode gehen | **Debuggen > Einzelschritt** | F11 |
 | Die Methode beenden und im Aufrufer anhalten | **Debuggen > Ausführen bis Rücksprung** | Umschalt+F11 |
@@ -225,6 +224,8 @@ und die kennzeichnen, die Sie wiederfinden möchten; das Kennzeichnen habe ich n
   Hot Reload. Mit **Element auswählen** können Sie ein Element im Programm anklicken, um es im Baum zu finden, und dort einen lokalen Wert ändern. Solange das
   Programm angehalten ist, zeigen sie nichts Neues. Diese beiden habe ich nicht ausprobiert.
 
+  Ab 6.0.1 zeigt das Hot-Reload-Badge in der Titelleiste des laufenden Programms zwei Schaltflächen dafür an, wenn Sie darauf zeigen. **Live-Struktur der visuellen Elemente** holt die IDE mit diesem Fenster in den Vordergrund, und **Element auswählen** startet oder beendet die Auswahl eines Elements.
+
 Das Fenster **Register** enthält auch die Vektorregister und die Steuerregister für Gleitkommazahlen: `V0` bis `V31` auf ARM64 und `XMM0` bis `XMM15` auf
 x64. Ein 32-Bit-x86-Programm hat keine. Sie erscheinen nur, solange der oberste Frame der Aufrufliste ausgewählt ist. Die QuickInfo eines Vektorregisters liest es als
 Gleitkommazahlen doppelter und einfacher Genauigkeit und als ganze Zahlen. `V0` bis `V31` habe ich unter macOS mit Apple Silicon gesehen; x64 wurde nicht ausprobiert.
@@ -235,7 +236,7 @@ Eingabe entgegennimmt** unter **Extras > Optionen > Debugger** aus. Konnte das P
 nicht gestartet werden, kommt stattdessen die Ausgabe **Debuggen** nach vorn, mit dem Grund. Ein Programm,
 das nicht gestartet werden kann, habe ich nicht ausprobiert.
 
-Unter macOS und Linux läuft auch ein Konsolenprogramm, das Sie ohne Debugger starten (Ctrl+F5), im Bereich **Terminal**, gesteuert von derselben Option. Unter Windows behält es sein eigenes Konsolenfenster. **Prozess beenden** (Umschalt+F5) steht für ein solches Programm nicht zur Verfügung: Drücken Sie Ctrl+C in seiner Registerkarte oder schließen Sie die Registerkarte.
+Unter macOS und Linux läuft auch ein Konsolenprogramm, das Sie ohne Debugger starten (Ctrl+F5, unter macOS Alt+F5), im Bereich **Terminal**, gesteuert von derselben Option. Unter Windows behält es sein eigenes Konsolenfenster. **Prozess beenden** (Umschalt+F5) steht für ein solches Programm nicht zur Verfügung: Drücken Sie Ctrl+C in seiner Registerkarte oder schließen Sie die Registerkarte.
 
 **Einen Wert ändern.** Im Fenster **Lokale Variablen** können Sie einer lokalen Variablen einen neuen Wert geben. Dort können Sie auch die Member und Arrayelemente
 eines aufgeklappten Werts ändern. Das Ändern in **Überwachen**, in **Schnellüberwachung** und in der QuickInfo wurde nicht ausprobiert.

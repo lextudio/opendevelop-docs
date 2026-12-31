@@ -31,9 +31,8 @@ fenêtre, à côté du nom. [Types de projets et langages](templates.md) décrit
 
 ## Générer et exécuter {#build-and-run}
 
-1. Choisissez **Construire > Construire la solution**, ou appuyez sur F8. Le volet **Sortie** montre ce que fait la génération. Si elle trouve des erreurs dans le
-   code, le volet **Liste d'erreurs** les énumère ; double-cliquez sur l'une d'elles pour y accéder.
-2. Choisissez **Déboguer > Exécuter sans débogueur**, ou appuyez sur Ctrl+F5. Le programme démarre.
+1. Choisissez **Construire > Construire la solution**, ou appuyez sur Ctrl+Maj+B. Le volet **Sortie** montre ce que fait la génération. Si elle trouve des erreurs dans le code, le volet **Liste d'erreurs** les énumère ; double-cliquez sur l'une d'elles pour y accéder.
+2. Choisissez **Déboguer > Exécuter sans débogueur**, ou appuyez sur Ctrl+F5 (Alt+F5 sous macOS). Le programme démarre.
 3. Appuyez plutôt sur F5 pour l'exécuter dans le débogueur. [Débogage](debugging.md) montre ce que vous pouvez y faire.
 
 ## Ouvrir un projet que vous avez déjà {#open-a-project-you-already-have}

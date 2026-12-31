@@ -22,7 +22,7 @@ Según el código fuente, la barra de título de un panel tiene tres botones:
 
 Arrastre un panel a otro lado de la ventana o déjelo flotante. La biblioteca de acoplamiento lo admite y nada en OpenDevelop lo desactiva; no se probó. No hay ningún comando que restablezca un solo panel.
 
-En macOS y Linux, también puede arrastrar un panel o un documento fuera hasta una ventana flotante, mover esa ventana por su única pestaña y volver a acoplarlo, también en otra ventana flotante. Con Wayland en Linux, un programa no puede elegir dónde están sus ventanas.
+En macOS y Linux, también puede arrastrar un panel o un documento fuera hasta una ventana flotante, mover esa ventana por su única pestaña y volver a acoplarlo, también en otra ventana flotante. Con Wayland en Linux, un programa no puede elegir dónde están sus ventanas. Por eso, un panel flotante vuelve a abrirse en un lugar que elige el sistema; se conservan su tamaño, su acoplamiento y su ocultación automática.
 
 Cuando cierra la última pestaña de un grupo o de una ventana, se activa el documento que usaba antes, por lo que los comandos del menú **Ventana** siguen disponibles.
 
@@ -36,6 +36,8 @@ Un diseño es la disposición de los paneles, guardada con un nombre. Los diseñ
 | **Aplicar diseño de ventanas** | Un submenú. Enumera **Predeterminado**, **Diseño del descompilador** y **Solo documentos**, y después los diseños que haya guardado. |
 | **Manage Window Layouts...** | Abre una ventana para sus diseños guardados. |
 | **Restablecer diseño de ventanas** | Vuelve a la disposición estándar. |
+
+A partir de la 6.0.1, para recuperar su propia disposición después de **Solo documentos** o de un diseño guardado, vuelva a elegir el diseño marcado. Los cambios que haya hecho en los paneles entretanto se pierden.
 
 La lista antigua de la barra de herramientas que decía **Predeterminado**, y la entrada **&lt;Edit&gt;** con su ventana **Edit layouts**, no están en esta versión.
 

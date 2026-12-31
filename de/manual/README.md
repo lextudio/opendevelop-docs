@@ -104,5 +104,6 @@ Betriebssystem.
 **Erstellen > Projektmappe erstellen** bedeutet: Öffnen Sie das Menü **Erstellen** und wählen Sie **Projektmappe erstellen**. **Extras > Optionen** öffnet das
 Optionsfenster; die Namen dahinter sind die Kategorie und die Seite in diesem Fenster.
 
-Tastenkombinationen sind für Windows und Linux angegeben, mit den Tastennamen einer deutschen Tastatur: Strg ist auf anderen Tastaturen Ctrl, Umschalt ist Shift. Unter macOS gilt die Befehlstaste anstelle von Strg, also ist Strg+S auch Befehl+S. macOS
-behält sich einige Tastenkombinationen selbst vor. Sie können jede Tastenkombination unter **Extras > Optionen > Allgemein > Tastatur** ändern.
+Tastenkombinationen sind für Windows und Linux angegeben, mit den Tastennamen einer deutschen Tastatur: Strg ist auf anderen Tastaturen Ctrl, Umschalt ist Shift. Unter macOS gilt die Befehlstaste anstelle von Strg, also ist Strg+S auch Befehl+S. macOS behält sich einige Tastenkombinationen selbst vor, daher haben einige Befehle dort eine andere Taste: **Ohne Debugger ausführen** ist Alt+F5. Sie können jede Tastenkombination unter **Extras > Optionen > Allgemein > Tastatur** ändern.
+
+Ab 6.0.1 gelten die Tasten von Visual Studio, sofern Sie kein anderes [Tastaturschema](shortcuts.md) wählen.

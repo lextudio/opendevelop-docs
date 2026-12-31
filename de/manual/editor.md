@@ -50,15 +50,15 @@ Wenn OpenDevelop den Code an der Einfügemarke korrigieren oder verbessern kann,
 | Ziel | Befehl | Tastenkombination |
 |---|---|---|
 | Eine Zeile, ein Typ oder eine Datei | **Suchen > Gehe zu** | Strg+G |
-| Die Definition eines Symbols | **Suchen > Gehe zu Definition** | Strg+Enter oder Strg+Klick |
+| Die Definition eines Symbols | **Suchen > Gehe zu Definition** | F12 oder Strg+Klick |
 | Die Implementierung eines Schnittstellenmembers | **Suchen > Gehe zu Implementierung** | Strg+F12 |
 | Der Typ einer Variablen oder eines Members | **Suchen > Gehe zu Typdefinition** | |
-| Alle Verwendungen eines Symbols | **Suchen > Verweise suchen** | F12 |
+| Alle Verwendungen eines Symbols | **Suchen > Verweise suchen** | Umschalt+F12 |
 | Die Stellen, die eine Methode aufrufen | **Suchen > Aufrufer suchen** | |
 | Die Methoden, die eine Methode aufruft | **Suchen > Aufgerufene Funktionen suchen** | |
 | Abgeleitete Typen und Überschreibungen | **Suchen > Abgeleitete Symbole suchen** | F6 |
-| Basistypen und -member | **Suchen > Basissymbole suchen** | Umschalt+F6 |
-| Die passende Klammer | **Suchen > Zur passenden Klammer** | Strg+B |
+| Basistypen und -member | **Suchen > Basissymbole suchen** | Alt+Pos1 |
+| Die passende Klammer | **Suchen > Zur passenden Klammer** | Strg+] |
 | Die nächste Registerkarte | **Fenster > Nächstes Fenster** | Strg+Tab |
 
 **Suchen > Gehe zu** (Strg+G) listet kurz nach dem Tippen auch die Symbole der Projektmappe auf, etwa Typen und Methoden. Die Aufrufer und die aufgerufenen Methoden werden im Bereich **Suchergebnisse** angezeigt. „Gehe zu Implementierung“ und „Gehe zu Typdefinition“ springen an die Stelle. Was sie tun, wenn es mehrere Stellen gibt, wurde nicht ausprobiert.
@@ -69,9 +69,7 @@ In einer großen Projektmappe kann **Verweise suchen** eine Minute oder länger 
 
 In C# und Visual Basic sagt eine Zeile über jedem Typ und Member, wie oft er verwendet wird, etwa „3 references“. Das ist OpenLens. Klicken Sie darauf, um die Liste der Stellen zu sehen. Eine Zählung endet bei „99+ references“, wie in Visual Studio. Die Liste enthält dennoch alle, in einer großen Projektmappe kann das Öffnen aber eine Minute oder länger dauern; die Statusleiste zeigt, dass die Suche läuft.
 
-Die ältere Tastenkombination Strg+F6 für **Basissymbole suchen** funktioniert unter Windows und Linux weiterhin, macOS behält sie aber für sich.
-
-Ein Lesezeichen markiert eine Zeile, zu der Sie zurückkehren möchten. Strg+M setzt oder entfernt eines, und Strg+. und Strg+, gehen zum nächsten und zum vorherigen. Der Bereich **Lesezeichen** listet alle auf.
+Ein Lesezeichen markiert eine Zeile, zu der Sie zurückkehren möchten. Strg+K, Strg+K setzt oder entfernt eines, und Strg+K, Strg+N und Strg+K, Strg+P springen zum nächsten und zum vorherigen. Der Bereich **Lesezeichen** listet alle auf.
 
 ## Ziehen und Ablegen {#drag-and-drop}
 
@@ -92,13 +90,13 @@ Die Statusleiste zeigt **EINFG**, während das Tippen Text einfügt, und **ÜB**
 
 ## Umbenennen {#rename}
 
-Setzen Sie die Einfügemarke auf ein Symbol und wählen Sie **Suchen > Umbenennen**, oder drücken Sie Strg+R. Das ändert das Symbol überall in der Projektmappe, anders als Suchen und Ersetzen, das nur Text vergleicht.
+Setzen Sie die Einfügemarke auf ein Symbol und wählen Sie **Suchen > Umbenennen**, oder drücken Sie Strg+R, Strg+R. Das ändert das Symbol überall in der Projektmappe, anders als Suchen und Ersetzen, das nur Text vergleicht.
 
 ## Formatierung {#formatting}
 
 Das Menü **Bearbeiten > Format** rückt ein, formatiert neu und kommentiert Code aus, ändert die Groß-/Kleinschreibung, sortiert Zeilen und wandelt zwischen Tabulatoren und Leerzeichen um. Auch das Kontextmenü des Editors hat Befehle zum Auskommentieren, Einrücken und Neuformatieren des Codes.
 
-**Neu formatieren** (Strg+Umschalt+I) funktioniert auch in Projektdateien und anderen XML-Dateien. Es formatiert die Auswahl oder, wenn nichts ausgewählt ist, die ganze Datei. Es ändert nur den Leerraum zwischen dem Markup. Eine Datei, die kein wohlgeformtes XML ist, bleibt, wie sie ist, und die Fehlerliste sagt, warum. Ich habe den Fall der ganzen Datei über das Kontextmenü in einer `.xml`-Datei unter macOS mit Apple Silicon ausprobiert, aber weder eine Auswahl noch eine Projektdatei noch die Tastenkombination.
+**Neu formatieren** (Strg+K, Strg+D) funktioniert auch in Projektdateien und anderen XML-Dateien. Es formatiert die Auswahl oder, wenn nichts ausgewählt ist, die ganze Datei. Es ändert nur den Leerraum zwischen dem Markup. Eine Datei, die kein wohlgeformtes XML ist, bleibt, wie sie ist, und die Fehlerliste sagt, warum. Ich habe den Fall der ganzen Datei über das Kontextmenü in einer `.xml`-Datei unter macOS mit Apple Silicon ausprobiert, aber weder eine Auswahl noch eine Projektdatei noch die Tastenkombination.
 
 Der Editor kann das beim Speichern tun. Wählen Sie unter **Extras > Optionen > Text-Editor > Verhalten** unter **Speichern** die Option **Dokument beim Speichern und Alles speichern formatieren**. Die Option daneben entfernt und sortiert beim Speichern die `using`-Direktiven. Beide sind zunächst ausgeschaltet. Ich habe das Formatieren mit **Datei > Speichern** bei einer C#-Datei ausprobiert; die Option für `using` habe ich nicht ausprobiert.
 
@@ -129,7 +127,7 @@ OpenDevelop fragt beim Schließen nach jeder geänderten Datei, auch nach einer,
 
 ## Gliederung {#folding}
 
-Klicken Sie auf die Markierung links neben einem Block, um ihn zuzuklappen. Strg+Umschalt+M tut dasselbe für den Block an der Einfügemarke, Strg+Umschalt+L für alle Blöcke. **Bearbeiten > Gliederung > Nur Definitionen anzeigen** klappt die Methodenrümpfe zu.
+Klicken Sie auf die Markierung links neben einem Block, um ihn zuzuklappen. Strg+M, Strg+M tut dasselbe für den Block an der Einfügemarke, Strg+M, Strg+L für alle Blöcke. **Bearbeiten > Gliederung > Nur Definitionen anzeigen** klappt die Methodenrümpfe zu.
 
 ## Codevorlagen {#code-templates}
 

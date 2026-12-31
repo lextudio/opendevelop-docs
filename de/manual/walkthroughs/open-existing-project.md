@@ -18,7 +18,7 @@ Beim Erstellen eines Projekts kann Code aus seinem Ordner ausgeführt werden, da
 
 ## 3. Das Programm erstellen {#build}
 
-Drücken Sie F8. Wenn etwas nicht stimmt, führt der Bereich „Fehlerliste“ es auf; doppelklicken Sie auf einen Eintrag, um zur Stelle zu gelangen. Wenn das .NET SDK fehlt oder das falsche ist, wählen Sie unter Extras > Optionen > .NET SDK ein anderes. Markieren Sie diesen Schritt dann als erledigt.
+Drücken Sie Strg+Umschalt+B. Wenn etwas nicht stimmt, führt der Bereich „Fehlerliste“ es auf; doppelklicken Sie auf einen Eintrag, um zur Stelle zu gelangen. Wenn das .NET SDK fehlt oder das falsche ist, wählen Sie unter Extras > Optionen > .NET SDK ein anderes. Markieren Sie diesen Schritt dann als erledigt.
 
 ## 4. Ausführen {#run}
 

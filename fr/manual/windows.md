@@ -22,7 +22,7 @@ D'après le code source, la barre de titre d'un volet a trois boutons :
 
 Faites glisser un volet vers un autre côté de la fenêtre ou laissez-le flotter. La bibliothèque d'ancrage le permet et rien dans OpenDevelop ne le désactive ; cela n'a pas été essayé. Il n'y a pas de commande qui réinitialise un seul volet.
 
-Sous macOS et Linux, vous pouvez aussi faire sortir un volet ou un document dans une fenêtre flottante, déplacer cette fenêtre par son unique onglet et l'ancrer de nouveau, y compris dans une autre fenêtre flottante. Avec Wayland sous Linux, un programme ne peut pas choisir où se placent ses fenêtres.
+Sous macOS et Linux, vous pouvez aussi faire sortir un volet ou un document dans une fenêtre flottante, déplacer cette fenêtre par son unique onglet et l'ancrer de nouveau, y compris dans une autre fenêtre flottante. Avec Wayland sous Linux, un programme ne peut pas choisir où se placent ses fenêtres. Un volet flottant se rouvre donc à un endroit choisi par le système ; sa taille, son ancrage et son masquage automatique sont conservés.
 
 Lorsque vous fermez le dernier onglet d'un groupe ou d'une fenêtre, le document que vous utilisiez auparavant devient actif, de sorte que les commandes du menu **Fenêtre** restent disponibles.
 
@@ -36,6 +36,8 @@ Une disposition est l'agencement des volets, enregistré sous un nom. Les dispos
 | **Appliquer la disposition des fenêtres** | Un sous-menu. Il répertorie **Par défaut**, **Disposition du décompilateur** et **Documents uniquement**, puis les dispositions que vous avez enregistrées. |
 | **Gérer les dispositions des fenêtres...** | Ouvre une fenêtre pour vos dispositions enregistrées. |
 | **Réinitialiser la disposition des fenêtres** | Revient à l'agencement standard. |
+
+À partir de la version 6.0.1, pour retrouver votre propre disposition après **Documents uniquement** ou une disposition enregistrée, choisissez de nouveau la disposition cochée. Les changements que vous avez apportés aux volets entre-temps sont perdus.
 
 L'ancienne liste de la barre d'outils qui indiquait **Default layout**, et l'entrée **&lt;Edit&gt;** avec sa fenêtre **Edit layouts**, ne sont pas dans cette version.
 

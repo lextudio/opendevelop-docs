@@ -22,8 +22,7 @@ Para seguir as etapas no IDE, use um guia passo a passo: [Aprender C#](walkthrou
 
 ## Parar em uma linha {#stop-at-a-line}
 
-1. Clique na margem à esquerda de `total += i;`, ou coloque o cursor na linha e pressione F7. Uma marca vermelha mostra o
-   ponto de interrupção.
+1. Clique na margem à esquerda de `total += i;`, ou coloque o cursor na linha e pressione F9. Uma marca vermelha mostra o ponto de interrupção.
 2. Pressione F5. O programa é iniciado e para antes de executar essa linha.
 3. Veja o painel **Variáveis Locais**: `total` é 0 e `i` é 1.
    ![O programa está parado no ponto de interrupção, e o painel mostra as variáveis](../../manual/images/debugging.png)
@@ -36,8 +35,8 @@ Para seguir as etapas no IDE, use um guia passo a passo: [Aprender C#](walkthrou
 | Para fazer isto | Comando | Atalho |
 |---|---|---|
 | Iniciar no depurador | **Depurar > Executar** | F5 |
-| Iniciar sem o depurador | **Depurar > Executar sem depuração** | Ctrl+F5 |
-| Definir ou remover um ponto de interrupção | **Depurar > Alternar ponto de interrupção** | F7 |
+| Iniciar sem o depurador | **Depurar > Executar sem depuração** | Ctrl+F5 (Alt+F5 no macOS) |
+| Definir ou remover um ponto de interrupção | **Depurar > Alternar ponto de interrupção** | F9 |
 | Executar a linha | **Depurar > Contornar** | F10 |
 | Entrar no método que ela chama | **Depurar > Intervir** | F11 |
 | Terminar o método e parar em quem o chamou | **Depurar > Sair** | Shift+F11 |
@@ -225,6 +224,8 @@ eles e sinalizar os que quer encontrar de novo; não testei a sinalização.
   Hot Reload. **Selecionar elemento** permite clicar em um elemento no programa para encontrá-lo na árvore, e ali você pode alterar um valor local. Enquanto o
   programa está pausado, elas não mostram nada de novo. Não testei essas duas janelas.
 
+  A partir da 6.0.1, quando você aponta para o selo do Hot Reload na barra de título do programa em execução, ele mostra dois botões para elas. **Árvore Visual Dinâmica** traz o IDE para a frente com essa janela, e **Selecionar elemento** inicia ou encerra a seleção de um elemento.
+
 A janela **Registradores** também tem os registradores de vetor e os de controle de ponto flutuante: de `V0` a `V31` em ARM64 e de `XMM0` a `XMM15` em
 x64. Um programa x86 de 32 bits não tem nenhum. Eles aparecem somente enquanto o quadro superior da pilha de chamadas está selecionado. A dica de ferramenta de um registrador de vetor o lê como
 valores double, float e inteiros. Vi de `V0` a `V31` no macOS com Apple silicon; x64 não foi testado.
@@ -235,7 +236,7 @@ a entrada deles** em **Ferramentas > Opções > Depuração**. Se o programa
 não puder ser iniciado, a saída **Depurar** vem para a frente, com o motivo. Não testei um programa
 que não pode ser iniciado.
 
-No macOS e no Linux, um programa de console que você inicia sem o depurador (Ctrl+F5) também é executado no painel **Terminal**, conforme a mesma opção. No Windows, ele mantém a própria janela de console. **Parar processo** (Shift+F5) não está disponível para um programa assim: pressione Ctrl+C na guia dele ou feche a guia.
+No macOS e no Linux, um programa de console que você inicia sem o depurador (Ctrl+F5, no macOS Alt+F5) também é executado no painel **Terminal**, conforme a mesma opção. No Windows, ele mantém a própria janela de console. **Parar processo** (Shift+F5) não está disponível para um programa assim: pressione Ctrl+C na guia dele ou feche a guia.
 
 **Alterar um valor.** Na janela **Variáveis Locais**, dê um novo valor a uma variável local. Ali você também pode alterar os membros e os elementos de matriz
 de um valor expandido. Alterá-los em **Inspeção**, em **Inspeção Rápida** e na dica de ferramenta não foi testado.

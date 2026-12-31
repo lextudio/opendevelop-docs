@@ -22,8 +22,7 @@ Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Apprendre C#
 
 ## S'arrêter à une ligne {#stop-at-a-line}
 
-1. Cliquez dans la marge à gauche de `total += i;`, ou placez le curseur sur la ligne et appuyez sur F7. Une marque rouge montre le
-   point d'arrêt.
+1. Cliquez dans la marge à gauche de `total += i;`, ou placez le curseur sur la ligne et appuyez sur F9. Une marque rouge montre le point d'arrêt.
 2. Appuyez sur F5. Le programme démarre et s'arrête avant d'exécuter cette ligne.
 3. Regardez le volet **Variables locales** : `total` vaut 0 et `i` vaut 1.
    ![Le programme est arrêté au point d'arrêt, et le volet montre les variables](../../manual/images/debugging.png)
@@ -36,8 +35,8 @@ Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Apprendre C#
 | Pour faire ceci | Commande | Raccourci |
 |---|---|---|
 | Démarrer dans le débogueur | **Déboguer > Exécuter** | F5 |
-| Démarrer sans le débogueur | **Déboguer > Exécuter sans débogueur** | Ctrl+F5 |
-| Placer ou retirer un point d'arrêt | **Déboguer > Activer/Désactiver un point d'arrêt** | F7 |
+| Démarrer sans le débogueur | **Déboguer > Exécuter sans débogueur** | Ctrl+F5 (Alt+F5 sous macOS) |
+| Placer ou retirer un point d'arrêt | **Déboguer > Activer/Désactiver un point d'arrêt** | F9 |
 | Exécuter la ligne | **Déboguer > Pas-à-pas principal** | F10 |
 | Entrer dans la méthode qu'elle appelle | **Déboguer > Pas-à-pas détaillé** | F11 |
 | Terminer la méthode et s'arrêter dans l'appelant | **Déboguer > Pas-à-pas sortant** | Maj+F11 |
@@ -225,6 +224,8 @@ et marquer ceux que vous voulez retrouver ; je n'ai pas essayé le marquage.
   Hot Reload. **Sélectionner un élément** vous permet de cliquer sur un élément du programme pour le trouver dans l'arborescence, et vous pouvez y modifier une valeur locale. Pendant que le
   programme est en pause, elles ne montrent rien de nouveau. Je n'ai pas essayé ces deux fenêtres.
 
+  À partir de la version 6.0.1, quand vous pointez le badge Hot Reload dans la barre de titre du programme en cours d'exécution, il affiche deux boutons pour elles. **Arborescence d'éléments visuels en direct** amène l'IDE au premier plan avec cette fenêtre, et **Sélectionner un élément** démarre ou arrête la sélection d'un élément.
+
 La fenêtre **Registres** contient aussi les registres vectoriels et les registres de contrôle à virgule flottante : `V0` à `V31` sur ARM64, et `XMM0` à `XMM15` sur
 x64. Un programme x86 32 bits n'en a pas. Ils ne sont montrés que si la trame supérieure de la pile des appels est sélectionnée. L'info-bulle d'un registre vectoriel l'interprète comme
 des doubles, des floats et des entiers. J'ai vu `V0` à `V31` sous macOS avec une puce Apple ; x64 n'a pas été essayé.
@@ -235,7 +236,7 @@ reçoit leurs entrées** dans **Outils > Options > Débogage**. Si le programme
 n'a pas pu être démarré, c'est la sortie **Déboguer** qui passe au premier plan, avec la raison. Je n'ai pas essayé un programme
 qui ne peut pas être démarré.
 
-Sur macOS et Linux, un programme console que vous démarrez sans le débogueur (Ctrl+F5) s'exécute aussi dans le volet **Terminal**, selon la même option. Sous Windows, il garde sa propre fenêtre de console. **Arrêter le processus** (Maj+F5) n'est pas disponible pour un tel programme : appuyez sur Ctrl+C dans son onglet, ou fermez l'onglet.
+Sur macOS et Linux, un programme console que vous démarrez sans le débogueur (Ctrl+F5, sous macOS Alt+F5) s'exécute aussi dans le volet **Terminal**, selon la même option. Sous Windows, il garde sa propre fenêtre de console. **Arrêter le processus** (Maj+F5) n'est pas disponible pour un tel programme : appuyez sur Ctrl+C dans son onglet, ou fermez l'onglet.
 
 **Modifier une valeur.** Dans la fenêtre **Variables locales**, donnez une nouvelle valeur à une variable locale. Vous pouvez aussi y modifier les membres et les éléments
 de tableau d'une valeur développée. Les modifier dans **Espions**, **Espion express** et l'info-bulle n'a pas été essayé.

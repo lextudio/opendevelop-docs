@@ -25,7 +25,7 @@ Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [C# in ei
 | Dazu | Drücken Sie |
 |---|---|
 | Die Datei debuggen, mit Haltepunkten und Variablen | F5 |
-| Sie im Bereich **Terminal** ausführen | Strg+F5 |
+| Sie im Bereich **Terminal** ausführen | Strg+F5 (unter macOS Alt+F5) |
 
 Die Datei braucht Anweisungen auf oberster Ebene oder eine statische Methode `Main`, und in ihrem Ordner oder einem übergeordneten darf kein C#-Projekt liegen. Sie läuft so, wie `dotnet run` eine Datei ausführt, daher brauchen Sie das .NET SDK 10 oder neuer.
 

@@ -58,7 +58,7 @@ dossier parent contient un projet C# (`.csproj` ou `.shproj`). Le fichier appart
 | Pour faire ceci | Commande |
 |---|---|
 | Déboguer le fichier, avec des points d'arrêt | F5, ou **Déboguer l'application basée sur un fichier** dans le menu contextuel de l'éditeur |
-| L'exécuter dans le volet **Terminal** | Ctrl+F5, ou **Exécuter l'application basée sur un fichier** dans le menu contextuel de l'éditeur |
+| L'exécuter dans le volet **Terminal** | Ctrl+F5 (Alt+F5 sous macOS), ou **Exécuter l'application basée sur un fichier** dans le menu contextuel de l'éditeur |
 
 Les deux commandes du menu contextuel fonctionnent aussi sans dossier ouvert, ou pendant qu'une solution est ouverte. Quand une solution est ouverte, F5 démarre la solution.
 
@@ -210,7 +210,7 @@ Lorsque vous modifiez un fichier qu'un projet importe, comme `Directory.Build.pr
 
 Cliquez avec le bouton droit sur un projet ou un fichier pour ces commandes :
 
-- **Ouvrir le dossier dans l'explorateur** montre le dossier dans votre gestionnaire de fichiers.
+- **Ouvrir le dossier dans l'explorateur** montre le dossier dans votre gestionnaire de fichiers. À partir de la version 6.0.1, sous macOS, il s'appelle **Ouvrir le dossier dans le Finder**, et sous Linux **Ouvrir le dossier dans le gestionnaire de fichiers**.
 - **Ouvrir le dossier de sortie** montre où la génération écrit le programme.
 - **Ouvrir dans le terminal** démarre un terminal dans ce dossier.
 

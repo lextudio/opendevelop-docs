@@ -104,5 +104,6 @@ sistema operativo.
 **Generar > Generar Solución** significa: abra el menú **Generar** y elija **Generar Solución**. **Herramientas > Opciones** abre la
 ventana de opciones; los nombres que siguen son la categoría y la página en esa ventana.
 
-Los métodos abreviados están escritos para Windows y Linux. En macOS, Comando también funciona en lugar de Ctrl, así que Ctrl+S es también Comando+S. macOS
-se reserva algunos métodos abreviados. Puede cambiar cualquiera en **Herramientas > Opciones > General > Teclado**.
+Los métodos abreviados están escritos para Windows y Linux. En macOS, Comando también funciona en lugar de Ctrl, así que Ctrl+S es también Comando+S. macOS se reserva algunos métodos abreviados, por lo que unos pocos comandos tienen allí otra tecla: **Ejecutar sin depurador** es Alt+F5. Puede cambiar cualquiera en **Herramientas > Opciones > General > Teclado**.
+
+A partir de la 6.0.1, las teclas son las de Visual Studio, salvo que elija otro [esquema de teclado](shortcuts.md).

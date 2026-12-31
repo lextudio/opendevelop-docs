@@ -50,15 +50,15 @@ Cuando OpenDevelop puede corregir o mejorar el código situado en el cursor, mue
 | Ir a | Comando | Método abreviado |
 |---|---|---|
 | Una línea, un tipo o un archivo | **Buscar > Ir a** | Ctrl+G |
-| La definición de un símbolo | **Buscar > Ir a Definición** | Ctrl+Intro, o Ctrl+clic |
+| La definición de un símbolo | **Buscar > Ir a Definición** | F12, o Ctrl+clic |
 | La implementación de un miembro de interfaz | **Buscar > Ir a implementación** | Ctrl+F12 |
 | El tipo de una variable o un miembro | **Buscar > Ir a la definición del tipo** | |
-| Todos los usos de un símbolo | **Buscar > Buscar referencias** | F12 |
+| Todos los usos de un símbolo | **Buscar > Buscar Referencias** | Mayús+F12 |
 | Los lugares que llaman a un método | **Buscar > Buscar llamadores** | |
 | Los métodos a los que llama un método | **Buscar > Buscar funciones llamadas** | |
 | Tipos derivados e invalidaciones | **Buscar > Buscar símbolos derivados** | F6 |
-| Tipos y miembros base | **Buscar > Buscar símbolos base** | Mayús+F6 |
-| La llave correspondiente | **Buscar > Ir a Llave correspondiente** | Ctrl+B |
+| Tipos y miembros base | **Buscar > Buscar símbolos base** | Alt+Home |
+| La llave correspondiente | **Buscar > Ir a Llave correspondiente** | Ctrl+] |
 | La pestaña siguiente | **Ventana > Siguiente ventana** | Ctrl+Tab |
 
 **Buscar > Ir a** (Ctrl+G) enumera además los símbolos de la solución, como tipos y métodos, un momento después de escribir. Los llamadores y los métodos llamados se muestran en el panel **Resultados de la búsqueda**. Ir a implementación e Ir a la definición del tipo saltan al lugar. No se probó qué hacen cuando hay varios lugares.
@@ -69,9 +69,7 @@ En una solución grande, **Buscar referencias** puede tardar un minuto o más. L
 
 En C# y Visual Basic, una línea sobre cada tipo y miembro indica cuántas veces se usa, como "3 references". Es OpenLens. Haga clic en ella para ver la lista de lugares. El recuento termina en "99+ references", como en Visual Studio. La lista sigue teniéndolos todos, pero en una solución grande puede tardar un minuto o más en abrirse; la barra de estado muestra que se está realizando la búsqueda.
 
-La tecla antigua Ctrl+F6 de **Buscar símbolos base** sigue funcionando en Windows y Linux, pero macOS se la reserva.
-
-Un marcador señala una línea a la que quiere volver. Ctrl+M pone o quita uno, y Ctrl+. y Ctrl+, van al siguiente y al anterior. El panel **Marcadores** los enumera todos.
+Un marcador señala una línea a la que quiere volver. Ctrl+K, Ctrl+K pone o quita uno, y Ctrl+K, Ctrl+N y Ctrl+K, Ctrl+P van al siguiente y al anterior. El panel **Marcadores** los enumera todos.
 
 ## Arrastrar y colocar {#drag-and-drop}
 
@@ -92,13 +90,13 @@ La barra de estado muestra **INS** mientras al escribir se inserta texto, y **OV
 
 ## Cambiar nombre {#rename}
 
-Ponga el cursor en un símbolo y elija **Buscar > Cambiar nombre**, o pulse Ctrl+R. Esto cambia el símbolo en toda la solución, a diferencia de buscar y reemplazar, que solo compara texto.
+Ponga el cursor en un símbolo y elija **Buscar > Cambiar nombre**, o pulse Ctrl+R, Ctrl+R. Esto cambia el símbolo en toda la solución, a diferencia de buscar y reemplazar, que solo compara texto.
 
 ## Formato {#formatting}
 
 El menú **Editar > Formato** sangra, vuelve a dar formato y convierte código en comentario, cambia las mayúsculas y minúsculas, ordena líneas y convierte entre tabulaciones y espacios. El menú contextual del editor tiene además comandos para comentar, sangrar y volver a dar formato al código.
 
-**Volver a dar formato** (Ctrl+Mayús+I) funciona también en los archivos de proyecto y otros archivos XML. Da formato a la selección, o a todo el archivo si no hay nada seleccionado. Solo cambia el espacio en blanco entre las etiquetas. Un archivo que no sea XML bien formado se queda como está, y el panel Errores explica por qué. Probé el caso del archivo completo desde el menú contextual en un archivo `.xml`, en macOS con Apple silicon, pero no una selección, un archivo de proyecto ni el método abreviado.
+**Reformatear** (Ctrl+K, Ctrl+D) funciona también en los archivos de proyecto y otros archivos XML. Da formato a la selección, o a todo el archivo si no hay nada seleccionado. Solo cambia el espacio en blanco entre las etiquetas. Un archivo que no sea XML bien formado se queda como está, y el panel Errores explica por qué. Probé el caso del archivo completo desde el menú contextual en un archivo `.xml`, en macOS con Apple silicon, pero no una selección, un archivo de proyecto ni el método abreviado.
 
 El editor puede hacerlo al guardar. En **Herramientas > Opciones > Editor de Texto > Comportamiento**, en **Guardado**, elija **Dar formato al documento al Guardar y Guardar todo**. La opción de al lado quita y ordena las directivas `using` al guardar. Las dos están desactivadas al principio. Probé el formato con **Archivo > Guardar** en un archivo de C#; no probé la opción de `using`.
 
@@ -129,7 +127,7 @@ OpenDevelop pregunta por todos los archivos modificados cuando lo cierra, tambi�
 
 ## Plegado {#folding}
 
-Haga clic en el marcador situado a la izquierda de un bloque para contraerlo. Ctrl+Mayús+M hace lo mismo con el bloque del cursor, y Ctrl+Mayús+L con todos los bloques. **Editar > Plegado > Mostrar definiciones solamente** contrae los cuerpos de los métodos.
+Haga clic en el marcador situado a la izquierda de un bloque para contraerlo. Ctrl+M, Ctrl+M hace lo mismo con el bloque del cursor, y Ctrl+M, Ctrl+L con todos los bloques. **Editar > Plegado > Mostrar definiciones solamente** contrae los cuerpos de los métodos.
 
 ## Plantillas de código {#code-templates}
 

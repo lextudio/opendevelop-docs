@@ -30,7 +30,7 @@ Bouton dans l'IDE : **Démarrer le débogage**
 
 ## 4. Déboguer une requête {#breakpoint}
 
-Laissez le programme s'exécuter. Cliquez sur new dans votre ligne et appuyez sur F7 pour y placer un point d'arrêt. Rechargez l'adresse dans le navigateur : le programme s'arrête et le volet « Variables locales » affiche le nom. F5 envoie la réponse.
+Laissez le programme s'exécuter. Cliquez sur new dans votre ligne et appuyez sur F9 pour y placer un point d'arrêt. Rechargez l'adresse dans le navigateur : le programme s'arrête et le volet « Variables locales » affiche le nom. F5 envoie la réponse.
 
 ## 5. Décrire l'API aux autres {#openapi}
 

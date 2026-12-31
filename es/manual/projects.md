@@ -58,7 +58,7 @@ carpeta superior tenga un proyecto de C# (`.csproj` o `.shproj`). En ese caso, e
 | Para hacer esto | Comando |
 |---|---|
 | Depurar el archivo, con puntos de interrupción | F5, o **Depurar aplicación basada en archivos** en el menú contextual del editor |
-| Ejecutarlo en el panel **Terminal** | Ctrl+F5, o **Ejecutar aplicación basada en archivos** en el menú contextual del editor |
+| Ejecutarlo en el panel **Terminal** | Ctrl+F5 (Alt+F5 en macOS), o **Ejecutar aplicación basada en archivos** en el menú contextual del editor |
 
 Los dos comandos del menú contextual funcionan también sin una carpeta abierta o con una solución abierta. Con una solución abierta, F5 inicia la solución.
 
@@ -210,7 +210,7 @@ Cuando cambia un archivo que un proyecto importa, como `Directory.Build.props`, 
 
 Haga clic con el botón derecho en un proyecto o un archivo para ver estos comandos:
 
-- **Abrir Carpeta en el Explorador** muestra la carpeta en su administrador de archivos.
+- **Abrir Carpeta en el Explorador** muestra la carpeta en su administrador de archivos. A partir de la 6.0.1, en macOS se llama **Abrir carpeta en el Finder**, y en Linux **Abrir carpeta en el gestor de archivos**.
 - **Abrir Carpeta de Salida** muestra dónde escribe la compilación el programa.
 - **Abrir en terminal** inicia un terminal en esa carpeta.
 

@@ -30,7 +30,7 @@ Botão no IDE: **Iniciar depuração**
 
 ## 4. Depurar uma solicitação {#breakpoint}
 
-Deixe o programa em execução. Clique em new na sua linha e pressione F7 para definir ali um ponto de interrupção. Carregue o endereço de novo no navegador: o programa para e o painel "Variáveis Locais" mostra o nome. F5 envia a resposta.
+Deixe o programa em execução. Clique em new na sua linha e pressione F9 para definir ali um ponto de interrupção. Carregue o endereço de novo no navegador: o programa para e o painel "Variáveis Locais" mostra o nome. F5 envia a resposta.
 
 ## 5. Descrever a API para outras pessoas {#openapi}
 

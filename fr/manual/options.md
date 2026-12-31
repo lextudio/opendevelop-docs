@@ -12,10 +12,10 @@ Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Découvrir O
 
 | Page | Ce qu'elle définit |
 |---|---|
-| **Langue de l'interface** | La langue des menus et des fenêtres. |
+| **Langue de l'interface** | La langue des menus et des fenêtres. À partir de la version 6.0.1, chaque langue a son propre nom dans la liste. |
 | **Style visuel** | Le style visuel, la barre d'état et les barres d'outils, et l'emplacement des onglets de document. |
 | **Thème de l'IDE** | Le thème clair, sombre ou bleu des fenêtres. Voir [Polices, couleurs et thèmes](appearance.md). |
-| **Clavier** | Les raccourcis. Voir [Raccourcis clavier](shortcuts.md). |
+| **Clavier** | Les raccourcis et, à partir de la version 6.0.1, le schéma de clavier. Voir [Raccourcis clavier](shortcuts.md). |
 | **Projets et Solutions** | La manière dont les projets sont générés. Voir [Génération](building.md#build-options). |
 | **.NET SDK** | Le SDK qui génère, débogue et teste vos projets. Voir [Installer OpenDevelop](installation.md#choose-the-net-sdk). |
 | **Charger/Sauver** | Le chargement des données utilisateur, la détection des modifications faites hors de l'IDE, l'encodage de fichier par défaut et l'envoi ou non des fichiers supprimés à la [corbeille](projects.md#delete). |

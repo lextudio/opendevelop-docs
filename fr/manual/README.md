@@ -104,5 +104,6 @@ système d'exploitation.
 **Construire > Construire la solution** signifie : ouvrez le menu **Construire** et choisissez **Construire la solution**. **Outils > Options** ouvre la
 fenêtre des options ; les noms qui suivent sont la catégorie et la page dans cette fenêtre.
 
-Les raccourcis sont donnés pour Windows et Linux. Sous macOS, Commande fonctionne à la place de Ctrl : Ctrl+S est donc aussi Commande+S. macOS
-se réserve certains raccourcis. Vous pouvez modifier n'importe quel raccourci dans **Outils > Options > Général > Clavier**.
+Les raccourcis sont donnés pour Windows et Linux. Sous macOS, Commande fonctionne à la place de Ctrl : Ctrl+S est donc aussi Commande+S. macOS se réserve certains raccourcis, si bien que quelques commandes y ont une autre touche : **Exécuter sans débogueur** est Alt+F5. Vous pouvez modifier n'importe quel raccourci dans **Outils > Options > Général > Clavier**.
+
+À partir de la version 6.0.1, les touches sont celles de Visual Studio, sauf si vous choisissez un autre [schéma de clavier](shortcuts.md).

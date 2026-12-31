@@ -42,4 +42,6 @@ Als ich **Erstellen** wählte, schrieb OpenDevelop `HelloWorld.slnx` und den Pro
 | Tests | **xUnit**-, **MSTest**- oder **NUnit**-Testprojekte; siehe [Unit-Tests](unit-testing.md) |
 | Eine Telefon- oder plattformübergreifende App | **.NET MAUI**, **Avalonia**, **Uno Platform** |
 
+Ab 6.0.1 stehen unter macOS und Linux die Vorlagen für WPF und Windows Forms von Microsoft am Ende der Liste, sind mit **Nur Windows** gekennzeichnet und nennen die OpenAvalon-Vorlage, die überall läuft. Wenn Sie dort ein solches Projekt anlegen, fragt OpenDevelop, ob `EnableWindowsTargeting` hinzugefügt werden soll, was das Projekt zum Erstellen außerhalb von Windows braucht. **Abbrechen** führt zum Fenster zurück.
+
 Die Designer für WPF und Windows Forms werden in [Visuelle Designer](designers.md) beschrieben.

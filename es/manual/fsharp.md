@@ -72,7 +72,7 @@ Un proyecto de F# puede hacer referencia a un proyecto de C#. En un archivo de F
 
 ## Dar formato al código {#format-code}
 
-**Editar > Formato > Volver a dar formato** (Ctrl+Mayús+I) necesita [Fantomas](https://fsprojects.github.io/fantomas/), el formateador de F#. Sin él no cambia nada, y un mensaje ofrece instalarlo. También puede instalarlo usted para una solución, en la carpeta de la solución:
+**Editar > Formato > Reformatear** (Ctrl+K, Ctrl+D) necesita [Fantomas](https://fsprojects.github.io/fantomas/), el formateador de F#. Sin él no cambia nada, y un mensaje ofrece instalarlo. También puede instalarlo usted para una solución, en la carpeta de la solución:
 
 ```bash
 dotnet new tool-manifest

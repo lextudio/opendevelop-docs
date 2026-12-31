@@ -8,12 +8,7 @@ Ceci est la visite guidée **Gérer les versions avec Git** de l'IDE. Dans l'IDE
 
 ## 1. Ouvrir un dépôt {#open}
 
-Ouvrez une solution dont le dossier est un dépôt Git. Pour une nouvelle solution, exécutez d'abord ces commandes dans le volet « Terminal » :
-
-```bash
-git init
-dotnet new gitignore
-```
+Ouvrez une solution dont le dossier est un dépôt Git. Pour une nouvelle solution, choisissez « Créer un dépôt Git » dans le volet « Modifications Git ».
 
 ## 2. Modifier un fichier {#change}
 

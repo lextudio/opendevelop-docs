@@ -46,6 +46,8 @@ Faites un clic droit sur une solution, un projet, un dossier ou un fichier dans 
 
 Ouvrez **Affichage > Modifications Git**. Le volet est à droite.
 
+À partir de la version 6.0.1, si la solution ou le dossier ouvert n'est pas dans un dépôt Git, choisissez **Créer un dépôt Git** dans le volet. Cela crée le dépôt dans ce dossier, ajoute un `.gitignore` pour .NET s'il n'y en a pas, et ne valide rien. La première branche est nommée selon votre paramètre Git `init.defaultBranch`. L'espace de travail doit être [approuvé](first-project.md#open-a-project-you-already-have).
+
 1. Pointez sur un fichier sous **Not staged** et choisissez **Indexer**, ou **Tout indexer** au-dessus de la liste.
 2. Écrivez le message de commit.
 3. Choisissez **Valider**, ou appuyez sur Ctrl+Entrée dans le message.
@@ -55,6 +57,8 @@ Pour corriger le dernier commit, sélectionnez d'abord **Amender**. Si le messag
 **Abandonner les modifications** jette ce qui n'est pas indexé. OpenDevelop vous demande confirmation deux fois. Les nouveaux fichiers sont supprimés. C'est irréversible.
 
 Les boutons en haut font un fetch, un pull, un push et un stash. Un nombre sur **Pull** ou **Push** indique combien de commits attendent.
+
+À partir de la version 6.0.1, après une validation, le volet affiche son hachage et son sujet. Dans un dépôt sans dépôt distant, **Fetch**, **Pull** et **Push** sont grisés.
 
 Un fichier apparaît dans la liste dès que vous l'enregistrez, le créez, le supprimez ou le renommez dans OpenDevelop.
 

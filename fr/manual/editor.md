@@ -50,15 +50,15 @@ Quand OpenDevelop peut corriger ou améliorer le code au point d'insertion, il a
 | Accéder à | Commande | Raccourci |
 |---|---|---|
 | Une ligne, un type ou un fichier | **Rechercher > Aller à** | Ctrl+G |
-| La définition d'un symbole | **Rechercher > Aller à la définition** | Ctrl+Entrée, ou Ctrl+clic |
+| La définition d'un symbole | **Rechercher > Aller à la définition** | F12, ou Ctrl+clic |
 | L'implémentation d'un membre d'interface | **Rechercher > Atteindre l'implémentation** | Ctrl+F12 |
 | Le type d'une variable ou d'un membre | **Rechercher > Atteindre la définition du type** | |
-| Toutes les utilisations d'un symbole | **Rechercher > Trouver les références** | F12 |
+| Toutes les utilisations d'un symbole | **Rechercher > Trouver les références** | Maj+F12 |
 | Les endroits qui appellent une méthode | **Rechercher > Rechercher les appelants** | |
 | Les méthodes qu'appelle une méthode | **Rechercher > Rechercher les fonctions appelées** | |
 | Les types dérivés et les substitutions | **Rechercher > Trouver les symboles dérivés** | F6 |
-| Les types et membres de base | **Rechercher > Trouver les symboles de base** | Maj+F6 |
-| L'accolade correspondante | **Rechercher > Accolade correspondante** | Ctrl+B |
+| Les types et membres de base | **Rechercher > Trouver les symboles de base** | Alt+Home |
+| L'accolade correspondante | **Rechercher > Accolade correspondante** | Ctrl+] |
 | L'onglet suivant | **Fenêtre > Fenêtre suivante** | Ctrl+Tab |
 
 **Rechercher > Aller à** (Ctrl+G) répertorie aussi les symboles de la solution, comme les types et les méthodes, un instant après la saisie. Les appelants et les méthodes appelées s'affichent dans le volet **Résultats de la recherche**. Atteindre l'implémentation et Atteindre la définition du type vont à l'endroit voulu. Ce qu'ils font quand il y a plusieurs endroits n'a pas été essayé.
@@ -69,9 +69,7 @@ Dans une grande solution, **Trouver les références** peut prendre une minute o
 
 En C# et Visual Basic, une ligne au-dessus de chaque type et membre indique combien de fois il est utilisé, par exemple « 3 references ». C'est OpenLens. Cliquez dessus pour la liste des endroits. Un compte s'arrête à « 99+ references », comme dans Visual Studio. La liste les contient toujours tous, mais dans une grande solution son ouverture peut prendre une minute ou plus ; la barre d'état montre que la recherche s'exécute.
 
-L'ancienne touche Ctrl+F6 de **Trouver les symboles de base** fonctionne toujours sous Windows et Linux, mais macOS se la réserve.
-
-Un marque-page marque une ligne à laquelle vous voulez revenir. Ctrl+M en pose ou en retire un, et Ctrl+. et Ctrl+, mènent au suivant et au précédent. Le volet **Marque-pages** les répertorie tous.
+Un marque-page marque une ligne à laquelle vous voulez revenir. Ctrl+K, Ctrl+K en pose ou en retire un, et Ctrl+K, Ctrl+N et Ctrl+K, Ctrl+P vont au suivant et au précédent. Le volet **Marque-pages** les répertorie tous.
 
 ## Glisser-déposer {#drag-and-drop}
 
@@ -92,13 +90,13 @@ La barre d'état affiche **INS** quand la saisie insère du texte, et **OVR** qu
 
 ## Renommer {#rename}
 
-Placez le point d'insertion sur un symbole et choisissez **Rechercher > Renommer**, ou appuyez sur Ctrl+R. Cela modifie le symbole partout dans la solution, contrairement à rechercher et remplacer, qui ne compare que du texte.
+Placez le point d'insertion sur un symbole et choisissez **Rechercher > Renommer**, ou appuyez sur Ctrl+R, Ctrl+R. Cela modifie le symbole partout dans la solution, contrairement à rechercher et remplacer, qui ne compare que du texte.
 
 ## Mise en forme {#formatting}
 
 Le menu **Editer > Format** indente, reformate et commente le code, change la casse, trie les lignes et convertit entre tabulations et espaces. Le menu contextuel de l'éditeur propose aussi des commandes pour commenter, indenter et reformater le code.
 
-**Reformater** (Ctrl+Maj+I) fonctionne aussi dans les fichiers projet et les autres fichiers XML. Il met en forme la sélection, ou le fichier entier si rien n'est sélectionné. Il ne modifie que les espaces blancs entre les balises. Un fichier qui n'est pas un XML bien formé reste tel quel, et le volet Erreurs explique pourquoi. J'ai essayé le cas du fichier entier depuis le menu contextuel dans un fichier `.xml`, sous macOS avec une puce Apple, mais ni une sélection, ni un fichier projet, ni le raccourci.
+**Reformater** (Ctrl+K, Ctrl+D) fonctionne aussi dans les fichiers projet et les autres fichiers XML. Il met en forme la sélection, ou le fichier entier si rien n'est sélectionné. Il ne modifie que les espaces blancs entre les balises. Un fichier qui n'est pas un XML bien formé reste tel quel, et le volet Erreurs explique pourquoi. J'ai essayé le cas du fichier entier depuis le menu contextuel dans un fichier `.xml`, sous macOS avec une puce Apple, mais ni une sélection, ni un fichier projet, ni le raccourci.
 
 L'éditeur peut le faire quand vous enregistrez. Dans **Outils > Options > Editeur de texte > Comportement**, sous **Enregistrement**, choisissez **Mettre en forme le document lors de Enregistrer et Enregistrer tout**. L'option à côté supprime et trie les directives `using` à l'enregistrement. Les deux sont désactivées au départ. J'ai essayé la mise en forme avec **Fichier > Enregistrer** sur un fichier C# ; je n'ai pas essayé l'option `using`.
 
@@ -129,7 +127,7 @@ OpenDevelop demande confirmation pour chaque fichier modifié quand vous le ferm
 
 ## Repli {#folding}
 
-Cliquez sur le marqueur à gauche d'un bloc pour le réduire. Ctrl+Maj+M fait de même pour le bloc au point d'insertion, et Ctrl+Maj+L pour tous les blocs. **Editer > Mode plan > Afficher uniquement les définitions** réduit les corps de méthodes.
+Cliquez sur le marqueur à gauche d'un bloc pour le réduire. Ctrl+M, Ctrl+M fait de même pour le bloc au point d'insertion, et Ctrl+M, Ctrl+L pour tous les blocs. **Editer > Mode plan > Afficher uniquement les définitions** réduit les corps de méthodes.
 
 ## Modèles de code {#code-templates}
 

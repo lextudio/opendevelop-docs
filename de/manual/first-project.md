@@ -31,9 +31,8 @@ Fensters, neben dem Namen. [Projekttypen und Sprachen](templates.md) beschreibt 
 
 ## Erstellen und ausführen {#build-and-run}
 
-1. Wählen Sie **Erstellen > Projektmappe erstellen** oder drücken Sie F8. Der Bereich **Ausgabe** zeigt, was beim Erstellen geschieht. Werden Fehler im
-   Code gefunden, listet der Bereich **Fehlerliste** sie auf; doppelklicken Sie auf einen, um dorthin zu springen.
-2. Wählen Sie **Debuggen > Ohne Debugger ausführen** oder drücken Sie Strg+F5. Das Programm startet.
+1. Wählen Sie **Erstellen > Projektmappe erstellen** oder drücken Sie Strg+Umschalt+B. Der Bereich **Ausgabe** zeigt, was beim Erstellen geschieht. Werden Fehler im Code gefunden, listet der Bereich **Fehlerliste** sie auf; doppelklicken Sie auf einen, um dorthin zu springen.
+2. Wählen Sie **Debuggen > Ohne Debugger ausführen** oder drücken Sie Strg+F5 (unter macOS Alt+F5). Das Programm startet.
 3. Drücken Sie F5, um es stattdessen im Debugger auszuführen. [Debuggen](debugging.md) zeigt, was Sie dort tun können.
 
 ## Ein vorhandenes Projekt öffnen {#open-a-project-you-already-have}

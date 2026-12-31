@@ -20,7 +20,7 @@ Committen Sie Ihre Arbeit, damit Sie zurückkehren können. Das Projekt muss im 
 
 ## 3. Das Programm erstellen {#build}
 
-Drücken Sie F8. Beim ersten Erstellen wird OpenAvalon heruntergeladen. Ihr XAML und Ihr Code bleiben, wie sie sind. Wenn beim Erstellen ein Fehler gemeldet wird, schlagen Sie ihn in der Anleitung des letzten Schritts nach. Markieren Sie diesen Schritt dann als erledigt.
+Drücken Sie Strg+Umschalt+B. Beim ersten Erstellen wird OpenAvalon heruntergeladen. Ihr XAML und Ihr Code bleiben, wie sie sind. Wenn beim Erstellen ein Fehler gemeldet wird, schlagen Sie ihn in der Anleitung des letzten Schritts nach. Markieren Sie diesen Schritt dann als erledigt.
 
 ## 4. Den Entwurf ansehen {#design}
 

@@ -58,7 +58,7 @@ Ordner darüber kein C#-Projekt (`.csproj` oder `.shproj`) enthalten. Sonst geh�
 | Aufgabe | Befehl |
 |---|---|
 | Die Datei mit Haltepunkten debuggen | F5 oder **Dateibasierte App debuggen** im Kontextmenü des Editors |
-| Sie im Bereich **Terminal** ausführen | Strg+F5 oder **Dateibasierte App ausführen** im Kontextmenü des Editors |
+| Sie im Bereich **Terminal** ausführen | Strg+F5 (unter macOS Alt+F5) oder **Dateibasierte App ausführen** im Kontextmenü des Editors |
 
 Die beiden Befehle des Kontextmenüs funktionieren auch ohne geöffneten Ordner oder bei geöffneter Projektmappe. Ist eine Projektmappe geöffnet, startet F5 die Projektmappe.
 
@@ -210,7 +210,7 @@ Wenn Sie eine Datei ändern, die ein Projekt importiert, etwa `Directory.Build.p
 
 Klicken Sie für diese Befehle mit der rechten Maustaste auf ein Projekt oder eine Datei:
 
-- **Ordner im Explorer öffnen** zeigt den Ordner in Ihrem Dateimanager.
+- **Ordner im Explorer öffnen** zeigt den Ordner in Ihrem Dateimanager. Ab 6.0.1 heißt der Befehl unter macOS **Ordner im Finder öffnen** und unter Linux **Ordner im Dateimanager öffnen**.
 - **Ausgabeordner öffnen** zeigt, wohin das Programm beim Erstellen geschrieben wird.
 - **Im Terminal öffnen** startet ein Terminal in diesem Ordner.
 

@@ -4,14 +4,14 @@
 
 | Para hacer esto | Comando | Método abreviado |
 |---|---|---|
-| Compilar lo que ha cambiado | **Generar > Generar Solución** | F8 |
+| Compilar lo que ha cambiado | **Generar > Generar Solución** | Ctrl+Shift+B |
 | Volver a compilar todo | **Generar > Re-generar Solución** | Alt+F8 |
 | Eliminar la salida de la compilación | **Generar > Limpiar Solución** | |
 | Detener una compilación en curso | **Generar > Abortar Generación** | |
 
 **Abortar Generación** finaliza `dotnet build` y todo lo que haya iniciado. No he probado el comando para esta página.
 
-Cuando hay un proyecto seleccionado, el menú **Generar** tiene además comandos solo para ese proyecto: F9 lo compila y Alt+F9 lo vuelve a compilar.
+Cuando hay un proyecto seleccionado, el menú **Generar** tiene además comandos solo para ese proyecto: Ctrl+B lo compila y Alt+F9 lo vuelve a compilar.
 
 La compilación usa el MSBuild del SDK de .NET seleccionado en **Herramientas > Opciones > General > .NET SDK**. Si un proyecto tiene como destino una versión de .NET que este SDK no admite, seleccione otro. En Windows, puede compilar en su lugar con el MSBuild de Visual Studio; consulte [Build Tools en Windows](installation.md#build-tools).
 

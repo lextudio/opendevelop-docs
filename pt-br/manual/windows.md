@@ -22,7 +22,7 @@ Pela leitura do código-fonte, a barra de título de um painel tem três botões
 
 Arraste um painel para outro lado da janela ou deixe-o flutuar. A biblioteca de encaixe suporta isso, e nada no OpenDevelop o desativa; isso não foi testado. Não há um comando que redefina um único painel.
 
-No macOS e no Linux, você também pode arrastar um painel ou um documento para uma janela flutuante, mover essa janela pela sua única guia e encaixá-la novamente, inclusive em outra janela flutuante. Com Wayland no Linux, um programa não pode escolher onde ficam as suas janelas.
+No macOS e no Linux, você também pode arrastar um painel ou um documento para uma janela flutuante, mover essa janela pela sua única guia e encaixá-la novamente, inclusive em outra janela flutuante. Com Wayland no Linux, um programa não pode escolher onde ficam as suas janelas. Por isso, um painel flutuante reabre em um lugar escolhido pelo sistema; o tamanho, o encaixe e o ocultar automaticamente são mantidos.
 
 Quando você fecha a última guia de um grupo ou de uma janela, o documento que você usou antes fica ativo, de modo que os comandos do menu **Janelas** continuam disponíveis.
 
@@ -36,6 +36,8 @@ Um layout é a disposição dos painéis, salva com um nome. Os layouts estão n
 | **Aplicar Layout da Janela** | Um submenu. Ele lista **Disposição padrão**, **Layout do descompilador** e **Somente documentos**, e depois os layouts que você salvou. |
 | **Gerenciar Layouts de Janela...** | Abre uma janela para os layouts salvos. |
 | **Redefinir Layout da Janela** | Volta à disposição padrão. |
+
+A partir da 6.0.1, para recuperar a sua própria disposição depois de **Somente documentos** ou de um layout salvo, escolha novamente o layout marcado. As alterações que você fez nos painéis nesse intervalo são perdidas.
 
 A antiga lista da barra de ferramentas que dizia **Disposição padrão** e a entrada **&lt;Edit&gt;** com a janela **Edit layouts** não estão nesta versão.
 

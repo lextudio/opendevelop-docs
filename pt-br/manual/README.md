@@ -104,5 +104,6 @@ sistema operacional.
 **Compilar > Compilar Solução** significa: abra o menu **Compilar** e escolha **Compilar Solução**. **Ferramentas > Opções** abre a
 janela de opções; os nomes depois disso são a categoria e a página nessa janela.
 
-Os atalhos estão escritos para Windows e Linux. No macOS, Command também funciona no lugar de Ctrl; assim, Ctrl+S é também Command+S. O macOS
-reserva alguns atalhos para si. Você pode alterar qualquer atalho em **Ferramentas > Opções > Geral > Teclado**.
+Os atalhos estão escritos para Windows e Linux. No macOS, Command também funciona no lugar de Ctrl; assim, Ctrl+S é também Command+S. O macOS reserva alguns atalhos para si, por isso alguns comandos têm outra tecla nele: **Executar sem depuração** é Alt+F5. Você pode alterar qualquer atalho em **Ferramentas > Opções > Geral > Teclado**.
+
+A partir da 6.0.1, as teclas são as do Visual Studio, a menos que você escolha outro [esquema de teclado](shortcuts.md).
