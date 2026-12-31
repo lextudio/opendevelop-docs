@@ -28,7 +28,7 @@ Clique na margem à esquerda da linha com total += Square(i) para definir um pon
 
 ## 3. Examine e altere valores {#inspect}
 
-Coloque o cursor em total e pressione Shift+F9. A "Inspeção Rápida" mostra o valor e também avalia expressões como total / i. No painel "Variáveis Locais" (Visualizar > Depurar > Variáveis Locais) você pode dar outro valor a i; o programa continua com ele.
+Coloque o cursor em total e pressione Shift+F9. A "Inspeção Rápida" mostra o valor e também avalia expressões como total / i. No painel "Variáveis Locais" (Exibir > Depurar > Variáveis Locais) você pode dar outro valor a i; o programa continua com ele.
 
 ## 4. Avance para onde quiser {#step}
 
@@ -50,7 +50,7 @@ O depurador para em uma exceção que ninguém trata e mostra um cartão com o t
 
 ## 7. Veja threads e tarefas {#threads}
 
-Com um programa em pausa, Visualizar > Depurar tem painéis para isso: "Pilhas paralelas" desenha as chamadas de todos os threads em uma só imagem, "Tarefas" lista o trabalho assíncrono ainda não concluído e "Threads" permite mudar para um thread ou congelá-lo.
+Com um programa em pausa, Exibir > Depurar tem painéis para isso: "Pilhas paralelas" desenha as chamadas de todos os threads em uma só imagem, "Tarefas" lista o trabalho assíncrono ainda não concluído e "Threads" permite mudar para um thread ou congelá-lo.
 
 ## 8. Altere o código em execução {#hot-reload}
 

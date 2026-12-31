@@ -30,7 +30,7 @@ Botão no IDE: **Executar Aplicativo Baseado em Arquivo**
 
 ## 4. Pare em um ponto de interrupção {#breakpoint}
 
-Clique na margem à esquerda da linha com Console.WriteLine para definir um ponto de interrupção e depois inicie o depurador com este botão. Quando o programa parar, veja i e name no painel "Variáveis Locais" (Visualizar > Depurar > Variáveis Locais). F10 vai para a próxima linha, F5 continua.
+Clique na margem à esquerda da linha com Console.WriteLine para definir um ponto de interrupção e depois inicie o depurador com este botão. Quando o programa parar, veja i e name no painel "Variáveis Locais" (Exibir > Depurar > Variáveis Locais). F10 vai para a próxima linha, F5 continua.
 
 Botão no IDE: **Depurar Aplicativo Baseado em Arquivo**
 

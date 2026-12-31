@@ -25,7 +25,7 @@ Kirjoitin virheellisen rivin tiedostoon `Tip.cs`:
 int broken = "text";
 ```
 
-Editori alleviivaa sen punaisella, kun kirjoitat. Koonnin jälkeen paneeli näytti versiossa 6.0 "1 Errors, 0 Warnings, 0 Messages" ja yhden rivin: "Cannot implicitly convert type 'string' to 'int' (CS0029)" rivi- ja sarakenumeroineen. Versiossa 5.9.8 sama virhe lueteltiin kahdesti, koska `dotnet build` tulostaa jokaisen diagnostiikan uudelleen loppuyhteenvedossaan ja IDE luki molemmat rivit; 6.0 luettelee sen kerran. Ensimmäinen yritys käytti Windowsiin kohdistuvaa projektia macOS:ssä; siellä koonti pysähtyi alkuvaiheessa NETSDK1100-varoitukseen, ja lisäsin projektiin `<EnableWindowsTargeting>true</EnableWindowsTargeting>` päästäkseni kääntäjään asti.
+Editori alleviivaa sen punaisella, kun kirjoitat. Koonnin jälkeen paneeli näytti versiossa 6.0 "1 Error, 0 Warnings, 0 Messages" ja yhden rivin: "Cannot implicitly convert type 'string' to 'int' (CS0029)" rivi- ja sarakenumeroineen. Versiossa 5.9.8 sama virhe lueteltiin kahdesti, koska `dotnet build` tulostaa jokaisen diagnostiikan uudelleen loppuyhteenvedossaan ja IDE luki molemmat rivit; 6.0 luettelee sen kerran. Ensimmäinen yritys käytti Windowsiin kohdistuvaa projektia macOS:ssä; siellä koonti pysähtyi alkuvaiheessa NETSDK1100-varoitukseen, ja lisäsin projektiin `<EnableWindowsTargeting>true</EnableWindowsTargeting>` päästäkseni kääntäjään asti.
 
 Avaa paneeli valitsemalla **Näytä > Virheluettelo**. Merkinnän kaksoisnapsautus siirtyy koodiin, kuten sivulla [Koostaminen](building.md#errors-and-output). Versiossa 6.0 yllä olevan virheen kaksoisnapsautus avasi `Tip.cs`:n kohdistin rivillä 7, sarakkeessa 18; ensimmäinen napsautus vain valitsi rivin. Se toimi myös Tehtäväluettelossa, kuten alla näkyy.
 

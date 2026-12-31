@@ -25,7 +25,7 @@
 int broken = "text";
 ```
 
-편집기는 입력할 때 빨간 밑줄을 긋습니다. 빌드 후 6.0에서는 패널에 "1 Errors, 0 Warnings, 0 Messages"와 행 하나가 표시되었습니다. 줄과 열이 있는 "Cannot implicitly convert type 'string' to 'int' (CS0029)"입니다. 5.9.8에서는 `dotnet build`가 마지막 요약에서 모든 진단을 다시 출력하고 IDE가 두 줄을 모두 읽었기 때문에 같은 실수가 두 번 나열되었습니다. 6.0은 한 번만 나열합니다. 첫 번째 시도는 macOS에서 Windows를 대상으로 하는 프로젝트였습니다. 거기에서는 빌드가 NETSDK1100 경고로 일찍 멈춰서, 컴파일러까지 가도록 프로젝트에 `<EnableWindowsTargeting>true</EnableWindowsTargeting>`을 추가했습니다.
+편집기는 입력할 때 빨간 밑줄을 긋습니다. 빌드 후 6.0에서는 패널에 "1 Error, 0 Warnings, 0 Messages"와 행 하나가 표시되었습니다. 줄과 열이 있는 "Cannot implicitly convert type 'string' to 'int' (CS0029)"입니다. 5.9.8에서는 `dotnet build`가 마지막 요약에서 모든 진단을 다시 출력하고 IDE가 두 줄을 모두 읽었기 때문에 같은 실수가 두 번 나열되었습니다. 6.0은 한 번만 나열합니다. 첫 번째 시도는 macOS에서 Windows를 대상으로 하는 프로젝트였습니다. 거기에서는 빌드가 NETSDK1100 경고로 일찍 멈춰서, 컴파일러까지 가도록 프로젝트에 `<EnableWindowsTargeting>true</EnableWindowsTargeting>`을 추가했습니다.
 
 **보기 > 오류 목록**으로 패널을 엽니다. 항목을 두 번 클릭하면 [빌드](building.md#errors-and-output)에서처럼 코드로 이동합니다. 6.0에서 위의 오류를 두 번 클릭하면 `Tip.cs`가 캐럿이 7번째 줄, 18번째 열에 있는 상태로 열렸습니다. 첫 번째 클릭은 행을 선택하기만 했습니다. 작업 목록에서도 아래에 보이는 것처럼 작동했습니다.
 

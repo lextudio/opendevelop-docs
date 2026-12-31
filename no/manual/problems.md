@@ -25,7 +25,7 @@ Jeg satte inn en gal linje i `Tip.cs`:
 int broken = "text";
 ```
 
-Redigeringsprogrammet streker den under i rødt mens du skriver. Etter en bygging viste panelet i 6.0 «1 Errors, 0 Warnings, 0 Messages» og én rad: «Cannot implicitly convert type 'string' to 'int' (CS0029)» med linje og kolonne. I 5.9.8 ble den samme feilen listet to ganger, fordi `dotnet build` skriver ut hver diagnose på nytt i sammendraget til slutt, og IDE-en leste begge linjene; 6.0 lister den én gang. Det første forsøket brukte et prosjekt rettet mot Windows på macOS; der stoppet byggingen tidlig med advarselen NETSDK1100, og jeg la til `<EnableWindowsTargeting>true</EnableWindowsTargeting>` i prosjektet for å komme fram til kompilatoren.
+Redigeringsprogrammet streker den under i rødt mens du skriver. Etter en bygging viste panelet i 6.0 «1 Error, 0 Warnings, 0 Messages» og én rad: «Cannot implicitly convert type 'string' to 'int' (CS0029)» med linje og kolonne. I 5.9.8 ble den samme feilen listet to ganger, fordi `dotnet build` skriver ut hver diagnose på nytt i sammendraget til slutt, og IDE-en leste begge linjene; 6.0 lister den én gang. Det første forsøket brukte et prosjekt rettet mot Windows på macOS; der stoppet byggingen tidlig med advarselen NETSDK1100, og jeg la til `<EnableWindowsTargeting>true</EnableWindowsTargeting>` i prosjektet for å komme fram til kompilatoren.
 
 Åpne panelet med **Vis > Feilliste**. Dobbeltklikk på en oppføring går til koden, som i [Bygging](building.md#errors-and-output). I 6.0 åpnet et dobbeltklikk på feilen ovenfor `Tip.cs` med markøren på linje 7, kolonne 18; det første klikket merket bare raden. I oppgavelisten virket det også, som vist nedenfor.
 

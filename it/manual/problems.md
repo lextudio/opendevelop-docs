@@ -25,7 +25,7 @@ Ho inserito una riga sbagliata in `Tip.cs`:
 int broken = "text";
 ```
 
-L'editor la sottolinea in rosso mentre digiti. Dopo una compilazione il riquadro mostrava nella 6.0 "1 Errors, 0 Warnings, 0 Messages" e una riga: "Cannot implicitly convert type 'string' to 'int' (CS0029)" con riga e colonna. Nella 5.9.8 lo stesso errore era elencato due volte, perché `dotnet build` stampa di nuovo ogni diagnostica nel riepilogo finale e l'IDE leggeva entrambe le righe; la 6.0 lo elenca una volta. Il primo tentativo usava un progetto destinato a Windows su macOS; lì la compilazione si fermava presto con un avviso NETSDK1100, e ho aggiunto `<EnableWindowsTargeting>true</EnableWindowsTargeting>` al progetto per arrivare al compilatore.
+L'editor la sottolinea in rosso mentre digiti. Dopo una compilazione il riquadro mostrava nella 6.0 "1 Error, 0 Warnings, 0 Messages" e una riga: "Cannot implicitly convert type 'string' to 'int' (CS0029)" con riga e colonna. Nella 5.9.8 lo stesso errore era elencato due volte, perché `dotnet build` stampa di nuovo ogni diagnostica nel riepilogo finale e l'IDE leggeva entrambe le righe; la 6.0 lo elenca una volta. Il primo tentativo usava un progetto destinato a Windows su macOS; lì la compilazione si fermava presto con un avviso NETSDK1100, e ho aggiunto `<EnableWindowsTargeting>true</EnableWindowsTargeting>` al progetto per arrivare al compilatore.
 
 Apri il riquadro con **Visualizza > Elenco errori**. Il doppio clic su una voce porta al codice, come in [Compilazione](building.md#errors-and-output). Nella 6.0 un doppio clic sull'errore sopra ha aperto `Tip.cs` con il cursore alla riga 7, colonna 18; il primo clic ha solo selezionato la riga. Ha funzionato anche nell'Elenco attività, come mostrato più avanti.
 

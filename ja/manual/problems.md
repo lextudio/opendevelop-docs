@@ -25,7 +25,7 @@
 int broken = "text";
 ```
 
-エディターは入力中に赤い下線を引きます。6.0 では、ビルド後にパッドに "1 Errors, 0 Warnings, 0 Messages" と、行と列を示した 1 行 "Cannot implicitly convert type 'string' to 'int' (CS0029)" が表示されました。5.9.8 では、同じ誤りが 2 回表示されました。`dotnet build` が終了時の要約で診断をもう一度すべて出力し、IDE が両方の行を読み取ったためです。6.0 では 1 回です。最初の試行では macOS で Windows をターゲットにするプロジェクトを使いました。そこではビルドが NETSDK1100 の警告で早期に停止し、コンパイラに到達するために `<EnableWindowsTargeting>true</EnableWindowsTargeting>` をプロジェクトに追加しました。
+エディターは入力中に赤い下線を引きます。6.0 では、ビルド後にパッドに "1 Error, 0 Warnings, 0 Messages" と、行と列を示した 1 行 "Cannot implicitly convert type 'string' to 'int' (CS0029)" が表示されました。5.9.8 では、同じ誤りが 2 回表示されました。`dotnet build` が終了時の要約で診断をもう一度すべて出力し、IDE が両方の行を読み取ったためです。6.0 では 1 回です。最初の試行では macOS で Windows をターゲットにするプロジェクトを使いました。そこではビルドが NETSDK1100 の警告で早期に停止し、コンパイラに到達するために `<EnableWindowsTargeting>true</EnableWindowsTargeting>` をプロジェクトに追加しました。
 
 パッドは **[表示] > [エラー一覧]** で開きます。項目をダブルクリックすると、[ビルド](building.md#errors-and-output)のようにコードに移動します。6.0 では、上のエラーをダブルクリックすると、キャレットが 7 行目の 18 列目にある状態で `Tip.cs` が開きました。最初のクリックは行を選択しただけです。下に示すとおり、タスク一覧でも動作しました。
 

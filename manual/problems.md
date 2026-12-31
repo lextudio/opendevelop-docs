@@ -30,7 +30,7 @@ I put a wrong line into `Tip.cs`:
 int broken = "text";
 ```
 
-The editor underlines it in red as you type. After a build the pad showed in 6.0 "1 Errors, 0 Warnings, 0 Messages" and one row: "Cannot implicitly convert type 'string' to 'int'
+The editor underlines it in red as you type. After a build the pad showed in 6.0 "1 Error, 0 Warnings, 0 Messages" and one row: "Cannot implicitly convert type 'string' to 'int'
 (CS0029)" with its line and column. In 5.9.8 the same mistake was listed twice, because `dotnet build` prints every diagnostic again
 in its closing summary and the IDE read both lines; 6.0 lists it once. The first try used a project that targets Windows on macOS; there the
 build stopped early with a NETSDK1100 warning, and I added `<EnableWindowsTargeting>true</EnableWindowsTargeting>` to the project

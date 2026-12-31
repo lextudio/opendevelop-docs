@@ -7467,7 +7467,7 @@ se réserve certains raccourcis. Vous pouvez modifier n'importe quel raccourci d
     <unit id="u-c4ebd9827fe9" name="build-commands/89e42f6f68ca" its:tool="Claude Sonnet 5.6" lx:written="4fd60a4d64c8">
       <segment state="translated">
         <source>| Compile everything again | **Build &gt; Rebuild Solution** | Alt+F8 |</source>
-        <target>| Tout recompiler | **Construire &gt; Recontruire la solution** | Alt+F8 |</target>
+        <target>| Tout recompiler | **Construire &gt; Reconstruire la solution** | Alt+F8 |</target>
       </segment>
     </unit>
     <unit id="u-ea0f90443de4" name="build-commands/b5b2bb1ea764" its:tool="Claude Sonnet 5.6" lx:written="1a8dc06a2cce">
@@ -14944,8 +14944,8 @@ l'[issue consacrée à votre langue](https://github.com/lextudio/OpenDevelop/iss
     </unit>
     <unit id="u-6828f30c4cb4" name="error-list/defe706e589d" its:tool="Claude Sonnet 5.6" lx:written="5c234542ebf3">
       <segment state="translated">
-        <source>The editor underlines it in red as you type. After a build the pad showed in 6.0 "1 Errors, 0 Warnings, 0 Messages" and one row: "Cannot implicitly convert type 'string' to 'int' (CS0029)" with its line and column. In 5.9.8 the same mistake was listed twice, because `dotnet build` prints every diagnostic again in its closing summary and the IDE read both lines; 6.0 lists it once. The first try used a project that targets Windows on macOS; there the build stopped early with a NETSDK1100 warning, and I added `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` to the project to reach the compiler.</source>
-        <target>L'éditeur la souligne en rouge pendant la saisie. Après une génération, le volet a affiché dans la 6.0 « 1 Errors, 0 Warnings, 0 Messages » et une ligne : « Cannot implicitly convert type 'string' to 'int' (CS0029) » avec sa ligne et sa colonne. Dans la 5.9.8, la même erreur était répertoriée deux fois, parce que `dotnet build` réaffiche chaque diagnostic dans son résumé final et que l'IDE lisait les deux lignes ; la 6.0 ne la répertorie qu'une fois. Le premier essai utilisait un projet ciblant Windows sous macOS ; la génération s'y arrêtait tôt avec un avertissement NETSDK1100, et j'ai ajouté `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` au projet pour atteindre le compilateur.</target>
+        <source>The editor underlines it in red as you type. After a build the pad showed in 6.0 "1 Error, 0 Warnings, 0 Messages" and one row: "Cannot implicitly convert type 'string' to 'int' (CS0029)" with its line and column. In 5.9.8 the same mistake was listed twice, because `dotnet build` prints every diagnostic again in its closing summary and the IDE read both lines; 6.0 lists it once. The first try used a project that targets Windows on macOS; there the build stopped early with a NETSDK1100 warning, and I added `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` to the project to reach the compiler.</source>
+        <target>L'éditeur la souligne en rouge pendant la saisie. Après une génération, le volet a affiché dans la 6.0 « 1 Error, 0 Warnings, 0 Messages » et une ligne : « Cannot implicitly convert type 'string' to 'int' (CS0029) » avec sa ligne et sa colonne. Dans la 5.9.8, la même erreur était répertoriée deux fois, parce que `dotnet build` réaffiche chaque diagnostic dans son résumé final et que l'IDE lisait les deux lignes ; la 6.0 ne la répertorie qu'une fois. Le premier essai utilisait un projet ciblant Windows sous macOS ; la génération s'y arrêtait tôt avec un avertissement NETSDK1100, et j'ai ajouté `&lt;EnableWindowsTargeting&gt;true&lt;/EnableWindowsTargeting&gt;` au projet pour atteindre le compilateur.</target>
       </segment>
     </unit>
     <unit id="u-d275cb2464d0" name="error-list/9f6c976dfdac" its:tool="Claude Sonnet 5.6" lx:written="1fefc87c3a6e">
@@ -16684,7 +16684,7 @@ l'élément sélectionné, et vous pouvez aussi renommer la solution. Son fichie
     <unit id="u-2998e489f97d" name="building-and-debugging/31166317cb99" its:tool="Claude Sonnet 5.6" lx:written="e20d035edaf0">
       <segment state="translated">
         <source>| Rebuild the solution | **Build &gt; Rebuild Solution** | Alt+F8 |</source>
-        <target>| Regénérer la solution | **Construire &gt; Recontruire la solution** | Alt+F8 |</target>
+        <target>| Regénérer la solution | **Construire &gt; Reconstruire la solution** | Alt+F8 |</target>
       </segment>
     </unit>
     <unit id="u-fabed268fc01" name="building-and-debugging/67745eef18cc" its:tool="Claude Sonnet 5.6" lx:written="f496c7d58a27">

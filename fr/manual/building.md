@@ -5,7 +5,7 @@
 | Pour | Commande | Raccourci |
 |---|---|---|
 | Compiler ce qui a changé | **Construire > Construire la solution** | F8 |
-| Tout recompiler | **Construire > Recontruire la solution** | Alt+F8 |
+| Tout recompiler | **Construire > Reconstruire la solution** | Alt+F8 |
 | Supprimer la sortie de génération | **Construire > Nettoyer la solution** | |
 | Arrêter une génération en cours | **Construire > Interrompre la construction** | |
 

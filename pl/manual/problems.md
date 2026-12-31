@@ -25,7 +25,7 @@ Wpisałem błędny wiersz do `Tip.cs`:
 int broken = "text";
 ```
 
-Edytor podkreśla go na czerwono w trakcie pisania. Po zbudowaniu panel pokazał w 6.0 „1 Errors, 0 Warnings, 0 Messages” i jeden wiersz: „Cannot implicitly convert type 'string' to 'int' (CS0029)” z numerem wiersza i kolumny. W 5.9.8 ten sam błąd był wymieniony dwa razy, ponieważ `dotnet build` wypisuje każdą diagnostykę ponownie w końcowym podsumowaniu, a środowisko IDE odczytywało oba wiersze; 6.0 wymienia go raz. W pierwszej próbie użyto projektu przeznaczonego dla Windows w macOS; tam budowanie zatrzymało się wcześnie z ostrzeżeniem NETSDK1100 i dodałem do projektu `<EnableWindowsTargeting>true</EnableWindowsTargeting>`, aby dotrzeć do kompilatora.
+Edytor podkreśla go na czerwono w trakcie pisania. Po zbudowaniu panel pokazał w 6.0 „1 Error, 0 Warnings, 0 Messages” i jeden wiersz: „Cannot implicitly convert type 'string' to 'int' (CS0029)” z numerem wiersza i kolumny. W 5.9.8 ten sam błąd był wymieniony dwa razy, ponieważ `dotnet build` wypisuje każdą diagnostykę ponownie w końcowym podsumowaniu, a środowisko IDE odczytywało oba wiersze; 6.0 wymienia go raz. W pierwszej próbie użyto projektu przeznaczonego dla Windows w macOS; tam budowanie zatrzymało się wcześnie z ostrzeżeniem NETSDK1100 i dodałem do projektu `<EnableWindowsTargeting>true</EnableWindowsTargeting>`, aby dotrzeć do kompilatora.
 
 Otwórz panel poleceniem **Widok > Lista błędów**. Dwukrotne kliknięcie pozycji przechodzi do kodu, jak w [Budowaniu](building.md#errors-and-output). W 6.0 dwukrotne kliknięcie powyższego błędu otworzyło `Tip.cs` z kursorem w wierszu 7, kolumnie 18; pierwsze kliknięcie tylko zaznaczyło wiersz. W Liście zadań też to działało, jak pokazano niżej.
 

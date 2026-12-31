@@ -25,7 +25,7 @@ Derleme girdileri son derlemeden gelir. Canlı analiz girdileri siz yazarken dil
 int broken = "text";
 ```
 
-Düzenleyici yazarken altını kırmızı çizer. Derlemeden sonra panel 6.0'da "1 Errors, 0 Warnings, 0 Messages" ve tek satır gösterdi: satır ve sütunuyla "Cannot implicitly convert type 'string' to 'int' (CS0029)". 5.9.8'de aynı hata iki kez listelendi, çünkü `dotnet build` her tanılamayı kapanış özetinde yeniden yazdırır ve IDE iki satırı da okudu; 6.0 bir kez listeler. İlk deneme macOS'ta Windows'u hedefleyen bir projeyle yapıldı; orada derleme NETSDK1100 uyarısıyla erken durdu ve derleyiciye ulaşmak için projeye `<EnableWindowsTargeting>true</EnableWindowsTargeting>` ekledim.
+Düzenleyici yazarken altını kırmızı çizer. Derlemeden sonra panel 6.0'da "1 Error, 0 Warnings, 0 Messages" ve tek satır gösterdi: satır ve sütunuyla "Cannot implicitly convert type 'string' to 'int' (CS0029)". 5.9.8'de aynı hata iki kez listelendi, çünkü `dotnet build` her tanılamayı kapanış özetinde yeniden yazdırır ve IDE iki satırı da okudu; 6.0 bir kez listeler. İlk deneme macOS'ta Windows'u hedefleyen bir projeyle yapıldı; orada derleme NETSDK1100 uyarısıyla erken durdu ve derleyiciye ulaşmak için projeye `<EnableWindowsTargeting>true</EnableWindowsTargeting>` ekledim.
 
 Paneli **Görünüm > Hata Listesi** ile açın. Bir girdiye çift tıklamak, [Derleme](building.md#errors-and-output) sayfasındaki gibi koda gider. 6.0'da yukarıdaki hataya çift tıklamak `Tip.cs` dosyasını imleç 7. satır, 18. sütunda olacak şekilde açtı; ilk tıklama yalnızca satırı seçti. Aşağıda gösterildiği gibi Görev Listesi'nde de çalıştı.
 

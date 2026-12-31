@@ -25,7 +25,7 @@ Am pus o linie greșită în `Tip.cs`:
 int broken = "text";
 ```
 
-Editorul o subliniază cu roșu în timp ce tastați. După o compilare, panoul a arătat în 6.0 „1 Errors, 0 Warnings, 0 Messages” și un rând: „Cannot implicitly convert type 'string' to 'int' (CS0029)”, cu linia și coloana. În 5.9.8, aceeași greșeală era listată de două ori, deoarece `dotnet build` afișează din nou fiecare diagnostic în rezumatul final, iar IDE-ul citea ambele linii; 6.0 o listează o singură dată. Prima încercare a folosit un proiect care vizează Windows pe macOS; acolo compilarea s-a oprit devreme cu un avertisment NETSDK1100, iar eu am adăugat `<EnableWindowsTargeting>true</EnableWindowsTargeting>` la proiect pentru a ajunge la compilator.
+Editorul o subliniază cu roșu în timp ce tastați. După o compilare, panoul a arătat în 6.0 „1 Error, 0 Warnings, 0 Messages” și un rând: „Cannot implicitly convert type 'string' to 'int' (CS0029)”, cu linia și coloana. În 5.9.8, aceeași greșeală era listată de două ori, deoarece `dotnet build` afișează din nou fiecare diagnostic în rezumatul final, iar IDE-ul citea ambele linii; 6.0 o listează o singură dată. Prima încercare a folosit un proiect care vizează Windows pe macOS; acolo compilarea s-a oprit devreme cu un avertisment NETSDK1100, iar eu am adăugat `<EnableWindowsTargeting>true</EnableWindowsTargeting>` la proiect pentru a ajunge la compilator.
 
 Deschideți panoul cu **Vizualizare > Lista erorilor**. Dublul clic pe o intrare merge la cod, ca în [Compilarea](building.md#errors-and-output). În 6.0, un dublu clic pe eroarea de mai sus a deschis `Tip.cs` cu cursorul la linia 7, coloana 18; primul clic doar a selectat rândul. A funcționat și în Lista de activități, cum se arată mai jos.
 

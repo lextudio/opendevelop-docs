@@ -25,7 +25,7 @@ Jag skrev in en felaktig rad i `Tip.cs`:
 int broken = "text";
 ```
 
-Redigeraren stryker under den med rött medan du skriver. Efter ett bygge visade panelen i 6.0 ”1 Errors, 0 Warnings, 0 Messages” och en rad: ”Cannot implicitly convert type 'string' to 'int' (CS0029)” med rad och kolumn. I 5.9.8 listades samma misstag två gånger, eftersom `dotnet build` skriver ut varje diagnostik en gång till i sin avslutande sammanfattning och utvecklingsmiljön läste båda raderna; 6.0 listar det en gång. Det första försöket använde ett projekt som har Windows som mål på macOS; där stannade bygget tidigt med varningen NETSDK1100, och jag lade till `<EnableWindowsTargeting>true</EnableWindowsTargeting>` i projektet för att nå kompilatorn.
+Redigeraren stryker under den med rött medan du skriver. Efter ett bygge visade panelen i 6.0 ”1 Error, 0 Warnings, 0 Messages” och en rad: ”Cannot implicitly convert type 'string' to 'int' (CS0029)” med rad och kolumn. I 5.9.8 listades samma misstag två gånger, eftersom `dotnet build` skriver ut varje diagnostik en gång till i sin avslutande sammanfattning och utvecklingsmiljön läste båda raderna; 6.0 listar det en gång. Det första försöket använde ett projekt som har Windows som mål på macOS; där stannade bygget tidigt med varningen NETSDK1100, och jag lade till `<EnableWindowsTargeting>true</EnableWindowsTargeting>` i projektet för att nå kompilatorn.
 
 Öppna panelen med **Visa > Fellista**. Ett dubbelklick på en post går till koden, som i [Bygga](building.md#errors-and-output). I 6.0 öppnade ett dubbelklick på felet ovan `Tip.cs` med insättningspunkten på rad 7, kolumn 18; det första klicket markerade bara raden. I Uppgiftslistan fungerade det också, som visas nedan.
 

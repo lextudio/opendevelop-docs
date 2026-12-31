@@ -30,7 +30,7 @@ Schaltfläche in der IDE: **Dateibasierte App ausführen**
 
 ## 4. An einem Haltepunkt anhalten {#breakpoint}
 
-Klicken Sie in den Rand links neben der Zeile mit Console.WriteLine, um einen Haltepunkt zu setzen, und starten Sie dann den Debugger mit dieser Schaltfläche. Wenn das Programm anhält, sehen Sie sich i und name im Bereich „Lokale Variablen“ (Ansicht > Debug > Lokale Variablen) an. F10 geht zur nächsten Zeile, F5 setzt fort.
+Klicken Sie in den Rand links neben der Zeile mit Console.WriteLine, um einen Haltepunkt zu setzen, und starten Sie dann den Debugger mit dieser Schaltfläche. Wenn das Programm anhält, sehen Sie sich i und name im Bereich „Lokale Variablen“ (Ansicht > Debuggen > Lokale Variablen) an. F10 geht zur nächsten Zeile, F5 setzt fort.
 
 Schaltfläche in der IDE: **Dateibasierte App debuggen**
 

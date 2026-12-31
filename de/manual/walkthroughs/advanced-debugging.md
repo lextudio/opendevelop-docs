@@ -28,7 +28,7 @@ Klicken Sie in den Rand links neben der Zeile mit total += Square(i), um einen H
 
 ## 3. Werte untersuchen und ändern {#inspect}
 
-Setzen Sie die Einfügemarke auf total und drücken Sie Umschalt+F9. Die „Schnellüberwachung“ zeigt den Wert und wertet auch Ausdrücke wie total / i aus. Im Bereich „Lokale Variablen“ (Ansicht > Debug > Lokale Variablen) können Sie i einen anderen Wert geben; das Programm arbeitet damit weiter.
+Setzen Sie die Einfügemarke auf total und drücken Sie Umschalt+F9. Die „Schnellüberwachung“ zeigt den Wert und wertet auch Ausdrücke wie total / i aus. Im Bereich „Lokale Variablen“ (Ansicht > Debuggen > Lokale Variablen) können Sie i einen anderen Wert geben; das Programm arbeitet damit weiter.
 
 ## 4. Schrittweise dorthin gehen, wohin Sie wollen {#step}
 

@@ -25,7 +25,7 @@ Do `Tip.cs` jsem vložil chybný řádek:
 int broken = "text";
 ```
 
-Editor ho během psaní červeně podtrhne. Po sestavení panel ve verzi 6.0 zobrazil „1 Errors, 0 Warnings, 0 Messages“ a jeden řádek: „Cannot implicitly convert type 'string' to 'int' (CS0029)“ s řádkem a sloupcem. Ve verzi 5.9.8 byla stejná chyba uvedena dvakrát, protože `dotnet build` na konci v souhrnu vypíše každou diagnostiku znovu a IDE četlo oba řádky; 6.0 ji uvádí jednou. První pokus použil v macOS projekt, který cílí na Windows; tam se sestavení brzy zastavilo s upozorněním NETSDK1100 a já jsem do projektu přidal `<EnableWindowsTargeting>true</EnableWindowsTargeting>`, abych se dostal ke kompilátoru.
+Editor ho během psaní červeně podtrhne. Po sestavení panel ve verzi 6.0 zobrazil „1 Error, 0 Warnings, 0 Messages“ a jeden řádek: „Cannot implicitly convert type 'string' to 'int' (CS0029)“ s řádkem a sloupcem. Ve verzi 5.9.8 byla stejná chyba uvedena dvakrát, protože `dotnet build` na konci v souhrnu vypíše každou diagnostiku znovu a IDE četlo oba řádky; 6.0 ji uvádí jednou. První pokus použil v macOS projekt, který cílí na Windows; tam se sestavení brzy zastavilo s upozorněním NETSDK1100 a já jsem do projektu přidal `<EnableWindowsTargeting>true</EnableWindowsTargeting>`, abych se dostal ke kompilátoru.
 
 Panel otevřete pomocí **Zobrazení > Seznam chyb**. Dvojité kliknutí na položku přejde na kód, jako na stránce [Sestavování](building.md#errors-and-output). Ve verzi 6.0 dvojité kliknutí na výše uvedenou chybu otevřelo `Tip.cs` s kurzorem na řádku 7, sloupci 18; první kliknutí řádek jen vybralo. V Seznamu úkolů to fungovalo také, jak je ukázáno níže.
 

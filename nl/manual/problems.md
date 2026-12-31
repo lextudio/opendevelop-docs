@@ -25,7 +25,7 @@ Ik heb een foute regel in `Tip.cs` gezet:
 int broken = "text";
 ```
 
-De editor onderstreept hem rood terwijl u typt. Na een build toonde het venster in 6.0 "1 Errors, 0 Warnings, 0 Messages" en één rij: "Cannot implicitly convert type 'string' to 'int' (CS0029)" met de regel en kolom. In 5.9.8 werd dezelfde fout twee keer vermeld, omdat `dotnet build` elke diagnose opnieuw in de slotsamenvatting afdrukt en de IDE beide regels las; 6.0 vermeldt hem één keer. De eerste poging gebruikte een project dat op macOS op Windows is gericht; daar stopte de build vroeg met een waarschuwing NETSDK1100, en ik heb `<EnableWindowsTargeting>true</EnableWindowsTargeting>` aan het project toegevoegd om bij de compiler te komen.
+De editor onderstreept hem rood terwijl u typt. Na een build toonde het venster in 6.0 "1 Error, 0 Warnings, 0 Messages" en één rij: "Cannot implicitly convert type 'string' to 'int' (CS0029)" met de regel en kolom. In 5.9.8 werd dezelfde fout twee keer vermeld, omdat `dotnet build` elke diagnose opnieuw in de slotsamenvatting afdrukt en de IDE beide regels las; 6.0 vermeldt hem één keer. De eerste poging gebruikte een project dat op macOS op Windows is gericht; daar stopte de build vroeg met een waarschuwing NETSDK1100, en ik heb `<EnableWindowsTargeting>true</EnableWindowsTargeting>` aan het project toegevoegd om bij de compiler te komen.
 
 Open het venster met **Weergave > Foutenlijst**. Dubbelklikken op een vermelding gaat naar de code, zoals in [Bouwen](building.md#errors-and-output). In 6.0 opende dubbelklikken op de fout hierboven `Tip.cs` met de cursor op regel 7, kolom 18; de eerste klik selecteerde alleen de rij. In de Takenlijst werkte het ook, zoals hieronder te zien is.
 

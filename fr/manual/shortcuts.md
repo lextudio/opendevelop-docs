@@ -59,7 +59,7 @@ Voici les raccourcis des menus, tels qu'ils sont écrits pour Windows et Linux. 
 | Pour | Commande | Raccourci |
 |---|---|---|
 | Générer la solution | **Construire > Construire la solution** | F8 |
-| Regénérer la solution | **Construire > Recontruire la solution** | Alt+F8 |
+| Regénérer la solution | **Construire > Reconstruire la solution** | Alt+F8 |
 | Générer ou regénérer le projet sélectionné | Les commandes du projet dans le menu **Construire** | F9, Alt+F9 |
 | Arrêter une génération en cours | **Construire > Interrompre la construction** | Pause |
 | Exécuter, ou continuer après un arrêt | **Déboguer > Exécuter**, **Continuer le débogage** | F5 |

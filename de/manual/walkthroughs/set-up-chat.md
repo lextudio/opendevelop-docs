@@ -52,7 +52,7 @@ Schaltfläche in der IDE: **Chat öffnen**
 
 ## 5. Code vervollständigen lassen {#complete}
 
-Drücken Sie in einem Editor Alt+\\, um einen Vorschlag anzufordern, und Tab, um ihn anzunehmen. Agent und Modell dafür finden Sie unter Extras > Optionen > Text Editor > KI-Vervollständigung.
+Drücken Sie in einem Editor Alt+\\, um einen Vorschlag anzufordern, und Tab, um ihn anzunehmen. Agent und Modell dafür finden Sie unter Extras > Optionen > Text-Editor > KI-Vervollständigung.
 
 ## Mehr dazu {#read-more}
 
