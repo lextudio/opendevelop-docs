@@ -28,7 +28,7 @@ Przycisk w środowisku IDE: **Rozpocznij debugowanie**
 
 ## 5. Albo otwórz folder {#folder}
 
-Plik > Otwórz > Folder otwiera folder bez rozwiązania, tak jak w innych edytorach. Panel „Projekty” pokazuje jego pliki, a program Node.js lub stronę internetową z .vscode/launch.json można uruchomić. Następnie oznacz ten krok jako wykonany.
+Plik > Otwórz > Otwórz folder otwiera folder bez rozwiązania, tak jak w innych edytorach. Panel „Projekty” pokazuje jego pliki, a program Node.js lub stronę internetową z .vscode/launch.json można uruchomić. Następnie oznacz ten krok jako wykonany.
 
 ## 6. Co dalej {#more}
 

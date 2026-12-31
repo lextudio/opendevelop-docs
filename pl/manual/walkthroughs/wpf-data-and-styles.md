@@ -89,9 +89,54 @@ Szablon określa wygląd jednego elementu. W projektancie lista jest pusta, poni
 
 Następnie oznacz ten krok jako wykonany.
 
-## 6. Uruchom program {#run}
+## 6. Włącz generator kodu źródłowego XAML {#generator}
 
-Naciśnij F5. Pisz w polu, a tekst poniżej będzie się zmieniał. Lista pokazuje Basil i Mint.
+Dwa następne kroki wymagają języka C# i generatora kodu źródłowego XAML z OpenAvalon, który podczas kompilacji zamienia XAML na C#. W projekcie Visual Basic lub w projekcie dla WPF firmy Microsoft pomiń je.
+
+W panelu Projekty kliknij projekt prawym przyciskiem myszy i wybierz „Edytuj plik projektu”. Dodaj ten wiersz wewnątrz \<PropertyGroup> i zapisz plik:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+Generator jest w wersji zapoznawczej.
+
+## 7. Pisz C# w XAML {#expression}
+
+W pliku MainWindow.xaml dodaj ten wiersz nad \</StackPanel>:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+To, co następuje po \{=, jest wyrażeniem C#. Jest obliczane raz, podczas tworzenia okna; dla wartości, która się zmienia, użyj powiązania.
+
+Następnie oznacz ten krok jako ukończony.
+
+## 8. Powiąż za pomocą x:Bind {#xbind}
+
+Dodaj te wiersze do klasy okna w jego kodzie:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+W pliku MainWindow.xaml dodaj te wiersze nad \</StackPanel>:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind czyta z samego okna, a nie z jego DataContext, i może wywołać metodę dla zdarzenia. Kompilacja to sprawdza: wpisz błędnie UserName, a zatrzyma się i wskaże wiersz. Domyślnie wartość jest odczytywana raz; dla wartości, która się zmienia, dodaj Mode=OneWay.
+
+Następnie oznacz ten krok jako ukończony.
+
+## 9. Uruchom program {#run}
+
+Naciśnij F5. Pisz w polu, a tekst poniżej będzie się zmieniał. Lista pokazuje Basil i Mint. Po trzech ostatnich krokach zobaczysz także dzień tygodnia i swoją nazwę użytkownika, a przycisk opróżni pole.
 
 Przycisk w środowisku IDE: **Rozpocznij debugowanie**
 

@@ -8,7 +8,7 @@ Dies ist die Einführung **Ihren Code testen** der IDE. Dort zeigt **Hilfe > Ein
 
 ## 1. Ein Testprojekt erstellen {#create}
 
-Wählen Sie Datei > Neu > Projektmappe. Wählen Sie im Fenster „xUnit-Testprojekt“ (xUnit Test Project) mit der Sprache C# oder Visual Basic und drücken Sie „Weiter“. Geben Sie einen Namen ein, stellen Sie die xUnit-Version auf v3 und erstellen Sie die Projektmappe. Die ältere v2 kann in OpenDevelop nicht ausgeführt werden.
+Wählen Sie Datei > Neu > Projektmappe. Wählen Sie im Fenster „xUnit-Testprojekt“ (xUnit Test Project) mit der Sprache C# oder Visual Basic und drücken Sie „Weiter“. Geben Sie den Namen Shop.Tests ein, stellen Sie die xUnit-Version auf v3 und erstellen Sie die Projektmappe. Die ältere v2 kann in OpenDevelop nicht ausgeführt werden.
 
 ## 2. Zwei Tests schreiben {#write}
 

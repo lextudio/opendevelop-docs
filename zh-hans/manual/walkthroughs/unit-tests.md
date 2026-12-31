@@ -8,7 +8,7 @@
 
 ## 1. 创建测试项目 {#create}
 
-选择“文件 > 新建 > 解决方案”。在窗口中选择“xUnit 测试项目”（xUnit Test Project），语言设为 C# 或 Visual Basic，按“下一步”。输入名称，把 xUnit 版本设为 v3，然后创建解决方案。较旧的 v2 不能在 OpenDevelop 中运行。
+选择“文件 > 新建 > 解决方案”。在窗口中选择“xUnit 测试项目”（xUnit Test Project），语言设为 C# 或 Visual Basic，按“下一步”。输入名称 Shop.Tests，把 xUnit 版本设为 v3，然后创建解决方案。较旧的 v2 不能在 OpenDevelop 中运行。
 
 ## 2. 编写两个测试 {#write}
 

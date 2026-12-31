@@ -28,7 +28,7 @@ Knop in de IDE: **Foutopsporing starten**
 
 ## 5. Of een map openen {#folder}
 
-"Bestand > Openen > Map" opent een map zonder oplossing, net als andere editors. Het venster "Projecten" toont de bestanden, en een Node.js-programma of een webpagina in .vscode/launch.json kan worden gestart. Markeer deze stap daarna als voltooid.
+"Bestand > Openen > Map openen" opent een map zonder oplossing, net als andere editors. Het venster "Projecten" toont de bestanden, en een Node.js-programma of een webpagina in .vscode/launch.json kan worden gestart. Markeer deze stap daarna als voltooid.
 
 ## 6. Verder {#more}
 

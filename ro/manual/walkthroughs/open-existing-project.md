@@ -28,7 +28,7 @@ Buton în IDE: **Pornește depanarea**
 
 ## 5. Sau deschideți un folder {#folder}
 
-„Fișier > Deschide > Folder” deschide un folder fără soluție, ca în alte editoare. Panoul „Proiecte” îi arată fișierele, iar un program Node.js sau o pagină web din .vscode/launch.json poate fi pornită. Apoi marcați acest pas ca terminat.
+„Fișier > Deschide > Deschide folderul” deschide un folder fără soluție, ca în alte editoare. Panoul „Proiecte” îi arată fișierele, iar un program Node.js sau o pagină web din .vscode/launch.json poate fi pornită. Apoi marcați acest pas ca terminat.
 
 ## 6. Mergeți mai departe {#more}
 

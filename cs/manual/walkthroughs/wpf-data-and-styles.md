@@ -89,9 +89,54 @@ V MainWindow.xaml přidejte tyto řádky nad \</StackPanel>:
 
 Potom tento krok označte jako hotový.
 
-## 6. Spusťte program {#run}
+## 6. Zapněte generátor zdrojového kódu XAML {#generator}
 
-Stiskněte F5. Pište do pole a text pod ním se bude měnit. Seznam ukazuje Basil a Mint.
+Dva následující kroky vyžadují C# a generátor zdrojového kódu XAML z OpenAvalonu, který při sestavení překládá XAML do C#. V projektu Visual Basic nebo v projektu pro WPF od Microsoftu je přeskočte.
+
+Na panelu Projekty klikněte na projekt pravým tlačítkem a zvolte „Upravit soubor projektu“. Přidejte tento řádek dovnitř \<PropertyGroup> a soubor uložte:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+Generátor je ve verzi preview.
+
+## 7. Pište C# v XAML {#expression}
+
+V souboru MainWindow.xaml přidejte tento řádek nad \</StackPanel>:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+To, co následuje za \{=, je výraz jazyka C#. Vypočítá se jednou, při vytvoření okna; pro hodnotu, která se mění, použijte vazbu.
+
+Potom tento krok označte jako hotový.
+
+## 8. Vazba pomocí x:Bind {#xbind}
+
+Do třídy okna v jeho kódu přidejte tyto řádky:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+V souboru MainWindow.xaml přidejte tyto řádky nad \</StackPanel>:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind čte ze samotného okna, ne z jeho DataContext, a může pro událost volat metodu. Sestavení to kontroluje: napíšete-li UserName chybně, sestavení se zastaví a uvede řádek. Ve výchozím nastavení se hodnota přečte jednou; pro hodnotu, která se mění, přidejte Mode=OneWay.
+
+Potom tento krok označte jako hotový.
+
+## 9. Spusťte program {#run}
+
+Stiskněte F5. Pište do pole a text pod ním se bude měnit. Seznam ukazuje Basil a Mint. Po posledních třech krocích uvidíte také den v týdnu a své uživatelské jméno a tlačítko vyprázdní pole.
 
 Tlačítko v IDE: **Spustit ladění**
 

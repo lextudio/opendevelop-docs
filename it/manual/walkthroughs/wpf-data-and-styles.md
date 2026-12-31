@@ -89,9 +89,54 @@ Il modello indica l'aspetto di un elemento. Nella finestra di progettazione l'el
 
 Poi segna questo passaggio come completato.
 
-## 6. Esegui il programma {#run}
+## 6. Attivare il generatore di codice sorgente XAML {#generator}
 
-Premi F5. Scrivi nella casella e il testo sotto cambia di conseguenza. L'elenco mostra Basil e Mint.
+I due passaggi successivi richiedono C# e il generatore di codice sorgente XAML di OpenAvalon, che compila lo XAML in C# durante la compilazione. In un progetto Visual Basic, o in un progetto per il WPF di Microsoft, saltali.
+
+Nel riquadro Progetti fai clic con il pulsante destro del mouse sul progetto e scegli "Modifica file di progetto". Aggiungi questa riga dentro \<PropertyGroup> e salva il file:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+Il generatore è in anteprima.
+
+## 7. Scrivere C# nello XAML {#expression}
+
+In MainWindow.xaml aggiungi questa riga sopra \</StackPanel>:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+Ciò che segue \{= è un'espressione C#. Viene calcolata una volta, quando viene creata la finestra; per un valore che cambia usa un'associazione.
+
+Poi contrassegna questo passaggio come completato.
+
+## 8. Associare con x:Bind {#xbind}
+
+Aggiungi queste righe alla classe della finestra, nel suo codice:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+In MainWindow.xaml aggiungi queste righe sopra \</StackPanel>:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind legge dalla finestra stessa, non dal suo DataContext, e può chiamare un metodo per un evento. La compilazione lo controlla: scrivi male UserName e la compilazione si ferma indicando la riga. Per impostazione predefinita il valore viene letto una volta; aggiungi Mode=OneWay per un valore che cambia.
+
+Poi contrassegna questo passaggio come completato.
+
+## 9. Esegui il programma {#run}
+
+Premi F5. Scrivi nella casella e il testo sotto cambia di conseguenza. L'elenco mostra Basil e Mint. Con gli ultimi tre passaggi vedi anche il giorno e il tuo nome utente, e il pulsante svuota la casella.
 
 Pulsante nell’IDE: **Avvia debug**
 

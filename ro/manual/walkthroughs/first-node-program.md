@@ -40,7 +40,7 @@ Apoi marcați acest pas ca terminat.
 
 ## 4. Rulați programul {#run}
 
-Apăsați F5. Prima compilare descarcă compilatorul TypeScript cu npm, așa că durează mai mult. Programul afișează apple.
+Apăsați F5. Prima compilare descarcă compilatorul TypeScript cu npm, așa că durează mai mult. Programul afișează apple în panoul „Ieșire”.
 
 ## 5. Opriți-vă la un punct de întrerupere {#breakpoint}
 

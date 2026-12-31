@@ -40,7 +40,7 @@ Merkitse sitten tämä vaihe tehdyksi.
 
 ## 4. Suorita ohjelma {#run}
 
-Paina F5. Ensimmäinen koonti lataa TypeScript-kääntäjän npm:llä, joten se kestää kauemmin. Ohjelma tulostaa sanan apple.
+Paina F5. Ensimmäinen koonti lataa TypeScript-kääntäjän npm:llä, joten se kestää kauemmin. Ohjelma tulostaa sanan apple Tuloste-paneeliin.
 
 ## 5. Pysähdy keskeytyskohtaan {#breakpoint}
 

@@ -40,7 +40,7 @@ Potom tento krok označte jako hotový.
 
 ## 4. Spusťte program {#run}
 
-Stiskněte F5. První sestavení stáhne kompilátor TypeScriptu pomocí npm, takže trvá déle. Program vypíše apple.
+Stiskněte F5. První sestavení stáhne kompilátor TypeScriptu pomocí npm, takže trvá déle. Program vypíše apple v panelu „Výstup“.
 
 ## 5. Zastavte se na zarážce {#breakpoint}
 

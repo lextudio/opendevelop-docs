@@ -40,7 +40,7 @@ Następnie oznacz ten krok jako wykonany.
 
 ## 4. Uruchom program {#run}
 
-Naciśnij F5. Pierwsze budowanie pobiera kompilator TypeScript za pomocą npm, więc trwa dłużej. Program wypisuje apple.
+Naciśnij F5. Pierwsze budowanie pobiera kompilator TypeScript za pomocą npm, więc trwa dłużej. Program wypisuje apple w panelu „Dane wyjściowe”.
 
 ## 5. Zatrzymaj się na punkcie przerwania {#breakpoint}
 

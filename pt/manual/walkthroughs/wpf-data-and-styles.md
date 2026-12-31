@@ -89,9 +89,54 @@ O modelo define o aspeto de cada item. No designer a lista está vazia, porque o
 
 Depois marque este passo como concluído.
 
-## 6. Executar o programa {#run}
+## 6. Ativar o gerador de código-fonte XAML {#generator}
 
-Prima F5. Escreva na caixa e o texto por baixo acompanha o que escreve. A lista mostra Basil e Mint.
+Os dois passos seguintes precisam de C# e do gerador de código-fonte XAML do OpenAvalon, que compila o XAML para C# durante a compilação. Num projeto Visual Basic, ou num projeto para o WPF da Microsoft, salte-os.
+
+No painel Projetos, clique com o botão direito no projeto e escolha "Editar ficheiro de projeto". Adicione esta linha dentro de \<PropertyGroup> e guarde o ficheiro:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+O gerador é uma versão de pré-visualização.
+
+## 7. Escrever C# no XAML {#expression}
+
+Em MainWindow.xaml, adicione esta linha acima de \</StackPanel>:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+O que vem depois de \{= é uma expressão C#. É calculada uma vez, quando a janela é criada; use um enlace para um valor que muda.
+
+Depois, marque este passo como concluído.
+
+## 8. Ligar com x:Bind {#xbind}
+
+Adicione estas linhas à classe da janela, no respetivo código:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+Em MainWindow.xaml, adicione estas linhas acima de \</StackPanel>:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind lê da própria janela, não do DataContext dela, e pode chamar um método para um evento. A compilação verifica-o: escreva mal UserName e a compilação para, indicando a linha. Por predefinição, o valor é lido uma vez; adicione Mode=OneWay para um valor que muda.
+
+Depois, marque este passo como concluído.
+
+## 9. Executar o programa {#run}
+
+Prima F5. Escreva na caixa e o texto por baixo acompanha o que escreve. A lista mostra Basil e Mint. Com os três últimos passos, vê também o dia e o seu nome de utilizador, e o botão esvazia a caixa.
 
 Botão no IDE: **Iniciar depuração**
 

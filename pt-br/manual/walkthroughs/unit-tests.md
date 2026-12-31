@@ -8,7 +8,7 @@ Este é o guia passo a passo **Testar seu código** do IDE. Nele, **Ajuda > Guia
 
 ## 1. Criar um projeto de teste {#create}
 
-Escolha "Arquivo > Novo > Solução". Na janela, escolha "Projeto de Teste xUnit" (xUnit Test Project) com a linguagem C# ou Visual Basic e pressione "Avançar". Digite um nome, defina a versão do xUnit como v3 e crie a solução. A v2, mais antiga, não funciona no OpenDevelop.
+Escolha "Arquivo > Novo > Solução". Na janela, escolha "Projeto de Teste xUnit" (xUnit Test Project) com a linguagem C# ou Visual Basic e pressione "Avançar". Digite o nome Shop.Tests, defina a versão do xUnit como v3 e crie a solução. A v2, mais antiga, não funciona no OpenDevelop.
 
 ## 2. Escrever dois testes {#write}
 

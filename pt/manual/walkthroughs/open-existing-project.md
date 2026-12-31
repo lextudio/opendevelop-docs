@@ -28,7 +28,7 @@ Botão no IDE: **Iniciar depuração**
 
 ## 5. Ou abrir uma pasta {#folder}
 
-"Ficheiro > Abrir > Pasta" abre uma pasta sem solução, como fazem outros editores. O painel "Projetos" mostra os ficheiros dela, e um programa Node.js ou uma página Web em .vscode/launch.json pode ser iniciado. Depois marque este passo como concluído.
+"Ficheiro > Abrir > Abrir pasta" abre uma pasta sem solução, como fazem outros editores. O painel "Projetos" mostra os ficheiros dela, e um programa Node.js ou uma página Web em .vscode/launch.json pode ser iniciado. Depois marque este passo como concluído.
 
 ## 6. Continuar {#more}
 

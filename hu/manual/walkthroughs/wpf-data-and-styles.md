@@ -89,9 +89,54 @@ A sablon megadja, hogyan néz ki egy elem. A lista a tervezőben üres, mert a p
 
 Ezután jelölje késznek ezt a lépést.
 
-## 6. A program futtatása {#run}
+## 6. A XAML-forrásgenerátor bekapcsolása {#generator}
 
-Nyomja le az F5 billentyűt. Írjon a mezőbe, és az alatta lévő szöveg követi. A lista ezt mutatja: Basil és Mint.
+A következő két lépéshez C# és az OpenAvalon XAML-forrásgenerátora kell, amely a buildeléskor C#-ra fordítja a XAML-t. Visual Basic-projektben vagy a Microsoft WPF-jét használó projektben hagyja ki őket.
+
+A Projektek panelen kattintson a jobb gombbal a projektre, és válassza a „Projektfájl szerkesztése” lehetőséget. Vegye fel ezt a sort a \<PropertyGroup> elembe, és mentse a fájlt:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+A generátor előzetes verzió.
+
+## 7. C# írása a XAML-ben {#expression}
+
+A MainWindow.xaml fájlban vegye fel ezt a sort a \</StackPanel> fölé:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+A \{= utáni rész egy C#-kifejezés. Egyszer számítódik ki, az ablak létrehozásakor; változó értékhez használjon adatkötést.
+
+Ezután jelölje ezt a lépést késznek.
+
+## 8. Kötés x:Bind segítségével {#xbind}
+
+Az ablak kódjában vegye fel ezeket a sorokat az ablak osztályába:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+A MainWindow.xaml fájlban vegye fel ezeket a sorokat a \</StackPanel> fölé:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+Az x:Bind magából az ablakból olvas, nem annak DataContextjéből, és eseményhez metódust is hívhat. A build ellenőrzi: ha elírja a UserName nevet, a build leáll, és megadja a sort. Alapértelmezés szerint az érték egyszer olvasódik ki; változó értékhez adja hozzá a Mode=OneWay beállítást.
+
+Ezután jelölje ezt a lépést késznek.
+
+## 9. A program futtatása {#run}
+
+Nyomja le az F5 billentyűt. Írjon a mezőbe, és az alatta lévő szöveg követi. A lista ezt mutatja: Basil és Mint. Az utolsó három lépéssel a hét napja és a felhasználóneve is megjelenik, a gomb pedig kiüríti a mezőt.
 
 Gomb az IDE-ben: **Hibakeresés indítása**
 

@@ -28,7 +28,7 @@ Bouton dans l'IDE : **Démarrer le débogage**
 
 ## 5. Ou ouvrir un dossier {#folder}
 
-Fichier > Ouvrir > Dossier ouvre un dossier sans solution, comme le font d'autres éditeurs. Le volet « Projets » affiche ses fichiers, et un programme Node.js ou une page web de .vscode/launch.json peut être démarré. Marquez ensuite cette étape comme terminée.
+Fichier > Ouvrir > Ouvrir un dossier ouvre un dossier sans solution, comme le font d'autres éditeurs. Le volet « Projets » affiche ses fichiers, et un programme Node.js ou une page web de .vscode/launch.json peut être démarré. Marquez ensuite cette étape comme terminée.
 
 ## 6. Aller plus loin {#more}
 

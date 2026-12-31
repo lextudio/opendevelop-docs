@@ -89,9 +89,54 @@ MainWindow.xaml で、\</StackPanel> の上に次の行を追加します:
 
 その後、このステップを完了にしてください。
 
-## 6. プログラムを実行する {#run}
+## 6. XAML ソース ジェネレーターを有効にする {#generator}
 
-F5 キーを押します。ボックスに入力すると、下のテキストが追従します。リストには Basil と Mint が表示されます。
+次の 2 つの手順には、C# と OpenAvalon の XAML ソース ジェネレーターが必要です。これはビルド時に XAML を C# にコンパイルします。Visual Basic のプロジェクトや Microsoft の WPF を使うプロジェクトでは、この 2 つを省いてください。
+
+\[プロジェクト\] パッドでプロジェクトを右クリックし、「プロジェクト ファイルの編集」を選びます。\<PropertyGroup> の中に次の行を追加して、ファイルを保存します。
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+このジェネレーターはプレビュー版です。
+
+## 7. XAML に C# を書く {#expression}
+
+MainWindow.xaml の \</StackPanel> の上に次の行を追加します。
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+\{= に続く部分は C# の式です。ウィンドウを作るときに一度だけ計算されます。変化する値にはバインディングを使ってください。
+
+そのあと、この手順を完了にします。
+
+## 8. x:Bind でバインドする {#xbind}
+
+ウィンドウのコードで、クラスに次の行を追加します。
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+MainWindow.xaml の \</StackPanel> の上に次の行を追加します。
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind は DataContext ではなくウィンドウ自体から読み取り、イベントでメソッドを呼び出すこともできます。ビルド時にチェックされます。UserName を書き間違えると、ビルドは停止して該当する行を示します。値は既定で一度だけ読み取られます。変化する値には Mode=OneWay を追加します。
+
+そのあと、この手順を完了にします。
+
+## 9. プログラムを実行する {#run}
+
+F5 キーを押します。ボックスに入力すると、下のテキストが追従します。リストには Basil と Mint が表示されます。最後の 3 つの手順を行うと、曜日とユーザー名も表示され、ボタンで入力欄が空になります。
 
 IDE のボタン: **デバッグの開始**
 

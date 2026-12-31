@@ -28,7 +28,7 @@ Tlačítko v IDE: **Spustit ladění**
 
 ## 5. Nebo otevřete složku {#folder}
 
-Soubor > Otevřít > Složka otevře složku bez řešení, jako to dělají jiné editory. Panel „Projekty“ ukáže její soubory a program pro Node.js nebo webovou stránku v .vscode/launch.json lze spustit. Potom tento krok označte jako hotový.
+Soubor > Otevřít > Otevřít složku otevře složku bez řešení, jako to dělají jiné editory. Panel „Projekty“ ukáže její soubory a program pro Node.js nebo webovou stránku v .vscode/launch.json lze spustit. Potom tento krok označte jako hotový.
 
 ## 6. Pokračujte dál {#more}
 

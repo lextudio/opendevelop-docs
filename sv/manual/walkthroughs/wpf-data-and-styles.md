@@ -89,9 +89,54 @@ Mallen bestämmer hur ett objekt ser ut. Listan är tom i designern eftersom pro
 
 Markera sedan steget som klart.
 
-## 6. Kör programmet {#run}
+## 6. Slå på XAML-källgeneratorn {#generator}
 
-Tryck på F5. Skriv i rutan så följer texten under med. Listan visar Basil och Mint.
+De två nästa stegen kräver C# och OpenAvalons XAML-källgenerator, som kompilerar XAML till C# när du bygger. Hoppa över dem i ett Visual Basic-projekt eller ett projekt för Microsofts WPF.
+
+Högerklicka på projektet i panelen Projekt och välj ”Redigera projektfil”. Lägg till den här raden inuti \<PropertyGroup> och spara filen:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+Generatorn är en förhandsversion.
+
+## 7. Skriv C# i XAML {#expression}
+
+Lägg till den här raden ovanför \</StackPanel> i MainWindow.xaml:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+Det som följer efter \{= är ett C#-uttryck. Det beräknas en gång, när fönstret skapas; använd en bindning för ett värde som ändras.
+
+Markera sedan det här steget som klart.
+
+## 8. Bind med x:Bind {#xbind}
+
+Lägg till de här raderna i fönstrets klass, i dess kod:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+Lägg till de här raderna ovanför \</StackPanel> i MainWindow.xaml:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind läser från själva fönstret, inte från dess DataContext, och kan anropa en metod för en händelse. Bygget kontrollerar det: stava UserName fel så stoppas bygget och raden anges. Som standard läses värdet en gång; lägg till Mode=OneWay för ett värde som ändras.
+
+Markera sedan det här steget som klart.
+
+## 9. Kör programmet {#run}
+
+Tryck på F5. Skriv i rutan så följer texten under med. Listan visar Basil och Mint. Med de tre sista stegen ser du även veckodagen och ditt användarnamn, och knappen tömmer rutan.
 
 Knapp i IDE:n: **Starta felsökning**
 

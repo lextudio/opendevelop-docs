@@ -28,7 +28,7 @@ Knapp i IDE:n: **Starta felsökning**
 
 ## 5. Eller öppna en mapp {#folder}
 
-"Arkiv > Öppna > Mapp" öppnar en mapp utan lösning, precis som andra redigerare gör. Panelen "Projekt" visar dess filer, och ett Node.js-program eller en webbsida i .vscode/launch.json kan startas. Markera sedan steget som klart.
+"Arkiv > Öppna > Öppna mapp" öppnar en mapp utan lösning, precis som andra redigerare gör. Panelen "Projekt" visar dess filer, och ett Node.js-program eller en webbsida i .vscode/launch.json kan startas. Markera sedan steget som klart.
 
 ## 6. Gå vidare {#more}
 

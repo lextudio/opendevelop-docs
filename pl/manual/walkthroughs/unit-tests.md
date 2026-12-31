@@ -8,7 +8,7 @@ To jest przewodnik **Przetestuj swój kod** ze środowiska IDE. Tam **Pomoc > Pr
 
 ## 1. Utwórz projekt testowy {#create}
 
-Wybierz Plik > Nowy > Rozwiązanie. W oknie wybierz „xUnit — projekt testowy” (xUnit Test Project) z językiem C# lub Visual Basic i naciśnij „Dalej”. Podaj nazwę, ustaw wersję xUnit na v3 i utwórz rozwiązanie. Starsza wersja v2 nie działa w OpenDevelop.
+Wybierz Plik > Nowy > Rozwiązanie. W oknie wybierz „xUnit — projekt testowy” (xUnit Test Project) z językiem C# lub Visual Basic i naciśnij „Dalej”. Podaj nazwę Shop.Tests, ustaw wersję xUnit na v3 i utwórz rozwiązanie. Starsza wersja v2 nie działa w OpenDevelop.
 
 ## 2. Napisz dwa testy {#write}
 

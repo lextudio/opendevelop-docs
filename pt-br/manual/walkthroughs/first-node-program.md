@@ -40,7 +40,7 @@ Depois marque esta etapa como concluída.
 
 ## 4. Executar o programa {#run}
 
-Pressione F5. A primeira compilação baixa o compilador do TypeScript com o npm, por isso demora mais. O programa mostra apple.
+Pressione F5. A primeira compilação baixa o compilador do TypeScript com o npm, por isso demora mais. O programa mostra apple no painel "Saída".
 
 ## 5. Parar em um ponto de interrupção {#breakpoint}
 

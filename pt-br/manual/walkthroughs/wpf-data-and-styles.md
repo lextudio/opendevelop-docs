@@ -89,9 +89,54 @@ O modelo define a aparência de cada item. No designer a lista fica vazia, porqu
 
 Depois marque esta etapa como concluída.
 
-## 6. Executar o programa {#run}
+## 6. Ativar o gerador de código-fonte XAML {#generator}
 
-Pressione F5. Digite na caixa e o texto abaixo acompanha. A lista mostra Basil e Mint.
+As duas próximas etapas precisam de C# e do gerador de código-fonte XAML do OpenAvalon, que compila o XAML para C# durante o build. Em um projeto Visual Basic, ou em um projeto para o WPF da Microsoft, pule-as.
+
+No painel Projetos, clique com o botão direito no projeto e escolha "Editar Arquivo de Projeto". Adicione esta linha dentro de \<PropertyGroup> e salve o arquivo:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+O gerador é uma versão prévia.
+
+## 7. Escrever C# no XAML {#expression}
+
+Em MainWindow.xaml, adicione esta linha acima de \</StackPanel>:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+O que vem depois de \{= é uma expressão C#. Ela é calculada uma vez, quando a janela é criada; use uma associação para um valor que muda.
+
+Depois, marque esta etapa como concluída.
+
+## 8. Associar com x:Bind {#xbind}
+
+Adicione estas linhas à classe da janela, no código dela:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+Em MainWindow.xaml, adicione estas linhas acima de \</StackPanel>:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind lê da própria janela, não do DataContext dela, e pode chamar um método para um evento. O build verifica: digite UserName errado e o build para, indicando a linha. Por padrão, o valor é lido uma vez; adicione Mode=OneWay para um valor que muda.
+
+Depois, marque esta etapa como concluída.
+
+## 9. Executar o programa {#run}
+
+Pressione F5. Digite na caixa e o texto abaixo acompanha. A lista mostra Basil e Mint. Com as três últimas etapas, você também vê o dia e o seu nome de usuário, e o botão esvazia a caixa.
 
 Botão no IDE: **Iniciar depuração**
 

@@ -8,7 +8,7 @@ Tämä on IDE:n opastus **Testaa koodisi**. IDE:ssä **Ohje > Opastukset** näyt
 
 ## 1. Luo testiprojekti {#create}
 
-Valitse Tiedosto > Uusi > Ratkaisu. Valitse ikkunassa "xUnit Test Project" ja kieleksi C# tai Visual Basic ja paina "Seuraava". Anna nimi, aseta xUnit-versioksi v3 ja luo ratkaisu. Vanhempaa v2:ta ei voi suorittaa OpenDevelopissa.
+Valitse Tiedosto > Uusi > Ratkaisu. Valitse ikkunassa "xUnit Test Project" ja kieleksi C# tai Visual Basic ja paina "Seuraava". Anna nimeksi Shop.Tests, aseta xUnit-versioksi v3 ja luo ratkaisu. Vanhempaa v2:ta ei voi suorittaa OpenDevelopissa.
 
 ## 2. Kirjoita kaksi testiä {#write}
 

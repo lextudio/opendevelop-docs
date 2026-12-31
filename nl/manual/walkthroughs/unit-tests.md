@@ -8,7 +8,7 @@ Dit is de rondleiding **Uw code testen** van de IDE. Daar toont **Help > Rondlei
 
 ## 1. Een testproject maken {#create}
 
-Kies "Bestand > Nieuw > Oplossing". Kies in het venster "xUnit Test Project" met de taal C# of Visual Basic en druk op "Volgende". Voer een naam in, stel de xUnit-versie in op v3 en maak de oplossing. De oudere v2 werkt niet in OpenDevelop.
+Kies "Bestand > Nieuw > Oplossing". Kies in het venster "xUnit Test Project" met de taal C# of Visual Basic en druk op "Volgende". Voer de naam Shop.Tests in, stel de xUnit-versie in op v3 en maak de oplossing. De oudere v2 werkt niet in OpenDevelop.
 
 ## 2. Twee tests schrijven {#write}
 

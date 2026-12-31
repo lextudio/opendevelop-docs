@@ -40,7 +40,7 @@ Ezután jelölje késznek ezt a lépést.
 
 ## 4. A program futtatása {#run}
 
-Nyomja le az F5 billentyűt. Az első összeállítás az npm segítségével letölti a TypeScript-fordítót, ezért tovább tart. A program ezt írja ki: apple.
+Nyomja le az F5 billentyűt. Az első összeállítás az npm segítségével letölti a TypeScript-fordítót, ezért tovább tart. A program ezt írja ki a „Kimenet” panelen: apple.
 
 ## 5. Álljon meg egy töréspontnál {#breakpoint}
 

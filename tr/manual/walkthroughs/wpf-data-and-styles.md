@@ -89,9 +89,54 @@ MainWindow.xaml dosyasında bu satırları \</StackPanel> üstüne ekleyin:
 
 Ardından bu adımı tamamlandı olarak işaretleyin.
 
-## 6. Programı çalıştırın {#run}
+## 6. XAML kaynak oluşturucusunu açın {#generator}
 
-F5 tuşuna basın. Kutuya yazın; alttaki metin de değişir. Listede Basil ve Mint görünür.
+Sonraki iki adım C# ve OpenAvalon'un XAML kaynak oluşturucusunu gerektirir; bu oluşturucu derleme sırasında XAML'i C#'a derler. Visual Basic projesinde veya Microsoft'un WPF'si için bir projede bu adımları atlayın.
+
+Projeler panelinde projeye sağ tıklayın ve "Proje Dosyasını Düzenle" komutunu seçin. Bu satırı \<PropertyGroup> içine ekleyin ve dosyayı kaydedin:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+Oluşturucu bir önizlemedir.
+
+## 7. XAML içinde C# yazın {#expression}
+
+MainWindow.xaml dosyasında bu satırı \</StackPanel> satırının üstüne ekleyin:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+\{= işaretinden sonra gelen kısım bir C# ifadesidir. Pencere oluşturulurken bir kez hesaplanır; değişen bir değer için bağlama kullanın.
+
+Ardından bu adımı tamamlandı olarak işaretleyin.
+
+## 8. x:Bind ile bağlayın {#xbind}
+
+Pencerenin kodunda pencere sınıfına şu satırları ekleyin:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+MainWindow.xaml dosyasında bu satırları \</StackPanel> satırının üstüne ekleyin:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind, DataContext'ten değil pencerenin kendisinden okur ve bir olay için yöntem çağırabilir. Derleme bunu denetler: UserName'i yanlış yazarsanız derleme durur ve satırı bildirir. Değer varsayılan olarak bir kez okunur; değişen bir değer için Mode=OneWay ekleyin.
+
+Ardından bu adımı tamamlandı olarak işaretleyin.
+
+## 9. Programı çalıştırın {#run}
+
+F5 tuşuna basın. Kutuya yazın; alttaki metin de değişir. Listede Basil ve Mint görünür. Son üç adımla haftanın gününü ve kullanıcı adınızı da görürsünüz, düğme de kutuyu boşaltır.
 
 IDE’deki düğme: **Hata ayıklamayı başlat**
 

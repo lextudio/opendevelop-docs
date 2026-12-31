@@ -28,7 +28,7 @@ Gomb az IDE-ben: **Hibakeresés indítása**
 
 ## 5. Vagy mappa megnyitása {#folder}
 
-A Fájl > Megnyitás > Mappa parancs megoldás nélkül nyit meg egy mappát, mint más szerkesztők. A „Projektek” panel mutatja a fájljait, és a .vscode/launch.json fájlban lévő Node.js-program vagy weblap elindítható. Ezután jelölje késznek ezt a lépést.
+A Fájl > Megnyitás > Mappa megnyitása parancs megoldás nélkül nyit meg egy mappát, mint más szerkesztők. A „Projektek” panel mutatja a fájljait, és a .vscode/launch.json fájlban lévő Node.js-program vagy weblap elindítható. Ezután jelölje késznek ezt a lépést.
 
 ## 6. Hogyan tovább {#more}
 

@@ -89,9 +89,54 @@ Het sjabloon bepaalt hoe één item eruitziet. In de designer is de lijst leeg, 
 
 Markeer deze stap daarna als voltooid.
 
-## 6. Het programma uitvoeren {#run}
+## 6. De XAML-brongenerator inschakelen {#generator}
 
-Druk op F5. Typ iets in het vak en de tekst eronder verandert mee. De lijst toont Basil en Mint.
+De volgende twee stappen hebben C# en de XAML-brongenerator van OpenAvalon nodig, die XAML bij het bouwen naar C# compileert. Sla ze over in een Visual Basic-project of een project voor WPF van Microsoft.
+
+Klik in het deelvenster Projecten met de rechtermuisknop op het project en kies "Projectbestand bewerken". Voeg deze regel toe binnen \<PropertyGroup> en sla het bestand op:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+De generator is een preview.
+
+## 7. C# in de XAML schrijven {#expression}
+
+Voeg in MainWindow.xaml deze regel toe boven \</StackPanel>:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+Wat na \{= komt, is een C#-expressie. Die wordt één keer berekend, wanneer het venster wordt gemaakt; gebruik een binding voor een waarde die verandert.
+
+Markeer deze stap daarna als voltooid.
+
+## 8. Binden met x:Bind {#xbind}
+
+Voeg deze regels toe aan de klasse van het venster, in de code ervan:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+Voeg in MainWindow.xaml deze regels toe boven \</StackPanel>:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind leest uit het venster zelf, niet uit de DataContext ervan, en kan voor een gebeurtenis een methode aanroepen. De build controleert het: spel UserName verkeerd en de build stopt en noemt de regel. Standaard wordt de waarde één keer gelezen; voeg Mode=OneWay toe voor een waarde die verandert.
+
+Markeer deze stap daarna als voltooid.
+
+## 9. Het programma uitvoeren {#run}
+
+Druk op F5. Typ iets in het vak en de tekst eronder verandert mee. De lijst toont Basil en Mint. Met de laatste drie stappen ziet u ook de dag en uw gebruikersnaam, en de knop maakt het vak leeg.
 
 Knop in de IDE: **Foutopsporing starten**
 

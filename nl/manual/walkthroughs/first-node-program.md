@@ -40,7 +40,7 @@ Markeer deze stap daarna als voltooid.
 
 ## 4. Het programma uitvoeren {#run}
 
-Druk op F5. Bij de eerste build wordt de TypeScript-compiler met npm gedownload, dus die duurt langer. Het programma toont apple.
+Druk op F5. Bij de eerste build wordt de TypeScript-compiler met npm gedownload, dus die duurt langer. Het programma toont apple in het venster "Uitvoer".
 
 ## 5. Stoppen bij een onderbrekingspunt {#breakpoint}
 

@@ -89,9 +89,54 @@ End Sub
 
 然後將此步驟標示為已完成。
 
-## 6. 執行程式 {#run}
+## 6. 開啟 XAML 原始程式產生器 {#generator}
 
-按 F5。在文字方塊中輸入，下面的文字會隨之變化。清單顯示 Basil 和 Mint。
+接下來兩個步驟需要 C# 和 OpenAvalon 的 XAML 原始程式產生器，它在建置時把 XAML 編譯成 C#。Visual Basic 專案或使用 Microsoft WPF 的專案請略過這兩個步驟。
+
+在「專案」面板中以滑鼠右鍵按一下專案，選擇「編輯專案檔」。在 \<PropertyGroup> 中加入下面這一行，然後儲存檔案：
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+這個產生器目前是預覽版。
+
+## 7. 在 XAML 中寫 C# {#expression}
+
+在 MainWindow.xaml 中，在 \</StackPanel> 上方加入這一行：
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+\{= 後面的內容是 C# 運算式。它只在建立視窗時計算一次；會變動的值請使用繫結。
+
+然後將此步驟標記為完成。
+
+## 8. 用 x:Bind 繫結 {#xbind}
+
+在視窗的程式碼中，把下面幾行加入視窗類別：
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+在 MainWindow.xaml 中，在 \</StackPanel> 上方加入這幾行：
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind 從視窗本身讀取資料，而不是從它的 DataContext，並且可以為事件呼叫方法。建置時會檢查它：如果把 UserName 寫錯，建置會停止並指出所在的行。預設只讀取一次；會變動的值請加上 Mode=OneWay。
+
+然後將此步驟標記為完成。
+
+## 9. 執行程式 {#run}
+
+按 F5。在文字方塊中輸入，下面的文字會隨之變化。清單顯示 Basil 和 Mint。完成最後三個步驟後，你還會看到星期幾和你的使用者名稱，按鈕會清空輸入框。
 
 IDE 中的按鈕：**開始偵錯**
 

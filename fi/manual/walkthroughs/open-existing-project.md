@@ -28,7 +28,7 @@ Painike IDE:ssä: **Aloita virheenkorjaus**
 
 ## 5. Tai avaa kansio {#folder}
 
-Tiedosto > Avaa > Kansio avaa kansion ilman ratkaisua, kuten muutkin editorit. Projektit-paneeli näyttää sen tiedostot, ja tiedoston .vscode/launch.json Node.js-ohjelman tai verkkosivun voi käynnistää. Merkitse sitten tämä vaihe tehdyksi.
+Tiedosto > Avaa > Avaa kansio avaa kansion ilman ratkaisua, kuten muutkin editorit. Projektit-paneeli näyttää sen tiedostot, ja tiedoston .vscode/launch.json Node.js-ohjelman tai verkkosivun voi käynnistää. Merkitse sitten tämä vaihe tehdyksi.
 
 ## 6. Jatka tästä {#more}
 

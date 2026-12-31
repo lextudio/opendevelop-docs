@@ -40,7 +40,7 @@ Marquez ensuite cette étape comme terminée.
 
 ## 4. Exécuter le programme {#run}
 
-Appuyez sur F5. La première génération télécharge le compilateur TypeScript avec npm ; elle est donc plus longue. Le programme affiche apple.
+Appuyez sur F5. La première génération télécharge le compilateur TypeScript avec npm ; elle est donc plus longue. Le programme affiche apple dans le volet « Sortie ».
 
 ## 5. S'arrêter à un point d'arrêt {#breakpoint}
 

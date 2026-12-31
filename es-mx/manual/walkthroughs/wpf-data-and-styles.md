@@ -89,9 +89,54 @@ La plantilla indica qué aspecto tiene un elemento. En el diseñador la lista es
 
 Después marque este paso como hecho.
 
-## 6. Ejecutar el programa {#run}
+## 6. Activar el generador de código fuente XAML {#generator}
 
-Presione F5. Escriba en el cuadro y el texto de abajo cambiará con él. La lista muestra Basil y Mint.
+Los dos pasos siguientes necesitan C# y el generador de código fuente XAML de OpenAvalon, que compila el XAML a C# al compilar. En un proyecto de Visual Basic, o uno para el WPF de Microsoft, omítalos.
+
+En el panel Proyectos, haga clic con el botón derecho en el proyecto y elija "Editar archivo de proyecto". Agregue esta línea dentro de \<PropertyGroup> y guarde el archivo:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+El generador es una versión preliminar.
+
+## 7. Escribir C# en el XAML {#expression}
+
+En MainWindow.xaml, agregue esta línea arriba de \</StackPanel>:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+Lo que sigue a \{= es una expresión de C#. Se calcula una vez, al crear la ventana; use un enlace para un valor que cambia.
+
+Después, marque este paso como completado.
+
+## 8. Enlazar con x:Bind {#xbind}
+
+Agregue estas líneas a la clase de la ventana, en su código:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+En MainWindow.xaml, agregue estas líneas arriba de \</StackPanel>:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind lee de la propia ventana, no de su DataContext, y puede llamar a un método para un evento. La compilación lo verifica: escriba mal UserName y la compilación se detiene indicando la línea. De manera predeterminada el valor se lee una vez; agregue Mode=OneWay para un valor que cambia.
+
+Después, marque este paso como completado.
+
+## 9. Ejecutar el programa {#run}
+
+Presione F5. Escriba en el cuadro y el texto de abajo cambiará con él. La lista muestra Basil y Mint. Con los tres últimos pasos, también verá el día y su nombre de usuario, y el botón vacía el cuadro.
 
 Botón en el IDE: **Iniciar depuración**
 

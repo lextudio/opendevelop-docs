@@ -8,7 +8,7 @@ Dette er gjennomgangen **Test koden din** i IDE-en. Der viser **Hjelp > Gjennomg
 
 ## 1. Opprett et testprosjekt {#create}
 
-Velg "Fil > Ny > Løsning". I vinduet velger du "xUnit Test Project" med språket C# eller Visual Basic og trykker på "Neste". Skriv inn et navn, sett xUnit-versjonen til v3 og opprett løsningen. Den eldre v2 kan ikke kjøres i OpenDevelop.
+Velg "Fil > Ny > Løsning". I vinduet velger du "xUnit Test Project" med språket C# eller Visual Basic og trykker på "Neste". Skriv inn navnet Shop.Tests, sett xUnit-versjonen til v3 og opprett løsningen. Den eldre v2 kan ikke kjøres i OpenDevelop.
 
 ## 2. Skriv to tester {#write}
 

@@ -89,9 +89,54 @@ Apoi marcați acest pas ca terminat.
 
 Apoi marcați acest pas ca terminat.
 
-## 6. Rulați programul {#run}
+## 6. Activați generatorul de cod sursă XAML {#generator}
 
-Apăsați F5. Scrieți în casetă, iar textul de dedesubt se schimbă odată cu ea. Lista arată Basil și Mint.
+Următorii doi pași au nevoie de C# și de generatorul de cod sursă XAML din OpenAvalon, care compilează XAML în C# la compilare. Într-un proiect Visual Basic sau într-un proiect pentru WPF de la Microsoft, omiteți-i.
+
+În panoul Proiecte, faceți clic dreapta pe proiect și alegeți „Editează fișierul de proiect”. Adăugați acest rând în \<PropertyGroup> și salvați fișierul:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+Generatorul este o versiune preliminară.
+
+## 7. Scrieți C# în XAML {#expression}
+
+În MainWindow.xaml, adăugați acest rând deasupra lui \</StackPanel>:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+Ce urmează după \{= este o expresie C#. Este calculată o singură dată, la crearea ferestrei; pentru o valoare care se schimbă, folosiți o legare.
+
+Apoi marcați acest pas ca finalizat.
+
+## 8. Legați cu x:Bind {#xbind}
+
+Adăugați aceste rânduri în clasa ferestrei, în codul ei:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+În MainWindow.xaml, adăugați aceste rânduri deasupra lui \</StackPanel>:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind citește din fereastra însăși, nu din DataContext-ul ei, și poate apela o metodă pentru un eveniment. Compilarea verifică: scrieți greșit UserName și compilarea se oprește, indicând rândul. Implicit, valoarea este citită o singură dată; adăugați Mode=OneWay pentru o valoare care se schimbă.
+
+Apoi marcați acest pas ca finalizat.
+
+## 9. Rulați programul {#run}
+
+Apăsați F5. Scrieți în casetă, iar textul de dedesubt se schimbă odată cu ea. Lista arată Basil și Mint. Cu ultimii trei pași vedeți și ziua și numele dvs. de utilizator, iar butonul golește caseta.
 
 Buton în IDE: **Pornește depanarea**
 

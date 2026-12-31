@@ -8,7 +8,7 @@ Ez az IDE **A kód tesztelése** című útmutatója. Az IDE-ben a **Súgó > Ú
 
 ## 1. Tesztprojekt létrehozása {#create}
 
-Válassza a Fájl > Új > Megoldás parancsot. Az ablakban válassza az „xUnit Test Project” sablont C# vagy Visual Basic nyelvvel, és nyomja meg a „Tovább” gombot. Adjon meg egy nevet, állítsa az xUnit verzióját v3-ra, és hozza létre a megoldást. A régebbi v2 nem futtatható az OpenDevelopban.
+Válassza a Fájl > Új > Megoldás parancsot. Az ablakban válassza az „xUnit Test Project” sablont C# vagy Visual Basic nyelvvel, és nyomja meg a „Tovább” gombot. Adja meg a Shop.Tests nevet, állítsa az xUnit verzióját v3-ra, és hozza létre a megoldást. A régebbi v2 nem futtatható az OpenDevelopban.
 
 ## 2. Két teszt írása {#write}
 

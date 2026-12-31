@@ -89,9 +89,54 @@ MainWindow.xaml에서 \</StackPanel> 위에 다음 줄을 추가합니다:
 
 그런 다음 이 단계를 완료로 표시하세요.
 
-## 6. 프로그램 실행하기 {#run}
+## 6. XAML 원본 생성기 켜기 {#generator}
 
-F5 키를 누릅니다. 상자에 입력하면 아래 텍스트가 따라 바뀝니다. 목록에는 Basil과 Mint가 표시됩니다.
+다음 두 단계에는 C#과 OpenAvalon의 XAML 원본 생성기가 필요합니다. 생성기는 빌드할 때 XAML을 C#으로 컴파일합니다. Visual Basic 프로젝트나 Microsoft WPF용 프로젝트라면 두 단계를 건너뛰세요.
+
+프로젝트 패널에서 프로젝트를 마우스 오른쪽 단추로 클릭하고 "프로젝트 파일 편집"을(를) 선택합니다. \<PropertyGroup> 안에 다음 줄을 추가하고 파일을 저장합니다.
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+이 생성기는 미리 보기입니다.
+
+## 7. XAML에 C# 작성 {#expression}
+
+MainWindow.xaml에서 \</StackPanel> 위에 다음 줄을 추가합니다.
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+\{= 다음에 오는 것은 C# 식입니다. 창을 만들 때 한 번만 계산됩니다. 바뀌는 값에는 바인딩을 사용하세요.
+
+그런 다음 이 단계를 완료로 표시합니다.
+
+## 8. x:Bind로 바인딩 {#xbind}
+
+창의 코드에서 창 클래스에 다음 줄을 추가합니다.
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+MainWindow.xaml에서 \</StackPanel> 위에 다음 줄을 추가합니다.
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind는 DataContext가 아니라 창 자체에서 값을 읽으며, 이벤트에 메서드를 호출할 수도 있습니다. 빌드할 때 검사합니다. UserName을 잘못 쓰면 빌드가 중지되고 해당 줄을 알려 줍니다. 값은 기본적으로 한 번만 읽습니다. 바뀌는 값에는 Mode=OneWay를 추가하세요.
+
+그런 다음 이 단계를 완료로 표시합니다.
+
+## 9. 프로그램 실행하기 {#run}
+
+F5 키를 누릅니다. 상자에 입력하면 아래 텍스트가 따라 바뀝니다. 목록에는 Basil과 Mint가 표시됩니다. 마지막 세 단계를 했다면 요일과 사용자 이름도 표시되고, 단추를 누르면 입력란이 비워집니다.
 
 IDE의 단추: **디버깅 시작**
 

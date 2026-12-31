@@ -8,7 +8,7 @@ Bu, IDE’deki **Kodunuzu test edin** adım adım kılavuzudur. IDE’de **Yard�
 
 ## 1. Bir test projesi oluşturun {#create}
 
-"Dosya > Yeni > Çözüm" komutunu seçin. Pencerede C# veya Visual Basic diliyle "xUnit Test Projesi" (xUnit Test Project) seçeneğini belirleyin ve "İleri" düğmesine basın. Bir ad girin, xUnit sürümünü v3 olarak ayarlayın ve çözümü oluşturun. Daha eski olan v2, OpenDevelop'ta çalışmaz.
+"Dosya > Yeni > Çözüm" komutunu seçin. Pencerede C# veya Visual Basic diliyle "xUnit Test Projesi" (xUnit Test Project) seçeneğini belirleyin ve "İleri" düğmesine basın. Ad olarak Shop.Tests girin, xUnit sürümünü v3 olarak ayarlayın ve çözümü oluşturun. Daha eski olan v2, OpenDevelop'ta çalışmaz.
 
 ## 2. İki test yazın {#write}
 

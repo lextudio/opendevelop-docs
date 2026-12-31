@@ -89,9 +89,54 @@ Die Vorlage legt fest, wie ein Element aussieht. Im Designer ist die Liste leer,
 
 Markieren Sie diesen Schritt dann als erledigt.
 
-## 6. Das Programm ausführen {#run}
+## 6. Den XAML-Quellgenerator einschalten {#generator}
 
-Drücken Sie F5. Geben Sie etwas in das Feld ein, und der Text darunter folgt. Die Liste zeigt Basil und Mint.
+Die nächsten zwei Schritte brauchen C# und den XAML-Quellgenerator von OpenAvalon, der XAML beim Erstellen in C# übersetzt. In einem Visual Basic-Projekt oder einem Projekt für Microsofts WPF lassen Sie sie aus.
+
+Klicken Sie im Bereich "Projekte" mit der rechten Maustaste auf das Projekt und wählen Sie "Projektdatei bearbeiten". Fügen Sie diese Zeile in \<PropertyGroup> ein und speichern Sie die Datei:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+Der Generator ist eine Vorschau.
+
+## 7. C# in XAML schreiben {#expression}
+
+Fügen Sie in MainWindow.xaml diese Zeile oberhalb von \</StackPanel> ein:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+Was auf \{= folgt, ist ein C#-Ausdruck. Er wird einmal berechnet, wenn das Fenster erstellt wird; verwenden Sie für einen veränderlichen Wert eine Bindung.
+
+Markieren Sie dann diesen Schritt als erledigt.
+
+## 8. Mit x:Bind binden {#xbind}
+
+Fügen Sie der Klasse des Fensters in ihrem Code diese Zeilen hinzu:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+Fügen Sie in MainWindow.xaml diese Zeilen oberhalb von \</StackPanel> ein:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind liest aus dem Fenster selbst, nicht aus seinem DataContext, und kann für ein Ereignis eine Methode aufrufen. Der Build prüft es: Schreiben Sie UserName falsch, bricht der Build ab und nennt die Zeile. Standardmäßig wird der Wert einmal gelesen; fügen Sie für einen veränderlichen Wert Mode=OneWay hinzu.
+
+Markieren Sie dann diesen Schritt als erledigt.
+
+## 9. Das Programm ausführen {#run}
+
+Drücken Sie F5. Geben Sie etwas in das Feld ein, und der Text darunter folgt. Die Liste zeigt Basil und Mint. Mit den letzten drei Schritten sehen Sie außerdem den Wochentag und Ihren Benutzernamen, und die Schaltfläche leert das Feld.
 
 Schaltfläche in der IDE: **Debuggen starten**
 

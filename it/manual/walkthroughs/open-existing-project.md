@@ -28,7 +28,7 @@ Pulsante nell’IDE: **Avvia debug**
 
 ## 5. Oppure apri una cartella {#folder}
 
-File > Apri > Cartella apre una cartella senza soluzione, come fanno altri editor. Il riquadro "Progetti" mostra i suoi file, e un programma Node.js o una pagina web in .vscode/launch.json si può avviare. Poi segna questo passaggio come completato.
+File > Apri > Apri cartella apre una cartella senza soluzione, come fanno altri editor. Il riquadro "Progetti" mostra i suoi file, e un programma Node.js o una pagina web in .vscode/launch.json si può avviare. Poi segna questo passaggio come completato.
 
 ## 6. Vai avanti {#more}
 

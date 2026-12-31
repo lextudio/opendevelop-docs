@@ -40,7 +40,7 @@ Then mark this step as done.
 
 ## 4. Run the program {#run}
 
-Press F5. The first build downloads the TypeScript compiler with npm, so it takes longer. The program prints apple.
+Press F5. The first build downloads the TypeScript compiler with npm, so it takes longer. The program prints apple in the Output pad.
 
 ## 5. Stop at a breakpoint {#breakpoint}
 

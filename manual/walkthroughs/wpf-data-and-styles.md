@@ -89,9 +89,54 @@ The template says how one item looks. The list is empty in the designer, because
 
 Then mark this step as done.
 
-## 6. Run the program {#run}
+## 6. Turn on the XAML source generator {#generator}
 
-Press F5. Type in the box, and the text below follows. The list shows Basil and Mint.
+The next two steps need C# and the XAML source generator of OpenAvalon, which compiles XAML to C# when you build. In a Visual Basic project, or a project for Microsoft's WPF, skip them.
+
+In the Projects pad, right-click the project and choose Edit Project File. Add this line inside \<PropertyGroup>, and save the file:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+The generator is a preview.
+
+## 7. Write C# in the XAML {#expression}
+
+In MainWindow.xaml, add this line above \</StackPanel>:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+What follows \{= is a C# expression. It is computed once, when the window is created; use a binding for a value that changes.
+
+Then mark this step as done.
+
+## 8. Bind with x:Bind {#xbind}
+
+Add these lines to the class of the window, in its code:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+In MainWindow.xaml, add these lines above \</StackPanel>:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind reads from the window itself, not from its DataContext, and can call a method for an event. The build checks it: misspell UserName, and the build stops and names the line. By default the value is read once; add Mode=OneWay for a value that changes.
+
+Then mark this step as done.
+
+## 9. Run the program {#run}
+
+Press F5. Type in the box, and the text below follows. The list shows Basil and Mint. With the last three steps, you also see the day and your user name, and the button empties the box.
 
 Button in the IDE: **Start Debugging**
 

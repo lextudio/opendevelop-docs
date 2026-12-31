@@ -89,9 +89,54 @@ Le modèle indique l'aspect d'un élément. Dans le concepteur, la liste est vid
 
 Marquez ensuite cette étape comme terminée.
 
-## 6. Exécuter le programme {#run}
+## 6. Activer le générateur de source XAML {#generator}
 
-Appuyez sur F5. Tapez dans la zone, et le texte en dessous suit. La liste affiche Basil et Mint.
+Les deux étapes suivantes demandent C# et le générateur de source XAML d'OpenAvalon, qui compile le XAML en C# lors de la génération. Dans un projet Visual Basic, ou un projet pour le WPF de Microsoft, ignorez-les.
+
+Dans le volet Projets, cliquez avec le bouton droit sur le projet et choisissez « Modifier le fichier projet ». Ajoutez cette ligne dans \<PropertyGroup>, puis enregistrez le fichier :
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+Le générateur est en préversion.
+
+## 7. Écrire du C# dans le XAML {#expression}
+
+Dans MainWindow.xaml, ajoutez cette ligne au-dessus de \</StackPanel> :
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+Ce qui suit \{= est une expression C#. Elle est calculée une fois, à la création de la fenêtre ; utilisez une liaison pour une valeur qui change.
+
+Marquez ensuite cette étape comme terminée.
+
+## 8. Lier avec x:Bind {#xbind}
+
+Ajoutez ces lignes à la classe de la fenêtre, dans son code :
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+Dans MainWindow.xaml, ajoutez ces lignes au-dessus de \</StackPanel> :
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind lit dans la fenêtre elle-même, et non dans son DataContext, et peut appeler une méthode pour un événement. La génération le vérifie : écrivez mal UserName, et elle s'arrête en indiquant la ligne. Par défaut, la valeur est lue une fois ; ajoutez Mode=OneWay pour une valeur qui change.
+
+Marquez ensuite cette étape comme terminée.
+
+## 9. Exécuter le programme {#run}
+
+Appuyez sur F5. Tapez dans la zone, et le texte en dessous suit. La liste affiche Basil et Mint. Avec les trois dernières étapes, vous voyez aussi le jour et votre nom d'utilisateur, et le bouton vide la zone.
 
 Bouton dans l'IDE : **Démarrer le débogage**
 

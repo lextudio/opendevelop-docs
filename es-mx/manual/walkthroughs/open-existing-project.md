@@ -28,7 +28,7 @@ Botón en el IDE: **Iniciar depuración**
 
 ## 5. O abrir una carpeta {#folder}
 
-Archivo > Abrir > Carpeta abre una carpeta sin solución, como hacen otros editores. El panel "Proyectos" muestra sus archivos y se puede iniciar un programa de Node.js o una página web de .vscode/launch.json. Después marque este paso como hecho.
+Archivo > Abrir > Abrir carpeta abre una carpeta sin solución, como hacen otros editores. El panel "Proyectos" muestra sus archivos y se puede iniciar un programa de Node.js o una página web de .vscode/launch.json. Después marque este paso como hecho.
 
 ## 6. Siga adelante {#more}
 

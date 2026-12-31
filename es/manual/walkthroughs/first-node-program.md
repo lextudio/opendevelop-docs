@@ -40,7 +40,7 @@ Después marque este paso como hecho.
 
 ## 4. Ejecutar el programa {#run}
 
-Pulse F5. La primera compilación descarga el compilador de TypeScript con npm, por eso tarda más. El programa muestra apple.
+Pulse F5. La primera compilación descarga el compilador de TypeScript con npm, por eso tarda más. El programa muestra apple en el panel «Salida».
 
 ## 5. Detenerse en un punto de interrupción {#breakpoint}
 

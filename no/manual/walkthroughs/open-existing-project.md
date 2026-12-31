@@ -28,7 +28,7 @@ Knapp i IDE-en: **Start feilsøking**
 
 ## 5. Eller åpne en mappe {#folder}
 
-"Fil > Åpne > Mappe" åpner en mappe uten løsning, slik andre redigeringsprogrammer gjør. Panelet "Prosjekter" viser filene, og et Node.js-program eller en nettside i .vscode/launch.json kan startes. Merk deretter trinnet som fullført.
+"Fil > Åpne > Åpne mappe" åpner en mappe uten løsning, slik andre redigeringsprogrammer gjør. Panelet "Prosjekter" viser filene, og et Node.js-program eller en nettside i .vscode/launch.json kan startes. Merk deretter trinnet som fullført.
 
 ## 6. Gå videre {#more}
 

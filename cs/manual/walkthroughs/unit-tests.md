@@ -8,7 +8,7 @@ Toto je průvodce **Otestujte svůj kód** z IDE. Tam **Nápověda > Průvodci**
 
 ## 1. Vytvořte testovací projekt {#create}
 
-Vyberte Soubor > Nový > Řešení. V okně vyberte „Projekt testů xUnit“ (xUnit Test Project) s jazykem C# nebo Visual Basic a stiskněte „Další“. Zadejte název, nastavte verzi xUnit na v3 a vytvořte řešení. Starší v2 v OpenDevelopu spustit nelze.
+Vyberte Soubor > Nový > Řešení. V okně vyberte „Projekt testů xUnit“ (xUnit Test Project) s jazykem C# nebo Visual Basic a stiskněte „Další“. Zadejte název Shop.Tests, nastavte verzi xUnit na v3 a vytvořte řešení. Starší v2 v OpenDevelopu spustit nelze.
 
 ## 2. Napište dva testy {#write}
 

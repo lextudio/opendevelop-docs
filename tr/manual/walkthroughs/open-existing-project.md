@@ -28,7 +28,7 @@ IDE’deki düğme: **Hata ayıklamayı başlat**
 
 ## 5. Ya da bir klasör açın {#folder}
 
-"Dosya > Aç > Klasör", diğer düzenleyicilerde olduğu gibi, çözümü olmayan bir klasörü açar. "Projeler" paneli klasörün dosyalarını gösterir ve .vscode/launch.json içindeki bir Node.js programı veya web sayfası başlatılabilir. Ardından bu adımı tamamlandı olarak işaretleyin.
+"Dosya > Aç > Klasör Aç", diğer düzenleyicilerde olduğu gibi, çözümü olmayan bir klasörü açar. "Projeler" paneli klasörün dosyalarını gösterir ve .vscode/launch.json içindeki bir Node.js programı veya web sayfası başlatılabilir. Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## 6. Devam edin {#more}
 

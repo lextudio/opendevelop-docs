@@ -89,9 +89,54 @@ Malen bestemmer hvordan ett element ser ut. Listen er tom i designeren fordi pro
 
 Merk deretter trinnet som fullført.
 
-## 6. Kjør programmet {#run}
+## 6. Slå på XAML-kildegeneratoren {#generator}
 
-Trykk på F5. Skriv i boksen, så følger teksten under med. Listen viser Basil og Mint.
+De to neste trinnene krever C# og XAML-kildegeneratoren i OpenAvalon, som kompilerer XAML til C# når du bygger. Hopp over dem i et Visual Basic-prosjekt eller et prosjekt for Microsofts WPF.
+
+Høyreklikk på prosjektet i panelet Prosjekter og velg «Rediger prosjektfil». Legg til denne linjen inne i \<PropertyGroup> og lagre filen:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+Generatoren er en forhåndsversjon.
+
+## 7. Skriv C# i XAML {#expression}
+
+Legg til denne linjen over \</StackPanel> i MainWindow.xaml:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+Det som følger etter \{=, er et C#-uttrykk. Det beregnes én gang, når vinduet opprettes; bruk en binding for en verdi som endres.
+
+Merk deretter dette trinnet som fullført.
+
+## 8. Bind med x:Bind {#xbind}
+
+Legg til disse linjene i klassen til vinduet, i koden:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+Legg til disse linjene over \</StackPanel> i MainWindow.xaml:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind leser fra selve vinduet, ikke fra DataContext, og kan kalle en metode for en hendelse. Bygget kontrollerer det: staver du UserName feil, stopper bygget og oppgir linjen. Som standard leses verdien én gang; legg til Mode=OneWay for en verdi som endres.
+
+Merk deretter dette trinnet som fullført.
+
+## 9. Kjør programmet {#run}
+
+Trykk på F5. Skriv i boksen, så følger teksten under med. Listen viser Basil og Mint. Med de tre siste trinnene ser du også ukedagen og brukernavnet ditt, og knappen tømmer boksen.
 
 Knapp i IDE-en: **Start feilsøking**
 

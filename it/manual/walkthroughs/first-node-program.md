@@ -40,7 +40,7 @@ Poi segna questo passaggio come completato.
 
 ## 4. Esegui il programma {#run}
 
-Premi F5. La prima compilazione scarica il compilatore TypeScript con npm, quindi richiede più tempo. Il programma stampa apple.
+Premi F5. La prima compilazione scarica il compilatore TypeScript con npm, quindi richiede più tempo. Il programma stampa apple nel riquadro "Output".
 
 ## 5. Fermati a un punto di interruzione {#breakpoint}
 

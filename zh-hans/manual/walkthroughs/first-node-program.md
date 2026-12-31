@@ -40,7 +40,7 @@ npm install -g typescript
 
 ## 4. 运行程序 {#run}
 
-按 F5。第一次生成时会用 npm 下载 TypeScript 编译器，所以需要更长时间。程序输出 apple。
+按 F5。第一次生成时会用 npm 下载 TypeScript 编译器，所以需要更长时间。程序在“输出”面板中输出 apple。
 
 ## 5. 在断点处停下 {#breakpoint}
 

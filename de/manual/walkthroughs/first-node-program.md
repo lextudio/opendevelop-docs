@@ -40,7 +40,7 @@ Markieren Sie diesen Schritt dann als erledigt.
 
 ## 4. Das Programm ausführen {#run}
 
-Drücken Sie F5. Beim ersten Erstellen wird der TypeScript-Compiler mit npm heruntergeladen, daher dauert es länger. Das Programm gibt apple aus.
+Drücken Sie F5. Beim ersten Erstellen wird der TypeScript-Compiler mit npm heruntergeladen, daher dauert es länger. Das Programm gibt apple im Bereich „Ausgabe“ aus.
 
 ## 5. An einem Haltepunkt anhalten {#breakpoint}
 

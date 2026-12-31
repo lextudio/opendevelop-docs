@@ -40,7 +40,7 @@ Markera sedan steget som klart.
 
 ## 4. Kör programmet {#run}
 
-Tryck på F5. Det första bygget laddar ned TypeScript-kompilatorn med npm, så det tar längre tid. Programmet skriver ut apple.
+Tryck på F5. Det första bygget laddar ned TypeScript-kompilatorn med npm, så det tar längre tid. Programmet skriver ut apple i panelen "Utdata".
 
 ## 5. Stanna vid en brytpunkt {#breakpoint}
 

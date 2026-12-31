@@ -40,7 +40,7 @@ Ardından bu adımı tamamlandı olarak işaretleyin.
 
 ## 4. Programı çalıştırın {#run}
 
-F5 tuşuna basın. İlk derleme TypeScript derleyicisini npm ile indirdiği için daha uzun sürer. Program apple yazdırır.
+F5 tuşuna basın. İlk derleme TypeScript derleyicisini npm ile indirdiği için daha uzun sürer. Program "Çıktı" paneline apple yazdırır.
 
 ## 5. Kesme noktasında durun {#breakpoint}
 

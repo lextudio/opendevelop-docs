@@ -89,9 +89,54 @@ Malli kertoo, miltä yksi kohde näyttää. Luettelo on suunnittelunäkymässä 
 
 Merkitse sitten tämä vaihe tehdyksi.
 
-## 6. Suorita ohjelma {#run}
+## 6. Ota XAML-lähdegeneraattori käyttöön {#generator}
 
-Paina F5. Kirjoita ruutuun, niin alla oleva teksti seuraa mukana. Luettelossa näkyvät Basil ja Mint.
+Kaksi seuraavaa vaihetta vaativat C#-kielen ja OpenAvalonin XAML-lähdegeneraattorin, joka kääntää XAML:n C#:ksi koonnin aikana. Ohita ne Visual Basic -projektissa tai Microsoftin WPF:ää käyttävässä projektissa.
+
+Napsauta Projektit-paneelissa projektia hiiren kakkospainikkeella ja valitse ”Muokkaa projektitiedostoa”. Lisää tämä rivi \<PropertyGroup>-elementin sisään ja tallenna tiedosto:
+
+```xml
+<UseOpenAvalonXamlSourceGenerator>true</UseOpenAvalonXamlSourceGenerator>
+```
+
+Generaattori on esiversio.
+
+## 7. Kirjoita C#:ia XAML:iin {#expression}
+
+Lisää MainWindow.xaml-tiedostoon tämä rivi \</StackPanel>-merkinnän yläpuolelle:
+
+```xml
+<TextBlock Text="{= $'Today is {DateTime.Today.DayOfWeek}'}" />
+```
+
+Merkintää \{= seuraava osa on C#-lauseke. Se lasketaan kerran, kun ikkuna luodaan; käytä muuttuvalle arvolle sidontaa.
+
+Merkitse sitten tämä vaihe valmiiksi.
+
+## 8. Sido x:Bindillä {#xbind}
+
+Lisää nämä rivit ikkunan luokkaan sen koodissa:
+
+```csharp
+public string UserName => Environment.UserName;
+
+void Clear() => NameBox.Text = "";
+```
+
+Lisää MainWindow.xaml-tiedostoon nämä rivit \</StackPanel>-merkinnän yläpuolelle:
+
+```xml
+<TextBlock Text="{x:Bind UserName}" />
+<Button Content="Clear" Click="{x:Bind Clear}" />
+```
+
+x:Bind lukee ikkunasta itsestään, ei sen DataContextista, ja voi kutsua metodia tapahtumalle. Koonti tarkistaa sen: jos kirjoitat UserName-nimen väärin, koonti keskeytyy ja ilmoittaa rivin. Oletuksena arvo luetaan kerran; lisää muuttuvalle arvolle Mode=OneWay.
+
+Merkitse sitten tämä vaihe valmiiksi.
+
+## 9. Suorita ohjelma {#run}
+
+Paina F5. Kirjoita ruutuun, niin alla oleva teksti seuraa mukana. Luettelossa näkyvät Basil ja Mint. Kolmen viimeisen vaiheen jälkeen näet myös viikonpäivän ja käyttäjänimesi, ja painike tyhjentää ruudun.
 
 Painike IDE:ssä: **Aloita virheenkorjaus**
 
