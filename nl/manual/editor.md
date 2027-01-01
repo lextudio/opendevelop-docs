@@ -92,7 +92,7 @@ De statusbalk toont **INS** terwijl getypte tekst wordt ingevoegd, en **OVR** te
 
 Zet de cursor op een symbool en kies **Zoeken > Naam wijzigen**, of druk op Ctrl+R, Ctrl+R. Dit wijzigt het symbool overal in de oplossing, anders dan zoeken en vervangen, dat alleen tekst vergelijkt.
 
-Vanaf OpenDevelop 6.0.2 typt u de nieuwe naam in een vak boven de oude naam in de editor. Onder het vak staan de keuzes **Overloads hernoemen** (getoond bij leden, zoals methoden), **Opmerkingen opnemen** en **Tekenreeksen opnemen**; ze staan eerst uit. Druk op Enter om de naam te wijzigen. Druk op Escape of klik ergens anders om te annuleren. Als een naam niet kan worden gebruikt, wordt het vak rood, toont het de reden en blijft het open. Eerdere versies vragen de nieuwe naam in een dialoogvenster. Ik heb dit geschreven op basis van de broncode en het vak niet uitgeprobeerd.
+Vanaf OpenDevelop 6.0.2 typt u de nieuwe naam in een vak boven de oude naam in de editor. Onder het vak staan de keuzes **Overloads hernoemen** (getoond bij leden, zoals methoden), **Opmerkingen opnemen** en **Tekenreeksen opnemen**; ze staan eerst uit. Druk op Enter om de naam te wijzigen. Druk op Escape of klik ergens anders om te annuleren. Als een naam niet kan worden gebruikt, wordt het vak rood, toont het de reden en blijft het open. Eerdere versies vragen de nieuwe naam in een dialoogvenster. Een naam uit .NET of uit een pakket, zoals `Console`, kan niet worden gewijzigd; de statusbalk meldt dat.
 
 ## Opmaken {#formatting}
 

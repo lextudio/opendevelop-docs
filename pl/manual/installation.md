@@ -86,6 +86,8 @@ Jeśli OpenDevelop zainstalowano w systemie Windows za pomocą pliku `OpenDevelo
 
 Język menu i okien wybierzesz na stronie **Narzędzia > Opcje > Ogólne > Wersja językowa**. Oprócz angielskiego dostępnych jest 21 języków: chiński (uproszczony i tradycyjny), czeski, niderlandzki, fiński, francuski, niemiecki, węgierski, włoski, japoński, koreański, norweski, polski, portugalski (Portugalia i Brazylia), rumuński, rosyjski, hiszpański (Hiszpania i Meksyk), szwedzki i turecki.
 
+Od OpenDevelop 6.0.2 możesz też użyć przycisku języka na prawym końcu wiersza menu, na lewo od **Zaloguj się** lub od swojego konta GitHub. Wyświetla on języki pod ich własnymi nazwami, ze znacznikiem wyboru przy bieżącym, a wybór działa od razu. Przycisk jest przeznaczony dla myszy. Z klawiatury korzystaj ze strony opcji.
+
 Wiele tekstów to tłumaczenia wykonane przez sztuczną inteligencję, których nie przeczytał jeszcze żaden rodzimy użytkownik języka. Napisz nam, co jest nie tak, w [zgłoszeniu dotyczącym Twojego języka](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 
 Dalej: [Twój pierwszy projekt](first-project.md).

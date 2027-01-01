@@ -12,7 +12,7 @@ Per seguire i passaggi nell’IDE, usa una guida passo passo: [Scopri OpenDevelo
 
 | Pagina | Che cosa imposta |
 |---|---|
-| **Lingua dell'interfaccia utente** | La lingua di menu e finestre. Da 6.0.1, nell'elenco ogni lingua ha il proprio nome. |
+| **Lingua dell'interfaccia utente** | La lingua di menu e finestre. Da 6.0.1, nell'elenco ogni lingua ha il proprio nome. Dalla versione 6.0.2, un [pulsante nella riga dei menu](installation.md#language-of-the-ide) offre la stessa scelta. |
 | **Aspetto** | Lo stile visivo, la barra di stato e le barre degli strumenti, e la posizione delle schede dei documenti. |
 | **Tema dell'IDE** | Il tema chiaro, scuro o blu delle finestre. Vedi [Tipi di carattere, colori e temi](appearance.md). |
 | **Tastiera** | Le scorciatoie e, da 6.0.1, lo schema di tasti. Vedi [Scorciatoie da tastiera](shortcuts.md). |

@@ -12,7 +12,7 @@ Um den Schritten in der IDE zu folgen, verwenden Sie eine Einführung: [OpenDeve
 
 | Seite | Was sie festlegt |
 |---|---|
-| **Sprache der Benutzeroberfläche** | Die Sprache der Menüs und Fenster. Ab 6.0.1 hat jede Sprache in der Liste ihren eigenen Namen. |
+| **Sprache der Benutzeroberfläche** | Die Sprache der Menüs und Fenster. Ab 6.0.1 hat jede Sprache in der Liste ihren eigenen Namen. Ab 6.0.2 bietet eine [Schaltfläche in der Menüzeile](installation.md#language-of-the-ide) dieselbe Auswahl. |
 | **Visueller Stil** | Der visuelle Stil, die Statusleiste und die Symbolleisten und wo die Dokumentregisterkarten sind. |
 | **IDE-Design** | Das helle, dunkle oder blaue Design der Fenster. Siehe [Schriftarten, Farben und Designs](appearance.md). |
 | **Tastatur** | Die Tastenkombinationen und ab 6.0.1 das Tastaturschema. Siehe [Tastenkombinationen](shortcuts.md). |

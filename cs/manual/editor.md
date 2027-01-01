@@ -92,7 +92,7 @@ Stavový řádek ukazuje **INS**, když psaní text vkládá, a **OVR**, když p
 
 Umístěte kurzor na symbol a zvolte **Hledat > Přejmenovat**, nebo stiskněte Ctrl+R, Ctrl+R. Tím se symbol změní všude v řešení, na rozdíl od hledání a nahrazování, které jen porovnává text.
 
-Od verze OpenDevelop 6.0.2 zadáváte nový název v editoru do pole umístěného přes starý název. Pod polem jsou volby **Přejmenovat přetížení** (zobrazuje se u členů, například metod), **Zahrnout komentáře** a **Zahrnout řetězce**; zpočátku jsou vypnuté. Stisknutím klávesy Enter přejmenujete. Klávesou Escape nebo kliknutím jinam akci zrušíte. Pokud název nelze použít, pole zčervená, zobrazí důvod a zůstane otevřené. Starší verze se na nový název ptají v dialogovém okně. Napsal jsem to podle zdrojového kódu a pole jsem nevyzkoušel.
+Od verze OpenDevelop 6.0.2 zadáváte nový název v editoru do pole umístěného přes starý název. Pod polem jsou volby **Přejmenovat přetížení** (zobrazuje se u členů, například metod), **Zahrnout komentáře** a **Zahrnout řetězce**; zpočátku jsou vypnuté. Stisknutím klávesy Enter přejmenujete. Klávesou Escape nebo kliknutím jinam akci zrušíte. Pokud název nelze použít, pole zčervená, zobrazí důvod a zůstane otevřené. Starší verze se na nový název ptají v dialogovém okně. Název z .NET nebo z balíčku, například `Console`, přejmenovat nelze a stavový řádek to oznámí.
 
 ## Formátování {#formatting}
 

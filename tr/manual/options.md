@@ -12,7 +12,7 @@ Adımları IDE’de izlemek için adım adım kılavuz kullanın: [OpenDevelop'u
 
 | Sayfa | Ne ayarlar |
 |---|---|
-| **Arabirim Dili** | Menülerin ve pencerelerin dili. 6.0.1'den itibaren her dil listede kendi adıyla yer alır. |
+| **Arabirim Dili** | Menülerin ve pencerelerin dili. 6.0.1'den itibaren her dil listede kendi adıyla yer alır. 6.0.2 sürümünden itibaren [menü satırındaki bir düğme](installation.md#language-of-the-ide) aynı seçimi sunar. |
 | **Görünüm** | Görsel stil, durum çubuğu ve araç çubukları ile belge sekmelerinin yeri. |
 | **IDE Teması** | Pencerelerin açık, koyu veya mavi teması. [Yazı tipleri, renkler ve temalar](appearance.md) sayfasına bakın. |
 | **Klavye** | Kısayollar ve 6.0.1'den itibaren tuş şeması. [Klavye kısayolları](shortcuts.md) sayfasına bakın. |

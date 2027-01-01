@@ -86,6 +86,8 @@ Jos asensit OpenDevelopin Windowsiin ohjelmalla `OpenDevelop-setup.exe`, päivit
 
 Valitse valikoiden ja ikkunoiden kieli kohdassa **Työkalut > Asetukset > Yleiset > Käyttöliittymän kieli**. Englannin lisäksi kieliä on 21: espanja (Espanja ja Meksiko), hollanti, italia, japani, kiina (yksinkertaistettu ja perinteinen), korea, norja, portugali (Portugali ja Brasilia), puola, ranska, romania, ruotsi, saksa, suomi, tšekki, turkki, unkari ja venäjä.
 
+OpenDevelop 6.0.2:sta alkaen voit käyttää myös kielipainiketta valikkorivin oikeassa reunassa, kohteen **Kirjaudu sisään** tai GitHub-tilisi vasemmalla puolella. Se luettelee kielet niiden omilla nimillä, nykyisen kielen kohdalla on valintamerkki, ja valinta tulee voimaan heti. Painike on tarkoitettu hiirelle. Näppäimistöllä käytä asetussivua.
+
 Monet tekstit ovat tekoälyn kääntämiä, eikä kukaan äidinkielinen puhuja ole vielä lukenut niitä. Kerro virheistä [oman kielesi palautesivulla](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 
 Seuraavaksi: [Ensimmäinen projektisi](first-project.md).

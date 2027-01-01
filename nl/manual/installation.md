@@ -86,6 +86,8 @@ Als u OpenDevelop op Windows met `OpenDevelop-setup.exe` hebt geïnstalleerd, vo
 
 Kies de taal van de menu’s en vensters in **Extra > Opties > Algemeen > Taal van de gebruikersinterface**. Naast het Engels zijn er 21: Chinees (vereenvoudigd en traditioneel), Duits, Fins, Frans, Hongaars, Italiaans, Japans, Koreaans, Nederlands, Noors, Pools, Portugees (Portugal en Brazilië), Roemeens, Russisch, Spaans (Spanje en Mexico), Tsjechisch, Turks en Zweeds.
 
+Vanaf OpenDevelop 6.0.2 kunt u ook de taalknop aan het rechtereinde van de menurij gebruiken, links van **Aanmelden** of van uw GitHub-account. De knop toont de talen met hun eigen naam, met een vinkje bij de huidige, en uw keuze geldt meteen. De knop is bedoeld voor de muis. Gebruik met het toetsenbord de optiepagina.
+
 Veel teksten zijn AI-vertalingen die nog door geen moedertaalspreker zijn gelezen. Vertel ons wat er niet klopt in de [issue van uw taal](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 
 Volgende stap: [Uw eerste project](first-project.md).

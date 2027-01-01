@@ -12,7 +12,7 @@ Para seguir os passos no IDE, utilize um guia passo a passo: [Conhecer o OpenDev
 
 | Página | O que define |
 |---|---|
-| **Idioma da interface** | A língua dos menus e janelas. A partir da 6.0.1, cada língua tem o seu próprio nome na lista. |
+| **Idioma da interface** | A língua dos menus e janelas. A partir da 6.0.1, cada língua tem o seu próprio nome na lista. A partir da versão 6.0.2, um [botão na linha de menus](installation.md#language-of-the-ide) oferece a mesma escolha. |
 | **Aspeto** | O estilo visual, a barra de estado e as barras de ferramentas, e a posição dos separadores de documentos. |
 | **Tema do IDE** | O tema claro, escuro ou azul das janelas. Consulte [Tipos de letra, cores e temas](appearance.md). |
 | **Teclado** | Os atalhos e, a partir da 6.0.1, o esquema de teclado. Consulte [Atalhos de teclado](shortcuts.md). |

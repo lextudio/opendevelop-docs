@@ -86,6 +86,8 @@ Hvis du installerte OpenDevelop på Windows med `OpenDevelop-setup.exe`, kjører
 
 Velg språket for menyene og vinduene i **Verktøy > Alternativer > Generelt > UI-språk**. I tillegg til engelsk er det 21: finsk, fransk, italiensk, japansk, kinesisk (forenklet og tradisjonell), koreansk, nederlandsk, norsk, polsk, portugisisk (Portugal og Brasil), rumensk, russisk, spansk (Spania og Mexico), svensk, tsjekkisk, tyrkisk, tysk og ungarsk.
 
+Fra OpenDevelop 6.0.2 kan du også bruke språkknappen helt til høyre på menyraden, til venstre for **Logg på** eller GitHub-kontoen din. Den viser språkene med deres egne navn, med et hakemerke ved det gjeldende, og valget gjelder med en gang. Knappen er beregnet på musen. Med tastaturet bruker du alternativsiden.
+
 Mange tekster er KI-oversettelser som ingen med språket som morsmål har lest ennå. Fortell oss hva som er feil, i [saken for ditt språk](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 
 Neste: [Ditt første prosjekt](first-project.md).

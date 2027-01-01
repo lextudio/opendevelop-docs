@@ -103,6 +103,8 @@ Elija el idioma de los menús y las ventanas en **Herramientas > Opciones > Gene
 chino (simplificado y tradicional), checo, neerlandés, finés, francés, alemán, húngaro, italiano, japonés, coreano, noruego,
 polaco, portugués (Portugal y Brasil), rumano, ruso, español (España y México), sueco y turco.
 
+A partir de OpenDevelop 6.0.2 también puede usar el botón de idioma situado en el extremo derecho de la fila de menús, a la izquierda de **Iniciar sesión** o de su cuenta de GitHub. Muestra los idiomas con su propio nombre, con una marca de verificación en el actual, y la elección se aplica de inmediato. El botón es para el ratón. Con el teclado, use la página de opciones.
+
 Muchos textos son traducciones hechas con IA que
 todavía no ha leído ningún hablante nativo. Díganos qué está mal en el
 [issue de su idioma](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).

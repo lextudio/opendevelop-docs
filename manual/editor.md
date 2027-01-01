@@ -107,7 +107,7 @@ lists every match in the **Search Results** pad. F3 goes to the next match.
 Put the caret on a symbol and choose **Search > Rename**, or press Ctrl+R, Ctrl+R. This changes the symbol everywhere in the
 solution, unlike find and replace, which only compares text.
 
-From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.
+From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. A name from .NET or from a package, such as `Console`, cannot be renamed, and the status bar says so.
 
 ## Formatting {#formatting}
 

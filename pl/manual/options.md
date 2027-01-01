@@ -12,7 +12,7 @@ Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Poznaj OpenDevelop](
 
 | Strona | Co ustawia |
 |---|---|
-| **Wersja językowa** | Język menu i okien. Od wersji 6.0.1 każdy język ma na liście swoją własną nazwę. |
+| **Wersja językowa** | Język menu i okien. Od wersji 6.0.1 każdy język ma na liście swoją własną nazwę. Od wersji 6.0.2 ten sam wybór daje [przycisk w wierszu menu](installation.md#language-of-the-ide). |
 | **Wygląd** | Styl wizualny, pasek stanu i paski narzędzi oraz położenie kart dokumentów. |
 | **Motyw IDE** | Jasny, ciemny lub niebieski motyw okien. Zobacz [Czcionki, kolory i motywy](appearance.md). |
 | **Klawiatura** | Skróty, a od wersji 6.0.1 także schemat klawiszy. Zobacz [Skróty klawiaturowe](shortcuts.md). |

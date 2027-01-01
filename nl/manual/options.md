@@ -12,7 +12,7 @@ Gebruik een rondleiding om de stappen in de IDE te volgen: [OpenDevelop leren ke
 
 | Pagina | Wat ze instelt |
 |---|---|
-| **Taal van de gebruikersinterface** | De taal van de menu’s en vensters. Vanaf 6.0.1 heeft elke taal in de lijst haar eigen naam. |
+| **Taal van de gebruikersinterface** | De taal van de menu’s en vensters. Vanaf 6.0.1 heeft elke taal in de lijst haar eigen naam. Vanaf 6.0.2 biedt een [knop in de menurij](installation.md#language-of-the-ide) dezelfde keuze. |
 | **Vormgeving** | De visuele stijl, de statusbalk en werkbalken, en waar de documenttabbladen staan. |
 | **IDE-thema** | Het lichte, donkere of blauwe thema van de vensters. Zie [Lettertypen, kleuren en thema’s](appearance.md). |
 | **Toetsenbord** | De sneltoetsen, en vanaf 6.0.1 het toetsenschema. Zie [Sneltoetsen](shortcuts.md). |

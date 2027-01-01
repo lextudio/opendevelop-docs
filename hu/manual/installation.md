@@ -86,6 +86,8 @@ Ha az OpenDevelopot Windowson az `OpenDevelop-setup.exe` fájllal telepítette, 
 
 A menük és az ablakok nyelvét az **Eszközök > Beállítások > Általános > Felhasználói felület nyelve** lapon választhatja ki. Az angolon kívül 21 nyelv közül választhat: kínai (egyszerűsített és hagyományos), cseh, holland, finn, francia, német, magyar, olasz, japán, koreai, norvég, lengyel, portugál (portugáliai és brazíliai), román, orosz, spanyol (spanyolországi és mexikói), svéd és török.
 
+Az OpenDevelop 6.0.2-től a menüsor jobb végén, a **Bejelentkezés** vagy a GitHub-fiókja bal oldalán lévő nyelvgombot is használhatja. A nyelveket a saját nevükön sorolja fel, az aktuálisat pipa jelöli, és a választás azonnal érvényes. A gomb egérrel használható. Billentyűzettel a beállítási lapot használja.
+
 Sok szöveg mesterséges intelligenciával készült fordítás, amelyet még egyetlen anyanyelvi beszélő sem olvasott el. Írja meg nekünk, mi a hibás, [a saját nyelve hibajegyében](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 
 Következő lépés: [Az első projekt](first-project.md).

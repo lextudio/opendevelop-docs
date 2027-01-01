@@ -10523,10 +10523,10 @@
         <target>Posiziona il cursore su un simbolo e scegli **Cerca &gt; Rinomina**, oppure premi Ctrl+R, Ctrl+R. Il simbolo viene modificato ovunque nella soluzione, a differenza di trova e sostituisci, che confronta solo il testo.</target>
       </segment>
     </unit>
-    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="e68a2143ae48">
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="a4e3e534cdfb">
       <segment state="translated">
-        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
-        <target>Da OpenDevelop 6.0.2 digiti il nuovo nome in una casella sopra quello vecchio, nell'editor. Sotto la casella ci sono le opzioni **Rinomina overload** (mostrata per i membri, come i metodi), **Includi commenti** e **Includi stringhe**; all'inizio sono disattivate. Premi Invio per rinominare. Premi Esc o fai clic altrove per annullare. Se un nome non può essere usato, la casella diventa rossa, mostra il motivo e resta aperta. Le versioni precedenti chiedono il nuovo nome in una finestra di dialogo. L'ho scritto leggendo il codice sorgente e non ho provato la casella.</target>
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. A name from .NET or from a package, such as `Console`, cannot be renamed, and the status bar says so.</source>
+        <target>Da OpenDevelop 6.0.2 digiti il nuovo nome in una casella sopra quello vecchio, nell'editor. Sotto la casella ci sono le opzioni **Rinomina overload** (mostrata per i membri, come i metodi), **Includi commenti** e **Includi stringhe**; all'inizio sono disattivate. Premi Invio per rinominare. Premi Esc o fai clic altrove per annullare. Se un nome non può essere usato, la casella diventa rossa, mostra il motivo e resta aperta. Le versioni precedenti chiedono il nuovo nome in una finestra di dialogo. Un nome di .NET o di un pacchetto, ad esempio `Console`, non può essere rinominato, e la barra di stato lo segnala.</target>
       </segment>
     </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="ddab7a78a28c">
@@ -13823,6 +13823,12 @@
         <target>Scegli la lingua dei menu e delle finestre in **Strumenti &gt; Opzioni &gt; Generale &gt; Lingua dell'interfaccia utente**. Oltre all'inglese ce ne sono 21: ceco, cinese (semplificato e tradizionale), coreano, finlandese, francese, giapponese, italiano, norvegese, olandese, polacco, portoghese (Portogallo e Brasile), rumeno, russo, spagnolo (Spagna e Messico), svedese, tedesco, turco e ungherese.</target>
       </segment>
     </unit>
+    <unit id="u-2f508b297953" name="language-of-the-ide/a95ddf0a85e8" its:tool="Claude Sonnet 5.6" lx:written="002ad9e30114">
+      <segment state="translated">
+        <source>From OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>, you can also use the language button at the right end of the menu row, left of **Sign In** or of your GitHub account. It lists the languages by their own names, with a check mark at the current one, and your choice applies at once. The button is for the mouse. With the keyboard, use the option page.</source>
+        <target>A partire da OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> puoi usare anche il pulsante della lingua all'estremità destra della riga dei menu, a sinistra di **Accedi** o del tuo account GitHub. Elenca le lingue con il loro nome, con un segno di spunta su quella attuale, e la scelta ha effetto subito. Il pulsante è pensato per il mouse. Con la tastiera, usa la pagina delle opzioni.</target>
+      </segment>
+    </unit>
     <unit id="u-2d59ca0a78e8" name="language-of-the-ide/9bb43a6da1db" its:tool="Claude Opus 5.6" lx:written="63c1f3c58950">
       <segment state="translated">
         <source>Many texts are AI translations that no native speaker has read yet. Tell us what is wrong in the [issue of your language](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).</source>
@@ -14441,10 +14447,10 @@
         <target>| Pagina | Che cosa imposta |</target>
       </segment>
     </unit>
-    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="2f88286c0682">
+    <unit id="u-cc9b23ad8f71" name="general/d42d7698b248" its:tool="Claude Sonnet 5.6" lx:written="88bb4911b61f">
       <segment state="translated">
-        <source>| **UI Language** | The language of the menus and windows. From <mrk id="m1" translate="no">6.0.1</mrk>, each language has its own name in the list. |</source>
-        <target>| **Lingua dell'interfaccia utente** | La lingua di menu e finestre. Da <mrk id="m1" translate="no">6.0.1</mrk>, nell'elenco ogni lingua ha il proprio nome. |</target>
+        <source>| **UI Language** | The language of the menus and windows. From <mrk id="m1" translate="no">6.0.1</mrk>, each language has its own name in the list. From <mrk id="m2" translate="no">6.0.2</mrk>, a [button in the menu row](<mrk id="m3" translate="no">installation.md</mrk>#language-of-the-ide) has the same choice. |</source>
+        <target>| **Lingua dell'interfaccia utente** | La lingua di menu e finestre. Da <mrk id="m1" translate="no">6.0.1</mrk>, nell'elenco ogni lingua ha il proprio nome. Dalla versione <mrk id="m2" translate="no">6.0.2</mrk>, un [pulsante nella riga dei menu](<mrk id="m3" translate="no">installation.md</mrk>#language-of-the-ide) offre la stessa scelta. |</target>
       </segment>
     </unit>
     <unit id="u-8b088231bce9" name="general/d61849e33e0d" its:tool="Claude Sonnet 5.6" lx:written="787efaba8175">

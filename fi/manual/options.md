@@ -12,7 +12,7 @@ Jos haluat seurata vaiheita IDE:ssä, käytä opastusta: [Tutustu OpenDevelopiin
 
 | Sivu | Mitä sillä asetetaan |
 |---|---|
-| **Käyttöliittymän kieli** | Valikkojen ja ikkunoiden kieli. Versiosta 6.0.1 alkaen jokaisella kielellä on luettelossa oma nimensä. |
+| **Käyttöliittymän kieli** | Valikkojen ja ikkunoiden kieli. Versiosta 6.0.1 alkaen jokaisella kielellä on luettelossa oma nimensä. Versiosta 6.0.2 alkaen sama valinta on [valikkorivin painikkeessa](installation.md#language-of-the-ide). |
 | **Ulkoasu** | Visuaalinen tyyli, tilarivi ja työkalurivit sekä asiakirjavälilehtien paikka. |
 | **IDE-teema** | Ikkunoiden vaalea, tumma tai sininen teema. Katso [Fontit, värit ja teemat](appearance.md). |
 | **Näppäimistö** | Pikanäppäimet ja versiosta 6.0.1 alkaen näppäinkaavio. Katso [Pikanäppäimet](shortcuts.md). |

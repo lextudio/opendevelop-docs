@@ -12,7 +12,7 @@ Ha az IDE-ben szeretné követni a lépéseket, használjon útmutatót: [Ismerk
 
 | Lap | Mit állít be |
 |---|---|
-| **Felhasználói felület nyelve** | A menük és ablakok nyelvét. A 6.0.1-es verziótól a listában minden nyelv a saját nevén szerepel. |
+| **Felhasználói felület nyelve** | A menük és ablakok nyelvét. A 6.0.1-es verziótól a listában minden nyelv a saját nevén szerepel. A 6.0.2-es verziótól egy [gomb a menüsorban](installation.md#language-of-the-ide) ugyanezt a választást kínálja. |
 | **Megjelenés** | A vizuális stílust, az állapotsort és az eszköztárakat, valamint a dokumentumfülek helyét. |
 | **IDE-téma** | Az ablakok világos, sötét vagy kék témáját. Lásd: [Betűtípusok, színek és témák](appearance.md). |
 | **Billentyűzet** | A billentyűparancsokat, a 6.0.1-es verziótól pedig a billentyűsémát is. Lásd: [Billentyűparancsok](shortcuts.md). |

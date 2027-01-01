@@ -92,7 +92,7 @@ La barra de estado muestra **INS** mientras al escribir se inserta texto, y **OV
 
 Ponga el cursor en un símbolo y elija **Buscar > Renombrar**, o presione Ctrl+R, Ctrl+R. Esto cambia el símbolo en toda la solución, a diferencia de buscar y reemplazar, que solo compara texto.
 
-A partir de OpenDevelop 6.0.2, escribe el nombre nuevo en un cuadro sobre el anterior, en el editor. Debajo del cuadro están las opciones **Renombrar sobrecargas** (se muestra en miembros, como los métodos), **Incluir comentarios** e **Incluir cadenas**; al principio están desactivadas. Presione Entrar para renombrar. Presione Esc o haga clic en otro lugar para cancelar. Si un nombre no se puede usar, el cuadro se pone rojo, muestra el motivo y permanece abierto. Las versiones anteriores piden el nombre nuevo en un cuadro de diálogo. Escribí esto a partir del código fuente y no he probado el cuadro.
+A partir de OpenDevelop 6.0.2, escribe el nombre nuevo en un cuadro sobre el anterior, en el editor. Debajo del cuadro están las opciones **Renombrar sobrecargas** (se muestra en miembros, como los métodos), **Incluir comentarios** e **Incluir cadenas**; al principio están desactivadas. Presione Entrar para renombrar. Presione Esc o haga clic en otro lugar para cancelar. Si un nombre no se puede usar, el cuadro se pone rojo, muestra el motivo y permanece abierto. Las versiones anteriores piden el nombre nuevo en un cuadro de diálogo. Un nombre de .NET o de un paquete, como `Console`, no se puede cambiar, y la barra de estado lo indica.
 
 ## Formato {#formatting}
 

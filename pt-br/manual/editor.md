@@ -92,7 +92,7 @@ A barra de status mostra **INS** enquanto a digitação insere texto e **OVR** e
 
 Coloque o cursor em um símbolo e escolha **Pesquisar > Renomear**, ou pressione Ctrl+R, Ctrl+R. Isso altera o símbolo em toda a solução, diferentemente de localizar e substituir, que apenas compara texto.
 
-A partir do OpenDevelop 6.0.2, você digita o novo nome em uma caixa sobre o nome antigo, no editor. Abaixo da caixa ficam as opções **Renomear sobrecargas** (mostrada para membros, como métodos), **Incluir comentários** e **Incluir strings**; elas começam desativadas. Pressione Enter para renomear. Pressione Esc ou clique em outro lugar para cancelar. Se um nome não puder ser usado, a caixa fica vermelha, mostra o motivo e continua aberta. Versões anteriores pedem o novo nome em uma caixa de diálogo. Escrevi isto a partir do código-fonte e não testei a caixa.
+A partir do OpenDevelop 6.0.2, você digita o novo nome em uma caixa sobre o nome antigo, no editor. Abaixo da caixa ficam as opções **Renomear sobrecargas** (mostrada para membros, como métodos), **Incluir comentários** e **Incluir strings**; elas começam desativadas. Pressione Enter para renomear. Pressione Esc ou clique em outro lugar para cancelar. Se um nome não puder ser usado, a caixa fica vermelha, mostra o motivo e continua aberta. Versões anteriores pedem o novo nome em uma caixa de diálogo. Um nome do .NET ou de um pacote, como `Console`, não pode ser renomeado, e a barra de status informa isso.
 
 ## Formatação {#formatting}
 

@@ -12,7 +12,7 @@ Pentru a urma pașii în IDE, folosiți un ghid pas cu pas: [Faceți cunoștinț
 
 | Pagină | Ce setează |
 |---|---|
-| **Limba interfeței** | Limba meniurilor și ferestrelor. Începând cu 6.0.1, fiecare limbă apare în listă cu propriul nume. |
+| **Limba interfeței** | Limba meniurilor și ferestrelor. Începând cu 6.0.1, fiecare limbă apare în listă cu propriul nume. Începând cu 6.0.2, un [buton din rândul de meniu](installation.md#language-of-the-ide) oferă aceeași alegere. |
 | **Aspect** | Stilul vizual, bara de stare și barele de instrumente și locul filelor de documente. |
 | **Temă IDE** | Tema deschisă, închisă sau albastră a ferestrelor. Consultați [Fonturi, culori și teme](appearance.md). |
 | **Tastatură** | Comenzile rapide și, începând cu 6.0.1, schema de taste. Consultați [Comenzi rapide de la tastatură](shortcuts.md). |

@@ -15,7 +15,7 @@ To follow the steps in the IDE, use a walkthrough: [Get to know OpenDevelop](wal
 
 | Page | What it sets |
 |---|---|
-| **UI Language** | The language of the menus and windows. From 6.0.1, each language has its own name in the list. |
+| **UI Language** | The language of the menus and windows. From 6.0.1, each language has its own name in the list. From 6.0.2, a [button in the menu row](installation.md#language-of-the-ide) has the same choice. |
 | **Appearance** | The visual style, the status bar and toolbars, and where the document tabs are. |
 | **IDE theme** | The light, dark or blue theme of the windows. See [Fonts, colors and themes](appearance.md). |
 | **Keyboard** | The shortcuts, and from 6.0.1 the key scheme. See [Keyboard shortcuts](shortcuts.md). |

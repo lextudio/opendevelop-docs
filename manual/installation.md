@@ -113,6 +113,10 @@ Choose the language of the menus and windows in **Tools > Options > General > UI
 Chinese (Simplified and Traditional), Czech, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian,
 Polish, Portuguese (Portugal and Brazil), Romanian, Russian, Spanish (Spain and Mexico), Swedish and Turkish.
 
+From OpenDevelop 6.0.2, you can also use the language button at the right end of the menu row, left of **Sign In** or of your
+GitHub account. It lists the languages by their own names, with a check mark at the current one, and your choice applies at
+once. The button is for the mouse. With the keyboard, use the option page.
+
 Many texts are AI translations that no
 native speaker has read yet. Tell us what is wrong in the
 [issue of your language](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).

@@ -92,7 +92,7 @@ La barre d'état affiche **INS** quand la saisie insère du texte, et **OVR** qu
 
 Placez le point d'insertion sur un symbole et choisissez **Rechercher > Renommer**, ou appuyez sur Ctrl+R, Ctrl+R. Cela modifie le symbole partout dans la solution, contrairement à rechercher et remplacer, qui ne compare que du texte.
 
-À partir d'OpenDevelop 6.0.2, vous saisissez le nouveau nom dans une zone placée sur l'ancien, dans l'éditeur. Sous la zone se trouvent les choix **Renommer les surcharges** (affiché pour les membres, comme les méthodes), **Inclure les commentaires** et **Inclure les chaînes** ; ils sont décochés au départ. Appuyez sur Entrée pour renommer. Appuyez sur Échap ou cliquez ailleurs pour annuler. Si un nom ne peut pas être utilisé, la zone devient rouge, affiche la raison et reste ouverte. Les versions précédentes demandent le nouveau nom dans une boîte de dialogue. J'ai écrit ceci d'après le code source et je n'ai pas essayé la zone.
+À partir d'OpenDevelop 6.0.2, vous saisissez le nouveau nom dans une zone placée sur l'ancien, dans l'éditeur. Sous la zone se trouvent les choix **Renommer les surcharges** (affiché pour les membres, comme les méthodes), **Inclure les commentaires** et **Inclure les chaînes** ; ils sont décochés au départ. Appuyez sur Entrée pour renommer. Appuyez sur Échap ou cliquez ailleurs pour annuler. Si un nom ne peut pas être utilisé, la zone devient rouge, affiche la raison et reste ouverte. Les versions précédentes demandent le nouveau nom dans une boîte de dialogue. Un nom qui vient de .NET ou d'un package, comme `Console`, ne peut pas être renommé ; la barre d'état le signale.
 
 ## Mise en forme {#formatting}
 

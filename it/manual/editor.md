@@ -92,7 +92,7 @@ La barra di stato mostra **INS** quando la digitazione inserisce testo e **SSC**
 
 Posiziona il cursore su un simbolo e scegli **Cerca > Rinomina**, oppure premi Ctrl+R, Ctrl+R. Il simbolo viene modificato ovunque nella soluzione, a differenza di trova e sostituisci, che confronta solo il testo.
 
-Da OpenDevelop 6.0.2 digiti il nuovo nome in una casella sopra quello vecchio, nell'editor. Sotto la casella ci sono le opzioni **Rinomina overload** (mostrata per i membri, come i metodi), **Includi commenti** e **Includi stringhe**; all'inizio sono disattivate. Premi Invio per rinominare. Premi Esc o fai clic altrove per annullare. Se un nome non può essere usato, la casella diventa rossa, mostra il motivo e resta aperta. Le versioni precedenti chiedono il nuovo nome in una finestra di dialogo. L'ho scritto leggendo il codice sorgente e non ho provato la casella.
+Da OpenDevelop 6.0.2 digiti il nuovo nome in una casella sopra quello vecchio, nell'editor. Sotto la casella ci sono le opzioni **Rinomina overload** (mostrata per i membri, come i metodi), **Includi commenti** e **Includi stringhe**; all'inizio sono disattivate. Premi Invio per rinominare. Premi Esc o fai clic altrove per annullare. Se un nome non può essere usato, la casella diventa rossa, mostra il motivo e resta aperta. Le versioni precedenti chiedono il nuovo nome in una finestra di dialogo. Un nome di .NET o di un pacchetto, ad esempio `Console`, non può essere rinominato, e la barra di stato lo segnala.
 
 ## Formattazione {#formatting}
 

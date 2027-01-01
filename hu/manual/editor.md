@@ -92,7 +92,7 @@ A **Keresés > Keresés** (Ctrl+Shift+F) és a **Keresés > Csere** (Ctrl+H) a k
 
 Vigye a kurzort egy szimbólumra, és válassza a **Keresés > Átnevezés** parancsot, vagy nyomja le a Ctrl+R, Ctrl+R billentyűkombinációt. Ez a szimbólumot a megoldásban mindenhol módosítja, ellentétben a kereséssel és cserével, amely csak szöveget hasonlít össze.
 
-Az OpenDevelop 6.0.2-es verziójától az új nevet a szerkesztőben, a régi fölött megjelenő mezőbe írja. A mező alatt a **Túlterhelések átnevezése** (tagoknál, például metódusoknál jelenik meg), a **Megjegyzések belefoglalása** és a **Karakterláncok belefoglalása** lehetőség található; kezdetben ki vannak kapcsolva. Az átnevezéshez nyomja meg az Enter billentyűt. A megszakításhoz nyomja meg az Escape billentyűt, vagy kattintson máshová. Ha egy név nem használható, a mező pirossá válik, megjeleníti az okot, és nyitva marad. A korábbi verziók párbeszédpanelen kérik az új nevet. Ezt a forráskód alapján írtam, a mezőt nem próbáltam ki.
+Az OpenDevelop 6.0.2-es verziójától az új nevet a szerkesztőben, a régi fölött megjelenő mezőbe írja. A mező alatt a **Túlterhelések átnevezése** (tagoknál, például metódusoknál jelenik meg), a **Megjegyzések belefoglalása** és a **Karakterláncok belefoglalása** lehetőség található; kezdetben ki vannak kapcsolva. Az átnevezéshez nyomja meg az Enter billentyűt. A megszakításhoz nyomja meg az Escape billentyűt, vagy kattintson máshová. Ha egy név nem használható, a mező pirossá válik, megjeleníti az okot, és nyitva marad. A korábbi verziók párbeszédpanelen kérik az új nevet. A .NET-ből vagy csomagból származó név, például a `Console`, nem nevezhető át, és ezt az állapotsor jelzi.
 
 ## Formázás {#formatting}
 

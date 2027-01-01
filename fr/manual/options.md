@@ -12,7 +12,7 @@ Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Découvrir O
 
 | Page | Ce qu'elle définit |
 |---|---|
-| **Langue de l'interface** | La langue des menus et des fenêtres. À partir de la version 6.0.1, chaque langue a son propre nom dans la liste. |
+| **Langue de l'interface** | La langue des menus et des fenêtres. À partir de la version 6.0.1, chaque langue a son propre nom dans la liste. À partir de la version 6.0.2, un [bouton dans la ligne de menus](installation.md#language-of-the-ide) offre le même choix. |
 | **Style visuel** | Le style visuel, la barre d'état et les barres d'outils, et l'emplacement des onglets de document. |
 | **Thème de l'IDE** | Le thème clair, sombre ou bleu des fenêtres. Voir [Polices, couleurs et thèmes](appearance.md). |
 | **Clavier** | Les raccourcis et, à partir de la version 6.0.1, le schéma de clavier. Voir [Raccourcis clavier](shortcuts.md). |

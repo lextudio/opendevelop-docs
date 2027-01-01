@@ -12,7 +12,7 @@ Använd en genomgång för att följa stegen i IDE:n: [Lär känna OpenDevelop](
 
 | Sida | Vad den anger |
 |---|---|
-| **UI-språk** | Språket i menyer och fönster. Från 6.0.1 har varje språk sitt eget namn i listan. |
+| **UI-språk** | Språket i menyer och fönster. Från 6.0.1 har varje språk sitt eget namn i listan. Från och med 6.0.2 ger en [knapp på menyraden](installation.md#language-of-the-ide) samma val. |
 | **Utseende** | Den visuella stilen, statusraden och verktygsfälten, och var dokumentflikarna sitter. |
 | **IDE-tema** | Det ljusa, mörka eller blå temat för fönstren. Se [Teckensnitt, färger och teman](appearance.md). |
 | **Tangentbord** | Kortkommandona, och från 6.0.1 tangentschemat. Se [Kortkommandon](shortcuts.md). |

@@ -86,6 +86,8 @@ Se hai installato OpenDevelop su Windows con `OpenDevelop-setup.exe`, eseguilo d
 
 Scegli la lingua dei menu e delle finestre in **Strumenti > Opzioni > Generale > Lingua dell'interfaccia utente**. Oltre all'inglese ce ne sono 21: ceco, cinese (semplificato e tradizionale), coreano, finlandese, francese, giapponese, italiano, norvegese, olandese, polacco, portoghese (Portogallo e Brasile), rumeno, russo, spagnolo (Spagna e Messico), svedese, tedesco, turco e ungherese.
 
+A partire da OpenDevelop 6.0.2 puoi usare anche il pulsante della lingua all'estremità destra della riga dei menu, a sinistra di **Accedi** o del tuo account GitHub. Elenca le lingue con il loro nome, con un segno di spunta su quella attuale, e la scelta ha effetto subito. Il pulsante è pensato per il mouse. Con la tastiera, usa la pagina delle opzioni.
+
 Molti testi sono traduzioni dell'IA che nessun madrelingua ha ancora letto. Segnalaci gli errori nella [issue della tua lingua](https://github.com/lextudio/OpenDevelop/issues?q=is%3Aissue+label%3Afeature%3Alocalization+%22Translation+feedback%22).
 
 Passaggio successivo: [Il tuo primo progetto](first-project.md).

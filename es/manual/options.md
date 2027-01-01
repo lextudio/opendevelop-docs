@@ -12,7 +12,7 @@ Para seguir los pasos en el IDE, use una guía paso a paso: [Conocer OpenDevelop
 
 | Página | Qué establece |
 |---|---|
-| **Idioma de la interfaz** | El idioma de los menús y las ventanas. A partir de la 6.0.1, cada idioma tiene su propio nombre en la lista. |
+| **Idioma de la interfaz** | El idioma de los menús y las ventanas. A partir de la 6.0.1, cada idioma tiene su propio nombre en la lista. A partir de 6.0.2, un [botón en la fila de menús](installation.md#language-of-the-ide) ofrece la misma elección. |
 | **Apariencia** | El estilo visual, la barra de estado y las barras de herramientas, y dónde están las pestañas de los documentos. |
 | **Tema del IDE** | El tema claro, oscuro o azul de las ventanas. Consulte [Fuentes, colores y temas](appearance.md). |
 | **Teclado** | Los métodos abreviados y, a partir de la 6.0.1, el esquema de teclado. Consulte [Métodos abreviados de teclado](shortcuts.md). |
