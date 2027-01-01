@@ -15,7 +15,7 @@ Utwórz commit ze swoją pracą, aby móc wrócić do tego stanu. Projekt musi b
 Otwórz rozwiązanie. W panelu „Projekty” kliknij projekt prawym przyciskiem myszy i wybierz „Edytuj plik projektu”. Zastąp pierwszy wiersz tym wierszem, nie zmieniaj niczego więcej i zapisz plik:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.243">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.244">
 ```
 
 ## 3. Zbuduj go {#build}

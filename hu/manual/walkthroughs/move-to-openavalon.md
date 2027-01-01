@@ -15,7 +15,7 @@ Készítsen commitot a munkájából, hogy visszatérhessen hozzá. A projektnek
 Nyissa meg a megoldást. A „Projektek” panelen kattintson a jobb gombbal a projektre, és válassza a „Projektfájl szerkesztése” parancsot. Cserélje le az első sort erre, mást ne módosítson, és mentse a fájlt:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.243">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.244">
 ```
 
 ## 3. Összeállítás {#build}
