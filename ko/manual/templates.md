@@ -30,6 +30,14 @@
 
 **만들기**를 선택하면 OpenDevelop은 `HelloWorld.slnx`와 프로젝트 폴더를 씁니다. 솔루션을 열기 전에 폴더를 신뢰하는지 물었습니다. [첫 번째 프로젝트](first-project.md#open-a-project-you-already-have)를 참조하세요.
 
+## .NET이 아닌 프로젝트 {#folder-projects}
+
+6.0.1부터 "새 프로젝트"에서는 Lazarus 프로젝트처럼 솔루션에 담을 수 없는 프로젝트도 만들 수 있습니다. OpenDevelop 자체에는 이런 템플릿이 없습니다. 확장이 제공하거나 `dotnet new install`로 추가한 템플릿입니다.
+
+이런 템플릿의 경우 OpenDevelop은 솔루션을 만들지 않고 솔루션 입력란을 숨깁니다. 새 프로젝트는 [폴더 열기](projects.md#open-a-folder)처럼 폴더로 열립니다. **프로젝트용 디렉터리 만들기**를 선택해 두면 프로젝트 이름의 폴더에 만들어지고, 선택을 해제하면 파일이 지정한 위치에 바로 만들어집니다. 열려 있는 솔루션에 프로젝트를 추가할 때는 이 템플릿이 목록에 나타나지 않습니다.
+
+이런 템플릿을 직접 만든다면 `template.json`에 태그 `"opens": "folder"`를 넣으세요.
+
 ## 어떤 작업에 어떤 템플릿 {#which-template-for-which-job}
 
 | 원하는 것 | 찾을 항목 |

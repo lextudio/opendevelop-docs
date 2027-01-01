@@ -30,6 +30,14 @@ Tytuł podaje szablon i jego język, na przykład „Configure your new project:
 
 Gdy wybrałem **Utwórz**, OpenDevelop zapisał `HelloWorld.slnx` i folder projektu. Przed otwarciem rozwiązania zapytał, czy ufam folderowi; zobacz [Twój pierwszy projekt](first-project.md#open-a-project-you-already-have).
 
+## Projekty inne niż .NET {#folder-projects}
+
+Od wersji 6.0.1 okno Nowy projekt może też utworzyć projekt, którego rozwiązanie nie może zawierać, na przykład projekt Lazarusa. Sam OpenDevelop nie ma takiego szablonu; pochodzi on z rozszerzenia albo został dodany przez Ciebie poleceniem `dotnet new install`.
+
+Dla takiego szablonu OpenDevelop nie zapisuje rozwiązania i ukrywa pola rozwiązania. Nowy projekt otwiera się jako folder, tak jak przy [otwieraniu folderu](projects.md#open-a-folder). Pozostaw zaznaczone pole **Utwórz katalog dla projektu**, aby projekt trafił do folderu o swojej nazwie; bez tego pliki trafiają bezpośrednio do wybranej lokalizacji. Szablony te nie są wyświetlane podczas dodawania projektu do otwartego rozwiązania.
+
+Jeśli piszesz taki szablon, dodaj w jego pliku `template.json` tag `"opens": "folder"`.
+
 ## Który szablon do jakiego zadania {#which-template-for-which-job}
 
 | Chcesz | Szukaj |

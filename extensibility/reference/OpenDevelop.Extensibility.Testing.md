@@ -134,7 +134,7 @@ Which projects a `TestProvider` serves: those whose project file has one of thes
 |---|---|
 | `TestProviderConfiguration(string displayName, params string[] projectExtensions)` |  |
 | `string DisplayName { get; }` |  |
-| `IReadOnlyList<string> FolderMarkers { get; init; }` | File names, such as `pyproject.toml`, that make a folder opened as a workspace (File > Open > Folder) a root of the Unit Tests pad when its top level has one; the provider then gets the folder's full path where it gets a project file's otherwise. Empty: folder workspaces get no tests from this provider. |
+| `IReadOnlyList<string> FolderMarkers { get; init; }` | File names, such as `pyproject.toml`, or extensions, such as `*.lpi`, that make a folder opened as a workspace (File > Open > Folder) a root of the Unit Tests pad when its top level has one; the provider then gets the folder's full path where it gets a project file's otherwise. Empty: folder workspaces get no tests from this provider. |
 | `IReadOnlyList<string> ProjectExtensions { get; }` |  |
 
 ## TestResultReport

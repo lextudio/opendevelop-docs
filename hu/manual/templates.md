@@ -30,6 +30,14 @@ A cím megnevezi a sablont és a nyelvét, például „Configure your new proje
 
 Amikor a **Létrehozás** gombot választottam, az OpenDevelop megírta a `HelloWorld.slnx` fájlt és a projektmappát. Mielőtt megnyitotta a megoldást, megkérdezte, megbízom-e a mappában; lásd: [Az első projekt](first-project.md#open-a-project-you-already-have).
 
+## Nem .NET-projektek {#folder-projects}
+
+A 6.0.1-es verziótól az Új projekt olyan projektet is létrehozhat, amelyet megoldás nem tartalmazhat, például Lazarus-projektet. Magában az OpenDevelopban nincs ilyen sablon; egy bővítményből származik, vagy Ön adta hozzá a `dotnet new install` paranccsal.
+
+Ilyen sablonnál az OpenDevelop nem ír megoldást, és elrejti a megoldás mezőit. Az új projekt mappaként nyílik meg, mint a [Mappa megnyitása](projects.md#open-a-folder) esetén. Hagyja bejelölve a **Könyvtár létrehozása a projektnek** jelölőnégyzetet, hogy a projekt a saját nevét viselő mappába kerüljön; enélkül a fájlok közvetlenül a helyre kerülnek. Ezek a sablonok nem jelennek meg, ha megnyitott megoldáshoz ad hozzá projektet.
+
+Ha ilyen sablont ír, adja meg a `template.json` fájljában a `"opens": "folder"` címkét.
+
 ## Melyik sablon melyik feladatra {#which-template-for-which-job}
 
 | Amit szeretne | Keresse |

@@ -18197,6 +18197,30 @@
         <target>Da jeg valgte **Opprett**, skrev OpenDevelop `HelloWorld.slnx` og prosjektmappen. Før det åpnet løsningen, spurte det om jeg stoler på mappen; se [Ditt første prosjekt](first-project.md#open-a-project-you-already-have).</target>
       </segment>
     </unit>
+    <unit id="u-0cc5aa606e3d" name="#folder-projects" its:tool="Claude Sonnet 5.6" lx:written="ae4b4a5fda6f">
+      <segment state="translated">
+        <source>Projects that are not <mrk id="m1" translate="no">.NET</mrk></source>
+        <target>Prosjekter som ikke er <mrk id="m1" translate="no">.NET</mrk>-prosjekter</target>
+      </segment>
+    </unit>
+    <unit id="u-26b1d43b3093" name="folder-projects/6cc772283ad6" its:tool="Claude Sonnet 5.6" lx:written="66280e51fe32">
+      <segment state="translated">
+        <source>From 6.0.1, New Project can also make a project that a solution cannot hold, such as one of Lazarus. OpenDevelop itself has no such template; it comes from an extension, or it is one that you added with `dotnet new install`.</source>
+        <target>Fra 6.0.1 kan Nytt prosjekt også lage et prosjekt som en løsning ikke kan inneholde, for eksempel et Lazarus-prosjekt. OpenDevelop har selv ingen slik mal; den kommer fra en utvidelse, eller du har lagt den til med `dotnet new install`.</target>
+      </segment>
+    </unit>
+    <unit id="u-0edc3b9734a7" name="folder-projects/89173ad4a1ad" its:tool="Claude Sonnet 5.6" lx:written="974ed0a26bcc">
+      <segment state="translated">
+        <source>For such a template, OpenDevelop writes no solution and hides the fields of the solution. The new project opens as a folder, as with [Open a folder](projects.md#open-a-folder). Leave **Create directory for project** selected to put the project in a folder named after it; without it, the files go into the location itself. These templates are not listed while you add a project to an open solution.</source>
+        <target>For en slik mal skriver OpenDevelop ingen løsning og skjuler feltene for løsningen. Det nye prosjektet åpnes som en mappe, slik som med [Åpne en mappe](projects.md#open-a-folder). La **Lag katalog for prosjekt** være valgt for å legge prosjektet i en mappe med prosjektets navn; uten dette havner filene direkte på plasseringen. Disse malene vises ikke når du legger til et prosjekt i en åpen løsning.</target>
+      </segment>
+    </unit>
+    <unit id="u-b8aff2ac44e9" name="folder-projects/955129a48cdc" its:tool="Claude Sonnet 5.6" lx:written="115b5c679d8a">
+      <segment state="translated">
+        <source>If you write such a template, give it the tag `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` in its `<mrk id="m3" translate="no">template.json</mrk>`.</source>
+        <target>Hvis du skriver en slik mal, gir du den taggen `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` i `<mrk id="m3" translate="no">template.json</mrk>`.</target>
+      </segment>
+    </unit>
     <unit id="u-b8bb900b0a0b" name="#which-template-for-which-job" its:tool="Claude Sonnet 5.6" lx:written="26e04dd9bcc5">
       <segment state="translated">
         <source>Which template for which job</source>

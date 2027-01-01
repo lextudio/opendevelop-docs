@@ -18197,6 +18197,30 @@
         <target>**Oluştur**'u seçtiğimde OpenDevelop `HelloWorld.slnx` dosyasını ve proje klasörünü yazdı. Çözümü açmadan önce klasöre güvenip güvenmediğimi sordu; [İlk projeniz](first-project.md#open-a-project-you-already-have) sayfasına bakın.</target>
       </segment>
     </unit>
+    <unit id="u-0cc5aa606e3d" name="#folder-projects" its:tool="Claude Sonnet 5.6" lx:written="17014f94778e">
+      <segment state="translated">
+        <source>Projects that are not <mrk id="m1" translate="no">.NET</mrk></source>
+        <target><mrk id="m1" translate="no">.NET</mrk> olmayan projeler</target>
+      </segment>
+    </unit>
+    <unit id="u-26b1d43b3093" name="folder-projects/6cc772283ad6" its:tool="Claude Sonnet 5.6" lx:written="7ed3990a162d">
+      <segment state="translated">
+        <source>From 6.0.1, New Project can also make a project that a solution cannot hold, such as one of Lazarus. OpenDevelop itself has no such template; it comes from an extension, or it is one that you added with `dotnet new install`.</source>
+        <target>6.0.1 sürümünden itibaren Yeni Proje, Lazarus projesi gibi bir çözümün içeremeyeceği projeleri de oluşturabilir. OpenDevelop'un kendisinde böyle bir şablon yoktur; bir uzantıdan gelir veya `dotnet new install` ile sizin eklediğiniz bir şablondur.</target>
+      </segment>
+    </unit>
+    <unit id="u-0edc3b9734a7" name="folder-projects/89173ad4a1ad" its:tool="Claude Sonnet 5.6" lx:written="b7f6e090628d">
+      <segment state="translated">
+        <source>For such a template, OpenDevelop writes no solution and hides the fields of the solution. The new project opens as a folder, as with [Open a folder](projects.md#open-a-folder). Leave **Create directory for project** selected to put the project in a folder named after it; without it, the files go into the location itself. These templates are not listed while you add a project to an open solution.</source>
+        <target>Böyle bir şablonda OpenDevelop çözüm yazmaz ve çözüm alanlarını gizler. Yeni proje, [Klasör açma](projects.md#open-a-folder) işleminde olduğu gibi klasör olarak açılır. Projenin kendi adını taşıyan bir klasöre konması için **Proje için dizin oluştur** seçili kalsın; seçili değilse dosyalar doğrudan seçilen konuma yazılır. Açık bir çözüme proje eklerken bu şablonlar listelenmez.</target>
+      </segment>
+    </unit>
+    <unit id="u-b8aff2ac44e9" name="folder-projects/955129a48cdc" its:tool="Claude Sonnet 5.6" lx:written="082ada0cb836">
+      <segment state="translated">
+        <source>If you write such a template, give it the tag `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` in its `<mrk id="m3" translate="no">template.json</mrk>`.</source>
+        <target>Böyle bir şablon yazıyorsanız, `<mrk id="m3" translate="no">template.json</mrk>` dosyasında ona `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` etiketini verin.</target>
+      </segment>
+    </unit>
     <unit id="u-b8bb900b0a0b" name="#which-template-for-which-job" its:tool="Claude Sonnet 5.6" lx:written="3e35c244ff47">
       <segment state="translated">
         <source>Which template for which job</source>

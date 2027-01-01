@@ -30,6 +30,14 @@ Nadpis uvádí šablonu a její jazyk, například „Configure your new project
 
 Když jsem zvolil **Vytvořit**, OpenDevelop zapsal `HelloWorld.slnx` a složku projektu. Než otevřel řešení, zeptal se, zda složce důvěřuji; viz [Váš první projekt](first-project.md#open-a-project-you-already-have).
 
+## Projekty, které nejsou pro .NET {#folder-projects}
+
+Od verze 6.0.1 může okno Nový projekt vytvořit i projekt, který řešení nemůže obsahovat, například projekt Lazarus. OpenDevelop sám takovou šablonu nemá; pochází z rozšíření, nebo jste ji přidali pomocí `dotnet new install`.
+
+U takové šablony OpenDevelop nezapisuje žádné řešení a skryje pole řešení. Nový projekt se otevře jako složka, stejně jako při [otevření složky](projects.md#open-a-folder). Ponechte zaškrtnuté **Vytvořit adresář pro projekt**, aby byl projekt ve složce se svým názvem; bez zaškrtnutí se soubory uloží přímo do zvoleného umístění. Tyto šablony se nenabízejí, když přidáváte projekt do otevřeného řešení.
+
+Pokud takovou šablonu píšete, přidejte do jejího `template.json` značku `"opens": "folder"`.
+
 ## Která šablona se k čemu hodí {#which-template-for-which-job}
 
 | Chcete | Hledejte |

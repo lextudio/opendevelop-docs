@@ -18197,6 +18197,30 @@
         <target>Cuando elegí **Crear**, OpenDevelop escribió `HelloWorld.slnx` y la carpeta del proyecto. Antes de abrir la solución, preguntó si confío en la carpeta; consulte [Su primer proyecto](first-project.md#open-a-project-you-already-have).</target>
       </segment>
     </unit>
+    <unit id="u-0cc5aa606e3d" name="#folder-projects" its:tool="Claude Sonnet 5.6" lx:written="e68fcf8aff43">
+      <segment state="translated">
+        <source>Projects that are not <mrk id="m1" translate="no">.NET</mrk></source>
+        <target>Proyectos que no son de <mrk id="m1" translate="no">.NET</mrk></target>
+      </segment>
+    </unit>
+    <unit id="u-26b1d43b3093" name="folder-projects/6cc772283ad6" its:tool="Claude Sonnet 5.6" lx:written="c6c3cfb80d69">
+      <segment state="translated">
+        <source>From 6.0.1, New Project can also make a project that a solution cannot hold, such as one of Lazarus. OpenDevelop itself has no such template; it comes from an extension, or it is one that you added with `dotnet new install`.</source>
+        <target>A partir de la versión 6.0.1, Nuevo proyecto también puede crear un proyecto que una solución no puede contener, como uno de Lazarus. OpenDevelop no tiene ninguna plantilla así; proviene de una extensión o es una que usted agregó con `dotnet new install`.</target>
+      </segment>
+    </unit>
+    <unit id="u-0edc3b9734a7" name="folder-projects/89173ad4a1ad" its:tool="Claude Sonnet 5.6" lx:written="57ff3d138be6">
+      <segment state="translated">
+        <source>For such a template, OpenDevelop writes no solution and hides the fields of the solution. The new project opens as a folder, as with [Open a folder](projects.md#open-a-folder). Leave **Create directory for project** selected to put the project in a folder named after it; without it, the files go into the location itself. These templates are not listed while you add a project to an open solution.</source>
+        <target>Con una plantilla así, OpenDevelop no escribe ninguna solución y oculta los campos de la solución. El proyecto nuevo se abre como carpeta, igual que con [Abrir una carpeta](projects.md#open-a-folder). Deje marcado **Crear directorio para el proyecto** para colocar el proyecto en una carpeta con su nombre; si no lo marca, los archivos van directamente a la ubicación. Estas plantillas no aparecen al agregar un proyecto a una solución abierta.</target>
+      </segment>
+    </unit>
+    <unit id="u-b8aff2ac44e9" name="folder-projects/955129a48cdc" its:tool="Claude Sonnet 5.6" lx:written="76c72be75c05">
+      <segment state="translated">
+        <source>If you write such a template, give it the tag `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` in its `<mrk id="m3" translate="no">template.json</mrk>`.</source>
+        <target>Si escribe una plantilla así, agregue la etiqueta `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` en su `<mrk id="m3" translate="no">template.json</mrk>`.</target>
+      </segment>
+    </unit>
     <unit id="u-b8bb900b0a0b" name="#which-template-for-which-job" its:tool="Claude Sonnet 5.6" lx:written="35dc50f63c42">
       <segment state="translated">
         <source>Which template for which job</source>

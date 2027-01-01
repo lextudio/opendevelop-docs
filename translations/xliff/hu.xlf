@@ -18197,6 +18197,30 @@
         <target>Amikor a **Létrehozás** gombot választottam, az OpenDevelop megírta a `HelloWorld.slnx` fájlt és a projektmappát. Mielőtt megnyitotta a megoldást, megkérdezte, megbízom-e a mappában; lásd: [Az első projekt](first-project.md#open-a-project-you-already-have).</target>
       </segment>
     </unit>
+    <unit id="u-0cc5aa606e3d" name="#folder-projects" its:tool="Claude Sonnet 5.6" lx:written="c816cc116e50">
+      <segment state="translated">
+        <source>Projects that are not <mrk id="m1" translate="no">.NET</mrk></source>
+        <target>Nem <mrk id="m1" translate="no">.NET</mrk>-projektek</target>
+      </segment>
+    </unit>
+    <unit id="u-26b1d43b3093" name="folder-projects/6cc772283ad6" its:tool="Claude Sonnet 5.6" lx:written="90afa29cfeb7">
+      <segment state="translated">
+        <source>From 6.0.1, New Project can also make a project that a solution cannot hold, such as one of Lazarus. OpenDevelop itself has no such template; it comes from an extension, or it is one that you added with `dotnet new install`.</source>
+        <target>A 6.0.1-es verziótól az Új projekt olyan projektet is létrehozhat, amelyet megoldás nem tartalmazhat, például Lazarus-projektet. Magában az OpenDevelopban nincs ilyen sablon; egy bővítményből származik, vagy Ön adta hozzá a `dotnet new install` paranccsal.</target>
+      </segment>
+    </unit>
+    <unit id="u-0edc3b9734a7" name="folder-projects/89173ad4a1ad" its:tool="Claude Sonnet 5.6" lx:written="58987ae42e7a">
+      <segment state="translated">
+        <source>For such a template, OpenDevelop writes no solution and hides the fields of the solution. The new project opens as a folder, as with [Open a folder](projects.md#open-a-folder). Leave **Create directory for project** selected to put the project in a folder named after it; without it, the files go into the location itself. These templates are not listed while you add a project to an open solution.</source>
+        <target>Ilyen sablonnál az OpenDevelop nem ír megoldást, és elrejti a megoldás mezőit. Az új projekt mappaként nyílik meg, mint a [Mappa megnyitása](projects.md#open-a-folder) esetén. Hagyja bejelölve a **Könyvtár létrehozása a projektnek** jelölőnégyzetet, hogy a projekt a saját nevét viselő mappába kerüljön; enélkül a fájlok közvetlenül a helyre kerülnek. Ezek a sablonok nem jelennek meg, ha megnyitott megoldáshoz ad hozzá projektet.</target>
+      </segment>
+    </unit>
+    <unit id="u-b8aff2ac44e9" name="folder-projects/955129a48cdc" its:tool="Claude Sonnet 5.6" lx:written="6506c7ce8ec0">
+      <segment state="translated">
+        <source>If you write such a template, give it the tag `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` in its `<mrk id="m3" translate="no">template.json</mrk>`.</source>
+        <target>Ha ilyen sablont ír, adja meg a `<mrk id="m3" translate="no">template.json</mrk>` fájljában a `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` címkét.</target>
+      </segment>
+    </unit>
     <unit id="u-b8bb900b0a0b" name="#which-template-for-which-job" its:tool="Claude Sonnet 5.6" lx:written="a7c595de84ac">
       <segment state="translated">
         <source>Which template for which job</source>

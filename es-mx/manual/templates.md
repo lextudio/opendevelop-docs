@@ -30,6 +30,14 @@ El título nombra la plantilla y su lenguaje, por ejemplo "Configure su nuevo pr
 
 Cuando elegí **Crear**, OpenDevelop escribió `HelloWorld.slnx` y la carpeta del proyecto. Antes de abrir la solución, preguntó si confío en la carpeta; consulte [Su primer proyecto](first-project.md#open-a-project-you-already-have).
 
+## Proyectos que no son de .NET {#folder-projects}
+
+A partir de la versión 6.0.1, Nuevo proyecto también puede crear un proyecto que una solución no puede contener, como uno de Lazarus. OpenDevelop no tiene ninguna plantilla así; proviene de una extensión o es una que usted agregó con `dotnet new install`.
+
+Con una plantilla así, OpenDevelop no escribe ninguna solución y oculta los campos de la solución. El proyecto nuevo se abre como carpeta, igual que con [Abrir una carpeta](projects.md#open-a-folder). Deje marcado **Crear directorio para el proyecto** para colocar el proyecto en una carpeta con su nombre; si no lo marca, los archivos van directamente a la ubicación. Estas plantillas no aparecen al agregar un proyecto a una solución abierta.
+
+Si escribe una plantilla así, agregue la etiqueta `"opens": "folder"` en su `template.json`.
+
 ## Qué plantilla para cada tarea {#which-template-for-which-job}
 
 | Quiere | Busque |

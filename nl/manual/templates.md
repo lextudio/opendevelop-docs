@@ -30,6 +30,14 @@ De titel noemt het sjabloon en de taal ervan, bijvoorbeeld "Configure your new p
 
 Toen ik **Maken** koos, schreef OpenDevelop `HelloWorld.slnx` en de projectmap. Voordat het de oplossing opende, vroeg het of ik de map vertrouw; zie [Uw eerste project](first-project.md#open-a-project-you-already-have).
 
+## Projecten die niet van .NET zijn {#folder-projects}
+
+Vanaf 6.0.1 kan Nieuw project ook een project maken dat een oplossing niet kan bevatten, zoals een Lazarus-project. OpenDevelop heeft zelf zo'n sjabloon niet; het komt uit een extensie, of u hebt het toegevoegd met `dotnet new install`.
+
+Bij zo'n sjabloon schrijft OpenDevelop geen oplossing en verbergt het de velden van de oplossing. Het nieuwe project wordt als map geopend, net als bij [Een map openen](projects.md#open-a-folder). Laat **Map voor project maken** aangevinkt om het project in een map met de projectnaam te zetten; zonder vinkje komen de bestanden rechtstreeks op de locatie. Deze sjablonen worden niet vermeld wanneer u een project aan een geopende oplossing toevoegt.
+
+Schrijft u zelf zo'n sjabloon, geef het dan de tag `"opens": "folder"` in de `template.json`.
+
 ## Welk sjabloon voor welke taak {#which-template-for-which-job}
 
 | U wilt | Zoek naar |

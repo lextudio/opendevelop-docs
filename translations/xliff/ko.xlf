@@ -18197,6 +18197,30 @@
         <target>**만들기**를 선택하면 OpenDevelop은 `HelloWorld.slnx`와 프로젝트 폴더를 씁니다. 솔루션을 열기 전에 폴더를 신뢰하는지 물었습니다. [첫 번째 프로젝트](first-project.md#open-a-project-you-already-have)를 참조하세요.</target>
       </segment>
     </unit>
+    <unit id="u-0cc5aa606e3d" name="#folder-projects" its:tool="Claude Sonnet 5.6" lx:written="cf68756c8f65">
+      <segment state="translated">
+        <source>Projects that are not <mrk id="m1" translate="no">.NET</mrk></source>
+        <target><mrk id="m1" translate="no">.NET</mrk>이 아닌 프로젝트</target>
+      </segment>
+    </unit>
+    <unit id="u-26b1d43b3093" name="folder-projects/6cc772283ad6" its:tool="Claude Sonnet 5.6" lx:written="4d2f1d810ccc">
+      <segment state="translated">
+        <source>From 6.0.1, New Project can also make a project that a solution cannot hold, such as one of Lazarus. OpenDevelop itself has no such template; it comes from an extension, or it is one that you added with `dotnet new install`.</source>
+        <target>6.0.1부터 "새 프로젝트"에서는 Lazarus 프로젝트처럼 솔루션에 담을 수 없는 프로젝트도 만들 수 있습니다. OpenDevelop 자체에는 이런 템플릿이 없습니다. 확장이 제공하거나 `dotnet new install`로 추가한 템플릿입니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-0edc3b9734a7" name="folder-projects/89173ad4a1ad" its:tool="Claude Sonnet 5.6" lx:written="e0cc3a82069e">
+      <segment state="translated">
+        <source>For such a template, OpenDevelop writes no solution and hides the fields of the solution. The new project opens as a folder, as with [Open a folder](projects.md#open-a-folder). Leave **Create directory for project** selected to put the project in a folder named after it; without it, the files go into the location itself. These templates are not listed while you add a project to an open solution.</source>
+        <target>이런 템플릿의 경우 OpenDevelop은 솔루션을 만들지 않고 솔루션 입력란을 숨깁니다. 새 프로젝트는 [폴더 열기](projects.md#open-a-folder)처럼 폴더로 열립니다. **프로젝트용 디렉터리 만들기**를 선택해 두면 프로젝트 이름의 폴더에 만들어지고, 선택을 해제하면 파일이 지정한 위치에 바로 만들어집니다. 열려 있는 솔루션에 프로젝트를 추가할 때는 이 템플릿이 목록에 나타나지 않습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-b8aff2ac44e9" name="folder-projects/955129a48cdc" its:tool="Claude Sonnet 5.6" lx:written="dfb21a7d8a6e">
+      <segment state="translated">
+        <source>If you write such a template, give it the tag `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` in its `<mrk id="m3" translate="no">template.json</mrk>`.</source>
+        <target>이런 템플릿을 직접 만든다면 `<mrk id="m3" translate="no">template.json</mrk>`에 태그 `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"`를 넣으세요.</target>
+      </segment>
+    </unit>
     <unit id="u-b8bb900b0a0b" name="#which-template-for-which-job" its:tool="Claude Sonnet 5.6" lx:written="2063e0627f3d">
       <segment state="translated">
         <source>Which template for which job</source>

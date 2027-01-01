@@ -617,6 +617,7 @@
 /cs/manual/start-page#the-web-submenu
 /cs/manual/start-page#úvodní-stránka-a-nabídka-nápověda
 /cs/manual/templates
+/cs/manual/templates#folder-projects
 /cs/manual/templates#step-1-choose-a-template
 /cs/manual/templates#step-2-set-up-the-project
 /cs/manual/templates#typy-projektů-a-jazyky
@@ -1750,6 +1751,7 @@
 /de/manual/start-page#the-start-page
 /de/manual/start-page#the-web-submenu
 /de/manual/templates
+/de/manual/templates#folder-projects
 /de/manual/templates#projekttypen-und-sprachen
 /de/manual/templates#step-1-choose-a-template
 /de/manual/templates#step-2-set-up-the-project
@@ -2907,6 +2909,7 @@
 /es-mx/manual/start-page#the-start-page
 /es-mx/manual/start-page#the-web-submenu
 /es-mx/manual/templates
+/es-mx/manual/templates#folder-projects
 /es-mx/manual/templates#step-1-choose-a-template
 /es-mx/manual/templates#step-2-set-up-the-project
 /es-mx/manual/templates#tipos-de-proyecto-y-lenguajes
@@ -4040,6 +4043,7 @@
 /es/manual/start-page#the-start-page
 /es/manual/start-page#the-web-submenu
 /es/manual/templates
+/es/manual/templates#folder-projects
 /es/manual/templates#step-1-choose-a-template
 /es/manual/templates#step-2-set-up-the-project
 /es/manual/templates#tipos-de-proyecto-y-lenguajes
@@ -5786,6 +5790,7 @@
 /fi/manual/start-page#the-start-page
 /fi/manual/start-page#the-web-submenu
 /fi/manual/templates
+/fi/manual/templates#folder-projects
 /fi/manual/templates#projektityypit-ja-kielet
 /fi/manual/templates#step-1-choose-a-template
 /fi/manual/templates#step-2-set-up-the-project
@@ -6919,6 +6924,7 @@
 /fr/manual/start-page#the-start-page
 /fr/manual/start-page#the-web-submenu
 /fr/manual/templates
+/fr/manual/templates#folder-projects
 /fr/manual/templates#step-1-choose-a-template
 /fr/manual/templates#step-2-set-up-the-project
 /fr/manual/templates#types-de-projets-et-langages
@@ -8072,6 +8078,7 @@
 /hu/manual/start-page#the-start-page
 /hu/manual/start-page#the-web-submenu
 /hu/manual/templates
+/hu/manual/templates#folder-projects
 /hu/manual/templates#projekttípusok-és-nyelvek
 /hu/manual/templates#step-1-choose-a-template
 /hu/manual/templates#step-2-set-up-the-project
@@ -9205,6 +9212,7 @@
 /it/manual/start-page#the-start-page
 /it/manual/start-page#the-web-submenu
 /it/manual/templates
+/it/manual/templates#folder-projects
 /it/manual/templates#step-1-choose-a-template
 /it/manual/templates#step-2-set-up-the-project
 /it/manual/templates#tipi-di-progetto-e-linguaggi
@@ -10338,6 +10346,7 @@
 /ja/manual/start-page#the-web-submenu
 /ja/manual/start-page#スタート-ページと-ヘルプ-メニュー
 /ja/manual/templates
+/ja/manual/templates#folder-projects
 /ja/manual/templates#step-1-choose-a-template
 /ja/manual/templates#step-2-set-up-the-project
 /ja/manual/templates#which-template-for-which-job
@@ -11471,6 +11480,7 @@
 /ko/manual/start-page#the-web-submenu
 /ko/manual/start-page#시작-페이지와-도움말-메뉴
 /ko/manual/templates
+/ko/manual/templates#folder-projects
 /ko/manual/templates#step-1-choose-a-template
 /ko/manual/templates#step-2-set-up-the-project
 /ko/manual/templates#which-template-for-which-job
@@ -12407,6 +12417,7 @@
 /manual/start-page#the-start-page
 /manual/start-page#the-web-submenu
 /manual/templates
+/manual/templates#folder-projects
 /manual/templates#project-types-and-languages
 /manual/templates#step-1-choose-a-template
 /manual/templates#step-2-set-up-the-project
@@ -13455,6 +13466,7 @@
 /nl/manual/start-page#the-start-page
 /nl/manual/start-page#the-web-submenu
 /nl/manual/templates
+/nl/manual/templates#folder-projects
 /nl/manual/templates#projecttypen-en-talen
 /nl/manual/templates#step-1-choose-a-template
 /nl/manual/templates#step-2-set-up-the-project
@@ -14588,6 +14600,7 @@
 /no/manual/start-page#the-start-page
 /no/manual/start-page#the-web-submenu
 /no/manual/templates
+/no/manual/templates#folder-projects
 /no/manual/templates#prosjekttyper-og-språk
 /no/manual/templates#step-1-choose-a-template
 /no/manual/templates#step-2-set-up-the-project
@@ -15735,6 +15748,7 @@
 /pl/manual/start-page#the-start-page
 /pl/manual/start-page#the-web-submenu
 /pl/manual/templates
+/pl/manual/templates#folder-projects
 /pl/manual/templates#step-1-choose-a-template
 /pl/manual/templates#step-2-set-up-the-project
 /pl/manual/templates#typy-projektów-i-języki
@@ -16875,6 +16889,7 @@
 /pt-br/manual/start-page#the-start-page
 /pt-br/manual/start-page#the-web-submenu
 /pt-br/manual/templates
+/pt-br/manual/templates#folder-projects
 /pt-br/manual/templates#step-1-choose-a-template
 /pt-br/manual/templates#step-2-set-up-the-project
 /pt-br/manual/templates#tipos-de-projeto-e-linguagens
@@ -18008,6 +18023,7 @@
 /pt/manual/start-page#the-start-page
 /pt/manual/start-page#the-web-submenu
 /pt/manual/templates
+/pt/manual/templates#folder-projects
 /pt/manual/templates#step-1-choose-a-template
 /pt/manual/templates#step-2-set-up-the-project
 /pt/manual/templates#tipos-de-projeto-e-linguagens
@@ -19141,6 +19157,7 @@
 /ro/manual/start-page#the-start-page
 /ro/manual/start-page#the-web-submenu
 /ro/manual/templates
+/ro/manual/templates#folder-projects
 /ro/manual/templates#step-1-choose-a-template
 /ro/manual/templates#step-2-set-up-the-project
 /ro/manual/templates#tipuri-de-proiecte-și-limbaje
@@ -20274,6 +20291,7 @@
 /ru/manual/start-page#the-web-submenu
 /ru/manual/start-page#стартовая-страница-и-меню-справка
 /ru/manual/templates
+/ru/manual/templates#folder-projects
 /ru/manual/templates#step-1-choose-a-template
 /ru/manual/templates#step-2-set-up-the-project
 /ru/manual/templates#which-template-for-which-job
@@ -21407,6 +21425,7 @@
 /sv/manual/start-page#the-start-page
 /sv/manual/start-page#the-web-submenu
 /sv/manual/templates
+/sv/manual/templates#folder-projects
 /sv/manual/templates#projekttyper-och-språk
 /sv/manual/templates#step-1-choose-a-template
 /sv/manual/templates#step-2-set-up-the-project
@@ -22561,6 +22580,7 @@
 /tr/manual/start-page#the-start-page
 /tr/manual/start-page#the-web-submenu
 /tr/manual/templates
+/tr/manual/templates#folder-projects
 /tr/manual/templates#proje-türleri-ve-dilleri
 /tr/manual/templates#step-1-choose-a-template
 /tr/manual/templates#step-2-set-up-the-project
@@ -23737,6 +23757,7 @@
 /zh-hans/manual/start-page#the-web-submenu
 /zh-hans/manual/start-page#起始页和帮助菜单
 /zh-hans/manual/templates
+/zh-hans/manual/templates#folder-projects
 /zh-hans/manual/templates#step-1-choose-a-template
 /zh-hans/manual/templates#step-2-set-up-the-project
 /zh-hans/manual/templates#which-template-for-which-job
@@ -24870,6 +24891,7 @@
 /zh-hant/manual/start-page#the-web-submenu
 /zh-hant/manual/start-page#起始頁與說明功能表
 /zh-hant/manual/templates
+/zh-hant/manual/templates#folder-projects
 /zh-hant/manual/templates#step-1-choose-a-template
 /zh-hant/manual/templates#step-2-set-up-the-project
 /zh-hant/manual/templates#which-template-for-which-job

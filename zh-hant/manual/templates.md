@@ -30,6 +30,14 @@
 
 我按下**建立**時，OpenDevelop 寫出了 `HelloWorld.slnx` 和專案資料夾。在開啟方案之前，它詢問我是否信任該資料夾；請見[第一個專案](first-project.md#open-a-project-you-already-have)。
 
+## 非 .NET 專案 {#folder-projects}
+
+從 6.0.1 起，「新增專案」也能建立方案無法包含的專案，例如 Lazarus 專案。OpenDevelop 本身沒有這類範本；它來自擴充功能，或是您以 `dotnet new install` 加入的範本。
+
+使用這類範本時，OpenDevelop 不會寫入方案，並隱藏方案的欄位。新專案以資料夾方式開啟，與[開啟資料夾](projects.md#open-a-folder)相同。保持選取**建立專案的目錄**，專案會放在以其名稱命名的資料夾中；取消選取後，檔案直接放在所選位置。將專案加入已開啟的方案時，不會列出這些範本。
+
+如果您撰寫這類範本，請在它的 `template.json` 中加上標記 `"opens": "folder"`。
+
 ## 什麼工作用哪個範本 {#which-template-for-which-job}
 
 | 你想要 | 尋找 |

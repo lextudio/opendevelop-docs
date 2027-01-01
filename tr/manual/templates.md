@@ -30,6 +30,14 @@ Başlık şablonu ve dilini adlandırır, örneğin "Configure your new project:
 
 **Oluştur**'u seçtiğimde OpenDevelop `HelloWorld.slnx` dosyasını ve proje klasörünü yazdı. Çözümü açmadan önce klasöre güvenip güvenmediğimi sordu; [İlk projeniz](first-project.md#open-a-project-you-already-have) sayfasına bakın.
 
+## .NET olmayan projeler {#folder-projects}
+
+6.0.1 sürümünden itibaren Yeni Proje, Lazarus projesi gibi bir çözümün içeremeyeceği projeleri de oluşturabilir. OpenDevelop'un kendisinde böyle bir şablon yoktur; bir uzantıdan gelir veya `dotnet new install` ile sizin eklediğiniz bir şablondur.
+
+Böyle bir şablonda OpenDevelop çözüm yazmaz ve çözüm alanlarını gizler. Yeni proje, [Klasör açma](projects.md#open-a-folder) işleminde olduğu gibi klasör olarak açılır. Projenin kendi adını taşıyan bir klasöre konması için **Proje için dizin oluştur** seçili kalsın; seçili değilse dosyalar doğrudan seçilen konuma yazılır. Açık bir çözüme proje eklerken bu şablonlar listelenmez.
+
+Böyle bir şablon yazıyorsanız, `template.json` dosyasında ona `"opens": "folder"` etiketini verin.
+
 ## Hangi iş için hangi şablon {#which-template-for-which-job}
 
 | İstediğiniz | Arayın |

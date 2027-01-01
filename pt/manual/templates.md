@@ -30,6 +30,14 @@ O título indica o modelo e a respetiva linguagem, por exemplo "Configure o novo
 
 Quando escolhi **Criar**, o OpenDevelop escreveu `HelloWorld.slnx` e a pasta do projeto. Antes de abrir a solução, perguntou se confio na pasta; consulte [O seu primeiro projeto](first-project.md#open-a-project-you-already-have).
 
+## Projetos que não são .NET {#folder-projects}
+
+A partir da versão 6.0.1, Novo Projeto também pode criar um projeto que uma solução não pode conter, como um do Lazarus. O próprio OpenDevelop não tem um modelo assim; vem de uma extensão ou é um que adicionou com `dotnet new install`.
+
+Com um modelo assim, o OpenDevelop não grava nenhuma solução e oculta os campos da solução. O novo projeto abre como pasta, tal como em [Abrir uma pasta](projects.md#open-a-folder). Deixe **Criar diretório para o projeto** selecionado para colocar o projeto numa pasta com o seu nome; sem a seleção, os ficheiros vão diretamente para a localização. Estes modelos não são listados quando adiciona um projeto a uma solução aberta.
+
+Se escrever um modelo assim, coloque a etiqueta `"opens": "folder"` no respetivo `template.json`.
+
 ## Que modelo para que tarefa {#which-template-for-which-job}
 
 | Pretende | Procure |

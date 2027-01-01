@@ -17977,6 +17977,30 @@
         <target>当我选择**创建**后，OpenDevelop 写出了 `HelloWorld.slnx` 和项目文件夹。打开解决方案之前，它询问我是否信任该文件夹；参见[第一个项目](first-project.md#open-a-project-you-already-have)。</target>
       </segment>
     </unit>
+    <unit id="u-0cc5aa606e3d" name="#folder-projects" its:tool="Claude Sonnet 5.6" lx:written="eb5407a7a502">
+      <segment state="translated">
+        <source>Projects that are not <mrk id="m1" translate="no">.NET</mrk></source>
+        <target>非 <mrk id="m1" translate="no">.NET</mrk> 项目</target>
+      </segment>
+    </unit>
+    <unit id="u-26b1d43b3093" name="folder-projects/6cc772283ad6" its:tool="Claude Sonnet 5.6" lx:written="a1b812efe50e">
+      <segment state="translated">
+        <source>From 6.0.1, New Project can also make a project that a solution cannot hold, such as one of Lazarus. OpenDevelop itself has no such template; it comes from an extension, or it is one that you added with `dotnet new install`.</source>
+        <target>从 6.0.1 起，“新建项目”还可以创建解决方案无法包含的项目，例如 Lazarus 项目。OpenDevelop 本身没有这类模板；它来自扩展，或是您用 `dotnet new install` 添加的模板。</target>
+      </segment>
+    </unit>
+    <unit id="u-0edc3b9734a7" name="folder-projects/89173ad4a1ad" its:tool="Claude Sonnet 5.6" lx:written="728142bd3c98">
+      <segment state="translated">
+        <source>For such a template, OpenDevelop writes no solution and hides the fields of the solution. The new project opens as a folder, as with [Open a folder](projects.md#open-a-folder). Leave **Create directory for project** selected to put the project in a folder named after it; without it, the files go into the location itself. These templates are not listed while you add a project to an open solution.</source>
+        <target>对于这类模板，OpenDevelop 不写解决方案文件，并隐藏解决方案的字段。新项目以文件夹方式打开，与[打开文件夹](projects.md#open-a-folder)相同。保持选中**创建项目的目录**，项目会放在以其名称命名的文件夹中；取消选中后，文件直接放在所选位置。向已打开的解决方案添加项目时，不会列出这些模板。</target>
+      </segment>
+    </unit>
+    <unit id="u-b8aff2ac44e9" name="folder-projects/955129a48cdc" its:tool="Claude Sonnet 5.6" lx:written="99005b243d6f">
+      <segment state="translated">
+        <source>If you write such a template, give it the tag `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` in its `<mrk id="m3" translate="no">template.json</mrk>`.</source>
+        <target>如果您编写这类模板，请在其 `<mrk id="m3" translate="no">template.json</mrk>` 中添加标记 `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"`。</target>
+      </segment>
+    </unit>
     <unit id="u-b8bb900b0a0b" name="#which-template-for-which-job" its:tool="Claude" lx:written="e024ce168d50">
       <segment state="translated">
         <source>Which template for which job</source>

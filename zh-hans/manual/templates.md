@@ -30,6 +30,14 @@
 
 当我选择**创建**后，OpenDevelop 写出了 `HelloWorld.slnx` 和项目文件夹。打开解决方案之前，它询问我是否信任该文件夹；参见[第一个项目](first-project.md#open-a-project-you-already-have)。
 
+## 非 .NET 项目 {#folder-projects}
+
+从 6.0.1 起，“新建项目”还可以创建解决方案无法包含的项目，例如 Lazarus 项目。OpenDevelop 本身没有这类模板；它来自扩展，或是您用 `dotnet new install` 添加的模板。
+
+对于这类模板，OpenDevelop 不写解决方案文件，并隐藏解决方案的字段。新项目以文件夹方式打开，与[打开文件夹](projects.md#open-a-folder)相同。保持选中**创建项目的目录**，项目会放在以其名称命名的文件夹中；取消选中后，文件直接放在所选位置。向已打开的解决方案添加项目时，不会列出这些模板。
+
+如果您编写这类模板，请在其 `template.json` 中添加标记 `"opens": "folder"`。
+
 ## 哪种任务用哪个模板 {#which-template-for-which-job}
 
 | 你想做 | 查找 |

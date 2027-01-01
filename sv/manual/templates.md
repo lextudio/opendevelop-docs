@@ -30,6 +30,14 @@ Titeln anger mallen och dess språk, till exempel ”Konfigurera ditt nya projek
 
 När jag valde **Skapa** skrev OpenDevelop `HelloWorld.slnx` och projektmappen. Innan det öppnade lösningen frågade det om jag litar på mappen; se [Ditt första projekt](first-project.md#open-a-project-you-already-have).
 
+## Projekt som inte är .NET-projekt {#folder-projects}
+
+Från 6.0.1 kan Nytt projekt också skapa ett projekt som en lösning inte kan innehålla, till exempel ett Lazarus-projekt. OpenDevelop har själv ingen sådan mall; den kommer från ett tillägg, eller så har du lagt till den med `dotnet new install`.
+
+För en sådan mall skriver OpenDevelop ingen lösning och döljer lösningens fält. Det nya projektet öppnas som en mapp, som med [Öppna en mapp](projects.md#open-a-folder). Låt **Skapa katalog för projektet** vara markerat för att lägga projektet i en mapp med dess namn; annars hamnar filerna direkt på platsen. Mallarna visas inte när du lägger till ett projekt i en öppen lösning.
+
+Om du skriver en sådan mall ger du den taggen `"opens": "folder"` i dess `template.json`.
+
 ## Vilken mall för vilken uppgift {#which-template-for-which-job}
 
 | Du vill ha | Leta efter |

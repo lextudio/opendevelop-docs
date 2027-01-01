@@ -30,6 +30,14 @@ Tittelen navngir malen og språket, for eksempel «Configure your new project: C
 
 Da jeg valgte **Opprett**, skrev OpenDevelop `HelloWorld.slnx` og prosjektmappen. Før det åpnet løsningen, spurte det om jeg stoler på mappen; se [Ditt første prosjekt](first-project.md#open-a-project-you-already-have).
 
+## Prosjekter som ikke er .NET-prosjekter {#folder-projects}
+
+Fra 6.0.1 kan Nytt prosjekt også lage et prosjekt som en løsning ikke kan inneholde, for eksempel et Lazarus-prosjekt. OpenDevelop har selv ingen slik mal; den kommer fra en utvidelse, eller du har lagt den til med `dotnet new install`.
+
+For en slik mal skriver OpenDevelop ingen løsning og skjuler feltene for løsningen. Det nye prosjektet åpnes som en mappe, slik som med [Åpne en mappe](projects.md#open-a-folder). La **Lag katalog for prosjekt** være valgt for å legge prosjektet i en mappe med prosjektets navn; uten dette havner filene direkte på plasseringen. Disse malene vises ikke når du legger til et prosjekt i en åpen løsning.
+
+Hvis du skriver en slik mal, gir du den taggen `"opens": "folder"` i `template.json`.
+
 ## Hvilken mal til hvilken oppgave {#which-template-for-which-job}
 
 | Du vil ha | Se etter |

@@ -415,6 +415,7 @@ Implemented by the IDE, not by extensions: the services the API areas are built 
 | `void ReportError(Exception exception)` | Reports an exception an extension threw outside a command (in an event listener, say). |
 | `Task ReportTestRunEventAsync(TestRunEventInfo runEvent, CancellationToken cancellationToken)` | A test provider's report of the run `TestRunEventInfo.RunId` the IDE started. |
 | `Task<byte[]> RequestVisualizerDataAsync(int objectSourceId, byte[]? message, CancellationToken cancellationToken)` | Runs the debugger visualizer object source registered under `objectSourceId` on its value in the program being debugged: its GetData output when `message` is null, otherwise its answer. |
+| `Task<int?> RunDebugAdapterAsync(DebugAdapterLaunch launch, CancellationToken cancellationToken)` | Runs a debug session through a Debug Adapter Protocol adapter to its end; the exit code, or null when unknown. |
 | `Task SaveAllDocumentsAsync(CancellationToken cancellationToken)` | Saves every open file with unsaved changes. |
 | `Task<bool> SaveDocumentAsAsync(string path, string newPath, CancellationToken cancellationToken)` | Saves the open file under `newPath`, which it then has; false when it is not open or was not saved. |
 | `Task SaveDocumentAsync(string path, CancellationToken cancellationToken)` | Saves the file if it is open. |

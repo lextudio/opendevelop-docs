@@ -30,6 +30,14 @@ Titlul numește șablonul și limbajul lui, de exemplu „Configure your new pro
 
 Când am ales **Creează**, OpenDevelop a scris `HelloWorld.slnx` și folderul proiectului. Înainte de a deschide soluția, a întrebat dacă am încredere în folder; consultați [Primul dumneavoastră proiect](first-project.md#open-a-project-you-already-have).
 
+## Proiecte care nu sunt .NET {#folder-projects}
+
+Începând cu 6.0.1, Proiect nou poate crea și un proiect pe care o soluție nu îl poate conține, de exemplu unul Lazarus. OpenDevelop nu are el însuși un asemenea șablon; acesta provine dintr-o extensie sau este unul pe care l-ați adăugat cu `dotnet new install`.
+
+Pentru un asemenea șablon, OpenDevelop nu scrie nicio soluție și ascunde câmpurile soluției. Proiectul nou se deschide ca dosar, ca la [Deschiderea unui dosar](projects.md#open-a-folder). Lăsați bifat **Creează director pentru proiect** pentru a pune proiectul într-un dosar cu numele său; altfel fișierele ajung direct în locația aleasă. Aceste șabloane nu sunt afișate când adăugați un proiect la o soluție deschisă.
+
+Dacă scrieți un asemenea șablon, dați-i eticheta `"opens": "folder"` în fișierul său `template.json`.
+
 ## Ce șablon pentru ce sarcină {#which-template-for-which-job}
 
 | Doriți | Căutați |

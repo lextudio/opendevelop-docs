@@ -30,6 +30,14 @@ Otsikko nimeää mallin ja sen kielen, esimerkiksi "Määritä uusi projekti: Co
 
 Kun valitsin **Luo**, OpenDevelop kirjoitti tiedoston `HelloWorld.slnx` ja projektikansion. Ennen ratkaisun avaamista se kysyi, luotanko kansioon; katso [Ensimmäinen projektisi](first-project.md#open-a-project-you-already-have).
 
+## Muut kuin .NET-projektit {#folder-projects}
+
+Versiosta 6.0.1 alkaen Uusi projekti voi luoda myös projektin, jota ratkaisu ei voi sisältää, esimerkiksi Lazarus-projektin. OpenDevelopissa itsessään ei ole tällaista mallia; se tulee laajennuksesta, tai olet lisännyt sen komennolla `dotnet new install`.
+
+Tällaisen mallin kohdalla OpenDevelop ei kirjoita ratkaisua ja piilottaa ratkaisun kentät. Uusi projekti avataan kansiona, kuten kohdassa [Avaa kansio](projects.md#open-a-folder). Pidä **Luo projektille kansio** valittuna, niin projekti sijoitetaan omannimiseensä kansioon; muuten tiedostot menevät suoraan valittuun sijaintiin. Näitä malleja ei näytetä, kun lisäät projektin avoimeen ratkaisuun.
+
+Jos kirjoitat tällaisen mallin, anna sille tunniste `"opens": "folder"` sen `template.json`-tiedostossa.
+
 ## Mikä malli mihinkin työhön {#which-template-for-which-job}
 
 | Haluat | Etsi |

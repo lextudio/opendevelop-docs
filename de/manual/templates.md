@@ -30,6 +30,14 @@ Der Titel nennt die Vorlage und ihre Sprache, zum Beispiel „Configure your new
 
 Als ich **Erstellen** wählte, schrieb OpenDevelop `HelloWorld.slnx` und den Projektordner. Bevor es die Projektmappe öffnete, fragte es, ob ich dem Ordner vertraue; siehe [Ihr erstes Projekt](first-project.md#open-a-project-you-already-have).
 
+## Projekte, die keine .NET-Projekte sind {#folder-projects}
+
+Ab 6.0.1 kann „Neues Projekt“ auch ein Projekt anlegen, das keine Projektmappe aufnehmen kann, etwa ein Lazarus-Projekt. OpenDevelop selbst hat keine solche Vorlage; sie stammt aus einer Erweiterung, oder Sie haben sie mit `dotnet new install` hinzugefügt.
+
+Bei einer solchen Vorlage schreibt OpenDevelop keine Projektmappe und blendet die Felder der Projektmappe aus. Das neue Projekt wird als Ordner geöffnet, wie bei [Einen Ordner öffnen](projects.md#open-a-folder). Lassen Sie **Verzeichnis für Projekt erstellen** ausgewählt, damit das Projekt in einem Ordner mit seinem Namen liegt; ohne die Auswahl kommen die Dateien direkt an den Speicherort. Beim Hinzufügen eines Projekts zu einer geöffneten Projektmappe werden diese Vorlagen nicht aufgeführt.
+
+Wenn Sie selbst eine solche Vorlage schreiben, geben Sie ihr in ihrer `template.json` das Tag `"opens": "folder"`.
+
 ## Welche Vorlage für welche Aufgabe {#which-template-for-which-job}
 
 | Sie möchten | Suchen Sie nach |

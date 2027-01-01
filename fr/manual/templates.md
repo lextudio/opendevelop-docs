@@ -30,6 +30,14 @@ Le titre nomme le modèle et son langage, par exemple « Configure your new proj
 
 Quand j'ai choisi **Créer**, OpenDevelop a écrit `HelloWorld.slnx` et le dossier du projet. Avant d'ouvrir la solution, il m'a demandé si je faisais confiance au dossier ; voir [Votre premier projet](first-project.md#open-a-project-you-already-have).
 
+## Projets qui ne sont pas des projets .NET {#folder-projects}
+
+À partir de la version 6.0.1, Nouveau projet peut aussi créer un projet qu'une solution ne peut pas contenir, par exemple un projet Lazarus. OpenDevelop n'a pas lui-même de modèle de ce type ; il vient d'une extension, ou vous l'avez ajouté avec `dotnet new install`.
+
+Pour un tel modèle, OpenDevelop n'écrit pas de solution et masque les champs de la solution. Le nouveau projet s'ouvre comme un dossier, comme avec [Ouvrir un dossier](projects.md#open-a-folder). Laissez **Créer un répertoire pour le projet** coché pour placer le projet dans un dossier à son nom ; sinon, les fichiers vont directement à l'emplacement choisi. Ces modèles ne sont pas proposés lorsque vous ajoutez un projet à une solution ouverte.
+
+Si vous écrivez un tel modèle, donnez-lui la balise `"opens": "folder"` dans son `template.json`.
+
 ## Quel modèle pour quel travail {#which-template-for-which-job}
 
 | Vous voulez | Cherchez |

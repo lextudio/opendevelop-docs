@@ -30,6 +30,14 @@ Il titolo indica il modello e il suo linguaggio, ad esempio "Configura il nuovo 
 
 Quando ho scelto **Crea**, OpenDevelop ha scritto `HelloWorld.slnx` e la cartella del progetto. Prima di aprire la soluzione ha chiesto se considero attendibile la cartella; vedi [Il tuo primo progetto](first-project.md#open-a-project-you-already-have).
 
+## Progetti non .NET {#folder-projects}
+
+Dalla versione 6.0.1, Nuovo progetto può creare anche un progetto che una soluzione non può contenere, per esempio uno di Lazarus. OpenDevelop non ha un modello di questo tipo; proviene da un'estensione oppure è stato aggiunto da voi con `dotnet new install`.
+
+Con un modello di questo tipo, OpenDevelop non scrive alcuna soluzione e nasconde i campi della soluzione. Il nuovo progetto si apre come cartella, come con [Aprire una cartella](projects.md#open-a-folder). Lasciate selezionata **Crea cartella per il progetto** per mettere il progetto in una cartella con il suo nome; altrimenti i file finiscono direttamente nel percorso scelto. Questi modelli non sono elencati quando si aggiunge un progetto a una soluzione aperta.
+
+Se scrivete un modello di questo tipo, assegnategli il tag `"opens": "folder"` nel suo `template.json`.
+
 ## Quale modello per quale lavoro {#which-template-for-which-job}
 
 | Vuoi | Cerca |

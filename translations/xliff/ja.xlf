@@ -18197,6 +18197,30 @@
         <target>**[作成]** を選ぶと、OpenDevelop は `HelloWorld.slnx` とプロジェクト フォルダーを書き出しました。ソリューションを開く前に、フォルダーを信頼するかを尋ねました。[はじめてのプロジェクト](first-project.md#open-a-project-you-already-have)を参照してください。</target>
       </segment>
     </unit>
+    <unit id="u-0cc5aa606e3d" name="#folder-projects" its:tool="Claude Sonnet 5.6" lx:written="b7bf72436b54">
+      <segment state="translated">
+        <source>Projects that are not <mrk id="m1" translate="no">.NET</mrk></source>
+        <target><mrk id="m1" translate="no">.NET</mrk> 以外のプロジェクト</target>
+      </segment>
+    </unit>
+    <unit id="u-26b1d43b3093" name="folder-projects/6cc772283ad6" its:tool="Claude Sonnet 5.6" lx:written="208a3ef73e8d">
+      <segment state="translated">
+        <source>From 6.0.1, New Project can also make a project that a solution cannot hold, such as one of Lazarus. OpenDevelop itself has no such template; it comes from an extension, or it is one that you added with `dotnet new install`.</source>
+        <target>6.0.1 から、「新しいプロジェクト」では、Lazarus のプロジェクトなど、ソリューションに含められないプロジェクトも作成できます。OpenDevelop 自体にはそのようなテンプレートはありません。拡張機能が提供するものか、`dotnet new install` で追加したものです。</target>
+      </segment>
+    </unit>
+    <unit id="u-0edc3b9734a7" name="folder-projects/89173ad4a1ad" its:tool="Claude Sonnet 5.6" lx:written="e587f02aa3dc">
+      <segment state="translated">
+        <source>For such a template, OpenDevelop writes no solution and hides the fields of the solution. The new project opens as a folder, as with [Open a folder](projects.md#open-a-folder). Leave **Create directory for project** selected to put the project in a folder named after it; without it, the files go into the location itself. These templates are not listed while you add a project to an open solution.</source>
+        <target>このようなテンプレートでは、OpenDevelop はソリューションを書き出さず、ソリューションの入力欄を隠します。新しいプロジェクトは、[フォルダーを開く](projects.md#open-a-folder)場合と同じくフォルダーとして開きます。**プロジェクト用のディレクトリを作成**を選んだままにすると、プロジェクト名のフォルダーに作成されます。外すと、ファイルは指定した場所に直接置かれます。開いているソリューションにプロジェクトを追加するときは、これらのテンプレートは一覧に表示されません。</target>
+      </segment>
+    </unit>
+    <unit id="u-b8aff2ac44e9" name="folder-projects/955129a48cdc" its:tool="Claude Sonnet 5.6" lx:written="c69b3dec6668">
+      <segment state="translated">
+        <source>If you write such a template, give it the tag `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` in its `<mrk id="m3" translate="no">template.json</mrk>`.</source>
+        <target>このようなテンプレートを作成する場合は、`<mrk id="m3" translate="no">template.json</mrk>` にタグ `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` を付けます。</target>
+      </segment>
+    </unit>
     <unit id="u-b8bb900b0a0b" name="#which-template-for-which-job" its:tool="Claude Sonnet 5.6" lx:written="81205368c2b5">
       <segment state="translated">
         <source>Which template for which job</source>

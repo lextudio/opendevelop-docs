@@ -47,6 +47,18 @@ The title names the template and its language, for example "Configure your new p
 When I chose **Create**, OpenDevelop wrote `HelloWorld.slnx` and the project folder. Before it opened the solution, it asked
 whether I trust the folder; see [Your first project](first-project.md#open-a-project-you-already-have).
 
+## Projects that are not .NET {#folder-projects}
+
+From 6.0.1, New Project can also make a project that a solution cannot hold, such as one of Lazarus. OpenDevelop itself has no
+such template; it comes from an extension, or it is one that you added with `dotnet new install`.
+
+For such a template, OpenDevelop writes no solution and hides the fields of the solution. The new project opens as a folder, as
+with [Open a folder](projects.md#open-a-folder). Leave **Create directory for project** selected to put the project in a folder
+named after it; without it, the files go into the location itself. These templates are not listed while you add a project to
+an open solution.
+
+If you write such a template, give it the tag `"opens": "folder"` in its `template.json`.
+
 ## Which template for which job {#which-template-for-which-job}
 
 | You want | Look for |

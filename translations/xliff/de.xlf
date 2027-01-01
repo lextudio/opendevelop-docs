@@ -18358,6 +18358,30 @@ Unter den Registerkarten stehen die Version und das Copyright. Geben Sie die Ang
         <target>Als ich **Erstellen** wählte, schrieb OpenDevelop `HelloWorld.slnx` und den Projektordner. Bevor es die Projektmappe öffnete, fragte es, ob ich dem Ordner vertraue; siehe [Ihr erstes Projekt](first-project.md#open-a-project-you-already-have).</target>
       </segment>
     </unit>
+    <unit id="u-0cc5aa606e3d" name="#folder-projects" its:tool="Claude Sonnet 5.6" lx:written="6d88754391bd">
+      <segment state="translated">
+        <source>Projects that are not <mrk id="m1" translate="no">.NET</mrk></source>
+        <target>Projekte, die keine <mrk id="m1" translate="no">.NET</mrk>-Projekte sind</target>
+      </segment>
+    </unit>
+    <unit id="u-26b1d43b3093" name="folder-projects/6cc772283ad6" its:tool="Claude Sonnet 5.6" lx:written="3a2843641951">
+      <segment state="translated">
+        <source>From 6.0.1, New Project can also make a project that a solution cannot hold, such as one of Lazarus. OpenDevelop itself has no such template; it comes from an extension, or it is one that you added with `dotnet new install`.</source>
+        <target>Ab 6.0.1 kann „Neues Projekt“ auch ein Projekt anlegen, das keine Projektmappe aufnehmen kann, etwa ein Lazarus-Projekt. OpenDevelop selbst hat keine solche Vorlage; sie stammt aus einer Erweiterung, oder Sie haben sie mit `dotnet new install` hinzugefügt.</target>
+      </segment>
+    </unit>
+    <unit id="u-0edc3b9734a7" name="folder-projects/89173ad4a1ad" its:tool="Claude Sonnet 5.6" lx:written="878ece7dcce2">
+      <segment state="translated">
+        <source>For such a template, OpenDevelop writes no solution and hides the fields of the solution. The new project opens as a folder, as with [Open a folder](projects.md#open-a-folder). Leave **Create directory for project** selected to put the project in a folder named after it; without it, the files go into the location itself. These templates are not listed while you add a project to an open solution.</source>
+        <target>Bei einer solchen Vorlage schreibt OpenDevelop keine Projektmappe und blendet die Felder der Projektmappe aus. Das neue Projekt wird als Ordner geöffnet, wie bei [Einen Ordner öffnen](projects.md#open-a-folder). Lassen Sie **Verzeichnis für Projekt erstellen** ausgewählt, damit das Projekt in einem Ordner mit seinem Namen liegt; ohne die Auswahl kommen die Dateien direkt an den Speicherort. Beim Hinzufügen eines Projekts zu einer geöffneten Projektmappe werden diese Vorlagen nicht aufgeführt.</target>
+      </segment>
+    </unit>
+    <unit id="u-b8aff2ac44e9" name="folder-projects/955129a48cdc" its:tool="Claude Sonnet 5.6" lx:written="ca1ff8807001">
+      <segment state="translated">
+        <source>If you write such a template, give it the tag `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"` in its `<mrk id="m3" translate="no">template.json</mrk>`.</source>
+        <target>Wenn Sie selbst eine solche Vorlage schreiben, geben Sie ihr in ihrer `<mrk id="m3" translate="no">template.json</mrk>` das Tag `"<mrk id="m1" translate="no">opens</mrk>": "<mrk id="m2" translate="no">folder</mrk>"`.</target>
+      </segment>
+    </unit>
     <unit id="u-b8bb900b0a0b" name="#which-template-for-which-job" its:tool="Claude Sonnet 5.6" lx:written="534cea6fe54e">
       <segment state="translated">
         <source>Which template for which job</source>
