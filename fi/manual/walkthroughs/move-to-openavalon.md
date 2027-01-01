@@ -15,7 +15,7 @@ Tee työstäsi commit, jotta voit palata takaisin. Projektin on oltava SDK-tyyli
 Avaa ratkaisu. Napsauta projektia Projektit-paneelissa hiiren kakkospainikkeella ja valitse "Muokkaa projektitiedostoa". Korvaa ensimmäinen rivi tällä, älä muuta muuta ja tallenna tiedosto:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.244">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.245">
 ```
 
 ## 3. Koosta se {#build}

@@ -15,7 +15,7 @@ Validez votre travail dans un commit afin de pouvoir revenir en arrière. Le pro
 Ouvrez la solution. Dans le volet « Projets », cliquez avec le bouton droit sur le projet et choisissez « Modifier le fichier projet ». Remplacez la première ligne par celle-ci, ne modifiez rien d'autre et enregistrez le fichier :
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.244">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.245">
 ```
 
 ## 3. Le générer {#build}

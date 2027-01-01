@@ -15,7 +15,7 @@ Faceți un commit cu munca de până acum, ca să puteți reveni la ea. Proiectu
 Deschideți soluția. În panoul „Proiecte”, faceți clic dreapta pe proiect și alegeți „Editează fișierul de proiect”. Înlocuiți prima linie cu aceasta, nu schimbați nimic altceva și salvați fișierul:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.244">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.245">
 ```
 
 ## 3. Compilați {#build}
