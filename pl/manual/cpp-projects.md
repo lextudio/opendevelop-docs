@@ -34,7 +34,7 @@ Plik `.vcxproj` importuje pliki reguł, które są dostarczane tylko z narzędzi
 
 Zatem projekt C#, który odwołuje się do projektu C++, niekoniecznie jest budowany zestawem .NET SDK z opcji. Z tego samego powodu `dotnet build` dla niego zawodzi.
 
-OpenDevelop pyta `vswhere`, program Visual Studio Installer, o instalacje na Twoim komputerze. Domyślnie bierze najnowszą, która ma wszystko, czego potrzeba. Wydanie ma pierwszeństwo przed wersją zapoznawczą. Możesz też wybrać instalację lub folder w **Narzędzia > Opcje > .NET SDK**, zobacz [Build Tools w systemie Windows](installation.md#build-tools).
+OpenDevelop pyta `vswhere`, program Visual Studio Installer, o instalacje na Twoim komputerze. Domyślnie bierze najnowszą, która ma wszystko, czego potrzeba. Wydanie ma pierwszeństwo przed wersją zapoznawczą. Możesz też wybrać instalację lub folder w **Narzędzia > Opcje > .NET SDK**, zobacz [Build Tools w systemie Windows](installation.md#build-tools). Dodatek stosuje się do tego wyboru w OpenDevelop 6.0.1 lub nowszym.
 
 ## Szukanie usterki {#find-the-fault}
 

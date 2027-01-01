@@ -34,7 +34,7 @@ Un archivo `.vcxproj` importa archivos de reglas que solo vienen con las herrami
 
 Así que un proyecto de C# que hace referencia a un proyecto de C++ no se compila necesariamente con el SDK de .NET de las opciones. Por el mismo motivo, `dotnet build` falla con él.
 
-OpenDevelop pregunta a `vswhere`, un programa del Instalador de Visual Studio, por las instalaciones de su computadora. De forma predeterminada, toma la más reciente que tenga todo lo que necesita. Una versión final tiene preferencia sobre una versión preliminar. También puede seleccionar una, o una carpeta, en **Herramientas > Opciones > .NET SDK**; consulte [Build Tools en Windows](installation.md#build-tools).
+OpenDevelop pregunta a `vswhere`, un programa del Instalador de Visual Studio, por las instalaciones de su computadora. De forma predeterminada, toma la más reciente que tenga todo lo que necesita. Una versión final tiene preferencia sobre una versión preliminar. También puede seleccionar una, o una carpeta, en **Herramientas > Opciones > .NET SDK**; consulte [Build Tools en Windows](installation.md#build-tools). El complemento sigue esta elección con OpenDevelop 6.0.1 o posterior.
 
 ## Localizar el fallo {#find-the-fault}
 

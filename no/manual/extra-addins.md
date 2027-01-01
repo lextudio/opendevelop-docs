@@ -14,19 +14,15 @@ OpenDevelop 6.0 klarerer `lextudio/opendevelop-addins` uten videre. Tilleggene d
 
 Administrasjonsvinduet tilbyr den nyeste utgivelsen i repositoriet. Hvis det fortsatt viser en eldre, velger du **Oppdater**: Listen kan komme fra et tidligere besøk.
 
-::: warning Listen kan være tom i OpenDevelop 6.0.0
-Det finnes ingen utgivelse av tilleggene for 6.0.0. Den neste er planlagt for 6.0.1, sammen med OpenDevelop 6.0.1. Inntil da er den nyeste utgivelsen `v6.0.0-rc12`, som er merket som forhåndsutgivelse, og OpenDevelop 6.0.0 viser til å begynne med ikke forhåndsutgivelser. For å se den velger du **Vis forhåndsutgivelser** i administrasjonsvinduet. At disse tilleggene virker i 6.0.0, er ikke prøvd ennå.
-:::
-
-Tilleggene i utgivelsen `v6.0.0-rc12` virker kanskje ikke i versjoner før 6.0.0.
+Den gjeldende utgivelsen er `v6.0.1`. Det er den første stabile utgivelsen av disse tilleggene, og den virker med OpenDevelop 6.0.0 og nyere. [Utgivelsesmerknadene](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) lister opp endringene og de kjente problemene.
 
 Et tillegg som ikke støtter systemet ditt, installeres ikke. På macOS viser **C++ Binding** «Cpp Binding cannot be installed here: it supports only windows, and this is macos.» **File Type Registerer** installeres heller ikke på macOS.
 
-De 19 tilleggene i `v6.0.0-rc12` er til sammen en nedlasting på rundt 123 MB. Stride Game Studio alene utgjør 70 MB av det.
+De 20 tilleggene i `v6.0.1` er til sammen en nedlasting på rundt 240 MB. Uno- og WinUI-designeren utgjør 117 MB av det, og Stride Game Studio 70 MB.
 
 ## Tilleggene {#the-addins}
 
-Merknadene sier hva som skjedde på macOS (Apple silicon) med en tidlig testversjon av OpenDevelop 6.0, hvis de ikke nevner noe annet. På Windows installerte utviklerne tre tillegg fra utgivelsen `v6.0.0-rc12` med Tilleggsadministrasjon, i en sen testversjon av 6.0.0: C++ Binding, Reporting og Workflow Designer. Alle tre ble lastet inn. Litt eldre bygg av de andre ble også lastet inn der. Ingen har prøvd Linux.
+Den siste kolonnen er fra tidligere testbygg og utgivelseskandidater, ikke fra `v6.0.1`: Jeg har ikke installert tilleggene derfra ennå. Hvis det ikke nevnes et annet system, menes macOS (Apple silicon). På Windows installerte utviklerne tre tillegg fra utgivelsen `v6.0.0-rc12` med Tilleggsadministrasjon, i en sen testversjon av 6.0.0: C++ Binding, Reporting og Workflow Designer. Alle tre ble lastet inn. Litt eldre bygg av de andre ble også lastet inn der. Ingen har prøvd Linux.
 
 | Tillegg | Hva det gjør | Hvor du finner det | Hva som ble sett |
 |---|---|---|---|
@@ -37,6 +33,7 @@ Merknadene sier hva som skjedde på macOS (Apple silicon) med en tidlig testvers
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Designer aktiviteter for Windows Workflow Foundation (CoreWF) | Åpne en arbeidsflytfil i `.xaml` | Virker |
 | MewUI Designer | Designer vinduer for Aprillz.MewUI | Åpne en `.mxaml`-fil | Virker |
 | [GTK Designer](#gtk-designer) | Designer vinduer for GTK 4 | Åpne en `.ui`-fil for GTK 4 | Virker på Windows |
+| [Uno- og WinUI-designer](#uno-and-winui-designer) | Designer XAML for Uno Platform og WinUI | Åpne en `.xaml`-fil i et slikt prosjekt | Ny i `v6.0.1` |
 | Class Diagram | Tegner typene i et prosjekt | **Class Diagram** i hurtigmenyen til prosjektet | Virker, med mangler |
 | Profiler | Tar opp CPU- og allokeringsprofiler | **Analyse > Profiler** | Virker, med mangler |
 | Code Coverage | Viser hvilken kode testene kjørte | **Analyse > Test > Kjør alle tester med kodedekning** | Virker, med mangler |
@@ -87,7 +84,7 @@ Dra over byte i en av kolonnene for å merke dem. Merkingen er uthevet i den kol
 
 Begge åpnes med en **Design**- og en kildevisning side om side, og en verktøykasse.
 
-- **Workflow Designer:** Det finnes ingen mal for en arbeidsflyt, så åpne en `.xaml`-fil som har en. Verktøykassen lister opp 60 aktiviteter, og statuslinjen oppgir antall aktiviteter i arbeidsflyten.
+- **Workflow Designer:** Opprett en arbeidsflyt fra en av malene, eller åpne en `.xaml`-fil som har en. Verktøykassen lister opp 60 aktiviteter, og statuslinjen oppgir antall aktiviteter i arbeidsflyten.
 - **MewUI Designer:** Forhåndsvisningen tegner vinduet.
 
 **Finne en feil i en arbeidsflyt.** Merk en aktivitet og velg knappen **Stoppunkt** over designen (Ctrl+E, B), og deretter **Kjør**. Knappene ved siden av går videre:
@@ -101,7 +98,7 @@ Begge åpnes med en **Design**- og en kildevisning side om side, og en verktøyk
 
 Et stoppunkt stopper før aktiviteten kjører, og det følger med aktiviteten når du endrer arbeidsflyten. Trinn i et flytskjema som ikke er koblet sammen, vises også. Utviklerne prøvde et stoppunkt og **Gå over** med utgivelsen `v6.0.0-rc12` på Windows. De andre knappene og resten av dette avsnittet følger merknadene til utgivelsen og kildekoden.
 
-Når arbeidsflyten stopper, ruller ikke designen til den gjeldende aktiviteten. Linjen under designen navngir den.
+Designet viser aktiviteten der en kjøring stopper.
 
 Motoren som kjører arbeidsflyten, kommer fra [Rehosted Workflow Designer](/no/openavalon/showcase#rehosted-workflow-designer) av Andrei Oros.
 
@@ -110,6 +107,12 @@ Motoren som kjører arbeidsflyten, kommer fra [Rehosted Workflow Designer](/no/o
 Den legger til en **Design**-fane for `.ui`-filer laget for GTK 4. Filer for GTK 3 åpnes bare i tekstredigeringsprogrammet. GTK 4 må være installert på datamaskinen din.
 
 Et objekt du gir nytt navn i designeren, får det nye navnet i koden også, og **Angre** tar begge tilbake. Utviklerne åpnet et vindu med designeren på Windows. Jeg har ikke prøvd det.
+
+Mens du drar en kontroll inne i en boks, viser en linje hvor den havner. Dette krever OpenDevelop 6.0.1.
+
+### Uno- og WinUI-designeren {#uno-and-winui-designer}
+
+Det er XAML-designeren for Uno Platform-prosjekter på Windows, macOS og Linux, og for WinUI-prosjekter på Windows, med Hot Reload. Bygg prosjektet før du åpner XAML-en i det. Forhåndsvisningen av et WinUI-prosjekt er alltid lys. Behold Surface-verten, som er standard, i **Verktøy > Alternativer**: Microsoft WinUI-verten er ikke en del av tillegget. Jeg har ikke prøvd dette tillegget.
 
 ### Rapportdesigneren {#report-designer}
 
@@ -123,15 +126,15 @@ Du arbeider med musen:
 
 En rapport fra SharpDevelop 4 beholder det denne designeren ikke kjenner til, når du lagrer den.
 
-Hva som ikke virker ennå:
+**Grupper og sortering** redigeres i **Egenskaper** eller i en dialogboks. Forhåndsvisningen viser eksempelrader, ikke data fra databasen din, og den eksporterer til PDF.
 
-- IDE-en kan ikke eksportere en rapport til PDF. Dette er planlagt for neste utgivelse av tilleggene.
-- Du kan ikke velge en fil til et bilde. Dette er også planlagt. I en rapport som har et bilde, blir filen værende i rapporten.
-- Hvis en skrift i rapporten ikke finnes på datamaskinen din, skriver lagringen en annen skrift inn i filen.
+Hva som kanskje ikke virker slik du venter:
+
+- `sum()` i bunnteksten på siden legger sammen alle radene i rapporten, ikke bare radene på siden, slik som i SharpDevelop 4.
 - Et element med en tekst på over 200 tegn kan være umulig å slette.
 - **Fil > Åpne** med tastene, Ctrl+O, gjør ingenting mens designen har fokus. Klikk på et annet panel først.
 
-Utviklerne prøvde dette på Windows med egne bygg av OpenDevelop og tillegget. Med utgivelsen `v6.0.0-rc12` flyttet de et element, lagret rapporten og åpnet hurtigmenyen.
+Utviklerne prøvde dette på Windows med egne bygg av OpenDevelop og tillegget. Med utgivelsen `v6.0.0-rc12` flyttet de et element, lagret rapporten og åpnet hurtigmenyen. De to siste punktene i listen ble observert med den utgivelsen.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -181,7 +184,7 @@ Hot Reload ble testet med en .NET 10-konsollapp i Apples `container` på macOS m
 
 ### Database Explorer {#database-explorer-and-chat}
 
-Panelet viser **Legg til tilkobling** og en node **Databaser**. Ingen tilkobling ble prøvd.
+Panelet viser **Legg til tilkobling...** og en node **Databaser**. Utviklerne opprettet en tilkobling til SQLite på Linux og macOS. Jeg har ikke prøvd noen.
 
 [Chat](chat.md) er en del av OpenDevelop og ikke et tillegg du installerer.
 

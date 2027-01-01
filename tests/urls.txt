@@ -423,6 +423,7 @@
 /cs/manual/extra-addins#stride-game-studio
 /cs/manual/extra-addins#stylecop
 /cs/manual/extra-addins#the-addins
+/cs/manual/extra-addins#uno-and-winui-designer
 /cs/manual/extra-addins#workflow-designer-and-mewui-designer
 /cs/manual/first-project
 /cs/manual/first-project#add-to-the-solution
@@ -1556,6 +1557,7 @@
 /de/manual/extra-addins#stride-game-studio
 /de/manual/extra-addins#stylecop
 /de/manual/extra-addins#the-addins
+/de/manual/extra-addins#uno-and-winui-designer
 /de/manual/extra-addins#workflow-designer-and-mewui-designer
 /de/manual/extra-addins#zusätzliche-add-ins-vorschau
 /de/manual/first-project
@@ -2715,6 +2717,7 @@
 /es-mx/manual/extra-addins#stride-game-studio
 /es-mx/manual/extra-addins#stylecop
 /es-mx/manual/extra-addins#the-addins
+/es-mx/manual/extra-addins#uno-and-winui-designer
 /es-mx/manual/extra-addins#workflow-designer-and-mewui-designer
 /es-mx/manual/first-project
 /es-mx/manual/first-project#add-to-the-solution
@@ -3849,6 +3852,7 @@
 /es/manual/extra-addins#stride-game-studio
 /es/manual/extra-addins#stylecop
 /es/manual/extra-addins#the-addins
+/es/manual/extra-addins#uno-and-winui-designer
 /es/manual/extra-addins#workflow-designer-and-mewui-designer
 /es/manual/first-project
 /es/manual/first-project#add-to-the-solution
@@ -5595,6 +5599,7 @@
 /fi/manual/extra-addins#stride-game-studio
 /fi/manual/extra-addins#stylecop
 /fi/manual/extra-addins#the-addins
+/fi/manual/extra-addins#uno-and-winui-designer
 /fi/manual/extra-addins#workflow-designer-and-mewui-designer
 /fi/manual/extra-addins#ylimääräiset-apuohjelmat-esiversio
 /fi/manual/first-project
@@ -6730,6 +6735,7 @@
 /fr/manual/extra-addins#stride-game-studio
 /fr/manual/extra-addins#stylecop
 /fr/manual/extra-addins#the-addins
+/fr/manual/extra-addins#uno-and-winui-designer
 /fr/manual/extra-addins#workflow-designer-and-mewui-designer
 /fr/manual/first-project
 /fr/manual/first-project#add-to-the-solution
@@ -7884,6 +7890,7 @@
 /hu/manual/extra-addins#stride-game-studio
 /hu/manual/extra-addins#stylecop
 /hu/manual/extra-addins#the-addins
+/hu/manual/extra-addins#uno-and-winui-designer
 /hu/manual/extra-addins#workflow-designer-and-mewui-designer
 /hu/manual/first-project
 /hu/manual/first-project#add-to-the-solution
@@ -9018,6 +9025,7 @@
 /it/manual/extra-addins#stride-game-studio
 /it/manual/extra-addins#stylecop
 /it/manual/extra-addins#the-addins
+/it/manual/extra-addins#uno-and-winui-designer
 /it/manual/extra-addins#workflow-designer-and-mewui-designer
 /it/manual/first-project
 /it/manual/first-project#add-to-the-solution
@@ -10151,6 +10159,7 @@
 /ja/manual/extra-addins#stride-game-studio
 /ja/manual/extra-addins#stylecop
 /ja/manual/extra-addins#the-addins
+/ja/manual/extra-addins#uno-and-winui-designer
 /ja/manual/extra-addins#workflow-designer-and-mewui-designer
 /ja/manual/extra-addins#追加のアドイン-プレビュー
 /ja/manual/first-project
@@ -11285,6 +11294,7 @@
 /ko/manual/extra-addins#stride-game-studio
 /ko/manual/extra-addins#stylecop
 /ko/manual/extra-addins#the-addins
+/ko/manual/extra-addins#uno-and-winui-designer
 /ko/manual/extra-addins#workflow-designer-and-mewui-designer
 /ko/manual/extra-addins#별도-추가-기능미리-보기
 /ko/manual/first-project
@@ -12223,6 +12233,7 @@
 /manual/extra-addins#stride-game-studio
 /manual/extra-addins#stylecop
 /manual/extra-addins#the-addins
+/manual/extra-addins#uno-and-winui-designer
 /manual/extra-addins#workflow-designer-and-mewui-designer
 /manual/first-project
 /manual/first-project#add-to-the-solution
@@ -13272,6 +13283,7 @@
 /nl/manual/extra-addins#stride-game-studio
 /nl/manual/extra-addins#stylecop
 /nl/manual/extra-addins#the-addins
+/nl/manual/extra-addins#uno-and-winui-designer
 /nl/manual/extra-addins#workflow-designer-and-mewui-designer
 /nl/manual/first-project
 /nl/manual/first-project#add-to-the-solution
@@ -14406,6 +14418,7 @@
 /no/manual/extra-addins#stride-game-studio
 /no/manual/extra-addins#stylecop
 /no/manual/extra-addins#the-addins
+/no/manual/extra-addins#uno-and-winui-designer
 /no/manual/extra-addins#workflow-designer-and-mewui-designer
 /no/manual/first-project
 /no/manual/first-project#add-to-the-solution
@@ -15554,6 +15567,7 @@
 /pl/manual/extra-addins#stride-game-studio
 /pl/manual/extra-addins#stylecop
 /pl/manual/extra-addins#the-addins
+/pl/manual/extra-addins#uno-and-winui-designer
 /pl/manual/extra-addins#workflow-designer-and-mewui-designer
 /pl/manual/first-project
 /pl/manual/first-project#add-to-the-solution
@@ -16695,6 +16709,7 @@
 /pt-br/manual/extra-addins#stylecop
 /pt-br/manual/extra-addins#suplementos-extras-versão-prévia
 /pt-br/manual/extra-addins#the-addins
+/pt-br/manual/extra-addins#uno-and-winui-designer
 /pt-br/manual/extra-addins#workflow-designer-and-mewui-designer
 /pt-br/manual/first-project
 /pt-br/manual/first-project#add-to-the-solution
@@ -17829,6 +17844,7 @@
 /pt/manual/extra-addins#stylecop
 /pt/manual/extra-addins#suplementos-adicionais-pré-visualização
 /pt/manual/extra-addins#the-addins
+/pt/manual/extra-addins#uno-and-winui-designer
 /pt/manual/extra-addins#workflow-designer-and-mewui-designer
 /pt/manual/first-project
 /pt/manual/first-project#add-to-the-solution
@@ -18963,6 +18979,7 @@
 /ro/manual/extra-addins#stylecop
 /ro/manual/extra-addins#suplimente-adiționale-previzualizare
 /ro/manual/extra-addins#the-addins
+/ro/manual/extra-addins#uno-and-winui-designer
 /ro/manual/extra-addins#workflow-designer-and-mewui-designer
 /ro/manual/first-project
 /ro/manual/first-project#add-to-the-solution
@@ -20096,6 +20113,7 @@
 /ru/manual/extra-addins#stride-game-studio
 /ru/manual/extra-addins#stylecop
 /ru/manual/extra-addins#the-addins
+/ru/manual/extra-addins#uno-and-winui-designer
 /ru/manual/extra-addins#workflow-designer-and-mewui-designer
 /ru/manual/extra-addins#дополнительные-плагины-предварительная-версия
 /ru/manual/first-project
@@ -21231,6 +21249,7 @@
 /sv/manual/extra-addins#stride-game-studio
 /sv/manual/extra-addins#stylecop
 /sv/manual/extra-addins#the-addins
+/sv/manual/extra-addins#uno-and-winui-designer
 /sv/manual/extra-addins#workflow-designer-and-mewui-designer
 /sv/manual/first-project
 /sv/manual/first-project#add-to-the-solution
@@ -22386,6 +22405,7 @@
 /tr/manual/extra-addins#stride-game-studio
 /tr/manual/extra-addins#stylecop
 /tr/manual/extra-addins#the-addins
+/tr/manual/extra-addins#uno-and-winui-designer
 /tr/manual/extra-addins#workflow-designer-and-mewui-designer
 /tr/manual/first-project
 /tr/manual/first-project#add-to-the-solution
@@ -23562,6 +23582,7 @@
 /zh-hans/manual/extra-addins#stride-game-studio
 /zh-hans/manual/extra-addins#stylecop
 /zh-hans/manual/extra-addins#the-addins
+/zh-hans/manual/extra-addins#uno-and-winui-designer
 /zh-hans/manual/extra-addins#workflow-designer-and-mewui-designer
 /zh-hans/manual/extra-addins#扩展插件预览
 /zh-hans/manual/first-project
@@ -24696,6 +24717,7 @@
 /zh-hant/manual/extra-addins#stride-game-studio
 /zh-hant/manual/extra-addins#stylecop
 /zh-hant/manual/extra-addins#the-addins
+/zh-hant/manual/extra-addins#uno-and-winui-designer
 /zh-hant/manual/extra-addins#workflow-designer-and-mewui-designer
 /zh-hant/manual/extra-addins#額外的增益集預覽
 /zh-hant/manual/first-project

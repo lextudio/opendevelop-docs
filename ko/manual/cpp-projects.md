@@ -34,7 +34,7 @@ C 및 C++ 파일의 색은 추가 기능에서 옵니다. 입력하는 동안의
 
 따라서 C++ 프로젝트를 참조하는 C# 프로젝트는 반드시 옵션의 .NET SDK로 빌드되지는 않습니다. 같은 이유로 `dotnet build`는 이 프로젝트에서 실패합니다.
 
-OpenDevelop은 Visual Studio Installer의 프로그램인 `vswhere`에 컴퓨터의 설치 목록을 묻습니다. 기본적으로 필요한 것을 모두 갖춘 가장 최신 설치를 사용합니다. 정식 릴리스가 미리 보기보다 우선합니다. **도구 > 옵션 > .NET SDK**에서 하나 또는 폴더를 직접 선택할 수도 있습니다. [Windows의 Build Tools](installation.md#build-tools)를 참조하세요.
+OpenDevelop은 Visual Studio Installer의 프로그램인 `vswhere`에 컴퓨터의 설치 목록을 묻습니다. 기본적으로 필요한 것을 모두 갖춘 가장 최신 설치를 사용합니다. 정식 릴리스가 미리 보기보다 우선합니다. **도구 > 옵션 > .NET SDK**에서 하나 또는 폴더를 직접 선택할 수도 있습니다. [Windows의 Build Tools](installation.md#build-tools)를 참조하세요. 추가 기능은 OpenDevelop 6.0.1 이상에서 이 선택을 따릅니다.
 
 ## 원인 찾기 {#find-the-fault}
 

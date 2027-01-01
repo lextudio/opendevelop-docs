@@ -14,19 +14,15 @@ OpenDevelop 6.0 luottaa säilöön `lextudio/opendevelop-addins` sellaisenaan. S
 
 Hallinta tarjoaa säilön uusimman julkaisun. Jos se näyttää yhä vanhempaa, valitse **Päivitä**: luettelo voi olla peräisin aiemmalta käynniltä.
 
-::: warning Luettelo voi olla tyhjä OpenDevelop 6.0.0:ssa
-Apuohjelmista ei ole julkaisua versiolle 6.0.0. Seuraava on suunniteltu versiolle 6.0.1 yhdessä OpenDevelop 6.0.1:n kanssa. Siihen asti uusin julkaisu on `v6.0.0-rc12`, joka on merkitty esiversioksi, eikä OpenDevelop 6.0.0 aluksi luettele esiversioita. Näet sen valitsemalla hallinnassa **Näytä esiversiot**. Sitä, toimivatko nämä apuohjelmat versiossa 6.0.0, ei ole vielä kokeiltu.
-:::
-
-Julkaisun `v6.0.0-rc12` apuohjelmat eivät ehkä toimi versiota 6.0.0 vanhemmissa versioissa.
+Nykyinen julkaisu on `v6.0.1`. Se on näiden apuohjelmien ensimmäinen vakaa julkaisu, ja se toimii OpenDevelop 6.0.0:ssa ja uudemmissa. Sen [julkaisutiedoissa](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) luetellaan muutokset ja tunnetut ongelmat.
 
 Apuohjelmaa, joka ei tue järjestelmääsi, ei asenneta. macOS:ssä **C++ Binding** näyttää viestin "Cpp Binding cannot be installed here: it supports only windows, and this is macos." Myöskään **File Type Registerer** -apuohjelmaa ei asenneta macOS:ssä.
 
-Julkaisun `v6.0.0-rc12` 19 apuohjelmaa ovat yhteensä noin 123 Mt:n lataus. Siitä Stride Game Studio yksin on 70 Mt.
+Julkaisun `v6.0.1` 20 apuohjelmaa ovat yhteensä noin 240 Mt:n lataus. Siitä Uno- ja WinUI-suunnittelija on 117 Mt ja Stride Game Studio 70 Mt.
 
 ## Apuohjelmat {#the-addins}
 
-Huomautukset kertovat, mitä tapahtui macOS:ssä (Apple-siru) OpenDevelop 6.0:n varhaisella testiversiolla, jos muuta ei mainita. Windowsissa kehittäjät asensivat kolme julkaisun `v6.0.0-rc12` apuohjelmaa Apuohjelmien hallinnalla version 6.0.0 myöhäisessä testiversiossa: C++ Bindingin, Reportingin ja Workflow Designerin. Kaikki kolme latautuivat. Muiden hieman vanhemmat koonnit latautuivat siellä myös. Kukaan ei ole kokeillut Linuxia.
+Viimeinen sarake on peräisin aiemmista testikoonneista ja julkaisuehdokkaista, ei julkaisusta `v6.0.1`: en ole vielä asentanut sen apuohjelmia. Jos muuta järjestelmää ei mainita, se tarkoittaa macOS:ää (Apple-siru). Windowsissa kehittäjät asensivat kolme julkaisun `v6.0.0-rc12` apuohjelmaa Apuohjelmien hallinnalla version 6.0.0 myöhäisessä testiversiossa: C++ Bindingin, Reportingin ja Workflow Designerin. Kaikki kolme latautuivat. Muiden hieman vanhemmat koonnit latautuivat siellä myös. Kukaan ei ole kokeillut Linuxia.
 
 | Apuohjelma | Mitä se tekee | Mistä se löytyy | Mitä havaittiin |
 |---|---|---|---|
@@ -37,6 +33,7 @@ Huomautukset kertovat, mitä tapahtui macOS:ssä (Apple-siru) OpenDevelop 6.0:n 
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Suunnittelee Windows Workflow Foundationin (CoreWF) aktiviteetteja | Avaa työnkulun `.xaml`-tiedosto | Toimii |
 | MewUI Designer | Suunnittelee Aprillz.MewUI-ikkunoita | Avaa `.mxaml`-tiedosto | Toimii |
 | [GTK Designer](#gtk-designer) | Suunnittelee ikkunoita GTK 4:lle | Avaa GTK 4:n `.ui`-tiedosto | Toimii Windowsissa |
+| [Uno- ja WinUI-suunnittelija](#uno-and-winui-designer) | Suunnittelee XAMLia Uno Platformille ja WinUI:lle | Avaa tällaisen projektin `.xaml`-tiedosto | Uusi julkaisussa `v6.0.1` |
 | Luokkakaavio | Piirtää projektin tyypit | **Luokkakaavio** projektin pikavalikossa | Toimii, puutteita on |
 | Profiloija | Tallentaa suoritin- ja muistinvarausprofiileja | **Analyysi > Profiloija** | Toimii, puutteita on |
 | Koodin kattavuus | Näyttää, minkä koodin testit suorittivat | **Analyysi > Testi > Suorita kaikki testit ja mittaa koodin kattavuus** | Toimii, puutteita on |
@@ -87,7 +84,7 @@ Valitse tavuja vetämällä niiden yli kummassa tahansa sarakkeessa. Valinta kor
 
 Molemmat avautuvat niin, että **Suunnittelu**-näkymä ja lähdenäkymä ovat vierekkäin ja mukana on työkalupakki.
 
-- **Workflow Designer:** Työnkululle ei ole mallia, joten avaa `.xaml`-tiedosto, jossa on työnkulku. Työkalupakki luettelee 60 aktiviteettia, ja tilarivi kertoo työnkulun aktiviteettien määrän.
+- **Workflow Designer:** Luo työnkulku jostakin sen mallista tai avaa `.xaml`-tiedosto, jossa on työnkulku. Työkalupakki luettelee 60 aktiviteettia, ja tilarivi kertoo työnkulun aktiviteettien määrän.
 - **MewUI Designer:** esikatselu piirtää ikkunan.
 
 **Etsi vika työnkulusta.** Valitse aktiviteetti ja valitse suunnittelunäkymän yläpuolelta painike **Keskeytyskohta** (Ctrl+E, B) ja sitten **Suorita**. Viereiset painikkeet jatkavat:
@@ -101,7 +98,7 @@ Molemmat avautuvat niin, että **Suunnittelu**-näkymä ja lähdenäkymä ovat v
 
 Keskeytyskohta pysäyttää suorituksen ennen kuin sen aktiviteetti suoritetaan, ja se pysyy aktiviteetissa, kun muutat työnkulkua. Myös vuokaavion kytkemättömät vaiheet näytetään. Kehittäjät kokeilivat keskeytyskohtaa ja **Askella yli** -komentoa julkaisulla `v6.0.0-rc12` Windowsissa. Muut painikkeet ja tämän kappaleen muu sisältö perustuvat julkaisutiedotteeseen ja lähdekoodiin.
 
-Kun työnkulku pysähtyy, suunnittelunäkymä ei vieritä nykyiseen aktiviteettiin. Suunnittelunäkymän alapuolinen rivi nimeää sen.
+Suunnittelunäkymä näyttää aktiviteetin, johon suoritus pysähtyy.
 
 Työnkulun suorittava moottori on peräisin Andrei Oroksen [Rehosted Workflow Designerista](/fi/openavalon/showcase#rehosted-workflow-designer).
 
@@ -110,6 +107,12 @@ Työnkulun suorittava moottori on peräisin Andrei Oroksen [Rehosted Workflow De
 Se lisää **Suunnittelu**-välilehden GTK 4:lle tehtyihin `.ui`-tiedostoihin. GTK 3:n tiedostot avautuvat vain tekstieditorissa. GTK 4:n on oltava asennettuna tietokoneellesi.
 
 Suunnittelijassa uudelleen nimeämäsi olio saa uuden nimen myös koodissa, ja **Kumoa** peruuttaa molemmat. Kehittäjät avasivat ikkunan suunnittelijalla Windowsissa. En ole kokeillut sitä.
+
+Kun vedät ohjausobjektia laatikon sisällä, viiva näyttää, mihin se sijoittuu. Tämä vaatii OpenDevelop 6.0.1:n.
+
+### Uno- ja WinUI-suunnittelija {#uno-and-winui-designer}
+
+Se on XAML-suunnittelija Uno Platform -projekteille Windowsissa, macOS:ssä ja Linuxissa sekä WinUI-projekteille Windowsissa, ja siinä on Hot Reload. Koosta projekti ennen kuin avaat sen XAMLin. WinUI-projektin esikatselu on aina vaalea. Pidä kohdassa **Työkalut > Asetukset** Surface-isäntä, joka on oletus: Microsoft WinUI -isäntä ei kuulu apuohjelmaan. En ole kokeillut tätä apuohjelmaa.
 
 ### Raporttisuunnittelija {#report-designer}
 
@@ -123,15 +126,15 @@ Työskentelet hiirellä:
 
 SharpDevelop 4:n raportti säilyttää tallennettaessa sen, mitä tämä suunnittelija ei tunne.
 
-Mikä ei vielä toimi:
+**Ryhmiä ja lajittelua** muokataan **Ominaisuudet**-kohdassa tai valintaikkunassa. Esikatselu näyttää mallirivejä, ei tietokantasi tietoja, ja se vie PDF-muotoon.
 
-- IDE ei voi viedä raporttia PDF-muotoon. Tämä on suunniteltu apuohjelmien seuraavaan julkaisuun.
-- Kuvalle ei voi valita tiedostoa. Tämäkin on suunnitteilla. Raportissa, jossa on tiedosto, se säilyy raportissa.
-- Jos raportin fonttia ei ole tietokoneellasi, tallentaminen kirjoittaa tiedostoon toisen fontin.
+Mikä ei ehkä toimi odotetulla tavalla:
+
+- `sum()` sivun alatunnisteessa laskee yhteen raportin kaikki rivit, ei sivun rivejä, kuten SharpDevelop 4:ssä.
 - Kohteen, jossa on yli 200 merkin teksti, poistaminen voi epäonnistua.
 - **Tiedosto > Avaa** näppäimillään, Ctrl+O, ei tee mitään, kun suunnittelunäkymässä on kohdistus. Napsauta ensin toista paneelia.
 
-Kehittäjät kokeilivat tätä Windowsissa omilla OpenDevelopin ja apuohjelman koonneillaan. Julkaisulla `v6.0.0-rc12` he siirsivät kohdetta, tallensivat raportin ja avasivat hiiren kakkospainikkeen valikon.
+Kehittäjät kokeilivat tätä Windowsissa omilla OpenDevelopin ja apuohjelman koonneillaan. Julkaisulla `v6.0.0-rc12` he siirsivät kohdetta, tallensivat raportin ja avasivat hiiren kakkospainikkeen valikon. Luettelon kaksi viimeistä kohtaa havaittiin kyseisellä julkaisulla.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -181,7 +184,7 @@ Hot Reload -toimintoa testattiin .NET 10 -konsolisovelluksella Applen `container
 
 ### Tietokantaselain {#database-explorer-and-chat}
 
-Paneeli näyttää **Lisää yhteys...** ja **Tietokannat**-solmun. Yhteyttä ei kokeiltu.
+Paneeli näyttää **Lisää yhteys...** ja **Tietokannat**-solmun. Kehittäjät loivat yhteyden SQLiteen Linuxissa ja macOS:ssä. Minä en ole kokeillut yhtään.
 
 [Keskustelu](chat.md) on osa OpenDevelopia eikä erikseen asennettava apuohjelma.
 

@@ -14,19 +14,15 @@ OpenDevelop 6.0, `lextudio/opendevelop-addins` deposuna hazır olarak güvenir. 
 
 Yönetici deponun en yeni yayınını sunar. Hâlâ eski birini gösteriyorsa **Yenile**'yi seçin: liste önceki bir ziyaretten gelebilir.
 
-::: warning Liste OpenDevelop 6.0.0'da boş olabilir
-Eklentilerin 6.0.0 için bir yayını yoktur. Sonraki, OpenDevelop 6.0.1 ile birlikte 6.0.1 için planlanıyor. O zamana kadar en yeni yayın, ön sürüm olarak işaretli `v6.0.0-rc12`'dir ve OpenDevelop 6.0.0 başlangıçta ön sürümleri listelemez. Görmek için yöneticide **Ön sürümleri göster** seçeneğini işaretleyin. Bu eklentilerin 6.0.0'da çalıştığı henüz denenmedi.
-:::
-
-`v6.0.0-rc12` yayınının eklentileri 6.0.0'dan önceki sürümlerde çalışmayabilir.
+Güncel yayın `v6.0.1`'dir. Bu, söz konusu eklentilerin ilk kararlı yayınıdır ve OpenDevelop 6.0.0 ve sonrasıyla çalışır. [Yayın notları](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) değişiklikleri ve bilinen sorunları listeler.
 
 Sisteminizi desteklemeyen bir eklenti yüklenmez. macOS'ta **C++ Binding**, "Cpp Binding cannot be installed here: it supports only windows, and this is macos." gösterir. **File Type Registerer** da macOS'ta yüklenmez.
 
-`v6.0.0-rc12`'nin 19 eklentisi birlikte yaklaşık 123 MB'lık bir indirmedir. Yalnızca Stride Game Studio bunun 70 MB'ıdır.
+`v6.0.1`'in 20 eklentisi birlikte yaklaşık 240 MB'lık bir indirmedir. Bunun 117 MB'ı Uno ve WinUI tasarımcısı, 70 MB'ı Stride Game Studio'dur.
 
 ## Eklentiler {#the-addins}
 
-Notlar, başka bir şey belirtmedikçe, OpenDevelop 6.0'ın erken bir test sürümüyle macOS'ta (Apple silicon) ne olduğunu söyler. Windows'ta geliştiriciler 6.0.0'ın geç bir test sürümünde Eklenti Yöneticisi ile `v6.0.0-rc12` yayınından üç eklenti yükledi: C++ Binding, Reporting ve Workflow Designer. Üçü de yüklendi. Diğerlerinin biraz daha eski derlemeleri de orada yüklendi. Linux'u kimse denemedi.
+Son sütun `v6.0.1`'den değil, daha önceki test derlemelerinden ve yayın adaylarından gelir: Bu yayının eklentilerini henüz yüklemedim. Başka bir sistem belirtilmemişse macOS (Apple silicon) kastedilir. Windows'ta geliştiriciler 6.0.0'ın geç bir test sürümünde Eklenti Yöneticisi ile `v6.0.0-rc12` yayınından üç eklenti yükledi: C++ Binding, Reporting ve Workflow Designer. Üçü de yüklendi. Diğerlerinin biraz daha eski derlemeleri de orada yüklendi. Linux'u kimse denemedi.
 
 | Eklenti | Ne yapar | Nerede bulunur | Ne görüldü |
 |---|---|---|---|
@@ -37,6 +33,7 @@ Notlar, başka bir şey belirtmedikçe, OpenDevelop 6.0'ın erken bir test sür�
 | [İş Akışı Tasarımcısı](#workflow-designer-and-mewui-designer) | Windows Workflow Foundation (CoreWF) etkinliklerini tasarlar | Bir iş akışı `.xaml` dosyası açın | Çalışıyor |
 | MewUI Designer | Aprillz.MewUI pencerelerini tasarlar | Bir `.mxaml` dosyası açın | Çalışıyor |
 | [GTK Designer](#gtk-designer) | GTK 4 için pencere tasarlar | GTK 4 için bir `.ui` dosyası açın | Windows'ta çalışıyor |
+| [Uno ve WinUI tasarımcısı](#uno-and-winui-designer) | Uno Platform ve WinUI için XAML tasarlar | Böyle bir projenin bir `.xaml` dosyasını açın | `v6.0.1`'de yeni |
 | Sınıf Diyagramı | Bir projenin türlerini çizer | Projenin bağlam menüsünde **Sınıf Diyagramı** | Eksiklerle çalışıyor |
 | Profil Oluşturucu | CPU ve ayırma profilleri kaydeder | **Analiz > Profil Oluşturucu** | Eksiklerle çalışıyor |
 | Kod Kapsamı | Testlerin hangi kodu çalıştırdığını gösterir | **Analiz > Test > Tüm testleri kod kapsamıyla çalıştır** | Eksiklerle çalışıyor |
@@ -87,7 +84,7 @@ Baytları seçmek için iki sütundan birinde üzerlerinden sürükleyin. Seçim
 
 İkisi de yan yana bir **Tasarım** ve kaynak görünümü ile bir araç kutusuyla açılır.
 
-- **Workflow Designer:** İş akışı şablonu yoktur; bu yüzden içinde bir iş akışı olan bir `.xaml` dosyası açın. Araç kutusu 60 etkinlik listeler ve durum satırı iş akışındaki etkinlik sayısını bildirir.
+- **Workflow Designer:** Şablonlarından birinden bir iş akışı oluşturun veya içinde bir iş akışı olan bir `.xaml` dosyası açın. Araç kutusu 60 etkinlik listeler ve durum satırı iş akışındaki etkinlik sayısını bildirir.
 - **MewUI Designer:** önizleme pencereyi çizer.
 
 **Bir iş akışında hata bulma.** Bir etkinliği seçin ve tasarımın üstündeki **Breakpoint** düğmesini (Ctrl+E, B), ardından **Çalıştır**'ı seçin. Yanındaki düğmeler devam eder:
@@ -101,7 +98,7 @@ Baytları seçmek için iki sütundan birinde üzerlerinden sürükleyin. Seçim
 
 Kesme noktası etkinliği çalışmadan önce durdurur ve iş akışını değiştirdiğinizde etkinlikle birlikte kalır. Bir akış çizelgesinin bağlı olmayan adımları da gösterilir. Geliştiriciler Windows'ta `v6.0.0-rc12` yayınıyla bir kesme noktasını ve **Üzerinden Adımla**'yı denedi. Diğer düğmeler ve bu paragrafın geri kalanı yayının notlarını ve kaynağı izler.
 
-İş akışı durduğunda tasarım geçerli etkinliğe kaydırılmaz. Tasarımın altındaki satır onu adlandırır.
+Tasarım görünümü, çalıştırmanın durduğu etkinliği gösterir.
 
 İş akışını çalıştıran motor, Andrei Oros'un [Rehosted Workflow Designer](/tr/openavalon/showcase#rehosted-workflow-designer) projesinden gelir.
 
@@ -110,6 +107,12 @@ Kesme noktası etkinliği çalışmadan önce durdurur ve iş akışını deği�
 GTK 4 için yapılmış `.ui` dosyalarına bir **Tasarım** sekmesi ekler. GTK 3 dosyaları yalnızca metin düzenleyicisinde açılır. GTK 4'ün bilgisayarınızda yüklü olması gerekir.
 
 Tasarımcıda yeniden adlandırdığınız bir nesne kodda da yeni adı alır ve **Geri Al** ikisini de geri alır. Geliştiriciler Windows'ta tasarımcıyla bir pencere açtı. Ben denemedim.
+
+Bir denetimi bir kutu kapsayıcının içinde sürüklerken, bir çizgi nereye yerleşeceğini gösterir. Bunun için OpenDevelop 6.0.1 gerekir.
+
+### Uno ve WinUI tasarımcısı {#uno-and-winui-designer}
+
+Windows, macOS ve Linux'ta Uno Platform projeleri ve Windows'ta WinUI projeleri için Hot Reload'lu XAML tasarımcısıdır. XAML'ini açmadan önce projeyi derleyin. Bir WinUI projesinin önizlemesi her zaman açık temalıdır. **Araçlar > Seçenekler** altında, varsayılan olan Surface ana bilgisayarını koruyun: Microsoft WinUI ana bilgisayarı eklentinin parçası değildir. Bu eklentiyi denemedim.
 
 ### Rapor tasarımcısı {#report-designer}
 
@@ -123,15 +126,15 @@ Fareyle çalışırsınız:
 
 SharpDevelop 4'ten bir rapor, kaydettiğinizde bu tasarımcının bilmediği şeyleri korur.
 
-Henüz çalışmayanlar:
+**Gruplar ve sıralama**, **Özellikler** içinde veya bir iletişim kutusunda düzenlenir. Önizleme, veritabanınızdaki verileri değil örnek satırları gösterir ve PDF'ye dışa aktarır.
 
-- IDE bir raporu PDF olarak dışa aktaramaz. Bu, eklentilerin sonraki yayını için planlanıyor.
-- Bir resim için dosya seçemezsiniz. Bu da planlanıyor. Resmi olan bir raporda dosya raporda kalır.
-- Raporun bir yazı tipi bilgisayarınızda yoksa kaydetme dosyaya başka bir yazı tipi yazar.
+Beklediğiniz gibi çalışmayabilecekler:
+
+- Sayfa alt bilgisindeki `sum()`, SharpDevelop 4'teki gibi sayfanın satırlarını değil, raporun tüm satırlarını toplar.
 - 200 karakterden uzun metni olan bir öğe silinemeyebilir.
 - Tasarım odaktayken tuşlarıyla **Dosya > Aç** (Ctrl+O) hiçbir şey yapmaz. Önce başka bir panele tıklayın.
 
-Geliştiriciler bunu Windows'ta kendi OpenDevelop ve eklenti derlemeleriyle denedi. `v6.0.0-rc12` yayınıyla bir öğeyi taşıdılar, raporu kaydettiler ve sağ tıklama menüsünü açtılar.
+Geliştiriciler bunu Windows'ta kendi OpenDevelop ve eklenti derlemeleriyle denedi. `v6.0.0-rc12` yayınıyla bir öğeyi taşıdılar, raporu kaydettiler ve sağ tıklama menüsünü açtılar. Listenin son iki maddesi bu yayınla görüldü.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -181,7 +184,7 @@ Eklenti Dockerfile dosyalarını da renklendirir. [Dockerfile vurgulama ve kod t
 
 ### Veritabanı Gezgini {#database-explorer-and-chat}
 
-Panel **Bağlantı ekle...** ve bir **Veritabanları** düğümü gösterir. Bağlantı denenmedi.
+Panel **Bağlantı ekle...** ve bir **Veritabanları** düğümü gösterir. Geliştiriciler Linux ve macOS'ta SQLite'a bir bağlantı kurdu. Ben hiç denemedim.
 
 [Sohbet](chat.md), OpenDevelop'un bir parçasıdır ve yüklediğiniz bir eklenti değildir.
 

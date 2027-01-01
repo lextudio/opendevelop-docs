@@ -34,7 +34,7 @@ C- ja C++-tiedostot saavat värinsä apuohjelmalta. Jos haluat täydennyksen ja 
 
 C++-projektiin viittaavaa C#-projektia ei siis välttämättä koosteta asetuksissa valitulla .NET SDK:lla. Samasta syystä `dotnet build` epäonnistuu sille.
 
-OpenDevelop kysyy tietokoneesi asennukset `vswhere`-ohjelmalta, joka kuuluu Visual Studio Installeriin. Oletuksena se ottaa uusimman, jossa on kaikki tarvittava. Julkaisu on etusijalla esiversioon nähden. Voit myös valita asennuksen tai kansion kohdassa **Työkalut > Asetukset > .NET SDK**; katso [Build Tools Windowsissa](installation.md#build-tools).
+OpenDevelop kysyy tietokoneesi asennukset `vswhere`-ohjelmalta, joka kuuluu Visual Studio Installeriin. Oletuksena se ottaa uusimman, jossa on kaikki tarvittava. Julkaisu on etusijalla esiversioon nähden. Voit myös valita asennuksen tai kansion kohdassa **Työkalut > Asetukset > .NET SDK**; katso [Build Tools Windowsissa](installation.md#build-tools). Apuohjelma noudattaa tätä valintaa OpenDevelop 6.0.1:ssä tai uudemmassa.
 
 ## Etsi vika {#find-the-fault}
 

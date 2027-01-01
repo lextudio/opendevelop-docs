@@ -14,19 +14,15 @@ Az OpenDevelop 6.0 alapból megbízik a `lextudio/opendevelop-addins` tárházba
 
 A kezelő a tárház legújabb kiadását kínálja fel. Ha még egy régebbit mutat, válassza a **Frissítés** gombot: a lista egy korábbi látogatásból is származhat.
 
-::: warning A lista az OpenDevelop 6.0.0-ban üres lehet
-A kiegészítőknek nincs a 6.0.0-hoz készült kiadása. A következőt a 6.0.1-re tervezzük, az OpenDevelop 6.0.1-gyel együtt. Addig a legújabb kiadás a `v6.0.0-rc12`, amely előzetes kiadásként van megjelölve, az OpenDevelop 6.0.0 pedig eleinte nem sorolja fel az előzetes kiadásokat. A megtekintéséhez jelölje be a kezelőben az **Előzetes kiadások megjelenítése** beállítást. Azt, hogy ezek a kiegészítők működnek-e a 6.0.0-ban, még nem próbáltuk ki.
-:::
-
-A `v6.0.0-rc12` kiadás kiegészítői a 6.0.0 előtti verziókban lehet, hogy nem működnek.
+A jelenlegi kiadás a `v6.0.1`. Ez e kiegészítők első stabil kiadása, és az OpenDevelop 6.0.0-s és újabb verzióival működik. A [kiadási megjegyzések](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) felsorolják a változásokat és az ismert problémákat.
 
 Az a kiegészítő, amely nem támogatja az Ön rendszerét, nem települ. macOS-en a **C++ Binding** ezt írja: "Cpp Binding cannot be installed here: it supports only windows, and this is macos." A **File Type Registerer** sem települ macOS-en.
 
-A `v6.0.0-rc12` 19 kiegészítője együtt körülbelül 123 MB letöltés. Ebből egyedül a Stride Game Studio 70 MB.
+A `v6.0.1` 20 kiegészítője együtt körülbelül 240 MB letöltés. Ebből az Uno- és WinUI-tervező 117 MB, a Stride Game Studio pedig 70 MB.
 
 ## A kiegészítők {#the-addins}
 
-A megjegyzések azt írják le, mi történt macOS-en (Apple-chip) az OpenDevelop 6.0 egy korai tesztverziójával, hacsak mást nem neveznek meg. Windowson a fejlesztők a `v6.0.0-rc12` kiadás három kiegészítőjét telepítették a Kiegészítőkezelővel, a 6.0.0 egy késői tesztverziójában: a C++ Binding, a Reporting és a Workflow Designer kiegészítőt. Mindhárom betöltődött. A többi kissé régebbi összeállításai is betöltődtek ott. Linuxon senki sem próbálta ki őket.
+Az utolsó oszlop korábbi tesztösszeállításokból és kiadásjelöltekből származik, nem a `v6.0.1`-ből: ennek a kiegészítőit még nem telepítettem. Ha nincs más rendszer megnevezve, macOS-t (Apple-chip) jelent. Windowson a fejlesztők a `v6.0.0-rc12` kiadás három kiegészítőjét telepítették a Kiegészítőkezelővel, a 6.0.0 egy késői tesztverziójában: a C++ Binding, a Reporting és a Workflow Designer kiegészítőt. Mindhárom betöltődött. A többi kissé régebbi összeállításai is betöltődtek ott. Linuxon senki sem próbálta ki őket.
 
 | Kiegészítő | Mit tesz | Hol található | Mit tapasztaltunk |
 |---|---|---|---|
@@ -37,6 +33,7 @@ A megjegyzések azt írják le, mi történt macOS-en (Apple-chip) az OpenDevelo
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Windows Workflow Foundation (CoreWF) tevékenységeket tervez | Nyisson meg egy munkafolyamat-`.xaml` fájlt | Működik |
 | MewUI Designer | Aprillz.MewUI-ablakokat tervez | Nyisson meg egy `.mxaml` fájlt | Működik |
 | [GTK Designer](#gtk-designer) | GTK 4-ablakokat tervez | Nyisson meg egy GTK 4-es `.ui` fájlt | Windowson működik |
+| [Uno- és WinUI-tervező](#uno-and-winui-designer) | XAML-t tervez Uno Platformhoz és WinUI-hoz | Nyissa meg egy ilyen projekt `.xaml` fájlját | Új a `v6.0.1`-ben |
 | Osztálydiagram | Egy projekt típusait rajzolja ki | **Osztálydiagram** a projekt helyi menüjében | Működik, hiányosságokkal |
 | Profiler | CPU- és memóriafoglalási profilokat rögzít | **Elemzés > Profilozó** | Működik, hiányosságokkal |
 | Kódlefedettség | Megmutatja, mely kódot futtatták a tesztek | **Elemzés > Teszt > Az összes teszt futtatása kódlefedettséggel** | Működik, hiányosságokkal |
@@ -87,7 +84,7 @@ Húzza az egeret a bájtok fölött bármelyik oszlopban a kijelölésükhöz. A
 
 Mindkettő egy **Tervezés** és egy forrásnézettel nyílik meg egymás mellett, valamint egy eszközkészlettel.
 
-- **Workflow Designer:** nincs sablon munkafolyamathoz, ezért olyan `.xaml` fájlt nyisson meg, amelyben van egy. Az eszközkészlet 60 tevékenységet sorol fel, az állapotsor pedig a munkafolyamat tevékenységeinek számát jelzi.
+- **Workflow Designer:** Hozzon létre munkafolyamatot az egyik sablonjából, vagy nyisson meg olyan `.xaml` fájlt, amelyben van egy. Az eszközkészlet 60 tevékenységet sorol fel, az állapotsor pedig a munkafolyamat tevékenységeinek számát jelzi.
 - **MewUI Designer:** az előnézet megrajzolja az ablakot.
 
 **Hiba keresése egy munkafolyamatban.** Jelöljön ki egy tevékenységet, válassza a terv fölötti **Töréspont** gombot (Ctrl+E, B), majd a **Futtatás** gombot. A mellettük lévő gombok a továbblépést szolgálják:
@@ -101,7 +98,7 @@ Mindkettő egy **Tervezés** és egy forrásnézettel nyílik meg egymás mellet
 
 A töréspont a tevékenysége futása előtt állít meg, és a tevékenységgel marad, amikor módosítja a munkafolyamatot. A folyamatábra össze nem kötött lépései is megjelennek. A fejlesztők Windowson, a `v6.0.0-rc12` kiadással próbáltak ki egy töréspontot és az **Átlépés** gombot. A többi gomb és a bekezdés többi része a kiadási megjegyzések és a forráskód alapján szerepel.
 
-Amikor a munkafolyamat megáll, a terv nem görget az aktuális tevékenységhez. A terv alatti sor megnevezi.
+A tervnézet azt a tevékenységet mutatja, amelynél a futás megáll.
 
 A munkafolyamatot futtató motor Andrei Oros [Rehosted Workflow Designer](/hu/openavalon/showcase#rehosted-workflow-designer) projektjéből származik.
 
@@ -110,6 +107,12 @@ A munkafolyamatot futtató motor Andrei Oros [Rehosted Workflow Designer](/hu/op
 Egy **Tervezés** lapot ad a GTK 4-hez készült `.ui` fájlokhoz. A GTK 3-as fájlok csak a szövegszerkesztőben nyílnak meg. A számítógépén telepítve kell lennie a GTK 4-nek.
 
 Az az objektum, amelyet a tervezőben átnevez, a kódban is megkapja az új nevet, és a **Visszavonás** mindkettőt visszavonja. A fejlesztők Windowson megnyitottak egy ablakot a tervezővel. Én nem próbáltam ki.
+
+Miközben egy vezérlőt húz egy box konténeren belül, egy vonal mutatja, hová kerül. Ehhez OpenDevelop 6.0.1 szükséges.
+
+### Uno- és WinUI-tervező {#uno-and-winui-designer}
+
+Ez az XAML-tervező Uno Platform-projektekhez Windowson, macOS-en és Linuxon, valamint WinUI-projektekhez Windowson, Hot Reload funkcióval. Építse fel a projektet, mielőtt megnyitja az XAML-jét. A WinUI-projekt előnézete mindig világos. Az **Eszközök > Beállítások** alatt tartsa meg a Surface gazdafolyamatot, amely az alapértelmezett: a Microsoft WinUI gazdafolyamat nem része a kiegészítőnek. Ezt a kiegészítőt nem próbáltam ki.
 
 ### Jelentéstervező {#report-designer}
 
@@ -123,15 +126,15 @@ Egérrel dolgozhat:
 
 A SharpDevelop 4 jelentése mentéskor megtartja, amit ez a tervező nem ismer.
 
-Ami még nem működik:
+A **csoportok és a rendezés** a **Tulajdonságok** panelen vagy egy párbeszédablakban szerkeszthetők. Az előnézet mintasorokat mutat, nem az adatbázisa adatait, és PDF-be exportál.
 
-- Az IDE nem tud jelentést PDF-be exportálni. Ezt a kiegészítők következő kiadására tervezzük.
-- Nem választhat fájlt egy képhez. Ezt is tervezzük. Az olyan jelentésben, amelyben van ilyen, a fájl megmarad a jelentésben.
-- Ha a jelentés egyik betűtípusa nincs a számítógépén, mentéskor másik betűtípus kerül a fájlba.
+Ami esetleg nem úgy működik, ahogy várná:
+
+- Az oldal láblécében lévő `sum()` a jelentés összes sorát adja össze, nem az oldal sorait, ahogy a SharpDevelop 4-ben is.
 - A 200 karakternél hosszabb szövegű elem törlése meghiúsulhat.
 - A **Fájl > Megnyitás** billentyűparancsa, a Ctrl+O, nem tesz semmit, amíg a terv van fókuszban. Előbb kattintson egy másik panelre.
 
-A fejlesztők ezt Windowson, az OpenDevelop és a kiegészítő saját összeállításaival próbálták ki. A `v6.0.0-rc12` kiadással áthelyeztek egy elemet, mentették a jelentést, és megnyitották a jobb gombos menüt.
+A fejlesztők ezt Windowson, az OpenDevelop és a kiegészítő saját összeállításaival próbálták ki. A `v6.0.0-rc12` kiadással áthelyeztek egy elemet, mentették a jelentést, és megnyitották a jobb gombos menüt. A lista utolsó két pontját ezzel a kiadással figyelték meg.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -181,7 +184,7 @@ A Hot Reloadot egy .NET 10-es konzolalkalmazással, az Apple `container` eszköz
 
 ### Adatbázis-kezelő {#database-explorer-and-chat}
 
-A panel egy **Kapcsolat hozzáadása...** lehetőséget és egy **Adatbázisok** csomópontot mutat. Kapcsolatot nem próbáltunk ki.
+A panel egy **Kapcsolat hozzáadása...** lehetőséget és egy **Adatbázisok** csomópontot mutat. A fejlesztők Linuxon és macOS-en létrehoztak egy SQLite-kapcsolatot. Én egyet sem próbáltam ki.
 
 A [Csevegés](chat.md) az OpenDevelop része, nem telepítendő kiegészítő.
 

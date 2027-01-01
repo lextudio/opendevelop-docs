@@ -34,7 +34,7 @@ A `.vcxproj` fájl olyan szabályfájlokat importál, amelyek csak a C++ össze�
 
 Tehát a C++-projektre hivatkozó C#-projekt nem feltétlenül a beállításokban megadott .NET SDK-val épül. Ugyanezért a `dotnet build` meghiúsul rajta.
 
-Az OpenDevelop a `vswhere` programot, a Visual Studio Installer egyik programját kérdezi meg a számítógépén lévő telepítésekről. Alapértelmezés szerint a legújabbat veszi, amelyben minden szükséges megvan. A kiadás megelőzi az előzetes verziót. Kiválaszthat egyet vagy egy mappát is az **Eszközök > Beállítások > .NET SDK** lapon, lásd: [Build Tools Windowson](installation.md#build-tools).
+Az OpenDevelop a `vswhere` programot, a Visual Studio Installer egyik programját kérdezi meg a számítógépén lévő telepítésekről. Alapértelmezés szerint a legújabbat veszi, amelyben minden szükséges megvan. A kiadás megelőzi az előzetes verziót. Kiválaszthat egyet vagy egy mappát is az **Eszközök > Beállítások > .NET SDK** lapon, lásd: [Build Tools Windowson](installation.md#build-tools). A kiegészítő az OpenDevelop 6.0.1-es vagy újabb verziójával követi ezt a választást.
 
 ## A hiba megkeresése {#find-the-fault}
 

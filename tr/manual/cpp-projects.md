@@ -34,7 +34,7 @@ Bir `.vcxproj` dosyası yalnızca C++ derleme araçlarıyla gelen kural dosyalar
 
 Yani bir C++ projesine başvuran bir C# projesi, seçeneklerdeki .NET SDK ile derlenmeyebilir. Aynı nedenle `dotnet build` onun için başarısız olur.
 
-OpenDevelop, bilgisayarınızdaki yüklemeleri Visual Studio Installer'ın bir programı olan `vswhere`'a sorar. Varsayılan olarak gereken her şeye sahip en yenisini alır. Yayın sürümü önizlemeden önce gelir. **Araçlar > Seçenekler > .NET SDK** altından birini veya bir klasörü de seçebilirsiniz; [Windows'ta Build Tools](installation.md#build-tools) bölümüne bakın.
+OpenDevelop, bilgisayarınızdaki yüklemeleri Visual Studio Installer'ın bir programı olan `vswhere`'a sorar. Varsayılan olarak gereken her şeye sahip en yenisini alır. Yayın sürümü önizlemeden önce gelir. **Araçlar > Seçenekler > .NET SDK** altından birini veya bir klasörü de seçebilirsiniz; [Windows'ta Build Tools](installation.md#build-tools) bölümüne bakın. Eklenti, OpenDevelop 6.0.1 veya sonrasıyla bu seçime uyar.
 
 ## Hatayı bulma {#find-the-fault}
 

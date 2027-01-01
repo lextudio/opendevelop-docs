@@ -35,7 +35,7 @@ C 和 C++ 檔案的上色由增益集提供。如果還想要程式碼完成和�
 所以，參考了 C++ 專案的 C# 專案，不一定用選項中的 .NET SDK 建置。
 基於同樣的原因，對它使用 `dotnet build` 會失敗。
 
-OpenDevelop 透過 Visual Studio 安裝程式附帶的 `vswhere` 尋找電腦上的安裝。預設使用內容齊全的最新一個，正式版優先於預覽版。也可以在**工具 > 選項 > .NET SDK** 中指定其中一個或某個資料夾，請見 [Windows 上的建置工具](installation.md#build-tools)。
+OpenDevelop 透過 Visual Studio 安裝程式附帶的 `vswhere` 尋找電腦上的安裝。預設使用內容齊全的最新一個，正式版優先於預覽版。也可以在**工具 > 選項 > .NET SDK** 中指定其中一個或某個資料夾，請見 [Windows 上的建置工具](installation.md#build-tools)。使用 OpenDevelop 6.0.1 或更新版本時，此增益集會依照這項選擇。
 
 ## 找出原因 {#find-the-fault}
 

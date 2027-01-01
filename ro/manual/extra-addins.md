@@ -14,19 +14,15 @@ OpenDevelop 6.0 are încredere în `lextudio/opendevelop-addins` din start. Supl
 
 Managerul oferă cea mai nouă lansare a depozitului. Dacă încă arată una mai veche, alegeți **Reîmprospătează**: lista poate proveni de la o vizită anterioară.
 
-::: warning Lista poate fi goală în OpenDevelop 6.0.0
-Nu există o lansare a suplimentelor pentru 6.0.0. Următoarea este planificată pentru 6.0.1, împreună cu OpenDevelop 6.0.1. Până atunci, cea mai nouă lansare este `v6.0.0-rc12`, care este marcată ca versiune preliminară, iar OpenDevelop 6.0.0 nu listează la început versiunile preliminare. Pentru a o vedea, selectați **Afișează versiunile preliminare** în manager. Că aceste suplimente funcționează în 6.0.0 nu s-a încercat încă.
-:::
-
-Suplimentele din lansarea `v6.0.0-rc12` pot să nu funcționeze în versiunile anterioare 6.0.0.
+Lansarea curentă este `v6.0.1`. Este prima lansare stabilă a acestor suplimente și funcționează cu OpenDevelop 6.0.0 și mai nou. [Notele de lansare](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) enumeră modificările și problemele cunoscute.
 
 Un supliment care nu acceptă sistemul dumneavoastră nu se instalează. Pe macOS, **C++ Binding** arată „Cpp Binding cannot be installed here: it supports only windows, and this is macos.” Nici **File Type Registerer** nu se instalează pe macOS.
 
-Cele 19 suplimente din `v6.0.0-rc12` au împreună o descărcare de aproximativ 123 MB. Numai Stride Game Studio are 70 MB din ea.
+Cele 20 de suplimente din `v6.0.1` au împreună o descărcare de aproximativ 240 MB. Designerul Uno și WinUI are 117 MB din ea, iar Stride Game Studio 70 MB.
 
 ## Suplimentele {#the-addins}
 
-Notele spun ce s-a întâmplat pe macOS (Apple silicon) cu o versiune de test timpurie a OpenDevelop 6.0, dacă nu numesc altceva. Pe Windows, dezvoltatorii au instalat cu Managerul de suplimente trei suplimente din lansarea `v6.0.0-rc12`, într-o versiune de test târzie 6.0.0: C++ Binding, Reporting și Workflow Designer. Toate trei s-au încărcat. Compilări puțin mai vechi ale celorlalte s-au încărcat și ele acolo. Nimeni nu a încercat Linux.
+Ultima coloană provine din compilări de test și versiuni candidate anterioare, nu din `v6.0.1`: nu i-am instalat încă suplimentele. Dacă nu este numit alt sistem, înseamnă macOS (Apple silicon). Pe Windows, dezvoltatorii au instalat cu Managerul de suplimente trei suplimente din lansarea `v6.0.0-rc12`, într-o versiune de test târzie 6.0.0: C++ Binding, Reporting și Workflow Designer. Toate trei s-au încărcat. Compilări puțin mai vechi ale celorlalte s-au încărcat și ele acolo. Nimeni nu a încercat Linux.
 
 | Supliment | Ce face | Unde îl găsiți | Ce s-a observat |
 |---|---|---|---|
@@ -37,6 +33,7 @@ Notele spun ce s-a întâmplat pe macOS (Apple silicon) cu o versiune de test ti
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Proiectează activități Windows Workflow Foundation (CoreWF) | Deschideți un fișier `.xaml` de flux de lucru | Funcționează |
 | MewUI Designer | Proiectează ferestre Aprillz.MewUI | Deschideți un fișier `.mxaml` | Funcționează |
 | [GTK Designer](#gtk-designer) | Proiectează ferestre pentru GTK 4 | Deschideți un fișier `.ui` pentru GTK 4 | Funcționează pe Windows |
+| [Designerul Uno și WinUI](#uno-and-winui-designer) | Proiectează XAML pentru Uno Platform și WinUI | Deschideți un fișier `.xaml` al unui astfel de proiect | Nou în `v6.0.1` |
 | Class Diagram | Desenează tipurile unui proiect | **Class Diagram** în meniul contextual al proiectului | Funcționează, cu lipsuri |
 | Profiler | Înregistrează profiluri de CPU și de alocare | **Analiză > Profiler** | Funcționează, cu lipsuri |
 | Code Coverage | Arată ce cod au rulat testele | **Analiză > Test > Rulează toate testele cu acoperire de cod** | Funcționează, cu lipsuri |
@@ -87,7 +84,7 @@ Trageți peste octeți în oricare coloană pentru a-i selecta. Selecția este e
 
 Ambele se deschid cu o vizualizare **Proiectare** și una de sursă alături și cu o casetă de instrumente.
 
-- **Workflow Designer:** nu există un șablon pentru un flux de lucru, așa că deschideți un fișier `.xaml` care are unul. Caseta de instrumente listează 60 de activități, iar linia de stare raportează numărul de activități din fluxul de lucru.
+- **Workflow Designer:** Creați un flux de lucru dintr-unul dintre șabloanele sale sau deschideți un fișier `.xaml` care are unul. Caseta de instrumente listează 60 de activități, iar linia de stare raportează numărul de activități din fluxul de lucru.
 - **MewUI Designer:** previzualizarea desenează fereastra.
 
 **Găsiți un defect într-un flux de lucru.** Selectați o activitate și alegeți butonul **Punct de întrerupere** de deasupra designului (Ctrl+E, B), apoi **Rulează**. Butoanele de alături continuă:
@@ -101,7 +98,7 @@ Ambele se deschid cu o vizualizare **Proiectare** și una de sursă alături și
 
 Un punct de întrerupere oprește înainte ca activitatea lui să ruleze și rămâne la activitate când modificați fluxul de lucru. Se arată și pașii unei diagrame de flux care nu sunt conectați. Dezvoltatorii au încercat un punct de întrerupere și **Step Over** cu lansarea `v6.0.0-rc12` pe Windows. Celelalte butoane și restul acestui paragraf urmează notele lansării și sursa.
 
-Când fluxul de lucru se oprește, designul nu derulează la activitatea curentă. Linia de sub design o numește.
+Vizualizarea de proiectare arată activitatea la care se oprește o execuție.
 
 Motorul care rulează fluxul de lucru provine din [Rehosted Workflow Designer](/ro/openavalon/showcase#rehosted-workflow-designer) de Andrei Oros.
 
@@ -110,6 +107,12 @@ Motorul care rulează fluxul de lucru provine din [Rehosted Workflow Designer](/
 Adaugă o filă **Proiectare** la fișierele `.ui` făcute pentru GTK 4. Fișierele pentru GTK 3 se deschid numai în editorul de text. GTK 4 trebuie să fie instalat pe calculator.
 
 Un obiect pe care îl redenumiți în designer primește noul nume și în cod, iar **Anulează** le retrage pe amândouă. Dezvoltatorii au deschis o fereastră cu designerul pe Windows. Eu nu am încercat.
+
+În timp ce trageți un control în interiorul unui container de tip box, o linie arată unde va ajunge. Pentru aceasta este necesar OpenDevelop 6.0.1.
+
+### Designerul Uno și WinUI {#uno-and-winui-designer}
+
+Este designerul XAML pentru proiectele Uno Platform pe Windows, macOS și Linux și pentru proiectele WinUI pe Windows, cu Hot Reload. Compilați proiectul înainte de a-i deschide XAML-ul. Previzualizarea unui proiect WinUI este întotdeauna luminoasă. În **Instrumente > Opțiuni**, păstrați gazda Surface, care este cea implicită: gazda Microsoft WinUI nu face parte din supliment. Nu am încercat acest supliment.
 
 ### Designerul de rapoarte {#report-designer}
 
@@ -123,15 +126,15 @@ Lucrați cu mouse-ul:
 
 Un raport din SharpDevelop 4 păstrează la salvare ceea ce acest designer nu cunoaște.
 
-Ce nu funcționează încă:
+**Grupurile și sortarea** se editează în **Proprietăți** sau într-un dialog. Previzualizarea arată rânduri de exemplu, nu date din baza dvs. de date, și exportă în PDF.
 
-- IDE-ul nu poate exporta un raport în PDF. Este planificat pentru următoarea lansare a suplimentelor.
-- Nu puteți alege un fișier pentru o imagine. Și acest lucru este planificat. Într-un raport care are una, fișierul rămâne în raport.
-- Dacă un font al raportului nu se află pe calculator, salvarea scrie alt font în fișier.
+Ce s-ar putea să nu funcționeze așa cum vă așteptați:
+
+- `sum()` din subsolul paginii adună toate rândurile raportului, nu pe cele ale paginii, ca în SharpDevelop 4.
 - Un element cu un text de peste 200 de caractere poate să nu poată fi șters.
 - **Fișier > Deschide** cu tastele sale, Ctrl+O, nu face nimic cât timp designul are focalizarea. Faceți mai întâi clic pe alt panou.
 
-Dezvoltatorii au încercat acest lucru pe Windows cu propriile compilări ale OpenDevelop și ale suplimentului. Cu lansarea `v6.0.0-rc12`, au mutat un element, au salvat raportul și au deschis meniul clic dreapta.
+Dezvoltatorii au încercat acest lucru pe Windows cu propriile compilări ale OpenDevelop și ale suplimentului. Cu lansarea `v6.0.0-rc12`, au mutat un element, au salvat raportul și au deschis meniul clic dreapta. Ultimele două puncte din listă au fost observate cu acea lansare.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -181,7 +184,7 @@ Hot Reload a fost testat cu o aplicație de consolă .NET 10 în `container` de 
 
 ### Database Explorer {#database-explorer-and-chat}
 
-Panoul arată **Adaugă conexiune** și un nod **Baze de date**. Nu s-a încercat nicio conexiune.
+Panoul arată **Adaugă conexiune...** și un nod **Baze de date**. Dezvoltatorii au făcut o conexiune la SQLite pe Linux și macOS. Eu nu am încercat niciuna.
 
 [Chat](chat.md) face parte din OpenDevelop și nu este un supliment pe care îl instalați.
 

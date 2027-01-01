@@ -34,7 +34,7 @@ Eine `.vcxproj`-Datei importiert Regeldateien, die nur mit den C++-Buildtools au
 
 Ein C#-Projekt, das auf ein C++-Projekt verweist, wird also nicht unbedingt mit dem .NET SDK aus den Optionen erstellt. Aus demselben Grund schlägt `dotnet build` dafür fehl.
 
-OpenDevelop fragt `vswhere`, ein Programm des Visual Studio Installers, nach den Installationen auf Ihrem Computer. Standardmäßig nimmt es die neueste, die alles Nötige enthält. Ein Release hat Vorrang vor einer Vorschau. Sie können unter **Extras > Optionen > .NET SDK** auch eine auswählen oder einen Ordner angeben, siehe [Build Tools unter Windows](installation.md#build-tools).
+OpenDevelop fragt `vswhere`, ein Programm des Visual Studio Installers, nach den Installationen auf Ihrem Computer. Standardmäßig nimmt es die neueste, die alles Nötige enthält. Ein Release hat Vorrang vor einer Vorschau. Sie können unter **Extras > Optionen > .NET SDK** auch eine auswählen oder einen Ordner angeben, siehe [Build Tools unter Windows](installation.md#build-tools). Das Add-In folgt dieser Auswahl ab OpenDevelop 6.0.1.
 
 ## Den Fehler finden {#find-the-fault}
 

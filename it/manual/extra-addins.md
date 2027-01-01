@@ -14,19 +14,15 @@ OpenDevelop 6.0 considera attendibile `lextudio/opendevelop-addins` senza config
 
 Il gestore offre la release più recente del repository. Se ne mostra ancora una più vecchia, scegli **Aggiorna**: l'elenco può provenire da una visita precedente.
 
-::: warning L'elenco può essere vuoto in OpenDevelop 6.0.0
-Non c'è una release dei componenti aggiuntivi per la 6.0.0. La prossima è prevista per la 6.0.1, insieme a OpenDevelop 6.0.1. Fino ad allora, la release più recente è `v6.0.0-rc12`, contrassegnata come versione preliminare, e OpenDevelop 6.0.0 inizialmente non elenca le versioni preliminari. Per vederla, seleziona **Mostra versioni preliminari** nel gestore. Non è ancora stato provato che questi componenti aggiuntivi funzionino nella 6.0.0.
-:::
-
-I componenti aggiuntivi della release `v6.0.0-rc12` potrebbero non funzionare nelle versioni precedenti alla 6.0.0.
+La release attuale è `v6.0.1`. È la prima release stabile di questi componenti aggiuntivi e funziona con OpenDevelop 6.0.0 e versioni successive. Le sue [note di rilascio](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) elencano le modifiche e i problemi noti.
 
 Un componente aggiuntivo che non supporta il tuo sistema non viene installato. Su macOS, **C++ Binding** mostra "Cpp Binding cannot be installed here: it supports only windows, and this is macos." Nemmeno **File Type Registerer** viene installato su macOS.
 
-I 19 componenti aggiuntivi di `v6.0.0-rc12` sono insieme un download di circa 123 MB. Il solo Stride Game Studio ne occupa 70 MB.
+I 20 componenti aggiuntivi di `v6.0.1` sono insieme un download di circa 240 MB. Il designer per Uno e WinUI ne occupa 117 MB, e Stride Game Studio 70 MB.
 
 ## I componenti aggiuntivi {#the-addins}
 
-Le note dicono che cosa è successo su macOS (Apple silicon) con una delle prime versioni di prova di OpenDevelop 6.0, se non indicano altro. Su Windows, gli sviluppatori hanno installato tre componenti aggiuntivi della release `v6.0.0-rc12` con Gestione componenti aggiuntivi, in una versione di prova avanzata della 6.0.0: C++ Binding, Reporting e Workflow Designer. Tutti e tre si sono caricati. Vi si sono caricate anche build leggermente più vecchie degli altri. Nessuno ha provato Linux.
+L'ultima colonna proviene da build di prova e release candidate precedenti, non da `v6.0.1`: non ho ancora installato i suoi componenti aggiuntivi. Se non è indicato un altro sistema, si intende macOS (Apple silicon). Su Windows, gli sviluppatori hanno installato tre componenti aggiuntivi della release `v6.0.0-rc12` con Gestione componenti aggiuntivi, in una versione di prova avanzata della 6.0.0: C++ Binding, Reporting e Workflow Designer. Tutti e tre si sono caricati. Vi si sono caricate anche build leggermente più vecchie degli altri. Nessuno ha provato Linux.
 
 | Componente aggiuntivo | Che cosa fa | Dove si trova | Che cosa si è visto |
 |---|---|---|---|
@@ -37,6 +33,7 @@ Le note dicono che cosa è successo su macOS (Apple silicon) con una delle prime
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Progetta attività di Windows Workflow Foundation (CoreWF) | Apri un file `.xaml` di workflow | Funziona |
 | MewUI Designer | Progetta finestre Aprillz.MewUI | Apri un file `.mxaml` | Funziona |
 | [GTK Designer](#gtk-designer) | Progetta finestre per GTK 4 | Apri un file `.ui` per GTK 4 | Funziona su Windows |
+| [Uno and WinUI Designer](#uno-and-winui-designer) | Progetta XAML per Uno Platform e WinUI | Apri un file `.xaml` di un progetto di questo tipo | Nuovo in `v6.0.1` |
 | Class Diagram | Disegna i tipi di un progetto | **Diagramma delle classi** nel menu contestuale del progetto | Funziona, con lacune |
 | Profiler | Registra profili di CPU e allocazioni | **Analisi > Profiler** | Funziona, con lacune |
 | Code Coverage | Mostra quale codice è stato eseguito dai test | **Analisi > Test > Esegui tutti i test con code coverage** | Funziona, con lacune |
@@ -87,7 +84,7 @@ Trascina sui byte in una delle due colonne per selezionarli. La selezione è evi
 
 Entrambi si aprono con una vista di **progettazione** e una vista del codice affiancate, e una casella degli strumenti.
 
-- **Workflow Designer:** non c'è un modello per un workflow, quindi apri un file `.xaml` che ne contiene uno. La casella degli strumenti elenca 60 attività, e la riga di stato riporta il numero di attività del workflow.
+- **Workflow Designer:** crea un workflow da uno dei suoi modelli, oppure apri un file `.xaml` che ne contiene uno. La casella degli strumenti elenca 60 attività, e la riga di stato riporta il numero di attività del workflow.
 - **MewUI Designer:** l'anteprima disegna la finestra.
 
 **Trovare un difetto in un workflow.** Seleziona un'attività e scegli il pulsante **Punto di interruzione** sopra il design (Ctrl+E, B), poi **Esegui**. I pulsanti accanto proseguono:
@@ -101,7 +98,7 @@ Entrambi si aprono con una vista di **progettazione** e una vista del codice aff
 
 Un punto di interruzione ferma l'esecuzione prima che la sua attività venga eseguita, e resta sull'attività quando modifichi il workflow. Vengono mostrati anche i passaggi di un flowchart non collegati. Gli sviluppatori hanno provato un punto di interruzione ed **Esegui istruzione/routine** con la release `v6.0.0-rc12` su Windows. Gli altri pulsanti e il resto di questo paragrafo seguono le note della release e il codice sorgente.
 
-Quando il workflow si ferma, il design non scorre fino all'attività corrente. La riga sotto il design la nomina.
+La progettazione mostra l'attività in cui un'esecuzione si ferma.
 
 Il motore che esegue il workflow proviene da [Rehosted Workflow Designer](/it/openavalon/showcase#rehosted-workflow-designer) di Andrei Oros.
 
@@ -110,6 +107,12 @@ Il motore che esegue il workflow proviene da [Rehosted Workflow Designer](/it/op
 Aggiunge una scheda **Progettazione** ai file `.ui` creati per GTK 4. I file per GTK 3 si aprono solo nell'editor di testo. GTK 4 deve essere installato sul computer.
 
 Un oggetto che rinomini nel designer riceve il nuovo nome anche nel codice, e **Annulla** ripristina entrambi. Gli sviluppatori hanno aperto una finestra con il designer su Windows. Io non l'ho provato.
+
+Mentre trascini un controllo all'interno di un box, una linea mostra dove andrà. Serve OpenDevelop 6.0.1.
+
+### Designer per Uno e WinUI {#uno-and-winui-designer}
+
+È il designer XAML per i progetti Uno Platform su Windows, macOS e Linux, e per i progetti WinUI su Windows, con Hot Reload. Compila il progetto prima di aprirne lo XAML. L'anteprima di un progetto WinUI è sempre chiara. In **Strumenti > Opzioni**, mantieni l'host Surface, che è quello predefinito: l'host Microsoft WinUI non fa parte del componente aggiuntivo. Non ho provato questo componente aggiuntivo.
 
 ### Report designer {#report-designer}
 
@@ -123,15 +126,15 @@ Si lavora con il mouse:
 
 Un report di SharpDevelop 4 conserva ciò che questo designer non conosce quando lo salvi.
 
-Che cosa non funziona ancora:
+**Gruppi e ordinamento** si modificano in **Proprietà** o in una finestra di dialogo. L'anteprima mostra righe di esempio, non i dati del tuo database, ed esporta in PDF.
 
-- L'IDE non può esportare un report in PDF. È previsto per la prossima release dei componenti aggiuntivi.
-- Non puoi scegliere un file per un'immagine. Anche questo è previsto. In un report che ne ha uno, il file resta nel report.
-- Se un carattere del report non è presente sul computer, il salvataggio scrive nel file un altro carattere.
+Che cosa non funziona come potresti aspettarti:
+
+- `sum()` nel piè di pagina somma tutte le righe del report, non quelle della pagina, come in SharpDevelop 4.
 - Un elemento con un testo di più di 200 caratteri potrebbe non essere eliminabile.
 - **File > Apri** tramite i tasti, Ctrl+O, non fa nulla mentre il design ha lo stato attivo. Fai prima clic su un altro riquadro.
 
-Gli sviluppatori l'hanno provato su Windows con proprie build di OpenDevelop e del componente aggiuntivo. Con la release `v6.0.0-rc12` hanno spostato un elemento, salvato il report e aperto il menu del pulsante destro.
+Gli sviluppatori l'hanno provato su Windows con proprie build di OpenDevelop e del componente aggiuntivo. Con la release `v6.0.0-rc12` hanno spostato un elemento, salvato il report e aperto il menu del pulsante destro. Gli ultimi due punti dell'elenco sono stati osservati con quella release.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -181,7 +184,7 @@ Hot Reload è stato testato con un'app console .NET 10 in `container` di Apple s
 
 ### Database Explorer {#database-explorer-and-chat}
 
-Il riquadro mostra **Aggiungi connessione** e un nodo **Database**. Non è stata provata alcuna connessione.
+Il riquadro mostra **Aggiungi connessione...** e un nodo **Database**. Gli sviluppatori hanno creato una connessione a SQLite su Linux e macOS. Io non ne ho provata nessuna.
 
 [Chat](chat.md) fa parte di OpenDevelop e non è un componente aggiuntivo da installare.
 

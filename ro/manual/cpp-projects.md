@@ -34,7 +34,7 @@ Un fișier `.vcxproj` importă fișiere de reguli care vin numai cu instrumentel
 
 Așadar, un proiect C# care face referire la un proiect C++ nu este neapărat compilat cu SDK-ul .NET din opțiuni. Din același motiv, `dotnet build` eșuează pentru el.
 
-OpenDevelop întreabă `vswhere`, un program al Visual Studio Installer, despre instalările de pe calculator. Implicit, o ia pe cea mai nouă care are tot ce trebuie. O versiune de lansare are prioritate față de o versiune preliminară. Puteți și selecta una, sau un folder, în **Instrumente > Opțiuni > .NET SDK**, consultați [Instrumente de compilare în Windows](installation.md#build-tools).
+OpenDevelop întreabă `vswhere`, un program al Visual Studio Installer, despre instalările de pe calculator. Implicit, o ia pe cea mai nouă care are tot ce trebuie. O versiune de lansare are prioritate față de o versiune preliminară. Puteți și selecta una, sau un folder, în **Instrumente > Opțiuni > .NET SDK**, consultați [Instrumente de compilare în Windows](installation.md#build-tools). Suplimentul respectă această alegere cu OpenDevelop 6.0.1 sau mai nou.
 
 ## Găsiți defectul {#find-the-fault}
 

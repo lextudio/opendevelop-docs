@@ -14,19 +14,15 @@ OpenDevelop 6.0 repozitáři `lextudio/opendevelop-addins` důvěřuje hned od z
 
 Správce nabízí nejnovější vydání repozitáře. Pokud stále zobrazuje starší, zvolte **Aktualizovat**: seznam může pocházet z dřívější návštěvy.
 
-::: warning Seznam může být v OpenDevelopu 6.0.0 prázdný
-Pro verzi 6.0.0 žádné vydání doplňků neexistuje. Další je plánováno pro 6.0.1 spolu s OpenDevelopem 6.0.1. Do té doby je nejnovějším vydáním `v6.0.0-rc12`, které je označeno jako předběžné, a OpenDevelop 6.0.0 zpočátku předběžné verze neuvádí. Chcete-li ho vidět, vyberte ve správci **Zobrazit předběžné verze**. Zda tyto doplňky fungují v 6.0.0, zatím vyzkoušeno nebylo.
-:::
-
-Doplňky z vydání `v6.0.0-rc12` nemusí fungovat ve verzích před 6.0.0.
+Aktuální vydání je `v6.0.1`. Je to první stabilní vydání těchto doplňků a funguje s OpenDevelopem 6.0.0 a novějším. Jeho [poznámky k vydání](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) uvádějí změny a známé problémy.
 
 Doplněk, který nepodporuje váš systém, se nenainstaluje. V macOS zobrazí **C++ Binding** hlášení „Cpp Binding cannot be installed here: it supports only windows, and this is macos.“ **File Type Registerer** se v macOS také nenainstaluje.
 
-19 doplňků z vydání `v6.0.0-rc12` dohromady představuje stahování o velikosti asi 123 MB. Z toho samotné Stride Game Studio má 70 MB.
+20 doplňků z vydání `v6.0.1` dohromady představuje stahování o velikosti asi 240 MB. Z toho návrhář pro Uno a WinUI má 117 MB a Stride Game Studio 70 MB.
 
 ## Doplňky {#the-addins}
 
-Poznámky říkají, co se stalo v macOS (čip Apple) s ranou testovací verzí OpenDevelopu 6.0, pokud neuvádějí jinak. Ve Windows vývojáři nainstalovali Správcem doplňků tři doplňky z vydání `v6.0.0-rc12` do pozdní testovací verze 6.0.0: C++ Binding, Reporting a Workflow Designer. Všechny tři se načetly. O něco starší sestavení ostatních se tam také načetla. Linux nikdo nezkoušel.
+Poslední sloupec pochází z dřívějších testovacích sestavení a kandidátů na vydání, ne z vydání `v6.0.1`: jeho doplňky jsem zatím neinstaloval. Pokud není uveden jiný systém, jde o macOS (čip Apple). Ve Windows vývojáři nainstalovali Správcem doplňků tři doplňky z vydání `v6.0.0-rc12` do pozdní testovací verze 6.0.0: C++ Binding, Reporting a Workflow Designer. Všechny tři se načetly. O něco starší sestavení ostatních se tam také načetla. Linux nikdo nezkoušel.
 
 | Doplněk | Co dělá | Kde ho najdete | Co se ukázalo |
 |---|---|---|---|
@@ -37,6 +33,7 @@ Poznámky říkají, co se stalo v macOS (čip Apple) s ranou testovací verzí 
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Navrhuje aktivity Windows Workflow Foundation (CoreWF) | Otevřete soubor `.xaml` pracovního postupu | Funguje |
 | MewUI Designer | Navrhuje okna Aprillz.MewUI | Otevřete soubor `.mxaml` | Funguje |
 | [GTK Designer](#gtk-designer) | Navrhuje okna pro GTK 4 | Otevřete soubor `.ui` pro GTK 4 | Funguje ve Windows |
+| [Návrhář pro Uno a WinUI](#uno-and-winui-designer) | Navrhuje XAML pro Uno Platform a WinUI | Otevřete soubor `.xaml` takového projektu | Novinka ve vydání `v6.0.1` |
 | Diagram tříd | Kreslí typy projektu | **Diagram tříd** v kontextové nabídce projektu | Funguje, s mezerami |
 | Profiler | Zaznamenává profily CPU a alokací | **Analýza > Profiler** | Funguje, s mezerami |
 | Pokrytí kódu | Ukazuje, který kód testy spustily | **Analýza > Test > Spustit všechny testy s pokrytím kódu** | Funguje, s mezerami |
@@ -87,7 +84,7 @@ Přetažením přes bajty v kterémkoli sloupci je vyberete. Výběr se v tomto 
 
 Oba se otevírají se zobrazením **Návrh** a zdrojovým zobrazením vedle sebe a s panelem nástrojů.
 
-- **Workflow Designer:** Šablona pro pracovní postup neexistuje, proto otevřete soubor `.xaml`, který nějaký obsahuje. Panel nástrojů uvádí 60 aktivit a stavový řádek hlásí počet aktivit v pracovním postupu.
+- **Workflow Designer:** Vytvořte pracovní postup z některé z jeho šablon, nebo otevřete soubor `.xaml`, který nějaký obsahuje. Panel nástrojů uvádí 60 aktivit a stavový řádek hlásí počet aktivit v pracovním postupu.
 - **MewUI Designer:** náhled vykresluje okno.
 
 **Nalezení chyby v pracovním postupu.** Vyberte aktivitu a zvolte tlačítko **Zarážka** nad návrhem (Ctrl+E, B) a potom **Spustit**. Tlačítka vedle pokračují takto:
@@ -101,7 +98,7 @@ Oba se otevírají se zobrazením **Návrh** a zdrojovým zobrazením vedle sebe
 
 Zarážka zastaví před spuštěním své aktivity a zůstává u aktivity, i když pracovní postup změníte. Zobrazují se i kroky vývojového diagramu, které nejsou propojené. Vývojáři vyzkoušeli zarážku a **Krokovat bez vnoření** s vydáním `v6.0.0-rc12` ve Windows. Ostatní tlačítka a zbytek tohoto odstavce vycházejí z poznámek k vydání a ze zdrojového kódu.
 
-Když se pracovní postup zastaví, návrh se neposune na aktuální aktivitu. Jmenuje ji řádek pod návrhem.
+Návrhové zobrazení ukazuje aktivitu, na které se běh zastaví.
 
 Engine, který pracovní postup spouští, pochází z [Rehosted Workflow Designer](/cs/openavalon/showcase#rehosted-workflow-designer) od Andreie Orose.
 
@@ -110,6 +107,12 @@ Engine, který pracovní postup spouští, pochází z [Rehosted Workflow Design
 Přidává kartu **Návrh** k souborům `.ui` vytvořeným pro GTK 4. Soubory pro GTK 3 se otevírají jen v textovém editoru. Ve vašem počítači musí být nainstalováno GTK 4.
 
 Objekt, který v návrháři přejmenujete, dostane nový název i v kódu a **Zpět** vrátí obojí. Vývojáři otevřeli okno pomocí návrháře ve Windows. Já jsem to nezkoušel.
+
+Když táhnete ovládací prvek uvnitř kontejneru typu box, čára ukazuje, kam se umístí. Vyžaduje to OpenDevelop 6.0.1.
+
+### Návrhář pro Uno a WinUI {#uno-and-winui-designer}
+
+Je to návrhář XAML pro projekty Uno Platform ve Windows, macOS a Linuxu a pro projekty WinUI ve Windows, s Hot Reload. Než otevřete XAML projektu, projekt sestavte. Náhled projektu WinUI je vždy světlý. V části **Nástroje > Možnosti** ponechte hostitele Surface, který je výchozí: hostitel Microsoft WinUI není součástí doplňku. Tento doplněk jsem nevyzkoušel.
 
 ### Návrhář sestav {#report-designer}
 
@@ -123,15 +126,15 @@ Pracujete myší:
 
 Sestava ze SharpDevelopu 4 si při uložení zachová to, co tento návrhář nezná.
 
-Co zatím nefunguje:
+**Skupiny a řazení** se upravují ve **Vlastnostech** nebo v dialogovém okně. Náhled zobrazuje ukázkové řádky, ne data z vaší databáze, a exportuje do PDF.
 
-- IDE neumí exportovat sestavu do PDF. To je plánováno do dalšího vydání doplňků.
-- Nelze zvolit soubor pro obrázek. I to je plánováno. V sestavě, která nějaký má, soubor v sestavě zůstane.
-- Pokud některé písmo sestavy není ve vašem počítači, uložení zapíše do souboru jiné písmo.
+Co nemusí fungovat podle očekávání:
+
+- `sum()` v zápatí stránky sčítá všechny řádky sestavy, ne řádky stránky, stejně jako v SharpDevelopu 4.
 - Položku s textem delším než 200 znaků se nemusí podařit odstranit.
 - **Soubor > Otevřít** klávesami Ctrl+O nedělá nic, dokud má fokus návrh. Nejdřív klikněte do jiného panelu.
 
-Vývojáři to vyzkoušeli ve Windows s vlastními sestaveními OpenDevelopu a doplňku. S vydáním `v6.0.0-rc12` přesunuli položku, uložili sestavu a otevřeli nabídku po kliknutí pravým tlačítkem.
+Vývojáři to vyzkoušeli ve Windows s vlastními sestaveními OpenDevelopu a doplňku. S vydáním `v6.0.0-rc12` přesunuli položku, uložili sestavu a otevřeli nabídku po kliknutí pravým tlačítkem. Poslední dva body seznamu byly pozorovány s tímto vydáním.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -181,7 +184,7 @@ Hot Reload byl otestován s konzolovou aplikací .NET 10 v `container` od Applu 
 
 ### Průzkumník databáze {#database-explorer-and-chat}
 
-Panel zobrazuje **Přidat připojení...** a uzel **Databáze**. Žádné připojení vyzkoušeno nebylo.
+Panel zobrazuje **Přidat připojení...** a uzel **Databáze**. Vývojáři vytvořili připojení k SQLite v Linuxu a macOS. Já jsem žádné nevyzkoušel.
 
 [Chat](chat.md) je součástí OpenDevelopu, ne doplňkem, který instalujete.
 

@@ -40,7 +40,7 @@ So a C# project that refers to a C++ project is not necessarily built with the .
 For the same reason, `dotnet build` fails for it.
 
 OpenDevelop asks `vswhere`, a program of the Visual Studio Installer, for the installations on your computer. By default, it takes the newest one that has everything it needs. A release comes before a preview. You can also select one, or a folder, in
-**Tools > Options > .NET SDK**, see [Build Tools on Windows](installation.md#build-tools).
+**Tools > Options > .NET SDK**, see [Build Tools on Windows](installation.md#build-tools). The AddIn follows this choice with OpenDevelop 6.0.1 or later.
 
 ## Find the fault {#find-the-fault}
 

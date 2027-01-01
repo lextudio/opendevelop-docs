@@ -14,19 +14,15 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 管理器提供仓库的最新发布版本。如果列出的还是旧版本，请选择**刷新**：列表可能是上次保存下来的。
 
-::: warning OpenDevelop 6.0.0 中的列表可能是空的
-没有专为 6.0.0 发布的插件。下一个插件版本计划是 6.0.1，与 OpenDevelop 6.0.1 一起发布。在此之前，最新的插件版本是 `v6.0.0-rc12`，它被标记为预发布版本，而 OpenDevelop 6.0.0 默认不列出预发布版本。要看到它，请在管理器中勾选**显示预发行版**。还没有人试过这些插件在 6.0.0 中能否正常使用。
-:::
-
-`v6.0.0-rc12` 版本的插件在 6.0.0 之前的版本中可能无法使用。
+当前版本是 `v6.0.1`。它是这些插件的第一个稳定版本，适用于 OpenDevelop 6.0.0 及更高版本。它的[发行说明](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)列出了更改和已知问题。
 
 不支持你所用系统的插件不会被安装。在 macOS 上，**C++ Binding** 显示 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."。**File Type Registerer** 在 macOS 上同样无法安装。
 
-`v6.0.0-rc12` 的 19 个插件下载大小合计约 123 MB，其中 Stride Game Studio 就占 70 MB。
+`v6.0.1` 的 20 个插件下载大小合计约 240 MB，其中 Uno 和 WinUI 设计器占 117 MB，Stride Game Studio 占 70 MB。
 
 ## 插件列表 {#the-addins}
 
-除非另有说明，最后一列是在 macOS（Apple 芯片）上用 OpenDevelop 6.0 的早期测试版时的情况。在 Windows 上，开发者在 6.0.0 的较晚测试版中，用插件管理器安装过 `v6.0.0-rc12` 版本的三个插件：C++ Binding、Reporting 和 Workflow Designer，都能加载。其他插件稍早的版本在那里也都能加载。Linux 上没有人试过。
+最后一列来自较早的测试版和候选版本，而不是 `v6.0.1`：我还没有安装过它的插件。没有指明其他系统时，指的是 macOS（Apple 芯片）。在 Windows 上，开发者在 6.0.0 的较晚测试版中，用插件管理器安装过 `v6.0.0-rc12` 版本的三个插件：C++ Binding、Reporting 和 Workflow Designer，都能加载。其他插件稍早的版本在那里也都能加载。Linux 上没有人试过。
 
 | 插件 | 功能 | 在哪里找到 | 试用情况 |
 |---|---|---|---|
@@ -37,6 +33,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | 设计 Windows Workflow Foundation（CoreWF）活动 | 打开工作流 `.xaml` 文件 | 可用 |
 | MewUI Designer | 设计 Aprillz.MewUI 窗口 | 打开 `.mxaml` 文件 | 可用 |
 | [GTK Designer](#gtk-designer) | 设计 GTK 4 窗口 | 打开 GTK 4 的 `.ui` 文件 | 在 Windows 上可用 |
+| [Uno 和 WinUI 设计器](#uno-and-winui-designer) | 为 Uno Platform 和 WinUI 设计 XAML | 打开此类项目的 `.xaml` 文件 | `v6.0.1` 中新增 |
 | 类图 | 绘制项目中的类型 | 项目右键菜单中的**类图** | 可用，有缺漏 |
 | 性能探查器 | 记录 CPU 和内存分配分析数据 | **分析 > 性能探查器** | 可用，有缺漏 |
 | 代码覆盖率 | 显示测试运行了哪些代码 | **分析 > 测试 > 运行所有代码覆盖率测试** | 可用，有缺漏 |
@@ -87,7 +84,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 两者都以**设计**视图和源码视图并排打开，并带工具箱。
 
-- **Workflow Designer：** 没有工作流模板，请打开已有的工作流 `.xaml` 文件。工具箱列出 60 个活动，状态栏报告工作流中的活动数。
+- **Workflow Designer：** 从它的某个模板创建工作流，或打开包含工作流的 `.xaml` 文件。工具箱列出 60 个活动，状态栏报告工作流中的活动数。
 - **MewUI Designer：** 预览绘制窗口。
 
 **查找工作流中的错误。** 选中一个活动，点设计视图上方的 **Breakpoint** 按钮（Ctrl+E, B），再点 **Run**。停下之后，用旁边的按钮继续：
@@ -101,7 +98,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 断点会在活动运行之前停下，修改工作流后断点仍留在原来的活动上。流程图中没有连接的步骤也会显示出来。开发者在 Windows 上用 `v6.0.0-rc12` 版本试过断点和 **Step Over**。其他按钮和本段其余内容来自发布说明和源代码。
 
-工作流停下时，设计视图不会自动滚动到当前活动。设计视图下方的一行文字会写出它的名称。
+设计视图会显示运行停在哪个活动上。
 
 运行工作流的引擎来自 Andrei Oros 的 [Rehosted Workflow Designer](/zh-hans/openavalon/showcase#rehosted-workflow-designer)。
 
@@ -110,6 +107,12 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 它为 GTK 4 的 `.ui` 文件添加**设计**选项卡。GTK 3 的文件只在文本编辑器中打开。计算机上必须装有 GTK 4。
 
 在设计器中重命名对象时，代码中的名称会一起修改，**撤消**会同时恢复两者。开发者在 Windows 上用这个设计器打开过一个窗口。我没有试过。
+
+在框内拖动控件时，会有一条线显示它将放到哪里。这需要 OpenDevelop 6.0.1。
+
+### Uno 和 WinUI 设计器 {#uno-and-winui-designer}
+
+它是 XAML 设计器，用于 Windows、macOS 和 Linux 上的 Uno Platform 项目，以及 Windows 上的 WinUI 项目，支持 Hot Reload。打开项目的 XAML 之前，请先生成项目。WinUI 项目的预览始终是浅色的。在**工具 > 选项**中，保留默认的 Surface host：Microsoft WinUI host 不包含在此插件中。我没有试过这个插件。
 
 ### 报表设计器 {#report-designer}
 
@@ -123,15 +126,15 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 保存用 SharpDevelop 4 制作的报表时，这个设计器不认识的内容会保留下来。
 
-目前还不能做到的：
+**分组和排序**在**属性**或对话框中编辑。预览显示的是示例行，而不是你数据库中的数据，并且可以导出为 PDF。
 
-- IDE 不能把报表导出为 PDF。计划在下一个插件版本中提供。
-- 不能为图片选择文件，这也在计划中。如果报表里已经指定了图片文件，它会保留。
-- 如果计算机上没有报表使用的某种字体，保存时会把另一种字体写进文件。
+可能与你预期不同的地方：
+
+- 页脚中的 `sum()` 累加的是报表的所有行，而不是当前页的行，与 SharpDevelop 4 相同。
 - 文字超过 200 个字符的项目可能无法删除。
 - 焦点在设计视图中时，按 Ctrl+O（打开文件）没有反应。请先点一下别的面板。
 
-开发者在 Windows 上用自己生成的 OpenDevelop 和这个插件试过。用 `v6.0.0-rc12` 版本时，他们试过移动项目、保存报表和打开右键菜单。
+开发者在 Windows 上用自己生成的 OpenDevelop 和这个插件试过。用 `v6.0.0-rc12` 版本时，他们试过移动项目、保存报表和打开右键菜单。列表中的最后两点是在该版本中看到的。
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -181,7 +184,7 @@ OpenDevelop 的开发者在 macOS 上用 `v6.0.0-rc9` 版本打开过场景。�
 
 ### 数据库资源管理器 {#database-explorer-and-chat}
 
-面板显示**添加连接...** 和一个**数据库**节点。没有试过任何连接。
+面板显示**添加连接...** 和一个**数据库**节点。开发者在 Linux 和 macOS 上建立过到 SQLite 的连接。我没有试过。
 
 [聊天](chat.md)是 OpenDevelop 的一部分，不是需要安装的插件。
 

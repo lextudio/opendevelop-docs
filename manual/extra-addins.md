@@ -18,21 +18,17 @@ OpenDevelop 6.0 trusts `lextudio/opendevelop-addins` out of the box. Its AddIns 
 
 The manager offers the newest release of the repository. If it still shows an older one, choose **Refresh**: the list can come from an earlier visit.
 
-::: warning The list can be empty in OpenDevelop 6.0.0
-There is no release of the AddIns for 6.0.0. The next one is planned for 6.0.1, together with OpenDevelop 6.0.1. Until then, the newest release is
-`v6.0.0-rc12`, which is marked as a prerelease, and OpenDevelop 6.0.0 does not list prereleases at first. To see it, select **Show prereleases** in the manager. That these AddIns work in 6.0.0 has not been tried yet.
-:::
-
-The AddIns of release `v6.0.0-rc12` may not work in versions before 6.0.0.
+The current release is `v6.0.1`. It is the first stable release of these AddIns, and it works with OpenDevelop 6.0.0 and later. Its
+[release notes](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) list the changes and the known problems.
 
 An AddIn that does not support your system is not installed. On macOS, **C++ Binding** shows "Cpp Binding cannot be installed
 here: it supports only windows, and this is macos." **File Type Registerer** is not installed on macOS either.
 
-The 19 AddIns of `v6.0.0-rc12` are together a download of about 123 MB. Stride Game Studio alone is 70 MB of it.
+The 20 AddIns of `v6.0.1` are together a download of about 240 MB. The Uno and WinUI designer is 117 MB of it, and Stride Game Studio 70 MB.
 
 ## The AddIns {#the-addins}
 
-The notes say what happened on macOS (Apple silicon) with an early test version of OpenDevelop 6.0, if they name nothing else. On Windows, the developers installed three AddIns of release
+The last column is from earlier test builds and release candidates, not from `v6.0.1`: I have not installed its AddIns yet. Without another system named, it means macOS (Apple silicon). On Windows, the developers installed three AddIns of release
 `v6.0.0-rc12` with the AddIn Manager, in a late test version of 6.0.0: C++ Binding, Reporting and Workflow Designer. All three loaded. Slightly older builds of the others loaded there too. Nobody has tried Linux.
 
 | AddIn | What it does | Where to find it | What was seen |
@@ -44,6 +40,7 @@ The notes say what happened on macOS (Apple silicon) with an early test version 
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Designs Windows Workflow Foundation (CoreWF) activities | Open a workflow `.xaml` file | Works |
 | MewUI Designer | Designs Aprillz.MewUI windows | Open a `.mxaml` file | Works |
 | [GTK Designer](#gtk-designer) | Designs windows for GTK 4 | Open a `.ui` file for GTK 4 | Works on Windows |
+| [Uno and WinUI Designer](#uno-and-winui-designer) | Designs XAML for Uno Platform and WinUI | Open a `.xaml` file of such a project | New in `v6.0.1` |
 | Class Diagram | Draws the types of a project | **Class Diagram** in the project's context menu | Works, with gaps |
 | Profiler | Records CPU and allocation profiles | **Analysis > Profiler** | Works, with gaps |
 | Code Coverage | Shows which code the tests ran | **Analysis > Test > Run all tests with code coverage** | Works, with gaps |
@@ -101,7 +98,7 @@ scrolled. Copying bytes was not tried.
 
 Both open with a **Design** and a source view side by side, and a toolbox.
 
-- **Workflow Designer:** There is no template for a workflow, so open a `.xaml` file that has one. The toolbox lists 60 activities, and the status line reports the number of activities in the
+- **Workflow Designer:** Create a workflow from one of its templates, or open a `.xaml` file that has one. The toolbox lists 60 activities, and the status line reports the number of activities in the
   workflow.
 - **MewUI Designer:** the preview draws the window.
 
@@ -116,7 +113,7 @@ Both open with a **Design** and a source view side by side, and a toolbox.
 
 A breakpoint stops before its activity runs, and it stays with the activity when you change the workflow. Steps of a flowchart that are not connected are shown too. The developers tried a breakpoint and **Step Over** with release `v6.0.0-rc12` on Windows. The other buttons and the rest of this paragraph follow the notes of the release and the source.
 
-When the workflow stops, the design does not scroll to the current activity. The line below the design names it.
+The design shows the activity at which a run stops.
 
 The engine that runs the workflow comes from [Rehosted Workflow Designer](/openavalon/showcase#rehosted-workflow-designer) by Andrei Oros.
 
@@ -125,6 +122,14 @@ The engine that runs the workflow comes from [Rehosted Workflow Designer](/opena
 It adds a **Design** tab to `.ui` files that are made for GTK 4. Files for GTK 3 open in the text editor only. GTK 4 has to be installed on your computer.
 
 An object that you rename in the designer gets the new name in the code too, and **Undo** takes both back. The developers opened a window with the designer on Windows. I have not tried it.
+
+While you drag a control inside a box, a line shows where it will go. This needs OpenDevelop 6.0.1.
+
+### Uno and WinUI designer {#uno-and-winui-designer}
+
+It is the XAML designer for Uno Platform projects on Windows, macOS and Linux, and for WinUI projects on Windows, with Hot Reload.
+Build the project before you open its XAML. The preview of a WinUI project is always light. In **Tools > Options**, keep the Surface host,
+which is the default: the Microsoft WinUI host is not part of the AddIn. I have not tried this AddIn.
 
 ### Report designer {#report-designer}
 
@@ -138,15 +143,15 @@ You work with the mouse:
 
 A report from SharpDevelop 4 keeps what this designer does not know when you save it.
 
-What does not work yet:
+**Groups and sorting** are edited in **Properties** or in a dialog. The preview shows sample rows, not data from your database, and it exports to PDF.
 
-- The IDE cannot export a report to PDF. This is planned for the next release of the AddIns.
-- You cannot choose a file for a picture. This is planned too. In a report that has one, the file stays in the report.
-- If a font of the report is not on your computer, saving writes another font into the file.
+What does not work as you may expect:
+
+- `sum()` in the page footer adds up all rows of the report, not those of the page, as in SharpDevelop 4.
 - An item with a text of more than 200 characters may fail to be deleted.
 - **File > Open** by its keys, Ctrl+O, does nothing while the design has the focus. Click another pad first.
 
-The developers tried this on Windows with their own builds of OpenDevelop and the AddIn. With release `v6.0.0-rc12`, they moved an item, saved the report and opened the right-click menu.
+The developers tried this on Windows with their own builds of OpenDevelop and the AddIn. With release `v6.0.0-rc12`, they moved an item, saved the report and opened the right-click menu. The last two points of the list were seen with that release.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -209,7 +214,7 @@ and Linux were not tested.
 
 ### Database Explorer {#database-explorer-and-chat}
 
-The pad shows **Add connection...** and a **Databases** node. No connection was tried.
+The pad shows **Add connection...** and a **Databases** node. The developers made a connection to SQLite on Linux and macOS. I have not tried one.
 
 [Chat](chat.md) is part of OpenDevelop and not an AddIn that you install.
 

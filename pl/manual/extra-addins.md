@@ -14,19 +14,15 @@ OpenDevelop 6.0 od razu ufa `lextudio/opendevelop-addins`. Jego dodatki są wymi
 
 Menedżer oferuje najnowsze wydanie repozytorium. Jeśli nadal pokazuje starsze, wybierz **Odśwież**: lista może pochodzić z wcześniejszej wizyty.
 
-::: warning Lista może być pusta w OpenDevelop 6.0.0
-Nie ma wydania dodatków dla 6.0.0. Następne jest planowane dla 6.0.1, razem z OpenDevelop 6.0.1. Do tego czasu najnowszym wydaniem jest `v6.0.0-rc12`, oznaczone jako wydanie wstępne, a OpenDevelop 6.0.0 początkowo nie wymienia wydań wstępnych. Aby je zobaczyć, zaznacz w menedżerze **Pokaż wersje wstępne**. Tego, że te dodatki działają w 6.0.0, jeszcze nie sprawdzono.
-:::
-
-Dodatki z wydania `v6.0.0-rc12` mogą nie działać w wersjach wcześniejszych niż 6.0.0.
+Bieżące wydanie to `v6.0.1`. Jest to pierwsze stabilne wydanie tych dodatków i działa z OpenDevelop 6.0.0 i nowszymi. Jego [informacje o wydaniu](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) wymieniają zmiany i znane problemy.
 
 Dodatek, który nie obsługuje Twojego systemu, nie jest instalowany. W macOS **C++ Binding** pokazuje „Cpp Binding cannot be installed here: it supports only windows, and this is macos.” **File Type Registerer** też nie instaluje się w macOS.
 
-19 dodatków z `v6.0.0-rc12` to razem około 123 MB do pobrania. Samo Stride Game Studio to z tego 70 MB.
+20 dodatków z `v6.0.1` to razem około 240 MB do pobrania. Projektant Uno i WinUI to z tego 117 MB, a Stride Game Studio 70 MB.
 
 ## Dodatki {#the-addins}
 
-Uwagi mówią, co działo się w systemie macOS (Apple silicon) z wczesną testową wersją OpenDevelop 6.0, jeśli nie wymieniają nic innego. W Windows programiści zainstalowali trzy dodatki z wydania `v6.0.0-rc12` za pomocą Menedżera dodatków, w późnej testowej wersji 6.0.0: C++ Binding, Reporting i Workflow Designer. Wszystkie trzy się wczytały. Nieco starsze kompilacje pozostałych też się tam wczytały. Nikt nie wypróbował Linux.
+Ostatnia kolumna pochodzi z wcześniejszych kompilacji testowych i kandydatów do wydania, a nie z `v6.0.1`: nie zainstalowałem jeszcze dodatków z tego wydania. Jeśli nie wymieniono innego systemu, chodzi o macOS (Apple silicon). W Windows programiści zainstalowali trzy dodatki z wydania `v6.0.0-rc12` za pomocą Menedżera dodatków, w późnej testowej wersji 6.0.0: C++ Binding, Reporting i Workflow Designer. Wszystkie trzy się wczytały. Nieco starsze kompilacje pozostałych też się tam wczytały. Nikt nie wypróbował Linux.
 
 | Dodatek | Działanie | Gdzie go znaleźć | Co zaobserwowano |
 |---|---|---|---|
@@ -37,6 +33,7 @@ Uwagi mówią, co działo się w systemie macOS (Apple silicon) z wczesną testo
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Projektuje działania Windows Workflow Foundation (CoreWF) | Otwórz plik `.xaml` przepływu pracy | Działa |
 | MewUI Designer | Projektuje okna Aprillz.MewUI | Otwórz plik `.mxaml` | Działa |
 | [GTK Designer](#gtk-designer) | Projektuje okna dla GTK 4 | Otwórz plik `.ui` dla GTK 4 | Działa w Windows |
+| [Projektant Uno i WinUI](#uno-and-winui-designer) | Projektuje XAML dla Uno Platform i WinUI | Otwórz plik `.xaml` takiego projektu | Nowość w `v6.0.1` |
 | Diagram klas | Rysuje typy projektu | **Diagram klas** w menu kontekstowym projektu | Działa, z brakami |
 | Profiler | Rejestruje profile CPU i alokacji | **Analiza > Profiler** | Działa, z brakami |
 | Pokrycie kodu | Pokazuje, który kod wykonały testy | **Analiza > Test > Uruchom wszystkie testy z pokryciem kodu** | Działa, z brakami |
@@ -87,7 +84,7 @@ Przeciągnij po bajtach w dowolnej kolumnie, aby je zaznaczyć. Zaznaczenie jest
 
 Oba otwierają się z widokami **Projekt** i źródłowym obok siebie oraz z przybornikiem.
 
-- **Workflow Designer:** nie ma szablonu przepływu pracy, więc otwórz plik `.xaml`, który go zawiera. Przybornik wymienia 60 działań, a wiersz stanu podaje liczbę działań w przepływie pracy.
+- **Workflow Designer:** utwórz przepływ pracy z jednego z jego szablonów albo otwórz plik `.xaml`, który go zawiera. Przybornik wymienia 60 działań, a wiersz stanu podaje liczbę działań w przepływie pracy.
 - **MewUI Designer:** podgląd rysuje okno.
 
 **Znajdowanie usterki w przepływie pracy.** Zaznacz działanie i wybierz przycisk **Punkt przerwania** nad projektem (Ctrl+E, B), a potem **Uruchom**. Przyciski obok pozwalają iść dalej:
@@ -101,7 +98,7 @@ Oba otwierają się z widokami **Projekt** i źródłowym obok siebie oraz z prz
 
 Punkt przerwania zatrzymuje przed wykonaniem swojego działania i pozostaje z działaniem, gdy zmieniasz przepływ pracy. Pokazywane są też niepołączone kroki schematu blokowego. Programiści wypróbowali punkt przerwania i **Przekrocz** z wydaniem `v6.0.0-rc12` w Windows. Pozostałe przyciski i reszta tego akapitu pochodzą z informacji o wydaniu i ze źródeł.
 
-Gdy przepływ pracy się zatrzymuje, projekt nie przewija się do bieżącego działania. Nazywa je wiersz pod projektem.
+Widok projektu pokazuje działanie, na którym zatrzymuje się uruchomienie.
 
 Silnik wykonujący przepływ pracy pochodzi z [Rehosted Workflow Designer](/pl/openavalon/showcase#rehosted-workflow-designer) Andreia Orosa.
 
@@ -110,6 +107,12 @@ Silnik wykonujący przepływ pracy pochodzi z [Rehosted Workflow Designer](/pl/o
 Dodaje kartę **Projekt** do plików `.ui` utworzonych dla GTK 4. Pliki dla GTK 3 otwierają się tylko w edytorze tekstu. GTK 4 musi być zainstalowany na Twoim komputerze.
 
 Obiekt, którego nazwę zmienisz w projektancie, otrzymuje nową nazwę także w kodzie, a **Cofnij** cofa obie zmiany. Programiści otworzyli okno w projektancie w Windows. Ja tego nie wypróbowałem.
+
+Gdy przeciągasz kontrolkę wewnątrz pojemnika typu box, linia pokazuje, gdzie trafi. Wymaga to OpenDevelop 6.0.1.
+
+### Projektant Uno i WinUI {#uno-and-winui-designer}
+
+Jest to projektant XAML dla projektów Uno Platform w systemach Windows, macOS i Linux oraz dla projektów WinUI w systemie Windows, z Hot Reload. Zbuduj projekt, zanim otworzysz jego XAML. Podgląd projektu WinUI jest zawsze jasny. W **Narzędzia > Opcje** zostaw hosta Surface, który jest domyślny: host Microsoft WinUI nie jest częścią dodatku. Nie wypróbowałem tego dodatku.
 
 ### Projektant raportów {#report-designer}
 
@@ -123,15 +126,15 @@ Pracuje się myszą:
 
 Raport z SharpDevelop 4 przy zapisie zachowuje to, czego ten projektant nie zna.
 
-Co jeszcze nie działa:
+**Grupy i sortowanie** edytuje się we **Właściwościach** lub w oknie dialogowym. Podgląd pokazuje przykładowe wiersze, a nie dane z Twojej bazy danych, i eksportuje do PDF.
 
-- Środowisko IDE nie potrafi eksportować raportu do PDF. Jest to planowane w następnym wydaniu dodatków.
-- Nie można wybrać pliku dla obrazu. To też jest planowane. W raporcie, który go ma, plik pozostaje w raporcie.
-- Jeśli czcionki raportu nie ma na Twoim komputerze, zapisywanie wpisuje do pliku inną czcionkę.
+Co może nie działać tak, jak można się spodziewać:
+
+- `sum()` w stopce strony sumuje wszystkie wiersze raportu, a nie wiersze strony, tak jak w SharpDevelop 4.
 - Elementu z tekstem dłuższym niż 200 znaków może nie dać się usunąć.
 - **Plik > Otwórz** skrótem Ctrl+O nic nie robi, gdy fokus ma projekt. Najpierw kliknij inny panel.
 
-Programiści wypróbowali to w Windows z własnymi kompilacjami OpenDevelop i dodatku. Z wydaniem `v6.0.0-rc12` przenieśli element, zapisali raport i otworzyli menu prawego przycisku.
+Programiści wypróbowali to w Windows z własnymi kompilacjami OpenDevelop i dodatku. Z wydaniem `v6.0.0-rc12` przenieśli element, zapisali raport i otworzyli menu prawego przycisku. Dwa ostatnie punkty listy zaobserwowano w tym wydaniu.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -181,7 +184,7 @@ Hot Reload przetestowano z aplikacją konsolową .NET 10 w narzędziu `container
 
 ### Eksplorator baz danych {#database-explorer-and-chat}
 
-Panel pokazuje **Dodaj połączenie...** i węzeł **Bazy danych**. Nie wypróbowano żadnego połączenia.
+Panel pokazuje **Dodaj połączenie...** i węzeł **Bazy danych**. Programiści utworzyli połączenie z SQLite w systemach Linux i macOS. Ja żadnego nie wypróbowałem.
 
 [Czat](chat.md) jest częścią OpenDevelop, a nie dodatkiem, który się instaluje.
 

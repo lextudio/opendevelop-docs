@@ -34,7 +34,7 @@ Soubor `.vcxproj` importuje soubory pravidel, které jsou jen součástí nástr
 
 Projekt C#, který odkazuje na projekt C++, tedy nemusí být sestaven sadou .NET SDK z možností. Ze stejného důvodu na něm `dotnet build` selže.
 
-OpenDevelop se na instalace ve vašem počítači ptá programu `vswhere` z instalačního programu Visual Studia. Ve výchozím nastavení vezme nejnovější instalaci, která má všechno potřebné. Finální vydání má přednost před verzí Preview. Instalaci nebo složku můžete také vybrat v části **Nástroje > Možnosti > .NET SDK**, viz [Build Tools ve Windows](installation.md#build-tools).
+OpenDevelop se na instalace ve vašem počítači ptá programu `vswhere` z instalačního programu Visual Studia. Ve výchozím nastavení vezme nejnovější instalaci, která má všechno potřebné. Finální vydání má přednost před verzí Preview. Instalaci nebo složku můžete také vybrat v části **Nástroje > Možnosti > .NET SDK**, viz [Build Tools ve Windows](installation.md#build-tools). Doplněk se touto volbou řídí v OpenDevelopu 6.0.1 nebo novějším.
 
 ## Hledání chyby {#find-the-fault}
 

@@ -7881,10 +7881,10 @@
         <target>Quindi un progetto C# che fa riferimento a un progetto C++ non viene necessariamente compilato con il <mrk id="m1" translate="no">.NET</mrk> SDK delle opzioni. Per lo stesso motivo, `dotnet build` non riesce a compilarlo.</target>
       </segment>
     </unit>
-    <unit id="u-a9b2822746aa" name="how-it-works/0aab654673aa" its:tool="Claude Sonnet 5.6" lx:written="32fb4e643f97">
+    <unit id="u-a9b2822746aa" name="how-it-works/0aab654673aa" its:tool="Claude Sonnet 5.6" lx:written="17f9093801a0">
       <segment state="translated">
-        <source>OpenDevelop asks `<mrk id="m1" translate="no">vswhere</mrk>`, a program of the Visual Studio Installer, for the installations on your computer. By default, it takes the newest one that has everything it needs. A release comes before a preview. You can also select one, or a folder, in **Tools &gt; Options &gt; <mrk id="m2" translate="no">.NET</mrk> SDK**, see [Build Tools on Windows](<mrk id="m3" translate="no">installation.md</mrk>#build-tools).</source>
-        <target>OpenDevelop chiede a `<mrk id="m1" translate="no">vswhere</mrk>`, un programma di Visual Studio Installer, le installazioni presenti sul computer. Per impostazione predefinita, prende la più recente che ha tutto ciò che serve. Una release ha la precedenza su un'anteprima. Puoi anche selezionarne una, o una cartella, in **Strumenti &gt; Opzioni &gt; <mrk id="m2" translate="no">.NET</mrk> SDK**, vedi [Build Tools su Windows](<mrk id="m3" translate="no">installation.md</mrk>#build-tools).</target>
+        <source>OpenDevelop asks `<mrk id="m1" translate="no">vswhere</mrk>`, a program of the Visual Studio Installer, for the installations on your computer. By default, it takes the newest one that has everything it needs. A release comes before a preview. You can also select one, or a folder, in **Tools &gt; Options &gt; <mrk id="m2" translate="no">.NET</mrk> SDK**, see [Build Tools on Windows](<mrk id="m3" translate="no">installation.md</mrk>#build-tools). The AddIn follows this choice with OpenDevelop <mrk id="m4" translate="no">6.0.1</mrk> or later.</source>
+        <target>OpenDevelop chiede a `<mrk id="m1" translate="no">vswhere</mrk>`, un programma di Visual Studio Installer, le installazioni presenti sul computer. Per impostazione predefinita, prende la più recente che ha tutto ciò che serve. Una release ha la precedenza su un'anteprima. Puoi anche selezionarne una, o una cartella, in **Strumenti &gt; Opzioni &gt; <mrk id="m2" translate="no">.NET</mrk> SDK**, vedi [Build Tools su Windows](<mrk id="m3" translate="no">installation.md</mrk>#build-tools). Il componente aggiuntivo segue questa scelta con OpenDevelop <mrk id="m4" translate="no">6.0.1</mrk> o versioni successive.</target>
       </segment>
     </unit>
     <unit id="u-dc19ff61cb25" name="#find-the-fault" its:tool="Claude Sonnet 5.6" lx:written="51d1897d3624">
@@ -10813,22 +10813,10 @@
         <target>Il gestore offre la release più recente del repository. Se ne mostra ancora una più vecchia, scegli **Aggiorna**: l'elenco può provenire da una visita precedente.</target>
       </segment>
     </unit>
-    <unit id="u-38787cda6e71" name="install-them/193b08a86d90" its:tool="Claude Sonnet 5.6" lx:written="5289f632c275">
+    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="d89815b4f3a5">
       <segment state="translated">
-        <source>The list can be empty in OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk></source>
-        <target>L'elenco può essere vuoto in OpenDevelop <mrk id="m1" translate="no">6.0.0</mrk></target>
-      </segment>
-    </unit>
-    <unit id="u-a7e8b18e9745" name="install-them/3e99ebc928fb" its:tool="Claude Sonnet 5.6" lx:written="34b6ae677fd0">
-      <segment state="translated">
-        <source>There is no release of the AddIns for <mrk id="m1" translate="no">6.0.0</mrk>. The next one is planned for <mrk id="m2" translate="no">6.0.1</mrk>, together with OpenDevelop <mrk id="m3" translate="no">6.0.1</mrk>. Until then, the newest release is `<mrk id="m4" translate="no">v6.0.0-rc12</mrk>`, which is marked as a prerelease, and OpenDevelop <mrk id="m5" translate="no">6.0.0</mrk> does not list prereleases at first. To see it, select **Show prereleases** in the manager. That these AddIns work in <mrk id="m6" translate="no">6.0.0</mrk> has not been tried yet.</source>
-        <target>Non c'è una release dei componenti aggiuntivi per la <mrk id="m1" translate="no">6.0.0</mrk>. La prossima è prevista per la <mrk id="m2" translate="no">6.0.1</mrk>, insieme a OpenDevelop <mrk id="m3" translate="no">6.0.1</mrk>. Fino ad allora, la release più recente è `<mrk id="m4" translate="no">v6.0.0-rc12</mrk>`, contrassegnata come versione preliminare, e OpenDevelop <mrk id="m5" translate="no">6.0.0</mrk> inizialmente non elenca le versioni preliminari. Per vederla, seleziona **Mostra versioni preliminari** nel gestore. Non è ancora stato provato che questi componenti aggiuntivi funzionino nella <mrk id="m6" translate="no">6.0.0</mrk>.</target>
-      </segment>
-    </unit>
-    <unit id="u-d71f2152aa0c" name="install-them/51356b6eabe1" its:tool="Claude Sonnet 5.6" lx:written="7db33372abb6">
-      <segment state="translated">
-        <source>The AddIns of release `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>` may not work in versions before <mrk id="m2" translate="no">6.0.0</mrk>.</source>
-        <target>I componenti aggiuntivi della release `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>` potrebbero non funzionare nelle versioni precedenti alla <mrk id="m2" translate="no">6.0.0</mrk>.</target>
+        <source>The current release is `<mrk id="m1" translate="no">v6.0.1</mrk>`. It is the first stable release of these AddIns, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. Its [release notes](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
+        <target>La release attuale è `<mrk id="m1" translate="no">v6.0.1</mrk>`. È la prima release stabile di questi componenti aggiuntivi e funziona con OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> e versioni successive. Le sue [note di rilascio](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> elencano le modifiche e i problemi noti.</target>
       </segment>
     </unit>
     <unit id="u-518e4a002484" name="install-them/a7d0981a2fb6" its:tool="Claude Sonnet 5.6" lx:written="81cda8bc1de5">
@@ -10837,10 +10825,10 @@
         <target>Un componente aggiuntivo che non supporta il tuo sistema non viene installato. Su macOS, **C++ Binding** mostra "Cpp Binding cannot be installed here: it supports only windows, and this is macos." Nemmeno **File Type Registerer** viene installato su macOS.</target>
       </segment>
     </unit>
-    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="d872854b15e1">
+    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="f1099c743bfb">
       <segment state="translated">
-        <source>The 19 AddIns of `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>` are together a download of about 123 MB. Stride Game Studio alone is 70 MB of it.</source>
-        <target>I 19 componenti aggiuntivi di `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>` sono insieme un download di circa 123 MB. Il solo Stride Game Studio ne occupa 70 MB.</target>
+        <source>The 20 AddIns of `<mrk id="m1" translate="no">v6.0.1</mrk>` are together a download of about 240 MB. The Uno and WinUI designer is 117 MB of it, and Stride Game Studio 70 MB.</source>
+        <target>I 20 componenti aggiuntivi di `<mrk id="m1" translate="no">v6.0.1</mrk>` sono insieme un download di circa 240 MB. Il designer per Uno e WinUI ne occupa 117 MB, e Stride Game Studio 70 MB.</target>
       </segment>
     </unit>
     <unit id="u-a31cfe3ce2a8" name="#the-addins" its:tool="Claude Sonnet 5.6" lx:written="e7678999c824">
@@ -10849,10 +10837,10 @@
         <target>I componenti aggiuntivi</target>
       </segment>
     </unit>
-    <unit id="u-39949ab2cdec" name="the-addins/2fc47a40b062" its:tool="Claude Sonnet 5.6" lx:written="2082460a54fa">
+    <unit id="u-39949ab2cdec" name="the-addins/2fc47a40b062" its:tool="Claude Sonnet 5.6" lx:written="74e7a2800e00">
       <segment state="translated">
-        <source>The notes say what happened on macOS (Apple silicon) with an early test version of OpenDevelop <mrk id="m1" translate="no">6.0</mrk>, if they name nothing else. On Windows, the developers installed three AddIns of release `<mrk id="m2" translate="no">v6.0.0-rc12</mrk>` with the AddIn Manager, in a late test version of <mrk id="m3" translate="no">6.0.0</mrk>: C++ Binding, Reporting and Workflow Designer. All three loaded. Slightly older builds of the others loaded there too. Nobody has tried Linux.</source>
-        <target>Le note dicono che cosa è successo su macOS (Apple silicon) con una delle prime versioni di prova di OpenDevelop <mrk id="m1" translate="no">6.0</mrk>, se non indicano altro. Su Windows, gli sviluppatori hanno installato tre componenti aggiuntivi della release `<mrk id="m2" translate="no">v6.0.0-rc12</mrk>` con Gestione componenti aggiuntivi, in una versione di prova avanzata della <mrk id="m3" translate="no">6.0.0</mrk>: C++ Binding, Reporting e Workflow Designer. Tutti e tre si sono caricati. Vi si sono caricate anche build leggermente più vecchie degli altri. Nessuno ha provato Linux.</target>
+        <source>The last column is from earlier test builds and release candidates, not from `<mrk id="m1" translate="no">v6.0.1</mrk>`: I have not installed its AddIns yet. Without another system named, it means macOS (Apple silicon). On Windows, the developers installed three AddIns of release `<mrk id="m2" translate="no">v6.0.0-rc12</mrk>` with the AddIn Manager, in a late test version of <mrk id="m3" translate="no">6.0.0</mrk>: C++ Binding, Reporting and Workflow Designer. All three loaded. Slightly older builds of the others loaded there too. Nobody has tried Linux.</source>
+        <target>L'ultima colonna proviene da build di prova e release candidate precedenti, non da `<mrk id="m1" translate="no">v6.0.1</mrk>`: non ho ancora installato i suoi componenti aggiuntivi. Se non è indicato un altro sistema, si intende macOS (Apple silicon). Su Windows, gli sviluppatori hanno installato tre componenti aggiuntivi della release `<mrk id="m2" translate="no">v6.0.0-rc12</mrk>` con Gestione componenti aggiuntivi, in una versione di prova avanzata della <mrk id="m3" translate="no">6.0.0</mrk>: C++ Binding, Reporting e Workflow Designer. Tutti e tre si sono caricati. Vi si sono caricate anche build leggermente più vecchie degli altri. Nessuno ha provato Linux.</target>
       </segment>
     </unit>
     <unit id="u-3334d7f6d872" name="the-addins/e5f97c140812" its:tool="Claude Sonnet 5.6" lx:written="2fe855362870">
@@ -10901,6 +10889,12 @@
       <segment state="translated">
         <source>| [GTK Designer](<mrk id="m1" translate="no">#gtk</mrk>-designer) | Designs windows for GTK 4 | Open a `<mrk id="m2" translate="no">.ui</mrk>` file for GTK 4 | Works on Windows |</source>
         <target>| [GTK Designer](<mrk id="m1" translate="no">#gtk</mrk>-designer) | Progetta finestre per GTK 4 | Apri un file `<mrk id="m2" translate="no">.ui</mrk>` per GTK 4 | Funziona su Windows |</target>
+      </segment>
+    </unit>
+    <unit id="u-31602f6a642a" name="the-addins/fa72eaf78fb6" its:tool="Claude Sonnet 5.6" lx:written="3f8bce2c9b95">
+      <segment state="translated">
+        <source>| [Uno and WinUI Designer](<mrk id="m1" translate="no">#uno</mrk>-and-winui-designer) | Designs XAML for Uno Platform and WinUI | Open a `<mrk id="m2" translate="no">.xaml</mrk>` file of such a project | New in `<mrk id="m3" translate="no">v6.0.1</mrk>` |</source>
+        <target>| [Uno and WinUI Designer](<mrk id="m1" translate="no">#uno</mrk>-and-winui-designer) | Progetta XAML per Uno Platform e WinUI | Apri un file `<mrk id="m2" translate="no">.xaml</mrk>` di un progetto di questo tipo | Nuovo in `<mrk id="m3" translate="no">v6.0.1</mrk>` |</target>
       </segment>
     </unit>
     <unit id="u-af7aff9fd233" name="the-addins/19abeec21e1b" its:tool="Claude Sonnet 5.6" lx:written="d4fb1c110d14">
@@ -11101,10 +11095,10 @@
         <target>Entrambi si aprono con una vista di **progettazione** e una vista del codice affiancate, e una casella degli strumenti.</target>
       </segment>
     </unit>
-    <unit id="u-f0ebf43e47f6" name="workflow-designer-and-mewui-designer/dcca6cb617e3" its:tool="Claude Sonnet 5.6" lx:written="d46406f5b96d">
+    <unit id="u-f0ebf43e47f6" name="workflow-designer-and-mewui-designer/dcca6cb617e3" its:tool="Claude Sonnet 5.6" lx:written="46666f3b4e56">
       <segment state="translated">
-        <source>**Workflow Designer:** There is no template for a workflow, so open a `<mrk id="m1" translate="no">.xaml</mrk>` file that has one. The toolbox lists 60 activities, and the status line reports the number of activities in the workflow.</source>
-        <target>**Workflow Designer:** non c'è un modello per un workflow, quindi apri un file `<mrk id="m1" translate="no">.xaml</mrk>` che ne contiene uno. La casella degli strumenti elenca 60 attività, e la riga di stato riporta il numero di attività del workflow.</target>
+        <source>**Workflow Designer:** Create a workflow from one of its templates, or open a `<mrk id="m1" translate="no">.xaml</mrk>` file that has one. The toolbox lists 60 activities, and the status line reports the number of activities in the workflow.</source>
+        <target>**Workflow Designer:** crea un workflow da uno dei suoi modelli, oppure apri un file `<mrk id="m1" translate="no">.xaml</mrk>` che ne contiene uno. La casella degli strumenti elenca 60 attività, e la riga di stato riporta il numero di attività del workflow.</target>
       </segment>
     </unit>
     <unit id="u-3ba78c946165" name="workflow-designer-and-mewui-designer/569659e2fe26" its:tool="Claude Sonnet 5.6" lx:written="f328aed9f6e1">
@@ -11155,10 +11149,10 @@
         <target>Un punto di interruzione ferma l'esecuzione prima che la sua attività venga eseguita, e resta sull'attività quando modifichi il workflow. Vengono mostrati anche i passaggi di un flowchart non collegati. Gli sviluppatori hanno provato un punto di interruzione ed **Esegui istruzione/routine** con la release `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>` su Windows. Gli altri pulsanti e il resto di questo paragrafo seguono le note della release e il codice sorgente.</target>
       </segment>
     </unit>
-    <unit id="u-5b4f8141d381" name="workflow-designer-and-mewui-designer/c0241648c255" its:tool="Claude Sonnet 5.6" lx:written="8d9de1695e6c">
+    <unit id="u-68b3315b8ab9" name="workflow-designer-and-mewui-designer/3aa905b7dea5" its:tool="Claude Sonnet 5.6" lx:written="cc293827b733">
       <segment state="translated">
-        <source>When the workflow stops, the design does not scroll to the current activity. The line below the design names it.</source>
-        <target>Quando il workflow si ferma, il design non scorre fino all'attività corrente. La riga sotto il design la nomina.</target>
+        <source>The design shows the activity at which a run stops.</source>
+        <target>La progettazione mostra l'attività in cui un'esecuzione si ferma.</target>
       </segment>
     </unit>
     <unit id="u-31052a0bde0c" name="workflow-designer-and-mewui-designer/296963278a74" its:tool="Claude Sonnet 5.6" lx:written="7f9d891bbe89">
@@ -11183,6 +11177,24 @@
       <segment state="translated">
         <source>An object that you rename in the designer gets the new name in the code too, and **Undo** takes both back. The developers opened a window with the designer on Windows. I have not tried it.</source>
         <target>Un oggetto che rinomini nel designer riceve il nuovo nome anche nel codice, e **Annulla** ripristina entrambi. Gli sviluppatori hanno aperto una finestra con il designer su Windows. Io non l'ho provato.</target>
+      </segment>
+    </unit>
+    <unit id="u-82209d91d067" name="gtk-designer/0bae9efef6ac" its:tool="Claude Sonnet 5.6" lx:written="31352138d95a">
+      <segment state="translated">
+        <source>While you drag a control inside a box, a line shows where it will go. This needs OpenDevelop <mrk id="m1" translate="no">6.0.1</mrk>.</source>
+        <target>Mentre trascini un controllo all'interno di un box, una linea mostra dove andrà. Serve OpenDevelop <mrk id="m1" translate="no">6.0.1</mrk>.</target>
+      </segment>
+    </unit>
+    <unit id="u-4f8d56020aa5" name="#uno-and-winui-designer" its:tool="Claude Sonnet 5.6" lx:written="1aee68fbb31f">
+      <segment state="translated">
+        <source>Uno and WinUI designer</source>
+        <target>Designer per Uno e WinUI</target>
+      </segment>
+    </unit>
+    <unit id="u-f1ce18ddb4f3" name="uno-and-winui-designer/30320ab97b53" its:tool="Claude Sonnet 5.6" lx:written="b215bf637774">
+      <segment state="translated">
+        <source>It is the XAML designer for Uno Platform projects on Windows, macOS and Linux, and for WinUI projects on Windows, with Hot Reload. Build the project before you open its XAML. The preview of a WinUI project is always light. In **Tools &gt; Options**, keep the Surface host, which is the default: the Microsoft WinUI host is not part of the AddIn. I have not tried this AddIn.</source>
+        <target>È il designer XAML per i progetti Uno Platform su Windows, macOS e Linux, e per i progetti WinUI su Windows, con Hot Reload. Compila il progetto prima di aprirne lo XAML. L'anteprima di un progetto WinUI è sempre chiara. In **Strumenti &gt; Opzioni**, mantieni l'host Surface, che è quello predefinito: l'host Microsoft WinUI non fa parte del componente aggiuntivo. Non ho provato questo componente aggiuntivo.</target>
       </segment>
     </unit>
     <unit id="u-4f11a65904d1" name="#report-designer" its:tool="Claude Sonnet 5.6" lx:written="6ebd07b3946b">
@@ -11227,28 +11239,22 @@
         <target>Un report di SharpDevelop 4 conserva ciò che questo designer non conosce quando lo salvi.</target>
       </segment>
     </unit>
-    <unit id="u-e51be2747d77" name="report-designer/7b02247504a6" its:tool="Claude Sonnet 5.6" lx:written="7f7fee692b04">
+    <unit id="u-bab920b85029" name="report-designer/ef8ee1d95866" its:tool="Claude Sonnet 5.6" lx:written="b5fabb1e0974">
       <segment state="translated">
-        <source>What does not work yet:</source>
-        <target>Che cosa non funziona ancora:</target>
+        <source>**Groups and sorting** are edited in **Properties** or in a dialog. The preview shows sample rows, not data from your database, and it exports to PDF.</source>
+        <target>**Gruppi e ordinamento** si modificano in **Proprietà** o in una finestra di dialogo. L'anteprima mostra righe di esempio, non i dati del tuo database, ed esporta in PDF.</target>
       </segment>
     </unit>
-    <unit id="u-3b543a5fd3ca" name="report-designer/29210898fe5b" its:tool="Claude Sonnet 5.6" lx:written="0e6e5e99ee24">
+    <unit id="u-e51be2747d77" name="report-designer/7b02247504a6" its:tool="Claude Sonnet 5.6" lx:written="1f2837029ccb">
       <segment state="translated">
-        <source>The IDE cannot export a report to PDF. This is planned for the next release of the AddIns.</source>
-        <target>L'IDE non può esportare un report in PDF. È previsto per la prossima release dei componenti aggiuntivi.</target>
+        <source>What does not work as you may expect:</source>
+        <target>Che cosa non funziona come potresti aspettarti:</target>
       </segment>
     </unit>
-    <unit id="u-6152cdee2996" name="report-designer/a995f0888ab5" its:tool="Claude Sonnet 5.6" lx:written="ae20674dcb25">
+    <unit id="u-4cb30482cab6" name="report-designer/b600960efcc0" its:tool="Claude Sonnet 5.6" lx:written="d031abbfdf0c">
       <segment state="translated">
-        <source>You cannot choose a file for a picture. This is planned too. In a report that has one, the file stays in the report.</source>
-        <target>Non puoi scegliere un file per un'immagine. Anche questo è previsto. In un report che ne ha uno, il file resta nel report.</target>
-      </segment>
-    </unit>
-    <unit id="u-f6009ef3528d" name="report-designer/8ab7b20114f7" its:tool="Claude Sonnet 5.6" lx:written="67c520fb4c70">
-      <segment state="translated">
-        <source>If a font of the report is not on your computer, saving writes another font into the file.</source>
-        <target>Se un carattere del report non è presente sul computer, il salvataggio scrive nel file un altro carattere.</target>
+        <source>`<mrk id="m1" translate="no">sum()</mrk>` in the page footer adds up all rows of the report, not those of the page, as in SharpDevelop 4.</source>
+        <target>`<mrk id="m1" translate="no">sum()</mrk>` nel piè di pagina somma tutte le righe del report, non quelle della pagina, come in SharpDevelop 4.</target>
       </segment>
     </unit>
     <unit id="u-e4414bb2caa7" name="report-designer/62a7f39c2115" its:tool="Claude Sonnet 5.6" lx:written="bec7ca4883a5">
@@ -11263,10 +11269,10 @@
         <target>**File &gt; Apri** tramite i tasti, Ctrl+O, non fa nulla mentre il design ha lo stato attivo. Fai prima clic su un altro riquadro.</target>
       </segment>
     </unit>
-    <unit id="u-cad0416f1424" name="report-designer/b850b9a5da4a" its:tool="Claude Sonnet 5.6" lx:written="71d1dc8e5bb9">
+    <unit id="u-cad0416f1424" name="report-designer/b850b9a5da4a" its:tool="Claude Sonnet 5.6" lx:written="0fcbbf1f2163">
       <segment state="translated">
-        <source>The developers tried this on Windows with their own builds of OpenDevelop and the AddIn. With release `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>`, they moved an item, saved the report and opened the right-click menu.</source>
-        <target>Gli sviluppatori l'hanno provato su Windows con proprie build di OpenDevelop e del componente aggiuntivo. Con la release `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>` hanno spostato un elemento, salvato il report e aperto il menu del pulsante destro.</target>
+        <source>The developers tried this on Windows with their own builds of OpenDevelop and the AddIn. With release `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>`, they moved an item, saved the report and opened the right-click menu. The last two points of the list were seen with that release.</source>
+        <target>Gli sviluppatori l'hanno provato su Windows con proprie build di OpenDevelop e del componente aggiuntivo. Con la release `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>` hanno spostato un elemento, salvato il report e aperto il menu del pulsante destro. Gli ultimi due punti dell'elenco sono stati osservati con quella release.</target>
       </segment>
     </unit>
     <unit id="u-60700b37138a" name="#stride-game-studio" its:tool="Claude Sonnet 5.6" lx:written="969474432207">
@@ -11425,10 +11431,10 @@
         <target>Database Explorer</target>
       </segment>
     </unit>
-    <unit id="u-f79e96c49987" name="database-explorer-and-chat/e8c9c95f4bfc" its:tool="Claude Sonnet 5.6" lx:written="c97aafc68cd7">
+    <unit id="u-f79e96c49987" name="database-explorer-and-chat/e8c9c95f4bfc" its:tool="Claude Sonnet 5.6" lx:written="8f11b4b847b3">
       <segment state="translated">
-        <source>The pad shows **Add connection...** and a **Databases** node. No connection was tried.</source>
-        <target>Il riquadro mostra **Aggiungi connessione** e un nodo **Database**. Non è stata provata alcuna connessione.</target>
+        <source>The pad shows **Add connection...** and a **Databases** node. The developers made a connection to SQLite on Linux and macOS. I have not tried one.</source>
+        <target>Il riquadro mostra **Aggiungi connessione...** e un nodo **Database**. Gli sviluppatori hanno creato una connessione a SQLite su Linux e macOS. Io non ne ho provata nessuna.</target>
       </segment>
     </unit>
     <unit id="u-0024d7e0911e" name="database-explorer-and-chat/5d19288ffda4" its:tool="Claude Sonnet 5.6" lx:written="a9116b29986e">

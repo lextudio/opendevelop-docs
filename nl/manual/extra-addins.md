@@ -14,19 +14,15 @@ OpenDevelop 6.0 vertrouwt `lextudio/opendevelop-addins` vanaf het begin. De invo
 
 Het beheerprogramma biedt de nieuwste release van de opslagplaats aan. Als het nog een oudere toont, kiest u **Vernieuwen**: de lijst kan van een eerder bezoek komen.
 
-::: warning De lijst kan in OpenDevelop 6.0.0 leeg zijn
-Er is geen release van de invoegtoepassingen voor 6.0.0. De volgende is gepland voor 6.0.1, samen met OpenDevelop 6.0.1. Tot dan is de nieuwste release `v6.0.0-rc12`, die als prerelease is gemarkeerd, en OpenDevelop 6.0.0 toont prereleases eerst niet. Selecteer **Prereleases weergeven** in het beheerprogramma om haar te zien. Dat deze invoegtoepassingen in 6.0.0 werken, is nog niet uitgeprobeerd.
-:::
-
-De invoegtoepassingen van release `v6.0.0-rc12` werken mogelijk niet in versies vóór 6.0.0.
+De huidige release is `v6.0.1`. Het is de eerste stabiele release van deze invoegtoepassingen en werkt met OpenDevelop 6.0.0 en later. De [releaseopmerkingen](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) noemen de wijzigingen en de bekende problemen.
 
 Een invoegtoepassing die uw systeem niet ondersteunt, wordt niet geïnstalleerd. Op macOS toont **C++ Binding** "Cpp Binding cannot be installed here: it supports only windows, and this is macos." Ook **File Type Registerer** wordt op macOS niet geïnstalleerd.
 
-De 19 invoegtoepassingen van `v6.0.0-rc12` zijn samen een download van ongeveer 123 MB. Stride Game Studio alleen is daarvan 70 MB.
+De 20 invoegtoepassingen van `v6.0.1` zijn samen een download van ongeveer 240 MB. De designer voor Uno en WinUI is daarvan 117 MB, en Stride Game Studio 70 MB.
 
 ## De invoegtoepassingen {#the-addins}
 
-De opmerkingen vertellen wat er gebeurde op macOS (Apple silicon) met een vroege testversie van OpenDevelop 6.0, als ze niets anders noemen. Op Windows hebben de ontwikkelaars drie invoegtoepassingen van release `v6.0.0-rc12` geïnstalleerd met Beheer van invoegtoepassingen, in een late testversie van 6.0.0: C++ Binding, Reporting en Workflow Designer. Alle drie werden geladen. Iets oudere builds van de andere werden daar ook geladen. Niemand heeft Linux uitgeprobeerd.
+De laatste kolom komt van eerdere testbuilds en release candidates, niet van `v6.0.1`: ik heb de invoegtoepassingen daarvan nog niet geïnstalleerd. Zonder een ander genoemd systeem gaat het om macOS (Apple silicon). Op Windows hebben de ontwikkelaars drie invoegtoepassingen van release `v6.0.0-rc12` geïnstalleerd met Beheer van invoegtoepassingen, in een late testversie van 6.0.0: C++ Binding, Reporting en Workflow Designer. Alle drie werden geladen. Iets oudere builds van de andere werden daar ook geladen. Niemand heeft Linux uitgeprobeerd.
 
 | Invoegtoepassing | Wat deze doet | Waar u deze vindt | Wat is gezien |
 |---|---|---|---|
@@ -37,6 +33,7 @@ De opmerkingen vertellen wat er gebeurde op macOS (Apple silicon) met een vroege
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Ontwerpt activiteiten voor Windows Workflow Foundation (CoreWF) | Open een workflow-`.xaml`-bestand | Werkt |
 | MewUI Designer | Ontwerpt vensters voor Aprillz.MewUI | Open een `.mxaml`-bestand | Werkt |
 | [GTK Designer](#gtk-designer) | Ontwerpt vensters voor GTK 4 | Open een `.ui`-bestand voor GTK 4 | Werkt op Windows |
+| [Uno and WinUI Designer](#uno-and-winui-designer) | Ontwerpt XAML voor Uno Platform en WinUI | Open een `.xaml`-bestand van zo'n project | Nieuw in `v6.0.1` |
 | Klassendiagram | Tekent de typen van een project | **Klassendiagram** in het contextmenu van het project | Werkt, met hiaten |
 | Profiler | Legt CPU- en toewijzingsprofielen vast | **Analyse > Profiler** | Werkt, met hiaten |
 | Codedekking | Toont welke code de tests hebben uitgevoerd | **Analyse > Test > Alle tests met codedekking uitvoeren** | Werkt, met hiaten |
@@ -87,7 +84,7 @@ Sleep over bytes in een van beide kolommen om ze te selecteren. De selectie word
 
 Beide openen met een **Ontwerp**- en een bronweergave naast elkaar, en een werkset.
 
-- **Workflow Designer:** er is geen sjabloon voor een workflow, dus open een `.xaml`-bestand dat er een heeft. De werkset toont 60 activiteiten, en de statusregel meldt het aantal activiteiten in de workflow.
+- **Workflow Designer:** maak een workflow van een van de sjablonen, of open een `.xaml`-bestand dat er een heeft. De werkset toont 60 activiteiten, en de statusregel meldt het aantal activiteiten in de workflow.
 - **MewUI Designer:** het voorbeeld tekent het venster.
 
 **Een fout in een workflow zoeken.** Selecteer een activiteit, kies de knop **Onderbrekingspunt** boven het ontwerp (Ctrl+E, B) en daarna **Uitvoeren**. De knoppen ernaast gaan verder:
@@ -101,7 +98,7 @@ Beide openen met een **Ontwerp**- en een bronweergave naast elkaar, en een werks
 
 Een onderbrekingspunt stopt voordat de activiteit wordt uitgevoerd, en het blijft bij de activiteit wanneer u de workflow wijzigt. Stappen van een stroomdiagram die niet zijn verbonden, worden ook getoond. De ontwikkelaars hebben een onderbrekingspunt en **Step Over** uitgeprobeerd met release `v6.0.0-rc12` op Windows. De andere knoppen en de rest van deze alinea volgen de opmerkingen bij de release en de broncode.
 
-Wanneer de workflow stopt, schuift het ontwerp niet naar de huidige activiteit. De regel onder het ontwerp noemt deze.
+Het ontwerp toont de activiteit waarbij een uitvoering stopt.
 
 De engine die de workflow uitvoert, komt van [Rehosted Workflow Designer](/nl/openavalon/showcase#rehosted-workflow-designer) van Andrei Oros.
 
@@ -110,6 +107,12 @@ De engine die de workflow uitvoert, komt van [Rehosted Workflow Designer](/nl/op
 Deze voegt een tabblad **Ontwerp** toe aan `.ui`-bestanden die voor GTK 4 zijn gemaakt. Bestanden voor GTK 3 worden alleen in de teksteditor geopend. GTK 4 moet op uw computer zijn geïnstalleerd.
 
 Een object dat u in de designer hernoemt, krijgt ook in de code de nieuwe naam, en **Ongedaan maken** neemt beide terug. De ontwikkelaars hebben een venster met de designer op Windows geopend. Ik heb het niet uitgeprobeerd.
+
+Terwijl u een besturingselement binnen een box sleept, toont een lijn waar het terechtkomt. Hiervoor is OpenDevelop 6.0.1 nodig.
+
+### Designer voor Uno en WinUI {#uno-and-winui-designer}
+
+Het is de XAML-designer voor Uno Platform-projecten op Windows, macOS en Linux, en voor WinUI-projecten op Windows, met Hot Reload. Bouw het project voordat u de XAML ervan opent. Het voorbeeld van een WinUI-project is altijd licht. Behoud in **Extra > Opties** de Surface-host, de standaardinstelling: de Microsoft WinUI-host maakt geen deel uit van de invoegtoepassing. Ik heb deze invoegtoepassing niet uitgeprobeerd.
 
 ### Rapportdesigner {#report-designer}
 
@@ -123,15 +126,15 @@ U werkt met de muis:
 
 Een rapport uit SharpDevelop 4 behoudt bij het opslaan wat deze designer niet kent.
 
-Wat nog niet werkt:
+**Groepen en sortering** worden bewerkt in **Eigenschappen** of in een dialoogvenster. Het voorbeeld toont voorbeeldrijen, geen gegevens uit uw database, en het exporteert naar PDF.
 
-- De IDE kan een rapport niet naar PDF exporteren. Dit is gepland voor de volgende release van de invoegtoepassingen.
-- U kunt geen bestand voor een afbeelding kiezen. Ook dit is gepland. In een rapport dat er een heeft, blijft het bestand in het rapport.
-- Als een lettertype van het rapport niet op uw computer staat, schrijft het opslaan een ander lettertype in het bestand.
+Wat niet werkt zoals u misschien verwacht:
+
+- `sum()` in de paginavoettekst telt alle rijen van het rapport op, niet die van de pagina, zoals in SharpDevelop 4.
 - Een item met een tekst van meer dan 200 tekens kan mogelijk niet worden verwijderd.
 - **Bestand > Openen** met de toetsen Ctrl+O doet niets zolang het ontwerp de focus heeft. Klik eerst in een ander venster.
 
-De ontwikkelaars hebben dit op Windows uitgeprobeerd met eigen builds van OpenDevelop en de invoegtoepassing. Met release `v6.0.0-rc12` hebben ze een item verplaatst, het rapport opgeslagen en het snelmenu geopend.
+De ontwikkelaars hebben dit op Windows uitgeprobeerd met eigen builds van OpenDevelop en de invoegtoepassing. Met release `v6.0.0-rc12` hebben ze een item verplaatst, het rapport opgeslagen en het snelmenu geopend. De laatste twee punten van de lijst zijn met die release waargenomen.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -181,7 +184,7 @@ Hot Reload is getest met een .NET 10-console-app in Apple's `container` op macOS
 
 ### Database Explorer {#database-explorer-and-chat}
 
-Het venster toont **Verbinding toevoegen...** en een knooppunt **Databases**. Er is geen verbinding uitgeprobeerd.
+Het venster toont **Verbinding toevoegen...** en een knooppunt **Databases**. De ontwikkelaars hebben op Linux en macOS een verbinding met SQLite gemaakt. Ik heb er geen uitgeprobeerd.
 
 [Chat](chat.md) is onderdeel van OpenDevelop en geen invoegtoepassing die u installeert.
 

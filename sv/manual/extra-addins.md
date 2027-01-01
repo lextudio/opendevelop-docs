@@ -14,19 +14,15 @@ OpenDevelop 6.0 litar från början på `lextudio/opendevelop-addins`. Dess till
 
 Hanteraren erbjuder lagringsplatsens nyaste utgåva. Om den fortfarande visar en äldre väljer du **Uppdatera**: listan kan komma från ett tidigare besök.
 
-::: warning Listan kan vara tom i OpenDevelop 6.0.0
-Det finns ingen utgåva av tilläggen för 6.0.0. Nästa är planerad till 6.0.1, tillsammans med OpenDevelop 6.0.1. Till dess är den nyaste utgåvan `v6.0.0-rc12`, som är markerad som förhandsutgåva, och OpenDevelop 6.0.0 listar från början inte förhandsversioner. För att se den markerar du **Visa förhandsversioner** i hanteraren. Att dessa tillägg fungerar i 6.0.0 har inte provats än.
-:::
-
-Tilläggen i utgåva `v6.0.0-rc12` fungerar kanske inte i versioner före 6.0.0.
+Den aktuella utgåvan är `v6.0.1`. Det är den första stabila utgåvan av dessa tillägg och den fungerar med OpenDevelop 6.0.0 och senare. Dess [versionsinformation](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) listar ändringarna och de kända problemen.
 
 Ett tillägg som inte stöder ditt system installeras inte. På macOS visar **C++ Binding** ”Cpp Binding cannot be installed here: it supports only windows, and this is macos.” **File Type Registerer** installeras inte heller på macOS.
 
-De 19 tilläggen i `v6.0.0-rc12` är tillsammans en nedladdning på cirka 123 MB. Enbart Stride Game Studio är 70 MB av det.
+De 20 tilläggen i `v6.0.1` är tillsammans en nedladdning på cirka 240 MB. Designern för Uno och WinUI är 117 MB av det, och Stride Game Studio 70 MB.
 
 ## Tilläggen {#the-addins}
 
-Anteckningarna anger vad som hände på macOS (Apple silicon) med en tidig testversion av OpenDevelop 6.0, om inget annat anges. På Windows installerade utvecklarna tre tillägg från utgåva `v6.0.0-rc12` med Tilläggshanteraren, i en sen testversion av 6.0.0: C++ Binding, Reporting och Workflow Designer. Alla tre lästes in. Något äldre byggen av de andra lästes också in där. Ingen har provat Linux.
+Den sista kolumnen kommer från tidigare testbyggen och utgåvekandidater, inte från `v6.0.1`: jag har inte installerat dess tillägg än. Om inget annat system anges avses macOS (Apple silicon). På Windows installerade utvecklarna tre tillägg från utgåva `v6.0.0-rc12` med Tilläggshanteraren, i en sen testversion av 6.0.0: C++ Binding, Reporting och Workflow Designer. Alla tre lästes in. Något äldre byggen av de andra lästes också in där. Ingen har provat Linux.
 
 | Tillägg | Vad det gör | Var det finns | Vad som iakttogs |
 |---|---|---|---|
@@ -37,6 +33,7 @@ Anteckningarna anger vad som hände på macOS (Apple silicon) med en tidig testv
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Designar aktiviteter för Windows Workflow Foundation (CoreWF) | Öppna en `.xaml`-fil för ett arbetsflöde | Fungerar |
 | MewUI Designer | Designar fönster för Aprillz.MewUI | Öppna en `.mxaml`-fil | Fungerar |
 | [GTK Designer](#gtk-designer) | Designar fönster för GTK 4 | Öppna en `.ui`-fil för GTK 4 | Fungerar på Windows |
+| [Uno and WinUI Designer](#uno-and-winui-designer) | Designar XAML för Uno Platform och WinUI | Öppna en `.xaml`-fil i ett sådant projekt | Nytt i `v6.0.1` |
 | Klassdiagram | Ritar typerna i ett projekt | **Klassdiagram** på projektets snabbmeny | Fungerar, med luckor |
 | Profilerare | Registrerar CPU- och allokeringsprofiler | **Analys > Profilerare** | Fungerar, med luckor |
 | Kodtäckning | Visar vilken kod testerna körde | **Analys > Test > Kör alla tester med kodtäckning** | Fungerar, med luckor |
@@ -87,7 +84,7 @@ Dra över byte i någon av kolumnerna för att markera dem. Markeringen framhäv
 
 Båda öppnas med en **Design**-vy och en källkodsvy sida vid sida, och en verktygslåda.
 
-- **Workflow Designer:** Det finns ingen mall för ett arbetsflöde, så öppna en `.xaml`-fil som har ett. Verktygslådan listar 60 aktiviteter, och statusraden anger antalet aktiviteter i arbetsflödet.
+- **Workflow Designer:** Skapa ett arbetsflöde från en av dess mallar, eller öppna en `.xaml`-fil som har ett. Verktygslådan listar 60 aktiviteter, och statusraden anger antalet aktiviteter i arbetsflödet.
 - **MewUI Designer:** förhandsgranskningen ritar fönstret.
 
 **Hitta ett fel i ett arbetsflöde.** Markera en aktivitet, välj knappen **Brytpunkt** ovanför designen (Ctrl+E, B) och sedan **Kör**. Knapparna bredvid fortsätter:
@@ -101,7 +98,7 @@ Båda öppnas med en **Design**-vy och en källkodsvy sida vid sida, och en verk
 
 En brytpunkt stannar innan dess aktivitet körs, och den följer med aktiviteten när du ändrar arbetsflödet. Även steg i ett flödesschema som inte är anslutna visas. Utvecklarna provade en brytpunkt och **Stega över** med utgåva `v6.0.0-rc12` på Windows. De andra knapparna och resten av detta stycke följer utgåvans versionsinformation och källkoden.
 
-När arbetsflödet stannar rullar designen inte till den aktuella aktiviteten. Raden under designen namnger den.
+Designen visar den aktivitet där en körning stannar.
 
 Motorn som kör arbetsflödet kommer från [Rehosted Workflow Designer](/sv/openavalon/showcase#rehosted-workflow-designer) av Andrei Oros.
 
@@ -110,6 +107,12 @@ Motorn som kör arbetsflödet kommer från [Rehosted Workflow Designer](/sv/open
 Den lägger till fliken **Design** för `.ui`-filer som är gjorda för GTK 4. Filer för GTK 3 öppnas endast i textredigeraren. GTK 4 måste vara installerat på din dator.
 
 Ett objekt som du byter namn på i designern får det nya namnet även i koden, och **Ångra** tar tillbaka båda. Utvecklarna öppnade ett fönster med designern på Windows. Jag har inte provat det.
+
+Medan du drar en kontroll inuti en box visar en linje var den hamnar. Detta kräver OpenDevelop 6.0.1.
+
+### Designern för Uno och WinUI {#uno-and-winui-designer}
+
+Det är XAML-designern för Uno Platform-projekt på Windows, macOS och Linux, och för WinUI-projekt på Windows, med Hot Reload. Bygg projektet innan du öppnar dess XAML. Förhandsvisningen av ett WinUI-projekt är alltid ljus. Under **Verktyg > Inställningar**, behåll Surface-värden, som är standard: Microsoft WinUI-värden ingår inte i tillägget. Jag har inte provat detta tillägg.
 
 ### Rapportdesigner {#report-designer}
 
@@ -123,15 +126,15 @@ Du arbetar med musen:
 
 En rapport från SharpDevelop 4 behåller det som designern inte känner till när du sparar den.
 
-Vad som inte fungerar än:
+**Grupper och sortering** redigeras i **Egenskaper** eller i en dialogruta. Förhandsvisningen visar exempelrader, inte data från din databas, och den exporterar till PDF.
 
-- Utvecklingsmiljön kan inte exportera en rapport till PDF. Detta är planerat till nästa utgåva av tilläggen.
-- Du kan inte välja en fil för en bild. Även detta är planerat. I en rapport som har en sådan stannar filen kvar i rapporten.
-- Om ett teckensnitt i rapporten inte finns på din dator skriver sparningen ett annat teckensnitt i filen.
+Vad som inte fungerar som du kanske förväntar dig:
+
+- `sum()` i sidfoten summerar alla rader i rapporten, inte sidans rader, precis som i SharpDevelop 4.
 - Ett objekt med en text på mer än 200 tecken kan vara omöjligt att ta bort.
 - **Arkiv > Öppna** med dess tangenter, Ctrl+O, gör ingenting medan designen har fokus. Klicka först i en annan panel.
 
-Utvecklarna provade detta på Windows med egna byggen av OpenDevelop och tillägget. Med utgåva `v6.0.0-rc12` flyttade de ett objekt, sparade rapporten och öppnade högerklicksmenyn.
+Utvecklarna provade detta på Windows med egna byggen av OpenDevelop och tillägget. Med utgåva `v6.0.0-rc12` flyttade de ett objekt, sparade rapporten och öppnade högerklicksmenyn. De två sista punkterna i listan sågs med den utgåvan.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -181,7 +184,7 @@ Hot Reload har testats med en .NET 10-konsolapp i Apples `container` på macOS m
 
 ### Databasutforskaren {#database-explorer-and-chat}
 
-Panelen visar **Lägg till anslutning...** och en nod **Databaser**. Ingen anslutning har provats.
+Panelen visar **Lägg till anslutning...** och en nod **Databaser**. Utvecklarna gjorde en anslutning till SQLite på Linux och macOS. Jag har inte provat någon.
 
 [Chatt](chat.md) ingår i OpenDevelop och är inget tillägg som du installerar.
 

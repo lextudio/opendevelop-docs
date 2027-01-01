@@ -35,7 +35,7 @@ C 和 C++ 文件的着色由插件提供。如果还想要补全和键入时的�
 所以，引用了 C++ 项目的 C# 项目，不一定用选项中的 .NET SDK 生成。
 出于同样的原因，对它使用 `dotnet build` 会失败。
 
-OpenDevelop 通过 Visual Studio 安装程序自带的 `vswhere` 查找计算机上的安装。默认使用内容齐全的最新一个，正式版优先于预览版。也可以在**工具 > 选项 > .NET SDK** 中指定其中一个或某个文件夹，见 [Windows 上的生成工具](installation.md#build-tools)。
+OpenDevelop 通过 Visual Studio 安装程序自带的 `vswhere` 查找计算机上的安装。默认使用内容齐全的最新一个，正式版优先于预览版。也可以在**工具 > 选项 > .NET SDK** 中指定其中一个或某个文件夹，见 [Windows 上的生成工具](installation.md#build-tools)。使用 OpenDevelop 6.0.1 或更高版本时，此插件遵循这一选择。
 
 ## 查找原因 {#find-the-fault}
 
