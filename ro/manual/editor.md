@@ -92,6 +92,8 @@ Bara de stare arată **INS** când tastarea inserează text și **OVR** când su
 
 Puneți cursorul pe un simbol și alegeți **Căutare > Redenumește** sau apăsați Ctrl+R, Ctrl+R. Aceasta modifică simbolul peste tot în soluție, spre deosebire de găsire și înlocuire, care compară numai text.
 
+Începând cu OpenDevelop 6.0.2, scrieți noul nume într-o casetă suprapusă peste cel vechi, în editor. Sub casetă sunt opțiunile **Redenumește supraîncărcările** (afișată pentru membri, cum ar fi metodele), **Include comentariile** și **Include șirurile de caractere**; la început sunt dezactivate. Apăsați Enter pentru a redenumi. Apăsați Escape sau faceți clic în altă parte pentru a anula. Dacă un nume nu poate fi folosit, caseta devine roșie, arată motivul și rămâne deschisă. Versiunile anterioare cer noul nume într-o casetă de dialog. Am scris acest text pe baza codului sursă și nu am încercat caseta.
+
 ## Formatare {#formatting}
 
 Meniul **Editare > Format** indentează, reformatează și comentează codul, schimbă literele mari și mici, sortează liniile și convertește între tabulatori și spații. Meniul contextual al editorului are și el comenzi pentru comentarea, indentarea și reformatarea codului.

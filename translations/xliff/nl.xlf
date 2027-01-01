@@ -10523,6 +10523,12 @@
         <target>Zet de cursor op een symbool en kies **Zoeken &gt; Naam wijzigen**, of druk op Ctrl+R, Ctrl+R. Dit wijzigt het symbool overal in de oplossing, anders dan zoeken en vervangen, dat alleen tekst vergelijkt.</target>
       </segment>
     </unit>
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="ec97361d4420">
+      <segment state="translated">
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
+        <target>Vanaf OpenDevelop 6.0.2 typt u de nieuwe naam in een vak boven de oude naam in de editor. Onder het vak staan de keuzes **Overloads hernoemen** (getoond bij leden, zoals methoden), **Opmerkingen opnemen** en **Tekenreeksen opnemen**; ze staan eerst uit. Druk op Enter om de naam te wijzigen. Druk op Escape of klik ergens anders om te annuleren. Als een naam niet kan worden gebruikt, wordt het vak rood, toont het de reden en blijft het open. Eerdere versies vragen de nieuwe naam in een dialoogvenster. Ik heb dit geschreven op basis van de broncode en het vak niet uitgeprobeerd.</target>
+      </segment>
+    </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="9cc6eb4a8b4f">
       <segment state="translated">
         <source>Formatting</source>

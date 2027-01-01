@@ -10523,6 +10523,12 @@
         <target>シンボルにキャレットを置いて **[検索] &gt; [名前の変更]** を選ぶか、Ctrl+R, Ctrl+R を押します。テキストを比較するだけの検索と置換とは違い、ソリューション内のすべての場所でシンボルを変更します。</target>
       </segment>
     </unit>
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="38a358c2b27a">
+      <segment state="translated">
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
+        <target>OpenDevelop 6.0.2 以降では、エディター上で元の名前の位置に表示されるボックスに新しい名前を入力します。ボックスの下には **[オーバーロードの名前を変更]**（メソッドなどのメンバーで表示）、**[コメントを含める]**、**[文字列を含める]** があり、最初はオフです。Enter で名前を変更し、Escape または別の場所のクリックで取り消します。使えない名前の場合、ボックスは赤くなって理由が表示され、開いたままになります。以前のバージョンではダイアログで新しい名前を尋ねます。この説明はソースから書いたもので、ボックスは試していません。</target>
+      </segment>
+    </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="7a32dd7be63e">
       <segment state="translated">
         <source>Formatting</source>

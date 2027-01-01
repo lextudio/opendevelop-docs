@@ -10523,6 +10523,12 @@
         <target>캐럿을 기호에 두고 **검색 &gt; 이름 바꾸기**를 선택하거나 Ctrl+R, Ctrl+R을 누릅니다. 텍스트만 비교하는 찾기 및 바꾸기와 달리, 솔루션 전체에서 기호를 바꿉니다.</target>
       </segment>
     </unit>
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="9227d91ed36c">
+      <segment state="translated">
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
+        <target>OpenDevelop 6.0.2부터는 편집기에서 기존 이름 위에 나타나는 상자에 새 이름을 입력합니다. 상자 아래에는 **오버로드 이름 바꾸기**(메서드 같은 멤버에 표시됨), **주석 포함**, **문자열 포함** 선택 항목이 있으며 처음에는 꺼져 있습니다. Enter를 누르면 이름이 바뀌고, Escape를 누르거나 다른 곳을 클릭하면 취소됩니다. 사용할 수 없는 이름이면 상자가 빨간색이 되고 이유가 표시되며 상자는 열린 채로 남습니다. 이전 버전은 대화 상자에서 새 이름을 묻습니다. 이 설명은 소스를 보고 쓴 것이며, 상자를 직접 사용해 보지는 않았습니다.</target>
+      </segment>
+    </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="81c3207bf96e">
       <segment state="translated">
         <source>Formatting</source>

@@ -92,6 +92,8 @@ A barra de estado mostra **INS** enquanto a escrita insere texto e **SUB** enqua
 
 Coloque o cursor num símbolo e escolha **Procurar > Renomear**, ou prima Ctrl+R, Ctrl+R. Isto altera o símbolo em toda a solução, ao contrário de localizar e substituir, que só compara texto.
 
+A partir do OpenDevelop 6.0.2, escreve o novo nome numa caixa sobre o nome antigo, no editor. Por baixo da caixa estão as opções **Renomear sobrecargas** (apresentada para membros, como métodos), **Incluir comentários** e **Incluir cadeias de carateres**; no início estão desativadas. Prima Enter para mudar o nome. Prima Escape ou clique noutro sítio para cancelar. Se um nome não puder ser usado, a caixa fica vermelha, mostra o motivo e continua aberta. Versões anteriores pedem o novo nome numa caixa de diálogo. Escrevi isto a partir do código-fonte e não experimentei a caixa.
+
 ## Formatação {#formatting}
 
 O menu **Editar > Formato** indenta, reformata e comenta código, muda maiúsculas e minúsculas, ordena linhas e converte entre tabulações e espaços. O menu de contexto do editor também tem comandos para comentar, indentar e reformatar o código.

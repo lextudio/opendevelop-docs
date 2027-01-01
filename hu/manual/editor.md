@@ -92,6 +92,8 @@ A **Keresés > Keresés** (Ctrl+Shift+F) és a **Keresés > Csere** (Ctrl+H) a k
 
 Vigye a kurzort egy szimbólumra, és válassza a **Keresés > Átnevezés** parancsot, vagy nyomja le a Ctrl+R, Ctrl+R billentyűkombinációt. Ez a szimbólumot a megoldásban mindenhol módosítja, ellentétben a kereséssel és cserével, amely csak szöveget hasonlít össze.
 
+Az OpenDevelop 6.0.2-es verziójától az új nevet a szerkesztőben, a régi fölött megjelenő mezőbe írja. A mező alatt a **Túlterhelések átnevezése** (tagoknál, például metódusoknál jelenik meg), a **Megjegyzések belefoglalása** és a **Karakterláncok belefoglalása** lehetőség található; kezdetben ki vannak kapcsolva. Az átnevezéshez nyomja meg az Enter billentyűt. A megszakításhoz nyomja meg az Escape billentyűt, vagy kattintson máshová. Ha egy név nem használható, a mező pirossá válik, megjeleníti az okot, és nyitva marad. A korábbi verziók párbeszédpanelen kérik az új nevet. Ezt a forráskód alapján írtam, a mezőt nem próbáltam ki.
+
 ## Formázás {#formatting}
 
 A **Szerkesztés > Formátum** menü behúzza, újraformázza és megjegyzésbe teszi a kódot, módosítja a kis- és nagybetűket, rendezi a sorokat, és átalakít tabulátorok és szóközök között. A szerkesztő helyi menüjében is vannak parancsok a kód megjegyzésbe tételére, behúzására és újraformázására.

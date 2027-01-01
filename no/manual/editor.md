@@ -92,6 +92,8 @@ Statuslinjen viser **INS** mens skriving setter inn tekst, og **OVR** mens den o
 
 Sett markøren på et symbol og velg **Søk > Gi nytt navn**, eller trykk på Ctrl+R, Ctrl+R. Dette endrer symbolet overalt i løsningen, i motsetning til finn og erstatt, som bare sammenligner tekst.
 
+Fra OpenDevelop 6.0.2 skriver du det nye navnet i en boks oppå det gamle i redigeringsprogrammet. Under boksen finner du valgene **Gi overlastinger nytt navn** (vises for medlemmer, for eksempel metoder), **Ta med kommentarer** og **Ta med strenger**; de er slått av til å begynne med. Trykk Enter for å gi nytt navn. Trykk Escape eller klikk et annet sted for å avbryte. Hvis et navn ikke kan brukes, blir boksen rød, viser årsaken og forblir åpen. Tidligere versjoner spør etter det nye navnet i en dialogboks. Jeg har skrevet dette ut fra kildekoden og har ikke prøvd boksen.
+
 ## Formatering {#formatting}
 
 Menyen **Rediger > Format** rykker inn, formaterer på nytt og kommenterer ut kode, endrer store og små bokstaver, sorterer linjer og konverterer mellom tabulatorer og mellomrom. Hurtigmenyen i redigeringsprogrammet har også kommandoer for å kommentere ut, rykke inn og formatere koden på nytt.

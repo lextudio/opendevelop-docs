@@ -92,6 +92,8 @@ Durum çubuğu, yazma metin eklerken **INS**, imleçten sonraki metnin üzerine 
 
 İmleci bir sembole getirin ve **Arama > Yeniden Adlandır** komutunu seçin veya Ctrl+R, Ctrl+R tuşlarına basın. Bu, yalnızca metni karşılaştıran bul ve değiştirden farklı olarak sembolü çözümün her yerinde değiştirir.
 
+OpenDevelop 6.0.2'den itibaren yeni adı düzenleyicide eski adın üzerinde açılan bir kutuya yazarsınız. Kutunun altında **Aşırı yüklemeleri yeniden adlandır** (yöntemler gibi üyelerde gösterilir), **Açıklamaları dahil et** ve **Dizeleri dahil et** seçenekleri vardır; başlangıçta kapalıdırlar. Yeniden adlandırmak için Enter tuşuna basın. İptal etmek için Escape tuşuna basın veya başka bir yere tıklayın. Bir ad kullanılamıyorsa kutu kırmızıya döner, nedeni gösterir ve açık kalır. Önceki sürümler yeni adı bir iletişim kutusunda sorar. Bunu kaynak koddan yazdım; kutuyu denemedim.
+
 ## Biçimlendirme {#formatting}
 
 **Düzen > Biçim** menüsü kodu girintiler, yeniden biçimlendirir ve açıklama satırı yapar, büyük/küçük harfi değiştirir, satırları sıralar ve sekmeler ile boşluklar arasında dönüştürür. Düzenleyicinin bağlam menüsünde de kodu açıklama satırı yapma, girintileme ve yeniden biçimlendirme komutları vardır.

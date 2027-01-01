@@ -10523,6 +10523,12 @@
         <target>Sätt insättningspunkten på en symbol och välj **Sök &gt; Byt namn**, eller tryck på Ctrl+R, Ctrl+R. Detta ändrar symbolen överallt i lösningen, till skillnad från sök och ersätt, som bara jämför text.</target>
       </segment>
     </unit>
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="d769945bd617">
+      <segment state="translated">
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
+        <target>Från och med OpenDevelop 6.0.2 skriver du det nya namnet i en ruta ovanpå det gamla i redigeraren. Under rutan finns valen **Byt namn på överlagringar** (visas för medlemmar, till exempel metoder), **Inkludera kommentarer** och **Inkludera strängar**; de är avstängda från början. Tryck på Retur för att byta namn. Tryck på Escape eller klicka någon annanstans för att avbryta. Om ett namn inte kan användas blir rutan röd, visar orsaken och förblir öppen. Tidigare versioner frågar efter det nya namnet i en dialogruta. Jag har skrivit detta utifrån källkoden och har inte provat rutan.</target>
+      </segment>
+    </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="d2e35a950a54">
       <segment state="translated">
         <source>Formatting</source>

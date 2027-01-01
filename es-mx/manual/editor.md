@@ -92,6 +92,8 @@ La barra de estado muestra **INS** mientras al escribir se inserta texto, y **OV
 
 Ponga el cursor en un símbolo y elija **Buscar > Renombrar**, o presione Ctrl+R, Ctrl+R. Esto cambia el símbolo en toda la solución, a diferencia de buscar y reemplazar, que solo compara texto.
 
+A partir de OpenDevelop 6.0.2, escribe el nombre nuevo en un cuadro sobre el anterior, en el editor. Debajo del cuadro están las opciones **Renombrar sobrecargas** (se muestra en miembros, como los métodos), **Incluir comentarios** e **Incluir cadenas**; al principio están desactivadas. Presione Entrar para renombrar. Presione Esc o haga clic en otro lugar para cancelar. Si un nombre no se puede usar, el cuadro se pone rojo, muestra el motivo y permanece abierto. Las versiones anteriores piden el nombre nuevo en un cuadro de diálogo. Escribí esto a partir del código fuente y no he probado el cuadro.
+
 ## Formato {#formatting}
 
 El menú **Editar > Formato** sangra, vuelve a dar formato y convierte código en comentario, cambia las mayúsculas y minúsculas, ordena líneas y convierte entre tabulaciones y espacios. El menú contextual del editor tiene además comandos para comentar, sangrar y volver a dar formato al código.

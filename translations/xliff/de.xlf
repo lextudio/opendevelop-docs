@@ -10612,6 +10612,12 @@ die Option aus, geht **Einzelschritt** [in Bibliotheken](<mrk id="m1" translate=
         <target>Setzen Sie die Einfügemarke auf ein Symbol und wählen Sie **Suchen &gt; Umbenennen**, oder drücken Sie Strg+R, Strg+R. Das ändert das Symbol überall in der Projektmappe, anders als Suchen und Ersetzen, das nur Text vergleicht.</target>
       </segment>
     </unit>
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="073c80073250">
+      <segment state="translated">
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
+        <target>Ab OpenDevelop 6.0.2 geben Sie den neuen Namen in ein Feld ein, das im Editor über dem alten Namen liegt. Unter dem Feld stehen die Optionen **Überladungen umbenennen** (bei Membern wie Methoden), **Kommentare einbeziehen** und **Zeichenfolgen einbeziehen**; sie sind anfangs aus. Mit Enter benennen Sie um. Mit Escape oder einem Klick an eine andere Stelle brechen Sie ab. Kann ein Name nicht verwendet werden, wird das Feld rot, zeigt den Grund und bleibt offen. Frühere Versionen fragen den neuen Namen in einem Dialog ab. Ich habe dies aus dem Quellcode geschrieben und das Feld nicht ausprobiert.</target>
+      </segment>
+    </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="f4a6018874ae">
       <segment state="translated">
         <source>Formatting</source>

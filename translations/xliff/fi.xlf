@@ -10523,6 +10523,12 @@
         <target>Vie kohdistin symbolin kohdalle ja valitse **Haku &gt; Nimeä uudelleen** tai paina Ctrl+R, Ctrl+R. Tämä muuttaa symbolin kaikkialla ratkaisussa, toisin kuin etsi ja korvaa, joka vain vertaa tekstiä.</target>
       </segment>
     </unit>
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="09065382a372">
+      <segment state="translated">
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
+        <target>OpenDevelop 6.0.2:sta alkaen kirjoitat uuden nimen editorissa vanhan nimen päälle avautuvaan ruutuun. Ruudun alla ovat valinnat **Nimeä ylikuormitukset uudelleen** (näytetään jäsenille, kuten metodeille), **Sisällytä kommentit** ja **Sisällytä merkkijonot**; ne ovat aluksi pois päältä. Nimeä uudelleen painamalla Enter. Peruuta painamalla Escape tai napsauttamalla muualle. Jos nimeä ei voi käyttää, ruutu muuttuu punaiseksi, näyttää syyn ja pysyy auki. Aiemmat versiot kysyvät uuden nimen valintaikkunassa. Kirjoitin tämän lähdekoodin perusteella enkä ole kokeillut ruutua.</target>
+      </segment>
+    </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="3b2e66c99190">
       <segment state="translated">
         <source>Formatting</source>

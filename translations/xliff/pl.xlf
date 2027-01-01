@@ -10523,6 +10523,12 @@
         <target>Umieść kursor na symbolu i wybierz **Szukaj &gt; Zmień nazwę** albo naciśnij Ctrl+R, Ctrl+R. Zmienia to symbol wszędzie w rozwiązaniu, w przeciwieństwie do znajdowania i zamieniania, które tylko porównuje tekst.</target>
       </segment>
     </unit>
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="2acbbceb5568">
+      <segment state="translated">
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
+        <target>Od wersji OpenDevelop 6.0.2 nową nazwę wpisuje się w edytorze w polu nałożonym na starą. Pod polem są opcje **Zmień nazwy przeciążeń** (widoczna dla składowych, np. metod), **Uwzględnij komentarze** i **Uwzględnij ciągi znaków**; na początku są wyłączone. Naciśnij Enter, aby zmienić nazwę. Naciśnij Escape lub kliknij gdzie indziej, aby anulować. Jeśli nazwy nie można użyć, pole robi się czerwone, pokazuje powód i pozostaje otwarte. Wcześniejsze wersje pytają o nową nazwę w oknie dialogowym. Napisałem to na podstawie kodu źródłowego i nie wypróbowałem tego pola.</target>
+      </segment>
+    </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="9418ea0dfaeb">
       <segment state="translated">
         <source>Formatting</source>

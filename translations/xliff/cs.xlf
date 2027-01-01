@@ -10523,6 +10523,12 @@
         <target>Umístěte kurzor na symbol a zvolte **Hledat &gt; Přejmenovat**, nebo stiskněte Ctrl+R, Ctrl+R. Tím se symbol změní všude v řešení, na rozdíl od hledání a nahrazování, které jen porovnává text.</target>
       </segment>
     </unit>
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="2b4dac94e340">
+      <segment state="translated">
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
+        <target>Od verze OpenDevelop 6.0.2 zadáváte nový název v editoru do pole umístěného přes starý název. Pod polem jsou volby **Přejmenovat přetížení** (zobrazuje se u členů, například metod), **Zahrnout komentáře** a **Zahrnout řetězce**; zpočátku jsou vypnuté. Stisknutím klávesy Enter přejmenujete. Klávesou Escape nebo kliknutím jinam akci zrušíte. Pokud název nelze použít, pole zčervená, zobrazí důvod a zůstane otevřené. Starší verze se na nový název ptají v dialogovém okně. Napsal jsem to podle zdrojového kódu a pole jsem nevyzkoušel.</target>
+      </segment>
+    </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="f5fc58e991d5">
       <segment state="translated">
         <source>Formatting</source>

@@ -10612,6 +10612,12 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>Поставьте курсор на символ и выберите **Поиск &gt; Переименовать** или нажмите Ctrl+R, Ctrl+R. Символ изменится везде в решении, в отличие от поиска и замены, которые сравнивают только текст.</target>
       </segment>
     </unit>
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="559f109ce532">
+      <segment state="translated">
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
+        <target>Начиная с OpenDevelop 6.0.2 новое имя вводится в поле поверх старого прямо в редакторе. Под полем есть параметры **Переименовать перегрузки** (показывается для членов, например методов), **Включить комментарии** и **Включить строки**; по умолчанию они выключены. Нажмите Enter, чтобы переименовать. Нажмите Escape или щёлкните в другом месте, чтобы отменить. Если имя использовать нельзя, поле становится красным, показывает причину и остаётся открытым. Более ранние версии запрашивают новое имя в диалоговом окне. Это написано по исходному коду; само поле я не пробовал.</target>
+      </segment>
+    </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="65f12809f629">
       <segment state="translated">
         <source>Formatting</source>

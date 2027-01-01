@@ -10523,6 +10523,12 @@
         <target>Vigye a kurzort egy szimbólumra, és válassza a **Keresés &gt; Átnevezés** parancsot, vagy nyomja le a Ctrl+R, Ctrl+R billentyűkombinációt. Ez a szimbólumot a megoldásban mindenhol módosítja, ellentétben a kereséssel és cserével, amely csak szöveget hasonlít össze.</target>
       </segment>
     </unit>
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="ffcf4482fac6">
+      <segment state="translated">
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
+        <target>Az OpenDevelop 6.0.2-es verziójától az új nevet a szerkesztőben, a régi fölött megjelenő mezőbe írja. A mező alatt a **Túlterhelések átnevezése** (tagoknál, például metódusoknál jelenik meg), a **Megjegyzések belefoglalása** és a **Karakterláncok belefoglalása** lehetőség található; kezdetben ki vannak kapcsolva. Az átnevezéshez nyomja meg az Enter billentyűt. A megszakításhoz nyomja meg az Escape billentyűt, vagy kattintson máshová. Ha egy név nem használható, a mező pirossá válik, megjeleníti az okot, és nyitva marad. A korábbi verziók párbeszédpanelen kérik az új nevet. Ezt a forráskód alapján írtam, a mezőt nem próbáltam ki.</target>
+      </segment>
+    </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="f69549cfa8a4">
       <segment state="translated">
         <source>Formatting</source>

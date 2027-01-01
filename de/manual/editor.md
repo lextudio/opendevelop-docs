@@ -92,6 +92,8 @@ Die Statusleiste zeigt **EINFG**, während das Tippen Text einfügt, und **ÜB**
 
 Setzen Sie die Einfügemarke auf ein Symbol und wählen Sie **Suchen > Umbenennen**, oder drücken Sie Strg+R, Strg+R. Das ändert das Symbol überall in der Projektmappe, anders als Suchen und Ersetzen, das nur Text vergleicht.
 
+Ab OpenDevelop 6.0.2 geben Sie den neuen Namen in ein Feld ein, das im Editor über dem alten Namen liegt. Unter dem Feld stehen die Optionen **Überladungen umbenennen** (bei Membern wie Methoden), **Kommentare einbeziehen** und **Zeichenfolgen einbeziehen**; sie sind anfangs aus. Mit Enter benennen Sie um. Mit Escape oder einem Klick an eine andere Stelle brechen Sie ab. Kann ein Name nicht verwendet werden, wird das Feld rot, zeigt den Grund und bleibt offen. Frühere Versionen fragen den neuen Namen in einem Dialog ab. Ich habe dies aus dem Quellcode geschrieben und das Feld nicht ausprobiert.
+
 ## Formatierung {#formatting}
 
 Das Menü **Bearbeiten > Format** rückt ein, formatiert neu und kommentiert Code aus, ändert die Groß-/Kleinschreibung, sortiert Zeilen und wandelt zwischen Tabulatoren und Leerzeichen um. Auch das Kontextmenü des Editors hat Befehle zum Auskommentieren, Einrücken und Neuformatieren des Codes.

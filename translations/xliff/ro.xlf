@@ -10523,6 +10523,12 @@
         <target>Puneți cursorul pe un simbol și alegeți **Căutare &gt; Redenumește** sau apăsați Ctrl+R, Ctrl+R. Aceasta modifică simbolul peste tot în soluție, spre deosebire de găsire și înlocuire, care compară numai text.</target>
       </segment>
     </unit>
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="1deba62588d1">
+      <segment state="translated">
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
+        <target>Începând cu OpenDevelop 6.0.2, scrieți noul nume într-o casetă suprapusă peste cel vechi, în editor. Sub casetă sunt opțiunile **Redenumește supraîncărcările** (afișată pentru membri, cum ar fi metodele), **Include comentariile** și **Include șirurile de caractere**; la început sunt dezactivate. Apăsați Enter pentru a redenumi. Apăsați Escape sau faceți clic în altă parte pentru a anula. Dacă un nume nu poate fi folosit, caseta devine roșie, arată motivul și rămâne deschisă. Versiunile anterioare cer noul nume într-o casetă de dialog. Am scris acest text pe baza codului sursă și nu am încercat caseta.</target>
+      </segment>
+    </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="23b1fbcb9227">
       <segment state="translated">
         <source>Formatting</source>

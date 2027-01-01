@@ -92,6 +92,8 @@ Tilarivillä näkyy **INS**, kun kirjoittaminen lisää tekstiä, ja **OVR**, ku
 
 Vie kohdistin symbolin kohdalle ja valitse **Haku > Nimeä uudelleen** tai paina Ctrl+R, Ctrl+R. Tämä muuttaa symbolin kaikkialla ratkaisussa, toisin kuin etsi ja korvaa, joka vain vertaa tekstiä.
 
+OpenDevelop 6.0.2:sta alkaen kirjoitat uuden nimen editorissa vanhan nimen päälle avautuvaan ruutuun. Ruudun alla ovat valinnat **Nimeä ylikuormitukset uudelleen** (näytetään jäsenille, kuten metodeille), **Sisällytä kommentit** ja **Sisällytä merkkijonot**; ne ovat aluksi pois päältä. Nimeä uudelleen painamalla Enter. Peruuta painamalla Escape tai napsauttamalla muualle. Jos nimeä ei voi käyttää, ruutu muuttuu punaiseksi, näyttää syyn ja pysyy auki. Aiemmat versiot kysyvät uuden nimen valintaikkunassa. Kirjoitin tämän lähdekoodin perusteella enkä ole kokeillut ruutua.
+
 ## Muotoilu {#formatting}
 
 **Muokkaa > Muotoile** -valikko sisentää, muotoilee uudelleen ja kommentoi koodia, muuttaa kirjainkokoa, lajittelee rivejä ja muuntaa sarkaimet välilyönneiksi ja päinvastoin. Myös editorin pikavalikossa on komennot koodin kommentointiin, sisentämiseen ja uudelleenmuotoiluun.

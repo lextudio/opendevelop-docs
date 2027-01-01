@@ -92,6 +92,8 @@ Statusraden visar **INS** när skrivning infogar text, och **ÖVER** när den sk
 
 Sätt insättningspunkten på en symbol och välj **Sök > Byt namn**, eller tryck på Ctrl+R, Ctrl+R. Detta ändrar symbolen överallt i lösningen, till skillnad från sök och ersätt, som bara jämför text.
 
+Från och med OpenDevelop 6.0.2 skriver du det nya namnet i en ruta ovanpå det gamla i redigeraren. Under rutan finns valen **Byt namn på överlagringar** (visas för medlemmar, till exempel metoder), **Inkludera kommentarer** och **Inkludera strängar**; de är avstängda från början. Tryck på Retur för att byta namn. Tryck på Escape eller klicka någon annanstans för att avbryta. Om ett namn inte kan användas blir rutan röd, visar orsaken och förblir öppen. Tidigare versioner frågar efter det nya namnet i en dialogruta. Jag har skrivit detta utifrån källkoden och har inte provat rutan.
+
 ## Formatering {#formatting}
 
 Menyn **Redigera > Format** gör indrag, formaterar om och kommenterar ut kod, ändrar skiftläge, sorterar rader och konverterar mellan tabbar och blanksteg. Redigerarens snabbmeny har också kommandon för att kommentera ut, göra indrag i och formatera om koden.

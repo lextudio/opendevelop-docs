@@ -92,6 +92,8 @@ Pasek stanu pokazuje **INS**, gdy pisanie wstawia tekst, i **OVR**, gdy zastępu
 
 Umieść kursor na symbolu i wybierz **Szukaj > Zmień nazwę** albo naciśnij Ctrl+R, Ctrl+R. Zmienia to symbol wszędzie w rozwiązaniu, w przeciwieństwie do znajdowania i zamieniania, które tylko porównuje tekst.
 
+Od wersji OpenDevelop 6.0.2 nową nazwę wpisuje się w edytorze w polu nałożonym na starą. Pod polem są opcje **Zmień nazwy przeciążeń** (widoczna dla składowych, np. metod), **Uwzględnij komentarze** i **Uwzględnij ciągi znaków**; na początku są wyłączone. Naciśnij Enter, aby zmienić nazwę. Naciśnij Escape lub kliknij gdzie indziej, aby anulować. Jeśli nazwy nie można użyć, pole robi się czerwone, pokazuje powód i pozostaje otwarte. Wcześniejsze wersje pytają o nową nazwę w oknie dialogowym. Napisałem to na podstawie kodu źródłowego i nie wypróbowałem tego pola.
+
 ## Formatowanie {#formatting}
 
 Menu **Edycja > Format** wcina, przeformatowuje i komentuje kod, zmienia wielkość liter, sortuje wiersze i konwertuje między tabulatorami a spacjami. Menu kontekstowe edytora też ma polecenia komentowania, wcinania i przeformatowywania kodu.

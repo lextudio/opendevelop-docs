@@ -10612,6 +10612,12 @@ la opción desactivada, **Paso a paso por instrucciones** entra [en las bibliote
         <target>Ponga el cursor en un símbolo y elija **Buscar &gt; Cambiar nombre**, o pulse Ctrl+R, Ctrl+R. Esto cambia el símbolo en toda la solución, a diferencia de buscar y reemplazar, que solo compara texto.</target>
       </segment>
     </unit>
+    <unit id="u-3b4444e8b7e6" name="rename/13375fb60fc4" its:tool="Claude Sonnet 5.6" lx:written="6f80af8b536c">
+      <segment state="translated">
+        <source>From OpenDevelop 6.0.2, you type the new name in a box over the old one in the editor. Below the box are the choices **Rename overloads** (shown for members, such as methods), **Include comments** and **Include strings**; they are off at first. Press Enter to rename. Press Escape, or click somewhere else, to cancel. If a name cannot be used, the box turns red, shows the reason and stays open. Earlier versions ask for the new name in a dialog. I wrote this from the source and have not tried the box.</source>
+        <target>Desde OpenDevelop 6.0.2, escribe el nombre nuevo en un cuadro situado sobre el antiguo, en el editor. Debajo del cuadro están las opciones **Cambiar nombre de las sobrecargas** (se muestra en miembros, como los métodos), **Incluir comentarios** e **Incluir cadenas**; al principio están desactivadas. Pulse Entrar para cambiar el nombre. Pulse Esc o haga clic en otro lugar para cancelar. Si un nombre no se puede usar, el cuadro se pone rojo, muestra el motivo y permanece abierto. Las versiones anteriores piden el nombre nuevo en un cuadro de diálogo. He escrito esto a partir del código fuente y no he probado el cuadro.</target>
+      </segment>
+    </unit>
     <unit id="u-82a58ddb7ef0" name="#formatting" its:tool="Claude Sonnet 5.6" lx:written="73e1804eb968">
       <segment state="translated">
         <source>Formatting</source>
