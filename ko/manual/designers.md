@@ -48,6 +48,8 @@ OpenDevelop 자체가 OpenAvalon 프로그램이며, OpenAvalon은 모든 시스
 4. 속성 패널의 번개 단추를 누르면 요소의 이벤트가 나열됩니다. `Click` 이름을 두 번 클릭하면 디자이너가 XAML에 `Click="Button_Click"`을 추가하고 `MainWindow.xaml.cs`에 빈 `Button_Click` 메서드를 추가한 뒤 메서드를 엽니다. [이름을 직접](#event-names) 정하려면 이벤트 옆에 입력하고 Enter를 누릅니다.
 5. 파일을 저장합니다. 변경 사항은 소스 파일에 있으므로 **XAML** 탭에서 읽을 수 있습니다.
 
+OpenDevelop 6.0.2부터는 선택한 요소에서 고정되지 않은 변에 컨테이너나 Grid 셀 가장자리까지의 거리가 회색으로 표시됩니다.
+
 ![OpenAvalon 창 옆의 도구 상자 패널](../../manual/images/designer-tools.png)
 
 새 컨트롤은 형식에 맞는 크기를 가집니다. 단추는 XAML에 설정된 대로 너비 75, 높이 23입니다. 레이블이나 확인란은 거기에 크기가 없으며 텍스트만큼 큽니다. 6.0.0 테스트 버전으로 macOS에서 IDE 자동화를 통해 텍스트 상자와 목록 상자로도 시험했습니다.

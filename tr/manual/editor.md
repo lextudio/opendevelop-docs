@@ -127,6 +127,8 @@ macOS veya Linux'ta bir giriş yöntemiyle oluşturduğunuz metin, kabul edene k
 
 OpenDevelop kapatırken, hiçbir açık çözüme ait olmayan bir dosya dahil, değiştirilen her dosya için sorar. Bunu iki metin dosyasıyla macOS'ta IDE'nin otomasyonu aracılığıyla denedim: iptal IDE'yi açık tuttu, kaydetme iki dosyayı da yazdı.
 
+OpenDevelop ayrıca kaydedilmemiş metni birkaç saniyede bir kopyalar. Bir çökme veya elektrik kesintisinden sonra bir sonraki başlatma onu geri yüklemeyi önerir. OpenDevelop 6.0.2'den itibaren **Geri Yükle**, çözümü veya klasörü de yeniden açar ve ardından metni dosyalarına yerleştirir.
+
 ## Katlama {#folding}
 
 Bir bloğu daraltmak için solundaki işarete tıklayın. Ctrl+M, Ctrl+M imleçteki blok için, Ctrl+M, Ctrl+L bütün bloklar için aynısını yapar. **Düzen > Katlama > Yalnızca Tanımları Göster** yöntem gövdelerini daraltır.

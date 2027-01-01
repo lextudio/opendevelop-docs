@@ -48,6 +48,8 @@ OpenDevelop est lui-même un programme OpenAvalon, et OpenAvalon est le concepte
 4. Appuyez sur le bouton en forme d'éclair dans le volet Propriétés pour répertorier les événements de l'élément. Double-cliquez sur le nom `Click`, et le concepteur ajoute `Click="Button_Click"` au XAML et une méthode `Button_Click` vide à `MainWindow.xaml.cs`, puis ouvre la méthode. Pour choisir [vous-même le nom](#event-names), saisissez-le à côté de l'événement et appuyez sur Entrée.
 5. Enregistrez le fichier. Les modifications sont dans les fichiers source ; vous pouvez les lire dans l'onglet **XAML**.
 
+À partir d'OpenDevelop 6.0.2, un côté non ancré de l'élément sélectionné affiche en gris sa distance au bord du conteneur ou de la cellule Grid.
+
 ![Le volet Boîte à outils à côté d'une fenêtre OpenAvalon](../../manual/images/designer-tools.png)
 
 Un nouveau contrôle a une taille adaptée à son type : un bouton fait 75 de large et 23 de haut, valeurs définies dans le XAML. Une étiquette ou une case à cocher n'y a pas de taille et a la taille de son texte. Je l'ai essayé dans une version de test de 6.0.0 sous macOS, aussi avec une zone de texte et une zone de liste, au moyen de l'automatisation de l'IDE.

@@ -48,6 +48,8 @@ OpenDevelop is zelf een OpenAvalon-programma, en OpenAvalon is de designer die o
 4. Druk op de bliksemknop in het venster Eigenschappen om de gebeurtenissen van het element te tonen. Dubbelklik op de naam `Click`, en de designer voegt `Click="Button_Click"` aan de XAML en een lege methode `Button_Click` aan `MainWindow.xaml.cs` toe en opent de methode. Als u [zelf de naam](#event-names) wilt kiezen, typt u die naast de gebeurtenis en drukt u op Enter.
 5. Sla het bestand op. De wijzigingen staan in de bronbestanden, dus u kunt ze lezen in het tabblad **XAML**.
 
+Vanaf OpenDevelop 6.0.2 toont een niet-verankerde zijde van het geselecteerde element in grijs de afstand tot de rand van de container of de Grid-cel.
+
 ![Het venster Werkset naast een OpenAvalon-venster](../../manual/images/designer-tools.png)
 
 Een nieuw besturingselement heeft een grootte die bij het type past: een knop is 75 breed en 23 hoog, ingesteld in de XAML. Een label of selectievakje heeft daar geen grootte en is zo groot als de tekst. Ik heb dit in een testversie van 6.0.0 op macOS uitgeprobeerd, ook met een tekstvak en een keuzelijst, via de automatisering van de IDE.

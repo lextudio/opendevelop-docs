@@ -48,6 +48,8 @@ Od verze 6.0.1 se okna ve Waylandu zobrazují novým způsobem, vyzkoušeným je
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Ve Waylandu tlačítko **Živý vizuální strom** na odznaku Hot Reload nepřenese OpenDevelop do popředí. Přepněte do jeho okna sami.
+
 ## Nabídka nebo klávesa se v GNOME chová podivně {#gnome}
 
 - Otevřená nabídka zůstane po kliknutí na plochu otevřená. Zavřete ji klávesou Escape.

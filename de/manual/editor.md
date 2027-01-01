@@ -127,6 +127,8 @@ Text, den Sie unter macOS oder Linux mit einer Eingabemethode zusammensetzen, is
 
 OpenDevelop fragt beim Schließen nach jeder geänderten Datei, auch nach einer, die zu keiner geöffneten Projektmappe gehört. Ich habe es mit zwei Textdateien über die Automatisierung der IDE unter macOS ausprobiert: Abbrechen ließ die IDE geöffnet, und Speichern schrieb beide Dateien.
 
+OpenDevelop kopiert außerdem alle paar Sekunden den nicht gespeicherten Text. Nach einem Absturz oder Stromausfall bietet der nächste Start an, ihn wiederherzustellen. Ab OpenDevelop 6.0.2 öffnet **Wiederherstellen** auch die Projektmappe oder den Ordner wieder und setzt dann den Text in die zugehörigen Dateien ein.
+
 ## Gliederung {#folding}
 
 Klicken Sie auf die Markierung links neben einem Block, um ihn zuzuklappen. Strg+M, Strg+M tut dasselbe für den Block an der Einfügemarke, Strg+M, Strg+L für alle Blöcke. **Bearbeiten > Gliederung > Nur Definitionen anzeigen** klappt die Methodenrümpfe zu.

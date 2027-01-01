@@ -127,6 +127,8 @@ O texto que compõe com um método de entrada em macOS ou Linux é sublinhado at
 
 O OpenDevelop pergunta sobre cada ficheiro alterado quando o fecha, também sobre um que não pertença a nenhuma solução aberta. Experimentei com dois ficheiros de texto, através da automação do IDE em macOS: cancelar manteve o IDE aberto e guardar escreveu ambos os ficheiros.
 
+O OpenDevelop também copia o texto não guardado a cada poucos segundos. Após uma falha ou um corte de energia, o arranque seguinte propõe restaurá-lo. A partir do OpenDevelop 6.0.2, **Restaurar** também volta a abrir a solução ou a pasta e depois coloca o texto nos respetivos ficheiros.
+
 ## Dobragem {#folding}
 
 Clique no marcador à esquerda de um bloco para o recolher. Ctrl+M, Ctrl+M faz o mesmo para o bloco no cursor e Ctrl+M, Ctrl+L para todos os blocos. **Editar > Dobragem > Mostrar apenas definições** recolhe os corpos dos métodos.

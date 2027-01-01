@@ -58,6 +58,8 @@ A partir da versão 6.0.1, as janelas são exibidas de uma nova maneira no Wayla
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Com o Wayland, o botão **Árvore Visual Dinâmica** do selo de Recarga Dinâmica não traz o OpenDevelop para a frente. Mude você mesmo para a janela dele.
+
 ## Um menu ou uma tecla se comporta de forma estranha no GNOME {#gnome}
 
 - Um menu aberto continua aberto após um clique na área de trabalho. Pressione Escape para fechá-lo.

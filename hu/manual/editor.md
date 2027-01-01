@@ -127,6 +127,8 @@ A macOS-en vagy Linuxon beviteli móddal összeállított szöveg alá van húzv
 
 Az OpenDevelop minden módosított fájlról rákérdez, amikor bezárja, arról is, amely egyetlen megnyitott megoldáshoz sem tartozik. Két szövegfájllal próbáltam ki, macOS-en, az IDE automatizálásán keresztül: a megszakítás nyitva tartotta az IDE-t, a mentés pedig mindkét fájlt kiírta.
 
+Az OpenDevelop néhány másodpercenként a mentetlen szöveget is lemásolja. Összeomlás vagy áramszünet után a következő indítás felajánlja a visszaállítását. Az OpenDevelop 6.0.2-től a **Visszaállítás** a megoldást vagy a mappát is újra megnyitja, majd a szöveget beleteszi a fájljaiba.
+
 ## Összecsukás {#folding}
 
 Kattintson a blokk bal oldalán lévő jelre az összecsukásához. A Ctrl+M, Ctrl+M ugyanezt teszi a kurzornál lévő blokkal, a Ctrl+M, Ctrl+L pedig az összes blokkal. A **Szerkesztés > Összecsukás > Csak a definíciók megjelenítése** a metódustörzseket csukja össze.

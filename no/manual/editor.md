@@ -127,6 +127,8 @@ Tekst du setter sammen med en inndatametode på macOS eller Linux, er understrek
 
 OpenDevelop spør om hver endrede fil når du lukker det, også om en som ikke hører til noen åpen løsning. Jeg prøvde det med to tekstfiler, gjennom automatiseringen i IDE-en på macOS: Å avbryte holdt IDE-en åpen, og å lagre skrev begge filene.
 
+OpenDevelop kopierer også ulagret tekst med noen sekunders mellomrom. Etter et krasj eller strømbrudd tilbyr neste oppstart å gjenopprette den. Fra OpenDevelop 6.0.2 åpner **Gjenopprett** også løsningen eller mappen på nytt og legger deretter teksten inn i filene.
+
 ## Sammenfolding {#folding}
 
 Klikk på merket til venstre for en blokk for å folde den sammen. Ctrl+M, Ctrl+M gjør det samme for blokken ved markøren, og Ctrl+M, Ctrl+L for alle blokker. **Rediger > Sammenfolding > Vis bare definisjoner** folder sammen metodekroppene.

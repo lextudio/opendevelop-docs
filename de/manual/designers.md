@@ -48,6 +48,8 @@ OpenDevelop ist selbst ein OpenAvalon-Programm, und OpenAvalon ist der Designer,
 4. Drücken Sie im Bereich „Eigenschaften“ die Blitzschaltfläche, um die Ereignisse des Elements aufzulisten. Doppelklicken Sie auf den Namen `Click`, und der Designer fügt dem XAML `Click="Button_Click"` und `MainWindow.xaml.cs` eine leere Methode `Button_Click` hinzu und öffnet die Methode. Um [den Namen selbst zu wählen](#event-names), tippen Sie ihn neben das Ereignis und drücken Enter.
 5. Speichern Sie die Datei. Die Änderungen stehen in den Quelldateien, sodass Sie sie auf der Registerkarte **XAML** lesen können.
 
+Ab OpenDevelop 6.0.2 zeigt eine nicht verankerte Seite des ausgewählten Elements in Grau ihren Abstand zum Rand des Containers oder der Grid-Zelle.
+
 ![Der Bereich „Toolbox“ neben einem OpenAvalon-Fenster](../../manual/images/designer-tools.png)
 
 Ein neues Steuerelement hat eine zu seinem Typ passende Größe: Eine Schaltfläche ist 75 breit und 23 hoch, im XAML festgelegt. Eine Bezeichnung oder ein Kontrollkästchen hat dort keine Größe und ist so groß wie sein Text. Ich habe das in einer Testversion von 6.0.0 unter macOS ausprobiert, auch mit einem Textfeld und einem Listenfeld, über die Automatisierung der IDE.

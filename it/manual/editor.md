@@ -127,6 +127,8 @@ Il testo che componi con un metodo di input su macOS o Linux è sottolineato fin
 
 Alla chiusura OpenDevelop chiede conferma per ogni file modificato, anche per uno che non appartiene a nessuna soluzione aperta. L'ho provato con due file di testo, tramite l'automazione dell'IDE su macOS: annullando l'IDE è rimasto aperto, e salvando sono stati scritti entrambi i file.
 
+OpenDevelop copia inoltre il testo non salvato ogni pochi secondi. Dopo un arresto anomalo o un'interruzione di corrente, l'avvio successivo propone di ripristinarlo. A partire da OpenDevelop 6.0.2, **Ripristina** riapre anche la soluzione o la cartella e poi rimette il testo nei suoi file.
+
 ## Riduzione del codice {#folding}
 
 Fai clic sull'indicatore a sinistra di un blocco per comprimerlo. Ctrl+M, Ctrl+M fa lo stesso per il blocco in corrispondenza del cursore, e Ctrl+M, Ctrl+L per tutti i blocchi. **Modifica > Riduzione del codice > Mostra solo le definizioni** comprime i corpi dei metodi.

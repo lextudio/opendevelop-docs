@@ -48,6 +48,8 @@ OpenDevelop'un kendisi bir OpenAvalon programıdır ve OpenAvalon, her sistemde 
 4. Öğenin olaylarını listelemek için Özellikler panelindeki şimşek düğmesine basın. `Click` adına çift tıklayın; tasarımcı XAML'ye `Click="Button_Click"`, `MainWindow.xaml.cs` dosyasına boş bir `Button_Click` yöntemi ekler ve yöntemi açar. [Adı kendiniz seçmek](#event-names) için olayın yanına yazın ve Enter tuşuna basın.
 5. Dosyayı kaydedin. Değişiklikler kaynak dosyalarındadır; bu yüzden onları **XAML** sekmesinde okuyabilirsiniz.
 
+OpenDevelop 6.0.2'den itibaren seçili öğenin sabitlenmemiş bir kenarı, kapsayıcının veya Grid hücresinin kenarına olan uzaklığını gri renkte gösterir.
+
 ![Bir OpenAvalon penceresinin yanında Araç Kutusu paneli](../../manual/images/designer-tools.png)
 
 Yeni bir denetimin boyutu türüne uygundur: bir düğme XAML'de ayarlanmış 75 genişliğinde ve 23 yüksekliğindedir. Bir etiket veya onay kutusunda boyut yoktur ve metni kadar büyüktür. Bunu 6.0.0'ın bir test sürümünde macOS'ta, bir metin kutusu ve liste kutusuyla da, IDE'nin otomasyonu aracılığıyla denedim.

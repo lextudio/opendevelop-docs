@@ -48,6 +48,8 @@ O próprio OpenDevelop é um programa OpenAvalon, e o OpenAvalon é o designer q
 4. Prima o botão com o raio no painel Propriedades para apresentar os eventos do elemento. Faça duplo clique no nome `Click` e o designer adiciona `Click="Button_Click"` ao XAML e um método `Button_Click` vazio a `MainWindow.xaml.cs`, e abre o método. Para escolher [o nome você mesmo](#event-names), escreva-o junto ao evento e prima Enter.
 5. Guarde o ficheiro. As alterações estão nos ficheiros de código-fonte, pelo que as pode ler no separador **XAML**.
 
+A partir do OpenDevelop 6.0.2, um lado não ancorado do elemento selecionado mostra a cinzento a distância até à margem do contentor ou da célula da Grid.
+
 ![O painel Caixa de ferramentas junto a uma janela OpenAvalon](../../manual/images/designer-tools.png)
 
 Um controlo novo tem um tamanho adequado ao seu tipo: um botão tem 75 de largura e 23 de altura, definidos no XAML. Uma etiqueta ou uma caixa de verificação não tem aí um tamanho e fica do tamanho do seu texto. Experimentei isto numa versão de teste da 6.0.0 em macOS, também com uma caixa de texto e uma caixa de listagem, através da automação do IDE.

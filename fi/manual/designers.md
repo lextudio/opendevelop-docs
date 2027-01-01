@@ -48,6 +48,8 @@ OpenDevelop on itsekin OpenAvalon-ohjelma, ja OpenAvalon on suunnittelija, joka 
 4. Näytä elementin tapahtumat painamalla Ominaisuudet-paneelin salamapainiketta. Kaksoisnapsauta nimeä `Click`, niin suunnittelija lisää `Click="Button_Click"` XAML:ään ja tyhjän `Button_Click`-metodin tiedostoon `MainWindow.xaml.cs` ja avaa metodin. Jos haluat valita [nimen itse](#event-names), kirjoita se tapahtuman viereen ja paina Enter.
 5. Tallenna tiedosto. Muutokset ovat lähdetiedostoissa, joten voit lukea ne **XAML**-välilehdellä.
 
+OpenDevelop 6.0.2:sta alkaen valitun elementin ankkuroimaton sivu näyttää harmaana etäisyytensä säiliön tai Grid-solun reunaan.
+
 ![Työkalupakki-paneeli OpenAvalon-ikkunan vieressä](../../manual/images/designer-tools.png)
 
 Uudella ohjausobjektilla on tyyppiinsä sopiva koko: painike on XAML:ssa asetettu 75 leveäksi ja 23 korkeaksi. Otsikolla tai valintaruudulla ei ole siellä kokoa, ja se on tekstinsä kokoinen. Kokeilin tätä version 6.0.0 testiversiolla macOS:ssä, myös tekstiruudulla ja luetteloruudulla, IDE:n automaation kautta.

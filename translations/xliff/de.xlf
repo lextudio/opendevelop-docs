@@ -9364,6 +9364,12 @@ die Option aus, geht **Einzelschritt** [in Bibliotheken](<mrk id="m1" translate=
         <target>Speichern Sie die Datei. Die Änderungen stehen in den Quelldateien, sodass Sie sie auf der Registerkarte **XAML** lesen können.</target>
       </segment>
     </unit>
+    <unit id="u-96c55b474ca1" name="edit-a-window-or-a-form/7ae73d1e0269" its:tool="Claude Sonnet 5.6" lx:written="f6b8881b415b">
+      <segment state="translated">
+        <source>From OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>, a side of the selected element that is not anchored shows its distance to the edge of the container or Grid cell, in gray.</source>
+        <target>Ab OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> zeigt eine nicht verankerte Seite des ausgewählten Elements in Grau ihren Abstand zum Rand des Containers oder der Grid-Zelle.</target>
+      </segment>
+    </unit>
     <unit id="u-fc3d7f42eaba" name="edit-a-window-or-a-form/1efb48e446b7" its:tool="Claude Sonnet 5.6" lx:written="cbaff93d5f55">
       <segment state="translated">
         <source>![The Toolbox pad next to an OpenAvalon window](<mrk id="m1" translate="no">images/designer</mrk>-<mrk id="m2" translate="no">tools.png</mrk>)</source>
@@ -10718,6 +10724,12 @@ die Option aus, geht **Einzelschritt** [in Bibliotheken](<mrk id="m1" translate=
       <segment state="translated">
         <source>OpenDevelop asks about every changed file when you close it, also about one that belongs to no open solution. I tried it with two text files, through the IDE's automation on macOS: cancelling kept the IDE open, and saving wrote both files.</source>
         <target>OpenDevelop fragt beim Schließen nach jeder geänderten Datei, auch nach einer, die zu keiner geöffneten Projektmappe gehört. Ich habe es mit zwei Textdateien über die Automatisierung der IDE unter macOS ausprobiert: Abbrechen ließ die IDE geöffnet, und Speichern schrieb beide Dateien.</target>
+      </segment>
+    </unit>
+    <unit id="u-05b360e03517" name="unsaved-files/d0fe9169a19c" its:tool="Claude Sonnet 5.6" lx:written="337b9d9f993b">
+      <segment state="translated">
+        <source>OpenDevelop also copies unsaved text every few seconds. After a crash or a power failure, the next start offers to restore it. From OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>, **Restore** also opens the solution or folder again, and then puts the text into its files.</source>
+        <target>OpenDevelop kopiert außerdem alle paar Sekunden den nicht gespeicherten Text. Nach einem Absturz oder Stromausfall bietet der nächste Start an, ihn wiederherzustellen. Ab OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> öffnet **Wiederherstellen** auch die Projektmappe oder den Ordner wieder und setzt dann den Text in die zugehörigen Dateien ein.</target>
       </segment>
     </unit>
     <unit id="u-b705b8d32e9e" name="#folding" its:tool="Claude Sonnet 5.6" lx:written="ff58baf3fbd6">
@@ -19480,6 +19492,12 @@ IDE öffnen, in einem Projekt mit OpenAvalon ein Drahtgitter bleiben. Der Design
       <segment state="translated">
         <source>From <mrk id="m1" translate="no">6.0.1</mrk>, windows are shown in a new way on Wayland, tested on GNOME with the Mesa drivers only. If windows flicker, stay black or stop updating, start OpenDevelop like this, and [tell us](<mrk id="m2" translate="no">https://github.com/lextudio/OpenDevelop/issues)</mrk> your driver and desktop:</source>
         <target>Ab <mrk id="m1" translate="no">6.0.1</mrk> werden Fenster unter Wayland auf eine neue Weise angezeigt, getestet nur unter GNOME mit den Mesa-Treibern. Wenn Fenster flackern, schwarz bleiben oder nicht mehr aktualisiert werden, starten Sie OpenDevelop so und [teilen Sie uns](<mrk id="m2" translate="no">https://github.com/lextudio/OpenDevelop/issues)</mrk> Ihren Treiber und Desktop mit:</target>
+      </segment>
+    </unit>
+    <unit id="u-640bef9b10d6" name="wayland/3d8c1d9e8918" its:tool="Claude Sonnet 5.6" lx:written="29b9419f4a7d">
+      <segment state="translated">
+        <source>With Wayland, the **Live Visual Tree** button of the Hot Reload badge does not bring OpenDevelop to the front. Switch to its window yourself.</source>
+        <target>Unter Wayland holt die Schaltfläche **Live-Struktur der visuellen Elemente** des Hot-Reload-Badges OpenDevelop nicht in den Vordergrund. Wechseln Sie selbst zu seinem Fenster.</target>
       </segment>
     </unit>
     <unit id="u-b217d06f3c8a" name="#gnome" its:tool="Claude Sonnet 5.6" lx:written="1319df56ec0a">

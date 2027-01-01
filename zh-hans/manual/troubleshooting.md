@@ -48,6 +48,8 @@
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+在 Wayland 上，热重载徽章中的 **实时可视化树** 按钮不会把 OpenDevelop 带到前台。请自行切换到它的窗口。
+
 ## 在 GNOME 上某个菜单或按键行为异常 {#gnome}
 
 - 在桌面上单击后，打开的菜单仍保持打开。按 Esc 键关闭它。

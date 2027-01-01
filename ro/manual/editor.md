@@ -127,6 +127,8 @@ Textul pe care îl compuneți cu o metodă de introducere pe macOS sau Linux est
 
 OpenDevelop întreabă despre fiecare fișier modificat când îl închideți, și despre unul care nu aparține niciunei soluții deschise. Am încercat acest lucru cu două fișiere text, prin automatizarea IDE-ului pe macOS: anularea a păstrat IDE-ul deschis, iar salvarea a scris ambele fișiere.
 
+OpenDevelop copiază, de asemenea, textul nesalvat la fiecare câteva secunde. După o cădere a programului sau o pană de curent, la următoarea pornire se oferă restaurarea lui. Începând cu OpenDevelop 6.0.2, **Restaurează** redeschide și soluția sau folderul, apoi pune textul în fișierele acestuia.
+
 ## Pliere {#folding}
 
 Faceți clic pe marcajul din stânga unui bloc pentru a-l restrânge. Ctrl+M, Ctrl+M face același lucru pentru blocul de la cursor, iar Ctrl+M, Ctrl+L pentru toate blocurile. **Editare > Pliere > Arată doar definițiile** restrânge corpurile metodelor.

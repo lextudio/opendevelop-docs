@@ -48,6 +48,8 @@ A partir de la versión 6.0.1, las ventanas se muestran de una manera nueva en W
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Con Wayland, el botón **Árbol visual dinámico** del distintivo de recarga activa no trae OpenDevelop al frente. Cambie usted a su ventana.
+
 ## Un menú o una tecla se comporta de forma extraña en GNOME {#gnome}
 
 - Un menú abierto permanece abierto después de hacer clic en el escritorio. Presione Escape para cerrarlo.

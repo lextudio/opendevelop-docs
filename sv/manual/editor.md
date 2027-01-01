@@ -127,6 +127,8 @@ Text som du sätter samman med en inmatningsmetod på macOS eller Linux är unde
 
 OpenDevelop frågar om varje ändrad fil när du stänger det, även om en som inte tillhör någon öppen lösning. Jag provade det med två textfiler, genom utvecklingsmiljöns automatisering på macOS: att avbryta höll utvecklingsmiljön öppen, och att spara skrev båda filerna.
 
+OpenDevelop kopierar dessutom osparad text med några sekunders mellanrum. Efter en krasch eller ett strömavbrott erbjuder nästa start att återställa den. Från och med OpenDevelop 6.0.2 öppnar **Återställ** också lösningen eller mappen igen och lägger sedan in texten i dess filer.
+
 ## Vikning {#folding}
 
 Klicka på markören till vänster om ett block för att fälla ihop det. Ctrl+M, Ctrl+M gör detsamma för blocket vid insättningspunkten, och Ctrl+M, Ctrl+L för alla block. **Redigera > Vikning > Visa endast definitioner** fäller ihop metodkropparna.

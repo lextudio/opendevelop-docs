@@ -48,6 +48,8 @@ OpenDevelop je sám programem s OpenAvalon a OpenAvalon je návrhář, který fu
 4. Stisknutím tlačítka s bleskem v panelu Vlastnosti zobrazíte seznam událostí prvku. Dvakrát klikněte na název `Click` a návrhář přidá do XAML `Click="Button_Click"` a do souboru `MainWindow.xaml.cs` prázdnou metodu `Button_Click` a metodu otevře. Chcete-li [název zvolit sami](#event-names), napište ho vedle události a stiskněte Enter.
 5. Uložte soubor. Změny jsou ve zdrojových souborech, takže si je můžete přečíst na kartě **XAML**.
 
+Od verze OpenDevelop 6.0.2 neukotvená strana vybraného prvku ukazuje šedě vzdálenost k okraji kontejneru nebo buňky Grid.
+
 ![Panel Panel nástrojů vedle okna OpenAvalon](../../manual/images/designer-tools.png)
 
 Nový ovládací prvek má velikost odpovídající jeho typu: tlačítko má v XAML nastaveno šířku 75 a výšku 23. Popisek nebo zaškrtávací políčko tam velikost nemají a jsou tak velké jako jejich text. Vyzkoušel jsem to v testovací verzi 6.0.0 v macOS, i s textovým polem a polem se seznamem, prostřednictvím automatizace IDE.

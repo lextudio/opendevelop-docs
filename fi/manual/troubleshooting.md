@@ -48,6 +48,8 @@ Versiosta 6.0.1 alkaen ikkunat näytetään Waylandissa uudella tavalla, jota on
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Waylandissa Hot Reload -merkin **Live-visuaalipuu** -painike ei tuo OpenDevelopia etualalle. Siirry sen ikkunaan itse.
+
 ## Valikko tai näppäin toimii oudosti GNOMEssa {#gnome}
 
 - Avoin valikko pysyy auki työpöydän napsauttamisen jälkeen. Sulje se painamalla Esc-näppäintä.

@@ -48,6 +48,8 @@ Cu X11, o casetă de mesaj aflată peste o casetă de dialog poate rămâne vizi
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Cu Wayland, butonul **Arbore vizual live** din insigna Hot Reload nu aduce OpenDevelop în prim-plan. Treceți singur la fereastra lui.
+
 ## Un meniu sau o tastă se comportă ciudat pe GNOME {#gnome}
 
 - Un meniu deschis rămâne deschis după un clic pe desktop. Apăsați Escape pentru a-l închide.

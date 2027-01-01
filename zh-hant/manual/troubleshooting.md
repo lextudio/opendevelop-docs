@@ -48,6 +48,8 @@
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+在 Wayland 上，熱重載徽章中的 **即時視覺化樹狀結構** 按鈕不會把 OpenDevelop 帶到前景。請自行切換到它的視窗。
+
 ## 在 GNOME 上某個功能表或按鍵行為異常 {#gnome}
 
 - 在桌面上按一下後，開啟的功能表仍保持開啟。按 Esc 鍵關閉它。

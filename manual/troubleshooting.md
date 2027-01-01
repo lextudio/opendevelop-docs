@@ -62,6 +62,8 @@ updating, start OpenDevelop like this, and [tell us](https://github.com/lextudio
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+With Wayland, the **Live Visual Tree** button of the Hot Reload badge does not bring OpenDevelop to the front. Switch to its window yourself.
+
 ## A menu or key behaves oddly on GNOME {#gnome}
 
 - An open menu stays open after a click on the desktop. Press Escape to close it.

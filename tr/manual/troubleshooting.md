@@ -48,6 +48,8 @@ X11'de, bir iletişim kutusunun üzerindeki ileti kutusu, **Tamam** seçildikten
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Wayland ile Hot Reload rozetindeki **Canlı Görsel Ağaç** düğmesi OpenDevelop'u öne getirmez. Penceresine kendiniz geçin.
+
 ## GNOME'da bir menü veya tuş tuhaf davranıyor {#gnome}
 
 - Açık bir menü, masaüstüne tıklandıktan sonra da açık kalır. Kapatmak için Escape tuşuna basın.

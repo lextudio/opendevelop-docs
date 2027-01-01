@@ -127,6 +127,8 @@ O texto que você compõe com um método de entrada no macOS ou no Linux fica su
 
 O OpenDevelop pergunta sobre cada arquivo alterado quando você o fecha, também sobre um que não pertence a nenhuma solução aberta. Testei com dois arquivos de texto, por meio da automação do IDE no macOS: cancelar manteve o IDE aberto, e salvar gravou os dois arquivos.
 
+O OpenDevelop também copia o texto não salvo a cada poucos segundos. Depois de uma falha ou queda de energia, a próxima inicialização oferece restaurá-lo. A partir do OpenDevelop 6.0.2, **Restaurar** também reabre a solução ou a pasta e depois coloca o texto nos respectivos arquivos.
+
 ## Dobradura {#folding}
 
 Clique no marcador à esquerda de um bloco para recolhê-lo. Ctrl+M, Ctrl+M faz o mesmo com o bloco no cursor, e Ctrl+M, Ctrl+L com todos os blocos. **Editar > Dobradura > Mostrar somente definições** recolhe os corpos dos métodos.

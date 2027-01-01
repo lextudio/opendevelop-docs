@@ -48,6 +48,8 @@ Vanaf 6.0.1 worden vensters op Wayland op een nieuwe manier weergegeven; dit is 
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Met Wayland brengt de knop **Live visuele structuur** van de Hot Reload-badge OpenDevelop niet naar voren. Schakel zelf naar het venster.
+
 ## Een menu of toets gedraagt zich vreemd op GNOME {#gnome}
 
 - Een geopend menu blijft open na een klik op het bureaublad. Druk op Escape om het te sluiten.

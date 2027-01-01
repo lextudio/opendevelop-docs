@@ -48,6 +48,8 @@ X11에서는 대화 상자 위의 메시지 상자가 **확인**을 선택한 �
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Wayland에서는 핫 리로드 배지의 **라이브 시각적 트리** 단추를 눌러도 OpenDevelop이 앞으로 나오지 않습니다. 해당 창으로 직접 전환하세요.
+
 ## GNOME에서 메뉴나 키가 이상하게 동작하는 경우 {#gnome}
 
 - 바탕 화면을 클릭한 후에도 열린 메뉴가 닫히지 않습니다. Esc 키를 눌러 닫으세요.

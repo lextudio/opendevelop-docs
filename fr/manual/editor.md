@@ -127,6 +127,8 @@ Le texte que vous composez avec une méthode de saisie sous macOS ou Linux est s
 
 OpenDevelop demande confirmation pour chaque fichier modifié quand vous le fermez, y compris pour un fichier qui n'appartient à aucune solution ouverte. Je l'ai essayé avec deux fichiers texte, au moyen de l'automatisation de l'IDE sous macOS : l'annulation a gardé l'IDE ouvert, et l'enregistrement a écrit les deux fichiers.
 
+OpenDevelop copie aussi le texte non enregistré toutes les quelques secondes. Après un plantage ou une coupure de courant, le démarrage suivant propose de le restaurer. À partir d'OpenDevelop 6.0.2, **Restaurer** rouvre aussi la solution ou le dossier, puis replace le texte dans ses fichiers.
+
 ## Repli {#folding}
 
 Cliquez sur le marqueur à gauche d'un bloc pour le réduire. Ctrl+M, Ctrl+M fait de même pour le bloc au point d'insertion, et Ctrl+M, Ctrl+L pour tous les blocs. **Editer > Mode plan > Afficher uniquement les définitions** réduit les corps de méthodes.

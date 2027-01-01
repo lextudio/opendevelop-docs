@@ -58,6 +58,8 @@ Ab 6.0.1 werden Fenster unter Wayland auf eine neue Weise angezeigt, getestet nu
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Unter Wayland holt die Schaltfläche **Live-Struktur der visuellen Elemente** des Hot-Reload-Badges OpenDevelop nicht in den Vordergrund. Wechseln Sie selbst zu seinem Fenster.
+
 ## Ein Menü oder eine Taste verhält sich unter GNOME seltsam {#gnome}
 
 - Ein geöffnetes Menü bleibt nach einem Klick auf den Desktop offen. Drücken Sie Esc, um es zu schließen.

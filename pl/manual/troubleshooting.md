@@ -48,6 +48,8 @@ Od wersji 6.0.1 okna są w Waylandzie wyświetlane w nowy sposób, przetestowany
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+W Wayland przycisk **Drzewo wizualne na żywo** na plakietce Hot Reload nie przenosi OpenDevelop na wierzch. Przełącz się do jego okna samodzielnie.
+
 ## Menu lub klawisz działa dziwnie w GNOME {#gnome}
 
 - Otwarte menu pozostaje otwarte po kliknięciu pulpitu. Naciśnij Escape, aby je zamknąć.

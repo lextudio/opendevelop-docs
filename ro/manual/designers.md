@@ -48,6 +48,8 @@ OpenDevelop este el însuși un program OpenAvalon, iar OpenAvalon este designer
 4. Apăsați butonul cu fulger din panoul Proprietăți pentru a lista evenimentele elementului. Faceți dublu clic pe numele `Click`, iar designerul adaugă `Click="Button_Click"` în XAML și o metodă goală `Button_Click` în `MainWindow.xaml.cs` și deschide metoda. Pentru a alege [dumneavoastră numele](#event-names), tastați-l lângă eveniment și apăsați Enter.
 5. Salvați fișierul. Modificările sunt în fișierele sursă, așa că le puteți citi în fila **XAML**.
 
+Începând cu OpenDevelop 6.0.2, o latură neancorată a elementului selectat arată cu gri distanța până la marginea containerului sau a celulei Grid.
+
 ![Panoul Casetă de instrumente lângă o fereastră OpenAvalon](../../manual/images/designer-tools.png)
 
 Un control nou are o dimensiune potrivită tipului său: un buton are lățimea 75 și înălțimea 23, setate în XAML. O etichetă sau o casetă de selectare nu are dimensiune acolo și este atât de mare cât textul ei. Am încercat acest lucru într-o versiune de test 6.0.0 pe macOS, și cu o casetă de text și o casetă listă, prin automatizarea IDE-ului.

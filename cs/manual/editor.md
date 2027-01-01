@@ -127,6 +127,8 @@ Text, který v macOS nebo Linuxu skládáte metodou zadávání, je podtržený,
 
 OpenDevelop se při zavírání ptá na každý změněný soubor, i na ten, který nepatří k žádnému otevřenému řešení. Vyzkoušel jsem to se dvěma textovými soubory prostřednictvím automatizace IDE v macOS: zrušení ponechalo IDE otevřené a uložení zapsalo oba soubory.
 
+OpenDevelop také každých několik sekund kopíruje neuložený text. Po pádu nebo výpadku proudu nabídne další spuštění jeho obnovení. Od verze OpenDevelop 6.0.2 volba **Obnovit** také znovu otevře řešení nebo složku a potom vloží text do jejich souborů.
+
 ## Sbalování {#folding}
 
 Kliknutím na značku vlevo od bloku ho sbalíte. Ctrl+M, Ctrl+M udělá totéž pro blok u kurzoru a Ctrl+M, Ctrl+L pro všechny bloky. **Úpravy > Sbalování > Zobrazit pouze definice** sbalí těla metod.

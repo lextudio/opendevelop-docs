@@ -9275,6 +9275,12 @@
         <target>Spara filen. Ändringarna finns i källfilerna, så du kan läsa dem på fliken **XAML**.</target>
       </segment>
     </unit>
+    <unit id="u-96c55b474ca1" name="edit-a-window-or-a-form/7ae73d1e0269" its:tool="Claude Sonnet 5.6" lx:written="e1dfdbab7a49">
+      <segment state="translated">
+        <source>From OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>, a side of the selected element that is not anchored shows its distance to the edge of the container or Grid cell, in gray.</source>
+        <target>Från och med OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> visar en oförankrad sida av det markerade elementet i grått avståndet till kanten på behållaren eller Grid-cellen.</target>
+      </segment>
+    </unit>
     <unit id="u-fc3d7f42eaba" name="edit-a-window-or-a-form/1efb48e446b7" its:tool="Claude Sonnet 5.6" lx:written="c9eefa382f78">
       <segment state="translated">
         <source>![The Toolbox pad next to an OpenAvalon window](<mrk id="m1" translate="no">images/designer</mrk>-<mrk id="m2" translate="no">tools.png</mrk>)</source>
@@ -10629,6 +10635,12 @@
       <segment state="translated">
         <source>OpenDevelop asks about every changed file when you close it, also about one that belongs to no open solution. I tried it with two text files, through the IDE's automation on macOS: cancelling kept the IDE open, and saving wrote both files.</source>
         <target>OpenDevelop frågar om varje ändrad fil när du stänger det, även om en som inte tillhör någon öppen lösning. Jag provade det med två textfiler, genom utvecklingsmiljöns automatisering på macOS: att avbryta höll utvecklingsmiljön öppen, och att spara skrev båda filerna.</target>
+      </segment>
+    </unit>
+    <unit id="u-05b360e03517" name="unsaved-files/d0fe9169a19c" its:tool="Claude Sonnet 5.6" lx:written="71c8dc0ab3e8">
+      <segment state="translated">
+        <source>OpenDevelop also copies unsaved text every few seconds. After a crash or a power failure, the next start offers to restore it. From OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>, **Restore** also opens the solution or folder again, and then puts the text into its files.</source>
+        <target>OpenDevelop kopierar dessutom osparad text med några sekunders mellanrum. Efter en krasch eller ett strömavbrott erbjuder nästa start att återställa den. Från och med OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> öppnar **Återställ** också lösningen eller mappen igen och lägger sedan in texten i dess filer.</target>
       </segment>
     </unit>
     <unit id="u-b705b8d32e9e" name="#folding" its:tool="Claude Sonnet 5.6" lx:written="3c3fb54935d2">
@@ -19309,6 +19321,12 @@
       <segment state="translated">
         <source>From <mrk id="m1" translate="no">6.0.1</mrk>, windows are shown in a new way on Wayland, tested on GNOME with the Mesa drivers only. If windows flicker, stay black or stop updating, start OpenDevelop like this, and [tell us](<mrk id="m2" translate="no">https://github.com/lextudio/OpenDevelop/issues)</mrk> your driver and desktop:</source>
         <target>Från <mrk id="m1" translate="no">6.0.1</mrk> visas fönster på ett nytt sätt på Wayland, testat endast på GNOME med Mesa-drivrutinerna. Om fönster flimrar, förblir svarta eller slutar uppdateras, starta OpenDevelop så här och [berätta för oss](<mrk id="m2" translate="no">https://github.com/lextudio/OpenDevelop/issues)</mrk> vilken drivrutin och skrivbordsmiljö du har:</target>
+      </segment>
+    </unit>
+    <unit id="u-640bef9b10d6" name="wayland/3d8c1d9e8918" its:tool="Claude Sonnet 5.6" lx:written="bb774f37e497">
+      <segment state="translated">
+        <source>With Wayland, the **Live Visual Tree** button of the Hot Reload badge does not bring OpenDevelop to the front. Switch to its window yourself.</source>
+        <target>Med Wayland tar knappen **Levande visuellt träd** på Hot Reload-märket inte fram OpenDevelop. Växla själv till dess fönster.</target>
       </segment>
     </unit>
     <unit id="u-b217d06f3c8a" name="#gnome" its:tool="Claude Sonnet 5.6" lx:written="8c2294736e93">

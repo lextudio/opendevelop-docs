@@ -48,6 +48,8 @@ OpenDevelop sam jest programem OpenAvalon, a OpenAvalon to projektant działają
 4. Naciśnij przycisk z błyskawicą w panelu Właściwości, aby wyświetlić zdarzenia elementu. Kliknij dwukrotnie nazwę `Click`, a projektant doda `Click="Button_Click"` do XAML i pustą metodę `Button_Click` do `MainWindow.xaml.cs`, po czym otworzy tę metodę. Aby [samodzielnie wybrać nazwę](#event-names), wpisz ją obok zdarzenia i naciśnij Enter.
 5. Zapisz plik. Zmiany są w plikach źródłowych, więc można je przeczytać na karcie **XAML**.
 
+Od OpenDevelop 6.0.2 niezakotwiczony bok zaznaczonego elementu pokazuje na szaro odległość do krawędzi kontenera lub komórki Grid.
+
 ![Panel Przybornik obok okna OpenAvalon](../../manual/images/designer-tools.png)
 
 Nowa kontrolka ma rozmiar odpowiedni do swojego typu: przycisk ma 75 szerokości i 23 wysokości, ustawione w XAML. Etykieta lub pole wyboru nie ma tam rozmiaru i jest tak duża jak jej tekst. Wypróbowałem to w testowej wersji 6.0.0 w systemie macOS, także z polem tekstowym i listą, przez automatyzację środowiska IDE.

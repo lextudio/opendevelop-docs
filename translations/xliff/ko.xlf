@@ -9275,6 +9275,12 @@
         <target>파일을 저장합니다. 변경 사항은 소스 파일에 있으므로 **XAML** 탭에서 읽을 수 있습니다.</target>
       </segment>
     </unit>
+    <unit id="u-96c55b474ca1" name="edit-a-window-or-a-form/7ae73d1e0269" its:tool="Claude Sonnet 5.6" lx:written="c7007930e5fd">
+      <segment state="translated">
+        <source>From OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>, a side of the selected element that is not anchored shows its distance to the edge of the container or Grid cell, in gray.</source>
+        <target>OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>부터는 선택한 요소에서 고정되지 않은 변에 컨테이너나 Grid 셀 가장자리까지의 거리가 회색으로 표시됩니다.</target>
+      </segment>
+    </unit>
     <unit id="u-fc3d7f42eaba" name="edit-a-window-or-a-form/1efb48e446b7" its:tool="Claude Sonnet 5.6" lx:written="bf9fe7c9e364">
       <segment state="translated">
         <source>![The Toolbox pad next to an OpenAvalon window](<mrk id="m1" translate="no">images/designer</mrk>-<mrk id="m2" translate="no">tools.png</mrk>)</source>
@@ -10629,6 +10635,12 @@
       <segment state="translated">
         <source>OpenDevelop asks about every changed file when you close it, also about one that belongs to no open solution. I tried it with two text files, through the IDE's automation on macOS: cancelling kept the IDE open, and saving wrote both files.</source>
         <target>OpenDevelop은 닫을 때 열린 솔루션에 속하지 않는 파일을 포함해 변경된 모든 파일에 대해 묻습니다. macOS에서 IDE 자동화를 통해 텍스트 파일 두 개로 시험했습니다. 취소하면 IDE가 열린 채로 있었고, 저장하면 두 파일이 모두 저장되었습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-05b360e03517" name="unsaved-files/d0fe9169a19c" its:tool="Claude Sonnet 5.6" lx:written="56c0f0b45bcf">
+      <segment state="translated">
+        <source>OpenDevelop also copies unsaved text every few seconds. After a crash or a power failure, the next start offers to restore it. From OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>, **Restore** also opens the solution or folder again, and then puts the text into its files.</source>
+        <target>OpenDevelop은 저장하지 않은 텍스트를 몇 초마다 복사해 두기도 합니다. 충돌이나 정전 뒤에는 다음에 시작할 때 복원을 제안합니다. OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>부터는 **복원**을 선택하면 솔루션이나 폴더도 다시 연 다음 텍스트를 해당 파일에 넣습니다.</target>
       </segment>
     </unit>
     <unit id="u-b705b8d32e9e" name="#folding" its:tool="Claude Sonnet 5.6" lx:written="93152fbda7f6">
@@ -19309,6 +19321,12 @@
       <segment state="translated">
         <source>From <mrk id="m1" translate="no">6.0.1</mrk>, windows are shown in a new way on Wayland, tested on GNOME with the Mesa drivers only. If windows flicker, stay black or stop updating, start OpenDevelop like this, and [tell us](<mrk id="m2" translate="no">https://github.com/lextudio/OpenDevelop/issues)</mrk> your driver and desktop:</source>
         <target><mrk id="m1" translate="no">6.0.1</mrk>부터 Wayland에서는 창이 새로운 방식으로 표시되며, Mesa 드라이버를 사용하는 GNOME에서만 테스트했습니다. 창이 깜박이거나 검은 화면으로 남거나 갱신되지 않으면 다음과 같이 OpenDevelop을 시작하고, 사용 중인 드라이버와 데스크톱 환경을 [알려 주세요](<mrk id="m2" translate="no">https://github.com/lextudio/OpenDevelop/issues)</mrk>.</target>
+      </segment>
+    </unit>
+    <unit id="u-640bef9b10d6" name="wayland/3d8c1d9e8918" its:tool="Claude Sonnet 5.6" lx:written="e984c9d3fa4a">
+      <segment state="translated">
+        <source>With Wayland, the **Live Visual Tree** button of the Hot Reload badge does not bring OpenDevelop to the front. Switch to its window yourself.</source>
+        <target>Wayland에서는 핫 리로드 배지의 **라이브 시각적 트리** 단추를 눌러도 OpenDevelop이 앞으로 나오지 않습니다. 해당 창으로 직접 전환하세요.</target>
       </segment>
     </unit>
     <unit id="u-b217d06f3c8a" name="#gnome" its:tool="Claude Sonnet 5.6" lx:written="b5ca86cb84a1">

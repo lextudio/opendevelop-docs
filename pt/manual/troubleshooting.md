@@ -48,6 +48,8 @@ A partir da versão 6.0.1, as janelas são apresentadas de uma nova forma no Way
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Com o Wayland, o botão **Árvore visual dinâmica** do distintivo de Recarregamento Dinâmico não traz o OpenDevelop para a frente. Mude para a respetiva janela.
+
 ## Um menu ou uma tecla comporta-se de forma estranha no GNOME {#gnome}
 
 - Um menu aberto continua aberto após um clique no ambiente de trabalho. Prima Escape para o fechar.

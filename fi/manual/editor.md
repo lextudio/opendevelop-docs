@@ -127,6 +127,8 @@ Syöttömenetelmällä macOS:ssä tai Linuxissa muodostettu teksti on alleviivat
 
 OpenDevelop kysyy jokaisesta muutetusta tiedostosta, kun suljet sen, myös sellaisesta, joka ei kuulu mihinkään avoimeen ratkaisuun. Kokeilin tätä kahdella tekstitiedostolla IDE:n automaation kautta macOS:ssä: peruuttaminen piti IDE:n auki, ja tallentaminen kirjoitti molemmat tiedostot.
 
+OpenDevelop myös kopioi tallentamattoman tekstin muutaman sekunnin välein. Kaatumisen tai sähkökatkon jälkeen seuraava käynnistys tarjoutuu palauttamaan sen. OpenDevelop 6.0.2:sta alkaen **Palauta** avaa myös ratkaisun tai kansion uudelleen ja sijoittaa sitten tekstin sen tiedostoihin.
+
 ## Taittaminen {#folding}
 
 Supista lohko napsauttamalla sen vasemmalla puolella olevaa merkkiä. Ctrl+M, Ctrl+M tekee saman kohdistimen kohdalla olevalle lohkolle ja Ctrl+M, Ctrl+L kaikille lohkoille. **Muokkaa > Taittaminen > Näytä vain määritelmät** supistaa metodien rungot.

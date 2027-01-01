@@ -64,6 +64,9 @@ which exist only on Windows, were not tried.
    [the name yourself](#event-names), type it beside the event and press Enter.
 5. Save the file. The changes are in the source files, so you can read them in the **XAML** tab.
 
+From OpenDevelop 6.0.2, a side of the selected element that is not anchored shows its distance to the edge of the container or
+Grid cell, in gray.
+
 ![The Toolbox pad next to an OpenAvalon window](images/designer-tools.png)
 
 A new control has a size that fits its type: a button is 75 wide and 23 high, set in the XAML. A label or a check box has no size there and is

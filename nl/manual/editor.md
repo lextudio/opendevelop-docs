@@ -127,6 +127,8 @@ Tekst die u met een invoermethode op macOS of Linux samenstelt, is onderstreept 
 
 OpenDevelop vraagt bij het sluiten naar elk gewijzigd bestand, ook naar een bestand dat bij geen geopende oplossing hoort. Ik heb dit uitgeprobeerd met twee tekstbestanden, via de automatisering van de IDE op macOS: annuleren hield de IDE open en opslaan schreef beide bestanden weg.
 
+OpenDevelop kopieert niet-opgeslagen tekst ook om de paar seconden. Na een crash of stroomstoring biedt de volgende start aan die te herstellen. Vanaf OpenDevelop 6.0.2 opent **Herstellen** ook de oplossing of map opnieuw en zet daarna de tekst in de bijbehorende bestanden.
+
 ## Vouwen {#folding}
 
 Klik op de markering links van een blok om het in te klappen. Ctrl+M, Ctrl+M doet hetzelfde voor het blok bij de cursor, en Ctrl+M, Ctrl+L voor alle blokken. **Bewerken > Vouwen > Alleen definities weergeven** klapt de methodeteksten in.

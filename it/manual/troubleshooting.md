@@ -48,6 +48,8 @@ Dalla versione 6.0.1, su Wayland le finestre vengono mostrate in un modo nuovo, 
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Con Wayland, il pulsante **Struttura ad albero visuale attiva** del badge Hot Reload non porta OpenDevelop in primo piano. Passa tu alla sua finestra.
+
 ## Un menu o un tasto si comporta in modo strano su GNOME {#gnome}
 
 - Un menu aperto resta aperto dopo un clic sul desktop. Premi Esc per chiuderlo.

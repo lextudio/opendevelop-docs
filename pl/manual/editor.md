@@ -127,6 +127,8 @@ Tekst komponowany za pomocą metody wprowadzania w macOS lub Linux jest podkreś
 
 OpenDevelop pyta o każdy zmieniony plik, gdy go zamykasz, także o taki, który nie należy do żadnego otwartego rozwiązania. Wypróbowałem to z dwoma plikami tekstowymi, przez automatyzację środowiska IDE w macOS: anulowanie pozostawiło środowisko IDE otwarte, a zapisanie zapisało oba pliki.
 
+OpenDevelop kopiuje też niezapisany tekst co kilka sekund. Po awarii lub przerwie w zasilaniu przy następnym uruchomieniu proponuje jego przywrócenie. Od OpenDevelop 6.0.2 **Przywróć** otwiera też ponownie rozwiązanie lub folder, a potem wstawia tekst do jego plików.
+
 ## Zwijanie {#folding}
 
 Kliknij znacznik po lewej stronie bloku, aby go zwinąć. Ctrl+M, Ctrl+M robi to samo dla bloku przy kursorze, a Ctrl+M, Ctrl+L dla wszystkich bloków. **Edycja > Zwijanie > Pokaż tylko definicje** zwija treści metod.

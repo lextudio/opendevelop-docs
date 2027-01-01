@@ -48,6 +48,8 @@ OpenDevelop 本身就是 OpenAvalon 程式，而 OpenAvalon 是在每個系統�
 4. 按屬性面板中的閃電按鈕列出元素的事件。按兩下名稱 `Click`，設計工具會在 XAML 中加入 `Click="Button_Click"`，在 `MainWindow.xaml.cs` 中加入空的 `Button_Click` 方法，並開啟這個方法。想[自己命名](#event-names)時，在事件旁邊輸入名稱，然後按 Enter。
 5. 儲存檔案。修改都在原始檔中，所以可以在 **XAML** 索引標籤中閱讀。
 
+從 OpenDevelop 6.0.2 起，所選元素中未錨定的一邊會以灰色顯示它到容器或 Grid 儲存格邊緣的距離。
+
 ![OpenAvalon 視窗旁邊的工具箱面板](images/designer-tools.png)
 
 新控制項的大小與它的型別相稱：按鈕寬 75、高 23，寫在 XAML 中；標籤和核取方塊不寫大小，由文字決定。我在 macOS 上用 6.0.0 的測試版，透過 IDE 的自動化功能試過，也試了文字方塊和清單方塊。

@@ -48,6 +48,8 @@ OpenDevelop är självt ett OpenAvalon-program, och OpenAvalon är den designer 
 4. Tryck på blixtknappen i panelen Egenskaper för att lista elementets händelser. Dubbelklicka på namnet `Click`, så lägger designern till `Click="Button_Click"` i XAML-koden och en tom metod `Button_Click` i `MainWindow.xaml.cs`, och öppnar metoden. Vill du [välja namnet själv](#event-names) skriver du det bredvid händelsen och trycker på Retur.
 5. Spara filen. Ändringarna finns i källfilerna, så du kan läsa dem på fliken **XAML**.
 
+Från och med OpenDevelop 6.0.2 visar en oförankrad sida av det markerade elementet i grått avståndet till kanten på behållaren eller Grid-cellen.
+
 ![Panelen Verktygslåda bredvid ett OpenAvalon-fönster](../../manual/images/designer-tools.png)
 
 En ny kontroll har en storlek som passar dess typ: en knapp är 75 bred och 23 hög, angivet i XAML-koden. En etikett eller en kryssruta har ingen storlek där och är så stor som sin text. Jag provade detta i en testversion av 6.0.0 på macOS, även med en textruta och en listruta, genom utvecklingsmiljöns automatisering.

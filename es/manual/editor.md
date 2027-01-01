@@ -127,6 +127,8 @@ El texto que compone con un método de entrada en macOS o Linux está subrayado 
 
 OpenDevelop pregunta por todos los archivos modificados cuando lo cierra, también por uno que no pertenece a ninguna solución abierta. Lo probé con dos archivos de texto, mediante la automatización del IDE en macOS: cancelar mantuvo abierto el IDE, y guardar escribió los dos archivos.
 
+OpenDevelop también copia cada pocos segundos el texto sin guardar. Después de un bloqueo o un corte de luz, el siguiente inicio ofrece restaurarlo. A partir de OpenDevelop 6.0.2, **Restaurar** también vuelve a abrir la solución o la carpeta y después pone el texto en sus archivos.
+
 ## Plegado {#folding}
 
 Haga clic en el marcador situado a la izquierda de un bloque para contraerlo. Ctrl+M, Ctrl+M hace lo mismo con el bloque del cursor, y Ctrl+M, Ctrl+L con todos los bloques. **Editar > Plegado > Mostrar definiciones solamente** contrae los cuerpos de los métodos.

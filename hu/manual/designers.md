@@ -48,6 +48,8 @@ Maga az OpenDevelop is OpenAvalon-program, és az OpenAvalon az a tervező, amel
 4. A Tulajdonságok panelen a villám gombbal listázhatja az elem eseményeit. Kattintson duplán a `Click` névre, és a tervező beírja a `Click="Button_Click"` attribútumot az XAML-be, egy üres `Button_Click` metódust a `MainWindow.xaml.cs` fájlba, és megnyitja a metódust. Ha [saját nevet](#event-names) szeretne adni, írja be az esemény mellé, és nyomja le az Enter billentyűt.
 5. Mentse a fájlt. A módosítások a forrásfájlokban vannak, így az **XAML** lapon elolvashatja őket.
 
+Az OpenDevelop 6.0.2-től a kijelölt elem nem horgonyzott oldala szürkén mutatja a tároló vagy a Grid-cella széléig mért távolságot.
+
 ![Az Eszközkészlet panel egy OpenAvalon-ablak mellett](../../manual/images/designer-tools.png)
 
 Az új vezérlőnek a típusához illő mérete van: egy gomb 75 széles és 23 magas, ez az XAML-ben van beállítva. A címkének és a jelölőnégyzetnek ott nincs mérete, akkora, amekkora a szövege. Ezt a 6.0.0 egyik tesztverziójában, macOS-en, egy szövegmezővel és egy listamezővel is kipróbáltam az IDE automatizálásán keresztül.

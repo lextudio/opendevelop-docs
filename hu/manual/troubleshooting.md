@@ -48,6 +48,8 @@ A 6.0.1-es verziótól az ablakok Waylanden új módon jelennek meg; ezt csak GN
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Wayland alatt a Hot Reload jelvény **Élő vizuális fa** gombja nem hozza előtérbe az OpenDevelopot. Váltson az ablakára saját maga.
+
 ## Egy menü vagy billentyű furcsán viselkedik GNOME alatt {#gnome}
 
 - A megnyitott menü az asztalra kattintás után is nyitva marad. A bezárásához nyomja le az Escape billentyűt.

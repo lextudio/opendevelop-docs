@@ -156,6 +156,9 @@ Text that you compose with an input method on macOS or Linux is underlined until
 OpenDevelop asks about every changed file when you close it, also about one that belongs to no open solution. I tried it
 with two text files, through the IDE's automation on macOS: cancelling kept the IDE open, and saving wrote both files.
 
+OpenDevelop also copies unsaved text every few seconds. After a crash or a power failure, the next start offers to restore it.
+From OpenDevelop 6.0.2, **Restore** also opens the solution or folder again, and then puts the text into its files.
+
 ## Folding {#folding}
 
 Click the marker at the left of a block to collapse it. Ctrl+M, Ctrl+M does the same for the block at the caret, and

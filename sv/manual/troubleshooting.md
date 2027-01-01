@@ -48,6 +48,8 @@ Från 6.0.1 visas fönster på ett nytt sätt på Wayland, testat endast på GNO
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Med Wayland tar knappen **Levande visuellt träd** på Hot Reload-märket inte fram OpenDevelop. Växla själv till dess fönster.
+
 ## En meny eller tangent beter sig konstigt på GNOME {#gnome}
 
 - En öppen meny förblir öppen efter ett klick på skrivbordet. Tryck på Escape för att stänga den.

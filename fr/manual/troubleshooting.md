@@ -58,6 +58,8 @@ Avec X11, une boîte de message au-dessus d’une boîte de dialogue peut rester
 PROGPU_WPF_WAYLAND_PRESENT=fifo ./OpenDevelop
 ```
 
+Avec Wayland, le bouton **Arborescence d'éléments visuels en direct** du badge Hot Reload ne met pas OpenDevelop au premier plan. Passez vous-même à sa fenêtre.
+
 ## Un menu ou une touche se comporte bizarrement sous GNOME {#gnome}
 
 - Un menu ouvert reste ouvert après un clic sur le bureau. Appuyez sur Échap pour le fermer.

@@ -48,6 +48,8 @@ OpenDevelop er selv et OpenAvalon-program, og OpenAvalon er designeren som virke
 4. Trykk på lynknappen i panelet Egenskaper for å liste opp hendelsene til elementet. Dobbeltklikk på navnet `Click`, så legger designeren til `Click="Button_Click"` i XAML-koden og en tom `Button_Click`-metode i `MainWindow.xaml.cs` og åpner metoden. For å velge [navnet selv](#event-names) skriver du det ved siden av hendelsen og trykker på Enter.
 5. Lagre filen. Endringene står i kildefilene, så du kan lese dem på fanen **XAML**.
 
+Fra OpenDevelop 6.0.2 viser en side av det valgte elementet som ikke er forankret, i grått avstanden til kanten av beholderen eller Grid-cellen.
+
 ![Panelet Verktøykasse ved siden av et OpenAvalon-vindu](../../manual/images/designer-tools.png)
 
 En ny kontroll har en størrelse som passer typen: En knapp er 75 bred og 23 høy, angitt i XAML-koden. En etikett eller en avmerkingsboks har ingen størrelse der og er så stor som teksten. Jeg prøvde dette i en testversjon av 6.0.0 på macOS, også med en tekstboks og en listeboks, gjennom automatiseringen i IDE-en.

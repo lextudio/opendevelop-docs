@@ -9275,6 +9275,12 @@
         <target>Lagre filen. Endringene står i kildefilene, så du kan lese dem på fanen **XAML**.</target>
       </segment>
     </unit>
+    <unit id="u-96c55b474ca1" name="edit-a-window-or-a-form/7ae73d1e0269" its:tool="Claude Sonnet 5.6" lx:written="354aea49dd7e">
+      <segment state="translated">
+        <source>From OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>, a side of the selected element that is not anchored shows its distance to the edge of the container or Grid cell, in gray.</source>
+        <target>Fra OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> viser en side av det valgte elementet som ikke er forankret, i grått avstanden til kanten av beholderen eller Grid-cellen.</target>
+      </segment>
+    </unit>
     <unit id="u-fc3d7f42eaba" name="edit-a-window-or-a-form/1efb48e446b7" its:tool="Claude Sonnet 5.6" lx:written="25921b648458">
       <segment state="translated">
         <source>![The Toolbox pad next to an OpenAvalon window](<mrk id="m1" translate="no">images/designer</mrk>-<mrk id="m2" translate="no">tools.png</mrk>)</source>
@@ -10629,6 +10635,12 @@
       <segment state="translated">
         <source>OpenDevelop asks about every changed file when you close it, also about one that belongs to no open solution. I tried it with two text files, through the IDE's automation on macOS: cancelling kept the IDE open, and saving wrote both files.</source>
         <target>OpenDevelop spør om hver endrede fil når du lukker det, også om en som ikke hører til noen åpen løsning. Jeg prøvde det med to tekstfiler, gjennom automatiseringen i IDE-en på macOS: Å avbryte holdt IDE-en åpen, og å lagre skrev begge filene.</target>
+      </segment>
+    </unit>
+    <unit id="u-05b360e03517" name="unsaved-files/d0fe9169a19c" its:tool="Claude Sonnet 5.6" lx:written="7803d2650afe">
+      <segment state="translated">
+        <source>OpenDevelop also copies unsaved text every few seconds. After a crash or a power failure, the next start offers to restore it. From OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>, **Restore** also opens the solution or folder again, and then puts the text into its files.</source>
+        <target>OpenDevelop kopierer også ulagret tekst med noen sekunders mellomrom. Etter et krasj eller strømbrudd tilbyr neste oppstart å gjenopprette den. Fra OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> åpner **Gjenopprett** også løsningen eller mappen på nytt og legger deretter teksten inn i filene.</target>
       </segment>
     </unit>
     <unit id="u-b705b8d32e9e" name="#folding" its:tool="Claude Sonnet 5.6" lx:written="179ac2da3a15">
@@ -19309,6 +19321,12 @@
       <segment state="translated">
         <source>From <mrk id="m1" translate="no">6.0.1</mrk>, windows are shown in a new way on Wayland, tested on GNOME with the Mesa drivers only. If windows flicker, stay black or stop updating, start OpenDevelop like this, and [tell us](<mrk id="m2" translate="no">https://github.com/lextudio/OpenDevelop/issues)</mrk> your driver and desktop:</source>
         <target>Fra <mrk id="m1" translate="no">6.0.1</mrk> vises vinduer på en ny måte på Wayland, testet bare på GNOME med Mesa-driverne. Hvis vinduer flimrer, forblir svarte eller slutter å oppdatere seg, starter du OpenDevelop slik og [forteller oss](<mrk id="m2" translate="no">https://github.com/lextudio/OpenDevelop/issues)</mrk> hvilken driver og hvilket skrivebordsmiljø du har:</target>
+      </segment>
+    </unit>
+    <unit id="u-640bef9b10d6" name="wayland/3d8c1d9e8918" its:tool="Claude Sonnet 5.6" lx:written="8ac49f9be22b">
+      <segment state="translated">
+        <source>With Wayland, the **Live Visual Tree** button of the Hot Reload badge does not bring OpenDevelop to the front. Switch to its window yourself.</source>
+        <target>Med Wayland henter ikke knappen **Levende visuelt tre** på Hot Reload-merket OpenDevelop fram. Bytt til vinduet selv.</target>
       </segment>
     </unit>
     <unit id="u-b217d06f3c8a" name="#gnome" its:tool="Claude Sonnet 5.6" lx:written="ed5f4498b15d">
