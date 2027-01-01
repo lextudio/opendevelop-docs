@@ -22,17 +22,17 @@ OpenDevelop 6.0은 처음부터 `lextudio/opendevelop-addins`를 신뢰합니다
 
 ## 추가 기능 {#the-addins}
 
-마지막 열은 `v6.0.1`이 아니라 이전 테스트 빌드와 릴리스 후보의 결과입니다. 저는 아직 이 릴리스의 추가 기능을 설치하지 않았습니다. 다른 시스템 이름이 없으면 macOS(Apple Silicon)를 뜻합니다. Windows에서는 개발자들이 6.0.0의 후기 테스트 버전에서 추가 기능 관리자로 릴리스 `v6.0.0-rc12`의 추가 기능 세 개(C++ Binding, Reporting, Workflow Designer)를 설치했습니다. 세 개 모두 로드되었습니다. 나머지의 약간 더 이전 빌드도 거기에서 로드되었습니다. Linux는 아무도 시험하지 않았습니다.
+저는 Apple Silicon의 macOS에서 OpenDevelop 6.0.1에 `v6.0.1`의 추가 기능 14개를 설치했습니다. 프로파일러, 코드 커버리지, Container Manager, File Type Registerer, Stride Game Studio, C++ Binding을 제외한 전부입니다. 모두 로드되었습니다. 마지막 열에 `v6.0.1`이 적혀 있는 것은 제가 그 릴리스에서 확인한 것입니다. 나머지는 이전 테스트 빌드와 릴리스 후보의 결과이며, 다른 시스템 이름이 없으면 macOS에서의 결과입니다. Windows에서는 개발자들이 6.0.0의 후기 테스트 버전에서 추가 기능 관리자로 릴리스 `v6.0.0-rc12`의 추가 기능 세 개(C++ Binding, Reporting, Workflow Designer)를 설치했습니다. 세 개 모두 로드되었습니다. 나머지의 약간 더 이전 빌드도 거기에서 로드되었습니다. Linux는 아무도 시험하지 않았습니다.
 
 | 추가 기능 | 하는 일 | 찾는 위치 | 관찰한 내용 |
 |---|---|---|---|
 | HTTP Client | `.http` 파일에서 요청 전송 | **도구 > HTTP Client** | 작동 |
 | 리소스 편집기 | `.resx` 파일 편집 | `.resx` 파일 열기 | 작동 |
 | Regular Expressions Toolkit | 정규식 테스트 | **도구 > Regular Expressions Toolkit** | 작동 |
-| Hex Editor | 이진 파일을 16진수로 표시 | 이진 파일 열기 | 작동 |
+| [Hex Editor](#hex-editor) | 이진 파일을 16진수로 표시 | **프로젝트**의 파일에서 **특정 프로그램으로 열기...** | 작동 |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Windows Workflow Foundation(CoreWF) 활동 디자인 | 워크플로 `.xaml` 파일 열기 | 작동 |
 | MewUI Designer | Aprillz.MewUI 창 디자인 | `.mxaml` 파일 열기 | 작동 |
-| [GTK Designer](#gtk-designer) | GTK 4용 창 디자인 | GTK 4용 `.ui` 파일 열기 | Windows에서 작동 |
+| [GTK Designer](#gtk-designer) | GTK 4용 창 디자인 | GTK 4용 `.ui` 파일 열기 | Windows에서 작동, `v6.0.1`은 macOS에서도 작동 |
 | [Uno 및 WinUI 디자이너](#uno-and-winui-designer) | Uno Platform 및 WinUI용 XAML 디자인 | 해당 프로젝트의 `.xaml` 파일 열기 | `v6.0.1`에서 새로 추가 |
 | 클래스 다이어그램 | 프로젝트의 형식 그리기 | 프로젝트의 상황에 맞는 메뉴의 **클래스 다이어그램** | 작동, 빈틈 있음 |
 | 프로파일러 | CPU 및 할당 프로필 기록 | **분석 > 프로파일러** | 작동, 빈틈 있음 |
@@ -44,10 +44,10 @@ OpenDevelop 6.0은 처음부터 `lextudio/opendevelop-addins`를 신뢰합니다
 | [Aspire](aspire.md) | Aspire 앱 만들기, AppHost 실행, 디버거 연결 | **도구 > Aspire...** | 작동, 빈틈 있음(아직 릴리스 안 됨) |
 | 데이터베이스 탐색기 | 데이터베이스 연결 탐색 | **보기 > 데이터베이스 탐색기** | 패널이 열림 |
 | Code Quality | 어셈블리의 종속성 매트릭스 표시 | **분석 > 코드 품질 분석** | 열림 |
-| Icon Editor | `.ico` 파일 편집 | `.ico` 파일 열기 | Windows에서 작동 |
-| AddIn Scout | 로드된 AddIn 트리 탐색 | **도구 > AddIn Scout** | 텍스트 누락 |
+| Icon Editor | `.ico` 파일 편집 | `.ico` 파일 열기 | Windows에서 작동, `v6.0.1`은 macOS에서도 아이콘 표시 |
+| AddIn Scout | 로드된 AddIn 트리 탐색 | **도구 > AddIn Scout** | `v6.0.1`에서 작동 |
 | File Type Registerer | OpenDevelop 파일 형식 등록 | **도구 > 옵션 > 일반 > 파일 형식 연결** | Windows 전용 |
-| [Reporting](#report-designer) | 보고서 디자인 | `.srd` 파일 열기 | Windows에서 작동, 빈틈 있음 |
+| [Reporting](#report-designer) | 보고서 디자인 | `.srd` 파일 열기 | Windows에서 작동, 빈틈 있음. `v6.0.1`은 macOS에서 보고서를 염 |
 | [Stride Game Studio](#stride-game-studio) | Stride 자산 및 장면 편집기 호스트 | Stride 게임의 `.sdpkg` 파일 열기 | 작동, 빈틈 있음 |
 | [C++ Binding](cpp-projects.md) | C++ 프로젝트 열기 및 빌드 | `.vcxproj` 파일 열기 | Windows에서 작동, 빈틈 있음. Windows 전용 |
 
@@ -74,7 +74,9 @@ ASP.NET Core 프로젝트와 잘 작동합니다. `webapi` 템플릿은 `GET {{A
 
 ### Hex Editor {#hex-editor}
 
-오프셋, 바이트, 텍스트를 행당 16바이트로, `0`부터 `F`까지의 열 레이블과 함께 보여 줍니다. 편집기가 좁으면 가로 스크롤 막대가 바이트와 텍스트를 옮기며 오프셋 열은 제자리에 있습니다.
+이진 파일은 텍스트 편집기에서 열립니다. 16진수로 보려면 **프로젝트** 패널에서 파일을 마우스 오른쪽 단추로 클릭하고 **특정 프로그램으로 열기...**를 선택한 다음 **Hex editor**를 선택합니다.
+
+16진수 편집기는 오프셋, 바이트, 텍스트를 행당 16바이트로, `0`부터 `F`까지의 열 레이블과 함께 보여 줍니다. 편집기가 좁으면 가로 스크롤 막대가 바이트와 텍스트를 옮기며 오프셋 열은 제자리에 있습니다.
 
 텍스트 열은 바이트마다 한 문자를 표시합니다. 인쇄 가능한 ASCII 문자는 그대로, 그 외 바이트는 점입니다.
 
@@ -84,8 +86,10 @@ ASP.NET Core 프로젝트와 잘 작동합니다. `webapi` 템플릿은 `GET {{A
 
 둘 다 **디자인**과 소스 보기가 나란히, 그리고 도구 상자와 함께 열립니다.
 
-- **Workflow Designer:** 템플릿 중 하나로 워크플로를 만들거나, 워크플로가 있는 `.xaml` 파일을 엽니다. 도구 상자에는 60개의 활동이 나열되고, 상태 줄에는 워크플로의 활동 수가 표시됩니다.
+- **Workflow Designer:** 템플릿 중 하나로 워크플로를 만들거나, 워크플로가 있는 `.xaml` 파일을 엽니다. 콘솔 프로젝트에서 `v6.0.1`의 도구 상자에는 43개의 활동이 나열되고, 상태 줄에는 워크플로의 활동 수가 표시됩니다.
 - **MewUI Designer:** 미리 보기가 창을 그립니다.
+
+저는 macOS의 `v6.0.1`에서 템플릿의 워크플로를 콘솔 프로젝트에 추가하고, **WriteLine** 활동을 추가한 다음 끝까지 실행했습니다. `.mxaml` 파일도 열었습니다.
 
 **워크플로의 결함 찾기.** 활동을 선택하고 디자인 위의 **중단점** 단추(Ctrl+E, B)를 선택한 다음 **실행**합니다. 옆의 단추로 계속 진행합니다.
 
@@ -112,7 +116,7 @@ GTK 4용 `.ui` 파일에 **디자인** 탭을 추가합니다. GTK 3용 파일�
 
 ### Uno 및 WinUI 디자이너 {#uno-and-winui-designer}
 
-Windows, macOS, Linux의 Uno Platform 프로젝트와 Windows의 WinUI 프로젝트를 위한 XAML 디자이너이며 Hot Reload를 지원합니다. XAML을 열기 전에 프로젝트를 빌드하세요. WinUI 프로젝트의 미리 보기는 항상 밝은 테마입니다. **도구 > 옵션**에서는 기본값인 Surface host를 그대로 두세요. Microsoft WinUI host는 추가 기능에 포함되어 있지 않습니다. 저는 이 추가 기능을 시험하지 않았습니다.
+Windows, macOS, Linux의 Uno Platform 프로젝트와 Windows의 WinUI 프로젝트를 위한 XAML 디자이너이며 Hot Reload를 지원합니다. XAML을 열기 전에 프로젝트를 빌드하세요. WinUI 프로젝트의 미리 보기는 항상 밝은 테마입니다. **도구 > 옵션**에서는 기본값인 Surface host를 그대로 두세요. Microsoft WinUI host는 추가 기능에 포함되어 있지 않습니다. 저는 이 추가 기능을 설치했지만 이것으로 프로젝트를 열지는 않았습니다.
 
 ### 보고서 디자이너 {#report-designer}
 
@@ -134,7 +138,9 @@ SharpDevelop 4의 보고서는 저장할 때 이 디자이너가 모르는 내�
 - 텍스트가 200자를 넘는 항목은 삭제에 실패할 수 있습니다.
 - 디자인에 포커스가 있는 동안 **파일 > 열기**의 키 Ctrl+O는 아무것도 하지 않습니다. 먼저 다른 패널을 클릭하세요.
 
-개발자들은 Windows에서 직접 빌드한 OpenDevelop과 추가 기능으로 이를 시험했습니다. 릴리스 `v6.0.0-rc12`로는 항목을 옮기고, 보고서를 저장하고, 마우스 오른쪽 단추 메뉴를 열었습니다. 목록의 마지막 두 가지는 이 릴리스에서 확인되었습니다.
+저는 macOS의 `v6.0.1`에서 템플릿으로 만든 보고서를 디자이너에서 열었습니다. 편집하지는 않았습니다.
+
+나머지는 개발자들이 Windows에서 직접 빌드한 OpenDevelop과 추가 기능으로 시험했습니다. 릴리스 `v6.0.0-rc12`로는 항목을 옮기고, 보고서를 저장하고, 마우스 오른쪽 단추 메뉴를 열었습니다. 목록의 마지막 두 가지는 이 릴리스에서 확인되었습니다.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ Hot Reload는 Apple Silicon의 macOS의 Apple `container`에서 .NET 10 콘솔 �
 
 ### AddIn Scout {#addin-scout}
 
-왼쪽에 트리, 오른쪽에 세부 정보가 있는 탭이 열리지만, macOS에서는 트리 항목과 레이블에 텍스트가 없어 사용할 수 없습니다.
+탭이 열리면 왼쪽에 추가 기능과 그 경로의 목록이, 오른쪽에 세부 정보가 표시됩니다.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-아이콘의 그림을 모든 색 농도로 보여 줍니다. 개발자들이 Windows에서 시험했습니다.
+아이콘의 그림을 모든 크기와 색 농도로 보여 줍니다. 개발자들이 Windows에서 시험했고, 저는 macOS의 `v6.0.1`에서 아이콘을 열었습니다.
 
 ### StyleCop 규칙 {#stylecop}
 

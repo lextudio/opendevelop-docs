@@ -22,17 +22,17 @@ OpenDevelop 6.0 は、最初から `lextudio/opendevelop-addins` を信頼して
 
 ## アドインの一覧 {#the-addins}
 
-最後の列は、以前のテスト ビルドとリリース候補版によるもので、`v6.0.1` によるものではありません。このリリースのアドインは、私はまだインストールしていません。ほかのシステム名がなければ、macOS (Apple シリコン) を意味します。Windows では、開発者が 6.0.0 の後期のテスト版で、アドイン マネージャーを使ってリリース `v6.0.0-rc12` の 3 つのアドイン (C++ Binding、Reporting、Workflow Designer) をインストールしました。3 つとも読み込まれました。その他のアドインは、少し古いビルドで読み込まれました。Linux は誰も試していません。
+私は Apple シリコン搭載の macOS で、`v6.0.1` のアドインのうち 14 個を OpenDevelop 6.0.1 にインストールしました。Profiler、Code Coverage、Container Manager、File Type Registerer、Stride Game Studio、C++ Binding を除くすべてです。すべて読み込まれました。最後の列に `v6.0.1` とある場合は、そのリリースで私が確認したものです。それ以外は以前のテスト ビルドとリリース候補版によるもので、ほかのシステム名がなければ macOS でのことです。Windows では、開発者が 6.0.0 の後期のテスト版で、アドイン マネージャーを使ってリリース `v6.0.0-rc12` の 3 つのアドイン (C++ Binding、Reporting、Workflow Designer) をインストールしました。3 つとも読み込まれました。その他のアドインは、少し古いビルドがそこでも読み込まれました。Linux は誰も試していません。
 
 | アドイン | 機能 | 開き方 | 確認できたこと |
 |---|---|---|---|
 | HTTP Client | `.http` ファイルから要求を送る | **[ツール] > [HTTP Client]** | 動作する |
 | Resource Editor | `.resx` ファイルを編集する | `.resx` ファイルを開く | 動作する |
 | Regular Expressions Toolkit | 正規表現をテストする | **[ツール] > [Regular Expressions Toolkit]** | 動作する |
-| Hex Editor | バイナリ ファイルを 16 進数で表示する | バイナリ ファイルを開く | 動作する |
+| [Hex Editor](#hex-editor) | バイナリ ファイルを 16 進数で表示する | **[プロジェクト]** のファイルで **[プログラムから開く...]** | 動作する |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Windows Workflow Foundation (CoreWF) のアクティビティを設計する | ワークフローの `.xaml` ファイルを開く | 動作する |
 | MewUI Designer | Aprillz.MewUI のウィンドウを設計する | `.mxaml` ファイルを開く | 動作する |
-| [GTK Designer](#gtk-designer) | GTK 4 のウィンドウを設計する | GTK 4 の `.ui` ファイルを開く | Windows で動作する |
+| [GTK Designer](#gtk-designer) | GTK 4 のウィンドウを設計する | GTK 4 の `.ui` ファイルを開く | Windows で動作する。`v6.0.1` は macOS でも動作する |
 | [Uno と WinUI のデザイナー](#uno-and-winui-designer) | Uno Platform と WinUI の XAML を設計する | そのようなプロジェクトの `.xaml` ファイルを開く | `v6.0.1` で追加 |
 | Class Diagram | プロジェクトの型を図にする | プロジェクトのコンテキスト メニューの **[クラス図]** | 動作するが、不足あり |
 | Profiler | CPU と割り当てのプロファイルを記録する | **[分析] > [プロファイラー]** | 動作するが、不足あり |
@@ -44,10 +44,10 @@ OpenDevelop 6.0 は、最初から `lextudio/opendevelop-addins` を信頼して
 | [Aspire](aspire.md) | Aspire アプリを作成し、AppHost を実行してデバッガーをアタッチする | **[ツール] > [Aspire...]** | 動作するが、不足あり (未リリース) |
 | Database Explorer | データベース接続を参照する | **[表示] > [データベース エクスプローラー]** | パッドは開く |
 | Code Quality | アセンブリの依存関係マトリックスを表示する | **[分析] > [コード品質を分析]** | 開く |
-| Icon Editor | `.ico` ファイルを編集する | `.ico` ファイルを開く | Windows で動作する |
-| AddIn Scout | 読み込まれたアドイン ツリーを参照する | **[ツール] > [AddIn Scout]** | テキストがない |
+| Icon Editor | `.ico` ファイルを編集する | `.ico` ファイルを開く | Windows で動作する。`v6.0.1` は macOS でもアイコンを表示する |
+| AddIn Scout | 読み込まれたアドイン ツリーを参照する | **[ツール] > [AddIn Scout]** | `v6.0.1` で動作する |
 | File Type Registerer | OpenDevelop のファイルの種類を登録する | **[ツール] > [オプション] > [全般] > [ファイルタイプ]** | Windows のみ |
-| [Reporting](#report-designer) | レポートを設計する | `.srd` ファイルを開く | Windows で動作するが、不足あり |
+| [Reporting](#report-designer) | レポートを設計する | `.srd` ファイルを開く | Windows で動作するが、不足あり。`v6.0.1` は macOS でレポートを開ける |
 | [Stride Game Studio](#stride-game-studio) | Stride のアセット エディターとシーン エディターをホストする | Stride のゲームの `.sdpkg` ファイルを開く | 動作するが、不足あり |
 | [C++ Binding](cpp-projects.md) | C++ プロジェクトを開いてビルドする | `.vcxproj` ファイルを開く | Windows で動作するが、不足あり。Windows のみ |
 
@@ -74,7 +74,9 @@ OpenDevelop 6.0 は、最初から `lextudio/opendevelop-addins` を信頼して
 
 ### Hex Editor {#hex-editor}
 
-オフセット、バイト、テキストを 1 行 16 バイトで表示し、列ラベルは `0` から `F` です。エディターが狭い場合は、水平スクロール バーでバイトとテキストを移動し、オフセット列は固定されます。
+バイナリ ファイルはテキスト エディターで開きます。16 進数で表示するには、**[プロジェクト]** パッドでファイルを右クリックし、**[プログラムから開く...]**、**[Hex editor]** の順に選びます。
+
+16 進エディターは、オフセット、バイト、テキストを 1 行 16 バイトで表示し、列ラベルは `0` から `F` です。エディターが狭い場合は、水平スクロール バーでバイトとテキストを移動し、オフセット列は固定されます。
 
 テキスト列は、バイトごとに 1 文字を表示します。印字可能な ASCII 文字はそのまま、他のバイトはドットです。
 
@@ -84,8 +86,10 @@ OpenDevelop 6.0 は、最初から `lextudio/opendevelop-addins` を信頼して
 
 どちらも **[デザイン]** とソースのビューが並んで開き、ツールボックスがあります。
 
-- **Workflow Designer:** テンプレートのいずれかからワークフローを作成するか、ワークフローを含む `.xaml` ファイルを開きます。ツールボックスには 60 個のアクティビティがあり、ステータス行にはワークフロー内のアクティビティの数が表示されます。
+- **Workflow Designer:** テンプレートのいずれかからワークフローを作成するか、ワークフローを含む `.xaml` ファイルを開きます。コンソール プロジェクトでは、`v6.0.1` のツールボックスに 43 個のアクティビティがあり、ステータス行にはワークフロー内のアクティビティの数が表示されます。
 - **MewUI Designer:** プレビューはウィンドウを描画します。
+
+macOS の `v6.0.1` で、私はテンプレートのワークフローをコンソール プロジェクトに追加し、**WriteLine** アクティビティを追加して、最後まで実行しました。`.mxaml` ファイルも開きました。
 
 **ワークフローの不具合を見つける。** アクティビティを選び、デザインの上の **[Breakpoint]** ボタン (Ctrl+E, B)、次に **[Run]** を選びます。隣のボタンは次のとおりです。
 
@@ -112,7 +116,7 @@ GTK 4 向けに作られた `.ui` ファイルに **[デザイン]** タブを�
 
 ### Uno と WinUI のデザイナー {#uno-and-winui-designer}
 
-Windows、macOS、Linux の Uno Platform プロジェクトと、Windows の WinUI プロジェクト向けの XAML デザイナーで、Hot Reload に対応しています。XAML を開く前に、プロジェクトをビルドしてください。WinUI プロジェクトのプレビューは常にライト テーマです。**[ツール] > [オプション]** では、既定の Surface host のままにしてください。Microsoft WinUI host はアドインに含まれていません。私はこのアドインを試していません。
+Windows、macOS、Linux の Uno Platform プロジェクトと、Windows の WinUI プロジェクト向けの XAML デザイナーで、Hot Reload に対応しています。XAML を開く前に、プロジェクトをビルドしてください。WinUI プロジェクトのプレビューは常にライト テーマです。**[ツール] > [オプション]** では、既定の Surface host のままにしてください。Microsoft WinUI host はアドインに含まれていません。私はこのアドインをインストールしましたが、プロジェクトを開いてはいません。
 
 ### レポート デザイナー {#report-designer}
 
@@ -134,7 +138,9 @@ SharpDevelop 4 のレポートは、保存しても、このデザイナーが�
 - 200 文字を超えるテキストを持つ項目は、削除に失敗することがあります。
 - デザインにフォーカスがあるとき、キー操作の **[ファイル] > [開く]** (Ctrl+O) は何もしません。先に別のパッドをクリックしてください。
 
-開発者は、Windows で独自ビルドの OpenDevelop とアドインを使って試しました。リリース `v6.0.0-rc12` では、項目を移動し、レポートを保存し、右クリック メニューを開きました。一覧の最後の 2 点は、このリリースで確認されました。
+macOS の `v6.0.1` で、私はテンプレートから作ったレポートをデザイナーで開きました。編集はしていません。
+
+残りは、開発者が Windows で独自ビルドの OpenDevelop とアドインを使って試しました。リリース `v6.0.0-rc12` では、項目を移動し、レポートを保存し、右クリック メニューを開きました。一覧の最後の 2 点は、このリリースで確認されました。
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ ASP.NET Core プロジェクトでは、呼び出しツリーの大部分は Web
 
 ### AddIn Scout {#addin-scout}
 
-左にツリー、右に詳細を持つタブが開きますが、macOS ではツリーの項目とラベルにテキストがないため、使えません。
+タブが開くと、左にアドインとそのパスの一覧、右に詳細が表示されます。
 
 ### Icon Editor {#addins-that-did-not-work}
 
-アイコンの画像を、すべての色深度で表示します。開発者が Windows で試しました。
+アイコンの画像を、すべてのサイズと色深度で表示します。開発者が Windows で試し、私は macOS の `v6.0.1` でアイコンを開きました。
 
 ### StyleCop の規則 {#stylecop}
 

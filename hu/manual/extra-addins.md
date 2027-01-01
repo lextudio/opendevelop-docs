@@ -22,17 +22,17 @@ A `v6.0.1` 20 kiegészítője együtt körülbelül 240 MB letöltés. Ebből az
 
 ## A kiegészítők {#the-addins}
 
-Az utolsó oszlop korábbi tesztösszeállításokból és kiadásjelöltekből származik, nem a `v6.0.1`-ből: ennek a kiegészítőit még nem telepítettem. Ha nincs más rendszer megnevezve, macOS-t (Apple-chip) jelent. Windowson a fejlesztők a `v6.0.0-rc12` kiadás három kiegészítőjét telepítették a Kiegészítőkezelővel, a 6.0.0 egy késői tesztverziójában: a C++ Binding, a Reporting és a Workflow Designer kiegészítőt. Mindhárom betöltődött. A többi kissé régebbi összeállításai is betöltődtek ott. Linuxon senki sem próbálta ki őket.
+A `v6.0.1` 14 kiegészítőjét telepítettem az OpenDevelop 6.0.1-be macOS-en (Apple-chip): mindet, kivéve a következőket: Profiler, Kódlefedettség, Container Manager, File Type Registerer, Stride Game Studio és C++ Binding. Mindegyik betöltődött. Ahol az utolsó oszlop a `v6.0.1`-et nevezi meg, ott azzal láttam. A többi korábbi tesztösszeállításokból és kiadásjelöltekből származik, macOS-ről, ha nincs más rendszer megnevezve. Windowson a fejlesztők a `v6.0.0-rc12` kiadás három kiegészítőjét telepítették a Kiegészítőkezelővel, a 6.0.0 egy késői tesztverziójában: a C++ Binding, a Reporting és a Workflow Designer kiegészítőt. Mindhárom betöltődött. A többi kissé régebbi összeállításai is betöltődtek ott. Linuxon senki sem próbálta ki őket.
 
 | Kiegészítő | Mit tesz | Hol található | Mit tapasztaltunk |
 |---|---|---|---|
 | HTTP Client | Kéréseket küld `.http` fájlokból | **Eszközök > HTTP Client** | Működik |
 | Resource Editor | `.resx` fájlokat szerkeszt | Nyisson meg egy `.resx` fájlt | Működik |
 | Reguláris kifejezések eszköztára | Reguláris kifejezéseket tesztel | **Eszközök > Reguláris kifejezések eszköztára** | Működik |
-| Hex Editor | Bináris fájlokat hexadecimálisan mutat | Nyisson meg egy bináris fájlt | Működik |
+| [Hex Editor](#hex-editor) | Bináris fájlokat hexadecimálisan mutat | **Megnyitás ezzel...** egy fájlon a **Projektek** panelen | Működik |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Windows Workflow Foundation (CoreWF) tevékenységeket tervez | Nyisson meg egy munkafolyamat-`.xaml` fájlt | Működik |
 | MewUI Designer | Aprillz.MewUI-ablakokat tervez | Nyisson meg egy `.mxaml` fájlt | Működik |
-| [GTK Designer](#gtk-designer) | GTK 4-ablakokat tervez | Nyisson meg egy GTK 4-es `.ui` fájlt | Windowson működik |
+| [GTK Designer](#gtk-designer) | GTK 4-ablakokat tervez | Nyisson meg egy GTK 4-es `.ui` fájlt | Windowson működik; a `v6.0.1` macOS-en is |
 | [Uno- és WinUI-tervező](#uno-and-winui-designer) | XAML-t tervez Uno Platformhoz és WinUI-hoz | Nyissa meg egy ilyen projekt `.xaml` fájlját | Új a `v6.0.1`-ben |
 | Osztálydiagram | Egy projekt típusait rajzolja ki | **Osztálydiagram** a projekt helyi menüjében | Működik, hiányosságokkal |
 | Profiler | CPU- és memóriafoglalási profilokat rögzít | **Elemzés > Profilozó** | Működik, hiányosságokkal |
@@ -44,10 +44,10 @@ Az utolsó oszlop korábbi tesztösszeállításokból és kiadásjelöltekből 
 | [Aspire](aspire.md) | Aspire-alkalmazásokat hoz létre, futtatja az AppHostot, és csatlakoztatja a hibakeresőt | **Eszközök > Aspire...** | Működik, hiányosságokkal (még nem jelent meg) |
 | Adatbázis-kezelő | Adatbázis-kapcsolatokat böngész | **Nézet > Adatbázis-kezelő** | A panel megnyílik |
 | Code Quality | Szerelvények függőségi mátrixait mutatja | **Elemzés > Kódminőség elemzése** | Megnyílik |
-| Icon Editor | `.ico` fájlokat szerkeszt | Nyisson meg egy `.ico` fájlt | Windowson működik |
-| AddIn Scout | A betöltött AddIn-fát böngészi | **Eszközök > AddIn Scout** | Hiányzik a szöveg |
+| Icon Editor | `.ico` fájlokat szerkeszt | Nyisson meg egy `.ico` fájlt | Windowson működik; a `v6.0.1` macOS-en is megjelenít egy ikont |
+| AddIn Scout | A betöltött AddIn-fát böngészi | **Eszközök > AddIn Scout** | A `v6.0.1`-ben működik |
 | File Type Registerer | Regisztrálja az OpenDevelop fájltípusait | **Eszközök > Beállítások > Általános > Fájlformátumok társítása** | Csak Windows |
-| [Reporting](#report-designer) | Jelentéseket tervez | Nyisson meg egy `.srd` fájlt | Windowson működik, hiányosságokkal |
+| [Reporting](#report-designer) | Jelentéseket tervez | Nyisson meg egy `.srd` fájlt | Windowson működik, hiányosságokkal; a `v6.0.1` macOS-en is megnyit egyet |
 | [Stride Game Studio](#stride-game-studio) | A Stride eszköz- és jelenetszerkesztőit futtatja | Nyissa meg egy Stride-játék `.sdpkg` fájlját | Működik, hiányosságokkal |
 | [C++ Binding](cpp-projects.md) | C++-projekteket nyit meg és állít össze | Nyisson meg egy `.vcxproj` fájlt | Windowson működik, hiányosságokkal. Csak Windows |
 
@@ -74,7 +74,9 @@ Minden erőforrásnak megmutatja a **Név**, **Típus**, **Tartalom** és **Megj
 
 ### Hex Editor {#hex-editor}
 
-Az eltolást, a bájtokat és a szöveget mutatja, soronként 16 bájtot, `0`-tól `F`-ig terjedő oszlopfeliratokkal. Ha a szerkesztő keskeny, egy vízszintes görgetősáv mozgatja a bájtokat és a szöveget, az eltolás oszlopa pedig a helyén marad.
+A bináris fájl a szövegszerkesztőben nyílik meg. Ha hexadecimálisan szeretné látni, kattintson rá a jobb gombbal a **Projektek** panelen, válassza a **Megnyitás ezzel...** parancsot, majd a **Hex editor** lehetőséget.
+
+A hexaszerkesztő az eltolást, a bájtokat és a szöveget mutatja, soronként 16 bájtot, `0`-tól `F`-ig terjedő oszlopfeliratokkal. Ha a szerkesztő keskeny, egy vízszintes görgetősáv mozgatja a bájtokat és a szöveget, az eltolás oszlopa pedig a helyén marad.
 
 A szövegoszlop bájtonként egy karaktert mutat: a nyomtatható ASCII-karaktereket változatlanul, minden más bájtot pontként.
 
@@ -84,8 +86,10 @@ Húzza az egeret a bájtok fölött bármelyik oszlopban a kijelölésükhöz. A
 
 Mindkettő egy **Tervezés** és egy forrásnézettel nyílik meg egymás mellett, valamint egy eszközkészlettel.
 
-- **Workflow Designer:** Hozzon létre munkafolyamatot az egyik sablonjából, vagy nyisson meg olyan `.xaml` fájlt, amelyben van egy. Az eszközkészlet 60 tevékenységet sorol fel, az állapotsor pedig a munkafolyamat tevékenységeinek számát jelzi.
+- **Workflow Designer:** Hozzon létre munkafolyamatot az egyik sablonjából, vagy nyisson meg olyan `.xaml` fájlt, amelyben van egy. Konzolprojektben a `v6.0.1` eszközkészlete 43 tevékenységet sorol fel, az állapotsor pedig a munkafolyamat tevékenységeinek számát jelzi.
 - **MewUI Designer:** az előnézet megrajzolja az ablakot.
+
+A `v6.0.1`-gyel macOS-en a sablonból hozzáadtam egy munkafolyamatot egy konzolprojekthez, hozzáadtam egy **WriteLine** tevékenységet, és a végéig lefuttattam. Egy `.mxaml` fájlt is megnyitottam.
 
 **Hiba keresése egy munkafolyamatban.** Jelöljön ki egy tevékenységet, válassza a terv fölötti **Töréspont** gombot (Ctrl+E, B), majd a **Futtatás** gombot. A mellettük lévő gombok a továbblépést szolgálják:
 
@@ -112,7 +116,7 @@ Miközben egy vezérlőt húz egy box konténeren belül, egy vonal mutatja, hov
 
 ### Uno- és WinUI-tervező {#uno-and-winui-designer}
 
-Ez az XAML-tervező Uno Platform-projektekhez Windowson, macOS-en és Linuxon, valamint WinUI-projektekhez Windowson, Hot Reload funkcióval. Építse fel a projektet, mielőtt megnyitja az XAML-jét. A WinUI-projekt előnézete mindig világos. Az **Eszközök > Beállítások** alatt tartsa meg a Surface gazdafolyamatot, amely az alapértelmezett: a Microsoft WinUI gazdafolyamat nem része a kiegészítőnek. Ezt a kiegészítőt nem próbáltam ki.
+Ez az XAML-tervező Uno Platform-projektekhez Windowson, macOS-en és Linuxon, valamint WinUI-projektekhez Windowson, Hot Reload funkcióval. Építse fel a projektet, mielőtt megnyitja az XAML-jét. A WinUI-projekt előnézete mindig világos. Az **Eszközök > Beállítások** alatt tartsa meg a Surface gazdafolyamatot, amely az alapértelmezett: a Microsoft WinUI gazdafolyamat nem része a kiegészítőnek. Ezt a kiegészítőt telepítettem, de nem nyitottam meg vele projektet.
 
 ### Jelentéstervező {#report-designer}
 
@@ -134,7 +138,9 @@ Ami esetleg nem úgy működik, ahogy várná:
 - A 200 karakternél hosszabb szövegű elem törlése meghiúsulhat.
 - A **Fájl > Megnyitás** billentyűparancsa, a Ctrl+O, nem tesz semmit, amíg a terv van fókuszban. Előbb kattintson egy másik panelre.
 
-A fejlesztők ezt Windowson, az OpenDevelop és a kiegészítő saját összeállításaival próbálták ki. A `v6.0.0-rc12` kiadással áthelyeztek egy elemet, mentették a jelentést, és megnyitották a jobb gombos menüt. A lista utolsó két pontját ezzel a kiadással figyelték meg.
+A `v6.0.1`-gyel macOS-en megnyitottam a tervezőben egy sablonból készített jelentést. Nem szerkesztettem.
+
+A többit a fejlesztők Windowson, az OpenDevelop és a kiegészítő saját összeállításaival próbálták ki. A `v6.0.0-rc12` kiadással áthelyeztek egy elemet, mentették a jelentést, és megnyitották a jobb gombos menüt. A lista utolsó két pontját ezzel a kiadással figyelték meg.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ Dokumentumfülként nyílik meg. Írjon be egy mintát a **Reguláris kifejezés
 
 ### AddIn Scout {#addin-scout}
 
-A lap bal oldalt a fával, jobb oldalt a részletekkel nyílik meg, de macOS-en a fa elemeinek és a feliratoknak nincs szövege, ezért nem használható.
+A lap bal oldalt a kiegészítők és elérési útjaik listájával, jobb oldalt a részletekkel nyílik meg.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-Egy ikon képeit minden színmélységben mutatja. A fejlesztők Windowson próbálták ki.
+Egy ikon képeit minden méretben és színmélységben mutatja. A fejlesztők Windowson próbálták ki, én pedig megnyitottam egy ikont a `v6.0.1`-gyel macOS-en.
 
 ### StyleCop-szabályok {#stylecop}
 

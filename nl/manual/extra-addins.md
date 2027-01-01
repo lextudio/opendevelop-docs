@@ -22,17 +22,17 @@ De 20 invoegtoepassingen van `v6.0.1` zijn samen een download van ongeveer 240 M
 
 ## De invoegtoepassingen {#the-addins}
 
-De laatste kolom komt van eerdere testbuilds en release candidates, niet van `v6.0.1`: ik heb de invoegtoepassingen daarvan nog niet geïnstalleerd. Zonder een ander genoemd systeem gaat het om macOS (Apple silicon). Op Windows hebben de ontwikkelaars drie invoegtoepassingen van release `v6.0.0-rc12` geïnstalleerd met Beheer van invoegtoepassingen, in een late testversie van 6.0.0: C++ Binding, Reporting en Workflow Designer. Alle drie werden geladen. Iets oudere builds van de andere werden daar ook geladen. Niemand heeft Linux uitgeprobeerd.
+Ik heb 14 invoegtoepassingen van `v6.0.1` geïnstalleerd in OpenDevelop 6.0.1 op macOS (Apple silicon): alle behalve Profiler, Codedekking, Container Manager, File Type Registerer, Stride Game Studio en C++ Binding. Ze werden allemaal geladen. Waar de laatste kolom `v6.0.1` noemt, heb ik het daar gezien. De rest komt van eerdere testbuilds en release candidates, op macOS als geen ander systeem wordt genoemd. Op Windows hebben de ontwikkelaars drie invoegtoepassingen van release `v6.0.0-rc12` geïnstalleerd met Beheer van invoegtoepassingen, in een late testversie van 6.0.0: C++ Binding, Reporting en Workflow Designer. Alle drie werden geladen. Iets oudere builds van de andere werden daar ook geladen. Niemand heeft Linux uitgeprobeerd.
 
 | Invoegtoepassing | Wat deze doet | Waar u deze vindt | Wat is gezien |
 |---|---|---|---|
 | HTTP Client | Verzendt aanvragen uit `.http`-bestanden | **Extra > HTTP Client** | Werkt |
 | Resource Editor | Bewerkt `.resx`-bestanden | Open een `.resx`-bestand | Werkt |
 | Toolkit voor reguliere expressies | Test reguliere expressies | **Extra > Toolkit voor reguliere expressies** | Werkt |
-| Hex Editor | Toont binaire bestanden als hex | Open een binair bestand | Werkt |
+| [Hex Editor](#hex-editor) | Toont binaire bestanden als hex | **Openen met...** op een bestand in **Projecten** | Werkt |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Ontwerpt activiteiten voor Windows Workflow Foundation (CoreWF) | Open een workflow-`.xaml`-bestand | Werkt |
 | MewUI Designer | Ontwerpt vensters voor Aprillz.MewUI | Open een `.mxaml`-bestand | Werkt |
-| [GTK Designer](#gtk-designer) | Ontwerpt vensters voor GTK 4 | Open een `.ui`-bestand voor GTK 4 | Werkt op Windows |
+| [GTK Designer](#gtk-designer) | Ontwerpt vensters voor GTK 4 | Open een `.ui`-bestand voor GTK 4 | Werkt op Windows; `v6.0.1` ook op macOS |
 | [Uno and WinUI Designer](#uno-and-winui-designer) | Ontwerpt XAML voor Uno Platform en WinUI | Open een `.xaml`-bestand van zo'n project | Nieuw in `v6.0.1` |
 | Klassendiagram | Tekent de typen van een project | **Klassendiagram** in het contextmenu van het project | Werkt, met hiaten |
 | Profiler | Legt CPU- en toewijzingsprofielen vast | **Analyse > Profiler** | Werkt, met hiaten |
@@ -44,10 +44,10 @@ De laatste kolom komt van eerdere testbuilds en release candidates, niet van `v6
 | [Aspire](aspire.md) | Maakt Aspire-apps, voert de AppHost uit en koppelt de debugger | **Extra > Aspire...** | Werkt, met hiaten (nog niet uitgebracht) |
 | Database Explorer | Bladert door databaseverbindingen | **Weergave > Database Explorer** | Venster wordt geopend |
 | Codekwaliteit | Toont afhankelijkheidsmatrices van assembly’s | **Analyse > Codekwaliteit analyseren** | Wordt geopend |
-| Icon Editor | Bewerkt `.ico`-bestanden | Open een `.ico`-bestand | Werkt op Windows |
-| AddIn Scout | Bladert door de geladen AddIn-structuur | **Extra > AddIn Scout** | Tekst ontbreekt |
+| Icon Editor | Bewerkt `.ico`-bestanden | Open een `.ico`-bestand | Werkt op Windows; `v6.0.1` toont ook op macOS een pictogram |
+| AddIn Scout | Bladert door de geladen AddIn-structuur | **Extra > AddIn Scout** | Werkt in `v6.0.1` |
 | File Type Registerer | Registreert bestandstypen van OpenDevelop | **Extra > Opties > Algemeen > Bestandskoppelingen** | Alleen Windows |
-| [Reporting](#report-designer) | Ontwerpt rapporten | Open een `.srd`-bestand | Werkt op Windows, met hiaten |
+| [Reporting](#report-designer) | Ontwerpt rapporten | Open een `.srd`-bestand | Werkt op Windows, met hiaten; `v6.0.1` opent er een op macOS |
 | [Stride Game Studio](#stride-game-studio) | Host de asset- en scène-editors van Stride | Open het `.sdpkg`-bestand van een Stride-game | Werkt, met hiaten |
 | [C++ Binding](cpp-projects.md) | Opent en bouwt C++-projecten | Open een `.vcxproj`-bestand | Werkt op Windows, met hiaten. Alleen Windows |
 
@@ -74,7 +74,9 @@ Deze toont de **Naam**, het **Type**, de **Inhoud** en de **Opmerking** van elke
 
 ### Hex Editor {#hex-editor}
 
-Deze toont de offset, de bytes en de tekst, 16 bytes per rij, met kolomlabels `0` tot en met `F`. Wanneer de editor smal is, verplaatst een horizontale schuifbalk de bytes en de tekst, en blijft de offsetkolom op zijn plaats.
+Een binair bestand wordt in de teksteditor geopend. Om het als hex te zien, klikt u er in het venster **Projecten** met de rechtermuisknop op, kiest u **Openen met...** en vervolgens **Hex editor**.
+
+De hex-editor toont de offset, de bytes en de tekst, 16 bytes per rij, met kolomlabels `0` tot en met `F`. Wanneer de editor smal is, verplaatst een horizontale schuifbalk de bytes en de tekst, en blijft de offsetkolom op zijn plaats.
 
 De tekstkolom toont één teken voor elke byte: afdrukbare ASCII-tekens zoals ze zijn, en een punt voor elke andere byte.
 
@@ -84,8 +86,10 @@ Sleep over bytes in een van beide kolommen om ze te selecteren. De selectie word
 
 Beide openen met een **Ontwerp**- en een bronweergave naast elkaar, en een werkset.
 
-- **Workflow Designer:** maak een workflow van een van de sjablonen, of open een `.xaml`-bestand dat er een heeft. De werkset toont 60 activiteiten, en de statusregel meldt het aantal activiteiten in de workflow.
+- **Workflow Designer:** maak een workflow van een van de sjablonen, of open een `.xaml`-bestand dat er een heeft. In een consoleproject toont de werkset van `v6.0.1` 43 activiteiten, en de statusregel meldt het aantal activiteiten in de workflow.
 - **MewUI Designer:** het voorbeeld tekent het venster.
+
+Met `v6.0.1` op macOS heb ik een workflow uit de sjabloon aan een consoleproject toegevoegd, een **WriteLine**-activiteit toegevoegd en de workflow tot het einde uitgevoerd. Ik heb ook een `.mxaml`-bestand geopend.
 
 **Een fout in een workflow zoeken.** Selecteer een activiteit, kies de knop **Onderbrekingspunt** boven het ontwerp (Ctrl+E, B) en daarna **Uitvoeren**. De knoppen ernaast gaan verder:
 
@@ -112,7 +116,7 @@ Terwijl u een besturingselement binnen een box sleept, toont een lijn waar het t
 
 ### Designer voor Uno en WinUI {#uno-and-winui-designer}
 
-Het is de XAML-designer voor Uno Platform-projecten op Windows, macOS en Linux, en voor WinUI-projecten op Windows, met Hot Reload. Bouw het project voordat u de XAML ervan opent. Het voorbeeld van een WinUI-project is altijd licht. Behoud in **Extra > Opties** de Surface-host, de standaardinstelling: de Microsoft WinUI-host maakt geen deel uit van de invoegtoepassing. Ik heb deze invoegtoepassing niet uitgeprobeerd.
+Het is de XAML-designer voor Uno Platform-projecten op Windows, macOS en Linux, en voor WinUI-projecten op Windows, met Hot Reload. Bouw het project voordat u de XAML ervan opent. Het voorbeeld van een WinUI-project is altijd licht. Behoud in **Extra > Opties** de Surface-host, de standaardinstelling: de Microsoft WinUI-host maakt geen deel uit van de invoegtoepassing. Ik heb deze invoegtoepassing geïnstalleerd, maar er geen project mee geopend.
 
 ### Rapportdesigner {#report-designer}
 
@@ -134,7 +138,9 @@ Wat niet werkt zoals u misschien verwacht:
 - Een item met een tekst van meer dan 200 tekens kan mogelijk niet worden verwijderd.
 - **Bestand > Openen** met de toetsen Ctrl+O doet niets zolang het ontwerp de focus heeft. Klik eerst in een ander venster.
 
-De ontwikkelaars hebben dit op Windows uitgeprobeerd met eigen builds van OpenDevelop en de invoegtoepassing. Met release `v6.0.0-rc12` hebben ze een item verplaatst, het rapport opgeslagen en het snelmenu geopend. De laatste twee punten van de lijst zijn met die release waargenomen.
+Met `v6.0.1` op macOS heb ik een rapport dat op basis van de sjabloon was gemaakt, in de designer geopend. Ik heb het niet bewerkt.
+
+De ontwikkelaars hebben de rest op Windows uitgeprobeerd met eigen builds van OpenDevelop en de invoegtoepassing. Met release `v6.0.0-rc12` hebben ze een item verplaatst, het rapport opgeslagen en het snelmenu geopend. De laatste twee punten van de lijst zijn met die release waargenomen.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ Deze wordt geopend als documenttabblad. Typ een patroon in **Regex** en wat teks
 
 ### AddIn Scout {#addin-scout}
 
-Het tabblad wordt geopend met de boom links en details rechts, maar op macOS hebben de boomitems en labels geen tekst, dus het kan niet worden gebruikt.
+Het tabblad wordt geopend met links de lijst met invoegtoepassingen en hun paden en rechts details.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-Deze toont de afbeeldingen van een pictogram in alle kleurdiepten. De ontwikkelaars hebben het op Windows uitgeprobeerd.
+Deze toont de afbeeldingen van een pictogram in alle formaten en kleurdiepten. De ontwikkelaars hebben het op Windows uitgeprobeerd, en ik heb met `v6.0.1` op macOS een pictogram geopend.
 
 ### StyleCop-regels {#stylecop}
 

@@ -22,17 +22,17 @@ Dodatek, który nie obsługuje Twojego systemu, nie jest instalowany. W macOS **
 
 ## Dodatki {#the-addins}
 
-Ostatnia kolumna pochodzi z wcześniejszych kompilacji testowych i kandydatów do wydania, a nie z `v6.0.1`: nie zainstalowałem jeszcze dodatków z tego wydania. Jeśli nie wymieniono innego systemu, chodzi o macOS (Apple silicon). W Windows programiści zainstalowali trzy dodatki z wydania `v6.0.0-rc12` za pomocą Menedżera dodatków, w późnej testowej wersji 6.0.0: C++ Binding, Reporting i Workflow Designer. Wszystkie trzy się wczytały. Nieco starsze kompilacje pozostałych też się tam wczytały. Nikt nie wypróbował Linux.
+Zainstalowałem 14 dodatków z `v6.0.1` w OpenDevelop 6.0.1 w macOS (Apple silicon): wszystkie oprócz Profiler, Pokrycie kodu, Container Manager, File Type Registerer, Stride Game Studio i C++ Binding. Wszystkie się wczytały. Tam, gdzie ostatnia kolumna wymienia `v6.0.1`, zaobserwowałem to w tym wydaniu. Reszta pochodzi z wcześniejszych kompilacji testowych i kandydatów do wydania, z macOS, jeśli nie wymieniono innego systemu. W Windows programiści zainstalowali trzy dodatki z wydania `v6.0.0-rc12` za pomocą Menedżera dodatków, w późnej testowej wersji 6.0.0: C++ Binding, Reporting i Workflow Designer. Wszystkie trzy się wczytały. Nieco starsze kompilacje pozostałych też się tam wczytały. Nikt nie wypróbował Linux.
 
 | Dodatek | Działanie | Gdzie go znaleźć | Co zaobserwowano |
 |---|---|---|---|
 | HTTP Client | Wysyła żądania z plików `.http` | **Narzędzia > HTTP Client** | Działa |
 | Resource Editor | Edytuje pliki `.resx` | Otwórz plik `.resx` | Działa |
 | Narzędzia wyrażeń regularnych | Testuje wyrażenia regularne | **Narzędzia > Narzędzia wyrażeń regularnych** | Działa |
-| Hex Editor | Pokazuje pliki binarne w postaci szesnastkowej | Otwórz plik binarny | Działa |
+| [Hex Editor](#hex-editor) | Pokazuje pliki binarne w postaci szesnastkowej | **Otwórz za pomocą...** na pliku w panelu **Projekty** | Działa |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Projektuje działania Windows Workflow Foundation (CoreWF) | Otwórz plik `.xaml` przepływu pracy | Działa |
 | MewUI Designer | Projektuje okna Aprillz.MewUI | Otwórz plik `.mxaml` | Działa |
-| [GTK Designer](#gtk-designer) | Projektuje okna dla GTK 4 | Otwórz plik `.ui` dla GTK 4 | Działa w Windows |
+| [GTK Designer](#gtk-designer) | Projektuje okna dla GTK 4 | Otwórz plik `.ui` dla GTK 4 | Działa w Windows; `v6.0.1` także w macOS |
 | [Projektant Uno i WinUI](#uno-and-winui-designer) | Projektuje XAML dla Uno Platform i WinUI | Otwórz plik `.xaml` takiego projektu | Nowość w `v6.0.1` |
 | Diagram klas | Rysuje typy projektu | **Diagram klas** w menu kontekstowym projektu | Działa, z brakami |
 | Profiler | Rejestruje profile CPU i alokacji | **Analiza > Profiler** | Działa, z brakami |
@@ -44,10 +44,10 @@ Ostatnia kolumna pochodzi z wcześniejszych kompilacji testowych i kandydatów d
 | [Aspire](aspire.md) | Tworzy aplikacje Aspire, uruchamia AppHost i dołącza debuger | **Narzędzia > Aspire...** | Działa, z brakami (jeszcze niewydany) |
 | Eksplorator baz danych | Przegląda połączenia z bazami danych | **Widok > Eksplorator baz danych** | Panel się otwiera |
 | Code Quality | Pokazuje macierze zależności zestawów | **Analiza > Analizuj jakość kodu** | Otwiera się |
-| Icon Editor | Edytuje pliki `.ico` | Otwórz plik `.ico` | Działa w Windows |
-| AddIn Scout | Przegląda wczytane drzewo dodatków | **Narzędzia > AddIn Scout** | Brakuje tekstu |
+| Icon Editor | Edytuje pliki `.ico` | Otwórz plik `.ico` | Działa w Windows; `v6.0.1` pokazuje ikonę także w macOS |
+| AddIn Scout | Przegląda wczytane drzewo dodatków | **Narzędzia > AddIn Scout** | Działa w `v6.0.1` |
 | File Type Registerer | Rejestruje typy plików OpenDevelop | **Narzędzia > Opcje > Ogólne > Skojarzenia formatów plików** | Tylko Windows |
-| [Reporting](#report-designer) | Projektuje raporty | Otwórz plik `.srd` | Działa w Windows, z brakami |
+| [Reporting](#report-designer) | Projektuje raporty | Otwórz plik `.srd` | Działa w Windows, z brakami; `v6.0.1` otwiera taki plik w macOS |
 | [Stride Game Studio](#stride-game-studio) | Zawiera edytory zasobów i scen Stride | Otwórz plik `.sdpkg` gry Stride | Działa, z brakami |
 | [C++ Binding](cpp-projects.md) | Otwiera i buduje projekty C++ | Otwórz plik `.vcxproj` | Działa w Windows, z brakami. Tylko Windows |
 
@@ -74,7 +74,9 @@ Pokazuje **Nazwę**, **Typ**, **Zawartość** i **Komentarz** każdego zasobu, z
 
 ### Hex Editor {#hex-editor}
 
-Pokazuje przesunięcie, bajty i tekst, po 16 bajtów w wierszu, z etykietami kolumn od `0` do `F`. Gdy edytor jest wąski, poziomy pasek przewijania przesuwa bajty i tekst, a kolumna przesunięcia zostaje na miejscu.
+Plik binarny otwiera się w edytorze tekstu. Aby zobaczyć go w postaci szesnastkowej, kliknij go prawym przyciskiem myszy w panelu **Projekty**, wybierz **Otwórz za pomocą...**, a potem **Hex editor**.
+
+Edytor szesnastkowy pokazuje przesunięcie, bajty i tekst, po 16 bajtów w wierszu, z etykietami kolumn od `0` do `F`. Gdy edytor jest wąski, poziomy pasek przewijania przesuwa bajty i tekst, a kolumna przesunięcia zostaje na miejscu.
 
 Kolumna tekstowa pokazuje jeden znak na każdy bajt: drukowalne znaki ASCII bez zmian, a dla każdego innego bajtu kropkę.
 
@@ -84,8 +86,10 @@ Przeciągnij po bajtach w dowolnej kolumnie, aby je zaznaczyć. Zaznaczenie jest
 
 Oba otwierają się z widokami **Projekt** i źródłowym obok siebie oraz z przybornikiem.
 
-- **Workflow Designer:** utwórz przepływ pracy z jednego z jego szablonów albo otwórz plik `.xaml`, który go zawiera. Przybornik wymienia 60 działań, a wiersz stanu podaje liczbę działań w przepływie pracy.
+- **Workflow Designer:** utwórz przepływ pracy z jednego z jego szablonów albo otwórz plik `.xaml`, który go zawiera. W projekcie konsolowym przybornik w `v6.0.1` wymienia 43 działania, a wiersz stanu podaje liczbę działań w przepływie pracy.
 - **MewUI Designer:** podgląd rysuje okno.
+
+Z `v6.0.1` w macOS dodałem przepływ pracy z szablonu do projektu konsolowego, dodałem działanie **WriteLine** i wykonałem go do końca. Otworzyłem też plik `.mxaml`.
 
 **Znajdowanie usterki w przepływie pracy.** Zaznacz działanie i wybierz przycisk **Punkt przerwania** nad projektem (Ctrl+E, B), a potem **Uruchom**. Przyciski obok pozwalają iść dalej:
 
@@ -112,7 +116,7 @@ Gdy przeciągasz kontrolkę wewnątrz pojemnika typu box, linia pokazuje, gdzie 
 
 ### Projektant Uno i WinUI {#uno-and-winui-designer}
 
-Jest to projektant XAML dla projektów Uno Platform w systemach Windows, macOS i Linux oraz dla projektów WinUI w systemie Windows, z Hot Reload. Zbuduj projekt, zanim otworzysz jego XAML. Podgląd projektu WinUI jest zawsze jasny. W **Narzędzia > Opcje** zostaw hosta Surface, który jest domyślny: host Microsoft WinUI nie jest częścią dodatku. Nie wypróbowałem tego dodatku.
+Jest to projektant XAML dla projektów Uno Platform w systemach Windows, macOS i Linux oraz dla projektów WinUI w systemie Windows, z Hot Reload. Zbuduj projekt, zanim otworzysz jego XAML. Podgląd projektu WinUI jest zawsze jasny. W **Narzędzia > Opcje** zostaw hosta Surface, który jest domyślny: host Microsoft WinUI nie jest częścią dodatku. Zainstalowałem ten dodatek, ale nie otworzyłem za jego pomocą żadnego projektu.
 
 ### Projektant raportów {#report-designer}
 
@@ -134,7 +138,9 @@ Co może nie działać tak, jak można się spodziewać:
 - Elementu z tekstem dłuższym niż 200 znaków może nie dać się usunąć.
 - **Plik > Otwórz** skrótem Ctrl+O nic nie robi, gdy fokus ma projekt. Najpierw kliknij inny panel.
 
-Programiści wypróbowali to w Windows z własnymi kompilacjami OpenDevelop i dodatku. Z wydaniem `v6.0.0-rc12` przenieśli element, zapisali raport i otworzyli menu prawego przycisku. Dwa ostatnie punkty listy zaobserwowano w tym wydaniu.
+Z `v6.0.1` w macOS otworzyłem w projektancie raport utworzony z szablonu. Nie edytowałem go.
+
+Resztę programiści wypróbowali w Windows z własnymi kompilacjami OpenDevelop i dodatku. Z wydaniem `v6.0.0-rc12` przenieśli element, zapisali raport i otworzyli menu prawego przycisku. Dwa ostatnie punkty listy zaobserwowano w tym wydaniu.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ Otwierają się jako karta dokumentu. Wpisz wzorzec w **Regex** i tekst w polu p
 
 ### AddIn Scout {#addin-scout}
 
-Karta otwiera się z drzewem po lewej i szczegółami po prawej, ale w macOS pozycje drzewa i etykiety nie mają tekstu, więc nie można jej używać.
+Karta otwiera się z listą dodatków i ich ścieżek po lewej i szczegółami po prawej.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-Pokazuje obrazy ikony we wszystkich głębiach kolorów. Programiści wypróbowali go w Windows.
+Pokazuje obrazy ikony we wszystkich rozmiarach i głębiach kolorów. Programiści wypróbowali go w Windows, a ja otworzyłem ikonę z `v6.0.1` w macOS.
 
 ### Reguły StyleCop {#stylecop}
 

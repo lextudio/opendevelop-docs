@@ -22,17 +22,17 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 ## 增益集清單 {#the-addins}
 
-最後一欄來自較早的測試版和候選版本，而不是 `v6.0.1`：我還沒有安裝過它的增益集。沒有指明其他系統時，指的是 macOS（Apple 晶片）。在 Windows 上，開發者在 6.0.0 的較晚測試版中，用增益集管理器安裝過 `v6.0.0-rc12` 版本的三個增益集：C++ Binding、Reporting 和 Workflow Designer，都能載入。其他增益集稍早的版本在那裡也都能載入。Linux 上沒有人試過。
+我在搭載 Apple 晶片的 macOS 上，於 OpenDevelop 6.0.1 中安裝了 `v6.0.1` 的 14 個增益集：除了分析工具、程式碼覆寫率、Container Manager、File Type Registerer、Stride Game Studio 和 C++ Binding 以外的全部增益集。它們全部載入成功。最後一欄提到 `v6.0.1` 的地方，是我在該版本中看到的。其餘內容來自較早的測試版和候選版本，沒有指明其他系統時是在 macOS 上。在 Windows 上，開發者在 6.0.0 的較晚測試版中，用增益集管理器安裝過 `v6.0.0-rc12` 版本的三個增益集：C++ Binding、Reporting 和 Workflow Designer，三個都載入成功。其他增益集稍早的版本在那裡也都能載入。Linux 上沒有人試過。
 
 | 增益集 | 功能 | 在哪裡找到 | 試用情況 |
 |---|---|---|---|
 | HTTP Client | 從 `.http` 檔案傳送要求 | **工具 > HTTP Client** | 可用 |
 | Resource Editor | 編輯 `.resx` 檔案 | 開啟 `.resx` 檔案 | 可用 |
 | 規則運算式工具包 | 測試規則運算式 | **工具 > 規則運算式工具包** | 可用 |
-| Hex Editor | 以十六進位顯示二進位檔案 | 開啟二進位檔案 | 可用 |
+| [Hex Editor](#hex-editor) | 以十六進位顯示二進位檔案 | **專案**中某個檔案上的**開啟方式...** | 可用 |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | 設計 Windows Workflow Foundation（CoreWF）活動 | 開啟工作流程 `.xaml` 檔案 | 可用 |
 | MewUI Designer | 設計 Aprillz.MewUI 視窗 | 開啟 `.mxaml` 檔案 | 可用 |
-| [GTK Designer](#gtk-designer) | 設計 GTK 4 視窗 | 開啟 GTK 4 的 `.ui` 檔案 | 在 Windows 上可用 |
+| [GTK Designer](#gtk-designer) | 設計 GTK 4 視窗 | 開啟 GTK 4 的 `.ui` 檔案 | 在 Windows 上可用；`v6.0.1` 在 macOS 上也可用 |
 | [Uno 和 WinUI 設計工具](#uno-and-winui-designer) | 為 Uno Platform 和 WinUI 設計 XAML | 開啟此類專案的 `.xaml` 檔案 | `v6.0.1` 新增 |
 | 類別圖 | 繪製專案的型別 | 專案快顯功能表中的**類別圖** | 可用，但有缺漏 |
 | 分析工具 | 記錄 CPU 和配置的分析資料 | **分析 > 分析工具** | 可用，但有缺漏 |
@@ -44,10 +44,10 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 | [Aspire](aspire.md) | 建立 Aspire 應用程式、執行 AppHost 並附加偵錯工具 | **工具 > Aspire...** | 可用，但有缺漏（尚未發行） |
 | 資料庫總管 | 瀏覽資料庫連線 | **檢視 > 資料庫總管** | 窗格可開啟 |
 | Code Quality | 顯示組件的相依性矩陣 | **分析 > 分析程式碼品質** | 可開啟 |
-| 圖示編輯器 | 編輯 `.ico` 檔案 | 開啟 `.ico` 檔案 | 在 Windows 上可用 |
-| AddIn Scout | 瀏覽已載入的增益集樹狀結構 | **工具 > AddIn Scout** | 缺少文字 |
+| 圖示編輯器 | 編輯 `.ico` 檔案 | 開啟 `.ico` 檔案 | 在 Windows 上可用；`v6.0.1` 在 macOS 上也能顯示圖示 |
+| AddIn Scout | 瀏覽已載入的增益集樹狀結構 | **工具 > AddIn Scout** | 在 `v6.0.1` 中可用 |
 | File Type Registerer | 註冊 OpenDevelop 檔案類型 | **工具 > 選項 > 一般 > 檔案格式關聯** | 僅限 Windows |
-| [Reporting](#report-designer) | 設計報表 | 開啟 `.srd` 檔案 | 在 Windows 上可用，但有缺漏 |
+| [Reporting](#report-designer) | 設計報表 | 開啟 `.srd` 檔案 | 在 Windows 上可用，但有缺漏；`v6.0.1` 在 macOS 上能開啟報表 |
 | [Stride Game Studio](#stride-game-studio) | 裝載 Stride 資產和場景編輯器 | 開啟 Stride 遊戲的 `.sdpkg` 檔案 | 可用，但有缺漏 |
 | [C++ Binding](cpp-projects.md) | 開啟和建置 C++ 專案 | 開啟 `.vcxproj` 檔案 | 在 Windows 上可用，但有缺漏。僅限 Windows |
 
@@ -74,7 +74,9 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 ### Hex Editor {#hex-editor}
 
-它顯示位移、位元組和文字，每列 16 個位元組，欄標籤為 `0` 到 `F`。編輯器較窄時，水平捲軸會移動位元組和文字，位移欄則固定不動。
+二進位檔案會在文字編輯器中開啟。若要以十六進位檢視它，請在**專案**窗格中以滑鼠右鍵按一下它，選擇**開啟方式...**，然後選擇 **Hex editor**。
+
+十六進位編輯器顯示位移、位元組和文字，每列 16 個位元組，欄標籤為 `0` 到 `F`。編輯器較窄時，水平捲軸會移動位元組和文字，位移欄則固定不動。
 
 文字欄為每個位元組顯示一個字元：可列印的 ASCII 字元照原樣顯示，其他位元組顯示為點。
 
@@ -84,8 +86,10 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 兩者開啟時都並排顯示**設計**和原始碼檢視，以及一個工具箱。
 
-- **Workflow Designer：** 從它的某個範本建立工作流程，或開啟包含工作流程的 `.xaml` 檔案。工具箱列出 60 個活動，狀態列回報工作流程中的活動數目。
+- **Workflow Designer：** 從它的某個範本建立工作流程，或開啟包含工作流程的 `.xaml` 檔案。在主控台專案中，`v6.0.1` 的工具箱列出 43 個活動，狀態列回報工作流程中的活動數目。
 - **MewUI Designer：** 預覽會繪製視窗。
+
+我在 macOS 上用 `v6.0.1` 把範本中的一個工作流程加入主控台專案，加入了一個 **WriteLine** 活動，並把它執行到結束。我也開啟過一個 `.mxaml` 檔案。
 
 **找出工作流程中的錯誤。** 選取一個活動，按設計檢視上方的 **Breakpoint** 按鈕（Ctrl+E, B），再按 **Run**。停下之後，用旁邊的按鈕繼續：
 
@@ -112,7 +116,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 ### Uno 和 WinUI 設計工具 {#uno-and-winui-designer}
 
-它是 XAML 設計工具，用於 Windows、macOS 和 Linux 上的 Uno Platform 專案，以及 Windows 上的 WinUI 專案，支援 Hot Reload。開啟專案的 XAML 之前，請先建置專案。WinUI 專案的預覽一律是淺色的。在**工具 > 選項**中，保留預設的 Surface host：Microsoft WinUI host 不包含在此增益集中。我沒有試過這個增益集。
+它是 XAML 設計工具，用於 Windows、macOS 和 Linux 上的 Uno Platform 專案，以及 Windows 上的 WinUI 專案，支援 Hot Reload。開啟專案的 XAML 之前，請先建置專案。WinUI 專案的預覽一律是淺色的。在**工具 > 選項**中，保留預設的 Surface host：Microsoft WinUI host 不包含在此增益集中。我安裝過這個增益集，但沒有用它開啟過專案。
 
 ### 報表設計工具 {#report-designer}
 
@@ -134,7 +138,9 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 - 文字超過 200 個字元的項目可能無法刪除。
 - 焦點在設計檢視中時，按 Ctrl+O（開啟檔案）沒有反應。請先按一下別的窗格。
 
-開發者在 Windows 上用自己建置的 OpenDevelop 和這個增益集試過。用 `v6.0.0-rc12` 版本時，他們試過移動項目、儲存報表和開啟快顯功能表。清單中的最後兩點是在該版本中看到的。
+我在 macOS 上用 `v6.0.1` 在設計工具中開啟過一個由範本建立的報表。我沒有編輯它。
+
+其餘內容是開發者在 Windows 上用自己建置的 OpenDevelop 和這個增益集試過的。用 `v6.0.0-rc12` 版本時，他們移動過項目、儲存過報表並開啟過快顯功能表。清單中的最後兩點是在該版本中看到的。
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ OpenDevelop 的開發者在 macOS 上用 `v6.0.0-rc9` 版本開啟過場景。�
 
 ### AddIn Scout {#addin-scout}
 
-索引標籤開啟時左側是樹狀結構，右側是詳細資料，但在 macOS 上樹狀項目和標籤沒有文字，所以無法使用。
+索引標籤開啟時，左側是增益集及其路徑的清單，右側是詳細資料。
 
 ### 圖示編輯器 {#addins-that-did-not-work}
 
-它能顯示圖示中各種色彩深度的影像。開發者在 Windows 上試過。
+它能顯示圖示中各種大小和色彩深度的影像。開發者在 Windows 上試過，我在 macOS 上用 `v6.0.1` 開啟過一個圖示。
 
 ### StyleCop 規則 {#stylecop}
 

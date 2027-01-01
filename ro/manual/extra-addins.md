@@ -22,17 +22,17 @@ Cele 20 de suplimente din `v6.0.1` au împreună o descărcare de aproximativ 24
 
 ## Suplimentele {#the-addins}
 
-Ultima coloană provine din compilări de test și versiuni candidate anterioare, nu din `v6.0.1`: nu i-am instalat încă suplimentele. Dacă nu este numit alt sistem, înseamnă macOS (Apple silicon). Pe Windows, dezvoltatorii au instalat cu Managerul de suplimente trei suplimente din lansarea `v6.0.0-rc12`, într-o versiune de test târzie 6.0.0: C++ Binding, Reporting și Workflow Designer. Toate trei s-au încărcat. Compilări puțin mai vechi ale celorlalte s-au încărcat și ele acolo. Nimeni nu a încercat Linux.
+Am instalat 14 suplimente din `v6.0.1` în OpenDevelop 6.0.1 pe macOS (Apple silicon): toate, în afară de Profiler, Code Coverage, Container Manager, File Type Registerer, Stride Game Studio și C++ Binding. Toate s-au încărcat. Acolo unde ultima coloană numește `v6.0.1`, am observat acel lucru în ea. Restul provine din compilări de test și versiuni candidate anterioare, pe macOS dacă nu este numit alt sistem. Pe Windows, dezvoltatorii au instalat cu Managerul de suplimente trei suplimente din lansarea `v6.0.0-rc12`, într-o versiune de test târzie 6.0.0: C++ Binding, Reporting și Workflow Designer. Toate trei s-au încărcat. Compilări puțin mai vechi ale celorlalte s-au încărcat și ele acolo. Nimeni nu a încercat Linux.
 
 | Supliment | Ce face | Unde îl găsiți | Ce s-a observat |
 |---|---|---|---|
 | HTTP Client | Trimite cereri din fișiere `.http` | **Instrumente > HTTP Client** | Funcționează |
 | Resource Editor | Editează fișiere `.resx` | Deschideți un fișier `.resx` | Funcționează |
 | Regular Expressions Toolkit | Testează expresii regulate | **Instrumente > Regular Expressions Toolkit** | Funcționează |
-| Hex Editor | Arată fișierele binare în format hex | Deschideți un fișier binar | Funcționează |
+| [Hex Editor](#hex-editor) | Arată fișierele binare în format hex | **Deschide cu...** pe un fișier din **Proiecte** | Funcționează |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Proiectează activități Windows Workflow Foundation (CoreWF) | Deschideți un fișier `.xaml` de flux de lucru | Funcționează |
 | MewUI Designer | Proiectează ferestre Aprillz.MewUI | Deschideți un fișier `.mxaml` | Funcționează |
-| [GTK Designer](#gtk-designer) | Proiectează ferestre pentru GTK 4 | Deschideți un fișier `.ui` pentru GTK 4 | Funcționează pe Windows |
+| [GTK Designer](#gtk-designer) | Proiectează ferestre pentru GTK 4 | Deschideți un fișier `.ui` pentru GTK 4 | Funcționează pe Windows; `v6.0.1` și pe macOS |
 | [Designerul Uno și WinUI](#uno-and-winui-designer) | Proiectează XAML pentru Uno Platform și WinUI | Deschideți un fișier `.xaml` al unui astfel de proiect | Nou în `v6.0.1` |
 | Class Diagram | Desenează tipurile unui proiect | **Class Diagram** în meniul contextual al proiectului | Funcționează, cu lipsuri |
 | Profiler | Înregistrează profiluri de CPU și de alocare | **Analiză > Profiler** | Funcționează, cu lipsuri |
@@ -44,10 +44,10 @@ Ultima coloană provine din compilări de test și versiuni candidate anterioare
 | [Aspire](aspire.md) | Creează aplicații Aspire, rulează AppHost și atașează depanatorul | **Instrumente > Aspire...** | Funcționează, cu lipsuri (nelansat încă) |
 | Database Explorer | Răsfoiește conexiuni la baze de date | **Vizualizare > Explorator de baze de date** | Panoul se deschide |
 | Code Quality | Arată matricile de dependențe ale ansamblurilor | **Analiză > Analizează calitatea codului** | Se deschide |
-| Icon Editor | Editează fișiere `.ico` | Deschideți un fișier `.ico` | Funcționează pe Windows |
-| AddIn Scout | Răsfoiește arborele AddIn încărcat | **Instrumente > AddIn Scout** | Text lipsă |
+| Icon Editor | Editează fișiere `.ico` | Deschideți un fișier `.ico` | Funcționează pe Windows; `v6.0.1` afișează o pictogramă și pe macOS |
+| AddIn Scout | Răsfoiește arborele AddIn încărcat | **Instrumente > AddIn Scout** | Funcționează în `v6.0.1` |
 | File Type Registerer | Înregistrează tipurile de fișiere OpenDevelop | **Instrumente > Opțiuni > General > Tipuri de fișiere** | Numai Windows |
-| [Reporting](#report-designer) | Proiectează rapoarte | Deschideți un fișier `.srd` | Funcționează pe Windows, cu lipsuri |
+| [Reporting](#report-designer) | Proiectează rapoarte | Deschideți un fișier `.srd` | Funcționează pe Windows, cu lipsuri; `v6.0.1` deschide unul pe macOS |
 | [Stride Game Studio](#stride-game-studio) | Găzduiește editoarele de resurse și scene Stride | Deschideți fișierul `.sdpkg` al unui joc Stride | Funcționează, cu lipsuri |
 | [C++ Binding](cpp-projects.md) | Deschide și compilează proiecte C++ | Deschideți un fișier `.vcxproj` | Funcționează pe Windows, cu lipsuri. Numai Windows |
 
@@ -74,7 +74,9 @@ Arată **Nume**, **Tip**, **Conținut** și **Comentariu** pentru fiecare resurs
 
 ### Hex Editor {#hex-editor}
 
-Arată decalajul, octeții și textul, câte 16 octeți pe rând, cu etichetele de coloană de la `0` la `F`. Când editorul este îngust, o bară de derulare orizontală mută octeții și textul, iar coloana decalajului rămâne pe loc.
+Un fișier binar se deschide în editorul de text. Pentru a-l vedea în format hex, faceți clic dreapta pe el în panoul **Proiecte**, alegeți **Deschide cu...** și apoi **Hex editor**.
+
+Editorul hex arată decalajul, octeții și textul, câte 16 octeți pe rând, cu etichetele de coloană de la `0` la `F`. Când editorul este îngust, o bară de derulare orizontală mută octeții și textul, iar coloana decalajului rămâne pe loc.
 
 Coloana de text arată câte un caracter pentru fiecare octet: caracterele ASCII imprimabile așa cum sunt și un punct pentru orice alt octet.
 
@@ -84,8 +86,10 @@ Trageți peste octeți în oricare coloană pentru a-i selecta. Selecția este e
 
 Ambele se deschid cu o vizualizare **Proiectare** și una de sursă alături și cu o casetă de instrumente.
 
-- **Workflow Designer:** Creați un flux de lucru dintr-unul dintre șabloanele sale sau deschideți un fișier `.xaml` care are unul. Caseta de instrumente listează 60 de activități, iar linia de stare raportează numărul de activități din fluxul de lucru.
+- **Workflow Designer:** Creați un flux de lucru dintr-unul dintre șabloanele sale sau deschideți un fișier `.xaml` care are unul. Într-un proiect de consolă, caseta de instrumente din `v6.0.1` listează 43 de activități, iar linia de stare raportează numărul de activități din fluxul de lucru.
 - **MewUI Designer:** previzualizarea desenează fereastra.
+
+Cu `v6.0.1` pe macOS, am adăugat un flux de lucru din șablon într-un proiect de consolă, am adăugat o activitate **WriteLine** și l-am rulat până la capăt. Am deschis și un fișier `.mxaml`.
 
 **Găsiți un defect într-un flux de lucru.** Selectați o activitate și alegeți butonul **Punct de întrerupere** de deasupra designului (Ctrl+E, B), apoi **Rulează**. Butoanele de alături continuă:
 
@@ -112,7 +116,7 @@ Un obiect pe care îl redenumiți în designer primește noul nume și în cod, 
 
 ### Designerul Uno și WinUI {#uno-and-winui-designer}
 
-Este designerul XAML pentru proiectele Uno Platform pe Windows, macOS și Linux și pentru proiectele WinUI pe Windows, cu Hot Reload. Compilați proiectul înainte de a-i deschide XAML-ul. Previzualizarea unui proiect WinUI este întotdeauna luminoasă. În **Instrumente > Opțiuni**, păstrați gazda Surface, care este cea implicită: gazda Microsoft WinUI nu face parte din supliment. Nu am încercat acest supliment.
+Este designerul XAML pentru proiectele Uno Platform pe Windows, macOS și Linux și pentru proiectele WinUI pe Windows, cu Hot Reload. Compilați proiectul înainte de a-i deschide XAML-ul. Previzualizarea unui proiect WinUI este întotdeauna luminoasă. În **Instrumente > Opțiuni**, păstrați gazda Surface, care este cea implicită: gazda Microsoft WinUI nu face parte din supliment. Am instalat acest supliment, dar nu am deschis niciun proiect cu el.
 
 ### Designerul de rapoarte {#report-designer}
 
@@ -134,7 +138,9 @@ Ce s-ar putea să nu funcționeze așa cum vă așteptați:
 - Un element cu un text de peste 200 de caractere poate să nu poată fi șters.
 - **Fișier > Deschide** cu tastele sale, Ctrl+O, nu face nimic cât timp designul are focalizarea. Faceți mai întâi clic pe alt panou.
 
-Dezvoltatorii au încercat acest lucru pe Windows cu propriile compilări ale OpenDevelop și ale suplimentului. Cu lansarea `v6.0.0-rc12`, au mutat un element, au salvat raportul și au deschis meniul clic dreapta. Ultimele două puncte din listă au fost observate cu acea lansare.
+Cu `v6.0.1` pe macOS, am deschis în designer un raport creat din șablon. Nu l-am editat.
+
+Dezvoltatorii au încercat restul pe Windows cu propriile compilări ale OpenDevelop și ale suplimentului. Cu lansarea `v6.0.0-rc12`, au mutat un element, au salvat raportul și au deschis meniul clic dreapta. Ultimele două puncte din listă au fost observate cu acea lansare.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ Se deschide ca o filă de document. Tastați un model în **Regex** și un text 
 
 ### AddIn Scout {#addin-scout}
 
-Fila se deschide cu arborele în stânga și detaliile în dreapta, dar pe macOS elementele arborelui și etichetele nu au text, așa că nu poate fi folosită.
+Fila se deschide cu lista suplimentelor și a căilor lor în stânga și detaliile în dreapta.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-Arată imaginile unei pictograme în toate adâncimile de culoare. Dezvoltatorii l-au încercat pe Windows.
+Arată imaginile unei pictograme în toate dimensiunile și adâncimile de culoare. Dezvoltatorii l-au încercat pe Windows, iar eu am deschis o pictogramă cu `v6.0.1` pe macOS.
 
 ### Reguli StyleCop {#stylecop}
 

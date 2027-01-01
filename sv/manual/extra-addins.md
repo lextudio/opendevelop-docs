@@ -22,17 +22,17 @@ De 20 tilläggen i `v6.0.1` är tillsammans en nedladdning på cirka 240 MB. Des
 
 ## Tilläggen {#the-addins}
 
-Den sista kolumnen kommer från tidigare testbyggen och utgåvekandidater, inte från `v6.0.1`: jag har inte installerat dess tillägg än. Om inget annat system anges avses macOS (Apple silicon). På Windows installerade utvecklarna tre tillägg från utgåva `v6.0.0-rc12` med Tilläggshanteraren, i en sen testversion av 6.0.0: C++ Binding, Reporting och Workflow Designer. Alla tre lästes in. Något äldre byggen av de andra lästes också in där. Ingen har provat Linux.
+Jag installerade 14 tillägg från `v6.0.1` i OpenDevelop 6.0.1 på macOS (Apple silicon): alla utom Profilerare, Kodtäckning, Container Manager, File Type Registerer, Stride Game Studio och C++ Binding. Alla lästes in. Där den sista kolumnen nämner `v6.0.1` har jag sett det där. Resten kommer från tidigare testbyggen och utgåvekandidater, på macOS om inget annat system anges. På Windows installerade utvecklarna tre tillägg från utgåva `v6.0.0-rc12` med Tilläggshanteraren, i en sen testversion av 6.0.0: C++ Binding, Reporting och Workflow Designer. Alla tre lästes in. Något äldre byggen av de andra lästes också in där. Ingen har provat Linux.
 
 | Tillägg | Vad det gör | Var det finns | Vad som iakttogs |
 |---|---|---|---|
 | HTTP Client | Skickar förfrågningar från `.http`-filer | **Verktyg > HTTP Client** | Fungerar |
 | Resource Editor | Redigerar `.resx`-filer | Öppna en `.resx`-fil | Fungerar |
 | Verktygslåda för reguljära uttryck | Testar reguljära uttryck | **Verktyg > Verktygslåda för reguljära uttryck** | Fungerar |
-| Hex Editor | Visar binärfiler som hex | Öppna en binärfil | Fungerar |
+| [Hex Editor](#hex-editor) | Visar binärfiler som hex | **Öppna med...** på en fil i **Projekt** | Fungerar |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Designar aktiviteter för Windows Workflow Foundation (CoreWF) | Öppna en `.xaml`-fil för ett arbetsflöde | Fungerar |
 | MewUI Designer | Designar fönster för Aprillz.MewUI | Öppna en `.mxaml`-fil | Fungerar |
-| [GTK Designer](#gtk-designer) | Designar fönster för GTK 4 | Öppna en `.ui`-fil för GTK 4 | Fungerar på Windows |
+| [GTK Designer](#gtk-designer) | Designar fönster för GTK 4 | Öppna en `.ui`-fil för GTK 4 | Fungerar på Windows; `v6.0.1` även på macOS |
 | [Uno and WinUI Designer](#uno-and-winui-designer) | Designar XAML för Uno Platform och WinUI | Öppna en `.xaml`-fil i ett sådant projekt | Nytt i `v6.0.1` |
 | Klassdiagram | Ritar typerna i ett projekt | **Klassdiagram** på projektets snabbmeny | Fungerar, med luckor |
 | Profilerare | Registrerar CPU- och allokeringsprofiler | **Analys > Profilerare** | Fungerar, med luckor |
@@ -44,10 +44,10 @@ Den sista kolumnen kommer från tidigare testbyggen och utgåvekandidater, inte 
 | [Aspire](aspire.md) | Skapar Aspire-appar, kör AppHost och ansluter felsökaren | **Verktyg > Aspire...** | Fungerar, med luckor (inte utgivet än) |
 | Databasutforskaren | Bläddrar bland databasanslutningar | **Visa > Databasutforskaren** | Panelen öppnas |
 | Code Quality | Visar beroendematriser för sammansättningar | **Analys > Analysera kodkvalitet** | Öppnas |
-| Icon Editor | Redigerar `.ico`-filer | Öppna en `.ico`-fil | Fungerar på Windows |
-| AddIn Scout | Bläddrar i det inlästa tilläggsträdet | **Verktyg > AddIn Scout** | Text saknas |
+| Icon Editor | Redigerar `.ico`-filer | Öppna en `.ico`-fil | Fungerar på Windows; `v6.0.1` visar en ikon även på macOS |
+| AddIn Scout | Bläddrar i det inlästa tilläggsträdet | **Verktyg > AddIn Scout** | Fungerar i `v6.0.1` |
 | File Type Registerer | Registrerar OpenDevelops filtyper | **Verktyg > Inställningar > Allmänt > Filassociationer** | Endast Windows |
-| [Reporting](#report-designer) | Designar rapporter | Öppna en `.srd`-fil | Fungerar på Windows, med luckor |
+| [Reporting](#report-designer) | Designar rapporter | Öppna en `.srd`-fil | Fungerar på Windows, med luckor; `v6.0.1` öppnar en på macOS |
 | [Stride Game Studio](#stride-game-studio) | Är värd för Strides resurs- och scenredigerare | Öppna `.sdpkg`-filen för ett Stride-spel | Fungerar, med luckor |
 | [C++ Binding](cpp-projects.md) | Öppnar och bygger C++-projekt | Öppna en `.vcxproj`-fil | Fungerar på Windows, med luckor. Endast Windows |
 
@@ -74,7 +74,9 @@ Den visar **Namn**, **Typ**, **Innehåll** och **Kommentar** för varje resurs, 
 
 ### Hex Editor {#hex-editor}
 
-Den visar förskjutningen, byten och texten, 16 byte per rad, med kolumnrubrikerna `0` till `F`. När redigeraren är smal flyttar en vågrät rullningslist byten och texten, och förskjutningskolumnen står kvar.
+En binärfil öppnas i textredigeraren. Om du vill se den som hex högerklickar du på den i panelen **Projekt**, väljer **Öppna med...** och sedan **Hex editor**.
+
+Hexredigeraren visar förskjutningen, byten och texten, 16 byte per rad, med kolumnrubrikerna `0` till `F`. När redigeraren är smal flyttar en vågrät rullningslist byten och texten, och förskjutningskolumnen står kvar.
 
 Textkolumnen visar ett tecken för varje byte: skrivbara ASCII-tecken som de är, och en punkt för alla andra byte.
 
@@ -84,8 +86,10 @@ Dra över byte i någon av kolumnerna för att markera dem. Markeringen framhäv
 
 Båda öppnas med en **Design**-vy och en källkodsvy sida vid sida, och en verktygslåda.
 
-- **Workflow Designer:** Skapa ett arbetsflöde från en av dess mallar, eller öppna en `.xaml`-fil som har ett. Verktygslådan listar 60 aktiviteter, och statusraden anger antalet aktiviteter i arbetsflödet.
+- **Workflow Designer:** Skapa ett arbetsflöde från en av dess mallar, eller öppna en `.xaml`-fil som har ett. I ett konsolprojekt listar verktygslådan i `v6.0.1` 43 aktiviteter, och statusraden anger antalet aktiviteter i arbetsflödet.
 - **MewUI Designer:** förhandsgranskningen ritar fönstret.
+
+Med `v6.0.1` på macOS lade jag till ett arbetsflöde från mallen i ett konsolprojekt, lade till en **WriteLine**-aktivitet och körde det till slut. Jag öppnade också en `.mxaml`-fil.
 
 **Hitta ett fel i ett arbetsflöde.** Markera en aktivitet, välj knappen **Brytpunkt** ovanför designen (Ctrl+E, B) och sedan **Kör**. Knapparna bredvid fortsätter:
 
@@ -112,7 +116,7 @@ Medan du drar en kontroll inuti en box visar en linje var den hamnar. Detta krä
 
 ### Designern för Uno och WinUI {#uno-and-winui-designer}
 
-Det är XAML-designern för Uno Platform-projekt på Windows, macOS och Linux, och för WinUI-projekt på Windows, med Hot Reload. Bygg projektet innan du öppnar dess XAML. Förhandsvisningen av ett WinUI-projekt är alltid ljus. Under **Verktyg > Inställningar**, behåll Surface-värden, som är standard: Microsoft WinUI-värden ingår inte i tillägget. Jag har inte provat detta tillägg.
+Det är XAML-designern för Uno Platform-projekt på Windows, macOS och Linux, och för WinUI-projekt på Windows, med Hot Reload. Bygg projektet innan du öppnar dess XAML. Förhandsvisningen av ett WinUI-projekt är alltid ljus. Under **Verktyg > Inställningar**, behåll Surface-värden, som är standard: Microsoft WinUI-värden ingår inte i tillägget. Jag installerade detta tillägg men öppnade inget projekt med det.
 
 ### Rapportdesigner {#report-designer}
 
@@ -134,7 +138,9 @@ Vad som inte fungerar som du kanske förväntar dig:
 - Ett objekt med en text på mer än 200 tecken kan vara omöjligt att ta bort.
 - **Arkiv > Öppna** med dess tangenter, Ctrl+O, gör ingenting medan designen har fokus. Klicka först i en annan panel.
 
-Utvecklarna provade detta på Windows med egna byggen av OpenDevelop och tillägget. Med utgåva `v6.0.0-rc12` flyttade de ett objekt, sparade rapporten och öppnade högerklicksmenyn. De två sista punkterna i listan sågs med den utgåvan.
+Med `v6.0.1` på macOS öppnade jag en rapport skapad från mallen i designern. Jag redigerade den inte.
+
+Utvecklarna provade resten på Windows med egna byggen av OpenDevelop och tillägget. Med utgåva `v6.0.0-rc12` flyttade de ett objekt, sparade rapporten och öppnade högerklicksmenyn. De två sista punkterna i listan sågs med den utgåvan.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ Den öppnas som en dokumentflik. Skriv ett mönster i **Regex** och lite text i 
 
 ### AddIn Scout {#addin-scout}
 
-Fliken öppnas med trädet till vänster och detaljer till höger, men på macOS har trädets objekt och etiketterna ingen text, så den går inte att använda.
+Fliken öppnas med listan över tillägg och deras sökvägar till vänster och detaljer till höger.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-Den visar bilderna i en ikon i alla färgdjup. Utvecklarna har provat den på Windows.
+Den visar bilderna i en ikon i alla storlekar och färgdjup. Utvecklarna har provat den på Windows, och jag öppnade en ikon med `v6.0.1` på macOS.
 
 ### StyleCop-regler {#stylecop}
 

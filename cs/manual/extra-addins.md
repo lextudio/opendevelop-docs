@@ -22,17 +22,17 @@ Doplněk, který nepodporuje váš systém, se nenainstaluje. V macOS zobrazí *
 
 ## Doplňky {#the-addins}
 
-Poslední sloupec pochází z dřívějších testovacích sestavení a kandidátů na vydání, ne z vydání `v6.0.1`: jeho doplňky jsem zatím neinstaloval. Pokud není uveden jiný systém, jde o macOS (čip Apple). Ve Windows vývojáři nainstalovali Správcem doplňků tři doplňky z vydání `v6.0.0-rc12` do pozdní testovací verze 6.0.0: C++ Binding, Reporting a Workflow Designer. Všechny tři se načetly. O něco starší sestavení ostatních se tam také načetla. Linux nikdo nezkoušel.
+Nainstaloval jsem 14 doplňků z vydání `v6.0.1` do OpenDevelopu 6.0.1 v macOS (čip Apple): všechny kromě Profiler, Pokrytí kódu, Container Manager, File Type Registerer, Stride Game Studio a C++ Binding. Všechny se načetly. Kde poslední sloupec uvádí `v6.0.1`, viděl jsem to v tomto vydání. Zbytek pochází z dřívějších testovacích sestavení a kandidátů na vydání, z macOS, pokud není uveden jiný systém. Ve Windows vývojáři nainstalovali Správcem doplňků tři doplňky z vydání `v6.0.0-rc12` do pozdní testovací verze 6.0.0: C++ Binding, Reporting a Workflow Designer. Všechny tři se načetly. O něco starší sestavení ostatních se tam také načetla. Linux nikdo nezkoušel.
 
 | Doplněk | Co dělá | Kde ho najdete | Co se ukázalo |
 |---|---|---|---|
 | HTTP Client | Odesílá požadavky ze souborů `.http` | **Nástroje > HTTP Client** | Funguje |
 | Editor prostředků | Upravuje soubory `.resx` | Otevřete soubor `.resx` | Funguje |
 | Nástroje pro regulární výrazy | Testuje regulární výrazy | **Nástroje > Nástroje pro regulární výrazy** | Funguje |
-| Hex Editor | Zobrazuje binární soubory šestnáctkově | Otevřete binární soubor | Funguje |
+| [Hex Editor](#hex-editor) | Zobrazuje binární soubory šestnáctkově | **Otevřít v programu...** u souboru v panelu **Projekty** | Funguje |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Navrhuje aktivity Windows Workflow Foundation (CoreWF) | Otevřete soubor `.xaml` pracovního postupu | Funguje |
 | MewUI Designer | Navrhuje okna Aprillz.MewUI | Otevřete soubor `.mxaml` | Funguje |
-| [GTK Designer](#gtk-designer) | Navrhuje okna pro GTK 4 | Otevřete soubor `.ui` pro GTK 4 | Funguje ve Windows |
+| [GTK Designer](#gtk-designer) | Navrhuje okna pro GTK 4 | Otevřete soubor `.ui` pro GTK 4 | Funguje ve Windows; `v6.0.1` i v macOS |
 | [Návrhář pro Uno a WinUI](#uno-and-winui-designer) | Navrhuje XAML pro Uno Platform a WinUI | Otevřete soubor `.xaml` takového projektu | Novinka ve vydání `v6.0.1` |
 | Diagram tříd | Kreslí typy projektu | **Diagram tříd** v kontextové nabídce projektu | Funguje, s mezerami |
 | Profiler | Zaznamenává profily CPU a alokací | **Analýza > Profiler** | Funguje, s mezerami |
@@ -44,10 +44,10 @@ Poslední sloupec pochází z dřívějších testovacích sestavení a kandidá
 | [Aspire](aspire.md) | Vytváří aplikace Aspire, spouští AppHost a připojuje ladicí program | **Nástroje > Aspire...** | Funguje, s mezerami (zatím nevydáno) |
 | Průzkumník databáze | Prochází databázová připojení | **Zobrazení > Průzkumník databáze** | Panel se otevře |
 | Code Quality | Zobrazuje matice závislostí sestavení | **Analýza > Analyzovat kvalitu kódu** | Otevře se |
-| Icon Editor | Upravuje soubory `.ico` | Otevřete soubor `.ico` | Funguje ve Windows |
-| AddIn Scout | Prochází načtený strom AddIn | **Nástroje > AddIn Scout** | Chybí text |
+| Icon Editor | Upravuje soubory `.ico` | Otevřete soubor `.ico` | Funguje ve Windows; `v6.0.1` zobrazí ikonu i v macOS |
+| AddIn Scout | Prochází načtený strom AddIn | **Nástroje > AddIn Scout** | Funguje ve vydání `v6.0.1` |
 | File Type Registerer | Registruje typy souborů OpenDevelopu | **Nástroje > Možnosti > Obecné > Přidružení typů souborů** | Jen Windows |
-| [Reporting](#report-designer) | Navrhuje sestavy | Otevřete soubor `.srd` | Funguje ve Windows, s mezerami |
+| [Reporting](#report-designer) | Navrhuje sestavy | Otevřete soubor `.srd` | Funguje ve Windows, s mezerami; `v6.0.1` ho otevře i v macOS |
 | [Stride Game Studio](#stride-game-studio) | Hostuje editory prostředků a scén Stride | Otevřete soubor `.sdpkg` hry Stride | Funguje, s mezerami |
 | [C++ Binding](cpp-projects.md) | Otevírá a sestavuje projekty C++ | Otevřete soubor `.vcxproj` | Funguje ve Windows, s mezerami. Jen Windows |
 
@@ -74,7 +74,9 @@ Zobrazuje **Název**, **Typ**, **Obsah** a **Komentář** každého prostředku 
 
 ### Hex Editor {#hex-editor}
 
-Zobrazuje posun, bajty a text, 16 bajtů na řádek, s popisky sloupců `0` až `F`. Když je editor úzký, vodorovný posuvník posouvá bajty a text a sloupec posunů zůstává na místě.
+Binární soubor se otevře v textovém editoru. Chcete-li ho zobrazit šestnáctkově, klikněte na něj pravým tlačítkem v panelu **Projekty**, zvolte **Otevřít v programu...** a potom **Hex editor**.
+
+Šestnáctkový editor zobrazuje posun, bajty a text, 16 bajtů na řádek, s popisky sloupců `0` až `F`. Když je editor úzký, vodorovný posuvník posouvá bajty a text a sloupec posunů zůstává na místě.
 
 Textový sloupec zobrazuje za každý bajt jeden znak: tisknutelné znaky ASCII tak, jak jsou, a za ostatní bajty tečku.
 
@@ -84,8 +86,10 @@ Přetažením přes bajty v kterémkoli sloupci je vyberete. Výběr se v tomto 
 
 Oba se otevírají se zobrazením **Návrh** a zdrojovým zobrazením vedle sebe a s panelem nástrojů.
 
-- **Workflow Designer:** Vytvořte pracovní postup z některé z jeho šablon, nebo otevřete soubor `.xaml`, který nějaký obsahuje. Panel nástrojů uvádí 60 aktivit a stavový řádek hlásí počet aktivit v pracovním postupu.
+- **Workflow Designer:** Vytvořte pracovní postup z některé z jeho šablon, nebo otevřete soubor `.xaml`, který nějaký obsahuje. V konzolovém projektu uvádí panel nástrojů ve vydání `v6.0.1` 43 aktivit a stavový řádek hlásí počet aktivit v pracovním postupu.
 - **MewUI Designer:** náhled vykresluje okno.
+
+S vydáním `v6.0.1` v macOS jsem do konzolového projektu přidal pracovní postup ze šablony, přidal aktivitu **WriteLine** a spustil ho až do konce. Otevřel jsem také soubor `.mxaml`.
 
 **Nalezení chyby v pracovním postupu.** Vyberte aktivitu a zvolte tlačítko **Zarážka** nad návrhem (Ctrl+E, B) a potom **Spustit**. Tlačítka vedle pokračují takto:
 
@@ -112,7 +116,7 @@ Když táhnete ovládací prvek uvnitř kontejneru typu box, čára ukazuje, kam
 
 ### Návrhář pro Uno a WinUI {#uno-and-winui-designer}
 
-Je to návrhář XAML pro projekty Uno Platform ve Windows, macOS a Linuxu a pro projekty WinUI ve Windows, s Hot Reload. Než otevřete XAML projektu, projekt sestavte. Náhled projektu WinUI je vždy světlý. V části **Nástroje > Možnosti** ponechte hostitele Surface, který je výchozí: hostitel Microsoft WinUI není součástí doplňku. Tento doplněk jsem nevyzkoušel.
+Je to návrhář XAML pro projekty Uno Platform ve Windows, macOS a Linuxu a pro projekty WinUI ve Windows, s Hot Reload. Než otevřete XAML projektu, projekt sestavte. Náhled projektu WinUI je vždy světlý. V části **Nástroje > Možnosti** ponechte hostitele Surface, který je výchozí: hostitel Microsoft WinUI není součástí doplňku. Tento doplněk jsem nainstaloval, ale žádný projekt jsem s ním neotevřel.
 
 ### Návrhář sestav {#report-designer}
 
@@ -134,7 +138,9 @@ Co nemusí fungovat podle očekávání:
 - Položku s textem delším než 200 znaků se nemusí podařit odstranit.
 - **Soubor > Otevřít** klávesami Ctrl+O nedělá nic, dokud má fokus návrh. Nejdřív klikněte do jiného panelu.
 
-Vývojáři to vyzkoušeli ve Windows s vlastními sestaveními OpenDevelopu a doplňku. S vydáním `v6.0.0-rc12` přesunuli položku, uložili sestavu a otevřeli nabídku po kliknutí pravým tlačítkem. Poslední dva body seznamu byly pozorovány s tímto vydáním.
+S vydáním `v6.0.1` v macOS jsem v návrháři otevřel sestavu vytvořenou ze šablony. Neupravoval jsem ji.
+
+Zbytek vývojáři vyzkoušeli ve Windows s vlastními sestaveními OpenDevelopu a doplňku. S vydáním `v6.0.0-rc12` přesunuli položku, uložili sestavu a otevřeli nabídku po kliknutí pravým tlačítkem. Poslední dva body seznamu byly pozorovány s tímto vydáním.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ Otevírá se jako karta dokumentu. Do **Regex** napište vzor a do pole níže n
 
 ### AddIn Scout {#addin-scout}
 
-Karta se otevře se stromem vlevo a podrobnostmi vpravo, ale v macOS položky stromu a popisky nemají text, takže ji nelze používat.
+Karta se otevře se seznamem doplňků a jejich cest vlevo a podrobnostmi vpravo.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-Zobrazuje obrázky ikony ve všech barevných hloubkách. Vývojáři ho vyzkoušeli ve Windows.
+Zobrazuje obrázky ikony ve všech velikostech a barevných hloubkách. Vývojáři ho vyzkoušeli ve Windows a já jsem otevřel ikonu s vydáním `v6.0.1` v macOS.
 
 ### Pravidla StyleCop {#stylecop}
 

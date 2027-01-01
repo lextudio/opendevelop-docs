@@ -22,17 +22,17 @@ Sisteminizi desteklemeyen bir eklenti yüklenmez. macOS'ta **C++ Binding**, "Cpp
 
 ## Eklentiler {#the-addins}
 
-Son sütun `v6.0.1`'den değil, daha önceki test derlemelerinden ve yayın adaylarından gelir: Bu yayının eklentilerini henüz yüklemedim. Başka bir sistem belirtilmemişse macOS (Apple silicon) kastedilir. Windows'ta geliştiriciler 6.0.0'ın geç bir test sürümünde Eklenti Yöneticisi ile `v6.0.0-rc12` yayınından üç eklenti yükledi: C++ Binding, Reporting ve Workflow Designer. Üçü de yüklendi. Diğerlerinin biraz daha eski derlemeleri de orada yüklendi. Linux'u kimse denemedi.
+macOS'ta (Apple silicon) OpenDevelop 6.0.1'e `v6.0.1` yayınının 14 eklentisini yükledim: Profil Oluşturucu, Kod Kapsamı, Container Manager, File Type Registerer, Stride Game Studio ve C++ Binding dışında hepsini. Hepsi yüklendi. Son sütunda `v6.0.1` yazan yerlerde bunu o sürümde gördüm. Geri kalanı daha önceki test derlemelerinden ve yayın adaylarından gelir; başka bir sistem belirtilmemişse macOS'tandır. Windows'ta geliştiriciler 6.0.0'ın geç bir test sürümünde Eklenti Yöneticisi ile `v6.0.0-rc12` yayınından üç eklenti yükledi: C++ Binding, Reporting ve Workflow Designer. Üçü de yüklendi. Diğerlerinin biraz daha eski derlemeleri de orada yüklendi. Linux'u kimse denemedi.
 
 | Eklenti | Ne yapar | Nerede bulunur | Ne görüldü |
 |---|---|---|---|
 | HTTP Client | `.http` dosyalarından istek gönderir | **Araçlar > HTTP Client** | Çalışıyor |
 | Resource Editor | `.resx` dosyalarını düzenler | Bir `.resx` dosyası açın | Çalışıyor |
 | Normal İfade Araç Seti | Normal ifadeleri sınar | **Araçlar > Normal İfade Araç Seti** | Çalışıyor |
-| Hex Editor | İkili dosyaları onaltılık gösterir | Bir ikili dosya açın | Çalışıyor |
+| [Hex Editor](#hex-editor) | İkili dosyaları onaltılık gösterir | **Projeler**'deki bir dosyada **Birlikte Aç...** | Çalışıyor |
 | [İş Akışı Tasarımcısı](#workflow-designer-and-mewui-designer) | Windows Workflow Foundation (CoreWF) etkinliklerini tasarlar | Bir iş akışı `.xaml` dosyası açın | Çalışıyor |
 | MewUI Designer | Aprillz.MewUI pencerelerini tasarlar | Bir `.mxaml` dosyası açın | Çalışıyor |
-| [GTK Designer](#gtk-designer) | GTK 4 için pencere tasarlar | GTK 4 için bir `.ui` dosyası açın | Windows'ta çalışıyor |
+| [GTK Designer](#gtk-designer) | GTK 4 için pencere tasarlar | GTK 4 için bir `.ui` dosyası açın | Windows'ta çalışıyor; `v6.0.1` macOS'ta da |
 | [Uno ve WinUI tasarımcısı](#uno-and-winui-designer) | Uno Platform ve WinUI için XAML tasarlar | Böyle bir projenin bir `.xaml` dosyasını açın | `v6.0.1`'de yeni |
 | Sınıf Diyagramı | Bir projenin türlerini çizer | Projenin bağlam menüsünde **Sınıf Diyagramı** | Eksiklerle çalışıyor |
 | Profil Oluşturucu | CPU ve ayırma profilleri kaydeder | **Analiz > Profil Oluşturucu** | Eksiklerle çalışıyor |
@@ -44,10 +44,10 @@ Son sütun `v6.0.1`'den değil, daha önceki test derlemelerinden ve yayın aday
 | [Aspire](aspire.md) | Aspire uygulamaları oluşturur, AppHost'u çalıştırır ve hata ayıklayıcıyı ekler | **Araçlar > Aspire...** | Eksiklerle çalışıyor (henüz yayınlanmadı) |
 | Veritabanı Gezgini | Veritabanı bağlantılarına göz atar | **Görünüm > Veritabanı Gezgini** | Panel açılıyor |
 | Code Quality | Bütünleştirilmiş kodların bağımlılık matrislerini gösterir | **Analiz > Kod Kalitesini Çözümle** | Açılıyor |
-| Icon Editor | `.ico` dosyalarını düzenler | Bir `.ico` dosyası açın | Windows'ta çalışıyor |
-| AddIn Scout | Yüklü AddIn ağacına göz atar | **Araçlar > AddIn Scout** | Metin eksik |
+| Icon Editor | `.ico` dosyalarını düzenler | Bir `.ico` dosyası açın | Windows'ta çalışıyor; `v6.0.1` macOS'ta da bir simge gösteriyor |
+| AddIn Scout | Yüklü AddIn ağacına göz atar | **Araçlar > AddIn Scout** | `v6.0.1`'de çalışıyor |
 | File Type Registerer | OpenDevelop dosya türlerini kaydeder | **Araçlar > Seçenekler > Genel > Dosya Türü İlişkilendirmeleri** | Yalnızca Windows |
-| [Reporting](#report-designer) | Rapor tasarlar | Bir `.srd` dosyası açın | Windows'ta eksiklerle çalışıyor |
+| [Reporting](#report-designer) | Rapor tasarlar | Bir `.srd` dosyası açın | Windows'ta eksiklerle çalışıyor; `v6.0.1` macOS'ta bir tanesini açıyor |
 | [Stride Game Studio](#stride-game-studio) | Stride varlık ve sahne düzenleyicilerini barındırır | Bir Stride oyununun `.sdpkg` dosyasını açın | Eksiklerle çalışıyor |
 | [C++ Binding](cpp-projects.md) | C++ projelerini açar ve derler | Bir `.vcxproj` dosyası açın | Windows'ta eksiklerle çalışıyor. Yalnızca Windows |
 
@@ -74,7 +74,9 @@ Her kaynağın **Name**, **Type**, **Content** ve **Comment** bilgilerini bir **
 
 ### Hex Editor {#hex-editor}
 
-Satırda 16 bayt olmak üzere `0`'dan `F`'ye sütun etiketleriyle uzaklığı, baytları ve metni gösterir. Düzenleyici dar olduğunda yatay bir kaydırma çubuğu baytları ve metni kaydırır, uzaklık sütunu yerinde kalır.
+İkili bir dosya metin düzenleyicide açılır. Onu onaltılık görmek için **Projeler** panelinde sağ tıklayın, **Birlikte Aç...** ve ardından **Hex editor** seçin.
+
+Onaltılık düzenleyici, satırda 16 bayt olmak üzere `0`'dan `F`'ye sütun etiketleriyle uzaklığı, baytları ve metni gösterir. Düzenleyici dar olduğunda yatay bir kaydırma çubuğu baytları ve metni kaydırır, uzaklık sütunu yerinde kalır.
 
 Metin sütunu her bayt için bir karakter gösterir: yazdırılabilir ASCII karakterleri olduğu gibi, diğer her bayt için bir nokta.
 
@@ -84,8 +86,10 @@ Baytları seçmek için iki sütundan birinde üzerlerinden sürükleyin. Seçim
 
 İkisi de yan yana bir **Tasarım** ve kaynak görünümü ile bir araç kutusuyla açılır.
 
-- **Workflow Designer:** Şablonlarından birinden bir iş akışı oluşturun veya içinde bir iş akışı olan bir `.xaml` dosyası açın. Araç kutusu 60 etkinlik listeler ve durum satırı iş akışındaki etkinlik sayısını bildirir.
+- **Workflow Designer:** Şablonlarından birinden bir iş akışı oluşturun veya içinde bir iş akışı olan bir `.xaml` dosyası açın. Bir konsol projesinde `v6.0.1`'in araç kutusu 43 etkinlik listeler ve durum satırı iş akışındaki etkinlik sayısını bildirir.
 - **MewUI Designer:** önizleme pencereyi çizer.
+
+macOS'ta `v6.0.1` ile bir konsol projesine şablondan bir iş akışı ekledim, bir **WriteLine** etkinliği ekledim ve onu sonuna kadar çalıştırdım. Bir `.mxaml` dosyası da açtım.
 
 **Bir iş akışında hata bulma.** Bir etkinliği seçin ve tasarımın üstündeki **Breakpoint** düğmesini (Ctrl+E, B), ardından **Çalıştır**'ı seçin. Yanındaki düğmeler devam eder:
 
@@ -112,7 +116,7 @@ Bir denetimi bir kutu kapsayıcının içinde sürüklerken, bir çizgi nereye y
 
 ### Uno ve WinUI tasarımcısı {#uno-and-winui-designer}
 
-Windows, macOS ve Linux'ta Uno Platform projeleri ve Windows'ta WinUI projeleri için Hot Reload'lu XAML tasarımcısıdır. XAML'ini açmadan önce projeyi derleyin. Bir WinUI projesinin önizlemesi her zaman açık temalıdır. **Araçlar > Seçenekler** altında, varsayılan olan Surface ana bilgisayarını koruyun: Microsoft WinUI ana bilgisayarı eklentinin parçası değildir. Bu eklentiyi denemedim.
+Windows, macOS ve Linux'ta Uno Platform projeleri ve Windows'ta WinUI projeleri için Hot Reload'lu XAML tasarımcısıdır. XAML'ini açmadan önce projeyi derleyin. Bir WinUI projesinin önizlemesi her zaman açık temalıdır. **Araçlar > Seçenekler** altında, varsayılan olan Surface ana bilgisayarını koruyun: Microsoft WinUI ana bilgisayarı eklentinin parçası değildir. Bu eklentiyi yükledim ama onunla bir proje açmadım.
 
 ### Rapor tasarımcısı {#report-designer}
 
@@ -134,7 +138,9 @@ Beklediğiniz gibi çalışmayabilecekler:
 - 200 karakterden uzun metni olan bir öğe silinemeyebilir.
 - Tasarım odaktayken tuşlarıyla **Dosya > Aç** (Ctrl+O) hiçbir şey yapmaz. Önce başka bir panele tıklayın.
 
-Geliştiriciler bunu Windows'ta kendi OpenDevelop ve eklenti derlemeleriyle denedi. `v6.0.0-rc12` yayınıyla bir öğeyi taşıdılar, raporu kaydettiler ve sağ tıklama menüsünü açtılar. Listenin son iki maddesi bu yayınla görüldü.
+macOS'ta `v6.0.1` ile şablondan oluşturulmuş bir raporu tasarımcıda açtım. Düzenlemedim.
+
+Geri kalanını geliştiriciler Windows'ta kendi OpenDevelop ve eklenti derlemeleriyle denedi. `v6.0.0-rc12` yayınıyla bir öğeyi taşıdılar, raporu kaydettiler ve sağ tıklama menüsünü açtılar. Listenin son iki maddesi bu yayınla görüldü.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ Belge sekmesi olarak açılır. **Regex** içine bir desen, alttaki kutuya biraz
 
 ### AddIn Scout {#addin-scout}
 
-Sekme solda ağaç, sağda ayrıntılarla açılır, ancak macOS'ta ağaç öğeleri ve etiketlerin metni yoktur; bu yüzden kullanılamaz.
+Sekme, solda eklentilerin ve yollarının listesi, sağda ayrıntılarla açılır.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-Bir simgenin resimlerini bütün renk derinliklerinde gösterir. Geliştiriciler Windows'ta denedi.
+Bir simgenin resimlerini bütün boyutlarda ve renk derinliklerinde gösterir. Geliştiriciler Windows'ta denedi, ben de macOS'ta `v6.0.1` ile bir simge açtım.
 
 ### StyleCop kuralları {#stylecop}
 

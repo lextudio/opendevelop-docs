@@ -22,17 +22,17 @@ Os 20 suplementos de `v6.0.1` somam juntos um download de cerca de 240 MB. O des
 
 ## Os suplementos {#the-addins}
 
-A última coluna vem de versões de teste e candidatas a lançamento anteriores, não da `v6.0.1`: ainda não instalei os suplementos dela. Se não citar outro sistema, ela se refere ao macOS (Apple silicon). No Windows, os desenvolvedores instalaram três suplementos do lançamento `v6.0.0-rc12` com o Gerenciador de Suplementos, em uma das últimas versões de teste da 6.0.0: C++ Binding, Reporting e Workflow Designer. Os três carregaram. Compilações um pouco mais antigas dos outros também carregaram ali. Ninguém testou o Linux.
+Instalei 14 suplementos da `v6.0.1` no OpenDevelop 6.0.1 no macOS (Apple silicon): todos, exceto Profiler, Cobertura de Código, Container Manager, File Type Registerer, Stride Game Studio e C++ Binding. Todos carregaram. Onde a última coluna cita a `v6.0.1`, eu vi o resultado nela. O restante vem de versões de teste e candidatas a lançamento anteriores, no macOS se não citar outro sistema. No Windows, os desenvolvedores instalaram três suplementos do lançamento `v6.0.0-rc12` com o Gerenciador de Suplementos, em uma das últimas versões de teste da 6.0.0: C++ Binding, Reporting e Workflow Designer. Os três carregaram. Compilações um pouco mais antigas dos outros também carregaram ali. Ninguém testou o Linux.
 
 | Suplemento | O que faz | Onde encontrá-lo | O que foi observado |
 |---|---|---|---|
 | HTTP Client | Envia solicitações de arquivos `.http` | **Ferramentas > HTTP Client** | Funciona |
 | Resource Editor | Edita arquivos `.resx` | Abra um arquivo `.resx` | Funciona |
 | Expressões regulares | Testa expressões regulares | **Ferramentas > Expressões regulares** | Funciona |
-| Hex Editor | Mostra arquivos binários em hexadecimal | Abra um arquivo binário | Funciona |
+| [Hex Editor](#hex-editor) | Mostra arquivos binários em hexadecimal | **Abrir com...** em um arquivo em **Projetos** | Funciona |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Cria atividades do Windows Workflow Foundation (CoreWF) | Abra um arquivo `.xaml` de fluxo de trabalho | Funciona |
 | MewUI Designer | Cria janelas Aprillz.MewUI | Abra um arquivo `.mxaml` | Funciona |
-| [GTK Designer](#gtk-designer) | Cria janelas para GTK 4 | Abra um arquivo `.ui` para GTK 4 | Funciona no Windows |
+| [GTK Designer](#gtk-designer) | Cria janelas para GTK 4 | Abra um arquivo `.ui` para GTK 4 | Funciona no Windows; a `v6.0.1` também no macOS |
 | [Uno and WinUI Designer](#uno-and-winui-designer) | Cria XAML para Uno Platform e WinUI | Abra um arquivo `.xaml` de um projeto desse tipo | Novo na `v6.0.1` |
 | Diagrama de Classes | Desenha os tipos de um projeto | **Diagrama de Classes** no menu de contexto do projeto | Funciona, com lacunas |
 | Profiler | Grava perfis de CPU e de alocação | **Análise > Profiler** | Funciona, com lacunas |
@@ -44,10 +44,10 @@ A última coluna vem de versões de teste e candidatas a lançamento anteriores,
 | [Aspire](aspire.md) | Cria aplicativos Aspire, executa o AppHost e anexa o depurador | **Ferramentas > Aspire...** | Funciona, com lacunas (ainda não lançado) |
 | Gerenciador de Banco de Dados | Navega por conexões de banco de dados | **Exibir > Gerenciador de Banco de Dados** | O painel abre |
 | Code Quality | Mostra matrizes de dependências de assemblies | **Análise > Analisar Qualidade do Código** | Abre |
-| Icon Editor | Edita arquivos `.ico` | Abra um arquivo `.ico` | Funciona no Windows |
-| AddIn Scout | Navega pela árvore de suplementos carregada | **Ferramentas > AddIn Scout** | Falta texto |
+| Icon Editor | Edita arquivos `.ico` | Abra um arquivo `.ico` | Funciona no Windows; a `v6.0.1` também mostra um ícone no macOS |
+| AddIn Scout | Navega pela árvore de suplementos carregada | **Ferramentas > AddIn Scout** | Funciona na `v6.0.1` |
 | File Type Registerer | Registra os tipos de arquivo do OpenDevelop | **Ferramentas > Opções > Geral > Associações com formatos de arquivos** | Somente Windows |
-| [Reporting](#report-designer) | Cria relatórios | Abra um arquivo `.srd` | Funciona no Windows, com lacunas |
+| [Reporting](#report-designer) | Cria relatórios | Abra um arquivo `.srd` | Funciona no Windows, com lacunas; a `v6.0.1` abre um no macOS |
 | [Stride Game Studio](#stride-game-studio) | Hospeda os editores de assets e de cenas do Stride | Abra o arquivo `.sdpkg` de um jogo Stride | Funciona, com lacunas |
 | [C++ Binding](cpp-projects.md) | Abre e compila projetos C++ | Abra um arquivo `.vcxproj` | Funciona no Windows, com lacunas. Somente Windows |
 
@@ -74,7 +74,9 @@ Ele mostra o **Nome**, o **Tipo**, o **Conteúdo** e o **Comentário** de cada r
 
 ### Hex Editor {#hex-editor}
 
-Ele mostra o deslocamento, os bytes e o texto, 16 bytes por linha, com rótulos de coluna de `0` a `F`. Quando o editor é estreito, uma barra de rolagem horizontal move os bytes e o texto, e a coluna de deslocamento fica no lugar.
+Um arquivo binário abre no editor de texto. Para vê-lo em hexadecimal, clique nele com o botão direito no painel **Projetos**, escolha **Abrir com...** e depois **Hex editor**.
+
+O editor hexadecimal mostra o deslocamento, os bytes e o texto, 16 bytes por linha, com rótulos de coluna de `0` a `F`. Quando o editor é estreito, uma barra de rolagem horizontal move os bytes e o texto, e a coluna de deslocamento fica no lugar.
 
 A coluna de texto mostra um caractere para cada byte: os caracteres ASCII imprimíveis como são, e um ponto para qualquer outro byte.
 
@@ -84,8 +86,10 @@ Arraste sobre bytes em qualquer uma das colunas para selecioná-los. A seleção
 
 Os dois abrem com uma exibição **Design** e uma de código-fonte lado a lado, e uma caixa de ferramentas.
 
-- **Workflow Designer:** crie um fluxo de trabalho a partir de um dos seus modelos, ou abra um arquivo `.xaml` que tenha um. A caixa de ferramentas lista 60 atividades, e a linha de status informa o número de atividades no fluxo de trabalho.
+- **Workflow Designer:** crie um fluxo de trabalho a partir de um dos seus modelos, ou abra um arquivo `.xaml` que tenha um. Em um projeto de console, a caixa de ferramentas da `v6.0.1` lista 43 atividades, e a linha de status informa o número de atividades no fluxo de trabalho.
 - **MewUI Designer:** a versão prévia desenha a janela.
+
+Com a `v6.0.1` no macOS, adicionei um fluxo de trabalho do modelo a um projeto de console, adicionei uma atividade **WriteLine** e o executei até o fim. Também abri um arquivo `.mxaml`.
 
 **Localizar uma falha em um fluxo de trabalho.** Selecione uma atividade e escolha o botão **Breakpoint** acima do design (Ctrl+E, B), depois **Run**. Os botões ao lado continuam:
 
@@ -112,7 +116,7 @@ Enquanto você arrasta um controle dentro de uma caixa, uma linha mostra para on
 
 ### Designer para Uno e WinUI {#uno-and-winui-designer}
 
-É o designer de XAML para projetos Uno Platform no Windows, no macOS e no Linux, e para projetos WinUI no Windows, com Hot Reload. Compile o projeto antes de abrir o XAML dele. A visualização de um projeto WinUI é sempre clara. Em **Ferramentas > Opções**, mantenha o host Surface, que é o padrão: o host Microsoft WinUI não faz parte do suplemento. Não testei este suplemento.
+É o designer de XAML para projetos Uno Platform no Windows, no macOS e no Linux, e para projetos WinUI no Windows, com Hot Reload. Compile o projeto antes de abrir o XAML dele. A visualização de um projeto WinUI é sempre clara. Em **Ferramentas > Opções**, mantenha o host Surface, que é o padrão: o host Microsoft WinUI não faz parte do suplemento. Instalei este suplemento, mas não abri um projeto com ele.
 
 ### Designer de relatórios {#report-designer}
 
@@ -134,7 +138,9 @@ O que não funciona como você talvez espere:
 - Um item com um texto de mais de 200 caracteres pode não ser excluído.
 - **Arquivo > Abrir** pelas teclas, Ctrl+O, não faz nada enquanto o design tem o foco. Clique antes em outro painel.
 
-Os desenvolvedores testaram isso no Windows com as próprias compilações do OpenDevelop e do suplemento. Com o lançamento `v6.0.0-rc12`, eles moveram um item, salvaram o relatório e abriram o menu do botão direito. Os dois últimos pontos da lista foram vistos com esse lançamento.
+Com a `v6.0.1` no macOS, abri no designer um relatório criado a partir do modelo. Não o editei.
+
+Os desenvolvedores testaram o restante no Windows com as próprias compilações do OpenDevelop e do suplemento. Com o lançamento `v6.0.0-rc12`, eles moveram um item, salvaram o relatório e abriram o menu do botão direito. Os dois últimos pontos da lista foram vistos com esse lançamento.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ Ela abre como uma guia de documento. Digite um padrão em **Regex** e um texto n
 
 ### AddIn Scout {#addin-scout}
 
-A guia abre com a árvore à esquerda e os detalhes à direita, mas no macOS os itens e rótulos da árvore não têm texto, portanto não é possível usá-la.
+A guia abre com a lista dos suplementos e seus caminhos à esquerda e os detalhes à direita.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-Ele mostra as imagens de um ícone em todas as profundidades de cor. Os desenvolvedores testaram no Windows.
+Ele mostra as imagens de um ícone em todos os tamanhos e profundidades de cor. Os desenvolvedores testaram no Windows, e eu abri um ícone com a `v6.0.1` no macOS.
 
 ### Regras do StyleCop {#stylecop}
 

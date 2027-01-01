@@ -10837,10 +10837,10 @@
         <target>Doplňky</target>
       </segment>
     </unit>
-    <unit id="u-39949ab2cdec" name="the-addins/2fc47a40b062" its:tool="Claude Sonnet 5.6" lx:written="714220cf5d8c">
+    <unit id="u-39949ab2cdec" name="the-addins/2fc47a40b062" its:tool="Claude Sonnet 5.6" lx:written="3ec48205ccbe">
       <segment state="translated">
-        <source>The last column is from earlier test builds and release candidates, not from `<mrk id="m1" translate="no">v6.0.1</mrk>`: I have not installed its AddIns yet. Without another system named, it means macOS (Apple silicon). On Windows, the developers installed three AddIns of release `<mrk id="m2" translate="no">v6.0.0-rc12</mrk>` with the AddIn Manager, in a late test version of <mrk id="m3" translate="no">6.0.0</mrk>: C++ Binding, Reporting and Workflow Designer. All three loaded. Slightly older builds of the others loaded there too. Nobody has tried Linux.</source>
-        <target>Poslední sloupec pochází z dřívějších testovacích sestavení a kandidátů na vydání, ne z vydání `<mrk id="m1" translate="no">v6.0.1</mrk>`: jeho doplňky jsem zatím neinstaloval. Pokud není uveden jiný systém, jde o macOS (čip Apple). Ve Windows vývojáři nainstalovali Správcem doplňků tři doplňky z vydání `<mrk id="m2" translate="no">v6.0.0-rc12</mrk>` do pozdní testovací verze <mrk id="m3" translate="no">6.0.0</mrk>: C++ Binding, Reporting a Workflow Designer. Všechny tři se načetly. O něco starší sestavení ostatních se tam také načetla. Linux nikdo nezkoušel.</target>
+        <source>I installed 14 AddIns of `<mrk id="m1" translate="no">v6.0.1</mrk>` in OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk> on macOS (Apple silicon): all but Profiler, Code Coverage, Container Manager, File Type Registerer, Stride Game Studio and C++ Binding. All of them loaded. Where the last column names `<mrk id="m3" translate="no">v6.0.1</mrk>`, I saw it there. The rest is from earlier test builds and release candidates, on macOS if no other system is named. On Windows, the developers installed three AddIns of release `<mrk id="m4" translate="no">v6.0.0-rc12</mrk>` with the AddIn Manager, in a late test version of <mrk id="m5" translate="no">6.0.0</mrk>: C++ Binding, Reporting and Workflow Designer. All three loaded. Slightly older builds of the others loaded there too. Nobody has tried Linux.</source>
+        <target>Nainstaloval jsem 14 doplňků z vydání `<mrk id="m1" translate="no">v6.0.1</mrk>` do OpenDevelopu <mrk id="m2" translate="no">6.0.1</mrk> v macOS (čip Apple): všechny kromě Profiler, Pokrytí kódu, Container Manager, File Type Registerer, Stride Game Studio a C++ Binding. Všechny se načetly. Kde poslední sloupec uvádí `<mrk id="m3" translate="no">v6.0.1</mrk>`, viděl jsem to v tomto vydání. Zbytek pochází z dřívějších testovacích sestavení a kandidátů na vydání, z macOS, pokud není uveden jiný systém. Ve Windows vývojáři nainstalovali Správcem doplňků tři doplňky z vydání `<mrk id="m4" translate="no">v6.0.0-rc12</mrk>` do pozdní testovací verze <mrk id="m5" translate="no">6.0.0</mrk>: C++ Binding, Reporting a Workflow Designer. Všechny tři se načetly. O něco starší sestavení ostatních se tam také načetla. Linux nikdo nezkoušel.</target>
       </segment>
     </unit>
     <unit id="u-3334d7f6d872" name="the-addins/e5f97c140812" its:tool="Claude Sonnet 5.6" lx:written="e3405e00286f">
@@ -10867,10 +10867,10 @@
         <target>| Nástroje pro regulární výrazy | Testuje regulární výrazy | **Nástroje &gt; Nástroje pro regulární výrazy** | Funguje |</target>
       </segment>
     </unit>
-    <unit id="u-331e896aa701" name="the-addins/5cd324ae2ae4" its:tool="Claude Sonnet 5.6" lx:written="872bd11efe40">
+    <unit id="u-331e896aa701" name="the-addins/5cd324ae2ae4" its:tool="Claude Sonnet 5.6" lx:written="e678618f015e">
       <segment state="translated">
-        <source>| Hex Editor | Shows binary files as hex | Open a binary file | Works |</source>
-        <target>| Hex Editor | Zobrazuje binární soubory šestnáctkově | Otevřete binární soubor | Funguje |</target>
+        <source>| [Hex Editor](<mrk id="m1" translate="no">#hex</mrk>-editor) | Shows binary files as hex | **Open With...** on a file in **Projects** | Works |</source>
+        <target>| [Hex Editor](<mrk id="m1" translate="no">#hex</mrk>-editor) | Zobrazuje binární soubory šestnáctkově | **Otevřít v programu...** u souboru v panelu **Projekty** | Funguje |</target>
       </segment>
     </unit>
     <unit id="u-91715e99af4b" name="the-addins/6886f934b335" its:tool="Claude Sonnet 5.6" lx:written="64a07f0f2532">
@@ -10885,10 +10885,10 @@
         <target>| MewUI Designer | Navrhuje okna <mrk id="m1" translate="no">Aprillz.MewUI</mrk> | Otevřete soubor `<mrk id="m2" translate="no">.mxaml</mrk>` | Funguje |</target>
       </segment>
     </unit>
-    <unit id="u-b349bcc5f387" name="the-addins/724111744109" its:tool="Claude Sonnet 5.6" lx:written="24bb1110c8fb">
+    <unit id="u-b349bcc5f387" name="the-addins/724111744109" its:tool="Claude Sonnet 5.6" lx:written="42fb5427971a">
       <segment state="translated">
-        <source>| [GTK Designer](<mrk id="m1" translate="no">#gtk</mrk>-designer) | Designs windows for GTK 4 | Open a `<mrk id="m2" translate="no">.ui</mrk>` file for GTK 4 | Works on Windows |</source>
-        <target>| [GTK Designer](<mrk id="m1" translate="no">#gtk</mrk>-designer) | Navrhuje okna pro GTK 4 | Otevřete soubor `<mrk id="m2" translate="no">.ui</mrk>` pro GTK 4 | Funguje ve Windows |</target>
+        <source>| [GTK Designer](#gtk-designer) | Designs windows for GTK 4 | Open a `.ui` file for GTK 4 | Works on Windows; `v6.0.1` on macOS too |</source>
+        <target>| [GTK Designer](#gtk-designer) | Navrhuje okna pro GTK 4 | Otevřete soubor `.ui` pro GTK 4 | Funguje ve Windows; `v6.0.1` i v macOS |</target>
       </segment>
     </unit>
     <unit id="u-31602f6a642a" name="the-addins/fa72eaf78fb6" its:tool="Claude Sonnet 5.6" lx:written="5761b7fdf8b3">
@@ -10957,16 +10957,16 @@
         <target>| Code Quality | Zobrazuje matice závislostí sestavení | **Analýza &gt; Analyzovat kvalitu kódu** | Otevře se |</target>
       </segment>
     </unit>
-    <unit id="u-12fdcfef735a" name="the-addins/ba2cc6587cf8" its:tool="Claude Sonnet 5.6" lx:written="a76b17c1dc3d">
+    <unit id="u-12fdcfef735a" name="the-addins/ba2cc6587cf8" its:tool="Claude Sonnet 5.6" lx:written="a862bc1b30ce">
       <segment state="translated">
-        <source>| Icon Editor | Edits `<mrk id="m1" translate="no">.ico</mrk>` files | Open a `<mrk id="m2" translate="no">.ico</mrk>` file | Works on Windows |</source>
-        <target>| Icon Editor | Upravuje soubory `<mrk id="m1" translate="no">.ico</mrk>` | Otevřete soubor `<mrk id="m2" translate="no">.ico</mrk>` | Funguje ve Windows |</target>
+        <source>| Icon Editor | Edits `.ico` files | Open a `.ico` file | Works on Windows; `v6.0.1` shows an icon on macOS too |</source>
+        <target>| Icon Editor | Upravuje soubory `.ico` | Otevřete soubor `.ico` | Funguje ve Windows; `v6.0.1` zobrazí ikonu i v macOS |</target>
       </segment>
     </unit>
-    <unit id="u-1ab87091929b" name="the-addins/e369d91ea49e" its:tool="Claude Sonnet 5.6" lx:written="fc7acdc5a8ac">
+    <unit id="u-1ab87091929b" name="the-addins/e369d91ea49e" its:tool="Claude Sonnet 5.6" lx:written="b36ce83f9c6e">
       <segment state="translated">
-        <source>| AddIn Scout | Browses the loaded AddIn tree | **Tools &gt; AddIn Scout** | Text missing |</source>
-        <target>| AddIn Scout | Prochází načtený strom AddIn | **Nástroje &gt; AddIn Scout** | Chybí text |</target>
+        <source>| AddIn Scout | Browses the loaded AddIn tree | **Tools &gt; AddIn Scout** | Works in `<mrk id="m1" translate="no">v6.0.1</mrk>` |</source>
+        <target>| AddIn Scout | Prochází načtený strom AddIn | **Nástroje &gt; AddIn Scout** | Funguje ve vydání `<mrk id="m1" translate="no">v6.0.1</mrk>` |</target>
       </segment>
     </unit>
     <unit id="u-9c235c98e4e5" name="the-addins/0622819e66ea" its:tool="Claude Sonnet 5.6" lx:written="0696bae04443">
@@ -10975,10 +10975,10 @@
         <target>| File Type Registerer | Registruje typy souborů OpenDevelopu | **Nástroje &gt; Možnosti &gt; Obecné &gt; Přidružení typů souborů** | Jen Windows |</target>
       </segment>
     </unit>
-    <unit id="u-a3a21f5250eb" name="the-addins/55c8d529307f" its:tool="Claude Sonnet 5.6" lx:written="907e5441ef4f">
+    <unit id="u-a3a21f5250eb" name="the-addins/55c8d529307f" its:tool="Claude Sonnet 5.6" lx:written="c217d7efc228">
       <segment state="translated">
-        <source>| [Reporting](<mrk id="m1" translate="no">#report</mrk>-designer) | Designs reports | Open a `<mrk id="m2" translate="no">.srd</mrk>` file | Works on Windows, with gaps |</source>
-        <target>| [Reporting](<mrk id="m1" translate="no">#report</mrk>-designer) | Navrhuje sestavy | Otevřete soubor `<mrk id="m2" translate="no">.srd</mrk>` | Funguje ve Windows, s mezerami |</target>
+        <source>| [Reporting](#report-designer) | Designs reports | Open a `.srd` file | Works on Windows, with gaps; `v6.0.1` opens one on macOS |</source>
+        <target>| [Reporting](#report-designer) | Navrhuje sestavy | Otevřete soubor `.srd` | Funguje ve Windows, s mezerami; `v6.0.1` ho otevře i v macOS |</target>
       </segment>
     </unit>
     <unit id="u-4e654b379b58" name="the-addins/66fb9f0cf934" its:tool="Claude Sonnet 5.6" lx:written="cd08c1d17f53">
@@ -11065,10 +11065,16 @@
         <target>Hex Editor</target>
       </segment>
     </unit>
-    <unit id="u-b56a5f4577bf" name="hex-editor/32afebf9f1ff" its:tool="Claude Sonnet 5.6" lx:written="fef18dc78d31">
+    <unit id="u-af728d7b3476" name="hex-editor/146d00ade6d3" its:tool="Claude Sonnet 5.6" lx:written="d67528ff0dbe">
       <segment state="translated">
-        <source>It shows the offset, the bytes and the text, 16 bytes a row, with column labels `<mrk id="m1" translate="no">0</mrk>` to `<mrk id="m2" translate="no">F</mrk>`. When the editor is narrow, a horizontal scroll bar moves the bytes and the text, and the offset column stays in place.</source>
-        <target>Zobrazuje posun, bajty a text, 16 bajtů na řádek, s popisky sloupců `<mrk id="m1" translate="no">0</mrk>` až `<mrk id="m2" translate="no">F</mrk>`. Když je editor úzký, vodorovný posuvník posouvá bajty a text a sloupec posunů zůstává na místě.</target>
+        <source>A binary file opens in the text editor. To see it as hex, right-click it in the **Projects** pad, choose **Open With...** and then **Hex editor**.</source>
+        <target>Binární soubor se otevře v textovém editoru. Chcete-li ho zobrazit šestnáctkově, klikněte na něj pravým tlačítkem v panelu **Projekty**, zvolte **Otevřít v programu...** a potom **Hex editor**.</target>
+      </segment>
+    </unit>
+    <unit id="u-b56a5f4577bf" name="hex-editor/32afebf9f1ff" its:tool="Claude Sonnet 5.6" lx:written="11af0402c97e">
+      <segment state="translated">
+        <source>The hex editor shows the offset, the bytes and the text, 16 bytes a row, with column labels `<mrk id="m1" translate="no">0</mrk>` to `<mrk id="m2" translate="no">F</mrk>`. When the editor is narrow, a horizontal scroll bar moves the bytes and the text, and the offset column stays in place.</source>
+        <target>Šestnáctkový editor zobrazuje posun, bajty a text, 16 bajtů na řádek, s popisky sloupců `<mrk id="m1" translate="no">0</mrk>` až `<mrk id="m2" translate="no">F</mrk>`. Když je editor úzký, vodorovný posuvník posouvá bajty a text a sloupec posunů zůstává na místě.</target>
       </segment>
     </unit>
     <unit id="u-f03c8689c709" name="hex-editor/841b032f808e" its:tool="Claude Sonnet 5.6" lx:written="d35ef6dcc801">
@@ -11095,16 +11101,22 @@
         <target>Oba se otevírají se zobrazením **Návrh** a zdrojovým zobrazením vedle sebe a s panelem nástrojů.</target>
       </segment>
     </unit>
-    <unit id="u-f0ebf43e47f6" name="workflow-designer-and-mewui-designer/dcca6cb617e3" its:tool="Claude Sonnet 5.6" lx:written="5420e8ff2347">
+    <unit id="u-f0ebf43e47f6" name="workflow-designer-and-mewui-designer/dcca6cb617e3" its:tool="Claude Sonnet 5.6" lx:written="18f9b4e9a4a3">
       <segment state="translated">
-        <source>**Workflow Designer:** Create a workflow from one of its templates, or open a `<mrk id="m1" translate="no">.xaml</mrk>` file that has one. The toolbox lists 60 activities, and the status line reports the number of activities in the workflow.</source>
-        <target>**Workflow Designer:** Vytvořte pracovní postup z některé z jeho šablon, nebo otevřete soubor `<mrk id="m1" translate="no">.xaml</mrk>`, který nějaký obsahuje. Panel nástrojů uvádí 60 aktivit a stavový řádek hlásí počet aktivit v pracovním postupu.</target>
+        <source>**Workflow Designer:** Create a workflow from one of its templates, or open a `<mrk id="m1" translate="no">.xaml</mrk>` file that has one. In a console project the toolbox of `<mrk id="m2" translate="no">v6.0.1</mrk>` lists 43 activities, and the status line reports the number of activities in the workflow.</source>
+        <target>**Workflow Designer:** Vytvořte pracovní postup z některé z jeho šablon, nebo otevřete soubor `<mrk id="m1" translate="no">.xaml</mrk>`, který nějaký obsahuje. V konzolovém projektu uvádí panel nástrojů ve vydání `<mrk id="m2" translate="no">v6.0.1</mrk>` 43 aktivit a stavový řádek hlásí počet aktivit v pracovním postupu.</target>
       </segment>
     </unit>
     <unit id="u-3ba78c946165" name="workflow-designer-and-mewui-designer/569659e2fe26" its:tool="Claude Sonnet 5.6" lx:written="2106eb75280c">
       <segment state="translated">
         <source>**MewUI Designer:** the preview draws the window.</source>
         <target>**MewUI Designer:** náhled vykresluje okno.</target>
+      </segment>
+    </unit>
+    <unit id="u-feac46823212" name="workflow-designer-and-mewui-designer/e32ad1bc6517" its:tool="Claude Sonnet 5.6" lx:written="25d9edb53db0">
+      <segment state="translated">
+        <source>With `<mrk id="m1" translate="no">v6.0.1</mrk>` on macOS, I added a workflow from the template to a console project, added a **WriteLine** activity and ran it to the end. I also opened a `<mrk id="m2" translate="no">.mxaml</mrk>` file.</source>
+        <target>S vydáním `<mrk id="m1" translate="no">v6.0.1</mrk>` v macOS jsem do konzolového projektu přidal pracovní postup ze šablony, přidal aktivitu **WriteLine** a spustil ho až do konce. Otevřel jsem také soubor `<mrk id="m2" translate="no">.mxaml</mrk>`.</target>
       </segment>
     </unit>
     <unit id="u-a5e8da737b09" name="workflow-designer-and-mewui-designer/3ec4d1f19e0a" its:tool="Claude Sonnet 5.6" lx:written="9697307c42fb">
@@ -11191,10 +11203,10 @@
         <target>Návrhář pro Uno a WinUI</target>
       </segment>
     </unit>
-    <unit id="u-f1ce18ddb4f3" name="uno-and-winui-designer/30320ab97b53" its:tool="Claude Sonnet 5.6" lx:written="d2d92f6f9723">
+    <unit id="u-f1ce18ddb4f3" name="uno-and-winui-designer/30320ab97b53" its:tool="Claude Sonnet 5.6" lx:written="1c25636b2778">
       <segment state="translated">
-        <source>It is the XAML designer for Uno Platform projects on Windows, macOS and Linux, and for WinUI projects on Windows, with Hot Reload. Build the project before you open its XAML. The preview of a WinUI project is always light. In **Tools &gt; Options**, keep the Surface host, which is the default: the Microsoft WinUI host is not part of the AddIn. I have not tried this AddIn.</source>
-        <target>Je to návrhář XAML pro projekty Uno Platform ve Windows, macOS a Linuxu a pro projekty WinUI ve Windows, s Hot Reload. Než otevřete XAML projektu, projekt sestavte. Náhled projektu WinUI je vždy světlý. V části **Nástroje &gt; Možnosti** ponechte hostitele Surface, který je výchozí: hostitel Microsoft WinUI není součástí doplňku. Tento doplněk jsem nevyzkoušel.</target>
+        <source>It is the XAML designer for Uno Platform projects on Windows, macOS and Linux, and for WinUI projects on Windows, with Hot Reload. Build the project before you open its XAML. The preview of a WinUI project is always light. In **Tools &gt; Options**, keep the Surface host, which is the default: the Microsoft WinUI host is not part of the AddIn. I installed this AddIn but did not open a project with it.</source>
+        <target>Je to návrhář XAML pro projekty Uno Platform ve Windows, macOS a Linuxu a pro projekty WinUI ve Windows, s Hot Reload. Než otevřete XAML projektu, projekt sestavte. Náhled projektu WinUI je vždy světlý. V části **Nástroje &gt; Možnosti** ponechte hostitele Surface, který je výchozí: hostitel Microsoft WinUI není součástí doplňku. Tento doplněk jsem nainstaloval, ale žádný projekt jsem s ním neotevřel.</target>
       </segment>
     </unit>
     <unit id="u-4f11a65904d1" name="#report-designer" its:tool="Claude Sonnet 5.6" lx:written="5f7b0e957db3">
@@ -11269,10 +11281,16 @@
         <target>**Soubor &gt; Otevřít** klávesami Ctrl+O nedělá nic, dokud má fokus návrh. Nejdřív klikněte do jiného panelu.</target>
       </segment>
     </unit>
-    <unit id="u-cad0416f1424" name="report-designer/b850b9a5da4a" its:tool="Claude Sonnet 5.6" lx:written="9db8c22f302d">
+    <unit id="u-2d7b49826e40" name="report-designer/fa32dc6fc9a5" its:tool="Claude Sonnet 5.6" lx:written="d4029f9e6fd8">
       <segment state="translated">
-        <source>The developers tried this on Windows with their own builds of OpenDevelop and the AddIn. With release `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>`, they moved an item, saved the report and opened the right-click menu. The last two points of the list were seen with that release.</source>
-        <target>Vývojáři to vyzkoušeli ve Windows s vlastními sestaveními OpenDevelopu a doplňku. S vydáním `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>` přesunuli položku, uložili sestavu a otevřeli nabídku po kliknutí pravým tlačítkem. Poslední dva body seznamu byly pozorovány s tímto vydáním.</target>
+        <source>With `<mrk id="m1" translate="no">v6.0.1</mrk>` on macOS, I opened a report made from the template in the designer. I did not edit it.</source>
+        <target>S vydáním `<mrk id="m1" translate="no">v6.0.1</mrk>` v macOS jsem v návrháři otevřel sestavu vytvořenou ze šablony. Neupravoval jsem ji.</target>
+      </segment>
+    </unit>
+    <unit id="u-cad0416f1424" name="report-designer/b850b9a5da4a" its:tool="Claude Sonnet 5.6" lx:written="af7a0952b29d">
+      <segment state="translated">
+        <source>The developers tried the rest on Windows with their own builds of OpenDevelop and the AddIn. With release `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>`, they moved an item, saved the report and opened the right-click menu. The last two points of the list were seen with that release.</source>
+        <target>Zbytek vývojáři vyzkoušeli ve Windows s vlastními sestaveními OpenDevelopu a doplňku. S vydáním `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>` přesunuli položku, uložili sestavu a otevřeli nabídku po kliknutí pravým tlačítkem. Poslední dva body seznamu byly pozorovány s tímto vydáním.</target>
       </segment>
     </unit>
     <unit id="u-60700b37138a" name="#stride-game-studio" its:tool="Claude Sonnet 5.6" lx:written="969474432207">
@@ -11473,10 +11491,10 @@
         <target>AddIn Scout</target>
       </segment>
     </unit>
-    <unit id="u-e93653715ff6" name="addin-scout/f68ccd3cbceb" its:tool="Claude Sonnet 5.6" lx:written="e7c8d953ac33">
+    <unit id="u-e93653715ff6" name="addin-scout/f68ccd3cbceb" its:tool="Claude Sonnet 5.6" lx:written="08af3c730f49">
       <segment state="translated">
-        <source>The tab opens with the tree on the left and details on the right, but on macOS the tree items and labels have no text, so it cannot be used.</source>
-        <target>Karta se otevře se stromem vlevo a podrobnostmi vpravo, ale v macOS položky stromu a popisky nemají text, takže ji nelze používat.</target>
+        <source>The tab opens with the list of AddIns and their paths on the left and details on the right.</source>
+        <target>Karta se otevře se seznamem doplňků a jejich cest vlevo a podrobnostmi vpravo.</target>
       </segment>
     </unit>
     <unit id="u-90097e9823b9" name="#addins-that-did-not-work" its:tool="Claude Sonnet 5.6" lx:written="a736cbb1605a">
@@ -11485,10 +11503,10 @@
         <target>Icon Editor</target>
       </segment>
     </unit>
-    <unit id="u-82d257c6614d" name="addins-that-did-not-work/cf8618f086f3" its:tool="Claude Sonnet 5.6" lx:written="49f3ccbaf2f9">
+    <unit id="u-82d257c6614d" name="addins-that-did-not-work/cf8618f086f3" its:tool="Claude Sonnet 5.6" lx:written="2b1c0d31bc9f">
       <segment state="translated">
-        <source>It shows the pictures of an icon in all color depths. The developers tried it on Windows.</source>
-        <target>Zobrazuje obrázky ikony ve všech barevných hloubkách. Vývojáři ho vyzkoušeli ve Windows.</target>
+        <source>It shows the pictures of an icon in all sizes and color depths. The developers tried it on Windows, and I opened an icon with `<mrk id="m1" translate="no">v6.0.1</mrk>` on macOS.</source>
+        <target>Zobrazuje obrázky ikony ve všech velikostech a barevných hloubkách. Vývojáři ho vyzkoušeli ve Windows a já jsem otevřel ikonu s vydáním `<mrk id="m1" translate="no">v6.0.1</mrk>` v macOS.</target>
       </segment>
     </unit>
     <unit id="u-e26625a5ba8a" name="#stylecop" its:tool="Claude Sonnet 5.6" lx:written="8543896fd4c2">

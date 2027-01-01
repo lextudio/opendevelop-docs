@@ -22,17 +22,17 @@ Les 20 AddIns de `v6.0.1` représentent ensemble un téléchargement d'environ 2
 
 ## Les AddIns {#the-addins}
 
-La dernière colonne vient de versions de test et de release candidates antérieures, et non de `v6.0.1` : je n'ai pas encore installé ses AddIns. Sans autre système mentionné, elle désigne macOS (puce Apple). Sous Windows, les développeurs ont installé trois AddIns de la release `v6.0.0-rc12` avec le Gestionnaire d'AddIns, dans une version de test tardive de 6.0.0 : C++ Binding, Reporting et Workflow Designer. Tous trois se sont chargés. Des versions légèrement plus anciennes des autres s'y chargeaient aussi. Personne n'a essayé Linux.
+J'ai installé 14 AddIns de `v6.0.1` dans OpenDevelop 6.0.1 sous macOS (puce Apple) : tous sauf Profileur, Couverture de code, Container Manager, File Type Registerer, Stride Game Studio et C++ Binding. Tous se sont chargés. Là où la dernière colonne mentionne `v6.0.1`, je l'ai constaté avec cette release. Le reste vient de versions de test et de release candidates antérieures, sous macOS si aucun autre système n'est mentionné. Sous Windows, les développeurs ont installé trois AddIns de la release `v6.0.0-rc12` avec le Gestionnaire d'AddIns, dans une version de test tardive de 6.0.0 : C++ Binding, Reporting et Workflow Designer. Tous trois se sont chargés. Des versions légèrement plus anciennes des autres s'y chargeaient aussi. Personne n'a essayé Linux.
 
 | AddIn | Ce qu'il fait | Où le trouver | Ce qui a été observé |
 |---|---|---|---|
 | HTTP Client | Envoie des requêtes depuis des fichiers `.http` | **Outils > HTTP Client** | Fonctionne |
 | Editeur de ressources | Modifie les fichiers `.resx` | Ouvrir un fichier `.resx` | Fonctionne |
 | Boîte à outils Expressions Rationnelles | Teste des expressions régulières | **Outils > Boîte à outils Expressions Rationnelles** | Fonctionne |
-| Hex Editor | Affiche les fichiers binaires en hexadécimal | Ouvrir un fichier binaire | Fonctionne |
+| [Hex Editor](#hex-editor) | Affiche les fichiers binaires en hexadécimal | **Ouvrir avec...** sur un fichier dans **Projets** | Fonctionne |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Conçoit des activités Windows Workflow Foundation (CoreWF) | Ouvrir un fichier `.xaml` de workflow | Fonctionne |
 | MewUI Designer | Conçoit des fenêtres Aprillz.MewUI | Ouvrir un fichier `.mxaml` | Fonctionne |
-| [GTK Designer](#gtk-designer) | Conçoit des fenêtres pour GTK 4 | Ouvrir un fichier `.ui` pour GTK 4 | Fonctionne sous Windows |
+| [GTK Designer](#gtk-designer) | Conçoit des fenêtres pour GTK 4 | Ouvrir un fichier `.ui` pour GTK 4 | Fonctionne sous Windows ; `v6.0.1` sous macOS aussi |
 | [Concepteur Uno et WinUI](#uno-and-winui-designer) | Conçoit du XAML pour Uno Platform et WinUI | Ouvrir un fichier `.xaml` d'un tel projet | Nouveau dans `v6.0.1` |
 | Diagramme de classes | Dessine les types d'un projet | **Diagramme de classes** dans le menu contextuel du projet | Fonctionne, avec des lacunes |
 | Profileur | Enregistre des profils de processeur et d'allocations | **Analyses > Profileur** | Fonctionne, avec des lacunes |
@@ -44,10 +44,10 @@ La dernière colonne vient de versions de test et de release candidates antérie
 | [Aspire](aspire.md) | Crée des applications Aspire, exécute l'AppHost et attache le débogueur | **Outils > Aspire...** | Fonctionne, avec des lacunes (pas encore publié) |
 | Explorateur de bases de données | Parcourt les connexions aux bases de données | **Affichage > Explorateur de bases de données** | Le volet s'ouvre |
 | Code Quality | Montre des matrices de dépendances d'assemblys | **Analyses > Analyser la qualité du code** | S'ouvre |
-| Icon Editor | Modifie les fichiers `.ico` | Ouvrir un fichier `.ico` | Fonctionne sous Windows |
-| AddIn Scout | Parcourt l'arbre AddIn chargé | **Outils > AddIn Scout** | Texte manquant |
+| Icon Editor | Modifie les fichiers `.ico` | Ouvrir un fichier `.ico` | Fonctionne sous Windows ; `v6.0.1` affiche une icône sous macOS aussi |
+| AddIn Scout | Parcourt l'arbre AddIn chargé | **Outils > AddIn Scout** | Fonctionne dans `v6.0.1` |
 | File Type Registerer | Enregistre les types de fichiers d'OpenDevelop | **Outils > Options > Général > Association de fichiers** | Windows uniquement |
-| [Reporting](#report-designer) | Conçoit des rapports | Ouvrir un fichier `.srd` | Fonctionne sous Windows, avec des lacunes |
+| [Reporting](#report-designer) | Conçoit des rapports | Ouvrir un fichier `.srd` | Fonctionne sous Windows, avec des lacunes ; `v6.0.1` en ouvre un sous macOS |
 | [Stride Game Studio](#stride-game-studio) | Héberge les éditeurs de ressources et de scènes de Stride | Ouvrir le fichier `.sdpkg` d'un jeu Stride | Fonctionne, avec des lacunes |
 | [C++ Binding](cpp-projects.md) | Ouvre et génère des projets C++ | Ouvrir un fichier `.vcxproj` | Fonctionne sous Windows, avec des lacunes. Windows uniquement |
 
@@ -74,7 +74,9 @@ Il montre le **Nom**, le **Type**, le **Contenu** et le **Commentaire** de chaqu
 
 ### Hex Editor {#hex-editor}
 
-Il montre le décalage, les octets et le texte, 16 octets par ligne, avec les libellés de colonnes `0` à `F`. Quand l'éditeur est étroit, une barre de défilement horizontale déplace les octets et le texte, et la colonne de décalage reste en place.
+Un fichier binaire s'ouvre dans l'éditeur de texte. Pour le voir en hexadécimal, faites un clic droit dessus dans le volet **Projets**, choisissez **Ouvrir avec...** puis **Hex editor**.
+
+L'éditeur hexadécimal montre le décalage, les octets et le texte, 16 octets par ligne, avec les libellés de colonnes `0` à `F`. Quand l'éditeur est étroit, une barre de défilement horizontale déplace les octets et le texte, et la colonne de décalage reste en place.
 
 La colonne de texte montre un caractère par octet : les caractères ASCII imprimables tels quels, et un point pour tout autre octet.
 
@@ -84,8 +86,10 @@ Faites glisser sur les octets dans l'une ou l'autre colonne pour les sélectionn
 
 Tous deux s'ouvrent avec une vue **Design** et une vue source côte à côte, et une boîte à outils.
 
-- **Workflow Designer :** créez un workflow à partir de l'un de ses modèles, ou ouvrez un fichier `.xaml` qui en contient un. La boîte à outils répertorie 60 activités, et la ligne d'état indique le nombre d'activités du workflow.
+- **Workflow Designer :** créez un workflow à partir de l'un de ses modèles, ou ouvrez un fichier `.xaml` qui en contient un. Dans un projet console, la boîte à outils de `v6.0.1` répertorie 43 activités, et la ligne d'état indique le nombre d'activités du workflow.
 - **MewUI Designer :** l'aperçu dessine la fenêtre.
+
+Avec `v6.0.1` sous macOS, j'ai ajouté un workflow issu du modèle à un projet console, ajouté une activité **WriteLine** et exécuté le workflow jusqu'au bout. J'ai aussi ouvert un fichier `.mxaml`.
 
 **Trouver une panne dans un workflow.** Sélectionnez une activité et choisissez le bouton **Point d'arrêt** au-dessus du design (Ctrl+E, B), puis **Exécuter**. Les boutons à côté permettent de poursuivre :
 
@@ -112,7 +116,7 @@ Pendant que vous faites glisser un contrôle dans une boîte, une ligne montre o
 
 ### Concepteur Uno et WinUI {#uno-and-winui-designer}
 
-C'est le concepteur XAML pour les projets Uno Platform sous Windows, macOS et Linux, et pour les projets WinUI sous Windows, avec Hot Reload. Générez le projet avant d'ouvrir son XAML. L'aperçu d'un projet WinUI est toujours clair. Dans **Outils > Options**, conservez le Surface host, qui est le choix par défaut : le Microsoft WinUI host ne fait pas partie de l'AddIn. Je n'ai pas essayé cet AddIn.
+C'est le concepteur XAML pour les projets Uno Platform sous Windows, macOS et Linux, et pour les projets WinUI sous Windows, avec Hot Reload. Générez le projet avant d'ouvrir son XAML. L'aperçu d'un projet WinUI est toujours clair. Dans **Outils > Options**, conservez le Surface host, qui est le choix par défaut : le Microsoft WinUI host ne fait pas partie de l'AddIn. J'ai installé cet AddIn, mais je n'ai pas ouvert de projet avec lui.
 
 ### Concepteur de rapports {#report-designer}
 
@@ -134,7 +138,9 @@ Ce qui ne fonctionne pas comme vous pourriez vous y attendre :
 - Un élément dont le texte dépasse 200 caractères peut ne pas pouvoir être supprimé.
 - **Fichier > Ouvrir** par ses touches, Ctrl+O, ne fait rien tant que le design a le focus. Cliquez d'abord sur un autre volet.
 
-Les développeurs ont essayé cela sous Windows avec leurs propres versions d'OpenDevelop et de l'AddIn. Avec la release `v6.0.0-rc12`, ils ont déplacé un élément, enregistré le rapport et ouvert le menu du clic droit. Les deux derniers points de la liste ont été constatés avec cette release.
+Avec `v6.0.1` sous macOS, j'ai ouvert dans le concepteur un rapport créé à partir du modèle. Je ne l'ai pas modifié.
+
+Les développeurs ont essayé le reste sous Windows avec leurs propres versions d'OpenDevelop et de l'AddIn. Avec la release `v6.0.0-rc12`, ils ont déplacé un élément, enregistré le rapport et ouvert le menu du clic droit. Les deux derniers points de la liste ont été constatés avec cette release.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ Il s'ouvre comme un onglet de document. Saisissez un motif dans **Regex** et du 
 
 ### AddIn Scout {#addin-scout}
 
-L'onglet s'ouvre avec l'arborescence à gauche et les détails à droite, mais sous macOS les éléments de l'arborescence et les libellés n'ont pas de texte ; il est donc inutilisable.
+L'onglet s'ouvre avec la liste des AddIns et de leurs chemins à gauche et les détails à droite.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-Il montre les images d'une icône dans toutes les profondeurs de couleur. Les développeurs l'ont essayé sous Windows.
+Il montre les images d'une icône dans toutes les tailles et profondeurs de couleur. Les développeurs l'ont essayé sous Windows, et j'ai ouvert une icône avec `v6.0.1` sous macOS.
 
 ### Règles StyleCop {#stylecop}
 

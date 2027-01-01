@@ -28,7 +28,7 @@ The 20 AddIns of `v6.0.1` are together a download of about 240 MB. The Uno and W
 
 ## The AddIns {#the-addins}
 
-The last column is from earlier test builds and release candidates, not from `v6.0.1`: I have not installed its AddIns yet. Without another system named, it means macOS (Apple silicon). On Windows, the developers installed three AddIns of release
+I installed 14 AddIns of `v6.0.1` in OpenDevelop 6.0.1 on macOS (Apple silicon): all but Profiler, Code Coverage, Container Manager, File Type Registerer, Stride Game Studio and C++ Binding. All of them loaded. Where the last column names `v6.0.1`, I saw it there. The rest is from earlier test builds and release candidates, on macOS if no other system is named. On Windows, the developers installed three AddIns of release
 `v6.0.0-rc12` with the AddIn Manager, in a late test version of 6.0.0: C++ Binding, Reporting and Workflow Designer. All three loaded. Slightly older builds of the others loaded there too. Nobody has tried Linux.
 
 | AddIn | What it does | Where to find it | What was seen |
@@ -36,10 +36,10 @@ The last column is from earlier test builds and release candidates, not from `v6
 | HTTP Client | Sends requests from `.http` files | **Tools > HTTP Client** | Works |
 | Resource Editor | Edits `.resx` files | Open a `.resx` file | Works |
 | Regular Expressions Toolkit | Tests regular expressions | **Tools > Regular Expressions Toolkit** | Works |
-| Hex Editor | Shows binary files as hex | Open a binary file | Works |
+| [Hex Editor](#hex-editor) | Shows binary files as hex | **Open With...** on a file in **Projects** | Works |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Designs Windows Workflow Foundation (CoreWF) activities | Open a workflow `.xaml` file | Works |
 | MewUI Designer | Designs Aprillz.MewUI windows | Open a `.mxaml` file | Works |
-| [GTK Designer](#gtk-designer) | Designs windows for GTK 4 | Open a `.ui` file for GTK 4 | Works on Windows |
+| [GTK Designer](#gtk-designer) | Designs windows for GTK 4 | Open a `.ui` file for GTK 4 | Works on Windows; `v6.0.1` on macOS too |
 | [Uno and WinUI Designer](#uno-and-winui-designer) | Designs XAML for Uno Platform and WinUI | Open a `.xaml` file of such a project | New in `v6.0.1` |
 | Class Diagram | Draws the types of a project | **Class Diagram** in the project's context menu | Works, with gaps |
 | Profiler | Records CPU and allocation profiles | **Analysis > Profiler** | Works, with gaps |
@@ -51,10 +51,10 @@ The last column is from earlier test builds and release candidates, not from `v6
 | [Aspire](aspire.md) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools > Aspire...** | Works, with gaps (not released yet) |
 | Database Explorer | Browses database connections | **View > Database Explorer** | Pad opens |
 | Code Quality | Shows dependency matrices of assemblies | **Analysis > Analyze Code Quality** | Opens |
-| Icon Editor | Edits `.ico` files | Open a `.ico` file | Works on Windows |
-| AddIn Scout | Browses the loaded AddIn tree | **Tools > AddIn Scout** | Text missing |
+| Icon Editor | Edits `.ico` files | Open a `.ico` file | Works on Windows; `v6.0.1` shows an icon on macOS too |
+| AddIn Scout | Browses the loaded AddIn tree | **Tools > AddIn Scout** | Works in `v6.0.1` |
 | File Type Registerer | Registers OpenDevelop file types | **Tools > Options > General > File Format Associations** | Windows only |
-| [Reporting](#report-designer) | Designs reports | Open a `.srd` file | Works on Windows, with gaps |
+| [Reporting](#report-designer) | Designs reports | Open a `.srd` file | Works on Windows, with gaps; `v6.0.1` opens one on macOS |
 | [Stride Game Studio](#stride-game-studio) | Hosts the Stride asset and scene editors | Open the `.sdpkg` file of a Stride game | Works, with gaps |
 | [C++ Binding](cpp-projects.md) | Opens and builds C++ projects | Open a `.vcxproj` file | Works on Windows, with gaps. Windows only |
 
@@ -85,7 +85,9 @@ It shows the **Name**, **Type**, **Content** and **Comment** of each resource, w
 
 ### Hex Editor {#hex-editor}
 
-It shows the offset, the bytes and the text, 16 bytes a row, with column labels `0` to `F`. When the editor is narrow, a
+A binary file opens in the text editor. To see it as hex, right-click it in the **Projects** pad, choose **Open With...** and then **Hex editor**.
+
+The hex editor shows the offset, the bytes and the text, 16 bytes a row, with column labels `0` to `F`. When the editor is narrow, a
 horizontal scroll bar moves the bytes and the text, and the offset column stays in place.
 
 The text column shows one character for each byte: printable ASCII characters as they are, and a dot for any other byte.
@@ -98,9 +100,11 @@ scrolled. Copying bytes was not tried.
 
 Both open with a **Design** and a source view side by side, and a toolbox.
 
-- **Workflow Designer:** Create a workflow from one of its templates, or open a `.xaml` file that has one. The toolbox lists 60 activities, and the status line reports the number of activities in the
+- **Workflow Designer:** Create a workflow from one of its templates, or open a `.xaml` file that has one. In a console project the toolbox of `v6.0.1` lists 43 activities, and the status line reports the number of activities in the
   workflow.
 - **MewUI Designer:** the preview draws the window.
+
+With `v6.0.1` on macOS, I added a workflow from the template to a console project, added a **WriteLine** activity and ran it to the end. I also opened a `.mxaml` file.
 
 **Find a fault in a workflow.** Select an activity and choose the button **Breakpoint** above the design (Ctrl+E, B), then **Run**. The buttons beside it go on:
 
@@ -129,7 +133,7 @@ While you drag a control inside a box, a line shows where it will go. This needs
 
 It is the XAML designer for Uno Platform projects on Windows, macOS and Linux, and for WinUI projects on Windows, with Hot Reload.
 Build the project before you open its XAML. The preview of a WinUI project is always light. In **Tools > Options**, keep the Surface host,
-which is the default: the Microsoft WinUI host is not part of the AddIn. I have not tried this AddIn.
+which is the default: the Microsoft WinUI host is not part of the AddIn. I installed this AddIn but did not open a project with it.
 
 ### Report designer {#report-designer}
 
@@ -151,7 +155,9 @@ What does not work as you may expect:
 - An item with a text of more than 200 characters may fail to be deleted.
 - **File > Open** by its keys, Ctrl+O, does nothing while the design has the focus. Click another pad first.
 
-The developers tried this on Windows with their own builds of OpenDevelop and the AddIn. With release `v6.0.0-rc12`, they moved an item, saved the report and opened the right-click menu. The last two points of the list were seen with that release.
+With `v6.0.1` on macOS, I opened a report made from the template in the designer. I did not edit it.
+
+The developers tried the rest on Windows with their own builds of OpenDevelop and the AddIn. With release `v6.0.0-rc12`, they moved an item, saved the report and opened the right-click menu. The last two points of the list were seen with that release.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -231,12 +237,11 @@ tried.
 
 ### AddIn Scout {#addin-scout}
 
-The tab opens with the tree on the left and details on the right, but on macOS the tree items and labels have no text, so it
-cannot be used.
+The tab opens with the list of AddIns and their paths on the left and details on the right.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-It shows the pictures of an icon in all color depths. The developers tried it on Windows.
+It shows the pictures of an icon in all sizes and color depths. The developers tried it on Windows, and I opened an icon with `v6.0.1` on macOS.
 
 ### StyleCop rules {#stylecop}
 

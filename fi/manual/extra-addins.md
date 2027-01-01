@@ -22,17 +22,17 @@ Julkaisun `v6.0.1` 20 apuohjelmaa ovat yhteensä noin 240 Mt:n lataus. Siitä Un
 
 ## Apuohjelmat {#the-addins}
 
-Viimeinen sarake on peräisin aiemmista testikoonneista ja julkaisuehdokkaista, ei julkaisusta `v6.0.1`: en ole vielä asentanut sen apuohjelmia. Jos muuta järjestelmää ei mainita, se tarkoittaa macOS:ää (Apple-siru). Windowsissa kehittäjät asensivat kolme julkaisun `v6.0.0-rc12` apuohjelmaa Apuohjelmien hallinnalla version 6.0.0 myöhäisessä testiversiossa: C++ Bindingin, Reportingin ja Workflow Designerin. Kaikki kolme latautuivat. Muiden hieman vanhemmat koonnit latautuivat siellä myös. Kukaan ei ole kokeillut Linuxia.
+Asensin 14 julkaisun `v6.0.1` apuohjelmaa OpenDevelop 6.0.1:een macOS:ssä (Apple-siru): kaikki paitsi Profiloijan, Koodin kattavuuden, Säiliöiden hallinnan, File Type Registererin, Stride Game Studion ja C++ Bindingin. Kaikki latautuivat. Kun viimeisessä sarakkeessa mainitaan `v6.0.1`, näin sen siinä julkaisussa. Muut tiedot ovat peräisin aiemmista testikoonneista ja julkaisuehdokkaista, macOS:ssä, jos muuta järjestelmää ei mainita. Windowsissa kehittäjät asensivat kolme julkaisun `v6.0.0-rc12` apuohjelmaa Apuohjelmien hallinnalla version 6.0.0 myöhäisessä testiversiossa: C++ Bindingin, Reportingin ja Workflow Designerin. Kaikki kolme latautuivat. Muiden hieman vanhemmat koonnit latautuivat siellä myös. Kukaan ei ole kokeillut Linuxia.
 
 | Apuohjelma | Mitä se tekee | Mistä se löytyy | Mitä havaittiin |
 |---|---|---|---|
 | HTTP Client | Lähettää pyyntöjä `.http`-tiedostoista | **Työkalut > HTTP Client** | Toimii |
 | Resurssieditori | Muokkaa `.resx`-tiedostoja | Avaa `.resx`-tiedosto | Toimii |
 | Regular Expressions Toolkit | Testaa säännöllisiä lausekkeita | **Työkalut > Regular Expressions Toolkit** | Toimii |
-| Hex Editor | Näyttää binääritiedostot heksamuodossa | Avaa binääritiedosto | Toimii |
+| [Hex Editor](#hex-editor) | Näyttää binääritiedostot heksamuodossa | **Avaa sovelluksessa...** tiedoston kohdalla **Projektit**-paneelissa | Toimii |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | Suunnittelee Windows Workflow Foundationin (CoreWF) aktiviteetteja | Avaa työnkulun `.xaml`-tiedosto | Toimii |
 | MewUI Designer | Suunnittelee Aprillz.MewUI-ikkunoita | Avaa `.mxaml`-tiedosto | Toimii |
-| [GTK Designer](#gtk-designer) | Suunnittelee ikkunoita GTK 4:lle | Avaa GTK 4:n `.ui`-tiedosto | Toimii Windowsissa |
+| [GTK Designer](#gtk-designer) | Suunnittelee ikkunoita GTK 4:lle | Avaa GTK 4:n `.ui`-tiedosto | Toimii Windowsissa; `v6.0.1` myös macOS:ssä |
 | [Uno- ja WinUI-suunnittelija](#uno-and-winui-designer) | Suunnittelee XAMLia Uno Platformille ja WinUI:lle | Avaa tällaisen projektin `.xaml`-tiedosto | Uusi julkaisussa `v6.0.1` |
 | Luokkakaavio | Piirtää projektin tyypit | **Luokkakaavio** projektin pikavalikossa | Toimii, puutteita on |
 | Profiloija | Tallentaa suoritin- ja muistinvarausprofiileja | **Analyysi > Profiloija** | Toimii, puutteita on |
@@ -44,10 +44,10 @@ Viimeinen sarake on peräisin aiemmista testikoonneista ja julkaisuehdokkaista, 
 | [Aspire](aspire.md) | Luo Aspire-sovelluksia, suorittaa AppHostin ja liittää virheenkorjaimen | **Työkalut > Aspire...** | Toimii, puutteita on (ei vielä julkaistu) |
 | Tietokantaselain | Selaa tietokantayhteyksiä | **Näytä > Tietokantaselain** | Paneeli avautuu |
 | Code Quality | Näyttää kokoonpanojen riippuvuusmatriiseja | **Analyysi > Analysoi koodin laatu** | Avautuu |
-| Icon Editor | Muokkaa `.ico`-tiedostoja | Avaa `.ico`-tiedosto | Toimii Windowsissa |
-| AddIn Scout | Selaa ladattua AddIn-puuta | **Työkalut > AddIn Scout** | Teksti puuttuu |
+| Icon Editor | Muokkaa `.ico`-tiedostoja | Avaa `.ico`-tiedosto | Toimii Windowsissa; `v6.0.1` näyttää kuvakkeen myös macOS:ssä |
+| AddIn Scout | Selaa ladattua AddIn-puuta | **Työkalut > AddIn Scout** | Toimii julkaisussa `v6.0.1` |
 | File Type Registerer | Rekisteröi OpenDevelopin tiedostotyypit | **Työkalut > Asetukset > Yleiset > Tiedostomuotojen liitokset** | Vain Windows |
-| [Reporting](#report-designer) | Suunnittelee raportteja | Avaa `.srd`-tiedosto | Toimii Windowsissa, puutteita on |
+| [Reporting](#report-designer) | Suunnittelee raportteja | Avaa `.srd`-tiedosto | Toimii Windowsissa, puutteita on; `v6.0.1` avaa sellaisen macOS:ssä |
 | [Stride Game Studio](#stride-game-studio) | Isännöi Striden resurssi- ja näkymäeditoreita | Avaa Stride-pelin `.sdpkg`-tiedosto | Toimii, puutteita on |
 | [C++ Binding](cpp-projects.md) | Avaa ja koostaa C++-projekteja | Avaa `.vcxproj`-tiedosto | Toimii Windowsissa, puutteita on. Vain Windows |
 
@@ -74,7 +74,9 @@ Se näyttää jokaisen resurssin **Nimi**-, **Tyyppi**-, **Sisältö**- ja **Kom
 
 ### Hex Editor {#hex-editor}
 
-Se näyttää siirtymän, tavut ja tekstin, 16 tavua riviä kohden, sarakeotsikoin `0`–`F`. Kun editori on kapea, vaakavierityspalkki siirtää tavuja ja tekstiä, ja siirtymäsarake pysyy paikallaan.
+Binääritiedosto avautuu tekstieditoriin. Jos haluat nähdä sen heksamuodossa, napsauta sitä hiiren kakkospainikkeella **Projektit**-paneelissa, valitse **Avaa sovelluksessa...** ja sitten **Hex editor**.
+
+Heksaeditori näyttää siirtymän, tavut ja tekstin, 16 tavua riviä kohden, sarakeotsikoin `0`–`F`. Kun editori on kapea, vaakavierityspalkki siirtää tavuja ja tekstiä, ja siirtymäsarake pysyy paikallaan.
 
 Tekstisarake näyttää yhden merkin kutakin tavua kohden: tulostettavat ASCII-merkit sellaisinaan ja pisteen muille tavuille.
 
@@ -84,8 +86,10 @@ Valitse tavuja vetämällä niiden yli kummassa tahansa sarakkeessa. Valinta kor
 
 Molemmat avautuvat niin, että **Suunnittelu**-näkymä ja lähdenäkymä ovat vierekkäin ja mukana on työkalupakki.
 
-- **Workflow Designer:** Luo työnkulku jostakin sen mallista tai avaa `.xaml`-tiedosto, jossa on työnkulku. Työkalupakki luettelee 60 aktiviteettia, ja tilarivi kertoo työnkulun aktiviteettien määrän.
+- **Workflow Designer:** Luo työnkulku jostakin sen mallista tai avaa `.xaml`-tiedosto, jossa on työnkulku. Konsoliprojektissa julkaisun `v6.0.1` työkalupakki luettelee 43 aktiviteettia, ja tilarivi kertoo työnkulun aktiviteettien määrän.
 - **MewUI Designer:** esikatselu piirtää ikkunan.
+
+Julkaisulla `v6.0.1` macOS:ssä lisäsin mallista työnkulun konsoliprojektiin, lisäsin **WriteLine**-aktiviteetin ja suoritin sen loppuun. Avasin myös `.mxaml`-tiedoston.
 
 **Etsi vika työnkulusta.** Valitse aktiviteetti ja valitse suunnittelunäkymän yläpuolelta painike **Keskeytyskohta** (Ctrl+E, B) ja sitten **Suorita**. Viereiset painikkeet jatkavat:
 
@@ -112,7 +116,7 @@ Kun vedät ohjausobjektia laatikon sisällä, viiva näyttää, mihin se sijoitt
 
 ### Uno- ja WinUI-suunnittelija {#uno-and-winui-designer}
 
-Se on XAML-suunnittelija Uno Platform -projekteille Windowsissa, macOS:ssä ja Linuxissa sekä WinUI-projekteille Windowsissa, ja siinä on Hot Reload. Koosta projekti ennen kuin avaat sen XAMLin. WinUI-projektin esikatselu on aina vaalea. Pidä kohdassa **Työkalut > Asetukset** Surface-isäntä, joka on oletus: Microsoft WinUI -isäntä ei kuulu apuohjelmaan. En ole kokeillut tätä apuohjelmaa.
+Se on XAML-suunnittelija Uno Platform -projekteille Windowsissa, macOS:ssä ja Linuxissa sekä WinUI-projekteille Windowsissa, ja siinä on Hot Reload. Koosta projekti ennen kuin avaat sen XAMLin. WinUI-projektin esikatselu on aina vaalea. Pidä kohdassa **Työkalut > Asetukset** Surface-isäntä, joka on oletus: Microsoft WinUI -isäntä ei kuulu apuohjelmaan. Asensin tämän apuohjelman, mutta en avannut sillä projektia.
 
 ### Raporttisuunnittelija {#report-designer}
 
@@ -134,7 +138,9 @@ Mikä ei ehkä toimi odotetulla tavalla:
 - Kohteen, jossa on yli 200 merkin teksti, poistaminen voi epäonnistua.
 - **Tiedosto > Avaa** näppäimillään, Ctrl+O, ei tee mitään, kun suunnittelunäkymässä on kohdistus. Napsauta ensin toista paneelia.
 
-Kehittäjät kokeilivat tätä Windowsissa omilla OpenDevelopin ja apuohjelman koonneillaan. Julkaisulla `v6.0.0-rc12` he siirsivät kohdetta, tallensivat raportin ja avasivat hiiren kakkospainikkeen valikon. Luettelon kaksi viimeistä kohtaa havaittiin kyseisellä julkaisulla.
+Julkaisulla `v6.0.1` macOS:ssä avasin mallista tehdyn raportin suunnittelijassa. En muokannut sitä.
+
+Kehittäjät kokeilivat muuta Windowsissa omilla OpenDevelopin ja apuohjelman koonneillaan. Julkaisulla `v6.0.0-rc12` he siirsivät kohdetta, tallensivat raportin ja avasivat hiiren kakkospainikkeen valikon. Luettelon kaksi viimeistä kohtaa havaittiin kyseisellä julkaisulla.
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ Se avautuu asiakirjavälilehdelle. Kirjoita lauseke kenttään **Regex** ja teks
 
 ### AddIn Scout {#addin-scout}
 
-Välilehti avautuu niin, että puu on vasemmalla ja tiedot oikealla, mutta macOS:ssä puun kohdissa ja otsikoissa ei ole tekstiä, joten sitä ei voi käyttää.
+Välilehti avautuu niin, että vasemmalla on apuohjelmien ja niiden polkujen luettelo ja oikealla tiedot.
 
 ### Icon Editor {#addins-that-did-not-work}
 
-Se näyttää kuvakkeen kuvat kaikilla värisyvyyksillä. Kehittäjät kokeilivat sitä Windowsissa.
+Se näyttää kuvakkeen kuvat kaikissa kooissa ja värisyvyyksillä. Kehittäjät kokeilivat sitä Windowsissa, ja minä avasin kuvakkeen julkaisulla `v6.0.1` macOS:ssä.
 
 ### StyleCop-säännöt {#stylecop}
 

@@ -22,17 +22,17 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 ## 插件列表 {#the-addins}
 
-最后一列来自较早的测试版和候选版本，而不是 `v6.0.1`：我还没有安装过它的插件。没有指明其他系统时，指的是 macOS（Apple 芯片）。在 Windows 上，开发者在 6.0.0 的较晚测试版中，用插件管理器安装过 `v6.0.0-rc12` 版本的三个插件：C++ Binding、Reporting 和 Workflow Designer，都能加载。其他插件稍早的版本在那里也都能加载。Linux 上没有人试过。
+我在搭载 Apple 芯片的 macOS 上，在 OpenDevelop 6.0.1 中安装了 `v6.0.1` 的 14 个插件：除性能探查器、代码覆盖率、Container Manager、File Type Registerer、Stride Game Studio 和 C++ Binding 之外的全部插件。它们全部加载成功。最后一列提到 `v6.0.1` 的地方，是我在该版本中看到的。其余内容来自较早的测试版和候选版本，没有指明其他系统时是在 macOS 上。在 Windows 上，开发者在 6.0.0 的较晚测试版中，用插件管理器安装过 `v6.0.0-rc12` 版本的三个插件：C++ Binding、Reporting 和 Workflow Designer，三个都加载成功。其他插件稍早的版本在那里也都能加载。Linux 上没有人试过。
 
 | 插件 | 功能 | 在哪里找到 | 试用情况 |
 |---|---|---|---|
 | HTTP Client | 从 `.http` 文件发送请求 | **工具 > HTTP Client** | 可用 |
 | Resource Editor | 编辑 `.resx` 文件 | 打开 `.resx` 文件 | 可用 |
 | 正则表达式工具包 | 测试正则表达式 | **工具 > 正则表达式工具包** | 可用 |
-| Hex Editor | 以十六进制显示二进制文件 | 打开二进制文件 | 可用 |
+| [Hex Editor](#hex-editor) | 以十六进制显示二进制文件 | **项目**中某个文件上的**打开方式...** | 可用 |
 | [Workflow Designer](#workflow-designer-and-mewui-designer) | 设计 Windows Workflow Foundation（CoreWF）活动 | 打开工作流 `.xaml` 文件 | 可用 |
 | MewUI Designer | 设计 Aprillz.MewUI 窗口 | 打开 `.mxaml` 文件 | 可用 |
-| [GTK Designer](#gtk-designer) | 设计 GTK 4 窗口 | 打开 GTK 4 的 `.ui` 文件 | 在 Windows 上可用 |
+| [GTK Designer](#gtk-designer) | 设计 GTK 4 窗口 | 打开 GTK 4 的 `.ui` 文件 | 在 Windows 上可用；`v6.0.1` 在 macOS 上也可用 |
 | [Uno 和 WinUI 设计器](#uno-and-winui-designer) | 为 Uno Platform 和 WinUI 设计 XAML | 打开此类项目的 `.xaml` 文件 | `v6.0.1` 中新增 |
 | 类图 | 绘制项目中的类型 | 项目右键菜单中的**类图** | 可用，有缺漏 |
 | 性能探查器 | 记录 CPU 和内存分配分析数据 | **分析 > 性能探查器** | 可用，有缺漏 |
@@ -44,10 +44,10 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | [Aspire](aspire.md) | 创建 Aspire 应用、运行 AppHost 并附加调试器 | **工具 > Aspire...** | 可用，有缺漏（尚未发布） |
 | 数据库资源管理器 | 浏览数据库连接 | **视图 > 数据库资源管理器** | 面板能打开 |
 | Code Quality | 显示程序集的依赖项矩阵 | **分析 > 分析代码质量** | 能打开 |
-| Icon Editor | 编辑 `.ico` 文件 | 打开 `.ico` 文件 | 在 Windows 上可用 |
-| AddIn Scout | 浏览已加载的插件树 | **工具 > AddIn Scout** | 文字缺失 |
+| Icon Editor | 编辑 `.ico` 文件 | 打开 `.ico` 文件 | 在 Windows 上可用；`v6.0.1` 在 macOS 上也能显示图标 |
+| AddIn Scout | 浏览已加载的插件树 | **工具 > AddIn Scout** | 在 `v6.0.1` 中可用 |
 | File Type Registerer | 注册 OpenDevelop 文件类型 | **工具 > 选项 > 常规 > 文件格式关联** | 仅限 Windows |
-| [Reporting](#report-designer) | 设计报表 | 打开 `.srd` 文件 | 在 Windows 上可用，有缺漏 |
+| [Reporting](#report-designer) | 设计报表 | 打开 `.srd` 文件 | 在 Windows 上可用，有缺漏；`v6.0.1` 在 macOS 上能打开报表 |
 | [Stride Game Studio](#stride-game-studio) | 承载 Stride 资源和场景编辑器 | 打开 Stride 游戏的 `.sdpkg` 文件 | 可用，有缺漏 |
 | [C++ Binding](cpp-projects.md) | 打开和生成 C++ 项目 | 打开 `.vcxproj` 文件 | 在 Windows 上可用，有缺漏。仅限 Windows |
 
@@ -74,7 +74,9 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 ### Hex Editor {#hex-editor}
 
-它显示偏移量、字节和文本，每行 16 个字节，列标为 `0` 到 `F`。编辑器较窄时，水平滚动条移动字节和文本，偏移量列保持不动。
+二进制文件会在文本编辑器中打开。要以十六进制查看它，请在**项目**面板中右键单击它，选择**打开方式...**，然后选择 **Hex editor**。
+
+十六进制编辑器显示偏移量、字节和文本，每行 16 个字节，列标为 `0` 到 `F`。编辑器较窄时，水平滚动条移动字节和文本，偏移量列保持不动。
 
 文本列为每个字节显示一个字符：可打印的 ASCII 字符原样显示，其他字节显示为点。
 
@@ -84,8 +86,10 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 两者都以**设计**视图和源码视图并排打开，并带工具箱。
 
-- **Workflow Designer：** 从它的某个模板创建工作流，或打开包含工作流的 `.xaml` 文件。工具箱列出 60 个活动，状态栏报告工作流中的活动数。
+- **Workflow Designer：** 从它的某个模板创建工作流，或打开包含工作流的 `.xaml` 文件。在控制台项目中，`v6.0.1` 的工具箱列出 43 个活动，状态栏报告工作流中的活动数。
 - **MewUI Designer：** 预览绘制窗口。
+
+我在 macOS 上用 `v6.0.1` 把模板中的一个工作流添加到控制台项目，添加了一个 **WriteLine** 活动，并把它运行到结束。我还打开过一个 `.mxaml` 文件。
 
 **查找工作流中的错误。** 选中一个活动，点设计视图上方的 **Breakpoint** 按钮（Ctrl+E, B），再点 **Run**。停下之后，用旁边的按钮继续：
 
@@ -112,7 +116,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 ### Uno 和 WinUI 设计器 {#uno-and-winui-designer}
 
-它是 XAML 设计器，用于 Windows、macOS 和 Linux 上的 Uno Platform 项目，以及 Windows 上的 WinUI 项目，支持 Hot Reload。打开项目的 XAML 之前，请先生成项目。WinUI 项目的预览始终是浅色的。在**工具 > 选项**中，保留默认的 Surface host：Microsoft WinUI host 不包含在此插件中。我没有试过这个插件。
+它是 XAML 设计器，用于 Windows、macOS 和 Linux 上的 Uno Platform 项目，以及 Windows 上的 WinUI 项目，支持 Hot Reload。打开项目的 XAML 之前，请先生成项目。WinUI 项目的预览始终是浅色的。在**工具 > 选项**中，保留默认的 Surface host：Microsoft WinUI host 不包含在此插件中。我安装过这个插件，但没有用它打开过项目。
 
 ### 报表设计器 {#report-designer}
 
@@ -134,7 +138,9 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 - 文字超过 200 个字符的项目可能无法删除。
 - 焦点在设计视图中时，按 Ctrl+O（打开文件）没有反应。请先点一下别的面板。
 
-开发者在 Windows 上用自己生成的 OpenDevelop 和这个插件试过。用 `v6.0.0-rc12` 版本时，他们试过移动项目、保存报表和打开右键菜单。列表中的最后两点是在该版本中看到的。
+我在 macOS 上用 `v6.0.1` 在设计器中打开过一个由模板创建的报表。我没有编辑它。
+
+其余内容是开发者在 Windows 上用自己生成的 OpenDevelop 和这个插件试过的。用 `v6.0.0-rc12` 版本时，他们移动过项目、保存过报表并打开过右键菜单。列表中的最后两点是在该版本中看到的。
 
 ### Stride Game Studio {#stride-game-studio}
 
@@ -198,11 +204,11 @@ OpenDevelop 的开发者在 macOS 上用 `v6.0.0-rc9` 版本打开过场景。�
 
 ### AddIn Scout {#addin-scout}
 
-选项卡打开后左侧是树，右侧是详细信息，但在 macOS 上树项和标签没有文字，因此无法使用。
+选项卡打开后，左侧是插件及其路径的列表，右侧是详细信息。
 
 ### Icon Editor {#addins-that-did-not-work}
 
-它能显示图标中各种颜色深度的图像。开发者在 Windows 上试过。
+它能显示图标中各种尺寸和颜色深度的图像。开发者在 Windows 上试过，我在 macOS 上用 `v6.0.1` 打开过一个图标。
 
 ### StyleCop 规则 {#stylecop}
 

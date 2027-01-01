@@ -10837,10 +10837,10 @@
         <target>Suplimentele</target>
       </segment>
     </unit>
-    <unit id="u-39949ab2cdec" name="the-addins/2fc47a40b062" its:tool="Claude Sonnet 5.6" lx:written="8ece73c7903a">
+    <unit id="u-39949ab2cdec" name="the-addins/2fc47a40b062" its:tool="Claude Sonnet 5.6" lx:written="1744c3ad9eb5">
       <segment state="translated">
-        <source>The last column is from earlier test builds and release candidates, not from `<mrk id="m1" translate="no">v6.0.1</mrk>`: I have not installed its AddIns yet. Without another system named, it means macOS (Apple silicon). On Windows, the developers installed three AddIns of release `<mrk id="m2" translate="no">v6.0.0-rc12</mrk>` with the AddIn Manager, in a late test version of <mrk id="m3" translate="no">6.0.0</mrk>: C++ Binding, Reporting and Workflow Designer. All three loaded. Slightly older builds of the others loaded there too. Nobody has tried Linux.</source>
-        <target>Ultima coloană provine din compilări de test și versiuni candidate anterioare, nu din `<mrk id="m1" translate="no">v6.0.1</mrk>`: nu i-am instalat încă suplimentele. Dacă nu este numit alt sistem, înseamnă macOS (Apple silicon). Pe Windows, dezvoltatorii au instalat cu Managerul de suplimente trei suplimente din lansarea `<mrk id="m2" translate="no">v6.0.0-rc12</mrk>`, într-o versiune de test târzie <mrk id="m3" translate="no">6.0.0</mrk>: C++ Binding, Reporting și Workflow Designer. Toate trei s-au încărcat. Compilări puțin mai vechi ale celorlalte s-au încărcat și ele acolo. Nimeni nu a încercat Linux.</target>
+        <source>I installed 14 AddIns of `<mrk id="m1" translate="no">v6.0.1</mrk>` in OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk> on macOS (Apple silicon): all but Profiler, Code Coverage, Container Manager, File Type Registerer, Stride Game Studio and C++ Binding. All of them loaded. Where the last column names `<mrk id="m3" translate="no">v6.0.1</mrk>`, I saw it there. The rest is from earlier test builds and release candidates, on macOS if no other system is named. On Windows, the developers installed three AddIns of release `<mrk id="m4" translate="no">v6.0.0-rc12</mrk>` with the AddIn Manager, in a late test version of <mrk id="m5" translate="no">6.0.0</mrk>: C++ Binding, Reporting and Workflow Designer. All three loaded. Slightly older builds of the others loaded there too. Nobody has tried Linux.</source>
+        <target>Am instalat 14 suplimente din `<mrk id="m1" translate="no">v6.0.1</mrk>` în OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk> pe macOS (Apple silicon): toate, în afară de Profiler, Code Coverage, Container Manager, File Type Registerer, Stride Game Studio și C++ Binding. Toate s-au încărcat. Acolo unde ultima coloană numește `<mrk id="m3" translate="no">v6.0.1</mrk>`, am observat acel lucru în ea. Restul provine din compilări de test și versiuni candidate anterioare, pe macOS dacă nu este numit alt sistem. Pe Windows, dezvoltatorii au instalat cu Managerul de suplimente trei suplimente din lansarea `<mrk id="m4" translate="no">v6.0.0-rc12</mrk>`, într-o versiune de test târzie <mrk id="m5" translate="no">6.0.0</mrk>: C++ Binding, Reporting și Workflow Designer. Toate trei s-au încărcat. Compilări puțin mai vechi ale celorlalte s-au încărcat și ele acolo. Nimeni nu a încercat Linux.</target>
       </segment>
     </unit>
     <unit id="u-3334d7f6d872" name="the-addins/e5f97c140812" its:tool="Claude Sonnet 5.6" lx:written="66f24e3d0972">
@@ -10867,10 +10867,10 @@
         <target>| Regular Expressions Toolkit | Testează expresii regulate | **Instrumente &gt; Regular Expressions Toolkit** | Funcționează |</target>
       </segment>
     </unit>
-    <unit id="u-331e896aa701" name="the-addins/5cd324ae2ae4" its:tool="Claude Sonnet 5.6" lx:written="aef50ffcb387">
+    <unit id="u-331e896aa701" name="the-addins/5cd324ae2ae4" its:tool="Claude Sonnet 5.6" lx:written="263950438002">
       <segment state="translated">
-        <source>| Hex Editor | Shows binary files as hex | Open a binary file | Works |</source>
-        <target>| Hex Editor | Arată fișierele binare în format hex | Deschideți un fișier binar | Funcționează |</target>
+        <source>| [Hex Editor](<mrk id="m1" translate="no">#hex</mrk>-editor) | Shows binary files as hex | **Open With...** on a file in **Projects** | Works |</source>
+        <target>| [Hex Editor](<mrk id="m1" translate="no">#hex</mrk>-editor) | Arată fișierele binare în format hex | **Deschide cu...** pe un fișier din **Proiecte** | Funcționează |</target>
       </segment>
     </unit>
     <unit id="u-91715e99af4b" name="the-addins/6886f934b335" its:tool="Claude Sonnet 5.6" lx:written="9c404e2dd3df">
@@ -10885,10 +10885,10 @@
         <target>| MewUI Designer | Proiectează ferestre <mrk id="m1" translate="no">Aprillz.MewUI</mrk> | Deschideți un fișier `<mrk id="m2" translate="no">.mxaml</mrk>` | Funcționează |</target>
       </segment>
     </unit>
-    <unit id="u-b349bcc5f387" name="the-addins/724111744109" its:tool="Claude Sonnet 5.6" lx:written="5c958242d5c3">
+    <unit id="u-b349bcc5f387" name="the-addins/724111744109" its:tool="Claude Sonnet 5.6" lx:written="ecd0818d1a7e">
       <segment state="translated">
-        <source>| [GTK Designer](<mrk id="m1" translate="no">#gtk</mrk>-designer) | Designs windows for GTK 4 | Open a `<mrk id="m2" translate="no">.ui</mrk>` file for GTK 4 | Works on Windows |</source>
-        <target>| [GTK Designer](<mrk id="m1" translate="no">#gtk</mrk>-designer) | Proiectează ferestre pentru GTK 4 | Deschideți un fișier `<mrk id="m2" translate="no">.ui</mrk>` pentru GTK 4 | Funcționează pe Windows |</target>
+        <source>| [GTK Designer](#gtk-designer) | Designs windows for GTK 4 | Open a `.ui` file for GTK 4 | Works on Windows; `v6.0.1` on macOS too |</source>
+        <target>| [GTK Designer](#gtk-designer) | Proiectează ferestre pentru GTK 4 | Deschideți un fișier `.ui` pentru GTK 4 | Funcționează pe Windows; `v6.0.1` și pe macOS |</target>
       </segment>
     </unit>
     <unit id="u-31602f6a642a" name="the-addins/fa72eaf78fb6" its:tool="Claude Sonnet 5.6" lx:written="330755832f9e">
@@ -10957,16 +10957,16 @@
         <target>| Code Quality | Arată matricile de dependențe ale ansamblurilor | **Analiză &gt; Analizează calitatea codului** | Se deschide |</target>
       </segment>
     </unit>
-    <unit id="u-12fdcfef735a" name="the-addins/ba2cc6587cf8" its:tool="Claude Sonnet 5.6" lx:written="6475909a670a">
+    <unit id="u-12fdcfef735a" name="the-addins/ba2cc6587cf8" its:tool="Claude Sonnet 5.6" lx:written="0ab4c8bcd320">
       <segment state="translated">
-        <source>| Icon Editor | Edits `<mrk id="m1" translate="no">.ico</mrk>` files | Open a `<mrk id="m2" translate="no">.ico</mrk>` file | Works on Windows |</source>
-        <target>| Icon Editor | Editează fișiere `<mrk id="m1" translate="no">.ico</mrk>` | Deschideți un fișier `<mrk id="m2" translate="no">.ico</mrk>` | Funcționează pe Windows |</target>
+        <source>| Icon Editor | Edits `.ico` files | Open a `.ico` file | Works on Windows; `v6.0.1` shows an icon on macOS too |</source>
+        <target>| Icon Editor | Editează fișiere `.ico` | Deschideți un fișier `.ico` | Funcționează pe Windows; `v6.0.1` afișează o pictogramă și pe macOS |</target>
       </segment>
     </unit>
-    <unit id="u-1ab87091929b" name="the-addins/e369d91ea49e" its:tool="Claude Sonnet 5.6" lx:written="d982011c3954">
+    <unit id="u-1ab87091929b" name="the-addins/e369d91ea49e" its:tool="Claude Sonnet 5.6" lx:written="da9dd178f0af">
       <segment state="translated">
-        <source>| AddIn Scout | Browses the loaded AddIn tree | **Tools &gt; AddIn Scout** | Text missing |</source>
-        <target>| AddIn Scout | Răsfoiește arborele AddIn încărcat | **Instrumente &gt; AddIn Scout** | Text lipsă |</target>
+        <source>| AddIn Scout | Browses the loaded AddIn tree | **Tools &gt; AddIn Scout** | Works in `<mrk id="m1" translate="no">v6.0.1</mrk>` |</source>
+        <target>| AddIn Scout | Răsfoiește arborele AddIn încărcat | **Instrumente &gt; AddIn Scout** | Funcționează în `<mrk id="m1" translate="no">v6.0.1</mrk>` |</target>
       </segment>
     </unit>
     <unit id="u-9c235c98e4e5" name="the-addins/0622819e66ea" its:tool="Claude Sonnet 5.6" lx:written="6e3482c3c2eb">
@@ -10975,10 +10975,10 @@
         <target>| File Type Registerer | Înregistrează tipurile de fișiere OpenDevelop | **Instrumente &gt; Opțiuni &gt; General &gt; Tipuri de fișiere** | Numai Windows |</target>
       </segment>
     </unit>
-    <unit id="u-a3a21f5250eb" name="the-addins/55c8d529307f" its:tool="Claude Sonnet 5.6" lx:written="9c4c9e809b25">
+    <unit id="u-a3a21f5250eb" name="the-addins/55c8d529307f" its:tool="Claude Sonnet 5.6" lx:written="06cffdbcd328">
       <segment state="translated">
-        <source>| [Reporting](<mrk id="m1" translate="no">#report</mrk>-designer) | Designs reports | Open a `<mrk id="m2" translate="no">.srd</mrk>` file | Works on Windows, with gaps |</source>
-        <target>| [Reporting](<mrk id="m1" translate="no">#report</mrk>-designer) | Proiectează rapoarte | Deschideți un fișier `<mrk id="m2" translate="no">.srd</mrk>` | Funcționează pe Windows, cu lipsuri |</target>
+        <source>| [Reporting](#report-designer) | Designs reports | Open a `.srd` file | Works on Windows, with gaps; `v6.0.1` opens one on macOS |</source>
+        <target>| [Reporting](#report-designer) | Proiectează rapoarte | Deschideți un fișier `.srd` | Funcționează pe Windows, cu lipsuri; `v6.0.1` deschide unul pe macOS |</target>
       </segment>
     </unit>
     <unit id="u-4e654b379b58" name="the-addins/66fb9f0cf934" its:tool="Claude Sonnet 5.6" lx:written="158ab422cf95">
@@ -11065,10 +11065,16 @@
         <target>Hex Editor</target>
       </segment>
     </unit>
-    <unit id="u-b56a5f4577bf" name="hex-editor/32afebf9f1ff" its:tool="Claude Sonnet 5.6" lx:written="a42f1e2ed79f">
+    <unit id="u-af728d7b3476" name="hex-editor/146d00ade6d3" its:tool="Claude Sonnet 5.6" lx:written="5977bb5df3e6">
       <segment state="translated">
-        <source>It shows the offset, the bytes and the text, 16 bytes a row, with column labels `<mrk id="m1" translate="no">0</mrk>` to `<mrk id="m2" translate="no">F</mrk>`. When the editor is narrow, a horizontal scroll bar moves the bytes and the text, and the offset column stays in place.</source>
-        <target>Arată decalajul, octeții și textul, câte 16 octeți pe rând, cu etichetele de coloană de la `<mrk id="m1" translate="no">0</mrk>` la `<mrk id="m2" translate="no">F</mrk>`. Când editorul este îngust, o bară de derulare orizontală mută octeții și textul, iar coloana decalajului rămâne pe loc.</target>
+        <source>A binary file opens in the text editor. To see it as hex, right-click it in the **Projects** pad, choose **Open With...** and then **Hex editor**.</source>
+        <target>Un fișier binar se deschide în editorul de text. Pentru a-l vedea în format hex, faceți clic dreapta pe el în panoul **Proiecte**, alegeți **Deschide cu...** și apoi **Hex editor**.</target>
+      </segment>
+    </unit>
+    <unit id="u-b56a5f4577bf" name="hex-editor/32afebf9f1ff" its:tool="Claude Sonnet 5.6" lx:written="c37680c00088">
+      <segment state="translated">
+        <source>The hex editor shows the offset, the bytes and the text, 16 bytes a row, with column labels `<mrk id="m1" translate="no">0</mrk>` to `<mrk id="m2" translate="no">F</mrk>`. When the editor is narrow, a horizontal scroll bar moves the bytes and the text, and the offset column stays in place.</source>
+        <target>Editorul hex arată decalajul, octeții și textul, câte 16 octeți pe rând, cu etichetele de coloană de la `<mrk id="m1" translate="no">0</mrk>` la `<mrk id="m2" translate="no">F</mrk>`. Când editorul este îngust, o bară de derulare orizontală mută octeții și textul, iar coloana decalajului rămâne pe loc.</target>
       </segment>
     </unit>
     <unit id="u-f03c8689c709" name="hex-editor/841b032f808e" its:tool="Claude Sonnet 5.6" lx:written="ddf00320ed94">
@@ -11095,16 +11101,22 @@
         <target>Ambele se deschid cu o vizualizare **Proiectare** și una de sursă alături și cu o casetă de instrumente.</target>
       </segment>
     </unit>
-    <unit id="u-f0ebf43e47f6" name="workflow-designer-and-mewui-designer/dcca6cb617e3" its:tool="Claude Sonnet 5.6" lx:written="28d78f780ac1">
+    <unit id="u-f0ebf43e47f6" name="workflow-designer-and-mewui-designer/dcca6cb617e3" its:tool="Claude Sonnet 5.6" lx:written="2dae5d3fa3f4">
       <segment state="translated">
-        <source>**Workflow Designer:** Create a workflow from one of its templates, or open a `<mrk id="m1" translate="no">.xaml</mrk>` file that has one. The toolbox lists 60 activities, and the status line reports the number of activities in the workflow.</source>
-        <target>**Workflow Designer:** Creați un flux de lucru dintr-unul dintre șabloanele sale sau deschideți un fișier `<mrk id="m1" translate="no">.xaml</mrk>` care are unul. Caseta de instrumente listează 60 de activități, iar linia de stare raportează numărul de activități din fluxul de lucru.</target>
+        <source>**Workflow Designer:** Create a workflow from one of its templates, or open a `<mrk id="m1" translate="no">.xaml</mrk>` file that has one. In a console project the toolbox of `<mrk id="m2" translate="no">v6.0.1</mrk>` lists 43 activities, and the status line reports the number of activities in the workflow.</source>
+        <target>**Workflow Designer:** Creați un flux de lucru dintr-unul dintre șabloanele sale sau deschideți un fișier `<mrk id="m1" translate="no">.xaml</mrk>` care are unul. Într-un proiect de consolă, caseta de instrumente din `<mrk id="m2" translate="no">v6.0.1</mrk>` listează 43 de activități, iar linia de stare raportează numărul de activități din fluxul de lucru.</target>
       </segment>
     </unit>
     <unit id="u-3ba78c946165" name="workflow-designer-and-mewui-designer/569659e2fe26" its:tool="Claude Sonnet 5.6" lx:written="b9798333ee8b">
       <segment state="translated">
         <source>**MewUI Designer:** the preview draws the window.</source>
         <target>**MewUI Designer:** previzualizarea desenează fereastra.</target>
+      </segment>
+    </unit>
+    <unit id="u-feac46823212" name="workflow-designer-and-mewui-designer/e32ad1bc6517" its:tool="Claude Sonnet 5.6" lx:written="b5e84a7b5135">
+      <segment state="translated">
+        <source>With `<mrk id="m1" translate="no">v6.0.1</mrk>` on macOS, I added a workflow from the template to a console project, added a **WriteLine** activity and ran it to the end. I also opened a `<mrk id="m2" translate="no">.mxaml</mrk>` file.</source>
+        <target>Cu `<mrk id="m1" translate="no">v6.0.1</mrk>` pe macOS, am adăugat un flux de lucru din șablon într-un proiect de consolă, am adăugat o activitate **WriteLine** și l-am rulat până la capăt. Am deschis și un fișier `<mrk id="m2" translate="no">.mxaml</mrk>`.</target>
       </segment>
     </unit>
     <unit id="u-a5e8da737b09" name="workflow-designer-and-mewui-designer/3ec4d1f19e0a" its:tool="Claude Sonnet 5.6" lx:written="696ba418e422">
@@ -11191,10 +11203,10 @@
         <target>Designerul Uno și WinUI</target>
       </segment>
     </unit>
-    <unit id="u-f1ce18ddb4f3" name="uno-and-winui-designer/30320ab97b53" its:tool="Claude Sonnet 5.6" lx:written="1a38559caa9a">
+    <unit id="u-f1ce18ddb4f3" name="uno-and-winui-designer/30320ab97b53" its:tool="Claude Sonnet 5.6" lx:written="cd89ad499f7c">
       <segment state="translated">
-        <source>It is the XAML designer for Uno Platform projects on Windows, macOS and Linux, and for WinUI projects on Windows, with Hot Reload. Build the project before you open its XAML. The preview of a WinUI project is always light. In **Tools &gt; Options**, keep the Surface host, which is the default: the Microsoft WinUI host is not part of the AddIn. I have not tried this AddIn.</source>
-        <target>Este designerul XAML pentru proiectele Uno Platform pe Windows, macOS și Linux și pentru proiectele WinUI pe Windows, cu Hot Reload. Compilați proiectul înainte de a-i deschide XAML-ul. Previzualizarea unui proiect WinUI este întotdeauna luminoasă. În **Instrumente &gt; Opțiuni**, păstrați gazda Surface, care este cea implicită: gazda Microsoft WinUI nu face parte din supliment. Nu am încercat acest supliment.</target>
+        <source>It is the XAML designer for Uno Platform projects on Windows, macOS and Linux, and for WinUI projects on Windows, with Hot Reload. Build the project before you open its XAML. The preview of a WinUI project is always light. In **Tools &gt; Options**, keep the Surface host, which is the default: the Microsoft WinUI host is not part of the AddIn. I installed this AddIn but did not open a project with it.</source>
+        <target>Este designerul XAML pentru proiectele Uno Platform pe Windows, macOS și Linux și pentru proiectele WinUI pe Windows, cu Hot Reload. Compilați proiectul înainte de a-i deschide XAML-ul. Previzualizarea unui proiect WinUI este întotdeauna luminoasă. În **Instrumente &gt; Opțiuni**, păstrați gazda Surface, care este cea implicită: gazda Microsoft WinUI nu face parte din supliment. Am instalat acest supliment, dar nu am deschis niciun proiect cu el.</target>
       </segment>
     </unit>
     <unit id="u-4f11a65904d1" name="#report-designer" its:tool="Claude Sonnet 5.6" lx:written="edd0b7430e91">
@@ -11269,10 +11281,16 @@
         <target>**Fișier &gt; Deschide** cu tastele sale, Ctrl+O, nu face nimic cât timp designul are focalizarea. Faceți mai întâi clic pe alt panou.</target>
       </segment>
     </unit>
-    <unit id="u-cad0416f1424" name="report-designer/b850b9a5da4a" its:tool="Claude Sonnet 5.6" lx:written="6411026900c9">
+    <unit id="u-2d7b49826e40" name="report-designer/fa32dc6fc9a5" its:tool="Claude Sonnet 5.6" lx:written="a763cb564dea">
       <segment state="translated">
-        <source>The developers tried this on Windows with their own builds of OpenDevelop and the AddIn. With release `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>`, they moved an item, saved the report and opened the right-click menu. The last two points of the list were seen with that release.</source>
-        <target>Dezvoltatorii au încercat acest lucru pe Windows cu propriile compilări ale OpenDevelop și ale suplimentului. Cu lansarea `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>`, au mutat un element, au salvat raportul și au deschis meniul clic dreapta. Ultimele două puncte din listă au fost observate cu acea lansare.</target>
+        <source>With `<mrk id="m1" translate="no">v6.0.1</mrk>` on macOS, I opened a report made from the template in the designer. I did not edit it.</source>
+        <target>Cu `<mrk id="m1" translate="no">v6.0.1</mrk>` pe macOS, am deschis în designer un raport creat din șablon. Nu l-am editat.</target>
+      </segment>
+    </unit>
+    <unit id="u-cad0416f1424" name="report-designer/b850b9a5da4a" its:tool="Claude Sonnet 5.6" lx:written="deb3600e4602">
+      <segment state="translated">
+        <source>The developers tried the rest on Windows with their own builds of OpenDevelop and the AddIn. With release `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>`, they moved an item, saved the report and opened the right-click menu. The last two points of the list were seen with that release.</source>
+        <target>Dezvoltatorii au încercat restul pe Windows cu propriile compilări ale OpenDevelop și ale suplimentului. Cu lansarea `<mrk id="m1" translate="no">v6.0.0-rc12</mrk>`, au mutat un element, au salvat raportul și au deschis meniul clic dreapta. Ultimele două puncte din listă au fost observate cu acea lansare.</target>
       </segment>
     </unit>
     <unit id="u-60700b37138a" name="#stride-game-studio" its:tool="Claude Sonnet 5.6" lx:written="969474432207">
@@ -11473,10 +11491,10 @@
         <target>AddIn Scout</target>
       </segment>
     </unit>
-    <unit id="u-e93653715ff6" name="addin-scout/f68ccd3cbceb" its:tool="Claude Sonnet 5.6" lx:written="0daf7f5b18f3">
+    <unit id="u-e93653715ff6" name="addin-scout/f68ccd3cbceb" its:tool="Claude Sonnet 5.6" lx:written="8d46ca51276f">
       <segment state="translated">
-        <source>The tab opens with the tree on the left and details on the right, but on macOS the tree items and labels have no text, so it cannot be used.</source>
-        <target>Fila se deschide cu arborele în stânga și detaliile în dreapta, dar pe macOS elementele arborelui și etichetele nu au text, așa că nu poate fi folosită.</target>
+        <source>The tab opens with the list of AddIns and their paths on the left and details on the right.</source>
+        <target>Fila se deschide cu lista suplimentelor și a căilor lor în stânga și detaliile în dreapta.</target>
       </segment>
     </unit>
     <unit id="u-90097e9823b9" name="#addins-that-did-not-work" its:tool="Claude Sonnet 5.6" lx:written="a736cbb1605a">
@@ -11485,10 +11503,10 @@
         <target>Icon Editor</target>
       </segment>
     </unit>
-    <unit id="u-82d257c6614d" name="addins-that-did-not-work/cf8618f086f3" its:tool="Claude Sonnet 5.6" lx:written="11bb1d4e6f1a">
+    <unit id="u-82d257c6614d" name="addins-that-did-not-work/cf8618f086f3" its:tool="Claude Sonnet 5.6" lx:written="0960881413b5">
       <segment state="translated">
-        <source>It shows the pictures of an icon in all color depths. The developers tried it on Windows.</source>
-        <target>Arată imaginile unei pictograme în toate adâncimile de culoare. Dezvoltatorii l-au încercat pe Windows.</target>
+        <source>It shows the pictures of an icon in all sizes and color depths. The developers tried it on Windows, and I opened an icon with `<mrk id="m1" translate="no">v6.0.1</mrk>` on macOS.</source>
+        <target>Arată imaginile unei pictograme în toate dimensiunile și adâncimile de culoare. Dezvoltatorii l-au încercat pe Windows, iar eu am deschis o pictogramă cu `<mrk id="m1" translate="no">v6.0.1</mrk>` pe macOS.</target>
       </segment>
     </unit>
     <unit id="u-e26625a5ba8a" name="#stylecop" its:tool="Claude Sonnet 5.6" lx:written="233a07887644">
