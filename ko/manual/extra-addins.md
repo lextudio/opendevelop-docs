@@ -22,7 +22,7 @@ OpenDevelop 6.0은 처음부터 `lextudio/opendevelop-addins`를 신뢰합니다
 
 ## 추가 기능 {#the-addins}
 
-저는 Apple Silicon의 macOS에서 OpenDevelop 6.0.1에 `v6.0.1`의 추가 기능 14개를 설치했습니다. 프로파일러, 코드 커버리지, Container Manager, File Type Registerer, Stride Game Studio, C++ Binding을 제외한 전부입니다. 모두 로드되었습니다. 마지막 열에 `v6.0.1`이 적혀 있는 것은 제가 그 릴리스에서 확인한 것입니다. 나머지는 이전 테스트 빌드와 릴리스 후보의 결과이며, 다른 시스템 이름이 없으면 macOS에서의 결과입니다. Windows에서는 개발자들이 6.0.0의 후기 테스트 버전에서 추가 기능 관리자로 릴리스 `v6.0.0-rc12`의 추가 기능 세 개(C++ Binding, Reporting, Workflow Designer)를 설치했습니다. 세 개 모두 로드되었습니다. 나머지의 약간 더 이전 빌드도 거기에서 로드되었습니다. Linux는 아무도 시험하지 않았습니다.
+저는 Apple Silicon의 macOS에서 OpenDevelop 6.0.1에 `v6.0.1`의 추가 기능 14개를 설치했습니다. 프로파일러, 코드 커버리지, Container Manager, File Type Registerer, Stride Game Studio, C++ Binding을 제외한 전부입니다. 모두 로드되었습니다. 마지막 열에 `v6.0.1`이 적혀 있는 것은 제가 그 릴리스에서 확인한 것입니다. 나머지는 이전 테스트 빌드와 릴리스 후보의 결과이며, 다른 시스템 이름이 없으면 macOS에서의 결과입니다. Windows에서는 개발자들이 6.0.0의 후기 테스트 버전에서 추가 기능 관리자로 릴리스 `v6.0.0-rc12`의 추가 기능 세 개(C++ Binding, Reporting, Workflow Designer)를 설치했습니다. 세 개 모두 로드되었습니다. 나머지의 약간 더 이전 빌드도 거기에서 로드되었습니다. Ubuntu에서는 개발자가 추가 기능 관리자로 Workflow Designer와 Code Coverage를 설치했습니다. Workflow Designer는 부동 창 위에 열리는 대화 상자까지 사용해 보았고, Code Coverage는 로드되는 것만 확인했습니다.
 
 | 추가 기능 | 하는 일 | 찾는 위치 | 관찰한 내용 |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # OpenDevelop 사용 설명서
 
-이 설명서는 OpenDevelop으로 프로그램을 작성하는 사람을 위한 것입니다. [지원되는 시스템](installation.md#supported-systems)인 Windows, macOS, Ubuntu에서의 버전 6.0.0을 설명합니다. 다른 Linux 배포판은 최선 노력 지원입니다.
+이 설명서는 OpenDevelop으로 프로그램을 작성하는 사람을 위한 것입니다. [지원되는 시스템](installation.md#supported-systems)인 Windows, macOS, Ubuntu에서의 버전 6.0.2를 설명합니다. 다른 Linux 배포판은 최선 노력 지원입니다.
 
 ## 여기에서 시작 {#start-here}
 

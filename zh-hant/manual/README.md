@@ -1,6 +1,6 @@
 # OpenDevelop 使用手冊
 
-這本手冊是寫給用 OpenDevelop 寫程式的人。內容說明 6.0.0 版。[官方支援的系統](installation.md#supported-systems)是 Windows、macOS 和 Ubuntu，對其他 Linux 發行版只是盡力而為。
+這本手冊是寫給用 OpenDevelop 寫程式的人。內容說明 6.0.2 版。[官方支援的系統](installation.md#supported-systems)是 Windows、macOS 和 Ubuntu，對其他 Linux 發行版只是盡力而為。
 
 ## 從這裡開始 {#start-here}
 

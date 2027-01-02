@@ -1,6 +1,6 @@
 # Användarhandbok för OpenDevelop
 
-Den här handboken är till för dig som använder OpenDevelop för att skriva program. Den beskriver version 6.0.0 på Windows, macOS och Ubuntu, de [system som stöds](installation.md#supported-systems). Andra Linux-distributioner stöds i mån av möjlighet.
+Den här handboken är till för dig som använder OpenDevelop för att skriva program. Den beskriver version 6.0.2 på Windows, macOS och Ubuntu, de [system som stöds](installation.md#supported-systems). Andra Linux-distributioner stöds i mån av möjlighet.
 
 ## Börja här {#start-here}
 

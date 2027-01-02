@@ -29,7 +29,7 @@ The 20 AddIns of `v6.0.1` are together a download of about 240 MB. The Uno and W
 ## The AddIns {#the-addins}
 
 I installed 14 AddIns of `v6.0.1` in OpenDevelop 6.0.1 on macOS (Apple silicon): all but Profiler, Code Coverage, Container Manager, File Type Registerer, Stride Game Studio and C++ Binding. All of them loaded. Where the last column names `v6.0.1`, I saw it there. The rest is from earlier test builds and release candidates, on macOS if no other system is named. On Windows, the developers installed three AddIns of release
-`v6.0.0-rc12` with the AddIn Manager, in a late test version of 6.0.0: C++ Binding, Reporting and Workflow Designer. All three loaded. Slightly older builds of the others loaded there too. Nobody has tried Linux.
+`v6.0.0-rc12` with the AddIn Manager, in a late test version of 6.0.0: C++ Binding, Reporting and Workflow Designer. All three loaded. Slightly older builds of the others loaded there too. On Ubuntu, the developers installed Workflow Designer and Code Coverage with the AddIn Manager: they used Workflow Designer, with its dialogs over a floating window, and Code Coverage only loaded.
 
 | AddIn | What it does | Where to find it | What was seen |
 |---|---|---|---|

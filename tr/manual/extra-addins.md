@@ -22,7 +22,7 @@ Sisteminizi desteklemeyen bir eklenti yüklenmez. macOS'ta **C++ Binding**, "Cpp
 
 ## Eklentiler {#the-addins}
 
-macOS'ta (Apple silicon) OpenDevelop 6.0.1'e `v6.0.1` yayınının 14 eklentisini yükledim: Profil Oluşturucu, Kod Kapsamı, Container Manager, File Type Registerer, Stride Game Studio ve C++ Binding dışında hepsini. Hepsi yüklendi. Son sütunda `v6.0.1` yazan yerlerde bunu o sürümde gördüm. Geri kalanı daha önceki test derlemelerinden ve yayın adaylarından gelir; başka bir sistem belirtilmemişse macOS'tandır. Windows'ta geliştiriciler 6.0.0'ın geç bir test sürümünde Eklenti Yöneticisi ile `v6.0.0-rc12` yayınından üç eklenti yükledi: C++ Binding, Reporting ve Workflow Designer. Üçü de yüklendi. Diğerlerinin biraz daha eski derlemeleri de orada yüklendi. Linux'u kimse denemedi.
+macOS'ta (Apple silicon) OpenDevelop 6.0.1'e `v6.0.1` yayınının 14 eklentisini yükledim: Profil Oluşturucu, Kod Kapsamı, Container Manager, File Type Registerer, Stride Game Studio ve C++ Binding dışında hepsini. Hepsi yüklendi. Son sütunda `v6.0.1` yazan yerlerde bunu o sürümde gördüm. Geri kalanı daha önceki test derlemelerinden ve yayın adaylarından gelir; başka bir sistem belirtilmemişse macOS'tandır. Windows'ta geliştiriciler 6.0.0'ın geç bir test sürümünde Eklenti Yöneticisi ile `v6.0.0-rc12` yayınından üç eklenti yükledi: C++ Binding, Reporting ve Workflow Designer. Üçü de yüklendi. Diğerlerinin biraz daha eski derlemeleri de orada yüklendi. Ubuntu'da geliştiriciler Workflow Designer ve Code Coverage eklentilerini Eklenti Yöneticisi ile yükledi: Workflow Designer, yüzen bir pencerenin üzerinde açılan iletişim kutularıyla birlikte kullanıldı; Code Coverage ise yalnızca yüklendi.
 
 | Eklenti | Ne yapar | Nerede bulunur | Ne görüldü |
 |---|---|---|---|

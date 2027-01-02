@@ -22,7 +22,7 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 ## 增益集清單 {#the-addins}
 
-我在搭載 Apple 晶片的 macOS 上，於 OpenDevelop 6.0.1 中安裝了 `v6.0.1` 的 14 個增益集：除了分析工具、程式碼覆寫率、Container Manager、File Type Registerer、Stride Game Studio 和 C++ Binding 以外的全部增益集。它們全部載入成功。最後一欄提到 `v6.0.1` 的地方，是我在該版本中看到的。其餘內容來自較早的測試版和候選版本，沒有指明其他系統時是在 macOS 上。在 Windows 上，開發者在 6.0.0 的較晚測試版中，用增益集管理器安裝過 `v6.0.0-rc12` 版本的三個增益集：C++ Binding、Reporting 和 Workflow Designer，三個都載入成功。其他增益集稍早的版本在那裡也都能載入。Linux 上沒有人試過。
+我在搭載 Apple 晶片的 macOS 上，於 OpenDevelop 6.0.1 中安裝了 `v6.0.1` 的 14 個增益集：除了分析工具、程式碼覆寫率、Container Manager、File Type Registerer、Stride Game Studio 和 C++ Binding 以外的全部增益集。它們全部載入成功。最後一欄提到 `v6.0.1` 的地方，是我在該版本中看到的。其餘內容來自較早的測試版和候選版本，沒有指明其他系統時是在 macOS 上。在 Windows 上，開發者在 6.0.0 的較晚測試版中，用增益集管理器安裝過 `v6.0.0-rc12` 版本的三個增益集：C++ Binding、Reporting 和 Workflow Designer，三個都載入成功。其他增益集稍早的版本在那裡也都能載入。在 Ubuntu 上，開發者用增益集管理員安裝了 Workflow Designer 和 Code Coverage：Workflow Designer 實際使用過，包括它在浮動視窗上方開啟的對話方塊；Code Coverage 只確認了能載入。
 
 | 增益集 | 功能 | 在哪裡找到 | 試用情況 |
 |---|---|---|---|

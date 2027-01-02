@@ -1,6 +1,6 @@
 # Manualul utilizatorului OpenDevelop
 
-Acest manual este pentru cei care folosesc OpenDevelop ca să scrie programe. El descrie versiunea 6.0.0 pe Windows, macOS și Ubuntu, [sistemele acceptate](installation.md#supported-systems). Pentru alte distribuții Linux facem ce putem, fără garanții.
+Acest manual este pentru cei care folosesc OpenDevelop ca să scrie programe. El descrie versiunea 6.0.2 pe Windows, macOS și Ubuntu, [sistemele acceptate](installation.md#supported-systems). Pentru alte distribuții Linux facem ce putem, fără garanții.
 
 ## Începeți aici {#start-here}
 

@@ -1,6 +1,6 @@
 # Uživatelská příručka OpenDevelopu
 
-Tato příručka je určena lidem, kteří v OpenDevelopu píší programy. Popisuje verzi 6.0.0 ve Windows, macOS a Ubuntu, což jsou [podporované systémy](installation.md#supported-systems). Ostatní distribuce Linuxu jsou podporovány podle možností.
+Tato příručka je určena lidem, kteří v OpenDevelopu píší programy. Popisuje verzi 6.0.2 ve Windows, macOS a Ubuntu, což jsou [podporované systémy](installation.md#supported-systems). Ostatní distribuce Linuxu jsou podporovány podle možností.
 
 ## Začněte zde {#start-here}
 

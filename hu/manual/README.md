@@ -1,6 +1,6 @@
 # Az OpenDevelop felhasználói kézikönyve
 
-Ez a kézikönyv azoknak szól, akik programok írására használják az OpenDevelopot. A 6.0.0-s verziót írja le Windowson, macOS-en és Ubuntun, vagyis a [támogatott rendszereken](installation.md#supported-systems). A többi Linux-disztribúciót lehetőség szerint támogatjuk.
+Ez a kézikönyv azoknak szól, akik programok írására használják az OpenDevelopot. A 6.0.2-es verziót írja le Windowson, macOS-en és Ubuntun, vagyis a [támogatott rendszereken](installation.md#supported-systems). A többi Linux-disztribúciót lehetőség szerint támogatjuk.
 
 ## Kezdje itt {#start-here}
 

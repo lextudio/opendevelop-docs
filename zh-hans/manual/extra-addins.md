@@ -22,7 +22,7 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 ## 插件列表 {#the-addins}
 
-我在搭载 Apple 芯片的 macOS 上，在 OpenDevelop 6.0.1 中安装了 `v6.0.1` 的 14 个插件：除性能探查器、代码覆盖率、Container Manager、File Type Registerer、Stride Game Studio 和 C++ Binding 之外的全部插件。它们全部加载成功。最后一列提到 `v6.0.1` 的地方，是我在该版本中看到的。其余内容来自较早的测试版和候选版本，没有指明其他系统时是在 macOS 上。在 Windows 上，开发者在 6.0.0 的较晚测试版中，用插件管理器安装过 `v6.0.0-rc12` 版本的三个插件：C++ Binding、Reporting 和 Workflow Designer，三个都加载成功。其他插件稍早的版本在那里也都能加载。Linux 上没有人试过。
+我在搭载 Apple 芯片的 macOS 上，在 OpenDevelop 6.0.1 中安装了 `v6.0.1` 的 14 个插件：除性能探查器、代码覆盖率、Container Manager、File Type Registerer、Stride Game Studio 和 C++ Binding 之外的全部插件。它们全部加载成功。最后一列提到 `v6.0.1` 的地方，是我在该版本中看到的。其余内容来自较早的测试版和候选版本，没有指明其他系统时是在 macOS 上。在 Windows 上，开发者在 6.0.0 的较晚测试版中，用插件管理器安装过 `v6.0.0-rc12` 版本的三个插件：C++ Binding、Reporting 和 Workflow Designer，三个都加载成功。其他插件稍早的版本在那里也都能加载。在 Ubuntu 上，开发者用插件管理器安装了 Workflow Designer 和 Code Coverage：Workflow Designer 实际用过，包括它在浮动窗口上方打开的对话框；Code Coverage 只确认了能加载。
 
 | 插件 | 功能 | 在哪里找到 | 试用情况 |
 |---|---|---|---|

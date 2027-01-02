@@ -1,6 +1,6 @@
 # Podręcznik użytkownika OpenDevelop
 
-Ten podręcznik jest przeznaczony dla osób, które piszą programy w OpenDevelop. Opisuje wersję 6.0.0 w systemach Windows, macOS i Ubuntu, czyli w [obsługiwanych systemach](installation.md#supported-systems). Inne dystrybucje systemu Linux są obsługiwane w miarę możliwości.
+Ten podręcznik jest przeznaczony dla osób, które piszą programy w OpenDevelop. Opisuje wersję 6.0.2 w systemach Windows, macOS i Ubuntu, czyli w [obsługiwanych systemach](installation.md#supported-systems). Inne dystrybucje systemu Linux są obsługiwane w miarę możliwości.
 
 ## Zacznij tutaj {#start-here}
 

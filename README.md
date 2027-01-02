@@ -14,7 +14,7 @@ macOS and Linux. Read it at [opendevelop.net](https://opendevelop.net), or here.
 The features and the installation are also in
 [Simplified Chinese](zh-hans/features/README.md) and [Traditional Chinese](zh-hant/features/README.md).
 
-The documentation describes OpenDevelop 6.0.0. Earlier versions can differ.
+The documentation describes OpenDevelop 6.0.2. Earlier versions can differ.
 
 Design notes, build instructions and release notes are in the
 [OpenDevelop repository](https://github.com/lextudio/OpenDevelop), next to the code they describe.

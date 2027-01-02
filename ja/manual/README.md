@@ -1,6 +1,6 @@
 # OpenDevelop ユーザー マニュアル
 
-このマニュアルは、OpenDevelop を使ってプログラムを書く人のためのものです。[サポートされるシステム](installation.md#supported-systems)である Windows、macOS、Ubuntu 上のバージョン 6.0.0 について説明します。その他の Linux ディストリビューションはベスト エフォートです。
+このマニュアルは、OpenDevelop を使ってプログラムを書く人のためのものです。[サポートされるシステム](installation.md#supported-systems)である Windows、macOS、Ubuntu 上のバージョン 6.0.2 について説明します。その他の Linux ディストリビューションはベスト エフォートです。
 
 ## ここから始める {#start-here}
 

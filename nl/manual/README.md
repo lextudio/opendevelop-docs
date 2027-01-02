@@ -1,6 +1,6 @@
 # Gebruikershandleiding van OpenDevelop
 
-Deze handleiding is voor mensen die OpenDevelop gebruiken om programma’s te schrijven. De handleiding beschrijft versie 6.0.0 op Windows, macOS en Ubuntu, de [ondersteunde systemen](installation.md#supported-systems). Andere Linux-distributies worden naar beste vermogen ondersteund.
+Deze handleiding is voor mensen die OpenDevelop gebruiken om programma’s te schrijven. De handleiding beschrijft versie 6.0.2 op Windows, macOS en Ubuntu, de [ondersteunde systemen](installation.md#supported-systems). Andere Linux-distributies worden naar beste vermogen ondersteund.
 
 ## Begin hier {#start-here}
 

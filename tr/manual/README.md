@@ -1,6 +1,6 @@
 # OpenDevelop kullanıcı el kitabı
 
-Bu el kitabı, program yazmak için OpenDevelop kullananlar içindir. [Desteklenen sistemler](installation.md#supported-systems) olan Windows, macOS ve Ubuntu'daki 6.0.0 sürümünü anlatır. Diğer Linux dağıtımları olanaklar ölçüsünde desteklenir.
+Bu el kitabı, program yazmak için OpenDevelop kullananlar içindir. [Desteklenen sistemler](installation.md#supported-systems) olan Windows, macOS ve Ubuntu'daki 6.0.2 sürümünü anlatır. Diğer Linux dağıtımları olanaklar ölçüsünde desteklenir.
 
 ## Buradan başlayın {#start-here}
 

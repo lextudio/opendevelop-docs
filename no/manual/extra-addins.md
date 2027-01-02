@@ -22,7 +22,7 @@ De 20 tilleggene i `v6.0.1` er til sammen en nedlasting på rundt 240 MB. Uno- o
 
 ## Tilleggene {#the-addins}
 
-Jeg installerte 14 tillegg fra `v6.0.1` i OpenDevelop 6.0.1 på macOS (Apple silicon): alle unntatt Profiler, Code Coverage, Container Manager, File Type Registerer, Stride Game Studio og C++ Binding. Alle ble lastet inn. Der den siste kolonnen nevner `v6.0.1`, så jeg det der. Resten er fra tidligere testbygg og utgivelseskandidater, på macOS hvis det ikke nevnes et annet system. På Windows installerte utviklerne tre tillegg fra utgivelsen `v6.0.0-rc12` med Tilleggsadministrasjon, i en sen testversjon av 6.0.0: C++ Binding, Reporting og Workflow Designer. Alle tre ble lastet inn. Litt eldre bygg av de andre ble også lastet inn der. Ingen har prøvd Linux.
+Jeg installerte 14 tillegg fra `v6.0.1` i OpenDevelop 6.0.1 på macOS (Apple silicon): alle unntatt Profiler, Code Coverage, Container Manager, File Type Registerer, Stride Game Studio og C++ Binding. Alle ble lastet inn. Der den siste kolonnen nevner `v6.0.1`, så jeg det der. Resten er fra tidligere testbygg og utgivelseskandidater, på macOS hvis det ikke nevnes et annet system. På Windows installerte utviklerne tre tillegg fra utgivelsen `v6.0.0-rc12` med Tilleggsadministrasjon, i en sen testversjon av 6.0.0: C++ Binding, Reporting og Workflow Designer. Alle tre ble lastet inn. Litt eldre bygg av de andre ble også lastet inn der. På Ubuntu installerte utviklerne Workflow Designer og Code Coverage med Tilleggsadministrasjon: Workflow Designer ble brukt, med dialogboksene over et flytende vindu, og Code Coverage ble bare lastet inn.
 
 | Tillegg | Hva det gjør | Hvor du finner det | Hva som ble sett |
 |---|---|---|---|

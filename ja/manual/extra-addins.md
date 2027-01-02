@@ -22,7 +22,7 @@ OpenDevelop 6.0 は、最初から `lextudio/opendevelop-addins` を信頼して
 
 ## アドインの一覧 {#the-addins}
 
-私は Apple シリコン搭載の macOS で、`v6.0.1` のアドインのうち 14 個を OpenDevelop 6.0.1 にインストールしました。Profiler、Code Coverage、Container Manager、File Type Registerer、Stride Game Studio、C++ Binding を除くすべてです。すべて読み込まれました。最後の列に `v6.0.1` とある場合は、そのリリースで私が確認したものです。それ以外は以前のテスト ビルドとリリース候補版によるもので、ほかのシステム名がなければ macOS でのことです。Windows では、開発者が 6.0.0 の後期のテスト版で、アドイン マネージャーを使ってリリース `v6.0.0-rc12` の 3 つのアドイン (C++ Binding、Reporting、Workflow Designer) をインストールしました。3 つとも読み込まれました。その他のアドインは、少し古いビルドがそこでも読み込まれました。Linux は誰も試していません。
+私は Apple シリコン搭載の macOS で、`v6.0.1` のアドインのうち 14 個を OpenDevelop 6.0.1 にインストールしました。Profiler、Code Coverage、Container Manager、File Type Registerer、Stride Game Studio、C++ Binding を除くすべてです。すべて読み込まれました。最後の列に `v6.0.1` とある場合は、そのリリースで私が確認したものです。それ以外は以前のテスト ビルドとリリース候補版によるもので、ほかのシステム名がなければ macOS でのことです。Windows では、開発者が 6.0.0 の後期のテスト版で、アドイン マネージャーを使ってリリース `v6.0.0-rc12` の 3 つのアドイン (C++ Binding、Reporting、Workflow Designer) をインストールしました。3 つとも読み込まれました。その他のアドインは、少し古いビルドがそこでも読み込まれました。Ubuntu では、開発者がアドイン マネージャーで Workflow Designer と Code Coverage をインストールしました。Workflow Designer はフローティング ウィンドウの上に開くダイアログを含めて実際に使い、Code Coverage は読み込まれることだけを確認しました。
 
 | アドイン | 機能 | 開き方 | 確認できたこと |
 |---|---|---|---|

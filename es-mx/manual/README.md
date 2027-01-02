@@ -1,6 +1,6 @@
 # Manual del usuario de OpenDevelop
 
-Este manual es para quienes usan OpenDevelop para escribir programas. Describe la versión 6.0.0 en Windows, macOS y Ubuntu, los [sistemas compatibles](installation.md#supported-systems). En otras distribuciones de Linux, el soporte es el mejor posible, sin garantía.
+Este manual es para quienes usan OpenDevelop para escribir programas. Describe la versión 6.0.2 en Windows, macOS y Ubuntu, los [sistemas compatibles](installation.md#supported-systems). En otras distribuciones de Linux, el soporte es el mejor posible, sin garantía.
 
 ## Empiece aquí {#start-here}
 

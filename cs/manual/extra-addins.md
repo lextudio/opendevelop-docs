@@ -22,7 +22,7 @@ Doplněk, který nepodporuje váš systém, se nenainstaluje. V macOS zobrazí *
 
 ## Doplňky {#the-addins}
 
-Nainstaloval jsem 14 doplňků z vydání `v6.0.1` do OpenDevelopu 6.0.1 v macOS (čip Apple): všechny kromě Profiler, Pokrytí kódu, Container Manager, File Type Registerer, Stride Game Studio a C++ Binding. Všechny se načetly. Kde poslední sloupec uvádí `v6.0.1`, viděl jsem to v tomto vydání. Zbytek pochází z dřívějších testovacích sestavení a kandidátů na vydání, z macOS, pokud není uveden jiný systém. Ve Windows vývojáři nainstalovali Správcem doplňků tři doplňky z vydání `v6.0.0-rc12` do pozdní testovací verze 6.0.0: C++ Binding, Reporting a Workflow Designer. Všechny tři se načetly. O něco starší sestavení ostatních se tam také načetla. Linux nikdo nezkoušel.
+Nainstaloval jsem 14 doplňků z vydání `v6.0.1` do OpenDevelopu 6.0.1 v macOS (čip Apple): všechny kromě Profiler, Pokrytí kódu, Container Manager, File Type Registerer, Stride Game Studio a C++ Binding. Všechny se načetly. Kde poslední sloupec uvádí `v6.0.1`, viděl jsem to v tomto vydání. Zbytek pochází z dřívějších testovacích sestavení a kandidátů na vydání, z macOS, pokud není uveden jiný systém. Ve Windows vývojáři nainstalovali Správcem doplňků tři doplňky z vydání `v6.0.0-rc12` do pozdní testovací verze 6.0.0: C++ Binding, Reporting a Workflow Designer. Všechny tři se načetly. O něco starší sestavení ostatních se tam také načetla. V Ubuntu vývojáři nainstalovali Workflow Designer a Code Coverage pomocí Správce doplňků: Workflow Designer použili, včetně jeho dialogových oken nad plovoucím oknem, a Code Coverage se pouze načetl.
 
 | Doplněk | Co dělá | Kde ho najdete | Co se ukázalo |
 |---|---|---|---|

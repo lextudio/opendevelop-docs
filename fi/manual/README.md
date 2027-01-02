@@ -1,6 +1,6 @@
 # OpenDevelopin käyttöohje
 
-Tämä käyttöohje on niille, jotka kirjoittavat ohjelmia OpenDevelopilla. Se kuvaa versiota 6.0.0 [tuetuissa järjestelmissä](installation.md#supported-systems) eli Windowsissa, macOS:ssä ja Ubuntussa. Muita Linux-jakeluita tuetaan parhaan kyvyn mukaan.
+Tämä käyttöohje on niille, jotka kirjoittavat ohjelmia OpenDevelopilla. Se kuvaa versiota 6.0.2 [tuetuissa järjestelmissä](installation.md#supported-systems) eli Windowsissa, macOS:ssä ja Ubuntussa. Muita Linux-jakeluita tuetaan parhaan kyvyn mukaan.
 
 ## Aloita tästä {#start-here}
 

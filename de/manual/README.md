@@ -1,6 +1,6 @@
 # OpenDevelop-Benutzerhandbuch
 
-Dieses Handbuch ist für alle, die mit OpenDevelop Programme schreiben. Es beschreibt Version 6.0.0 unter
+Dieses Handbuch ist für alle, die mit OpenDevelop Programme schreiben. Es beschreibt Version 6.0.2 unter
 Windows, macOS und Ubuntu, den [unterstützten Systemen](installation.md#supported-systems). Andere Linux-Distributionen werden nach bestem Bemühen berücksichtigt.
 
 ## Hier beginnen {#start-here}
