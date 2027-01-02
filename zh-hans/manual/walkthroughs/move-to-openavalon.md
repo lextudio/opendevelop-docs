@@ -15,7 +15,7 @@
 打开解决方案。在“项目”面板中右键单击项目，选择“编辑项目文件”。把第一行换成下面这一行，其他内容不变，然后保存文件：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.245">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.247">
 ```
 
 ## 3. 生成项目 {#build}

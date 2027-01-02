@@ -15,7 +15,7 @@ Geri dönebilmek için çalışmanızı commit edin. Proje SDK stilinde olmalı 
 Çözümü açın. "Projeler" panelinde projeye sağ tıklayın ve "Proje Dosyasını Düzenle" seçeneğini belirleyin. İlk satırı bununla değiştirin, başka hiçbir şeyi değiştirmeyin ve dosyayı kaydedin:
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.245">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.247">
 ```
 
 ## 3. Derleyin {#build}

@@ -15,7 +15,7 @@
 開啟方案。在「專案」面板中對專案按右鍵，選擇「編輯專案檔」。把第一行換成下面這一行，其他內容不變，然後儲存檔案：
 
 ```xml
-<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.245">
+<Project Sdk="OpenAvalon.Sdk/12.0.0-preview.247">
 ```
 
 ## 3. 建置專案 {#build}
