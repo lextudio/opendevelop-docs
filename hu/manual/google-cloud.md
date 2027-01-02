@@ -2,7 +2,7 @@
 
 A Google Cloud kiegészítő megmutatja a Google Cloud parancssori eszköz (`gcloud`) állapotát, felsorolja a Cloud Run-szolgáltatásait és azok naplóit, és Cloud Runra telepít egy projektet. A `gcloud` előtérrendszere: nem tartalmazza, és sosem kér vagy tárol jelszót vagy tokent.
 
-> **Új és előzetes.** A kiegészítő az [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) tárházban található, és még nincs kiadásban. Ha már benne lesz, telepítse a **Kiegészítőkezelőből**, az [Extra kiegészítők](extra-addins.md) leírása szerint.
+> **Új és előzetes.** A kiegészítő az [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) `v6.0.2` kiadásának része, és az OpenDevelop 6.0.0-s és újabb verzióival működik. Telepítse a **Kiegészítőkezelőből**, az [Extra kiegészítők](extra-addins.md) leírása szerint.
 
 ## Amire előbb szüksége lesz {#what-you-need-first}
 
@@ -15,6 +15,8 @@ A Google Cloud kiegészítő megmutatja a Google Cloud parancssori eszköz (`gcl
 Ha a `gcloud` olyan helyre van telepítve, ahol a kiegészítő nem keresi, válassza ki az **Eszközök > Beállítások > Eszközök > Google Cloud** lapon. A lap megmutatja, mit talál az automatikus keresés. Hagyja üresen a mezőt, ha azt szeretné használni. A kiválasztott fájlt kizárólagosan használja: ha nem létezik, a Google Cloud ablak ezt jelzi, és nem használ másik `gcloud` programot.
 
 ## A szolgáltatások megtekintése {#look-at-your-services}
+
+Az OpenDevelop 6.0.2-es és korábbi verzióiban az ablak az első megnyitáskor elavult tippet mutathat. Az OpenDevelop 6.0.3 ezt kijavítja.
 
 1. Válassza az **Eszközök > Google Cloud...** parancsot. Az ablak megmutatja a `gcloud` verzióját, a fiókot, a projektet, a régiót és azt, hogy léteznek-e Application Default Credentials hitelesítő adatok.
 2. Ha nincs fiók, válassza a **Sign In (gcloud)...** parancsot. Ez a `gcloud auth login` parancsot futtatja a **Terminál** panelen, és Ön a böngészőben jelentkezik be, ahogyan a `gcloud` kéri.

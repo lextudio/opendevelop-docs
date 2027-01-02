@@ -5569,6 +5569,24 @@
         <target>[C++ projeleri](cpp-<mrk id="m1" translate="no">projects.md</mrk>): Windows'ta neler yüklenmeli ve hata iletileri ne anlama geliyor.</target>
       </segment>
     </unit>
+    <unit id="u-2dcbf43b052c" name="write-code/8be24c33b64d" its:tool="Claude Sonnet 5.6" lx:written="3380f72251f2">
+      <segment state="translated">
+        <source>[Python](<mrk id="m1" translate="no">python.md</mrk>): completion, running, debugging and tests for Python (preview AddIn).</source>
+        <target>[Python](<mrk id="m1" translate="no">python.md</mrk>): Python için tamamlama, çalıştırma, hata ayıklama ve testler (önizleme eklentisi).</target>
+      </segment>
+    </unit>
+    <unit id="u-cf10e8f4abfc" name="write-code/7603a425e6ba" its:tool="Claude Sonnet 5.6" lx:written="d35c48a89c4f">
+      <segment state="translated">
+        <source>[PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>): write, run and debug scripts and Pester tests (preview AddIn).</source>
+        <target>[PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>): betik ve Pester testi yazma, çalıştırma ve hata ayıklama (önizleme eklentisi).</target>
+      </segment>
+    </unit>
+    <unit id="u-77ad55feac2e" name="write-code/8d3278a24851" its:tool="Claude Sonnet 5.6" lx:written="e9360ae15931">
+      <segment state="translated">
+        <source>[<mrk id="m1" translate="no">.NET</mrk> MAUI designer](maui-<mrk id="m2" translate="no">designer.md</mrk>): design MAUI pages on macOS, Windows and Linux (preview AddIn).</source>
+        <target>[<mrk id="m1" translate="no">.NET</mrk> MAUI tasarımcısı](maui-<mrk id="m2" translate="no">designer.md</mrk>): macOS, Windows ve Linux'ta MAUI sayfaları tasarlayın (önizleme eklentisi).</target>
+      </segment>
+    </unit>
     <unit id="u-1e01bb6ef39d" name="#build-run-and-test" its:tool="Claude Opus 5.6" lx:written="0064134503a6">
       <segment state="translated">
         <source>Build, run and test</source>
@@ -6611,10 +6629,10 @@
         <target>[Aspire](<mrk id="m1" translate="no">https://aspire.dev/)</mrk>, tek bir C# projesi olan **AppHost** üzerinden bir dizi hizmeti başlatır. Aspire eklentisi bu tür uygulamaları oluşturur ve kendi `<mrk id="m2" translate="no">aspire</mrk>` komut satırı aracınızla OpenDevelop'tan çalıştırır.</target>
       </segment>
     </unit>
-    <unit id="u-aa52fcd46d0f" name="aspire/5e618c0f0624" its:tool="Claude Sonnet 5.6" lx:written="ea9aff9ea07b">
+    <unit id="u-aa52fcd46d0f" name="aspire/5e618c0f0624" its:tool="Claude Sonnet 5.6" lx:written="9a9e8d3e9687">
       <segment state="translated">
-        <source>This is not released yet. The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not listed in the AddIn Manager. It needs OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> or newer.</source>
-        <target>Bu henüz yayınlanmadı. Eklenti [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> deposundadır ve Eklenti Yöneticisi'nde listelenmez. OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> veya daha yenisini gerektirir.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Yeni ve önizleme.** Eklenti, [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> deposunun `<mrk id="m1" translate="no">v6.0.2</mrk>` yayınının bir parçasıdır ve OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> ve sonrasıyla çalışır. [Ek eklentiler](extra-<mrk id="m4" translate="no">addins.md</mrk>) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.</target>
       </segment>
     </unit>
     <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="314f4b6a750b">
@@ -7095,10 +7113,10 @@
         <target>AWS Lambda eklentisi, AWS komut satırı aracının (`<mrk id="m1" translate="no">aws</mrk>`) durumunu gösterir, Lambda işlevlerinizi ve günlüklerini listeler ve bir projeyi Lambda'ya dağıtır. `<mrk id="m2" translate="no">aws</mrk>` ve `dotnet lambda` için bir ön uçtur: ikisini de içermez ve asla bir parola, anahtar veya belirteç istemez ya da saklamaz.</target>
       </segment>
     </unit>
-    <unit id="u-b176ebe21f78" name="aws-lambda/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="04f5d37a90d7">
+    <unit id="u-b176ebe21f78" name="aws-lambda/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="9a9e8d3e9687">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**Yeni ve önizleme.** Eklenti [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> deposundadır ve henüz bir yayında yoktur. Yayınlandığında [Ek eklentiler](extra-<mrk id="m2" translate="no">addins.md</mrk>) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Yeni ve önizleme.** Eklenti, [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> deposunun `<mrk id="m1" translate="no">v6.0.2</mrk>` yayınının bir parçasıdır ve OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> ve sonrasıyla çalışır. [Ek eklentiler](extra-<mrk id="m4" translate="no">addins.md</mrk>) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="9433e465ee70">
@@ -7199,10 +7217,10 @@
         <target>Azure Functions eklentisi, Azure Functions Core Tools (`<mrk id="m1" translate="no">func</mrk>`) ile Azure Functions projeleri oluşturur, işlev ekler, onları bilgisayarınızda çalıştırır ve Azurite depolama öykünücüsünü başlatır. Her şey yerel olarak çalışır: Azure hesabı gerekmez ve Azure'a hiçbir şey dağıtılmaz.</target>
       </segment>
     </unit>
-    <unit id="u-195c045c8da2" name="azure-functions/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="04f5d37a90d7">
+    <unit id="u-195c045c8da2" name="azure-functions/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="9a9e8d3e9687">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**Yeni ve önizleme.** Eklenti [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> deposundadır ve henüz bir yayında yoktur. Yayınlandığında [Ek eklentiler](extra-<mrk id="m2" translate="no">addins.md</mrk>) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Yeni ve önizleme.** Eklenti, [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> deposunun `<mrk id="m1" translate="no">v6.0.2</mrk>` yayınının bir parçasıdır ve OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> ve sonrasıyla çalışır. [Ek eklentiler](extra-<mrk id="m4" translate="no">addins.md</mrk>) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="9433e465ee70">
@@ -7619,10 +7637,10 @@
         <target>Sohbet ve yapay zekâ ile kod tamamlama</target>
       </segment>
     </unit>
-    <unit id="u-9683d7c872b5" name="chat-and-ai-code-completion/6848fd50d2cf" its:tool="Claude Sonnet 5.6" lx:written="bacab5b47600">
+    <unit id="u-9683d7c872b5" name="chat-and-ai-code-completion/6848fd50d2cf" its:tool="Claude Sonnet 5.6" lx:written="5f58fafbd2e5">
       <segment state="translated">
-        <source>The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex, Claude Code and OpenCode command line tools, which you install and sign in to yourself. What you send, and the code around it, goes to the service of the tool that you use, under its terms.</source>
-        <target>Sohbet penceresi OpenDevelop'un bir parçasıdır. Bir yapay zekâ modeliyle birlikte gelmez. Kendiniz yükleyip oturum açtığınız Codex, Claude Code ve OpenCode komut satırı araçlarıyla çalışır. Gönderdiğiniz şey ve çevresindeki kod, kullandığınız aracın hizmetine, onun koşulları altında gider.</target>
+        <source>The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex, Claude Code and OpenCode command line tools, which you install and sign in to yourself. The AddIn [Copilot CLI for Chat](<mrk id="m1" translate="no">#github</mrk>-copilot) adds GitHub Copilot. What you send, and the code around it, goes to the service of the tool that you use, under its terms.</source>
+        <target>Sohbet penceresi OpenDevelop'un bir parçasıdır. Bir yapay zekâ modeliyle birlikte gelmez. Kendiniz yükleyip oturum açtığınız Codex, Claude Code ve OpenCode komut satırı araçlarıyla çalışır. [Copilot CLI for Chat](<mrk id="m1" translate="no">#github</mrk>-copilot) eklentisi GitHub Copilot'u ekler. Gönderdiğiniz şey ve çevresindeki kod, kullandığınız aracın hizmetine, onun koşulları altında gider.</target>
       </segment>
     </unit>
     <unit id="u-d0bdd6d71538" name="#chat" its:tool="Claude Sonnet 5.6" lx:written="df115500233f">
@@ -7647,6 +7665,18 @@
       <segment state="translated">
         <source>You can also give the agents your own MCP servers, once for all of them, in **Tools &gt; Options &gt; Tools &gt; MCP Servers**. A `<mrk id="m1" translate="no">.mcp.json</mrk>` file in the folder of the open solution adds its servers when you [trust the folder](workspace-<mrk id="m2" translate="no">trust.md</mrk>). I have not tried this.</source>
         <target>Ayrıca **Araçlar &gt; Seçenekler &gt; Araçlar &gt; MCP Sunucuları** altından ajanların hepsine bir kez kendi MCP sunucularınızı verebilirsiniz. Açık çözümün klasöründeki bir `<mrk id="m1" translate="no">.mcp.json</mrk>` dosyası, [klasöre güvendiğinizde](workspace-<mrk id="m2" translate="no">trust.md</mrk>) sunucularını ekler. Bunu denemedim.</target>
+      </segment>
+    </unit>
+    <unit id="u-e101714f53f3" name="#github-copilot" its:tool="Claude Sonnet 5.6" lx:written="ed249d417dcd">
+      <segment state="translated">
+        <source>GitHub Copilot</source>
+        <target>GitHub Copilot</target>
+      </segment>
+    </unit>
+    <unit id="u-182937548c40" name="github-copilot/b31311486a33" its:tool="Claude Sonnet 5.6" lx:written="92547fe415ec">
+      <segment state="translated">
+        <source>The AddIn **Copilot CLI for Chat**, from [Extra AddIns](extra-<mrk id="m1" translate="no">addins.md</mrk>), adds GitHub Copilot CLI to the agents of the Chat window. Install Copilot CLI <mrk id="m2" translate="no">1.0</mrk> or later with `npm install <mrk id="m3" translate="no">-g</mrk> <mrk id="m4" translate="no">@github/copilot</mrk>` and sign in with `copilot login`. If OpenDevelop does not find it, set the variable `<mrk id="m5" translate="no">OD_COPILOT_BIN</mrk>` to its full path. The developers installed the AddIn in OpenDevelop <mrk id="m6" translate="no">6.0.2</mrk> on Ubuntu and found Copilot CLI in the list of agents, marked as not installed. A conversation with it was not tried.</source>
+        <target>[Ek eklentiler](extra-<mrk id="m1" translate="no">addins.md</mrk>) arasındaki **Copilot CLI for Chat** eklentisi, GitHub Copilot CLI'yi Sohbet penceresinin aracılarına ekler. `npm install <mrk id="m3" translate="no">-g</mrk> <mrk id="m4" translate="no">@github/copilot</mrk>` ile Copilot CLI <mrk id="m2" translate="no">1.0</mrk> veya daha yenisini yükleyin ve `copilot login` ile oturum açın. OpenDevelop onu bulamazsa `<mrk id="m5" translate="no">OD_COPILOT_BIN</mrk>` değişkenini tam yoluna ayarlayın. Geliştiriciler eklentiyi Ubuntu'da OpenDevelop <mrk id="m6" translate="no">6.0.2</mrk>'ye yükledi ve Copilot CLI'yi aracılar listesinde yüklü değil olarak işaretlenmiş halde buldu. Onunla bir konuşma denenmedi.</target>
       </segment>
     </unit>
     <unit id="u-54baf8ac661e" name="#ai-code-completion" its:tool="Claude Sonnet 5.6" lx:written="c471f5e39a9f">
@@ -10825,16 +10855,16 @@
         <target>OpenDevelop'u yeniden başlatın. Eklenti yeniden başlatmadan sonra yüklenir.</target>
       </segment>
     </unit>
-    <unit id="u-0272a076a934" name="install-them/b0916ab10c0f" its:tool="Claude Sonnet 5.6" lx:written="803d77a0f37f">
+    <unit id="u-0272a076a934" name="install-them/b0916ab10c0f" its:tool="Claude Sonnet 5.6" lx:written="907ba8f022a5">
       <segment state="translated">
-        <source>The manager offers the newest release of the repository. If it still shows an older one, choose **Refresh**: the list can come from an earlier visit.</source>
-        <target>Yönetici deponun en yeni yayınını sunar. Hâlâ eski birini gösteriyorsa **Yenile**'yi seçin: liste önceki bir ziyaretten gelebilir.</target>
+        <source>The manager offers the newest release of the repository. If it still shows an older one, or does not show a new AddIn, choose **Refresh**: the list can come from an earlier visit.</source>
+        <target>Yönetici deponun en yeni yayınını sunar. Hâlâ eski birini gösteriyorsa veya yeni bir eklentiyi göstermiyorsa **Yenile**'yi seçin: liste önceki bir ziyaretten gelebilir.</target>
       </segment>
     </unit>
-    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="15c463da815f">
+    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="967097445eeb">
       <segment state="translated">
-        <source>The current release is `<mrk id="m1" translate="no">v6.0.1</mrk>`. It is the first stable release of these AddIns, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. Its [release notes](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
-        <target>Güncel yayın `<mrk id="m1" translate="no">v6.0.1</mrk>`'dir. Bu, söz konusu eklentilerin ilk kararlı yayınıdır ve OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> ve sonrasıyla çalışır. [Yayın notları](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> değişiklikleri ve bilinen sorunları listeler.</target>
+        <source>The current release is `<mrk id="m1" translate="no">v6.0.2</mrk>`, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. It adds nine AddIns: Python, PowerShell, the Firefox debugger, the <mrk id="m3" translate="no">.NET</mrk> MAUI designer, Aspire, Azure Functions, AWS Lambda, Google Cloud and Copilot CLI for Chat. The other AddIns are the same as in `<mrk id="m4" translate="no">v6.0.1</mrk>`. The release notes of [<mrk id="m5" translate="no">v6.0.2</mrk>](<mrk id="m6" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)</mrk> and [<mrk id="m7" translate="no">v6.0.1</mrk>](<mrk id="m8" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
+        <target>Güncel yayın `<mrk id="m1" translate="no">v6.0.2</mrk>`'dir ve OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> ve sonrasıyla çalışır. Dokuz eklenti ekler: Python, PowerShell, Firefox hata ayıklayıcısı, <mrk id="m3" translate="no">.NET</mrk> MAUI tasarımcısı, Aspire, Azure Functions, AWS Lambda, Google Cloud ve Copilot CLI for Chat. Diğer eklentiler `<mrk id="m4" translate="no">v6.0.1</mrk>`'deki ile aynıdır. [<mrk id="m5" translate="no">v6.0.2</mrk>](<mrk id="m6" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)</mrk> ve [<mrk id="m7" translate="no">v6.0.1</mrk>](<mrk id="m8" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> yayın notları değişiklikleri ve bilinen sorunları listeler.</target>
       </segment>
     </unit>
     <unit id="u-518e4a002484" name="install-them/a7d0981a2fb6" its:tool="Claude Sonnet 5.6" lx:written="9749e446e7d4">
@@ -10843,10 +10873,10 @@
         <target>Sisteminizi desteklemeyen bir eklenti yüklenmez. macOS'ta **C++ Binding**, "Cpp Binding cannot be installed here: it supports only windows, and this is macos." gösterir. **File Type Registerer** da macOS'ta yüklenmez.</target>
       </segment>
     </unit>
-    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="a32ca385da79">
+    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="423c5657ca9d">
       <segment state="translated">
-        <source>The 20 AddIns of `<mrk id="m1" translate="no">v6.0.1</mrk>` are together a download of about 240 MB. The Uno and WinUI designer is 117 MB of it, and Stride Game Studio 70 MB.</source>
-        <target>`<mrk id="m1" translate="no">v6.0.1</mrk>`'in 20 eklentisi birlikte yaklaşık 240 MB'lık bir indirmedir. Bunun 117 MB'ı Uno ve WinUI tasarımcısı, 70 MB'ı Stride Game Studio'dur.</target>
+        <source>The 29 AddIns of `<mrk id="m1" translate="no">v6.0.2</mrk>` are together a download of about 330 MB. The Uno and WinUI designer is 117 MB of it, the <mrk id="m2" translate="no">.NET</mrk> MAUI designer 87 MB and Stride Game Studio 70 MB.</source>
+        <target>`<mrk id="m1" translate="no">v6.0.2</mrk>`'nin 29 eklentisi birlikte yaklaşık 330 MB'lık bir indirmedir. Bunun 117 MB'ı Uno ve WinUI tasarımcısı, 87 MB'ı <mrk id="m2" translate="no">.NET</mrk> MAUI tasarımcısı, 70 MB'ı ise Stride Game Studio'dur.</target>
       </segment>
     </unit>
     <unit id="u-a31cfe3ce2a8" name="#the-addins" its:tool="Claude Sonnet 5.6" lx:written="2c8d8cd444eb">
@@ -10865,6 +10895,36 @@
       <segment state="translated">
         <source>| AddIn | What it does | Where to find it | What was seen |</source>
         <target>| Eklenti | Ne yapar | Nerede bulunur | Ne görüldü |</target>
+      </segment>
+    </unit>
+    <unit id="u-d65956ab2e1b" name="the-addins/5945129a4206" its:tool="Claude Sonnet 5.6" lx:written="0d208febad94">
+      <segment state="translated">
+        <source>| [Python](<mrk id="m1" translate="no">python.md</mrk>) | Completion, running, debugging and tests for Python | Open a `<mrk id="m2" translate="no">.py</mrk>` file | Colors and the message about ty |</source>
+        <target>| [Python](<mrk id="m1" translate="no">python.md</mrk>) | Python için tamamlama, çalıştırma, hata ayıklama ve testler | Bir `<mrk id="m2" translate="no">.py</mrk>` dosyası açın | Renkler ve ty ile ilgili ileti |</target>
+      </segment>
+    </unit>
+    <unit id="u-03285a7b78c4" name="the-addins/0a83494f4a5c" its:tool="Claude Sonnet 5.6" lx:written="0ddec1fd6a01">
+      <segment state="translated">
+        <source>| [PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>) | Completion, running and debugging of scripts | Open a `<mrk id="m2" translate="no">.ps1</mrk>` file | Completion works |</source>
+        <target>| [PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>) | Betiklerde tamamlama, çalıştırma ve hata ayıklama | Bir `<mrk id="m2" translate="no">.ps1</mrk>` dosyası açın | Tamamlama çalışıyor |</target>
+      </segment>
+    </unit>
+    <unit id="u-f9c827eb2cbe" name="the-addins/a1e28243e101" its:tool="Claude Sonnet 5.6" lx:written="bccd7c74cda3">
+      <segment state="translated">
+        <source>| [Firefox debugger](web-<mrk id="m1" translate="no">projects.md</mrk>#debug-in-firefox) | Debugs pages in Firefox | A `<mrk id="m2" translate="no">launch.json</mrk>` configuration of type `<mrk id="m3" translate="no">firefox</mrk>` | Is offered for a folder |</source>
+        <target>| [Firefox hata ayıklayıcısı](web-<mrk id="m1" translate="no">projects.md</mrk>#debug-in-<mrk id="m3" translate="no">firefox</mrk>) | Firefox'ta sayfalarda hata ayıklar | `firefox` türünde bir `<mrk id="m2" translate="no">launch.json</mrk>` yapılandırması | Bir klasör için sunuluyor |</target>
+      </segment>
+    </unit>
+    <unit id="u-1777454c5d78" name="the-addins/bb85c78394bb" its:tool="Claude Sonnet 5.6" lx:written="0ac6a7bec004">
+      <segment state="translated">
+        <source>| [<mrk id="m1" translate="no">.NET</mrk> MAUI designer](maui-<mrk id="m2" translate="no">designer.md</mrk>) | Designs MAUI pages | Open a MAUI `<mrk id="m3" translate="no">.xaml</mrk>` file | Works, with gaps |</source>
+        <target>| [<mrk id="m1" translate="no">.NET</mrk> MAUI tasarımcısı](maui-<mrk id="m2" translate="no">designer.md</mrk>) | MAUI sayfaları tasarlar | Bir MAUI `<mrk id="m3" translate="no">.xaml</mrk>` dosyası açın | Eksiklerle çalışıyor |</target>
+      </segment>
+    </unit>
+    <unit id="u-f6d22aec9fbc" name="the-addins/7d8554584fb7" its:tool="Claude Sonnet 5.6" lx:written="447e99ca1ef2">
+      <segment state="translated">
+        <source>| [Copilot CLI for Chat](<mrk id="m1" translate="no">chat.md</mrk>#github-copilot) | Adds GitHub Copilot to Chat | **View &gt; Chat** | Is listed as an agent |</source>
+        <target>| [Copilot CLI for Chat](<mrk id="m1" translate="no">chat.md</mrk>#github-copilot) | Sohbet'e GitHub Copilot'u ekler | **Görünüm &gt; Sohbet** | Aracı olarak listeleniyor |</target>
       </segment>
     </unit>
     <unit id="u-0cb3d223ad93" name="the-addins/ae7766125e68" its:tool="Claude Sonnet 5.6" lx:written="d30df3da7457">
@@ -10939,28 +10999,28 @@
         <target>| Container Manager | Kapsayıcıları ve görüntüleri listeler | **Görünüm &gt; Kapsayıcılar** | Kısmen |</target>
       </segment>
     </unit>
-    <unit id="u-1d896fca8dd3" name="the-addins/f7e1736f78da" its:tool="Claude Sonnet 5.6" lx:written="371823ee0c2d">
+    <unit id="u-1d896fca8dd3" name="the-addins/f7e1736f78da" its:tool="Claude Sonnet 5.6" lx:written="ecce6cb3f9f8">
       <segment state="translated">
-        <source>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Shows `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run services and logs, and deploys to Cloud Run | **Tools &gt; Google Cloud...** | Opens (not released yet) |</source>
-        <target>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run hizmetleri ve günlüklerini gösterir ve Cloud Run'a dağıtır | **Araçlar &gt; Google Cloud...** | Açılıyor (henüz yayınlanmadı) |</target>
+        <source>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Shows `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run services and logs, and deploys to Cloud Run | **Tools &gt; Google Cloud...** | Opens |</source>
+        <target>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run hizmetleri ve günlüklerini gösterir ve Cloud Run'a dağıtır | **Araçlar &gt; Google Cloud...** | Açılıyor |</target>
       </segment>
     </unit>
-    <unit id="u-81c02a7df2cc" name="the-addins/1faafee5a94b" its:tool="Claude Sonnet 5.6" lx:written="b6dae3efc3b7">
+    <unit id="u-81c02a7df2cc" name="the-addins/1faafee5a94b" its:tool="Claude Sonnet 5.6" lx:written="02181e7905f8">
       <segment state="translated">
-        <source>| [AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>) | Shows `<mrk id="m2" translate="no">aws</mrk>`, Lambda functions and logs, and deploys to Lambda | **Tools &gt; AWS Lambda...** | Opens (not released yet) |</source>
-        <target>| [AWS Lambda](<mrk id="m2" translate="no">aws</mrk>-<mrk id="m1" translate="no">lambda.md</mrk>) | `aws`, Lambda işlevleri ve günlüklerini gösterir ve Lambda'ya dağıtır | **Araçlar &gt; AWS Lambda...** | Açılıyor (henüz yayınlanmadı) |</target>
+        <source>| [AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>) | Shows `<mrk id="m2" translate="no">aws</mrk>`, Lambda functions and logs, and deploys to Lambda | **Tools &gt; AWS Lambda...** | Opens |</source>
+        <target>| [AWS Lambda](<mrk id="m2" translate="no">aws</mrk>-<mrk id="m1" translate="no">lambda.md</mrk>) | `aws`, Lambda işlevleri ve günlüklerini gösterir ve Lambda'ya dağıtır | **Araçlar &gt; AWS Lambda...** | Açılıyor |</target>
       </segment>
     </unit>
-    <unit id="u-519eaa7c8068" name="the-addins/b02d2d12669d" its:tool="Claude Sonnet 5.6" lx:written="a3acf99d0a21">
+    <unit id="u-519eaa7c8068" name="the-addins/b02d2d12669d" its:tool="Claude Sonnet 5.6" lx:written="c8c201716c7e">
       <segment state="translated">
-        <source>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creates and runs Azure Functions projects locally | **Tools &gt; Azure Functions...** | Opens (not released yet) |</source>
-        <target>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Azure Functions projelerini yerel olarak oluşturur ve çalıştırır | **Araçlar &gt; Azure Functions...** | Açılıyor (henüz yayınlanmadı) |</target>
+        <source>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creates and runs Azure Functions projects locally | **Tools &gt; Azure Functions...** | Opens |</source>
+        <target>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Azure Functions projelerini yerel olarak oluşturur ve çalıştırır | **Araçlar &gt; Azure Functions...** | Açılıyor |</target>
       </segment>
     </unit>
-    <unit id="u-030e47fe02fe" name="the-addins/a15f6c53d4b3" its:tool="Claude Sonnet 5.6" lx:written="5664a86226e6">
+    <unit id="u-030e47fe02fe" name="the-addins/a15f6c53d4b3" its:tool="Claude Sonnet 5.6" lx:written="921aadb18621">
       <segment state="translated">
-        <source>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools &gt; Aspire...** | Works, with gaps (not released yet) |</source>
-        <target>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Aspire uygulamaları oluşturur, AppHost'u çalıştırır ve hata ayıklayıcıyı ekler | **Araçlar &gt; Aspire...** | Eksiklerle çalışıyor (henüz yayınlanmadı) |</target>
+        <source>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools &gt; Aspire...** | Works, with gaps |</source>
+        <target>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Aspire uygulamaları oluşturur, AppHost'u çalıştırır ve hata ayıklayıcıyı ekler | **Araçlar &gt; Aspire...** | Eksiklerle çalışıyor |</target>
       </segment>
     </unit>
     <unit id="u-f9fc3425494f" name="the-addins/f9afe20c9cbf" its:tool="Claude Sonnet 5.6" lx:written="f9ea8e71415f">
@@ -11009,6 +11069,12 @@
       <segment state="translated">
         <source>| [C++ Binding](cpp-<mrk id="m1" translate="no">projects.md</mrk>) | Opens and builds C++ projects | Open a `<mrk id="m2" translate="no">.vcxproj</mrk>` file | Works on Windows, with gaps. Windows only |</source>
         <target>| [C++ Binding](cpp-<mrk id="m1" translate="no">projects.md</mrk>) | C++ projelerini açar ve derler | Bir `<mrk id="m2" translate="no">.vcxproj</mrk>` dosyası açın | Windows'ta eksiklerle çalışıyor. Yalnızca Windows |</target>
+      </segment>
+    </unit>
+    <unit id="u-182b0ab12749" name="the-addins/d9e0ad7e446c" its:tool="Claude Sonnet 5.6" lx:written="c64265602f4b">
+      <segment state="translated">
+        <source>For the nine AddIns new in `<mrk id="m1" translate="no">v6.0.2</mrk>`, the developers installed all nine with the AddIn Manager in OpenDevelop <mrk id="m2" translate="no">6.0.2</mrk> on Ubuntu (ARM64). All were listed and loaded. The last column says what was seen there. The pages of the AddIns say more.</source>
+        <target>`<mrk id="m1" translate="no">v6.0.2</mrk>`'de yeni olan dokuz eklentinin dokuzunu da geliştiriciler Ubuntu'da (ARM64) OpenDevelop <mrk id="m2" translate="no">6.0.2</mrk>'ye Eklenti Yöneticisi ile yükledi. Hepsi listelendi ve yüklendi. Son sütun orada ne görüldüğünü söyler. Eklentilerin sayfaları daha fazlasını anlatır.</target>
       </segment>
     </unit>
     <unit id="u-5467494f7eb8" name="#notes-per-addin" its:tool="Claude Sonnet 5.6" lx:written="7ec23559a9ae">
@@ -12995,10 +13061,10 @@
         <target>Google Cloud eklentisi, Google Cloud komut satırı aracının (`<mrk id="m1" translate="no">gcloud</mrk>`) durumunu gösterir, Cloud Run hizmetlerinizi ve günlüklerini listeler ve bir projeyi Cloud Run'a dağıtır. `<mrk id="m2" translate="no">gcloud</mrk>` için bir ön uçtur: onu içermez ve asla parola veya belirteç istemez ya da saklamaz.</target>
       </segment>
     </unit>
-    <unit id="u-6d439d8a9de2" name="google-cloud/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="04f5d37a90d7">
+    <unit id="u-6d439d8a9de2" name="google-cloud/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="9a9e8d3e9687">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**Yeni ve önizleme.** Eklenti [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> deposundadır ve henüz bir yayında yoktur. Yayınlandığında [Ek eklentiler](extra-<mrk id="m2" translate="no">addins.md</mrk>) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Yeni ve önizleme.** Eklenti, [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> deposunun `<mrk id="m1" translate="no">v6.0.2</mrk>` yayınının bir parçasıdır ve OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> ve sonrasıyla çalışır. [Ek eklentiler](extra-<mrk id="m4" translate="no">addins.md</mrk>) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="9433e465ee70">
@@ -13041,6 +13107,12 @@
       <segment state="translated">
         <source>Look at your services</source>
         <target>Hizmetlerinize bakın</target>
+      </segment>
+    </unit>
+    <unit id="u-45b432ab8cc6" name="look-at-your-services/92befd3e8e75" its:tool="Claude Sonnet 5.6" lx:written="661e18291ba5">
+      <segment state="translated">
+        <source>With OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> and earlier, the window can show an old hint when you open it for the first time. OpenDevelop <mrk id="m2" translate="no">6.0.3</mrk> corrects this.</source>
+        <target>OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> ve daha eski sürümlerde pencere, ilk kez açtığınızda eski bir ipucu gösterebilir. OpenDevelop <mrk id="m2" translate="no">6.0.3</mrk> bunu düzeltir.</target>
       </segment>
     </unit>
     <unit id="u-7e48a8f31157" name="look-at-your-services/84ba727c93af" its:tool="Claude Sonnet 5.6" lx:written="0bfbd36d21b5">
@@ -14428,6 +14500,152 @@
       </segment>
     </unit>
   </file>
+  <file id="f-2d2d7129ea8b" original="../../manual/maui-designer.md">
+    <unit id="u-7d50b0eb8302" name="#net-maui-designer" its:tool="Claude Sonnet 5.6" lx:written="2d3514022689">
+      <segment state="translated">
+        <source><mrk id="m1" translate="no">.NET</mrk> MAUI designer</source>
+        <target><mrk id="m1" translate="no">.NET</mrk> MAUI tasarımcısı</target>
+      </segment>
+    </unit>
+    <unit id="u-48acfa6865a8" name="net-maui-designer/d7beb2bb68a1" its:tool="Claude Sonnet 5.6" lx:written="80ef0493d247">
+      <segment state="translated">
+        <source>The <mrk id="m1" translate="no">.NET</mrk> MAUI designer shows a MAUI page as a picture that you can change, on macOS, Windows and Linux.</source>
+        <target><mrk id="m1" translate="no">.NET</mrk> MAUI tasarımcısı bir MAUI sayfasını macOS, Windows ve Linux'ta değiştirebileceğiniz bir resim olarak gösterir.</target>
+      </segment>
+    </unit>
+    <unit id="u-1ddb9b9c7f53" name="net-maui-designer/5bc0a2fb0507" its:tool="Claude Sonnet 5.6" lx:written="72dadaf4c8c5">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `v6.0.2` of [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) and works with OpenDevelop 6.0.0 and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-addins.md) describes. The programs that draw the pages are separate programs under the GPL 3.0; the package names their source.</source>
+        <target>**Yeni ve önizleme.** Eklenti, [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) deposunun `v6.0.2` yayınının bir parçasıdır ve OpenDevelop 6.0.0 ve sonrasıyla çalışır. [Ek eklentiler](extra-addins.md) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin. Sayfaları çizen programlar GPL 3.0 kapsamındaki ayrı programlardır; paket onların kaynağını belirtir.</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="75d0f10f43ec">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>Gerekenler</target>
+      </segment>
+    </unit>
+    <unit id="u-e32f006ae1c1" name="what-you-need/e758010253b6" its:tool="Claude Sonnet 5.6" lx:written="9d8a5b744e0f">
+      <segment state="translated">
+        <source>**macOS:** nothing more.</source>
+        <target>**macOS:** başka bir şey gerekmez.</target>
+      </segment>
+    </unit>
+    <unit id="u-9e81864becac" name="what-you-need/0663bfff5443" its:tool="Claude Sonnet 5.6" lx:written="e388dcbd9ba9">
+      <segment state="translated">
+        <source>**Windows:** the [Windows App Runtime](<mrk id="m1" translate="no">https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)</mrk> <mrk id="m2" translate="no">1.8</mrk>.</source>
+        <target>**Windows:** [Windows App Runtime](<mrk id="m1" translate="no">https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)</mrk> <mrk id="m2" translate="no">1.8</mrk>.</target>
+      </segment>
+    </unit>
+    <unit id="u-60ec424860a9" name="what-you-need/4e69a72ddb1a" its:tool="Claude Sonnet 5.6" lx:written="32a37be9adce">
+      <segment state="translated">
+        <source>**Linux:** GTK <mrk id="m1" translate="no">4.12</mrk> or later.</source>
+        <target>**Linux:** GTK <mrk id="m1" translate="no">4.12</mrk> veya daha yenisi.</target>
+      </segment>
+    </unit>
+    <unit id="u-39cfb0b9d226" name="what-you-need/6e64526e0734" its:tool="Claude Sonnet 5.6" lx:written="3b1eec754e1a">
+      <segment state="translated">
+        <source>Without the Windows App Runtime or GTK you can edit the XAML of a page, but it is not drawn.</source>
+        <target>Windows App Runtime veya GTK olmadan bir sayfanın XAML'ini düzenleyebilirsiniz ama sayfa çizilmez.</target>
+      </segment>
+    </unit>
+    <unit id="u-61602076efa6" name="#design-a-page" its:tool="Claude Sonnet 5.6" lx:written="ed2e62cbe327">
+      <segment state="translated">
+        <source>Design a page</source>
+        <target>Sayfa tasarlama</target>
+      </segment>
+    </unit>
+    <unit id="u-a5d49b645194" name="design-a-page/336ac85347fa" its:tool="Claude Sonnet 5.6" lx:written="a21e9631bf46">
+      <segment state="translated">
+        <source>Open the `<mrk id="m1" translate="no">.xaml</mrk>` file of a MAUI page and choose the **Design** view.</source>
+        <target>Bir MAUI sayfasının `<mrk id="m1" translate="no">.xaml</mrk>` dosyasını açın ve **Tasarım** görünümünü seçin.</target>
+      </segment>
+    </unit>
+    <unit id="u-9d5f7e5da352" name="design-a-page/a9eedd4935d7" its:tool="Claude Sonnet 5.6" lx:written="8d1435903862">
+      <segment state="translated">
+        <source>Click an element to select it. The **Properties** pad and the **Document Outline** follow.</source>
+        <target>Bir öğeyi seçmek için üzerine tıklayın. **Özellikler** paneli ve **Document Outline** seçimi izler.</target>
+      </segment>
+    </unit>
+    <unit id="u-2e62e22e551b" name="design-a-page/7450c3fc2a35" its:tool="Claude Sonnet 5.6" lx:written="618e473bfc19">
+      <segment state="translated">
+        <source>Drag an element from the **Toolbox** into the page.</source>
+        <target>**Araç Kutusu**'ndan bir öğeyi sayfaya sürükleyin.</target>
+      </segment>
+    </unit>
+    <unit id="u-424ad2cbfaff" name="design-a-page/f5226092d1dd" its:tool="Claude Sonnet 5.6" lx:written="71823c270a7a">
+      <segment state="translated">
+        <source>Drag an element to move it. Drag a handle to change its size. In a stack layout, moving changes the order.</source>
+        <target>Bir öğeyi taşımak için sürükleyin. Boyutunu değiştirmek için bir tutamağı sürükleyin. Yığın düzeninde taşımak sırayı değiştirir.</target>
+      </segment>
+    </unit>
+    <unit id="u-293d3cca3e52" name="design-a-page/d1d0b1f95061" its:tool="Claude Sonnet 5.6" lx:written="533802635b04">
+      <segment state="translated">
+        <source>Delete, cut, copy, paste and undo work with the keys and the right-click menu.</source>
+        <target>Silme, kesme, kopyalama, yapıştırma ve geri alma tuşlarla ve sağ tıklama menüsüyle çalışır.</target>
+      </segment>
+    </unit>
+    <unit id="u-a9ba70d45701" name="design-a-page/5c21f19ed30c" its:tool="Claude Sonnet 5.6" lx:written="86c2bc34a8c6">
+      <segment state="translated">
+        <source>Double-click a text to change it in place.</source>
+        <target>Bir metni yerinde değiştirmek için çift tıklayın.</target>
+      </segment>
+    </unit>
+    <unit id="u-0de079cd23af" name="design-a-page/4723755127e0" its:tool="Claude Sonnet 5.6" lx:written="d0f4a9b05c8a">
+      <segment state="translated">
+        <source>The list above the picture has the sizes of a phone, a tablet and a desktop, and the light and dark theme.</source>
+        <target>Resmin üzerindeki listede telefon, tablet ve masaüstü boyutları ile açık ve koyu tema bulunur.</target>
+      </segment>
+    </unit>
+    <unit id="u-799185d0344f" name="design-a-page/ead491e9a493" its:tool="Claude Sonnet 5.6" lx:written="90ee8f3708d4">
+      <segment state="translated">
+        <source>Every change is written to the XAML of the page.</source>
+        <target>Her değişiklik sayfanın XAML'ine yazılır.</target>
+      </segment>
+    </unit>
+    <unit id="u-3396d6ea1936" name="#known-issues" its:tool="Claude Sonnet 5.6" lx:written="dc2e38dc244e">
+      <segment state="translated">
+        <source>Known issues</source>
+        <target>Bilinen sorunlar</target>
+      </segment>
+    </unit>
+    <unit id="u-3e4120c5e6c6" name="known-issues/2ef28a6867ac" its:tool="Claude Sonnet 5.6" lx:written="4a684d843c18">
+      <segment state="translated">
+        <source>With the picture and the XAML side by side, the XAML shows a change only after you click into it. The change is not lost.</source>
+        <target>Resim ve XAML yan yana olduğunda XAML bir değişikliği ancak içine tıkladıktan sonra gösterir. Değişiklik kaybolmaz.</target>
+      </segment>
+    </unit>
+    <unit id="u-46a68ae3814c" name="known-issues/e8b0551cd40a" its:tool="Claude Sonnet 5.6" lx:written="2491e7f083ff">
+      <segment state="translated">
+        <source>MAUI XAML has no completion.</source>
+        <target>MAUI XAML'de tamamlama yoktur.</target>
+      </segment>
+    </unit>
+    <unit id="u-a004eab522be" name="known-issues/0725a481d1da" its:tool="Claude Sonnet 5.6" lx:written="34fea1303726">
+      <segment state="translated">
+        <source>Previews in the Android emulator and the iOS Simulator are not included.</source>
+        <target>Android öykünücüsünde ve iOS Simulator'da önizlemeler yoktur.</target>
+      </segment>
+    </unit>
+    <unit id="u-c4c4f8c00e4c" name="known-issues/65b6c9f64e2b" its:tool="Claude Sonnet 5.6" lx:written="e463731ce709">
+      <segment state="translated">
+        <source>On two screens with different scale, the picture can look soft on one of them.</source>
+        <target>Farklı ölçekli iki ekranda resim bunlardan birinde bulanık görünebilir.</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="9f3ee8edcbb6">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>Neler denendi</target>
+      </segment>
+    </unit>
+    <unit id="u-2a51ddf63081" name="what-was-tried/654dedd22b2e" its:tool="Claude Sonnet 5.6" lx:written="85c0cec80fa9">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64). The page was drawn with GTK, a button was selected, its text changed, and the file saved. On Windows they used the mouse to select, move and resize a button, and to undo, with a build from just before the release. On macOS they tried an earlier build in OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk>. I have not tried this AddIn.</source>
+        <target>Geliştiriciler eklentiyi Ubuntu'da (ARM64) OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>'ye Eklenti Yöneticisi ile yükledi. Sayfa GTK ile çizildi, bir düğme seçildi, metni değiştirildi ve dosya kaydedildi. Windows'ta yayından hemen önceki bir derlemeyle bir düğmeyi fareyle seçtiler, taşıdılar, boyutunu değiştirdiler ve geri aldılar. macOS'ta OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk>'de daha eski bir derlemeyi denediler. Bu eklentiyi ben denemedim.</target>
+      </segment>
+    </unit>
+  </file>
   <file id="f-19d8d6c67836" original="../../manual/options.md">
     <unit id="u-5871b5bad081" name="#the-options-window" its:tool="Claude Sonnet 5.6" lx:written="eac213c3c118">
       <segment state="translated">
@@ -14813,6 +15031,104 @@
       <segment state="translated">
         <source>**View &gt; Package Management Console** opens a tab of the **Terminal** pad named "Package Manager Console" with the name of the project. It opened and showed an empty prompt. What it accepts was not tried.</source>
         <target>**Görünüm &gt; Paket Yönetimi Konsolu**, **Terminal** panelinde projenin adıyla "Package Manager Console" adlı bir sekme açar. Açıldı ve boş bir istem gösterdi. Neleri kabul ettiği denenmedi.</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-f39fa24d9c5c" original="../../manual/powershell.md">
+    <unit id="u-211f08aaabb4" name="#powershell" its:tool="Claude Sonnet 5.6" lx:written="55947b6cce20">
+      <segment state="translated">
+        <source>PowerShell</source>
+        <target>PowerShell</target>
+      </segment>
+    </unit>
+    <unit id="u-c15bfa723e63" name="powershell/4f77e17b3091" its:tool="Claude Sonnet 5.6" lx:written="d554fc639695">
+      <segment state="translated">
+        <source>The PowerShell AddIn adds completion, checks, formatting, help, running and debugging for PowerShell scripts.</source>
+        <target>PowerShell eklentisi, PowerShell betikleri için tamamlama, denetimler, biçimlendirme, yardım, çalıştırma ve hata ayıklama ekler.</target>
+      </segment>
+    </unit>
+    <unit id="u-603e6e06616f" name="powershell/c22538071194" its:tool="Claude Sonnet 5.6" lx:written="9a9e8d3e9687">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Yeni ve önizleme.** Eklenti, [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> deposunun `<mrk id="m1" translate="no">v6.0.2</mrk>` yayınının bir parçasıdır ve OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> ve sonrasıyla çalışır. [Ek eklentiler](extra-<mrk id="m4" translate="no">addins.md</mrk>) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="75d0f10f43ec">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>Gerekenler</target>
+      </segment>
+    </unit>
+    <unit id="u-8667af7603f1" name="what-you-need/c113ef4333a1" its:tool="Claude Sonnet 5.6" lx:written="ea6203e085d7">
+      <segment state="translated">
+        <source>[PowerShell](<mrk id="m1" translate="no">https://learn.microsoft.com/powershell/scripting/install/installing-powershell)</mrk> <mrk id="m2" translate="no">7.4.6</mrk> or later (`<mrk id="m3" translate="no">pwsh</mrk>`). The AddIn includes PowerShell Editor Services, which gives the completion and checks. If `<mrk id="m4" translate="no">pwsh</mrk>` is installed where OpenDevelop does not find it, choose it in **Tools &gt; Options &gt; PowerShell**.</source>
+        <target>[PowerShell](<mrk id="m1" translate="no">https://learn.microsoft.com/powershell/scripting/install/installing-powershell)</mrk> <mrk id="m2" translate="no">7.4.6</mrk> veya daha yenisi (`<mrk id="m3" translate="no">pwsh</mrk>`). Eklenti, tamamlama ve denetimleri sağlayan PowerShell Editor Services'i içerir. `<mrk id="m4" translate="no">pwsh</mrk>`, OpenDevelop'un bulamadığı bir yere yüklüyse onu **Araçlar &gt; Seçenekler &gt; PowerShell** içinde seçin.</target>
+      </segment>
+    </unit>
+    <unit id="u-d1c992062202" name="#write-a-script" its:tool="Claude Sonnet 5.6" lx:written="4c5aed3897ee">
+      <segment state="translated">
+        <source>Write a script</source>
+        <target>Betik yazma</target>
+      </segment>
+    </unit>
+    <unit id="u-e063d45d37e2" name="write-a-script/4d9e19a0cfce" its:tool="Claude Sonnet 5.6" lx:written="e3ef433d77a6">
+      <segment state="translated">
+        <source>Open a `<mrk id="m1" translate="no">.ps1</mrk>`, `<mrk id="m2" translate="no">.psm1</mrk>` or `<mrk id="m3" translate="no">.psd1</mrk>` file. You get completion, navigation and the findings of PSScriptAnalyzer in the **Error List**. The right-click menu of the editor also has **Show PowerShell Help** and **Expand PowerShell Aliases**.</source>
+        <target>Bir `<mrk id="m1" translate="no">.ps1</mrk>`, `<mrk id="m2" translate="no">.psm1</mrk>` veya `<mrk id="m3" translate="no">.psd1</mrk>` dosyası açın. Tamamlama, gezinme ve PSScriptAnalyzer bulguları **Hata Listesi**'nde sunulur. Düzenleyicinin sağ tıklama menüsünde ayrıca **Show PowerShell Help** ve **Expand PowerShell Aliases** vardır.</target>
+      </segment>
+    </unit>
+    <unit id="u-279068772a58" name="write-a-script/af2ccdafbdff" its:tool="Claude Sonnet 5.6" lx:written="43c15f6d7e52">
+      <segment state="translated">
+        <source>**Format Document** follows the style and the options in **Tools &gt; Options &gt; PowerShell**. The same page has the arguments of your scripts and the settings file of PSScriptAnalyzer.</source>
+        <target>**Format Document**, **Araçlar &gt; Seçenekler &gt; PowerShell** içindeki stili ve seçenekleri izler. Aynı sayfada betiklerinizin bağımsız değişkenleri ve PSScriptAnalyzer'ın ayar dosyası bulunur.</target>
+      </segment>
+    </unit>
+    <unit id="u-bd4445abc61a" name="#run-and-debug" its:tool="Claude Sonnet 5.6" lx:written="c19ca914cdec">
+      <segment state="translated">
+        <source>Run and debug</source>
+        <target>Çalıştırma ve hata ayıklama</target>
+      </segment>
+    </unit>
+    <unit id="u-f8f6a72f9a1f" name="run-and-debug/06be522394d5" its:tool="Claude Sonnet 5.6" lx:written="a8a2f40d03fb">
+      <segment state="translated">
+        <source>**Debug &gt; Run PowerShell Script** runs the script in the terminal.</source>
+        <target>**Hata Ayıklama &gt; Run PowerShell Script** betiği terminalde çalıştırır.</target>
+      </segment>
+    </unit>
+    <unit id="u-040ad35524ff" name="run-and-debug/5bef3b07acb8" its:tool="Claude Sonnet 5.6" lx:written="7bbd6a992225">
+      <segment state="translated">
+        <source>**F8** runs the selected lines.</source>
+        <target>**F8** seçili satırları çalıştırır.</target>
+      </segment>
+    </unit>
+    <unit id="u-8b4011bfb323" name="run-and-debug/e199af3b3350" its:tool="Claude Sonnet 5.6" lx:written="80d3643fce11">
+      <segment state="translated">
+        <source>**Debug &gt; Debug PowerShell Script** debugs it. The script runs in a PowerShell console in the terminal, where you can type commands while it is paused.</source>
+        <target>**Hata Ayıklama &gt; Debug PowerShell Script** betikte hata ayıklar. Betik terminaldeki bir PowerShell konsolunda çalışır; duraklatıldığında burada komut yazabilirsiniz.</target>
+      </segment>
+    </unit>
+    <unit id="u-5271ee2f73eb" name="#pester-tests" its:tool="Claude Sonnet 5.6" lx:written="5ea53efd348f">
+      <segment state="translated">
+        <source>Pester tests</source>
+        <target>Pester testleri</target>
+      </segment>
+    </unit>
+    <unit id="u-83bcd3e3ef72" name="pester-tests/b9aba5a802d8" its:tool="Claude Sonnet 5.6" lx:written="56106803165e">
+      <segment state="translated">
+        <source>In a file named `<mrk id="m1" translate="no">*.Tests.ps1</mrk>`, **Run Pester Tests** runs the `<mrk id="m2" translate="no">Describe</mrk>`, `<mrk id="m3" translate="no">Context</mrk>` or `<mrk id="m4" translate="no">It</mrk>` block at the caret, or the whole file. **Debug Pester Tests** does the same in the debugger. Both need Pester 5 or later.</source>
+        <target>`<mrk id="m1" translate="no">*.Tests.ps1</mrk>` adlı bir dosyada **Run Pester Tests**, imlecin bulunduğu `<mrk id="m2" translate="no">Describe</mrk>`, `<mrk id="m3" translate="no">Context</mrk>` veya `<mrk id="m4" translate="no">It</mrk>` bloğunu ya da tüm dosyayı çalıştırır. **Debug Pester Tests** aynısını hata ayıklayıcıda yapar. İkisi de Pester 5 veya daha yenisini gerektirir.</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="9f3ee8edcbb6">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>Neler denendi</target>
+      </segment>
+    </unit>
+    <unit id="u-ac6cbf89cbf3" name="what-was-tried/9a41389cc3d8" its:tool="Claude Sonnet 5.6" lx:written="c2b98fd086f9">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64) and saw completion in a `<mrk id="m2" translate="no">.ps1</mrk>` file with PowerShell installed. Debugging and Pester tests were not tried with this release. I have not tried this AddIn.</source>
+        <target>Geliştiriciler eklentiyi Ubuntu'da (ARM64) OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>'ye Eklenti Yöneticisi ile yükledi ve PowerShell yüklüyken bir `<mrk id="m2" translate="no">.ps1</mrk>` dosyasında tamamlamayı gördü. Bu yayında hata ayıklama ve Pester testleri denenmedi. Bu eklentiyi ben denemedim.</target>
       </segment>
     </unit>
   </file>
@@ -16031,6 +16347,134 @@
       <segment state="translated">
         <source>Signing with a real certificate of Apple's was tried once in **Sign Mac Application**. The certificate worked, but macOS refused the application, because it had a folder with a dot in its name beside the program. Apple's check was not tried from this window or from **Publish…**.</source>
         <target>Apple'ın gerçek bir sertifikasıyla imzalama **Mac Uygulamasını İmzala** içinde bir kez denendi. Sertifika çalıştı, ancak macOS programın yanında adında nokta olan bir klasör bulunduğu için uygulamayı reddetti. Apple'ın denetimi bu pencereden veya **Yayımla…**'dan denenmedi.</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-30995c6f9b76" original="../../manual/python.md">
+    <unit id="u-1e073c384520" name="#python" its:tool="Claude Sonnet 5.6" lx:written="18885f27b5af">
+      <segment state="translated">
+        <source>Python</source>
+        <target>Python</target>
+      </segment>
+    </unit>
+    <unit id="u-09fd152b09b2" name="python/092ab184d113" its:tool="Claude Sonnet 5.6" lx:written="7903cd8f5c47">
+      <segment state="translated">
+        <source>The Python AddIn adds completion, checks, running, debugging and tests for Python files and projects.</source>
+        <target>Python eklentisi, Python dosyaları ve projeleri için tamamlama, denetimler, çalıştırma, hata ayıklama ve testler ekler.</target>
+      </segment>
+    </unit>
+    <unit id="u-a20f79c32ccf" name="python/c22538071194" its:tool="Claude Sonnet 5.6" lx:written="9a9e8d3e9687">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Yeni ve önizleme.** Eklenti, [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> deposunun `<mrk id="m1" translate="no">v6.0.2</mrk>` yayınının bir parçasıdır ve OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> ve sonrasıyla çalışır. [Ek eklentiler](extra-<mrk id="m4" translate="no">addins.md</mrk>) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="75d0f10f43ec">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>Gerekenler</target>
+      </segment>
+    </unit>
+    <unit id="u-d39c91558e66" name="what-you-need/5d008d5eda05" its:tool="Claude Sonnet 5.6" lx:written="85a7a3e26de2">
+      <segment state="translated">
+        <source>The AddIn does not contain Python or its tools. Install them yourself:</source>
+        <target>Eklenti Python'u veya araçlarını içermez. Bunları kendiniz yükleyin:</target>
+      </segment>
+    </unit>
+    <unit id="u-9402c1ae74c9" name="what-you-need/6fad5d9fcc00" its:tool="Claude Sonnet 5.6" lx:written="6fad5d9fcc00">
+      <segment state="translated">
+        <source>**Python.**</source>
+        <target>**Python.**</target>
+      </segment>
+    </unit>
+    <unit id="u-e6e270cb51b1" name="what-you-need/0cf5ae3992f5" its:tool="Claude Sonnet 5.6" lx:written="ed8af7890617">
+      <segment state="translated">
+        <source>**ty**, for completion, type checks and navigation: `uv tool install ty`. Without it a Python file is colored, and the **Error List** says that ty is needed.</source>
+        <target>**ty**, tamamlama, tür denetimleri ve gezinme için: `uv tool install ty`. Onsuz bir Python dosyası renklendirilir ve **Hata Listesi** ty gerektiğini söyler.</target>
+      </segment>
+    </unit>
+    <unit id="u-4123eed0b474" name="what-you-need/b7f8d089d6d2" its:tool="Claude Sonnet 5.6" lx:written="9ea0b1a72324">
+      <segment state="translated">
+        <source>**Ruff**, for lint fixes and formatting. Without it, ty works alone and nothing says that Ruff is missing.</source>
+        <target>**Ruff**, lint düzeltmeleri ve biçimlendirme için. Onsuz ty tek başına çalışır ve Ruff'ın eksik olduğunu söyleyen bir şey yoktur.</target>
+      </segment>
+    </unit>
+    <unit id="u-fb87c80a4507" name="what-you-need/9f34a2ff2c11" its:tool="Claude Sonnet 5.6" lx:written="7ac24fad52c4">
+      <segment state="translated">
+        <source>**debugpy**, for debugging, installed in the Python that runs your program: `python <mrk id="m1" translate="no">-m</mrk> pip install debugpy`.</source>
+        <target>**debugpy**, hata ayıklama için; programınızı çalıştıran Python'a yüklenir: `python <mrk id="m1" translate="no">-m</mrk> pip install debugpy`.</target>
+      </segment>
+    </unit>
+    <unit id="u-420677089317" name="what-you-need/4ff1c9a2b3b0" its:tool="Claude Sonnet 5.6" lx:written="98ae182a1eaa">
+      <segment state="translated">
+        <source>**pytest**, for tests.</source>
+        <target>**pytest**, testler için.</target>
+      </segment>
+    </unit>
+    <unit id="u-1095f947b4b5" name="what-you-need/bb5579df9ab8" its:tool="Claude Sonnet 5.6" lx:written="6ee39951f89f">
+      <segment state="translated">
+        <source>OpenDevelop uses the virtual environment (`<mrk id="m1" translate="no">.venv</mrk>` or `<mrk id="m2" translate="no">venv</mrk>`) beside your file or above it, and otherwise `<mrk id="m3" translate="no">python3</mrk>` on the `<mrk id="m4" translate="no">PATH</mrk>`. Choose another one in **Tools &gt; Options &gt; Python**.</source>
+        <target>OpenDevelop, dosyanızın yanındaki veya üstündeki sanal ortamı (`<mrk id="m1" translate="no">.venv</mrk>` veya `<mrk id="m2" translate="no">venv</mrk>`), yoksa `<mrk id="m4" translate="no">PATH</mrk>` üzerindeki `<mrk id="m3" translate="no">python3</mrk>`'ü kullanır. Başka birini **Araçlar &gt; Seçenekler &gt; Python** içinde seçin.</target>
+      </segment>
+    </unit>
+    <unit id="u-16095297c96a" name="#run-and-debug-a-file" its:tool="Claude Sonnet 5.6" lx:written="cb85c343fc80">
+      <segment state="translated">
+        <source>Run and debug a file</source>
+        <target>Dosya çalıştırma ve hata ayıklama</target>
+      </segment>
+    </unit>
+    <unit id="u-62365c2ecb32" name="run-and-debug-a-file/aed08f536f70" its:tool="Claude Sonnet 5.6" lx:written="e97bcb587971">
+      <segment state="translated">
+        <source>Open a `<mrk id="m1" translate="no">.py</mrk>` file and choose **Debug &gt; Run Python File** to run it in the terminal, or **Debug &gt; Debug Python File** to debug it with breakpoints, stepping, **Call Stack**, **Locals** and **Watch**. Both are also in the right-click menu of the editor.</source>
+        <target>Bir `<mrk id="m1" translate="no">.py</mrk>` dosyası açın ve terminalde çalıştırmak için **Hata Ayıklama &gt; Run Python File** veya kesme noktaları, adımlama, **Çağrı Yığını**, **Yerel Değişkenler** ve **İzleme** ile hata ayıklamak için **Hata Ayıklama &gt; Debug Python File** seçin. İkisi de düzenleyicinin sağ tıklama menüsünde de bulunur.</target>
+      </segment>
+    </unit>
+    <unit id="u-420b290fc21f" name="run-and-debug-a-file/2072238c32e9" its:tool="Claude Sonnet 5.6" lx:written="faf87bf3eb88">
+      <segment state="translated">
+        <source>**Debug &gt; Attach to debugpy...** connects to a program that you started with `python <mrk id="m1" translate="no">-m</mrk> debugpy <mrk id="m2" translate="no">--listen</mrk> 5678 <mrk id="m3" translate="no">app.py</mrk>`.</source>
+        <target>**Hata Ayıklama &gt; Attach to debugpy...**, `python <mrk id="m1" translate="no">-m</mrk> debugpy <mrk id="m2" translate="no">--listen</mrk> 5678 <mrk id="m3" translate="no">app.py</mrk>` ile başlattığınız bir programa bağlanır.</target>
+      </segment>
+    </unit>
+    <unit id="u-5e96f8e07345" name="run-and-debug-a-file/39ec6ac24415" its:tool="Claude Sonnet 5.6" lx:written="52fd9f004bb7">
+      <segment state="translated">
+        <source>The page **Tools &gt; Options &gt; Python** holds the interpreter, the arguments of your program, **Just My Code**, where the output goes, and whether the packages of a project are installed when it opens.</source>
+        <target>**Araçlar &gt; Seçenekler &gt; Python** sayfasında yorumlayıcı, programınızın bağımsız değişkenleri, **Just My Code**, çıktının nereye gideceği ve bir projenin paketlerinin proje açıldığında yüklenip yüklenmeyeceği bulunur.</target>
+      </segment>
+    </unit>
+    <unit id="u-753080656002" name="#projects" its:tool="Claude Sonnet 5.6" lx:written="30bcb5bccd3e">
+      <segment state="translated">
+        <source>Projects</source>
+        <target>Projeler</target>
+      </segment>
+    </unit>
+    <unit id="u-f67a1a91fa3d" name="projects/7298418c0bfd" its:tool="Claude Sonnet 5.6" lx:written="4a4c0b664f2c">
+      <segment state="translated">
+        <source>The New Project window has a **Python Application** template. It makes a `<mrk id="m1" translate="no">.pyproj</mrk>` project with a `<mrk id="m2" translate="no">main.py</mrk>`. **F5** debugs it, and **Ctrl+F5** runs it. In the **Project** menu, **Create Python Environment** makes a virtual environment, and **Select Python Interpreter** chooses the interpreter of the project.</source>
+        <target>Yeni Proje penceresinde bir **Python Application** şablonu vardır. `<mrk id="m2" translate="no">main.py</mrk>` içeren bir `<mrk id="m1" translate="no">.pyproj</mrk>` projesi oluşturur. **F5** hata ayıklar, **Ctrl+F5** çalıştırır. **Proje** menüsünde **Create Python Environment** bir sanal ortam oluşturur, **Select Python Interpreter** ise projenin yorumlayıcısını seçer.</target>
+      </segment>
+    </unit>
+    <unit id="u-8ab5b494baf4" name="#tests" its:tool="Claude Sonnet 5.6" lx:written="828cac927eab">
+      <segment state="translated">
+        <source>Tests</source>
+        <target>Testler</target>
+      </segment>
+    </unit>
+    <unit id="u-dcb3f485dd67" name="tests/ee3c87279e73" its:tool="Claude Sonnet 5.6" lx:written="507182497b99">
+      <segment state="translated">
+        <source>The **Unit Tests** pad lists the pytest tests of Python projects, and of folders that have a pytest or Python project file. See [Unit testing](unit-<mrk id="m1" translate="no">testing.md</mrk>).</source>
+        <target>**Birim Testleri** paneli, Python projelerinin ve bir pytest veya Python proje dosyası bulunan klasörlerin pytest testlerini listeler. Bkz. [Birim testi](unit-<mrk id="m1" translate="no">testing.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="9f3ee8edcbb6">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>Neler denendi</target>
+      </segment>
+    </unit>
+    <unit id="u-e3290d8feb0e" name="what-was-tried/934ce435ac87" its:tool="Claude Sonnet 5.6" lx:written="b6aa74658ea2">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64). A `<mrk id="m2" translate="no">.py</mrk>` file opened in colors, and without ty the **Error List** asked for it. Completion, debugging, tests and the `<mrk id="m3" translate="no">.pyproj</mrk>` template were not tried with this release. I have not tried this AddIn.</source>
+        <target>Geliştiriciler eklentiyi Ubuntu'da (ARM64) OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>'ye Eklenti Yöneticisi ile yükledi. Bir `<mrk id="m2" translate="no">.py</mrk>` dosyası renkli açıldı ve ty olmadan **Hata Listesi** onu istedi. Bu yayında tamamlama, hata ayıklama, testler ve `<mrk id="m3" translate="no">.pyproj</mrk>` şablonu denenmedi. Bu eklentiyi ben denemedim.</target>
       </segment>
     </unit>
   </file>
@@ -20049,6 +20493,30 @@
       <segment state="translated">
         <source>The browser starts with a new, empty profile, so you are not signed in to any site there. Edge opens as a guest, because it otherwise signs in with the work account of Windows and synchronizes your data. OpenDevelop deletes the profile when debugging ends. I read this in the code and have not tried it.</source>
         <target>Tarayıcı yeni, boş bir profille başlar; bu yüzden orada hiçbir sitede oturumunuz açık değildir. Edge konuk olarak açılır, çünkü aksi halde Windows'un iş hesabıyla oturum açar ve verilerinizi eşitler. OpenDevelop, hata ayıklama bitince profili siler. Bunu kodda okudum, denemedim.</target>
+      </segment>
+    </unit>
+    <unit id="u-bd68584d109d" name="#debug-in-firefox" its:tool="Claude Sonnet 5.6" lx:written="f2c645429176">
+      <segment state="translated">
+        <source>Debug in Firefox</source>
+        <target>Firefox'ta hata ayıklama</target>
+      </segment>
+    </unit>
+    <unit id="u-3b514e99024b" name="debug-in-firefox/7f5fc93c485c" its:tool="Claude Sonnet 5.6" lx:written="acc53263e996">
+      <segment state="translated">
+        <source>The AddIn **Firefox debugger**, from [Extra AddIns](extra-<mrk id="m1" translate="no">addins.md</mrk>), debugs a page in Firefox and in browsers built on it. It needs [<mrk id="m2" translate="no">Node.js</mrk>](https://nodejs.org/). It is for a folder that you opened with its `<mrk id="m3" translate="no">.vscode/launch.json</mrk>` file. Add a configuration with `"<mrk id="m4" translate="no">type</mrk>": "<mrk id="m5" translate="no">firefox</mrk>"` and `"<mrk id="m6" translate="no">request</mrk>": "<mrk id="m7" translate="no">launch</mrk>"`, with `"<mrk id="m8" translate="no">file</mrk>"` for a page on disk, or `"<mrk id="m9" translate="no">url</mrk>"` and `"<mrk id="m10" translate="no">webRoot</mrk>"` for a page from a server. Then choose **Debug &gt; Run**. An `<mrk id="m11" translate="no">attach</mrk>` configuration is not supported. A breakpoint in code that runs while the page loads can be missed the first time. Reload the page.</source>
+        <target>[Ek eklentiler](extra-<mrk id="m1" translate="no">addins.md</mrk>) arasındaki **Firefox debugger** eklentisi, Firefox'ta ve onun üzerine kurulu tarayıcılarda bir sayfada hata ayıklar. [<mrk id="m2" translate="no">Node.js</mrk>](https://nodejs.org/) gerektirir. `<mrk id="m3" translate="no">.vscode/launch.json</mrk>` dosyasıyla açtığınız bir klasör içindir. `"<mrk id="m4" translate="no">type</mrk>": "<mrk id="m5" translate="no">firefox</mrk>"` ve `"<mrk id="m6" translate="no">request</mrk>": "<mrk id="m7" translate="no">launch</mrk>"` içeren, diskteki bir sayfa için `"<mrk id="m8" translate="no">file</mrk>"`, sunucudan gelen bir sayfa için `"<mrk id="m9" translate="no">url</mrk>"` ve `"<mrk id="m10" translate="no">webRoot</mrk>"` içeren bir yapılandırma ekleyin. Sonra **Hata Ayıklama &gt; Çalıştır**'ı seçin. `<mrk id="m11" translate="no">attach</mrk>` yapılandırması desteklenmez. Sayfa yüklenirken çalışan koddaki bir kesme noktası ilk seferde kaçırılabilir. Sayfayı yeniden yükleyin.</target>
+      </segment>
+    </unit>
+    <unit id="u-2c818f8ca244" name="debug-in-firefox/a82cfa9b2ac8" its:tool="Claude Sonnet 5.6" lx:written="c11d230ac49d">
+      <segment state="translated">
+        <source>On Ubuntu, Firefox is a snap and cannot read the temporary profile. Debugging then ends with "connect ECONNREFUSED" and Firefox stays open. Set `"<mrk id="m1" translate="no">tmpDir</mrk>"` in the configuration to a folder in your workspace.</source>
+        <target>Ubuntu'da Firefox bir snap'tir ve geçici profili okuyamaz. Hata ayıklama o zaman "connect ECONNREFUSED" ile sona erer ve Firefox açık kalır. Yapılandırmadaki `"<mrk id="m1" translate="no">tmpDir</mrk>"` değerini çalışma alanınızdaki bir klasöre ayarlayın.</target>
+      </segment>
+    </unit>
+    <unit id="u-3b70f45bd44b" name="debug-in-firefox/122920ff7fa1" its:tool="Claude Sonnet 5.6" lx:written="a58a018cd4fa">
+      <segment state="translated">
+        <source>The developers debugged a page with an earlier build on macOS with Zen. I have not tried it.</source>
+        <target>Geliştiriciler macOS'ta Zen ile daha eski bir derlemeyle bir sayfada hata ayıkladı. Ben denemedim.</target>
       </segment>
     </unit>
     <unit id="u-4202cdf916d9" name="#editing-the-files-of-a-web-project" its:tool="Claude Sonnet 5.6" lx:written="905095eb1e35">

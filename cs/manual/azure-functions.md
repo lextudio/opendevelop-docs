@@ -2,7 +2,7 @@
 
 Doplněk Azure Functions vytváří projekty Azure Functions pomocí Azure Functions Core Tools (`func`), přidává funkce, spouští je na vašem počítači a spouští emulátor úložiště Azurite. Všechno běží místně: nepotřebujete účet Azure a nic se do Azure nenasazuje.
 
-> **Novinka ve verzi Preview.** Doplněk je v repozitáři [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) a zatím není v žádném vydání. Až bude, nainstalujte ho ze **Správce doplňků**, jak popisuje stránka [Další doplňky](extra-addins.md).
+> **Novinka ve verzi Preview.** Doplněk je součástí vydání `v6.0.2` repozitáře [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) a funguje s OpenDevelopem 6.0.0 a novějším. Nainstalujte ho ze **Správce doplňků**, jak popisuje stránka [Další doplňky](extra-addins.md).
 
 ## Co nejdřív potřebujete {#what-you-need-first}
 

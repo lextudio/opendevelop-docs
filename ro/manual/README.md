@@ -45,6 +45,9 @@ Paginile de mai jos sunt grupate după nevoile dumneavoastră: tutorialele vă �
 - [Proiecte F#](fsharp.md): ce funcționează în F#, ordinea fișierelor, scripturi, teste și depanare.
 - [Visual Basic și F# cu WPF și Windows Forms](vb-fsharp-desktop.md): șabloane, designerul și o limitare la compilare.
 - [Proiecte C++](cpp-projects.md): ce trebuie instalat pe Windows și ce înseamnă mesajele de eroare.
+- [Python](python.md): completare, rulare, depanare și teste pentru Python (supliment în previzualizare).
+- [PowerShell](powershell.md): scrieți, rulați și depanați scripturi și teste Pester (supliment în previzualizare).
+- [Designerul .NET MAUI](maui-designer.md): proiectați pagini MAUI pe macOS, Windows și Linux (supliment în previzualizare).
 
 ### Compilați, rulați și testați {#build-run-and-test}
 

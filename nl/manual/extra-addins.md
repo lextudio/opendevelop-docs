@@ -12,13 +12,13 @@ OpenDevelop 6.0 vertrouwt `lextudio/opendevelop-addins` vanaf het begin. De invo
 2. Selecteer een invoegtoepassing in **Beschikbaar** en kies **Installeren**. Er verschijnt geen bevestigingsvenster.
 3. Start OpenDevelop opnieuw. De invoegtoepassing wordt na de herstart geladen.
 
-Het beheerprogramma biedt de nieuwste release van de opslagplaats aan. Als het nog een oudere toont, kiest u **Vernieuwen**: de lijst kan van een eerder bezoek komen.
+Het beheerprogramma biedt de nieuwste release van de opslagplaats aan. Als het nog een oudere toont, of een nieuwe invoegtoepassing niet toont, kiest u **Vernieuwen**: de lijst kan van een eerder bezoek komen.
 
-De huidige release is `v6.0.1`. Het is de eerste stabiele release van deze invoegtoepassingen en werkt met OpenDevelop 6.0.0 en later. De [releaseopmerkingen](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) noemen de wijzigingen en de bekende problemen.
+De huidige release is `v6.0.2` en die werkt met OpenDevelop 6.0.0 en later. Ze voegt negen invoegtoepassingen toe: Python, PowerShell, de Firefox-debugger, de .NET MAUI-designer, Aspire, Azure Functions, AWS Lambda, Google Cloud en Copilot CLI for Chat. De andere invoegtoepassingen zijn dezelfde als in `v6.0.1`. De releaseopmerkingen van [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) en [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) noemen de wijzigingen en de bekende problemen.
 
 Een invoegtoepassing die uw systeem niet ondersteunt, wordt niet geïnstalleerd. Op macOS toont **C++ Binding** "Cpp Binding cannot be installed here: it supports only windows, and this is macos." Ook **File Type Registerer** wordt op macOS niet geïnstalleerd.
 
-De 20 invoegtoepassingen van `v6.0.1` zijn samen een download van ongeveer 240 MB. De designer voor Uno en WinUI is daarvan 117 MB, en Stride Game Studio 70 MB.
+De 29 invoegtoepassingen van `v6.0.2` zijn samen een download van ongeveer 330 MB. De designer voor Uno en WinUI is daarvan 117 MB, de .NET MAUI-designer 87 MB en Stride Game Studio 70 MB.
 
 ## De invoegtoepassingen {#the-addins}
 
@@ -26,6 +26,11 @@ Ik heb 14 invoegtoepassingen van `v6.0.1` geïnstalleerd in OpenDevelop 6.0.1 op
 
 | Invoegtoepassing | Wat deze doet | Waar u deze vindt | Wat is gezien |
 |---|---|---|---|
+| [Python](python.md) | Codeaanvulling, uitvoeren, foutopsporing en tests voor Python | Open een `.py`-bestand | Kleuren en de melding over ty |
+| [PowerShell](powershell.md) | Codeaanvulling, uitvoeren en foutopsporing van scripts | Open een `.ps1`-bestand | Codeaanvulling werkt |
+| [Firefox-debugger](web-projects.md#debug-in-firefox) | Spoort fouten op in pagina's in Firefox | Een `launch.json`-configuratie van het type `firefox` | Wordt aangeboden voor een map |
+| [.NET MAUI-designer](maui-designer.md) | Ontwerpt MAUI-pagina's | Open een MAUI-`.xaml`-bestand | Werkt, met hiaten |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Voegt GitHub Copilot toe aan Chat | **Weergave > Chat** | Staat als agent in de lijst |
 | HTTP Client | Verzendt aanvragen uit `.http`-bestanden | **Extra > HTTP Client** | Werkt |
 | Resource Editor | Bewerkt `.resx`-bestanden | Open een `.resx`-bestand | Werkt |
 | Toolkit voor reguliere expressies | Test reguliere expressies | **Extra > Toolkit voor reguliere expressies** | Werkt |
@@ -38,10 +43,10 @@ Ik heb 14 invoegtoepassingen van `v6.0.1` geïnstalleerd in OpenDevelop 6.0.1 op
 | Profiler | Legt CPU- en toewijzingsprofielen vast | **Analyse > Profiler** | Werkt, met hiaten |
 | Codedekking | Toont welke code de tests hebben uitgevoerd | **Analyse > Test > Alle tests met codedekking uitvoeren** | Werkt, met hiaten |
 | Container Manager | Toont containers en images | **Weergave > Containers** | Gedeeltelijk |
-| [Google Cloud](google-cloud.md) | Toont `gcloud`, Cloud Run-services en logboeken, en implementeert in Cloud Run | **Extra > Google Cloud...** | Wordt geopend (nog niet uitgebracht) |
-| [AWS Lambda](aws-lambda.md) | Toont `aws`, Lambda-functies en logboeken, en implementeert in Lambda | **Extra > AWS Lambda...** | Wordt geopend (nog niet uitgebracht) |
-| [Azure Functions](azure-functions.md) | Maakt Azure Functions-projecten en voert ze lokaal uit | **Extra > Azure Functions...** | Wordt geopend (nog niet uitgebracht) |
-| [Aspire](aspire.md) | Maakt Aspire-apps, voert de AppHost uit en koppelt de debugger | **Extra > Aspire...** | Werkt, met hiaten (nog niet uitgebracht) |
+| [Google Cloud](google-cloud.md) | Toont `gcloud`, Cloud Run-services en logboeken, en implementeert in Cloud Run | **Extra > Google Cloud...** | Wordt geopend |
+| [AWS Lambda](aws-lambda.md) | Toont `aws`, Lambda-functies en logboeken, en implementeert in Lambda | **Extra > AWS Lambda...** | Wordt geopend |
+| [Azure Functions](azure-functions.md) | Maakt Azure Functions-projecten en voert ze lokaal uit | **Extra > Azure Functions...** | Wordt geopend |
+| [Aspire](aspire.md) | Maakt Aspire-apps, voert de AppHost uit en koppelt de debugger | **Extra > Aspire...** | Werkt, met hiaten |
 | Database Explorer | Bladert door databaseverbindingen | **Weergave > Database Explorer** | Venster wordt geopend |
 | Codekwaliteit | Toont afhankelijkheidsmatrices van assembly’s | **Analyse > Codekwaliteit analyseren** | Wordt geopend |
 | Icon Editor | Bewerkt `.ico`-bestanden | Open een `.ico`-bestand | Werkt op Windows; `v6.0.1` toont ook op macOS een pictogram |
@@ -50,6 +55,8 @@ Ik heb 14 invoegtoepassingen van `v6.0.1` geïnstalleerd in OpenDevelop 6.0.1 op
 | [Reporting](#report-designer) | Ontwerpt rapporten | Open een `.srd`-bestand | Werkt op Windows, met hiaten; `v6.0.1` opent er een op macOS |
 | [Stride Game Studio](#stride-game-studio) | Host de asset- en scène-editors van Stride | Open het `.sdpkg`-bestand van een Stride-game | Werkt, met hiaten |
 | [C++ Binding](cpp-projects.md) | Opent en bouwt C++-projecten | Open een `.vcxproj`-bestand | Werkt op Windows, met hiaten. Alleen Windows |
+
+Voor de negen invoegtoepassingen die nieuw zijn in `v6.0.2`, hebben de ontwikkelaars alle negen met Beheer van invoegtoepassingen geïnstalleerd in OpenDevelop 6.0.2 onder Ubuntu (ARM64). Ze werden allemaal vermeld en geladen. De laatste kolom zegt wat daar is gezien. De pagina's van de invoegtoepassingen vertellen meer.
 
 ## Opmerkingen per invoegtoepassing {#notes-per-addin}
 

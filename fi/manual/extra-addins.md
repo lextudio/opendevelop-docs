@@ -12,13 +12,13 @@ OpenDevelop 6.0 luottaa säilöön `lextudio/opendevelop-addins` sellaisenaan. S
 2. Valitse apuohjelma **Saatavilla**-luettelosta ja valitse **Asenna**. Vahvistusikkunaa ei näytetä.
 3. Käynnistä OpenDevelop uudelleen. Apuohjelma ladataan uudelleenkäynnistyksen jälkeen.
 
-Hallinta tarjoaa säilön uusimman julkaisun. Jos se näyttää yhä vanhempaa, valitse **Päivitä**: luettelo voi olla peräisin aiemmalta käynniltä.
+Hallinta tarjoaa säilön uusimman julkaisun. Jos se näyttää yhä vanhempaa tai ei näytä uutta apuohjelmaa, valitse **Päivitä**: luettelo voi olla peräisin aiemmalta käynniltä.
 
-Nykyinen julkaisu on `v6.0.1`. Se on näiden apuohjelmien ensimmäinen vakaa julkaisu, ja se toimii OpenDevelop 6.0.0:ssa ja uudemmissa. Sen [julkaisutiedoissa](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) luetellaan muutokset ja tunnetut ongelmat.
+Nykyinen julkaisu on `v6.0.2`, ja se toimii OpenDevelop 6.0.0:ssa ja uudemmissa. Se lisää yhdeksän apuohjelmaa: Python, PowerShell, Firefox-virheenkorjain, .NET MAUI -suunnittelija, Aspire, Azure Functions, AWS Lambda, Google Cloud ja Copilot CLI for Chat. Muut apuohjelmat ovat samat kuin julkaisussa `v6.0.1`. Julkaisujen [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) ja [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) julkaisutiedoissa luetellaan muutokset ja tunnetut ongelmat.
 
 Apuohjelmaa, joka ei tue järjestelmääsi, ei asenneta. macOS:ssä **C++ Binding** näyttää viestin "Cpp Binding cannot be installed here: it supports only windows, and this is macos." Myöskään **File Type Registerer** -apuohjelmaa ei asenneta macOS:ssä.
 
-Julkaisun `v6.0.1` 20 apuohjelmaa ovat yhteensä noin 240 Mt:n lataus. Siitä Uno- ja WinUI-suunnittelija on 117 Mt ja Stride Game Studio 70 Mt.
+Julkaisun `v6.0.2` 29 apuohjelmaa ovat yhteensä noin 330 Mt:n lataus. Siitä Uno- ja WinUI-suunnittelija on 117 Mt, .NET MAUI -suunnittelija 87 Mt ja Stride Game Studio 70 Mt.
 
 ## Apuohjelmat {#the-addins}
 
@@ -26,6 +26,11 @@ Asensin 14 julkaisun `v6.0.1` apuohjelmaa OpenDevelop 6.0.1:een macOS:ssä (Appl
 
 | Apuohjelma | Mitä se tekee | Mistä se löytyy | Mitä havaittiin |
 |---|---|---|---|
+| [Python](python.md) | Koodin täydennys, suorittaminen, virheenkorjaus ja testit Pythonille | Avaa `.py`-tiedosto | Värit ja viesti ty:stä |
+| [PowerShell](powershell.md) | Skriptien täydennys, suorittaminen ja virheenkorjaus | Avaa `.ps1`-tiedosto | Täydennys toimii |
+| [Firefox-virheenkorjain](web-projects.md#debug-in-firefox) | Korjaa sivujen virheitä Firefoxissa | Tyypin `firefox` `launch.json`-kokoonpano | Tarjotaan kansiolle |
+| [.NET MAUI -suunnittelija](maui-designer.md) | Suunnittelee MAUI-sivuja | Avaa MAUI:n `.xaml`-tiedosto | Toimii, puutteita on |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Lisää GitHub Copilotin Keskusteluun | **Näytä > Keskustelu** | Näkyy agenttina luettelossa |
 | HTTP Client | Lähettää pyyntöjä `.http`-tiedostoista | **Työkalut > HTTP Client** | Toimii |
 | Resurssieditori | Muokkaa `.resx`-tiedostoja | Avaa `.resx`-tiedosto | Toimii |
 | Regular Expressions Toolkit | Testaa säännöllisiä lausekkeita | **Työkalut > Regular Expressions Toolkit** | Toimii |
@@ -38,10 +43,10 @@ Asensin 14 julkaisun `v6.0.1` apuohjelmaa OpenDevelop 6.0.1:een macOS:ssä (Appl
 | Profiloija | Tallentaa suoritin- ja muistinvarausprofiileja | **Analyysi > Profiloija** | Toimii, puutteita on |
 | Koodin kattavuus | Näyttää, minkä koodin testit suorittivat | **Analyysi > Testi > Suorita kaikki testit ja mittaa koodin kattavuus** | Toimii, puutteita on |
 | Säiliöiden hallinta | Luettelee säiliöt ja näköistiedostot | **Näytä > Säilöt** | Osittain |
-| [Google Cloud](google-cloud.md) | Näyttää `gcloud`-työkalun, Cloud Run -palvelut ja lokit sekä ottaa sovelluksia käyttöön Cloud Runissa | **Työkalut > Google Cloud...** | Avautuu (ei vielä julkaistu) |
-| [AWS Lambda](aws-lambda.md) | Näyttää `aws`-työkalun, Lambda-funktiot ja lokit sekä ottaa funktioita käyttöön Lambdassa | **Työkalut > AWS Lambda...** | Avautuu (ei vielä julkaistu) |
-| [Azure Functions](azure-functions.md) | Luo ja suorittaa Azure Functions -projekteja paikallisesti | **Työkalut > Azure Functions...** | Avautuu (ei vielä julkaistu) |
-| [Aspire](aspire.md) | Luo Aspire-sovelluksia, suorittaa AppHostin ja liittää virheenkorjaimen | **Työkalut > Aspire...** | Toimii, puutteita on (ei vielä julkaistu) |
+| [Google Cloud](google-cloud.md) | Näyttää `gcloud`-työkalun, Cloud Run -palvelut ja lokit sekä ottaa sovelluksia käyttöön Cloud Runissa | **Työkalut > Google Cloud...** | Avautuu |
+| [AWS Lambda](aws-lambda.md) | Näyttää `aws`-työkalun, Lambda-funktiot ja lokit sekä ottaa funktioita käyttöön Lambdassa | **Työkalut > AWS Lambda...** | Avautuu |
+| [Azure Functions](azure-functions.md) | Luo ja suorittaa Azure Functions -projekteja paikallisesti | **Työkalut > Azure Functions...** | Avautuu |
+| [Aspire](aspire.md) | Luo Aspire-sovelluksia, suorittaa AppHostin ja liittää virheenkorjaimen | **Työkalut > Aspire...** | Toimii, puutteita on |
 | Tietokantaselain | Selaa tietokantayhteyksiä | **Näytä > Tietokantaselain** | Paneeli avautuu |
 | Code Quality | Näyttää kokoonpanojen riippuvuusmatriiseja | **Analyysi > Analysoi koodin laatu** | Avautuu |
 | Icon Editor | Muokkaa `.ico`-tiedostoja | Avaa `.ico`-tiedosto | Toimii Windowsissa; `v6.0.1` näyttää kuvakkeen myös macOS:ssä |
@@ -50,6 +55,8 @@ Asensin 14 julkaisun `v6.0.1` apuohjelmaa OpenDevelop 6.0.1:een macOS:ssä (Appl
 | [Reporting](#report-designer) | Suunnittelee raportteja | Avaa `.srd`-tiedosto | Toimii Windowsissa, puutteita on; `v6.0.1` avaa sellaisen macOS:ssä |
 | [Stride Game Studio](#stride-game-studio) | Isännöi Striden resurssi- ja näkymäeditoreita | Avaa Stride-pelin `.sdpkg`-tiedosto | Toimii, puutteita on |
 | [C++ Binding](cpp-projects.md) | Avaa ja koostaa C++-projekteja | Avaa `.vcxproj`-tiedosto | Toimii Windowsissa, puutteita on. Vain Windows |
+
+Julkaisun `v6.0.2` yhdeksän uutta apuohjelmaa kehittäjät asensivat kaikki Apuohjelmien hallinnalla OpenDevelop 6.0.2:een Ubuntussa (ARM64). Kaikki näkyivät luettelossa ja latautuivat. Viimeinen sarake kertoo, mitä siellä havaittiin. Apuohjelmien sivuilla kerrotaan lisää.
 
 ## Apuohjelmakohtaiset huomiot {#notes-per-addin}
 

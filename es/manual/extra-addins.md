@@ -12,13 +12,13 @@ OpenDevelop 6.0 confía de fábrica en `lextudio/opendevelop-addins`. Sus comple
 2. Seleccione un complemento en **Disponibles** y elija **Instalar**. No aparece ningún cuadro de diálogo de confirmación.
 3. Reinicie OpenDevelop. El complemento se carga después del reinicio.
 
-El administrador ofrece la versión más reciente del repositorio. Si todavía muestra una anterior, elija **Actualizar**: la lista puede proceder de una visita anterior.
+El administrador ofrece la versión más reciente del repositorio. Si todavía muestra una anterior, o no muestra un complemento nuevo, elija **Actualizar**: la lista puede proceder de una visita anterior.
 
-La versión actual es `v6.0.1`. Es la primera versión estable de estos complementos y funciona con OpenDevelop 6.0.0 y posteriores. Sus [notas de la versión](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) enumeran los cambios y los problemas conocidos.
+La versión actual es `v6.0.2` y funciona con OpenDevelop 6.0.0 y posteriores. Añade nueve complementos: Python, PowerShell, el depurador de Firefox, el diseñador de .NET MAUI, Aspire, Azure Functions, AWS Lambda, Google Cloud y Copilot CLI for Chat. Los demás complementos son los mismos que en `v6.0.1`. Las notas de la versión de [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) y [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) enumeran los cambios y los problemas conocidos.
 
 Un complemento que no es compatible con su sistema no se instala. En macOS, **C++ Binding** muestra "Cpp Binding cannot be installed here: it supports only windows, and this is macos." **File Type Registerer** tampoco se instala en macOS.
 
-Los 20 complementos de `v6.0.1` suman juntos una descarga de unos 240 MB. El diseñador de Uno y WinUI ocupa 117 MB de ella, y Stride Game Studio 70 MB.
+Los 29 complementos de `v6.0.2` suman juntos una descarga de unos 330 MB. El diseñador de Uno y WinUI ocupa 117 MB de ella, el diseñador de .NET MAUI 87 MB y Stride Game Studio 70 MB.
 
 ## Los complementos {#the-addins}
 
@@ -26,6 +26,11 @@ Instalé 14 complementos de `v6.0.1` en OpenDevelop 6.0.1 en macOS (Apple silico
 
 | Complemento | Qué hace | Dónde se encuentra | Qué se observó |
 |---|---|---|---|
+| [Python](python.md) | Finalización de código, ejecución, depuración y pruebas para Python | Abrir un archivo `.py` | Los colores y el mensaje sobre ty |
+| [PowerShell](powershell.md) | Finalización de código, ejecución y depuración de scripts | Abrir un archivo `.ps1` | La finalización de código funciona |
+| [Depurador de Firefox](web-projects.md#debug-in-firefox) | Depura páginas en Firefox | Una configuración de `launch.json` de tipo `firefox` | Se ofrece para una carpeta |
+| [Diseñador de .NET MAUI](maui-designer.md) | Diseña páginas MAUI | Abrir un archivo `.xaml` de MAUI | Funciona, con carencias |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Añade GitHub Copilot a Chat | **Ver > Chat** | Aparece como agente |
 | HTTP Client | Envía solicitudes desde archivos `.http` | **Herramientas > HTTP Client** | Funciona |
 | Editor de Recursos | Edita archivos `.resx` | Abra un archivo `.resx` | Funciona |
 | Herramienta de expresiones regulares | Prueba expresiones regulares | **Herramientas > Herramienta de expresiones regulares** | Funciona |
@@ -38,10 +43,10 @@ Instalé 14 complementos de `v6.0.1` en OpenDevelop 6.0.1 en macOS (Apple silico
 | Generador de perfiles | Registra perfiles de CPU y de asignaciones | **Analizar > Generador de perfiles** | Funciona, con carencias |
 | Cobertura de Código | Muestra qué código ejecutaron las pruebas | **Analizar > Probar > Ejecutar todas las pruebas con cobertura de código** | Funciona, con carencias |
 | Container Manager | Enumera contenedores e imágenes | **Ver > Contenedores** | Parcialmente |
-| [Google Cloud](google-cloud.md) | Muestra `gcloud`, los servicios y registros de Cloud Run, e implementa en Cloud Run | **Herramientas > Google Cloud...** | Se abre (todavía no publicado) |
-| [AWS Lambda](aws-lambda.md) | Muestra `aws`, las funciones Lambda y sus registros, e implementa en Lambda | **Herramientas > AWS Lambda...** | Se abre (todavía no publicado) |
-| [Azure Functions](azure-functions.md) | Crea y ejecuta proyectos de Azure Functions localmente | **Herramientas > Azure Functions...** | Se abre (todavía no publicado) |
-| [Aspire](aspire.md) | Crea aplicaciones Aspire, ejecuta el AppHost y asocia el depurador | **Herramientas > Aspire...** | Funciona, con carencias (todavía no publicado) |
+| [Google Cloud](google-cloud.md) | Muestra `gcloud`, los servicios y registros de Cloud Run, e implementa en Cloud Run | **Herramientas > Google Cloud...** | Se abre |
+| [AWS Lambda](aws-lambda.md) | Muestra `aws`, las funciones Lambda y sus registros, e implementa en Lambda | **Herramientas > AWS Lambda...** | Se abre |
+| [Azure Functions](azure-functions.md) | Crea y ejecuta proyectos de Azure Functions localmente | **Herramientas > Azure Functions...** | Se abre |
+| [Aspire](aspire.md) | Crea aplicaciones Aspire, ejecuta el AppHost y asocia el depurador | **Herramientas > Aspire...** | Funciona, con carencias |
 | Explorador de bases de datos | Examina las conexiones de bases de datos | **Ver > Explorador de bases de datos** | El panel se abre |
 | Code Quality | Muestra matrices de dependencias de los ensamblados | **Analizar > Analizar la calidad del código** | Se abre |
 | Icon Editor | Edita archivos `.ico` | Abra un archivo `.ico` | Funciona en Windows; `v6.0.1` muestra un icono también en macOS |
@@ -50,6 +55,8 @@ Instalé 14 complementos de `v6.0.1` en OpenDevelop 6.0.1 en macOS (Apple silico
 | [Reporting](#report-designer) | Diseña informes | Abra un archivo `.srd` | Funciona en Windows, con carencias; `v6.0.1` abre uno en macOS |
 | [Stride Game Studio](#stride-game-studio) | Hospeda los editores de recursos y escenas de Stride | Abra el archivo `.sdpkg` de un juego de Stride | Funciona, con carencias |
 | [C++ Binding](cpp-projects.md) | Abre y compila proyectos de C++ | Abra un archivo `.vcxproj` | Funciona en Windows, con carencias. Solo Windows |
+
+En el caso de los nueve complementos nuevos de `v6.0.2`, los desarrolladores instalaron los nueve con el Administrador de Complementos en OpenDevelop 6.0.2 en Ubuntu (ARM64). Todos aparecieron en la lista y se cargaron. La última columna indica lo que se vio allí. Las páginas de los complementos dicen más.
 
 ## Notas por complemento {#notes-per-addin}
 

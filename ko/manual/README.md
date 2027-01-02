@@ -45,6 +45,9 @@
 - [F# 프로젝트](fsharp.md): F#에서 되는 것, 파일 순서, 스크립트, 테스트, 디버깅입니다.
 - [Visual Basic과 F#으로 WPF 및 Windows Forms 사용](vb-fsharp-desktop.md): 템플릿, 디자이너, 빌드 제한입니다.
 - [C++ 프로젝트](cpp-projects.md): Windows에 설치해야 할 것과 오류 메시지의 뜻입니다.
+- [Python](python.md): Python의 자동 완성, 실행, 디버깅, 테스트(미리 보기 추가 기능).
+- [PowerShell](powershell.md): 스크립트와 Pester 테스트 작성, 실행, 디버그(미리 보기 추가 기능).
+- [.NET MAUI 디자이너](maui-designer.md): macOS, Windows, Linux에서 MAUI 페이지 디자인(미리 보기 추가 기능).
 
 ### 빌드, 실행, 테스트 {#build-run-and-test}
 

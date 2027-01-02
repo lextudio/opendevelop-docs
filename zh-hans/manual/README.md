@@ -45,6 +45,9 @@
 - [F# 项目](fsharp.md)：F# 有哪些功能可用、文件的顺序、脚本、测试和调试。
 - [在 WPF 和 Windows Forms 中使用 Visual Basic 和 F#](vb-fsharp-desktop.md)：模板、设计器和一项生成限制。
 - [C++ 项目](cpp-projects.md)：在 Windows 上需要安装什么，以及错误信息的含义。
+- [Python](python.md)：Python 的代码补全、运行、调试和测试（预览版插件）。
+- [PowerShell](powershell.md)：编写、运行和调试脚本及 Pester 测试（预览版插件）。
+- [.NET MAUI 设计器](maui-designer.md)：在 macOS、Windows 和 Linux 上设计 MAUI 页面（预览版插件）。
 
 ### 生成、运行和测试 {#build-run-and-test}
 

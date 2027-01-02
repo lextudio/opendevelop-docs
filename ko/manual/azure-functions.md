@@ -2,7 +2,7 @@
 
 Azure Functions 추가 기능은 Azure Functions Core Tools(`func`)로 Azure Functions 프로젝트를 만들고, 함수를 추가하고, 컴퓨터에서 실행하고, Azurite 저장소 에뮬레이터를 시작합니다. 모든 것이 로컬에서 실행됩니다. Azure 계정이 필요 없으며 Azure에 배포되는 것도 없습니다.
 
-> **새 기능이며 미리 보기입니다.** 추가 기능은 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 리포지토리에 있으며 아직 릴리스에 포함되지 않았습니다. 포함되면 [별도 추가 기능](extra-addins.md)의 설명대로 **추가 기능 관리자**에서 설치하세요.
+> **새 기능이며 미리 보기입니다.** 이 추가 기능은 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)의 릴리스 `v6.0.2`에 포함되어 있으며 OpenDevelop 6.0.0 이상에서 작동합니다. [별도 추가 기능](extra-addins.md)의 설명대로 **추가 기능 관리자**에서 설치하세요.
 
 ## 먼저 필요한 것 {#what-you-need-first}
 

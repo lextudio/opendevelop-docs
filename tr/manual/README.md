@@ -45,6 +45,9 @@ Aşağıdaki sayfalar ihtiyacınıza göre gruplandırılmıştır: öğreticile
 - [F# projeleri](fsharp.md): F# ile nelerin çalıştığı, dosyaların sırası, betikler, testler ve hata ayıklama.
 - [WPF ve Windows Forms ile Visual Basic ve F#](vb-fsharp-desktop.md): şablonlar, tasarımcı ve derlemeyle ilgili bir sınırlama.
 - [C++ projeleri](cpp-projects.md): Windows'ta neler yüklenmeli ve hata iletileri ne anlama geliyor.
+- [Python](python.md): Python için tamamlama, çalıştırma, hata ayıklama ve testler (önizleme eklentisi).
+- [PowerShell](powershell.md): betik ve Pester testi yazma, çalıştırma ve hata ayıklama (önizleme eklentisi).
+- [.NET MAUI tasarımcısı](maui-designer.md): macOS, Windows ve Linux'ta MAUI sayfaları tasarlayın (önizleme eklentisi).
 
 ### Derleme, çalıştırma ve test etme {#build-run-and-test}
 

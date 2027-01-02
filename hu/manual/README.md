@@ -45,6 +45,9 @@ Az alábbi lapok aszerint vannak csoportosítva, hogy mire van szüksége: az ok
 - [F#-projektek](fsharp.md): mi működik F#-ban, a fájlok sorrendje, a parancsfájlok, a tesztek és a hibakeresés.
 - [Visual Basic és F# WPF-fel és Windows Formsszal](vb-fsharp-desktop.md): sablonok, a tervező és egy összeállítási korlát.
 - [C++-projektek](cpp-projects.md): mit kell telepíteni Windowson, és mit jelentenek a hibaüzenetek.
+- [Python](python.md): kiegészítés, futtatás, hibakeresés és tesztek Pythonhoz (előzetes kiegészítő).
+- [PowerShell](powershell.md): parancsfájlok és Pester-tesztek írása, futtatása és hibakeresése (előzetes kiegészítő).
+- [.NET MAUI-tervező](maui-designer.md): MAUI-oldalak tervezése macOS-en, Windowson és Linuxon (előzetes kiegészítő).
 
 ### Összeállítás, futtatás és tesztelés {#build-run-and-test}
 

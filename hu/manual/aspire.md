@@ -2,7 +2,7 @@
 
 Az [Aspire](https://aspire.dev/) szolgáltatások egy csoportját indítja el egyetlen C#-projektből, az **AppHostból**. Az Aspire-kiegészítő ilyen alkalmazásokat hoz létre, és az Ön saját `aspire` parancssori eszközével futtatja őket az OpenDevelopból.
 
-Ez még nem jelent meg. A kiegészítő az [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) tárházban található, és nem szerepel a Kiegészítőkezelőben. OpenDevelop 6.0.0 vagy újabb szükséges hozzá.
+> **Új és előzetes.** A kiegészítő az [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) `v6.0.2` kiadásának része, és az OpenDevelop 6.0.0-s és újabb verzióival működik. Telepítse a **Kiegészítőkezelőből**, az [Extra kiegészítők](extra-addins.md) leírása szerint.
 
 ## Amire szüksége van {#what-you-need}
 

@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/) запускает набор служб из одного проекта C# — **AppHost**. Плагин Aspire создаёт такие приложения и запускает их из OpenDevelop с помощью вашего собственного инструмента командной строки `aspire`.
 
-Это ещё не выпущено. Плагин находится в репозитории [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) и не указан в Менеджере плагинов. Ему нужна OpenDevelop 6.0.0 или новее.
+> **Новое, предварительная версия.** Плагин входит в выпуск `v6.0.2` репозитория [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) и работает с OpenDevelop 6.0.0 и новее. Установите его из **Менеджера плагинов**, как описано на странице [Дополнительные плагины](extra-addins.md).
 
 ## Что вам понадобится {#what-you-need}
 

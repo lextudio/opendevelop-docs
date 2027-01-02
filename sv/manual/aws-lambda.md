@@ -2,7 +2,7 @@
 
 Tillägget AWS Lambda visar tillståndet för AWS-kommandoradsverktyget (`aws`), listar dina Lambda-funktioner och deras loggar och distribuerar ett projekt till Lambda. Det är ett skal för `aws` och för `dotnet lambda`: det innehåller ingetdera, och det frågar aldrig efter eller lagrar något lösenord, någon nyckel eller token.
 
-> **Nytt och i förhandsversion.** Tillägget finns i lagringsplatsen [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) och ingår ännu inte i någon utgåva. Installera det från **Tilläggshanteraren** när det gör det, enligt beskrivningen i [Extra tillägg](extra-addins.md).
+> **Nytt och i förhandsversion.** Tillägget ingår i utgåva `v6.0.2` av [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) och fungerar med OpenDevelop 6.0.0 och senare. Installera det från **Tilläggshanteraren**, enligt beskrivningen i [Extra tillägg](extra-addins.md).
 
 ## Vad du behöver först {#what-you-need-first}
 

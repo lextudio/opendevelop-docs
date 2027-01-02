@@ -5592,6 +5592,24 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>[Проекты C++](cpp-<mrk id="m1" translate="no">projects.md</mrk>): что установить в Windows и что означают сообщения об ошибках.</target>
       </segment>
     </unit>
+    <unit id="u-2dcbf43b052c" name="write-code/8be24c33b64d" its:tool="Claude Sonnet 5.6" lx:written="158248f950a1">
+      <segment state="translated">
+        <source>[Python](<mrk id="m1" translate="no">python.md</mrk>): completion, running, debugging and tests for Python (preview AddIn).</source>
+        <target>[Python](<mrk id="m1" translate="no">python.md</mrk>): автодополнение, запуск, отладка и тесты для Python (плагин в предварительной версии).</target>
+      </segment>
+    </unit>
+    <unit id="u-cf10e8f4abfc" name="write-code/7603a425e6ba" its:tool="Claude Sonnet 5.6" lx:written="29c35e0a43bf">
+      <segment state="translated">
+        <source>[PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>): write, run and debug scripts and Pester tests (preview AddIn).</source>
+        <target>[PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>): написание, запуск и отладка скриптов и тестов Pester (плагин в предварительной версии).</target>
+      </segment>
+    </unit>
+    <unit id="u-77ad55feac2e" name="write-code/8d3278a24851" its:tool="Claude Sonnet 5.6" lx:written="089531e1c48b">
+      <segment state="translated">
+        <source>[<mrk id="m1" translate="no">.NET</mrk> MAUI designer](maui-<mrk id="m2" translate="no">designer.md</mrk>): design MAUI pages on macOS, Windows and Linux (preview AddIn).</source>
+        <target>[Конструктор <mrk id="m1" translate="no">.NET</mrk> MAUI](maui-<mrk id="m2" translate="no">designer.md</mrk>): проектирование страниц MAUI в macOS, Windows и Linux (плагин в предварительной версии).</target>
+      </segment>
+    </unit>
     <unit id="u-1e01bb6ef39d" name="#build-run-and-test" its:tool="Claude" lx:written="bd78d3eb3480">
       <segment state="translated">
         <source>Build, run and test</source>
@@ -6637,10 +6655,10 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>[Aspire](<mrk id="m1" translate="no">https://aspire.dev/)</mrk> запускает набор служб из одного проекта C# — **AppHost**. Плагин Aspire создаёт такие приложения и запускает их из OpenDevelop с помощью вашего собственного инструмента командной строки `<mrk id="m2" translate="no">aspire</mrk>`.</target>
       </segment>
     </unit>
-    <unit id="u-aa52fcd46d0f" name="aspire/5e618c0f0624" its:tool="Claude Sonnet 5.6" lx:written="b8a43eab32a8">
+    <unit id="u-aa52fcd46d0f" name="aspire/5e618c0f0624" its:tool="Claude Sonnet 5.6" lx:written="da11e753a26c">
       <segment state="translated">
-        <source>This is not released yet. The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not listed in the AddIn Manager. It needs OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> or newer.</source>
-        <target>Это ещё не выпущено. Плагин находится в репозитории [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> и не указан в Менеджере плагинов. Ему нужна OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> или новее.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Новое, предварительная версия.** Плагин входит в выпуск `<mrk id="m1" translate="no">v6.0.2</mrk>` репозитория [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> и работает с OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> и новее. Установите его из **Менеджера плагинов**, как описано на странице [Дополнительные плагины](extra-<mrk id="m4" translate="no">addins.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="cb5f4dcc8dbf">
@@ -7121,10 +7139,10 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>Плагин AWS Lambda показывает состояние инструмента командной строки AWS (`<mrk id="m1" translate="no">aws</mrk>`), перечисляет ваши функции Lambda и их журналы и развёртывает проект в Lambda. Это интерфейс к `<mrk id="m2" translate="no">aws</mrk>` и `dotnet lambda`: ни одного из них он не содержит и никогда не запрашивает и не хранит пароль, ключ или токен.</target>
       </segment>
     </unit>
-    <unit id="u-b176ebe21f78" name="aws-lambda/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="ffa5c48f8adc">
+    <unit id="u-b176ebe21f78" name="aws-lambda/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="da11e753a26c">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**Новое, предварительная версия.** Плагин находится в репозитории [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> и ещё не входит в выпуск. Когда войдёт, установите его из **Менеджера плагинов**, как описано на странице [Дополнительные плагины](extra-<mrk id="m2" translate="no">addins.md</mrk>).</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Новое, предварительная версия.** Плагин входит в выпуск `<mrk id="m1" translate="no">v6.0.2</mrk>` репозитория [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> и работает с OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> и новее. Установите его из **Менеджера плагинов**, как описано на странице [Дополнительные плагины](extra-<mrk id="m4" translate="no">addins.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="3645baca9076">
@@ -7225,10 +7243,10 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>Плагин Azure Functions создаёт проекты Azure Functions с помощью Azure Functions Core Tools (`<mrk id="m1" translate="no">func</mrk>`), добавляет функции, запускает их на вашем компьютере и запускает эмулятор хранилища Azurite. Всё выполняется локально: учётная запись Azure не нужна, и в Azure ничего не развёртывается.</target>
       </segment>
     </unit>
-    <unit id="u-195c045c8da2" name="azure-functions/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="ffa5c48f8adc">
+    <unit id="u-195c045c8da2" name="azure-functions/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="da11e753a26c">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**Новое, предварительная версия.** Плагин находится в репозитории [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> и ещё не входит в выпуск. Когда войдёт, установите его из **Менеджера плагинов**, как описано на странице [Дополнительные плагины](extra-<mrk id="m2" translate="no">addins.md</mrk>).</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Новое, предварительная версия.** Плагин входит в выпуск `<mrk id="m1" translate="no">v6.0.2</mrk>` репозитория [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> и работает с OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> и новее. Установите его из **Менеджера плагинов**, как описано на странице [Дополнительные плагины](extra-<mrk id="m4" translate="no">addins.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="3645baca9076">
@@ -7645,10 +7663,10 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
         <target>Чат и дополнение кода с помощью ИИ</target>
       </segment>
     </unit>
-    <unit id="u-9683d7c872b5" name="chat-and-ai-code-completion/6848fd50d2cf" its:tool="Claude Sonnet 5.6" lx:written="80cfb083fb89">
+    <unit id="u-9683d7c872b5" name="chat-and-ai-code-completion/6848fd50d2cf" its:tool="Claude Sonnet 5.6" lx:written="ceffafa6ba24">
       <segment state="translated">
-        <source>The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex, Claude Code and OpenCode command line tools, which you install and sign in to yourself. What you send, and the code around it, goes to the service of the tool that you use, under its terms.</source>
-        <target>Окно «Чат» — часть OpenDevelop. Модель ИИ в него не входит. Оно работает с инструментами командной строки Codex, Claude Code и OpenCode, которые вы устанавливаете и в которых выполняете вход самостоятельно. То, что вы отправляете, и код вокруг этого передаются службе используемого инструмента на её условиях.</target>
+        <source>The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex, Claude Code and OpenCode command line tools, which you install and sign in to yourself. The AddIn [Copilot CLI for Chat](<mrk id="m1" translate="no">#github</mrk>-copilot) adds GitHub Copilot. What you send, and the code around it, goes to the service of the tool that you use, under its terms.</source>
+        <target>Окно «Чат» — часть OpenDevelop. Модель ИИ в него не входит. Оно работает с инструментами командной строки Codex, Claude Code и OpenCode, которые вы устанавливаете и в которых выполняете вход самостоятельно. Плагин [Copilot CLI for Chat](<mrk id="m1" translate="no">#github</mrk>-copilot) добавляет GitHub Copilot. То, что вы отправляете, и код вокруг этого передаются службе используемого инструмента на её условиях.</target>
       </segment>
     </unit>
     <unit id="u-d0bdd6d71538" name="#chat" its:tool="Claude Sonnet 5.6" lx:written="917bb522937a">
@@ -7673,6 +7691,18 @@ Windows, macOS и Ubuntu, то есть в [поддерживаемых сис�
       <segment state="translated">
         <source>You can also give the agents your own MCP servers, once for all of them, in **Tools &gt; Options &gt; Tools &gt; MCP Servers**. A `<mrk id="m1" translate="no">.mcp.json</mrk>` file in the folder of the open solution adds its servers when you [trust the folder](workspace-<mrk id="m2" translate="no">trust.md</mrk>). I have not tried this.</source>
         <target>Агентам можно также дать собственные серверы MCP, один раз для всех, в разделе **Инструменты &gt; Параметры &gt; Инструменты &gt; Серверы MCP**. Файл `<mrk id="m1" translate="no">.mcp.json</mrk>` в папке открытого решения добавляет свои серверы, когда вы [доверяете папке](workspace-<mrk id="m2" translate="no">trust.md</mrk>). Это не проверялось.</target>
+      </segment>
+    </unit>
+    <unit id="u-e101714f53f3" name="#github-copilot" its:tool="Claude Sonnet 5.6" lx:written="ed249d417dcd">
+      <segment state="translated">
+        <source>GitHub Copilot</source>
+        <target>GitHub Copilot</target>
+      </segment>
+    </unit>
+    <unit id="u-182937548c40" name="github-copilot/b31311486a33" its:tool="Claude Sonnet 5.6" lx:written="5e90af66c972">
+      <segment state="translated">
+        <source>The AddIn **Copilot CLI for Chat**, from [Extra AddIns](extra-<mrk id="m1" translate="no">addins.md</mrk>), adds GitHub Copilot CLI to the agents of the Chat window. Install Copilot CLI <mrk id="m2" translate="no">1.0</mrk> or later with `npm install <mrk id="m3" translate="no">-g</mrk> <mrk id="m4" translate="no">@github/copilot</mrk>` and sign in with `copilot login`. If OpenDevelop does not find it, set the variable `<mrk id="m5" translate="no">OD_COPILOT_BIN</mrk>` to its full path. The developers installed the AddIn in OpenDevelop <mrk id="m6" translate="no">6.0.2</mrk> on Ubuntu and found Copilot CLI in the list of agents, marked as not installed. A conversation with it was not tried.</source>
+        <target>Плагин **Copilot CLI for Chat** из [дополнительных плагинов](extra-<mrk id="m1" translate="no">addins.md</mrk>) добавляет GitHub Copilot CLI к агентам окна «Чат». Установите Copilot CLI <mrk id="m2" translate="no">1.0</mrk> или новее командой `npm install <mrk id="m3" translate="no">-g</mrk> <mrk id="m4" translate="no">@github/copilot</mrk>` и войдите командой `copilot login`. Если OpenDevelop не находит его, укажите полный путь к нему в переменной `<mrk id="m5" translate="no">OD_COPILOT_BIN</mrk>`. Разработчики установили плагин в OpenDevelop <mrk id="m6" translate="no">6.0.2</mrk> в Ubuntu и увидели Copilot CLI в списке агентов с пометкой, что он не установлен. Разговор с ним не проверялся.</target>
       </segment>
     </unit>
     <unit id="u-54baf8ac661e" name="#ai-code-completion" its:tool="Claude Sonnet 5.6" lx:written="a3da2f61dfa8">
@@ -10914,16 +10944,16 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>Перезапустите OpenDevelop. Плагин загружается после перезапуска.</target>
       </segment>
     </unit>
-    <unit id="u-0272a076a934" name="install-them/b0916ab10c0f" its:tool="Claude Sonnet 5.6" lx:written="591c186da9e7">
+    <unit id="u-0272a076a934" name="install-them/b0916ab10c0f" its:tool="Claude Sonnet 5.6" lx:written="1453a6384ffe">
       <segment state="translated">
-        <source>The manager offers the newest release of the repository. If it still shows an older one, choose **Refresh**: the list can come from an earlier visit.</source>
-        <target>Менеджер предлагает новейший выпуск репозитория. Если всё ещё показывается более старый, выберите **Обновить**: список может быть от прошлого раза.</target>
+        <source>The manager offers the newest release of the repository. If it still shows an older one, or does not show a new AddIn, choose **Refresh**: the list can come from an earlier visit.</source>
+        <target>Менеджер предлагает новейший выпуск репозитория. Если всё ещё показывается более старый или не видно нового плагина, выберите **Обновить**: список может быть от прошлого раза.</target>
       </segment>
     </unit>
-    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="d12e89a7447a">
+    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="178c3a15a977">
       <segment state="translated">
-        <source>The current release is `<mrk id="m1" translate="no">v6.0.1</mrk>`. It is the first stable release of these AddIns, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. Its [release notes](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
-        <target>Текущий выпуск — `<mrk id="m1" translate="no">v6.0.1</mrk>`. Это первый стабильный выпуск этих плагинов, и он работает с OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> и новее. В его [примечаниях к выпуску](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> перечислены изменения и известные проблемы.</target>
+        <source>The current release is `<mrk id="m1" translate="no">v6.0.2</mrk>`, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. It adds nine AddIns: Python, PowerShell, the Firefox debugger, the <mrk id="m3" translate="no">.NET</mrk> MAUI designer, Aspire, Azure Functions, AWS Lambda, Google Cloud and Copilot CLI for Chat. The other AddIns are the same as in `<mrk id="m4" translate="no">v6.0.1</mrk>`. The release notes of [<mrk id="m5" translate="no">v6.0.2</mrk>](<mrk id="m6" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)</mrk> and [<mrk id="m7" translate="no">v6.0.1</mrk>](<mrk id="m8" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
+        <target>Текущий выпуск — `<mrk id="m1" translate="no">v6.0.2</mrk>`, он работает с OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> и новее. Он добавляет девять плагинов: Python, PowerShell, отладчик Firefox, конструктор <mrk id="m3" translate="no">.NET</mrk> MAUI, Aspire, Azure Functions, AWS Lambda, Google Cloud и Copilot CLI for Chat. Остальные плагины те же, что и в `<mrk id="m4" translate="no">v6.0.1</mrk>`. В примечаниях к выпускам [<mrk id="m5" translate="no">v6.0.2</mrk>](<mrk id="m6" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)</mrk> и [<mrk id="m7" translate="no">v6.0.1</mrk>](<mrk id="m8" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> перечислены изменения и известные проблемы.</target>
       </segment>
     </unit>
     <unit id="u-518e4a002484" name="install-them/a7d0981a2fb6" its:tool="Claude Sonnet 5.6" lx:written="9e36efbb9800">
@@ -10932,10 +10962,10 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>Плагин, не поддерживающий вашу систему, не устанавливается. В macOS **C++ Binding** показывает «Cpp Binding cannot be installed here: it supports only windows, and this is macos.» **File Type Registerer** тоже не устанавливается в macOS.</target>
       </segment>
     </unit>
-    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="49dd939242bc">
+    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="dc04b6b28225">
       <segment state="translated">
-        <source>The 20 AddIns of `<mrk id="m1" translate="no">v6.0.1</mrk>` are together a download of about 240 MB. The Uno and WinUI designer is 117 MB of it, and Stride Game Studio 70 MB.</source>
-        <target>20 плагинов выпуска `<mrk id="m1" translate="no">v6.0.1</mrk>` вместе — это около 240 МБ загрузки. Из них конструктор Uno и WinUI занимает 117 МБ, а Stride Game Studio — 70 МБ.</target>
+        <source>The 29 AddIns of `<mrk id="m1" translate="no">v6.0.2</mrk>` are together a download of about 330 MB. The Uno and WinUI designer is 117 MB of it, the <mrk id="m2" translate="no">.NET</mrk> MAUI designer 87 MB and Stride Game Studio 70 MB.</source>
+        <target>29 плагинов выпуска `<mrk id="m1" translate="no">v6.0.2</mrk>` вместе — это около 330 МБ загрузки. Из них конструктор Uno и WinUI занимает 117 МБ, конструктор <mrk id="m2" translate="no">.NET</mrk> MAUI — 87 МБ, а Stride Game Studio — 70 МБ.</target>
       </segment>
     </unit>
     <unit id="u-a31cfe3ce2a8" name="#the-addins" its:tool="Claude Sonnet 5.6" lx:written="68dd6f90c224">
@@ -10954,6 +10984,36 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
       <segment state="translated">
         <source>| AddIn | What it does | Where to find it | What was seen |</source>
         <target>| Плагин | Что делает | Где найти | Что наблюдалось |</target>
+      </segment>
+    </unit>
+    <unit id="u-d65956ab2e1b" name="the-addins/5945129a4206" its:tool="Claude Sonnet 5.6" lx:written="3a27665caf49">
+      <segment state="translated">
+        <source>| [Python](<mrk id="m1" translate="no">python.md</mrk>) | Completion, running, debugging and tests for Python | Open a `<mrk id="m2" translate="no">.py</mrk>` file | Colors and the message about ty |</source>
+        <target>| [Python](<mrk id="m1" translate="no">python.md</mrk>) | Автодополнение, запуск, отладка и тесты для Python | Откройте файл `<mrk id="m2" translate="no">.py</mrk>` | Подсветка и сообщение о ty |</target>
+      </segment>
+    </unit>
+    <unit id="u-03285a7b78c4" name="the-addins/0a83494f4a5c" its:tool="Claude Sonnet 5.6" lx:written="518d389351ea">
+      <segment state="translated">
+        <source>| [PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>) | Completion, running and debugging of scripts | Open a `<mrk id="m2" translate="no">.ps1</mrk>` file | Completion works |</source>
+        <target>| [PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>) | Автодополнение, запуск и отладка скриптов | Откройте файл `<mrk id="m2" translate="no">.ps1</mrk>` | Автодополнение работает |</target>
+      </segment>
+    </unit>
+    <unit id="u-f9c827eb2cbe" name="the-addins/a1e28243e101" its:tool="Claude Sonnet 5.6" lx:written="74a635802bdb">
+      <segment state="translated">
+        <source>| [Firefox debugger](web-<mrk id="m1" translate="no">projects.md</mrk>#debug-in-firefox) | Debugs pages in Firefox | A `<mrk id="m2" translate="no">launch.json</mrk>` configuration of type `<mrk id="m3" translate="no">firefox</mrk>` | Is offered for a folder |</source>
+        <target>| [Отладчик Firefox](web-<mrk id="m1" translate="no">projects.md</mrk>#debug-in-<mrk id="m3" translate="no">firefox</mrk>) | Отлаживает страницы в Firefox | Конфигурация `<mrk id="m2" translate="no">launch.json</mrk>` типа `firefox` | Предлагается для папки |</target>
+      </segment>
+    </unit>
+    <unit id="u-1777454c5d78" name="the-addins/bb85c78394bb" its:tool="Claude Sonnet 5.6" lx:written="d920fa6a6b91">
+      <segment state="translated">
+        <source>| [<mrk id="m1" translate="no">.NET</mrk> MAUI designer](maui-<mrk id="m2" translate="no">designer.md</mrk>) | Designs MAUI pages | Open a MAUI `<mrk id="m3" translate="no">.xaml</mrk>` file | Works, with gaps |</source>
+        <target>| [Конструктор <mrk id="m1" translate="no">.NET</mrk> MAUI](maui-<mrk id="m2" translate="no">designer.md</mrk>) | Проектирует страницы MAUI | Откройте файл `<mrk id="m3" translate="no">.xaml</mrk>` MAUI | Работает, с пробелами |</target>
+      </segment>
+    </unit>
+    <unit id="u-f6d22aec9fbc" name="the-addins/7d8554584fb7" its:tool="Claude Sonnet 5.6" lx:written="d25da8d6d332">
+      <segment state="translated">
+        <source>| [Copilot CLI for Chat](<mrk id="m1" translate="no">chat.md</mrk>#github-copilot) | Adds GitHub Copilot to Chat | **View &gt; Chat** | Is listed as an agent |</source>
+        <target>| [Copilot CLI for Chat](<mrk id="m1" translate="no">chat.md</mrk>#github-copilot) | Добавляет GitHub Copilot в Чат | **Вид &gt; Чат** | Есть в списке агентов |</target>
       </segment>
     </unit>
     <unit id="u-0cb3d223ad93" name="the-addins/ae7766125e68" its:tool="Claude Sonnet 5.6" lx:written="77972ac72019">
@@ -11028,28 +11088,28 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>| Container Manager | Перечисляет контейнеры и образы | **Вид &gt; Контейнеры** | Частично |</target>
       </segment>
     </unit>
-    <unit id="u-1d896fca8dd3" name="the-addins/f7e1736f78da" its:tool="Claude Sonnet 5.6" lx:written="c341ff037034">
+    <unit id="u-1d896fca8dd3" name="the-addins/f7e1736f78da" its:tool="Claude Sonnet 5.6" lx:written="b5b7def7fd39">
       <segment state="translated">
-        <source>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Shows `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run services and logs, and deploys to Cloud Run | **Tools &gt; Google Cloud...** | Opens (not released yet) |</source>
-        <target>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Показывает `<mrk id="m2" translate="no">gcloud</mrk>`, службы и журналы Cloud Run и развёртывает в Cloud Run | **Инструменты &gt; Google Cloud...** | Открывается (ещё не выпущен) |</target>
+        <source>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Shows `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run services and logs, and deploys to Cloud Run | **Tools &gt; Google Cloud...** | Opens |</source>
+        <target>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Показывает `<mrk id="m2" translate="no">gcloud</mrk>`, службы и журналы Cloud Run и развёртывает в Cloud Run | **Инструменты &gt; Google Cloud...** | Открывается |</target>
       </segment>
     </unit>
-    <unit id="u-81c02a7df2cc" name="the-addins/1faafee5a94b" its:tool="Claude Sonnet 5.6" lx:written="139234729775">
+    <unit id="u-81c02a7df2cc" name="the-addins/1faafee5a94b" its:tool="Claude Sonnet 5.6" lx:written="94d23b7518bf">
       <segment state="translated">
-        <source>| [AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>) | Shows `<mrk id="m2" translate="no">aws</mrk>`, Lambda functions and logs, and deploys to Lambda | **Tools &gt; AWS Lambda...** | Opens (not released yet) |</source>
-        <target>| [AWS Lambda](<mrk id="m2" translate="no">aws</mrk>-<mrk id="m1" translate="no">lambda.md</mrk>) | Показывает `aws`, функции и журналы Lambda и развёртывает в Lambda | **Инструменты &gt; AWS Lambda...** | Открывается (ещё не выпущен) |</target>
+        <source>| [AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>) | Shows `<mrk id="m2" translate="no">aws</mrk>`, Lambda functions and logs, and deploys to Lambda | **Tools &gt; AWS Lambda...** | Opens |</source>
+        <target>| [AWS Lambda](<mrk id="m2" translate="no">aws</mrk>-<mrk id="m1" translate="no">lambda.md</mrk>) | Показывает `aws`, функции и журналы Lambda и развёртывает в Lambda | **Инструменты &gt; AWS Lambda...** | Открывается |</target>
       </segment>
     </unit>
-    <unit id="u-519eaa7c8068" name="the-addins/b02d2d12669d" its:tool="Claude Sonnet 5.6" lx:written="4fd9ead13157">
+    <unit id="u-519eaa7c8068" name="the-addins/b02d2d12669d" its:tool="Claude Sonnet 5.6" lx:written="5e28ac2b74b3">
       <segment state="translated">
-        <source>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creates and runs Azure Functions projects locally | **Tools &gt; Azure Functions...** | Opens (not released yet) |</source>
-        <target>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Создаёт и запускает проекты Azure Functions локально | **Инструменты &gt; Azure Functions...** | Открывается (ещё не выпущен) |</target>
+        <source>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creates and runs Azure Functions projects locally | **Tools &gt; Azure Functions...** | Opens |</source>
+        <target>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Создаёт и запускает проекты Azure Functions локально | **Инструменты &gt; Azure Functions...** | Открывается |</target>
       </segment>
     </unit>
-    <unit id="u-030e47fe02fe" name="the-addins/a15f6c53d4b3" its:tool="Claude Sonnet 5.6" lx:written="fc151d670065">
+    <unit id="u-030e47fe02fe" name="the-addins/a15f6c53d4b3" its:tool="Claude Sonnet 5.6" lx:written="62c5ac7dd7a8">
       <segment state="translated">
-        <source>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools &gt; Aspire...** | Works, with gaps (not released yet) |</source>
-        <target>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Создаёт приложения Aspire, запускает AppHost и присоединяет отладчик | **Инструменты &gt; Aspire...** | Работает, с пробелами (ещё не выпущен) |</target>
+        <source>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools &gt; Aspire...** | Works, with gaps |</source>
+        <target>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Создаёт приложения Aspire, запускает AppHost и присоединяет отладчик | **Инструменты &gt; Aspire...** | Работает, с пробелами |</target>
       </segment>
     </unit>
     <unit id="u-f9fc3425494f" name="the-addins/f9afe20c9cbf" its:tool="Claude Sonnet 5.6" lx:written="10358c411dbd">
@@ -11098,6 +11158,12 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
       <segment state="translated">
         <source>| [C++ Binding](cpp-<mrk id="m1" translate="no">projects.md</mrk>) | Opens and builds C++ projects | Open a `<mrk id="m2" translate="no">.vcxproj</mrk>` file | Works on Windows, with gaps. Windows only |</source>
         <target>| [C++ Binding](cpp-<mrk id="m1" translate="no">projects.md</mrk>) | Открывает и собирает проекты C++ | Откройте файл `<mrk id="m2" translate="no">.vcxproj</mrk>` | Работает в Windows, с пробелами. Только Windows |</target>
+      </segment>
+    </unit>
+    <unit id="u-182b0ab12749" name="the-addins/d9e0ad7e446c" its:tool="Claude Sonnet 5.6" lx:written="2efbaf36b38a">
+      <segment state="translated">
+        <source>For the nine AddIns new in `<mrk id="m1" translate="no">v6.0.2</mrk>`, the developers installed all nine with the AddIn Manager in OpenDevelop <mrk id="m2" translate="no">6.0.2</mrk> on Ubuntu (ARM64). All were listed and loaded. The last column says what was seen there. The pages of the AddIns say more.</source>
+        <target>Все девять плагинов, новых в `<mrk id="m1" translate="no">v6.0.2</mrk>`, разработчики установили через Менеджер плагинов в OpenDevelop <mrk id="m2" translate="no">6.0.2</mrk> в Ubuntu (ARM64). Все они появились в списке и загрузились. В последнем столбце указано, что там наблюдалось. Подробнее — на страницах плагинов.</target>
       </segment>
     </unit>
     <unit id="u-5467494f7eb8" name="#notes-per-addin" its:tool="Claude Sonnet 5.6" lx:written="15d8891f93b8">
@@ -13092,10 +13158,10 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
         <target>Плагин Google Cloud показывает состояние инструмента командной строки Google Cloud (`<mrk id="m1" translate="no">gcloud</mrk>`), перечисляет ваши службы Cloud Run и их журналы и развёртывает проект в Cloud Run. Это интерфейс к `<mrk id="m2" translate="no">gcloud</mrk>`: он его не содержит и никогда не запрашивает и не хранит пароль или токен.</target>
       </segment>
     </unit>
-    <unit id="u-6d439d8a9de2" name="google-cloud/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="ffa5c48f8adc">
+    <unit id="u-6d439d8a9de2" name="google-cloud/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="da11e753a26c">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**Новое, предварительная версия.** Плагин находится в репозитории [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> и ещё не входит в выпуск. Когда войдёт, установите его из **Менеджера плагинов**, как описано на странице [Дополнительные плагины](extra-<mrk id="m2" translate="no">addins.md</mrk>).</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Новое, предварительная версия.** Плагин входит в выпуск `<mrk id="m1" translate="no">v6.0.2</mrk>` репозитория [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> и работает с OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> и новее. Установите его из **Менеджера плагинов**, как описано на странице [Дополнительные плагины](extra-<mrk id="m4" translate="no">addins.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="3645baca9076">
@@ -13138,6 +13204,12 @@ x64. У 32-разрядной программы x86 их нет. Они вид�
       <segment state="translated">
         <source>Look at your services</source>
         <target>Просмотр служб</target>
+      </segment>
+    </unit>
+    <unit id="u-45b432ab8cc6" name="look-at-your-services/92befd3e8e75" its:tool="Claude Sonnet 5.6" lx:written="74478426535f">
+      <segment state="translated">
+        <source>With OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> and earlier, the window can show an old hint when you open it for the first time. OpenDevelop <mrk id="m2" translate="no">6.0.3</mrk> corrects this.</source>
+        <target>В OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> и более ранних версиях окно при первом открытии может показывать устаревшую подсказку. В OpenDevelop <mrk id="m2" translate="no">6.0.3</mrk> это исправлено.</target>
       </segment>
     </unit>
     <unit id="u-7e48a8f31157" name="look-at-your-services/84ba727c93af" its:tool="Claude Sonnet 5.6" lx:written="e56af91ec698">
@@ -14544,6 +14616,152 @@ OpenDevelop, спрашивает папку и устанавливает ег�
       </segment>
     </unit>
   </file>
+  <file id="f-2d2d7129ea8b" original="../../manual/maui-designer.md">
+    <unit id="u-7d50b0eb8302" name="#net-maui-designer" its:tool="Claude Sonnet 5.6" lx:written="faa33434fa10">
+      <segment state="translated">
+        <source><mrk id="m1" translate="no">.NET</mrk> MAUI designer</source>
+        <target>Конструктор <mrk id="m1" translate="no">.NET</mrk> MAUI</target>
+      </segment>
+    </unit>
+    <unit id="u-48acfa6865a8" name="net-maui-designer/d7beb2bb68a1" its:tool="Claude Sonnet 5.6" lx:written="254c35435c31">
+      <segment state="translated">
+        <source>The <mrk id="m1" translate="no">.NET</mrk> MAUI designer shows a MAUI page as a picture that you can change, on macOS, Windows and Linux.</source>
+        <target>Конструктор <mrk id="m1" translate="no">.NET</mrk> MAUI показывает страницу MAUI в виде картинки, которую можно изменять, в macOS, Windows и Linux.</target>
+      </segment>
+    </unit>
+    <unit id="u-1ddb9b9c7f53" name="net-maui-designer/5bc0a2fb0507" its:tool="Claude Sonnet 5.6" lx:written="bda310f565fb">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `v6.0.2` of [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) and works with OpenDevelop 6.0.0 and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-addins.md) describes. The programs that draw the pages are separate programs under the GPL 3.0; the package names their source.</source>
+        <target>**Новое, предварительная версия.** Плагин входит в выпуск `v6.0.2` репозитория [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) и работает с OpenDevelop 6.0.0 и новее. Установите его из **Менеджера плагинов**, как описано на странице [Дополнительные плагины](extra-addins.md). Программы, которые отрисовывают страницы, — это отдельные программы под лицензией GPL 3.0; в пакете указано, где взять их исходный код.</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="f57c75442934">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>Что понадобится</target>
+      </segment>
+    </unit>
+    <unit id="u-e32f006ae1c1" name="what-you-need/e758010253b6" its:tool="Claude Sonnet 5.6" lx:written="d30e68c611a5">
+      <segment state="translated">
+        <source>**macOS:** nothing more.</source>
+        <target>**macOS:** ничего дополнительного.</target>
+      </segment>
+    </unit>
+    <unit id="u-9e81864becac" name="what-you-need/0663bfff5443" its:tool="Claude Sonnet 5.6" lx:written="e388dcbd9ba9">
+      <segment state="translated">
+        <source>**Windows:** the [Windows App Runtime](<mrk id="m1" translate="no">https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)</mrk> <mrk id="m2" translate="no">1.8</mrk>.</source>
+        <target>**Windows:** [Windows App Runtime](<mrk id="m1" translate="no">https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)</mrk> <mrk id="m2" translate="no">1.8</mrk>.</target>
+      </segment>
+    </unit>
+    <unit id="u-60ec424860a9" name="what-you-need/4e69a72ddb1a" its:tool="Claude Sonnet 5.6" lx:written="d008d391a630">
+      <segment state="translated">
+        <source>**Linux:** GTK <mrk id="m1" translate="no">4.12</mrk> or later.</source>
+        <target>**Linux:** GTK <mrk id="m1" translate="no">4.12</mrk> или новее.</target>
+      </segment>
+    </unit>
+    <unit id="u-39cfb0b9d226" name="what-you-need/6e64526e0734" its:tool="Claude Sonnet 5.6" lx:written="f0cda62e40e4">
+      <segment state="translated">
+        <source>Without the Windows App Runtime or GTK you can edit the XAML of a page, but it is not drawn.</source>
+        <target>Без Windows App Runtime или GTK XAML страницы можно редактировать, но она не отрисовывается.</target>
+      </segment>
+    </unit>
+    <unit id="u-61602076efa6" name="#design-a-page" its:tool="Claude Sonnet 5.6" lx:written="5b54cc337e9c">
+      <segment state="translated">
+        <source>Design a page</source>
+        <target>Проектирование страницы</target>
+      </segment>
+    </unit>
+    <unit id="u-a5d49b645194" name="design-a-page/336ac85347fa" its:tool="Claude Sonnet 5.6" lx:written="ba479408c863">
+      <segment state="translated">
+        <source>Open the `<mrk id="m1" translate="no">.xaml</mrk>` file of a MAUI page and choose the **Design** view.</source>
+        <target>Откройте файл `<mrk id="m1" translate="no">.xaml</mrk>` страницы MAUI и выберите представление **Дизайнер**.</target>
+      </segment>
+    </unit>
+    <unit id="u-9d5f7e5da352" name="design-a-page/a9eedd4935d7" its:tool="Claude Sonnet 5.6" lx:written="a615ffb3adb5">
+      <segment state="translated">
+        <source>Click an element to select it. The **Properties** pad and the **Document Outline** follow.</source>
+        <target>Щёлкните элемент, чтобы выделить его. Панель **Свойства** и структура документа (**Document Outline**) следуют за выделением.</target>
+      </segment>
+    </unit>
+    <unit id="u-2e62e22e551b" name="design-a-page/7450c3fc2a35" its:tool="Claude Sonnet 5.6" lx:written="92b29ea80ab0">
+      <segment state="translated">
+        <source>Drag an element from the **Toolbox** into the page.</source>
+        <target>Перетащите элемент из **Панели элементов** на страницу.</target>
+      </segment>
+    </unit>
+    <unit id="u-424ad2cbfaff" name="design-a-page/f5226092d1dd" its:tool="Claude Sonnet 5.6" lx:written="b2c537c5e448">
+      <segment state="translated">
+        <source>Drag an element to move it. Drag a handle to change its size. In a stack layout, moving changes the order.</source>
+        <target>Перетащите элемент, чтобы переместить его. Перетащите маркер, чтобы изменить его размер. В стековой компоновке перемещение меняет порядок.</target>
+      </segment>
+    </unit>
+    <unit id="u-293d3cca3e52" name="design-a-page/d1d0b1f95061" its:tool="Claude Sonnet 5.6" lx:written="f4f12bba4e16">
+      <segment state="translated">
+        <source>Delete, cut, copy, paste and undo work with the keys and the right-click menu.</source>
+        <target>Удаление, вырезание, копирование, вставка и отмена работают с клавиатуры и через контекстное меню.</target>
+      </segment>
+    </unit>
+    <unit id="u-a9ba70d45701" name="design-a-page/5c21f19ed30c" its:tool="Claude Sonnet 5.6" lx:written="f15599843b80">
+      <segment state="translated">
+        <source>Double-click a text to change it in place.</source>
+        <target>Дважды щёлкните текст, чтобы изменить его на месте.</target>
+      </segment>
+    </unit>
+    <unit id="u-0de079cd23af" name="design-a-page/4723755127e0" its:tool="Claude Sonnet 5.6" lx:written="2b5a94fbe20e">
+      <segment state="translated">
+        <source>The list above the picture has the sizes of a phone, a tablet and a desktop, and the light and dark theme.</source>
+        <target>В списке над картинкой есть размеры телефона, планшета и настольного компьютера, а также светлая и тёмная темы.</target>
+      </segment>
+    </unit>
+    <unit id="u-799185d0344f" name="design-a-page/ead491e9a493" its:tool="Claude Sonnet 5.6" lx:written="6c44b6af5315">
+      <segment state="translated">
+        <source>Every change is written to the XAML of the page.</source>
+        <target>Все изменения записываются в XAML страницы.</target>
+      </segment>
+    </unit>
+    <unit id="u-3396d6ea1936" name="#known-issues" its:tool="Claude Sonnet 5.6" lx:written="c4e022a6f733">
+      <segment state="translated">
+        <source>Known issues</source>
+        <target>Известные проблемы</target>
+      </segment>
+    </unit>
+    <unit id="u-3e4120c5e6c6" name="known-issues/2ef28a6867ac" its:tool="Claude Sonnet 5.6" lx:written="9e92a751e999">
+      <segment state="translated">
+        <source>With the picture and the XAML side by side, the XAML shows a change only after you click into it. The change is not lost.</source>
+        <target>Когда картинка и XAML расположены рядом, XAML показывает изменение только после щелчка в нём. Изменение не теряется.</target>
+      </segment>
+    </unit>
+    <unit id="u-46a68ae3814c" name="known-issues/e8b0551cd40a" its:tool="Claude Sonnet 5.6" lx:written="4c9fb302a8d6">
+      <segment state="translated">
+        <source>MAUI XAML has no completion.</source>
+        <target>Для XAML в MAUI нет автодополнения.</target>
+      </segment>
+    </unit>
+    <unit id="u-a004eab522be" name="known-issues/0725a481d1da" its:tool="Claude Sonnet 5.6" lx:written="85ddb802c74d">
+      <segment state="translated">
+        <source>Previews in the Android emulator and the iOS Simulator are not included.</source>
+        <target>Предварительный просмотр в эмуляторе Android и iOS Simulator не входит в комплект.</target>
+      </segment>
+    </unit>
+    <unit id="u-c4c4f8c00e4c" name="known-issues/65b6c9f64e2b" its:tool="Claude Sonnet 5.6" lx:written="c95c0b306522">
+      <segment state="translated">
+        <source>On two screens with different scale, the picture can look soft on one of them.</source>
+        <target>На двух экранах с разным масштабом картинка на одном из них может выглядеть размытой.</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="ccf50f09ad43">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>Что было проверено</target>
+      </segment>
+    </unit>
+    <unit id="u-2a51ddf63081" name="what-was-tried/654dedd22b2e" its:tool="Claude Sonnet 5.6" lx:written="ef64d7cee1fa">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64). The page was drawn with GTK, a button was selected, its text changed, and the file saved. On Windows they used the mouse to select, move and resize a button, and to undo, with a build from just before the release. On macOS they tried an earlier build in OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk>. I have not tried this AddIn.</source>
+        <target>Разработчики установили плагин через Менеджер плагинов в OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> в Ubuntu (ARM64). Страница отрисовывалась с помощью GTK, была выделена кнопка, её текст изменён, а файл сохранён. В Windows они мышью выделяли, перемещали и изменяли размер кнопки, а также отменяли действия в сборке, сделанной незадолго до выпуска. В macOS они проверяли более раннюю сборку в OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk>. Я этот плагин не пробовал.</target>
+      </segment>
+    </unit>
+  </file>
   <file id="f-19d8d6c67836" original="../../manual/options.md">
     <unit id="u-5871b5bad081" name="#the-options-window" its:tool="Claude Sonnet 5.6" lx:written="af53235dad18">
       <segment state="translated">
@@ -14929,6 +15147,104 @@ OpenDevelop, спрашивает папку и устанавливает ег�
       <segment state="translated">
         <source>**View &gt; Package Management Console** opens a tab of the **Terminal** pad named "Package Manager Console" with the name of the project. It opened and showed an empty prompt. What it accepts was not tried.</source>
         <target>**Вид &gt; Консоль управления пакетами** открывает на панели **Терминал** вкладку «Package Manager Console» с именем проекта. Она открылась и показала пустое приглашение. Что она принимает, не проверялось.</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-f39fa24d9c5c" original="../../manual/powershell.md">
+    <unit id="u-211f08aaabb4" name="#powershell" its:tool="Claude Sonnet 5.6" lx:written="55947b6cce20">
+      <segment state="translated">
+        <source>PowerShell</source>
+        <target>PowerShell</target>
+      </segment>
+    </unit>
+    <unit id="u-c15bfa723e63" name="powershell/4f77e17b3091" its:tool="Claude Sonnet 5.6" lx:written="32f095a8c9c5">
+      <segment state="translated">
+        <source>The PowerShell AddIn adds completion, checks, formatting, help, running and debugging for PowerShell scripts.</source>
+        <target>Плагин PowerShell добавляет автодополнение, проверки, форматирование, справку, запуск и отладку для скриптов PowerShell.</target>
+      </segment>
+    </unit>
+    <unit id="u-603e6e06616f" name="powershell/c22538071194" its:tool="Claude Sonnet 5.6" lx:written="da11e753a26c">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Новое, предварительная версия.** Плагин входит в выпуск `<mrk id="m1" translate="no">v6.0.2</mrk>` репозитория [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> и работает с OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> и новее. Установите его из **Менеджера плагинов**, как описано на странице [Дополнительные плагины](extra-<mrk id="m4" translate="no">addins.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="f57c75442934">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>Что понадобится</target>
+      </segment>
+    </unit>
+    <unit id="u-8667af7603f1" name="what-you-need/c113ef4333a1" its:tool="Claude Sonnet 5.6" lx:written="035adb8f90df">
+      <segment state="translated">
+        <source>[PowerShell](<mrk id="m1" translate="no">https://learn.microsoft.com/powershell/scripting/install/installing-powershell)</mrk> <mrk id="m2" translate="no">7.4.6</mrk> or later (`<mrk id="m3" translate="no">pwsh</mrk>`). The AddIn includes PowerShell Editor Services, which gives the completion and checks. If `<mrk id="m4" translate="no">pwsh</mrk>` is installed where OpenDevelop does not find it, choose it in **Tools &gt; Options &gt; PowerShell**.</source>
+        <target>[PowerShell](<mrk id="m1" translate="no">https://learn.microsoft.com/powershell/scripting/install/installing-powershell)</mrk> <mrk id="m2" translate="no">7.4.6</mrk> или новее (`<mrk id="m3" translate="no">pwsh</mrk>`). В плагин входит PowerShell Editor Services, который обеспечивает автодополнение и проверки. Если `<mrk id="m4" translate="no">pwsh</mrk>` установлен там, где OpenDevelop его не находит, укажите его в **Инструменты &gt; Параметры &gt; PowerShell**.</target>
+      </segment>
+    </unit>
+    <unit id="u-d1c992062202" name="#write-a-script" its:tool="Claude Sonnet 5.6" lx:written="19e35bbf406a">
+      <segment state="translated">
+        <source>Write a script</source>
+        <target>Написание скрипта</target>
+      </segment>
+    </unit>
+    <unit id="u-e063d45d37e2" name="write-a-script/4d9e19a0cfce" its:tool="Claude Sonnet 5.6" lx:written="0fda7bb140c8">
+      <segment state="translated">
+        <source>Open a `<mrk id="m1" translate="no">.ps1</mrk>`, `<mrk id="m2" translate="no">.psm1</mrk>` or `<mrk id="m3" translate="no">.psd1</mrk>` file. You get completion, navigation and the findings of PSScriptAnalyzer in the **Error List**. The right-click menu of the editor also has **Show PowerShell Help** and **Expand PowerShell Aliases**.</source>
+        <target>Откройте файл `<mrk id="m1" translate="no">.ps1</mrk>`, `<mrk id="m2" translate="no">.psm1</mrk>` или `<mrk id="m3" translate="no">.psd1</mrk>`. Вы получите автодополнение, навигацию и замечания PSScriptAnalyzer в **Списке ошибок**. В контекстном меню редактора также есть **Show PowerShell Help** и **Expand PowerShell Aliases**.</target>
+      </segment>
+    </unit>
+    <unit id="u-279068772a58" name="write-a-script/af2ccdafbdff" its:tool="Claude Sonnet 5.6" lx:written="ff9bc0c04d63">
+      <segment state="translated">
+        <source>**Format Document** follows the style and the options in **Tools &gt; Options &gt; PowerShell**. The same page has the arguments of your scripts and the settings file of PSScriptAnalyzer.</source>
+        <target>**Format Document** следует стилю и параметрам из **Инструменты &gt; Параметры &gt; PowerShell**. На той же странице задаются аргументы ваших скриптов и файл настроек PSScriptAnalyzer.</target>
+      </segment>
+    </unit>
+    <unit id="u-bd4445abc61a" name="#run-and-debug" its:tool="Claude Sonnet 5.6" lx:written="a4a0548c964e">
+      <segment state="translated">
+        <source>Run and debug</source>
+        <target>Запуск и отладка</target>
+      </segment>
+    </unit>
+    <unit id="u-f8f6a72f9a1f" name="run-and-debug/06be522394d5" its:tool="Claude Sonnet 5.6" lx:written="f312c8da22dd">
+      <segment state="translated">
+        <source>**Debug &gt; Run PowerShell Script** runs the script in the terminal.</source>
+        <target>**Отладка &gt; Run PowerShell Script** запускает скрипт в терминале.</target>
+      </segment>
+    </unit>
+    <unit id="u-040ad35524ff" name="run-and-debug/5bef3b07acb8" its:tool="Claude Sonnet 5.6" lx:written="f68c80665549">
+      <segment state="translated">
+        <source>**F8** runs the selected lines.</source>
+        <target>**F8** запускает выделенные строки.</target>
+      </segment>
+    </unit>
+    <unit id="u-8b4011bfb323" name="run-and-debug/e199af3b3350" its:tool="Claude Sonnet 5.6" lx:written="8f397d540d81">
+      <segment state="translated">
+        <source>**Debug &gt; Debug PowerShell Script** debugs it. The script runs in a PowerShell console in the terminal, where you can type commands while it is paused.</source>
+        <target>**Отладка &gt; Debug PowerShell Script** отлаживает его. Скрипт выполняется в консоли PowerShell в терминале, где можно вводить команды, пока он приостановлен.</target>
+      </segment>
+    </unit>
+    <unit id="u-5271ee2f73eb" name="#pester-tests" its:tool="Claude Sonnet 5.6" lx:written="8b504d0d36d0">
+      <segment state="translated">
+        <source>Pester tests</source>
+        <target>Тесты Pester</target>
+      </segment>
+    </unit>
+    <unit id="u-83bcd3e3ef72" name="pester-tests/b9aba5a802d8" its:tool="Claude Sonnet 5.6" lx:written="27037974bbe5">
+      <segment state="translated">
+        <source>In a file named `<mrk id="m1" translate="no">*.Tests.ps1</mrk>`, **Run Pester Tests** runs the `<mrk id="m2" translate="no">Describe</mrk>`, `<mrk id="m3" translate="no">Context</mrk>` or `<mrk id="m4" translate="no">It</mrk>` block at the caret, or the whole file. **Debug Pester Tests** does the same in the debugger. Both need Pester 5 or later.</source>
+        <target>В файле с именем `<mrk id="m1" translate="no">*.Tests.ps1</mrk>` команда **Run Pester Tests** запускает блок `<mrk id="m2" translate="no">Describe</mrk>`, `<mrk id="m3" translate="no">Context</mrk>` или `<mrk id="m4" translate="no">It</mrk>` в позиции курсора либо весь файл. **Debug Pester Tests** делает то же самое в отладчике. Для обеих нужен Pester 5 или новее.</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="ccf50f09ad43">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>Что было проверено</target>
+      </segment>
+    </unit>
+    <unit id="u-ac6cbf89cbf3" name="what-was-tried/9a41389cc3d8" its:tool="Claude Sonnet 5.6" lx:written="24d4bb05da93">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64) and saw completion in a `<mrk id="m2" translate="no">.ps1</mrk>` file with PowerShell installed. Debugging and Pester tests were not tried with this release. I have not tried this AddIn.</source>
+        <target>Разработчики установили плагин через Менеджер плагинов в OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> в Ubuntu (ARM64) и увидели автодополнение в файле `<mrk id="m2" translate="no">.ps1</mrk>` с установленным PowerShell. Отладка и тесты Pester в этом выпуске не проверялись. Я этот плагин не пробовал.</target>
       </segment>
     </unit>
   </file>
@@ -16184,6 +16500,134 @@ IDE.</target>
       <segment state="translated">
         <source>Signing with a real certificate of Apple's was tried once in **Sign Mac Application**. The certificate worked, but macOS refused the application, because it had a folder with a dot in its name beside the program. Apple's check was not tried from this window or from **Publish…**.</source>
         <target>Подпись настоящим сертификатом Apple проверялась один раз в **Подписать приложение для Mac**. Сертификат сработал, но macOS отклонила приложение, потому что в нём рядом с программой была папка с точкой в имени. Проверка Apple из этого окна и из **Опубликовать** не проверялась.</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-30995c6f9b76" original="../../manual/python.md">
+    <unit id="u-1e073c384520" name="#python" its:tool="Claude Sonnet 5.6" lx:written="18885f27b5af">
+      <segment state="translated">
+        <source>Python</source>
+        <target>Python</target>
+      </segment>
+    </unit>
+    <unit id="u-09fd152b09b2" name="python/092ab184d113" its:tool="Claude Sonnet 5.6" lx:written="d824e6df7963">
+      <segment state="translated">
+        <source>The Python AddIn adds completion, checks, running, debugging and tests for Python files and projects.</source>
+        <target>Плагин Python добавляет автодополнение, проверки, запуск, отладку и тесты для файлов и проектов Python.</target>
+      </segment>
+    </unit>
+    <unit id="u-a20f79c32ccf" name="python/c22538071194" its:tool="Claude Sonnet 5.6" lx:written="da11e753a26c">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Новое, предварительная версия.** Плагин входит в выпуск `<mrk id="m1" translate="no">v6.0.2</mrk>` репозитория [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> и работает с OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> и новее. Установите его из **Менеджера плагинов**, как описано на странице [Дополнительные плагины](extra-<mrk id="m4" translate="no">addins.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="f57c75442934">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>Что понадобится</target>
+      </segment>
+    </unit>
+    <unit id="u-d39c91558e66" name="what-you-need/5d008d5eda05" its:tool="Claude Sonnet 5.6" lx:written="aba8a3706028">
+      <segment state="translated">
+        <source>The AddIn does not contain Python or its tools. Install them yourself:</source>
+        <target>В плагин не входят ни Python, ни его инструменты. Установите их самостоятельно:</target>
+      </segment>
+    </unit>
+    <unit id="u-9402c1ae74c9" name="what-you-need/6fad5d9fcc00" its:tool="Claude Sonnet 5.6" lx:written="6fad5d9fcc00">
+      <segment state="translated">
+        <source>**Python.**</source>
+        <target>**Python.**</target>
+      </segment>
+    </unit>
+    <unit id="u-e6e270cb51b1" name="what-you-need/0cf5ae3992f5" its:tool="Claude Sonnet 5.6" lx:written="cfa5bd6a17b5">
+      <segment state="translated">
+        <source>**ty**, for completion, type checks and navigation: `uv tool install ty`. Without it a Python file is colored, and the **Error List** says that ty is needed.</source>
+        <target>**ty** — для автодополнения, проверки типов и навигации: `uv tool install ty`. Без него файл Python подсвечивается, а **Список ошибок** сообщает, что нужен ty.</target>
+      </segment>
+    </unit>
+    <unit id="u-4123eed0b474" name="what-you-need/b7f8d089d6d2" its:tool="Claude Sonnet 5.6" lx:written="b219b1b266f2">
+      <segment state="translated">
+        <source>**Ruff**, for lint fixes and formatting. Without it, ty works alone and nothing says that Ruff is missing.</source>
+        <target>**Ruff** — для исправлений линтера и форматирования. Без него ty работает один, и ничто не сообщает об отсутствии Ruff.</target>
+      </segment>
+    </unit>
+    <unit id="u-fb87c80a4507" name="what-you-need/9f34a2ff2c11" its:tool="Claude Sonnet 5.6" lx:written="05bd10f5e3f7">
+      <segment state="translated">
+        <source>**debugpy**, for debugging, installed in the Python that runs your program: `python <mrk id="m1" translate="no">-m</mrk> pip install debugpy`.</source>
+        <target>**debugpy** — для отладки, установленный в тот Python, который запускает вашу программу: `python <mrk id="m1" translate="no">-m</mrk> pip install debugpy`.</target>
+      </segment>
+    </unit>
+    <unit id="u-420677089317" name="what-you-need/4ff1c9a2b3b0" its:tool="Claude Sonnet 5.6" lx:written="47ebb1a54a5d">
+      <segment state="translated">
+        <source>**pytest**, for tests.</source>
+        <target>**pytest** — для тестов.</target>
+      </segment>
+    </unit>
+    <unit id="u-1095f947b4b5" name="what-you-need/bb5579df9ab8" its:tool="Claude Sonnet 5.6" lx:written="e89cf7d37951">
+      <segment state="translated">
+        <source>OpenDevelop uses the virtual environment (`<mrk id="m1" translate="no">.venv</mrk>` or `<mrk id="m2" translate="no">venv</mrk>`) beside your file or above it, and otherwise `<mrk id="m3" translate="no">python3</mrk>` on the `<mrk id="m4" translate="no">PATH</mrk>`. Choose another one in **Tools &gt; Options &gt; Python**.</source>
+        <target>OpenDevelop использует виртуальное окружение (`<mrk id="m1" translate="no">.venv</mrk>` или `<mrk id="m2" translate="no">venv</mrk>`) рядом с вашим файлом или выше, а иначе `<mrk id="m3" translate="no">python3</mrk>` из `<mrk id="m4" translate="no">PATH</mrk>`. Другое можно выбрать в **Инструменты &gt; Параметры &gt; Python**.</target>
+      </segment>
+    </unit>
+    <unit id="u-16095297c96a" name="#run-and-debug-a-file" its:tool="Claude Sonnet 5.6" lx:written="9a249638c1a1">
+      <segment state="translated">
+        <source>Run and debug a file</source>
+        <target>Запуск и отладка файла</target>
+      </segment>
+    </unit>
+    <unit id="u-62365c2ecb32" name="run-and-debug-a-file/aed08f536f70" its:tool="Claude Sonnet 5.6" lx:written="2af256c3cd6e">
+      <segment state="translated">
+        <source>Open a `<mrk id="m1" translate="no">.py</mrk>` file and choose **Debug &gt; Run Python File** to run it in the terminal, or **Debug &gt; Debug Python File** to debug it with breakpoints, stepping, **Call Stack**, **Locals** and **Watch**. Both are also in the right-click menu of the editor.</source>
+        <target>Откройте файл `<mrk id="m1" translate="no">.py</mrk>` и выберите **Отладка &gt; Run Python File**, чтобы запустить его в терминале, или **Отладка &gt; Debug Python File**, чтобы отлаживать его с точками останова, пошаговым выполнением, **Call Stack**, **Locals** и **Наблюдение**. Обе команды есть и в контекстном меню редактора.</target>
+      </segment>
+    </unit>
+    <unit id="u-420b290fc21f" name="run-and-debug-a-file/2072238c32e9" its:tool="Claude Sonnet 5.6" lx:written="e364514a2b8c">
+      <segment state="translated">
+        <source>**Debug &gt; Attach to debugpy...** connects to a program that you started with `python <mrk id="m1" translate="no">-m</mrk> debugpy <mrk id="m2" translate="no">--listen</mrk> 5678 <mrk id="m3" translate="no">app.py</mrk>`.</source>
+        <target>**Отладка &gt; Attach to debugpy...** подключается к программе, запущенной командой `python <mrk id="m1" translate="no">-m</mrk> debugpy <mrk id="m2" translate="no">--listen</mrk> 5678 <mrk id="m3" translate="no">app.py</mrk>`.</target>
+      </segment>
+    </unit>
+    <unit id="u-5e96f8e07345" name="run-and-debug-a-file/39ec6ac24415" its:tool="Claude Sonnet 5.6" lx:written="30011628b6a6">
+      <segment state="translated">
+        <source>The page **Tools &gt; Options &gt; Python** holds the interpreter, the arguments of your program, **Just My Code**, where the output goes, and whether the packages of a project are installed when it opens.</source>
+        <target>На странице **Инструменты &gt; Параметры &gt; Python** задаются интерпретатор, аргументы программы, **Just My Code**, место вывода и то, устанавливаются ли пакеты проекта при его открытии.</target>
+      </segment>
+    </unit>
+    <unit id="u-753080656002" name="#projects" its:tool="Claude Sonnet 5.6" lx:written="5029f02d0a94">
+      <segment state="translated">
+        <source>Projects</source>
+        <target>Проекты</target>
+      </segment>
+    </unit>
+    <unit id="u-f67a1a91fa3d" name="projects/7298418c0bfd" its:tool="Claude Sonnet 5.6" lx:written="d4a38cd60035">
+      <segment state="translated">
+        <source>The New Project window has a **Python Application** template. It makes a `<mrk id="m1" translate="no">.pyproj</mrk>` project with a `<mrk id="m2" translate="no">main.py</mrk>`. **F5** debugs it, and **Ctrl+F5** runs it. In the **Project** menu, **Create Python Environment** makes a virtual environment, and **Select Python Interpreter** chooses the interpreter of the project.</source>
+        <target>В окне создания проекта есть шаблон **Python Application**. Он создаёт проект `<mrk id="m1" translate="no">.pyproj</mrk>` с файлом `<mrk id="m2" translate="no">main.py</mrk>`. **F5** запускает его отладку, а **Ctrl+F5** — выполнение. В меню **Проект** команда **Create Python Environment** создаёт виртуальное окружение, а **Select Python Interpreter** выбирает интерпретатор проекта.</target>
+      </segment>
+    </unit>
+    <unit id="u-8ab5b494baf4" name="#tests" its:tool="Claude Sonnet 5.6" lx:written="d15959f229ca">
+      <segment state="translated">
+        <source>Tests</source>
+        <target>Тесты</target>
+      </segment>
+    </unit>
+    <unit id="u-dcb3f485dd67" name="tests/ee3c87279e73" its:tool="Claude Sonnet 5.6" lx:written="8595ea5e1b8e">
+      <segment state="translated">
+        <source>The **Unit Tests** pad lists the pytest tests of Python projects, and of folders that have a pytest or Python project file. See [Unit testing](unit-<mrk id="m1" translate="no">testing.md</mrk>).</source>
+        <target>Панель **Тесты** перечисляет тесты pytest из проектов Python и папок с файлом проекта pytest или Python. См. [Модульное тестирование](unit-<mrk id="m1" translate="no">testing.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="ccf50f09ad43">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>Что было проверено</target>
+      </segment>
+    </unit>
+    <unit id="u-e3290d8feb0e" name="what-was-tried/934ce435ac87" its:tool="Claude Sonnet 5.6" lx:written="7b39ec1bc973">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64). A `<mrk id="m2" translate="no">.py</mrk>` file opened in colors, and without ty the **Error List** asked for it. Completion, debugging, tests and the `<mrk id="m3" translate="no">.pyproj</mrk>` template were not tried with this release. I have not tried this AddIn.</source>
+        <target>Разработчики установили плагин через Менеджер плагинов в OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> в Ubuntu (ARM64). Файл `<mrk id="m2" translate="no">.py</mrk>` открылся с подсветкой, и без ty **Список ошибок** потребовал его установить. Автодополнение, отладка, тесты и шаблон `<mrk id="m3" translate="no">.pyproj</mrk>` в этом выпуске не проверялись. Я этот плагин не пробовал.</target>
       </segment>
     </unit>
   </file>
@@ -20224,6 +20668,30 @@ IDE, может остаться каркасом, если проект исп�
       <segment state="translated">
         <source>The browser starts with a new, empty profile, so you are not signed in to any site there. Edge opens as a guest, because it otherwise signs in with the work account of Windows and synchronizes your data. OpenDevelop deletes the profile when debugging ends. I read this in the code and have not tried it.</source>
         <target>Браузер запускается с новым пустым профилем, поэтому вы ни на одном сайте в нём не вошли. Edge открывается в режиме гостя, потому что иначе он входит с рабочей учётной записью Windows и синхронизирует ваши данные. OpenDevelop удаляет профиль по окончании отладки. Это прочитано в коде и не проверялось.</target>
+      </segment>
+    </unit>
+    <unit id="u-bd68584d109d" name="#debug-in-firefox" its:tool="Claude Sonnet 5.6" lx:written="326cb414f449">
+      <segment state="translated">
+        <source>Debug in Firefox</source>
+        <target>Отладка в Firefox</target>
+      </segment>
+    </unit>
+    <unit id="u-3b514e99024b" name="debug-in-firefox/7f5fc93c485c" its:tool="Claude Sonnet 5.6" lx:written="0ce4cc8c0be8">
+      <segment state="translated">
+        <source>The AddIn **Firefox debugger**, from [Extra AddIns](extra-<mrk id="m1" translate="no">addins.md</mrk>), debugs a page in Firefox and in browsers built on it. It needs [<mrk id="m2" translate="no">Node.js</mrk>](<mrk id="m3" translate="no">https://nodejs.org/).</mrk> It is for a folder that you opened with its `<mrk id="m4" translate="no">.vscode/launch.json</mrk>` file. Add a configuration with `"<mrk id="m5" translate="no">type</mrk>": "<mrk id="m6" translate="no">firefox</mrk>"` and `"<mrk id="m7" translate="no">request</mrk>": "<mrk id="m8" translate="no">launch</mrk>"`, with `"<mrk id="m9" translate="no">file</mrk>"` for a page on disk, or `"<mrk id="m10" translate="no">url</mrk>"` and `"<mrk id="m11" translate="no">webRoot</mrk>"` for a page from a server. Then choose **Debug &gt; Run**. An `<mrk id="m12" translate="no">attach</mrk>` configuration is not supported. A breakpoint in code that runs while the page loads can be missed the first time. Reload the page.</source>
+        <target>Плагин **Отладчик Firefox** из [дополнительных плагинов](extra-<mrk id="m1" translate="no">addins.md</mrk>) отлаживает страницу в Firefox и в браузерах на его основе. Ему нужен [<mrk id="m2" translate="no">Node.js</mrk>](<mrk id="m3" translate="no">https://nodejs.org/).</mrk> Он предназначен для папки, открытой вами, с файлом `<mrk id="m4" translate="no">.vscode/launch.json</mrk>`. Добавьте конфигурацию с `"<mrk id="m5" translate="no">type</mrk>": "<mrk id="m6" translate="no">firefox</mrk>"` и `"<mrk id="m7" translate="no">request</mrk>": "<mrk id="m8" translate="no">launch</mrk>"`, с `"<mrk id="m9" translate="no">file</mrk>"` для страницы на диске или `"<mrk id="m10" translate="no">url</mrk>"` и `"<mrk id="m11" translate="no">webRoot</mrk>"` для страницы с сервера. Затем выберите **Отладка &gt; Запустить**. Конфигурация `<mrk id="m12" translate="no">attach</mrk>` не поддерживается. Точка останова в коде, выполняющемся во время загрузки страницы, в первый раз может не сработать. Перезагрузите страницу.</target>
+      </segment>
+    </unit>
+    <unit id="u-2c818f8ca244" name="debug-in-firefox/a82cfa9b2ac8" its:tool="Claude Sonnet 5.6" lx:written="ee0427900374">
+      <segment state="translated">
+        <source>On Ubuntu, Firefox is a snap and cannot read the temporary profile. Debugging then ends with "connect ECONNREFUSED" and Firefox stays open. Set `"<mrk id="m1" translate="no">tmpDir</mrk>"` in the configuration to a folder in your workspace.</source>
+        <target>В Ubuntu Firefox — это snap, и он не может прочитать временный профиль. Тогда отладка завершается с «connect ECONNREFUSED», а Firefox остаётся открытым. Задайте в конфигурации `"<mrk id="m1" translate="no">tmpDir</mrk>"` — папку в вашем рабочем пространстве.</target>
+      </segment>
+    </unit>
+    <unit id="u-3b70f45bd44b" name="debug-in-firefox/122920ff7fa1" its:tool="Claude Sonnet 5.6" lx:written="c34fe5216b81">
+      <segment state="translated">
+        <source>The developers debugged a page with an earlier build on macOS with Zen. I have not tried it.</source>
+        <target>Разработчики отлаживали страницу с более ранней сборкой в macOS в браузере Zen. Я этого не пробовал.</target>
       </segment>
     </unit>
     <unit id="u-4202cdf916d9" name="#editing-the-files-of-a-web-project" its:tool="Claude Sonnet 5.6" lx:written="4a0cc2b493e6">

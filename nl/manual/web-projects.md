@@ -77,6 +77,14 @@ De eigen code van de pagina wordt gedebugd in Chrome, Edge of Chromium. Arc word
 
 De browser start met een nieuw, leeg profiel, dus u bent daar bij geen enkele site aangemeld. Edge wordt als gast geopend, omdat het anders aanmeldt met het werkaccount van Windows en uw gegevens synchroniseert. OpenDevelop verwijdert het profiel wanneer de foutopsporing eindigt. Ik heb dit in de code gelezen en niet uitgeprobeerd.
 
+## Foutopsporing in Firefox {#debug-in-firefox}
+
+De invoegtoepassing **Firefox debugger**, uit [Extra invoegtoepassingen](extra-addins.md), spoort fouten op in een pagina in Firefox en in browsers die daarop zijn gebouwd. Ze heeft [Node.js](https://nodejs.org/) nodig. Ze is bedoeld voor een map die u hebt geopend met het bestand `.vscode/launch.json`. Voeg een configuratie toe met `"type": "firefox"` en `"request": "launch"`, met `"file"` voor een pagina op schijf, of `"url"` en `"webRoot"` voor een pagina van een server. Kies daarna **Foutopsporing > Uitvoeren**. Een `attach`-configuratie wordt niet ondersteund. Een onderbrekingspunt in code die wordt uitgevoerd terwijl de pagina laadt, kan de eerste keer worden gemist. Laad de pagina opnieuw.
+
+Onder Ubuntu is Firefox een snap en kan het het tijdelijke profiel niet lezen. Foutopsporing eindigt dan met "connect ECONNREFUSED" en Firefox blijft open. Stel `"tmpDir"` in de configuratie in op een map in uw werkruimte.
+
+De ontwikkelaars hebben met een eerdere build op macOS met Zen fouten in een pagina opgespoord. Ik heb het niet geprobeerd.
+
 ## De bestanden van een webproject bewerken {#editing-the-files-of-a-web-project}
 
 De editor kleurt `.razor`-bestanden als Razor, `.razor.css`-bestanden als CSS en `.cs`-bestanden als C#. Codeaanvulling in `.razor`- en `.cshtml`-bestanden en Hot Reload van een draaiende web-app zijn voor deze pagina niet uitgeprobeerd.

@@ -5569,6 +5569,24 @@
         <target>[C++ プロジェクト](cpp-<mrk id="m1" translate="no">projects.md</mrk>): Windows にインストールするものと、エラー メッセージの意味です。</target>
       </segment>
     </unit>
+    <unit id="u-2dcbf43b052c" name="write-code/8be24c33b64d" its:tool="Claude Sonnet 5.6" lx:written="da1a9bae374e">
+      <segment state="translated">
+        <source>[Python](<mrk id="m1" translate="no">python.md</mrk>): completion, running, debugging and tests for Python (preview AddIn).</source>
+        <target>[Python](<mrk id="m1" translate="no">python.md</mrk>): Python の補完、実行、デバッグ、テスト (プレビュー版アドイン)。</target>
+      </segment>
+    </unit>
+    <unit id="u-cf10e8f4abfc" name="write-code/7603a425e6ba" its:tool="Claude Sonnet 5.6" lx:written="a5f61baf9ebb">
+      <segment state="translated">
+        <source>[PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>): write, run and debug scripts and Pester tests (preview AddIn).</source>
+        <target>[PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>): スクリプトと Pester テストの作成、実行、デバッグ (プレビュー版アドイン)。</target>
+      </segment>
+    </unit>
+    <unit id="u-77ad55feac2e" name="write-code/8d3278a24851" its:tool="Claude Sonnet 5.6" lx:written="f4f6402acb01">
+      <segment state="translated">
+        <source>[<mrk id="m1" translate="no">.NET</mrk> MAUI designer](maui-<mrk id="m2" translate="no">designer.md</mrk>): design MAUI pages on macOS, Windows and Linux (preview AddIn).</source>
+        <target>[<mrk id="m1" translate="no">.NET</mrk> MAUI デザイナー](maui-<mrk id="m2" translate="no">designer.md</mrk>): macOS、Windows、Linux で MAUI のページをデザインする (プレビュー版アドイン)。</target>
+      </segment>
+    </unit>
     <unit id="u-1e01bb6ef39d" name="#build-run-and-test" its:tool="Claude" lx:written="1587fa3bb4cf">
       <segment state="translated">
         <source>Build, run and test</source>
@@ -6611,10 +6629,10 @@
         <target>[Aspire](<mrk id="m1" translate="no">https://aspire.dev/)</mrk> は、1 つの C# プロジェクトである **AppHost** から、一連のサービスを起動します。Aspire アドインは、こうしたアプリを作成し、自分の `<mrk id="m2" translate="no">aspire</mrk>` コマンド ライン ツールを使って OpenDevelop から実行します。</target>
       </segment>
     </unit>
-    <unit id="u-aa52fcd46d0f" name="aspire/5e618c0f0624" its:tool="Claude Sonnet 5.6" lx:written="6ba66def3d89">
+    <unit id="u-aa52fcd46d0f" name="aspire/5e618c0f0624" its:tool="Claude Sonnet 5.6" lx:written="8ecd7d56c524">
       <segment state="translated">
-        <source>This is not released yet. The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not listed in the AddIn Manager. It needs OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> or newer.</source>
-        <target>これはまだリリースされていません。アドインは [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> リポジトリにあり、アドイン マネージャーには表示されません。OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> 以降が必要です。</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**新しいプレビュー版です。** このアドインは [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> のリリース `<mrk id="m1" translate="no">v6.0.2</mrk>` に含まれており、OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> 以降で動作します。[追加のアドイン](extra-<mrk id="m4" translate="no">addins.md</mrk>)の説明のとおり、**アドイン マネージャー**からインストールしてください。</target>
       </segment>
     </unit>
     <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="b014dd59e673">
@@ -7095,10 +7113,10 @@
         <target>AWS Lambda アドインは、AWS コマンド ライン ツール (`<mrk id="m1" translate="no">aws</mrk>`) の状態を表示し、Lambda 関数とそのログを一覧表示し、プロジェクトを Lambda にデプロイします。これは `<mrk id="m2" translate="no">aws</mrk>` と `dotnet lambda` のフロント エンドで、どちらも同梱せず、パスワード、キー、トークンを尋ねたり保存したりすることはありません。</target>
       </segment>
     </unit>
-    <unit id="u-b176ebe21f78" name="aws-lambda/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="45b01d769e86">
+    <unit id="u-b176ebe21f78" name="aws-lambda/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="8ecd7d56c524">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**新しいプレビュー版です。** アドインは [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> リポジトリにあり、まだリリースに含まれていません。含まれるようになったら、[追加のアドイン](extra-<mrk id="m2" translate="no">addins.md</mrk>)の説明のとおり、**アドイン マネージャー**からインストールしてください。</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**新しいプレビュー版です。** このアドインは [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> のリリース `<mrk id="m1" translate="no">v6.0.2</mrk>` に含まれており、OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> 以降で動作します。[追加のアドイン](extra-<mrk id="m4" translate="no">addins.md</mrk>)の説明のとおり、**アドイン マネージャー**からインストールしてください。</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="698e227b5b54">
@@ -7199,10 +7217,10 @@
         <target>Azure Functions アドインは、Azure Functions Core Tools (`<mrk id="m1" translate="no">func</mrk>`) を使って Azure Functions プロジェクトを作成し、関数を追加し、コンピューター上で実行し、Azurite ストレージ エミュレーターを起動します。すべてローカルで実行されます。Azure アカウントは不要で、Azure には何もデプロイされません。</target>
       </segment>
     </unit>
-    <unit id="u-195c045c8da2" name="azure-functions/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="45b01d769e86">
+    <unit id="u-195c045c8da2" name="azure-functions/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="8ecd7d56c524">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**新しいプレビュー版です。** アドインは [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> リポジトリにあり、まだリリースに含まれていません。含まれるようになったら、[追加のアドイン](extra-<mrk id="m2" translate="no">addins.md</mrk>)の説明のとおり、**アドイン マネージャー**からインストールしてください。</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**新しいプレビュー版です。** このアドインは [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> のリリース `<mrk id="m1" translate="no">v6.0.2</mrk>` に含まれており、OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> 以降で動作します。[追加のアドイン](extra-<mrk id="m4" translate="no">addins.md</mrk>)の説明のとおり、**アドイン マネージャー**からインストールしてください。</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="698e227b5b54">
@@ -7619,10 +7637,10 @@
         <target>チャットと AI によるコード補完</target>
       </segment>
     </unit>
-    <unit id="u-9683d7c872b5" name="chat-and-ai-code-completion/6848fd50d2cf" its:tool="Claude Sonnet 5.6" lx:written="54668c4b9fcc">
+    <unit id="u-9683d7c872b5" name="chat-and-ai-code-completion/6848fd50d2cf" its:tool="Claude Sonnet 5.6" lx:written="356704443842">
       <segment state="translated">
-        <source>The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex, Claude Code and OpenCode command line tools, which you install and sign in to yourself. What you send, and the code around it, goes to the service of the tool that you use, under its terms.</source>
-        <target>[チャット] ウィンドウは OpenDevelop の一部です。AI モデルは付属していません。Codex、Claude Code、OpenCode のコマンド ライン ツールと連携します。これらは自分でインストールしてサインインします。送った内容とその周りのコードは、使っているツールのサービスに、そのサービスの利用条件のもとで送られます。</target>
+        <source>The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex, Claude Code and OpenCode command line tools, which you install and sign in to yourself. The AddIn [Copilot CLI for Chat](<mrk id="m1" translate="no">#github</mrk>-copilot) adds GitHub Copilot. What you send, and the code around it, goes to the service of the tool that you use, under its terms.</source>
+        <target>[チャット] ウィンドウは OpenDevelop の一部です。AI モデルは付属していません。Codex、Claude Code、OpenCode のコマンド ライン ツールと連携します。これらは自分でインストールしてサインインします。アドイン [Copilot CLI for Chat](<mrk id="m1" translate="no">#github</mrk>-copilot) を追加すると GitHub Copilot が使えます。送った内容とその周りのコードは、使っているツールのサービスに、そのサービスの利用条件のもとで送られます。</target>
       </segment>
     </unit>
     <unit id="u-d0bdd6d71538" name="#chat" its:tool="Claude Sonnet 5.6" lx:written="abc213c592dd">
@@ -7647,6 +7665,18 @@
       <segment state="translated">
         <source>You can also give the agents your own MCP servers, once for all of them, in **Tools &gt; Options &gt; Tools &gt; MCP Servers**. A `<mrk id="m1" translate="no">.mcp.json</mrk>` file in the folder of the open solution adds its servers when you [trust the folder](workspace-<mrk id="m2" translate="no">trust.md</mrk>). I have not tried this.</source>
         <target>独自の MCP サーバーも、**[ツール] &gt; [オプション] &gt; [ツール] &gt; [MCP サーバー]** で、すべてのエージェントにまとめて指定できます。開いているソリューションのフォルダーにある `<mrk id="m1" translate="no">.mcp.json</mrk>` ファイルは、[フォルダーを信頼する](workspace-<mrk id="m2" translate="no">trust.md</mrk>)とそのサーバーを追加します。これは試していません。</target>
+      </segment>
+    </unit>
+    <unit id="u-e101714f53f3" name="#github-copilot" its:tool="Claude Sonnet 5.6" lx:written="ed249d417dcd">
+      <segment state="translated">
+        <source>GitHub Copilot</source>
+        <target>GitHub Copilot</target>
+      </segment>
+    </unit>
+    <unit id="u-182937548c40" name="github-copilot/b31311486a33" its:tool="Claude Sonnet 5.6" lx:written="a0561e2e314d">
+      <segment state="translated">
+        <source>The AddIn **Copilot CLI for Chat**, from [Extra AddIns](extra-<mrk id="m1" translate="no">addins.md</mrk>), adds GitHub Copilot CLI to the agents of the Chat window. Install Copilot CLI <mrk id="m2" translate="no">1.0</mrk> or later with `npm install <mrk id="m3" translate="no">-g</mrk> <mrk id="m4" translate="no">@github/copilot</mrk>` and sign in with `copilot login`. If OpenDevelop does not find it, set the variable `<mrk id="m5" translate="no">OD_COPILOT_BIN</mrk>` to its full path. The developers installed the AddIn in OpenDevelop <mrk id="m6" translate="no">6.0.2</mrk> on Ubuntu and found Copilot CLI in the list of agents, marked as not installed. A conversation with it was not tried.</source>
+        <target>[追加のアドイン](extra-<mrk id="m1" translate="no">addins.md</mrk>)にあるアドイン **Copilot CLI for Chat** は、[チャット] ウィンドウのエージェントに GitHub Copilot CLI を追加します。`npm install <mrk id="m3" translate="no">-g</mrk> <mrk id="m4" translate="no">@github/copilot</mrk>` で Copilot CLI <mrk id="m2" translate="no">1.0</mrk> 以降をインストールし、`copilot login` でサインインします。OpenDevelop が見つけられない場合は、変数 `<mrk id="m5" translate="no">OD_COPILOT_BIN</mrk>` にそのフル パスを設定してください。開発者は Ubuntu 上の OpenDevelop <mrk id="m6" translate="no">6.0.2</mrk> にこのアドインをインストールし、エージェントの一覧に Copilot CLI が未インストールと表示されることを確認しました。会話は試していません。</target>
       </segment>
     </unit>
     <unit id="u-54baf8ac661e" name="#ai-code-completion" its:tool="Claude Sonnet 5.6" lx:written="744f61978403">
@@ -10825,16 +10855,16 @@
         <target>OpenDevelop を再起動します。アドインは再起動後に読み込まれます。</target>
       </segment>
     </unit>
-    <unit id="u-0272a076a934" name="install-them/b0916ab10c0f" its:tool="Claude Sonnet 5.6" lx:written="0f048ea639c4">
+    <unit id="u-0272a076a934" name="install-them/b0916ab10c0f" its:tool="Claude Sonnet 5.6" lx:written="97c653a19b7d">
       <segment state="translated">
-        <source>The manager offers the newest release of the repository. If it still shows an older one, choose **Refresh**: the list can come from an earlier visit.</source>
-        <target>マネージャーは、リポジトリの最新のリリースを提供します。古いものが表示される場合は、**[最新の情報に更新]** を選んでください。一覧が以前に取得したものの場合があります。</target>
+        <source>The manager offers the newest release of the repository. If it still shows an older one, or does not show a new AddIn, choose **Refresh**: the list can come from an earlier visit.</source>
+        <target>マネージャーは、リポジトリの最新のリリースを提供します。古いものが表示される場合や、新しいアドインが表示されない場合は、**[最新の情報に更新]** を選んでください。一覧が以前に取得したものの場合があります。</target>
       </segment>
     </unit>
-    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="1f85fd7d5362">
+    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="8e03fe6e03f9">
       <segment state="translated">
-        <source>The current release is `<mrk id="m1" translate="no">v6.0.1</mrk>`. It is the first stable release of these AddIns, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. Its [release notes](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
-        <target>現在のリリースは `<mrk id="m1" translate="no">v6.0.1</mrk>` です。これらのアドインの最初の安定版リリースで、OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> 以降で動作します。[リリース ノート](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk>に、変更点と既知の問題が記載されています。</target>
+        <source>The current release is `<mrk id="m1" translate="no">v6.0.2</mrk>`, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. It adds nine AddIns: Python, PowerShell, the Firefox debugger, the <mrk id="m3" translate="no">.NET</mrk> MAUI designer, Aspire, Azure Functions, AWS Lambda, Google Cloud and Copilot CLI for Chat. The other AddIns are the same as in `<mrk id="m4" translate="no">v6.0.1</mrk>`. The release notes of [<mrk id="m5" translate="no">v6.0.2</mrk>](<mrk id="m6" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)</mrk> and [<mrk id="m7" translate="no">v6.0.1</mrk>](<mrk id="m8" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
+        <target>現在のリリースは `<mrk id="m1" translate="no">v6.0.2</mrk>` で、OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> 以降で動作します。Python、PowerShell、Firefox デバッガー、<mrk id="m3" translate="no">.NET</mrk> MAUI デザイナー、Aspire、Azure Functions、AWS Lambda、Google Cloud、Copilot CLI for Chat の 9 個のアドインが追加されました。そのほかのアドインは `<mrk id="m4" translate="no">v6.0.1</mrk>` と同じです。[<mrk id="m5" translate="no">v6.0.2</mrk>](<mrk id="m6" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)</mrk> と [<mrk id="m7" translate="no">v6.0.1</mrk>](<mrk id="m8" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> のリリース ノートに、変更点と既知の問題が記載されています。</target>
       </segment>
     </unit>
     <unit id="u-518e4a002484" name="install-them/a7d0981a2fb6" its:tool="Claude Sonnet 5.6" lx:written="28e57eb93ca8">
@@ -10843,10 +10873,10 @@
         <target>使っているシステムに対応していないアドインはインストールされません。macOS では、**C++ Binding** に "Cpp Binding cannot be installed here: it supports only windows, and this is macos." と表示されます。**File Type Registerer** も macOS にはインストールされません。</target>
       </segment>
     </unit>
-    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="5972c342259e">
+    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="7822f0dd1a39">
       <segment state="translated">
-        <source>The 20 AddIns of `<mrk id="m1" translate="no">v6.0.1</mrk>` are together a download of about 240 MB. The Uno and WinUI designer is 117 MB of it, and Stride Game Studio 70 MB.</source>
-        <target>`<mrk id="m1" translate="no">v6.0.1</mrk>` の 20 個のアドインは、合計で約 240 MB のダウンロードです。そのうち Uno と WinUI のデザイナーが 117 MB、Stride Game Studio が 70 MB です。</target>
+        <source>The 29 AddIns of `<mrk id="m1" translate="no">v6.0.2</mrk>` are together a download of about 330 MB. The Uno and WinUI designer is 117 MB of it, the <mrk id="m2" translate="no">.NET</mrk> MAUI designer 87 MB and Stride Game Studio 70 MB.</source>
+        <target>`<mrk id="m1" translate="no">v6.0.2</mrk>` の 29 個のアドインは、合計で約 330 MB のダウンロードです。そのうち Uno と WinUI のデザイナーが 117 MB、<mrk id="m2" translate="no">.NET</mrk> MAUI デザイナーが 87 MB、Stride Game Studio が 70 MB です。</target>
       </segment>
     </unit>
     <unit id="u-a31cfe3ce2a8" name="#the-addins" its:tool="Claude Sonnet 5.6" lx:written="7079394d2b85">
@@ -10865,6 +10895,36 @@
       <segment state="translated">
         <source>| AddIn | What it does | Where to find it | What was seen |</source>
         <target>| アドイン | 機能 | 開き方 | 確認できたこと |</target>
+      </segment>
+    </unit>
+    <unit id="u-d65956ab2e1b" name="the-addins/5945129a4206" its:tool="Claude Sonnet 5.6" lx:written="96900beb20b2">
+      <segment state="translated">
+        <source>| [Python](<mrk id="m1" translate="no">python.md</mrk>) | Completion, running, debugging and tests for Python | Open a `<mrk id="m2" translate="no">.py</mrk>` file | Colors and the message about ty |</source>
+        <target>| [Python](<mrk id="m1" translate="no">python.md</mrk>) | Python の補完、実行、デバッグ、テスト | `<mrk id="m2" translate="no">.py</mrk>` ファイルを開く | 色分けと ty についてのメッセージ |</target>
+      </segment>
+    </unit>
+    <unit id="u-03285a7b78c4" name="the-addins/0a83494f4a5c" its:tool="Claude Sonnet 5.6" lx:written="9e2e6f5d6b5c">
+      <segment state="translated">
+        <source>| [PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>) | Completion, running and debugging of scripts | Open a `<mrk id="m2" translate="no">.ps1</mrk>` file | Completion works |</source>
+        <target>| [PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>) | スクリプトの補完、実行、デバッグ | `<mrk id="m2" translate="no">.ps1</mrk>` ファイルを開く | 補完が動作する |</target>
+      </segment>
+    </unit>
+    <unit id="u-f9c827eb2cbe" name="the-addins/a1e28243e101" its:tool="Claude Sonnet 5.6" lx:written="a419c7df4cf8">
+      <segment state="translated">
+        <source>| [Firefox debugger](web-<mrk id="m1" translate="no">projects.md</mrk>#debug-in-firefox) | Debugs pages in Firefox | A `<mrk id="m2" translate="no">launch.json</mrk>` configuration of type `<mrk id="m3" translate="no">firefox</mrk>` | Is offered for a folder |</source>
+        <target>| [Firefox デバッガー](web-<mrk id="m1" translate="no">projects.md</mrk>#debug-in-<mrk id="m3" translate="no">firefox</mrk>) | Firefox でページをデバッグする | 種類が `firefox` の `<mrk id="m2" translate="no">launch.json</mrk>` 構成 | フォルダーに対して提示される |</target>
+      </segment>
+    </unit>
+    <unit id="u-1777454c5d78" name="the-addins/bb85c78394bb" its:tool="Claude Sonnet 5.6" lx:written="8f42605108f9">
+      <segment state="translated">
+        <source>| [<mrk id="m1" translate="no">.NET</mrk> MAUI designer](maui-<mrk id="m2" translate="no">designer.md</mrk>) | Designs MAUI pages | Open a MAUI `<mrk id="m3" translate="no">.xaml</mrk>` file | Works, with gaps |</source>
+        <target>| [<mrk id="m1" translate="no">.NET</mrk> MAUI デザイナー](maui-<mrk id="m2" translate="no">designer.md</mrk>) | MAUI のページをデザインする | MAUI の `<mrk id="m3" translate="no">.xaml</mrk>` ファイルを開く | 動作するが、不足あり |</target>
+      </segment>
+    </unit>
+    <unit id="u-f6d22aec9fbc" name="the-addins/7d8554584fb7" its:tool="Claude Sonnet 5.6" lx:written="c46aff34c101">
+      <segment state="translated">
+        <source>| [Copilot CLI for Chat](<mrk id="m1" translate="no">chat.md</mrk>#github-copilot) | Adds GitHub Copilot to Chat | **View &gt; Chat** | Is listed as an agent |</source>
+        <target>| [Copilot CLI for Chat](<mrk id="m1" translate="no">chat.md</mrk>#github-copilot) | チャットに GitHub Copilot を追加する | **[表示] &gt; [チャット]** | エージェントとして一覧に表示される |</target>
       </segment>
     </unit>
     <unit id="u-0cb3d223ad93" name="the-addins/ae7766125e68" its:tool="Claude Sonnet 5.6" lx:written="476a1bfddacd">
@@ -10939,28 +10999,28 @@
         <target>| Container Manager | コンテナーとイメージを一覧表示する | **[表示] &gt; [コンテナー]** | 一部動作 |</target>
       </segment>
     </unit>
-    <unit id="u-1d896fca8dd3" name="the-addins/f7e1736f78da" its:tool="Claude Sonnet 5.6" lx:written="9ba1afc0b402">
+    <unit id="u-1d896fca8dd3" name="the-addins/f7e1736f78da" its:tool="Claude Sonnet 5.6" lx:written="77aa1835431d">
       <segment state="translated">
-        <source>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Shows `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run services and logs, and deploys to Cloud Run | **Tools &gt; Google Cloud...** | Opens (not released yet) |</source>
-        <target>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | `<mrk id="m2" translate="no">gcloud</mrk>`、Cloud Run のサービスとログを表示し、Cloud Run にデプロイする | **[ツール] &gt; [Google Cloud...]** | 開く (未リリース) |</target>
+        <source>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Shows `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run services and logs, and deploys to Cloud Run | **Tools &gt; Google Cloud...** | Opens |</source>
+        <target>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | `<mrk id="m2" translate="no">gcloud</mrk>`、Cloud Run のサービスとログを表示し、Cloud Run にデプロイする | **[ツール] &gt; [Google Cloud...]** | 開く |</target>
       </segment>
     </unit>
-    <unit id="u-81c02a7df2cc" name="the-addins/1faafee5a94b" its:tool="Claude Sonnet 5.6" lx:written="07508676dd82">
+    <unit id="u-81c02a7df2cc" name="the-addins/1faafee5a94b" its:tool="Claude Sonnet 5.6" lx:written="a83f875be5d1">
       <segment state="translated">
-        <source>| [AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>) | Shows `<mrk id="m2" translate="no">aws</mrk>`, Lambda functions and logs, and deploys to Lambda | **Tools &gt; AWS Lambda...** | Opens (not released yet) |</source>
-        <target>| [AWS Lambda](<mrk id="m2" translate="no">aws</mrk>-<mrk id="m1" translate="no">lambda.md</mrk>) | `aws`、Lambda の関数とログを表示し、Lambda にデプロイする | **[ツール] &gt; [AWS Lambda...]** | 開く (未リリース) |</target>
+        <source>| [AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>) | Shows `<mrk id="m2" translate="no">aws</mrk>`, Lambda functions and logs, and deploys to Lambda | **Tools &gt; AWS Lambda...** | Opens |</source>
+        <target>| [AWS Lambda](<mrk id="m2" translate="no">aws</mrk>-<mrk id="m1" translate="no">lambda.md</mrk>) | `aws`、Lambda の関数とログを表示し、Lambda にデプロイする | **[ツール] &gt; [AWS Lambda...]** | 開く |</target>
       </segment>
     </unit>
-    <unit id="u-519eaa7c8068" name="the-addins/b02d2d12669d" its:tool="Claude Sonnet 5.6" lx:written="cb2fba2ca0cd">
+    <unit id="u-519eaa7c8068" name="the-addins/b02d2d12669d" its:tool="Claude Sonnet 5.6" lx:written="5d720f0ce27f">
       <segment state="translated">
-        <source>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creates and runs Azure Functions projects locally | **Tools &gt; Azure Functions...** | Opens (not released yet) |</source>
-        <target>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Azure Functions プロジェクトをローカルで作成して実行する | **[ツール] &gt; [Azure Functions...]** | 開く (未リリース) |</target>
+        <source>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creates and runs Azure Functions projects locally | **Tools &gt; Azure Functions...** | Opens |</source>
+        <target>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Azure Functions プロジェクトをローカルで作成して実行する | **[ツール] &gt; [Azure Functions...]** | 開く |</target>
       </segment>
     </unit>
-    <unit id="u-030e47fe02fe" name="the-addins/a15f6c53d4b3" its:tool="Claude Sonnet 5.6" lx:written="e31281780b08">
+    <unit id="u-030e47fe02fe" name="the-addins/a15f6c53d4b3" its:tool="Claude Sonnet 5.6" lx:written="9c0908dcbbcc">
       <segment state="translated">
-        <source>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools &gt; Aspire...** | Works, with gaps (not released yet) |</source>
-        <target>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Aspire アプリを作成し、AppHost を実行してデバッガーをアタッチする | **[ツール] &gt; [Aspire...]** | 動作するが、不足あり (未リリース) |</target>
+        <source>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools &gt; Aspire...** | Works, with gaps |</source>
+        <target>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Aspire アプリを作成し、AppHost を実行してデバッガーをアタッチする | **[ツール] &gt; [Aspire...]** | 動作するが、不足あり |</target>
       </segment>
     </unit>
     <unit id="u-f9fc3425494f" name="the-addins/f9afe20c9cbf" its:tool="Claude Sonnet 5.6" lx:written="e1377e569539">
@@ -11009,6 +11069,12 @@
       <segment state="translated">
         <source>| [C++ Binding](cpp-<mrk id="m1" translate="no">projects.md</mrk>) | Opens and builds C++ projects | Open a `<mrk id="m2" translate="no">.vcxproj</mrk>` file | Works on Windows, with gaps. Windows only |</source>
         <target>| [C++ Binding](cpp-<mrk id="m1" translate="no">projects.md</mrk>) | C++ プロジェクトを開いてビルドする | `<mrk id="m2" translate="no">.vcxproj</mrk>` ファイルを開く | Windows で動作するが、不足あり。Windows のみ |</target>
+      </segment>
+    </unit>
+    <unit id="u-182b0ab12749" name="the-addins/d9e0ad7e446c" its:tool="Claude Sonnet 5.6" lx:written="97547de07fac">
+      <segment state="translated">
+        <source>For the nine AddIns new in `<mrk id="m1" translate="no">v6.0.2</mrk>`, the developers installed all nine with the AddIn Manager in OpenDevelop <mrk id="m2" translate="no">6.0.2</mrk> on Ubuntu (ARM64). All were listed and loaded. The last column says what was seen there. The pages of the AddIns say more.</source>
+        <target>`<mrk id="m1" translate="no">v6.0.2</mrk>` で新しくなった 9 個のアドインについては、開発者が Ubuntu (ARM64) 上の OpenDevelop <mrk id="m2" translate="no">6.0.2</mrk> で、アドイン マネージャーを使って 9 個すべてをインストールしました。すべて一覧に表示され、読み込まれました。最後の列は、そこで確認した内容です。詳しくは各アドインのページを参照してください。</target>
       </segment>
     </unit>
     <unit id="u-5467494f7eb8" name="#notes-per-addin" its:tool="Claude Sonnet 5.6" lx:written="7baf12f12eaf">
@@ -12995,10 +13061,10 @@
         <target>Google Cloud アドインは、Google Cloud コマンド ライン ツール (`<mrk id="m1" translate="no">gcloud</mrk>`) の状態を表示し、Cloud Run のサービスとそのログを一覧表示し、プロジェクトを Cloud Run にデプロイします。これは `<mrk id="m2" translate="no">gcloud</mrk>` のフロント エンドで、ツール自体は同梱せず、パスワードやトークンを尋ねたり保存したりすることはありません。</target>
       </segment>
     </unit>
-    <unit id="u-6d439d8a9de2" name="google-cloud/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="45b01d769e86">
+    <unit id="u-6d439d8a9de2" name="google-cloud/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="8ecd7d56c524">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**新しいプレビュー版です。** アドインは [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> リポジトリにあり、まだリリースに含まれていません。含まれるようになったら、[追加のアドイン](extra-<mrk id="m2" translate="no">addins.md</mrk>)の説明のとおり、**アドイン マネージャー**からインストールしてください。</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**新しいプレビュー版です。** このアドインは [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> のリリース `<mrk id="m1" translate="no">v6.0.2</mrk>` に含まれており、OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> 以降で動作します。[追加のアドイン](extra-<mrk id="m4" translate="no">addins.md</mrk>)の説明のとおり、**アドイン マネージャー**からインストールしてください。</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="698e227b5b54">
@@ -13041,6 +13107,12 @@
       <segment state="translated">
         <source>Look at your services</source>
         <target>サービスを確認する</target>
+      </segment>
+    </unit>
+    <unit id="u-45b432ab8cc6" name="look-at-your-services/92befd3e8e75" its:tool="Claude Sonnet 5.6" lx:written="b6eb30ec9aea">
+      <segment state="translated">
+        <source>With OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> and earlier, the window can show an old hint when you open it for the first time. OpenDevelop <mrk id="m2" translate="no">6.0.3</mrk> corrects this.</source>
+        <target>OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> 以前では、このウィンドウを初めて開いたときに古いヒントが表示されることがあります。OpenDevelop <mrk id="m2" translate="no">6.0.3</mrk> で修正されます。</target>
       </segment>
     </unit>
     <unit id="u-7e48a8f31157" name="look-at-your-services/84ba727c93af" its:tool="Claude Sonnet 5.6" lx:written="0609f595c88f">
@@ -14428,6 +14500,152 @@
       </segment>
     </unit>
   </file>
+  <file id="f-2d2d7129ea8b" original="../../manual/maui-designer.md">
+    <unit id="u-7d50b0eb8302" name="#net-maui-designer" its:tool="Claude Sonnet 5.6" lx:written="e914a2de038a">
+      <segment state="translated">
+        <source><mrk id="m1" translate="no">.NET</mrk> MAUI designer</source>
+        <target><mrk id="m1" translate="no">.NET</mrk> MAUI デザイナー</target>
+      </segment>
+    </unit>
+    <unit id="u-48acfa6865a8" name="net-maui-designer/d7beb2bb68a1" its:tool="Claude Sonnet 5.6" lx:written="04871543bb34">
+      <segment state="translated">
+        <source>The <mrk id="m1" translate="no">.NET</mrk> MAUI designer shows a MAUI page as a picture that you can change, on macOS, Windows and Linux.</source>
+        <target><mrk id="m1" translate="no">.NET</mrk> MAUI デザイナーは、MAUI のページを編集できる画像として表示します。macOS、Windows、Linux で使えます。</target>
+      </segment>
+    </unit>
+    <unit id="u-1ddb9b9c7f53" name="net-maui-designer/5bc0a2fb0507" its:tool="Claude Sonnet 5.6" lx:written="8b9b72868d38">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `v6.0.2` of [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) and works with OpenDevelop 6.0.0 and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-addins.md) describes. The programs that draw the pages are separate programs under the GPL 3.0; the package names their source.</source>
+        <target>**新しいプレビュー版です。** このアドインは [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) のリリース `v6.0.2` に含まれており、OpenDevelop 6.0.0 以降で動作します。[追加のアドイン](extra-addins.md)の説明のとおり、**アドイン マネージャー**からインストールしてください。ページを描画するプログラムは、GPL 3.0 の別個のプログラムです。パッケージにそのソースの入手先が記載されています。</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="b014dd59e673">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>必要なもの</target>
+      </segment>
+    </unit>
+    <unit id="u-e32f006ae1c1" name="what-you-need/e758010253b6" its:tool="Claude Sonnet 5.6" lx:written="63ca62d6651b">
+      <segment state="translated">
+        <source>**macOS:** nothing more.</source>
+        <target>**macOS:** ほかに必要なものはありません。</target>
+      </segment>
+    </unit>
+    <unit id="u-9e81864becac" name="what-you-need/0663bfff5443" its:tool="Claude Sonnet 5.6" lx:written="0612a42a4331">
+      <segment state="translated">
+        <source>**Windows:** the [Windows App Runtime](<mrk id="m1" translate="no">https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)</mrk> <mrk id="m2" translate="no">1.8</mrk>.</source>
+        <target>**Windows:** [Windows App Runtime](<mrk id="m1" translate="no">https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)</mrk> <mrk id="m2" translate="no">1.8</mrk>。</target>
+      </segment>
+    </unit>
+    <unit id="u-60ec424860a9" name="what-you-need/4e69a72ddb1a" its:tool="Claude Sonnet 5.6" lx:written="d94836f3a18d">
+      <segment state="translated">
+        <source>**Linux:** GTK <mrk id="m1" translate="no">4.12</mrk> or later.</source>
+        <target>**Linux:** GTK <mrk id="m1" translate="no">4.12</mrk> 以降。</target>
+      </segment>
+    </unit>
+    <unit id="u-39cfb0b9d226" name="what-you-need/6e64526e0734" its:tool="Claude Sonnet 5.6" lx:written="d3747690232f">
+      <segment state="translated">
+        <source>Without the Windows App Runtime or GTK you can edit the XAML of a page, but it is not drawn.</source>
+        <target>Windows App Runtime または GTK がない場合、ページの XAML は編集できますが、描画はされません。</target>
+      </segment>
+    </unit>
+    <unit id="u-61602076efa6" name="#design-a-page" its:tool="Claude Sonnet 5.6" lx:written="414cf494435a">
+      <segment state="translated">
+        <source>Design a page</source>
+        <target>ページをデザインする</target>
+      </segment>
+    </unit>
+    <unit id="u-a5d49b645194" name="design-a-page/336ac85347fa" its:tool="Claude Sonnet 5.6" lx:written="9fa9912532cb">
+      <segment state="translated">
+        <source>Open the `<mrk id="m1" translate="no">.xaml</mrk>` file of a MAUI page and choose the **Design** view.</source>
+        <target>MAUI ページの `<mrk id="m1" translate="no">.xaml</mrk>` ファイルを開き、**[デザイン]** ビューを選びます。</target>
+      </segment>
+    </unit>
+    <unit id="u-9d5f7e5da352" name="design-a-page/a9eedd4935d7" its:tool="Claude Sonnet 5.6" lx:written="f33a2e68537a">
+      <segment state="translated">
+        <source>Click an element to select it. The **Properties** pad and the **Document Outline** follow.</source>
+        <target>要素をクリックすると選択されます。**[プロパティ]** パッドと **[ドキュメント アウトライン]** も連動します。</target>
+      </segment>
+    </unit>
+    <unit id="u-2e62e22e551b" name="design-a-page/7450c3fc2a35" its:tool="Claude Sonnet 5.6" lx:written="bc3853899a40">
+      <segment state="translated">
+        <source>Drag an element from the **Toolbox** into the page.</source>
+        <target>**[ツールボックス]** から要素をページにドラッグします。</target>
+      </segment>
+    </unit>
+    <unit id="u-424ad2cbfaff" name="design-a-page/f5226092d1dd" its:tool="Claude Sonnet 5.6" lx:written="ab725a809ce6">
+      <segment state="translated">
+        <source>Drag an element to move it. Drag a handle to change its size. In a stack layout, moving changes the order.</source>
+        <target>要素をドラッグすると移動できます。ハンドルをドラッグするとサイズを変更できます。スタック レイアウトでは、移動すると順序が変わります。</target>
+      </segment>
+    </unit>
+    <unit id="u-293d3cca3e52" name="design-a-page/d1d0b1f95061" its:tool="Claude Sonnet 5.6" lx:written="4fe0c400d8bb">
+      <segment state="translated">
+        <source>Delete, cut, copy, paste and undo work with the keys and the right-click menu.</source>
+        <target>削除、切り取り、コピー、貼り付け、元に戻すは、キーと右クリック メニューで行えます。</target>
+      </segment>
+    </unit>
+    <unit id="u-a9ba70d45701" name="design-a-page/5c21f19ed30c" its:tool="Claude Sonnet 5.6" lx:written="453232267a41">
+      <segment state="translated">
+        <source>Double-click a text to change it in place.</source>
+        <target>テキストをダブルクリックすると、その場で編集できます。</target>
+      </segment>
+    </unit>
+    <unit id="u-0de079cd23af" name="design-a-page/4723755127e0" its:tool="Claude Sonnet 5.6" lx:written="9810fe70d45d">
+      <segment state="translated">
+        <source>The list above the picture has the sizes of a phone, a tablet and a desktop, and the light and dark theme.</source>
+        <target>画像の上の一覧には、スマートフォン、タブレット、デスクトップのサイズと、ライトとダークのテーマがあります。</target>
+      </segment>
+    </unit>
+    <unit id="u-799185d0344f" name="design-a-page/ead491e9a493" its:tool="Claude Sonnet 5.6" lx:written="f4d1777fb96d">
+      <segment state="translated">
+        <source>Every change is written to the XAML of the page.</source>
+        <target>すべての変更はページの XAML に書き込まれます。</target>
+      </segment>
+    </unit>
+    <unit id="u-3396d6ea1936" name="#known-issues" its:tool="Claude Sonnet 5.6" lx:written="20b33c236e02">
+      <segment state="translated">
+        <source>Known issues</source>
+        <target>既知の問題</target>
+      </segment>
+    </unit>
+    <unit id="u-3e4120c5e6c6" name="known-issues/2ef28a6867ac" its:tool="Claude Sonnet 5.6" lx:written="c131db6977dc">
+      <segment state="translated">
+        <source>With the picture and the XAML side by side, the XAML shows a change only after you click into it. The change is not lost.</source>
+        <target>画像と XAML を並べて表示している場合、XAML に変更が表示されるのは、XAML をクリックした後です。変更が失われることはありません。</target>
+      </segment>
+    </unit>
+    <unit id="u-46a68ae3814c" name="known-issues/e8b0551cd40a" its:tool="Claude Sonnet 5.6" lx:written="c98826b623b9">
+      <segment state="translated">
+        <source>MAUI XAML has no completion.</source>
+        <target>MAUI の XAML には補完がありません。</target>
+      </segment>
+    </unit>
+    <unit id="u-a004eab522be" name="known-issues/0725a481d1da" its:tool="Claude Sonnet 5.6" lx:written="95f0979342ae">
+      <segment state="translated">
+        <source>Previews in the Android emulator and the iOS Simulator are not included.</source>
+        <target>Android エミュレーターと iOS シミュレーターでのプレビューは含まれていません。</target>
+      </segment>
+    </unit>
+    <unit id="u-c4c4f8c00e4c" name="known-issues/65b6c9f64e2b" its:tool="Claude Sonnet 5.6" lx:written="1a4eb7384f18">
+      <segment state="translated">
+        <source>On two screens with different scale, the picture can look soft on one of them.</source>
+        <target>拡大率の異なる 2 つの画面では、片方で画像がぼやけて見えることがあります。</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="1a1550f4bf86">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>試した内容</target>
+      </segment>
+    </unit>
+    <unit id="u-2a51ddf63081" name="what-was-tried/654dedd22b2e" its:tool="Claude Sonnet 5.6" lx:written="26de99c792ff">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64). The page was drawn with GTK, a button was selected, its text changed, and the file saved. On Windows they used the mouse to select, move and resize a button, and to undo, with a build from just before the release. On macOS they tried an earlier build in OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk>. I have not tried this AddIn.</source>
+        <target>開発者は Ubuntu (ARM64) 上の OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> で、アドイン マネージャーを使ってこのアドインをインストールしました。ページは GTK で描画され、ボタンを選択してテキストを変更し、ファイルを保存しました。Windows では、リリース直前のビルドを使い、マウスでボタンを選択、移動、サイズ変更し、元に戻す操作を行いました。macOS では、以前のビルドを OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk> で試しました。私はこのアドインを試していません。</target>
+      </segment>
+    </unit>
+  </file>
   <file id="f-19d8d6c67836" original="../../manual/options.md">
     <unit id="u-5871b5bad081" name="#the-options-window" its:tool="Claude Sonnet 5.6" lx:written="30dcfa50c42d">
       <segment state="translated">
@@ -14813,6 +15031,104 @@
       <segment state="translated">
         <source>**View &gt; Package Management Console** opens a tab of the **Terminal** pad named "Package Manager Console" with the name of the project. It opened and showed an empty prompt. What it accepts was not tried.</source>
         <target>**[表示] &gt; [パッケージ管理コンソール]** は、**[ターミナル]** パッドに、プロジェクトの名前を付けた "Package Manager Console" というタブを開きます。開いて空のプロンプトが表示されました。何を受け付けるかは試していません。</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-f39fa24d9c5c" original="../../manual/powershell.md">
+    <unit id="u-211f08aaabb4" name="#powershell" its:tool="Claude Sonnet 5.6" lx:written="55947b6cce20">
+      <segment state="translated">
+        <source>PowerShell</source>
+        <target>PowerShell</target>
+      </segment>
+    </unit>
+    <unit id="u-c15bfa723e63" name="powershell/4f77e17b3091" its:tool="Claude Sonnet 5.6" lx:written="104350ee708e">
+      <segment state="translated">
+        <source>The PowerShell AddIn adds completion, checks, formatting, help, running and debugging for PowerShell scripts.</source>
+        <target>PowerShell アドインは、PowerShell スクリプトに補完、チェック、書式設定、ヘルプ、実行、デバッグの機能を追加します。</target>
+      </segment>
+    </unit>
+    <unit id="u-603e6e06616f" name="powershell/c22538071194" its:tool="Claude Sonnet 5.6" lx:written="8ecd7d56c524">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**新しいプレビュー版です。** このアドインは [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> のリリース `<mrk id="m1" translate="no">v6.0.2</mrk>` に含まれており、OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> 以降で動作します。[追加のアドイン](extra-<mrk id="m4" translate="no">addins.md</mrk>)の説明のとおり、**アドイン マネージャー**からインストールしてください。</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="b014dd59e673">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>必要なもの</target>
+      </segment>
+    </unit>
+    <unit id="u-8667af7603f1" name="what-you-need/c113ef4333a1" its:tool="Claude Sonnet 5.6" lx:written="543dcc48fd53">
+      <segment state="translated">
+        <source>[PowerShell](<mrk id="m1" translate="no">https://learn.microsoft.com/powershell/scripting/install/installing-powershell)</mrk> <mrk id="m2" translate="no">7.4.6</mrk> or later (`<mrk id="m3" translate="no">pwsh</mrk>`). The AddIn includes PowerShell Editor Services, which gives the completion and checks. If `<mrk id="m4" translate="no">pwsh</mrk>` is installed where OpenDevelop does not find it, choose it in **Tools &gt; Options &gt; PowerShell**.</source>
+        <target>[PowerShell](<mrk id="m1" translate="no">https://learn.microsoft.com/powershell/scripting/install/installing-powershell)</mrk> <mrk id="m2" translate="no">7.4.6</mrk> 以降 (`<mrk id="m3" translate="no">pwsh</mrk>`)。アドインには、補完とチェックを行う PowerShell Editor Services が含まれています。OpenDevelop が見つけられない場所に `<mrk id="m4" translate="no">pwsh</mrk>` がインストールされている場合は、**[ツール] &gt; [オプション] &gt; [PowerShell]** で指定してください。</target>
+      </segment>
+    </unit>
+    <unit id="u-d1c992062202" name="#write-a-script" its:tool="Claude Sonnet 5.6" lx:written="a542498ed8bb">
+      <segment state="translated">
+        <source>Write a script</source>
+        <target>スクリプトを書く</target>
+      </segment>
+    </unit>
+    <unit id="u-e063d45d37e2" name="write-a-script/4d9e19a0cfce" its:tool="Claude Sonnet 5.6" lx:written="fcc3659efc49">
+      <segment state="translated">
+        <source>Open a `<mrk id="m1" translate="no">.ps1</mrk>`, `<mrk id="m2" translate="no">.psm1</mrk>` or `<mrk id="m3" translate="no">.psd1</mrk>` file. You get completion, navigation and the findings of PSScriptAnalyzer in the **Error List**. The right-click menu of the editor also has **Show PowerShell Help** and **Expand PowerShell Aliases**.</source>
+        <target>`<mrk id="m1" translate="no">.ps1</mrk>`、`<mrk id="m2" translate="no">.psm1</mrk>`、`<mrk id="m3" translate="no">.psd1</mrk>` のいずれかのファイルを開きます。補完、移動、**[エラー一覧]** に表示される PSScriptAnalyzer の指摘が使えます。エディターの右クリック メニューには、**Show PowerShell Help** と **Expand PowerShell Aliases** もあります。</target>
+      </segment>
+    </unit>
+    <unit id="u-279068772a58" name="write-a-script/af2ccdafbdff" its:tool="Claude Sonnet 5.6" lx:written="6b9327549d56">
+      <segment state="translated">
+        <source>**Format Document** follows the style and the options in **Tools &gt; Options &gt; PowerShell**. The same page has the arguments of your scripts and the settings file of PSScriptAnalyzer.</source>
+        <target>**Format Document** は、**[ツール] &gt; [オプション] &gt; [PowerShell]** のスタイルとオプションに従います。同じページには、スクリプトの引数と PSScriptAnalyzer の設定ファイルもあります。</target>
+      </segment>
+    </unit>
+    <unit id="u-bd4445abc61a" name="#run-and-debug" its:tool="Claude Sonnet 5.6" lx:written="339262a34ab2">
+      <segment state="translated">
+        <source>Run and debug</source>
+        <target>実行とデバッグ</target>
+      </segment>
+    </unit>
+    <unit id="u-f8f6a72f9a1f" name="run-and-debug/06be522394d5" its:tool="Claude Sonnet 5.6" lx:written="fdec5877b5b9">
+      <segment state="translated">
+        <source>**Debug &gt; Run PowerShell Script** runs the script in the terminal.</source>
+        <target>**[デバッグ] &gt; [Run PowerShell Script]** は、ターミナルでスクリプトを実行します。</target>
+      </segment>
+    </unit>
+    <unit id="u-040ad35524ff" name="run-and-debug/5bef3b07acb8" its:tool="Claude Sonnet 5.6" lx:written="cc2df388f1a4">
+      <segment state="translated">
+        <source>**F8** runs the selected lines.</source>
+        <target>**F8** は、選択した行を実行します。</target>
+      </segment>
+    </unit>
+    <unit id="u-8b4011bfb323" name="run-and-debug/e199af3b3350" its:tool="Claude Sonnet 5.6" lx:written="a2ee823f52b1">
+      <segment state="translated">
+        <source>**Debug &gt; Debug PowerShell Script** debugs it. The script runs in a PowerShell console in the terminal, where you can type commands while it is paused.</source>
+        <target>**[デバッグ] &gt; [Debug PowerShell Script]** はスクリプトをデバッグします。スクリプトはターミナル内の PowerShell コンソールで実行され、一時停止中はそこにコマンドを入力できます。</target>
+      </segment>
+    </unit>
+    <unit id="u-5271ee2f73eb" name="#pester-tests" its:tool="Claude Sonnet 5.6" lx:written="d029afebdaa0">
+      <segment state="translated">
+        <source>Pester tests</source>
+        <target>Pester テスト</target>
+      </segment>
+    </unit>
+    <unit id="u-83bcd3e3ef72" name="pester-tests/b9aba5a802d8" its:tool="Claude Sonnet 5.6" lx:written="b329f1cd158c">
+      <segment state="translated">
+        <source>In a file named `<mrk id="m1" translate="no">*.Tests.ps1</mrk>`, **Run Pester Tests** runs the `<mrk id="m2" translate="no">Describe</mrk>`, `<mrk id="m3" translate="no">Context</mrk>` or `<mrk id="m4" translate="no">It</mrk>` block at the caret, or the whole file. **Debug Pester Tests** does the same in the debugger. Both need Pester 5 or later.</source>
+        <target>`<mrk id="m1" translate="no">*.Tests.ps1</mrk>` という名前のファイルでは、**Run Pester Tests** がキャレット位置の `<mrk id="m2" translate="no">Describe</mrk>`、`<mrk id="m3" translate="no">Context</mrk>`、`<mrk id="m4" translate="no">It</mrk>` ブロック、またはファイル全体を実行します。**Debug Pester Tests** は同じことをデバッガーで行います。どちらも Pester 5 以降が必要です。</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="1a1550f4bf86">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>試した内容</target>
+      </segment>
+    </unit>
+    <unit id="u-ac6cbf89cbf3" name="what-was-tried/9a41389cc3d8" its:tool="Claude Sonnet 5.6" lx:written="13bd80945e22">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64) and saw completion in a `<mrk id="m2" translate="no">.ps1</mrk>` file with PowerShell installed. Debugging and Pester tests were not tried with this release. I have not tried this AddIn.</source>
+        <target>開発者は Ubuntu (ARM64) 上の OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> で、アドイン マネージャーを使ってこのアドインをインストールし、PowerShell がインストールされた状態で `<mrk id="m2" translate="no">.ps1</mrk>` ファイルの補完を確認しました。このリリースではデバッグと Pester テストは試していません。私はこのアドインを試していません。</target>
       </segment>
     </unit>
   </file>
@@ -16031,6 +16347,134 @@
       <segment state="translated">
         <source>Signing with a real certificate of Apple's was tried once in **Sign Mac Application**. The certificate worked, but macOS refused the application, because it had a folder with a dot in its name beside the program. Apple's check was not tried from this window or from **Publish…**.</source>
         <target>Apple の実際の証明書での署名は、**[Mac アプリケーションに署名]** で一度試しました。証明書は機能しましたが、プログラムの隣に名前にドットを含むフォルダーがあったため、macOS はアプリケーションを拒否しました。Apple の確認は、このウィンドウからも **[発行…]** からも試していません。</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-30995c6f9b76" original="../../manual/python.md">
+    <unit id="u-1e073c384520" name="#python" its:tool="Claude Sonnet 5.6" lx:written="18885f27b5af">
+      <segment state="translated">
+        <source>Python</source>
+        <target>Python</target>
+      </segment>
+    </unit>
+    <unit id="u-09fd152b09b2" name="python/092ab184d113" its:tool="Claude Sonnet 5.6" lx:written="6dcf4a05ae55">
+      <segment state="translated">
+        <source>The Python AddIn adds completion, checks, running, debugging and tests for Python files and projects.</source>
+        <target>Python アドインは、Python のファイルとプロジェクトに補完、チェック、実行、デバッグ、テストの機能を追加します。</target>
+      </segment>
+    </unit>
+    <unit id="u-a20f79c32ccf" name="python/c22538071194" its:tool="Claude Sonnet 5.6" lx:written="8ecd7d56c524">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**新しいプレビュー版です。** このアドインは [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> のリリース `<mrk id="m1" translate="no">v6.0.2</mrk>` に含まれており、OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> 以降で動作します。[追加のアドイン](extra-<mrk id="m4" translate="no">addins.md</mrk>)の説明のとおり、**アドイン マネージャー**からインストールしてください。</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="b014dd59e673">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>必要なもの</target>
+      </segment>
+    </unit>
+    <unit id="u-d39c91558e66" name="what-you-need/5d008d5eda05" its:tool="Claude Sonnet 5.6" lx:written="3de2b14ad8bd">
+      <segment state="translated">
+        <source>The AddIn does not contain Python or its tools. Install them yourself:</source>
+        <target>アドインには Python もそのツールも含まれていません。自分でインストールしてください:</target>
+      </segment>
+    </unit>
+    <unit id="u-9402c1ae74c9" name="what-you-need/6fad5d9fcc00" its:tool="Claude Sonnet 5.6" lx:written="ed348b88007f">
+      <segment state="translated">
+        <source>**Python.**</source>
+        <target>**Python。**</target>
+      </segment>
+    </unit>
+    <unit id="u-e6e270cb51b1" name="what-you-need/0cf5ae3992f5" its:tool="Claude Sonnet 5.6" lx:written="e775586800c1">
+      <segment state="translated">
+        <source>**ty**, for completion, type checks and navigation: `uv tool install ty`. Without it a Python file is colored, and the **Error List** says that ty is needed.</source>
+        <target>**ty** は、補完、型チェック、移動に使います: `uv tool install ty`。これがないと Python ファイルは色分けのみになり、**[エラー一覧]** に ty が必要である旨が表示されます。</target>
+      </segment>
+    </unit>
+    <unit id="u-4123eed0b474" name="what-you-need/b7f8d089d6d2" its:tool="Claude Sonnet 5.6" lx:written="5ad8b9f8adfd">
+      <segment state="translated">
+        <source>**Ruff**, for lint fixes and formatting. Without it, ty works alone and nothing says that Ruff is missing.</source>
+        <target>**Ruff** は、lint の修正と書式設定に使います。これがなくても ty は単独で動作し、Ruff がないことは何も通知されません。</target>
+      </segment>
+    </unit>
+    <unit id="u-fb87c80a4507" name="what-you-need/9f34a2ff2c11" its:tool="Claude Sonnet 5.6" lx:written="0975d81e4bc3">
+      <segment state="translated">
+        <source>**debugpy**, for debugging, installed in the Python that runs your program: `python <mrk id="m1" translate="no">-m</mrk> pip install debugpy`.</source>
+        <target>**debugpy** はデバッグに使います。プログラムを実行する Python にインストールします: `python <mrk id="m1" translate="no">-m</mrk> pip install debugpy`。</target>
+      </segment>
+    </unit>
+    <unit id="u-420677089317" name="what-you-need/4ff1c9a2b3b0" its:tool="Claude Sonnet 5.6" lx:written="0289c3f95555">
+      <segment state="translated">
+        <source>**pytest**, for tests.</source>
+        <target>**pytest** はテストに使います。</target>
+      </segment>
+    </unit>
+    <unit id="u-1095f947b4b5" name="what-you-need/bb5579df9ab8" its:tool="Claude Sonnet 5.6" lx:written="fda918d6cc55">
+      <segment state="translated">
+        <source>OpenDevelop uses the virtual environment (`<mrk id="m1" translate="no">.venv</mrk>` or `<mrk id="m2" translate="no">venv</mrk>`) beside your file or above it, and otherwise `<mrk id="m3" translate="no">python3</mrk>` on the `<mrk id="m4" translate="no">PATH</mrk>`. Choose another one in **Tools &gt; Options &gt; Python**.</source>
+        <target>OpenDevelop は、ファイルと同じ場所または上位にある仮想環境 (`<mrk id="m1" translate="no">.venv</mrk>` または `<mrk id="m2" translate="no">venv</mrk>`) を使い、なければ `<mrk id="m4" translate="no">PATH</mrk>` 上の `<mrk id="m3" translate="no">python3</mrk>` を使います。ほかのものは **[ツール] &gt; [オプション] &gt; [Python]** で選べます。</target>
+      </segment>
+    </unit>
+    <unit id="u-16095297c96a" name="#run-and-debug-a-file" its:tool="Claude Sonnet 5.6" lx:written="fed9f045862d">
+      <segment state="translated">
+        <source>Run and debug a file</source>
+        <target>ファイルを実行してデバッグする</target>
+      </segment>
+    </unit>
+    <unit id="u-62365c2ecb32" name="run-and-debug-a-file/aed08f536f70" its:tool="Claude Sonnet 5.6" lx:written="e00ba198edd3">
+      <segment state="translated">
+        <source>Open a `<mrk id="m1" translate="no">.py</mrk>` file and choose **Debug &gt; Run Python File** to run it in the terminal, or **Debug &gt; Debug Python File** to debug it with breakpoints, stepping, **Call Stack**, **Locals** and **Watch**. Both are also in the right-click menu of the editor.</source>
+        <target>`<mrk id="m1" translate="no">.py</mrk>` ファイルを開き、**[デバッグ] &gt; [Run Python File]** を選ぶとターミナルで実行され、**[デバッグ] &gt; [Debug Python File]** を選ぶと、ブレークポイント、ステップ実行、**コール スタック**、**ローカル変数**、**[ウォッチ]** を使ってデバッグできます。どちらもエディターの右クリック メニューにもあります。</target>
+      </segment>
+    </unit>
+    <unit id="u-420b290fc21f" name="run-and-debug-a-file/2072238c32e9" its:tool="Claude Sonnet 5.6" lx:written="c6dfd6de891c">
+      <segment state="translated">
+        <source>**Debug &gt; Attach to debugpy...** connects to a program that you started with `python <mrk id="m1" translate="no">-m</mrk> debugpy <mrk id="m2" translate="no">--listen</mrk> 5678 <mrk id="m3" translate="no">app.py</mrk>`.</source>
+        <target>**[デバッグ] &gt; [Attach to debugpy...]** は、`python <mrk id="m1" translate="no">-m</mrk> debugpy <mrk id="m2" translate="no">--listen</mrk> 5678 <mrk id="m3" translate="no">app.py</mrk>` で起動したプログラムに接続します。</target>
+      </segment>
+    </unit>
+    <unit id="u-5e96f8e07345" name="run-and-debug-a-file/39ec6ac24415" its:tool="Claude Sonnet 5.6" lx:written="8f8d4459e7f4">
+      <segment state="translated">
+        <source>The page **Tools &gt; Options &gt; Python** holds the interpreter, the arguments of your program, **Just My Code**, where the output goes, and whether the packages of a project are installed when it opens.</source>
+        <target>**[ツール] &gt; [オプション] &gt; [Python]** ページには、インタープリター、プログラムの引数、**Just My Code**、出力先、プロジェクトを開いたときにパッケージをインストールするかどうかの設定があります。</target>
+      </segment>
+    </unit>
+    <unit id="u-753080656002" name="#projects" its:tool="Claude Sonnet 5.6" lx:written="61bc332bf3a6">
+      <segment state="translated">
+        <source>Projects</source>
+        <target>プロジェクト</target>
+      </segment>
+    </unit>
+    <unit id="u-f67a1a91fa3d" name="projects/7298418c0bfd" its:tool="Claude Sonnet 5.6" lx:written="45ff7906c71e">
+      <segment state="translated">
+        <source>The New Project window has a **Python Application** template. It makes a `<mrk id="m1" translate="no">.pyproj</mrk>` project with a `<mrk id="m2" translate="no">main.py</mrk>`. **F5** debugs it, and **Ctrl+F5** runs it. In the **Project** menu, **Create Python Environment** makes a virtual environment, and **Select Python Interpreter** chooses the interpreter of the project.</source>
+        <target>[新しいプロジェクト] ウィンドウには **Python Application** テンプレートがあります。`<mrk id="m2" translate="no">main.py</mrk>` を含む `<mrk id="m1" translate="no">.pyproj</mrk>` プロジェクトを作成します。**F5** でデバッグし、**Ctrl+F5** で実行します。**[プロジェクト]** メニューの **Create Python Environment** は仮想環境を作成し、**Select Python Interpreter** はプロジェクトのインタープリターを選びます。</target>
+      </segment>
+    </unit>
+    <unit id="u-8ab5b494baf4" name="#tests" its:tool="Claude Sonnet 5.6" lx:written="8a535a3f4dcd">
+      <segment state="translated">
+        <source>Tests</source>
+        <target>テスト</target>
+      </segment>
+    </unit>
+    <unit id="u-dcb3f485dd67" name="tests/ee3c87279e73" its:tool="Claude Sonnet 5.6" lx:written="96792214c51b">
+      <segment state="translated">
+        <source>The **Unit Tests** pad lists the pytest tests of Python projects, and of folders that have a pytest or Python project file. See [Unit testing](unit-<mrk id="m1" translate="no">testing.md</mrk>).</source>
+        <target>**[単体テスト]** パッドには、Python プロジェクトと、pytest または Python のプロジェクト ファイルを持つフォルダーの pytest テストが一覧表示されます。[単体テスト](unit-<mrk id="m1" translate="no">testing.md</mrk>)を参照してください。</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="1a1550f4bf86">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>試した内容</target>
+      </segment>
+    </unit>
+    <unit id="u-e3290d8feb0e" name="what-was-tried/934ce435ac87" its:tool="Claude Sonnet 5.6" lx:written="24cace38beea">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64). A `<mrk id="m2" translate="no">.py</mrk>` file opened in colors, and without ty the **Error List** asked for it. Completion, debugging, tests and the `<mrk id="m3" translate="no">.pyproj</mrk>` template were not tried with this release. I have not tried this AddIn.</source>
+        <target>開発者は Ubuntu (ARM64) 上の OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> で、アドイン マネージャーを使ってこのアドインをインストールしました。`<mrk id="m2" translate="no">.py</mrk>` ファイルは色分けされて開き、ty がない状態では **[エラー一覧]** がインストールを求めました。このリリースでは、補完、デバッグ、テスト、`<mrk id="m3" translate="no">.pyproj</mrk>` テンプレートは試していません。私はこのアドインを試していません。</target>
       </segment>
     </unit>
   </file>
@@ -20049,6 +20493,30 @@
       <segment state="translated">
         <source>The browser starts with a new, empty profile, so you are not signed in to any site there. Edge opens as a guest, because it otherwise signs in with the work account of Windows and synchronizes your data. OpenDevelop deletes the profile when debugging ends. I read this in the code and have not tried it.</source>
         <target>ブラウザーは新しい空のプロファイルで起動するため、そこではどのサイトにもサインインしていません。Edge はゲストとして開きます。そうしないと Windows の職場アカウントでサインインしてデータを同期するためです。デバッグが終了すると、OpenDevelop はプロファイルを削除します。これはコードで読んだもので、試していません。</target>
+      </segment>
+    </unit>
+    <unit id="u-bd68584d109d" name="#debug-in-firefox" its:tool="Claude Sonnet 5.6" lx:written="d32ea6e367e0">
+      <segment state="translated">
+        <source>Debug in Firefox</source>
+        <target>Firefox でデバッグする</target>
+      </segment>
+    </unit>
+    <unit id="u-3b514e99024b" name="debug-in-firefox/7f5fc93c485c" its:tool="Claude Sonnet 5.6" lx:written="6c0040e08b8f">
+      <segment state="translated">
+        <source>The AddIn **Firefox debugger**, from [Extra AddIns](extra-<mrk id="m1" translate="no">addins.md</mrk>), debugs a page in Firefox and in browsers built on it. It needs [<mrk id="m2" translate="no">Node.js</mrk>](https://nodejs.org/). It is for a folder that you opened with its `<mrk id="m3" translate="no">.vscode/launch.json</mrk>` file. Add a configuration with `"<mrk id="m4" translate="no">type</mrk>": "<mrk id="m5" translate="no">firefox</mrk>"` and `"<mrk id="m6" translate="no">request</mrk>": "<mrk id="m7" translate="no">launch</mrk>"`, with `"<mrk id="m8" translate="no">file</mrk>"` for a page on disk, or `"<mrk id="m9" translate="no">url</mrk>"` and `"<mrk id="m10" translate="no">webRoot</mrk>"` for a page from a server. Then choose **Debug &gt; Run**. An `<mrk id="m11" translate="no">attach</mrk>` configuration is not supported. A breakpoint in code that runs while the page loads can be missed the first time. Reload the page.</source>
+        <target>[追加のアドイン](extra-<mrk id="m1" translate="no">addins.md</mrk>)にあるアドイン **Firefox debugger** は、Firefox と Firefox ベースのブラウザーでページをデバッグします。[<mrk id="m2" translate="no">Node.js</mrk>](https://nodejs.org/) が必要です。`<mrk id="m3" translate="no">.vscode/launch.json</mrk>` ファイルを持つ状態で開いたフォルダーが対象です。`"<mrk id="m4" translate="no">type</mrk>": "<mrk id="m5" translate="no">firefox</mrk>"` と `"<mrk id="m6" translate="no">request</mrk>": "<mrk id="m7" translate="no">launch</mrk>"` を持つ構成を追加し、ディスク上のページには `"<mrk id="m8" translate="no">file</mrk>"`、サーバーからのページには `"<mrk id="m9" translate="no">url</mrk>"` と `"<mrk id="m10" translate="no">webRoot</mrk>"` を指定します。次に **[デバッグ] &gt; [実行]** を選びます。`<mrk id="m11" translate="no">attach</mrk>` 構成はサポートされていません。ページの読み込み中に実行されるコードのブレークポイントは、最初の 1 回は止まらないことがあります。ページを再読み込みしてください。</target>
+      </segment>
+    </unit>
+    <unit id="u-2c818f8ca244" name="debug-in-firefox/a82cfa9b2ac8" its:tool="Claude Sonnet 5.6" lx:written="b0f914d418cf">
+      <segment state="translated">
+        <source>On Ubuntu, Firefox is a snap and cannot read the temporary profile. Debugging then ends with "connect ECONNREFUSED" and Firefox stays open. Set `"<mrk id="m1" translate="no">tmpDir</mrk>"` in the configuration to a folder in your workspace.</source>
+        <target>Ubuntu では、Firefox は snap のため、一時プロファイルを読み取れません。その場合、デバッグは「connect ECONNREFUSED」で終了し、Firefox は開いたままになります。構成の `"<mrk id="m1" translate="no">tmpDir</mrk>"` にワークスペース内のフォルダーを設定してください。</target>
+      </segment>
+    </unit>
+    <unit id="u-3b70f45bd44b" name="debug-in-firefox/122920ff7fa1" its:tool="Claude Sonnet 5.6" lx:written="ac5d14f40f25">
+      <segment state="translated">
+        <source>The developers debugged a page with an earlier build on macOS with Zen. I have not tried it.</source>
+        <target>開発者は macOS 上の Zen で、以前のビルドを使ってページをデバッグしました。私は試していません。</target>
       </segment>
     </unit>
     <unit id="u-4202cdf916d9" name="#editing-the-files-of-a-web-project" its:tool="Claude Sonnet 5.6" lx:written="969875ecd383">

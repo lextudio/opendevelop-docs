@@ -2,7 +2,7 @@
 
 Az AWS Lambda kiegészítő megmutatja az AWS parancssori eszköz (`aws`) állapotát, felsorolja a Lambda-függvényeit és azok naplóit, és Lambdára telepít egy projektet. Az `aws` és a `dotnet lambda` előtérrendszere: egyiket sem tartalmazza, és sosem kér vagy tárol jelszót, kulcsot vagy tokent.
 
-> **Új és előzetes.** A kiegészítő az [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) tárházban található, és még nincs kiadásban. Ha már benne lesz, telepítse a **Kiegészítőkezelőből**, az [Extra kiegészítők](extra-addins.md) leírása szerint.
+> **Új és előzetes.** A kiegészítő az [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) `v6.0.2` kiadásának része, és az OpenDevelop 6.0.0-s és újabb verzióival működik. Telepítse a **Kiegészítőkezelőből**, az [Extra kiegészítők](extra-addins.md) leírása szerint.
 
 ## Amire előbb szüksége lesz {#what-you-need-first}
 

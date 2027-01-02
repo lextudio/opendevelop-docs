@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/) start een reeks services vanuit één C#-project, de **AppHost**. De Aspire-invoegtoepassing maakt zulke apps en voert ze uit vanuit OpenDevelop, met uw eigen opdrachtregelprogramma `aspire`.
 
-Dit is nog niet uitgebracht. De invoegtoepassing staat in de opslagplaats [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) en staat niet in Beheer van invoegtoepassingen. Ze heeft OpenDevelop 6.0.0 of nieuwer nodig.
+> **Nieuw en preview.** De invoegtoepassing is onderdeel van release `v6.0.2` van [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) en werkt met OpenDevelop 6.0.0 en later. Installeer haar via **Beheer van invoegtoepassingen**, zoals [Extra invoegtoepassingen](extra-addins.md) beschrijft.
 
 ## Wat u nodig hebt {#what-you-need}
 

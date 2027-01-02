@@ -2,7 +2,7 @@
 
 AWS Lambda 추가 기능은 AWS 명령줄 도구(`aws`)의 상태를 보여 주고, Lambda 함수와 그 로그를 나열하고, 프로젝트를 Lambda에 배포합니다. `aws`와 `dotnet lambda`의 프런트 엔드로, 둘 다 포함하지 않으며 암호, 키, 토큰을 요청하거나 저장하지 않습니다.
 
-> **새 기능이며 미리 보기입니다.** 추가 기능은 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 리포지토리에 있으며 아직 릴리스에 포함되지 않았습니다. 포함되면 [별도 추가 기능](extra-addins.md)의 설명대로 **추가 기능 관리자**에서 설치하세요.
+> **새 기능이며 미리 보기입니다.** 이 추가 기능은 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)의 릴리스 `v6.0.2`에 포함되어 있으며 OpenDevelop 6.0.0 이상에서 작동합니다. [별도 추가 기능](extra-addins.md)의 설명대로 **추가 기능 관리자**에서 설치하세요.
 
 ## 먼저 필요한 것 {#what-you-need-first}
 

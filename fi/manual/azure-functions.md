@@ -2,7 +2,7 @@
 
 Azure Functions -apuohjelma luo Azure Functions -projekteja Azure Functions Core Toolsilla (`func`), lisää funktioita, suorittaa niitä tietokoneellasi ja käynnistää Azurite-tallennusemulaattorin. Kaikki toimii paikallisesti: et tarvitse Azure-tiliä, eikä Azureen oteta mitään käyttöön.
 
-> **Uusi ja esiversio.** Apuohjelma on [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)-säilössä eikä vielä julkaisussa. Asenna se **Apuohjelmien hallinnasta**, kun se on siellä, kuten [Ylimääräiset apuohjelmat](extra-addins.md) kuvaa.
+> **Uusi ja esiversio.** Apuohjelma kuuluu [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)-säilön julkaisuun `v6.0.2` ja toimii OpenDevelop 6.0.0:ssa ja uudemmissa. Asenna se **Apuohjelmien hallinnasta**, kuten [Ylimääräiset apuohjelmat](extra-addins.md) kuvaa.
 
 ## Mitä tarvitset ensin {#what-you-need-first}
 

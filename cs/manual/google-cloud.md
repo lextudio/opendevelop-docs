@@ -2,7 +2,7 @@
 
 Doplněk Google Cloud ukazuje stav nástroje příkazového řádku Google Cloud (`gcloud`), uvádí vaše služby Cloud Run a jejich protokoly a nasazuje projekt do Cloud Run. Je to rozhraní pro `gcloud`: neobsahuje ho a nikdy nežádá o heslo ani token a neukládá je.
 
-> **Novinka ve verzi Preview.** Doplněk je v repozitáři [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) a zatím není v žádném vydání. Až bude, nainstalujte ho ze **Správce doplňků**, jak popisuje stránka [Další doplňky](extra-addins.md).
+> **Novinka ve verzi Preview.** Doplněk je součástí vydání `v6.0.2` repozitáře [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) a funguje s OpenDevelopem 6.0.0 a novějším. Nainstalujte ho ze **Správce doplňků**, jak popisuje stránka [Další doplňky](extra-addins.md).
 
 ## Co nejdřív potřebujete {#what-you-need-first}
 
@@ -15,6 +15,8 @@ Doplněk Google Cloud ukazuje stav nástroje příkazového řádku Google Cloud
 Pokud je `gcloud` nainstalován tam, kde ho doplněk nehledá, zvolte ho v části **Nástroje > Možnosti > Nástroje > Google Cloud**. Stránka ukazuje, co najde automatické vyhledávání. Chcete-li použít to, nechte pole prázdné. Zvolený soubor se používá sám: pokud neexistuje, okno Google Cloud to uvede místo použití jiného `gcloud`.
 
 ## Prohlížení služeb {#look-at-your-services}
+
+V OpenDevelopu 6.0.2 a starších může okno při prvním otevření zobrazit zastaralou nápovědu. OpenDevelop 6.0.3 to opravuje.
 
 1. Zvolte **Nástroje > Google Cloud...**. Okno ukazuje verzi `gcloud`, účet, projekt, oblast a zda existují Application Default Credentials.
 2. Pokud žádný účet není, zvolte **Přihlásit (gcloud)...**. Spustí `gcloud auth login` v panelu **Terminál** a přihlásíte se v prohlížeči, jak `gcloud` požádá.

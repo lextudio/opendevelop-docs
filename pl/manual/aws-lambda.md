@@ -2,7 +2,7 @@
 
 Dodatek AWS Lambda pokazuje stan narzędzia wiersza polecenia AWS (`aws`), wymienia Twoje funkcje Lambda i ich dzienniki oraz wdraża projekt w Lambda. Jest interfejsem dla `aws` i `dotnet lambda`: nie zawiera żadnego z nich i nigdy nie prosi o hasło, klucz ani token ani ich nie przechowuje.
 
-> **Nowość, wersja zapoznawcza.** Dodatek znajduje się w repozytorium [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) i nie jest jeszcze w wydaniu. Gdy się w nim znajdzie, zainstaluj go z **Menedżera dodatków**, jak opisuje strona [Dodatkowe dodatki](extra-addins.md).
+> **Nowość, wersja zapoznawcza.** Dodatek jest częścią wydania `v6.0.2` repozytorium [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) i działa z OpenDevelop 6.0.0 i nowszymi. Zainstaluj go z **Menedżera dodatków**, jak opisuje strona [Dodatkowe dodatki](extra-addins.md).
 
 ## Czego potrzebujesz najpierw {#what-you-need-first}
 

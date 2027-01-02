@@ -12,13 +12,13 @@ OpenDevelop 6.0은 처음부터 `lextudio/opendevelop-addins`를 신뢰합니다
 2. **사용 가능**에서 추가 기능을 선택하고 **설치**를 선택합니다. 확인 대화 상자는 나타나지 않습니다.
 3. OpenDevelop을 다시 시작합니다. 추가 기능은 다시 시작한 뒤에 로드됩니다.
 
-관리자는 리포지토리의 최신 릴리스를 제공합니다. 여전히 이전 것이 보이면 **새로 고침**을 선택하세요. 목록이 이전 방문에서 온 것일 수 있습니다.
+관리자는 리포지토리의 최신 릴리스를 제공합니다. 여전히 이전 것이 보이거나 새 추가 기능이 보이지 않으면 **새로 고침**을 선택하세요. 목록이 이전 방문에서 온 것일 수 있습니다.
 
-현재 릴리스는 `v6.0.1`입니다. 이 추가 기능들의 첫 번째 안정 릴리스이며 OpenDevelop 6.0.0 이상에서 작동합니다. [릴리스 정보](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)에 변경 사항과 알려진 문제가 나와 있습니다.
+현재 릴리스는 `v6.0.2`이며 OpenDevelop 6.0.0 이상에서 작동합니다. Python, PowerShell, Firefox 디버거, .NET MAUI 디자이너, Aspire, Azure Functions, AWS Lambda, Google Cloud, Copilot CLI for Chat의 추가 기능 9개가 새로 추가되었습니다. 나머지 추가 기능은 `v6.0.1`과 같습니다. [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)와 [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)의 릴리스 정보에 변경 사항과 알려진 문제가 나와 있습니다.
 
 시스템을 지원하지 않는 추가 기능은 설치되지 않습니다. macOS에서 **C++ Binding**은 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."라고 표시합니다. **File Type Registerer**도 macOS에는 설치되지 않습니다.
 
-`v6.0.1`의 추가 기능 20개는 합쳐 약 240 MB의 다운로드입니다. 그중 Uno 및 WinUI 디자이너가 117 MB, Stride Game Studio가 70 MB입니다.
+`v6.0.2`의 추가 기능 29개는 합쳐 약 330 MB의 다운로드입니다. 그중 Uno 및 WinUI 디자이너가 117 MB, .NET MAUI 디자이너가 87 MB, Stride Game Studio가 70 MB입니다.
 
 ## 추가 기능 {#the-addins}
 
@@ -26,6 +26,11 @@ OpenDevelop 6.0은 처음부터 `lextudio/opendevelop-addins`를 신뢰합니다
 
 | 추가 기능 | 하는 일 | 찾는 위치 | 관찰한 내용 |
 |---|---|---|---|
+| [Python](python.md) | Python의 자동 완성, 실행, 디버깅, 테스트 | `.py` 파일 열기 | 색 표시와 ty에 관한 메시지 |
+| [PowerShell](powershell.md) | 스크립트의 자동 완성, 실행, 디버깅 | `.ps1` 파일 열기 | 자동 완성 작동 |
+| [Firefox 디버거](web-projects.md#debug-in-firefox) | Firefox에서 페이지 디버그 | `firefox` 형식의 `launch.json` 구성 | 폴더에 대해 제공됨 |
+| [.NET MAUI 디자이너](maui-designer.md) | MAUI 페이지 디자인 | MAUI `.xaml` 파일 열기 | 작동, 빈틈 있음 |
+| [Copilot CLI for Chat](chat.md#github-copilot) | 채팅에 GitHub Copilot 추가 | **보기 > 채팅** | 에이전트로 나열됨 |
 | HTTP Client | `.http` 파일에서 요청 전송 | **도구 > HTTP Client** | 작동 |
 | 리소스 편집기 | `.resx` 파일 편집 | `.resx` 파일 열기 | 작동 |
 | Regular Expressions Toolkit | 정규식 테스트 | **도구 > Regular Expressions Toolkit** | 작동 |
@@ -38,10 +43,10 @@ OpenDevelop 6.0은 처음부터 `lextudio/opendevelop-addins`를 신뢰합니다
 | 프로파일러 | CPU 및 할당 프로필 기록 | **분석 > 프로파일러** | 작동, 빈틈 있음 |
 | 코드 커버리지 | 테스트가 실행한 코드 표시 | **분석 > 테스트 > 코드 검사 범위와 함께 모든 테스트 실행** | 작동, 빈틈 있음 |
 | Container Manager | 컨테이너와 이미지 나열 | **보기 > 컨테이너** | 일부 작동 |
-| [Google Cloud](google-cloud.md) | `gcloud`, Cloud Run 서비스와 로그 표시, Cloud Run에 배포 | **도구 > Google Cloud...** | 열림(아직 릴리스 안 됨) |
-| [AWS Lambda](aws-lambda.md) | `aws`, Lambda 함수와 로그 표시, Lambda에 배포 | **도구 > AWS Lambda...** | 열림(아직 릴리스 안 됨) |
-| [Azure Functions](azure-functions.md) | Azure Functions 프로젝트를 로컬에서 만들고 실행 | **도구 > Azure Functions...** | 열림(아직 릴리스 안 됨) |
-| [Aspire](aspire.md) | Aspire 앱 만들기, AppHost 실행, 디버거 연결 | **도구 > Aspire...** | 작동, 빈틈 있음(아직 릴리스 안 됨) |
+| [Google Cloud](google-cloud.md) | `gcloud`, Cloud Run 서비스와 로그 표시, Cloud Run에 배포 | **도구 > Google Cloud...** | 열림 |
+| [AWS Lambda](aws-lambda.md) | `aws`, Lambda 함수와 로그 표시, Lambda에 배포 | **도구 > AWS Lambda...** | 열림 |
+| [Azure Functions](azure-functions.md) | Azure Functions 프로젝트를 로컬에서 만들고 실행 | **도구 > Azure Functions...** | 열림 |
+| [Aspire](aspire.md) | Aspire 앱 만들기, AppHost 실행, 디버거 연결 | **도구 > Aspire...** | 작동, 빈틈 있음 |
 | 데이터베이스 탐색기 | 데이터베이스 연결 탐색 | **보기 > 데이터베이스 탐색기** | 패널이 열림 |
 | Code Quality | 어셈블리의 종속성 매트릭스 표시 | **분석 > 코드 품질 분석** | 열림 |
 | Icon Editor | `.ico` 파일 편집 | `.ico` 파일 열기 | Windows에서 작동, `v6.0.1`은 macOS에서도 아이콘 표시 |
@@ -50,6 +55,8 @@ OpenDevelop 6.0은 처음부터 `lextudio/opendevelop-addins`를 신뢰합니다
 | [Reporting](#report-designer) | 보고서 디자인 | `.srd` 파일 열기 | Windows에서 작동, 빈틈 있음. `v6.0.1`은 macOS에서 보고서를 염 |
 | [Stride Game Studio](#stride-game-studio) | Stride 자산 및 장면 편집기 호스트 | Stride 게임의 `.sdpkg` 파일 열기 | 작동, 빈틈 있음 |
 | [C++ Binding](cpp-projects.md) | C++ 프로젝트 열기 및 빌드 | `.vcxproj` 파일 열기 | Windows에서 작동, 빈틈 있음. Windows 전용 |
+
+`v6.0.2`에서 새로 추가된 추가 기능 9개는 개발자들이 Ubuntu(ARM64)의 OpenDevelop 6.0.2에서 추가 기능 관리자로 9개 모두 설치했습니다. 모두 목록에 표시되고 로드되었습니다. 마지막 열은 거기에서 확인한 내용입니다. 자세한 내용은 각 추가 기능 페이지를 참조하세요.
 
 ## 추가 기능별 참고 {#notes-per-addin}
 

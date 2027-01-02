@@ -77,6 +77,14 @@ A lap saját kódjának hibakeresése Chrome-ban, Edge-ben vagy Chromiumban tör
 
 A böngésző új, üres profillal indul, ezért ott egyetlen webhelyre sem jelentkezett be. Az Edge vendégként nyílik meg, mert egyébként a Windows munkahelyi fiókjával jelentkezik be, és szinkronizálja az adatait. Az OpenDevelop a hibakeresés végén törli a profilt. Ezt a kódban olvastam, és nem próbáltam ki.
 
+## Hibakeresés Firefoxban {#debug-in-firefox}
+
+Az [Extra kiegészítők](extra-addins.md) közé tartozó **Firefox-hibakereső** kiegészítő Firefoxban és a rá épülő böngészőkben keres hibát egy oldalon. [Node.js](https://nodejs.org/) szükséges hozzá. Olyan mappához való, amelyet Ön nyitott meg, a `.vscode/launch.json` fájljával. Adjon hozzá egy konfigurációt `"type": "firefox"` és `"request": "launch"` értékkel, a lemezen lévő oldalhoz `"file"`, a kiszolgálóról származó oldalhoz `"url"` és `"webRoot"` megadásával. Ezután válassza a **Hibakeresés > Futtatás** parancsot. Az `attach` konfiguráció nem támogatott. Az oldal betöltése közben futó kódban lévő töréspont először kimaradhat. Töltse be újra az oldalt.
+
+Ubuntun a Firefox snap csomag, és nem tudja olvasni az ideiglenes profilt. A hibakeresés ekkor "connect ECONNREFUSED" üzenettel ér véget, és a Firefox nyitva marad. Állítsa a konfigurációban a `"tmpDir"` értékét a munkaterület egyik mappájára.
+
+A fejlesztők egy korábbi összeállítással, macOS-en, a Zen böngészőben hibakerestek egy oldalon. Én nem próbáltam ki.
+
 ## Webprojekt fájljainak szerkesztése {#editing-the-files-of-a-web-project}
 
 A szerkesztő a `.razor` fájlokat Razorként, a `.razor.css` fájlokat CSS-ként, a `.cs` fájlokat C#-ként színezi. A `.razor` és `.cshtml` fájlokon belüli kódkiegészítést és a futó webalkalmazás Hot Reloadját ehhez a laphoz nem próbáltuk ki.

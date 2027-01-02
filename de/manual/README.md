@@ -47,6 +47,9 @@ Referenzseiten enthalten Fakten zum Nachschlagen.
 - [F#-Projekte](fsharp.md): was in F# funktioniert, die Reihenfolge der Dateien, Skripte, Tests und Debuggen.
 - [Visual Basic und F# mit WPF und Windows Forms](vb-fsharp-desktop.md): Vorlagen, der Designer und eine Einschränkung beim Erstellen.
 - [C++-Projekte](cpp-projects.md): was unter Windows zu installieren ist, und was die Fehlermeldungen bedeuten.
+- [Python](python.md): Vervollständigung, Ausführen, Debuggen und Tests für Python (Vorschau-Add-In).
+- [PowerShell](powershell.md): Skripts und Pester-Tests schreiben, ausführen und debuggen (Vorschau-Add-In).
+- [.NET MAUI-Designer](maui-designer.md): MAUI-Seiten unter macOS, Windows und Linux entwerfen (Vorschau-Add-In).
 
 ### Erstellen, ausführen und testen {#build-run-and-test}
 

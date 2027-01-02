@@ -12,13 +12,13 @@ OpenDevelop 6.0 approuve `lextudio/opendevelop-addins` d'emblée. Ses AddIns son
 2. Sélectionnez un AddIn dans **Disponible** et choisissez **Installer**. Aucune boîte de dialogue de confirmation n'apparaît.
 3. Redémarrez OpenDevelop. L'AddIn est chargé après le redémarrage.
 
-Le gestionnaire propose la release la plus récente du dépôt. S'il en montre encore une plus ancienne, choisissez **Actualiser** : la liste peut provenir d'une visite antérieure.
+Le gestionnaire propose la release la plus récente du dépôt. S'il en montre encore une plus ancienne, ou n'affiche pas un nouvel AddIn, choisissez **Actualiser** : la liste peut provenir d'une visite antérieure.
 
-La release actuelle est `v6.0.1`. C'est la première release stable de ces AddIns, et elle fonctionne avec OpenDevelop 6.0.0 et version ultérieure. Ses [notes de version](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) énumèrent les changements et les problèmes connus.
+La release actuelle est `v6.0.2`, et elle fonctionne avec OpenDevelop 6.0.0 et version ultérieure. Elle ajoute neuf AddIns : Python, PowerShell, le débogueur Firefox, le concepteur .NET MAUI, Aspire, Azure Functions, AWS Lambda, Google Cloud et Copilot CLI for Chat. Les autres AddIns sont les mêmes que dans la `v6.0.1`. Les notes de version de [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) et de [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) énumèrent les changements et les problèmes connus.
 
 Un AddIn qui ne prend pas en charge votre système n'est pas installé. Sous macOS, **C++ Binding** affiche « Cpp Binding cannot be installed here: it supports only windows, and this is macos. » **File Type Registerer** n'est pas non plus installé sous macOS.
 
-Les 20 AddIns de `v6.0.1` représentent ensemble un téléchargement d'environ 240 Mo. Le concepteur Uno et WinUI en représente 117 Mo, et Stride Game Studio 70 Mo.
+Les 29 AddIns de `v6.0.2` représentent ensemble un téléchargement d'environ 330 Mo. Le concepteur Uno et WinUI en représente 117 Mo, le concepteur .NET MAUI 87 Mo et Stride Game Studio 70 Mo.
 
 ## Les AddIns {#the-addins}
 
@@ -26,6 +26,11 @@ J'ai installé 14 AddIns de `v6.0.1` dans OpenDevelop 6.0.1 sous macOS (puce App
 
 | AddIn | Ce qu'il fait | Où le trouver | Ce qui a été observé |
 |---|---|---|---|
+| [Python](python.md) | Complétion, exécution, débogage et tests pour Python | Ouvrir un fichier `.py` | Les couleurs et le message concernant ty |
+| [PowerShell](powershell.md) | Complétion, exécution et débogage de scripts | Ouvrir un fichier `.ps1` | La complétion fonctionne |
+| [Débogueur Firefox](web-projects.md#debug-in-firefox) | Débogue les pages dans Firefox | Une configuration `launch.json` de type `firefox` | Est proposé pour un dossier |
+| [Concepteur .NET MAUI](maui-designer.md) | Conçoit des pages MAUI | Ouvrir un fichier MAUI `.xaml` | Fonctionne, avec des lacunes |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Ajoute GitHub Copilot à Chat | **Affichage > Chat** | Figure parmi les agents |
 | HTTP Client | Envoie des requêtes depuis des fichiers `.http` | **Outils > HTTP Client** | Fonctionne |
 | Editeur de ressources | Modifie les fichiers `.resx` | Ouvrir un fichier `.resx` | Fonctionne |
 | Boîte à outils Expressions Rationnelles | Teste des expressions régulières | **Outils > Boîte à outils Expressions Rationnelles** | Fonctionne |
@@ -38,10 +43,10 @@ J'ai installé 14 AddIns de `v6.0.1` dans OpenDevelop 6.0.1 sous macOS (puce App
 | Profileur | Enregistre des profils de processeur et d'allocations | **Analyses > Profileur** | Fonctionne, avec des lacunes |
 | Couverture de code | Montre quel code les tests ont exécuté | **Analyses > Test > Lancer tous les tests sous couverture de code** | Fonctionne, avec des lacunes |
 | Container Manager | Répertorie les conteneurs et les images | **Affichage > Conteneurs** | Partiellement |
-| [Google Cloud](google-cloud.md) | Montre `gcloud`, les services Cloud Run et leurs journaux, et déploie sur Cloud Run | **Outils > Google Cloud...** | S'ouvre (pas encore publié) |
-| [AWS Lambda](aws-lambda.md) | Montre `aws`, les fonctions Lambda et leurs journaux, et déploie sur Lambda | **Outils > AWS Lambda...** | S'ouvre (pas encore publié) |
-| [Azure Functions](azure-functions.md) | Crée et exécute localement des projets Azure Functions | **Outils > Azure Functions...** | S'ouvre (pas encore publié) |
-| [Aspire](aspire.md) | Crée des applications Aspire, exécute l'AppHost et attache le débogueur | **Outils > Aspire...** | Fonctionne, avec des lacunes (pas encore publié) |
+| [Google Cloud](google-cloud.md) | Montre `gcloud`, les services Cloud Run et leurs journaux, et déploie sur Cloud Run | **Outils > Google Cloud...** | S'ouvre |
+| [AWS Lambda](aws-lambda.md) | Montre `aws`, les fonctions Lambda et leurs journaux, et déploie sur Lambda | **Outils > AWS Lambda...** | S'ouvre |
+| [Azure Functions](azure-functions.md) | Crée et exécute localement des projets Azure Functions | **Outils > Azure Functions...** | S'ouvre |
+| [Aspire](aspire.md) | Crée des applications Aspire, exécute l'AppHost et attache le débogueur | **Outils > Aspire...** | Fonctionne, avec des lacunes |
 | Explorateur de bases de données | Parcourt les connexions aux bases de données | **Affichage > Explorateur de bases de données** | Le volet s'ouvre |
 | Code Quality | Montre des matrices de dépendances d'assemblys | **Analyses > Analyser la qualité du code** | S'ouvre |
 | Icon Editor | Modifie les fichiers `.ico` | Ouvrir un fichier `.ico` | Fonctionne sous Windows ; `v6.0.1` affiche une icône sous macOS aussi |
@@ -50,6 +55,8 @@ J'ai installé 14 AddIns de `v6.0.1` dans OpenDevelop 6.0.1 sous macOS (puce App
 | [Reporting](#report-designer) | Conçoit des rapports | Ouvrir un fichier `.srd` | Fonctionne sous Windows, avec des lacunes ; `v6.0.1` en ouvre un sous macOS |
 | [Stride Game Studio](#stride-game-studio) | Héberge les éditeurs de ressources et de scènes de Stride | Ouvrir le fichier `.sdpkg` d'un jeu Stride | Fonctionne, avec des lacunes |
 | [C++ Binding](cpp-projects.md) | Ouvre et génère des projets C++ | Ouvrir un fichier `.vcxproj` | Fonctionne sous Windows, avec des lacunes. Windows uniquement |
+
+Pour les neuf AddIns nouveaux de la `v6.0.2`, les développeurs les ont tous installés avec le Gestionnaire d'AddIns dans OpenDevelop 6.0.2 sous Ubuntu (ARM64). Tous ont été répertoriés et chargés. La dernière colonne indique ce qui y a été constaté. Les pages des AddIns en disent davantage.
 
 ## Notes par AddIn {#notes-per-addin}
 

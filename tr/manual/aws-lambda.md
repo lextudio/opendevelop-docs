@@ -2,7 +2,7 @@
 
 AWS Lambda eklentisi, AWS komut satırı aracının (`aws`) durumunu gösterir, Lambda işlevlerinizi ve günlüklerini listeler ve bir projeyi Lambda'ya dağıtır. `aws` ve `dotnet lambda` için bir ön uçtur: ikisini de içermez ve asla bir parola, anahtar veya belirteç istemez ya da saklamaz.
 
-> **Yeni ve önizleme.** Eklenti [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) deposundadır ve henüz bir yayında yoktur. Yayınlandığında [Ek eklentiler](extra-addins.md) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.
+> **Yeni ve önizleme.** Eklenti, [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) deposunun `v6.0.2` yayınının bir parçasıdır ve OpenDevelop 6.0.0 ve sonrasıyla çalışır. [Ek eklentiler](extra-addins.md) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.
 
 ## Önce gerekenler {#what-you-need-first}
 

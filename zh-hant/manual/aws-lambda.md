@@ -2,7 +2,7 @@
 
 AWS Lambda 增益集會顯示 AWS 命令列工具（`aws`）的狀態，列出你的 Lambda 函式及其記錄，並把專案部署到 Lambda。它是 `aws` 和 `dotnet lambda` 的前端：兩者都不包含，也絕不會要求或儲存密碼、金鑰或權杖。
 
-> **全新的預覽版。** 這個增益集位於 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 存放庫，尚未包含在任何發行版本中。發布後，請依照[額外的增益集](extra-addins.md)的說明，從**增益集管理器**安裝。
+> **全新的預覽版。**這個增益集包含在 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 的 `v6.0.2` 發行版本中，適用於 OpenDevelop 6.0.0 及更新版本。請依照[額外的增益集](extra-addins.md)的說明，從**增益集管理器**安裝。
 
 ## 事前準備 {#what-you-need-first}
 

@@ -1,6 +1,6 @@
 # チャットと AI によるコード補完
 
-[チャット] ウィンドウは OpenDevelop の一部です。AI モデルは付属していません。Codex、Claude Code、OpenCode のコマンド ライン ツールと連携します。これらは自分でインストールしてサインインします。送った内容とその周りのコードは、使っているツールのサービスに、そのサービスの利用条件のもとで送られます。
+[チャット] ウィンドウは OpenDevelop の一部です。AI モデルは付属していません。Codex、Claude Code、OpenCode のコマンド ライン ツールと連携します。これらは自分でインストールしてサインインします。アドイン [Copilot CLI for Chat](#github-copilot) を追加すると GitHub Copilot が使えます。送った内容とその周りのコードは、使っているツールのサービスに、そのサービスの利用条件のもとで送られます。
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 IDE の中で手順に沿って進めるには、チュートリアルを使います: [チャットを設定する](walkthroughs/set-up-chat.md)。
@@ -13,6 +13,10 @@ IDE の中で手順に沿って進めるには、チュートリアルを使い�
 エージェントは、IDE が把握していることを読み取れます。保存していない変更を含む開いているドキュメント、**エラー一覧**、ソリューション、一時停止中のプログラムのコール スタックと変数、直近のテスト結果です。この方法では、ビルドやテストの実行は開始できません。エージェントが読み取った内容は、メッセージと同じように、そのツールのサービスに送られます。
 
 独自の MCP サーバーも、**[ツール] > [オプション] > [ツール] > [MCP サーバー]** で、すべてのエージェントにまとめて指定できます。開いているソリューションのフォルダーにある `.mcp.json` ファイルは、[フォルダーを信頼する](workspace-trust.md)とそのサーバーを追加します。これは試していません。
+
+## GitHub Copilot {#github-copilot}
+
+[追加のアドイン](extra-addins.md)にあるアドイン **Copilot CLI for Chat** は、[チャット] ウィンドウのエージェントに GitHub Copilot CLI を追加します。`npm install -g @github/copilot` で Copilot CLI 1.0 以降をインストールし、`copilot login` でサインインします。OpenDevelop が見つけられない場合は、変数 `OD_COPILOT_BIN` にそのフル パスを設定してください。開発者は Ubuntu 上の OpenDevelop 6.0.2 にこのアドインをインストールし、エージェントの一覧に Copilot CLI が未インストールと表示されることを確認しました。会話は試していません。
 
 ## AI によるコード補完 {#ai-code-completion}
 

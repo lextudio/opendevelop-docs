@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/) avvia un insieme di servizi da un unico progetto C#, l'**AppHost**. Il componente aggiuntivo Aspire crea app di questo tipo e le esegue da OpenDevelop, con il tuo strumento da riga di comando `aspire`.
 
-Non è ancora stato rilasciato. Il componente aggiuntivo è nel repository [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) e non è elencato in Gestione componenti aggiuntivi. Richiede OpenDevelop 6.0.0 o successivo.
+> **Nuovo e in anteprima.** Il componente aggiuntivo fa parte della release `v6.0.2` di [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) e funziona con OpenDevelop 6.0.0 e versioni successive. Installalo da **Gestione componenti aggiuntivi**, come descritto in [Componenti aggiuntivi extra](extra-addins.md).
 
 ## Che cosa serve {#what-you-need}
 

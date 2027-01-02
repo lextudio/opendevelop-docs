@@ -12,13 +12,13 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 2. 在**可用**中選取增益集並選擇**安裝**。不會出現確認對話方塊。
 3. 重新啟動 OpenDevelop。增益集在重新啟動後載入。
 
-管理器提供存放庫的最新發行版本。如果列出的還是舊版本，請選擇**重新整理**：清單可能是上次儲存下來的。
+管理器提供存放庫的最新發行版本。如果列出的還是舊版本，或沒有顯示新的增益集，請選擇**重新整理**：清單可能是上次儲存下來的。
 
-目前版本是 `v6.0.1`。它是這些增益集的第一個穩定版本，適用於 OpenDevelop 6.0.0 及更新版本。它的[版本資訊](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)列出了變更和已知問題。
+目前版本是 `v6.0.2`，適用於 OpenDevelop 6.0.0 及更新版本。它新增了九個增益集：Python、PowerShell、Firefox 偵錯工具、.NET MAUI 設計工具、Aspire、Azure Functions、AWS Lambda、Google Cloud 和 Copilot CLI for Chat。其他增益集與 `v6.0.1` 中的相同。[v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) 和 [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) 的版本資訊列出了變更和已知問題。
 
 不支援你系統的增益集不會安裝。在 macOS 上，**C++ Binding** 顯示 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."。**File Type Registerer** 在 macOS 上也不會安裝。
 
-`v6.0.1` 的 20 個增益集下載大小合計約 240 MB，其中 Uno 和 WinUI 設計工具占 117 MB，Stride Game Studio 占 70 MB。
+`v6.0.2` 的 29 個增益集下載大小合計約 330 MB，其中 Uno 和 WinUI 設計工具占 117 MB，.NET MAUI 設計工具占 87 MB，Stride Game Studio 占 70 MB。
 
 ## 增益集清單 {#the-addins}
 
@@ -26,6 +26,11 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 
 | 增益集 | 功能 | 在哪裡找到 | 試用情況 |
 |---|---|---|---|
+| [Python](python.md) | Python 的自動完成、執行、偵錯和測試 | 開啟 `.py` 檔案 | 語法上色以及關於 ty 的訊息 |
+| [PowerShell](powershell.md) | 指令碼的自動完成、執行和偵錯 | 開啟 `.ps1` 檔案 | 自動完成可用 |
+| [Firefox 偵錯工具](web-projects.md#debug-in-firefox) | 偵錯 Firefox 中的網頁 | 類型為 `firefox` 的 `launch.json` 組態 | 開啟資料夾時提供 |
+| [.NET MAUI 設計工具](maui-designer.md) | 設計 MAUI 頁面 | 開啟 MAUI `.xaml` 檔案 | 可用，但有缺漏 |
+| [Copilot CLI for Chat](chat.md#github-copilot) | 為 Chat 加入 GitHub Copilot | **檢視 > 聊天** | 列為代理程式 |
 | HTTP Client | 從 `.http` 檔案傳送要求 | **工具 > HTTP Client** | 可用 |
 | Resource Editor | 編輯 `.resx` 檔案 | 開啟 `.resx` 檔案 | 可用 |
 | 規則運算式工具包 | 測試規則運算式 | **工具 > 規則運算式工具包** | 可用 |
@@ -38,10 +43,10 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 | 分析工具 | 記錄 CPU 和配置的分析資料 | **分析 > 分析工具** | 可用，但有缺漏 |
 | 程式碼覆寫率 | 顯示測試執行過哪些程式碼 | **分析 > 測試 > 執行所有程式碼覆寫率測試** | 可用，但有缺漏 |
 | Container Manager | 列出容器和映像 | **檢視 > Containers** | 部分可用 |
-| [Google Cloud](google-cloud.md) | 顯示 `gcloud`、Cloud Run 服務和記錄，並部署到 Cloud Run | **工具 > Google Cloud...** | 可開啟（尚未發行） |
-| [AWS Lambda](aws-lambda.md) | 顯示 `aws`、Lambda 函式和記錄，並部署到 Lambda | **工具 > AWS Lambda...** | 可開啟（尚未發行） |
-| [Azure Functions](azure-functions.md) | 在本機建立並執行 Azure Functions 專案 | **工具 > Azure Functions...** | 可開啟（尚未發行） |
-| [Aspire](aspire.md) | 建立 Aspire 應用程式、執行 AppHost 並附加偵錯工具 | **工具 > Aspire...** | 可用，但有缺漏（尚未發行） |
+| [Google Cloud](google-cloud.md) | 顯示 `gcloud`、Cloud Run 服務和記錄，並部署到 Cloud Run | **工具 > Google Cloud...** | 可開啟 |
+| [AWS Lambda](aws-lambda.md) | 顯示 `aws`、Lambda 函式和記錄，並部署到 Lambda | **工具 > AWS Lambda...** | 可開啟 |
+| [Azure Functions](azure-functions.md) | 在本機建立並執行 Azure Functions 專案 | **工具 > Azure Functions...** | 可開啟 |
+| [Aspire](aspire.md) | 建立 Aspire 應用程式、執行 AppHost 並附加偵錯工具 | **工具 > Aspire...** | 可用，但有缺漏 |
 | 資料庫總管 | 瀏覽資料庫連線 | **檢視 > 資料庫總管** | 窗格可開啟 |
 | Code Quality | 顯示組件的相依性矩陣 | **分析 > 分析程式碼品質** | 可開啟 |
 | 圖示編輯器 | 編輯 `.ico` 檔案 | 開啟 `.ico` 檔案 | 在 Windows 上可用；`v6.0.1` 在 macOS 上也能顯示圖示 |
@@ -50,6 +55,8 @@ OpenDevelop 6.0 一開始就信任 `lextudio/opendevelop-addins`。它的增益�
 | [Reporting](#report-designer) | 設計報表 | 開啟 `.srd` 檔案 | 在 Windows 上可用，但有缺漏；`v6.0.1` 在 macOS 上能開啟報表 |
 | [Stride Game Studio](#stride-game-studio) | 裝載 Stride 資產和場景編輯器 | 開啟 Stride 遊戲的 `.sdpkg` 檔案 | 可用，但有缺漏 |
 | [C++ Binding](cpp-projects.md) | 開啟和建置 C++ 專案 | 開啟 `.vcxproj` 檔案 | 在 Windows 上可用，但有缺漏。僅限 Windows |
+
+針對 `v6.0.2` 中新增的九個增益集，開發者在 Ubuntu (ARM64) 上的 OpenDevelop 6.0.2 中用增益集管理器安裝了全部九個。它們全部列出並載入。最後一欄是在那裡看到的情況。各增益集的頁面有更多說明。
 
 ## 各增益集的備註 {#notes-per-addin}
 

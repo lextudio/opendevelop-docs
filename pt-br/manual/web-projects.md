@@ -77,6 +77,14 @@ O código da própria página é depurado no Chrome, no Edge ou no Chromium. O A
 
 O navegador inicia com um perfil novo e vazio, portanto você não está conectado a nenhum site ali. O Edge abre como convidado, porque caso contrário ele se conecta com a conta corporativa do Windows e sincroniza os seus dados. O OpenDevelop exclui o perfil quando a depuração termina. Li isso no código e não testei.
 
+## Depurar no Firefox {#debug-in-firefox}
+
+O suplemento **Depurador do Firefox**, de [Suplementos extras](extra-addins.md), depura uma página no Firefox e em navegadores baseados nele. Ele precisa do [Node.js](https://nodejs.org/). Serve para uma pasta que você abriu com o arquivo `.vscode/launch.json` dela. Adicione uma configuração com `"type": "firefox"` e `"request": "launch"`, com `"file"` para uma página no disco, ou `"url"` e `"webRoot"` para uma página de um servidor. Depois escolha **Depurar > Executar**. Uma configuração `attach` não é compatível. Um ponto de interrupção em código executado enquanto a página carrega pode ser ignorado na primeira vez. Recarregue a página.
+
+No Ubuntu, o Firefox é um snap e não consegue ler o perfil temporário. A depuração então termina com "connect ECONNREFUSED" e o Firefox permanece aberto. Defina `"tmpDir"` na configuração como uma pasta no seu workspace.
+
+Os desenvolvedores depuraram uma página com uma build anterior no macOS com o Zen. Eu não testei.
+
 ## Editar os arquivos de um projeto web {#editing-the-files-of-a-web-project}
 
 O editor colore arquivos `.razor` como Razor, arquivos `.razor.css` como CSS e arquivos `.cs` como C#. A conclusão de código dentro de arquivos `.razor` e `.cshtml` e o Hot Reload de um aplicativo web em execução não foram testados para esta página.

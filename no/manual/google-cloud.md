@@ -2,7 +2,7 @@
 
 Google Cloud-tillegget viser tilstanden til Google Clouds kommandolinjeverktøy (`gcloud`), lister opp Cloud Run-tjenestene dine og loggene deres, og distribuerer et prosjekt til Cloud Run. Det er et grensesnitt for `gcloud`: Det inneholder det ikke, og det spør aldri om og lagrer aldri passord eller tokener.
 
-> **Nytt og i forhåndsversjon.** Tillegget ligger i repositoriet [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) og er ikke med i noen utgivelse ennå. Installer det fra **Tilleggsadministrasjon** når det er det, slik [Ekstra tillegg](extra-addins.md) beskriver.
+> **Nytt og i forhåndsversjon.** Tillegget er en del av utgivelsen `v6.0.2` av [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) og virker med OpenDevelop 6.0.0 og nyere. Installer det fra **Tilleggsadministrasjon**, slik [Ekstra tillegg](extra-addins.md) beskriver.
 
 ## Hva du trenger først {#what-you-need-first}
 
@@ -15,6 +15,8 @@ Google Cloud-tillegget viser tilstanden til Google Clouds kommandolinjeverktøy 
 Hvis `gcloud` er installert et sted tillegget ikke leter, velger du det under **Verktøy > Alternativer > Verktøy > Google Cloud**. Siden viser hva det automatiske søket finner. La boksen stå tom for å bruke det. En fil du velger, brukes alene: Hvis den ikke finnes, sier Google Cloud-vinduet fra i stedet for å bruke en annen `gcloud`.
 
 ## Se på tjenestene dine {#look-at-your-services}
+
+Med OpenDevelop 6.0.2 og tidligere kan vinduet vise et gammelt tips når du åpner det for første gang. OpenDevelop 6.0.3 retter dette.
 
 1. Velg **Verktøy > Google Cloud**. Vinduet viser versjonen av `gcloud`, kontoen, prosjektet, regionen og om Application Default Credentials finnes.
 2. Hvis det ikke finnes noen konto, velger du **Logg på (gcloud)**. Det kjører `gcloud auth login` i panelet **Terminal**, og du logger på i nettleseren slik `gcloud` ber om.

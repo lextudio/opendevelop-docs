@@ -1,6 +1,6 @@
 # Chat y finalización de código con IA
 
-La ventana Chat forma parte de OpenDevelop. No incluye un modelo de IA. Funciona con las herramientas de línea de comandos Codex, Claude Code y OpenCode, que instala y en las que inicia sesión usted. Lo que envía, y el código que lo rodea, va al servicio de la herramienta que usa, según sus condiciones.
+La ventana Chat forma parte de OpenDevelop. No incluye un modelo de IA. Funciona con las herramientas de línea de comandos Codex, Claude Code y OpenCode, que instala y en las que inicia sesión usted. El complemento [Copilot CLI for Chat](#github-copilot) añade GitHub Copilot. Lo que envía, y el código que lo rodea, va al servicio de la herramienta que usa, según sus condiciones.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Para seguir los pasos en el IDE, use una guía paso a paso: [Configure Chat](walkthroughs/set-up-chat.md).
@@ -13,6 +13,10 @@ Para seguir los pasos en el IDE, use una guía paso a paso: [Configure Chat](wal
 Los agentes pueden leer lo que sabe el IDE: el documento abierto con los cambios que no ha guardado, la **Lista de errores**, la solución, la pila de llamadas y las variables de un programa en pausa, y los resultados de las últimas pruebas. De este modo no pueden iniciar una compilación ni una ejecución de pruebas. Lo que lee un agente va al servicio de su herramienta, igual que sus mensajes.
 
 También puede dar a los agentes sus propios servidores MCP, una sola vez para todos ellos, en **Herramientas > Opciones > Herramientas > Servidores MCP**. Un archivo `.mcp.json` en la carpeta de la solución abierta agrega sus servidores cuando [confía en la carpeta](workspace-trust.md). No lo he probado.
+
+## GitHub Copilot {#github-copilot}
+
+El complemento **Copilot CLI for Chat**, de [Complementos adicionales](extra-addins.md), añade GitHub Copilot CLI a los agentes de la ventana Chat. Instale Copilot CLI 1.0 o posterior con `npm install -g @github/copilot` e inicie sesión con `copilot login`. Si OpenDevelop no lo encuentra, establezca la variable `OD_COPILOT_BIN` con su ruta completa. Los desarrolladores instalaron el complemento en OpenDevelop 6.0.2 en Ubuntu y encontraron Copilot CLI en la lista de agentes, marcado como no instalado. No se probó ninguna conversación con él.
 
 ## Finalización de código con IA {#ai-code-completion}
 

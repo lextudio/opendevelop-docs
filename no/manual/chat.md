@@ -1,6 +1,6 @@
 # Chat og KI-kodefullføring
 
-Chat-vinduet er en del av OpenDevelop. Det følger ikke med noen KI-modell. Det virker med kommandolinjeverktøyene Codex, Claude Code og OpenCode, som du installerer og logger på selv. Det du sender, og koden rundt, går til tjenesten til det verktøyet du bruker, under vilkårene der.
+Chat-vinduet er en del av OpenDevelop. Det følger ikke med noen KI-modell. Det virker med kommandolinjeverktøyene Codex, Claude Code og OpenCode, som du installerer og logger på selv. Tillegget [Copilot CLI for Chat](#github-copilot) legger til GitHub Copilot. Det du sender, og koden rundt, går til tjenesten til det verktøyet du bruker, under vilkårene der.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Bruk en gjennomgang for å følge trinnene i IDE-en: [Sett opp Chat](walkthroughs/set-up-chat.md).
@@ -13,6 +13,10 @@ Bruk en gjennomgang for å følge trinnene i IDE-en: [Sett opp Chat](walkthrough
 Agentene kan lese det IDE-en vet: det åpne dokumentet med endringer du ikke har lagret, **Feilliste**, løsningen, kallstakken og variablene i et program på pause og de siste testresultatene. De kan ikke starte en bygging eller en testkjøring på denne måten. Det en agent leser, går til tjenesten til verktøyet, på samme måte som meldingene dine.
 
 Du kan også gi agentene dine egne MCP-servere, én gang for alle, i **Verktøy > Alternativer > Verktøy > MCP-servere**. En `.mcp.json`-fil i mappen til den åpne løsningen legger til serverne sine når du [klarerer mappen](workspace-trust.md). Jeg har ikke prøvd dette.
+
+## GitHub Copilot {#github-copilot}
+
+Tillegget **Copilot CLI for Chat**, fra [Ekstra tillegg](extra-addins.md), legger GitHub Copilot CLI til agentene i Chat-vinduet. Installer Copilot CLI 1.0 eller nyere med `npm install -g @github/copilot` og logg på med `copilot login`. Hvis OpenDevelop ikke finner det, setter du variabelen `OD_COPILOT_BIN` til den fullstendige banen. Utviklerne installerte tillegget i OpenDevelop 6.0.2 på Ubuntu og fant Copilot CLI i listen over agenter, merket som ikke installert. En samtale med det ble ikke prøvd.
 
 ## KI-kodefullføring {#ai-code-completion}
 

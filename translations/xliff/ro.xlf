@@ -5569,6 +5569,24 @@
         <target>[Proiecte C++](cpp-<mrk id="m1" translate="no">projects.md</mrk>): ce trebuie instalat pe Windows și ce înseamnă mesajele de eroare.</target>
       </segment>
     </unit>
+    <unit id="u-2dcbf43b052c" name="write-code/8be24c33b64d" its:tool="Claude Sonnet 5.6" lx:written="28cba047e42c">
+      <segment state="translated">
+        <source>[Python](<mrk id="m1" translate="no">python.md</mrk>): completion, running, debugging and tests for Python (preview AddIn).</source>
+        <target>[Python](<mrk id="m1" translate="no">python.md</mrk>): completare, rulare, depanare și teste pentru Python (supliment în previzualizare).</target>
+      </segment>
+    </unit>
+    <unit id="u-cf10e8f4abfc" name="write-code/7603a425e6ba" its:tool="Claude Sonnet 5.6" lx:written="d169616fcc85">
+      <segment state="translated">
+        <source>[PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>): write, run and debug scripts and Pester tests (preview AddIn).</source>
+        <target>[PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>): scrieți, rulați și depanați scripturi și teste Pester (supliment în previzualizare).</target>
+      </segment>
+    </unit>
+    <unit id="u-77ad55feac2e" name="write-code/8d3278a24851" its:tool="Claude Sonnet 5.6" lx:written="8555858f29dc">
+      <segment state="translated">
+        <source>[<mrk id="m1" translate="no">.NET</mrk> MAUI designer](maui-<mrk id="m2" translate="no">designer.md</mrk>): design MAUI pages on macOS, Windows and Linux (preview AddIn).</source>
+        <target>[Designerul <mrk id="m1" translate="no">.NET</mrk> MAUI](maui-<mrk id="m2" translate="no">designer.md</mrk>): proiectați pagini MAUI pe macOS, Windows și Linux (supliment în previzualizare).</target>
+      </segment>
+    </unit>
     <unit id="u-1e01bb6ef39d" name="#build-run-and-test" its:tool="Claude Opus 5.6" lx:written="cefe41f34b07">
       <segment state="translated">
         <source>Build, run and test</source>
@@ -6611,10 +6629,10 @@
         <target>[Aspire](<mrk id="m1" translate="no">https://aspire.dev/)</mrk> pornește un set de servicii dintr-un singur proiect C#, **AppHost**. Suplimentul Aspire creează astfel de aplicații și le rulează din OpenDevelop, cu propriul instrument din linia de comandă `<mrk id="m2" translate="no">aspire</mrk>`.</target>
       </segment>
     </unit>
-    <unit id="u-aa52fcd46d0f" name="aspire/5e618c0f0624" its:tool="Claude Sonnet 5.6" lx:written="76fd872e206c">
+    <unit id="u-aa52fcd46d0f" name="aspire/5e618c0f0624" its:tool="Claude Sonnet 5.6" lx:written="625e5d54336f">
       <segment state="translated">
-        <source>This is not released yet. The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not listed in the AddIn Manager. It needs OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> or newer.</source>
-        <target>Acesta nu este încă lansat. Suplimentul se află în depozitul [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> și nu este listat în Managerul de suplimente. Are nevoie de OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> sau mai nou.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Nou și în previzualizare.** Suplimentul face parte din lansarea `<mrk id="m1" translate="no">v6.0.2</mrk>` a [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> și funcționează cu OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> și mai nou. Instalați-l din **Managerul de suplimente**, după cum descrie [Suplimente adiționale](extra-<mrk id="m4" translate="no">addins.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="6fb51ed7036c">
@@ -7095,10 +7113,10 @@
         <target>Suplimentul AWS Lambda arată starea instrumentului din linia de comandă AWS (`<mrk id="m1" translate="no">aws</mrk>`), listează funcțiile Lambda și jurnalele lor și implementează un proiect în Lambda. Este un front-end pentru `<mrk id="m2" translate="no">aws</mrk>` și pentru `dotnet lambda`: nu îl conține pe niciunul și nu cere și nu stochează niciodată o parolă, o cheie sau un token.</target>
       </segment>
     </unit>
-    <unit id="u-b176ebe21f78" name="aws-lambda/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="124c4733212e">
+    <unit id="u-b176ebe21f78" name="aws-lambda/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="625e5d54336f">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**Nou și în previzualizare.** Suplimentul se află în depozitul [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> și nu este încă într-o lansare. Instalați-l din **Managerul de suplimente** odată ce va fi, după cum descrie [Suplimente adiționale](extra-<mrk id="m2" translate="no">addins.md</mrk>).</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Nou și în previzualizare.** Suplimentul face parte din lansarea `<mrk id="m1" translate="no">v6.0.2</mrk>` a [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> și funcționează cu OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> și mai nou. Instalați-l din **Managerul de suplimente**, după cum descrie [Suplimente adiționale](extra-<mrk id="m4" translate="no">addins.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="458ae6b807f4">
@@ -7199,10 +7217,10 @@
         <target>Suplimentul Azure Functions creează proiecte Azure Functions cu Azure Functions Core Tools (`<mrk id="m1" translate="no">func</mrk>`), adaugă funcții, le rulează pe calculatorul dumneavoastră și pornește emulatorul de stocare Azurite. Totul rulează local: nu aveți nevoie de un cont Azure și nimic nu este implementat în Azure.</target>
       </segment>
     </unit>
-    <unit id="u-195c045c8da2" name="azure-functions/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="124c4733212e">
+    <unit id="u-195c045c8da2" name="azure-functions/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="625e5d54336f">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**Nou și în previzualizare.** Suplimentul se află în depozitul [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> și nu este încă într-o lansare. Instalați-l din **Managerul de suplimente** odată ce va fi, după cum descrie [Suplimente adiționale](extra-<mrk id="m2" translate="no">addins.md</mrk>).</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Nou și în previzualizare.** Suplimentul face parte din lansarea `<mrk id="m1" translate="no">v6.0.2</mrk>` a [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> și funcționează cu OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> și mai nou. Instalați-l din **Managerul de suplimente**, după cum descrie [Suplimente adiționale](extra-<mrk id="m4" translate="no">addins.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="458ae6b807f4">
@@ -7619,10 +7637,10 @@
         <target>Chat și completarea codului cu AI</target>
       </segment>
     </unit>
-    <unit id="u-9683d7c872b5" name="chat-and-ai-code-completion/6848fd50d2cf" its:tool="Claude Sonnet 5.6" lx:written="5cc2b5234acb">
+    <unit id="u-9683d7c872b5" name="chat-and-ai-code-completion/6848fd50d2cf" its:tool="Claude Sonnet 5.6" lx:written="d8366789e30d">
       <segment state="translated">
-        <source>The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex, Claude Code and OpenCode command line tools, which you install and sign in to yourself. What you send, and the code around it, goes to the service of the tool that you use, under its terms.</source>
-        <target>Fereastra Chat face parte din OpenDevelop. Nu vine cu un model AI. Funcționează cu instrumentele din linia de comandă Codex, Claude Code și OpenCode, pe care le instalați și în care vă autentificați dumneavoastră. Ce trimiteți, împreună cu codul din jur, ajunge la serviciul instrumentului pe care îl folosiți, în condițiile acestuia.</target>
+        <source>The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex, Claude Code and OpenCode command line tools, which you install and sign in to yourself. The AddIn [Copilot CLI for Chat](<mrk id="m1" translate="no">#github</mrk>-copilot) adds GitHub Copilot. What you send, and the code around it, goes to the service of the tool that you use, under its terms.</source>
+        <target>Fereastra Chat face parte din OpenDevelop. Nu vine cu un model AI. Funcționează cu instrumentele din linia de comandă Codex, Claude Code și OpenCode, pe care le instalați și în care vă autentificați dumneavoastră. Suplimentul [Copilot CLI for Chat](<mrk id="m1" translate="no">#github</mrk>-copilot) adaugă GitHub Copilot. Ce trimiteți, împreună cu codul din jur, ajunge la serviciul instrumentului pe care îl folosiți, în condițiile acestuia.</target>
       </segment>
     </unit>
     <unit id="u-d0bdd6d71538" name="#chat" its:tool="Claude Sonnet 5.6" lx:written="460b3a7da007">
@@ -7647,6 +7665,18 @@
       <segment state="translated">
         <source>You can also give the agents your own MCP servers, once for all of them, in **Tools &gt; Options &gt; Tools &gt; MCP Servers**. A `<mrk id="m1" translate="no">.mcp.json</mrk>` file in the folder of the open solution adds its servers when you [trust the folder](workspace-<mrk id="m2" translate="no">trust.md</mrk>). I have not tried this.</source>
         <target>Puteți da agenților și propriile servere MCP, o singură dată pentru toți, în **Instrumente &gt; Opțiuni &gt; Instrumente &gt; Servere MCP**. Un fișier `<mrk id="m1" translate="no">.mcp.json</mrk>` din folderul soluției deschise îi adaugă serverele când [aveți încredere în folder](workspace-<mrk id="m2" translate="no">trust.md</mrk>). Nu am încercat acest lucru.</target>
+      </segment>
+    </unit>
+    <unit id="u-e101714f53f3" name="#github-copilot" its:tool="Claude Sonnet 5.6" lx:written="ed249d417dcd">
+      <segment state="translated">
+        <source>GitHub Copilot</source>
+        <target>GitHub Copilot</target>
+      </segment>
+    </unit>
+    <unit id="u-182937548c40" name="github-copilot/b31311486a33" its:tool="Claude Sonnet 5.6" lx:written="cdd68bee7a66">
+      <segment state="translated">
+        <source>The AddIn **Copilot CLI for Chat**, from [Extra AddIns](extra-<mrk id="m1" translate="no">addins.md</mrk>), adds GitHub Copilot CLI to the agents of the Chat window. Install Copilot CLI <mrk id="m2" translate="no">1.0</mrk> or later with `npm install <mrk id="m3" translate="no">-g</mrk> <mrk id="m4" translate="no">@github/copilot</mrk>` and sign in with `copilot login`. If OpenDevelop does not find it, set the variable `<mrk id="m5" translate="no">OD_COPILOT_BIN</mrk>` to its full path. The developers installed the AddIn in OpenDevelop <mrk id="m6" translate="no">6.0.2</mrk> on Ubuntu and found Copilot CLI in the list of agents, marked as not installed. A conversation with it was not tried.</source>
+        <target>Suplimentul **Copilot CLI for Chat**, din [Suplimente adiționale](extra-<mrk id="m1" translate="no">addins.md</mrk>), adaugă GitHub Copilot CLI la agenții ferestrei Chat. Instalați Copilot CLI <mrk id="m2" translate="no">1.0</mrk> sau mai nou cu `npm install <mrk id="m3" translate="no">-g</mrk> <mrk id="m4" translate="no">@github/copilot</mrk>` și autentificați-vă cu `copilot login`. Dacă OpenDevelop nu îl găsește, setați variabila `<mrk id="m5" translate="no">OD_COPILOT_BIN</mrk>` la calea sa completă. Dezvoltatorii au instalat suplimentul în OpenDevelop <mrk id="m6" translate="no">6.0.2</mrk> pe Ubuntu și au găsit Copilot CLI în lista de agenți, marcat ca neinstalat. O conversație cu el nu a fost încercată.</target>
       </segment>
     </unit>
     <unit id="u-54baf8ac661e" name="#ai-code-completion" its:tool="Claude Sonnet 5.6" lx:written="25e4c1b525bd">
@@ -10825,16 +10855,16 @@
         <target>Reporniți OpenDevelop. Suplimentul se încarcă după repornire.</target>
       </segment>
     </unit>
-    <unit id="u-0272a076a934" name="install-them/b0916ab10c0f" its:tool="Claude Sonnet 5.6" lx:written="68aec28ddf4d">
+    <unit id="u-0272a076a934" name="install-them/b0916ab10c0f" its:tool="Claude Sonnet 5.6" lx:written="7c151c3d78bc">
       <segment state="translated">
-        <source>The manager offers the newest release of the repository. If it still shows an older one, choose **Refresh**: the list can come from an earlier visit.</source>
-        <target>Managerul oferă cea mai nouă lansare a depozitului. Dacă încă arată una mai veche, alegeți **Reîmprospătează**: lista poate proveni de la o vizită anterioară.</target>
+        <source>The manager offers the newest release of the repository. If it still shows an older one, or does not show a new AddIn, choose **Refresh**: the list can come from an earlier visit.</source>
+        <target>Managerul oferă cea mai nouă lansare a depozitului. Dacă încă arată una mai veche sau nu arată un supliment nou, alegeți **Reîmprospătează**: lista poate proveni de la o vizită anterioară.</target>
       </segment>
     </unit>
-    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="e05ab18cb516">
+    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="c08686359dfa">
       <segment state="translated">
-        <source>The current release is `<mrk id="m1" translate="no">v6.0.1</mrk>`. It is the first stable release of these AddIns, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. Its [release notes](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
-        <target>Lansarea curentă este `<mrk id="m1" translate="no">v6.0.1</mrk>`. Este prima lansare stabilă a acestor suplimente și funcționează cu OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> și mai nou. [Notele de lansare](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> enumeră modificările și problemele cunoscute.</target>
+        <source>The current release is `<mrk id="m1" translate="no">v6.0.2</mrk>`, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. It adds nine AddIns: Python, PowerShell, the Firefox debugger, the <mrk id="m3" translate="no">.NET</mrk> MAUI designer, Aspire, Azure Functions, AWS Lambda, Google Cloud and Copilot CLI for Chat. The other AddIns are the same as in `<mrk id="m4" translate="no">v6.0.1</mrk>`. The release notes of [<mrk id="m5" translate="no">v6.0.2</mrk>](<mrk id="m6" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)</mrk> and [<mrk id="m7" translate="no">v6.0.1</mrk>](<mrk id="m8" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
+        <target>Lansarea curentă este `<mrk id="m1" translate="no">v6.0.2</mrk>` și funcționează cu OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> și mai nou. Adaugă nouă suplimente: Python, PowerShell, depanatorul Firefox, designerul <mrk id="m3" translate="no">.NET</mrk> MAUI, Aspire, Azure Functions, AWS Lambda, Google Cloud și Copilot CLI for Chat. Celelalte suplimente sunt aceleași ca în `<mrk id="m4" translate="no">v6.0.1</mrk>`. Notele de lansare pentru [<mrk id="m5" translate="no">v6.0.2</mrk>](<mrk id="m6" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)</mrk> și [<mrk id="m7" translate="no">v6.0.1</mrk>](<mrk id="m8" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> enumeră modificările și problemele cunoscute.</target>
       </segment>
     </unit>
     <unit id="u-518e4a002484" name="install-them/a7d0981a2fb6" its:tool="Claude Sonnet 5.6" lx:written="be586070326c">
@@ -10843,10 +10873,10 @@
         <target>Un supliment care nu acceptă sistemul dumneavoastră nu se instalează. Pe macOS, **C++ Binding** arată „Cpp Binding cannot be installed here: it supports only windows, and this is macos.” Nici **File Type Registerer** nu se instalează pe macOS.</target>
       </segment>
     </unit>
-    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="43ec6e154c3f">
+    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="1bf47acc2311">
       <segment state="translated">
-        <source>The 20 AddIns of `<mrk id="m1" translate="no">v6.0.1</mrk>` are together a download of about 240 MB. The Uno and WinUI designer is 117 MB of it, and Stride Game Studio 70 MB.</source>
-        <target>Cele 20 de suplimente din `<mrk id="m1" translate="no">v6.0.1</mrk>` au împreună o descărcare de aproximativ 240 MB. Designerul Uno și WinUI are 117 MB din ea, iar Stride Game Studio 70 MB.</target>
+        <source>The 29 AddIns of `<mrk id="m1" translate="no">v6.0.2</mrk>` are together a download of about 330 MB. The Uno and WinUI designer is 117 MB of it, the <mrk id="m2" translate="no">.NET</mrk> MAUI designer 87 MB and Stride Game Studio 70 MB.</source>
+        <target>Cele 29 de suplimente din `<mrk id="m1" translate="no">v6.0.2</mrk>` au împreună o descărcare de aproximativ 330 MB. Designerul Uno și WinUI are 117 MB din ea, designerul <mrk id="m2" translate="no">.NET</mrk> MAUI 87 MB, iar Stride Game Studio 70 MB.</target>
       </segment>
     </unit>
     <unit id="u-a31cfe3ce2a8" name="#the-addins" its:tool="Claude Sonnet 5.6" lx:written="95936c3a6b24">
@@ -10865,6 +10895,36 @@
       <segment state="translated">
         <source>| AddIn | What it does | Where to find it | What was seen |</source>
         <target>| Supliment | Ce face | Unde îl găsiți | Ce s-a observat |</target>
+      </segment>
+    </unit>
+    <unit id="u-d65956ab2e1b" name="the-addins/5945129a4206" its:tool="Claude Sonnet 5.6" lx:written="97969760e2e8">
+      <segment state="translated">
+        <source>| [Python](<mrk id="m1" translate="no">python.md</mrk>) | Completion, running, debugging and tests for Python | Open a `<mrk id="m2" translate="no">.py</mrk>` file | Colors and the message about ty |</source>
+        <target>| [Python](<mrk id="m1" translate="no">python.md</mrk>) | Completare, rulare, depanare și teste pentru Python | Deschideți un fișier `<mrk id="m2" translate="no">.py</mrk>` | Culori și mesajul despre ty |</target>
+      </segment>
+    </unit>
+    <unit id="u-03285a7b78c4" name="the-addins/0a83494f4a5c" its:tool="Claude Sonnet 5.6" lx:written="a9f98a20e64a">
+      <segment state="translated">
+        <source>| [PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>) | Completion, running and debugging of scripts | Open a `<mrk id="m2" translate="no">.ps1</mrk>` file | Completion works |</source>
+        <target>| [PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>) | Completare, rulare și depanare de scripturi | Deschideți un fișier `<mrk id="m2" translate="no">.ps1</mrk>` | Completarea funcționează |</target>
+      </segment>
+    </unit>
+    <unit id="u-f9c827eb2cbe" name="the-addins/a1e28243e101" its:tool="Claude Sonnet 5.6" lx:written="c4ba4a64df96">
+      <segment state="translated">
+        <source>| [Firefox debugger](web-<mrk id="m1" translate="no">projects.md</mrk>#debug-in-firefox) | Debugs pages in Firefox | A `<mrk id="m2" translate="no">launch.json</mrk>` configuration of type `<mrk id="m3" translate="no">firefox</mrk>` | Is offered for a folder |</source>
+        <target>| [Depanatorul Firefox](web-<mrk id="m1" translate="no">projects.md</mrk>#debug-in-<mrk id="m3" translate="no">firefox</mrk>) | Depanează pagini în Firefox | O configurație `<mrk id="m2" translate="no">launch.json</mrk>` de tip `firefox` | Este oferit pentru un dosar |</target>
+      </segment>
+    </unit>
+    <unit id="u-1777454c5d78" name="the-addins/bb85c78394bb" its:tool="Claude Sonnet 5.6" lx:written="1033d07b8dec">
+      <segment state="translated">
+        <source>| [<mrk id="m1" translate="no">.NET</mrk> MAUI designer](maui-<mrk id="m2" translate="no">designer.md</mrk>) | Designs MAUI pages | Open a MAUI `<mrk id="m3" translate="no">.xaml</mrk>` file | Works, with gaps |</source>
+        <target>| [Designerul <mrk id="m1" translate="no">.NET</mrk> MAUI](maui-<mrk id="m2" translate="no">designer.md</mrk>) | Proiectează pagini MAUI | Deschideți un fișier `<mrk id="m3" translate="no">.xaml</mrk>` MAUI | Funcționează, cu lipsuri |</target>
+      </segment>
+    </unit>
+    <unit id="u-f6d22aec9fbc" name="the-addins/7d8554584fb7" its:tool="Claude Sonnet 5.6" lx:written="d4fd3245e053">
+      <segment state="translated">
+        <source>| [Copilot CLI for Chat](<mrk id="m1" translate="no">chat.md</mrk>#github-copilot) | Adds GitHub Copilot to Chat | **View &gt; Chat** | Is listed as an agent |</source>
+        <target>| [Copilot CLI for Chat](<mrk id="m1" translate="no">chat.md</mrk>#github-copilot) | Adaugă GitHub Copilot în Chat | **Vizualizare &gt; Chat** | Apare în lista de agenți |</target>
       </segment>
     </unit>
     <unit id="u-0cb3d223ad93" name="the-addins/ae7766125e68" its:tool="Claude Sonnet 5.6" lx:written="e5e6ec02bebf">
@@ -10939,28 +10999,28 @@
         <target>| Container Manager | Listează containere și imagini | **Vizualizare &gt; Containere** | Parțial |</target>
       </segment>
     </unit>
-    <unit id="u-1d896fca8dd3" name="the-addins/f7e1736f78da" its:tool="Claude Sonnet 5.6" lx:written="aeed95764ee9">
+    <unit id="u-1d896fca8dd3" name="the-addins/f7e1736f78da" its:tool="Claude Sonnet 5.6" lx:written="6e4f8d39e53b">
       <segment state="translated">
-        <source>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Shows `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run services and logs, and deploys to Cloud Run | **Tools &gt; Google Cloud...** | Opens (not released yet) |</source>
-        <target>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Arată `<mrk id="m2" translate="no">gcloud</mrk>`, serviciile și jurnalele Cloud Run și implementează în Cloud Run | **Instrumente &gt; Google Cloud...** | Se deschide (nelansat încă) |</target>
+        <source>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Shows `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run services and logs, and deploys to Cloud Run | **Tools &gt; Google Cloud...** | Opens |</source>
+        <target>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Arată `<mrk id="m2" translate="no">gcloud</mrk>`, serviciile și jurnalele Cloud Run și implementează în Cloud Run | **Instrumente &gt; Google Cloud...** | Se deschide |</target>
       </segment>
     </unit>
-    <unit id="u-81c02a7df2cc" name="the-addins/1faafee5a94b" its:tool="Claude Sonnet 5.6" lx:written="37af19cfabef">
+    <unit id="u-81c02a7df2cc" name="the-addins/1faafee5a94b" its:tool="Claude Sonnet 5.6" lx:written="0b9bdc29c4b0">
       <segment state="translated">
-        <source>| [AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>) | Shows `<mrk id="m2" translate="no">aws</mrk>`, Lambda functions and logs, and deploys to Lambda | **Tools &gt; AWS Lambda...** | Opens (not released yet) |</source>
-        <target>| [AWS Lambda](<mrk id="m2" translate="no">aws</mrk>-<mrk id="m1" translate="no">lambda.md</mrk>) | Arată `aws`, funcțiile și jurnalele Lambda și implementează în Lambda | **Instrumente &gt; AWS Lambda...** | Se deschide (nelansat încă) |</target>
+        <source>| [AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>) | Shows `<mrk id="m2" translate="no">aws</mrk>`, Lambda functions and logs, and deploys to Lambda | **Tools &gt; AWS Lambda...** | Opens |</source>
+        <target>| [AWS Lambda](<mrk id="m2" translate="no">aws</mrk>-<mrk id="m1" translate="no">lambda.md</mrk>) | Arată `aws`, funcțiile și jurnalele Lambda și implementează în Lambda | **Instrumente &gt; AWS Lambda...** | Se deschide |</target>
       </segment>
     </unit>
-    <unit id="u-519eaa7c8068" name="the-addins/b02d2d12669d" its:tool="Claude Sonnet 5.6" lx:written="92d2db024afd">
+    <unit id="u-519eaa7c8068" name="the-addins/b02d2d12669d" its:tool="Claude Sonnet 5.6" lx:written="52495dfb3278">
       <segment state="translated">
-        <source>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creates and runs Azure Functions projects locally | **Tools &gt; Azure Functions...** | Opens (not released yet) |</source>
-        <target>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creează și rulează local proiecte Azure Functions | **Instrumente &gt; Azure Functions...** | Se deschide (nelansat încă) |</target>
+        <source>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creates and runs Azure Functions projects locally | **Tools &gt; Azure Functions...** | Opens |</source>
+        <target>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creează și rulează local proiecte Azure Functions | **Instrumente &gt; Azure Functions...** | Se deschide |</target>
       </segment>
     </unit>
-    <unit id="u-030e47fe02fe" name="the-addins/a15f6c53d4b3" its:tool="Claude Sonnet 5.6" lx:written="75caef13b7b6">
+    <unit id="u-030e47fe02fe" name="the-addins/a15f6c53d4b3" its:tool="Claude Sonnet 5.6" lx:written="e7ccf7a71599">
       <segment state="translated">
-        <source>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools &gt; Aspire...** | Works, with gaps (not released yet) |</source>
-        <target>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creează aplicații Aspire, rulează AppHost și atașează depanatorul | **Instrumente &gt; Aspire...** | Funcționează, cu lipsuri (nelansat încă) |</target>
+        <source>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools &gt; Aspire...** | Works, with gaps |</source>
+        <target>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creează aplicații Aspire, rulează AppHost și atașează depanatorul | **Instrumente &gt; Aspire...** | Funcționează, cu lipsuri |</target>
       </segment>
     </unit>
     <unit id="u-f9fc3425494f" name="the-addins/f9afe20c9cbf" its:tool="Claude Sonnet 5.6" lx:written="78dbe092ceed">
@@ -11009,6 +11069,12 @@
       <segment state="translated">
         <source>| [C++ Binding](cpp-<mrk id="m1" translate="no">projects.md</mrk>) | Opens and builds C++ projects | Open a `<mrk id="m2" translate="no">.vcxproj</mrk>` file | Works on Windows, with gaps. Windows only |</source>
         <target>| [C++ Binding](cpp-<mrk id="m1" translate="no">projects.md</mrk>) | Deschide și compilează proiecte C++ | Deschideți un fișier `<mrk id="m2" translate="no">.vcxproj</mrk>` | Funcționează pe Windows, cu lipsuri. Numai Windows |</target>
+      </segment>
+    </unit>
+    <unit id="u-182b0ab12749" name="the-addins/d9e0ad7e446c" its:tool="Claude Sonnet 5.6" lx:written="b5bf7082b5a3">
+      <segment state="translated">
+        <source>For the nine AddIns new in `<mrk id="m1" translate="no">v6.0.2</mrk>`, the developers installed all nine with the AddIn Manager in OpenDevelop <mrk id="m2" translate="no">6.0.2</mrk> on Ubuntu (ARM64). All were listed and loaded. The last column says what was seen there. The pages of the AddIns say more.</source>
+        <target>Pentru cele nouă suplimente noi din `<mrk id="m1" translate="no">v6.0.2</mrk>`, dezvoltatorii le-au instalat pe toate nouă cu Managerul de suplimente în OpenDevelop <mrk id="m2" translate="no">6.0.2</mrk> pe Ubuntu (ARM64). Toate au apărut în listă și s-au încărcat. Ultima coloană spune ce s-a observat acolo. Paginile suplimentelor spun mai multe.</target>
       </segment>
     </unit>
     <unit id="u-5467494f7eb8" name="#notes-per-addin" its:tool="Claude Sonnet 5.6" lx:written="4a86bf7ab2ce">
@@ -12995,10 +13061,10 @@
         <target>Suplimentul Google Cloud arată starea instrumentului din linia de comandă Google Cloud (`<mrk id="m1" translate="no">gcloud</mrk>`), listează serviciile Cloud Run și jurnalele lor și implementează un proiect în Cloud Run. Este un front-end pentru `<mrk id="m2" translate="no">gcloud</mrk>`: nu îl conține și nu cere și nu stochează niciodată o parolă sau un token.</target>
       </segment>
     </unit>
-    <unit id="u-6d439d8a9de2" name="google-cloud/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="124c4733212e">
+    <unit id="u-6d439d8a9de2" name="google-cloud/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="625e5d54336f">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**Nou și în previzualizare.** Suplimentul se află în depozitul [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> și nu este încă într-o lansare. Instalați-l din **Managerul de suplimente** odată ce va fi, după cum descrie [Suplimente adiționale](extra-<mrk id="m2" translate="no">addins.md</mrk>).</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Nou și în previzualizare.** Suplimentul face parte din lansarea `<mrk id="m1" translate="no">v6.0.2</mrk>` a [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> și funcționează cu OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> și mai nou. Instalați-l din **Managerul de suplimente**, după cum descrie [Suplimente adiționale](extra-<mrk id="m4" translate="no">addins.md</mrk>).</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="458ae6b807f4">
@@ -13041,6 +13107,12 @@
       <segment state="translated">
         <source>Look at your services</source>
         <target>Examinați serviciile</target>
+      </segment>
+    </unit>
+    <unit id="u-45b432ab8cc6" name="look-at-your-services/92befd3e8e75" its:tool="Claude Sonnet 5.6" lx:written="fa3d928273f6">
+      <segment state="translated">
+        <source>With OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> and earlier, the window can show an old hint when you open it for the first time. OpenDevelop <mrk id="m2" translate="no">6.0.3</mrk> corrects this.</source>
+        <target>Cu OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> și versiunile anterioare, fereastra poate arăta o indicație veche când o deschideți prima dată. OpenDevelop <mrk id="m2" translate="no">6.0.3</mrk> corectează acest lucru.</target>
       </segment>
     </unit>
     <unit id="u-7e48a8f31157" name="look-at-your-services/84ba727c93af" its:tool="Claude Sonnet 5.6" lx:written="41268db1ad49">
@@ -14428,6 +14500,152 @@
       </segment>
     </unit>
   </file>
+  <file id="f-2d2d7129ea8b" original="../../manual/maui-designer.md">
+    <unit id="u-7d50b0eb8302" name="#net-maui-designer" its:tool="Claude Sonnet 5.6" lx:written="dd5a16a3a5ca">
+      <segment state="translated">
+        <source><mrk id="m1" translate="no">.NET</mrk> MAUI designer</source>
+        <target>Designerul <mrk id="m1" translate="no">.NET</mrk> MAUI</target>
+      </segment>
+    </unit>
+    <unit id="u-48acfa6865a8" name="net-maui-designer/d7beb2bb68a1" its:tool="Claude Sonnet 5.6" lx:written="6d601588a935">
+      <segment state="translated">
+        <source>The <mrk id="m1" translate="no">.NET</mrk> MAUI designer shows a MAUI page as a picture that you can change, on macOS, Windows and Linux.</source>
+        <target>Designerul <mrk id="m1" translate="no">.NET</mrk> MAUI arată o pagină MAUI ca o imagine pe care o puteți modifica, pe macOS, Windows și Linux.</target>
+      </segment>
+    </unit>
+    <unit id="u-1ddb9b9c7f53" name="net-maui-designer/5bc0a2fb0507" its:tool="Claude Sonnet 5.6" lx:written="0b89354bc9f9">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `v6.0.2` of [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) and works with OpenDevelop 6.0.0 and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-addins.md) describes. The programs that draw the pages are separate programs under the GPL 3.0; the package names their source.</source>
+        <target>**Nou și în previzualizare.** Suplimentul face parte din lansarea `v6.0.2` a [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) și funcționează cu OpenDevelop 6.0.0 și mai nou. Instalați-l din **Managerul de suplimente**, după cum descrie [Suplimente adiționale](extra-addins.md). Programele care desenează paginile sunt programe separate, sub licența GPL 3.0; pachetul indică sursa lor.</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="13e705618652">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>De ce aveți nevoie</target>
+      </segment>
+    </unit>
+    <unit id="u-e32f006ae1c1" name="what-you-need/e758010253b6" its:tool="Claude Sonnet 5.6" lx:written="ca960786c45e">
+      <segment state="translated">
+        <source>**macOS:** nothing more.</source>
+        <target>**macOS:** nimic în plus.</target>
+      </segment>
+    </unit>
+    <unit id="u-9e81864becac" name="what-you-need/0663bfff5443" its:tool="Claude Sonnet 5.6" lx:written="e388dcbd9ba9">
+      <segment state="translated">
+        <source>**Windows:** the [Windows App Runtime](<mrk id="m1" translate="no">https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)</mrk> <mrk id="m2" translate="no">1.8</mrk>.</source>
+        <target>**Windows:** [Windows App Runtime](<mrk id="m1" translate="no">https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)</mrk> <mrk id="m2" translate="no">1.8</mrk>.</target>
+      </segment>
+    </unit>
+    <unit id="u-60ec424860a9" name="what-you-need/4e69a72ddb1a" its:tool="Claude Sonnet 5.6" lx:written="690ed9a59749">
+      <segment state="translated">
+        <source>**Linux:** GTK <mrk id="m1" translate="no">4.12</mrk> or later.</source>
+        <target>**Linux:** GTK <mrk id="m1" translate="no">4.12</mrk> sau mai nou.</target>
+      </segment>
+    </unit>
+    <unit id="u-39cfb0b9d226" name="what-you-need/6e64526e0734" its:tool="Claude Sonnet 5.6" lx:written="6cbfb6def431">
+      <segment state="translated">
+        <source>Without the Windows App Runtime or GTK you can edit the XAML of a page, but it is not drawn.</source>
+        <target>Fără Windows App Runtime sau GTK puteți edita XAML-ul unei pagini, dar aceasta nu este desenată.</target>
+      </segment>
+    </unit>
+    <unit id="u-61602076efa6" name="#design-a-page" its:tool="Claude Sonnet 5.6" lx:written="e4b9c6ec6d2e">
+      <segment state="translated">
+        <source>Design a page</source>
+        <target>Proiectați o pagină</target>
+      </segment>
+    </unit>
+    <unit id="u-a5d49b645194" name="design-a-page/336ac85347fa" its:tool="Claude Sonnet 5.6" lx:written="e01842a8f601">
+      <segment state="translated">
+        <source>Open the `<mrk id="m1" translate="no">.xaml</mrk>` file of a MAUI page and choose the **Design** view.</source>
+        <target>Deschideți fișierul `<mrk id="m1" translate="no">.xaml</mrk>` al unei pagini MAUI și alegeți vizualizarea **Proiectare**.</target>
+      </segment>
+    </unit>
+    <unit id="u-9d5f7e5da352" name="design-a-page/a9eedd4935d7" its:tool="Claude Sonnet 5.6" lx:written="d6bdf5a81af4">
+      <segment state="translated">
+        <source>Click an element to select it. The **Properties** pad and the **Document Outline** follow.</source>
+        <target>Faceți clic pe un element pentru a-l selecta. Panoul **Proprietăți** și schița documentului (**Document Outline**) urmăresc selecția.</target>
+      </segment>
+    </unit>
+    <unit id="u-2e62e22e551b" name="design-a-page/7450c3fc2a35" its:tool="Claude Sonnet 5.6" lx:written="aafbbc9a5a18">
+      <segment state="translated">
+        <source>Drag an element from the **Toolbox** into the page.</source>
+        <target>Trageți un element din **Caseta de instrumente** în pagină.</target>
+      </segment>
+    </unit>
+    <unit id="u-424ad2cbfaff" name="design-a-page/f5226092d1dd" its:tool="Claude Sonnet 5.6" lx:written="72a99be19e7a">
+      <segment state="translated">
+        <source>Drag an element to move it. Drag a handle to change its size. In a stack layout, moving changes the order.</source>
+        <target>Trageți un element pentru a-l muta. Trageți un ghidaj de redimensionare pentru a-i schimba dimensiunea. Într-o dispunere de tip stivă, mutarea schimbă ordinea.</target>
+      </segment>
+    </unit>
+    <unit id="u-293d3cca3e52" name="design-a-page/d1d0b1f95061" its:tool="Claude Sonnet 5.6" lx:written="9abbe7c0e40a">
+      <segment state="translated">
+        <source>Delete, cut, copy, paste and undo work with the keys and the right-click menu.</source>
+        <target>Ștergerea, decuparea, copierea, lipirea și anularea funcționează din taste și din meniul de clic dreapta.</target>
+      </segment>
+    </unit>
+    <unit id="u-a9ba70d45701" name="design-a-page/5c21f19ed30c" its:tool="Claude Sonnet 5.6" lx:written="e06919a7db7c">
+      <segment state="translated">
+        <source>Double-click a text to change it in place.</source>
+        <target>Faceți dublu clic pe un text pentru a-l modifica pe loc.</target>
+      </segment>
+    </unit>
+    <unit id="u-0de079cd23af" name="design-a-page/4723755127e0" its:tool="Claude Sonnet 5.6" lx:written="0dfdc309a388">
+      <segment state="translated">
+        <source>The list above the picture has the sizes of a phone, a tablet and a desktop, and the light and dark theme.</source>
+        <target>Lista de deasupra imaginii are dimensiunile unui telefon, ale unei tablete și ale unui desktop, precum și tema luminoasă și cea întunecată.</target>
+      </segment>
+    </unit>
+    <unit id="u-799185d0344f" name="design-a-page/ead491e9a493" its:tool="Claude Sonnet 5.6" lx:written="0c4ebd48e1c1">
+      <segment state="translated">
+        <source>Every change is written to the XAML of the page.</source>
+        <target>Fiecare modificare este scrisă în XAML-ul paginii.</target>
+      </segment>
+    </unit>
+    <unit id="u-3396d6ea1936" name="#known-issues" its:tool="Claude Sonnet 5.6" lx:written="7a792b54a2d6">
+      <segment state="translated">
+        <source>Known issues</source>
+        <target>Probleme cunoscute</target>
+      </segment>
+    </unit>
+    <unit id="u-3e4120c5e6c6" name="known-issues/2ef28a6867ac" its:tool="Claude Sonnet 5.6" lx:written="aae8ec47f1b8">
+      <segment state="translated">
+        <source>With the picture and the XAML side by side, the XAML shows a change only after you click into it. The change is not lost.</source>
+        <target>Când imaginea și XAML-ul sunt unul lângă altul, XAML-ul arată o modificare doar după ce faceți clic în el. Modificarea nu se pierde.</target>
+      </segment>
+    </unit>
+    <unit id="u-46a68ae3814c" name="known-issues/e8b0551cd40a" its:tool="Claude Sonnet 5.6" lx:written="43e00a399752">
+      <segment state="translated">
+        <source>MAUI XAML has no completion.</source>
+        <target>XAML-ul MAUI nu are completare.</target>
+      </segment>
+    </unit>
+    <unit id="u-a004eab522be" name="known-issues/0725a481d1da" its:tool="Claude Sonnet 5.6" lx:written="cabfbf50e3f0">
+      <segment state="translated">
+        <source>Previews in the Android emulator and the iOS Simulator are not included.</source>
+        <target>Previzualizările în emulatorul Android și în iOS Simulator nu sunt incluse.</target>
+      </segment>
+    </unit>
+    <unit id="u-c4c4f8c00e4c" name="known-issues/65b6c9f64e2b" its:tool="Claude Sonnet 5.6" lx:written="0061fd3ba142">
+      <segment state="translated">
+        <source>On two screens with different scale, the picture can look soft on one of them.</source>
+        <target>Pe două ecrane cu scalare diferită, imaginea poate părea neclară pe unul dintre ele.</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="f0f8878d0de4">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>Ce s-a încercat</target>
+      </segment>
+    </unit>
+    <unit id="u-2a51ddf63081" name="what-was-tried/654dedd22b2e" its:tool="Claude Sonnet 5.6" lx:written="82cd700e2d44">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64). The page was drawn with GTK, a button was selected, its text changed, and the file saved. On Windows they used the mouse to select, move and resize a button, and to undo, with a build from just before the release. On macOS they tried an earlier build in OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk>. I have not tried this AddIn.</source>
+        <target>Dezvoltatorii au instalat suplimentul cu Managerul de suplimente în OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> pe Ubuntu (ARM64). Pagina a fost desenată cu GTK, a fost selectat un buton, i s-a schimbat textul, iar fișierul a fost salvat. Pe Windows au folosit mouse-ul pentru a selecta, muta și redimensiona un buton și pentru a anula, cu o compilare de dinaintea lansării. Pe macOS au încercat o compilare anterioară în OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk>. Eu nu am încercat acest supliment.</target>
+      </segment>
+    </unit>
+  </file>
   <file id="f-19d8d6c67836" original="../../manual/options.md">
     <unit id="u-5871b5bad081" name="#the-options-window" its:tool="Claude Sonnet 5.6" lx:written="6d86e33ee878">
       <segment state="translated">
@@ -14813,6 +15031,104 @@
       <segment state="translated">
         <source>**View &gt; Package Management Console** opens a tab of the **Terminal** pad named "Package Manager Console" with the name of the project. It opened and showed an empty prompt. What it accepts was not tried.</source>
         <target>**Vizualizare &gt; Consola de gestionare a pachetelor** deschide o filă a panoului **Terminal** numită „Package Manager Console” cu numele proiectului. S-a deschis și a arătat un prompt gol. Ce acceptă nu a fost încercat.</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-f39fa24d9c5c" original="../../manual/powershell.md">
+    <unit id="u-211f08aaabb4" name="#powershell" its:tool="Claude Sonnet 5.6" lx:written="55947b6cce20">
+      <segment state="translated">
+        <source>PowerShell</source>
+        <target>PowerShell</target>
+      </segment>
+    </unit>
+    <unit id="u-c15bfa723e63" name="powershell/4f77e17b3091" its:tool="Claude Sonnet 5.6" lx:written="f5b121b0a27a">
+      <segment state="translated">
+        <source>The PowerShell AddIn adds completion, checks, formatting, help, running and debugging for PowerShell scripts.</source>
+        <target>Suplimentul PowerShell adaugă completare, verificări, formatare, ajutor, rulare și depanare pentru scripturile PowerShell.</target>
+      </segment>
+    </unit>
+    <unit id="u-603e6e06616f" name="powershell/c22538071194" its:tool="Claude Sonnet 5.6" lx:written="625e5d54336f">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Nou și în previzualizare.** Suplimentul face parte din lansarea `<mrk id="m1" translate="no">v6.0.2</mrk>` a [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> și funcționează cu OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> și mai nou. Instalați-l din **Managerul de suplimente**, după cum descrie [Suplimente adiționale](extra-<mrk id="m4" translate="no">addins.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="13e705618652">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>De ce aveți nevoie</target>
+      </segment>
+    </unit>
+    <unit id="u-8667af7603f1" name="what-you-need/c113ef4333a1" its:tool="Claude Sonnet 5.6" lx:written="a5e51a4d7e17">
+      <segment state="translated">
+        <source>[PowerShell](<mrk id="m1" translate="no">https://learn.microsoft.com/powershell/scripting/install/installing-powershell)</mrk> <mrk id="m2" translate="no">7.4.6</mrk> or later (`<mrk id="m3" translate="no">pwsh</mrk>`). The AddIn includes PowerShell Editor Services, which gives the completion and checks. If `<mrk id="m4" translate="no">pwsh</mrk>` is installed where OpenDevelop does not find it, choose it in **Tools &gt; Options &gt; PowerShell**.</source>
+        <target>[PowerShell](<mrk id="m1" translate="no">https://learn.microsoft.com/powershell/scripting/install/installing-powershell)</mrk> <mrk id="m2" translate="no">7.4.6</mrk> sau mai nou (`<mrk id="m3" translate="no">pwsh</mrk>`). Suplimentul include PowerShell Editor Services, care oferă completarea și verificările. Dacă `<mrk id="m4" translate="no">pwsh</mrk>` este instalat într-un loc unde OpenDevelop nu îl găsește, alegeți-l în **Instrumente &gt; Opțiuni &gt; PowerShell**.</target>
+      </segment>
+    </unit>
+    <unit id="u-d1c992062202" name="#write-a-script" its:tool="Claude Sonnet 5.6" lx:written="bae452ae23ef">
+      <segment state="translated">
+        <source>Write a script</source>
+        <target>Scrieți un script</target>
+      </segment>
+    </unit>
+    <unit id="u-e063d45d37e2" name="write-a-script/4d9e19a0cfce" its:tool="Claude Sonnet 5.6" lx:written="250f0f7d7d69">
+      <segment state="translated">
+        <source>Open a `<mrk id="m1" translate="no">.ps1</mrk>`, `<mrk id="m2" translate="no">.psm1</mrk>` or `<mrk id="m3" translate="no">.psd1</mrk>` file. You get completion, navigation and the findings of PSScriptAnalyzer in the **Error List**. The right-click menu of the editor also has **Show PowerShell Help** and **Expand PowerShell Aliases**.</source>
+        <target>Deschideți un fișier `<mrk id="m1" translate="no">.ps1</mrk>`, `<mrk id="m2" translate="no">.psm1</mrk>` sau `<mrk id="m3" translate="no">.psd1</mrk>`. Primiți completare, navigare și constatările PSScriptAnalyzer în **Lista erorilor**. Meniul de clic dreapta al editorului are și **Show PowerShell Help** și **Expand PowerShell Aliases**.</target>
+      </segment>
+    </unit>
+    <unit id="u-279068772a58" name="write-a-script/af2ccdafbdff" its:tool="Claude Sonnet 5.6" lx:written="afe3f31fa6a0">
+      <segment state="translated">
+        <source>**Format Document** follows the style and the options in **Tools &gt; Options &gt; PowerShell**. The same page has the arguments of your scripts and the settings file of PSScriptAnalyzer.</source>
+        <target>**Format Document** respectă stilul și opțiunile din **Instrumente &gt; Opțiuni &gt; PowerShell**. Aceeași pagină are argumentele scripturilor dumneavoastră și fișierul de setări PSScriptAnalyzer.</target>
+      </segment>
+    </unit>
+    <unit id="u-bd4445abc61a" name="#run-and-debug" its:tool="Claude Sonnet 5.6" lx:written="3084986cd49b">
+      <segment state="translated">
+        <source>Run and debug</source>
+        <target>Rulați și depanați</target>
+      </segment>
+    </unit>
+    <unit id="u-f8f6a72f9a1f" name="run-and-debug/06be522394d5" its:tool="Claude Sonnet 5.6" lx:written="c3f1aca90b38">
+      <segment state="translated">
+        <source>**Debug &gt; Run PowerShell Script** runs the script in the terminal.</source>
+        <target>**Depanare &gt; Run PowerShell Script** rulează scriptul în terminal.</target>
+      </segment>
+    </unit>
+    <unit id="u-040ad35524ff" name="run-and-debug/5bef3b07acb8" its:tool="Claude Sonnet 5.6" lx:written="07ae9ce76005">
+      <segment state="translated">
+        <source>**F8** runs the selected lines.</source>
+        <target>**F8** rulează liniile selectate.</target>
+      </segment>
+    </unit>
+    <unit id="u-8b4011bfb323" name="run-and-debug/e199af3b3350" its:tool="Claude Sonnet 5.6" lx:written="ad9c8bda657a">
+      <segment state="translated">
+        <source>**Debug &gt; Debug PowerShell Script** debugs it. The script runs in a PowerShell console in the terminal, where you can type commands while it is paused.</source>
+        <target>**Depanare &gt; Debug PowerShell Script** îl depanează. Scriptul rulează într-o consolă PowerShell din terminal, unde puteți tasta comenzi cât timp este întrerupt.</target>
+      </segment>
+    </unit>
+    <unit id="u-5271ee2f73eb" name="#pester-tests" its:tool="Claude Sonnet 5.6" lx:written="355a5b882e0c">
+      <segment state="translated">
+        <source>Pester tests</source>
+        <target>Teste Pester</target>
+      </segment>
+    </unit>
+    <unit id="u-83bcd3e3ef72" name="pester-tests/b9aba5a802d8" its:tool="Claude Sonnet 5.6" lx:written="acdb125fac43">
+      <segment state="translated">
+        <source>In a file named `<mrk id="m1" translate="no">*.Tests.ps1</mrk>`, **Run Pester Tests** runs the `<mrk id="m2" translate="no">Describe</mrk>`, `<mrk id="m3" translate="no">Context</mrk>` or `<mrk id="m4" translate="no">It</mrk>` block at the caret, or the whole file. **Debug Pester Tests** does the same in the debugger. Both need Pester 5 or later.</source>
+        <target>Într-un fișier numit `<mrk id="m1" translate="no">*.Tests.ps1</mrk>`, **Run Pester Tests** rulează blocul `<mrk id="m2" translate="no">Describe</mrk>`, `<mrk id="m3" translate="no">Context</mrk>` sau `<mrk id="m4" translate="no">It</mrk>` de la cursor ori întregul fișier. **Debug Pester Tests** face același lucru în depanator. Ambele necesită Pester 5 sau mai nou.</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="f0f8878d0de4">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>Ce s-a încercat</target>
+      </segment>
+    </unit>
+    <unit id="u-ac6cbf89cbf3" name="what-was-tried/9a41389cc3d8" its:tool="Claude Sonnet 5.6" lx:written="209541437e90">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64) and saw completion in a `<mrk id="m2" translate="no">.ps1</mrk>` file with PowerShell installed. Debugging and Pester tests were not tried with this release. I have not tried this AddIn.</source>
+        <target>Dezvoltatorii au instalat suplimentul cu Managerul de suplimente în OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> pe Ubuntu (ARM64) și au văzut completarea într-un fișier `<mrk id="m2" translate="no">.ps1</mrk>` cu PowerShell instalat. Depanarea și testele Pester nu au fost încercate cu această lansare. Eu nu am încercat acest supliment.</target>
       </segment>
     </unit>
   </file>
@@ -16031,6 +16347,134 @@
       <segment state="translated">
         <source>Signing with a real certificate of Apple's was tried once in **Sign Mac Application**. The certificate worked, but macOS refused the application, because it had a folder with a dot in its name beside the program. Apple's check was not tried from this window or from **Publish…**.</source>
         <target>Semnarea cu un certificat Apple real a fost încercată o dată în **Semnează aplicația Mac**. Certificatul a funcționat, dar macOS a refuzat aplicația, deoarece avea lângă program un folder cu punct în nume. Verificarea Apple nu a fost încercată din această fereastră sau din **Publică**.</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-30995c6f9b76" original="../../manual/python.md">
+    <unit id="u-1e073c384520" name="#python" its:tool="Claude Sonnet 5.6" lx:written="18885f27b5af">
+      <segment state="translated">
+        <source>Python</source>
+        <target>Python</target>
+      </segment>
+    </unit>
+    <unit id="u-09fd152b09b2" name="python/092ab184d113" its:tool="Claude Sonnet 5.6" lx:written="9cf03871e535">
+      <segment state="translated">
+        <source>The Python AddIn adds completion, checks, running, debugging and tests for Python files and projects.</source>
+        <target>Suplimentul Python adaugă completare, verificări, rulare, depanare și teste pentru fișiere și proiecte Python.</target>
+      </segment>
+    </unit>
+    <unit id="u-a20f79c32ccf" name="python/c22538071194" its:tool="Claude Sonnet 5.6" lx:written="625e5d54336f">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Nou și în previzualizare.** Suplimentul face parte din lansarea `<mrk id="m1" translate="no">v6.0.2</mrk>` a [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> și funcționează cu OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> și mai nou. Instalați-l din **Managerul de suplimente**, după cum descrie [Suplimente adiționale](extra-<mrk id="m4" translate="no">addins.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="13e705618652">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>De ce aveți nevoie</target>
+      </segment>
+    </unit>
+    <unit id="u-d39c91558e66" name="what-you-need/5d008d5eda05" its:tool="Claude Sonnet 5.6" lx:written="059548657bb1">
+      <segment state="translated">
+        <source>The AddIn does not contain Python or its tools. Install them yourself:</source>
+        <target>Suplimentul nu conține Python și nici instrumentele sale. Instalați-le dumneavoastră:</target>
+      </segment>
+    </unit>
+    <unit id="u-9402c1ae74c9" name="what-you-need/6fad5d9fcc00" its:tool="Claude Sonnet 5.6" lx:written="6fad5d9fcc00">
+      <segment state="translated">
+        <source>**Python.**</source>
+        <target>**Python.**</target>
+      </segment>
+    </unit>
+    <unit id="u-e6e270cb51b1" name="what-you-need/0cf5ae3992f5" its:tool="Claude Sonnet 5.6" lx:written="8cf143920a1f">
+      <segment state="translated">
+        <source>**ty**, for completion, type checks and navigation: `uv tool install ty`. Without it a Python file is colored, and the **Error List** says that ty is needed.</source>
+        <target>**ty**, pentru completare, verificări de tip și navigare: `uv tool install ty`. Fără el, un fișier Python este colorat, iar **Lista erorilor** spune că este nevoie de ty.</target>
+      </segment>
+    </unit>
+    <unit id="u-4123eed0b474" name="what-you-need/b7f8d089d6d2" its:tool="Claude Sonnet 5.6" lx:written="7ce1c9b04364">
+      <segment state="translated">
+        <source>**Ruff**, for lint fixes and formatting. Without it, ty works alone and nothing says that Ruff is missing.</source>
+        <target>**Ruff**, pentru corecturi de lint și formatare. Fără el, ty funcționează singur și nimic nu spune că Ruff lipsește.</target>
+      </segment>
+    </unit>
+    <unit id="u-fb87c80a4507" name="what-you-need/9f34a2ff2c11" its:tool="Claude Sonnet 5.6" lx:written="5eb3e2fe1379">
+      <segment state="translated">
+        <source>**debugpy**, for debugging, installed in the Python that runs your program: `python <mrk id="m1" translate="no">-m</mrk> pip install debugpy`.</source>
+        <target>**debugpy**, pentru depanare, instalat în Python-ul care vă rulează programul: `python <mrk id="m1" translate="no">-m</mrk> pip install debugpy`.</target>
+      </segment>
+    </unit>
+    <unit id="u-420677089317" name="what-you-need/4ff1c9a2b3b0" its:tool="Claude Sonnet 5.6" lx:written="c4a5bf71b91c">
+      <segment state="translated">
+        <source>**pytest**, for tests.</source>
+        <target>**pytest**, pentru teste.</target>
+      </segment>
+    </unit>
+    <unit id="u-1095f947b4b5" name="what-you-need/bb5579df9ab8" its:tool="Claude Sonnet 5.6" lx:written="1785931f30db">
+      <segment state="translated">
+        <source>OpenDevelop uses the virtual environment (`<mrk id="m1" translate="no">.venv</mrk>` or `<mrk id="m2" translate="no">venv</mrk>`) beside your file or above it, and otherwise `<mrk id="m3" translate="no">python3</mrk>` on the `<mrk id="m4" translate="no">PATH</mrk>`. Choose another one in **Tools &gt; Options &gt; Python**.</source>
+        <target>OpenDevelop folosește mediul virtual (`<mrk id="m1" translate="no">.venv</mrk>` sau `<mrk id="m2" translate="no">venv</mrk>`) de lângă fișier sau de mai sus, iar în caz contrar `<mrk id="m3" translate="no">python3</mrk>` din `<mrk id="m4" translate="no">PATH</mrk>`. Alegeți altul în **Instrumente &gt; Opțiuni &gt; Python**.</target>
+      </segment>
+    </unit>
+    <unit id="u-16095297c96a" name="#run-and-debug-a-file" its:tool="Claude Sonnet 5.6" lx:written="5413cb4ee61f">
+      <segment state="translated">
+        <source>Run and debug a file</source>
+        <target>Rulați și depanați un fișier</target>
+      </segment>
+    </unit>
+    <unit id="u-62365c2ecb32" name="run-and-debug-a-file/aed08f536f70" its:tool="Claude Sonnet 5.6" lx:written="3b266824c09d">
+      <segment state="translated">
+        <source>Open a `<mrk id="m1" translate="no">.py</mrk>` file and choose **Debug &gt; Run Python File** to run it in the terminal, or **Debug &gt; Debug Python File** to debug it with breakpoints, stepping, **Call Stack**, **Locals** and **Watch**. Both are also in the right-click menu of the editor.</source>
+        <target>Deschideți un fișier `<mrk id="m1" translate="no">.py</mrk>` și alegeți **Depanare &gt; Run Python File** pentru a-l rula în terminal sau **Depanare &gt; Debug Python File** pentru a-l depana cu puncte de întrerupere, execuție pas cu pas, **Call Stack**, **Locals** și **Urmărire**. Ambele sunt și în meniul de clic dreapta al editorului.</target>
+      </segment>
+    </unit>
+    <unit id="u-420b290fc21f" name="run-and-debug-a-file/2072238c32e9" its:tool="Claude Sonnet 5.6" lx:written="5c0c411e80c0">
+      <segment state="translated">
+        <source>**Debug &gt; Attach to debugpy...** connects to a program that you started with `python <mrk id="m1" translate="no">-m</mrk> debugpy <mrk id="m2" translate="no">--listen</mrk> 5678 <mrk id="m3" translate="no">app.py</mrk>`.</source>
+        <target>**Depanare &gt; Attach to debugpy...** se conectează la un program pornit cu `python <mrk id="m1" translate="no">-m</mrk> debugpy <mrk id="m2" translate="no">--listen</mrk> 5678 <mrk id="m3" translate="no">app.py</mrk>`.</target>
+      </segment>
+    </unit>
+    <unit id="u-5e96f8e07345" name="run-and-debug-a-file/39ec6ac24415" its:tool="Claude Sonnet 5.6" lx:written="3b24b263ea31">
+      <segment state="translated">
+        <source>The page **Tools &gt; Options &gt; Python** holds the interpreter, the arguments of your program, **Just My Code**, where the output goes, and whether the packages of a project are installed when it opens.</source>
+        <target>Pagina **Instrumente &gt; Opțiuni &gt; Python** conține interpretorul, argumentele programului, **Just My Code**, unde merge ieșirea și dacă pachetele unui proiect sunt instalate când acesta se deschide.</target>
+      </segment>
+    </unit>
+    <unit id="u-753080656002" name="#projects" its:tool="Claude Sonnet 5.6" lx:written="2b75a070da5e">
+      <segment state="translated">
+        <source>Projects</source>
+        <target>Proiecte</target>
+      </segment>
+    </unit>
+    <unit id="u-f67a1a91fa3d" name="projects/7298418c0bfd" its:tool="Claude Sonnet 5.6" lx:written="b895dbe62ac6">
+      <segment state="translated">
+        <source>The New Project window has a **Python Application** template. It makes a `<mrk id="m1" translate="no">.pyproj</mrk>` project with a `<mrk id="m2" translate="no">main.py</mrk>`. **F5** debugs it, and **Ctrl+F5** runs it. In the **Project** menu, **Create Python Environment** makes a virtual environment, and **Select Python Interpreter** chooses the interpreter of the project.</source>
+        <target>Fereastra Proiect nou are un șablon **Python Application**. Creează un proiect `<mrk id="m1" translate="no">.pyproj</mrk>` cu un `<mrk id="m2" translate="no">main.py</mrk>`. **F5** îl depanează, iar **Ctrl+F5** îl rulează. În meniul **Proiect**, **Create Python Environment** creează un mediu virtual, iar **Select Python Interpreter** alege interpretorul proiectului.</target>
+      </segment>
+    </unit>
+    <unit id="u-8ab5b494baf4" name="#tests" its:tool="Claude Sonnet 5.6" lx:written="89f308210c7c">
+      <segment state="translated">
+        <source>Tests</source>
+        <target>Teste</target>
+      </segment>
+    </unit>
+    <unit id="u-dcb3f485dd67" name="tests/ee3c87279e73" its:tool="Claude Sonnet 5.6" lx:written="2f3e9726301b">
+      <segment state="translated">
+        <source>The **Unit Tests** pad lists the pytest tests of Python projects, and of folders that have a pytest or Python project file. See [Unit testing](unit-<mrk id="m1" translate="no">testing.md</mrk>).</source>
+        <target>Panoul **Teste unitare** listează testele pytest din proiectele Python și din dosarele care au un fișier de proiect pytest sau Python. Consultați [Testarea unitară](unit-<mrk id="m1" translate="no">testing.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="f0f8878d0de4">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>Ce s-a încercat</target>
+      </segment>
+    </unit>
+    <unit id="u-e3290d8feb0e" name="what-was-tried/934ce435ac87" its:tool="Claude Sonnet 5.6" lx:written="d81dd5e42efb">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64). A `<mrk id="m2" translate="no">.py</mrk>` file opened in colors, and without ty the **Error List** asked for it. Completion, debugging, tests and the `<mrk id="m3" translate="no">.pyproj</mrk>` template were not tried with this release. I have not tried this AddIn.</source>
+        <target>Dezvoltatorii au instalat suplimentul cu Managerul de suplimente în OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> pe Ubuntu (ARM64). Un fișier `<mrk id="m2" translate="no">.py</mrk>` s-a deschis în culori, iar fără ty **Lista erorilor** l-a cerut. Completarea, depanarea, testele și șablonul `<mrk id="m3" translate="no">.pyproj</mrk>` nu au fost încercate cu această lansare. Eu nu am încercat acest supliment.</target>
       </segment>
     </unit>
   </file>
@@ -20049,6 +20493,30 @@
       <segment state="translated">
         <source>The browser starts with a new, empty profile, so you are not signed in to any site there. Edge opens as a guest, because it otherwise signs in with the work account of Windows and synchronizes your data. OpenDevelop deletes the profile when debugging ends. I read this in the code and have not tried it.</source>
         <target>Browserul pornește cu un profil nou și gol, așa că nu sunteți conectat la niciun site în el. Edge se deschide ca invitat, deoarece altfel se conectează cu contul de lucru Windows și vă sincronizează datele. OpenDevelop șterge profilul când se încheie depanarea. Am citit acest lucru în cod și nu l-am încercat.</target>
+      </segment>
+    </unit>
+    <unit id="u-bd68584d109d" name="#debug-in-firefox" its:tool="Claude Sonnet 5.6" lx:written="9bcf35ba31c0">
+      <segment state="translated">
+        <source>Debug in Firefox</source>
+        <target>Depanarea în Firefox</target>
+      </segment>
+    </unit>
+    <unit id="u-3b514e99024b" name="debug-in-firefox/7f5fc93c485c" its:tool="Claude Sonnet 5.6" lx:written="5b10805972fa">
+      <segment state="translated">
+        <source>The AddIn **Firefox debugger**, from [Extra AddIns](extra-<mrk id="m1" translate="no">addins.md</mrk>), debugs a page in Firefox and in browsers built on it. It needs [<mrk id="m2" translate="no">Node.js</mrk>](<mrk id="m3" translate="no">https://nodejs.org/).</mrk> It is for a folder that you opened with its `<mrk id="m4" translate="no">.vscode/launch.json</mrk>` file. Add a configuration with `"<mrk id="m5" translate="no">type</mrk>": "<mrk id="m6" translate="no">firefox</mrk>"` and `"<mrk id="m7" translate="no">request</mrk>": "<mrk id="m8" translate="no">launch</mrk>"`, with `"<mrk id="m9" translate="no">file</mrk>"` for a page on disk, or `"<mrk id="m10" translate="no">url</mrk>"` and `"<mrk id="m11" translate="no">webRoot</mrk>"` for a page from a server. Then choose **Debug &gt; Run**. An `<mrk id="m12" translate="no">attach</mrk>` configuration is not supported. A breakpoint in code that runs while the page loads can be missed the first time. Reload the page.</source>
+        <target>Suplimentul **Depanatorul Firefox**, din [Suplimente adiționale](extra-<mrk id="m1" translate="no">addins.md</mrk>), depanează o pagină în Firefox și în browserele bazate pe el. Necesită [<mrk id="m2" translate="no">Node.js</mrk>](<mrk id="m3" translate="no">https://nodejs.org/).</mrk> Este pentru un dosar pe care l-ați deschis, cu fișierul său `<mrk id="m4" translate="no">.vscode/launch.json</mrk>`. Adăugați o configurație cu `"<mrk id="m5" translate="no">type</mrk>": "<mrk id="m6" translate="no">firefox</mrk>"` și `"<mrk id="m7" translate="no">request</mrk>": "<mrk id="m8" translate="no">launch</mrk>"`, cu `"<mrk id="m9" translate="no">file</mrk>"` pentru o pagină de pe disc sau cu `"<mrk id="m10" translate="no">url</mrk>"` și `"<mrk id="m11" translate="no">webRoot</mrk>"` pentru o pagină de pe un server. Apoi alegeți **Depanare &gt; Rulează**. O configurație `<mrk id="m12" translate="no">attach</mrk>` nu este acceptată. Un punct de întrerupere din codul care rulează în timp ce pagina se încarcă poate fi ratat prima dată. Reîncărcați pagina.</target>
+      </segment>
+    </unit>
+    <unit id="u-2c818f8ca244" name="debug-in-firefox/a82cfa9b2ac8" its:tool="Claude Sonnet 5.6" lx:written="0dcb23d8432c">
+      <segment state="translated">
+        <source>On Ubuntu, Firefox is a snap and cannot read the temporary profile. Debugging then ends with "connect ECONNREFUSED" and Firefox stays open. Set `"<mrk id="m1" translate="no">tmpDir</mrk>"` in the configuration to a folder in your workspace.</source>
+        <target>Pe Ubuntu, Firefox este un snap și nu poate citi profilul temporar. Depanarea se termină atunci cu „connect ECONNREFUSED”, iar Firefox rămâne deschis. Setați `"<mrk id="m1" translate="no">tmpDir</mrk>"` din configurație la un dosar din spațiul de lucru.</target>
+      </segment>
+    </unit>
+    <unit id="u-3b70f45bd44b" name="debug-in-firefox/122920ff7fa1" its:tool="Claude Sonnet 5.6" lx:written="34067295ddd1">
+      <segment state="translated">
+        <source>The developers debugged a page with an earlier build on macOS with Zen. I have not tried it.</source>
+        <target>Dezvoltatorii au depanat o pagină cu o compilare anterioară pe macOS cu Zen. Eu nu am încercat.</target>
       </segment>
     </unit>
     <unit id="u-4202cdf916d9" name="#editing-the-files-of-a-web-project" its:tool="Claude Sonnet 5.6" lx:written="67e99c1594c7">

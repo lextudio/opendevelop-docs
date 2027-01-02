@@ -4,8 +4,8 @@ The Azure Functions AddIn creates Azure Functions projects with the Azure Functi
 them on your computer and starts the Azurite storage emulator. Everything runs locally: you do not need an Azure account and
 nothing is deployed to Azure.
 
-> **New and preview.** The AddIn is in the [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) repository and
-> is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-addins.md) describes.
+> **New and preview.** The AddIn is part of release `v6.0.2` of [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)
+> and works with OpenDevelop 6.0.0 and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-addins.md) describes.
 
 ## What you need first {#what-you-need-first}
 

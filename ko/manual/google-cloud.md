@@ -2,7 +2,7 @@
 
 Google Cloud 추가 기능은 Google Cloud 명령줄 도구(`gcloud`)의 상태를 보여 주고, Cloud Run 서비스와 로그를 나열하고, 프로젝트를 Cloud Run에 배포합니다. `gcloud`의 프런트 엔드로, 도구를 포함하지 않으며 암호나 토큰을 요청하거나 저장하지 않습니다.
 
-> **새 기능이며 미리 보기입니다.** 추가 기능은 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 리포지토리에 있으며 아직 릴리스에 포함되지 않았습니다. 포함되면 [별도 추가 기능](extra-addins.md)의 설명대로 **추가 기능 관리자**에서 설치하세요.
+> **새 기능이며 미리 보기입니다.** 이 추가 기능은 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)의 릴리스 `v6.0.2`에 포함되어 있으며 OpenDevelop 6.0.0 이상에서 작동합니다. [별도 추가 기능](extra-addins.md)의 설명대로 **추가 기능 관리자**에서 설치하세요.
 
 ## 먼저 필요한 것 {#what-you-need-first}
 
@@ -15,6 +15,8 @@ Google Cloud 추가 기능은 Google Cloud 명령줄 도구(`gcloud`)의 상태�
 `gcloud`가 추가 기능이 찾지 않는 곳에 설치되어 있으면 **도구 > 옵션 > 도구 > Google Cloud**에서 선택합니다. 페이지에는 자동 검색이 찾은 것이 표시됩니다. 그것을 사용하려면 상자를 비워 둡니다. 선택한 파일은 단독으로 사용됩니다. 파일이 없으면 Google Cloud 창이 다른 `gcloud`를 사용하는 대신 그렇게 알려 줍니다.
 
 ## 서비스 살펴보기 {#look-at-your-services}
+
+OpenDevelop 6.0.2 이하에서는 창을 처음 열 때 오래된 힌트가 표시될 수 있습니다. OpenDevelop 6.0.3에서 수정됩니다.
 
 1. **도구 > Google Cloud...**를 선택합니다. 창에는 `gcloud` 버전, 계정, 프로젝트, 리전, 애플리케이션 기본 사용자 인증 정보의 존재 여부가 표시됩니다.
 2. 계정이 없으면 **Sign In (gcloud)...**를 선택합니다. **터미널** 패널에서 `gcloud auth login`을 실행하며, `gcloud`의 안내에 따라 브라우저에서 로그인합니다.

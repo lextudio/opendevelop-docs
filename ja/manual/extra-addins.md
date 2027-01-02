@@ -12,13 +12,13 @@ OpenDevelop 6.0 は、最初から `lextudio/opendevelop-addins` を信頼して
 2. **利用可能**でアドインを選び、**[インストール]** を選びます。確認ダイアログは表示されません。
 3. OpenDevelop を再起動します。アドインは再起動後に読み込まれます。
 
-マネージャーは、リポジトリの最新のリリースを提供します。古いものが表示される場合は、**[最新の情報に更新]** を選んでください。一覧が以前に取得したものの場合があります。
+マネージャーは、リポジトリの最新のリリースを提供します。古いものが表示される場合や、新しいアドインが表示されない場合は、**[最新の情報に更新]** を選んでください。一覧が以前に取得したものの場合があります。
 
-現在のリリースは `v6.0.1` です。これらのアドインの最初の安定版リリースで、OpenDevelop 6.0.0 以降で動作します。[リリース ノート](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)に、変更点と既知の問題が記載されています。
+現在のリリースは `v6.0.2` で、OpenDevelop 6.0.0 以降で動作します。Python、PowerShell、Firefox デバッガー、.NET MAUI デザイナー、Aspire、Azure Functions、AWS Lambda、Google Cloud、Copilot CLI for Chat の 9 個のアドインが追加されました。そのほかのアドインは `v6.0.1` と同じです。[v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) と [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) のリリース ノートに、変更点と既知の問題が記載されています。
 
 使っているシステムに対応していないアドインはインストールされません。macOS では、**C++ Binding** に "Cpp Binding cannot be installed here: it supports only windows, and this is macos." と表示されます。**File Type Registerer** も macOS にはインストールされません。
 
-`v6.0.1` の 20 個のアドインは、合計で約 240 MB のダウンロードです。そのうち Uno と WinUI のデザイナーが 117 MB、Stride Game Studio が 70 MB です。
+`v6.0.2` の 29 個のアドインは、合計で約 330 MB のダウンロードです。そのうち Uno と WinUI のデザイナーが 117 MB、.NET MAUI デザイナーが 87 MB、Stride Game Studio が 70 MB です。
 
 ## アドインの一覧 {#the-addins}
 
@@ -26,6 +26,11 @@ OpenDevelop 6.0 は、最初から `lextudio/opendevelop-addins` を信頼して
 
 | アドイン | 機能 | 開き方 | 確認できたこと |
 |---|---|---|---|
+| [Python](python.md) | Python の補完、実行、デバッグ、テスト | `.py` ファイルを開く | 色分けと ty についてのメッセージ |
+| [PowerShell](powershell.md) | スクリプトの補完、実行、デバッグ | `.ps1` ファイルを開く | 補完が動作する |
+| [Firefox デバッガー](web-projects.md#debug-in-firefox) | Firefox でページをデバッグする | 種類が `firefox` の `launch.json` 構成 | フォルダーに対して提示される |
+| [.NET MAUI デザイナー](maui-designer.md) | MAUI のページをデザインする | MAUI の `.xaml` ファイルを開く | 動作するが、不足あり |
+| [Copilot CLI for Chat](chat.md#github-copilot) | チャットに GitHub Copilot を追加する | **[表示] > [チャット]** | エージェントとして一覧に表示される |
 | HTTP Client | `.http` ファイルから要求を送る | **[ツール] > [HTTP Client]** | 動作する |
 | Resource Editor | `.resx` ファイルを編集する | `.resx` ファイルを開く | 動作する |
 | Regular Expressions Toolkit | 正規表現をテストする | **[ツール] > [Regular Expressions Toolkit]** | 動作する |
@@ -38,10 +43,10 @@ OpenDevelop 6.0 は、最初から `lextudio/opendevelop-addins` を信頼して
 | Profiler | CPU と割り当てのプロファイルを記録する | **[分析] > [プロファイラー]** | 動作するが、不足あり |
 | Code Coverage | テストが実行したコードを表示する | **[分析] > [テスト] > [コード カバレッジですべてのテストを実行]** | 動作するが、不足あり |
 | Container Manager | コンテナーとイメージを一覧表示する | **[表示] > [コンテナー]** | 一部動作 |
-| [Google Cloud](google-cloud.md) | `gcloud`、Cloud Run のサービスとログを表示し、Cloud Run にデプロイする | **[ツール] > [Google Cloud...]** | 開く (未リリース) |
-| [AWS Lambda](aws-lambda.md) | `aws`、Lambda の関数とログを表示し、Lambda にデプロイする | **[ツール] > [AWS Lambda...]** | 開く (未リリース) |
-| [Azure Functions](azure-functions.md) | Azure Functions プロジェクトをローカルで作成して実行する | **[ツール] > [Azure Functions...]** | 開く (未リリース) |
-| [Aspire](aspire.md) | Aspire アプリを作成し、AppHost を実行してデバッガーをアタッチする | **[ツール] > [Aspire...]** | 動作するが、不足あり (未リリース) |
+| [Google Cloud](google-cloud.md) | `gcloud`、Cloud Run のサービスとログを表示し、Cloud Run にデプロイする | **[ツール] > [Google Cloud...]** | 開く |
+| [AWS Lambda](aws-lambda.md) | `aws`、Lambda の関数とログを表示し、Lambda にデプロイする | **[ツール] > [AWS Lambda...]** | 開く |
+| [Azure Functions](azure-functions.md) | Azure Functions プロジェクトをローカルで作成して実行する | **[ツール] > [Azure Functions...]** | 開く |
+| [Aspire](aspire.md) | Aspire アプリを作成し、AppHost を実行してデバッガーをアタッチする | **[ツール] > [Aspire...]** | 動作するが、不足あり |
 | Database Explorer | データベース接続を参照する | **[表示] > [データベース エクスプローラー]** | パッドは開く |
 | Code Quality | アセンブリの依存関係マトリックスを表示する | **[分析] > [コード品質を分析]** | 開く |
 | Icon Editor | `.ico` ファイルを編集する | `.ico` ファイルを開く | Windows で動作する。`v6.0.1` は macOS でもアイコンを表示する |
@@ -50,6 +55,8 @@ OpenDevelop 6.0 は、最初から `lextudio/opendevelop-addins` を信頼して
 | [Reporting](#report-designer) | レポートを設計する | `.srd` ファイルを開く | Windows で動作するが、不足あり。`v6.0.1` は macOS でレポートを開ける |
 | [Stride Game Studio](#stride-game-studio) | Stride のアセット エディターとシーン エディターをホストする | Stride のゲームの `.sdpkg` ファイルを開く | 動作するが、不足あり |
 | [C++ Binding](cpp-projects.md) | C++ プロジェクトを開いてビルドする | `.vcxproj` ファイルを開く | Windows で動作するが、不足あり。Windows のみ |
+
+`v6.0.2` で新しくなった 9 個のアドインについては、開発者が Ubuntu (ARM64) 上の OpenDevelop 6.0.2 で、アドイン マネージャーを使って 9 個すべてをインストールしました。すべて一覧に表示され、読み込まれました。最後の列は、そこで確認した内容です。詳しくは各アドインのページを参照してください。
 
 ## アドインごとの注記 {#notes-per-addin}
 

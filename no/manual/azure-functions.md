@@ -2,7 +2,7 @@
 
 Azure Functions-tillegget oppretter Azure Functions-prosjekter med Azure Functions Core Tools (`func`), legger til funksjoner, kjører dem på datamaskinen din og starter lagringsemulatoren Azurite. Alt kjører lokalt: Du trenger ingen Azure-konto, og ingenting distribueres til Azure.
 
-> **Nytt og i forhåndsversjon.** Tillegget ligger i repositoriet [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) og er ikke med i noen utgivelse ennå. Installer det fra **Tilleggsadministrasjon** når det er det, slik [Ekstra tillegg](extra-addins.md) beskriver.
+> **Nytt og i forhåndsversjon.** Tillegget er en del av utgivelsen `v6.0.2` av [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) og virker med OpenDevelop 6.0.0 og nyere. Installer det fra **Tilleggsadministrasjon**, slik [Ekstra tillegg](extra-addins.md) beskriver.
 
 ## Hva du trenger først {#what-you-need-first}
 

@@ -45,6 +45,9 @@ Stránky níže jsou seskupeny podle toho, co potřebujete: kurzy učí na prakt
 - [Projekty F#](fsharp.md): co v F# funguje, pořadí souborů, skripty, testy a ladění.
 - [Visual Basic a F# s WPF a Windows Forms](vb-fsharp-desktop.md): šablony, návrhář a jedno omezení při sestavování.
 - [Projekty C++](cpp-projects.md): co nainstalovat ve Windows a co znamenají chybové zprávy.
+- [Python](python.md): doplňování, spouštění, ladění a testy pro Python (doplněk ve verzi Preview).
+- [PowerShell](powershell.md): psaní, spouštění a ladění skriptů a testů Pester (doplněk ve verzi Preview).
+- [Návrhář pro .NET MAUI](maui-designer.md): navrhování stránek MAUI v macOS, Windows a Linuxu (doplněk ve verzi Preview).
 
 ### Sestavení, spuštění a testování {#build-run-and-test}
 

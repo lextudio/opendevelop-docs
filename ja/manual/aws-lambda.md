@@ -2,7 +2,7 @@
 
 AWS Lambda アドインは、AWS コマンド ライン ツール (`aws`) の状態を表示し、Lambda 関数とそのログを一覧表示し、プロジェクトを Lambda にデプロイします。これは `aws` と `dotnet lambda` のフロント エンドで、どちらも同梱せず、パスワード、キー、トークンを尋ねたり保存したりすることはありません。
 
-> **新しいプレビュー版です。** アドインは [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) リポジトリにあり、まだリリースに含まれていません。含まれるようになったら、[追加のアドイン](extra-addins.md)の説明のとおり、**アドイン マネージャー**からインストールしてください。
+> **新しいプレビュー版です。** このアドインは [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) のリリース `v6.0.2` に含まれており、OpenDevelop 6.0.0 以降で動作します。[追加のアドイン](extra-addins.md)の説明のとおり、**アドイン マネージャー**からインストールしてください。
 
 ## 最初に必要なもの {#what-you-need-first}
 

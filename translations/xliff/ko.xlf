@@ -5569,6 +5569,24 @@
         <target>[C++ 프로젝트](cpp-<mrk id="m1" translate="no">projects.md</mrk>): Windows에 설치해야 할 것과 오류 메시지의 뜻입니다.</target>
       </segment>
     </unit>
+    <unit id="u-2dcbf43b052c" name="write-code/8be24c33b64d" its:tool="Claude Sonnet 5.6" lx:written="aa9dff7a36cb">
+      <segment state="translated">
+        <source>[Python](<mrk id="m1" translate="no">python.md</mrk>): completion, running, debugging and tests for Python (preview AddIn).</source>
+        <target>[Python](<mrk id="m1" translate="no">python.md</mrk>): Python의 자동 완성, 실행, 디버깅, 테스트(미리 보기 추가 기능).</target>
+      </segment>
+    </unit>
+    <unit id="u-cf10e8f4abfc" name="write-code/7603a425e6ba" its:tool="Claude Sonnet 5.6" lx:written="455191867e24">
+      <segment state="translated">
+        <source>[PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>): write, run and debug scripts and Pester tests (preview AddIn).</source>
+        <target>[PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>): 스크립트와 Pester 테스트 작성, 실행, 디버그(미리 보기 추가 기능).</target>
+      </segment>
+    </unit>
+    <unit id="u-77ad55feac2e" name="write-code/8d3278a24851" its:tool="Claude Sonnet 5.6" lx:written="3204e4b359c1">
+      <segment state="translated">
+        <source>[<mrk id="m1" translate="no">.NET</mrk> MAUI designer](maui-<mrk id="m2" translate="no">designer.md</mrk>): design MAUI pages on macOS, Windows and Linux (preview AddIn).</source>
+        <target>[<mrk id="m1" translate="no">.NET</mrk> MAUI 디자이너](maui-<mrk id="m2" translate="no">designer.md</mrk>): macOS, Windows, Linux에서 MAUI 페이지 디자인(미리 보기 추가 기능).</target>
+      </segment>
+    </unit>
     <unit id="u-1e01bb6ef39d" name="#build-run-and-test" its:tool="Claude" lx:written="c57f6e8e5698">
       <segment state="translated">
         <source>Build, run and test</source>
@@ -6611,10 +6629,10 @@
         <target>[Aspire](<mrk id="m1" translate="no">https://aspire.dev/)</mrk>는 하나의 C# 프로젝트인 **AppHost**에서 일련의 서비스를 시작합니다. Aspire 추가 기능은 그런 앱을 만들고, 여러분의 `<mrk id="m2" translate="no">aspire</mrk>` 명령줄 도구를 사용해 OpenDevelop에서 실행합니다.</target>
       </segment>
     </unit>
-    <unit id="u-aa52fcd46d0f" name="aspire/5e618c0f0624" its:tool="Claude Sonnet 5.6" lx:written="da29600b01f4">
+    <unit id="u-aa52fcd46d0f" name="aspire/5e618c0f0624" its:tool="Claude Sonnet 5.6" lx:written="3c8eb6a4e5fa">
       <segment state="translated">
-        <source>This is not released yet. The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not listed in the AddIn Manager. It needs OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> or newer.</source>
-        <target>아직 릴리스되지 않았습니다. 추가 기능은 [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> 리포지토리에 있으며 추가 기능 관리자에 나열되지 않습니다. OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> 이상이 필요합니다.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**새 기능이며 미리 보기입니다.** 이 추가 기능은 [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk>의 릴리스 `<mrk id="m1" translate="no">v6.0.2</mrk>`에 포함되어 있으며 OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> 이상에서 작동합니다. [별도 추가 기능](extra-<mrk id="m4" translate="no">addins.md</mrk>)의 설명대로 **추가 기능 관리자**에서 설치하세요.</target>
       </segment>
     </unit>
     <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="3d258a88f52b">
@@ -7095,10 +7113,10 @@
         <target>AWS Lambda 추가 기능은 AWS 명령줄 도구(`<mrk id="m1" translate="no">aws</mrk>`)의 상태를 보여 주고, Lambda 함수와 그 로그를 나열하고, 프로젝트를 Lambda에 배포합니다. `<mrk id="m2" translate="no">aws</mrk>`와 `dotnet lambda`의 프런트 엔드로, 둘 다 포함하지 않으며 암호, 키, 토큰을 요청하거나 저장하지 않습니다.</target>
       </segment>
     </unit>
-    <unit id="u-b176ebe21f78" name="aws-lambda/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="05eb448cd372">
+    <unit id="u-b176ebe21f78" name="aws-lambda/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="3c8eb6a4e5fa">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**새 기능이며 미리 보기입니다.** 추가 기능은 [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> 리포지토리에 있으며 아직 릴리스에 포함되지 않았습니다. 포함되면 [별도 추가 기능](extra-<mrk id="m2" translate="no">addins.md</mrk>)의 설명대로 **추가 기능 관리자**에서 설치하세요.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**새 기능이며 미리 보기입니다.** 이 추가 기능은 [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk>의 릴리스 `<mrk id="m1" translate="no">v6.0.2</mrk>`에 포함되어 있으며 OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> 이상에서 작동합니다. [별도 추가 기능](extra-<mrk id="m4" translate="no">addins.md</mrk>)의 설명대로 **추가 기능 관리자**에서 설치하세요.</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="74a25fe5ba6f">
@@ -7199,10 +7217,10 @@
         <target>Azure Functions 추가 기능은 Azure Functions Core Tools(`<mrk id="m1" translate="no">func</mrk>`)로 Azure Functions 프로젝트를 만들고, 함수를 추가하고, 컴퓨터에서 실행하고, Azurite 저장소 에뮬레이터를 시작합니다. 모든 것이 로컬에서 실행됩니다. Azure 계정이 필요 없으며 Azure에 배포되는 것도 없습니다.</target>
       </segment>
     </unit>
-    <unit id="u-195c045c8da2" name="azure-functions/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="05eb448cd372">
+    <unit id="u-195c045c8da2" name="azure-functions/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="3c8eb6a4e5fa">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**새 기능이며 미리 보기입니다.** 추가 기능은 [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> 리포지토리에 있으며 아직 릴리스에 포함되지 않았습니다. 포함되면 [별도 추가 기능](extra-<mrk id="m2" translate="no">addins.md</mrk>)의 설명대로 **추가 기능 관리자**에서 설치하세요.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**새 기능이며 미리 보기입니다.** 이 추가 기능은 [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk>의 릴리스 `<mrk id="m1" translate="no">v6.0.2</mrk>`에 포함되어 있으며 OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> 이상에서 작동합니다. [별도 추가 기능](extra-<mrk id="m4" translate="no">addins.md</mrk>)의 설명대로 **추가 기능 관리자**에서 설치하세요.</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="74a25fe5ba6f">
@@ -7619,10 +7637,10 @@
         <target>채팅과 AI 코드 완성</target>
       </segment>
     </unit>
-    <unit id="u-9683d7c872b5" name="chat-and-ai-code-completion/6848fd50d2cf" its:tool="Claude Sonnet 5.6" lx:written="25f804730aea">
+    <unit id="u-9683d7c872b5" name="chat-and-ai-code-completion/6848fd50d2cf" its:tool="Claude Sonnet 5.6" lx:written="b18bd279cacc">
       <segment state="translated">
-        <source>The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex, Claude Code and OpenCode command line tools, which you install and sign in to yourself. What you send, and the code around it, goes to the service of the tool that you use, under its terms.</source>
-        <target>채팅 창은 OpenDevelop의 일부입니다. AI 모델은 포함되어 있지 않습니다. 직접 설치하고 로그인하는 Codex, Claude Code, OpenCode 명령줄 도구와 함께 작동합니다. 여러분이 보내는 내용과 그 주변의 코드는 사용하는 도구의 서비스로, 해당 약관에 따라 전송됩니다.</target>
+        <source>The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex, Claude Code and OpenCode command line tools, which you install and sign in to yourself. The AddIn [Copilot CLI for Chat](<mrk id="m1" translate="no">#github</mrk>-copilot) adds GitHub Copilot. What you send, and the code around it, goes to the service of the tool that you use, under its terms.</source>
+        <target>채팅 창은 OpenDevelop의 일부입니다. AI 모델은 포함되어 있지 않습니다. 직접 설치하고 로그인하는 Codex, Claude Code, OpenCode 명령줄 도구와 함께 작동합니다. 추가 기능 [Copilot CLI for Chat](<mrk id="m1" translate="no">#github</mrk>-copilot)은 GitHub Copilot을 추가합니다. 여러분이 보내는 내용과 그 주변의 코드는 사용하는 도구의 서비스로, 해당 약관에 따라 전송됩니다.</target>
       </segment>
     </unit>
     <unit id="u-d0bdd6d71538" name="#chat" its:tool="Claude Sonnet 5.6" lx:written="8717c4a8b887">
@@ -7647,6 +7665,18 @@
       <segment state="translated">
         <source>You can also give the agents your own MCP servers, once for all of them, in **Tools &gt; Options &gt; Tools &gt; MCP Servers**. A `<mrk id="m1" translate="no">.mcp.json</mrk>` file in the folder of the open solution adds its servers when you [trust the folder](workspace-<mrk id="m2" translate="no">trust.md</mrk>). I have not tried this.</source>
         <target>**도구 &gt; 옵션 &gt; 도구 &gt; MCP 서버**에서 에이전트에게 자신의 MCP 서버를 한 번에 모두에게 제공할 수도 있습니다. 열린 솔루션 폴더의 `<mrk id="m1" translate="no">.mcp.json</mrk>` 파일은 [폴더를 신뢰](workspace-<mrk id="m2" translate="no">trust.md</mrk>)하면 그 서버를 추가합니다. 이는 시험해 보지 않았습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-e101714f53f3" name="#github-copilot" its:tool="Claude Sonnet 5.6" lx:written="ed249d417dcd">
+      <segment state="translated">
+        <source>GitHub Copilot</source>
+        <target>GitHub Copilot</target>
+      </segment>
+    </unit>
+    <unit id="u-182937548c40" name="github-copilot/b31311486a33" its:tool="Claude Sonnet 5.6" lx:written="e84c9001ae38">
+      <segment state="translated">
+        <source>The AddIn **Copilot CLI for Chat**, from [Extra AddIns](extra-<mrk id="m1" translate="no">addins.md</mrk>), adds GitHub Copilot CLI to the agents of the Chat window. Install Copilot CLI <mrk id="m2" translate="no">1.0</mrk> or later with `npm install <mrk id="m3" translate="no">-g</mrk> <mrk id="m4" translate="no">@github/copilot</mrk>` and sign in with `copilot login`. If OpenDevelop does not find it, set the variable `<mrk id="m5" translate="no">OD_COPILOT_BIN</mrk>` to its full path. The developers installed the AddIn in OpenDevelop <mrk id="m6" translate="no">6.0.2</mrk> on Ubuntu and found Copilot CLI in the list of agents, marked as not installed. A conversation with it was not tried.</source>
+        <target>[별도 추가 기능](extra-<mrk id="m1" translate="no">addins.md</mrk>)의 추가 기능 **Copilot CLI for Chat**은 채팅 창의 에이전트에 GitHub Copilot CLI를 추가합니다. `npm install <mrk id="m3" translate="no">-g</mrk> <mrk id="m4" translate="no">@github/copilot</mrk>` 명령으로 Copilot CLI <mrk id="m2" translate="no">1.0</mrk> 이상을 설치하고 `copilot login`으로 로그인하세요. OpenDevelop이 찾지 못하면 변수 `<mrk id="m5" translate="no">OD_COPILOT_BIN</mrk>`에 전체 경로를 설정하세요. 개발자들은 Ubuntu의 OpenDevelop <mrk id="m6" translate="no">6.0.2</mrk>에 이 추가 기능을 설치했고, 에이전트 목록에서 설치되지 않음으로 표시된 Copilot CLI를 확인했습니다. 대화는 시도하지 않았습니다.</target>
       </segment>
     </unit>
     <unit id="u-54baf8ac661e" name="#ai-code-completion" its:tool="Claude Sonnet 5.6" lx:written="21532f341be3">
@@ -10825,16 +10855,16 @@
         <target>OpenDevelop을 다시 시작합니다. 추가 기능은 다시 시작한 뒤에 로드됩니다.</target>
       </segment>
     </unit>
-    <unit id="u-0272a076a934" name="install-them/b0916ab10c0f" its:tool="Claude Sonnet 5.6" lx:written="337888cf3371">
+    <unit id="u-0272a076a934" name="install-them/b0916ab10c0f" its:tool="Claude Sonnet 5.6" lx:written="27704f7ac2f9">
       <segment state="translated">
-        <source>The manager offers the newest release of the repository. If it still shows an older one, choose **Refresh**: the list can come from an earlier visit.</source>
-        <target>관리자는 리포지토리의 최신 릴리스를 제공합니다. 여전히 이전 것이 보이면 **새로 고침**을 선택하세요. 목록이 이전 방문에서 온 것일 수 있습니다.</target>
+        <source>The manager offers the newest release of the repository. If it still shows an older one, or does not show a new AddIn, choose **Refresh**: the list can come from an earlier visit.</source>
+        <target>관리자는 리포지토리의 최신 릴리스를 제공합니다. 여전히 이전 것이 보이거나 새 추가 기능이 보이지 않으면 **새로 고침**을 선택하세요. 목록이 이전 방문에서 온 것일 수 있습니다.</target>
       </segment>
     </unit>
-    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="2e1761ad852e">
+    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="e547e7a5671c">
       <segment state="translated">
-        <source>The current release is `<mrk id="m1" translate="no">v6.0.1</mrk>`. It is the first stable release of these AddIns, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. Its [release notes](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
-        <target>현재 릴리스는 `<mrk id="m1" translate="no">v6.0.1</mrk>`입니다. 이 추가 기능들의 첫 번째 안정 릴리스이며 OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> 이상에서 작동합니다. [릴리스 정보](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk>에 변경 사항과 알려진 문제가 나와 있습니다.</target>
+        <source>The current release is `<mrk id="m1" translate="no">v6.0.2</mrk>`, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. It adds nine AddIns: Python, PowerShell, the Firefox debugger, the <mrk id="m3" translate="no">.NET</mrk> MAUI designer, Aspire, Azure Functions, AWS Lambda, Google Cloud and Copilot CLI for Chat. The other AddIns are the same as in `<mrk id="m4" translate="no">v6.0.1</mrk>`. The release notes of [<mrk id="m5" translate="no">v6.0.2</mrk>](<mrk id="m6" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)</mrk> and [<mrk id="m7" translate="no">v6.0.1</mrk>](<mrk id="m8" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
+        <target>현재 릴리스는 `<mrk id="m1" translate="no">v6.0.2</mrk>`이며 OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> 이상에서 작동합니다. Python, PowerShell, Firefox 디버거, <mrk id="m3" translate="no">.NET</mrk> MAUI 디자이너, Aspire, Azure Functions, AWS Lambda, Google Cloud, Copilot CLI for Chat의 추가 기능 9개가 새로 추가되었습니다. 나머지 추가 기능은 `<mrk id="m4" translate="no">v6.0.1</mrk>`과 같습니다. [<mrk id="m5" translate="no">v6.0.2</mrk>](<mrk id="m6" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)</mrk>와 [<mrk id="m7" translate="no">v6.0.1</mrk>](<mrk id="m8" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk>의 릴리스 정보에 변경 사항과 알려진 문제가 나와 있습니다.</target>
       </segment>
     </unit>
     <unit id="u-518e4a002484" name="install-them/a7d0981a2fb6" its:tool="Claude Sonnet 5.6" lx:written="c415e56cd686">
@@ -10843,10 +10873,10 @@
         <target>시스템을 지원하지 않는 추가 기능은 설치되지 않습니다. macOS에서 **C++ Binding**은 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."라고 표시합니다. **File Type Registerer**도 macOS에는 설치되지 않습니다.</target>
       </segment>
     </unit>
-    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="09d0d20c5d04">
+    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="faa6131f815e">
       <segment state="translated">
-        <source>The 20 AddIns of `<mrk id="m1" translate="no">v6.0.1</mrk>` are together a download of about 240 MB. The Uno and WinUI designer is 117 MB of it, and Stride Game Studio 70 MB.</source>
-        <target>`<mrk id="m1" translate="no">v6.0.1</mrk>`의 추가 기능 20개는 합쳐 약 240 MB의 다운로드입니다. 그중 Uno 및 WinUI 디자이너가 117 MB, Stride Game Studio가 70 MB입니다.</target>
+        <source>The 29 AddIns of `<mrk id="m1" translate="no">v6.0.2</mrk>` are together a download of about 330 MB. The Uno and WinUI designer is 117 MB of it, the <mrk id="m2" translate="no">.NET</mrk> MAUI designer 87 MB and Stride Game Studio 70 MB.</source>
+        <target>`<mrk id="m1" translate="no">v6.0.2</mrk>`의 추가 기능 29개는 합쳐 약 330 MB의 다운로드입니다. 그중 Uno 및 WinUI 디자이너가 117 MB, <mrk id="m2" translate="no">.NET</mrk> MAUI 디자이너가 87 MB, Stride Game Studio가 70 MB입니다.</target>
       </segment>
     </unit>
     <unit id="u-a31cfe3ce2a8" name="#the-addins" its:tool="Claude Sonnet 5.6" lx:written="fe7c874cfab0">
@@ -10865,6 +10895,36 @@
       <segment state="translated">
         <source>| AddIn | What it does | Where to find it | What was seen |</source>
         <target>| 추가 기능 | 하는 일 | 찾는 위치 | 관찰한 내용 |</target>
+      </segment>
+    </unit>
+    <unit id="u-d65956ab2e1b" name="the-addins/5945129a4206" its:tool="Claude Sonnet 5.6" lx:written="e7f3f526e642">
+      <segment state="translated">
+        <source>| [Python](<mrk id="m1" translate="no">python.md</mrk>) | Completion, running, debugging and tests for Python | Open a `<mrk id="m2" translate="no">.py</mrk>` file | Colors and the message about ty |</source>
+        <target>| [Python](<mrk id="m1" translate="no">python.md</mrk>) | Python의 자동 완성, 실행, 디버깅, 테스트 | `<mrk id="m2" translate="no">.py</mrk>` 파일 열기 | 색 표시와 ty에 관한 메시지 |</target>
+      </segment>
+    </unit>
+    <unit id="u-03285a7b78c4" name="the-addins/0a83494f4a5c" its:tool="Claude Sonnet 5.6" lx:written="da795d4860a0">
+      <segment state="translated">
+        <source>| [PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>) | Completion, running and debugging of scripts | Open a `<mrk id="m2" translate="no">.ps1</mrk>` file | Completion works |</source>
+        <target>| [PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>) | 스크립트의 자동 완성, 실행, 디버깅 | `<mrk id="m2" translate="no">.ps1</mrk>` 파일 열기 | 자동 완성 작동 |</target>
+      </segment>
+    </unit>
+    <unit id="u-f9c827eb2cbe" name="the-addins/a1e28243e101" its:tool="Claude Sonnet 5.6" lx:written="f5b84c8c8b23">
+      <segment state="translated">
+        <source>| [Firefox debugger](web-<mrk id="m1" translate="no">projects.md</mrk>#debug-in-firefox) | Debugs pages in Firefox | A `<mrk id="m2" translate="no">launch.json</mrk>` configuration of type `<mrk id="m3" translate="no">firefox</mrk>` | Is offered for a folder |</source>
+        <target>| [Firefox 디버거](web-<mrk id="m1" translate="no">projects.md</mrk>#debug-in-<mrk id="m3" translate="no">firefox</mrk>) | Firefox에서 페이지 디버그 | `firefox` 형식의 `<mrk id="m2" translate="no">launch.json</mrk>` 구성 | 폴더에 대해 제공됨 |</target>
+      </segment>
+    </unit>
+    <unit id="u-1777454c5d78" name="the-addins/bb85c78394bb" its:tool="Claude Sonnet 5.6" lx:written="c8d399e353ac">
+      <segment state="translated">
+        <source>| [<mrk id="m1" translate="no">.NET</mrk> MAUI designer](maui-<mrk id="m2" translate="no">designer.md</mrk>) | Designs MAUI pages | Open a MAUI `<mrk id="m3" translate="no">.xaml</mrk>` file | Works, with gaps |</source>
+        <target>| [<mrk id="m1" translate="no">.NET</mrk> MAUI 디자이너](maui-<mrk id="m2" translate="no">designer.md</mrk>) | MAUI 페이지 디자인 | MAUI `<mrk id="m3" translate="no">.xaml</mrk>` 파일 열기 | 작동, 빈틈 있음 |</target>
+      </segment>
+    </unit>
+    <unit id="u-f6d22aec9fbc" name="the-addins/7d8554584fb7" its:tool="Claude Sonnet 5.6" lx:written="34e98d8e4dd0">
+      <segment state="translated">
+        <source>| [Copilot CLI for Chat](<mrk id="m1" translate="no">chat.md</mrk>#github-copilot) | Adds GitHub Copilot to Chat | **View &gt; Chat** | Is listed as an agent |</source>
+        <target>| [Copilot CLI for Chat](<mrk id="m1" translate="no">chat.md</mrk>#github-copilot) | 채팅에 GitHub Copilot 추가 | **보기 &gt; 채팅** | 에이전트로 나열됨 |</target>
       </segment>
     </unit>
     <unit id="u-0cb3d223ad93" name="the-addins/ae7766125e68" its:tool="Claude Sonnet 5.6" lx:written="5454961a705e">
@@ -10939,28 +10999,28 @@
         <target>| Container Manager | 컨테이너와 이미지 나열 | **보기 &gt; 컨테이너** | 일부 작동 |</target>
       </segment>
     </unit>
-    <unit id="u-1d896fca8dd3" name="the-addins/f7e1736f78da" its:tool="Claude Sonnet 5.6" lx:written="b7b3b9319afe">
+    <unit id="u-1d896fca8dd3" name="the-addins/f7e1736f78da" its:tool="Claude Sonnet 5.6" lx:written="331b98112555">
       <segment state="translated">
-        <source>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Shows `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run services and logs, and deploys to Cloud Run | **Tools &gt; Google Cloud...** | Opens (not released yet) |</source>
-        <target>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run 서비스와 로그 표시, Cloud Run에 배포 | **도구 &gt; Google Cloud...** | 열림(아직 릴리스 안 됨) |</target>
+        <source>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Shows `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run services and logs, and deploys to Cloud Run | **Tools &gt; Google Cloud...** | Opens |</source>
+        <target>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run 서비스와 로그 표시, Cloud Run에 배포 | **도구 &gt; Google Cloud...** | 열림 |</target>
       </segment>
     </unit>
-    <unit id="u-81c02a7df2cc" name="the-addins/1faafee5a94b" its:tool="Claude Sonnet 5.6" lx:written="6648de1cb905">
+    <unit id="u-81c02a7df2cc" name="the-addins/1faafee5a94b" its:tool="Claude Sonnet 5.6" lx:written="ea9bb051595d">
       <segment state="translated">
-        <source>| [AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>) | Shows `<mrk id="m2" translate="no">aws</mrk>`, Lambda functions and logs, and deploys to Lambda | **Tools &gt; AWS Lambda...** | Opens (not released yet) |</source>
-        <target>| [AWS Lambda](<mrk id="m2" translate="no">aws</mrk>-<mrk id="m1" translate="no">lambda.md</mrk>) | `aws`, Lambda 함수와 로그 표시, Lambda에 배포 | **도구 &gt; AWS Lambda...** | 열림(아직 릴리스 안 됨) |</target>
+        <source>| [AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>) | Shows `<mrk id="m2" translate="no">aws</mrk>`, Lambda functions and logs, and deploys to Lambda | **Tools &gt; AWS Lambda...** | Opens |</source>
+        <target>| [AWS Lambda](<mrk id="m2" translate="no">aws</mrk>-<mrk id="m1" translate="no">lambda.md</mrk>) | `aws`, Lambda 함수와 로그 표시, Lambda에 배포 | **도구 &gt; AWS Lambda...** | 열림 |</target>
       </segment>
     </unit>
-    <unit id="u-519eaa7c8068" name="the-addins/b02d2d12669d" its:tool="Claude Sonnet 5.6" lx:written="b77427aa6981">
+    <unit id="u-519eaa7c8068" name="the-addins/b02d2d12669d" its:tool="Claude Sonnet 5.6" lx:written="375a293b7afe">
       <segment state="translated">
-        <source>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creates and runs Azure Functions projects locally | **Tools &gt; Azure Functions...** | Opens (not released yet) |</source>
-        <target>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Azure Functions 프로젝트를 로컬에서 만들고 실행 | **도구 &gt; Azure Functions...** | 열림(아직 릴리스 안 됨) |</target>
+        <source>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creates and runs Azure Functions projects locally | **Tools &gt; Azure Functions...** | Opens |</source>
+        <target>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Azure Functions 프로젝트를 로컬에서 만들고 실행 | **도구 &gt; Azure Functions...** | 열림 |</target>
       </segment>
     </unit>
-    <unit id="u-030e47fe02fe" name="the-addins/a15f6c53d4b3" its:tool="Claude Sonnet 5.6" lx:written="df7aeb1f39da">
+    <unit id="u-030e47fe02fe" name="the-addins/a15f6c53d4b3" its:tool="Claude Sonnet 5.6" lx:written="8f45449db65f">
       <segment state="translated">
-        <source>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools &gt; Aspire...** | Works, with gaps (not released yet) |</source>
-        <target>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Aspire 앱 만들기, AppHost 실행, 디버거 연결 | **도구 &gt; Aspire...** | 작동, 빈틈 있음(아직 릴리스 안 됨) |</target>
+        <source>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools &gt; Aspire...** | Works, with gaps |</source>
+        <target>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Aspire 앱 만들기, AppHost 실행, 디버거 연결 | **도구 &gt; Aspire...** | 작동, 빈틈 있음 |</target>
       </segment>
     </unit>
     <unit id="u-f9fc3425494f" name="the-addins/f9afe20c9cbf" its:tool="Claude Sonnet 5.6" lx:written="95b25eab9e6a">
@@ -11009,6 +11069,12 @@
       <segment state="translated">
         <source>| [C++ Binding](cpp-<mrk id="m1" translate="no">projects.md</mrk>) | Opens and builds C++ projects | Open a `<mrk id="m2" translate="no">.vcxproj</mrk>` file | Works on Windows, with gaps. Windows only |</source>
         <target>| [C++ Binding](cpp-<mrk id="m1" translate="no">projects.md</mrk>) | C++ 프로젝트 열기 및 빌드 | `<mrk id="m2" translate="no">.vcxproj</mrk>` 파일 열기 | Windows에서 작동, 빈틈 있음. Windows 전용 |</target>
+      </segment>
+    </unit>
+    <unit id="u-182b0ab12749" name="the-addins/d9e0ad7e446c" its:tool="Claude Sonnet 5.6" lx:written="14539dae6a3a">
+      <segment state="translated">
+        <source>For the nine AddIns new in `<mrk id="m1" translate="no">v6.0.2</mrk>`, the developers installed all nine with the AddIn Manager in OpenDevelop <mrk id="m2" translate="no">6.0.2</mrk> on Ubuntu (ARM64). All were listed and loaded. The last column says what was seen there. The pages of the AddIns say more.</source>
+        <target>`<mrk id="m1" translate="no">v6.0.2</mrk>`에서 새로 추가된 추가 기능 9개는 개발자들이 Ubuntu(ARM64)의 OpenDevelop <mrk id="m2" translate="no">6.0.2</mrk>에서 추가 기능 관리자로 9개 모두 설치했습니다. 모두 목록에 표시되고 로드되었습니다. 마지막 열은 거기에서 확인한 내용입니다. 자세한 내용은 각 추가 기능 페이지를 참조하세요.</target>
       </segment>
     </unit>
     <unit id="u-5467494f7eb8" name="#notes-per-addin" its:tool="Claude Sonnet 5.6" lx:written="f1ff28dcab51">
@@ -12995,10 +13061,10 @@
         <target>Google Cloud 추가 기능은 Google Cloud 명령줄 도구(`<mrk id="m1" translate="no">gcloud</mrk>`)의 상태를 보여 주고, Cloud Run 서비스와 로그를 나열하고, 프로젝트를 Cloud Run에 배포합니다. `<mrk id="m2" translate="no">gcloud</mrk>`의 프런트 엔드로, 도구를 포함하지 않으며 암호나 토큰을 요청하거나 저장하지 않습니다.</target>
       </segment>
     </unit>
-    <unit id="u-6d439d8a9de2" name="google-cloud/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="05eb448cd372">
+    <unit id="u-6d439d8a9de2" name="google-cloud/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="3c8eb6a4e5fa">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**새 기능이며 미리 보기입니다.** 추가 기능은 [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> 리포지토리에 있으며 아직 릴리스에 포함되지 않았습니다. 포함되면 [별도 추가 기능](extra-<mrk id="m2" translate="no">addins.md</mrk>)의 설명대로 **추가 기능 관리자**에서 설치하세요.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**새 기능이며 미리 보기입니다.** 이 추가 기능은 [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk>의 릴리스 `<mrk id="m1" translate="no">v6.0.2</mrk>`에 포함되어 있으며 OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> 이상에서 작동합니다. [별도 추가 기능](extra-<mrk id="m4" translate="no">addins.md</mrk>)의 설명대로 **추가 기능 관리자**에서 설치하세요.</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="74a25fe5ba6f">
@@ -13041,6 +13107,12 @@
       <segment state="translated">
         <source>Look at your services</source>
         <target>서비스 살펴보기</target>
+      </segment>
+    </unit>
+    <unit id="u-45b432ab8cc6" name="look-at-your-services/92befd3e8e75" its:tool="Claude Sonnet 5.6" lx:written="fbcbf5753a4e">
+      <segment state="translated">
+        <source>With OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> and earlier, the window can show an old hint when you open it for the first time. OpenDevelop <mrk id="m2" translate="no">6.0.3</mrk> corrects this.</source>
+        <target>OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> 이하에서는 창을 처음 열 때 오래된 힌트가 표시될 수 있습니다. OpenDevelop <mrk id="m2" translate="no">6.0.3</mrk>에서 수정됩니다.</target>
       </segment>
     </unit>
     <unit id="u-7e48a8f31157" name="look-at-your-services/84ba727c93af" its:tool="Claude Sonnet 5.6" lx:written="d41cb1ece2b0">
@@ -14428,6 +14500,152 @@
       </segment>
     </unit>
   </file>
+  <file id="f-2d2d7129ea8b" original="../../manual/maui-designer.md">
+    <unit id="u-7d50b0eb8302" name="#net-maui-designer" its:tool="Claude Sonnet 5.6" lx:written="62b7f611783a">
+      <segment state="translated">
+        <source><mrk id="m1" translate="no">.NET</mrk> MAUI designer</source>
+        <target><mrk id="m1" translate="no">.NET</mrk> MAUI 디자이너</target>
+      </segment>
+    </unit>
+    <unit id="u-48acfa6865a8" name="net-maui-designer/d7beb2bb68a1" its:tool="Claude Sonnet 5.6" lx:written="9622e8caaddc">
+      <segment state="translated">
+        <source>The <mrk id="m1" translate="no">.NET</mrk> MAUI designer shows a MAUI page as a picture that you can change, on macOS, Windows and Linux.</source>
+        <target><mrk id="m1" translate="no">.NET</mrk> MAUI 디자이너는 MAUI 페이지를 수정할 수 있는 그림으로 보여 주며, macOS, Windows, Linux에서 작동합니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-1ddb9b9c7f53" name="net-maui-designer/5bc0a2fb0507" its:tool="Claude Sonnet 5.6" lx:written="73d8c6c43659">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `v6.0.2` of [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) and works with OpenDevelop 6.0.0 and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-addins.md) describes. The programs that draw the pages are separate programs under the GPL 3.0; the package names their source.</source>
+        <target>**새 기능이며 미리 보기입니다.** 이 추가 기능은 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)의 릴리스 `v6.0.2`에 포함되어 있으며 OpenDevelop 6.0.0 이상에서 작동합니다. [별도 추가 기능](extra-addins.md)의 설명대로 **추가 기능 관리자**에서 설치하세요. 페이지를 그리는 프로그램은 GPL 3.0을 따르는 별도의 프로그램이며, 패키지에 그 소스가 명시되어 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="ee52d385bf40">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>필요한 항목</target>
+      </segment>
+    </unit>
+    <unit id="u-e32f006ae1c1" name="what-you-need/e758010253b6" its:tool="Claude Sonnet 5.6" lx:written="e2482107c21a">
+      <segment state="translated">
+        <source>**macOS:** nothing more.</source>
+        <target>**macOS:** 추가로 필요한 것이 없습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-9e81864becac" name="what-you-need/0663bfff5443" its:tool="Claude Sonnet 5.6" lx:written="e388dcbd9ba9">
+      <segment state="translated">
+        <source>**Windows:** the [Windows App Runtime](<mrk id="m1" translate="no">https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)</mrk> <mrk id="m2" translate="no">1.8</mrk>.</source>
+        <target>**Windows:** [Windows App Runtime](<mrk id="m1" translate="no">https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)</mrk> <mrk id="m2" translate="no">1.8</mrk>.</target>
+      </segment>
+    </unit>
+    <unit id="u-60ec424860a9" name="what-you-need/4e69a72ddb1a" its:tool="Claude Sonnet 5.6" lx:written="ba5288e63771">
+      <segment state="translated">
+        <source>**Linux:** GTK <mrk id="m1" translate="no">4.12</mrk> or later.</source>
+        <target>**Linux:** GTK <mrk id="m1" translate="no">4.12</mrk> 이상.</target>
+      </segment>
+    </unit>
+    <unit id="u-39cfb0b9d226" name="what-you-need/6e64526e0734" its:tool="Claude Sonnet 5.6" lx:written="29e98c250837">
+      <segment state="translated">
+        <source>Without the Windows App Runtime or GTK you can edit the XAML of a page, but it is not drawn.</source>
+        <target>Windows App Runtime이나 GTK가 없으면 페이지의 XAML은 편집할 수 있지만 페이지가 그려지지는 않습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-61602076efa6" name="#design-a-page" its:tool="Claude Sonnet 5.6" lx:written="13e80888561a">
+      <segment state="translated">
+        <source>Design a page</source>
+        <target>페이지 디자인</target>
+      </segment>
+    </unit>
+    <unit id="u-a5d49b645194" name="design-a-page/336ac85347fa" its:tool="Claude Sonnet 5.6" lx:written="16d7e3e615a2">
+      <segment state="translated">
+        <source>Open the `<mrk id="m1" translate="no">.xaml</mrk>` file of a MAUI page and choose the **Design** view.</source>
+        <target>MAUI 페이지의 `<mrk id="m1" translate="no">.xaml</mrk>` 파일을 열고 **디자인** 보기를 선택하세요.</target>
+      </segment>
+    </unit>
+    <unit id="u-9d5f7e5da352" name="design-a-page/a9eedd4935d7" its:tool="Claude Sonnet 5.6" lx:written="479f9eb6d6f2">
+      <segment state="translated">
+        <source>Click an element to select it. The **Properties** pad and the **Document Outline** follow.</source>
+        <target>요소를 클릭하면 선택됩니다. **속성** 패널과 **문서 개요**가 함께 따라갑니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-2e62e22e551b" name="design-a-page/7450c3fc2a35" its:tool="Claude Sonnet 5.6" lx:written="71c37faca6fb">
+      <segment state="translated">
+        <source>Drag an element from the **Toolbox** into the page.</source>
+        <target>**도구 상자**에서 페이지로 요소를 끌어 놓습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-424ad2cbfaff" name="design-a-page/f5226092d1dd" its:tool="Claude Sonnet 5.6" lx:written="b150fed8f1d2">
+      <segment state="translated">
+        <source>Drag an element to move it. Drag a handle to change its size. In a stack layout, moving changes the order.</source>
+        <target>요소를 끌면 이동합니다. 핸들을 끌면 크기가 바뀝니다. 스택 레이아웃에서는 이동하면 순서가 바뀝니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-293d3cca3e52" name="design-a-page/d1d0b1f95061" its:tool="Claude Sonnet 5.6" lx:written="1b703debb5d9">
+      <segment state="translated">
+        <source>Delete, cut, copy, paste and undo work with the keys and the right-click menu.</source>
+        <target>삭제, 잘라내기, 복사, 붙여넣기, 실행 취소는 키와 오른쪽 클릭 메뉴로 할 수 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-a9ba70d45701" name="design-a-page/5c21f19ed30c" its:tool="Claude Sonnet 5.6" lx:written="a49245b953f6">
+      <segment state="translated">
+        <source>Double-click a text to change it in place.</source>
+        <target>텍스트를 두 번 클릭하면 그 자리에서 바꿀 수 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-0de079cd23af" name="design-a-page/4723755127e0" its:tool="Claude Sonnet 5.6" lx:written="9c6c23e25c7d">
+      <segment state="translated">
+        <source>The list above the picture has the sizes of a phone, a tablet and a desktop, and the light and dark theme.</source>
+        <target>그림 위의 목록에는 휴대폰, 태블릿, 데스크톱 크기와 밝은 테마와 어두운 테마가 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-799185d0344f" name="design-a-page/ead491e9a493" its:tool="Claude Sonnet 5.6" lx:written="cb02ae15ec05">
+      <segment state="translated">
+        <source>Every change is written to the XAML of the page.</source>
+        <target>모든 변경 사항은 페이지의 XAML에 기록됩니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-3396d6ea1936" name="#known-issues" its:tool="Claude Sonnet 5.6" lx:written="84b8616102cf">
+      <segment state="translated">
+        <source>Known issues</source>
+        <target>알려진 문제</target>
+      </segment>
+    </unit>
+    <unit id="u-3e4120c5e6c6" name="known-issues/2ef28a6867ac" its:tool="Claude Sonnet 5.6" lx:written="c1db4862246c">
+      <segment state="translated">
+        <source>With the picture and the XAML side by side, the XAML shows a change only after you click into it. The change is not lost.</source>
+        <target>그림과 XAML을 나란히 표시하면 XAML을 클릭한 후에야 XAML에 변경 사항이 표시됩니다. 변경 사항이 사라지지는 않습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-46a68ae3814c" name="known-issues/e8b0551cd40a" its:tool="Claude Sonnet 5.6" lx:written="53d87aa02448">
+      <segment state="translated">
+        <source>MAUI XAML has no completion.</source>
+        <target>MAUI XAML에는 자동 완성이 없습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-a004eab522be" name="known-issues/0725a481d1da" its:tool="Claude Sonnet 5.6" lx:written="196db4692159">
+      <segment state="translated">
+        <source>Previews in the Android emulator and the iOS Simulator are not included.</source>
+        <target>Android 에뮬레이터와 iOS 시뮬레이터의 미리 보기는 포함되어 있지 않습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-c4c4f8c00e4c" name="known-issues/65b6c9f64e2b" its:tool="Claude Sonnet 5.6" lx:written="005a3765d992">
+      <segment state="translated">
+        <source>On two screens with different scale, the picture can look soft on one of them.</source>
+        <target>배율이 다른 두 화면에서는 한쪽 화면에서 그림이 흐릿하게 보일 수 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="af244c12133f">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>시험한 내용</target>
+      </segment>
+    </unit>
+    <unit id="u-2a51ddf63081" name="what-was-tried/654dedd22b2e" its:tool="Claude Sonnet 5.6" lx:written="91f8d7714f52">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64). The page was drawn with GTK, a button was selected, its text changed, and the file saved. On Windows they used the mouse to select, move and resize a button, and to undo, with a build from just before the release. On macOS they tried an earlier build in OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk>. I have not tried this AddIn.</source>
+        <target>개발자들은 Ubuntu(ARM64)의 OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>에서 추가 기능 관리자로 이 추가 기능을 설치했습니다. 페이지가 GTK로 그려졌고, 버튼을 선택해 텍스트를 바꾼 뒤 파일을 저장했습니다. Windows에서는 릴리스 직전의 빌드를 사용해 마우스로 버튼을 선택하고, 이동하고, 크기를 바꾸고, 실행 취소했습니다. macOS에서는 이전 빌드를 OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk>에서 시험했습니다. 저는 이 추가 기능을 시험하지 않았습니다.</target>
+      </segment>
+    </unit>
+  </file>
   <file id="f-19d8d6c67836" original="../../manual/options.md">
     <unit id="u-5871b5bad081" name="#the-options-window" its:tool="Claude Sonnet 5.6" lx:written="8edbf191fe7c">
       <segment state="translated">
@@ -14813,6 +15031,104 @@
       <segment state="translated">
         <source>**View &gt; Package Management Console** opens a tab of the **Terminal** pad named "Package Manager Console" with the name of the project. It opened and showed an empty prompt. What it accepts was not tried.</source>
         <target>**보기 &gt; 패키지 관리 콘솔**은 **터미널** 패널에 프로젝트 이름이 붙은 "Package Manager Console" 탭을 엽니다. 열리고 빈 프롬프트가 표시되었습니다. 무엇을 받는지는 시험하지 않았습니다.</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-f39fa24d9c5c" original="../../manual/powershell.md">
+    <unit id="u-211f08aaabb4" name="#powershell" its:tool="Claude Sonnet 5.6" lx:written="55947b6cce20">
+      <segment state="translated">
+        <source>PowerShell</source>
+        <target>PowerShell</target>
+      </segment>
+    </unit>
+    <unit id="u-c15bfa723e63" name="powershell/4f77e17b3091" its:tool="Claude Sonnet 5.6" lx:written="1c2348720fb6">
+      <segment state="translated">
+        <source>The PowerShell AddIn adds completion, checks, formatting, help, running and debugging for PowerShell scripts.</source>
+        <target>PowerShell 추가 기능은 PowerShell 스크립트에 자동 완성, 검사, 서식 지정, 도움말, 실행, 디버깅 기능을 추가합니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-603e6e06616f" name="powershell/c22538071194" its:tool="Claude Sonnet 5.6" lx:written="3c8eb6a4e5fa">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**새 기능이며 미리 보기입니다.** 이 추가 기능은 [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk>의 릴리스 `<mrk id="m1" translate="no">v6.0.2</mrk>`에 포함되어 있으며 OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> 이상에서 작동합니다. [별도 추가 기능](extra-<mrk id="m4" translate="no">addins.md</mrk>)의 설명대로 **추가 기능 관리자**에서 설치하세요.</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="ee52d385bf40">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>필요한 항목</target>
+      </segment>
+    </unit>
+    <unit id="u-8667af7603f1" name="what-you-need/c113ef4333a1" its:tool="Claude Sonnet 5.6" lx:written="2f2d025384c6">
+      <segment state="translated">
+        <source>[PowerShell](<mrk id="m1" translate="no">https://learn.microsoft.com/powershell/scripting/install/installing-powershell)</mrk> <mrk id="m2" translate="no">7.4.6</mrk> or later (`<mrk id="m3" translate="no">pwsh</mrk>`). The AddIn includes PowerShell Editor Services, which gives the completion and checks. If `<mrk id="m4" translate="no">pwsh</mrk>` is installed where OpenDevelop does not find it, choose it in **Tools &gt; Options &gt; PowerShell**.</source>
+        <target>[PowerShell](<mrk id="m1" translate="no">https://learn.microsoft.com/powershell/scripting/install/installing-powershell)</mrk> <mrk id="m2" translate="no">7.4.6</mrk> 이상(`<mrk id="m3" translate="no">pwsh</mrk>`). 추가 기능에는 자동 완성과 검사를 제공하는 PowerShell Editor Services가 포함되어 있습니다. OpenDevelop이 찾지 못하는 위치에 `<mrk id="m4" translate="no">pwsh</mrk>`가 설치되어 있으면 **도구 &gt; 옵션 &gt; PowerShell**에서 선택하세요.</target>
+      </segment>
+    </unit>
+    <unit id="u-d1c992062202" name="#write-a-script" its:tool="Claude Sonnet 5.6" lx:written="8b1cc73bf91f">
+      <segment state="translated">
+        <source>Write a script</source>
+        <target>스크립트 작성</target>
+      </segment>
+    </unit>
+    <unit id="u-e063d45d37e2" name="write-a-script/4d9e19a0cfce" its:tool="Claude Sonnet 5.6" lx:written="d5684bfb7a5a">
+      <segment state="translated">
+        <source>Open a `<mrk id="m1" translate="no">.ps1</mrk>`, `<mrk id="m2" translate="no">.psm1</mrk>` or `<mrk id="m3" translate="no">.psd1</mrk>` file. You get completion, navigation and the findings of PSScriptAnalyzer in the **Error List**. The right-click menu of the editor also has **Show PowerShell Help** and **Expand PowerShell Aliases**.</source>
+        <target>`<mrk id="m1" translate="no">.ps1</mrk>`, `<mrk id="m2" translate="no">.psm1</mrk>` 또는 `<mrk id="m3" translate="no">.psd1</mrk>` 파일을 여세요. 자동 완성, 탐색, **오류 목록**에 표시되는 PSScriptAnalyzer의 검사 결과를 사용할 수 있습니다. 편집기의 오른쪽 클릭 메뉴에는 **Show PowerShell Help**와 **Expand PowerShell Aliases**도 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-279068772a58" name="write-a-script/af2ccdafbdff" its:tool="Claude Sonnet 5.6" lx:written="6f4ed711af76">
+      <segment state="translated">
+        <source>**Format Document** follows the style and the options in **Tools &gt; Options &gt; PowerShell**. The same page has the arguments of your scripts and the settings file of PSScriptAnalyzer.</source>
+        <target>**Format Document**는 **도구 &gt; 옵션 &gt; PowerShell**의 스타일과 옵션을 따릅니다. 같은 페이지에 스크립트의 인수와 PSScriptAnalyzer의 설정 파일도 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-bd4445abc61a" name="#run-and-debug" its:tool="Claude Sonnet 5.6" lx:written="9c9c76cf8328">
+      <segment state="translated">
+        <source>Run and debug</source>
+        <target>실행 및 디버그</target>
+      </segment>
+    </unit>
+    <unit id="u-f8f6a72f9a1f" name="run-and-debug/06be522394d5" its:tool="Claude Sonnet 5.6" lx:written="17b4bf5d122b">
+      <segment state="translated">
+        <source>**Debug &gt; Run PowerShell Script** runs the script in the terminal.</source>
+        <target>**디버그 &gt; Run PowerShell Script**는 터미널에서 스크립트를 실행합니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-040ad35524ff" name="run-and-debug/5bef3b07acb8" its:tool="Claude Sonnet 5.6" lx:written="294c851f2b90">
+      <segment state="translated">
+        <source>**F8** runs the selected lines.</source>
+        <target>**F8**은 선택한 줄을 실행합니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-8b4011bfb323" name="run-and-debug/e199af3b3350" its:tool="Claude Sonnet 5.6" lx:written="2c2bcdbd7d52">
+      <segment state="translated">
+        <source>**Debug &gt; Debug PowerShell Script** debugs it. The script runs in a PowerShell console in the terminal, where you can type commands while it is paused.</source>
+        <target>**디버그 &gt; Debug PowerShell Script**는 스크립트를 디버그합니다. 스크립트는 터미널의 PowerShell 콘솔에서 실행되며, 일시 중지된 동안 거기에 명령을 입력할 수 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-5271ee2f73eb" name="#pester-tests" its:tool="Claude Sonnet 5.6" lx:written="c425480bbc12">
+      <segment state="translated">
+        <source>Pester tests</source>
+        <target>Pester 테스트</target>
+      </segment>
+    </unit>
+    <unit id="u-83bcd3e3ef72" name="pester-tests/b9aba5a802d8" its:tool="Claude Sonnet 5.6" lx:written="58c095cdbbbc">
+      <segment state="translated">
+        <source>In a file named `<mrk id="m1" translate="no">*.Tests.ps1</mrk>`, **Run Pester Tests** runs the `<mrk id="m2" translate="no">Describe</mrk>`, `<mrk id="m3" translate="no">Context</mrk>` or `<mrk id="m4" translate="no">It</mrk>` block at the caret, or the whole file. **Debug Pester Tests** does the same in the debugger. Both need Pester 5 or later.</source>
+        <target>`<mrk id="m1" translate="no">*.Tests.ps1</mrk>`라는 이름의 파일에서 **Run Pester Tests**는 캐럿 위치의 `<mrk id="m2" translate="no">Describe</mrk>`, `<mrk id="m3" translate="no">Context</mrk>` 또는 `<mrk id="m4" translate="no">It</mrk>` 블록이나 파일 전체를 실행합니다. **Debug Pester Tests**는 같은 작업을 디버거에서 수행합니다. 둘 다 Pester 5 이상이 필요합니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="af244c12133f">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>시험한 내용</target>
+      </segment>
+    </unit>
+    <unit id="u-ac6cbf89cbf3" name="what-was-tried/9a41389cc3d8" its:tool="Claude Sonnet 5.6" lx:written="7beca5857dcf">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64) and saw completion in a `<mrk id="m2" translate="no">.ps1</mrk>` file with PowerShell installed. Debugging and Pester tests were not tried with this release. I have not tried this AddIn.</source>
+        <target>개발자들은 Ubuntu(ARM64)의 OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>에서 추가 기능 관리자로 이 추가 기능을 설치했고, PowerShell이 설치된 상태에서 `<mrk id="m2" translate="no">.ps1</mrk>` 파일의 자동 완성을 확인했습니다. 이 릴리스에서는 디버깅과 Pester 테스트를 시험하지 않았습니다. 저는 이 추가 기능을 시험하지 않았습니다.</target>
       </segment>
     </unit>
   </file>
@@ -16031,6 +16347,134 @@
       <segment state="translated">
         <source>Signing with a real certificate of Apple's was tried once in **Sign Mac Application**. The certificate worked, but macOS refused the application, because it had a folder with a dot in its name beside the program. Apple's check was not tried from this window or from **Publish…**.</source>
         <target>실제 Apple 인증서로의 서명은 **Mac 응용 프로그램 서명**에서 한 번 시험했습니다. 인증서는 작동했지만, 프로그램 옆에 이름에 점이 있는 폴더가 있어 macOS가 애플리케이션을 거부했습니다. Apple의 확인은 이 창이나 **게시…**에서 시험하지 않았습니다.</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-30995c6f9b76" original="../../manual/python.md">
+    <unit id="u-1e073c384520" name="#python" its:tool="Claude Sonnet 5.6" lx:written="18885f27b5af">
+      <segment state="translated">
+        <source>Python</source>
+        <target>Python</target>
+      </segment>
+    </unit>
+    <unit id="u-09fd152b09b2" name="python/092ab184d113" its:tool="Claude Sonnet 5.6" lx:written="0f9862840f05">
+      <segment state="translated">
+        <source>The Python AddIn adds completion, checks, running, debugging and tests for Python files and projects.</source>
+        <target>Python 추가 기능은 Python 파일과 프로젝트에 자동 완성, 검사, 실행, 디버깅, 테스트 기능을 추가합니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-a20f79c32ccf" name="python/c22538071194" its:tool="Claude Sonnet 5.6" lx:written="3c8eb6a4e5fa">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**새 기능이며 미리 보기입니다.** 이 추가 기능은 [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk>의 릴리스 `<mrk id="m1" translate="no">v6.0.2</mrk>`에 포함되어 있으며 OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> 이상에서 작동합니다. [별도 추가 기능](extra-<mrk id="m4" translate="no">addins.md</mrk>)의 설명대로 **추가 기능 관리자**에서 설치하세요.</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="ee52d385bf40">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>필요한 항목</target>
+      </segment>
+    </unit>
+    <unit id="u-d39c91558e66" name="what-you-need/5d008d5eda05" its:tool="Claude Sonnet 5.6" lx:written="9d8460c1f9bc">
+      <segment state="translated">
+        <source>The AddIn does not contain Python or its tools. Install them yourself:</source>
+        <target>추가 기능에는 Python이나 관련 도구가 포함되어 있지 않습니다. 직접 설치하세요.</target>
+      </segment>
+    </unit>
+    <unit id="u-9402c1ae74c9" name="what-you-need/6fad5d9fcc00" its:tool="Claude Sonnet 5.6" lx:written="6fad5d9fcc00">
+      <segment state="translated">
+        <source>**Python.**</source>
+        <target>**Python.**</target>
+      </segment>
+    </unit>
+    <unit id="u-e6e270cb51b1" name="what-you-need/0cf5ae3992f5" its:tool="Claude Sonnet 5.6" lx:written="f66074cce07c">
+      <segment state="translated">
+        <source>**ty**, for completion, type checks and navigation: `uv tool install ty`. Without it a Python file is colored, and the **Error List** says that ty is needed.</source>
+        <target>**ty**: 자동 완성, 형식 검사, 탐색에 사용합니다. `uv tool install ty`. 없으면 Python 파일은 색만 표시되고 **오류 목록**에 ty가 필요하다고 표시됩니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-4123eed0b474" name="what-you-need/b7f8d089d6d2" its:tool="Claude Sonnet 5.6" lx:written="52dc1dbd859c">
+      <segment state="translated">
+        <source>**Ruff**, for lint fixes and formatting. Without it, ty works alone and nothing says that Ruff is missing.</source>
+        <target>**Ruff**: lint 수정과 서식 지정에 사용합니다. 없으면 ty만 작동하며 Ruff가 없다는 안내는 나오지 않습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-fb87c80a4507" name="what-you-need/9f34a2ff2c11" its:tool="Claude Sonnet 5.6" lx:written="7c05897d32d9">
+      <segment state="translated">
+        <source>**debugpy**, for debugging, installed in the Python that runs your program: `python <mrk id="m1" translate="no">-m</mrk> pip install debugpy`.</source>
+        <target>**debugpy**: 디버깅에 사용하며, 프로그램을 실행하는 Python에 설치합니다. `python <mrk id="m1" translate="no">-m</mrk> pip install debugpy`.</target>
+      </segment>
+    </unit>
+    <unit id="u-420677089317" name="what-you-need/4ff1c9a2b3b0" its:tool="Claude Sonnet 5.6" lx:written="a59840ab5ed8">
+      <segment state="translated">
+        <source>**pytest**, for tests.</source>
+        <target>**pytest**: 테스트에 사용합니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-1095f947b4b5" name="what-you-need/bb5579df9ab8" its:tool="Claude Sonnet 5.6" lx:written="4f7f4df69fda">
+      <segment state="translated">
+        <source>OpenDevelop uses the virtual environment (`<mrk id="m1" translate="no">.venv</mrk>` or `<mrk id="m2" translate="no">venv</mrk>`) beside your file or above it, and otherwise `<mrk id="m3" translate="no">python3</mrk>` on the `<mrk id="m4" translate="no">PATH</mrk>`. Choose another one in **Tools &gt; Options &gt; Python**.</source>
+        <target>OpenDevelop은 파일 옆이나 상위에 있는 가상 환경(`<mrk id="m1" translate="no">.venv</mrk>` 또는 `<mrk id="m2" translate="no">venv</mrk>`)을 사용하고, 없으면 `<mrk id="m4" translate="no">PATH</mrk>`의 `<mrk id="m3" translate="no">python3</mrk>`을 사용합니다. 다른 것은 **도구 &gt; 옵션 &gt; Python**에서 선택하세요.</target>
+      </segment>
+    </unit>
+    <unit id="u-16095297c96a" name="#run-and-debug-a-file" its:tool="Claude Sonnet 5.6" lx:written="5fd1bd34484a">
+      <segment state="translated">
+        <source>Run and debug a file</source>
+        <target>파일 실행 및 디버그</target>
+      </segment>
+    </unit>
+    <unit id="u-62365c2ecb32" name="run-and-debug-a-file/aed08f536f70" its:tool="Claude Sonnet 5.6" lx:written="e44eb36795cc">
+      <segment state="translated">
+        <source>Open a `<mrk id="m1" translate="no">.py</mrk>` file and choose **Debug &gt; Run Python File** to run it in the terminal, or **Debug &gt; Debug Python File** to debug it with breakpoints, stepping, **Call Stack**, **Locals** and **Watch**. Both are also in the right-click menu of the editor.</source>
+        <target>`<mrk id="m1" translate="no">.py</mrk>` 파일을 열고 **디버그 &gt; Run Python File**을 선택하면 터미널에서 실행되고, **디버그 &gt; Debug Python File**을 선택하면 중단점, 단계별 실행, **호출 스택**, **지역 변수**, **조사식**으로 디버그할 수 있습니다. 둘 다 편집기의 오른쪽 클릭 메뉴에도 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-420b290fc21f" name="run-and-debug-a-file/2072238c32e9" its:tool="Claude Sonnet 5.6" lx:written="4fa988bdb142">
+      <segment state="translated">
+        <source>**Debug &gt; Attach to debugpy...** connects to a program that you started with `python <mrk id="m1" translate="no">-m</mrk> debugpy <mrk id="m2" translate="no">--listen</mrk> 5678 <mrk id="m3" translate="no">app.py</mrk>`.</source>
+        <target>**디버그 &gt; Attach to debugpy...**는 `python <mrk id="m1" translate="no">-m</mrk> debugpy <mrk id="m2" translate="no">--listen</mrk> 5678 <mrk id="m3" translate="no">app.py</mrk>`로 시작한 프로그램에 연결합니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-5e96f8e07345" name="run-and-debug-a-file/39ec6ac24415" its:tool="Claude Sonnet 5.6" lx:written="c1443a61609f">
+      <segment state="translated">
+        <source>The page **Tools &gt; Options &gt; Python** holds the interpreter, the arguments of your program, **Just My Code**, where the output goes, and whether the packages of a project are installed when it opens.</source>
+        <target>**도구 &gt; 옵션 &gt; Python** 페이지에는 인터프리터, 프로그램 인수, **Just My Code**, 출력 위치, 프로젝트를 열 때 패키지를 설치할지 여부가 있습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-753080656002" name="#projects" its:tool="Claude Sonnet 5.6" lx:written="f05481bea1dd">
+      <segment state="translated">
+        <source>Projects</source>
+        <target>프로젝트</target>
+      </segment>
+    </unit>
+    <unit id="u-f67a1a91fa3d" name="projects/7298418c0bfd" its:tool="Claude Sonnet 5.6" lx:written="53cefa09e2b9">
+      <segment state="translated">
+        <source>The New Project window has a **Python Application** template. It makes a `<mrk id="m1" translate="no">.pyproj</mrk>` project with a `<mrk id="m2" translate="no">main.py</mrk>`. **F5** debugs it, and **Ctrl+F5** runs it. In the **Project** menu, **Create Python Environment** makes a virtual environment, and **Select Python Interpreter** chooses the interpreter of the project.</source>
+        <target>새 프로젝트 창에는 **Python Application** 템플릿이 있습니다. `<mrk id="m2" translate="no">main.py</mrk>`가 있는 `<mrk id="m1" translate="no">.pyproj</mrk>` 프로젝트를 만듭니다. **F5**는 디버그하고 **Ctrl+F5**는 실행합니다. **프로젝트** 메뉴에서 **Create Python Environment**는 가상 환경을 만들고, **Select Python Interpreter**는 프로젝트의 인터프리터를 선택합니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-8ab5b494baf4" name="#tests" its:tool="Claude Sonnet 5.6" lx:written="bc19d3b3c9e4">
+      <segment state="translated">
+        <source>Tests</source>
+        <target>테스트</target>
+      </segment>
+    </unit>
+    <unit id="u-dcb3f485dd67" name="tests/ee3c87279e73" its:tool="Claude Sonnet 5.6" lx:written="c7f80f366149">
+      <segment state="translated">
+        <source>The **Unit Tests** pad lists the pytest tests of Python projects, and of folders that have a pytest or Python project file. See [Unit testing](unit-<mrk id="m1" translate="no">testing.md</mrk>).</source>
+        <target>**단위 테스트** 패널에는 Python 프로젝트와 pytest 또는 Python 프로젝트 파일이 있는 폴더의 pytest 테스트가 나열됩니다. [단위 테스트](unit-<mrk id="m1" translate="no">testing.md</mrk>)를 참조하세요.</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="af244c12133f">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>시험한 내용</target>
+      </segment>
+    </unit>
+    <unit id="u-e3290d8feb0e" name="what-was-tried/934ce435ac87" its:tool="Claude Sonnet 5.6" lx:written="daf5e8004898">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64). A `<mrk id="m2" translate="no">.py</mrk>` file opened in colors, and without ty the **Error List** asked for it. Completion, debugging, tests and the `<mrk id="m3" translate="no">.pyproj</mrk>` template were not tried with this release. I have not tried this AddIn.</source>
+        <target>개발자들은 Ubuntu(ARM64)의 OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk>에서 추가 기능 관리자로 이 추가 기능을 설치했습니다. `<mrk id="m2" translate="no">.py</mrk>` 파일이 색이 표시된 상태로 열렸고, ty가 없을 때 **오류 목록**에서 설치를 요청했습니다. 이 릴리스에서는 자동 완성, 디버깅, 테스트, `<mrk id="m3" translate="no">.pyproj</mrk>` 템플릿을 시험하지 않았습니다. 저는 이 추가 기능을 시험하지 않았습니다.</target>
       </segment>
     </unit>
   </file>
@@ -20049,6 +20493,30 @@
       <segment state="translated">
         <source>The browser starts with a new, empty profile, so you are not signed in to any site there. Edge opens as a guest, because it otherwise signs in with the work account of Windows and synchronizes your data. OpenDevelop deletes the profile when debugging ends. I read this in the code and have not tried it.</source>
         <target>브라우저는 새 빈 프로필로 시작하므로 어떤 사이트에도 로그인되어 있지 않습니다. Edge는 그렇지 않으면 Windows의 회사 계정으로 로그인해 데이터를 동기화하므로 게스트로 열립니다. 디버깅이 끝나면 OpenDevelop이 프로필을 삭제합니다. 코드에서 읽은 내용이며 시험하지는 않았습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u-bd68584d109d" name="#debug-in-firefox" its:tool="Claude Sonnet 5.6" lx:written="76c652306246">
+      <segment state="translated">
+        <source>Debug in Firefox</source>
+        <target>Firefox에서 디버그</target>
+      </segment>
+    </unit>
+    <unit id="u-3b514e99024b" name="debug-in-firefox/7f5fc93c485c" its:tool="Claude Sonnet 5.6" lx:written="c667d97d5866">
+      <segment state="translated">
+        <source>The AddIn **Firefox debugger**, from [Extra AddIns](extra-<mrk id="m1" translate="no">addins.md</mrk>), debugs a page in Firefox and in browsers built on it. It needs [<mrk id="m2" translate="no">Node.js</mrk>](https://nodejs.org/). It is for a folder that you opened with its `<mrk id="m3" translate="no">.vscode/launch.json</mrk>` file. Add a configuration with `"<mrk id="m4" translate="no">type</mrk>": "<mrk id="m5" translate="no">firefox</mrk>"` and `"<mrk id="m6" translate="no">request</mrk>": "<mrk id="m7" translate="no">launch</mrk>"`, with `"<mrk id="m8" translate="no">file</mrk>"` for a page on disk, or `"<mrk id="m9" translate="no">url</mrk>"` and `"<mrk id="m10" translate="no">webRoot</mrk>"` for a page from a server. Then choose **Debug &gt; Run**. An `<mrk id="m11" translate="no">attach</mrk>` configuration is not supported. A breakpoint in code that runs while the page loads can be missed the first time. Reload the page.</source>
+        <target>[별도 추가 기능](extra-<mrk id="m1" translate="no">addins.md</mrk>)의 추가 기능 **Firefox debugger**는 Firefox와 Firefox 기반 브라우저에서 페이지를 디버그합니다. [<mrk id="m2" translate="no">Node.js</mrk>](https://nodejs.org/)가 필요합니다. `<mrk id="m3" translate="no">.vscode/launch.json</mrk>` 파일과 함께 연 폴더에서 사용합니다. `"<mrk id="m4" translate="no">type</mrk>": "<mrk id="m5" translate="no">firefox</mrk>"`와 `"<mrk id="m6" translate="no">request</mrk>": "<mrk id="m7" translate="no">launch</mrk>"`가 있는 구성을 추가하고, 디스크의 페이지에는 `"<mrk id="m8" translate="no">file</mrk>"`을, 서버의 페이지에는 `"<mrk id="m9" translate="no">url</mrk>"`과 `"<mrk id="m10" translate="no">webRoot</mrk>"`를 지정하세요. 그런 다음 **디버그 &gt; 실행**을 선택하세요. `<mrk id="m11" translate="no">attach</mrk>` 구성은 지원되지 않습니다. 페이지를 로드하는 동안 실행되는 코드의 중단점은 처음에는 놓칠 수 있습니다. 페이지를 다시 로드하세요.</target>
+      </segment>
+    </unit>
+    <unit id="u-2c818f8ca244" name="debug-in-firefox/a82cfa9b2ac8" its:tool="Claude Sonnet 5.6" lx:written="7e1e6bfa0fca">
+      <segment state="translated">
+        <source>On Ubuntu, Firefox is a snap and cannot read the temporary profile. Debugging then ends with "connect ECONNREFUSED" and Firefox stays open. Set `"<mrk id="m1" translate="no">tmpDir</mrk>"` in the configuration to a folder in your workspace.</source>
+        <target>Ubuntu에서 Firefox는 snap이므로 임시 프로필을 읽을 수 없습니다. 그러면 디버깅이 "connect ECONNREFUSED"로 끝나고 Firefox는 열린 채로 남습니다. 구성의 `"<mrk id="m1" translate="no">tmpDir</mrk>"`를 작업 영역 안의 폴더로 설정하세요.</target>
+      </segment>
+    </unit>
+    <unit id="u-3b70f45bd44b" name="debug-in-firefox/122920ff7fa1" its:tool="Claude Sonnet 5.6" lx:written="46b49fdf3c5f">
+      <segment state="translated">
+        <source>The developers debugged a page with an earlier build on macOS with Zen. I have not tried it.</source>
+        <target>개발자들은 macOS의 Zen에서 이전 빌드로 페이지를 디버그했습니다. 저는 시험하지 않았습니다.</target>
       </segment>
     </unit>
     <unit id="u-4202cdf916d9" name="#editing-the-files-of-a-web-project" its:tool="Claude Sonnet 5.6" lx:written="d5d0d31c95a7">

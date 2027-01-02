@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/) startar en uppsättning tjänster från ett C#-projekt, **AppHost**. Aspire-tillägget skapar sådana appar och kör dem från OpenDevelop, med ditt eget kommandoradsverktyg `aspire`.
 
-Det här är inte utgivet än. Tillägget finns i lagringsplatsen [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) och listas inte i Tilläggshanteraren. Det kräver OpenDevelop 6.0.0 eller senare.
+> **Nytt och i förhandsversion.** Tillägget ingår i utgåva `v6.0.2` av [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) och fungerar med OpenDevelop 6.0.0 och senare. Installera det från **Tilläggshanteraren**, enligt beskrivningen i [Extra tillägg](extra-addins.md).
 
 ## Vad du behöver {#what-you-need}
 

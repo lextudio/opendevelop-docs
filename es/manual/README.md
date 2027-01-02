@@ -47,6 +47,9 @@ de referencia reúnen datos para consultar.
 - [Proyectos de F#](fsharp.md): qué funciona en F#, el orden de los archivos, scripts, pruebas y depuración.
 - [Visual Basic y F# con WPF y Windows Forms](vb-fsharp-desktop.md): plantillas, el diseñador y una limitación de la compilación.
 - [Proyectos de C++](cpp-projects.md): qué instalar en Windows y qué significan los mensajes de error.
+- [Python](python.md): finalización de código, ejecución, depuración y pruebas para Python (complemento en versión preliminar).
+- [PowerShell](powershell.md): escribir, ejecutar y depurar scripts y pruebas de Pester (complemento en versión preliminar).
+- [Diseñador de .NET MAUI](maui-designer.md): diseñar páginas MAUI en macOS, Windows y Linux (complemento en versión preliminar).
 
 ### Compilar, ejecutar y probar {#build-run-and-test}
 

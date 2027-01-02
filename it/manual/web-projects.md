@@ -77,6 +77,14 @@ Il debug del codice della pagina avviene in Chrome, Edge o Chromium. Arc non è 
 
 Il browser si avvia con un profilo nuovo e vuoto, quindi lì non hai effettuato l'accesso a nessun sito. Edge si apre come ospite, perché altrimenti accede con l'account di lavoro di Windows e sincronizza i tuoi dati. OpenDevelop elimina il profilo quando il debug termina. L'ho letto nel codice e non l'ho provato.
 
+## Debug in Firefox {#debug-in-firefox}
+
+Il componente aggiuntivo **Debugger di Firefox**, da [Componenti aggiuntivi extra](extra-addins.md), esegue il debug di una pagina in Firefox e nei browser basati su di esso. Richiede [Node.js](https://nodejs.org/). Serve per una cartella che hai aperto con il suo file `.vscode/launch.json`. Aggiungi una configurazione con `"type": "firefox"` e `"request": "launch"`, con `"file"` per una pagina su disco, oppure `"url"` e `"webRoot"` per una pagina di un server. Poi scegli **Debug > Esegui**. Una configurazione `attach` non è supportata. Un punto di interruzione nel codice eseguito durante il caricamento della pagina può essere mancato la prima volta. Ricarica la pagina.
+
+Su Ubuntu, Firefox è uno snap e non può leggere il profilo temporaneo. Il debug termina allora con "connect ECONNREFUSED" e Firefox resta aperto. Imposta `"tmpDir"` nella configurazione su una cartella nella tua area di lavoro.
+
+Gli sviluppatori hanno eseguito il debug di una pagina con una build precedente su macOS con Zen. Io non l'ho provato.
+
 ## Modificare i file di un progetto web {#editing-the-files-of-a-web-project}
 
 L'editor colora i file `.razor` come Razor, i file `.razor.css` come CSS e i file `.cs` come C#. Il completamento del codice nei file `.razor` e `.cshtml` e Hot Reload di un'app web in esecuzione non sono stati provati per questa pagina.

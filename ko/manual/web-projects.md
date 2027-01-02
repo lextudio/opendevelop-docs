@@ -77,6 +77,14 @@ IDE에서 단계를 따라가려면 따라 하기를 사용하세요: [첫 번�
 
 브라우저는 새 빈 프로필로 시작하므로 어떤 사이트에도 로그인되어 있지 않습니다. Edge는 그렇지 않으면 Windows의 회사 계정으로 로그인해 데이터를 동기화하므로 게스트로 열립니다. 디버깅이 끝나면 OpenDevelop이 프로필을 삭제합니다. 코드에서 읽은 내용이며 시험하지는 않았습니다.
 
+## Firefox에서 디버그 {#debug-in-firefox}
+
+[별도 추가 기능](extra-addins.md)의 추가 기능 **Firefox debugger**는 Firefox와 Firefox 기반 브라우저에서 페이지를 디버그합니다. [Node.js](https://nodejs.org/)가 필요합니다. `.vscode/launch.json` 파일과 함께 연 폴더에서 사용합니다. `"type": "firefox"`와 `"request": "launch"`가 있는 구성을 추가하고, 디스크의 페이지에는 `"file"`을, 서버의 페이지에는 `"url"`과 `"webRoot"`를 지정하세요. 그런 다음 **디버그 > 실행**을 선택하세요. `attach` 구성은 지원되지 않습니다. 페이지를 로드하는 동안 실행되는 코드의 중단점은 처음에는 놓칠 수 있습니다. 페이지를 다시 로드하세요.
+
+Ubuntu에서 Firefox는 snap이므로 임시 프로필을 읽을 수 없습니다. 그러면 디버깅이 "connect ECONNREFUSED"로 끝나고 Firefox는 열린 채로 남습니다. 구성의 `"tmpDir"`를 작업 영역 안의 폴더로 설정하세요.
+
+개발자들은 macOS의 Zen에서 이전 빌드로 페이지를 디버그했습니다. 저는 시험하지 않았습니다.
+
 ## 웹 프로젝트의 파일 편집 {#editing-the-files-of-a-web-project}
 
 편집기는 `.razor` 파일을 Razor로, `.razor.css` 파일을 CSS로, `.cs` 파일을 C#으로 색을 입힙니다. `.razor`와 `.cshtml` 파일 안의 코드 완성과 실행 중인 웹 앱의 Hot Reload는 이 페이지를 위해 시험하지 않았습니다.

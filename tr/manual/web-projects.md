@@ -77,6 +77,14 @@ Sayfanın kendi kodunda Chrome, Edge veya Chromium'da hata ayıklanır. Arc dest
 
 Tarayıcı yeni, boş bir profille başlar; bu yüzden orada hiçbir sitede oturumunuz açık değildir. Edge konuk olarak açılır, çünkü aksi halde Windows'un iş hesabıyla oturum açar ve verilerinizi eşitler. OpenDevelop, hata ayıklama bitince profili siler. Bunu kodda okudum, denemedim.
 
+## Firefox'ta hata ayıklama {#debug-in-firefox}
+
+[Ek eklentiler](extra-addins.md) arasındaki **Firefox debugger** eklentisi, Firefox'ta ve onun üzerine kurulu tarayıcılarda bir sayfada hata ayıklar. [Node.js](https://nodejs.org/) gerektirir. `.vscode/launch.json` dosyasıyla açtığınız bir klasör içindir. `"type": "firefox"` ve `"request": "launch"` içeren, diskteki bir sayfa için `"file"`, sunucudan gelen bir sayfa için `"url"` ve `"webRoot"` içeren bir yapılandırma ekleyin. Sonra **Hata Ayıklama > Çalıştır**'ı seçin. `attach` yapılandırması desteklenmez. Sayfa yüklenirken çalışan koddaki bir kesme noktası ilk seferde kaçırılabilir. Sayfayı yeniden yükleyin.
+
+Ubuntu'da Firefox bir snap'tir ve geçici profili okuyamaz. Hata ayıklama o zaman "connect ECONNREFUSED" ile sona erer ve Firefox açık kalır. Yapılandırmadaki `"tmpDir"` değerini çalışma alanınızdaki bir klasöre ayarlayın.
+
+Geliştiriciler macOS'ta Zen ile daha eski bir derlemeyle bir sayfada hata ayıkladı. Ben denemedim.
+
 ## Web projesinin dosyalarını düzenleme {#editing-the-files-of-a-web-project}
 
 Düzenleyici `.razor` dosyalarını Razor, `.razor.css` dosyalarını CSS ve `.cs` dosyalarını C# olarak renklendirir. `.razor` ve `.cshtml` dosyaları içinde kod tamamlama ve çalışan bir web uygulamasının Çalışırken Yeniden Yüklemesi bu sayfa için denenmedi.

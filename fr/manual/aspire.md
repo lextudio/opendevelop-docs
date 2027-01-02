@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/) démarre un ensemble de services à partir d'un seul projet C#, l'**AppHost**. L'AddIn Aspire crée de telles applications et les exécute depuis OpenDevelop, avec votre propre outil en ligne de commande `aspire`.
 
-Ceci n'est pas encore publié. L'AddIn se trouve dans le dépôt [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) et n'est pas répertorié dans le Gestionnaire d'AddIns. Il nécessite OpenDevelop 6.0.0 ou plus récent.
+> **Nouveau et en préversion.** L'AddIn fait partie de la release `v6.0.2` de [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) et fonctionne avec OpenDevelop 6.0.0 et version ultérieure. Installez-le depuis le **Gestionnaire d'AddIns**, comme le décrit [AddIns supplémentaires](extra-addins.md).
 
 ## Ce qu'il vous faut {#what-you-need}
 

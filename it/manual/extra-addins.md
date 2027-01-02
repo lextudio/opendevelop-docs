@@ -12,13 +12,13 @@ OpenDevelop 6.0 considera attendibile `lextudio/opendevelop-addins` senza config
 2. Seleziona un componente aggiuntivo in **Disponibili** e scegli **Installa**. Non compare alcuna finestra di conferma.
 3. Riavvia OpenDevelop. Il componente aggiuntivo viene caricato dopo il riavvio.
 
-Il gestore offre la release più recente del repository. Se ne mostra ancora una più vecchia, scegli **Aggiorna**: l'elenco può provenire da una visita precedente.
+Il gestore offre la release più recente del repository. Se ne mostra ancora una più vecchia, o non mostra un nuovo componente aggiuntivo, scegli **Aggiorna**: l'elenco può provenire da una visita precedente.
 
-La release attuale è `v6.0.1`. È la prima release stabile di questi componenti aggiuntivi e funziona con OpenDevelop 6.0.0 e versioni successive. Le sue [note di rilascio](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) elencano le modifiche e i problemi noti.
+La release attuale è `v6.0.2` e funziona con OpenDevelop 6.0.0 e versioni successive. Aggiunge nove componenti aggiuntivi: Python, PowerShell, il debugger di Firefox, il designer .NET MAUI, Aspire, Azure Functions, AWS Lambda, Google Cloud e Copilot CLI for Chat. Gli altri componenti aggiuntivi sono gli stessi della `v6.0.1`. Le note di rilascio della [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) e della [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) elencano le modifiche e i problemi noti.
 
 Un componente aggiuntivo che non supporta il tuo sistema non viene installato. Su macOS, **C++ Binding** mostra "Cpp Binding cannot be installed here: it supports only windows, and this is macos." Nemmeno **File Type Registerer** viene installato su macOS.
 
-I 20 componenti aggiuntivi di `v6.0.1` sono insieme un download di circa 240 MB. Il designer per Uno e WinUI ne occupa 117 MB, e Stride Game Studio 70 MB.
+I 29 componenti aggiuntivi di `v6.0.2` sono insieme un download di circa 330 MB. Il designer per Uno e WinUI ne occupa 117 MB, il designer .NET MAUI 87 MB e Stride Game Studio 70 MB.
 
 ## I componenti aggiuntivi {#the-addins}
 
@@ -26,6 +26,11 @@ Ho installato 14 componenti aggiuntivi di `v6.0.1` in OpenDevelop 6.0.1 su macOS
 
 | Componente aggiuntivo | Che cosa fa | Dove si trova | Che cosa si è visto |
 |---|---|---|---|
+| [Python](python.md) | Completamento, esecuzione, debug e test per Python | Aprire un file `.py` | I colori e il messaggio su ty |
+| [PowerShell](powershell.md) | Completamento, esecuzione e debug di script | Aprire un file `.ps1` | Il completamento funziona |
+| [Debugger di Firefox](web-projects.md#debug-in-firefox) | Esegue il debug di pagine in Firefox | Una configurazione `launch.json` di tipo `firefox` | Viene offerto per una cartella |
+| [Designer .NET MAUI](maui-designer.md) | Progetta pagine MAUI | Aprire un file `.xaml` di MAUI | Funziona, con lacune |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Aggiunge GitHub Copilot a Chat | **Visualizza > Chat** | È elencato come agente |
 | HTTP Client | Invia richieste dai file `.http` | **Strumenti > HTTP Client** | Funziona |
 | Resource Editor | Modifica i file `.resx` | Apri un file `.resx` | Funziona |
 | Toolkit per espressioni regolari | Prova le espressioni regolari | **Strumenti > Toolkit per espressioni regolari** | Funziona |
@@ -38,10 +43,10 @@ Ho installato 14 componenti aggiuntivi di `v6.0.1` in OpenDevelop 6.0.1 su macOS
 | Profiler | Registra profili di CPU e allocazioni | **Analisi > Profiler** | Funziona, con lacune |
 | Code Coverage | Mostra quale codice è stato eseguito dai test | **Analisi > Test > Esegui tutti i test con code coverage** | Funziona, con lacune |
 | Container Manager | Elenca contenitori e immagini | **Visualizza > Contenitori** | In parte |
-| [Google Cloud](google-cloud.md) | Mostra `gcloud`, i servizi e i log di Cloud Run, e distribuisce su Cloud Run | **Strumenti > Google Cloud** | Si apre (non ancora rilasciato) |
-| [AWS Lambda](aws-lambda.md) | Mostra `aws`, le funzioni Lambda e i log, e distribuisce su Lambda | **Strumenti > AWS Lambda** | Si apre (non ancora rilasciato) |
-| [Azure Functions](azure-functions.md) | Crea ed esegue in locale progetti Azure Functions | **Strumenti > Azure Functions** | Si apre (non ancora rilasciato) |
-| [Aspire](aspire.md) | Crea app Aspire, esegue l'AppHost e collega il debugger | **Strumenti > Aspire** | Funziona, con lacune (non ancora rilasciato) |
+| [Google Cloud](google-cloud.md) | Mostra `gcloud`, i servizi e i log di Cloud Run, e distribuisce su Cloud Run | **Strumenti > Google Cloud...** | Si apre |
+| [AWS Lambda](aws-lambda.md) | Mostra `aws`, le funzioni Lambda e i log, e distribuisce su Lambda | **Strumenti > AWS Lambda...** | Si apre |
+| [Azure Functions](azure-functions.md) | Crea ed esegue in locale progetti Azure Functions | **Strumenti > Azure Functions...** | Si apre |
+| [Aspire](aspire.md) | Crea app Aspire, esegue l'AppHost e collega il debugger | **Strumenti > Aspire...** | Funziona, con lacune |
 | Database Explorer | Esplora le connessioni ai database | **Visualizza > Esplora database** | Il riquadro si apre |
 | Code Quality | Mostra matrici delle dipendenze tra assembly | **Analisi > Analizza qualità del codice** | Si apre |
 | Icon Editor | Modifica i file `.ico` | Apri un file `.ico` | Funziona su Windows; `v6.0.1` mostra un'icona anche su macOS |
@@ -50,6 +55,8 @@ Ho installato 14 componenti aggiuntivi di `v6.0.1` in OpenDevelop 6.0.1 su macOS
 | [Reporting](#report-designer) | Progetta report | Apri un file `.srd` | Funziona su Windows, con lacune; `v6.0.1` ne apre uno su macOS |
 | [Stride Game Studio](#stride-game-studio) | Ospita gli editor di asset e scene di Stride | Apri il file `.sdpkg` di un gioco Stride | Funziona, con lacune |
 | [C++ Binding](cpp-projects.md) | Apre e compila progetti C++ | Apri un file `.vcxproj` | Funziona su Windows, con lacune. Solo Windows |
+
+Per i nove componenti aggiuntivi nuovi della `v6.0.2`, gli sviluppatori li hanno installati tutti e nove con Gestione componenti aggiuntivi in OpenDevelop 6.0.2 su Ubuntu (ARM64). Tutti sono stati elencati e caricati. L'ultima colonna dice che cosa si è visto. Le pagine dei componenti aggiuntivi dicono di più.
 
 ## Note per componente aggiuntivo {#notes-per-addin}
 

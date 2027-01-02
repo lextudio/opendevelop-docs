@@ -2,7 +2,7 @@
 
 Google Cloud eklentisi, Google Cloud komut satırı aracının (`gcloud`) durumunu gösterir, Cloud Run hizmetlerinizi ve günlüklerini listeler ve bir projeyi Cloud Run'a dağıtır. `gcloud` için bir ön uçtur: onu içermez ve asla parola veya belirteç istemez ya da saklamaz.
 
-> **Yeni ve önizleme.** Eklenti [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) deposundadır ve henüz bir yayında yoktur. Yayınlandığında [Ek eklentiler](extra-addins.md) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.
+> **Yeni ve önizleme.** Eklenti, [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) deposunun `v6.0.2` yayınının bir parçasıdır ve OpenDevelop 6.0.0 ve sonrasıyla çalışır. [Ek eklentiler](extra-addins.md) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.
 
 ## Önce gerekenler {#what-you-need-first}
 
@@ -15,6 +15,8 @@ Google Cloud eklentisi, Google Cloud komut satırı aracının (`gcloud`) durumu
 `gcloud` eklentinin bakmadığı bir yerde yüklüyse **Araçlar > Seçenekler > Araçlar > Google Cloud** altında seçin. Sayfa otomatik aramanın ne bulduğunu gösterir. Onu kullanmak için kutuyu boş bırakın. Seçtiğiniz dosya tek başına kullanılır: yoksa Google Cloud penceresi başka bir `gcloud` kullanmak yerine bunu söyler.
 
 ## Hizmetlerinize bakın {#look-at-your-services}
+
+OpenDevelop 6.0.2 ve daha eski sürümlerde pencere, ilk kez açtığınızda eski bir ipucu gösterebilir. OpenDevelop 6.0.3 bunu düzeltir.
 
 1. **Araçlar > Google Cloud...** komutunu seçin. Pencere `gcloud` sürümünü, hesabı, projeyi, bölgeyi ve Application Default Credentials olup olmadığını gösterir.
 2. Hesap yoksa **Sign In (gcloud)...** komutunu seçin. **Terminal** panelinde `gcloud auth login` çalıştırır ve `gcloud` istediği gibi tarayıcıda oturum açarsınız.

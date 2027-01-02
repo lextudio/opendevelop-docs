@@ -2,7 +2,7 @@
 
 Doplněk AWS Lambda ukazuje stav nástroje příkazového řádku AWS (`aws`), uvádí vaše funkce Lambda a jejich protokoly a nasazuje projekt do služby Lambda. Je to rozhraní pro `aws` a pro `dotnet lambda`: neobsahuje ani jeden z nich a nikdy nežádá o heslo, klíč ani token a neukládá je.
 
-> **Novinka ve verzi Preview.** Doplněk je v repozitáři [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) a zatím není v žádném vydání. Až bude, nainstalujte ho ze **Správce doplňků**, jak popisuje stránka [Další doplňky](extra-addins.md).
+> **Novinka ve verzi Preview.** Doplněk je součástí vydání `v6.0.2` repozitáře [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) a funguje s OpenDevelopem 6.0.0 a novějším. Nainstalujte ho ze **Správce doplňků**, jak popisuje stránka [Další doplňky](extra-addins.md).
 
 ## Co nejdřív potřebujete {#what-you-need-first}
 

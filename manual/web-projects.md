@@ -104,6 +104,19 @@ another Chromium browser, set the variable `CHROME_PATH` to its program before y
 The browser starts with a new, empty profile, so you are not signed in to any site there. Edge opens as a guest, because it otherwise signs in with the work account of Windows and synchronizes your data. OpenDevelop deletes the profile when debugging ends.
 I read this in the code and have not tried it.
 
+## Debug in Firefox {#debug-in-firefox}
+
+The AddIn **Firefox debugger**, from [Extra AddIns](extra-addins.md), debugs a page in Firefox and in browsers built on it. It
+needs [Node.js](https://nodejs.org/). It is for a folder that you opened with its `.vscode/launch.json` file. Add a
+configuration with `"type": "firefox"` and `"request": "launch"`, with `"file"` for a page on disk, or `"url"` and `"webRoot"`
+for a page from a server. Then choose **Debug > Run**. An `attach` configuration is not supported. A breakpoint in code that runs
+while the page loads can be missed the first time. Reload the page.
+
+On Ubuntu, Firefox is a snap and cannot read the temporary profile. Debugging then ends with "connect ECONNREFUSED" and Firefox
+stays open. Set `"tmpDir"` in the configuration to a folder in your workspace.
+
+The developers debugged a page with an earlier build on macOS with Zen. I have not tried it.
+
 ## Editing the files of a web project {#editing-the-files-of-a-web-project}
 
 The editor colors `.razor` files as Razor, `.razor.css` files as CSS and `.cs` files as C#. Code completion inside `.razor` and `.cshtml` files and Hot Reload of a

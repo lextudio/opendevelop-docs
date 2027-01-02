@@ -2,7 +2,7 @@
 
 Dodatek Azure Functions tworzy projekty Azure Functions za pomocą Azure Functions Core Tools (`func`), dodaje funkcje, uruchamia je na Twoim komputerze i uruchamia emulator magazynu Azurite. Wszystko działa lokalnie: nie potrzebujesz konta platformy Azure i nic nie jest wdrażane na platformie Azure.
 
-> **Nowość, wersja zapoznawcza.** Dodatek znajduje się w repozytorium [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) i nie jest jeszcze w wydaniu. Gdy się w nim znajdzie, zainstaluj go z **Menedżera dodatków**, jak opisuje strona [Dodatkowe dodatki](extra-addins.md).
+> **Nowość, wersja zapoznawcza.** Dodatek jest częścią wydania `v6.0.2` repozytorium [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) i działa z OpenDevelop 6.0.0 i nowszymi. Zainstaluj go z **Menedżera dodatków**, jak opisuje strona [Dodatkowe dodatki](extra-addins.md).
 
 ## Czego potrzebujesz najpierw {#what-you-need-first}
 

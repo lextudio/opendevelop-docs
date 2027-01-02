@@ -77,6 +77,14 @@ Sivun oman koodin virheenkorjaus tehdään Chromessa, Edgessä tai Chromiumissa.
 
 Selain käynnistyy uudella, tyhjällä profiililla, joten et ole kirjautunut siinä mihinkään sivustoon. Edge avautuu vierastilassa, koska muuten se kirjautuu Windowsin työtilillä ja synkronoi tietosi. OpenDevelop poistaa profiilin, kun virheenkorjaus päättyy. Luin tämän koodista enkä ole kokeillut sitä.
 
+## Virheenkorjaus Firefoxissa {#debug-in-firefox}
+
+Apuohjelma **Firefox debugger**, joka löytyy kohdasta [Ylimääräiset apuohjelmat](extra-addins.md), korjaa sivun virheitä Firefoxissa ja siihen perustuvissa selaimissa. Se tarvitsee [Node.js](https://nodejs.org/):n. Se on tarkoitettu kansiolle, jonka avasit sen `.vscode/launch.json`-tiedoston kanssa. Lisää kokoonpano, jossa on `"type": "firefox"` ja `"request": "launch"`, sekä `"file"` levyllä olevalle sivulle tai `"url"` ja `"webRoot"` palvelimelta tulevalle sivulle. Valitse sitten **Virheenkorjaus > Suorita**. `attach`-kokoonpanoa ei tueta. Keskeytyskohta koodissa, joka suoritetaan sivun latautuessa, voi jäädä ensimmäisellä kerralla huomaamatta. Lataa sivu uudelleen.
+
+Ubuntussa Firefox on snap-paketti eikä voi lukea väliaikaista profiilia. Virheenkorjaus päättyy silloin viestiin "connect ECONNREFUSED" ja Firefox jää auki. Aseta kokoonpanon `"tmpDir"` työtilassasi olevaan kansioon.
+
+Kehittäjät korjasivat sivun virheitä aiemmalla koonnilla macOS:ssä Zen-selaimella. En ole kokeillut sitä.
+
 ## Verkkoprojektin tiedostojen muokkaaminen {#editing-the-files-of-a-web-project}
 
 Editori värittää `.razor`-tiedostot Razorina, `.razor.css`-tiedostot CSS:nä ja `.cs`-tiedostot C#:na. Koodin täydennystä `.razor`- ja `.cshtml`-tiedostoissa sekä käynnissä olevan verkkosovelluksen Hot Reloadia ei kokeiltu tätä sivua varten.

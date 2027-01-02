@@ -47,6 +47,9 @@ pages list facts to look up.
 - [F# projects](fsharp.md): what works in F#, the order of files, scripts, tests and debugging.
 - [Visual Basic and F# with WPF and Windows Forms](vb-fsharp-desktop.md): templates, the designer and a build limit.
 - [C++ projects](cpp-projects.md): what to install on Windows, and what the error messages mean.
+- [Python](python.md): completion, running, debugging and tests for Python (preview AddIn).
+- [PowerShell](powershell.md): write, run and debug scripts and Pester tests (preview AddIn).
+- [.NET MAUI designer](maui-designer.md): design MAUI pages on macOS, Windows and Linux (preview AddIn).
 
 ### Build, run and test {#build-run-and-test}
 

@@ -2,7 +2,7 @@
 
 Suplimentul Google Cloud arată starea instrumentului din linia de comandă Google Cloud (`gcloud`), listează serviciile Cloud Run și jurnalele lor și implementează un proiect în Cloud Run. Este un front-end pentru `gcloud`: nu îl conține și nu cere și nu stochează niciodată o parolă sau un token.
 
-> **Nou și în previzualizare.** Suplimentul se află în depozitul [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) și nu este încă într-o lansare. Instalați-l din **Managerul de suplimente** odată ce va fi, după cum descrie [Suplimente adiționale](extra-addins.md).
+> **Nou și în previzualizare.** Suplimentul face parte din lansarea `v6.0.2` a [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) și funcționează cu OpenDevelop 6.0.0 și mai nou. Instalați-l din **Managerul de suplimente**, după cum descrie [Suplimente adiționale](extra-addins.md).
 
 ## Ce vă trebuie mai întâi {#what-you-need-first}
 
@@ -15,6 +15,8 @@ Suplimentul Google Cloud arată starea instrumentului din linia de comandă Goog
 Dacă `gcloud` este instalat într-un loc unde suplimentul nu caută, alegeți-l în **Instrumente > Opțiuni > Instrumente > Google Cloud**. Pagina arată ce găsește căutarea automată. Lăsați caseta goală pentru a folosi rezultatul. Un fișier pe care îl alegeți este folosit singur: dacă nu există, fereastra Google Cloud spune acest lucru în loc să folosească alt `gcloud`.
 
 ## Examinați serviciile {#look-at-your-services}
+
+Cu OpenDevelop 6.0.2 și versiunile anterioare, fereastra poate arăta o indicație veche când o deschideți prima dată. OpenDevelop 6.0.3 corectează acest lucru.
 
 1. Alegeți **Instrumente > Google Cloud...**. Fereastra arată versiunea `gcloud`, contul, proiectul, regiunea și dacă există Application Default Credentials.
 2. Dacă nu există un cont, alegeți **Sign In (gcloud)...**. Aceasta rulează `gcloud auth login` în panoul **Terminal**, iar dumneavoastră vă conectați în browser, după cum cere `gcloud`.

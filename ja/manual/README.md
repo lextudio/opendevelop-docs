@@ -45,6 +45,9 @@
 - [F# プロジェクト](fsharp.md): F# でできること、ファイルの順序、スクリプト、テスト、デバッグです。
 - [Visual Basic と F# での WPF と Windows フォーム](vb-fsharp-desktop.md): テンプレート、デザイナー、ビルドの制限です。
 - [C++ プロジェクト](cpp-projects.md): Windows にインストールするものと、エラー メッセージの意味です。
+- [Python](python.md): Python の補完、実行、デバッグ、テスト (プレビュー版アドイン)。
+- [PowerShell](powershell.md): スクリプトと Pester テストの作成、実行、デバッグ (プレビュー版アドイン)。
+- [.NET MAUI デザイナー](maui-designer.md): macOS、Windows、Linux で MAUI のページをデザインする (プレビュー版アドイン)。
 
 ### ビルド、実行、テスト {#build-run-and-test}
 

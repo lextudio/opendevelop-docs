@@ -1,6 +1,6 @@
 # Chat a doplňování kódu pomocí AI
 
-Okno Chat je součástí OpenDevelopu. Žádný model umělé inteligence nedodává. Pracuje s nástroji příkazového řádku Codex, Claude Code a OpenCode, které si sami nainstalujete a přihlásíte se do nich. To, co pošlete, i okolní kód, jde do služby nástroje, který používáte, za jejích podmínek.
+Okno Chat je součástí OpenDevelopu. Žádný model umělé inteligence nedodává. Pracuje s nástroji příkazového řádku Codex, Claude Code a OpenCode, které si sami nainstalujete a přihlásíte se do nich. Doplněk [Copilot CLI for Chat](#github-copilot) přidává GitHub Copilot. To, co pošlete, i okolní kód, jde do služby nástroje, který používáte, za jejích podmínek.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Chcete-li kroky provádět přímo v IDE, použijte průvodce: [Nastavte Chat](walkthroughs/set-up-chat.md).
@@ -13,6 +13,10 @@ Otevřete ho pomocí **Zobrazení > Chat**. Můžete zvolit model a u modelů, k
 Agenti mohou číst to, co ví IDE: otevřený dokument včetně neuložených změn, **Seznam chyb**, řešení, zásobník volání a proměnné pozastaveného programu a poslední výsledky testů. Tímto způsobem nemohou spustit sestavení ani testovací běh. To, co agent přečte, jde do služby jeho nástroje, stejně jako vaše zprávy.
 
 Agentům můžete také dát vlastní servery MCP, jednou pro všechny, v části **Nástroje > Možnosti > Nástroje > Servery MCP**. Soubor `.mcp.json` ve složce otevřeného řešení přidá své servery, když [složce důvěřujete](workspace-trust.md). To jsem nezkoušel.
+
+## GitHub Copilot {#github-copilot}
+
+Doplněk **Copilot CLI for Chat** z [dalších doplňků](extra-addins.md) přidává GitHub Copilot CLI k agentům okna Chat. Nainstalujte Copilot CLI 1.0 nebo novější příkazem `npm install -g @github/copilot` a přihlaste se příkazem `copilot login`. Pokud ho OpenDevelop nenajde, nastavte proměnnou `OD_COPILOT_BIN` na jeho úplnou cestu. Vývojáři nainstalovali doplněk do OpenDevelopu 6.0.2 v Ubuntu a našli Copilot CLI v seznamu agentů, označený jako nenainstalovaný. Konverzace s ním vyzkoušena nebyla.
 
 ## Doplňování kódu pomocí AI {#ai-code-completion}
 

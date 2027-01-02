@@ -12,13 +12,13 @@ OpenDevelop 6.0 are încredere în `lextudio/opendevelop-addins` din start. Supl
 2. Selectați un supliment în **Disponibile** și alegeți **Instalează**. Nu apare nicio casetă de confirmare.
 3. Reporniți OpenDevelop. Suplimentul se încarcă după repornire.
 
-Managerul oferă cea mai nouă lansare a depozitului. Dacă încă arată una mai veche, alegeți **Reîmprospătează**: lista poate proveni de la o vizită anterioară.
+Managerul oferă cea mai nouă lansare a depozitului. Dacă încă arată una mai veche sau nu arată un supliment nou, alegeți **Reîmprospătează**: lista poate proveni de la o vizită anterioară.
 
-Lansarea curentă este `v6.0.1`. Este prima lansare stabilă a acestor suplimente și funcționează cu OpenDevelop 6.0.0 și mai nou. [Notele de lansare](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) enumeră modificările și problemele cunoscute.
+Lansarea curentă este `v6.0.2` și funcționează cu OpenDevelop 6.0.0 și mai nou. Adaugă nouă suplimente: Python, PowerShell, depanatorul Firefox, designerul .NET MAUI, Aspire, Azure Functions, AWS Lambda, Google Cloud și Copilot CLI for Chat. Celelalte suplimente sunt aceleași ca în `v6.0.1`. Notele de lansare pentru [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) și [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) enumeră modificările și problemele cunoscute.
 
 Un supliment care nu acceptă sistemul dumneavoastră nu se instalează. Pe macOS, **C++ Binding** arată „Cpp Binding cannot be installed here: it supports only windows, and this is macos.” Nici **File Type Registerer** nu se instalează pe macOS.
 
-Cele 20 de suplimente din `v6.0.1` au împreună o descărcare de aproximativ 240 MB. Designerul Uno și WinUI are 117 MB din ea, iar Stride Game Studio 70 MB.
+Cele 29 de suplimente din `v6.0.2` au împreună o descărcare de aproximativ 330 MB. Designerul Uno și WinUI are 117 MB din ea, designerul .NET MAUI 87 MB, iar Stride Game Studio 70 MB.
 
 ## Suplimentele {#the-addins}
 
@@ -26,6 +26,11 @@ Am instalat 14 suplimente din `v6.0.1` în OpenDevelop 6.0.1 pe macOS (Apple sil
 
 | Supliment | Ce face | Unde îl găsiți | Ce s-a observat |
 |---|---|---|---|
+| [Python](python.md) | Completare, rulare, depanare și teste pentru Python | Deschideți un fișier `.py` | Culori și mesajul despre ty |
+| [PowerShell](powershell.md) | Completare, rulare și depanare de scripturi | Deschideți un fișier `.ps1` | Completarea funcționează |
+| [Depanatorul Firefox](web-projects.md#debug-in-firefox) | Depanează pagini în Firefox | O configurație `launch.json` de tip `firefox` | Este oferit pentru un dosar |
+| [Designerul .NET MAUI](maui-designer.md) | Proiectează pagini MAUI | Deschideți un fișier `.xaml` MAUI | Funcționează, cu lipsuri |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Adaugă GitHub Copilot în Chat | **Vizualizare > Chat** | Apare în lista de agenți |
 | HTTP Client | Trimite cereri din fișiere `.http` | **Instrumente > HTTP Client** | Funcționează |
 | Resource Editor | Editează fișiere `.resx` | Deschideți un fișier `.resx` | Funcționează |
 | Regular Expressions Toolkit | Testează expresii regulate | **Instrumente > Regular Expressions Toolkit** | Funcționează |
@@ -38,10 +43,10 @@ Am instalat 14 suplimente din `v6.0.1` în OpenDevelop 6.0.1 pe macOS (Apple sil
 | Profiler | Înregistrează profiluri de CPU și de alocare | **Analiză > Profiler** | Funcționează, cu lipsuri |
 | Code Coverage | Arată ce cod au rulat testele | **Analiză > Test > Rulează toate testele cu acoperire de cod** | Funcționează, cu lipsuri |
 | Container Manager | Listează containere și imagini | **Vizualizare > Containere** | Parțial |
-| [Google Cloud](google-cloud.md) | Arată `gcloud`, serviciile și jurnalele Cloud Run și implementează în Cloud Run | **Instrumente > Google Cloud...** | Se deschide (nelansat încă) |
-| [AWS Lambda](aws-lambda.md) | Arată `aws`, funcțiile și jurnalele Lambda și implementează în Lambda | **Instrumente > AWS Lambda...** | Se deschide (nelansat încă) |
-| [Azure Functions](azure-functions.md) | Creează și rulează local proiecte Azure Functions | **Instrumente > Azure Functions...** | Se deschide (nelansat încă) |
-| [Aspire](aspire.md) | Creează aplicații Aspire, rulează AppHost și atașează depanatorul | **Instrumente > Aspire...** | Funcționează, cu lipsuri (nelansat încă) |
+| [Google Cloud](google-cloud.md) | Arată `gcloud`, serviciile și jurnalele Cloud Run și implementează în Cloud Run | **Instrumente > Google Cloud...** | Se deschide |
+| [AWS Lambda](aws-lambda.md) | Arată `aws`, funcțiile și jurnalele Lambda și implementează în Lambda | **Instrumente > AWS Lambda...** | Se deschide |
+| [Azure Functions](azure-functions.md) | Creează și rulează local proiecte Azure Functions | **Instrumente > Azure Functions...** | Se deschide |
+| [Aspire](aspire.md) | Creează aplicații Aspire, rulează AppHost și atașează depanatorul | **Instrumente > Aspire...** | Funcționează, cu lipsuri |
 | Database Explorer | Răsfoiește conexiuni la baze de date | **Vizualizare > Explorator de baze de date** | Panoul se deschide |
 | Code Quality | Arată matricile de dependențe ale ansamblurilor | **Analiză > Analizează calitatea codului** | Se deschide |
 | Icon Editor | Editează fișiere `.ico` | Deschideți un fișier `.ico` | Funcționează pe Windows; `v6.0.1` afișează o pictogramă și pe macOS |
@@ -50,6 +55,8 @@ Am instalat 14 suplimente din `v6.0.1` în OpenDevelop 6.0.1 pe macOS (Apple sil
 | [Reporting](#report-designer) | Proiectează rapoarte | Deschideți un fișier `.srd` | Funcționează pe Windows, cu lipsuri; `v6.0.1` deschide unul pe macOS |
 | [Stride Game Studio](#stride-game-studio) | Găzduiește editoarele de resurse și scene Stride | Deschideți fișierul `.sdpkg` al unui joc Stride | Funcționează, cu lipsuri |
 | [C++ Binding](cpp-projects.md) | Deschide și compilează proiecte C++ | Deschideți un fișier `.vcxproj` | Funcționează pe Windows, cu lipsuri. Numai Windows |
+
+Pentru cele nouă suplimente noi din `v6.0.2`, dezvoltatorii le-au instalat pe toate nouă cu Managerul de suplimente în OpenDevelop 6.0.2 pe Ubuntu (ARM64). Toate au apărut în listă și s-au încărcat. Ultima coloană spune ce s-a observat acolo. Paginile suplimentelor spun mai multe.
 
 ## Note pentru fiecare supliment {#notes-per-addin}
 

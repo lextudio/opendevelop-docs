@@ -2,7 +2,7 @@
 
 Das Google Cloud-Add-In zeigt den Zustand des Google Cloud-Befehlszeilentools (`gcloud`), listet Ihre Cloud Run-Dienste und deren Protokolle auf und stellt ein Projekt in Cloud Run bereit. Es ist eine Oberfläche für `gcloud`: Es enthält es nicht und fragt nie nach einem Kennwort oder Token und speichert keines.
 
-> **Neu und Vorschau.** Das Add-In liegt im Repository [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) und ist noch in keinem Release enthalten. Sobald es das ist, installieren Sie es über den **AddIn Manager**, wie in [Zusätzliche Add-Ins](extra-addins.md) beschrieben.
+> **Neu und Vorschau.** Das Add-In ist Teil des Releases `v6.0.2` von [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) und funktioniert mit OpenDevelop 6.0.0 und neuer. Installieren Sie es über den **AddIn Manager**, wie in [Zusätzliche Add-Ins](extra-addins.md) beschrieben.
 
 ## Was Sie zuerst brauchen {#what-you-need-first}
 
@@ -15,6 +15,8 @@ Das Google Cloud-Add-In zeigt den Zustand des Google Cloud-Befehlszeilentools (`
 Wenn `gcloud` an einem Ort installiert ist, an dem das Add-In nicht sucht, wählen Sie es unter **Extras > Optionen > Tools > Google Cloud**. Die Seite zeigt, was die automatische Suche findet. Lassen Sie das Feld leer, um das zu verwenden. Eine von Ihnen gewählte Datei wird ausschließlich verwendet: Existiert sie nicht, sagt das Google Cloud-Fenster das, anstatt ein anderes `gcloud` zu verwenden.
 
 ## Ihre Dienste ansehen {#look-at-your-services}
+
+Mit OpenDevelop 6.0.2 und früher kann das Fenster beim ersten Öffnen einen veralteten Hinweis anzeigen. OpenDevelop 6.0.3 behebt das.
 
 1. Wählen Sie **Extras > Google Cloud**. Das Fenster zeigt die `gcloud`-Version, das Konto, das Projekt, die Region und ob Application Default Credentials vorhanden sind.
 2. Gibt es kein Konto, wählen Sie **Sign In (gcloud)**. Das führt `gcloud auth login` im Bereich **Terminal** aus, und Sie melden sich im Browser an, wie `gcloud` es verlangt.

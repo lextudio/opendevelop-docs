@@ -2,7 +2,7 @@
 
 De invoegtoepassing AWS Lambda toont de status van het AWS-opdrachtregelprogramma (`aws`), geeft een lijst van uw Lambda-functies en hun logboeken en implementeert een project in Lambda. Het is een front-end voor `aws` en voor `dotnet lambda`: het bevat geen van beide en vraagt nooit om een wachtwoord, sleutel of token en slaat die ook niet op.
 
-> **Nieuw en preview.** De invoegtoepassing staat in de opslagplaats [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) en zit nog niet in een release. Installeer haar zodra dat zo is via **Beheer van invoegtoepassingen**, zoals [Extra invoegtoepassingen](extra-addins.md) beschrijft.
+> **Nieuw en preview.** De invoegtoepassing is onderdeel van release `v6.0.2` van [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) en werkt met OpenDevelop 6.0.0 en later. Installeer haar via **Beheer van invoegtoepassingen**, zoals [Extra invoegtoepassingen](extra-addins.md) beschrijft.
 
 ## Wat u eerst nodig hebt {#what-you-need-first}
 

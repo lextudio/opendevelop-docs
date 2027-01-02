@@ -2,7 +2,7 @@
 
 El complemento Google Cloud muestra el estado de la herramienta de línea de comandos de Google Cloud (`gcloud`), enumera sus servicios de Cloud Run y sus registros, e implementa un proyecto en Cloud Run. Es un front-end de `gcloud`: no lo contiene, y nunca pide ni almacena una contraseña ni un token.
 
-> **Nuevo y en versión preliminar.** El complemento está en el repositorio [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) y todavía no está en ninguna versión publicada. Instálelo desde el **Administrador de Complementos** cuando lo esté, como describe [Complementos adicionales](extra-addins.md).
+> **Nuevo y en versión preliminar.** El complemento forma parte de la versión `v6.0.2` de [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) y funciona con OpenDevelop 6.0.0 y posteriores. Instálelo desde el **Administrador de Complementos**, como describe [Complementos adicionales](extra-addins.md).
 
 ## Lo que necesita primero {#what-you-need-first}
 
@@ -15,6 +15,8 @@ El complemento Google Cloud muestra el estado de la herramienta de línea de com
 Si `gcloud` está instalado en un lugar donde el complemento no busca, elíjalo en **Herramientas > Opciones > Herramientas > Google Cloud**. La página muestra lo que encuentra la búsqueda automática. Deje el cuadro vacío para usar eso. Un archivo que usted elija se usa en exclusiva: si no existe, la ventana Google Cloud lo indica en lugar de usar otro `gcloud`.
 
 ## Examinar sus servicios {#look-at-your-services}
+
+Con OpenDevelop 6.0.2 y anteriores, la ventana puede mostrar una indicación antigua al abrirla por primera vez. OpenDevelop 6.0.3 lo corrige.
 
 1. Elija **Herramientas > Google Cloud...**. La ventana muestra la versión de `gcloud`, la cuenta, el proyecto, la región y si existen Application Default Credentials.
 2. Si no hay cuenta, elija **Iniciar sesión (gcloud)...**. Ejecuta `gcloud auth login` en el panel **Terminal**, y usted inicia sesión en el navegador como pide `gcloud`.

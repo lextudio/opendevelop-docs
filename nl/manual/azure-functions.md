@@ -2,7 +2,7 @@
 
 De invoegtoepassing Azure Functions maakt Azure Functions-projecten met de Azure Functions Core Tools (`func`), voegt functies toe, voert ze op uw computer uit en start de opslagemulator Azurite. Alles wordt lokaal uitgevoerd: u hebt geen Azure-account nodig en er wordt niets in Azure geïmplementeerd.
 
-> **Nieuw en preview.** De invoegtoepassing staat in de opslagplaats [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) en zit nog niet in een release. Installeer haar zodra dat zo is via **Beheer van invoegtoepassingen**, zoals [Extra invoegtoepassingen](extra-addins.md) beschrijft.
+> **Nieuw en preview.** De invoegtoepassing is onderdeel van release `v6.0.2` van [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) en werkt met OpenDevelop 6.0.0 en later. Installeer haar via **Beheer van invoegtoepassingen**, zoals [Extra invoegtoepassingen](extra-addins.md) beschrijft.
 
 ## Wat u eerst nodig hebt {#what-you-need-first}
 

@@ -45,6 +45,9 @@ De pagina’s hieronder zijn gegroepeerd op wat u nodig hebt: zelfstudies leren 
 - [F#-projecten](fsharp.md): wat in F# werkt, de volgorde van bestanden, scripts, tests en foutopsporing.
 - [Visual Basic en F# met WPF en Windows Forms](vb-fsharp-desktop.md): sjablonen, de designer en een beperking bij het bouwen.
 - [C++-projecten](cpp-projects.md): wat u op Windows moet installeren en wat de foutberichten betekenen.
+- [Python](python.md): codeaanvulling, uitvoeren, foutopsporing en tests voor Python (preview-invoegtoepassing).
+- [PowerShell](powershell.md): scripts en Pester-tests schrijven, uitvoeren en debuggen (preview-invoegtoepassing).
+- [.NET MAUI-designer](maui-designer.md): MAUI-pagina's ontwerpen op macOS, Windows en Linux (preview-invoegtoepassing).
 
 ### Bouwen, uitvoeren en testen {#build-run-and-test}
 

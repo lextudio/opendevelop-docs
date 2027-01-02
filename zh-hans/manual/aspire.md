@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/) 从一个 C# 项目（即 **AppHost**）启动一组服务。Aspire 插件用你自己的 `aspire` 命令行工具创建这类应用，并在 OpenDevelop 里运行它们。
 
-它还没有发布。该插件位于 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 仓库，没有列在插件管理器里。它需要 OpenDevelop 6.0.0 或更高版本。
+> **新增，预览版。**此插件包含在 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 的 `v6.0.2` 版本中，适用于 OpenDevelop 6.0.0 及更高版本。请按照[扩展插件](extra-addins.md)中的说明，从**插件管理器**安装。
 
 ## 你需要什么 {#what-you-need}
 

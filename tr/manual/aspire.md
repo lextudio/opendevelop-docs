@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/), tek bir C# projesi olan **AppHost** üzerinden bir dizi hizmeti başlatır. Aspire eklentisi bu tür uygulamaları oluşturur ve kendi `aspire` komut satırı aracınızla OpenDevelop'tan çalıştırır.
 
-Bu henüz yayınlanmadı. Eklenti [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) deposundadır ve Eklenti Yöneticisi'nde listelenmez. OpenDevelop 6.0.0 veya daha yenisini gerektirir.
+> **Yeni ve önizleme.** Eklenti, [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) deposunun `v6.0.2` yayınının bir parçasıdır ve OpenDevelop 6.0.0 ve sonrasıyla çalışır. [Ek eklentiler](extra-addins.md) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.
 
 ## Gereksinimler {#what-you-need}
 

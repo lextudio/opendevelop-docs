@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/) spouští sadu služeb z jednoho projektu C#, **AppHost**. Doplněk Aspire takové aplikace vytváří a spouští je z OpenDevelopu s vaším vlastním nástrojem příkazového řádku `aspire`.
 
-Zatím to nebylo vydáno. Doplněk je v repozitáři [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) a ve Správci doplňků není uveden. Potřebuje OpenDevelop 6.0.0 nebo novější.
+> **Novinka ve verzi Preview.** Doplněk je součástí vydání `v6.0.2` repozitáře [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) a funguje s OpenDevelopem 6.0.0 a novějším. Nainstalujte ho ze **Správce doplňků**, jak popisuje stránka [Další doplňky](extra-addins.md).
 
 ## Co potřebujete {#what-you-need}
 

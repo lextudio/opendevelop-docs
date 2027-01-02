@@ -1,7 +1,7 @@
 # Chat and AI code completion
 
 The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex,
-Claude Code and OpenCode command line tools, which you install and sign in to yourself. What you send, and the code around
+Claude Code and OpenCode command line tools, which you install and sign in to yourself. The AddIn [Copilot CLI for Chat](#github-copilot) adds GitHub Copilot. What you send, and the code around
 it, goes to the service of the tool that you use, under its terms.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
@@ -19,6 +19,13 @@ an agent reads goes to the service of its tool, like your messages.
 
 You can also give the agents your own MCP servers, once for all of them, in **Tools > Options > Tools > MCP Servers**. A `.mcp.json` file in the folder of the
 open solution adds its servers when you [trust the folder](workspace-trust.md). I have not tried this.
+
+## GitHub Copilot {#github-copilot}
+
+The AddIn **Copilot CLI for Chat**, from [Extra AddIns](extra-addins.md), adds GitHub Copilot CLI to the agents of the Chat window.
+Install Copilot CLI 1.0 or later with `npm install -g @github/copilot` and sign in with `copilot login`. If OpenDevelop does not
+find it, set the variable `OD_COPILOT_BIN` to its full path. The developers installed the AddIn in OpenDevelop 6.0.2 on Ubuntu
+and found Copilot CLI in the list of agents, marked as not installed. A conversation with it was not tried.
 
 ## AI code completion {#ai-code-completion}
 

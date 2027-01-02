@@ -12,13 +12,13 @@ OpenDevelop 6.0 klarerer `lextudio/opendevelop-addins` uten videre. Tilleggene d
 2. Velg et tillegg i **Tilgjengelige** og velg **Installer**. Ingen bekreftelsesdialog vises.
 3. Start OpenDevelop på nytt. Tillegget lastes inn etter omstarten.
 
-Administrasjonsvinduet tilbyr den nyeste utgivelsen i repositoriet. Hvis det fortsatt viser en eldre, velger du **Oppdater**: Listen kan komme fra et tidligere besøk.
+Administrasjonsvinduet tilbyr den nyeste utgivelsen i repositoriet. Hvis det fortsatt viser en eldre, eller ikke viser et nytt tillegg, velger du **Oppdater**: Listen kan komme fra et tidligere besøk.
 
-Den gjeldende utgivelsen er `v6.0.1`. Det er den første stabile utgivelsen av disse tilleggene, og den virker med OpenDevelop 6.0.0 og nyere. [Utgivelsesmerknadene](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) lister opp endringene og de kjente problemene.
+Den gjeldende utgivelsen er `v6.0.2`, og den virker med OpenDevelop 6.0.0 og nyere. Den legger til ni tillegg: Python, PowerShell, Firefox-feilsøkeren, .NET MAUI-designeren, Aspire, Azure Functions, AWS Lambda, Google Cloud og Copilot CLI for Chat. De andre tilleggene er de samme som i `v6.0.1`. Utgivelsesmerknadene for [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) og [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) lister opp endringene og de kjente problemene.
 
 Et tillegg som ikke støtter systemet ditt, installeres ikke. På macOS viser **C++ Binding** «Cpp Binding cannot be installed here: it supports only windows, and this is macos.» **File Type Registerer** installeres heller ikke på macOS.
 
-De 20 tilleggene i `v6.0.1` er til sammen en nedlasting på rundt 240 MB. Uno- og WinUI-designeren utgjør 117 MB av det, og Stride Game Studio 70 MB.
+De 29 tilleggene i `v6.0.2` er til sammen en nedlasting på rundt 330 MB. Uno- og WinUI-designeren utgjør 117 MB av det, .NET MAUI-designeren 87 MB og Stride Game Studio 70 MB.
 
 ## Tilleggene {#the-addins}
 
@@ -26,6 +26,11 @@ Jeg installerte 14 tillegg fra `v6.0.1` i OpenDevelop 6.0.1 på macOS (Apple sil
 
 | Tillegg | Hva det gjør | Hvor du finner det | Hva som ble sett |
 |---|---|---|---|
+| [Python](python.md) | Fullføring, kjøring, feilsøking og tester for Python | Åpne en `.py`-fil | Farger og meldingen om ty |
+| [PowerShell](powershell.md) | Fullføring, kjøring og feilsøking av skript | Åpne en `.ps1`-fil | Fullføring virker |
+| [Firefox-feilsøker](web-projects.md#debug-in-firefox) | Feilsøker sider i Firefox | En `launch.json`-konfigurasjon av typen `firefox` | Tilbys for en mappe |
+| [.NET MAUI-designer](maui-designer.md) | Designer MAUI-sider | Åpne en MAUI-`.xaml`-fil | Virker, med mangler |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Legger til GitHub Copilot i Chat | **Vis > Chat** | Er oppført som agent |
 | HTTP Client | Sender forespørsler fra `.http`-filer | **Verktøy > HTTP Client** | Virker |
 | Resource Editor | Redigerer `.resx`-filer | Åpne en `.resx`-fil | Virker |
 | Regular Expressions Toolkit | Tester regulære uttrykk | **Verktøy > Regular Expressions Toolkit** | Virker |
@@ -38,10 +43,10 @@ Jeg installerte 14 tillegg fra `v6.0.1` i OpenDevelop 6.0.1 på macOS (Apple sil
 | Profiler | Tar opp CPU- og allokeringsprofiler | **Analyse > Profiler** | Virker, med mangler |
 | Code Coverage | Viser hvilken kode testene kjørte | **Analyse > Test > Kjør alle tester med kodedekning** | Virker, med mangler |
 | Container Manager | Lister opp beholdere og avbilder | **Vis > Beholdere** | Delvis |
-| [Google Cloud](google-cloud.md) | Viser `gcloud`, Cloud Run-tjenester og logger, og distribuerer til Cloud Run | **Verktøy > Google Cloud** | Åpnes (ikke utgitt ennå) |
-| [AWS Lambda](aws-lambda.md) | Viser `aws`, Lambda-funksjoner og logger, og distribuerer til Lambda | **Verktøy > AWS Lambda** | Åpnes (ikke utgitt ennå) |
-| [Azure Functions](azure-functions.md) | Oppretter og kjører Azure Functions-prosjekter lokalt | **Verktøy > Azure Functions** | Åpnes (ikke utgitt ennå) |
-| [Aspire](aspire.md) | Oppretter Aspire-apper, kjører AppHost og kobler til feilsøkeren | **Verktøy > Aspire** | Virker, med mangler (ikke utgitt ennå) |
+| [Google Cloud](google-cloud.md) | Viser `gcloud`, Cloud Run-tjenester og logger, og distribuerer til Cloud Run | **Verktøy > Google Cloud...** | Åpnes |
+| [AWS Lambda](aws-lambda.md) | Viser `aws`, Lambda-funksjoner og logger, og distribuerer til Lambda | **Verktøy > AWS Lambda...** | Åpnes |
+| [Azure Functions](azure-functions.md) | Oppretter og kjører Azure Functions-prosjekter lokalt | **Verktøy > Azure Functions...** | Åpnes |
+| [Aspire](aspire.md) | Oppretter Aspire-apper, kjører AppHost og kobler til feilsøkeren | **Verktøy > Aspire...** | Virker, med mangler |
 | Database Explorer | Blar i databasetilkoblinger | **Vis > Database Explorer** | Panelet åpnes |
 | Code Quality | Viser avhengighetsmatriser for assemblyer | **Analyse > Analyser kodekvalitet** | Åpnes |
 | Icon Editor | Redigerer `.ico`-filer | Åpne en `.ico`-fil | Virker på Windows; `v6.0.1` viser et ikon også på macOS |
@@ -50,6 +55,8 @@ Jeg installerte 14 tillegg fra `v6.0.1` i OpenDevelop 6.0.1 på macOS (Apple sil
 | [Reporting](#report-designer) | Designer rapporter | Åpne en `.srd`-fil | Virker på Windows, med mangler; `v6.0.1` åpner en på macOS |
 | [Stride Game Studio](#stride-game-studio) | Vert for ressurs- og sceneredigeringsprogrammene til Stride | Åpne `.sdpkg`-filen til et Stride-spill | Virker, med mangler |
 | [C++ Binding](cpp-projects.md) | Åpner og bygger C++-prosjekter | Åpne en `.vcxproj`-fil | Virker på Windows, med mangler. Bare Windows |
+
+Av de ni tilleggene som er nye i `v6.0.2`, installerte utviklerne alle ni med Tilleggsadministrasjon i OpenDevelop 6.0.2 på Ubuntu (ARM64). Alle ble oppført og lastet inn. Den siste kolonnen sier hva som ble sett der. Sidene til tilleggene forteller mer.
 
 ## Merknader per tillegg {#notes-per-addin}
 

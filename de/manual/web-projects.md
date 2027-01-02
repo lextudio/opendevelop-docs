@@ -77,6 +77,14 @@ Der eigene Code der Seite wird in Chrome, Edge oder Chromium debuggt. Arc wird n
 
 Der Browser startet mit einem neuen, leeren Profil, sodass Sie dort bei keiner Website angemeldet sind. Edge öffnet als Gast, weil es sich sonst mit dem Geschäftskonto von Windows anmeldet und Ihre Daten synchronisiert. OpenDevelop löscht das Profil, wenn das Debuggen endet. Ich habe das im Code gelesen und nicht ausprobiert.
 
+## In Firefox debuggen {#debug-in-firefox}
+
+Das Add-In **Firefox debugger** aus [Zusätzliche Add-Ins](extra-addins.md) debuggt eine Seite in Firefox und in darauf aufbauenden Browsern. Es benötigt [Node.js](https://nodejs.org/). Es ist für einen Ordner gedacht, den Sie mit seiner Datei `.vscode/launch.json` geöffnet haben. Fügen Sie eine Konfiguration mit `"type": "firefox"` und `"request": "launch"` hinzu, mit `"file"` für eine Seite auf der Festplatte oder `"url"` und `"webRoot"` für eine Seite von einem Server. Wählen Sie dann **Debuggen > Ausführen**. Eine `attach`-Konfiguration wird nicht unterstützt. Ein Haltepunkt in Code, der während des Ladens der Seite läuft, kann beim ersten Mal verfehlt werden. Laden Sie die Seite neu.
+
+Unter Ubuntu ist Firefox ein Snap und kann das temporäre Profil nicht lesen. Das Debuggen endet dann mit "connect ECONNREFUSED", und Firefox bleibt geöffnet. Setzen Sie `"tmpDir"` in der Konfiguration auf einen Ordner in Ihrem Arbeitsbereich.
+
+Die Entwickler haben eine Seite mit einem früheren Build unter macOS mit Zen debuggt. Ich habe es nicht ausprobiert.
+
 ## Die Dateien eines Webprojekts bearbeiten {#editing-the-files-of-a-web-project}
 
 Der Editor färbt `.razor`-Dateien als Razor, `.razor.css`-Dateien als CSS und `.cs`-Dateien als C#. Codevervollständigung in `.razor`- und `.cshtml`-Dateien und Hot Reload einer laufenden Web-App wurden für diese Seite nicht ausprobiert.

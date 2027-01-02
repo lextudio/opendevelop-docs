@@ -2,7 +2,7 @@
 
 Dodatek Google Cloud pokazuje stan narzędzia wiersza polecenia Google Cloud (`gcloud`), wymienia Twoje usługi Cloud Run i ich dzienniki oraz wdraża projekt w Cloud Run. Jest interfejsem dla `gcloud`: nie zawiera go i nigdy nie prosi o hasło ani token ani ich nie przechowuje.
 
-> **Nowość, wersja zapoznawcza.** Dodatek znajduje się w repozytorium [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) i nie jest jeszcze w wydaniu. Gdy się w nim znajdzie, zainstaluj go z **Menedżera dodatków**, jak opisuje strona [Dodatkowe dodatki](extra-addins.md).
+> **Nowość, wersja zapoznawcza.** Dodatek jest częścią wydania `v6.0.2` repozytorium [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) i działa z OpenDevelop 6.0.0 i nowszymi. Zainstaluj go z **Menedżera dodatków**, jak opisuje strona [Dodatkowe dodatki](extra-addins.md).
 
 ## Czego potrzebujesz najpierw {#what-you-need-first}
 
@@ -15,6 +15,8 @@ Dodatek Google Cloud pokazuje stan narzędzia wiersza polecenia Google Cloud (`g
 Jeśli `gcloud` zainstalowano tam, gdzie dodatek nie szuka, wskaż go w obszarze **Narzędzia > Opcje > Narzędzia > Google Cloud**. Strona pokazuje, co znajduje wyszukiwanie automatyczne. Pozostaw pole puste, aby tego użyć. Wskazany plik jest używany jako jedyny: jeśli nie istnieje, okno Google Cloud o tym informuje, zamiast użyć innego `gcloud`.
 
 ## Przeglądanie usług {#look-at-your-services}
+
+W OpenDevelop 6.0.2 i starszych wersjach okno może przy pierwszym otwarciu pokazać nieaktualną wskazówkę. OpenDevelop 6.0.3 to poprawia.
 
 1. Wybierz polecenie **Narzędzia > Google Cloud...**. Okno pokazuje wersję `gcloud`, konto, projekt, region i to, czy istnieją domyślne poświadczenia aplikacji (Application Default Credentials).
 2. Jeśli nie ma konta, wybierz **Zaloguj się (gcloud)...**. Uruchamia to `gcloud auth login` w panelu **Terminal**, a Ty logujesz się w przeglądarce, tak jak prosi `gcloud`.

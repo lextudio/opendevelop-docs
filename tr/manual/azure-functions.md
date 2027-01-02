@@ -2,7 +2,7 @@
 
 Azure Functions eklentisi, Azure Functions Core Tools (`func`) ile Azure Functions projeleri oluşturur, işlev ekler, onları bilgisayarınızda çalıştırır ve Azurite depolama öykünücüsünü başlatır. Her şey yerel olarak çalışır: Azure hesabı gerekmez ve Azure'a hiçbir şey dağıtılmaz.
 
-> **Yeni ve önizleme.** Eklenti [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) deposundadır ve henüz bir yayında yoktur. Yayınlandığında [Ek eklentiler](extra-addins.md) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.
+> **Yeni ve önizleme.** Eklenti, [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) deposunun `v6.0.2` yayınının bir parçasıdır ve OpenDevelop 6.0.0 ve sonrasıyla çalışır. [Ek eklentiler](extra-addins.md) sayfasında anlatıldığı gibi **Eklenti Yöneticisi**'nden yükleyin.
 
 ## Önce gerekenler {#what-you-need-first}
 

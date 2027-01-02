@@ -12,13 +12,13 @@ OpenDevelop 6.0 repozitáři `lextudio/opendevelop-addins` důvěřuje hned od z
 2. Vyberte doplněk v seznamu **Dostupné** a zvolte **Instalovat**. Žádné potvrzovací dialogové okno se neobjeví.
 3. Restartujte OpenDevelop. Doplněk se načte po restartu.
 
-Správce nabízí nejnovější vydání repozitáře. Pokud stále zobrazuje starší, zvolte **Aktualizovat**: seznam může pocházet z dřívější návštěvy.
+Správce nabízí nejnovější vydání repozitáře. Pokud stále zobrazuje starší nebo nezobrazuje nový doplněk, zvolte **Aktualizovat**: seznam může pocházet z dřívější návštěvy.
 
-Aktuální vydání je `v6.0.1`. Je to první stabilní vydání těchto doplňků a funguje s OpenDevelopem 6.0.0 a novějším. Jeho [poznámky k vydání](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) uvádějí změny a známé problémy.
+Aktuální vydání je `v6.0.2` a funguje s OpenDevelopem 6.0.0 a novějším. Přidává devět doplňků: Python, PowerShell, ladicí program pro Firefox, návrhář pro .NET MAUI, Aspire, Azure Functions, AWS Lambda, Google Cloud a Copilot CLI for Chat. Ostatní doplňky jsou stejné jako ve `v6.0.1`. Poznámky k vydání [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) a [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) uvádějí změny a známé problémy.
 
 Doplněk, který nepodporuje váš systém, se nenainstaluje. V macOS zobrazí **C++ Binding** hlášení „Cpp Binding cannot be installed here: it supports only windows, and this is macos.“ **File Type Registerer** se v macOS také nenainstaluje.
 
-20 doplňků z vydání `v6.0.1` dohromady představuje stahování o velikosti asi 240 MB. Z toho návrhář pro Uno a WinUI má 117 MB a Stride Game Studio 70 MB.
+29 doplňků z vydání `v6.0.2` dohromady představuje stahování o velikosti asi 330 MB. Z toho návrhář pro Uno a WinUI má 117 MB, návrhář pro .NET MAUI 87 MB a Stride Game Studio 70 MB.
 
 ## Doplňky {#the-addins}
 
@@ -26,6 +26,11 @@ Nainstaloval jsem 14 doplňků z vydání `v6.0.1` do OpenDevelopu 6.0.1 v macOS
 
 | Doplněk | Co dělá | Kde ho najdete | Co se ukázalo |
 |---|---|---|---|
+| [Python](python.md) | Doplňování, spouštění, ladění a testy pro Python | Otevřete soubor `.py` | Obarvení a hlášení o ty |
+| [PowerShell](powershell.md) | Doplňování, spouštění a ladění skriptů | Otevřete soubor `.ps1` | Doplňování funguje |
+| [Ladicí program pro Firefox](web-projects.md#debug-in-firefox) | Ladí stránky ve Firefoxu | Konfigurace `launch.json` typu `firefox` | Nabízí se pro složku |
+| [Návrhář pro .NET MAUI](maui-designer.md) | Navrhuje stránky MAUI | Otevřete soubor `.xaml` MAUI | Funguje, s mezerami |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Přidává GitHub Copilot do okna Chat | **Zobrazení > Chat** | Je uveden jako agent |
 | HTTP Client | Odesílá požadavky ze souborů `.http` | **Nástroje > HTTP Client** | Funguje |
 | Editor prostředků | Upravuje soubory `.resx` | Otevřete soubor `.resx` | Funguje |
 | Nástroje pro regulární výrazy | Testuje regulární výrazy | **Nástroje > Nástroje pro regulární výrazy** | Funguje |
@@ -38,10 +43,10 @@ Nainstaloval jsem 14 doplňků z vydání `v6.0.1` do OpenDevelopu 6.0.1 v macOS
 | Profiler | Zaznamenává profily CPU a alokací | **Analýza > Profiler** | Funguje, s mezerami |
 | Pokrytí kódu | Ukazuje, který kód testy spustily | **Analýza > Test > Spustit všechny testy s pokrytím kódu** | Funguje, s mezerami |
 | Container Manager | Vypisuje kontejnery a obrazy | **Zobrazení > Kontejnery** | Částečně |
-| [Google Cloud](google-cloud.md) | Zobrazuje `gcloud`, služby a protokoly Cloud Run a nasazuje do Cloud Run | **Nástroje > Google Cloud...** | Otevře se (zatím nevydáno) |
-| [AWS Lambda](aws-lambda.md) | Zobrazuje `aws`, funkce a protokoly Lambda a nasazuje do Lambda | **Nástroje > AWS Lambda...** | Otevře se (zatím nevydáno) |
-| [Azure Functions](azure-functions.md) | Vytváří a místně spouští projekty Azure Functions | **Nástroje > Azure Functions...** | Otevře se (zatím nevydáno) |
-| [Aspire](aspire.md) | Vytváří aplikace Aspire, spouští AppHost a připojuje ladicí program | **Nástroje > Aspire...** | Funguje, s mezerami (zatím nevydáno) |
+| [Google Cloud](google-cloud.md) | Zobrazuje `gcloud`, služby a protokoly Cloud Run a nasazuje do Cloud Run | **Nástroje > Google Cloud...** | Otevře se |
+| [AWS Lambda](aws-lambda.md) | Zobrazuje `aws`, funkce a protokoly Lambda a nasazuje do Lambda | **Nástroje > AWS Lambda...** | Otevře se |
+| [Azure Functions](azure-functions.md) | Vytváří a místně spouští projekty Azure Functions | **Nástroje > Azure Functions...** | Otevře se |
+| [Aspire](aspire.md) | Vytváří aplikace Aspire, spouští AppHost a připojuje ladicí program | **Nástroje > Aspire...** | Funguje, s mezerami |
 | Průzkumník databáze | Prochází databázová připojení | **Zobrazení > Průzkumník databáze** | Panel se otevře |
 | Code Quality | Zobrazuje matice závislostí sestavení | **Analýza > Analyzovat kvalitu kódu** | Otevře se |
 | Icon Editor | Upravuje soubory `.ico` | Otevřete soubor `.ico` | Funguje ve Windows; `v6.0.1` zobrazí ikonu i v macOS |
@@ -50,6 +55,8 @@ Nainstaloval jsem 14 doplňků z vydání `v6.0.1` do OpenDevelopu 6.0.1 v macOS
 | [Reporting](#report-designer) | Navrhuje sestavy | Otevřete soubor `.srd` | Funguje ve Windows, s mezerami; `v6.0.1` ho otevře i v macOS |
 | [Stride Game Studio](#stride-game-studio) | Hostuje editory prostředků a scén Stride | Otevřete soubor `.sdpkg` hry Stride | Funguje, s mezerami |
 | [C++ Binding](cpp-projects.md) | Otevírá a sestavuje projekty C++ | Otevřete soubor `.vcxproj` | Funguje ve Windows, s mezerami. Jen Windows |
+
+Všech devět doplňků nových ve `v6.0.2` vývojáři nainstalovali Správcem doplňků do OpenDevelopu 6.0.2 v Ubuntu (ARM64). Všechny byly uvedeny a načetly se. Poslední sloupec říká, co se tam ukázalo. Více uvádějí stránky jednotlivých doplňků.
 
 ## Poznámky k jednotlivým doplňkům {#notes-per-addin}
 

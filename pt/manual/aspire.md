@@ -2,7 +2,7 @@
 
 O [Aspire](https://aspire.dev/) arranca um conjunto de serviços a partir de um projeto C#, o **AppHost**. O suplemento Aspire cria essas aplicações e executa-as a partir do OpenDevelop, com a sua própria ferramenta de linha de comandos `aspire`.
 
-Ainda não foi publicado. O suplemento está no repositório [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) e não aparece no Gestor de suplementos. Precisa do OpenDevelop 6.0.0 ou mais recente.
+> **Novo e em pré-visualização.** O suplemento faz parte da versão `v6.0.2` do [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) e funciona com o OpenDevelop 6.0.0 e posteriores. Instale-o a partir do **Gestor de suplementos**, como descreve [Suplementos adicionais](extra-addins.md).
 
 ## O que precisa {#what-you-need}
 

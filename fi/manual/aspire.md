@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/) käynnistää joukon palveluita yhdestä C#-projektista, **AppHostista**. Aspire-apuohjelma luo tällaisia sovelluksia ja suorittaa niitä OpenDevelopista oman `aspire`-komentorivityökalusi avulla.
 
-Tätä ei ole vielä julkaistu. Apuohjelma on [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)-säilössä, eikä sitä näy Apuohjelmien hallinnassa. Se vaatii OpenDevelop 6.0.0:n tai uudemman.
+> **Uusi ja esiversio.** Apuohjelma kuuluu [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)-säilön julkaisuun `v6.0.2` ja toimii OpenDevelop 6.0.0:ssa ja uudemmissa. Asenna se **Apuohjelmien hallinnasta**, kuten [Ylimääräiset apuohjelmat](extra-addins.md) kuvaa.
 
 ## Mitä tarvitset {#what-you-need}
 

@@ -77,6 +77,14 @@ Kod samej strony debuguje się w Chrome, Edge lub Chromium. Arc nie jest obsług
 
 Przeglądarka uruchamia się z nowym, pustym profilem, więc nie jesteś w niej zalogowany do żadnej witryny. Edge otwiera się jako gość, ponieważ w przeciwnym razie loguje się kontem służbowym Windows i synchronizuje Twoje dane. OpenDevelop usuwa profil po zakończeniu debugowania. Przeczytałem to w kodzie i nie wypróbowałem.
 
+## Debugowanie w Firefox {#debug-in-firefox}
+
+Dodatek **Debugger Firefox** z [dodatkowych dodatków](extra-addins.md) debuguje stronę w Firefox i w przeglądarkach na nim opartych. Wymaga [Node.js](https://nodejs.org/). Jest przeznaczony dla folderu, który otwierasz, z jego plikiem `.vscode/launch.json`. Dodaj konfigurację z `"type": "firefox"` i `"request": "launch"`, z `"file"` dla strony na dysku albo `"url"` i `"webRoot"` dla strony z serwera. Następnie wybierz **Debugowanie > Uruchom**. Konfiguracja `attach` nie jest obsługiwana. Punkt przerwania w kodzie wykonywanym podczas ładowania strony może za pierwszym razem zostać pominięty. Załaduj stronę ponownie.
+
+W systemie Ubuntu Firefox jest pakietem snap i nie może odczytać tymczasowego profilu. Debugowanie kończy się wtedy komunikatem "connect ECONNREFUSED", a Firefox pozostaje otwarty. Ustaw w konfiguracji `"tmpDir"` na folder w swoim obszarze roboczym.
+
+Programiści debugowali stronę w przeglądarce Zen z wcześniejszą kompilacją w macOS. Nie wypróbowałem tego.
+
 ## Edytowanie plików projektu internetowego {#editing-the-files-of-a-web-project}
 
 Edytor koloruje pliki `.razor` jako Razor, pliki `.razor.css` jako CSS, a pliki `.cs` jako C#. Na potrzeby tej strony nie wypróbowano uzupełniania kodu w plikach `.razor` i `.cshtml` ani Hot Reload działającej aplikacji internetowej.

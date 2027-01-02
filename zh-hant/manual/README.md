@@ -45,6 +45,9 @@
 - [F# 專案](fsharp.md)：F# 有哪些功能可用、檔案的順序、指令碼、測試和偵錯。
 - [搭配 WPF 和 Windows Forms 的 Visual Basic 與 F#](vb-fsharp-desktop.md)：範本、設計工具和一項建置限制。
 - [C++ 專案](cpp-projects.md)：在 Windows 上需要安裝什麼，以及錯誤訊息的意思。
+- [Python](python.md)：Python 的自動完成、執行、偵錯和測試（預覽版增益集）。
+- [PowerShell](powershell.md)：撰寫、執行和偵錯指令碼及 Pester 測試（預覽版增益集）。
+- [.NET MAUI 設計工具](maui-designer.md)：在 macOS、Windows 和 Linux 上設計 MAUI 頁面（預覽版增益集）。
 
 ### 建置、執行與測試 {#build-run-and-test}
 

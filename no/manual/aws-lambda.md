@@ -2,7 +2,7 @@
 
 AWS Lambda-tillegget viser tilstanden til AWS-kommandolinjeverktøyet (`aws`), lister opp Lambda-funksjonene dine og loggene deres, og distribuerer et prosjekt til Lambda. Det er et grensesnitt for `aws` og `dotnet lambda`: Det inneholder ingen av dem, og det spør aldri om og lagrer aldri passord, nøkler eller tokener.
 
-> **Nytt og i forhåndsversjon.** Tillegget ligger i repositoriet [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) og er ikke med i noen utgivelse ennå. Installer det fra **Tilleggsadministrasjon** når det er det, slik [Ekstra tillegg](extra-addins.md) beskriver.
+> **Nytt og i forhåndsversjon.** Tillegget er en del av utgivelsen `v6.0.2` av [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) og virker med OpenDevelop 6.0.0 og nyere. Installer det fra **Tilleggsadministrasjon**, slik [Ekstra tillegg](extra-addins.md) beskriver.
 
 ## Hva du trenger først {#what-you-need-first}
 

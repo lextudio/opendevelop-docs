@@ -12,13 +12,13 @@ OpenDevelop 6.0 vertraut `lextudio/opendevelop-addins` von Haus aus. Seine Add-I
 2. Wählen Sie ein Add-In unter **Verfügbar** aus und wählen Sie **Installieren**. Es erscheint kein Bestätigungsdialog.
 3. Starten Sie OpenDevelop neu. Das Add-In wird nach dem Neustart geladen.
 
-Der Manager bietet das neueste Release des Repositorys an. Zeigt er noch ein älteres, wählen Sie **Aktualisieren**: Die Liste kann von einem früheren Besuch stammen.
+Der Manager bietet das neueste Release des Repositorys an. Zeigt er noch ein älteres oder ein neues Add-In nicht, wählen Sie **Aktualisieren**: Die Liste kann von einem früheren Besuch stammen.
 
-Das aktuelle Release ist `v6.0.1`. Es ist das erste stabile Release dieser Add-Ins und funktioniert mit OpenDevelop 6.0.0 und neuer. Seine [Release Notes](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) nennen die Änderungen und die bekannten Probleme.
+Das aktuelle Release ist `v6.0.2` und funktioniert mit OpenDevelop 6.0.0 und neuer. Es fügt neun Add-Ins hinzu: Python, PowerShell, den Firefox-Debugger, den .NET MAUI-Designer, Aspire, Azure Functions, AWS Lambda, Google Cloud und Copilot CLI for Chat. Die übrigen Add-Ins sind dieselben wie in `v6.0.1`. Die Release Notes von [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) und [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) nennen die Änderungen und die bekannten Probleme.
 
 Ein Add-In, das Ihr System nicht unterstützt, wird nicht installiert. Unter macOS zeigt **C++ Binding** „Cpp Binding cannot be installed here: it supports only windows, and this is macos.“ Auch der **File Type Registerer** wird unter macOS nicht installiert.
 
-Die 20 Add-Ins von `v6.0.1` sind zusammen ein Download von etwa 240 MB. Davon entfallen 117 MB auf den Uno- und WinUI-Designer und 70 MB auf Stride Game Studio.
+Die 29 Add-Ins von `v6.0.2` sind zusammen ein Download von etwa 330 MB. Davon entfallen 117 MB auf den Uno- und WinUI-Designer, 87 MB auf den .NET MAUI-Designer und 70 MB auf Stride Game Studio.
 
 ## Die Add-Ins {#the-addins}
 
@@ -26,6 +26,11 @@ Ich habe 14 Add-Ins von `v6.0.1` in OpenDevelop 6.0.1 unter macOS (Apple Silicon
 
 | Add-In | Was es tut | Wo man es findet | Was beobachtet wurde |
 |---|---|---|---|
+| [Python](python.md) | Vervollständigung, Ausführen, Debuggen und Tests für Python | Eine `.py`-Datei öffnen | Farben und die Meldung zu ty |
+| [PowerShell](powershell.md) | Vervollständigung, Ausführen und Debuggen von Skripts | Eine `.ps1`-Datei öffnen | Vervollständigung funktioniert |
+| [Firefox-Debugger](web-projects.md#debug-in-firefox) | Debuggt Seiten in Firefox | Eine `launch.json`-Konfiguration vom Typ `firefox` | Wird für einen Ordner angeboten |
+| [.NET MAUI-Designer](maui-designer.md) | Entwirft MAUI-Seiten | Eine MAUI-`.xaml`-Datei öffnen | Funktioniert, mit Lücken |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Fügt dem Chat GitHub Copilot hinzu | **Ansicht > Chat** | Ist als Agent aufgeführt |
 | HTTP Client | Sendet Anfragen aus `.http`-Dateien | **Extras > HTTP Client** | Funktioniert |
 | Resource Editor | Bearbeitet `.resx`-Dateien | Eine `.resx`-Datei öffnen | Funktioniert |
 | Regular Expressions Toolkit | Testet reguläre Ausdrücke | **Extras > Toolkit für reguläre Ausdrücke** | Funktioniert |
@@ -38,10 +43,10 @@ Ich habe 14 Add-Ins von `v6.0.1` in OpenDevelop 6.0.1 unter macOS (Apple Silicon
 | Profiler | Zeichnet CPU- und Zuordnungsprofile auf | **Analyse > Profiler** | Funktioniert, mit Lücken |
 | Code Coverage | Zeigt, welchen Code die Tests ausgeführt haben | **Analyse > Test > Alle Tests mit Codeabdeckung ausführen** | Funktioniert, mit Lücken |
 | Container Manager | Listet Container und Images auf | **Ansicht > Container** | Teilweise |
-| [Google Cloud](google-cloud.md) | Zeigt `gcloud`, Cloud Run-Dienste und -Protokolle und stellt in Cloud Run bereit | **Extras > Google Cloud** | Öffnet sich (noch nicht veröffentlicht) |
-| [AWS Lambda](aws-lambda.md) | Zeigt `aws`, Lambda-Funktionen und -Protokolle und stellt in Lambda bereit | **Extras > AWS Lambda** | Öffnet sich (noch nicht veröffentlicht) |
-| [Azure Functions](azure-functions.md) | Legt Azure Functions-Projekte lokal an und führt sie aus | **Extras > Azure Functions** | Öffnet sich (noch nicht veröffentlicht) |
-| [Aspire](aspire.md) | Legt Aspire-Apps an, führt den AppHost aus und hängt den Debugger an | **Extras > Aspire** | Funktioniert, mit Lücken (noch nicht veröffentlicht) |
+| [Google Cloud](google-cloud.md) | Zeigt `gcloud`, Cloud Run-Dienste und -Protokolle und stellt in Cloud Run bereit | **Extras > Google Cloud...** | Öffnet sich |
+| [AWS Lambda](aws-lambda.md) | Zeigt `aws`, Lambda-Funktionen und -Protokolle und stellt in Lambda bereit | **Extras > AWS Lambda...** | Öffnet sich |
+| [Azure Functions](azure-functions.md) | Legt Azure Functions-Projekte lokal an und führt sie aus | **Extras > Azure Functions...** | Öffnet sich |
+| [Aspire](aspire.md) | Legt Aspire-Apps an, führt den AppHost aus und hängt den Debugger an | **Extras > Aspire...** | Funktioniert, mit Lücken |
 | Database Explorer | Durchsucht Datenbankverbindungen | **Ansicht > Datenbank-Explorer** | Bereich öffnet sich |
 | Code Quality | Zeigt Abhängigkeitsmatrizen von Assemblys | **Analyse > Codequalität analysieren** | Öffnet sich |
 | Icon Editor | Bearbeitet `.ico`-Dateien | Eine `.ico`-Datei öffnen | Funktioniert unter Windows; `v6.0.1` zeigt auch unter macOS ein Symbol an |
@@ -50,6 +55,8 @@ Ich habe 14 Add-Ins von `v6.0.1` in OpenDevelop 6.0.1 unter macOS (Apple Silicon
 | [Reporting](#report-designer) | Entwirft Berichte | Eine `.srd`-Datei öffnen | Funktioniert unter Windows, mit Lücken; `v6.0.1` öffnet einen unter macOS |
 | [Stride Game Studio](#stride-game-studio) | Hostet die Asset- und Szeneneditoren von Stride | Die `.sdpkg`-Datei eines Stride-Spiels öffnen | Funktioniert, mit Lücken |
 | [C++ Binding](cpp-projects.md) | Öffnet und erstellt C++-Projekte | Eine `.vcxproj`-Datei öffnen | Funktioniert unter Windows, mit Lücken. Nur Windows |
+
+Die in `v6.0.2` neuen neun Add-Ins haben die Entwickler alle mit dem AddIn Manager in OpenDevelop 6.0.2 unter Ubuntu (ARM64) installiert. Alle wurden aufgeführt und geladen. Die letzte Spalte gibt an, was dort zu sehen war. Die Seiten der Add-Ins sagen mehr.
 
 ## Hinweise zu den einzelnen Add-Ins {#notes-per-addin}
 

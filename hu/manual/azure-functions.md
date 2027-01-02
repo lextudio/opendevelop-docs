@@ -2,7 +2,7 @@
 
 Az Azure Functions kiegészítő Azure Functions-projekteket hoz létre az Azure Functions Core Tools (`func`) eszközzel, függvényeket ad hozzá, futtatja őket a számítógépén, és elindítja az Azurite tárolóemulátort. Minden helyben fut: nincs szükség Azure-fiókra, és semmi sem kerül telepítésre az Azure-ba.
 
-> **Új és előzetes.** A kiegészítő az [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) tárházban található, és még nincs kiadásban. Ha már benne lesz, telepítse a **Kiegészítőkezelőből**, az [Extra kiegészítők](extra-addins.md) leírása szerint.
+> **Új és előzetes.** A kiegészítő az [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) `v6.0.2` kiadásának része, és az OpenDevelop 6.0.0-s és újabb verzióival működik. Telepítse a **Kiegészítőkezelőből**, az [Extra kiegészítők](extra-addins.md) leírása szerint.
 
 ## Amire előbb szüksége lesz {#what-you-need-first}
 

@@ -4,8 +4,8 @@ The Google Cloud AddIn shows the state of the Google Cloud command line tool (`g
 their logs, and deploys a project to Cloud Run. It is a front end for `gcloud`: it does not contain it, and it never asks for
 or stores a password or a token.
 
-> **New and preview.** The AddIn is in the [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) repository and
-> is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-addins.md) describes.
+> **New and preview.** The AddIn is part of release `v6.0.2` of [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)
+> and works with OpenDevelop 6.0.0 and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-addins.md) describes.
 
 ## What you need first {#what-you-need-first}
 
@@ -22,6 +22,8 @@ page shows what the automatic search finds. Leave the box empty to use that. A f
 exist, the Google Cloud window says so instead of using another `gcloud`.
 
 ## Look at your services {#look-at-your-services}
+
+With OpenDevelop 6.0.2 and earlier, the window can show an old hint when you open it for the first time. OpenDevelop 6.0.3 corrects this.
 
 1. Choose **Tools > Google Cloud...**. The window shows the `gcloud` version, the account, the project, the region and whether
    Application Default Credentials exist.

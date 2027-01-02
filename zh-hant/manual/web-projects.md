@@ -77,6 +77,14 @@ OpenDevelop 可以建立、建置和執行 .NET SDK 的 ASP.NET Core 專案類�
 
 瀏覽器使用全新的空白設定檔啟動，所以你在其中沒有登入任何網站。Edge 以來賓身分開啟，因為它原本會用 Windows 的公司帳號登入並同步你的資料。偵錯結束時，OpenDevelop 會刪除這個設定檔。這些來自原始碼，我還沒有試過。
 
+## 在 Firefox 中偵錯 {#debug-in-firefox}
+
+來自[額外的增益集](extra-addins.md)的增益集 **Firefox debugger** 可偵錯 Firefox 及以它為基礎的瀏覽器中的網頁。它需要 [Node.js](https://nodejs.org/)。它用於你以 `.vscode/launch.json` 檔案開啟的資料夾。新增含 `"type": "firefox"` 和 `"request": "launch"` 的組態，磁碟上的網頁用 `"file"`，來自伺服器的網頁用 `"url"` 和 `"webRoot"`。然後選擇**偵錯 > 執行**。不支援 `attach` 組態。網頁載入時執行的程式碼中的中斷點，第一次可能錯過。請重新載入網頁。
+
+在 Ubuntu 上，Firefox 是 snap 套件，無法讀取暫存設定檔。偵錯會以「connect ECONNREFUSED」結束，而 Firefox 仍保持開啟。請將組態中的 `"tmpDir"` 設為工作區中的資料夾。
+
+開發者在 macOS 上以較早的組建在 Zen 中偵錯過一個網頁。我沒有試過。
+
 ## 編輯 Web 專案的檔案 {#editing-the-files-of-a-web-project}
 
 編輯器以 Razor 為 `.razor` 檔案上色，以 CSS 為 `.razor.css` 檔案上色，以 C# 為 `.cs` 檔案上色。`.razor` 和 `.cshtml` 檔案中的程式碼完成，以及執行中 Web 應用程式的熱重新載入，撰寫本頁時沒有試過。

@@ -45,6 +45,9 @@ Alla olevat sivut on ryhmitelty tarpeen mukaan: opetusohjelmat opettavat tekemä
 - [F#-projektit](fsharp.md): mikä toimii F#:ssa, tiedostojen järjestys, komentosarjat, testit ja virheenkorjaus.
 - [Visual Basic ja F# WPF:n ja Windows Formsin kanssa](vb-fsharp-desktop.md): mallit, suunnittelija ja koonnin rajoitus.
 - [C++-projektit](cpp-projects.md): mitä Windowsiin asennetaan ja mitä virheilmoitukset tarkoittavat.
+- [Python](python.md): koodin täydennys, suorittaminen, virheenkorjaus ja testit Pythonille (apuohjelman esiversio).
+- [PowerShell](powershell.md): kirjoita, suorita ja korjaa skriptien ja Pester-testien virheitä (apuohjelman esiversio).
+- [.NET MAUI -suunnittelija](maui-designer.md): suunnittele MAUI-sivuja macOS:ssä, Windowsissa ja Linuxissa (apuohjelman esiversio).
 
 ### Koosta, suorita ja testaa {#build-run-and-test}
 

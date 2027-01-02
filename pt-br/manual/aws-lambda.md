@@ -2,7 +2,7 @@
 
 O suplemento AWS Lambda mostra o estado da ferramenta de linha de comando da AWS (`aws`), lista as suas funções do Lambda e os logs delas, e implanta um projeto no Lambda. Ele é um front-end para o `aws` e para o `dotnet lambda`: não contém nenhum dos dois e nunca pede nem armazena uma senha, uma chave ou um token.
 
-> **Novo e em versão prévia.** O suplemento está no repositório [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) e ainda não está em um lançamento. Quando estiver, instale-o pelo **Gerenciador de Suplementos**, como [Suplementos extras](extra-addins.md) descreve.
+> **Novo e em versão prévia.** O suplemento faz parte do lançamento `v6.0.2` do [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) e funciona com o OpenDevelop 6.0.0 e posteriores. Instale-o pelo **Gerenciador de Suplementos**, como [Suplementos extras](extra-addins.md) descreve.
 
 ## Do que você precisa primeiro {#what-you-need-first}
 

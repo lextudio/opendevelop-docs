@@ -66,7 +66,7 @@ function sidebars(language: string, texts: typeof english): DefaultTheme.Sidebar
         text: texts.howTo,
         items: [
           { text: texts.setUp, collapsed: false, items: pages('manual', 'installation', 'web', 'web-server', 'appearance', 'windows', 'customizing', 'addins', 'extra-addins', 'html-intellisense', 'dockerfile') },
-          { text: texts.writeCode, collapsed: false, items: pages('manual', 'projects', 'editor', 'bookmarks', 'chat', 'translator', 'translation-projects', 'search', 'packages', 'text-templates', 'designers', 'fsharp', 'vb-fsharp-desktop', 'cpp-projects') },
+          { text: texts.writeCode, collapsed: false, items: pages('manual', 'projects', 'editor', 'bookmarks', 'chat', 'translator', 'translation-projects', 'search', 'packages', 'text-templates', 'designers', 'maui-designer', 'fsharp', 'vb-fsharp-desktop', 'cpp-projects', 'python', 'powershell') },
           { text: texts.buildRunTest, collapsed: false, items: pages('manual', 'building', 'problems', 'debugging', 'unit-testing', 'web-projects', 'android', 'android-apps', 'ios-apps', 'publishing', 'assemblies', 'ilspy') },
           { text: texts.otherTools, collapsed: false, items: pages('manual', 'git', 'github', 'terminal', 'interactive', 'google-cloud', 'azure-functions', 'aws-lambda', 'aspire') },
           { text: texts.fixProblems, collapsed: false, items: pages('manual', 'troubleshooting') }

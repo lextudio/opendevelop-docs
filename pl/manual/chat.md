@@ -1,6 +1,6 @@
 # Czat i uzupełnianie kodu przez AI
 
-Okno Czat jest częścią OpenDevelop. Nie zawiera modelu AI. Współpracuje z narzędziami wiersza polecenia Codex, Claude Code i OpenCode, które instalujesz i w których logujesz się samodzielnie. To, co wysyłasz, i otaczający kod trafiają do usługi używanego narzędzia, na jej warunkach.
+Okno Czat jest częścią OpenDevelop. Nie zawiera modelu AI. Współpracuje z narzędziami wiersza polecenia Codex, Claude Code i OpenCode, które instalujesz i w których logujesz się samodzielnie. Dodatek [Copilot CLI for Chat](#github-copilot) dodaje GitHub Copilot. To, co wysyłasz, i otaczający kod trafiają do usługi używanego narzędzia, na jej warunkach.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Aby wykonywać kroki w środowisku IDE, użyj przewodnika: [Skonfiguruj Czat](walkthroughs/set-up-chat.md).
@@ -13,6 +13,10 @@ Otwórz go poleceniem **Widok > Czat**. Możesz wybrać model oraz jego poziom r
 Agenci mogą odczytać to, co wie środowisko IDE: otwarty dokument z niezapisanymi zmianami, **Listę błędów**, rozwiązanie, stos wywołań i zmienne wstrzymanego programu oraz wyniki ostatnich testów. Nie mogą w ten sposób uruchomić budowania ani testów. To, co agent odczyta, trafia do usługi jego narzędzia, tak jak Twoje wiadomości.
 
 Możesz też udostępnić agentom własne serwery MCP, raz dla wszystkich, w **Narzędzia > Opcje > Narzędzia > Serwery MCP**. Plik `.mcp.json` w folderze otwartego rozwiązania dodaje jego serwery, gdy [zaufasz folderowi](workspace-trust.md). Tego nie wypróbowałem.
+
+## GitHub Copilot {#github-copilot}
+
+Dodatek **Copilot CLI for Chat** z [dodatkowych dodatków](extra-addins.md) dodaje GitHub Copilot CLI do agentów okna Czat. Zainstaluj Copilot CLI 1.0 lub nowszy poleceniem `npm install -g @github/copilot` i zaloguj się poleceniem `copilot login`. Jeśli OpenDevelop go nie znajduje, ustaw zmienną `OD_COPILOT_BIN` na jego pełną ścieżkę. Programiści zainstalowali dodatek w OpenDevelop 6.0.2 w systemie Ubuntu i znaleźli Copilot CLI na liście agentów, oznaczony jako niezainstalowany. Rozmowy z nim nie wypróbowano.
 
 ## Uzupełnianie kodu przez AI {#ai-code-completion}
 

@@ -47,6 +47,9 @@ pages de référence énumèrent des informations à consulter.
 - [Projets F#](fsharp.md) : ce qui fonctionne en F#, l'ordre des fichiers, les scripts, les tests et le débogage.
 - [Visual Basic et F# avec WPF et Windows Forms](vb-fsharp-desktop.md) : modèles, concepteur et une limite de la génération.
 - [Projets C++](cpp-projects.md) : ce qu'il faut installer sous Windows, et ce que signifient les messages d'erreur.
+- [Python](python.md) : complétion, exécution, débogage et tests pour Python (AddIn en préversion).
+- [PowerShell](powershell.md) : écrire, exécuter et déboguer des scripts et des tests Pester (AddIn en préversion).
+- [Concepteur .NET MAUI](maui-designer.md) : concevoir des pages MAUI sous macOS, Windows et Linux (AddIn en préversion).
 
 ### Générer, exécuter et tester {#build-run-and-test}
 

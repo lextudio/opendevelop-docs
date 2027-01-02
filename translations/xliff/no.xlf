@@ -5569,6 +5569,24 @@
         <target>[C++-prosjekter](cpp-<mrk id="m1" translate="no">projects.md</mrk>): hva du må installere på Windows, og hva feilmeldingene betyr.</target>
       </segment>
     </unit>
+    <unit id="u-2dcbf43b052c" name="write-code/8be24c33b64d" its:tool="Claude Sonnet 5.6" lx:written="455e0fe928f6">
+      <segment state="translated">
+        <source>[Python](<mrk id="m1" translate="no">python.md</mrk>): completion, running, debugging and tests for Python (preview AddIn).</source>
+        <target>[Python](<mrk id="m1" translate="no">python.md</mrk>): fullføring, kjøring, feilsøking og tester for Python (tillegg i forhåndsversjon).</target>
+      </segment>
+    </unit>
+    <unit id="u-cf10e8f4abfc" name="write-code/7603a425e6ba" its:tool="Claude Sonnet 5.6" lx:written="7c88f9f9c065">
+      <segment state="translated">
+        <source>[PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>): write, run and debug scripts and Pester tests (preview AddIn).</source>
+        <target>[PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>): skriv, kjør og feilsøk skript og Pester-tester (tillegg i forhåndsversjon).</target>
+      </segment>
+    </unit>
+    <unit id="u-77ad55feac2e" name="write-code/8d3278a24851" its:tool="Claude Sonnet 5.6" lx:written="0ece1ed0a506">
+      <segment state="translated">
+        <source>[<mrk id="m1" translate="no">.NET</mrk> MAUI designer](maui-<mrk id="m2" translate="no">designer.md</mrk>): design MAUI pages on macOS, Windows and Linux (preview AddIn).</source>
+        <target>[<mrk id="m1" translate="no">.NET</mrk> MAUI-designer](maui-<mrk id="m2" translate="no">designer.md</mrk>): design MAUI-sider på macOS, Windows og Linux (tillegg i forhåndsversjon).</target>
+      </segment>
+    </unit>
     <unit id="u-1e01bb6ef39d" name="#build-run-and-test" its:tool="Claude Opus 5.6" lx:written="705b40e20963">
       <segment state="translated">
         <source>Build, run and test</source>
@@ -6611,10 +6629,10 @@
         <target>[Aspire](<mrk id="m1" translate="no">https://aspire.dev/)</mrk> starter et sett med tjenester fra ett C#-prosjekt, **AppHost**. Aspire-tillegget oppretter slike apper og kjører dem fra OpenDevelop, med ditt eget kommandolinjeverktøy `<mrk id="m2" translate="no">aspire</mrk>`.</target>
       </segment>
     </unit>
-    <unit id="u-aa52fcd46d0f" name="aspire/5e618c0f0624" its:tool="Claude Sonnet 5.6" lx:written="86191d3989ea">
+    <unit id="u-aa52fcd46d0f" name="aspire/5e618c0f0624" its:tool="Claude Sonnet 5.6" lx:written="38bcd9aca0d1">
       <segment state="translated">
-        <source>This is not released yet. The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not listed in the AddIn Manager. It needs OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> or newer.</source>
-        <target>Dette er ikke utgitt ennå. Tillegget ligger i repositoriet [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> og er ikke oppført i Tilleggsadministrasjon. Det krever OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> eller nyere.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Nytt og i forhåndsversjon.** Tillegget er en del av utgivelsen `<mrk id="m1" translate="no">v6.0.2</mrk>` av [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> og virker med OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> og nyere. Installer det fra **Tilleggsadministrasjon**, slik [Ekstra tillegg](extra-<mrk id="m4" translate="no">addins.md</mrk>) beskriver.</target>
       </segment>
     </unit>
     <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="d6920a0679cc">
@@ -7095,10 +7113,10 @@
         <target>AWS Lambda-tillegget viser tilstanden til AWS-kommandolinjeverktøyet (`<mrk id="m1" translate="no">aws</mrk>`), lister opp Lambda-funksjonene dine og loggene deres, og distribuerer et prosjekt til Lambda. Det er et grensesnitt for `<mrk id="m2" translate="no">aws</mrk>` og `dotnet lambda`: Det inneholder ingen av dem, og det spør aldri om og lagrer aldri passord, nøkler eller tokener.</target>
       </segment>
     </unit>
-    <unit id="u-b176ebe21f78" name="aws-lambda/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="7ad0ed3667e5">
+    <unit id="u-b176ebe21f78" name="aws-lambda/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="38bcd9aca0d1">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**Nytt og i forhåndsversjon.** Tillegget ligger i repositoriet [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> og er ikke med i noen utgivelse ennå. Installer det fra **Tilleggsadministrasjon** når det er det, slik [Ekstra tillegg](extra-<mrk id="m2" translate="no">addins.md</mrk>) beskriver.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Nytt og i forhåndsversjon.** Tillegget er en del av utgivelsen `<mrk id="m1" translate="no">v6.0.2</mrk>` av [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> og virker med OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> og nyere. Installer det fra **Tilleggsadministrasjon**, slik [Ekstra tillegg](extra-<mrk id="m4" translate="no">addins.md</mrk>) beskriver.</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="44684a995dd8">
@@ -7199,10 +7217,10 @@
         <target>Azure Functions-tillegget oppretter Azure Functions-prosjekter med Azure Functions Core Tools (`<mrk id="m1" translate="no">func</mrk>`), legger til funksjoner, kjører dem på datamaskinen din og starter lagringsemulatoren Azurite. Alt kjører lokalt: Du trenger ingen Azure-konto, og ingenting distribueres til Azure.</target>
       </segment>
     </unit>
-    <unit id="u-195c045c8da2" name="azure-functions/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="7ad0ed3667e5">
+    <unit id="u-195c045c8da2" name="azure-functions/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="38bcd9aca0d1">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**Nytt og i forhåndsversjon.** Tillegget ligger i repositoriet [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> og er ikke med i noen utgivelse ennå. Installer det fra **Tilleggsadministrasjon** når det er det, slik [Ekstra tillegg](extra-<mrk id="m2" translate="no">addins.md</mrk>) beskriver.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Nytt og i forhåndsversjon.** Tillegget er en del av utgivelsen `<mrk id="m1" translate="no">v6.0.2</mrk>` av [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> og virker med OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> og nyere. Installer det fra **Tilleggsadministrasjon**, slik [Ekstra tillegg](extra-<mrk id="m4" translate="no">addins.md</mrk>) beskriver.</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="44684a995dd8">
@@ -7619,10 +7637,10 @@
         <target>Chat og KI-kodefullføring</target>
       </segment>
     </unit>
-    <unit id="u-9683d7c872b5" name="chat-and-ai-code-completion/6848fd50d2cf" its:tool="Claude Sonnet 5.6" lx:written="a78aae25084f">
+    <unit id="u-9683d7c872b5" name="chat-and-ai-code-completion/6848fd50d2cf" its:tool="Claude Sonnet 5.6" lx:written="6e62cd4d2429">
       <segment state="translated">
-        <source>The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex, Claude Code and OpenCode command line tools, which you install and sign in to yourself. What you send, and the code around it, goes to the service of the tool that you use, under its terms.</source>
-        <target>Chat-vinduet er en del av OpenDevelop. Det følger ikke med noen KI-modell. Det virker med kommandolinjeverktøyene Codex, Claude Code og OpenCode, som du installerer og logger på selv. Det du sender, og koden rundt, går til tjenesten til det verktøyet du bruker, under vilkårene der.</target>
+        <source>The Chat window is part of OpenDevelop. It does not come with an AI model. It works with the Codex, Claude Code and OpenCode command line tools, which you install and sign in to yourself. The AddIn [Copilot CLI for Chat](<mrk id="m1" translate="no">#github</mrk>-copilot) adds GitHub Copilot. What you send, and the code around it, goes to the service of the tool that you use, under its terms.</source>
+        <target>Chat-vinduet er en del av OpenDevelop. Det følger ikke med noen KI-modell. Det virker med kommandolinjeverktøyene Codex, Claude Code og OpenCode, som du installerer og logger på selv. Tillegget [Copilot CLI for Chat](<mrk id="m1" translate="no">#github</mrk>-copilot) legger til GitHub Copilot. Det du sender, og koden rundt, går til tjenesten til det verktøyet du bruker, under vilkårene der.</target>
       </segment>
     </unit>
     <unit id="u-d0bdd6d71538" name="#chat" its:tool="Claude Sonnet 5.6" lx:written="460b3a7da007">
@@ -7647,6 +7665,18 @@
       <segment state="translated">
         <source>You can also give the agents your own MCP servers, once for all of them, in **Tools &gt; Options &gt; Tools &gt; MCP Servers**. A `<mrk id="m1" translate="no">.mcp.json</mrk>` file in the folder of the open solution adds its servers when you [trust the folder](workspace-<mrk id="m2" translate="no">trust.md</mrk>). I have not tried this.</source>
         <target>Du kan også gi agentene dine egne MCP-servere, én gang for alle, i **Verktøy &gt; Alternativer &gt; Verktøy &gt; MCP-servere**. En `<mrk id="m1" translate="no">.mcp.json</mrk>`-fil i mappen til den åpne løsningen legger til serverne sine når du [klarerer mappen](workspace-<mrk id="m2" translate="no">trust.md</mrk>). Jeg har ikke prøvd dette.</target>
+      </segment>
+    </unit>
+    <unit id="u-e101714f53f3" name="#github-copilot" its:tool="Claude Sonnet 5.6" lx:written="ed249d417dcd">
+      <segment state="translated">
+        <source>GitHub Copilot</source>
+        <target>GitHub Copilot</target>
+      </segment>
+    </unit>
+    <unit id="u-182937548c40" name="github-copilot/b31311486a33" its:tool="Claude Sonnet 5.6" lx:written="4e78db632e3a">
+      <segment state="translated">
+        <source>The AddIn **Copilot CLI for Chat**, from [Extra AddIns](extra-<mrk id="m1" translate="no">addins.md</mrk>), adds GitHub Copilot CLI to the agents of the Chat window. Install Copilot CLI <mrk id="m2" translate="no">1.0</mrk> or later with `npm install <mrk id="m3" translate="no">-g</mrk> <mrk id="m4" translate="no">@github/copilot</mrk>` and sign in with `copilot login`. If OpenDevelop does not find it, set the variable `<mrk id="m5" translate="no">OD_COPILOT_BIN</mrk>` to its full path. The developers installed the AddIn in OpenDevelop <mrk id="m6" translate="no">6.0.2</mrk> on Ubuntu and found Copilot CLI in the list of agents, marked as not installed. A conversation with it was not tried.</source>
+        <target>Tillegget **Copilot CLI for Chat**, fra [Ekstra tillegg](extra-<mrk id="m1" translate="no">addins.md</mrk>), legger GitHub Copilot CLI til agentene i Chat-vinduet. Installer Copilot CLI <mrk id="m2" translate="no">1.0</mrk> eller nyere med `npm install <mrk id="m3" translate="no">-g</mrk> <mrk id="m4" translate="no">@github/copilot</mrk>` og logg på med `copilot login`. Hvis OpenDevelop ikke finner det, setter du variabelen `<mrk id="m5" translate="no">OD_COPILOT_BIN</mrk>` til den fullstendige banen. Utviklerne installerte tillegget i OpenDevelop <mrk id="m6" translate="no">6.0.2</mrk> på Ubuntu og fant Copilot CLI i listen over agenter, merket som ikke installert. En samtale med det ble ikke prøvd.</target>
       </segment>
     </unit>
     <unit id="u-54baf8ac661e" name="#ai-code-completion" its:tool="Claude Sonnet 5.6" lx:written="cd940196bf58">
@@ -10825,16 +10855,16 @@
         <target>Start OpenDevelop på nytt. Tillegget lastes inn etter omstarten.</target>
       </segment>
     </unit>
-    <unit id="u-0272a076a934" name="install-them/b0916ab10c0f" its:tool="Claude Sonnet 5.6" lx:written="967a7a105e96">
+    <unit id="u-0272a076a934" name="install-them/b0916ab10c0f" its:tool="Claude Sonnet 5.6" lx:written="c6587535b828">
       <segment state="translated">
-        <source>The manager offers the newest release of the repository. If it still shows an older one, choose **Refresh**: the list can come from an earlier visit.</source>
-        <target>Administrasjonsvinduet tilbyr den nyeste utgivelsen i repositoriet. Hvis det fortsatt viser en eldre, velger du **Oppdater**: Listen kan komme fra et tidligere besøk.</target>
+        <source>The manager offers the newest release of the repository. If it still shows an older one, or does not show a new AddIn, choose **Refresh**: the list can come from an earlier visit.</source>
+        <target>Administrasjonsvinduet tilbyr den nyeste utgivelsen i repositoriet. Hvis det fortsatt viser en eldre, eller ikke viser et nytt tillegg, velger du **Oppdater**: Listen kan komme fra et tidligere besøk.</target>
       </segment>
     </unit>
-    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="3b89fa26a3c1">
+    <unit id="u-9ab1764e3d4c" name="install-them/f4540cae5870" its:tool="Claude Sonnet 5.6" lx:written="580d15387817">
       <segment state="translated">
-        <source>The current release is `<mrk id="m1" translate="no">v6.0.1</mrk>`. It is the first stable release of these AddIns, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. Its [release notes](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
-        <target>Den gjeldende utgivelsen er `<mrk id="m1" translate="no">v6.0.1</mrk>`. Det er den første stabile utgivelsen av disse tilleggene, og den virker med OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> og nyere. [Utgivelsesmerknadene](<mrk id="m3" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> lister opp endringene og de kjente problemene.</target>
+        <source>The current release is `<mrk id="m1" translate="no">v6.0.2</mrk>`, and it works with OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> and later. It adds nine AddIns: Python, PowerShell, the Firefox debugger, the <mrk id="m3" translate="no">.NET</mrk> MAUI designer, Aspire, Azure Functions, AWS Lambda, Google Cloud and Copilot CLI for Chat. The other AddIns are the same as in `<mrk id="m4" translate="no">v6.0.1</mrk>`. The release notes of [<mrk id="m5" translate="no">v6.0.2</mrk>](<mrk id="m6" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)</mrk> and [<mrk id="m7" translate="no">v6.0.1</mrk>](<mrk id="m8" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> list the changes and the known problems.</source>
+        <target>Den gjeldende utgivelsen er `<mrk id="m1" translate="no">v6.0.2</mrk>`, og den virker med OpenDevelop <mrk id="m2" translate="no">6.0.0</mrk> og nyere. Den legger til ni tillegg: Python, PowerShell, Firefox-feilsøkeren, <mrk id="m3" translate="no">.NET</mrk> MAUI-designeren, Aspire, Azure Functions, AWS Lambda, Google Cloud og Copilot CLI for Chat. De andre tilleggene er de samme som i `<mrk id="m4" translate="no">v6.0.1</mrk>`. Utgivelsesmerknadene for [<mrk id="m5" translate="no">v6.0.2</mrk>](<mrk id="m6" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2)</mrk> og [<mrk id="m7" translate="no">v6.0.1</mrk>](<mrk id="m8" translate="no">https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)</mrk> lister opp endringene og de kjente problemene.</target>
       </segment>
     </unit>
     <unit id="u-518e4a002484" name="install-them/a7d0981a2fb6" its:tool="Claude Sonnet 5.6" lx:written="1aa31bf08907">
@@ -10843,10 +10873,10 @@
         <target>Et tillegg som ikke støtter systemet ditt, installeres ikke. På macOS viser **C++ Binding** «Cpp Binding cannot be installed here: it supports only windows, and this is macos.» **File Type Registerer** installeres heller ikke på macOS.</target>
       </segment>
     </unit>
-    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="fb061ba12061">
+    <unit id="u-29584862370e" name="install-them/b2ff7b9e39d3" its:tool="Claude Sonnet 5.6" lx:written="360dceb44e26">
       <segment state="translated">
-        <source>The 20 AddIns of `<mrk id="m1" translate="no">v6.0.1</mrk>` are together a download of about 240 MB. The Uno and WinUI designer is 117 MB of it, and Stride Game Studio 70 MB.</source>
-        <target>De 20 tilleggene i `<mrk id="m1" translate="no">v6.0.1</mrk>` er til sammen en nedlasting på rundt 240 MB. Uno- og WinUI-designeren utgjør 117 MB av det, og Stride Game Studio 70 MB.</target>
+        <source>The 29 AddIns of `<mrk id="m1" translate="no">v6.0.2</mrk>` are together a download of about 330 MB. The Uno and WinUI designer is 117 MB of it, the <mrk id="m2" translate="no">.NET</mrk> MAUI designer 87 MB and Stride Game Studio 70 MB.</source>
+        <target>De 29 tilleggene i `<mrk id="m1" translate="no">v6.0.2</mrk>` er til sammen en nedlasting på rundt 330 MB. Uno- og WinUI-designeren utgjør 117 MB av det, <mrk id="m2" translate="no">.NET</mrk> MAUI-designeren 87 MB og Stride Game Studio 70 MB.</target>
       </segment>
     </unit>
     <unit id="u-a31cfe3ce2a8" name="#the-addins" its:tool="Claude Sonnet 5.6" lx:written="ed44fd1bf166">
@@ -10865,6 +10895,36 @@
       <segment state="translated">
         <source>| AddIn | What it does | Where to find it | What was seen |</source>
         <target>| Tillegg | Hva det gjør | Hvor du finner det | Hva som ble sett |</target>
+      </segment>
+    </unit>
+    <unit id="u-d65956ab2e1b" name="the-addins/5945129a4206" its:tool="Claude Sonnet 5.6" lx:written="6775c2ac7956">
+      <segment state="translated">
+        <source>| [Python](<mrk id="m1" translate="no">python.md</mrk>) | Completion, running, debugging and tests for Python | Open a `<mrk id="m2" translate="no">.py</mrk>` file | Colors and the message about ty |</source>
+        <target>| [Python](<mrk id="m1" translate="no">python.md</mrk>) | Fullføring, kjøring, feilsøking og tester for Python | Åpne en `<mrk id="m2" translate="no">.py</mrk>`-fil | Farger og meldingen om ty |</target>
+      </segment>
+    </unit>
+    <unit id="u-03285a7b78c4" name="the-addins/0a83494f4a5c" its:tool="Claude Sonnet 5.6" lx:written="ec22feeddf54">
+      <segment state="translated">
+        <source>| [PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>) | Completion, running and debugging of scripts | Open a `<mrk id="m2" translate="no">.ps1</mrk>` file | Completion works |</source>
+        <target>| [PowerShell](<mrk id="m1" translate="no">powershell.md</mrk>) | Fullføring, kjøring og feilsøking av skript | Åpne en `<mrk id="m2" translate="no">.ps1</mrk>`-fil | Fullføring virker |</target>
+      </segment>
+    </unit>
+    <unit id="u-f9c827eb2cbe" name="the-addins/a1e28243e101" its:tool="Claude Sonnet 5.6" lx:written="83a87d2eab24">
+      <segment state="translated">
+        <source>| [Firefox debugger](web-<mrk id="m1" translate="no">projects.md</mrk>#debug-in-firefox) | Debugs pages in Firefox | A `<mrk id="m2" translate="no">launch.json</mrk>` configuration of type `<mrk id="m3" translate="no">firefox</mrk>` | Is offered for a folder |</source>
+        <target>| [Firefox-feilsøker](web-<mrk id="m1" translate="no">projects.md</mrk>#debug-in-<mrk id="m3" translate="no">firefox</mrk>) | Feilsøker sider i Firefox | En `<mrk id="m2" translate="no">launch.json</mrk>`-konfigurasjon av typen `firefox` | Tilbys for en mappe |</target>
+      </segment>
+    </unit>
+    <unit id="u-1777454c5d78" name="the-addins/bb85c78394bb" its:tool="Claude Sonnet 5.6" lx:written="6a7dc13a8d87">
+      <segment state="translated">
+        <source>| [<mrk id="m1" translate="no">.NET</mrk> MAUI designer](maui-<mrk id="m2" translate="no">designer.md</mrk>) | Designs MAUI pages | Open a MAUI `<mrk id="m3" translate="no">.xaml</mrk>` file | Works, with gaps |</source>
+        <target>| [<mrk id="m1" translate="no">.NET</mrk> MAUI-designer](maui-<mrk id="m2" translate="no">designer.md</mrk>) | Designer MAUI-sider | Åpne en MAUI-`<mrk id="m3" translate="no">.xaml</mrk>`-fil | Virker, med mangler |</target>
+      </segment>
+    </unit>
+    <unit id="u-f6d22aec9fbc" name="the-addins/7d8554584fb7" its:tool="Claude Sonnet 5.6" lx:written="9daec074f2f6">
+      <segment state="translated">
+        <source>| [Copilot CLI for Chat](<mrk id="m1" translate="no">chat.md</mrk>#github-copilot) | Adds GitHub Copilot to Chat | **View &gt; Chat** | Is listed as an agent |</source>
+        <target>| [Copilot CLI for Chat](<mrk id="m1" translate="no">chat.md</mrk>#github-copilot) | Legger til GitHub Copilot i Chat | **Vis &gt; Chat** | Er oppført som agent |</target>
       </segment>
     </unit>
     <unit id="u-0cb3d223ad93" name="the-addins/ae7766125e68" its:tool="Claude Sonnet 5.6" lx:written="95e428fb3f51">
@@ -10939,28 +10999,28 @@
         <target>| Container Manager | Lister opp beholdere og avbilder | **Vis &gt; Beholdere** | Delvis |</target>
       </segment>
     </unit>
-    <unit id="u-1d896fca8dd3" name="the-addins/f7e1736f78da" its:tool="Claude Sonnet 5.6" lx:written="40ea531bdf4b">
+    <unit id="u-1d896fca8dd3" name="the-addins/f7e1736f78da" its:tool="Claude Sonnet 5.6" lx:written="440cec0011f8">
       <segment state="translated">
-        <source>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Shows `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run services and logs, and deploys to Cloud Run | **Tools &gt; Google Cloud...** | Opens (not released yet) |</source>
-        <target>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Viser `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run-tjenester og logger, og distribuerer til Cloud Run | **Verktøy &gt; Google Cloud** | Åpnes (ikke utgitt ennå) |</target>
+        <source>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Shows `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run services and logs, and deploys to Cloud Run | **Tools &gt; Google Cloud...** | Opens |</source>
+        <target>| [Google Cloud](google-<mrk id="m1" translate="no">cloud.md</mrk>) | Viser `<mrk id="m2" translate="no">gcloud</mrk>`, Cloud Run-tjenester og logger, og distribuerer til Cloud Run | **Verktøy &gt; Google Cloud...** | Åpnes |</target>
       </segment>
     </unit>
-    <unit id="u-81c02a7df2cc" name="the-addins/1faafee5a94b" its:tool="Claude Sonnet 5.6" lx:written="a3a1380db04b">
+    <unit id="u-81c02a7df2cc" name="the-addins/1faafee5a94b" its:tool="Claude Sonnet 5.6" lx:written="b415cefec8df">
       <segment state="translated">
-        <source>| [AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>) | Shows `<mrk id="m2" translate="no">aws</mrk>`, Lambda functions and logs, and deploys to Lambda | **Tools &gt; AWS Lambda...** | Opens (not released yet) |</source>
-        <target>| [AWS Lambda](<mrk id="m2" translate="no">aws</mrk>-<mrk id="m1" translate="no">lambda.md</mrk>) | Viser `aws`, Lambda-funksjoner og logger, og distribuerer til Lambda | **Verktøy &gt; AWS Lambda** | Åpnes (ikke utgitt ennå) |</target>
+        <source>| [AWS Lambda](aws-<mrk id="m1" translate="no">lambda.md</mrk>) | Shows `<mrk id="m2" translate="no">aws</mrk>`, Lambda functions and logs, and deploys to Lambda | **Tools &gt; AWS Lambda...** | Opens |</source>
+        <target>| [AWS Lambda](<mrk id="m2" translate="no">aws</mrk>-<mrk id="m1" translate="no">lambda.md</mrk>) | Viser `aws`, Lambda-funksjoner og logger, og distribuerer til Lambda | **Verktøy &gt; AWS Lambda...** | Åpnes |</target>
       </segment>
     </unit>
-    <unit id="u-519eaa7c8068" name="the-addins/b02d2d12669d" its:tool="Claude Sonnet 5.6" lx:written="428bd6d4732b">
+    <unit id="u-519eaa7c8068" name="the-addins/b02d2d12669d" its:tool="Claude Sonnet 5.6" lx:written="f016997a1618">
       <segment state="translated">
-        <source>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creates and runs Azure Functions projects locally | **Tools &gt; Azure Functions...** | Opens (not released yet) |</source>
-        <target>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Oppretter og kjører Azure Functions-prosjekter lokalt | **Verktøy &gt; Azure Functions** | Åpnes (ikke utgitt ennå) |</target>
+        <source>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Creates and runs Azure Functions projects locally | **Tools &gt; Azure Functions...** | Opens |</source>
+        <target>| [Azure Functions](azure-<mrk id="m1" translate="no">functions.md</mrk>) | Oppretter og kjører Azure Functions-prosjekter lokalt | **Verktøy &gt; Azure Functions...** | Åpnes |</target>
       </segment>
     </unit>
-    <unit id="u-030e47fe02fe" name="the-addins/a15f6c53d4b3" its:tool="Claude Sonnet 5.6" lx:written="57615376ad96">
+    <unit id="u-030e47fe02fe" name="the-addins/a15f6c53d4b3" its:tool="Claude Sonnet 5.6" lx:written="b239d856e1c8">
       <segment state="translated">
-        <source>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools &gt; Aspire...** | Works, with gaps (not released yet) |</source>
-        <target>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Oppretter Aspire-apper, kjører AppHost og kobler til feilsøkeren | **Verktøy &gt; Aspire** | Virker, med mangler (ikke utgitt ennå) |</target>
+        <source>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools &gt; Aspire...** | Works, with gaps |</source>
+        <target>| [Aspire](<mrk id="m1" translate="no">aspire.md</mrk>) | Oppretter Aspire-apper, kjører AppHost og kobler til feilsøkeren | **Verktøy &gt; Aspire...** | Virker, med mangler |</target>
       </segment>
     </unit>
     <unit id="u-f9fc3425494f" name="the-addins/f9afe20c9cbf" its:tool="Claude Sonnet 5.6" lx:written="c50b66d3996c">
@@ -11009,6 +11069,12 @@
       <segment state="translated">
         <source>| [C++ Binding](cpp-<mrk id="m1" translate="no">projects.md</mrk>) | Opens and builds C++ projects | Open a `<mrk id="m2" translate="no">.vcxproj</mrk>` file | Works on Windows, with gaps. Windows only |</source>
         <target>| [C++ Binding](cpp-<mrk id="m1" translate="no">projects.md</mrk>) | Åpner og bygger C++-prosjekter | Åpne en `<mrk id="m2" translate="no">.vcxproj</mrk>`-fil | Virker på Windows, med mangler. Bare Windows |</target>
+      </segment>
+    </unit>
+    <unit id="u-182b0ab12749" name="the-addins/d9e0ad7e446c" its:tool="Claude Sonnet 5.6" lx:written="bfbc70a9716d">
+      <segment state="translated">
+        <source>For the nine AddIns new in `<mrk id="m1" translate="no">v6.0.2</mrk>`, the developers installed all nine with the AddIn Manager in OpenDevelop <mrk id="m2" translate="no">6.0.2</mrk> on Ubuntu (ARM64). All were listed and loaded. The last column says what was seen there. The pages of the AddIns say more.</source>
+        <target>Av de ni tilleggene som er nye i `<mrk id="m1" translate="no">v6.0.2</mrk>`, installerte utviklerne alle ni med Tilleggsadministrasjon i OpenDevelop <mrk id="m2" translate="no">6.0.2</mrk> på Ubuntu (ARM64). Alle ble oppført og lastet inn. Den siste kolonnen sier hva som ble sett der. Sidene til tilleggene forteller mer.</target>
       </segment>
     </unit>
     <unit id="u-5467494f7eb8" name="#notes-per-addin" its:tool="Claude Sonnet 5.6" lx:written="d3f94f92a9dc">
@@ -12995,10 +13061,10 @@
         <target>Google Cloud-tillegget viser tilstanden til Google Clouds kommandolinjeverktøy (`<mrk id="m1" translate="no">gcloud</mrk>`), lister opp Cloud Run-tjenestene dine og loggene deres, og distribuerer et prosjekt til Cloud Run. Det er et grensesnitt for `<mrk id="m2" translate="no">gcloud</mrk>`: Det inneholder det ikke, og det spør aldri om og lagrer aldri passord eller tokener.</target>
       </segment>
     </unit>
-    <unit id="u-6d439d8a9de2" name="google-cloud/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="7ad0ed3667e5">
+    <unit id="u-6d439d8a9de2" name="google-cloud/10ca251326d9" its:tool="Claude Sonnet 5.6" lx:written="38bcd9aca0d1">
       <segment state="translated">
-        <source>**New and preview.** The AddIn is in the [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> repository and is not in a release yet. Install it from the **AddIn Manager** once it is, as [Extra AddIns](extra-<mrk id="m2" translate="no">addins.md</mrk>) describes.</source>
-        <target>**Nytt og i forhåndsversjon.** Tillegget ligger i repositoriet [opendevelop-addins](<mrk id="m1" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> og er ikke med i noen utgivelse ennå. Installer det fra **Tilleggsadministrasjon** når det er det, slik [Ekstra tillegg](extra-<mrk id="m2" translate="no">addins.md</mrk>) beskriver.</target>
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Nytt og i forhåndsversjon.** Tillegget er en del av utgivelsen `<mrk id="m1" translate="no">v6.0.2</mrk>` av [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> og virker med OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> og nyere. Installer det fra **Tilleggsadministrasjon**, slik [Ekstra tillegg](extra-<mrk id="m4" translate="no">addins.md</mrk>) beskriver.</target>
       </segment>
     </unit>
     <unit id="u-198992353d71" name="#what-you-need-first" its:tool="Claude Sonnet 5.6" lx:written="44684a995dd8">
@@ -13041,6 +13107,12 @@
       <segment state="translated">
         <source>Look at your services</source>
         <target>Se på tjenestene dine</target>
+      </segment>
+    </unit>
+    <unit id="u-45b432ab8cc6" name="look-at-your-services/92befd3e8e75" its:tool="Claude Sonnet 5.6" lx:written="a80c0047c50e">
+      <segment state="translated">
+        <source>With OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> and earlier, the window can show an old hint when you open it for the first time. OpenDevelop <mrk id="m2" translate="no">6.0.3</mrk> corrects this.</source>
+        <target>Med OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> og tidligere kan vinduet vise et gammelt tips når du åpner det for første gang. OpenDevelop <mrk id="m2" translate="no">6.0.3</mrk> retter dette.</target>
       </segment>
     </unit>
     <unit id="u-7e48a8f31157" name="look-at-your-services/84ba727c93af" its:tool="Claude Sonnet 5.6" lx:written="a4b4bccd3d14">
@@ -14428,6 +14500,152 @@
       </segment>
     </unit>
   </file>
+  <file id="f-2d2d7129ea8b" original="../../manual/maui-designer.md">
+    <unit id="u-7d50b0eb8302" name="#net-maui-designer" its:tool="Claude Sonnet 5.6" lx:written="d53e81cd260a">
+      <segment state="translated">
+        <source><mrk id="m1" translate="no">.NET</mrk> MAUI designer</source>
+        <target><mrk id="m1" translate="no">.NET</mrk> MAUI-designer</target>
+      </segment>
+    </unit>
+    <unit id="u-48acfa6865a8" name="net-maui-designer/d7beb2bb68a1" its:tool="Claude Sonnet 5.6" lx:written="3ae65d4b2da3">
+      <segment state="translated">
+        <source>The <mrk id="m1" translate="no">.NET</mrk> MAUI designer shows a MAUI page as a picture that you can change, on macOS, Windows and Linux.</source>
+        <target><mrk id="m1" translate="no">.NET</mrk> MAUI-designeren viser en MAUI-side som et bilde du kan endre, på macOS, Windows og Linux.</target>
+      </segment>
+    </unit>
+    <unit id="u-1ddb9b9c7f53" name="net-maui-designer/5bc0a2fb0507" its:tool="Claude Sonnet 5.6" lx:written="476e5a0452bf">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `v6.0.2` of [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) and works with OpenDevelop 6.0.0 and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-addins.md) describes. The programs that draw the pages are separate programs under the GPL 3.0; the package names their source.</source>
+        <target>**Nytt og i forhåndsversjon.** Tillegget er en del av utgivelsen `v6.0.2` av [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) og virker med OpenDevelop 6.0.0 og nyere. Installer det fra **Tilleggsadministrasjon**, slik [Ekstra tillegg](extra-addins.md) beskriver. Programmene som tegner sidene, er egne programmer under GPL 3.0; pakken oppgir kildekoden deres.</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="69c35f875fe1">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>Dette trenger du</target>
+      </segment>
+    </unit>
+    <unit id="u-e32f006ae1c1" name="what-you-need/e758010253b6" its:tool="Claude Sonnet 5.6" lx:written="5ed3a4318e46">
+      <segment state="translated">
+        <source>**macOS:** nothing more.</source>
+        <target>**macOS:** ingenting mer.</target>
+      </segment>
+    </unit>
+    <unit id="u-9e81864becac" name="what-you-need/0663bfff5443" its:tool="Claude Sonnet 5.6" lx:written="e388dcbd9ba9">
+      <segment state="translated">
+        <source>**Windows:** the [Windows App Runtime](<mrk id="m1" translate="no">https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)</mrk> <mrk id="m2" translate="no">1.8</mrk>.</source>
+        <target>**Windows:** [Windows App Runtime](<mrk id="m1" translate="no">https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)</mrk> <mrk id="m2" translate="no">1.8</mrk>.</target>
+      </segment>
+    </unit>
+    <unit id="u-60ec424860a9" name="what-you-need/4e69a72ddb1a" its:tool="Claude Sonnet 5.6" lx:written="d31d58a4e92c">
+      <segment state="translated">
+        <source>**Linux:** GTK <mrk id="m1" translate="no">4.12</mrk> or later.</source>
+        <target>**Linux:** GTK <mrk id="m1" translate="no">4.12</mrk> eller nyere.</target>
+      </segment>
+    </unit>
+    <unit id="u-39cfb0b9d226" name="what-you-need/6e64526e0734" its:tool="Claude Sonnet 5.6" lx:written="7ad4172f27ac">
+      <segment state="translated">
+        <source>Without the Windows App Runtime or GTK you can edit the XAML of a page, but it is not drawn.</source>
+        <target>Uten Windows App Runtime eller GTK kan du redigere XAML-koden for en side, men den tegnes ikke.</target>
+      </segment>
+    </unit>
+    <unit id="u-61602076efa6" name="#design-a-page" its:tool="Claude Sonnet 5.6" lx:written="a6f14747d36f">
+      <segment state="translated">
+        <source>Design a page</source>
+        <target>Designe en side</target>
+      </segment>
+    </unit>
+    <unit id="u-a5d49b645194" name="design-a-page/336ac85347fa" its:tool="Claude Sonnet 5.6" lx:written="2ede961c0202">
+      <segment state="translated">
+        <source>Open the `<mrk id="m1" translate="no">.xaml</mrk>` file of a MAUI page and choose the **Design** view.</source>
+        <target>Åpne `<mrk id="m1" translate="no">.xaml</mrk>`-filen til en MAUI-side og velg visningen **Design**.</target>
+      </segment>
+    </unit>
+    <unit id="u-9d5f7e5da352" name="design-a-page/a9eedd4935d7" its:tool="Claude Sonnet 5.6" lx:written="24b61c50f341">
+      <segment state="translated">
+        <source>Click an element to select it. The **Properties** pad and the **Document Outline** follow.</source>
+        <target>Klikk på et element for å velge det. Panelet **Egenskaper** og **Document Outline** følger med.</target>
+      </segment>
+    </unit>
+    <unit id="u-2e62e22e551b" name="design-a-page/7450c3fc2a35" its:tool="Claude Sonnet 5.6" lx:written="a8a776518ce1">
+      <segment state="translated">
+        <source>Drag an element from the **Toolbox** into the page.</source>
+        <target>Dra et element fra **Verktøykasse** inn på siden.</target>
+      </segment>
+    </unit>
+    <unit id="u-424ad2cbfaff" name="design-a-page/f5226092d1dd" its:tool="Claude Sonnet 5.6" lx:written="e01d2c823c47">
+      <segment state="translated">
+        <source>Drag an element to move it. Drag a handle to change its size. In a stack layout, moving changes the order.</source>
+        <target>Dra et element for å flytte det. Dra et håndtak for å endre størrelsen. I et stablet oppsett endrer flytting rekkefølgen.</target>
+      </segment>
+    </unit>
+    <unit id="u-293d3cca3e52" name="design-a-page/d1d0b1f95061" its:tool="Claude Sonnet 5.6" lx:written="acde055b1dce">
+      <segment state="translated">
+        <source>Delete, cut, copy, paste and undo work with the keys and the right-click menu.</source>
+        <target>Slett, klipp ut, kopier, lim inn og angre virker med tastene og hurtigmenyen.</target>
+      </segment>
+    </unit>
+    <unit id="u-a9ba70d45701" name="design-a-page/5c21f19ed30c" its:tool="Claude Sonnet 5.6" lx:written="cc12fe63ea4a">
+      <segment state="translated">
+        <source>Double-click a text to change it in place.</source>
+        <target>Dobbeltklikk på en tekst for å endre den på stedet.</target>
+      </segment>
+    </unit>
+    <unit id="u-0de079cd23af" name="design-a-page/4723755127e0" its:tool="Claude Sonnet 5.6" lx:written="6172ff289cef">
+      <segment state="translated">
+        <source>The list above the picture has the sizes of a phone, a tablet and a desktop, and the light and dark theme.</source>
+        <target>Listen over bildet har størrelsene for en telefon, et nettbrett og en datamaskin, og det lyse og mørke temaet.</target>
+      </segment>
+    </unit>
+    <unit id="u-799185d0344f" name="design-a-page/ead491e9a493" its:tool="Claude Sonnet 5.6" lx:written="97549deac8f4">
+      <segment state="translated">
+        <source>Every change is written to the XAML of the page.</source>
+        <target>Hver endring skrives til XAML-koden til siden.</target>
+      </segment>
+    </unit>
+    <unit id="u-3396d6ea1936" name="#known-issues" its:tool="Claude Sonnet 5.6" lx:written="9185ca0ef065">
+      <segment state="translated">
+        <source>Known issues</source>
+        <target>Kjente problemer</target>
+      </segment>
+    </unit>
+    <unit id="u-3e4120c5e6c6" name="known-issues/2ef28a6867ac" its:tool="Claude Sonnet 5.6" lx:written="dfbd835621f8">
+      <segment state="translated">
+        <source>With the picture and the XAML side by side, the XAML shows a change only after you click into it. The change is not lost.</source>
+        <target>Med bildet og XAML side om side viser XAML en endring først etter at du klikker inn i den. Endringen går ikke tapt.</target>
+      </segment>
+    </unit>
+    <unit id="u-46a68ae3814c" name="known-issues/e8b0551cd40a" its:tool="Claude Sonnet 5.6" lx:written="8cc87eef60c1">
+      <segment state="translated">
+        <source>MAUI XAML has no completion.</source>
+        <target>MAUI XAML har ingen fullføring.</target>
+      </segment>
+    </unit>
+    <unit id="u-a004eab522be" name="known-issues/0725a481d1da" its:tool="Claude Sonnet 5.6" lx:written="16fc00cf595d">
+      <segment state="translated">
+        <source>Previews in the Android emulator and the iOS Simulator are not included.</source>
+        <target>Forhåndsvisninger i Android-emulatoren og iOS Simulator er ikke inkludert.</target>
+      </segment>
+    </unit>
+    <unit id="u-c4c4f8c00e4c" name="known-issues/65b6c9f64e2b" its:tool="Claude Sonnet 5.6" lx:written="de29a95024b4">
+      <segment state="translated">
+        <source>On two screens with different scale, the picture can look soft on one of them.</source>
+        <target>På to skjermer med ulik skalering kan bildet se uskarpt ut på én av dem.</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="12ac585c8f2d">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>Hva som ble prøvd</target>
+      </segment>
+    </unit>
+    <unit id="u-2a51ddf63081" name="what-was-tried/654dedd22b2e" its:tool="Claude Sonnet 5.6" lx:written="baf270332189">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64). The page was drawn with GTK, a button was selected, its text changed, and the file saved. On Windows they used the mouse to select, move and resize a button, and to undo, with a build from just before the release. On macOS they tried an earlier build in OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk>. I have not tried this AddIn.</source>
+        <target>Utviklerne installerte tillegget med Tilleggsadministrasjon i OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> på Ubuntu (ARM64). Siden ble tegnet med GTK, en knapp ble valgt, teksten endret og filen lagret. På Windows brukte de musen til å velge, flytte og endre størrelsen på en knapp og til å angre, med et bygg fra like før utgivelsen. På macOS prøvde de et tidligere bygg i OpenDevelop <mrk id="m2" translate="no">6.0.1</mrk>. Jeg har ikke prøvd dette tillegget.</target>
+      </segment>
+    </unit>
+  </file>
   <file id="f-19d8d6c67836" original="../../manual/options.md">
     <unit id="u-5871b5bad081" name="#the-options-window" its:tool="Claude Sonnet 5.6" lx:written="24974eb0ba20">
       <segment state="translated">
@@ -14813,6 +15031,104 @@
       <segment state="translated">
         <source>**View &gt; Package Management Console** opens a tab of the **Terminal** pad named "Package Manager Console" with the name of the project. It opened and showed an empty prompt. What it accepts was not tried.</source>
         <target>**Vis &gt; Pakkehåndteringskonsoll** åpner en fane i panelet **Terminal** med navnet «Package Manager Console» og navnet på prosjektet. Den åpnet seg og viste en tom ledetekst. Hva den godtar, ble ikke prøvd.</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-f39fa24d9c5c" original="../../manual/powershell.md">
+    <unit id="u-211f08aaabb4" name="#powershell" its:tool="Claude Sonnet 5.6" lx:written="55947b6cce20">
+      <segment state="translated">
+        <source>PowerShell</source>
+        <target>PowerShell</target>
+      </segment>
+    </unit>
+    <unit id="u-c15bfa723e63" name="powershell/4f77e17b3091" its:tool="Claude Sonnet 5.6" lx:written="286c7d334dda">
+      <segment state="translated">
+        <source>The PowerShell AddIn adds completion, checks, formatting, help, running and debugging for PowerShell scripts.</source>
+        <target>PowerShell-tillegget legger til fullføring, kontroller, formatering, hjelp, kjøring og feilsøking for PowerShell-skript.</target>
+      </segment>
+    </unit>
+    <unit id="u-603e6e06616f" name="powershell/c22538071194" its:tool="Claude Sonnet 5.6" lx:written="38bcd9aca0d1">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Nytt og i forhåndsversjon.** Tillegget er en del av utgivelsen `<mrk id="m1" translate="no">v6.0.2</mrk>` av [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> og virker med OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> og nyere. Installer det fra **Tilleggsadministrasjon**, slik [Ekstra tillegg](extra-<mrk id="m4" translate="no">addins.md</mrk>) beskriver.</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="69c35f875fe1">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>Dette trenger du</target>
+      </segment>
+    </unit>
+    <unit id="u-8667af7603f1" name="what-you-need/c113ef4333a1" its:tool="Claude Sonnet 5.6" lx:written="b6b8933f44c8">
+      <segment state="translated">
+        <source>[PowerShell](<mrk id="m1" translate="no">https://learn.microsoft.com/powershell/scripting/install/installing-powershell)</mrk> <mrk id="m2" translate="no">7.4.6</mrk> or later (`<mrk id="m3" translate="no">pwsh</mrk>`). The AddIn includes PowerShell Editor Services, which gives the completion and checks. If `<mrk id="m4" translate="no">pwsh</mrk>` is installed where OpenDevelop does not find it, choose it in **Tools &gt; Options &gt; PowerShell**.</source>
+        <target>[PowerShell](<mrk id="m1" translate="no">https://learn.microsoft.com/powershell/scripting/install/installing-powershell)</mrk> <mrk id="m2" translate="no">7.4.6</mrk> eller nyere (`<mrk id="m3" translate="no">pwsh</mrk>`). Tillegget inneholder PowerShell Editor Services, som gir fullføringen og kontrollene. Hvis `<mrk id="m4" translate="no">pwsh</mrk>` er installert der OpenDevelop ikke finner det, velger du det i **Verktøy &gt; Alternativer &gt; PowerShell**.</target>
+      </segment>
+    </unit>
+    <unit id="u-d1c992062202" name="#write-a-script" its:tool="Claude Sonnet 5.6" lx:written="b2671bffe9e5">
+      <segment state="translated">
+        <source>Write a script</source>
+        <target>Skrive et skript</target>
+      </segment>
+    </unit>
+    <unit id="u-e063d45d37e2" name="write-a-script/4d9e19a0cfce" its:tool="Claude Sonnet 5.6" lx:written="742063afa894">
+      <segment state="translated">
+        <source>Open a `<mrk id="m1" translate="no">.ps1</mrk>`, `<mrk id="m2" translate="no">.psm1</mrk>` or `<mrk id="m3" translate="no">.psd1</mrk>` file. You get completion, navigation and the findings of PSScriptAnalyzer in the **Error List**. The right-click menu of the editor also has **Show PowerShell Help** and **Expand PowerShell Aliases**.</source>
+        <target>Åpne en `<mrk id="m1" translate="no">.ps1</mrk>`-, `<mrk id="m2" translate="no">.psm1</mrk>`- eller `<mrk id="m3" translate="no">.psd1</mrk>`-fil. Du får fullføring, navigering og funnene fra PSScriptAnalyzer i **Feilliste**. Hurtigmenyen i redigeringsprogrammet har også **Show PowerShell Help** og **Expand PowerShell Aliases**.</target>
+      </segment>
+    </unit>
+    <unit id="u-279068772a58" name="write-a-script/af2ccdafbdff" its:tool="Claude Sonnet 5.6" lx:written="fba5dd742a8e">
+      <segment state="translated">
+        <source>**Format Document** follows the style and the options in **Tools &gt; Options &gt; PowerShell**. The same page has the arguments of your scripts and the settings file of PSScriptAnalyzer.</source>
+        <target>**Format Document** følger stilen og alternativene i **Verktøy &gt; Alternativer &gt; PowerShell**. Den samme siden har argumentene til skriptene dine og innstillingsfilen til PSScriptAnalyzer.</target>
+      </segment>
+    </unit>
+    <unit id="u-bd4445abc61a" name="#run-and-debug" its:tool="Claude Sonnet 5.6" lx:written="260fcc334f0d">
+      <segment state="translated">
+        <source>Run and debug</source>
+        <target>Kjøre og feilsøke</target>
+      </segment>
+    </unit>
+    <unit id="u-f8f6a72f9a1f" name="run-and-debug/06be522394d5" its:tool="Claude Sonnet 5.6" lx:written="eeaaa5bfd7e8">
+      <segment state="translated">
+        <source>**Debug &gt; Run PowerShell Script** runs the script in the terminal.</source>
+        <target>**Feilsøking &gt; Run PowerShell Script** kjører skriptet i terminalen.</target>
+      </segment>
+    </unit>
+    <unit id="u-040ad35524ff" name="run-and-debug/5bef3b07acb8" its:tool="Claude Sonnet 5.6" lx:written="ab8e86c13133">
+      <segment state="translated">
+        <source>**F8** runs the selected lines.</source>
+        <target>**F8** kjører de markerte linjene.</target>
+      </segment>
+    </unit>
+    <unit id="u-8b4011bfb323" name="run-and-debug/e199af3b3350" its:tool="Claude Sonnet 5.6" lx:written="f362545bc7a3">
+      <segment state="translated">
+        <source>**Debug &gt; Debug PowerShell Script** debugs it. The script runs in a PowerShell console in the terminal, where you can type commands while it is paused.</source>
+        <target>**Feilsøking &gt; Debug PowerShell Script** feilsøker det. Skriptet kjører i en PowerShell-konsoll i terminalen, der du kan skrive kommandoer mens det er satt på pause.</target>
+      </segment>
+    </unit>
+    <unit id="u-5271ee2f73eb" name="#pester-tests" its:tool="Claude Sonnet 5.6" lx:written="d450af909444">
+      <segment state="translated">
+        <source>Pester tests</source>
+        <target>Pester-tester</target>
+      </segment>
+    </unit>
+    <unit id="u-83bcd3e3ef72" name="pester-tests/b9aba5a802d8" its:tool="Claude Sonnet 5.6" lx:written="fdae44c81028">
+      <segment state="translated">
+        <source>In a file named `<mrk id="m1" translate="no">*.Tests.ps1</mrk>`, **Run Pester Tests** runs the `<mrk id="m2" translate="no">Describe</mrk>`, `<mrk id="m3" translate="no">Context</mrk>` or `<mrk id="m4" translate="no">It</mrk>` block at the caret, or the whole file. **Debug Pester Tests** does the same in the debugger. Both need Pester 5 or later.</source>
+        <target>I en fil med navnet `<mrk id="m1" translate="no">*.Tests.ps1</mrk>` kjører **Run Pester Tests** blokken `<mrk id="m2" translate="no">Describe</mrk>`, `<mrk id="m3" translate="no">Context</mrk>` eller `<mrk id="m4" translate="no">It</mrk>` ved markøren, eller hele filen. **Debug Pester Tests** gjør det samme i feilsøkeren. Begge krever Pester 5 eller nyere.</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="12ac585c8f2d">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>Hva som ble prøvd</target>
+      </segment>
+    </unit>
+    <unit id="u-ac6cbf89cbf3" name="what-was-tried/9a41389cc3d8" its:tool="Claude Sonnet 5.6" lx:written="3f4d51da2fbd">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64) and saw completion in a `<mrk id="m2" translate="no">.ps1</mrk>` file with PowerShell installed. Debugging and Pester tests were not tried with this release. I have not tried this AddIn.</source>
+        <target>Utviklerne installerte tillegget med Tilleggsadministrasjon i OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> på Ubuntu (ARM64) og så fullføring i en `<mrk id="m2" translate="no">.ps1</mrk>`-fil med PowerShell installert. Feilsøking og Pester-tester ble ikke prøvd med denne utgivelsen. Jeg har ikke prøvd dette tillegget.</target>
       </segment>
     </unit>
   </file>
@@ -16031,6 +16347,134 @@
       <segment state="translated">
         <source>Signing with a real certificate of Apple's was tried once in **Sign Mac Application**. The certificate worked, but macOS refused the application, because it had a folder with a dot in its name beside the program. Apple's check was not tried from this window or from **Publish…**.</source>
         <target>Signering med et virkelig sertifikat fra Apple ble prøvd én gang i **Signer Mac-program**. Sertifikatet virket, men macOS avviste programmet fordi det hadde en mappe med punktum i navnet ved siden av programmet. Apples kontroll ble ikke prøvd fra dette vinduet eller fra **Publiser**.</target>
+      </segment>
+    </unit>
+  </file>
+  <file id="f-30995c6f9b76" original="../../manual/python.md">
+    <unit id="u-1e073c384520" name="#python" its:tool="Claude Sonnet 5.6" lx:written="18885f27b5af">
+      <segment state="translated">
+        <source>Python</source>
+        <target>Python</target>
+      </segment>
+    </unit>
+    <unit id="u-09fd152b09b2" name="python/092ab184d113" its:tool="Claude Sonnet 5.6" lx:written="6e80e376fd69">
+      <segment state="translated">
+        <source>The Python AddIn adds completion, checks, running, debugging and tests for Python files and projects.</source>
+        <target>Python-tillegget legger til fullføring, kontroller, kjøring, feilsøking og tester for Python-filer og -prosjekter.</target>
+      </segment>
+    </unit>
+    <unit id="u-a20f79c32ccf" name="python/c22538071194" its:tool="Claude Sonnet 5.6" lx:written="38bcd9aca0d1">
+      <segment state="translated">
+        <source>**New and preview.** The AddIn is part of release `<mrk id="m1" translate="no">v6.0.2</mrk>` of [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> and works with OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> and later. Install it from the **AddIn Manager**, as [Extra AddIns](extra-<mrk id="m4" translate="no">addins.md</mrk>) describes.</source>
+        <target>**Nytt og i forhåndsversjon.** Tillegget er en del av utgivelsen `<mrk id="m1" translate="no">v6.0.2</mrk>` av [opendevelop-addins](<mrk id="m2" translate="no">https://github.com/lextudio/opendevelop-addins)</mrk> og virker med OpenDevelop <mrk id="m3" translate="no">6.0.0</mrk> og nyere. Installer det fra **Tilleggsadministrasjon**, slik [Ekstra tillegg](extra-<mrk id="m4" translate="no">addins.md</mrk>) beskriver.</target>
+      </segment>
+    </unit>
+    <unit id="u-cffc9eb9db23" name="#what-you-need" its:tool="Claude Sonnet 5.6" lx:written="69c35f875fe1">
+      <segment state="translated">
+        <source>What you need</source>
+        <target>Dette trenger du</target>
+      </segment>
+    </unit>
+    <unit id="u-d39c91558e66" name="what-you-need/5d008d5eda05" its:tool="Claude Sonnet 5.6" lx:written="e37ded84ad4e">
+      <segment state="translated">
+        <source>The AddIn does not contain Python or its tools. Install them yourself:</source>
+        <target>Tillegget inneholder ikke Python eller verktøyene. Installer dem selv:</target>
+      </segment>
+    </unit>
+    <unit id="u-9402c1ae74c9" name="what-you-need/6fad5d9fcc00" its:tool="Claude Sonnet 5.6" lx:written="6fad5d9fcc00">
+      <segment state="translated">
+        <source>**Python.**</source>
+        <target>**Python.**</target>
+      </segment>
+    </unit>
+    <unit id="u-e6e270cb51b1" name="what-you-need/0cf5ae3992f5" its:tool="Claude Sonnet 5.6" lx:written="e87e62a3f75a">
+      <segment state="translated">
+        <source>**ty**, for completion, type checks and navigation: `uv tool install ty`. Without it a Python file is colored, and the **Error List** says that ty is needed.</source>
+        <target>**ty**, for fullføring, typekontroller og navigering: `uv tool install ty`. Uten det fargelegges en Python-fil, og **Feilliste** sier at ty trengs.</target>
+      </segment>
+    </unit>
+    <unit id="u-4123eed0b474" name="what-you-need/b7f8d089d6d2" its:tool="Claude Sonnet 5.6" lx:written="40cf83591e2e">
+      <segment state="translated">
+        <source>**Ruff**, for lint fixes and formatting. Without it, ty works alone and nothing says that Ruff is missing.</source>
+        <target>**Ruff**, for lint-rettelser og formatering. Uten det virker ty alene, og ingenting sier at Ruff mangler.</target>
+      </segment>
+    </unit>
+    <unit id="u-fb87c80a4507" name="what-you-need/9f34a2ff2c11" its:tool="Claude Sonnet 5.6" lx:written="a42bcc687bf9">
+      <segment state="translated">
+        <source>**debugpy**, for debugging, installed in the Python that runs your program: `python <mrk id="m1" translate="no">-m</mrk> pip install debugpy`.</source>
+        <target>**debugpy**, for feilsøking, installert i den Python-en som kjører programmet ditt: `python <mrk id="m1" translate="no">-m</mrk> pip install debugpy`.</target>
+      </segment>
+    </unit>
+    <unit id="u-420677089317" name="what-you-need/4ff1c9a2b3b0" its:tool="Claude Sonnet 5.6" lx:written="a8e14e8986de">
+      <segment state="translated">
+        <source>**pytest**, for tests.</source>
+        <target>**pytest**, for tester.</target>
+      </segment>
+    </unit>
+    <unit id="u-1095f947b4b5" name="what-you-need/bb5579df9ab8" its:tool="Claude Sonnet 5.6" lx:written="9c4b8b990086">
+      <segment state="translated">
+        <source>OpenDevelop uses the virtual environment (`<mrk id="m1" translate="no">.venv</mrk>` or `<mrk id="m2" translate="no">venv</mrk>`) beside your file or above it, and otherwise `<mrk id="m3" translate="no">python3</mrk>` on the `<mrk id="m4" translate="no">PATH</mrk>`. Choose another one in **Tools &gt; Options &gt; Python**.</source>
+        <target>OpenDevelop bruker det virtuelle miljøet (`<mrk id="m1" translate="no">.venv</mrk>` eller `<mrk id="m2" translate="no">venv</mrk>`) ved siden av filen din eller over den, og ellers `<mrk id="m3" translate="no">python3</mrk>` på `<mrk id="m4" translate="no">PATH</mrk>`. Velg et annet i **Verktøy &gt; Alternativer &gt; Python**.</target>
+      </segment>
+    </unit>
+    <unit id="u-16095297c96a" name="#run-and-debug-a-file" its:tool="Claude Sonnet 5.6" lx:written="2101e03e4413">
+      <segment state="translated">
+        <source>Run and debug a file</source>
+        <target>Kjøre og feilsøke en fil</target>
+      </segment>
+    </unit>
+    <unit id="u-62365c2ecb32" name="run-and-debug-a-file/aed08f536f70" its:tool="Claude Sonnet 5.6" lx:written="23f7918e1998">
+      <segment state="translated">
+        <source>Open a `<mrk id="m1" translate="no">.py</mrk>` file and choose **Debug &gt; Run Python File** to run it in the terminal, or **Debug &gt; Debug Python File** to debug it with breakpoints, stepping, **Call Stack**, **Locals** and **Watch**. Both are also in the right-click menu of the editor.</source>
+        <target>Åpne en `<mrk id="m1" translate="no">.py</mrk>`-fil og velg **Feilsøking &gt; Run Python File** for å kjøre den i terminalen, eller **Feilsøking &gt; Debug Python File** for å feilsøke den med stoppunkter, trinnvis kjøring, **Kallstakk**, **Lokale variabler** og **Overvåking**. Begge finnes også i hurtigmenyen i redigeringsprogrammet.</target>
+      </segment>
+    </unit>
+    <unit id="u-420b290fc21f" name="run-and-debug-a-file/2072238c32e9" its:tool="Claude Sonnet 5.6" lx:written="bcdeda91e8ab">
+      <segment state="translated">
+        <source>**Debug &gt; Attach to debugpy...** connects to a program that you started with `python <mrk id="m1" translate="no">-m</mrk> debugpy <mrk id="m2" translate="no">--listen</mrk> 5678 <mrk id="m3" translate="no">app.py</mrk>`.</source>
+        <target>**Feilsøking &gt; Attach to debugpy...** kobler til et program som du startet med `python <mrk id="m1" translate="no">-m</mrk> debugpy <mrk id="m2" translate="no">--listen</mrk> 5678 <mrk id="m3" translate="no">app.py</mrk>`.</target>
+      </segment>
+    </unit>
+    <unit id="u-5e96f8e07345" name="run-and-debug-a-file/39ec6ac24415" its:tool="Claude Sonnet 5.6" lx:written="501bd84d2872">
+      <segment state="translated">
+        <source>The page **Tools &gt; Options &gt; Python** holds the interpreter, the arguments of your program, **Just My Code**, where the output goes, and whether the packages of a project are installed when it opens.</source>
+        <target>Siden **Verktøy &gt; Alternativer &gt; Python** inneholder tolken, argumentene til programmet ditt, **Just My Code**, hvor utdataene går, og om pakkene til et prosjekt installeres når det åpnes.</target>
+      </segment>
+    </unit>
+    <unit id="u-753080656002" name="#projects" its:tool="Claude Sonnet 5.6" lx:written="1743757197cc">
+      <segment state="translated">
+        <source>Projects</source>
+        <target>Prosjekter</target>
+      </segment>
+    </unit>
+    <unit id="u-f67a1a91fa3d" name="projects/7298418c0bfd" its:tool="Claude Sonnet 5.6" lx:written="1ff861010bbb">
+      <segment state="translated">
+        <source>The New Project window has a **Python Application** template. It makes a `<mrk id="m1" translate="no">.pyproj</mrk>` project with a `<mrk id="m2" translate="no">main.py</mrk>`. **F5** debugs it, and **Ctrl+F5** runs it. In the **Project** menu, **Create Python Environment** makes a virtual environment, and **Select Python Interpreter** chooses the interpreter of the project.</source>
+        <target>Vinduet New Project har malen **Python Application**. Den lager et `<mrk id="m1" translate="no">.pyproj</mrk>`-prosjekt med en `<mrk id="m2" translate="no">main.py</mrk>`. **F5** feilsøker det, og **Ctrl+F5** kjører det. På menyen **Prosjekt** lager **Create Python Environment** et virtuelt miljø, og **Select Python Interpreter** velger tolken for prosjektet.</target>
+      </segment>
+    </unit>
+    <unit id="u-8ab5b494baf4" name="#tests" its:tool="Claude Sonnet 5.6" lx:written="9e7cd9cb5a63">
+      <segment state="translated">
+        <source>Tests</source>
+        <target>Tester</target>
+      </segment>
+    </unit>
+    <unit id="u-dcb3f485dd67" name="tests/ee3c87279e73" its:tool="Claude Sonnet 5.6" lx:written="73eda5d6779f">
+      <segment state="translated">
+        <source>The **Unit Tests** pad lists the pytest tests of Python projects, and of folders that have a pytest or Python project file. See [Unit testing](unit-<mrk id="m1" translate="no">testing.md</mrk>).</source>
+        <target>Panelet **Enhetstester** lister opp pytest-testene i Python-prosjekter og i mapper som har en pytest- eller Python-prosjektfil. Se [Enhetstesting](unit-<mrk id="m1" translate="no">testing.md</mrk>).</target>
+      </segment>
+    </unit>
+    <unit id="u-7bf21007612e" name="#what-was-tried" its:tool="Claude Sonnet 5.6" lx:written="12ac585c8f2d">
+      <segment state="translated">
+        <source>What was tried</source>
+        <target>Hva som ble prøvd</target>
+      </segment>
+    </unit>
+    <unit id="u-e3290d8feb0e" name="what-was-tried/934ce435ac87" its:tool="Claude Sonnet 5.6" lx:written="038fedfd514f">
+      <segment state="translated">
+        <source>The developers installed the AddIn with the AddIn Manager in OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> on Ubuntu (ARM64). A `<mrk id="m2" translate="no">.py</mrk>` file opened in colors, and without ty the **Error List** asked for it. Completion, debugging, tests and the `<mrk id="m3" translate="no">.pyproj</mrk>` template were not tried with this release. I have not tried this AddIn.</source>
+        <target>Utviklerne installerte tillegget med Tilleggsadministrasjon i OpenDevelop <mrk id="m1" translate="no">6.0.2</mrk> på Ubuntu (ARM64). En `<mrk id="m2" translate="no">.py</mrk>`-fil ble åpnet med farger, og uten ty ba **Feilliste** om det. Fullføring, feilsøking, tester og `<mrk id="m3" translate="no">.pyproj</mrk>`-malen ble ikke prøvd med denne utgivelsen. Jeg har ikke prøvd dette tillegget.</target>
       </segment>
     </unit>
   </file>
@@ -20049,6 +20493,30 @@
       <segment state="translated">
         <source>The browser starts with a new, empty profile, so you are not signed in to any site there. Edge opens as a guest, because it otherwise signs in with the work account of Windows and synchronizes your data. OpenDevelop deletes the profile when debugging ends. I read this in the code and have not tried it.</source>
         <target>Nettleseren starter med en ny, tom profil, så du er ikke logget på noe nettsted der. Edge åpnes som gjest, fordi den ellers logger på med jobbkontoen i Windows og synkroniserer dataene dine. OpenDevelop sletter profilen når feilsøkingen er ferdig. Jeg har lest dette i koden og har ikke prøvd det.</target>
+      </segment>
+    </unit>
+    <unit id="u-bd68584d109d" name="#debug-in-firefox" its:tool="Claude Sonnet 5.6" lx:written="40dc5af999af">
+      <segment state="translated">
+        <source>Debug in Firefox</source>
+        <target>Feilsøke i Firefox</target>
+      </segment>
+    </unit>
+    <unit id="u-3b514e99024b" name="debug-in-firefox/7f5fc93c485c" its:tool="Claude Sonnet 5.6" lx:written="0b4c2db17bcd">
+      <segment state="translated">
+        <source>The AddIn **Firefox debugger**, from [Extra AddIns](extra-<mrk id="m1" translate="no">addins.md</mrk>), debugs a page in Firefox and in browsers built on it. It needs [<mrk id="m2" translate="no">Node.js</mrk>](<mrk id="m3" translate="no">https://nodejs.org/).</mrk> It is for a folder that you opened with its `<mrk id="m4" translate="no">.vscode/launch.json</mrk>` file. Add a configuration with `"<mrk id="m5" translate="no">type</mrk>": "<mrk id="m6" translate="no">firefox</mrk>"` and `"<mrk id="m7" translate="no">request</mrk>": "<mrk id="m8" translate="no">launch</mrk>"`, with `"<mrk id="m9" translate="no">file</mrk>"` for a page on disk, or `"<mrk id="m10" translate="no">url</mrk>"` and `"<mrk id="m11" translate="no">webRoot</mrk>"` for a page from a server. Then choose **Debug &gt; Run**. An `<mrk id="m12" translate="no">attach</mrk>` configuration is not supported. A breakpoint in code that runs while the page loads can be missed the first time. Reload the page.</source>
+        <target>Tillegget **Firefox debugger**, fra [Ekstra tillegg](extra-<mrk id="m1" translate="no">addins.md</mrk>), feilsøker en side i Firefox og i nettlesere som bygger på den. Det trenger [<mrk id="m2" translate="no">Node.js</mrk>](<mrk id="m3" translate="no">https://nodejs.org/).</mrk> Det er for en mappe som du har åpnet med `<mrk id="m4" translate="no">.vscode/launch.json</mrk>`-<mrk id="m9" translate="no">file</mrk>n. Legg til en konfigurasjon med `"<mrk id="m5" translate="no">type</mrk>": "<mrk id="m6" translate="no">firefox</mrk>"` og `"<mrk id="m7" translate="no">request</mrk>": "<mrk id="m8" translate="no">launch</mrk>"`, med `"file"` for en side på disk, eller `"<mrk id="m10" translate="no">url</mrk>"` og `"<mrk id="m11" translate="no">webRoot</mrk>"` for en side fra en server. Velg deretter **Feilsøking &gt; Kjør**. En `<mrk id="m12" translate="no">attach</mrk>`-konfigurasjon støttes ikke. Et stoppunkt i kode som kjører mens siden lastes, kan bli hoppet over første gang. Last inn siden på nytt.</target>
+      </segment>
+    </unit>
+    <unit id="u-2c818f8ca244" name="debug-in-firefox/a82cfa9b2ac8" its:tool="Claude Sonnet 5.6" lx:written="d6b36e09ed76">
+      <segment state="translated">
+        <source>On Ubuntu, Firefox is a snap and cannot read the temporary profile. Debugging then ends with "connect ECONNREFUSED" and Firefox stays open. Set `"<mrk id="m1" translate="no">tmpDir</mrk>"` in the configuration to a folder in your workspace.</source>
+        <target>På Ubuntu er Firefox en snap og kan ikke lese den midlertidige profilen. Feilsøkingen ender da med "connect ECONNREFUSED", og Firefox blir stående åpen. Sett `"<mrk id="m1" translate="no">tmpDir</mrk>"` i konfigurasjonen til en mappe i arbeidsområdet ditt.</target>
+      </segment>
+    </unit>
+    <unit id="u-3b70f45bd44b" name="debug-in-firefox/122920ff7fa1" its:tool="Claude Sonnet 5.6" lx:written="ba30bd8fa539">
+      <segment state="translated">
+        <source>The developers debugged a page with an earlier build on macOS with Zen. I have not tried it.</source>
+        <target>Utviklerne feilsøkte en side med et tidligere bygg på macOS med Zen. Jeg har ikke prøvd det.</target>
       </segment>
     </unit>
     <unit id="u-4202cdf916d9" name="#editing-the-files-of-a-web-project" its:tool="Claude Sonnet 5.6" lx:written="276c25847cf3">

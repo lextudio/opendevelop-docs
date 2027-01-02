@@ -2,7 +2,7 @@
 
 Il componente aggiuntivo Google Cloud mostra lo stato dello strumento da riga di comando di Google Cloud (`gcloud`), elenca i tuoi servizi Cloud Run e i relativi log e distribuisce un progetto su Cloud Run. È un front-end per `gcloud`: non lo contiene, e non chiede né memorizza mai una password o un token.
 
-> **Nuovo e in anteprima.** Il componente aggiuntivo è nel repository [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) e non è ancora in una release. Quando lo sarà, installalo da **Gestione componenti aggiuntivi**, come descritto in [Componenti aggiuntivi extra](extra-addins.md).
+> **Nuovo e in anteprima.** Il componente aggiuntivo fa parte della release `v6.0.2` di [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) e funziona con OpenDevelop 6.0.0 e versioni successive. Installalo da **Gestione componenti aggiuntivi**, come descritto in [Componenti aggiuntivi extra](extra-addins.md).
 
 ## Che cosa serve prima di tutto {#what-you-need-first}
 
@@ -15,6 +15,8 @@ Il componente aggiuntivo Google Cloud mostra lo stato dello strumento da riga di
 Se `gcloud` è installato in un posto in cui il componente aggiuntivo non cerca, sceglilo in **Strumenti > Opzioni > Strumenti > Google Cloud**. La pagina mostra che cosa trova la ricerca automatica. Lascia la casella vuota per usarlo. Un file che scegli viene usato in via esclusiva: se non esiste, la finestra Google Cloud lo dice invece di usare un altro `gcloud`.
 
 ## Esaminare i servizi {#look-at-your-services}
+
+Con OpenDevelop 6.0.2 e versioni precedenti, la finestra può mostrare un vecchio suggerimento quando la apri per la prima volta. OpenDevelop 6.0.3 corregge questo problema.
 
 1. Scegli **Strumenti > Google Cloud**. La finestra mostra la versione di `gcloud`, l'account, il progetto, la regione e se esistono le Application Default Credentials.
 2. Se non c'è alcun account, scegli **Accedi (gcloud)**. Esegue `gcloud auth login` nel riquadro **Terminale**, e tu accedi nel browser come richiede `gcloud`.

@@ -77,6 +77,14 @@ Vlastní kód stránky se ladí v prohlížeči Chrome, Edge nebo Chromium. Arc 
 
 Prohlížeč se spustí s novým, prázdným profilem, takže v něm nejste přihlášeni na žádné weby. Edge se otevře jako host, protože by se jinak přihlásil pracovním účtem Windows a synchronizoval by vaše data. Po skončení ladění OpenDevelop profil odstraní. Přečetl jsem to v kódu a nevyzkoušel jsem to.
 
+## Ladění ve Firefoxu {#debug-in-firefox}
+
+Doplněk **Ladicí program pro Firefox** z [dalších doplňků](extra-addins.md) ladí stránku ve Firefoxu a v prohlížečích na něm postavených. Potřebuje [Node.js](https://nodejs.org/). Je určen pro složku, kterou jste otevřeli, s jejím souborem `.vscode/launch.json`. Přidejte konfiguraci s `"type": "firefox"` a `"request": "launch"`, s `"file"` pro stránku na disku, nebo `"url"` a `"webRoot"` pro stránku ze serveru. Pak zvolte **Ladění > Spustit**. Konfigurace `attach` podporována není. Zarážka v kódu, který běží při načítání stránky, může být napoprvé přeskočena. Načtěte stránku znovu.
+
+V Ubuntu je Firefox balíčkem snap a nemůže číst dočasný profil. Ladění pak skončí hlášením „connect ECONNREFUSED“ a Firefox zůstane otevřený. Nastavte v konfiguraci `"tmpDir"` na složku ve svém pracovním prostoru.
+
+Vývojáři ladili stránku v prohlížeči Zen s dřívějším sestavením v macOS. Sám jsem to nezkoušel.
+
 ## Úpravy souborů webového projektu {#editing-the-files-of-a-web-project}
 
 Editor obarvuje soubory `.razor` jako Razor, `.razor.css` jako CSS a `.cs` jako C#. Doplňování kódu v souborech `.razor` a `.cshtml` a Hot Reload běžící webové aplikace pro tuto stránku vyzkoušeny nebyly.

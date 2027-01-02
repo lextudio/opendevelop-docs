@@ -12,13 +12,13 @@ O OpenDevelop 6.0 confia no `lextudio/opendevelop-addins` de fábrica. Os suplem
 2. Selecione um suplemento em **Disponíveis** e escolha **Instalar**. Nenhuma caixa de diálogo de confirmação aparece.
 3. Reinicie o OpenDevelop. O suplemento é carregado depois da reinicialização.
 
-O gerenciador oferece o lançamento mais recente do repositório. Se ele ainda mostrar um mais antigo, escolha **Atualizar**: a lista pode vir de uma visita anterior.
+O gerenciador oferece o lançamento mais recente do repositório. Se ele ainda mostrar um mais antigo, ou não mostrar um suplemento novo, escolha **Atualizar**: a lista pode vir de uma visita anterior.
 
-O lançamento atual é `v6.0.1`. É o primeiro lançamento estável desses suplementos e funciona com o OpenDevelop 6.0.0 e posteriores. As [notas do lançamento](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) listam as mudanças e os problemas conhecidos.
+O lançamento atual é `v6.0.2` e funciona com o OpenDevelop 6.0.0 e posteriores. Ele adiciona nove suplementos: Python, PowerShell, o depurador do Firefox, o designer do .NET MAUI, Aspire, Azure Functions, AWS Lambda, Google Cloud e Copilot CLI for Chat. Os outros suplementos são os mesmos da `v6.0.1`. As notas de lançamento de [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) e [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) listam as mudanças e os problemas conhecidos.
 
 Um suplemento que não oferece suporte ao seu sistema não é instalado. No macOS, **C++ Binding** mostra "Cpp Binding cannot be installed here: it supports only windows, and this is macos." O **File Type Registerer** também não é instalado no macOS.
 
-Os 20 suplementos de `v6.0.1` somam juntos um download de cerca de 240 MB. O designer para Uno e WinUI responde por 117 MB deles, e o Stride Game Studio por 70 MB.
+Os 29 suplementos de `v6.0.2` somam juntos um download de cerca de 330 MB. O designer para Uno e WinUI responde por 117 MB deles, o designer do .NET MAUI por 87 MB e o Stride Game Studio por 70 MB.
 
 ## Os suplementos {#the-addins}
 
@@ -26,6 +26,11 @@ Instalei 14 suplementos da `v6.0.1` no OpenDevelop 6.0.1 no macOS (Apple silicon
 
 | Suplemento | O que faz | Onde encontrá-lo | O que foi observado |
 |---|---|---|---|
+| [Python](python.md) | Conclusão de código, execução, depuração e testes para Python | Abrir um arquivo `.py` | Cores e a mensagem sobre o ty |
+| [PowerShell](powershell.md) | Conclusão de código, execução e depuração de scripts | Abrir um arquivo `.ps1` | A conclusão de código funciona |
+| [Depurador do Firefox](web-projects.md#debug-in-firefox) | Depura páginas no Firefox | Uma configuração `launch.json` do tipo `firefox` | É oferecido para uma pasta |
+| [Designer do .NET MAUI](maui-designer.md) | Cria o design de páginas MAUI | Abrir um arquivo `.xaml` do MAUI | Funciona, com lacunas |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Adiciona o GitHub Copilot ao Chat | **Exibir > Chat** | É listado como agente |
 | HTTP Client | Envia solicitações de arquivos `.http` | **Ferramentas > HTTP Client** | Funciona |
 | Resource Editor | Edita arquivos `.resx` | Abra um arquivo `.resx` | Funciona |
 | Expressões regulares | Testa expressões regulares | **Ferramentas > Expressões regulares** | Funciona |
@@ -38,10 +43,10 @@ Instalei 14 suplementos da `v6.0.1` no OpenDevelop 6.0.1 no macOS (Apple silicon
 | Profiler | Grava perfis de CPU e de alocação | **Análise > Profiler** | Funciona, com lacunas |
 | Cobertura de Código | Mostra qual código os testes executaram | **Análise > Teste > Executar todos os testes com cobertura de código** | Funciona, com lacunas |
 | Container Manager | Lista contêineres e imagens | **Exibir > Contêineres** | Parcialmente |
-| [Google Cloud](google-cloud.md) | Mostra o `gcloud`, os serviços e logs do Cloud Run, e implanta no Cloud Run | **Ferramentas > Google Cloud...** | Abre (ainda não lançado) |
-| [AWS Lambda](aws-lambda.md) | Mostra o `aws`, as funções e os logs do Lambda, e implanta no Lambda | **Ferramentas > AWS Lambda...** | Abre (ainda não lançado) |
-| [Azure Functions](azure-functions.md) | Cria e executa projetos do Azure Functions localmente | **Ferramentas > Azure Functions...** | Abre (ainda não lançado) |
-| [Aspire](aspire.md) | Cria aplicativos Aspire, executa o AppHost e anexa o depurador | **Ferramentas > Aspire...** | Funciona, com lacunas (ainda não lançado) |
+| [Google Cloud](google-cloud.md) | Mostra o `gcloud`, os serviços e logs do Cloud Run, e implanta no Cloud Run | **Ferramentas > Google Cloud...** | Abre |
+| [AWS Lambda](aws-lambda.md) | Mostra o `aws`, as funções e os logs do Lambda, e implanta no Lambda | **Ferramentas > AWS Lambda...** | Abre |
+| [Azure Functions](azure-functions.md) | Cria e executa projetos do Azure Functions localmente | **Ferramentas > Azure Functions...** | Abre |
+| [Aspire](aspire.md) | Cria aplicativos Aspire, executa o AppHost e anexa o depurador | **Ferramentas > Aspire...** | Funciona, com lacunas |
 | Gerenciador de Banco de Dados | Navega por conexões de banco de dados | **Exibir > Gerenciador de Banco de Dados** | O painel abre |
 | Code Quality | Mostra matrizes de dependências de assemblies | **Análise > Analisar Qualidade do Código** | Abre |
 | Icon Editor | Edita arquivos `.ico` | Abra um arquivo `.ico` | Funciona no Windows; a `v6.0.1` também mostra um ícone no macOS |
@@ -50,6 +55,8 @@ Instalei 14 suplementos da `v6.0.1` no OpenDevelop 6.0.1 no macOS (Apple silicon
 | [Reporting](#report-designer) | Cria relatórios | Abra um arquivo `.srd` | Funciona no Windows, com lacunas; a `v6.0.1` abre um no macOS |
 | [Stride Game Studio](#stride-game-studio) | Hospeda os editores de assets e de cenas do Stride | Abra o arquivo `.sdpkg` de um jogo Stride | Funciona, com lacunas |
 | [C++ Binding](cpp-projects.md) | Abre e compila projetos C++ | Abra um arquivo `.vcxproj` | Funciona no Windows, com lacunas. Somente Windows |
+
+Quanto aos nove suplementos novos da `v6.0.2`, os desenvolvedores instalaram os nove com o Gerenciador de Suplementos no OpenDevelop 6.0.2 no Ubuntu (ARM64). Todos foram listados e carregados. A última coluna informa o que foi visto lá. As páginas dos suplementos dizem mais.
 
 ## Observações por suplemento {#notes-per-addin}
 

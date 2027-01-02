@@ -45,6 +45,9 @@ Poniższe strony są pogrupowane według potrzeb: samouczki uczą przez działan
 - [Projekty F#](fsharp.md): co działa w F#, kolejność plików, skrypty, testy i debugowanie.
 - [Visual Basic i F# z WPF i Windows Forms](vb-fsharp-desktop.md): szablony, projektant i ograniczenie budowania.
 - [Projekty C++](cpp-projects.md): co zainstalować w systemie Windows i co oznaczają komunikaty o błędach.
+- [Python](python.md): uzupełnianie, uruchamianie, debugowanie i testy dla Pythona (dodatek w wersji zapoznawczej).
+- [PowerShell](powershell.md): pisanie, uruchamianie i debugowanie skryptów i testów Pester (dodatek w wersji zapoznawczej).
+- [Projektant .NET MAUI](maui-designer.md): projektowanie stron MAUI w macOS, Windows i Linux (dodatek w wersji zapoznawczej).
 
 ### Budowanie, uruchamianie i testowanie {#build-run-and-test}
 

@@ -2,7 +2,7 @@
 
 Google Cloud 增益集會顯示 Google Cloud 命令列工具（`gcloud`）的狀態，列出你的 Cloud Run 服務及其記錄，並把專案部署到 Cloud Run。它是 `gcloud` 的前端：本身不包含 `gcloud`，也絕不會要求或儲存密碼或權杖。
 
-> **全新的預覽版。** 這個增益集位於 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 存放庫，尚未包含在任何發行版本中。發布後，請依照[額外的增益集](extra-addins.md)的說明，從**增益集管理器**安裝。
+> **全新的預覽版。**這個增益集包含在 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 的 `v6.0.2` 發行版本中，適用於 OpenDevelop 6.0.0 及更新版本。請依照[額外的增益集](extra-addins.md)的說明，從**增益集管理器**安裝。
 
 ## 事前準備 {#what-you-need-first}
 
@@ -15,6 +15,8 @@ Google Cloud 增益集會顯示 Google Cloud 命令列工具（`gcloud`）的狀
 如果 `gcloud` 安裝在增益集不會搜尋的位置，請在**工具 > 選項 > 工具 > Google Cloud** 中選擇它。該頁會顯示自動搜尋找到的結果。把欄位留空即使用該結果。你指定的檔案是唯一使用的對象：如果它不存在，Google Cloud 視窗會如實告知，而不會改用其他 `gcloud`。
 
 ## 查看你的服務 {#look-at-your-services}
+
+在 OpenDevelop 6.0.2 及更早版本中，第一次開啟該視窗時可能顯示舊的提示。OpenDevelop 6.0.3 修正了這個問題。
 
 1. 選擇**工具 > Google Cloud...**。視窗會顯示 `gcloud` 版本、帳戶、專案、區域，以及是否存在應用程式預設憑證（Application Default Credentials）。
 2. 如果沒有帳戶，選擇 **Sign In (gcloud)...**。它會在**終端機**面板中執行 `gcloud auth login`，你依 `gcloud` 的要求在瀏覽器中登入。

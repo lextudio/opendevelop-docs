@@ -1,6 +1,6 @@
 # Chat et complétion de code par IA
 
-La fenêtre Chat fait partie d'OpenDevelop. Elle n'est pas fournie avec un modèle d'IA. Elle fonctionne avec les outils en ligne de commande Codex, Claude Code et OpenCode, que vous installez et auxquels vous vous connectez vous-même. Ce que vous envoyez, et le code qui l'entoure, est transmis au service de l'outil que vous utilisez, selon ses conditions.
+La fenêtre Chat fait partie d'OpenDevelop. Elle n'est pas fournie avec un modèle d'IA. Elle fonctionne avec les outils en ligne de commande Codex, Claude Code et OpenCode, que vous installez et auxquels vous vous connectez vous-même. L'AddIn [Copilot CLI for Chat](#github-copilot) ajoute GitHub Copilot. Ce que vous envoyez, et le code qui l'entoure, est transmis au service de l'outil que vous utilisez, selon ses conditions.
 
 <!-- walkthroughs: written by scripts/generate-walkthroughs.mjs -->
 Pour suivre les étapes dans l'IDE, utilisez une visite guidée : [Configurer Chat](walkthroughs/set-up-chat.md).
@@ -13,6 +13,10 @@ Ouvrez-la avec **Affichage > Chat**. Vous pouvez choisir le modèle, ainsi que s
 Les agents peuvent lire ce que l'IDE connaît : le document ouvert avec les modifications que vous n'avez pas enregistrées, la **Liste d'erreurs**, la solution, la pile des appels et les variables d'un programme en pause, ainsi que les derniers résultats de tests. Ils ne peuvent pas lancer de cette façon une génération ou une exécution de tests. Ce qu'un agent lit est transmis au service de son outil, comme vos messages.
 
 Vous pouvez aussi donner aux agents vos propres serveurs MCP, une fois pour tous, dans **Outils > Options > Outils > Serveurs MCP**. Un fichier `.mcp.json` dans le dossier de la solution ouverte ajoute ses serveurs quand vous [approuvez le dossier](workspace-trust.md). Je ne l'ai pas essayé.
+
+## GitHub Copilot {#github-copilot}
+
+L'AddIn **Copilot CLI for Chat**, tiré des [AddIns supplémentaires](extra-addins.md), ajoute GitHub Copilot CLI aux agents de la fenêtre Chat. Installez Copilot CLI 1.0 ou version ultérieure avec `npm install -g @github/copilot` et connectez-vous avec `copilot login`. Si OpenDevelop ne le trouve pas, définissez la variable `OD_COPILOT_BIN` avec son chemin complet. Les développeurs ont installé l'AddIn dans OpenDevelop 6.0.2 sous Ubuntu et ont trouvé Copilot CLI dans la liste des agents, marqué comme non installé. Aucune conversation avec lui n'a été essayée.
 
 ## Complétion de code par IA {#ai-code-completion}
 

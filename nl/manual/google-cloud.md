@@ -2,7 +2,7 @@
 
 De invoegtoepassing Google Cloud toont de status van het opdrachtregelprogramma van Google Cloud (`gcloud`), geeft een lijst van uw Cloud Run-services en hun logboeken en implementeert een project in Cloud Run. Het is een front-end voor `gcloud`: het bevat het niet en vraagt nooit om een wachtwoord of token en slaat die ook niet op.
 
-> **Nieuw en preview.** De invoegtoepassing staat in de opslagplaats [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) en zit nog niet in een release. Installeer haar zodra dat zo is via **Beheer van invoegtoepassingen**, zoals [Extra invoegtoepassingen](extra-addins.md) beschrijft.
+> **Nieuw en preview.** De invoegtoepassing is onderdeel van release `v6.0.2` van [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) en werkt met OpenDevelop 6.0.0 en later. Installeer haar via **Beheer van invoegtoepassingen**, zoals [Extra invoegtoepassingen](extra-addins.md) beschrijft.
 
 ## Wat u eerst nodig hebt {#what-you-need-first}
 
@@ -15,6 +15,8 @@ De invoegtoepassing Google Cloud toont de status van het opdrachtregelprogramma 
 Als `gcloud` is geïnstalleerd op een plek waar de invoegtoepassing niet zoekt, kiest u het onder **Extra > Opties > Hulpprogramma's > Google Cloud**. De pagina toont wat de automatische zoekopdracht vindt. Laat het vak leeg om dat te gebruiken. Een bestand dat u kiest, wordt als enige gebruikt: als het niet bestaat, zegt het venster Google Cloud dat in plaats van een andere `gcloud` te gebruiken.
 
 ## Uw services bekijken {#look-at-your-services}
+
+Met OpenDevelop 6.0.2 en eerder kan het venster een oude aanwijzing tonen wanneer u het voor het eerst opent. OpenDevelop 6.0.3 corrigeert dit.
 
 1. Kies **Extra > Google Cloud...**. Het venster toont de versie van `gcloud`, het account, het project, de regio en of Application Default Credentials bestaan.
 2. Als er geen account is, kiest u **Sign In (gcloud)...**. Dit voert `gcloud auth login` uit in het venster **Terminal**, en u meldt zich in de browser aan zoals `gcloud` vraagt.

@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/)는 하나의 C# 프로젝트인 **AppHost**에서 일련의 서비스를 시작합니다. Aspire 추가 기능은 그런 앱을 만들고, 여러분의 `aspire` 명령줄 도구를 사용해 OpenDevelop에서 실행합니다.
 
-아직 릴리스되지 않았습니다. 추가 기능은 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 리포지토리에 있으며 추가 기능 관리자에 나열되지 않습니다. OpenDevelop 6.0.0 이상이 필요합니다.
+> **새 기능이며 미리 보기입니다.** 이 추가 기능은 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)의 릴리스 `v6.0.2`에 포함되어 있으며 OpenDevelop 6.0.0 이상에서 작동합니다. [별도 추가 기능](extra-addins.md)의 설명대로 **추가 기능 관리자**에서 설치하세요.
 
 ## 필요한 것 {#what-you-need}
 

@@ -2,7 +2,7 @@
 
 Google Cloud -apuohjelma näyttää Google Cloudin komentorivityökalun (`gcloud`) tilan, luettelee Cloud Run -palvelusi ja niiden lokit ja ottaa projektin käyttöön Cloud Runissa. Se on `gcloud`-työkalun käyttöliittymä: se ei sisällä sitä eikä koskaan kysy eikä tallenna salasanaa tai tokenia.
 
-> **Uusi ja esiversio.** Apuohjelma on [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)-säilössä eikä vielä julkaisussa. Asenna se **Apuohjelmien hallinnasta**, kun se on siellä, kuten [Ylimääräiset apuohjelmat](extra-addins.md) kuvaa.
+> **Uusi ja esiversio.** Apuohjelma kuuluu [opendevelop-addins](https://github.com/lextudio/opendevelop-addins)-säilön julkaisuun `v6.0.2` ja toimii OpenDevelop 6.0.0:ssa ja uudemmissa. Asenna se **Apuohjelmien hallinnasta**, kuten [Ylimääräiset apuohjelmat](extra-addins.md) kuvaa.
 
 ## Mitä tarvitset ensin {#what-you-need-first}
 
@@ -15,6 +15,8 @@ Google Cloud -apuohjelma näyttää Google Cloudin komentorivityökalun (`gcloud
 Jos `gcloud` on asennettu paikkaan, josta apuohjelma ei etsi, valitse se kohdassa **Työkalut > Asetukset > Työkalut > Google Cloud**. Sivu näyttää, mitä automaattinen haku löytää. Jätä ruutu tyhjäksi, niin sitä käytetään. Valitsemaasi tiedostoa käytetään yksinään: jos sitä ei ole, Google Cloud -ikkuna kertoo sen eikä käytä toista `gcloud`-työkalua.
 
 ## Tarkastele palvelujasi {#look-at-your-services}
+
+OpenDevelop 6.0.2:ssa ja sitä vanhemmissa ikkuna voi näyttää vanhan vihjeen, kun avaat sen ensimmäisen kerran. OpenDevelop 6.0.3 korjaa tämän.
 
 1. Valitse **Työkalut > Google Cloud...**. Ikkuna näyttää `gcloud`-version, tilin, projektin, alueen ja sen, ovatko Application Default Credentials olemassa.
 2. Jos tiliä ei ole, valitse **Kirjaudu sisään (gcloud)...**. Se suorittaa komennon `gcloud auth login` **Terminaali**-paneelissa, ja kirjaudut selaimessa `gcloud`-työkalun pyytämällä tavalla.

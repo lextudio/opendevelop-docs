@@ -2,7 +2,7 @@
 
 AWS Lambda 插件显示 AWS 命令行工具（`aws`）的状态，列出你的 Lambda 函数及其日志，并把项目部署到 Lambda。它只是 `aws` 和 `dotnet lambda` 的前端：两者都不包含，也从不索要或保存密码、密钥和令牌。
 
-> **全新的预览功能。** 该插件位于 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 仓库，还没有随任何版本发布。发布之后，请按[额外插件](extra-addins.md)的说明在**插件管理器**里安装。
+> **新增，预览版。**此插件包含在 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 的 `v6.0.2` 版本中，适用于 OpenDevelop 6.0.0 及更高版本。请按照[扩展插件](extra-addins.md)中的说明，从**插件管理器**安装。
 
 ## 先要准备什么 {#what-you-need-first}
 

@@ -77,6 +77,14 @@ OpenDevelop 可以创建、生成和运行 .NET SDK 的 ASP.NET Core 项目类�
 
 浏览器使用全新的空白配置文件启动，所以你在其中没有登录任何网站。Edge 以来宾身份打开，因为它原本会用 Windows 的工作账号登录并同步你的数据。调试结束时，OpenDevelop 会删除这个配置文件。这些来自源代码，我还没有试过。
 
+## 在 Firefox 中调试 {#debug-in-firefox}
+
+来自[扩展插件](extra-addins.md)的插件 **Firefox debugger** 用于调试 Firefox 及基于它的浏览器中的页面。它需要 [Node.js](https://nodejs.org/)。它适用于你带 `.vscode/launch.json` 文件打开的文件夹。添加一个包含 `"type": "firefox"` 和 `"request": "launch"` 的配置，磁盘上的页面用 `"file"`，来自服务器的页面用 `"url"` 和 `"webRoot"`。然后选择**调试 > 运行**。不支持 `attach` 配置。页面加载时运行的代码中的断点第一次可能错过，请重新加载页面。
+
+在 Ubuntu 上，Firefox 是 snap 包，无法读取临时配置文件。调试会以“connect ECONNREFUSED”结束，而 Firefox 保持打开。请把配置中的 `"tmpDir"` 设置为工作区内的一个文件夹。
+
+开发者在 macOS 上使用较早的构建在 Zen 中调试过一个页面。我没有试过。
+
 ## 编辑 Web 项目的文件 {#editing-the-files-of-a-web-project}
 
 编辑器把 `.razor` 文件按 Razor 着色，`.razor.css` 文件按 CSS 着色，`.cs` 文件按 C# 着色。本页没有试过 `.razor` 和 `.cshtml` 文件内的代码补全，以及正在运行的 Web 应用的热重载。

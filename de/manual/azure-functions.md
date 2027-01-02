@@ -2,7 +2,7 @@
 
 Das Azure Functions-Add-In legt mit den Azure Functions Core Tools (`func`) Azure Functions-Projekte an, fügt Funktionen hinzu, führt sie auf Ihrem Computer aus und startet den Speicheremulator Azurite. Alles läuft lokal: Sie brauchen kein Azure-Konto, und nichts wird in Azure bereitgestellt.
 
-> **Neu und Vorschau.** Das Add-In liegt im Repository [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) und ist noch in keinem Release enthalten. Sobald es das ist, installieren Sie es über den **AddIn Manager**, wie in [Zusätzliche Add-Ins](extra-addins.md) beschrieben.
+> **Neu und Vorschau.** Das Add-In ist Teil des Releases `v6.0.2` von [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) und funktioniert mit OpenDevelop 6.0.0 und neuer. Installieren Sie es über den **AddIn Manager**, wie in [Zusätzliche Add-Ins](extra-addins.md) beschrieben.
 
 ## Was Sie zuerst brauchen {#what-you-need-first}
 

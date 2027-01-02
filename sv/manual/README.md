@@ -45,6 +45,9 @@ Sidorna nedan är grupperade efter vad du behöver: självstudier lär ut genom 
 - [F#-projekt](fsharp.md): vad som fungerar i F#, filernas ordning, skript, tester och felsökning.
 - [Visual Basic och F# med WPF och Windows Forms](vb-fsharp-desktop.md): mallar, designern och en begränsning för byggen.
 - [C++-projekt](cpp-projects.md): vad du ska installera på Windows och vad felmeddelandena betyder.
+- [Python](python.md): komplettering, körning, felsökning och tester för Python (tillägg i förhandsversion).
+- [PowerShell](powershell.md): skriv, kör och felsök skript och Pester-tester (tillägg i förhandsversion).
+- [.NET MAUI-designern](maui-designer.md): designa MAUI-sidor på macOS, Windows och Linux (tillägg i förhandsversion).
 
 ### Bygg, kör och testa {#build-run-and-test}
 

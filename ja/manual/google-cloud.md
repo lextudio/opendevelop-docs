@@ -2,7 +2,7 @@
 
 Google Cloud アドインは、Google Cloud コマンド ライン ツール (`gcloud`) の状態を表示し、Cloud Run のサービスとそのログを一覧表示し、プロジェクトを Cloud Run にデプロイします。これは `gcloud` のフロント エンドで、ツール自体は同梱せず、パスワードやトークンを尋ねたり保存したりすることはありません。
 
-> **新しいプレビュー版です。** アドインは [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) リポジトリにあり、まだリリースに含まれていません。含まれるようになったら、[追加のアドイン](extra-addins.md)の説明のとおり、**アドイン マネージャー**からインストールしてください。
+> **新しいプレビュー版です。** このアドインは [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) のリリース `v6.0.2` に含まれており、OpenDevelop 6.0.0 以降で動作します。[追加のアドイン](extra-addins.md)の説明のとおり、**アドイン マネージャー**からインストールしてください。
 
 ## 最初に必要なもの {#what-you-need-first}
 
@@ -15,6 +15,8 @@ Google Cloud アドインは、Google Cloud コマンド ライン ツール (`g
 `gcloud` がアドインの探さない場所にインストールされている場合は、**[ツール] > [オプション] > [ツール] > [Google Cloud]** で指定します。このページには、自動検索で見つかるものが表示されます。それを使う場合はボックスを空のままにします。指定したファイルはそれだけが使われます。存在しない場合、別の `gcloud` を使わずに、Google Cloud ウィンドウにその旨が表示されます。
 
 ## サービスを確認する {#look-at-your-services}
+
+OpenDevelop 6.0.2 以前では、このウィンドウを初めて開いたときに古いヒントが表示されることがあります。OpenDevelop 6.0.3 で修正されます。
 
 1. **[ツール] > [Google Cloud...]** を選びます。ウィンドウには、`gcloud` のバージョン、アカウント、プロジェクト、リージョン、Application Default Credentials の有無が表示されます。
 2. アカウントがない場合は、**[サインイン (gcloud)...]** を選びます。**[ターミナル]** パッドで `gcloud auth login` を実行し、`gcloud` の求めに従ってブラウザーでサインインします。

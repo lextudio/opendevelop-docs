@@ -2,7 +2,7 @@
 
 Azure Functions 增益集使用 Azure Functions Core Tools（`func`）建立 Azure Functions 專案、新增函式、在你的電腦上執行它們，並啟動 Azurite 儲存體模擬器。一切都在本機執行：不需要 Azure 帳戶，也不會部署任何東西到 Azure。
 
-> **全新的預覽版。** 這個增益集位於 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 存放庫，尚未包含在任何發行版本中。發布後，請依照[額外的增益集](extra-addins.md)的說明，從**增益集管理器**安裝。
+> **全新的預覽版。**這個增益集包含在 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 的 `v6.0.2` 發行版本中，適用於 OpenDevelop 6.0.0 及更新版本。請依照[額外的增益集](extra-addins.md)的說明，從**增益集管理器**安裝。
 
 ## 事前準備 {#what-you-need-first}
 

@@ -2,7 +2,7 @@
 
 Il componente aggiuntivo AWS Lambda mostra lo stato dello strumento da riga di comando di AWS (`aws`), elenca le tue funzioni Lambda e i relativi log e distribuisce un progetto su Lambda. È un front-end per `aws` e `dotnet lambda`: non contiene nessuno dei due, e non chiede né memorizza mai una password, una chiave o un token.
 
-> **Nuovo e in anteprima.** Il componente aggiuntivo è nel repository [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) e non è ancora in una release. Quando lo sarà, installalo da **Gestione componenti aggiuntivi**, come descritto in [Componenti aggiuntivi extra](extra-addins.md).
+> **Nuovo e in anteprima.** Il componente aggiuntivo fa parte della release `v6.0.2` di [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) e funziona con OpenDevelop 6.0.0 e versioni successive. Installalo da **Gestione componenti aggiuntivi**, come descritto in [Componenti aggiuntivi extra](extra-addins.md).
 
 ## Che cosa serve prima di tutto {#what-you-need-first}
 

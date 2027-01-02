@@ -77,6 +77,14 @@ Sidans egen kod felsöks i Chrome, Edge eller Chromium. Arc stöds inte. För at
 
 Webbläsaren startar med en ny, tom profil, så du är inte inloggad på någon webbplats i den. Edge öppnas som gäst, eftersom den annars loggar in med Windows arbetskonto och synkroniserar dina data. OpenDevelop tar bort profilen när felsökningen avslutas. Jag har läst detta i koden och inte provat det.
 
+## Felsöka i Firefox {#debug-in-firefox}
+
+Tillägget **Firefox debugger**, från [Extra tillägg](extra-addins.md), felsöker en sida i Firefox och i webbläsare som bygger på den. Det behöver [Node.js](https://nodejs.org/). Det är för en mapp som du öppnade med dess `.vscode/launch.json`-fil. Lägg till en konfiguration med `"type": "firefox"` och `"request": "launch"`, med `"file"` för en sida på disken, eller `"url"` och `"webRoot"` för en sida från en server. Välj sedan **Felsök > Kör**. En `attach`-konfiguration stöds inte. En brytpunkt i kod som körs medan sidan läses in kan missas första gången. Läs in sidan igen.
+
+På Ubuntu är Firefox en snap och kan inte läsa den tillfälliga profilen. Felsökningen slutar då med "connect ECONNREFUSED" och Firefox förblir öppet. Ange `"tmpDir"` i konfigurationen till en mapp i din arbetsyta.
+
+Utvecklarna felsökte en sida med ett tidigare bygge på macOS med Zen. Jag har inte provat det.
+
 ## Redigera filerna i ett webbprojekt {#editing-the-files-of-a-web-project}
 
 Redigeraren färgar `.razor`-filer som Razor, `.razor.css`-filer som CSS och `.cs`-filer som C#. Kodkomplettering inuti `.razor`- och `.cshtml`-filer och Hot Reload av en webbapp som körs har inte provats för den här sidan.

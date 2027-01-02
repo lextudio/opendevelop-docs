@@ -2,7 +2,7 @@
 
 L'AddIn AWS Lambda montre l'état de l'outil en ligne de commande AWS (`aws`), répertorie vos fonctions Lambda et leurs journaux, et déploie un projet sur Lambda. C'est une interface pour `aws` et pour `dotnet lambda` : il ne contient ni l'un ni l'autre, et il ne demande ni ne stocke jamais de mot de passe, de clé ou de jeton.
 
-> **Nouveau et en préversion.** L'AddIn se trouve dans le dépôt [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) et ne fait pas encore partie d'une version publiée. Installez-le depuis le **Gestionnaire d'AddIns** dès qu'il y sera, comme le décrit [AddIns supplémentaires](extra-addins.md).
+> **Nouveau et en préversion.** L'AddIn fait partie de la release `v6.0.2` de [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) et fonctionne avec OpenDevelop 6.0.0 et version ultérieure. Installez-le depuis le **Gestionnaire d'AddIns**, comme le décrit [AddIns supplémentaires](extra-addins.md).
 
 ## Ce qu'il vous faut d'abord {#what-you-need-first}
 

@@ -2,7 +2,7 @@
 
 L'AddIn Google Cloud montre l'état de l'outil en ligne de commande Google Cloud (`gcloud`), répertorie vos services Cloud Run et leurs journaux, et déploie un projet sur Cloud Run. C'est une interface pour `gcloud` : il ne le contient pas, et il ne demande ni ne stocke jamais de mot de passe ou de jeton.
 
-> **Nouveau et en préversion.** L'AddIn se trouve dans le dépôt [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) et ne fait pas encore partie d'une version publiée. Installez-le depuis le **Gestionnaire d'AddIns** dès qu'il y sera, comme le décrit [AddIns supplémentaires](extra-addins.md).
+> **Nouveau et en préversion.** L'AddIn fait partie de la release `v6.0.2` de [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) et fonctionne avec OpenDevelop 6.0.0 et version ultérieure. Installez-le depuis le **Gestionnaire d'AddIns**, comme le décrit [AddIns supplémentaires](extra-addins.md).
 
 ## Ce qu'il vous faut d'abord {#what-you-need-first}
 
@@ -15,6 +15,8 @@ L'AddIn Google Cloud montre l'état de l'outil en ligne de commande Google Cloud
 Si `gcloud` est installé à un endroit où l'AddIn ne cherche pas, choisissez-le sous **Outils > Options > Outils > Google Cloud**. La page montre ce que trouve la recherche automatique. Laissez la zone vide pour l'utiliser. Un fichier que vous choisissez est utilisé seul : s'il n'existe pas, la fenêtre Google Cloud le signale au lieu d'utiliser un autre `gcloud`.
 
 ## Examiner vos services {#look-at-your-services}
+
+Avec OpenDevelop 6.0.2 et antérieur, la fenêtre peut afficher une ancienne indication à la première ouverture. OpenDevelop 6.0.3 corrige cela.
 
 1. Choisissez **Outils > Google Cloud...**. La fenêtre affiche la version de `gcloud`, le compte, le projet, la région et l'existence ou non des Application Default Credentials.
 2. S'il n'y a pas de compte, choisissez **Sign In (gcloud)...**. Cela exécute `gcloud auth login` dans le volet **Terminal**, et vous vous connectez dans le navigateur comme `gcloud` le demande.

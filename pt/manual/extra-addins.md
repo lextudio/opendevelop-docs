@@ -12,13 +12,13 @@ O OpenDevelop 6.0 confia de origem em `lextudio/opendevelop-addins`. Os respetiv
 2. Selecione um suplemento em **Disponíveis** e escolha **Instalar**. Não aparece nenhuma caixa de confirmação.
 3. Reinicie o OpenDevelop. O suplemento é carregado após o reinício.
 
-O gestor oferece a versão mais recente do repositório. Se ainda mostrar uma mais antiga, escolha **Atualizar**: a lista pode vir de uma visita anterior.
+O gestor oferece a versão mais recente do repositório. Se ainda mostrar uma mais antiga, ou não mostrar um suplemento novo, escolha **Atualizar**: a lista pode vir de uma visita anterior.
 
-A versão atual é a `v6.0.1`. É a primeira versão estável destes suplementos e funciona com o OpenDevelop 6.0.0 e posteriores. As [notas de versão](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) indicam as alterações e os problemas conhecidos.
+A versão atual é a `v6.0.2` e funciona com o OpenDevelop 6.0.0 e posteriores. Acrescenta nove suplementos: Python, PowerShell, o depurador do Firefox, o designer .NET MAUI, Aspire, Azure Functions, AWS Lambda, Google Cloud e Copilot CLI for Chat. Os restantes suplementos são os mesmos da `v6.0.1`. As notas de versão da [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) e da [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) indicam as alterações e os problemas conhecidos.
 
 Um suplemento que não suporte o seu sistema não é instalado. Em macOS, o **C++ Binding** mostra "Cpp Binding cannot be installed here: it supports only windows, and this is macos." O **File Type Registerer** também não é instalado em macOS.
 
-Os 20 suplementos da `v6.0.1` são em conjunto uma transferência de cerca de 240 MB. O designer para Uno e WinUI representa 117 MB, e o Stride Game Studio 70 MB.
+Os 29 suplementos da `v6.0.2` são em conjunto uma transferência de cerca de 330 MB. O designer para Uno e WinUI representa 117 MB, o designer .NET MAUI 87 MB e o Stride Game Studio 70 MB.
 
 ## Os suplementos {#the-addins}
 
@@ -26,6 +26,11 @@ Instalei 14 suplementos da `v6.0.1` no OpenDevelop 6.0.1 em macOS (Apple silicon
 
 | Suplemento | O que faz | Onde encontrar | O que se viu |
 |---|---|---|---|
+| [Python](python.md) | Conclusão de código, execução, depuração e testes para Python | Abrir um ficheiro `.py` | Cores e a mensagem sobre o ty |
+| [PowerShell](powershell.md) | Conclusão de código, execução e depuração de scripts | Abrir um ficheiro `.ps1` | A conclusão de código funciona |
+| [Depurador do Firefox](web-projects.md#debug-in-firefox) | Depura páginas no Firefox | Uma configuração `launch.json` do tipo `firefox` | É oferecido para uma pasta |
+| [Designer .NET MAUI](maui-designer.md) | Desenha páginas MAUI | Abrir um ficheiro `.xaml` do MAUI | Funciona, com lacunas |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Acrescenta o GitHub Copilot ao Chat | **Ver > Chat** | Aparece listado como agente |
 | HTTP Client | Envia pedidos a partir de ficheiros `.http` | **Ferramentas > HTTP Client** | Funciona |
 | Resource Editor | Edita ficheiros `.resx` | Abra um ficheiro `.resx` | Funciona |
 | Regular Expressions Toolkit | Testa expressões regulares | **Ferramentas > Ferramentas de expressões regulares** | Funciona |
@@ -38,10 +43,10 @@ Instalei 14 suplementos da `v6.0.1` no OpenDevelop 6.0.1 em macOS (Apple silicon
 | Profiler | Regista perfis de CPU e de alocações | **Análise > Profiler** | Funciona, com lacunas |
 | Code Coverage | Mostra que código os testes executaram | **Análise > Teste > Executar todos os testes com cobertura de código** | Funciona, com lacunas |
 | Container Manager | Lista contentores e imagens | **Ver > Contentores** | Parcialmente |
-| [Google Cloud](google-cloud.md) | Mostra o `gcloud`, os serviços e registos do Cloud Run, e implementa no Cloud Run | **Ferramentas > Google Cloud** | Abre-se (ainda não publicado) |
-| [AWS Lambda](aws-lambda.md) | Mostra o `aws`, as funções e registos Lambda, e implementa no Lambda | **Ferramentas > AWS Lambda** | Abre-se (ainda não publicado) |
-| [Azure Functions](azure-functions.md) | Cria e executa projetos Azure Functions localmente | **Ferramentas > Azure Functions** | Abre-se (ainda não publicado) |
-| [Aspire](aspire.md) | Cria aplicações Aspire, executa o AppHost e anexa o depurador | **Ferramentas > Aspire** | Funciona, com lacunas (ainda não publicado) |
+| [Google Cloud](google-cloud.md) | Mostra o `gcloud`, os serviços e registos do Cloud Run, e implementa no Cloud Run | **Ferramentas > Google Cloud...** | Abre-se |
+| [AWS Lambda](aws-lambda.md) | Mostra o `aws`, as funções e registos Lambda, e implementa no Lambda | **Ferramentas > AWS Lambda...** | Abre-se |
+| [Azure Functions](azure-functions.md) | Cria e executa projetos Azure Functions localmente | **Ferramentas > Azure Functions...** | Abre-se |
+| [Aspire](aspire.md) | Cria aplicações Aspire, executa o AppHost e anexa o depurador | **Ferramentas > Aspire...** | Funciona, com lacunas |
 | Database Explorer | Navega em ligações a bases de dados | **Ver > Explorador de bases de dados** | O painel abre-se |
 | Code Quality | Mostra matrizes de dependências de assemblagens | **Análise > Analisar qualidade do código** | Abre-se |
 | Icon Editor | Edita ficheiros `.ico` | Abra um ficheiro `.ico` | Funciona em Windows; a `v6.0.1` também mostra um ícone em macOS |
@@ -50,6 +55,8 @@ Instalei 14 suplementos da `v6.0.1` no OpenDevelop 6.0.1 em macOS (Apple silicon
 | [Reporting](#report-designer) | Desenha relatórios | Abra um ficheiro `.srd` | Funciona em Windows, com lacunas; a `v6.0.1` abre um em macOS |
 | [Stride Game Studio](#stride-game-studio) | Aloja os editores de recursos e de cenas do Stride | Abra o ficheiro `.sdpkg` de um jogo Stride | Funciona, com lacunas |
 | [C++ Binding](cpp-projects.md) | Abre e compila projetos C++ | Abra um ficheiro `.vcxproj` | Funciona em Windows, com lacunas. Apenas Windows |
+
+Quanto aos nove suplementos novos da `v6.0.2`, os programadores instalaram os nove com o Gestor de suplementos no OpenDevelop 6.0.2 em Ubuntu (ARM64). Todos foram listados e carregados. A última coluna indica o que aí se viu. As páginas dos suplementos dizem mais.
 
 ## Notas por suplemento {#notes-per-addin}
 

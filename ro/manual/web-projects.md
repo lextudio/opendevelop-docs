@@ -77,6 +77,14 @@ Codul propriu al paginii se depanează în Chrome, Edge sau Chromium. Arc nu est
 
 Browserul pornește cu un profil nou și gol, așa că nu sunteți conectat la niciun site în el. Edge se deschide ca invitat, deoarece altfel se conectează cu contul de lucru Windows și vă sincronizează datele. OpenDevelop șterge profilul când se încheie depanarea. Am citit acest lucru în cod și nu l-am încercat.
 
+## Depanarea în Firefox {#debug-in-firefox}
+
+Suplimentul **Depanatorul Firefox**, din [Suplimente adiționale](extra-addins.md), depanează o pagină în Firefox și în browserele bazate pe el. Necesită [Node.js](https://nodejs.org/). Este pentru un dosar pe care l-ați deschis, cu fișierul său `.vscode/launch.json`. Adăugați o configurație cu `"type": "firefox"` și `"request": "launch"`, cu `"file"` pentru o pagină de pe disc sau cu `"url"` și `"webRoot"` pentru o pagină de pe un server. Apoi alegeți **Depanare > Rulează**. O configurație `attach` nu este acceptată. Un punct de întrerupere din codul care rulează în timp ce pagina se încarcă poate fi ratat prima dată. Reîncărcați pagina.
+
+Pe Ubuntu, Firefox este un snap și nu poate citi profilul temporar. Depanarea se termină atunci cu „connect ECONNREFUSED”, iar Firefox rămâne deschis. Setați `"tmpDir"` din configurație la un dosar din spațiul de lucru.
+
+Dezvoltatorii au depanat o pagină cu o compilare anterioară pe macOS cu Zen. Eu nu am încercat.
+
 ## Editarea fișierelor unui proiect web {#editing-the-files-of-a-web-project}
 
 Editorul colorează fișierele `.razor` ca Razor, fișierele `.razor.css` ca CSS și fișierele `.cs` ca C#. Completarea codului în fișierele `.razor` și `.cshtml` și Hot Reload pentru o aplicație web care rulează nu au fost încercate pentru această pagină.

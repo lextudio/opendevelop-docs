@@ -16,15 +16,18 @@ OpenDevelop 6.0 trusts `lextudio/opendevelop-addins` out of the box. Its AddIns 
 2. Select an AddIn in **Available** and choose **Install**. No confirmation dialog appears.
 3. Restart OpenDevelop. The AddIn is loaded after the restart.
 
-The manager offers the newest release of the repository. If it still shows an older one, choose **Refresh**: the list can come from an earlier visit.
+The manager offers the newest release of the repository. If it still shows an older one, or does not show a new AddIn, choose **Refresh**: the list can come from an earlier visit.
 
-The current release is `v6.0.1`. It is the first stable release of these AddIns, and it works with OpenDevelop 6.0.0 and later. Its
-[release notes](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) list the changes and the known problems.
+The current release is `v6.0.2`, and it works with OpenDevelop 6.0.0 and later. It adds nine AddIns: Python, PowerShell, the
+Firefox debugger, the .NET MAUI designer, Aspire, Azure Functions, AWS Lambda, Google Cloud and Copilot CLI for Chat. The other
+AddIns are the same as in `v6.0.1`. The release notes of [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) and
+[v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) list the changes and the known problems.
 
 An AddIn that does not support your system is not installed. On macOS, **C++ Binding** shows "Cpp Binding cannot be installed
 here: it supports only windows, and this is macos." **File Type Registerer** is not installed on macOS either.
 
-The 20 AddIns of `v6.0.1` are together a download of about 240 MB. The Uno and WinUI designer is 117 MB of it, and Stride Game Studio 70 MB.
+The 29 AddIns of `v6.0.2` are together a download of about 330 MB. The Uno and WinUI designer is 117 MB of it, the .NET MAUI designer
+87 MB and Stride Game Studio 70 MB.
 
 ## The AddIns {#the-addins}
 
@@ -33,6 +36,11 @@ I installed 14 AddIns of `v6.0.1` in OpenDevelop 6.0.1 on macOS (Apple silicon):
 
 | AddIn | What it does | Where to find it | What was seen |
 |---|---|---|---|
+| [Python](python.md) | Completion, running, debugging and tests for Python | Open a `.py` file | Colors and the message about ty |
+| [PowerShell](powershell.md) | Completion, running and debugging of scripts | Open a `.ps1` file | Completion works |
+| [Firefox debugger](web-projects.md#debug-in-firefox) | Debugs pages in Firefox | A `launch.json` configuration of type `firefox` | Is offered for a folder |
+| [.NET MAUI designer](maui-designer.md) | Designs MAUI pages | Open a MAUI `.xaml` file | Works, with gaps |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Adds GitHub Copilot to Chat | **View > Chat** | Is listed as an agent |
 | HTTP Client | Sends requests from `.http` files | **Tools > HTTP Client** | Works |
 | Resource Editor | Edits `.resx` files | Open a `.resx` file | Works |
 | Regular Expressions Toolkit | Tests regular expressions | **Tools > Regular Expressions Toolkit** | Works |
@@ -45,10 +53,10 @@ I installed 14 AddIns of `v6.0.1` in OpenDevelop 6.0.1 on macOS (Apple silicon):
 | Profiler | Records CPU and allocation profiles | **Analysis > Profiler** | Works, with gaps |
 | Code Coverage | Shows which code the tests ran | **Analysis > Test > Run all tests with code coverage** | Works, with gaps |
 | Container Manager | Lists containers and images | **View > Containers** | Partly |
-| [Google Cloud](google-cloud.md) | Shows `gcloud`, Cloud Run services and logs, and deploys to Cloud Run | **Tools > Google Cloud...** | Opens (not released yet) |
-| [AWS Lambda](aws-lambda.md) | Shows `aws`, Lambda functions and logs, and deploys to Lambda | **Tools > AWS Lambda...** | Opens (not released yet) |
-| [Azure Functions](azure-functions.md) | Creates and runs Azure Functions projects locally | **Tools > Azure Functions...** | Opens (not released yet) |
-| [Aspire](aspire.md) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools > Aspire...** | Works, with gaps (not released yet) |
+| [Google Cloud](google-cloud.md) | Shows `gcloud`, Cloud Run services and logs, and deploys to Cloud Run | **Tools > Google Cloud...** | Opens |
+| [AWS Lambda](aws-lambda.md) | Shows `aws`, Lambda functions and logs, and deploys to Lambda | **Tools > AWS Lambda...** | Opens |
+| [Azure Functions](azure-functions.md) | Creates and runs Azure Functions projects locally | **Tools > Azure Functions...** | Opens |
+| [Aspire](aspire.md) | Creates Aspire apps, runs the AppHost and attaches the debugger | **Tools > Aspire...** | Works, with gaps |
 | Database Explorer | Browses database connections | **View > Database Explorer** | Pad opens |
 | Code Quality | Shows dependency matrices of assemblies | **Analysis > Analyze Code Quality** | Opens |
 | Icon Editor | Edits `.ico` files | Open a `.ico` file | Works on Windows; `v6.0.1` shows an icon on macOS too |
@@ -57,6 +65,9 @@ I installed 14 AddIns of `v6.0.1` in OpenDevelop 6.0.1 on macOS (Apple silicon):
 | [Reporting](#report-designer) | Designs reports | Open a `.srd` file | Works on Windows, with gaps; `v6.0.1` opens one on macOS |
 | [Stride Game Studio](#stride-game-studio) | Hosts the Stride asset and scene editors | Open the `.sdpkg` file of a Stride game | Works, with gaps |
 | [C++ Binding](cpp-projects.md) | Opens and builds C++ projects | Open a `.vcxproj` file | Works on Windows, with gaps. Windows only |
+
+For the nine AddIns new in `v6.0.2`, the developers installed all nine with the AddIn Manager in OpenDevelop 6.0.2 on Ubuntu
+(ARM64). All were listed and loaded. The last column says what was seen there. The pages of the AddIns say more.
 
 ## Notes per AddIn {#notes-per-addin}
 

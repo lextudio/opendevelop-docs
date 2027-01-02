@@ -12,13 +12,13 @@ Az OpenDevelop 6.0 alapból megbízik a `lextudio/opendevelop-addins` tárházba
 2. Jelöljön ki egy kiegészítőt az **Elérhető** listában, és válassza a **Telepítés** parancsot. Nem jelenik meg megerősítő párbeszédpanel.
 3. Indítsa újra az OpenDevelopot. A kiegészítő az újraindítás után töltődik be.
 
-A kezelő a tárház legújabb kiadását kínálja fel. Ha még egy régebbit mutat, válassza a **Frissítés** gombot: a lista egy korábbi látogatásból is származhat.
+A kezelő a tárház legújabb kiadását kínálja fel. Ha még egy régebbit mutat, vagy nem mutat egy új kiegészítőt, válassza a **Frissítés** gombot: a lista egy korábbi látogatásból is származhat.
 
-A jelenlegi kiadás a `v6.0.1`. Ez e kiegészítők első stabil kiadása, és az OpenDevelop 6.0.0-s és újabb verzióival működik. A [kiadási megjegyzések](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) felsorolják a változásokat és az ismert problémákat.
+A jelenlegi kiadás a `v6.0.2`, és az OpenDevelop 6.0.0-s és újabb verzióival működik. Kilenc kiegészítőt ad hozzá: Python, PowerShell, a Firefox-hibakereső, a .NET MAUI-tervező, Aspire, Azure Functions, AWS Lambda, Google Cloud és Copilot CLI for Chat. A többi kiegészítő ugyanaz, mint a `v6.0.1`-ben. A [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) és a [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) kiadási megjegyzései felsorolják a változásokat és az ismert problémákat.
 
 Az a kiegészítő, amely nem támogatja az Ön rendszerét, nem települ. macOS-en a **C++ Binding** ezt írja: "Cpp Binding cannot be installed here: it supports only windows, and this is macos." A **File Type Registerer** sem települ macOS-en.
 
-A `v6.0.1` 20 kiegészítője együtt körülbelül 240 MB letöltés. Ebből az Uno- és WinUI-tervező 117 MB, a Stride Game Studio pedig 70 MB.
+A `v6.0.2` 29 kiegészítője együtt körülbelül 330 MB letöltés. Ebből az Uno- és WinUI-tervező 117 MB, a .NET MAUI-tervező 87 MB, a Stride Game Studio pedig 70 MB.
 
 ## A kiegészítők {#the-addins}
 
@@ -26,6 +26,11 @@ A `v6.0.1` 14 kiegészítőjét telepítettem az OpenDevelop 6.0.1-be macOS-en (
 
 | Kiegészítő | Mit tesz | Hol található | Mit tapasztaltunk |
 |---|---|---|---|
+| [Python](python.md) | Kiegészítés, futtatás, hibakeresés és tesztek Pythonhoz | Nyisson meg egy `.py` fájlt | Színezés és a ty-ra vonatkozó üzenet |
+| [PowerShell](powershell.md) | Kiegészítés, parancsfájlok futtatása és hibakeresése | Nyisson meg egy `.ps1` fájlt | A kiegészítés működik |
+| [Firefox-hibakereső](web-projects.md#debug-in-firefox) | Oldalak hibakeresése Firefoxban | `firefox` típusú `launch.json` konfiguráció | Egy mappához felkínálja |
+| [.NET MAUI-tervező](maui-designer.md) | MAUI-oldalakat tervez | Nyisson meg egy MAUI `.xaml` fájlt | Működik, hiányosságokkal |
+| [Copilot CLI for Chat](chat.md#github-copilot) | A GitHub Copilotot adja a Csevegéshez | **Nézet > Csevegés** | Szerepel az ügynökök között |
 | HTTP Client | Kéréseket küld `.http` fájlokból | **Eszközök > HTTP Client** | Működik |
 | Resource Editor | `.resx` fájlokat szerkeszt | Nyisson meg egy `.resx` fájlt | Működik |
 | Reguláris kifejezések eszköztára | Reguláris kifejezéseket tesztel | **Eszközök > Reguláris kifejezések eszköztára** | Működik |
@@ -38,10 +43,10 @@ A `v6.0.1` 14 kiegészítőjét telepítettem az OpenDevelop 6.0.1-be macOS-en (
 | Profiler | CPU- és memóriafoglalási profilokat rögzít | **Elemzés > Profilozó** | Működik, hiányosságokkal |
 | Kódlefedettség | Megmutatja, mely kódot futtatták a tesztek | **Elemzés > Teszt > Az összes teszt futtatása kódlefedettséggel** | Működik, hiányosságokkal |
 | Container Manager | Tárolókat és rendszerképeket sorol fel | **Nézet > Tárolók** | Részben |
-| [Google Cloud](google-cloud.md) | Megmutatja a `gcloud` állapotát, a Cloud Run-szolgáltatásokat és -naplókat, és Cloud Runra telepít | **Eszközök > Google Cloud...** | Megnyílik (még nem jelent meg) |
-| [AWS Lambda](aws-lambda.md) | Megmutatja az `aws` állapotát, a Lambda-függvényeket és -naplókat, és Lambdára telepít | **Eszközök > AWS Lambda...** | Megnyílik (még nem jelent meg) |
-| [Azure Functions](azure-functions.md) | Azure Functions-projekteket hoz létre és futtat helyben | **Eszközök > Azure Functions...** | Megnyílik (még nem jelent meg) |
-| [Aspire](aspire.md) | Aspire-alkalmazásokat hoz létre, futtatja az AppHostot, és csatlakoztatja a hibakeresőt | **Eszközök > Aspire...** | Működik, hiányosságokkal (még nem jelent meg) |
+| [Google Cloud](google-cloud.md) | Megmutatja a `gcloud` állapotát, a Cloud Run-szolgáltatásokat és -naplókat, és Cloud Runra telepít | **Eszközök > Google Cloud...** | Megnyílik |
+| [AWS Lambda](aws-lambda.md) | Megmutatja az `aws` állapotát, a Lambda-függvényeket és -naplókat, és Lambdára telepít | **Eszközök > AWS Lambda...** | Megnyílik |
+| [Azure Functions](azure-functions.md) | Azure Functions-projekteket hoz létre és futtat helyben | **Eszközök > Azure Functions...** | Megnyílik |
+| [Aspire](aspire.md) | Aspire-alkalmazásokat hoz létre, futtatja az AppHostot, és csatlakoztatja a hibakeresőt | **Eszközök > Aspire...** | Működik, hiányosságokkal |
 | Adatbázis-kezelő | Adatbázis-kapcsolatokat böngész | **Nézet > Adatbázis-kezelő** | A panel megnyílik |
 | Code Quality | Szerelvények függőségi mátrixait mutatja | **Elemzés > Kódminőség elemzése** | Megnyílik |
 | Icon Editor | `.ico` fájlokat szerkeszt | Nyisson meg egy `.ico` fájlt | Windowson működik; a `v6.0.1` macOS-en is megjelenít egy ikont |
@@ -50,6 +55,8 @@ A `v6.0.1` 14 kiegészítőjét telepítettem az OpenDevelop 6.0.1-be macOS-en (
 | [Reporting](#report-designer) | Jelentéseket tervez | Nyisson meg egy `.srd` fájlt | Windowson működik, hiányosságokkal; a `v6.0.1` macOS-en is megnyit egyet |
 | [Stride Game Studio](#stride-game-studio) | A Stride eszköz- és jelenetszerkesztőit futtatja | Nyissa meg egy Stride-játék `.sdpkg` fájlját | Működik, hiányosságokkal |
 | [C++ Binding](cpp-projects.md) | C++-projekteket nyit meg és állít össze | Nyisson meg egy `.vcxproj` fájlt | Windowson működik, hiányosságokkal. Csak Windows |
+
+A `v6.0.2`-ben újonnan megjelent kilenc kiegészítő mindegyikét a fejlesztők a Kiegészítőkezelővel telepítették az OpenDevelop 6.0.2-be Ubuntun (ARM64). Mindegyik megjelent a listában, és betöltődött. Az utolsó oszlop azt mondja meg, mit tapasztaltak ott. A kiegészítők oldalai többet is írnak.
 
 ## Megjegyzések kiegészítőnként {#notes-per-addin}
 

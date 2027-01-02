@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/) uruchamia zestaw usług z jednego projektu C#, **AppHost**. Dodatek Aspire tworzy takie aplikacje i uruchamia je z OpenDevelop za pomocą Twojego własnego narzędzia wiersza polecenia `aspire`.
 
-Nie zostało to jeszcze wydane. Dodatek znajduje się w repozytorium [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) i nie jest widoczny w Menedżerze dodatków. Wymaga OpenDevelop 6.0.0 lub nowszego.
+> **Nowość, wersja zapoznawcza.** Dodatek jest częścią wydania `v6.0.2` repozytorium [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) i działa z OpenDevelop 6.0.0 i nowszymi. Zainstaluj go z **Menedżera dodatków**, jak opisuje strona [Dodatkowe dodatki](extra-addins.md).
 
 ## Czego potrzebujesz {#what-you-need}
 

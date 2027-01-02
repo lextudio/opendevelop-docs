@@ -45,6 +45,9 @@ As páginas abaixo estão agrupadas pelo que precisa: os tutoriais ensinam pela 
 - [Projetos F#](fsharp.md): o que funciona em F#, a ordem dos ficheiros, scripts, testes e depuração.
 - [Visual Basic e F# com WPF e Windows Forms](vb-fsharp-desktop.md): modelos, o designer e um limite da compilação.
 - [Projetos C++](cpp-projects.md): o que instalar em Windows e o que significam as mensagens de erro.
+- [Python](python.md): conclusão de código, execução, depuração e testes para Python (suplemento em pré-visualização).
+- [PowerShell](powershell.md): escrever, executar e depurar scripts e testes Pester (suplemento em pré-visualização).
+- [Designer .NET MAUI](maui-designer.md): desenhar páginas MAUI em macOS, Windows e Linux (suplemento em pré-visualização).
 
 ### Compilar, executar e testar {#build-run-and-test}
 

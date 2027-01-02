@@ -77,6 +77,14 @@ Le code propre à la page se débogue dans Chrome, Edge ou Chromium. Arc n'est p
 
 Le navigateur démarre avec un profil neuf et vide ; vous n'y êtes donc connecté à aucun site. Edge s'ouvre en invité, car sinon il se connecte avec le compte professionnel de Windows et synchronise vos données. OpenDevelop supprime le profil à la fin du débogage. J'ai lu cela dans le code et ne l'ai pas essayé.
 
+## Déboguer dans Firefox {#debug-in-firefox}
+
+L'AddIn **Débogueur Firefox**, tiré des [AddIns supplémentaires](extra-addins.md), débogue une page dans Firefox et dans les navigateurs qui en sont dérivés. Il nécessite [Node.js](https://nodejs.org/). Il est destiné à un dossier que vous avez ouvert avec son fichier `.vscode/launch.json`. Ajoutez une configuration avec `"type": "firefox"` et `"request": "launch"`, avec `"file"` pour une page sur le disque, ou `"url"` et `"webRoot"` pour une page provenant d'un serveur. Choisissez ensuite **Déboguer > Exécuter**. Une configuration `attach` n'est pas prise en charge. Un point d'arrêt dans du code exécuté pendant le chargement de la page peut être manqué la première fois. Rechargez la page.
+
+Sous Ubuntu, Firefox est un snap et ne peut pas lire le profil temporaire. Le débogage se termine alors par « connect ECONNREFUSED » et Firefox reste ouvert. Définissez `"tmpDir"` dans la configuration sur un dossier de votre espace de travail.
+
+Les développeurs ont débogué une page avec une build antérieure sous macOS avec Zen. Je ne l'ai pas essayé.
+
 ## Modifier les fichiers d'un projet web {#editing-the-files-of-a-web-project}
 
 L'éditeur colore les fichiers `.razor` comme du Razor, les fichiers `.razor.css` comme du CSS et les fichiers `.cs` comme du C#. La complétion de code dans les fichiers `.razor` et `.cshtml` et le Rechargement à chaud d'une application web en cours d'exécution n'ont pas été essayés pour cette page.

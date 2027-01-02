@@ -12,13 +12,13 @@ OpenDevelop 6.0, `lextudio/opendevelop-addins` deposuna hazır olarak güvenir. 
 2. **Kullanılabilir** içinde bir eklenti seçin ve **Yükle** düğmesine basın. Onay iletişim kutusu çıkmaz.
 3. OpenDevelop'u yeniden başlatın. Eklenti yeniden başlatmadan sonra yüklenir.
 
-Yönetici deponun en yeni yayınını sunar. Hâlâ eski birini gösteriyorsa **Yenile**'yi seçin: liste önceki bir ziyaretten gelebilir.
+Yönetici deponun en yeni yayınını sunar. Hâlâ eski birini gösteriyorsa veya yeni bir eklentiyi göstermiyorsa **Yenile**'yi seçin: liste önceki bir ziyaretten gelebilir.
 
-Güncel yayın `v6.0.1`'dir. Bu, söz konusu eklentilerin ilk kararlı yayınıdır ve OpenDevelop 6.0.0 ve sonrasıyla çalışır. [Yayın notları](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) değişiklikleri ve bilinen sorunları listeler.
+Güncel yayın `v6.0.2`'dir ve OpenDevelop 6.0.0 ve sonrasıyla çalışır. Dokuz eklenti ekler: Python, PowerShell, Firefox hata ayıklayıcısı, .NET MAUI tasarımcısı, Aspire, Azure Functions, AWS Lambda, Google Cloud ve Copilot CLI for Chat. Diğer eklentiler `v6.0.1`'deki ile aynıdır. [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) ve [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) yayın notları değişiklikleri ve bilinen sorunları listeler.
 
 Sisteminizi desteklemeyen bir eklenti yüklenmez. macOS'ta **C++ Binding**, "Cpp Binding cannot be installed here: it supports only windows, and this is macos." gösterir. **File Type Registerer** da macOS'ta yüklenmez.
 
-`v6.0.1`'in 20 eklentisi birlikte yaklaşık 240 MB'lık bir indirmedir. Bunun 117 MB'ı Uno ve WinUI tasarımcısı, 70 MB'ı Stride Game Studio'dur.
+`v6.0.2`'nin 29 eklentisi birlikte yaklaşık 330 MB'lık bir indirmedir. Bunun 117 MB'ı Uno ve WinUI tasarımcısı, 87 MB'ı .NET MAUI tasarımcısı, 70 MB'ı ise Stride Game Studio'dur.
 
 ## Eklentiler {#the-addins}
 
@@ -26,6 +26,11 @@ macOS'ta (Apple silicon) OpenDevelop 6.0.1'e `v6.0.1` yayınının 14 eklentisin
 
 | Eklenti | Ne yapar | Nerede bulunur | Ne görüldü |
 |---|---|---|---|
+| [Python](python.md) | Python için tamamlama, çalıştırma, hata ayıklama ve testler | Bir `.py` dosyası açın | Renkler ve ty ile ilgili ileti |
+| [PowerShell](powershell.md) | Betiklerde tamamlama, çalıştırma ve hata ayıklama | Bir `.ps1` dosyası açın | Tamamlama çalışıyor |
+| [Firefox hata ayıklayıcısı](web-projects.md#debug-in-firefox) | Firefox'ta sayfalarda hata ayıklar | `firefox` türünde bir `launch.json` yapılandırması | Bir klasör için sunuluyor |
+| [.NET MAUI tasarımcısı](maui-designer.md) | MAUI sayfaları tasarlar | Bir MAUI `.xaml` dosyası açın | Eksiklerle çalışıyor |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Sohbet'e GitHub Copilot'u ekler | **Görünüm > Sohbet** | Aracı olarak listeleniyor |
 | HTTP Client | `.http` dosyalarından istek gönderir | **Araçlar > HTTP Client** | Çalışıyor |
 | Resource Editor | `.resx` dosyalarını düzenler | Bir `.resx` dosyası açın | Çalışıyor |
 | Normal İfade Araç Seti | Normal ifadeleri sınar | **Araçlar > Normal İfade Araç Seti** | Çalışıyor |
@@ -38,10 +43,10 @@ macOS'ta (Apple silicon) OpenDevelop 6.0.1'e `v6.0.1` yayınının 14 eklentisin
 | Profil Oluşturucu | CPU ve ayırma profilleri kaydeder | **Analiz > Profil Oluşturucu** | Eksiklerle çalışıyor |
 | Kod Kapsamı | Testlerin hangi kodu çalıştırdığını gösterir | **Analiz > Test > Tüm testleri kod kapsamıyla çalıştır** | Eksiklerle çalışıyor |
 | Container Manager | Kapsayıcıları ve görüntüleri listeler | **Görünüm > Kapsayıcılar** | Kısmen |
-| [Google Cloud](google-cloud.md) | `gcloud`, Cloud Run hizmetleri ve günlüklerini gösterir ve Cloud Run'a dağıtır | **Araçlar > Google Cloud...** | Açılıyor (henüz yayınlanmadı) |
-| [AWS Lambda](aws-lambda.md) | `aws`, Lambda işlevleri ve günlüklerini gösterir ve Lambda'ya dağıtır | **Araçlar > AWS Lambda...** | Açılıyor (henüz yayınlanmadı) |
-| [Azure Functions](azure-functions.md) | Azure Functions projelerini yerel olarak oluşturur ve çalıştırır | **Araçlar > Azure Functions...** | Açılıyor (henüz yayınlanmadı) |
-| [Aspire](aspire.md) | Aspire uygulamaları oluşturur, AppHost'u çalıştırır ve hata ayıklayıcıyı ekler | **Araçlar > Aspire...** | Eksiklerle çalışıyor (henüz yayınlanmadı) |
+| [Google Cloud](google-cloud.md) | `gcloud`, Cloud Run hizmetleri ve günlüklerini gösterir ve Cloud Run'a dağıtır | **Araçlar > Google Cloud...** | Açılıyor |
+| [AWS Lambda](aws-lambda.md) | `aws`, Lambda işlevleri ve günlüklerini gösterir ve Lambda'ya dağıtır | **Araçlar > AWS Lambda...** | Açılıyor |
+| [Azure Functions](azure-functions.md) | Azure Functions projelerini yerel olarak oluşturur ve çalıştırır | **Araçlar > Azure Functions...** | Açılıyor |
+| [Aspire](aspire.md) | Aspire uygulamaları oluşturur, AppHost'u çalıştırır ve hata ayıklayıcıyı ekler | **Araçlar > Aspire...** | Eksiklerle çalışıyor |
 | Veritabanı Gezgini | Veritabanı bağlantılarına göz atar | **Görünüm > Veritabanı Gezgini** | Panel açılıyor |
 | Code Quality | Bütünleştirilmiş kodların bağımlılık matrislerini gösterir | **Analiz > Kod Kalitesini Çözümle** | Açılıyor |
 | Icon Editor | `.ico` dosyalarını düzenler | Bir `.ico` dosyası açın | Windows'ta çalışıyor; `v6.0.1` macOS'ta da bir simge gösteriyor |
@@ -50,6 +55,8 @@ macOS'ta (Apple silicon) OpenDevelop 6.0.1'e `v6.0.1` yayınının 14 eklentisin
 | [Reporting](#report-designer) | Rapor tasarlar | Bir `.srd` dosyası açın | Windows'ta eksiklerle çalışıyor; `v6.0.1` macOS'ta bir tanesini açıyor |
 | [Stride Game Studio](#stride-game-studio) | Stride varlık ve sahne düzenleyicilerini barındırır | Bir Stride oyununun `.sdpkg` dosyasını açın | Eksiklerle çalışıyor |
 | [C++ Binding](cpp-projects.md) | C++ projelerini açar ve derler | Bir `.vcxproj` dosyası açın | Windows'ta eksiklerle çalışıyor. Yalnızca Windows |
+
+`v6.0.2`'de yeni olan dokuz eklentinin dokuzunu da geliştiriciler Ubuntu'da (ARM64) OpenDevelop 6.0.2'ye Eklenti Yöneticisi ile yükledi. Hepsi listelendi ve yüklendi. Son sütun orada ne görüldüğünü söyler. Eklentilerin sayfaları daha fazlasını anlatır.
 
 ## Eklentiye göre notlar {#notes-per-addin}
 

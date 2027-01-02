@@ -2,7 +2,7 @@
 
 Das AWS Lambda-Add-In zeigt den Zustand des AWS-Befehlszeilentools (`aws`), listet Ihre Lambda-Funktionen und deren Protokolle auf und stellt ein Projekt in Lambda bereit. Es ist eine Oberfläche für `aws` und für `dotnet lambda`: Es enthält keines der beiden und fragt nie nach einem Kennwort, Schlüssel oder Token und speichert keines.
 
-> **Neu und Vorschau.** Das Add-In liegt im Repository [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) und ist noch in keinem Release enthalten. Sobald es das ist, installieren Sie es über den **AddIn Manager**, wie in [Zusätzliche Add-Ins](extra-addins.md) beschrieben.
+> **Neu und Vorschau.** Das Add-In ist Teil des Releases `v6.0.2` von [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) und funktioniert mit OpenDevelop 6.0.0 und neuer. Installieren Sie es über den **AddIn Manager**, wie in [Zusätzliche Add-Ins](extra-addins.md) beschrieben.
 
 ## Was Sie zuerst brauchen {#what-you-need-first}
 

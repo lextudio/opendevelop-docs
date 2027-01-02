@@ -12,13 +12,13 @@ OpenDevelop 6.0 od razu ufa `lextudio/opendevelop-addins`. Jego dodatki są wymi
 2. Zaznacz dodatek w **Dostępne** i wybierz **Zainstaluj**. Nie pojawia się okno potwierdzenia.
 3. Uruchom ponownie OpenDevelop. Dodatek wczytuje się po ponownym uruchomieniu.
 
-Menedżer oferuje najnowsze wydanie repozytorium. Jeśli nadal pokazuje starsze, wybierz **Odśwież**: lista może pochodzić z wcześniejszej wizyty.
+Menedżer oferuje najnowsze wydanie repozytorium. Jeśli nadal pokazuje starsze albo nie pokazuje nowego dodatku, wybierz **Odśwież**: lista może pochodzić z wcześniejszej wizyty.
 
-Bieżące wydanie to `v6.0.1`. Jest to pierwsze stabilne wydanie tych dodatków i działa z OpenDevelop 6.0.0 i nowszymi. Jego [informacje o wydaniu](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) wymieniają zmiany i znane problemy.
+Bieżące wydanie to `v6.0.2` i działa z OpenDevelop 6.0.0 i nowszymi. Dodaje dziewięć dodatków: Python, PowerShell, debugger Firefox, projektant .NET MAUI, Aspire, Azure Functions, AWS Lambda, Google Cloud i Copilot CLI for Chat. Pozostałe dodatki są takie same jak w `v6.0.1`. Informacje o wydaniach [v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) i [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) wymieniają zmiany i znane problemy.
 
 Dodatek, który nie obsługuje Twojego systemu, nie jest instalowany. W macOS **C++ Binding** pokazuje „Cpp Binding cannot be installed here: it supports only windows, and this is macos.” **File Type Registerer** też nie instaluje się w macOS.
 
-20 dodatków z `v6.0.1` to razem około 240 MB do pobrania. Projektant Uno i WinUI to z tego 117 MB, a Stride Game Studio 70 MB.
+29 dodatków z `v6.0.2` to razem około 330 MB do pobrania. Projektant Uno i WinUI to z tego 117 MB, projektant .NET MAUI 87 MB, a Stride Game Studio 70 MB.
 
 ## Dodatki {#the-addins}
 
@@ -26,6 +26,11 @@ Zainstalowałem 14 dodatków z `v6.0.1` w OpenDevelop 6.0.1 w macOS (Apple silic
 
 | Dodatek | Działanie | Gdzie go znaleźć | Co zaobserwowano |
 |---|---|---|---|
+| [Python](python.md) | Uzupełnianie, uruchamianie, debugowanie i testy dla Pythona | Otwórz plik `.py` | Kolorowanie i komunikat o ty |
+| [PowerShell](powershell.md) | Uzupełnianie, uruchamianie i debugowanie skryptów | Otwórz plik `.ps1` | Uzupełnianie działa |
+| [Debugger Firefox](web-projects.md#debug-in-firefox) | Debuguje strony w Firefox | Konfiguracja `launch.json` typu `firefox` | Jest oferowany dla folderu |
+| [Projektant .NET MAUI](maui-designer.md) | Projektuje strony MAUI | Otwórz plik `.xaml` MAUI | Działa, z brakami |
+| [Copilot CLI for Chat](chat.md#github-copilot) | Dodaje GitHub Copilot do okna Czat | **Widok > Czat** | Jest na liście agentów |
 | HTTP Client | Wysyła żądania z plików `.http` | **Narzędzia > HTTP Client** | Działa |
 | Resource Editor | Edytuje pliki `.resx` | Otwórz plik `.resx` | Działa |
 | Narzędzia wyrażeń regularnych | Testuje wyrażenia regularne | **Narzędzia > Narzędzia wyrażeń regularnych** | Działa |
@@ -38,10 +43,10 @@ Zainstalowałem 14 dodatków z `v6.0.1` w OpenDevelop 6.0.1 w macOS (Apple silic
 | Profiler | Rejestruje profile CPU i alokacji | **Analiza > Profiler** | Działa, z brakami |
 | Pokrycie kodu | Pokazuje, który kod wykonały testy | **Analiza > Test > Uruchom wszystkie testy z pokryciem kodu** | Działa, z brakami |
 | Container Manager | Wymienia kontenery i obrazy | **Widok > Kontenery** | Częściowo |
-| [Google Cloud](google-cloud.md) | Pokazuje `gcloud`, usługi i dzienniki Cloud Run oraz wdraża w Cloud Run | **Narzędzia > Google Cloud...** | Otwiera się (jeszcze niewydany) |
-| [AWS Lambda](aws-lambda.md) | Pokazuje `aws`, funkcje i dzienniki Lambda oraz wdraża w Lambda | **Narzędzia > AWS Lambda...** | Otwiera się (jeszcze niewydany) |
-| [Azure Functions](azure-functions.md) | Tworzy i uruchamia lokalnie projekty Azure Functions | **Narzędzia > Azure Functions...** | Otwiera się (jeszcze niewydany) |
-| [Aspire](aspire.md) | Tworzy aplikacje Aspire, uruchamia AppHost i dołącza debuger | **Narzędzia > Aspire...** | Działa, z brakami (jeszcze niewydany) |
+| [Google Cloud](google-cloud.md) | Pokazuje `gcloud`, usługi i dzienniki Cloud Run oraz wdraża w Cloud Run | **Narzędzia > Google Cloud...** | Otwiera się |
+| [AWS Lambda](aws-lambda.md) | Pokazuje `aws`, funkcje i dzienniki Lambda oraz wdraża w Lambda | **Narzędzia > AWS Lambda...** | Otwiera się |
+| [Azure Functions](azure-functions.md) | Tworzy i uruchamia lokalnie projekty Azure Functions | **Narzędzia > Azure Functions...** | Otwiera się |
+| [Aspire](aspire.md) | Tworzy aplikacje Aspire, uruchamia AppHost i dołącza debuger | **Narzędzia > Aspire...** | Działa, z brakami |
 | Eksplorator baz danych | Przegląda połączenia z bazami danych | **Widok > Eksplorator baz danych** | Panel się otwiera |
 | Code Quality | Pokazuje macierze zależności zestawów | **Analiza > Analizuj jakość kodu** | Otwiera się |
 | Icon Editor | Edytuje pliki `.ico` | Otwórz plik `.ico` | Działa w Windows; `v6.0.1` pokazuje ikonę także w macOS |
@@ -50,6 +55,8 @@ Zainstalowałem 14 dodatków z `v6.0.1` w OpenDevelop 6.0.1 w macOS (Apple silic
 | [Reporting](#report-designer) | Projektuje raporty | Otwórz plik `.srd` | Działa w Windows, z brakami; `v6.0.1` otwiera taki plik w macOS |
 | [Stride Game Studio](#stride-game-studio) | Zawiera edytory zasobów i scen Stride | Otwórz plik `.sdpkg` gry Stride | Działa, z brakami |
 | [C++ Binding](cpp-projects.md) | Otwiera i buduje projekty C++ | Otwórz plik `.vcxproj` | Działa w Windows, z brakami. Tylko Windows |
+
+W przypadku dziewięciu dodatków nowych w `v6.0.2` programiści zainstalowali wszystkie dziewięć za pomocą Menedżera dodatków w OpenDevelop 6.0.2 w systemie Ubuntu (ARM64). Wszystkie znalazły się na liście i się wczytały. Ostatnia kolumna mówi, co tam zaobserwowano. Więcej mówią strony poszczególnych dodatków.
 
 ## Uwagi o poszczególnych dodatkach {#notes-per-addin}
 

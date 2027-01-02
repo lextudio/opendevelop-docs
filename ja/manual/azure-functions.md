@@ -2,7 +2,7 @@
 
 Azure Functions アドインは、Azure Functions Core Tools (`func`) を使って Azure Functions プロジェクトを作成し、関数を追加し、コンピューター上で実行し、Azurite ストレージ エミュレーターを起動します。すべてローカルで実行されます。Azure アカウントは不要で、Azure には何もデプロイされません。
 
-> **新しいプレビュー版です。** アドインは [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) リポジトリにあり、まだリリースに含まれていません。含まれるようになったら、[追加のアドイン](extra-addins.md)の説明のとおり、**アドイン マネージャー**からインストールしてください。
+> **新しいプレビュー版です。** このアドインは [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) のリリース `v6.0.2` に含まれており、OpenDevelop 6.0.0 以降で動作します。[追加のアドイン](extra-addins.md)の説明のとおり、**アドイン マネージャー**からインストールしてください。
 
 ## 最初に必要なもの {#what-you-need-first}
 

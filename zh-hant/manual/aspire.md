@@ -2,7 +2,7 @@
 
 [Aspire](https://aspire.dev/) 會從一個 C# 專案（即 **AppHost**）啟動一組服務。Aspire 增益集能在 OpenDevelop 中建立這類應用程式，並用你自己的 `aspire` 命令列工具執行它們。
 
-這個功能尚未發行。增益集位於 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 存放庫，沒有列在增益集管理器中。需要 OpenDevelop 6.0.0 或更新版本。
+> **全新的預覽版。**這個增益集包含在 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 的 `v6.0.2` 發行版本中，適用於 OpenDevelop 6.0.0 及更新版本。請依照[額外的增益集](extra-addins.md)的說明，從**增益集管理器**安裝。
 
 ## 需要準備什麼 {#what-you-need}
 

@@ -12,13 +12,13 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 2. 在**可用**中选择插件并选择**安装**。不会出现确认对话框。
 3. 重新启动 OpenDevelop。插件在重启后加载。
 
-管理器提供仓库的最新发布版本。如果列出的还是旧版本，请选择**刷新**：列表可能是上次保存下来的。
+管理器提供仓库的最新发布版本。如果列出的还是旧版本，或者没有显示新插件，请选择**刷新**：列表可能是上次保存下来的。
 
-当前版本是 `v6.0.1`。它是这些插件的第一个稳定版本，适用于 OpenDevelop 6.0.0 及更高版本。它的[发行说明](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1)列出了更改和已知问题。
+当前版本是 `v6.0.2`，适用于 OpenDevelop 6.0.0 及更高版本。它新增了九个插件：Python、PowerShell、Firefox 调试器、.NET MAUI 设计器、Aspire、Azure Functions、AWS Lambda、Google Cloud 和 Copilot CLI for Chat。其他插件与 `v6.0.1` 中的相同。[v6.0.2](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.2) 和 [v6.0.1](https://github.com/lextudio/opendevelop-addins/releases/tag/v6.0.1) 的发行说明列出了更改和已知问题。
 
 不支持你所用系统的插件不会被安装。在 macOS 上，**C++ Binding** 显示 "Cpp Binding cannot be installed here: it supports only windows, and this is macos."。**File Type Registerer** 在 macOS 上同样无法安装。
 
-`v6.0.1` 的 20 个插件下载大小合计约 240 MB，其中 Uno 和 WinUI 设计器占 117 MB，Stride Game Studio 占 70 MB。
+`v6.0.2` 的 29 个插件下载大小合计约 330 MB，其中 Uno 和 WinUI 设计器占 117 MB，.NET MAUI 设计器占 87 MB，Stride Game Studio 占 70 MB。
 
 ## 插件列表 {#the-addins}
 
@@ -26,6 +26,11 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 
 | 插件 | 功能 | 在哪里找到 | 试用情况 |
 |---|---|---|---|
+| [Python](python.md) | Python 的代码补全、运行、调试和测试 | 打开一个 `.py` 文件 | 语法着色和关于 ty 的提示 |
+| [PowerShell](powershell.md) | 脚本的代码补全、运行和调试 | 打开一个 `.ps1` 文件 | 代码补全可用 |
+| [Firefox 调试器](web-projects.md#debug-in-firefox) | 调试 Firefox 中的页面 | 类型为 `firefox` 的 `launch.json` 配置 | 打开文件夹时提供 |
+| [.NET MAUI 设计器](maui-designer.md) | 设计 MAUI 页面 | 打开一个 MAUI `.xaml` 文件 | 可用，有缺漏 |
+| [Copilot CLI for Chat](chat.md#github-copilot) | 为聊天添加 GitHub Copilot | **视图 > 聊天** | 列在代理中 |
 | HTTP Client | 从 `.http` 文件发送请求 | **工具 > HTTP Client** | 可用 |
 | Resource Editor | 编辑 `.resx` 文件 | 打开 `.resx` 文件 | 可用 |
 | 正则表达式工具包 | 测试正则表达式 | **工具 > 正则表达式工具包** | 可用 |
@@ -38,10 +43,10 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | 性能探查器 | 记录 CPU 和内存分配分析数据 | **分析 > 性能探查器** | 可用，有缺漏 |
 | 代码覆盖率 | 显示测试运行了哪些代码 | **分析 > 测试 > 运行所有代码覆盖率测试** | 可用，有缺漏 |
 | Container Manager | 列出容器和镜像 | **视图 > Containers** | 部分可用 |
-| [Google Cloud](google-cloud.md) | 显示 `gcloud`、Cloud Run 服务和日志，并部署到 Cloud Run | **工具 > Google Cloud...** | 能打开（尚未发布） |
-| [AWS Lambda](aws-lambda.md) | 显示 `aws`、Lambda 函数和日志，并部署到 Lambda | **工具 > AWS Lambda...** | 能打开（尚未发布） |
-| [Azure Functions](azure-functions.md) | 在本地创建并运行 Azure Functions 项目 | **工具 > Azure Functions...** | 能打开（尚未发布） |
-| [Aspire](aspire.md) | 创建 Aspire 应用、运行 AppHost 并附加调试器 | **工具 > Aspire...** | 可用，有缺漏（尚未发布） |
+| [Google Cloud](google-cloud.md) | 显示 `gcloud`、Cloud Run 服务和日志，并部署到 Cloud Run | **工具 > Google Cloud...** | 能打开 |
+| [AWS Lambda](aws-lambda.md) | 显示 `aws`、Lambda 函数和日志，并部署到 Lambda | **工具 > AWS Lambda...** | 能打开 |
+| [Azure Functions](azure-functions.md) | 在本地创建并运行 Azure Functions 项目 | **工具 > Azure Functions...** | 能打开 |
+| [Aspire](aspire.md) | 创建 Aspire 应用、运行 AppHost 并附加调试器 | **工具 > Aspire...** | 可用，有缺漏 |
 | 数据库资源管理器 | 浏览数据库连接 | **视图 > 数据库资源管理器** | 面板能打开 |
 | Code Quality | 显示程序集的依赖项矩阵 | **分析 > 分析代码质量** | 能打开 |
 | Icon Editor | 编辑 `.ico` 文件 | 打开 `.ico` 文件 | 在 Windows 上可用；`v6.0.1` 在 macOS 上也能显示图标 |
@@ -50,6 +55,8 @@ OpenDevelop 6.0 默认信任 `lextudio/opendevelop-addins`。它的插件列在*
 | [Reporting](#report-designer) | 设计报表 | 打开 `.srd` 文件 | 在 Windows 上可用，有缺漏；`v6.0.1` 在 macOS 上能打开报表 |
 | [Stride Game Studio](#stride-game-studio) | 承载 Stride 资源和场景编辑器 | 打开 Stride 游戏的 `.sdpkg` 文件 | 可用，有缺漏 |
 | [C++ Binding](cpp-projects.md) | 打开和生成 C++ 项目 | 打开 `.vcxproj` 文件 | 在 Windows 上可用，有缺漏。仅限 Windows |
+
+对于 `v6.0.2` 中新增的九个插件，开发者在 Ubuntu (ARM64) 上的 OpenDevelop 6.0.2 中用插件管理器全部安装了这九个插件。它们全部列出并加载。最后一列是在那里看到的情况。各插件的页面有更多说明。
 
 ## 各插件说明 {#notes-per-addin}
 

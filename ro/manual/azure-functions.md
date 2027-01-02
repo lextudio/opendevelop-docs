@@ -2,7 +2,7 @@
 
 Suplimentul Azure Functions creează proiecte Azure Functions cu Azure Functions Core Tools (`func`), adaugă funcții, le rulează pe calculatorul dumneavoastră și pornește emulatorul de stocare Azurite. Totul rulează local: nu aveți nevoie de un cont Azure și nimic nu este implementat în Azure.
 
-> **Nou și în previzualizare.** Suplimentul se află în depozitul [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) și nu este încă într-o lansare. Instalați-l din **Managerul de suplimente** odată ce va fi, după cum descrie [Suplimente adiționale](extra-addins.md).
+> **Nou și în previzualizare.** Suplimentul face parte din lansarea `v6.0.2` a [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) și funcționează cu OpenDevelop 6.0.0 și mai nou. Instalați-l din **Managerul de suplimente**, după cum descrie [Suplimente adiționale](extra-addins.md).
 
 ## Ce vă trebuie mai întâi {#what-you-need-first}
 

@@ -2,7 +2,7 @@
 
 Google Cloud 插件显示 Google Cloud 命令行工具（`gcloud`）的状态，列出你的 Cloud Run 服务及其日志，并把项目部署到 Cloud Run。它只是 `gcloud` 的前端：不包含 `gcloud`，也从不索要或保存密码和令牌。
 
-> **全新的预览功能。** 该插件位于 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 仓库，还没有随任何版本发布。发布之后，请按[额外插件](extra-addins.md)的说明在**插件管理器**里安装。
+> **新增，预览版。**此插件包含在 [opendevelop-addins](https://github.com/lextudio/opendevelop-addins) 的 `v6.0.2` 版本中，适用于 OpenDevelop 6.0.0 及更高版本。请按照[扩展插件](extra-addins.md)中的说明，从**插件管理器**安装。
 
 ## 先要准备什么 {#what-you-need-first}
 
@@ -15,6 +15,8 @@ Google Cloud 插件显示 Google Cloud 命令行工具（`gcloud`）的状态，
 如果 `gcloud` 装在插件不查找的位置，请在**工具 > 选项 > 工具 > Google Cloud** 里指定。该页面会显示自动查找的结果。输入框留空即使用该结果。你指定了文件后就只用它：如果它不存在，Google Cloud 窗口会如实提示，而不会改用另一个 `gcloud`。
 
 ## 查看你的服务 {#look-at-your-services}
+
+在 OpenDevelop 6.0.2 及更早版本中，首次打开该窗口时可能显示过时的提示。OpenDevelop 6.0.3 修正了这个问题。
 
 1. 选择**工具 > Google Cloud...**。窗口显示 `gcloud` 版本、账号、项目、区域，以及是否存在应用默认凭据（Application Default Credentials）。
 2. 如果没有账号，选择 **Sign In (gcloud)...**。它会在**终端**面板里运行 `gcloud auth login`，然后按 `gcloud` 的提示在浏览器里登录。

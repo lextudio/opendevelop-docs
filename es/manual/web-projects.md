@@ -77,6 +77,14 @@ El código propio de la página se depura en Chrome, Edge o Chromium. Arc no se 
 
 El navegador se inicia con un perfil nuevo y vacío, así que allí no tiene la sesión iniciada en ningún sitio. Edge se abre como invitado, porque de lo contrario inicia sesión con la cuenta de trabajo de Windows y sincroniza sus datos. OpenDevelop elimina el perfil cuando termina la depuración. Lo leí en el código y no lo he probado.
 
+## Depurar en Firefox {#debug-in-firefox}
+
+El complemento **Depurador de Firefox**, de [Complementos adicionales](extra-addins.md), depura una página en Firefox y en los navegadores basados en él. Necesita [Node.js](https://nodejs.org/). Es para una carpeta que usted abrió con su archivo `.vscode/launch.json`. Añada una configuración con `"type": "firefox"` y `"request": "launch"`, con `"file"` para una página en disco, o `"url"` y `"webRoot"` para una página de un servidor. Después elija **Depurar > Ejecutar**. No se admite una configuración `attach`. Un punto de interrupción en código que se ejecuta mientras la página se carga puede pasarse por alto la primera vez. Vuelva a cargar la página.
+
+En Ubuntu, Firefox es un snap y no puede leer el perfil temporal. La depuración termina entonces con "connect ECONNREFUSED" y Firefox permanece abierto. Establezca `"tmpDir"` en la configuración en una carpeta de su área de trabajo.
+
+Los desarrolladores depuraron una página con una compilación anterior en macOS con Zen. Yo no lo he probado.
+
 ## Editar los archivos de un proyecto web {#editing-the-files-of-a-web-project}
 
 El editor colorea los archivos `.razor` como Razor, los archivos `.razor.css` como CSS y los archivos `.cs` como C#. No se probaron para esta página la finalización de código dentro de los archivos `.razor` y `.cshtml` ni la Recarga activa de una aplicación web en ejecución.
